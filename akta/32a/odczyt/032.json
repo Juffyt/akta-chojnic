@@ -1,0 +1,209 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "52-53",
+   "tekst": [
+    "Nro. | Vor- und Zu-Namen | Geburts Ort oder Vaterland | Alter | Gewerbe | Religion | Ob sie das Groß oder Klein Bürger Recht erlanget haben? | wieviel sie dafür zur Cäm(m)erey erlegt haben (rthlr, gl) | Ob sie als Colonisten, oder von andern Städten angezogen? | Anmerkungen | Sub quo dato sie angekommen | abgegangen",
+    "264. | Jacob Gottf. Hartleben | Preuß: Friedlandt | 34 | Loß und Kuchen Bäcker | Evangl. Luth: Religion | Groß Bürger 4, Pfannen Rechts Geld 5 | 4; 5 | - | 2 rthlr Chor Geld bezahlt | d 12t Aug 99. | im J. 1813. verstorben",
+    "265. | Joh: Gottf: Wollmer | Elbing | 55 | Tobacks Fabricant | dito | Klein Bürger | 4 | - | - | d 11t[?] Novbr 99 | {verzogen.} Ao 1801. nach Friedlandt gezogen.",
+    "266. | Johan(n) Gottf: Kraemer | Conitz | 28 | Schneider | Römisch Cathol: | Klein Bürger | 3 30 | - | - | d 16t Decbr 99. | -",
+    "267. | Mich: Gottfr. Reichwaldt | Falckenwalde | 36 | do | Evangl. Lutherisch | Klein Bürger | 3 30 | - | 2 rthlr Chor Geld bezahlt | (d 16t Decbr 99.) | verstorben",
+    "268. | Joh: Peter Donian[?] | Oelsnitz in Sachsen | 22 | Schneider | do | Klein Bürger | - | Colonist | 2 rthlr Chor Geld bezahlt | d 31 May 1800 | verstorben 1809.",
+    "269. | Esaias Christian Senff | Conitz | 22 | Kaufmann | do | Groß Bürger | 11 | incl: 5 rthlr Pf(annen): Rechts Geld | - | \" 21t July 1800 | verstorben 1812[?].",
+    "270. | ~~Johan(n) Ernst Fischer~~ {Michael Rauterberg} | ~~Güsten in Anhalt~~ ~~[...]~~ Liebstadt[?] | 25 | Kürschner | do | Kl: Bürger | - | ~~Colonist~~ | - | \" 23t Febr 1801 | ~~ist 1801 heimlich weggegangen.~~ verstorben 1826",
+    "271. | Joseph Seidel | Rosendorff in Böhmen | 25 | Schleifer | Römisch Cathol. | Kl. Bürger | - | Colonist | - | \" 13t July 1801 | nach Lobsens verzogen",
+    "272. | Fried: Wilh: Braun | Conitz | 30 | Tischler | Evangl. Luth: | Groß Bürger | 3 | und 5 rthlr Pfannen Rechts Geld | 2 rthlr Chor Geld | d 6t Sept 1801. | 1808 verstorben",
+    "274. | Joh: Jacob Kluftinger | Conitz | 24 | Töpfer | do | Kl. Bürger | 2 30 | - | - | (d 6t Sept 1801.) | 1803 nach Schl[...] gezogen.",
+    "275. | Andreas Schmeckel | ~~Woltz~~ Wollenstein in Schlesien[?] | 36 | Leinweber | do | Kl. Bürger | 2 30 | - | - | (d 6t Sept 1801.) | ~~existirt nicht~~",
+    "276. | Mart: Friedr Schröttke[?] | Rügenwalde | 31 | Schumacher | do | Kl. Bürger | 2 30 | - | 2 rthlr Chor Geld | (d 6t Sept 1801.) | ist verstorben",
+    "278. | Christian Friedr: Hamm[?] | Cörlin | 25 | Schumacher | do | Kl. Bürger | 2 30 | - | 2 rthlr Chor Geld | d 5t Octbr 1801 | Ao 1814. verstorben",
+    "279. | Joh: Mich: Dahlcke | Conitz | 33 | dito | do | Kl. Bürger | 2 30 | - | 2 rthlr Chor Geld | \" 21t[?] Decbr \" | todt",
+    "280. | Dan: Jacob Ehlert | Conitz | 28 | Schlachter | do | Kl. Bürger | 2 30 | - | 2 rthlr Chor Geld | d 5 Martz 180[?]. | verstorben",
+    "281. | Joh: Gottf. Berg | Conitz | 25 | Schumacher | do | Kl. Bürger | 2 30 | - | 2 rthlr Chor Geld | (d 5 Martz 180[?].) | 18 ggl [...] Stempelgeld[?]. {Berg ist im Aug. 1803 gestorben}",
+    "282. | Joh: Siemon Mercker | Conitz | 27 | Schneider | Römisch Cathol. | Klein Bürger | 2 30 | - | - | (d 5 Martz 180[?].) | {nach [...] verzogen}",
+    "283. | Johann Biereichel | Conitz | 26 | Bildhauer | Evangl Lutherisch | dito | 3 | - | 2 rthlr Chor Geld | den 27ten Sept. 1802. | ist verzogen.",
+    "284. | Martin Hübner | Strasburg | 25 | Schumacher | dito | dito | 4 | - | 2 rthlr do | (den 27ten Sept. 1802.) | den 31 Juli 1841 verstorben",
+    "285. | Dav: Wilhelm Betcke[?] | Conitz | 22 | dito | Römisch Cathol. | dito | 3 30 | - | - | (den 27ten Sept. 1802.) | ist verstorben.",
+    "286. | Casimir Rongalski | Womwellno im Netz District | 29 | Lohgärber | dito | dito | 4 | - | - | (den 27ten Sept. 1802.) | -",
+    "287. | Anton Richter | Chodziesen im Netz District | 24 | Huttmacher | Römisch Cathol. | - | 4 | - | - | (den 27ten Sept. 1802.) | ist 1803. nach Schlave gezogen.",
+    "288. | ~~Christian~~ {Daniel} Laude | Conitz | 26 | dito | Evangl. Luth | - | 3 30 | - | - | (den 27ten Sept. 1802.) | verstorben 1840[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Lista mieszczan Chojnic, numery 264–288, przyjęci od sierpnia 1799 do września 1802 r. Są tu fabrykant tabaki z Elbląga, rzeźbiarz Johann Biereichel oraz garbarz Casimir Rongalski z Wąwelna. Przy nr 270 skreślono jedną osobę i wpisano w to miejsce inną.",
+ "osoby": [
+  [
+   "Jacob Gottf. Hartleben",
+   "Jacob Gottfried Hartleben",
+   "piekarz pieczywa i ciast, lat 34, pochodzenie: Debrzno",
+   "Chojnice"
+  ],
+  [
+   "Joh: Gottf: Wollmer",
+   "Johann Gottfried Wollmer",
+   "fabrykant tabaki, lat 55, pochodzenie: Elbląg",
+   "Chojnice"
+  ],
+  [
+   "Johan(n) Gottf: Kraemer",
+   "Johann Gottfried Kraemer",
+   "krawiec, lat 28, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Mich: Gottfr. Reichwaldt",
+   "Michael Gottfried Reichwaldt",
+   "krawiec, lat 36, pochodzenie: Falckenwalde",
+   "Chojnice"
+  ],
+  [
+   "Joh: Peter Donian",
+   "",
+   "krawiec, lat 22, pochodzenie: Oelsnitz",
+   "Chojnice"
+  ],
+  [
+   "Esaias Christian Senff",
+   "Esaias Christian Senff",
+   "kupiec, lat 22, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Michael Rauterberg",
+   "Michael Rauterberg",
+   "kuśnierz, lat 25, pochodzenie: Liebstadt (niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Joseph Seidel",
+   "Joseph Seidel",
+   "szlifierz, lat 25, pochodzenie: Rosendorf (Czechy)",
+   "Chojnice"
+  ],
+  [
+   "Fried: Wilh: Braun",
+   "Friedrich Wilhelm Braun",
+   "stolarz, lat 30, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: Jacob Kluftinger",
+   "Johann Jacob Kluftinger",
+   "garncarz (zdun), lat 24, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Andreas Schmeckel",
+   "Andreas Schmeckel",
+   "tkacz lnu, lat 36, pochodzenie: Wollenstein w Śląsku (niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Mart: Friedr Schröttke",
+   "",
+   "szewc, lat 31, pochodzenie: Darłowo",
+   "Chojnice"
+  ],
+  [
+   "Christian Friedr: Hamm",
+   "",
+   "szewc, lat 25, pochodzenie: Karlino",
+   "Chojnice"
+  ],
+  [
+   "Joh: Mich: Dahlcke",
+   "Johann Michael Dahlcke",
+   "szewc, lat 33, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Dan: Jacob Ehlert",
+   "Daniel Jacob Ehlert",
+   "rzeźnik, lat 28, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: Gottf. Berg",
+   "Johann Gottfried Berg",
+   "szewc, lat 25, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: Siemon Mercker",
+   "Johann Siemon Mercker",
+   "krawiec, lat 27, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Johann Biereichel",
+   "Johann Biereichel",
+   "rzeźbiarz, lat 26, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Martin Hübner",
+   "Martin Hübner",
+   "szewc, lat 25, pochodzenie: Brodnica",
+   "Chojnice"
+  ],
+  [
+   "Dav: Wilhelm Betcke",
+   "",
+   "szewc, lat 22, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Casimir Rongalski",
+   "Casimir Rongalski",
+   "garbarz, lat 29, pochodzenie: Wąwelno",
+   "Chojnice"
+  ],
+  [
+   "Anton Richter",
+   "Anton Richter",
+   "kapelusznik, lat 24, pochodzenie: Chodzież",
+   "Chojnice"
+  ],
+  [
+   "Laude",
+   "Daniel Laude",
+   "kapelusznik, lat 26, pochodzenie: Chojnice",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Elbląg",
+  "Falckenwalde",
+  "Oelsnitz",
+  "Rosendorf (Czechy)",
+  "Darłowo",
+  "Karlino",
+  "Brodnica",
+  "Wąwelno",
+  "Chodzież"
+ ],
+ "daty": [
+  "1799-08-12",
+  "1799-12-16",
+  "1800-05-31",
+  "1800-07-21",
+  "1801-02-23",
+  "1801-07-13",
+  "1801-09-06",
+  "1801-10-05",
+  "1802-09-27",
+  "1841-07-31"
+ ],
+ "uwagi": "Wiersze ciągną się przez obie strony, dlatego przepisane razem. Data w nawiasie okrągłym: w oryginale wpisana raz, przy klamrze obejmującej kilka wierszy. Pisarz pominął numery 273 i 277. Opłata warzelna pod nr 264 stoi w osobnym wierszu, dlatego dopisek „verzogen.” może dotyczyć nr 264 albo 265. Niepewne: nazwiska pod nr 268 (może Dorian), 276, 278 (może Ramm) i 285, miejscowości pod nr 270 i 275 (może Wolsztyn), dni pod nr 265 i 279, rok przyjęcia pod nr 280–282, lata śmierci pod nr 269 i 288. Dopiski pod nr 281 i 282 blade i częściowo nieczytelne."
+}

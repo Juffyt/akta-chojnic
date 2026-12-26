@@ -1,0 +1,170 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "54-55",
+   "tekst": [
+    "Nro. | Vor- und Zu-Namen | Geburts Ort oder Vaterland | Alter | Gewerbe | Religion | Ob sie das Groß oder Klein Bürger Recht erlanget haben? | wieviel sie dafür zur Cäm(m)erey bezahlt haben (rthlr, gl) | Ob sie als Colonisten, oder von andern Städten angezogen? | Anmerkungen | Sub quo dato sie angekommen | abgegangen",
+    "289. | Anton Christian Friedrich Jüncke[?] | Lübeck | 27 | Kaufmann, Wein Händler | Evangl. Luth: | Groß Bürg(er) | - | Colonist | - | d 1t Novbr 1802. | 1803. nach Danzig gezogen",
+    "290. | Carl Ludewig Senff | Conitz | 23 | Kaufmann Tuchhändl(er) | do | do | 11 | incl. 5 rthlr Pf(annen) Rechts Geld | - | (d 1t Novbr 1802.) | -",
+    "291. | Joh: Dan: Maschke | Conitz | 24 | Rademacher | do | Kl: Bürger | 3 30 | - | - | \" 31 Janr 1803. | 6 ggl [...]. 1822. nach Schwetz",
+    "292. | David Michaelis | Conitz | 24 | Bäcker | do | Groß Bürger | 11 | incl. 5 rthlr Pf(annen) Rechts Geld | 2 rthlr Chorgeld | d 14t Febr \" | 1821. zu Moewe[?] gestorben",
+    "293. | Joh: Gottfr Kintscher[?] | Conitz | 29 | Seiler | do | Kl. Bürger | 3 | - | - | (d 14t Febr \") | 1824[?]. nach Pr(eußisch) Friedland verzogen.",
+    "294. | Friedr: Dittmann | Conitz | 32 | Grobschmidt | do | Kl. Bürger | 2 30 | - | 2 rthlr Chorgeld | d 30t Apr. 1804 | verstorben",
+    "295. | Carl Dav: Jancke[?] | Conitz | 27 | Schumacher | do | do | 2 30 | - | 2 \" do | (d 30t Apr. 1804) | haben die Bürgerbriefe erhalten.",
+    "296. | Carl Benj. Kint[?] | Conitz | 27 | Seiler | do | do | 3 | - | - | (d 30t Apr. 1804) | ~~[...]~~ ist nicht hier [...]",
+    "297. | Jacob Wieczerkiewitz {[...]} | {Stadt} Penne in Südpreußen | 25 | Schumacher | Katholisch | Kl. Bürger | 2 30 | - | - | d 7t May den Eid geleistet. | 1813. verstorben",
+    "298. | Johann Klawitter | Conitz | 53 | Zimmermann | ~~[...]~~ {Lutherisch} | Kl. Bürger | 5 | - | 2 Chorgeld | d 27. August 1804. den Eid geleistet | {ist 1816. verstorben} haben d(ie) Bürgerbriefe erhalten",
+    "299. | Gottfried Betcke | Conitz | 28 | Schumacher | Lutherisch | Kl. Bürger | 3 30 | - | 2 rthlr | (d 27. August 1804. den Eid geleistet) | (haben die Bürgerbriefe erhalten) verstorben",
+    "300. | Johann Stephan Penczinski[?] | Oberczisko in Südpreuß(en) | 25 | Schumacher | Catholisch | Kl. Bürger | 2 30 | - | - | 14. Januar 1805 | verzogen",
+    "301. | ~~Heinrich Jacob Braunschweig~~[?] | ~~Eisenach~~ | 36 | Färber | Luth: | Künstler[?] als Ausländer von den [...] befreit. | - | - | - | 8. April 1805. | Im October 1842 hier verstorben.",
+    "302. | Johann Friedrich Felsch | Conitz | 33 | Goldschmid | Luth | Kl: Bürger | 3 | - | - | \" \" (8. April 1805.) | 1819[?]. nach Cöslin",
+    "303. | Jacob Friedrich Bremer[?] | Braunschweig | 28 | Apotheker | Luth: | Gros bürger | - | Colonist. | - | 22. April 1805 | 1822 nach Dirschau verzogen.",
+    "304. | Johann Carl Wilhelm Geyer | Conitz | 22 | Barbier | Luth: | Kl: Bürger | 3 | - | - | 1. July 1805 | d 1t July erhalt(en). 1832 verstorben",
+    "305. | Nathanael Wilh: Senff | Conitz | 21 | Kaufmann | Luth: | Groß Bürger | 11 | incl. 5 rthlr Pf(annen) Rechts Geld | - | 6 Januar 1806 | im Jahr 1815[?] nach Bromberg verzogen.",
+    "306. | Daniel Mensch[?] | Conitz | 37 | Maurer | Luth: | Klein bürger | 5 | - | 2 rthlr Chor Geld | 6t Janr 1806. | [...] d. 6t Januar [...]. {1822 [...] verstorben[?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Lista mieszczan Chojnic, numery 289–306, przyjęci od listopada 1802 do stycznia 1806 r. Są tu trzej kupcy, w tym dwaj Senffowie z Chojnic, złotnik, aptekarz z Brunszwiku i dwaj katoliccy szewcy z Wielkopolski. Przy kilku wpisach zanotowano złożenie przysięgi i odbiór listu obywatelskiego.",
+ "osoby": [
+  [
+   "Anton Christian Friedrich Jüncke",
+   "",
+   "kupiec, handlarz winem, lat 27, pochodzenie: Lubeka",
+   "Chojnice"
+  ],
+  [
+   "Carl Ludewig Senff",
+   "Carl Ludewig Senff",
+   "kupiec, handlarz suknem, lat 23, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: Dan: Maschke",
+   "Johann Daniel Maschke",
+   "kołodziej, lat 24, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "David Michaelis",
+   "David Michaelis",
+   "piekarz, lat 24, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: Gottfr Kintscher",
+   "",
+   "powroźnik, lat 29, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Friedr: Dittmann",
+   "Friedrich Dittmann",
+   "kowal, lat 32, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Carl Dav: Jancke",
+   "",
+   "szewc, lat 27, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Carl Benj. Kint",
+   "",
+   "powroźnik, lat 27, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Jacob Wieczerkiewitz",
+   "Jacob Wieczerkiewitz",
+   "szewc, lat 25, pochodzenie: Pniewy",
+   "Chojnice"
+  ],
+  [
+   "Johann Klawitter",
+   "Johann Klawitter",
+   "cieśla, lat 53, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Gottfried Betcke",
+   "Gottfried Betcke",
+   "szewc, lat 28, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Johann Stephan Penczinski",
+   "",
+   "szewc, lat 25, pochodzenie: Obrzycko",
+   "Chojnice"
+  ],
+  [
+   "Heinrich Jacob Braunschweig",
+   "",
+   "farbiarz, lat 36, pochodzenie: Eisenach",
+   "Chojnice"
+  ],
+  [
+   "Johann Friedrich Felsch",
+   "Johann Friedrich Felsch",
+   "złotnik, lat 33, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Jacob Friedrich Bremer",
+   "",
+   "aptekarz, lat 28, pochodzenie: Brunszwik",
+   "Chojnice"
+  ],
+  [
+   "Johann Carl Wilhelm Geyer",
+   "Johann Carl Wilhelm Geyer",
+   "balwierz, lat 22, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Nathanael Wilh: Senff",
+   "Nathanael Wilhelm Senff",
+   "kupiec, lat 21, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Daniel Mensch",
+   "",
+   "murarz, lat 37, pochodzenie: Chojnice",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Lubeka",
+  "Pniewy",
+  "Obrzycko",
+  "Eisenach",
+  "Brunszwik"
+ ],
+ "daty": [
+  "1802-11-01",
+  "1803-01-31",
+  "1803-02-14",
+  "1804-04-30",
+  "1804-05-07",
+  "1804-08-27",
+  "1805-01-14",
+  "1805-04-08",
+  "1805-04-22",
+  "1805-07-01",
+  "1806-01-06"
+ ],
+ "uwagi": "Wiersze ciągną się przez obie strony, dlatego przepisane razem. Data w nawiasie okrągłym: w oryginale wpisana raz, przy klamrze obejmującej kilka wierszy. „Penne in Südpreußen” (nr 297) to zapewne Pniewy. Imię, nazwisko i miejscowość pod nr 301 mocno zamazane, reszta wiersza bez skreślenia. Nazwisko pod nr 303 poprawiane i zalane. Niepewne: nazwiska pod nr 289, 293, 295 (może Hencke), 296, 300, 301, 303 i 306, miejsce śmierci pod nr 292 (może Gniew, Mewe), lata odejścia pod nr 293, 302 i 305. Dopiski pod nr 291, 296, 297 i 306 częściowo nieczytelne."
+}

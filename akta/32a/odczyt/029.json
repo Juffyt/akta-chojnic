@@ -1,0 +1,151 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "46-47",
+   "tekst": [
+    "Nro. | Vor- und Zu-Namen | Geburts Ort oder Vaterland | Alter | Gewerbe | Religion | Ob sie das Groß oder Klein Bürger Recht erlanget haben? | wieviel sie dafür zur C(ämmerey) Casse erleget? (rthlr, gl) | Ob sie als Colonisten, oder von andern Städten angezogen? | Anmerkungen | Sub quo dato sie angekommen | abgegangen",
+    "201. | Joh: Xtoph Schmidt {hat mit der Schaale gestanden.} | Nürnberg | 27 | Leinweber | Evangel: Luth: | Kl: Bürger | frei | Colonist | hat den bürgerbr(ief): | {1788.} d 25t Sept: | 1826 verstorben",
+    "202. | Joh: Leonhardt Mack[?] | desgleichen | 35 | bäcker | desgl: | Groß: bürger | frei | desgl: | desgl: d(e)d(i)t: 5 rthlr Pf(annen): Recht | d 12t Febr: 89. | verstorben.",
+    "203. | David Willhelm Lion | Prenzlau | 30 | Nagelschmidt | Reformirt | Kl: bürger | frei, weil als Nachschuß nichts von ihm zu nehmen. NB: Graudenz. | - | hat den bürgerbr: | desgl: | Ao 1793. nach Friedland",
+    "204. | Joh: friedr: Rudow | Magdeburg | 22 | Schneider | Evangelisch luth | desgl: | 2 rl 30 gl | - | d(e)d(i)t: hat d b: b: | desgl: | verstorben.",
+    "205. | Joh: George Peckmann | Conitz | 22 | desgl: | desgl: | desgl: | 2 30 | einheimischer | ~~desgl:~~ hat den b: b: | desgl: | -",
+    "pro 1789/90.",
+    "206. | Johann Gottl: Buss[?] | Conitz | 25 | Tuchscheerer | desgl: | desgl: | 2 30 | - | hat den bürgerbr: | d 28. Mai, 1789. | verzogen",
+    "207. | Peter Bigalcke | Gr: Ziethen, 2 Meilen von Conitz | 41 | Grobschmidt | desgl: | desgl: | 4 | - | hat den bürgerbr: | d 28. Mai, 1789. | verzogen",
+    "208. | Christian Gottfr: Teichmann | Conitz | 25 | Tuchmacher | desgl: | desgl: | 2 30 | - | hat den bürgerbr: | d 2. Novbr: 1789 | hat sich Ao 1796[?] bey der Accise engagirt",
+    "209. | Johann Wolffram | deutsch Konopatz, poln: Dorposch; bei Culm | 24 | Schuhmacher | desgl: | desgl: | 4 | - | hat den bürgerbr: | d 12t Novbr: 1789 | ist Ao 1803. nach Culm gezogen",
+    "210. | Gottfr: Heinrich Seltmann | Dresden | 21 | Chirurgus | desgl. | Kl. Bürger | frey | Colonist | - | d 21t Jan. 1790. | Ao 1790 nach Tuchel gezogen.",
+    "211. | Johan(n) Hancke | Graffschaft Salm | 27 | Siebmacher und Schleifer | Römisch Cathol: | Kl. Bürger | frey | Colonist | - | d 21t Jan: 1790. | Ao 1790[?]. ~~[...]~~",
+    "212. | Christian Lindenberg | Conitz | 25 | Schumacher | Evangel. Luthersch | Kl: Bürger {kleinen Bürgers Sohn} | 3 30 | - | - | d 21t Jan. 1790. | -",
+    "213. | Johan(n) Gottfr: Steinert {hat mit der Schaale gestanden} | Angerburg | 26 | Tischler | Evangel: Lutherisch | Klein Bürger | - | Ist schon in Cam(m)in Bürger gewesen | - | d 12ten Aug: 90. | ist im Jahre 1826 verstorben",
+    "214. | Gabriel Haase | Bütow | 30 | Schuhmacher | Evangel: Lutherisch | Kl: Bürger | 2 30 | - | - | d 12ten Aug 1790. | Ao 1790[?] nach Bütow gezogen",
+    "215. | Gottfried Hensel | Marienwerder | 23 | Böttcher | Evangel: Lutherisch | Kl: Bürger | 4 | - | - | d 12ten Aug: 1790. | im Jahre 1832 verstorben"
+   ]
+  }
+ ],
+ "streszczenie": "Lista mieszczan Chojnic, numery 201–215, przyjęci od września 1788 do sierpnia 1790 r. Od tej strony tabela ma nowy układ: osobno opłata w talarach i groszach, osobno pochodzenie z innych miast i uwagi. Sukiennik Teichmann odszedł do pracy w akcyzie.",
+ "osoby": [
+  [
+   "Joh: Xtoph Schmidt",
+   "Johann Christoph Schmidt",
+   "tkacz lnu, lat 27, pochodzenie: Norymberga",
+   "Chojnice"
+  ],
+  [
+   "Joh: Leonhardt Mack",
+   "",
+   "piekarz, lat 35, pochodzenie: Norymberga",
+   "Chojnice"
+  ],
+  [
+   "David Willhelm Lion",
+   "David Wilhelm Lion",
+   "gwoździarz, lat 30, pochodzenie: Prenzlau",
+   "Chojnice"
+  ],
+  [
+   "Joh: friedr: Rudow",
+   "Johann Friedrich Rudow",
+   "krawiec, lat 22, pochodzenie: Magdeburg",
+   "Chojnice"
+  ],
+  [
+   "Joh: George Peckmann",
+   "Johann George Peckmann",
+   "krawiec, lat 22, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Johann Gottl: Buss",
+   "",
+   "postrzygacz sukna, lat 25, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Peter Bigalcke",
+   "Peter Bigalcke",
+   "kowal, lat 41, pochodzenie: Gr: Ziethen, 2 Meilen von Conitz",
+   "Chojnice"
+  ],
+  [
+   "Christian Gottfr: Teichmann",
+   "Christian Gottfried Teichmann",
+   "sukiennik, lat 25, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Johann Wolffram",
+   "Johann Wolffram",
+   "szewc, lat 24, pochodzenie: Dorposz koło Chełmna",
+   "Chojnice"
+  ],
+  [
+   "Gottfr: Heinrich Seltmann",
+   "Gottfried Heinrich Seltmann",
+   "chirurg, lat 21, pochodzenie: Drezno",
+   "Chojnice"
+  ],
+  [
+   "Johan(n) Hancke",
+   "Johann Hancke",
+   "sitarz i szlifierz, lat 27, pochodzenie: hrabstwo Salm",
+   "Chojnice"
+  ],
+  [
+   "Christian Lindenberg",
+   "Christian Lindenberg",
+   "szewc, lat 25, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Johan(n) Gottfr: Steinert",
+   "Johann Gottfried Steinert",
+   "stolarz, lat 26, pochodzenie: Węgorzewo",
+   "Chojnice"
+  ],
+  [
+   "Gabriel Haase",
+   "Gabriel Haase",
+   "szewc, lat 30, pochodzenie: Bytów",
+   "Chojnice"
+  ],
+  [
+   "Gottfried Hensel",
+   "Gottfried Hensel",
+   "bednarz, lat 23, pochodzenie: Kwidzyn",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Norymberga",
+  "Prenzlau",
+  "Magdeburg",
+  "Gr: Ziethen, 2 Meilen von Conitz",
+  "Dorposz koło Chełmna",
+  "Drezno",
+  "hrabstwo Salm",
+  "Węgorzewo",
+  "Bytów",
+  "Kwidzyn"
+ ],
+ "daty": [
+  "1788-09-25",
+  "1789-02-12",
+  "1789-05-28",
+  "1789-11-02",
+  "1789-11-12",
+  "1790-01-21",
+  "1790-08-12"
+ ],
+ "uwagi": "Wiersze ciągną się przez obie strony, dlatego przepisane razem. Data w nawiasie okrągłym: w oryginale wpisana raz, przy klamrze obejmującej kilka wierszy. Liczby w kolumnie opłat: talary i grosze. „ddt:” to zapewne dedit (zapłacił). Niepewne: nazwiska pod nr 202 i 206, lata odejścia pod nr 208, 211 i 214. Skreślony dopisek pod nr 211 nieczytelny."
+}
