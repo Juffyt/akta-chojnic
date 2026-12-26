@@ -1,0 +1,165 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "30-31",
+   "tekst": [
+    "Nr. | Vor- und Zu-Namen | deren Vaterland | Alter | Gewerbe | Religion | Ob sie das Groß oder Klein BürgerRecht erlanget, und was sie dafür erleget haben | Quo dato sie angekommen | sie abgegangen",
+    "38. | Daniel David Roemer[?] | Conitz | 51. | Buchbinder | Evang(elisch) Luthersch | Kl. Bürger | Ao 1764. | De Anno 1805 gestorben",
+    "39. | Laurens Milewsky | Warschau | 61. | Posementier | Röm(isch) Cathol(isch) | dito | - | d 18t Juny 1797. gestorben",
+    "40. | Joh: Gottfr Thüsel | Fehrbellin | 48. | Nadler | Ev(angelische) Religion | dito |  | im Jahr 1816 gestorben.",
+    "41. | Joh: Jacob Amelang | Elbing | 53. | Leinweber | dito | dito |  | De Anno 1809 gestorben",
+    "42. | Joh: George Lesse | Conitz | 50. | Kaufmann | Ev(angelisch) Luth(erische) Rel(igion) | Groß Bürger |  | 1816 nach Danzig verzogen.",
+    "43. | Joh: Gottlieb Kinscher | Soldau | 48. | Seiler | dito | Kl. Bürger | - | Ao 1790. im Juny gestorben.",
+    "44. | Joh: Gottfr: Oberreich | Orlamende | 47. | Maurer | dito | Groß Bürger |  | 1823 gestorben.",
+    "45. | August Frdr. Millner | Halle | 50. | Klempner | dito | Kl. Bürger |  | De Anno 1805 gestorben",
+    "46. | Christian Braun | Lück[?] | 51. | Tischler | dito | Kl. Bürger | - | Ao 1800 d. 22t Aug gestorben",
+    "47. | Joh: Jacob: Olboeter | Conitz | 46. | Schlächter | dito | dito | - | im August 1803. gestorben",
+    "48. | Joh: Joachim Harbusch | Conitz | 48. | Schlößer | dito | dito |  | Ao 1796. gestorben.",
+    "49. | Bernhard Otto | Golldap | 48. | Drechsler | dito | dito |  | 1819 gestorben.",
+    "50. | Joh: Michael Paulzig | Soldau | 48. | Schuster | dito | dito |  | verstorben",
+    "51. | Joh: Fridr: Felsch | Conitz | 45. | Goldschmidt | Ev(angelisch) L(utherische) Rel(igion) | Groß Bürger | - | De Anno 1809 gestorben",
+    "52. | Christian Klivert | Conitz | 49. | Schneider | dito | Kl. Bürger | - | d. 15t May 1799. gestorben.",
+    "53. | Joh: George Groll | Chodziez | 49. | Kaufmann | Ev(angelisch) L(utherische) Rel(igion) | Groß Bürger | \" 1769. | d    Aug(ust) 1812. gestorben",
+    "54. | Andreas Albrecht | Conitz | 43. | Böttcher | dito | Kl. Bürger | \" 1769. | 1822 gestorben",
+    "55. | Joh: Michael Fleischhauer | Conitz | 43. | Schlößer | dito | Kl. Bürger | \" 1769. | verstorben."
+   ]
+  }
+ ],
+ "streszczenie": "Lista mieszczan Chojnic, numery 38–55, przyjęci od 1764 do 1769 r. Są tu m.in. introligator, złotnik Johann Friedrich Felsch, pasamonik Laurens Milewsky z Warszawy (katolik) i kupiec Johann George Lesse, który w 1816 r. wyprowadził się do Gdańska.",
+ "osoby": [
+  [
+   "Daniel David Roemer",
+   "",
+   "introligator, lat 51, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Laurens Milewsky",
+   "Laurens Milewsky",
+   "pasamonik, lat 61, pochodzenie: Warszawa",
+   "Chojnice"
+  ],
+  [
+   "Joh: Gottfr Thüsel",
+   "Johann Gottfried Thüsel",
+   "iglarz, lat 48, pochodzenie: Fehrbellin",
+   "Chojnice"
+  ],
+  [
+   "Joh: Jacob Amelang",
+   "Johann Jacob Amelang",
+   "tkacz lnu, lat 53, pochodzenie: Elbląg",
+   "Chojnice"
+  ],
+  [
+   "Joh: George Lesse",
+   "Johann George Lesse",
+   "kupiec, lat 50, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: Gottlieb Kinscher",
+   "Johann Gottlieb Kinscher",
+   "powroźnik, lat 48, pochodzenie: Działdowo",
+   "Chojnice"
+  ],
+  [
+   "Joh: Gottfr: Oberreich",
+   "Johann Gottfried Oberreich",
+   "murarz, lat 47, pochodzenie: Orlamünde",
+   "Chojnice"
+  ],
+  [
+   "August Frdr. Millner",
+   "August Friedrich Millner",
+   "blacharz, lat 50, pochodzenie: Halle",
+   "Chojnice"
+  ],
+  [
+   "Christian Braun",
+   "Christian Braun",
+   "stolarz, lat 51, pochodzenie: Lück (niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Joh: Jacob: Olboeter",
+   "Johann Jacob Olboeter",
+   "rzeźnik, lat 46, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: Joachim Harbusch",
+   "Johann Joachim Harbusch",
+   "ślusarz, lat 48, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Bernhard Otto",
+   "Bernhard Otto",
+   "tokarz, lat 48, pochodzenie: Gołdap",
+   "Chojnice"
+  ],
+  [
+   "Joh: Michael Paulzig",
+   "Johann Michael Paulzig",
+   "szewc, lat 48, pochodzenie: Działdowo",
+   "Chojnice"
+  ],
+  [
+   "Joh: Fridr: Felsch",
+   "Johann Friedrich Felsch",
+   "złotnik, lat 45, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Christian Klivert",
+   "Christian Klivert",
+   "krawiec, lat 49, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: George Groll",
+   "Johann George Groll",
+   "kupiec, lat 49, pochodzenie: Chodzież",
+   "Chojnice"
+  ],
+  [
+   "Andreas Albrecht",
+   "Andreas Albrecht",
+   "bednarz, lat 43, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: Michael Fleischhauer",
+   "Johann Michael Fleischhauer",
+   "ślusarz, lat 43, pochodzenie: Chojnice",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Warszawa",
+  "Fehrbellin",
+  "Elbląg",
+  "Działdowo",
+  "Orlamünde",
+  "Halle",
+  "Gołdap",
+  "Chodzież"
+ ],
+ "daty": [
+  "1797-06-18",
+  "1800-08-22",
+  "1799-05-15"
+ ],
+ "uwagi": "Wiersze ciągną się przez obie strony, dlatego przepisane razem. Przy numerach 39–52 nie wpisano roku przyjęcia (kreska lub puste). Kolumna opłat pusta. Niepewne: nazwisko pod nr 38, miejscowość pod nr 46 (może Lyck, dziś Ełk)."
+}

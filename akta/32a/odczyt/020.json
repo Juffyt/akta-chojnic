@@ -1,0 +1,167 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "28-29",
+   "tekst": [
+    "Nr. | Vor- und Zu-Namen | deren Vaterland | Alter | Gewerbe | Religion | Ob sie das Groß oder Klein BürgerRecht erlanget, und was sie dafür erleget haben | Quo dato sie angekommen | sie abgegangen",
+    "20. | Joh: Wendt | Conitz | 54. | Tuchmacher | Evangel(isch) Luthersch | Groß Bürger | Ao 1755. | verstorben",
+    "21. | Joh: Ernst Rieaus[?] | Danzig | 65. | Peruquier | dito | Kl. Bürger | 1755. | den 5t Sept. 1802. gestorben",
+    "22. | Joh: Carl Biereichel | Königsberg | 64. | Bildhauer | dito | dito | 1757. | Ist im Jahr 1803. gestorben",
+    "23. | Joh: Dalcke | Conitz | 58. | Schumacher | dito | dito | 1758. | Ao 1789. im Monath Decbr gestorben.",
+    "24. | Esaias Hasemann | Conitz | 59. | Tischler | dito | Groß Bürger | 1758. | d 4[?] ~~Febr~~ {Nov.} 1802. gestorben",
+    "25. | Andreas Komossa | Soldau | 58. | Tuchmacher | dito | Kl. Bürger | 1758. | d 17t Febr. 1805 gestorben",
+    "26. | Joh: Michael Elert | Conitz | 52. | Schlächter | dito | dito | 1759. | d 1t Febr. 1802 gestorben",
+    "27. | Samuel Pfeffer | Bütow | 61. | Kaufmann | dito | Groß Bürger | 1760. | ist im Jahr 1803. gestorben",
+    "28. | Albrecht Matziewsky | Selentz[?] | 61 | Schneider | Röm(isch) Cathol(isch) | Kl. Bürger | 1760. | im Octbr: 1811 verstorben",
+    "29. | Joachim Hutt | Conitz | 62. | Schlechter | Evang(elisch) Luthersch | dito | 1761. | Ao 1793. im Hospital gestorben.",
+    "30. | Samuel Kowalsky | Flatow | 59. | {Tuchmacher.} ~~Kaufmann~~ | dito | Groß Bürger | 1761. | Ao 1786. nach Fordon gezogen",
+    "31. | Christian Quitaus | Breslow | 68. | Maurer | dito | Kl. Bürger | 1761. | Ao 1790. im May gestorben.",
+    "32. | George Paul Foerster | Schoeneck | 50. | Leinweber | dito | Kl. Bürger | 1761. | Ao 1789. im Monath Decbr gestorben",
+    "33. | Christian Dittmer | Colberg | 52. | Drechsler | dito | dito | 1761. | Ist 1788 nach Zempelburg gezogen",
+    "34. | Fridrich Borck | Friedlandt | 67. | Schuster | dito | dito | 1762. | Ist im July 1803 gestorben",
+    "35. | Gottfr Ewert | Danzig | 55. | Riemer | dito | Groß Bürger | 1762. | 1790. im Monath Martz gestorben im Hospital",
+    "36. | Paul Leinert | Conitz | 60. | Kaufmann | dito | dito | 1763. | De Anno 1808 gestorben",
+    "37. | Nathanael Senff | Conitz | 59. | Kaufmann | dito | dito | 1764. | 1796. d 31 Martz gestorben."
+   ]
+  }
+ ],
+ "streszczenie": "Lista mieszczan Chojnic, numery 20–37, przyjęci w latach 1755–1764. Są tu m.in. rzeźbiarz Johann Carl Biereichel z Królewca, perukarz z Gdańska i pierwszy na liście katolik, krawiec Albrecht Matziewsky. Dwóch wyprowadziło się: do Fordonu (1786) i do Sępólna (1788).",
+ "osoby": [
+  [
+   "Joh: Wendt",
+   "Johann Wendt",
+   "sukiennik, lat 54, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: Ernst Rieaus",
+   "",
+   "perukarz, lat 65, pochodzenie: Gdańsk",
+   "Chojnice"
+  ],
+  [
+   "Joh: Carl Biereichel",
+   "Johann Carl Biereichel",
+   "rzeźbiarz, lat 64, pochodzenie: Królewiec",
+   "Chojnice"
+  ],
+  [
+   "Joh: Dalcke",
+   "Johann Dalcke",
+   "szewc, lat 58, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Esaias Hasemann",
+   "Esaias Hasemann",
+   "stolarz, lat 59, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Andreas Komossa",
+   "Andreas Komossa",
+   "sukiennik, lat 58, pochodzenie: Działdowo",
+   "Chojnice"
+  ],
+  [
+   "Joh: Michael Elert",
+   "Johann Michael Elert",
+   "rzeźnik, lat 52, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Samuel Pfeffer",
+   "Samuel Pfeffer",
+   "kupiec, lat 61, pochodzenie: Bytów",
+   "Chojnice"
+  ],
+  [
+   "Albrecht Matziewsky",
+   "Albrecht Matziewsky",
+   "krawiec, lat 61, pochodzenie: Selentz (niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Joachim Hutt",
+   "Joachim Hutt",
+   "rzeźnik, lat 62, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Samuel Kowalsky",
+   "Samuel Kowalsky",
+   "sukiennik (skreślono: kupiec), lat 59, pochodzenie: Złotów",
+   "Chojnice"
+  ],
+  [
+   "Christian Quitaus",
+   "Christian Quitaus",
+   "murarz, lat 68, pochodzenie: Wrocław",
+   "Chojnice"
+  ],
+  [
+   "George Paul Foerster",
+   "George Paul Foerster",
+   "tkacz lnu, lat 50, pochodzenie: Skarszewy",
+   "Chojnice"
+  ],
+  [
+   "Christian Dittmer",
+   "Christian Dittmer",
+   "tokarz, lat 52, pochodzenie: Kołobrzeg",
+   "Chojnice"
+  ],
+  [
+   "Fridrich Borck",
+   "Fridrich Borck",
+   "szewc, lat 67, pochodzenie: Debrzno",
+   "Chojnice"
+  ],
+  [
+   "Gottfr Ewert",
+   "Gottfried Ewert",
+   "rymarz, lat 55, pochodzenie: Gdańsk",
+   "Chojnice"
+  ],
+  [
+   "Paul Leinert",
+   "Paul Leinert",
+   "kupiec, lat 60, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Nathanael Senff",
+   "Nathanael Senff",
+   "kupiec, lat 59, pochodzenie: Chojnice",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Królewiec",
+  "Działdowo",
+  "Bytów",
+  "Złotów",
+  "Wrocław",
+  "Skarszewy",
+  "Kołobrzeg",
+  "Debrzno"
+ ],
+ "daty": [
+  "1802-09-05",
+  "1805-02-17",
+  "1802-02-01",
+  "1796-03-31"
+ ],
+ "uwagi": "Wiersze ciągną się przez obie strony, dlatego przepisane razem. Kolumna opłat pusta. Niepewne: nazwisko pod nr 21, miejscowość pod nr 28, dzień śmierci pod nr 24 (poprawiany). Zempelburg to Sępólno Krajeńskie."
+}

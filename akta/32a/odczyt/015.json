@@ -1,0 +1,81 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "18",
+   "tekst": [
+    "Classification der Städte | Condition der anzusezzenden Bürger",
+    "1te Classe",
+    "1. Graudenz",
+    "2. Marienburg",
+    "1, Ein Kaufmann, Apothecker, Krähmer, Materialist",
+    "Mälzenbräuer, und anderer GroßBürger",
+    "2 Ein Barbier, Bader, Peruquier, Mahler, Goldschmidt,",
+    "Urmacher, Schwerdfeger, Maurer, und dergleichen",
+    "Künstler, oder vorzügliche HandWercker, item ein",
+    "Häcker und Gast-Geber {Schmiede. ad Nob:[?] 1. p. 3/4.}",
+    "3. Ein ordinairer HandWercksmann, als Schuster, Schneider",
+    "Fleischer Becker p er wohne zur Miethe oder habe sein",
+    "eigen Haus",
+    "4 Ein Fuhr und AckersMann, Fischer Bierbrauer",
+    "Mälzer, oder dergleichen Bürger so kein eigent-",
+    "liches HandWerck exerciren",
+    "IIte Classe",
+    "1 Culm",
+    "2 Strasburg",
+    "3 Dirschau",
+    "4. Mewe",
+    "5 Stargardt",
+    "6. Conitz",
+    "7. Schwetz",
+    "8 Friedland",
+    "ad Num 1.",
+    "ad N. 2.",
+    "ad N. 3.",
+    "ad N. 4."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "Sollen zur Cäm(m)erey bezahlen an BürgerRechts-Geld,",
+    "Wenn er aus der Stadt gebürtig und eines Groß oder Klein Bürgers Sohn ist | Wenn er aus der Stadt gebürtig, und sein Vater kein Bürger gewesen | Wenn er aus einer andern Ost oder Westpr(eußischen) Stadt oder vom platten Lande gebürtig ist | Wenn er aus andern unter Sr Königlichen Majestaet Scepter gelegen Provinzen gebürtig, und dort noch nicht Bürger gewesen | An Pfannen RechtsGeld ohne Unterschied: rthlr, gl, d | An Einschreibe Gebühren ins Bürger Buch: Nro, rthlr, gl, d",
+    "[1te Classe]",
+    "1 | 8 rthlr | 12 rthlr | 16 rthlr 60 gl | 8 rthlr | 10 \" \" | 1. 1 \" \"",
+    "2 | 4 rthlr | 6 rthlr | 7 rthlr | 4 rthlr | | 2, 3 et 4 \" 60 \"",
+    "3 | 3 rthlr | 4 rthlr | 5 rthlr | 3 rthlr",
+    "4 | 2 rthlr | 2 rthlr 60 gl | 3 rthlr | 2 rthlr",
+    "[IIte Classe]",
+    "1 | 6 rthlr | 9 rthlr | 12 rthlr | 6 rthlr | 5 \" \" | 1 \" 75 \"",
+    "2 | 3 rthlr | 5 rthlr | 6 rthlr | 3 rthlr | | 2, 3 et 4 \" 45 \"",
+    "3 | 2 rthlr 30 gl | 3 rthlr 30 gl | 4 rthlr | 2 rthlr 30 gl",
+    "4 | 1 rthlr 60 gl | 2 rthlr | 2 rthlr 30 gl | 1 rthlr 60 gl"
+   ]
+  }
+ ],
+ "streszczenie": "Taryfa opłat za prawo miejskie w miastach Prus Zachodnich, klasa I i II. Chojnice są w klasie II: syn mieszczanina wchodzący do wielkich mieszczan (np. kupiec lub piwowar) płacił 6 talarów, zwykły rzemieślnik 2 talary 30 groszy, przybysz z innego miasta odpowiednio 12 i 4 talary. Do tego 5 talarów za prawo warzenia piwa.",
+ "osoby": [],
+ "miejsca": [
+  "Grudziądz",
+  "Malbork",
+  "Chełmno",
+  "Brodnica",
+  "Tczew",
+  "Gniew",
+  "Starogard Gdański",
+  "Chojnice",
+  "Świecie",
+  "Debrzno"
+ ],
+ "daty": [],
+ "uwagi": "Numery wierszy po prawej odpowiadają grupom 1–4 opisanym po lewej. Nagłówki klas w nawiasach kwadratowych dodane przy przepisywaniu. Na zdjęciu widać kartę 18 razem z kartą 21; karta 19 jest prawdopodobnie węższą wklejką (ołówkowa cyfra 19 w tabeli). Niepewny dopisek przy grupie 2."
+}

@@ -1,0 +1,178 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "26-27",
+   "tekst": [
+    "Nr. | Vor- und Zu-Namen | deren Vaterland | Alter | Gewerbe | Religion | Ob sie das Groß oder Klein BürgerRecht erlanget, und was sie dafür erleget haben | Quo dato sie angekommen | sie abgegangen",
+    "1 | Simon Gottfr Pahnke | Bütow | 67. | Apothequer | Evang(elisch) Lutherisch | Groß Bürger | Anno 1734. | d. 6t(en) May 1788. gestorben.",
+    "2. | Joh: Michael Weller | Buxbach | 73. | Zinn Gießer | dito | dito | 1736. | den 28ten Juny 1786 gestorben.",
+    "3. | Friedrich Kaschke | Baldenburg | 60. | Schneider | dito | Klein Bürger | Anno 1739 | d 30t Novbr. 96 gestorben",
+    "4. | Ephraim Fleischauer | Conitz | 61. | Nagelschmidt | dito | dito | 1739. | d 16t Jan: 93 gestorben.",
+    "5. | Joh: Gottfr Heydenreich | Conitz | 66. | Nadler | dito | dito | 1741. | Ao 1796. gestorben",
+    "6. | Christian Hutt | Conitz | 69. | Schlächter | dito | Groß Bürger | 1742. | In Ao 1787. gestorben.",
+    "7. | Christian Leinert | Conitz | 65 | Tuchmacher | dito | dito | 1744 | ist d 28t Octbr 1804 gestorben.",
+    "8. | Martin Lutzinder | Conitz | 61. | Schumacher | dito | Kl. Bürger | 1746. | In Ao 1797. gestorben",
+    "9. | Samuel Zim(m)er | Schmiegel | 67. | Kürschner | dito | Groß Bürger | 1746. | In Ao 1787. gestorben.",
+    "10. | Carl August Falck | Pempersien | 61. | Bäcker | dito | dito | 1749. | An(no): 1806 d 13t: Decbr 1806",
+    "11. | Joh: Gottfr Hutt | Conitz | 62. | Schlächter | dito | Kl. Bürger | 1750. | den    t(en) Sept: 1786. gestorben.",
+    "12. | Joh: Bruckert | Schwetz | 64. | Sattler | dito | dito | 1750. | d 12. Jan. 96. gestorben.",
+    "13. | Michael Kosserau | Conitz | 69. | Grobschmidt | dito | dito | 1750. | De Anno 1809.",
+    "14. | Friedr: Attenberg[?] | Conitz | 65. | Schumacher | dito | Groß Bürger | 1753. | In anno 1793 gestorben",
+    "15. | Gottfr: Schlunck | Conitz | 64. | Schumacher | dito | Kl. Bürger | 1753 | d 3t July 1787 gestorben.",
+    "16. | Peter Salom: Gibzewsky[?] | Conitz | 62. | Schlächter | dito | Groß Bürger | 1753. | In An(n)o 1795[?] im Früh Jahr gestorben",
+    "17. | Joh: Laurentz Goede | Belgardt | 57. | Apothequer | dito | dito | 1753. | d 18t[?] Martz 1797. gestorben",
+    "18. | Joh: Gottfr: Düring | Conitz | 57. | Leinweber | dito | Kl. Bürger | 1754. | d   t(en) Januar 1789. gestorben.",
+    "19. | George Christoph Laschke | Wangerin | 62. | Böttcher | dito | Groß Bürger | 1754. | den 13t Decbr. 1797 gestorben"
+   ]
+  }
+ ],
+ "streszczenie": "Początek imiennej listy mieszczan Chojnic, numery 1–19: imię i nazwisko, pochodzenie, wiek, zajęcie, wyznanie, rodzaj prawa miejskiego, rok przyjęcia (1734–1754) i data śmierci dopisana później. Najstarsi wpisani to aptekarz Simon Gottfried Pahnke i konwisarz Johann Michael Weller.",
+ "osoby": [
+  [
+   "Simon Gottfr Pahnke",
+   "Simon Gottfried Pahnke",
+   "aptekarz, lat 67, pochodzenie: Bytów",
+   "Chojnice"
+  ],
+  [
+   "Joh: Michael Weller",
+   "Johann Michael Weller",
+   "konwisarz, lat 73, pochodzenie: Buxbach",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Kaschke",
+   "Friedrich Kaschke",
+   "krawiec, lat 60, pochodzenie: Biały Bór",
+   "Chojnice"
+  ],
+  [
+   "Ephraim Fleischauer",
+   "Ephraim Fleischauer",
+   "gwoździarz, lat 61, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: Gottfr Heydenreich",
+   "Johann Gottfried Heydenreich",
+   "iglarz, lat 66, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Christian Hutt",
+   "Christian Hutt",
+   "rzeźnik, lat 69, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Christian Leinert",
+   "Christian Leinert",
+   "sukiennik, lat 65, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Martin Lutzinder",
+   "Martin Lutzinder",
+   "szewc, lat 61, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Samuel Zim(m)er",
+   "Samuel Zim(m)er",
+   "kuśnierz, lat 67, pochodzenie: Śmigiel",
+   "Chojnice"
+  ],
+  [
+   "Carl August Falck",
+   "Carl August Falck",
+   "piekarz, lat 61, pochodzenie: Pempersin",
+   "Chojnice"
+  ],
+  [
+   "Joh: Gottfr Hutt",
+   "Johann Gottfried Hutt",
+   "rzeźnik, lat 62, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: Bruckert",
+   "Johann Bruckert",
+   "siodlarz, lat 64, pochodzenie: Świecie",
+   "Chojnice"
+  ],
+  [
+   "Michael Kosserau",
+   "Michael Kosserau",
+   "kowal, lat 69, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Friedr: Attenberg",
+   "",
+   "szewc, lat 65, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Gottfr: Schlunck",
+   "Gottfried Schlunck",
+   "szewc, lat 64, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Peter Salom: Gibzewsky",
+   "",
+   "rzeźnik, lat 62, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: Laurentz Goede",
+   "Johann Laurentz Goede",
+   "aptekarz, lat 57, pochodzenie: Białogard",
+   "Chojnice"
+  ],
+  [
+   "Joh: Gottfr: Düring",
+   "Johann Gottfried Düring",
+   "tkacz lnu, lat 57, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "George Christoph Laschke",
+   "George Christoph Laschke",
+   "bednarz, lat 62, pochodzenie: Węgorzyno",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Bytów",
+  "Buxbach",
+  "Biały Bór",
+  "Śmigiel",
+  "Pempersin",
+  "Świecie",
+  "Białogard",
+  "Węgorzyno"
+ ],
+ "daty": [
+  "1788-05-06",
+  "1786-06-28",
+  "1796-11-30",
+  "1793-01-16",
+  "1804-10-28",
+  "1806-12-13",
+  "1796-01-12",
+  "1787-07-03",
+  "1797-12-13"
+ ],
+ "uwagi": "Lista odpowiada poleceniu z 10 października 1774 r. (skan 10), więc wiek dotyczy zapewne ok. 1774 r.; samej daty na liście nie ma. Wiersze ciągną się przez obie strony, dlatego przepisane razem. Przy numerach 11 i 18 pisarz zostawił puste miejsce na dzień. Kolumna opłat pusta. Niepewne: nazwiska pod nr 14 (poprawiane) i 16, daty pod nr 16 i 17. „dito” przy skrótach do, dto, dito."
+}
