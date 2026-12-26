@@ -1,0 +1,708 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "1b",
+   "tekst": [
+    "J. N. J.",
+    "Fr. Christian Simonsche | W",
+    "H. Albrecht | W 27",
+    "H. Ziermerman[?] | 28",
+    "H. Johan Glogau | 29",
+    "H. Daniel Spielman | 30",
+    "H. Gergen Schlichting | 31",
+    "H. Gottfridt Düring[?] | 32",
+    "H. Bettin[?] | 33.",
+    "2.",
+    "H. Banck[?] | 1",
+    "H. Früman[?] | W 2 | 28",
+    "H. Daniel Hancke[?] | W. 3 | 29",
+    "H. Voß[?] | 4",
+    "H. Martenß | 5",
+    "H. Haasman[?] | 6",
+    "H. Krüger | 7",
+    "H. Jahn | 8",
+    "H. Herfft[?] | 9",
+    "H. Heÿcke[?] | 10",
+    "H. Jonas | 11",
+    "Götze[?] sein Hauß",
+    "H. Tiede[?] | 12",
+    "H. Schultz | 13",
+    "H. Hoge[?] | 14",
+    "H. Christian Schmidt | 15",
+    "H. Martin Hoge[?] | W 16",
+    "Fr. Gichrewsche[?]",
+    "H. Heÿn[?] | 17",
+    "H. Liebnau[?] | 18 | 30",
+    "H. Leschcke[?] | 19 | 31",
+    "Fr. Frobönisin[?]",
+    "H. Mincktzius[?] | 20 | 32"
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "1b",
+   "tekst": [
+    "Fr. Poltzinsche",
+    "H. Marckß | 21",
+    "H. Schlieter[?] | W 22 | 33",
+    "H. Martin Benditz[?] | W 23 | 34",
+    "Fr. Kochin | W | 25[?]",
+    "H. Masolff[?] | 24 | 36",
+    "Fr. Masolffin[?] | W | 37.",
+    "Fr. Lorentzsche",
+    "H. Gratzke[?] | 1",
+    "H. Zachert | W 2",
+    "H. Wobermin[?] | W 3",
+    "H. Heÿman[?] | 4",
+    "H. Klein | 5",
+    "H. Dalcke[?] | 6",
+    "H. Peter Wendt | 7",
+    "H. Hasman[?] | 8",
+    "H. Luginder[?] | W 9 | 39",
+    "H. B: Mst: Bucholtz | W 10 | 40",
+    "H. Fricius | W 11 | 41",
+    "H. Poltzin | W 12 | 42",
+    "H. Döriß[?] | W 13 | 43",
+    "H. Giese | W 14 | 44",
+    "H. Somerau[?] | 15 | 45",
+    "H. [...] B. Mst: Vorgin[?] | W 16 | 46",
+    "H. Friderer[?] | W 17 | 47",
+    "H. Peter Schmidt | 18 | 48",
+    "H. Koch | W 19 | 49",
+    "H. Tietz | W 20 | 50",
+    "Fr. Müllers Hauß | W | 51",
+    "H. Werner | 21 | 52",
+    "H. König sein Hauß | W ~~22~~ | 53",
+    "Fr. Tenckelsche[?] | 54",
+    "H. Goldtnick[?] | 22",
+    "H. Vigant | 23"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "1c",
+   "tekst": [
+    "J. N. J.",
+    "H. Kaserau[?] | 24",
+    "H. Michael Wüster[?] | 25",
+    "H. Voigt | W ~~26~~ 21 | 55",
+    "H. Kerbach[?] | ~~26~~ 22",
+    "H. Frantz Schultz | ~~28~~ 23 | ~~56~~",
+    "H. Ludwig Adam | W 24 | 56",
+    "H. Leinert[?] | W 25 | 57",
+    "H. Kühn | W 26 | 58",
+    "Fr. Müllersche | 59",
+    "H. Michael Benditz[?] | W 27 | 60.",
+    "H. Heÿcke[?] | 28",
+    "Fr. Majowsche[?] Ihr Hauß",
+    "H. Ludwig Vitardij[?]",
+    "H. Connopatzkij[?]",
+    "H. Neubeuß[?]",
+    "H. Fleißhauer",
+    "H. Rußman[?]",
+    "H. Hoffman",
+    "H. Kaligan[?]",
+    "Hr. Krafft[?]",
+    "H. Albrecht",
+    "H. Alt Dalcke[?]",
+    "H. Lonnitz[?]",
+    "H. Schmidt",
+    "H. Strauß",
+    "H. Liegntz[?]",
+    "Fr. Böttchersche",
+    "H. Klieg[?]. !"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "1c",
+   "tekst": [
+    "Sindt also bis dato In Unser",
+    "Statt Conitz An Bürgerschafft",
+    "Summa 124",
+    "Bürgerliche Wohnhäuser 145",
+    "Unterdiesen sindt Vorstub[?] 53[?]",
+    "Brau Erben 57 sindt 60.",
+    "brandt häuser 15.",
+    "Taglöhner"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie roli mieszczan Chojnic z 1730 r. i podsumowanie: 124 mieszczan, 145 domów mieszczańskich, 57 (poprawione na 60) parceli z prawem warzenia piwa i 15 domów zapisanych jako „brandt häuser” (spalone albo gorzelniane).",
+ "osoby": [
+  [
+   "Christian Simonsche",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Albrecht",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Ziermerman[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Johan Glogau",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Daniel Spielman",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Gergen Schlichting",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Gottfridt Düring[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Bettin[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Banck[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Früman[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Daniel Hancke[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Voß[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Martenß",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Haasman[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Krüger",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Jahn",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Herfft[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Heÿcke[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Jonas",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Tiede[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Schultz",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Hoge[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Christian Schmidt",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Martin Hoge[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Gichrewsche[?]",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Heÿn[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Liebnau[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Leschcke[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Frobönisin[?]",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Mincktzius[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Poltzinsche",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Marckß",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Schlieter[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Martin Benditz[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Kochin",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Masolff[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Masolffin[?]",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Lorentzsche",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Gratzke[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Zachert",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Wobermin[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Heÿman[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Klein",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Dalcke[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Peter Wendt",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Hasman[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Luginder[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "B: Mst: Bucholtz",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Fricius",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Poltzin",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Döriß[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Giese",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Somerau[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Friderer[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Peter Schmidt",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Koch",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Tietz",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Müllers Hauß",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Werner",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "König sein Hauß",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Tenckelsche[?]",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Goldtnick[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Vigant",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Kaserau[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Michael Wüster[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Voigt",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Kerbach[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Frantz Schultz",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Ludwig Adam",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Leinert[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Kühn",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Müllersche",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Michael Benditz[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Heÿcke[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Majowsche[?] Ihr Hauß",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Ludwig Vitardij[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Connopatzkij[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Neubeuß[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Fleißhauer",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Rußman[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Hoffman",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Kaligan[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Albrecht",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Alt Dalcke[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Lonnitz[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Schmidt",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Strauß",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Liegntz[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Böttchersche",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Klieg[?]. !",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Krafft",
+   "",
+   "mieszczanin (Hr.)",
+   "Chojnice"
+  ],
+  [
+   "Vorgin",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Götze",
+   "",
+   "właściciel domu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1730"
+ ],
+ "uwagi": "Przed rubryką „Taglöhner” (wyrobnicy) brak liczby. Wiele nazwisk niepewnych. Kolumny każdej strony podano jedna po drugiej."
+}

@@ -1,0 +1,97 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "Rath nebst dem vorbemeldten Tarif auch die im Anschluß be-",
+    "findliche 11 Puncte, den Magistraten zu ihren nähern",
+    "Information zu com(m)uniciren und sie dabey zu be-",
+    "deuten haben, nach selbigen sich aufs genaueste zu",
+    "achten, ~~haben~~ wie überhaupt keine in vorigen Zeiten üblich",
+    "geweßene Decimirung[?] sich zu schulden kom(m)en zu laßen",
+    "Sign. Marienwerder d 3t Decbr 1773.",
+    "Königl(iche) WestPreuß(ische) Krieges und Domainen Cam(m)er",
+    "v Gaudi | Scheffner | Coeler[?] Borbstädt[?]",
+    "An den",
+    "Kriegs u(nd) St(eue)r Rath",
+    "Michalowski[?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "1, Jeder der in einer Stadt, Vorstadt oder so genandten",
+    "Freyheit, welche letztere ebenmäßig der Jurisdiction",
+    "des Magistrats unterworfen sind ein Hauß oder städtsche",
+    "Gründe besitzet und Nahrung oder Profession treiben will, muß",
+    "das BürgerRecht gewinnen und den BürgerEid vor den Magistrat",
+    "abschwören",
+    "2, Die in dem angeschloßenen Tarif festgesetzte BürgerRechts-",
+    "gelder baar erlegen, oder doch wenigstens deshalb",
+    "eine gantz annehmliche Sicherheit stellen, bevor er solches aber",
+    "nicht berichtiget, keine bürgerliche Nahrung treiben oder",
+    "sein Haus und Gründe vermiethen. Wer sich",
+    "3) In ein Haus, durch eine Wittwe oder Tochter einhey-",
+    "rathet, hat respectu der BürgerRechtsGelder keinen, wegen",
+    "der Pfannen-Rechts-Gelder aber nach Spto[?] 10. den Erlaß zu",
+    "erwarten.",
+    "4) Wenn Land HandWercker von erlaubten Stellen in die",
+    "Stadt ziehen, so müßen sie zwar beym Gewerck præstanda",
+    "præstiren, dörfen aber kein BürgerRechtsGeld erlegen,",
+    "es sey denn, daß sie mit Niederlegung der Profession Groß-",
+    "Bürger werden wollten, alsdenn sie aber auch nur die Helfte",
+    "des GroßBürgerRechts erlegen dürfen. Die noch jetzt auf dem",
+    "platten Lande befindliche HandWercker, sollen dieses",
+    "Beneficium bis zum 1ten January 1775 genießen. Arrendatores",
+    "Cöllmer oder andere Leute, welche sich in den Städten",
+    "etabliren entrichten die BürgerRechtsGelder ohne Erlaß.",
+    "5. Taglöhner"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie pisma Kamery Wojny i Domen z Kwidzyna z 3 grudnia 1773 r. oraz pierwsze cztery z 11 zasad nadawania prawa miejskiego: kto ma dom i prowadzi zajęcie w mieście, musi zostać mieszczaninem, złożyć przysięgę i zapłacić; rzemieślnicy przenoszący się ze wsi są zwolnieni z opłaty.",
+ "osoby": [
+  [
+   "v Gaudi",
+   "von Gaudi",
+   "urzędnik Kamery Wojny i Domen",
+   "Kwidzyn"
+  ],
+  [
+   "Scheffner",
+   "Scheffner",
+   "urzędnik Kamery Wojny i Domen",
+   "Kwidzyn"
+  ],
+  [
+   "Borbstädt",
+   "",
+   "urzędnik Kamery Wojny i Domen",
+   "Kwidzyn"
+  ],
+  [
+   "Michalowski",
+   "",
+   "radca wojenny i podatkowy, adresat",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Kwidzyn"
+ ],
+ "daty": [
+  "1773-12-03",
+  "1775-01-01"
+ ],
+ "uwagi": "Niepewne: nazwisko adresata i ostatni podpis. Punkt 5 ciągnie się na skanie 8."
+}

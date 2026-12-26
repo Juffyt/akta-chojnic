@@ -1,0 +1,450 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1a",
+   "tekst": [
+    "J. N. J.",
+    "Rolle Der Löblichen Bürgerschafft In Conitz",
+    "Auff Gesetz[?], Anno. 1730. d 12 April.",
+    "Fr. Waschetzin[?] | 1",
+    "Hr. Davidt Paulin",
+    "H. König | W. 1 | 2",
+    "H. Nitz[?] | W. 2 | 3",
+    "H. Janzon[?] | 3",
+    "H. Martin Kolß-Fader[?] | W. 4 | 4",
+    "H. Daniel Bucholtz | W 5",
+    "H. Hülleij[?] | W 6",
+    "H. B Mst: Wolff | 7",
+    "H. Weber | W. 8",
+    "H. Jochim Hütz[?] | 9",
+    "Fr. Müllers Ihr Hauß",
+    "H. Martin Schlunck[?] | W. 10",
+    "Fr. Schluncksin[?] | W",
+    "H. Büthner[?] | 11",
+    "H. Binau | 12",
+    "H. Friderich Contz[?] | W 13",
+    "H. Alexand. Kühn | W 14",
+    "Fr. Marsschin[?] Ihr Hauß",
+    "H. Georg[?] Haaß sein Hauß | W.",
+    "H. Dommerowskij[?] | 15",
+    "H. Gottlib Dethman[?] | 16",
+    "H. Friederich Glebau[?] | 17",
+    "H. Charirius[?] | 18",
+    "H. Wordie[?] | 19",
+    "H. Adam Wück[?] | 20",
+    "H. Zestnerin[?]",
+    "H. Mancke | W ~~21~~ 1 | 9",
+    "H. Philip Hoffman | ~~22~~ | 10"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "1a",
+   "tekst": [
+    "H. Christoff Hüldebrandt | ~~23~~ | 11",
+    "H. Martin Zadach[?] | W ~~2~~4 | 12",
+    "Fr. Büschmanin[?] | W | 13",
+    "Fr. Alt Becherin[?]",
+    "H. Spielman | W ~~2~~5 | 14",
+    "H. Daniel Poltzin, sein Hauß | W | 15",
+    "H. Achtenberg | W 6 | 16",
+    "H. Kohlß | W 7 | 17",
+    "Fr. Johan Schlunckin[?] | W | 18",
+    "H. Philip Jacob Tiescher | W 8 | 20",
+    "H. Docter | W",
+    "H. Böncke[?] | W 9 | 21",
+    "H. Senfft[?] | W 10 | 22",
+    "H. Oelschler[?] | 11",
+    "H. Steffen Seelig | W 12 | 23",
+    "H. Adam Seelig",
+    "H. Bornhäuser[?] | W. 13 | 24",
+    "H. Jacob Mundt | W 14",
+    "H. Görtz | 15 | 25",
+    "H. Peglau | W 16",
+    "H. Georg Haaß | 17 | 26",
+    "H. Kersin[?] | 18 | 28[?]",
+    "H. Maratzkij[?] | 19",
+    "H. Johan Fälsch[?] | 20",
+    "H. Conrad Holtz | 21",
+    "Fr. Fritzsche | 22",
+    "H. Martin Klatt | 23",
+    "H. Steffling[?] | 22",
+    "H. Friderich Mantzel[?] | 25",
+    "H. Somorau[?] | 26"
+   ]
+  }
+ ],
+ "streszczenie": "Rola mieszczan Chojnic spisana 12 kwietnia 1730 r., pierwsza część: dwie kolumny nazwisk z numerami. Przy części osób litera W i dodatkowy numer.",
+ "osoby": [
+  [
+   "Waschetzin[?]",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "König",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Nitz[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Janzon[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Martin Kolß-Fader[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Daniel Bucholtz",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Hülleij[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "B Mst: Wolff",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Weber",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Jochim Hütz[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Müllers Ihr Hauß",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Martin Schlunck[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Schluncksin[?]",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Büthner[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Binau",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Friderich Contz[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Alexand. Kühn",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Marsschin[?] Ihr Hauß",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Georg[?] Haaß sein Hauß",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Dommerowskij[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Gottlib Dethman[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Friederich Glebau[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Charirius[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Wordie[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Adam Wück[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Zestnerin[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Mancke",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Philip Hoffman",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Christoff Hüldebrandt",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Martin Zadach[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Büschmanin[?]",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Alt Becherin[?]",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Spielman",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Daniel Poltzin, sein Hauß",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Achtenberg",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Kohlß",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Johan Schlunckin[?]",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Philip Jacob Tiescher",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Docter",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Böncke[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Senfft[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Oelschler[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Steffen Seelig",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Adam Seelig",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Bornhäuser[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Jacob Mundt",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Görtz",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Peglau",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Georg Haaß",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Kersin[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Maratzkij[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Johan Fälsch[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Conrad Holtz",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Fritzsche",
+   "",
+   "wdowa lub właścicielka (Fr.)",
+   "Chojnice"
+  ],
+  [
+   "Martin Klatt",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Steffling[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Friderich Mantzel[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Somorau[?]",
+   "",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Davidt Paulin",
+   "",
+   "mieszczanin (Hr.)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1730-04-12"
+ ],
+ "uwagi": "Karta wszyta w księgę z 1773 r. Skróty H. (Herr) i Fr. (Frau); znaczenie litery W nie jest objaśnione. Nazwiska bez kontekstu są trudne, wiele odczytów niepewnych. Kolumny strony podano jedna po drugiej."
+}
