@@ -1,0 +1,187 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "40-41",
+   "tekst": [
+    "Nr. | Vor- und Zu-Namen | deren Vaterland | Alter | Gewerbe | Religion | Ob sie das Groß oder Klein BürgerRecht erlanget, und was sie dafür erleget haben | Quo dato sie angekommen | sie abgegangen",
+    "136. | Gottfried Hartter | Dürmens in Würtemberg | 29 | Strumpfwürcker | Ev(angelisch) Luth(erische) Rel(igion) | Kl. Bürger, Colonist | d 27t May 1782. | Ist Ao 1789. nach Bütow gezogen",
+    "137. | Joh: Ludwig Hermann | Dürmens in Würtemberg | 31 | dito | dito | Kl. Bürger, Colonist | d 27t May 1782. | Ist den 25t Janr. 99. gestorben",
+    "138. | Christian Wendt {hat mit der Kirch Schaale gestanden} | Conitz | 31 | Tuchmacher | dito | Kl. Bürger | d 31t Octb(er) 1782. | im Jahr 1816 verstorben",
+    "139. | Joh: David Arendt | Friedland in Westpr(eußen) | 26 | Schumacher | dito | Kl. Bürger | d 31t Octb(er) 1782. | im Jahr 1813. verstorben.",
+    "140. | Andreas Dalcke {steht mit der Kirchen Schaale d 4t July [...]} | Conitz | 26 | Schumacher | dito | Kl. Bürger | den 9ten Januar 1783 | ~~ist d 9t[?] Octbr 1799 gestorben~~",
+    "141. | Samuel Schlunck | Conitz | 25 | Schumacher | dito | Kl. Bürger | d 9t Januar 1783 | im Jahr 1813. verstorben.",
+    "142. | Christian Wiese | Gassen in der Lausitz | 32 | Zeug und Leinweber | dito | Kl. Bürger | d 9ten Januar 1783. | im Jahr 1835 d 20 April verstorben.",
+    "143. | Johann Langeberg | Danzig | 36 | Hutmacher | dito | Kl. Bürger | d 9t Januar 1783. | Ist Ao 1789[?]. nach Stoltzenberg gezogen",
+    "144. | Johann Christoph Grawe | Pohl(nisch) Lissa | 38 | Tuchbereiter | dito | Kl. Bürger | d 9t Januar 1783. | ist d [...] 1788 gestorben",
+    "145. | Samuel Jacob Olboeter | Conitz | 30 | Fleischer | dito | Klein Bürger | d 6ten Februar 1783. | Ao 1793. nach Lenschitz[?] gezogen.",
+    "146. | Johann Christoph Weckwardt | Scharnickow | 29 | Tuchscherer | dito | Klein Bürger, Colonist | d 17t Feb(ruar) 1783. | ist 1823 nach Zempelburg verzogen",
+    "147. | Carl August Kaschke | Conitz | 25 | Klempner | dito | Klein Bürger | d 10ten Aprill 1783. | Ao 1814. verstorben.",
+    "148. | Martin Schüler | Franckfurth an der Oder | 28 | Kürschner | dito | Kl. Bürger | d 19ten May 1783. | im Jahr 1827 verstorben",
+    "149. | Friedr Wilhelm Paul | Alt-Brandenburg | 33 | Tischler | dito | Kl. Bürger | den 3ten July 1783 | im Jahr 1819. gestorben.",
+    "150. | Ephraim Peiszker | Danzig | 27 | Knopfmacher | dito | Kl. Bürger, Colonist | den 21t July 1783. | den 20t Januar 98 gestorben",
+    "151. | Johann Christ: Lotzsch | Geigen[?] bey Rum(m)elsburg | 32 | Grobschmidt | dito | Kl. Bürger | den 21t July 1783. | verzogen.",
+    "152. | Andreas Krölke | Girnitzsche Mühle | 26 | Schneider | dito | Kl. Bürger | d 21t July 1783. | den 22t Jan(n)uar 1828 verstorben",
+    "153. | Joh: George Weidner | Koenigstein in Sachsen | 25 | Schlößer | dito | Kl. Bürger, Colonist | den 1ten Septb(er) 1783 | existirt nicht mehr in Conitz 1814. {ist wieder hier ~~hergezogen~~ u(nd) d 25 May 1829 hier im Hospital verstorben}",
+    "154. | Christian Hutt | Conitz | 29 | Fleischer | dito | Kl. Bürger | d 26ten Januar 1784. | ist im May 1802 nach pr(eußisch) Friedlandt gezogen."
+   ]
+  }
+ ],
+ "streszczenie": "Lista mieszczan Chojnic, numery 136–154, przyjęci od maja 1782 do stycznia 1784 r. Sporo przybyszów z daleka, z dopiskiem „Colonist”: dwóch pończoszników z Dürrmenz w Wirtembergii, ślusarz z Königstein w Saksonii. Najpóźniejszy zgon: Christian Wiese, 20 kwietnia 1835 r.",
+ "osoby": [
+  [
+   "Gottfried Hartter",
+   "Gottfried Hartter",
+   "pończosznik, lat 29, pochodzenie: Dürrmenz",
+   "Chojnice"
+  ],
+  [
+   "Joh: Ludwig Hermann",
+   "Johann Ludwig Hermann",
+   "pończosznik, lat 31, pochodzenie: Dürrmenz",
+   "Chojnice"
+  ],
+  [
+   "Christian Wendt",
+   "Christian Wendt",
+   "sukiennik, lat 31, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: David Arendt",
+   "Johann David Arendt",
+   "szewc, lat 26, pochodzenie: Debrzno",
+   "Chojnice"
+  ],
+  [
+   "Andreas Dalcke",
+   "Andreas Dalcke",
+   "szewc, lat 26, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Samuel Schlunck",
+   "Samuel Schlunck",
+   "szewc, lat 25, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Christian Wiese",
+   "Christian Wiese",
+   "tkacz wełny i lnu, lat 32, pochodzenie: Jasień",
+   "Chojnice"
+  ],
+  [
+   "Johann Langeberg",
+   "Johann Langeberg",
+   "kapelusznik, lat 36, pochodzenie: Gdańsk",
+   "Chojnice"
+  ],
+  [
+   "Johann Christoph Grawe",
+   "Johann Christoph Grawe",
+   "wykończalnik sukna, lat 38, pochodzenie: Leszno",
+   "Chojnice"
+  ],
+  [
+   "Samuel Jacob Olboeter",
+   "Samuel Jacob Olboeter",
+   "rzeźnik, lat 30, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Johann Christoph Weckwardt",
+   "Johann Christoph Weckwardt",
+   "postrzygacz sukna, lat 29, pochodzenie: Czarnków",
+   "Chojnice"
+  ],
+  [
+   "Carl August Kaschke",
+   "Carl August Kaschke",
+   "blacharz, lat 25, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Martin Schüler",
+   "Martin Schüler",
+   "kuśnierz, lat 28, pochodzenie: Frankfurt nad Odrą",
+   "Chojnice"
+  ],
+  [
+   "Friedr Wilhelm Paul",
+   "Friedrich Wilhelm Paul",
+   "stolarz, lat 33, pochodzenie: Brandenburg",
+   "Chojnice"
+  ],
+  [
+   "Ephraim Peiszker",
+   "Ephraim Peiszker",
+   "guzikarz, lat 27, pochodzenie: Gdańsk",
+   "Chojnice"
+  ],
+  [
+   "Johann Christ: Lotzsch",
+   "",
+   "kowal, lat 32, pochodzenie: Geigen bey Rum(m)elsburg (niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Andreas Krölke",
+   "Andreas Krölke",
+   "krawiec, lat 26, pochodzenie: Girnitzsche Mühle",
+   "Chojnice"
+  ],
+  [
+   "Joh: George Weidner",
+   "Johann George Weidner",
+   "ślusarz, lat 25, pochodzenie: Königstein",
+   "Chojnice"
+  ],
+  [
+   "Christian Hutt",
+   "Christian Hutt",
+   "rzeźnik, lat 29, pochodzenie: Chojnice",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Dürrmenz",
+  "Debrzno",
+  "Jasień",
+  "Gdańsk",
+  "Leszno",
+  "Czarnków",
+  "Frankfurt nad Odrą",
+  "Brandenburg",
+  "Girnitzsche Mühle",
+  "Königstein"
+ ],
+ "daty": [
+  "1782-05-27",
+  "1782-10-31",
+  "1783-01-09",
+  "1783-02-06",
+  "1783-02-17",
+  "1783-04-10",
+  "1783-05-19",
+  "1783-07-03",
+  "1783-07-21",
+  "1783-09-01",
+  "1784-01-26",
+  "1799-01-25",
+  "1835-04-20",
+  "1798-01-20",
+  "1828-01-22",
+  "1829-05-25"
+ ],
+ "uwagi": "Wiersze ciągną się przez obie strony, dlatego przepisane razem. Kolumna opłat pusta poza dopiskami „Colonist”. Niepewne: rok w dopisku pod nr 140, daty pod nr 143 i 144, miejscowość docelowa pod nr 145 (może Łęczyca) i miejscowość pod nr 151."
+}

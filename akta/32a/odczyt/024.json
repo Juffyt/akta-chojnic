@@ -1,0 +1,196 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "36-37",
+   "tekst": [
+    "Nr. | Vor- und Zu-Namen | deren Vaterland | Alter | Gewerbe | Religion | Ob sie das Groß oder Klein BürgerRecht erlanget, und was sie dafür erleget haben | Quo dato sie angekommen | sie abgegangen",
+    "97. | Joh: Daniel Haaseman(n) | Friedlandt | 38 | Kürschner | Evangel(isch) Luthersch | Kl. Bürger | 1777. den 14t April. | ist 1820 gestorben.",
+    "98. | Ludwig Sass | Landsberg a. d. Warte | 38 | Schumacher | dito | dito | 1777. den 12t May. | ~~existirt nicht mehr in Conitz~~ {ist im Hospital 1822. gestorb(en)}",
+    "99. | Joh: Schweiger | Tilsit | 46 | Riemer | dito | Groß Bürger | 1777. den 26t Jun. | verstorben",
+    "100. | Joh: Jacob Fetzer | Conitz | 39 | Maurer | dito | Kl. Bürger | 1778. den 20t April. | 1799. nach Stolp gezogen",
+    "101. | Martin Lasarcke | Friedlandt | 51 | Töpfer | Römisch Cathol(isch) | dito | 1778. eodem. | verstorben",
+    "102. | Joh Gottfr Senff | Conitz | 37 | Kaufmann | Evangel(isch) Luthersch | Groß Bürger | 1778. den 18t Jun. | verzogen {1812[?] gestorben}",
+    "103. | Joachim Fried: Ramm | Bütow | 24 | Tuchmacher | Ev(angelisch) Luther(ische) Rel(igion) | Klein Bürger | den 19ten Octb(er) 1778. | d 11t Octb(er) 1785 nach Friedland gezogen.",
+    "104. | Johann Schmidt | Danzig | 40 | Schornsteinfeger | dito | Kl. Bürger, Colon(ist) | d 11ten Feb(ruar) 1779 | nach Friedland gezogen in Ao 1785.",
+    "105. | Michael Dalcke | Conitz | 25 | Schumacher | dito | Kl. Bürger | d 11t Feb(ruar) 1779. | im Septbr 1799 gestorben",
+    "106. | George Gottfr Ewerbeck | Conitz | 27 | Med: Apothequer | dito | Großbürger | d 7ten Octb(er) 1779 | d 3t Juny 1801. gestorben.",
+    "107. | Daniel Friedr: Falck | Conitz | 28 | Kaufmann | dito | Groß Bürger | d 7ten Octb(er) 1779 | ist 1820 gestorben.",
+    "108. | Conradt Kaschke | Conitz | 26 | Schneider | dito | Klein Bürger | d 7ten Octb(er) 1779 | Ao 1792. nach Graudentz gezogen.",
+    "109. | Joh: Gottfr Bieler | Poley in Anhalt Bernburg | 35 | Seiler | Reformi(rte) Religion | dito | d. 7t Octbr. 1779. | den 4[?] Julius 1836",
+    "110. | Joh: Neubauer | Strelitz im Mecklenb(urgischen) | 26 | Grobschmidt | Evangel(isch) Luthersch | dito | d 10t Januar 1780. | d 1t Aug(ust) 1798. gestorben.",
+    "111. | Joh: Daniel Bernau | Danzig | 30 | Kaufmann | dito | Groß Bürger | \" 17t Januar 1780. | ~~[...] 1795[?] im [...] gestorben~~ Nach Tuchel gezogen 1797.",
+    "112. | Joh: Gottfr: Winckler | Schocken in Pohlen | 35 | {Chirurgus} ~~Barbier~~ | dito | Kl. Bürger | \" eodem 1780. | d 6t Juny 95 gestorben.",
+    "113. | Joseph Benig: Pessler[?] | Leickirch in Schwaben | 32 | Leinweber | dito | Kl. Bürger | \" 24t Januar 1780. | verstorben",
+    "114. | Joh: Coeler | Sachsen Coburg | 20[?] | Stuhlmacher | dito | dito | \" eodem 1780. | Ao 1793. nach Friedlandt gezogen",
+    "115. | Peter Gottfr: Konitzer[?] | Rügenwalde | 25 | Schumacher | dito | dito | \" 17t April 1780. | verstorben",
+    "116. | Joh: Jacob Freymarck | Stepchen[?] bey Thorn | 32 | Kaufmann | dito | Groß Bürger | \" 14t Aug(ust) 1780. | Ist todt."
+   ]
+  }
+ ],
+ "streszczenie": "Lista mieszczan Chojnic, numery 97–116, przyjęci od kwietnia 1777 do sierpnia 1780 r. Są tu m.in. aptekarz George Gottfried Ewerbeck i chirurg Johann Gottfried Winckler ze Skoków. Pierwszy raz pojawia się dopisek „Colonist” (osadnik) zamiast opłaty.",
+ "osoby": [
+  [
+   "Joh: Daniel Haaseman(n)",
+   "Johann Daniel Haasemann",
+   "kuśnierz, lat 38, pochodzenie: Debrzno",
+   "Chojnice"
+  ],
+  [
+   "Ludwig Sass",
+   "Ludwig Sass",
+   "szewc, lat 38, pochodzenie: Gorzów Wielkopolski",
+   "Chojnice"
+  ],
+  [
+   "Joh: Schweiger",
+   "Johann Schweiger",
+   "rymarz, lat 46, pochodzenie: Tylża",
+   "Chojnice"
+  ],
+  [
+   "Joh: Jacob Fetzer",
+   "Johann Jacob Fetzer",
+   "murarz, lat 39, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Martin Lasarcke",
+   "Martin Lasarcke",
+   "garncarz, lat 51, pochodzenie: Debrzno",
+   "Chojnice"
+  ],
+  [
+   "Joh Gottfr Senff",
+   "Johann Gottfried Senff",
+   "kupiec, lat 37, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joachim Fried: Ramm",
+   "Joachim Friedrich Ramm",
+   "sukiennik, lat 24, pochodzenie: Bytów",
+   "Chojnice"
+  ],
+  [
+   "Johann Schmidt",
+   "Johann Schmidt",
+   "kominiarz, lat 40, pochodzenie: Gdańsk",
+   "Chojnice"
+  ],
+  [
+   "Michael Dalcke",
+   "Michael Dalcke",
+   "szewc, lat 25, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "George Gottfr Ewerbeck",
+   "George Gottfried Ewerbeck",
+   "aptekarz, lat 27, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Daniel Friedr: Falck",
+   "Daniel Friedrich Falck",
+   "kupiec, lat 28, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Conradt Kaschke",
+   "Conradt Kaschke",
+   "krawiec, lat 26, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: Gottfr Bieler",
+   "Johann Gottfried Bieler",
+   "powroźnik, lat 35, pochodzenie: Poley",
+   "Chojnice"
+  ],
+  [
+   "Joh: Neubauer",
+   "Johann Neubauer",
+   "kowal, lat 26, pochodzenie: Strelitz",
+   "Chojnice"
+  ],
+  [
+   "Joh: Daniel Bernau",
+   "Johann Daniel Bernau",
+   "kupiec, lat 30, pochodzenie: Gdańsk",
+   "Chojnice"
+  ],
+  [
+   "Joh: Gottfr: Winckler",
+   "Johann Gottfried Winckler",
+   "chirurg (skreślono: balwierz), lat 35, pochodzenie: Skoki",
+   "Chojnice"
+  ],
+  [
+   "Joseph Benig: Pessler",
+   "",
+   "tkacz lnu, lat 32, pochodzenie: Leutkirch",
+   "Chojnice"
+  ],
+  [
+   "Joh: Coeler",
+   "Johann Coeler",
+   "stolarz krzeseł, lat 20, pochodzenie: Saksonia-Coburg",
+   "Chojnice"
+  ],
+  [
+   "Peter Gottfr: Konitzer",
+   "",
+   "szewc, lat 25, pochodzenie: Darłowo",
+   "Chojnice"
+  ],
+  [
+   "Joh: Jacob Freymarck",
+   "Johann Jacob Freymarck",
+   "kupiec, lat 32, pochodzenie: Stepchen bey Thorn (niepewne)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Gorzów Wielkopolski",
+  "Tylża",
+  "Bytów",
+  "Gdańsk",
+  "Poley",
+  "Strelitz",
+  "Skoki",
+  "Leutkirch",
+  "Saksonia-Coburg",
+  "Darłowo"
+ ],
+ "daty": [
+  "1777-04-14",
+  "1777-05-12",
+  "1777-06-26",
+  "1778-04-20",
+  "1778-06-18",
+  "1778-10-19",
+  "1779-02-11",
+  "1779-10-07",
+  "1780-01-10",
+  "1780-01-17",
+  "1780-01-24",
+  "1780-04-17",
+  "1780-08-14",
+  "1785-10-11",
+  "1801-06-03",
+  "1798-08-01",
+  "1795-06-06"
+ ],
+ "uwagi": "Wiersze ciągną się przez obie strony, dlatego przepisane razem. Od nr 103 (październik 1778) widać inną rękę, potem ręce się przeplatają. Wiele cyfr wieku poprawiano (3 na 2). Niepewne: nazwiska pod nr 113 i 115, wiek pod nr 114, miejscowość pod nr 116, rok pod nr 102, dzień pod nr 109. Skreślony wpis pod nr 111 zamazany."
+}

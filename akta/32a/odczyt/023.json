@@ -1,0 +1,204 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "34-35",
+   "tekst": [
+    "Nr. | Vor- und Zu-Namen | deren Vaterland | Alter | Gewerbe | Religion | Ob sie das Groß oder Klein BürgerRecht erlanget, und was sie dafür erleget haben | Quo dato sie angekommen | sie abgegangen",
+    "76. | Joh: George Weller | Conitz | 45 | Zinngießer | Evangel(isch) Luthersch | Groß Bürger | Ao 1773. | verstorben im Jahr 1809.",
+    "77. | Joh: George Fiedler | Dieben in Sachsen | 45 | Stellmacher | dito | Kl. Bürger | \" 1773. | im Jahr 1813. verstorben",
+    "78. | Pet: Gottfr: Dalstrom | Conitz | 38 | Glaser | dito | dito | \" 1773. den 11t Octbr. | im Jahr 1807 verstorben",
+    "79. | Michael Matthews | Tempelburg | 43 | Böttcher | dito | dito | 1773. den 11t Octbr. | Ao 1790[?] im Februar gestorben.",
+    "80. | David Tuszinsky | Conitz | 41 | Schneider | Römisch Cathol(isch) | Groß Bürger | \" 1774. den 9t Juny[?]. | ist 1822[?] gestorben.",
+    "81. | Adam Splett | Riechnov bey Conitz | 53 | dito | dito | Kl. Bürger | \" 1774. eodem | Ao 1788[?] aufs Land gezogen",
+    "82. | Joh: Christ: Grunau | Gidova[?] in Pohlen | 45 | Tuchmacher | Evangel(isch) Luthersch | dito | \" 1774. den 4t Aug(ust) | ist 1819 gestorben.",
+    "83. | Joh: George Hintz | Tempelburg | 64 | dito | dito | dito | \" 1774. eodem | Ao 1792. gestorben.",
+    "84. | Reichard Jancke | Baldenburg | 45 | Schumacher | dito | dito | \" 1775. den 1t Febr. | ist im 1789. Monath März[?] mit Tode abgegangen.",
+    "85. | Gottfr Wilhelm Conradt | Breslau | 35 | Kaufmann | dito | Groß Bürger | \" 1775. den 23t Febr. | d 12t Sept: 1797. gestorben",
+    "86. | Joh: Fridr: Richter | Schlochau | 40 | Grobschmidt | dito | Kl: Bürger | \" 1775. den 31t Aug(ust) | Ist im Monath Octbr: 1789. gestorben.",
+    "87. | Carl Lesse | Conitz | 34 | Kaufmann | dito | Groß Bürger | \" 1775. den 14t Sept. | ist 1821. {im July} gestorben.",
+    "88. | Jeremias Lesse | Conitz | 39 | Kaufmann | dito | dito | \" 1776. den 15t April | ist 1789. gestorben",
+    "89. | Carl Wilh: Hoffman | Hammerstein | 45 | Tuchscherer | dito | Groß Bürger | \" 1776. eodem. | im Jahr 1816 verstorben",
+    "90. | Joh: Peter Sam: Pache | Crossen | 37 | Schumacher | dito | Kl. Bürger | \" 1776. den 17t Jan: | ist 1790 gestorben",
+    "91. | Joh. Carl Wolffin[?] | Berlin | 36 | Schlößer | dito | dito | \" 1776. eodem | ist d 8t July 1829 verstorben.",
+    "92. | Carl Benwitz | Neidenburg | 39 | Kaufmann | dito | Groß Bürger | \" 1776. den 18t Aug(ust) | d 26t May. 97. gestorben.",
+    "93. | Albrecht Nentza | Königsberg | 35 | Tischler | dito | Kl. Bürger | \" 1776. den 22t Aug(ust) | 1802[?]. nach Neu Ostpreuß(en) {Plock[?]} gezogen.",
+    "94. | Gottfried Zick | Rutenberg bey Conitz | 34 | Schumacher | dito | Kl. Bürger | \" 1776. eodem | ist Ao 1791. nach Krojanten gezogen",
+    "95. | Joh: Christoph Berg | Tempelburg | 36 | dito | dito | dito | \" 1777. den 10t Febr. | ist 1821. verstorben.",
+    "96. | Joh: Fridr: Melzer | Lagau bey Zilenzig | 36 | Tuchscherer | dito | Groß Bürger | \" 1777. den 24t Martz. | den 24t Aug(ust): 1802. gestorben."
+   ]
+  }
+ ],
+ "streszczenie": "Lista mieszczan Chojnic, numery 76–96, przyjęci w latach 1773–1777. Przybysze m.in. z Saksonii, Berlina, Wrocławia i Królewca, czterech kupców (Conradt, Carl i Jeremias Lesse, Benwitz) oraz dwóch katolickich krawców: Tuszinsky i Splett z Rychnów.",
+ "osoby": [
+  [
+   "Joh: George Weller",
+   "Johann George Weller",
+   "konwisarz, lat 45, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: George Fiedler",
+   "Johann George Fiedler",
+   "stelmach, lat 45, pochodzenie: Bad Düben",
+   "Chojnice"
+  ],
+  [
+   "Pet: Gottfr: Dalstrom",
+   "Peter Gottfried Dalstrom",
+   "szklarz, lat 38, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Michael Matthews",
+   "Michael Matthews",
+   "bednarz, lat 43, pochodzenie: Czaplinek",
+   "Chojnice"
+  ],
+  [
+   "David Tuszinsky",
+   "David Tuszinsky",
+   "krawiec, lat 41, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Adam Splett",
+   "Adam Splett",
+   "krawiec, lat 53, pochodzenie: Rychnowy",
+   "Chojnice"
+  ],
+  [
+   "Joh: Christ: Grunau",
+   "",
+   "sukiennik, lat 45, pochodzenie: Gidova in Pohlen (niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Joh: George Hintz",
+   "Johann George Hintz",
+   "sukiennik, lat 64, pochodzenie: Czaplinek",
+   "Chojnice"
+  ],
+  [
+   "Reichard Jancke",
+   "Reichard Jancke",
+   "szewc, lat 45, pochodzenie: Biały Bór",
+   "Chojnice"
+  ],
+  [
+   "Gottfr Wilhelm Conradt",
+   "Gottfried Wilhelm Conradt",
+   "kupiec, lat 35, pochodzenie: Wrocław",
+   "Chojnice"
+  ],
+  [
+   "Joh: Fridr: Richter",
+   "Johann Friedrich Richter",
+   "kowal, lat 40, pochodzenie: Człuchów",
+   "Chojnice"
+  ],
+  [
+   "Carl Lesse",
+   "Carl Lesse",
+   "kupiec, lat 34, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Jeremias Lesse",
+   "Jeremias Lesse",
+   "kupiec, lat 39, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Carl Wilh: Hoffman",
+   "Carl Wilhelm Hoffman",
+   "postrzygacz sukna, lat 45, pochodzenie: Czarne",
+   "Chojnice"
+  ],
+  [
+   "Joh: Peter Sam: Pache",
+   "Johann Peter Samuel Pache",
+   "szewc, lat 37, pochodzenie: Krosno Odrzańskie",
+   "Chojnice"
+  ],
+  [
+   "Joh. Carl Wolffin",
+   "",
+   "ślusarz, lat 36, pochodzenie: Berlin",
+   "Chojnice"
+  ],
+  [
+   "Carl Benwitz",
+   "Carl Benwitz",
+   "kupiec, lat 39, pochodzenie: Nidzica",
+   "Chojnice"
+  ],
+  [
+   "Albrecht Nentza",
+   "Albrecht Nentza",
+   "stolarz, lat 35, pochodzenie: Królewiec",
+   "Chojnice"
+  ],
+  [
+   "Gottfried Zick",
+   "Gottfried Zick",
+   "szewc, lat 34, pochodzenie: Rutenberg bey Conitz",
+   "Chojnice"
+  ],
+  [
+   "Joh: Christoph Berg",
+   "Johann Christoph Berg",
+   "szewc, lat 36, pochodzenie: Czaplinek",
+   "Chojnice"
+  ],
+  [
+   "Joh: Fridr: Melzer",
+   "Johann Friedrich Melzer",
+   "postrzygacz sukna, lat 36, pochodzenie: Łagów",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Bad Düben",
+  "Czaplinek",
+  "Rychnowy",
+  "Biały Bór",
+  "Wrocław",
+  "Człuchów",
+  "Czarne",
+  "Krosno Odrzańskie",
+  "Berlin",
+  "Nidzica",
+  "Królewiec",
+  "Rutenberg bey Conitz",
+  "Łagów"
+ ],
+ "daty": [
+  "1773-10-11",
+  "1774-08-04",
+  "1775-02-01",
+  "1775-02-23",
+  "1775-08-31",
+  "1775-09-14",
+  "1776-04-15",
+  "1776-01-17",
+  "1776-08-18",
+  "1776-08-22",
+  "1777-02-10",
+  "1777-03-24",
+  "1797-09-12",
+  "1829-07-08",
+  "1797-05-26",
+  "1802-08-24"
+ ],
+ "uwagi": "Wiersze ciągną się przez obie strony, dlatego przepisane razem. Kolumna opłat pusta. „eodem” znaczy: tego samego dnia. Niepewne: nazwisko pod nr 91, miejscowość pod nr 82, daty odejścia pod nr 79, 80, 81, 84 i 93. Imię pod nr 86 poprawiane i zalane atramentem."
+}

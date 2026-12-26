@@ -1,0 +1,181 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "32-33",
+   "tekst": [
+    "Nr. | Vor- und Zu-Namen | deren Vaterland | Alter | Gewerbe | Religion | Ob sie das Groß oder Klein BürgerRecht erlanget, und was sie dafür erleget haben | Quo dato sie angekommen | sie abgegangen",
+    "56. | Joh: Michael Heincke | Welawen[?] | 48 | Kupferschmidt | Evang(elisch) Luthersch | Groß Bürger | Ao 1769. | den 8t Febr: 1806 gestorben",
+    "57. | Joh: Gottfr: Brencke | Danzig | 52 | Knopfmacher | dito | Kl. Bürger | \" 1769. | Ist im Monath Decbr: 1788 gestorben",
+    "58. | Henrich Benj: Ksepka | Neidenburg | 47 | Bürger Meister | dito | Groß Bürger | \" 1769. | den 26t May 1800 gestorben",
+    "59. | Joh: Adam Reimer | Danzig | 47 | Kupferschmid | dito | Kl. Bürger | \" 1770. | im Jahr 1810. verstorben",
+    "60. | David Michaelis | Ravenstein | 44 | Bäcker | dito | do | \" 1771. | im Jahr 1813. verstorben",
+    "61. | Elias Senff | Conitz | 43 | Tuchscherer | dito | Groß Bürger | \" 1772. | do do",
+    "62. | Salomon Haase | Conitz | 42 | Schumacher | dito | Kl. Bürger | \" 1772. | Ist 1786. gestorben.",
+    "63. | Christ: David Liebenau | Conitz | 40 | Bäcker | dito | dito | \" 1772. | im Jahr 1809[?] verstorben",
+    "64. | Carl Fridr: Schneider | Bernstein | 40 | Seiler | dito | dito | \" 1772. | d 12t Decbr. 96 gestorben.",
+    "65. | Andreas Preuss | Deutsch Eulau | 42 | Schumacher | dito | do | \" 1772. | im Jahr 1808 verstorben",
+    "66. | Valentin Heubner | Franken | 41 | Handschumacher | dito | do | \" 1772. | d 18t May[?] 1806 gestorben",
+    "67. | Joh: Samuel Berg | Coswig | 43 | Bader | dito | do | \" 1772. | ist 1789. gestorben",
+    "68. | Joh: Gottfr Hutt | Conitz | 42 | Schlächter | dito | Groß Bürger | \" 1772. | ist 1821. gestorben.",
+    "69. | Joh: Ernst Heidenreich | Conitz | 43 | Nadler | dito | Kl. Bürger | \" 1773. | im Jahr 1803 verstorben",
+    "70. | Joh: Gottfr Felmer | Conitz | 38 | Hutmacher | dito | dito | \" 1773. | Ao 1801 nach Pohl(nisch) Crona gezogen",
+    "71. | Christ Gottfr Johans | Falckenburg | 44 | Schlächter | dito | dito | \" 1773. | ist im Jahre 1825 verstorben",
+    "72. | Benj Gottfr Hoffers | Danzig | 52 | Mahler | dito | dito | \" 1773. | nach Marienburg gezogen",
+    "73. | Joh: Gottfr Krakau | Bütow | 45 | Schneider | dito | dito | \" 1773. | Ao 1792. gestorben.",
+    "74. | Joh: Paul Schwenck | Schoeneck | 42 | Leinweber | dito | do | \" 1773. | ~~Im Jahr 1816 verzogen.~~ {1830 verstorben}",
+    "75. | David Lesse | Conitz | 42 | Kaufmann | Ev(angelisch) Luther(ische) Rel(igion) | Groß Bürger | \" 1773. | ist verzogen"
+   ]
+  }
+ ],
+ "streszczenie": "Lista mieszczan Chojnic, numery 56–75, przyjęci w latach 1769–1773. Jest wśród nich burmistrz Henrich Benjamin Ksepka z Nidzicy, zmarły 26 maja 1800 r. Trzech wyprowadziło się: do Koronowa, do Malborka i bez podania miejsca.",
+ "osoby": [
+  [
+   "Joh: Michael Heincke",
+   "Johann Michael Heincke",
+   "kotlarz, lat 48, pochodzenie: Welawen (niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Joh: Gottfr: Brencke",
+   "Johann Gottfried Brencke",
+   "guzikarz, lat 52, pochodzenie: Gdańsk",
+   "Chojnice"
+  ],
+  [
+   "Henrich Benj: Ksepka",
+   "Henrich Benjamin Ksepka",
+   "burmistrz, lat 47, pochodzenie: Nidzica",
+   "Chojnice"
+  ],
+  [
+   "Joh: Adam Reimer",
+   "Johann Adam Reimer",
+   "kotlarz, lat 47, pochodzenie: Gdańsk",
+   "Chojnice"
+  ],
+  [
+   "David Michaelis",
+   "David Michaelis",
+   "piekarz, lat 44, pochodzenie: Ravenstein (Wapnica)",
+   "Chojnice"
+  ],
+  [
+   "Elias Senff",
+   "Elias Senff",
+   "postrzygacz sukna, lat 43, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Salomon Haase",
+   "Salomon Haase",
+   "szewc, lat 42, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Christ: David Liebenau",
+   "",
+   "piekarz, lat 40, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Carl Fridr: Schneider",
+   "Carl Friedrich Schneider",
+   "powroźnik, lat 40, pochodzenie: Pełczyce",
+   "Chojnice"
+  ],
+  [
+   "Andreas Preuss",
+   "Andreas Preuss",
+   "szewc, lat 42, pochodzenie: Iława",
+   "Chojnice"
+  ],
+  [
+   "Valentin Heubner",
+   "Valentin Heubner",
+   "rękawicznik, lat 41, pochodzenie: Frankonia",
+   "Chojnice"
+  ],
+  [
+   "Joh: Samuel Berg",
+   "Johann Samuel Berg",
+   "łaziebnik, lat 43, pochodzenie: Coswig",
+   "Chojnice"
+  ],
+  [
+   "Joh: Gottfr Hutt",
+   "Johann Gottfried Hutt",
+   "rzeźnik, lat 42, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: Ernst Heidenreich",
+   "Johann Ernst Heidenreich",
+   "iglarz, lat 43, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: Gottfr Felmer",
+   "Johann Gottfried Felmer",
+   "kapelusznik, lat 38, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Christ Gottfr Johans",
+   "Christ Gottfried Johans",
+   "rzeźnik, lat 44, pochodzenie: Złocieniec",
+   "Chojnice"
+  ],
+  [
+   "Benj Gottfr Hoffers",
+   "Benjamin Gottfried Hoffers",
+   "malarz, lat 52, pochodzenie: Gdańsk",
+   "Chojnice"
+  ],
+  [
+   "Joh: Gottfr Krakau",
+   "Johann Gottfried Krakau",
+   "krawiec, lat 45, pochodzenie: Bytów",
+   "Chojnice"
+  ],
+  [
+   "Joh: Paul Schwenck",
+   "Johann Paul Schwenck",
+   "tkacz lnu, lat 42, pochodzenie: Skarszewy",
+   "Chojnice"
+  ],
+  [
+   "David Lesse",
+   "David Lesse",
+   "kupiec, lat 42, pochodzenie: Chojnice",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Nidzica",
+  "Ravenstein (Wapnica)",
+  "Pełczyce",
+  "Iława",
+  "Frankonia",
+  "Coswig",
+  "Złocieniec",
+  "Bytów",
+  "Skarszewy"
+ ],
+ "daty": [
+  "1806-02-08",
+  "1800-05-26",
+  "1796-12-12"
+ ],
+ "uwagi": "Wiersze ciągną się przez obie strony, dlatego przepisane razem. Kolumna opłat pusta. Niepewne: miejscowość pod nr 56 (może Wehlau w Prusach Wschodnich), rok śmierci pod nr 63 (poprawiany) i miesiąc pod nr 66."
+}

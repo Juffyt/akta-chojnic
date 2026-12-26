@@ -1,0 +1,183 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "38-39",
+   "tekst": [
+    "Nr. | Vor- und Zu-Namen | deren Vaterland | Alter | Gewerbe | Religion | Ob sie das Groß oder Klein BürgerRecht erlanget, und was sie dafür erleget haben | Quo dato sie angekommen | sie abgegangen",
+    "117. | Joh: Ludwig Warsow | Cöslin[?] | 33 | Kaufmann | Ev(angelisch) L(utherische) Rel(igion) | Großbürger | den 14t Aug(ust) 1780[?]. | gestorben",
+    "118. | Joh: Martin Dom(m)enget | Colberg | 23 | Peruquier | Reformirt(e) Rel(igion) | Kl. Bürger | d. 11t Sept. 1780. | ist den 15ten Juny 1827 zu seinem Sohn nach Groß Glogau verzogen.",
+    "119. | Johann Langhutt | Anspach | 28 | Strumpfwürcker | Reformirt(e) Rel(igion) | dito | eodem 1780. | verstorben",
+    "120. | Joh: Michael Bandolin | Conitz | 30 | Rademacher | Ev(angelisch) Luther(isch) | dito | eodem 1780. | im Jahr 1813. verstorben.",
+    "121. | Johann Bandolin {hat mit der Kirch Schaale gestanden.} | Conitz | 27[?] | dito | dito | dito | eodem 1780. | existirt nicht mehr.",
+    "122. | Christian Bandolin | Conitz | 28 | dito | dito | dito | eod. 1780. | Ao 1801 aufs Land gezogen.",
+    "123. | Casper Engelhardt | Prag | 26 | Schneider | Römisch Cathol(isch) | dito | d 27t Novbr. 1780. | im Jahr 1807 verstorben",
+    "124. | Carl George Hein Cuno | Zempelburg | 29 | Kaufmann | Evangel(isch) Luth(erisch) | Groß Bürger | d 8t Febr. 1781. | verzogen {in Coniz verstorben.}",
+    "125. | Anton Tuszinsky | Conitz | 32 | Schneider | Römisch Cathol(isch) | Kl. Bürger | 26t Febr. 1781. | Anno 1806 in Vandsburg gestorben",
+    "126. | Joh: Christ: Fransdorff | Conitz | 26 | Bäcker | Evangel(isch) Luthersch | Kl. Bürger | \" 2t July 1781. | Verzogen.",
+    "127. | Carl Friedr: Dalstrom | Conitz | 29 | Glaser | dito | dito | \" 13t Sept. 1781. | Ao 1794. im Sept. nach Danzig gezogen.",
+    "128. | Friedr: Wilhelm Loewel | Bütow | 38 | Tuchscherer | Ev(angelisch) Luth(erische) Rel(igion) | Großbürger | den 13ten Septb(er) 1781. | \" 1806 den 30t Janu(ar) gestorben",
+    "129. | Michael Jacob Laeck | Danzig | 43 | Zeugmacher | dito | Kl. Bürger | den 13t Septb(er) 1781. | Ao 1790 im Monath Jan: nach Stoltzenberg gezogen",
+    "130. | Maximilian Treiss | Würtemberg | 30 | Peruquier | Ev. Religion | Klein Bürger, Colonist | den 31t Septb(er) 1781. | nach Friedland gezogen Anno 1785.",
+    "131. | Joseph Wiesner | Ermberg[?] in Boehmen | 28 | Siebmacher | Cath(olische) Religion | Kl. Bürger, nichts | d 1ten Novb(er) 1781. | Ist Ao 1785. ohne anzeige weggezogen.",
+    "132. | Johann Koerber {hat mit der Kirch Schaale gestanden} | Gr(oß) Watsch bey Garnde[?] | 26 | Tischler | Ev. Luth. Religion | Kl. Bürger | den 1ten Novb(er) 1781. | \" 1806 den 22t Sept: gestorben",
+    "133. | Johann Behm | Conitz | 52 | Kürschner | Cath(olische) Religion | Kl. Bürger | den [...] Novb(er) 1781[?]. | d 14t Febr. 1799. gestorben.",
+    "134. | Joh: Ehrenfried Pfeiffer | Mylau in Sachsen | 34 | Zeugmacher | Ev. Luth. Rel(igion) | Kl. Bürger | den 10ten Jan. 1782. | d 2t May 1788. gestorben.",
+    "135. | Paul Andreas Hardwig | Conitz | 27 | Drechsler | dito | Kl. Bürger | den 27t May 1782. | Ao. 1806 den 2t [...] gestorben"
+   ]
+  }
+ ],
+ "streszczenie": "Lista mieszczan Chojnic, numery 117–135, przyjęci od sierpnia 1780 do maja 1782 r. Trzej Bandolinowie, kołodzieje, przyjęci tego samego dnia. Perukarz Johann Martin Dommenget z Kołobrzegu w 1827 r. przeniósł się do syna do Głogowa.",
+ "osoby": [
+  [
+   "Joh: Ludwig Warsow",
+   "Johann Ludwig Warsow",
+   "kupiec, lat 33, pochodzenie: Cöslin (niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Joh: Martin Dom(m)enget",
+   "Johann Martin Dommenget",
+   "perukarz, lat 23, pochodzenie: Kołobrzeg",
+   "Chojnice"
+  ],
+  [
+   "Johann Langhutt",
+   "Johann Langhutt",
+   "pończosznik, lat 28, pochodzenie: Ansbach",
+   "Chojnice"
+  ],
+  [
+   "Joh: Michael Bandolin",
+   "Johann Michael Bandolin",
+   "kołodziej, lat 30, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Johann Bandolin",
+   "Johann Bandolin",
+   "kołodziej, lat 27, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Christian Bandolin",
+   "Christian Bandolin",
+   "kołodziej, lat 28, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Casper Engelhardt",
+   "Casper Engelhardt",
+   "krawiec, lat 26, pochodzenie: Praga",
+   "Chojnice"
+  ],
+  [
+   "Carl George Hein Cuno",
+   "Carl George Heinrich Cuno",
+   "kupiec, lat 29, pochodzenie: Sępólno Krajeńskie",
+   "Chojnice"
+  ],
+  [
+   "Anton Tuszinsky",
+   "Anton Tuszinsky",
+   "krawiec, lat 32, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: Christ: Fransdorff",
+   "",
+   "piekarz, lat 26, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Carl Friedr: Dalstrom",
+   "Carl Friedrich Dalstrom",
+   "szklarz, lat 29, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Friedr: Wilhelm Loewel",
+   "Friedrich Wilhelm Loewel",
+   "postrzygacz sukna, lat 38, pochodzenie: Bytów",
+   "Chojnice"
+  ],
+  [
+   "Michael Jacob Laeck",
+   "Michael Jacob Laeck",
+   "tkacz wełny, lat 43, pochodzenie: Gdańsk",
+   "Chojnice"
+  ],
+  [
+   "Maximilian Treiss",
+   "Maximilian Treiss",
+   "perukarz, lat 30, pochodzenie: Wirtembergia",
+   "Chojnice"
+  ],
+  [
+   "Joseph Wiesner",
+   "Joseph Wiesner",
+   "sitarz, lat 28, pochodzenie: Ermberg in Boehmen (niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Johann Koerber",
+   "Johann Koerber",
+   "stolarz, lat 26, pochodzenie: Gr(oß) Watsch bey Garnde (niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Johann Behm",
+   "Johann Behm",
+   "kuśnierz, lat 52, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joh: Ehrenfried Pfeiffer",
+   "Johann Ehrenfried Pfeiffer",
+   "tkacz wełny, lat 34, pochodzenie: Mylau",
+   "Chojnice"
+  ],
+  [
+   "Paul Andreas Hardwig",
+   "Paul Andreas Hardwig",
+   "tokarz, lat 27, pochodzenie: Chojnice",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Kołobrzeg",
+  "Ansbach",
+  "Praga",
+  "Sępólno Krajeńskie",
+  "Bytów",
+  "Gdańsk",
+  "Wirtembergia",
+  "Mylau"
+ ],
+ "daty": [
+  "1780-09-11",
+  "1780-11-27",
+  "1781-02-08",
+  "1781-02-26",
+  "1781-07-02",
+  "1781-09-13",
+  "1781-11-01",
+  "1782-01-10",
+  "1782-05-27",
+  "1827-06-15",
+  "1806-01-30",
+  "1806-09-22",
+  "1799-02-14",
+  "1788-05-02"
+ ],
+ "uwagi": "Wiersze ciągną się przez obie strony, dlatego przepisane razem. Data „31 września” pod nr 130 jest w oryginale. Dopisek przy nr 121 i 132, że ktoś stał z kościelną tacą („Kirch Schaale”), dotyczy zapewne zbierania datków w kościele. Niepewne: miejscowości pod nr 117 (wpis poprawiony na wytartym miejscu), 131 i 132, wiek pod nr 121, rok pod nr 117, dzień pod nr 133, miesiąc śmierci pod nr 135."
+}
