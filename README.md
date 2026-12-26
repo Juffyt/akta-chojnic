@@ -1,0 +1,60 @@
+# Akta miasta Chojnic – od skanu do tekstu
+
+Wspólne przepisywanie zespołu [Akta miasta Chojnic](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/146382)
+(sygn. 6/1675/0, Archiwum Państwowe w Bydgoszczy) na tekst, który da się przeszukiwać.
+Zespół ma 349 jednostek. Skany w internecie ma 98 z nich, razem 11 944 skany.
+
+## Start (raz na komputerze)
+
+Potrzebne: [Git](https://git-scm.com), [Python](https://www.python.org) 3.9 lub nowszy i Claude Code.
+
+```
+git clone https://github.com/Juffyt/akta-chojnic.git
+cd akta-chojnic
+pip install -r requirements.txt
+```
+
+## Codzienna praca
+
+Otwórz folder w Claude Code i napisz na przykład:
+
+> Przeczytaj 3 kolejne skany z jednostki 32a, jestem Kuba.
+
+Claude ma całą instrukcję w [AGENTS.md](AGENTS.md): zajmie jednostkę, pobierze zdjęcia, przeczyta, sprawdzi i wyśle.
+
+| Polecenie | Co robi |
+|---|---|
+| `python akta.py stan` | postęp i kto co czyta |
+| `python akta.py zajmij 32a Kuba` | rezerwacja jednostki |
+| `python akta.py wez 32a --ile 3` | pobranie kolejnych skanów |
+| `python akta.py oddaj 32a 4 --model ...` | kontrola i zapis odczytu |
+| `python akta.py szukaj Tietz` | szukanie w odczytach |
+| `python akta.py buduj` | teksty do czytania i `osoby.tsv` (Excel) w folderze `wynik` |
+
+## Dodanie jednostki
+
+Gotowe do czytania są jednostki 32, 32a i 80. Kolejną dodaje się raz:
+
+1. W [jednostki.tsv](jednostki.tsv) znajdź numer jednostki (pierwsza kolumna, np. `30988065`).
+2. Otwórz w przeglądarce, wstawiając ten numer w obu miejscach:
+   `https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/NUMER?_Jednostka_resetCur=false&_Jednostka_delta=200&_Jednostka_id_jednostki=NUMER`
+3. Naciśnij F12, wejdź w „Konsola” i wklej:
+
+   ```js
+   copy([...document.querySelectorAll('a.load-photo-slider img')].map(i => i.src.match(/[0-9a-f]{64}/)[0]).join('\n'))
+   ```
+
+4. Wklej schowek do pliku, np. `lista1.txt`. Ponad 200 skanów: przejdź na drugą stronę listy i zrób `lista2.txt`.
+5. `python akta.py dodaj 154 lista1.txt lista2.txt`. Program sprawdzi, czy liczba skanów się zgadza.
+
+## Sprawdzanie przez człowieka
+
+Odczyt modelu to szkic. Po porównaniu ze skanem popraw plik w `paczka/` i zapisz go ze swoim imieniem:
+`python akta.py oddaj 80 4 --model claude-opus-5-6 --sprawdzil Kuba --popraw`.
+W tekstach z `buduj` widać, co sprawdził człowiek, a czego jeszcze nie.
+
+## Układ
+
+- `akta/NR/skany.txt` – nazwy skanów, `akta/NR/odczyt/004.json` – odczyt skanu 4
+- `zajete.tsv` – kto czyta którą jednostkę
+- `paczka/`, `wynik/` – pliki robocze, nie trafiają na GitHuba (zdjęć nie kopiujemy, linkujemy do archiwum)

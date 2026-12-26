@@ -1,0 +1,62 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "Specification des weggebrachten,",
+    "auch zurück gebliebenen Silber-",
+    "geräthes der Evangelischen Stadt-",
+    "Kirche zur H. Dreyfaltigkeit",
+    "in Conitz,",
+    "Ao 1734."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "Ao. 1734.",
+    "d. 22. Jan(uarii). Ist daß Silber geschir, auß dem Schützen Kasten",
+    "überwogen worden, nebst der Zahl wie folget.",
+    "Ein Silberne Kette, woran 11. große Silberne Schüller[?].",
+    "nebst 3. Kleine wiegen | 5. Marck. 18. Loht.",
+    "9. Silberne becher wiegen | 4. Marck 12[?]. Loht.",
+    "Dieses Silbergeräth ist durch H(errn) Jacob Tietz eodem anno et die nach Dantzig gebracht, und daselbst",
+    "bey dem tit. H(errn) M. Mich. Christoph. Hanovio Profess. Ordin. abgesetzet worden, mit consens",
+    "E. E. W. Rahts"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej tytuł spisu sreber ewangelickiego kościoła miejskiego Świętej Trójcy. Po prawej spis sreber bractwa kurkowego: srebrny łańcuch z 11 dużymi i 3 małymi tarczami oraz 9 pucharów. Także je Jacob Tietz zawiózł 22 stycznia 1734 r. do Gdańska, do profesora Hanowa.",
+ "osoby": [
+  [
+   "Jacob Tietz",
+   "Jacob Tietz",
+   "przewiózł srebra do Gdańska",
+   ""
+  ],
+  [
+   "Mich. Christoph. Hanovio",
+   "Michael Christoph Hanow",
+   "profesor, przyjął depozyt",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1734-01-22"
+ ],
+ "uwagi": "Schüller: zapewne Schilder (tarcze)."
+}

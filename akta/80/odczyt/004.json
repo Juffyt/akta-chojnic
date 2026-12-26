@@ -1,0 +1,95 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "Specificacion",
+    "Waß daß Kierchen sielber Wieget in Conitz",
+    "Ein Pocal mit dem deckel, ein Mängen darauff",
+    "Wieget Netto | 38 Loht",
+    "Ein Großer Kelch mit Grüenen stein | 97 Loht",
+    "Dito ein Kelch Gantz Glath | 44[?] Loht.",
+    "Dito Einer mit Weisen gekanter[?] und",
+    "Rubienen | 53 Loht.",
+    "Ein Kleiner Pocal mit Runden[?] auß",
+    "Gebulden Puckten[?] Wieget | 21 Loht.",
+    "Eine Kanne die Neu Umbgemacht Wigdt 7[?] M: 16 Schott {oder 13[...] Loht.}",
+    "Zwey sielberne Schallen | 34 Loht",
+    "Vier Patenen | 58 Loht",
+    "Ein Kelch am Fuß Getrieben die Geißlung",
+    "Christi, Welcher Zu Hauß bleibt mit einer Patien | 39[?] Loht",
+    "Noch ein kleiner Kelch, 1 Patien und Flasch, Wie",
+    "auch ein schrein, Zu den oblaten Bey den Krancken | 67[?] Loht",
+    "Eine Rohtte[?] Triepne[?] Gedruckte deck, auff",
+    "die hohe Festtage, auff daß Altar Vor Zu hengen.",
+    "Dabey Zwey Weiße Atlaßne Ticher mit Goldt",
+    "und seyde auß Geneigt[?] Herrn[?] und Von Herrn {[...]}",
+    "Wolffen[?] S(e)l: Fr: Ginttern[?], Item ein Neu Taffner[?]",
+    "Umbgang Gestrefft[?], und mit Goldenen",
+    "Spitzen, oder Kleine Kanten Besetz;",
+    "Noch eine decke seydene",
+    "an Bohre[?], Geldt f 400:",
+    "{Macht 13 ℔ 3 L. geht weg.}",
+    "{3 , 18 bleibt hier[?].}",
+    "Dieses obiges specificirtes Silberwerck ist den 22 Januarÿ Anno 1734.",
+    "durch Herrn Jacob Tietzen nach Dantzig geschicket worden, mit Consens",
+    "E. E. W. Raths. und bey dem tit. H(errn) M. Mich. Christoph. Hanovio Profess. Ordin.",
+    "abgesetzet.",
+    "Ph: Ja: Tischer[?]",
+    "Christian Weber",
+    "Jacob Tietz",
+    "Friederich Achterberg"
+   ]
+  }
+ ],
+ "streszczenie": "Spis wagi sreber kościoła ewangelickiego w Chojnicach: kielichy, pateny, puchary, misy, a także nakrycia ołtarza. 22 stycznia 1734 r. Jacob Tietz zawiózł srebra do Gdańska za zgodą rady i złożył je u profesora Michaela Christopha Hanowa.",
+ "osoby": [
+  [
+   "Jacob Tietzen",
+   "Jacob Tietz",
+   "przewiózł srebra do Gdańska, podpisany",
+   ""
+  ],
+  [
+   "Mich. Christoph. Hanovio",
+   "Michael Christoph Hanow",
+   "profesor, przyjął depozyt",
+   "Gdańsk"
+  ],
+  [
+   "Ph: Ja: Tischer",
+   "",
+   "podpisany",
+   ""
+  ],
+  [
+   "Christian Weber",
+   "Christian Weber",
+   "podpisany",
+   ""
+  ],
+  [
+   "Friederich Achterberg",
+   "Friederich Achterberg",
+   "podpisany",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1734-01-22"
+ ],
+ "uwagi": "Niepewny odczyt nakryć ołtarza i nazwisk ofiarodawców (Wolff?, Ginter?). Podpis Tischer lub Fischer. Część wag poprawiana lub niewyraźna."
+}
