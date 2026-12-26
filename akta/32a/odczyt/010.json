@@ -1,0 +1,67 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "E(inem) E(dlen) Magistrat communicire in der Anlage abschriftlich was E(ine)",
+    "Königl(iche) Cammer wegen der Bürgerbriefe zu verfügen",
+    "geruhet, mit der Aufgabe, sofort ohne den mindesten",
+    "Zeit-Verlust, sowohl von denen Bürgern vor- als nach-",
+    "Reoccupation dieser Provinz eine genaue und namentliche",
+    "Liste anzufertigen und zwar",
+    "1, mit Vor- und Zu-Namen",
+    "2, der Vaterstadt und Alter",
+    "3. ihres Gewerbes",
+    "4 und dem Jahre wenn sie Bürger geworden",
+    "solche in duplo nebst dem Beytrage des Geldes an mich zur",
+    "weiteren Besorgung zu zufertigen, wobey demselben",
+    "nur noch in Absicht der Mälzen Bräuer bekannt machen",
+    "wollen, wie ein Klein-Bürger, keine Groß-Bürger",
+    "Nahrung, und so noch[?] vice versa zugleich treiben, sondern",
+    "sich lediglich an einer Classe nur halten kann.",
+    "Conitz den 10ten Octbr 1774",
+    "Michalowsky",
+    "legi Conitz den 10t Octbr 1774. Heyott[?]",
+    "Circulare",
+    "nach Conitz, Friedland, Hammerstein",
+    "Baldenburg, Landeck, Schlochau."
+   ]
+  }
+ ],
+ "streszczenie": "Okólnik radcy Michalowsky'ego do magistratów sześciu miast, Chojnice 10 października 1774 r.: mają natychmiast sporządzić w dwóch egzemplarzach imienne listy mieszczan sprzed i po zajęciu prowincji, z miejscem pochodzenia, wiekiem, zajęciem i rokiem przyjęcia do prawa miejskiego.",
+ "osoby": [
+  [
+   "Michalowsky",
+   "Michalowsky",
+   "radca wojenny i podatkowy, nadawca",
+   "Chojnice"
+  ],
+  [
+   "Heyott",
+   "",
+   "potwierdził przeczytanie okólnika",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Czarne",
+  "Biały Bór",
+  "Lędyczek",
+  "Człuchów"
+ ],
+ "daty": [
+  "1774-10-10"
+ ],
+ "uwagi": "Strona lewa (karta 8) pusta. Niepewne nazwisko Heyott. Zapowiedziane tu listy mieszczan warto odszukać w dalszych kartach lub innych jednostkach."
+}

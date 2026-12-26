@@ -1,0 +1,83 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "5, Taglöhner und Arbeitsleute so in den Städten ~~und~~ {oder} Vor",
+    "städten in eigenen Häusern, oder zur Miethe wohnen dür",
+    "fen zwar nicht Bürger werden, da sie aber eben dadurch",
+    "von Tragung mancher bürgerl(ichen) Last eximiret bleiben",
+    "so sind sie dagegen schuldig, entweder das theils orten bey",
+    "den Cämmereyen zum Etat gebrachte SchutzGeld jährlich zu",
+    "bezahlen oder gewisse Tage unentgeltlich der Cämmerey",
+    "bey Bauten, SteinBrücken p zu schaarwercken, welches",
+    "auch besonders die ledige WeibsPersonen thun müßen.",
+    "Damit aber hierunter nicht zu weit gegang(en) werde,",
+    "so hat der Cäm(m)erer der Stadt dem Taglöhner p die Schaar-",
+    "wercksTage in ein besonderes Buch zu notiren. Der in einem",
+    "Jahr etwa nicht gebrauchte Schaarwerck indeßen ist nicht",
+    "dem Künftig(en) {zu}zuschlag(en), sondern der Taglöhner muß die",
+    "unabgediente Tage mit 12 bis 15[?] g(r) bezahlen",
+    "6, WollArbeiter so ihre eigene Stühle sich anschaffen genießen",
+    "zum Encouragement der WollManufacturen gleich den",
+    "Einzöglingen aus fremden Landen, die sich bey ihrem Anzug",
+    "aber binnen 3 Monathen zum bürgerl(ichen) Etablissement",
+    "anzugeben schuldig sind, und den abgedanckten Unter",
+    "Officiers und Soldaten, welche wenigstens 8 Jahre gedienet,",
+    "oder doch einen Feldzug mitgemacht haben müßen, freyes",
+    "BürgerRecht.",
+    "7, Wenn ein KleinBürger einer Stadt ein Mältzenbräuer Hauß",
+    "aquiriret oder miethet, und nach niedergelegter Profession",
+    "sich als GroßBürger etabliren will; so muß er das geordnete",
+    "GroßBürgerRechtsGeld nach Abzug der schon bezahlten Klein",
+    "Bürger"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "BürgerRechtsGebühren unweigerlich entrichten. Im BürgerBuch",
+    "aber ist dieserhalb das nöthige zu notiren, weil sonst Errores",
+    "dupli in der Tabelle von angekom(m)enen und abgegangenen",
+    "Bürgern entstehen können, indem diese Verwandelung kein",
+    "eigentlicher Zuwachs ist.",
+    "8, Wenn ein KleinBürger aus einer Königl(ichen) Preuß(ischen) Stadt in eine",
+    "andere ziehet, so zahlt er an Meister- und BürgerRechtsGeld",
+    "nichts nach, es wäre denn daß er sich in eine höhere Bür-",
+    "ger Classe engagirte, alsdenn er die Jura gemäß §. 7. gehörig",
+    "nachträgt.",
+    "9, Wenn ein Professionist zugleich Maltzenbräuer wird und ein",
+    "gantzes Erbe oder solch ein Hauß kauft, welches mit andern Groß-",
+    "Bürgern gleiche Äcker und Gründe hat, so bezahlt er das",
+    "BürgerRechtsGeld qua GroßBürger; acquiriret er aber",
+    "ein Hauß oder gantzes Erbe, wobey zwar mit den",
+    "Maltzenbräuer Häusern gleiche Gründe aber nicht die",
+    "Brau Gerechtigkeit radicirte, so entrichtet er nur 2/3tel",
+    "der GroßbürgerRechtsGelder. Eine gleiche Bewand-",
+    "niß hat es auch mit den Handwerckern welche zugleich",
+    "Höcker oder GastGeber sind",
+    "10, Außer dem BürgerRecht muß derjenige der die Brauerey in",
+    "einem dazu privilegirten Hause treiben will, für die Ge",
+    "winnung des Rechts zur BrauPfanne die im Tarif fixirte Pfannen",
+    "RechtsGelder erlegen, ohne daß dabey ein Unterschied zwischen",
+    "einem StadtKinde oder fremden gemacht, oder Rücksicht",
+    "auf"
+   ]
+  }
+ ],
+ "streszczenie": "Punkty 5–10 zasad nadawania prawa miejskiego. Wyrobnicy nie mogą być mieszczanami, płacą pieniądz ochronny albo odrabiają szarwark; tkacze wełny z własnymi krosnami, przybysze z obcych krajów i wysłużeni żołnierze dostają prawo miejskie za darmo; mały mieszczanin, który przechodzi do wielkich, dopłaca różnicę; za prawo warzenia piwa płaci się osobno.",
+ "osoby": [],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": "Niepewna górna stawka za nieodrobiony dzień (12 do 15). Punkt 10 ciągnie się na skanie 9."
+}
