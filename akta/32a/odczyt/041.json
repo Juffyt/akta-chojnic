@@ -1,0 +1,225 @@
+{
+ "skan": 41,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "70-71",
+   "tekst": [
+    "No | Vor- und Zuname. | Geburts Ort und Vaterland. | Alter. | Gewerbe. | Religion | Wie viel für das Bürgerrecht zur Cämmereycasse bezahlt ist (rthlr, ggl, d). | Ob sie als Collonisten oder aus andern Städten anhero gezogen? | Anmerkung. | Quo dato der Eid geleistet? | Quo dato der Bürgerbrief ertheilt worden.",
+    "442. | Joh. Daniel Kriegel | Schmiedeberg in Schlesien | 29 Jahr | Ackerwirth. | ~~lutherisch~~ reformirt | 3 | - | - | d 26ten August 1816. | -",
+    "443. | Gottfried Ernst Zellmann | Conitz | 34 | Schuhmacher | lutherisch | 3 | - | - | d 17ten October 1816. | -",
+    "444. | Samuel Meyer | Flatow | 25 | Handelsmann | jüdisch | 1 | Nachschuß, indem er in Stulem[?] bereits das Bürgerrecht gewonnen, und von dort hieher gezogen ist | - | eodem. | -",
+    "445. | Johann Haasemann. | Conitz. | 28 | Kürschner | lutherisch | 3 | - | 2 rthlr zur Kirchen Kasse bezahlt | d 4ten Novbr 1816. | -",
+    "446. | Christian David Kaczerowski | Conitz | 25 | Schneider | lutherisch | 3 | - | desgleichen | den 14ten Novbr 1816. | -",
+    "447. | Carl Mathaes {ist im Monat Novbr 1827 gestorben} | Conitz | 21 | Fleischer. | lutherisch | 3 | - | desgleichen | den 21ten Novbr: 1816. | -",
+    "448. | Carl Languth | Conitz | 26 | Seiler | lutherisch | 3 | - | desgleichen | den 9ten December 1816. | -",
+    "449. | Jacob Schüsell[?] {1822. gestorb(en)} | Conitz | 30 | Nadler | lutherisch | 3 | - | desgleichen | den 4ten Februar 1817. | -",
+    "450. | Carl Ehlert | Conitz | 36 | Fleischer | lutherisch | 3 | - | desgleichen | den 11ten Februar 1817. | -",
+    "451. | Friedrich Wilhelm Schoeneberg | Belgard in Pom(m)ern | 38 | Nagelschmidt | lutherisch | 3 | - | desgleichen | d 21ten Februar 1817. | -",
+    "452. | Xtian Wackenitz[?] | Jastrow | 30 | Tabackspin(n)er | lutherisch | 3 | - | desgleichen | d 11 April 1817. | -",
+    "453. | Carl Gottfried Johannes | Conitz | - | Tuchscheerer | lutherisch | 1 | Nachschuß, indem er schon in Tempelburg das Bürgerrecht gewonnen, und von dort hieher gezogen ist | - | d 6 Juny. 1817 | {ist an(n)o 1818 nach Jastrow verzogen}",
+    "454. | Friedrich Wilhelm Olbeter. | Conitz. | 27 | Riemer | lutherisch | 3 | - | 2 rthlr zur Kirchen Casse bezahlt | d 6 May. 1817 | -",
+    "455. | Johann Scholz | Adamowicz bei Warschau | 26 | Klempner | katholisch | 3 | - | \" | d 26. August 1817. | {1818. verzogen}",
+    "456. | Joseph Davidsohn. | Preuß Friedland | 34 | Musikus | jüdisch | 1 | ist schon früher Bürger in Preuß Friedland gewesen. und deshalb nur mittelst Handschlag vereidigt. | - | eodem. | -",
+    "457. | Kiewe Lewinski. | Zempelburg | 45 | Bren(n)er. | jüdisch | 3 | - | - | den 7 October | -",
+    "458. | Samuel Schluncke | Conitz | 24 | Schumacher | lutherisch | 3 | - | - | eodem. | {den 4t July 1844[?] verstorben.}",
+    "459. | Wilhelm Becker. | Grünberg in Schlesien. | 34 | Goldarbeiter | desgl: | \" | {nach rest.} | - | eodem. 7 Octbr 1817 | {verzogen an(n)o 1818.}",
+    "460. | Johann Schlüske | Conitz | 29 | Schlößer | lutherisch | Demselben ist das Bürgerrecht ganz unentgeltlich ertheilt worden. | - | - | d 23[?] Novb(er) | -",
+    "461. | Daniel Marohn | Conitz | 20 | Schneider | desgl: | 3 | - | 2 rthlr Chorgeld an H(errn) Felsch gezahlt | den 19. Xber. | -",
+    "462. | Ludwig Teschke | Conitz | 34 | Schumacher | desgl | 1 | - | zur Kirchen Kasse nichts bezahlt. Hat schon in Rum(m)elsburg das Bürgerrecht erlangt | d 19 Xber | -",
+    "463. | Johann Jacob Burke. | Rheinwasser bei Schönek in Westpreuß(en) | 35 | Bürgermeister | lutherisch | \" | - | - | 9ten May 1818. | -",
+    "464. | Johann Paul Schwenk. | Conitz. | 27 | Käm(m)erer | desgl | \" | - | - | Eodem. | -",
+    "465. | August Bornemann. | Schlodien. bei Preuß Holland. | 29 | Apothequer | ~~desgl~~ reformirt | 3 | nein. | hat 2 rthlr zur Kirchencasse gez(ahlt) | 5. Junii 1818 | 5ten Junii 1818"
+   ]
+  }
+ ],
+ "streszczenie": "Lista mieszczan Chojnic, numery 442–465, przyjęci od sierpnia 1816 do czerwca 1818 r. Oprócz 3 talarów dla miasta większość wpłaca 2 talary do kasy kościelnej. 9 maja 1818 r. przyjęto nowego burmistrza Johanna Jacoba Burke i kamlarza Schwenka.",
+ "osoby": [
+  [
+   "Joh. Daniel Kriegel",
+   "Johann Daniel Kriegel",
+   "rolnik, lat 29, pochodzenie: Kowary",
+   "Chojnice"
+  ],
+  [
+   "Gottfried Ernst Zellmann",
+   "Gottfried Ernst Zellmann",
+   "szewc, lat 34, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Samuel Meyer",
+   "Samuel Meyer",
+   "handlarz, lat 25, pochodzenie: Złotów",
+   "Chojnice"
+  ],
+  [
+   "Johann Haasemann",
+   "Johann Haasemann",
+   "kuśnierz, lat 28, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Christian David Kaczerowski",
+   "Christian David Kaczerowski",
+   "krawiec, lat 25, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Carl Mathaes",
+   "Carl Mathaes",
+   "rzeźnik, lat 21, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Carl Languth",
+   "Carl Languth",
+   "powroźnik, lat 26, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Jacob Schüsell",
+   "",
+   "iglarz, lat 30, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Carl Ehlert",
+   "Carl Ehlert",
+   "rzeźnik, lat 36, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Wilhelm Schoeneberg",
+   "Friedrich Wilhelm Schoeneberg",
+   "gwoździarz, lat 38, pochodzenie: Białogard",
+   "Chojnice"
+  ],
+  [
+   "Xtian Wackenitz",
+   "",
+   "przędzarz tytoniu, lat 30, pochodzenie: Jastrowie",
+   "Chojnice"
+  ],
+  [
+   "Carl Gottfried Johannes",
+   "Carl Gottfried Johannes",
+   "postrzygacz sukna, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Wilhelm Olbeter",
+   "Friedrich Wilhelm Olbeter",
+   "rymarz, lat 27, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Johann Scholz",
+   "Johann Scholz",
+   "blacharz, lat 26, pochodzenie: Adamowicz bei Warschau",
+   "Chojnice"
+  ],
+  [
+   "Joseph Davidsohn",
+   "Joseph Davidsohn",
+   "muzykant, lat 34, pochodzenie: Debrzno",
+   "Chojnice"
+  ],
+  [
+   "Kiewe Lewinski",
+   "Kiewe Lewinski",
+   "gorzelnik, lat 45, pochodzenie: Sępólno Krajeńskie",
+   "Chojnice"
+  ],
+  [
+   "Samuel Schluncke",
+   "Samuel Schluncke",
+   "szewc, lat 24, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Wilhelm Becker",
+   "Wilhelm Becker",
+   "złotnik, lat 34, pochodzenie: Zielona Góra",
+   "Chojnice"
+  ],
+  [
+   "Johann Schlüske",
+   "Johann Schlüske",
+   "ślusarz, lat 29, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Daniel Marohn",
+   "Daniel Marohn",
+   "krawiec, lat 20, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Ludwig Teschke",
+   "Ludwig Teschke",
+   "szewc, lat 34, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Johann Jacob Burke",
+   "Johann Jacob Burke",
+   "burmistrz, lat 35, pochodzenie: Rheinwasser bei Schönek in Westpreußen",
+   "Chojnice"
+  ],
+  [
+   "Johann Paul Schwenk",
+   "Johann Paul Schwenk",
+   "kamlarz, lat 27, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "August Bornemann",
+   "August Bornemann",
+   "aptekarz, lat 29, pochodzenie: Gładysze",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Kowary",
+  "Złotów",
+  "Białogard",
+  "Jastrowie",
+  "Adamowicz bei Warschau",
+  "Debrzno",
+  "Sępólno Krajeńskie",
+  "Zielona Góra",
+  "Rheinwasser bei Schönek in Westpreußen",
+  "Gładysze"
+ ],
+ "daty": [
+  "1816-08-26",
+  "1816-10-17",
+  "1816-11-04",
+  "1816-11-14",
+  "1816-11-21",
+  "1816-12-09",
+  "1817-02-04",
+  "1817-02-11",
+  "1817-02-21",
+  "1817-04-11",
+  "1817-05-06",
+  "1817-06-06",
+  "1817-08-26",
+  "1817-10-07",
+  "1817-11-23",
+  "1817-12-19",
+  "1818-05-09",
+  "1818-06-05",
+  "1844-07-04"
+ ],
+ "uwagi": "Wiersze ciągną się przez obie strony, dlatego przepisane razem. Kolumna o rodzaju obywatelstwa (duże lub małe) zniknęła. Datę wpisano zwykle raz, przez obie ostatnie kolumny. Wieku pod nr 453 nie podano. Niepewne: nazwiska pod nr 449 i 452, miasto pod nr 444, rok śmierci pod nr 458."
+}

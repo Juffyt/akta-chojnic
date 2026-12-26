@@ -1,0 +1,184 @@
+{
+ "skan": 38,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "64-65",
+   "tekst": [
+    "No | Vor- und Zuname. | Geburtsort und Vaterland. | Alter. | Gewerbe. | Religion. | Ob sie das Groß oder Klein-Bürgerrecht erhalten. | Wie viel sie dafür zur Cämmerey-Casse bezahlt haben (rthlr, gl, d) | Ob sie als Collonisten oder aus andern Städten angezogen. | Anmerkung | Quo dato der Eid geleistet? | Quo dato der Bürgerbrief ertheilt worden?",
+    "383. | Johann Heinrich Seidenschwanz | Conitz | 29 | Müller. | lutherisch | Kl. Bürgerrecht | 3 | - | - | d 2t Septbr. | d 2ten Septbr.",
+    "384. | Isaac Moses Meyer | Flatau. | 50 | Handelsmann. | jüdisch. | do | 3 | - | - | d 27t Octbr 13 | d 27 Octb. 13",
+    "385. | Christian Wilhelm Mathes | Conitz | 27 | Fleischer | lutherisch | do | 3 | - | - | d 4ten Novbr 13. | d 4t Novbr 13.",
+    "386. | Christian Brinckmann | Warschau | 34 | Seiler | do | do | 3 | - | - | eodem. | eodem.",
+    "387. | Gottlieb Fellmer | ~~Hutmacher~~ {Conitz} | 50 | Hutmacher | do | do | 3 | - | - | d 2ten Januar 1814 | d 2ten Janr 1814 {d 25 Octbr[?] 1826 verstorben.}",
+    "388. | Xaverius Schaedler | Gestraz im Königreich Beyern | 28 | Tischler | Katholisch | do | 3 | - | - | d 27t Janr 14. | d 27t ej: m: {wohnt in Schönfeldt}",
+    "389. | Joseph Alberti | Conitz. | 28 | Tuchscheer(er). | do | do | 3 | - | - | d 31t Janr 14. | d 31t Janr 14.",
+    "390. | Jacob Wunderlich | Braunsberg | 23 | Schneider. | do | do | 3 | - | - | eod. | eod.",
+    "391. | David Gottlieb Maschke | Conitz | 31 | do | lutherisch | do | 3 | - | - | eod. | eod.",
+    "392. | Johann Gottlieb Pomerencke {1822. gestorben.} | Weisthurn bey Mroczen im Herzogth. Warschau | 23 | Stellmacher | do | do | 3 | - | - | 14t Maerz | d 14t Maerz",
+    "393. | ~~Samuel Friedrich Müllner~~ | ~~Conitz~~ | ~~41.~~ | ~~Klempner~~[?] | ~~do~~ | ~~do~~ | ~~3~~ | - | - | ~~17 Maerz~~ {wegen begangenem Diebstahle für verlustig erkannt.} | ~~d 17 Maerz~~",
+    "394. | Christoph Schulz | Jastrow | 30 | Färber | do | do | 3 | - | - | 14t Apl. 14 | d 14 Apl. 14",
+    "395-396. | Christian Friedrich Wilhelm Paul | Conitz | 30 | Tischler | do | do | 3 | - | - | eod. | eod.",
+    "397. | Moses Tobias Flatow | Flatow | 34 | Handelsman(n) | jüdisch | do | 3 | - | - | d 5t May 14. | d 15 May 14.",
+    "398. | Aron Lieberman(n) Frank | Flatow | 31 | Dito | Dito | Dito | 3 | - | - | eodem. | eodem",
+    "399. | Christian David Steyer | Gera in Sachsen | 26 | Bäcker | lutherisch | do | 3 | - | - | d 26t May | d 26 May",
+    "400. | Raphael Skorka | Danzig. | 33 | Rathsmann u(nd) Stadtkämmerer. | do | do | ~~3~~ | - | - | d 2t Juny 1814. | d 2t Juny 1814. {wohnt in [...]}",
+    "401. | Christian Fürst | Conitz | 25 | Schuhmacher | do | do | 3 | - | - | eod. | eod",
+    "402. | Bernhardt Tochtermann | freye Reichsstadt Reutlingen im Würtenbergischen | 45 | Lohgerber | do | do | 3 | - | - | d 8t August 1814 | d 8t Aug(ust) 1814 {seit dem Jahre 1815. nicht hier[?].}"
+   ]
+  }
+ ],
+ "streszczenie": "Lista mieszczan Chojnic, numery 383–402, przyjęci od września 1813 do sierpnia 1814 r. Są tu trzej kupcy żydowscy ze Złotowa. Samuel Friedrich Müllner stracił obywatelstwo za kradzież, a nowym kamlarzem został Raphael Skorka z Gdańska.",
+ "osoby": [
+  [
+   "Johann Heinrich Seidenschwanz",
+   "Johann Heinrich Seidenschwanz",
+   "młynarz, lat 29, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Isaac Moses Meyer",
+   "Isaac Moses Meyer",
+   "handlarz, lat 50, pochodzenie: Złotów",
+   "Chojnice"
+  ],
+  [
+   "Christian Wilhelm Mathes",
+   "Christian Wilhelm Mathes",
+   "rzeźnik, lat 27, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Christian Brinckmann",
+   "Christian Brinckmann",
+   "powroźnik, lat 34, pochodzenie: Warszawa",
+   "Chojnice"
+  ],
+  [
+   "Gottlieb Fellmer",
+   "Gottlieb Fellmer",
+   "kapelusznik, lat 50, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Xaverius Schaedler",
+   "Xaverius Schaedler",
+   "stolarz, lat 28, pochodzenie: Gestratz (Bawaria)",
+   "Chojnice"
+  ],
+  [
+   "Joseph Alberti",
+   "Joseph Alberti",
+   "postrzygacz sukna, lat 28, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Jacob Wunderlich",
+   "Jacob Wunderlich",
+   "krawiec, lat 23, pochodzenie: Braniewo",
+   "Chojnice"
+  ],
+  [
+   "David Gottlieb Maschke",
+   "David Gottlieb Maschke",
+   "krawiec, lat 31, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Johann Gottlieb Pomerencke",
+   "Johann Gottlieb Pomerencke",
+   "stelmach, lat 23, pochodzenie: Weisthurn bey Mroczen im Herzogth. Warschau",
+   "Chojnice"
+  ],
+  [
+   "Samuel Friedrich Müllner",
+   "Samuel Friedrich Müllner",
+   "blacharz (niepewne), lat 41, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Christoph Schulz",
+   "Christoph Schulz",
+   "farbiarz, lat 30, pochodzenie: Jastrowie",
+   "Chojnice"
+  ],
+  [
+   "Christian Friedrich Wilhelm Paul",
+   "Christian Friedrich Wilhelm Paul",
+   "stolarz, lat 30, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Moses Tobias Flatow",
+   "Moses Tobias Flatow",
+   "handlarz, lat 34, pochodzenie: Złotów",
+   "Chojnice"
+  ],
+  [
+   "Aron Lieberman(n) Frank",
+   "Aron Liebermann Frank",
+   "handlarz, lat 31, pochodzenie: Złotów",
+   "Chojnice"
+  ],
+  [
+   "Christian David Steyer",
+   "Christian David Steyer",
+   "piekarz, lat 26, pochodzenie: Gera",
+   "Chojnice"
+  ],
+  [
+   "Raphael Skorka",
+   "Raphael Skorka",
+   "rajca i kamlarz miejski, lat 33, pochodzenie: Gdańsk",
+   "Chojnice"
+  ],
+  [
+   "Christian Fürst",
+   "Christian Fürst",
+   "szewc, lat 25, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Bernhardt Tochtermann",
+   "Bernhardt Tochtermann",
+   "garbarz, lat 45, pochodzenie: Reutlingen",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Złotów",
+  "Warszawa",
+  "Gestratz (Bawaria)",
+  "Braniewo",
+  "Weisthurn bey Mroczen im Herzogth. Warschau",
+  "Jastrowie",
+  "Gera",
+  "Gdańsk",
+  "Reutlingen"
+ ],
+ "daty": [
+  "1813-09-02",
+  "1813-10-27",
+  "1813-11-04",
+  "1814-01-02",
+  "1814-01-27",
+  "1814-01-31",
+  "1814-03-14",
+  "1814-03-17",
+  "1814-04-14",
+  "1814-05-05",
+  "1814-05-26",
+  "1814-06-02",
+  "1814-08-08",
+  "1826-10-25"
+ ],
+ "uwagi": "Wiersze ciągną się przez obie strony, dlatego przepisane razem. Numery 395 i 396 dostała przez pomyłkę jedna osoba, bo jej imiona zajmują dwa wiersze. Pod nr 397 daty przysięgi i listu różnią się o 10 dni, tak jest w oryginale. Niepewne: zawód pod nr 393 (skreślony), miejsce zamieszkania pod nr 400, miesiąc śmierci pod nr 387, dopisek pod nr 402."
+}

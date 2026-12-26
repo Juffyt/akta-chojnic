@@ -1,0 +1,230 @@
+{
+ "skan": 57,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "102-103",
+   "tekst": [
+    "Nro. | Vor und Zunamen | Geburtsort und Vaterland | Alter Jahr | Gewerbe. | Religion. | wie viel Bürgerrechts Geld zur Käm(m)erei Kasse gezahlt ist | Bemerkungen | Quo dato der Eid geleistet ist. | Quo dato der Bürgerbrief ertheilt worden.",
+    "841. | Gregor Klapper. x | Glatz in Schlesien | 24. | Tischler. | ~~lutherisch~~ {Evangel.} | {selbst geschrieben} | {Gregor Klapper Konitz den 24 Junii 1848} | den 31/8 46. | 31/8 46",
+    "842. | Herrmann Keller. x | Neubruch[?] bei Driesen | 24. | Schumacher | lutherisch | - | - | eodem | do",
+    "843. | Carl Semrau. | Conitz. | 24. | Schumacher | katholisch | - | - | eodem. | do",
+    "844. | Eduard Quellier[?]. x | Camin. | 25. | Maler. | lutherisch | - | - | - | -",
+    "845. | Ernst Bülow[?]. x | Katkow bei Bütow. | 31. | Schneider. | lutherisch. | - | - | - | -",
+    "846. | Eduard Garski. x | Schwetz | 30. | Maler. | desgl | - | den 23. Juli 1846. in Rehden das Bürgerrecht gewon(nen). | (23. Novbr 46. mittelst Handschlag verpflichtet.) | -",
+    "847. | Eduard Pierszelynski[?] | Elbing. | 32. | Maler. | desgl | - | den 1. August 1839. in Bromberg das Bürgerrecht gewon(nen) | (23. Novbr 46. mittelst Handschlag verpflichtet.) | -",
+    "848. | David Teschke x | [...] | 25. | Schneider. | desgl. | - | den 7 September 1846. in Flatau. desgleichen. | (23. Novbr 46. mittelst Handschlag verpflichtet.) | -",
+    "849. | Herrmann Lange. | Ham(m)ermühle bei [...] Krone[?]. | 24. | Gastwirth. | lutherisch. | - | - | den 23 Novbr 1846. | 23/11 46",
+    "850. | Robert Hinz[?]. x | Conitz | 24. | Schneider | lutherisch. | - | - | den 23 Novbr 1846. | do",
+    "851. | Peter Karszewski. x | [...] bei [...] | 26. | Schloßer | lutherisch | - | hat in Schlochau das Bürgerrecht gewonnen. | mittelst Handschlag verpflichtet worden | -",
+    "852. | Julius Möhring x | Bernsdorff bei Bütow | 26. | Schneider | lutherisch | - | - | den 30/11 1846. | den 30/11 46",
+    "853. | Bernhard Blumenberg | Horenburg Kreis Halberstadt. | 26. | Bäcker | lutherisch | - | - | den 11 Januar 1847. | 11/1 47",
+    "854. | David Born x | [...] Kreis Conitz | 26. | Stellmacher. | lutherisch | - | - | den 18. Januar 1847. | 18/1 47",
+    "855. | Casper Caspari | Landek. | 30. | Handelsmann | jüdisch | - | - | eodem. | do",
+    "856. | Ludwig Otto Theodor Krieger. | Mewe. | 43. | Justiz Kommissarius | lutherisch | - | - | eodem. | do",
+    "857. | Friedrich Montigler[?]. x | Conitz. | 28. | Schumacher | lutherisch | - | - | 12. April 1847. | 12/4 47.",
+    "858. | Itzig Alexander Rosenthal | Zempelburg. | 34. | Handelsman(n) | mosaisch | - | - | 31. Mai 1847. | -",
+    "859. | Gustav Adolph Scharbarth[?]. | Conitz. | 26. | Kaufman(n) | lutherisch | - | - | 26 Juli 1847. | -",
+    "860. | Albert Ferdinand Wiese. | Wissulke Deutsch Croner Kreises | 30. | Tischler. | lutherisch | - | - | eodem. | -",
+    "861. | Johan(n) Erdmann Mentzell. | Conitz. | 54. | Partikulier u(nd) Gutsbesitzer. | lutherisch | - | - | 27. Septbr 1847. | -",
+    "862. | Friedrich Wilhelm Buße. x | Conitz. | 26. | Schneider | lutherisch | - | - | eodem. | -",
+    "863. | Daniel Friedrich Senske[?] | Pr Friedland. | 26. | Schmidt. | evangelisch | - | - | eodem. | -",
+    "864. | August Romeike. | Labiau in Ostpreußen | 44. | Tischler | evangl. | - | - | 18 Octbr 47. | -",
+    "864. | Buchholz Rudolf. | [...] | 24 | - | kath. | - | - | - | -"
+   ]
+  }
+ ],
+ "streszczenie": "Lista mieszczan Chojnic, numery 841–864, przyjęci od sierpnia 1846 do października 1847 r. Stolarz Gregor Klapper z Kłodzka w 1848 r. własnoręcznie poprawił w księdze swoje wyznanie z luterańskiego na ewangelickie i podpisał się obok. Wśród nowych mieszczan także komisarz sprawiedliwości Krieger z Gniewu.",
+ "osoby": [
+  [
+   "Gregor Klapper",
+   "Gregor Klapper",
+   "stolarz, lat 24, pochodzenie: Kłodzko",
+   "Chojnice"
+  ],
+  [
+   "Herrmann Keller",
+   "Herrmann Keller",
+   "szewc, lat 24, pochodzenie: Neubruch koło Drezdenka (niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Carl Semrau",
+   "Carl Semrau",
+   "szewc, lat 24, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Eduard Quellier",
+   "",
+   "malarz, lat 25, pochodzenie: Kamień Krajeński",
+   "Chojnice"
+  ],
+  [
+   "Ernst Bülow",
+   "",
+   "krawiec, lat 31, pochodzenie: Katkow koło Bytowa",
+   "Chojnice"
+  ],
+  [
+   "Eduard Garski",
+   "Eduard Garski",
+   "malarz, lat 30, pochodzenie: Świecie",
+   "Chojnice"
+  ],
+  [
+   "Eduard Pierszelynski",
+   "",
+   "malarz, lat 32, pochodzenie: Elbląg",
+   "Chojnice"
+  ],
+  [
+   "David Teschke",
+   "David Teschke",
+   "krawiec, lat 25, pochodzenie nieczytelne",
+   "Chojnice"
+  ],
+  [
+   "Herrmann Lange",
+   "Herrmann Lange",
+   "oberżysta, lat 24, pochodzenie: Hammermühle bei … Krone (nieczytelne)",
+   "Chojnice"
+  ],
+  [
+   "Robert Hinz",
+   "",
+   "krawiec, lat 24, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Peter Karszewski",
+   "Peter Karszewski",
+   "ślusarz, lat 26, pochodzenie: … bei … (nieczytelne)",
+   "Chojnice"
+  ],
+  [
+   "Julius Möhring",
+   "Julius Möhring",
+   "krawiec, lat 26, pochodzenie: Ugoszcz",
+   "Chojnice"
+  ],
+  [
+   "Bernhard Blumenberg",
+   "Bernhard Blumenberg",
+   "piekarz, lat 26, pochodzenie: Hornburg koło Halberstadtu",
+   "Chojnice"
+  ],
+  [
+   "David Born",
+   "David Born",
+   "stelmach, lat 26, pochodzenie: … Kreis Conitz (nieczytelne)",
+   "Chojnice"
+  ],
+  [
+   "Casper Caspari",
+   "Casper Caspari",
+   "handlarz, lat 30, pochodzenie: Lędyczek",
+   "Chojnice"
+  ],
+  [
+   "Ludwig Otto Theodor Krieger",
+   "Ludwig Otto Theodor Krieger",
+   "komisarz sprawiedliwości (adwokat), lat 43, pochodzenie: Gniew",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Montigler",
+   "",
+   "szewc, lat 28, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Itzig Alexander Rosenthal",
+   "Itzig Alexander Rosenthal",
+   "handlarz, lat 34, pochodzenie: Sępólno Krajeńskie",
+   "Chojnice"
+  ],
+  [
+   "Gustav Adolph Scharbarth",
+   "",
+   "kupiec, lat 26, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Albert Ferdinand Wiese",
+   "Albert Ferdinand Wiese",
+   "stolarz, lat 30, pochodzenie: Wiesiółka",
+   "Chojnice"
+  ],
+  [
+   "Johan(n) Erdmann Mentzell",
+   "Johann Erdmann Mentzell",
+   "rentier i właściciel ziemski, lat 54, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Wilhelm Buße",
+   "Friedrich Wilhelm Buße",
+   "krawiec, lat 26, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Daniel Friedrich Senske",
+   "",
+   "kowal, lat 26, pochodzenie: Debrzno",
+   "Chojnice"
+  ],
+  [
+   "August Romeike",
+   "August Romeike",
+   "stolarz, lat 44, pochodzenie: Polessk (Labiau)",
+   "Chojnice"
+  ],
+  [
+   "Buchholz Rudolf",
+   "Rudolf Buchholz",
+   "lat 24, pochodzenie nieczytelne",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Kłodzko",
+  "Kamień Krajeński",
+  "Katkow koło Bytowa",
+  "Świecie",
+  "Elbląg",
+  "Ugoszcz",
+  "Hornburg koło Halberstadtu",
+  "Lędyczek",
+  "Gniew",
+  "Sępólno Krajeńskie",
+  "Wiesiółka",
+  "Debrzno",
+  "Polessk (Labiau)"
+ ],
+ "daty": [
+  "1839-08-01",
+  "1846-07-23",
+  "1846-08-31",
+  "1846-09-07",
+  "1846-11-23",
+  "1846-11-30",
+  "1847-01-11",
+  "1847-01-18",
+  "1847-04-12",
+  "1847-05-31",
+  "1847-07-26",
+  "1847-09-27",
+  "1847-10-18",
+  "1848-06-24"
+ ],
+ "uwagi": "Wiersze ciągną się przez obie strony, dlatego przepisane razem. Numer 864 pisarz wpisał dwa razy, przy dwóch osobach. Krzyżyki przy nazwiskach oznaczono jako „x”. Niepewne: nazwiska pod nr 844, 845, 847, 850, 857, 859 i 863, miejscowości pod nr 842, 848, 849, 851, 854 oraz w drugim wpisie 864."
+}

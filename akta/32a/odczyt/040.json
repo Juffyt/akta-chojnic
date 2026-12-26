@@ -1,0 +1,197 @@
+{
+ "skan": 40,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "68-69",
+   "tekst": [
+    "No | Vor- und Zuname. | Geburtsort und Vaterland. | Alter. | Gewerbe. | Religion. | Ob sie das Groß- oder Klein Bürgerrecht erhalten | Wie viel sie dafür zur Kämmerey-Casse ~~erh~~ bezahlt haben (rthlr, gl, d) | Ob sie als Collonisten oder aus andern Städten hergezogen. | Anmerkung. | Quo dato der Eid geleistet | Quo dato der Bürgerbrief ertheilt worden.",
+    "422. | Carl Gottfried Müllner | Conitz | 39 | Klempner | Evangelisch | Klein Bürger Recht. | 3 | - | - | d 24ten Juny 1815. | {wegen begangenen Diebstahls das Bürgerrecht für verlustig erklärt.}",
+    "423. | Wilhelm Florus[?] | Venlo in Holland. | 22 | Schuhmacher | Katholisch. | Dito | 3 | - | - | d 14t Septbr. 1815. | {wohnt in Prechlau}",
+    "424. | Johann Osten | gebürtig aus Neu Stettin. | 37 | Bäckermeister. | lutherisch | Dito | 1. Nachschuß | ist in Bärwalde Bürger gewesen, u(nd) von dort anhero gezogen. | - | d 2t Novbr 1815. mittelst Handschlag verpflichtet | {ist in [...]dorf.}",
+    "425. | Hirsch Lewin Blumenthal | Zempelburg | 39 | Handelsmann | jüdisch | Dito | 1. Nachschuß | ist in Zempelburg Bürger gewesen, und von dort anhero gezogen | - | d 9ten Novbr 1815. mittelst Handschlag verpflichtet | {1817 verzogen.}",
+    "426. | Nathan Jacobi | Schlochau | 51 | Fleischer | do | do | 3 | - | - | d 21t Decbr 1815 | d 21ten Decbr 1815.",
+    "427. | Michael Lukowicz | Conitz | 27 | Ackerwirthschaft. | Katholisch | do | 3 | - | - | d 22ten Februar 1816. | {in Oehlen[?]}",
+    "428. | Ignatz Oschnitzki | Berndt | 24 | Böttcher | Dito | Dito | 3 | - | - | d 21ten Maerz 1816. | {in [...]}",
+    "429. | Andreas Hahlweg | Buchholz bey Prß: Friedland. | 35 | Uhrmacher | lutherisch | Dito | 3 | - | - | eodem | {nach Buchholz gezog(en) 1817.}",
+    "430. | Johann Ostermann | Conitz | 27 | Seiler | Dito | Dito | 3 | - | - | eodem | -",
+    "431. | Jacob Lewinski | Landek | 55 | Brandwein-Brenner | jüdisch | Dito | 3 | - | - | eodem. | {1817 verzogen.}",
+    "432. | Carl Gottlob Lesse. | Conitz | 28 | Bürgermeister | lutherisch | - | \" | - | - | 4. April 1816 | {1818 nach Schlochau als Landrath versetzt.}",
+    "433. | Johann Marquardt | Tuchel | 32 | Schuhmacher | Dito | - | 3 | - | - | 11ten April 1816. | -",
+    "434. | Carl Busse | Conitz | 23 | Schneider | Dito | - | 3 | - | - | d 26ten April 1816. | -",
+    "435. | Johann Martin Kleist | Wallachsee bey Neu Stettin. | 25 | Bäcker. | Dito | - | 3 | - | - | d 2ten May 1816. | -",
+    "436. | Hirsch Sänger | Schlochau. | 36 | Handelsmann | alttestamentarisch. | - | 1 | Nachschuß | ist bereits in Schlochau Bürger gewesen | d 13ten Juny 1816. | -",
+    "437. | Johann Meinkow | Neustadt in Mecklenburg Schwerin | 40 | Barbier | lutherisch | - | 1 | Dito | desgleichen in Prß: Friedland | d 20t Juny 1816. | -",
+    "438. | Christian Gottlieb Röhrs[?] | Warschau | 23 | Schneider | Dito | - | 3 | - | - | d 18ten July 1816. | -",
+    "439. | Carl Wilhelm Schulz | Conitz | 24 | Glaser | Dito | - | 3 | - | - | eodem. | -",
+    "440. | Johann Dreyer | Conitz gebürtig aus Prß. Holland. | 46 | Hechelmacher und Musikus | Dito | - | - | ist als Invalide von den Bürgerrechts Geldern befreyt. | - | d 29ten July 1816 | {ist zu 4 jähriger Fest: Strafe wegen Diebstalls verurteilt}",
+    "441. | Johann Schreiber | Labes | 22 | Schuhmacher | Dito | - | 3 | - | - | d 19ten August 1816. | -"
+   ]
+  }
+ ],
+ "streszczenie": "Lista mieszczan Chojnic, numery 422–441, przyjęci od czerwca 1815 do sierpnia 1816 r. Burmistrz Carl Gottlob Lesse w 1818 r. został starostą (Landrat) w Człuchowie. Blacharz Müllner stracił obywatelstwo za kradzież, a grzebieniarz i muzykant Dreyer dostał za nią cztery lata twierdzy.",
+ "osoby": [
+  [
+   "Carl Gottfried Müllner",
+   "Carl Gottfried Müllner",
+   "blacharz, lat 39, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Wilhelm Florus",
+   "",
+   "szewc, lat 22, pochodzenie: Venlo",
+   "Chojnice"
+  ],
+  [
+   "Johann Osten",
+   "Johann Osten",
+   "piekarz, lat 37, pochodzenie: Szczecinek",
+   "Chojnice"
+  ],
+  [
+   "Hirsch Lewin Blumenthal",
+   "Hirsch Lewin Blumenthal",
+   "handlarz, lat 39, pochodzenie: Sępólno Krajeńskie",
+   "Chojnice"
+  ],
+  [
+   "Nathan Jacobi",
+   "Nathan Jacobi",
+   "rzeźnik, lat 51, pochodzenie: Człuchów",
+   "Chojnice"
+  ],
+  [
+   "Michael Lukowicz",
+   "Michael Lukowicz",
+   "rolnik, lat 27, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Ignatz Oschnitzki",
+   "Ignatz Oschnitzki",
+   "bednarz, lat 24, pochodzenie: Kościerzyna",
+   "Chojnice"
+  ],
+  [
+   "Andreas Hahlweg",
+   "Andreas Hahlweg",
+   "zegarmistrz, lat 35, pochodzenie: Buchholz bey Prß: Friedland",
+   "Chojnice"
+  ],
+  [
+   "Johann Ostermann",
+   "Johann Ostermann",
+   "powroźnik, lat 27, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Jacob Lewinski",
+   "Jacob Lewinski",
+   "gorzelnik, lat 55, pochodzenie: Lędyczek",
+   "Chojnice"
+  ],
+  [
+   "Carl Gottlob Lesse",
+   "Carl Gottlob Lesse",
+   "burmistrz, lat 28, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Johann Marquardt",
+   "Johann Marquardt",
+   "szewc, lat 32, pochodzenie: Tuchola",
+   "Chojnice"
+  ],
+  [
+   "Carl Busse",
+   "Carl Busse",
+   "krawiec, lat 23, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Johann Martin Kleist",
+   "Johann Martin Kleist",
+   "piekarz, lat 25, pochodzenie: Wallachsee bey Neu Stettin",
+   "Chojnice"
+  ],
+  [
+   "Hirsch Sänger",
+   "Hirsch Sänger",
+   "handlarz, lat 36, pochodzenie: Człuchów",
+   "Chojnice"
+  ],
+  [
+   "Johann Meinkow",
+   "Johann Meinkow",
+   "balwierz, lat 40, pochodzenie: Neustadt (Meklemburgia)",
+   "Chojnice"
+  ],
+  [
+   "Christian Gottlieb Röhrs",
+   "",
+   "krawiec, lat 23, pochodzenie: Warszawa",
+   "Chojnice"
+  ],
+  [
+   "Carl Wilhelm Schulz",
+   "Carl Wilhelm Schulz",
+   "szklarz, lat 24, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Johann Dreyer",
+   "Johann Dreyer",
+   "grzebieniarz i muzykant, lat 46, pochodzenie: Pasłęk",
+   "Chojnice"
+  ],
+  [
+   "Johann Schreiber",
+   "Johann Schreiber",
+   "szewc, lat 22, pochodzenie: Łobez",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Venlo",
+  "Szczecinek",
+  "Sępólno Krajeńskie",
+  "Człuchów",
+  "Kościerzyna",
+  "Buchholz bey Prß: Friedland",
+  "Lędyczek",
+  "Tuchola",
+  "Wallachsee bey Neu Stettin",
+  "Neustadt (Meklemburgia)",
+  "Warszawa",
+  "Pasłęk",
+  "Łobez"
+ ],
+ "daty": [
+  "1815-06-24",
+  "1815-09-14",
+  "1815-11-02",
+  "1815-11-09",
+  "1815-12-21",
+  "1816-02-22",
+  "1816-03-21",
+  "1816-04-04",
+  "1816-04-11",
+  "1816-04-26",
+  "1816-05-02",
+  "1816-06-13",
+  "1816-06-20",
+  "1816-07-18",
+  "1816-07-29",
+  "1816-08-19"
+ ],
+ "uwagi": "Wiersze ciągną się przez obie strony, dlatego przepisane razem. Datę wpisano zwykle raz, przez obie ostatnie kolumny. „Nachschuß” to dopłata od kogoś, kto był już obywatelem innego miasta. „alttestamentarisch” znaczy: wyznania mojżeszowego. Niepewne: nazwiska pod nr 423 i 438, miejsca zamieszkania pod nr 424, 427 i 428."
+}

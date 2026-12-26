@@ -1,0 +1,262 @@
+{
+ "skan": 53,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "94-95",
+   "tekst": [
+    "Nr | Vor und Zunamen | Geburtsort und Vaterland | Alter | Gewerbe | Religion | Wie viel das Bürgerrecht zur Käm(m)erei Kasse gezahlt ist (rtl, sgr, d) | Bemerkung | Quo dato der Eid geleistet | Quo dato der Bürgerbrief ertheilt worden",
+    "740. | Gustav Frankowski | Kroschke[?] bei [...] | 24. | Schneider. | luthrisch | 3 | - | den 26 Novbr 1841. | den 26 November 1841.",
+    "741. | ~~[...]~~ August Simon {Schulden[?]} | Wehlau in Ostpreußen | 27. | Bötcher | luthrisch | - | - | desgl. | do",
+    "742. | Friedrich Menzel. | Conitz. | 25. | Tischler | [...] | - | - | desgl. | do",
+    "743. | Eduard Appelt. {Schulden[?]} | Conitz | 25. | Schumacher | desgl | - | - | desgl. | eodem",
+    "744. | Michael Rim(m)er[?]. | Lichtenhagen. | 36. | Schumacher | kathol | - | - | desgl. | do",
+    "745. | Jacob Willig | Schlochau | 55. | Wattenmacher | jüdisch | - | - | mittelst Handschlag verpflichtet desgl | -",
+    "746. | David Davidsohn. | Tuchel. | 27. | Schneider | jüdisch | - | - | dito dito. | desgl",
+    "747. | Carl Friedrich Klein. | Schorwitten[?] bei Ostpreußen | 27. | Apotheker | lutherisch | - | - | Eid geleistet dito. | eodem.",
+    "748. | Carl Wieve. {Schulden[?]} | Vandsburg | 31. | Bäcker | lutherisch | - | - | 12/4 1842. | 12/4 1842",
+    "749. | Carl Rim(m)er[?] | Conitz | 27. | Schumacher | desgl | - | - | eodem. | do",
+    "750. | Judas Friede. | Ham(m)erstein. | 36. | Handelsmann | mosaisch | 3 | den 3t. August c. wiederum nach Kossabude verzogen | eodem. | den 3t. August.",
+    "751. | Ferdinand Daniel Boeling[?] {Schulden[?]}. | Conitz. | 24. | Victualienhändler | evangl | - | - | d 11 August 1842. | 11/8 42.",
+    "752. | Friedrich Wilhelm Fellmer[?]. | Conitz | 27. | Schumacher | desgl | - | - | eodem. | do",
+    "753. | Samuel Gottl(ieb) [...]hoff. | Conitz | 24. | Tischler | desgl | - | - | eodem. | eodem",
+    "754. | Carl Senff. | Conitz | - | Commissionair | desgl | - | - | - | -",
+    "755. | Carl Schleiff. | Conitz | 26. | Schumacher. | lutherisch | - | - | 10. Octbr 1842. | 10/10 42",
+    "756. | Carl Heinrich Sakmann. | Heilsberg. | 64. | [...] | luther | - | - | den 9. Nbr 42. | eodem",
+    "757. | Gottlieb Eduard Braunschweig. | Conitz. | 35. | Kreis Physicus[?] | luther | - | - | den 15 Decbr 42. | eodem",
+    "758. | Ludwig Kaiser. | Wunstorf im Königreich Hanover. | 26. | Färber. | lutherisch | - | - | den 23. Januar 1843. | 23/1 43",
+    "759. | Ferdinand Daniel Werner {Schulden[?]} | Flatau. | 31. | Tuchscheerer | desgl | - | - | eodem. | do",
+    "760. | Carl Friedrich Hegenwald. | Conitz | 28. | Schumacher | desgl | - | - | eodem. | do",
+    "761. | Ludwig Kammer[?]. | Bromberg | 30. | Seifensieder. | desgl | - | - | eodem. | do",
+    "762. | Joseph Olbeter. | Nieszawa in Polen. | 26. | Fleischer | katholisch | - | - | eodem. | do",
+    "763. | Julius Löwenberg. | Krojanke. | 24. | Kürschner | mosaisch | - | - | 27. Maerz 43. | 27/3 43",
+    "764. | Herrmann Ostermann. | Conitz | 24. | Seiler | lutherisch | - | - | eodem. | do",
+    "765. | Jacob Lewinski | Samoszi. | 30. | Brauer u(nd) Distillateur | mosaisch | - | Ist bereits am 26. Aug 1836 in Conitz Bürger geworden | 24/4 1843. | 24/4 43.",
+    "766. | Johan(n) Friedrich Leopold Langosch | Conitz | 25. | Tischler | lutherisch | - | - | den 24/4 1843 | 24/4 43.",
+    "767. | David Carl Müller[?]. | Conitz | 24. | Schumacher | desgl | - | - | eodem. | do",
+    "768. | Leopold Freundt. | Conitz | 28. | Sattler | lutherisch | - | - | 10/7 43. | 10/7 1843",
+    "769. | Carl Tiedtke. | Conitz | 26. | Schumacher | katholisch | - | - | eodem. | do"
+   ]
+  }
+ ],
+ "streszczenie": "Lista mieszczan Chojnic, numery 740–769, przyjęci od listopada 1841 do lipca 1843 r. Wśród nich farbiarz z Wunstorfu w Królestwie Hanoweru, rzeźnik z Nieszawy w Królestwie Polskim i Jacob Lewinski, który został mieszczaninem już 26 sierpnia 1836 r. i wpisano go drugi raz.",
+ "osoby": [
+  [
+   "Gustav Frankowski",
+   "Gustav Frankowski",
+   "krawiec, lat 24, pochodzenie: Kroschke bei … (nieczytelne)",
+   "Chojnice"
+  ],
+  [
+   "August Simon",
+   "August Simon",
+   "bednarz, lat 27, pochodzenie: Znamiensk (Wehlau)",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Menzel",
+   "Friedrich Menzel",
+   "stolarz, lat 25, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Eduard Appelt",
+   "Eduard Appelt",
+   "szewc, lat 25, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Michael Rim(m)er",
+   "",
+   "szewc, lat 36, pochodzenie: Lichtenhagen",
+   "Chojnice"
+  ],
+  [
+   "Jacob Willig",
+   "Jacob Willig",
+   "wytwórca waty, lat 55, pochodzenie: Człuchów",
+   "Chojnice"
+  ],
+  [
+   "David Davidsohn",
+   "David Davidsohn",
+   "krawiec, lat 27, pochodzenie: Tuchola",
+   "Chojnice"
+  ],
+  [
+   "Carl Friedrich Klein",
+   "Carl Friedrich Klein",
+   "aptekarz, lat 27, pochodzenie: Schorwitten bei Ostpreußen (niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Carl Wieve",
+   "Carl Wieve",
+   "piekarz, lat 31, pochodzenie: Więcbork",
+   "Chojnice"
+  ],
+  [
+   "Carl Rim(m)er",
+   "",
+   "szewc, lat 27, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Judas Friede",
+   "Judas Friede",
+   "handlarz, lat 36, pochodzenie: Czarne",
+   "Chojnice"
+  ],
+  [
+   "Ferdinand Daniel Boeling",
+   "",
+   "handlarz żywnością, lat 24, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Wilhelm Fellmer",
+   "",
+   "szewc, lat 27, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Samuel Gottl(ieb) [...]hoff",
+   "",
+   "stolarz, lat 24, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Carl Senff",
+   "Carl Senff",
+   "komisjoner, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Carl Schleiff",
+   "Carl Schleiff",
+   "szewc, lat 26, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Carl Heinrich Sakmann",
+   "Carl Heinrich Sakmann",
+   "zawód nieczytelny, lat 64, pochodzenie: Lidzbark Warmiński",
+   "Chojnice"
+  ],
+  [
+   "Gottlieb Eduard Braunschweig",
+   "Gottlieb Eduard Braunschweig",
+   "lekarz powiatowy (niepewne), lat 35, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Ludwig Kaiser",
+   "Ludwig Kaiser",
+   "farbiarz, lat 26, pochodzenie: Wunstorf",
+   "Chojnice"
+  ],
+  [
+   "Ferdinand Daniel Werner",
+   "Ferdinand Daniel Werner",
+   "postrzygacz sukna, lat 31, pochodzenie: Złotów",
+   "Chojnice"
+  ],
+  [
+   "Carl Friedrich Hegenwald",
+   "Carl Friedrich Hegenwald",
+   "szewc, lat 28, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Ludwig Kammer",
+   "",
+   "mydlarz, lat 30, pochodzenie: Bydgoszcz",
+   "Chojnice"
+  ],
+  [
+   "Joseph Olbeter",
+   "Joseph Olbeter",
+   "rzeźnik, lat 26, pochodzenie: Nieszawa",
+   "Chojnice"
+  ],
+  [
+   "Julius Löwenberg",
+   "Julius Löwenberg",
+   "kuśnierz, lat 24, pochodzenie: Krajenka",
+   "Chojnice"
+  ],
+  [
+   "Herrmann Ostermann",
+   "Herrmann Ostermann",
+   "powroźnik, lat 24, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Jacob Lewinski",
+   "Jacob Lewinski",
+   "piwowar i destylator, lat 30, pochodzenie: Samoszi",
+   "Chojnice"
+  ],
+  [
+   "Johan(n) Friedrich Leopold Langosch",
+   "Johann Friedrich Leopold Langosch",
+   "stolarz, lat 25, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "David Carl Müller",
+   "",
+   "szewc, lat 24, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Leopold Freundt",
+   "Leopold Freundt",
+   "siodlarz, lat 28, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Carl Tiedtke",
+   "Carl Tiedtke",
+   "szewc, lat 26, pochodzenie: Chojnice",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Znamiensk (Wehlau)",
+  "Lichtenhagen",
+  "Człuchów",
+  "Tuchola",
+  "Więcbork",
+  "Czarne",
+  "Lidzbark Warmiński",
+  "Wunstorf",
+  "Złotów",
+  "Bydgoszcz",
+  "Nieszawa",
+  "Krajenka",
+  "Samoszi"
+ ],
+ "daty": [
+  "1836-08-26",
+  "1841-11-26",
+  "1842-04-12",
+  "1842-08-11",
+  "1842-10-10",
+  "1842-11-09",
+  "1842-12-15",
+  "1843-01-23",
+  "1843-03-27",
+  "1843-04-24",
+  "1843-07-10"
+ ],
+ "uwagi": "Wiersze ciągną się przez obie strony, dlatego przepisane razem. Przy nr 741, 743, 748, 751 i 759 obok nazwiska stoi krótki dopisek, odczytany niepewnie jako „Schulden” (długi). Dat urzędowych przy nr 754 brak. Niepewne: nazwiska pod nr 744, 749, 751–753, 761, 767, miejscowości pod nr 740 i 747 oraz zawody pod nr 756 i 757."
+}

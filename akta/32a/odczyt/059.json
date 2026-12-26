@@ -1,0 +1,119 @@
+{
+ "skan": 59,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "106-107",
+   "tekst": [
+    "Nro: | Vor und Zunamen | Geburtsort und Vaterland. | Alter Jahr | Gewerbe | Religion | wie viel Bürgerrechts Geld zur Käm(m)erei Kasse gezahlt ist | Bemerkungen | Quo dato der Eid geleistet | Quo dato der Bürgerbrief ertheilt worden.",
+    "886. | Johan(n) Woschnik[?] | Conitz | 27. | Schuhmacher | katholisch | - | - | den 26/4 49. | -",
+    "887. | Carl Friedrich Groschke | do | 25 | Schneider | evang. | - | - | den 9: August 1849. | -",
+    "888. | Hirsch Lewin | Suwalki in Polen. | 27. | Schumacher | jüdisch | - | - | den 2: November 1849. | -",
+    "889. | Bernstein Simon | Schwetz | 30 | Kürschner | do | - | - | do. | -",
+    "890. | Gualmann[?] Ludwig | Goldbehmen[?] Meklenburg Schwerin. | 33. | Schneidermeister | evang. | - | - | do. | -",
+    "891. | Paul Friedrich Engelbrecht. | Rostok. | 29. | Kaufmann | evangelisch | - | - | den 15 November 1849. | -",
+    "892. | Moritz Michaelis Meyer. | Conitz | 24 | do | jüdisch | - | - | desgl. | -",
+    "893. | Eduardt Heyman(n) | Jastrow | 33. | Kaufmann | jüdisch | - | - | den 10/12 49. | -",
+    "894. | Wilh: Springer | Alt-Kersdorf[?] in Schlesien | 31 | Schornsteinfeger. | evangelisch | - | - | den 10/1 1850 | -",
+    "895. | Wilhelm Münzlaff | Alt Stettin | 56. | Bäckereibesitzer | evangelisch | 3 | - | den 22 Januar 1850. | -",
+    "896. | Ziegler Ludwig Daniel | Potsdam | 31. | Uhrmacher | katholisch | 1. 20 | - | den 9.8.50 | ist bereits Bürger in Alt Stettin"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec listy mieszczan Chojnic: numery 886–896, przyjęci od kwietnia 1849 do sierpnia 1850 r. Wśród ostatnich wpisanych szewc z Suwałk, kupiec z Rostocku i kominiarz ze Śląska. Ostatni jest zegarmistrz Ludwig Daniel Ziegler z Poczdamu, przyjęty 9 sierpnia 1850 r.",
+ "osoby": [
+  [
+   "Johan(n) Woschnik",
+   "",
+   "szewc, lat 27, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Carl Friedrich Groschke",
+   "Carl Friedrich Groschke",
+   "krawiec, lat 25, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Hirsch Lewin",
+   "Hirsch Lewin",
+   "szewc, lat 27, pochodzenie: Suwałki",
+   "Chojnice"
+  ],
+  [
+   "Bernstein Simon",
+   "Simon Bernstein",
+   "kuśnierz, lat 30, pochodzenie: Świecie",
+   "Chojnice"
+  ],
+  [
+   "Gualmann Ludwig",
+   "",
+   "krawiec, lat 33, pochodzenie: Goldbehmen (Meklemburgia) (niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Paul Friedrich Engelbrecht",
+   "Paul Friedrich Engelbrecht",
+   "kupiec, lat 29, pochodzenie: Rostock",
+   "Chojnice"
+  ],
+  [
+   "Moritz Michaelis Meyer",
+   "Moritz Michaelis Meyer",
+   "kupiec, lat 24, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Eduardt Heyman(n)",
+   "Eduardt Heymann",
+   "kupiec, lat 33, pochodzenie: Jastrowie",
+   "Chojnice"
+  ],
+  [
+   "Wilh: Springer",
+   "Wilhelm Springer",
+   "kominiarz, lat 31, pochodzenie: Alt-Kersdorf (Śląsk) (niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Wilhelm Münzlaff",
+   "Wilhelm Münzlaff",
+   "właściciel piekarni, lat 56, pochodzenie: Szczecin",
+   "Chojnice"
+  ],
+  [
+   "Ziegler Ludwig Daniel",
+   "Ludwig Daniel Ziegler",
+   "zegarmistrz, lat 31, pochodzenie: Poczdam",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Suwałki",
+  "Świecie",
+  "Rostock",
+  "Jastrowie",
+  "Szczecin",
+  "Poczdam"
+ ],
+ "daty": [
+  "1849-04-26",
+  "1849-08-09",
+  "1849-11-02",
+  "1849-11-15",
+  "1849-12-10",
+  "1850-01-10",
+  "1850-01-22",
+  "1850-08-09"
+ ],
+ "uwagi": "Wiersze ciągną się przez obie strony, dlatego przepisane razem. Dolna połowa obu stron jest pusta. Przy nr 889, 890 i 896 pisarz podał najpierw nazwisko, potem imię. Niepewne: nazwiska pod nr 886 i 890 oraz miejscowości pod nr 890 i 894."
+}

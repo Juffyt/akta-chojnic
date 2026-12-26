@@ -1,0 +1,201 @@
+{
+ "skan": 55,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-26"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "98-99",
+   "tekst": [
+    "Nro: | Vor und Zunamen. | Geburtsort und Vaterland | Alter Jahr. | Gewerbe | Religion | wie viel für das Bürgerrecht zur Käm(m)erei Kasse gezahlt worden ist | Bemerkungen. | Quo dato der Eid geleistet | Quo dato der Bürgerbrief ertheilt worden.",
+    "800. | Carl Montigel[?]. | Conitz | 24. | Barbier | lutherisch | - | - | den 4n Novbr. 44 | den 5/11 44.",
+    "801. | Joseph Krause | Burgbrohl bei Coblenz. | 26. | Tischler. | katholisch | - | - | dito | do",
+    "802. | Carl Ernst Jeske. | [...] bei Neuenburg. | 32. | Kaufman(n) | desgl | - | - | den 14/1 45. | d 14/1 45.",
+    "803. | Moritz Bozach[?] | Zempelburg. | 27. | Gerber | jüdisch. | - | - | 27/1 45. | 27/1 45.",
+    "804. | Ferd: Wilh: August Mosch[?] | Berlin | 43. | Färber | lutherisch | - | - | eodem | eodem.",
+    "805. | August Schleiff. | Conitz | 25. | Schumacher | desgl | - | - | eodem | eodem.",
+    "806. | Gottlieb Lüdtke. | Conitz | 26. | Schmidt | desgl | - | - | eodem. | eodem.",
+    "807. | Carl Friedrich Ferdinand Eschenholtz[?] | [...] in Hinterpommern | 24. | Viehhändler | lutherisch | - | - | d 10 Febr 45. | -",
+    "808. | Simon Mathaes | - | - | Uhrmacher. | kathol[?] | - | - | eodem. | eodem",
+    "809. | Joseph Stelzer[?]. | [...] bei Neumarkt in Schlesien | 42. | [...] u(nd) Schumacher | katholisch | - | - | 24/2 45. | den 24. Februar 45",
+    "810. | Johann Schleiff. | Conitz | 27. | Schumacher | lutherisch | - | - | 24/2 45 | eodem.",
+    "811. | Heinrich Hierhuth[?] | Dunkershoff[?]. | 34. | Lehrer. | lutherisch | - | - | 15 Mai 45 | den 16 Mai 1845.",
+    "812. | Martin Stutzki | Schlochau | 28 | Maurer | kathol. | - | - | den 14 July 1845. | den 15 July 45",
+    "813. | Cornelius Franz. | Baldenburg. | 26. | Sattler. | lutherisch | - | - | 4 August 1845. | den 4/8 45",
+    "814. | Carl Kiesberg[?] | Zinsdorff[?] in [...] | 32[?]. | Schneider | lutherisch | - | - | 1. Septbr 45 | 1/9 45",
+    "815. | Friedrich Borth. | [...] Schlochauer Kreis | 27. | Bäcker | lutherisch | - | - | den 6 Octbr 45. | 6/10 45",
+    "816. | Johan(n) Friedrich Maschke. | Conitz | 28. | Zim(m)erman(n) | lutherisch | - | - | den 27. Octbr 45. | 27/10 45",
+    "817. | Johan(n) Wilhelm Hindenburg | Tempelburg | 30. | Färber | lutherisch | - | - | den 5. Nobr 1845. | 5/11 45",
+    "818. | Louis Friedrich Quarts[?]. | Deutsch Crone | 27. | Apotheker | lutherisch | - | - | den 17. Nober 45 | 17/11 45",
+    "819. | Ernst Welke. | Bromberg. | 26. | Maler | lutherisch | - | - | den 9 Xber 45. | 9/12 45",
+    "820. | Johann Carl Marquard | Conitz | 26. | Bötcher | lutherisch | - | - | den 15 Xber 45. | 15/12 45"
+   ]
+  }
+ ],
+ "streszczenie": "Lista mieszczan Chojnic, numery 800–820, przyjęci od listopada 1844 do grudnia 1845 r. Wśród nich stolarz spod Koblencji, kupiec spod Nowego, farbiarz z Berlina, nauczyciel i aptekarz z Wałcza.",
+ "osoby": [
+  [
+   "Carl Montigel",
+   "",
+   "balwierz, lat 24, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Joseph Krause",
+   "Joseph Krause",
+   "stolarz, lat 26, pochodzenie: Burgbrohl",
+   "Chojnice"
+  ],
+  [
+   "Carl Ernst Jeske",
+   "Carl Ernst Jeske",
+   "kupiec, lat 32, pochodzenie: … bei Neuenburg (nieczytelne)",
+   "Chojnice"
+  ],
+  [
+   "Moritz Bozach",
+   "",
+   "garbarz, lat 27, pochodzenie: Sępólno Krajeńskie",
+   "Chojnice"
+  ],
+  [
+   "Ferd: Wilh: August Mosch",
+   "",
+   "farbiarz, lat 43, pochodzenie: Berlin",
+   "Chojnice"
+  ],
+  [
+   "August Schleiff",
+   "August Schleiff",
+   "szewc, lat 25, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Gottlieb Lüdtke",
+   "Gottlieb Lüdtke",
+   "kowal, lat 26, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Carl Friedrich Ferdinand Eschenholtz",
+   "",
+   "handlarz bydłem, lat 24, pochodzenie: … in Hinterpommern (nieczytelne)",
+   "Chojnice"
+  ],
+  [
+   "Simon Mathaes",
+   "Simon Mathaes",
+   "zegarmistrz",
+   "Chojnice"
+  ],
+  [
+   "Joseph Stelzer",
+   "",
+   "szewc, drugi zawód nieczytelny, lat 42, pochodzenie: … bei Neumarkt in Schlesien (nieczytelne)",
+   "Chojnice"
+  ],
+  [
+   "Johann Schleiff",
+   "Johann Schleiff",
+   "szewc, lat 27, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Heinrich Hierhuth",
+   "",
+   "nauczyciel, lat 34, pochodzenie: Dunkershoff (niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Martin Stutzki",
+   "Martin Stutzki",
+   "murarz, lat 28, pochodzenie: Człuchów",
+   "Chojnice"
+  ],
+  [
+   "Cornelius Franz",
+   "Cornelius Franz",
+   "siodlarz, lat 26, pochodzenie: Biały Bór",
+   "Chojnice"
+  ],
+  [
+   "Carl Kiesberg",
+   "",
+   "krawiec, lat 32, pochodzenie: Zinsdorff in … (nieczytelne)",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Borth",
+   "Friedrich Borth",
+   "piekarz, lat 27, pochodzenie: … Schlochauer Kreis (nieczytelne)",
+   "Chojnice"
+  ],
+  [
+   "Johan(n) Friedrich Maschke",
+   "Johann Friedrich Maschke",
+   "cieśla, lat 28, pochodzenie: Chojnice",
+   "Chojnice"
+  ],
+  [
+   "Johan(n) Wilhelm Hindenburg",
+   "Johann Wilhelm Hindenburg",
+   "farbiarz, lat 30, pochodzenie: Czaplinek",
+   "Chojnice"
+  ],
+  [
+   "Louis Friedrich Quarts",
+   "",
+   "aptekarz, lat 27, pochodzenie: Wałcz",
+   "Chojnice"
+  ],
+  [
+   "Ernst Welke",
+   "Ernst Welke",
+   "malarz, lat 26, pochodzenie: Bydgoszcz",
+   "Chojnice"
+  ],
+  [
+   "Johann Carl Marquard",
+   "Johann Carl Marquard",
+   "bednarz, lat 26, pochodzenie: Chojnice",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Burgbrohl",
+  "Sępólno Krajeńskie",
+  "Berlin",
+  "Człuchów",
+  "Biały Bór",
+  "Czaplinek",
+  "Wałcz",
+  "Bydgoszcz"
+ ],
+ "daty": [
+  "1844-11-04",
+  "1844-11-05",
+  "1845-01-14",
+  "1845-01-27",
+  "1845-02-10",
+  "1845-02-24",
+  "1845-05-15",
+  "1845-05-16",
+  "1845-07-14",
+  "1845-07-15",
+  "1845-08-04",
+  "1845-09-01",
+  "1845-10-06",
+  "1845-10-27",
+  "1845-11-05",
+  "1845-11-17",
+  "1845-12-09",
+  "1845-12-15"
+ ],
+ "uwagi": "Wiersze ciągną się przez obie strony, dlatego przepisane razem. Rubryki opłat i uwag są puste. Niepewne: nazwiska pod nr 800, 804, 807, 811 i 814, miejscowości pod nr 802, 807, 809, 811, 814 i 815 oraz pierwszy z dwóch zawodów pod nr 809."
+}
