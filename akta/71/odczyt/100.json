@@ -1,0 +1,60 @@
+{
+ "skan": 100,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "163",
+   "tekst": [
+    "Untterschriebener bescheinige mit dieser",
+    "Meiner untterschrifft wie das Meine Provi„",
+    "sion Von dem Capital der 5500. floren so auff",
+    "die Königliche Stadt Conitz geliehen Von S. Johan(ni)",
+    "1745. biß S. Johani 1746. An Mir mit 330 Rthl",
+    "sage dreÿhundert und dreÿsig Reischtahler",
+    "Von dem Herren Kochen Richtig und bahr",
+    "ausgezahlet wohrden Conitz d(en) 26t(en) Junÿ 1746",
+    "GLVWDeminski mpp",
+    "hirau gezahlt H(errn) Hüleien [?] | 138",
+    "laut gegenwertiger qitans | 192",
+    "[?] 330"
+   ]
+  }
+ ],
+ "streszczenie": "G. L. V. W. Demiński kwituje w Chojnicach 26 czerwca 1746 r. odbiór 330 talarów odsetek od kapitału 5500 florenów pożyczonego miastu, za rok od świętego Jana 1745 do świętego Jana 1746. Pieniądze wypłacił pan Koch. Pod spodem rozliczenie: 138 i 192, razem 330.",
+ "osoby": [
+  [
+   "GLVWDeminski",
+   "G. L. V. W. Demiński",
+   "wierzyciel miasta, pokwitował odbiór odsetek",
+   ""
+  ],
+  [
+   "Kochen",
+   "Koch",
+   "wypłacił odsetki w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Hüleien",
+   "Hüleien",
+   "wymieniony w rozliczeniu przy kwocie 138",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1745-06-24",
+  "1746-06-24",
+  "1746-06-26"
+ ],
+ "uwagi": "Po lewej karta 162 (pusty odwrót, jak na skanie 99) i karta 162b, pusty odwrót maszynopisu archiwum; nie przepisano ich. Obok numeru karty przekreślony stary numer, zapewne 129. Dzień czytam wyraźnie „26”, maszynopis na skanie 99 podaje 16 czerwca. Inicjały przed nazwiskiem są splecione, odczyt „GLVW” zgodny z maszynopisem. „Kochen” to odmieniona forma nazwiska Koch, może Christoph Ernst Koch znany z innych skanów jednostki. Nazwisko „Hüleien” niepewne, może odmieniona forma nazwiska prowizora kasy Hilleya. Dopisek z rozliczeniem jest inną ręką; „hirau” zapewne zamiast „hierauf”; znak przed sumą 330 nieczytelny (może skrót florenów), a ostatnia cyfra sumy zalana, lecz 138 i 192 daje 330. Kwit mówi o talarach, choć 6 procent od 5500 florenów to 330 florenów."
+}

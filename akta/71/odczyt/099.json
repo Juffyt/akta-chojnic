@@ -1,0 +1,43 @@
+{
+ "skan": 99,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "162a",
+   "tekst": [
+    "/29/Pokwitowanie odbioru od m.Chojnice tytułem odsetek za rok",
+    "1745/1746 kwoty 330 talarów jako procentu od kapitału 5500",
+    "fl.pożyczonych miastu.",
+    "Chojnice,dnia 16 czerwca 1746 r.",
+    "/-/G.L.V.W.Demiński.",
+    "/131/Pokwitowanie odbioru itd.j.w.",
+    "Chojnice,dnia 25 czerwca 1748 r.",
+    "podpis jak wyżej."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesny maszynopis archiwum z opisem dwóch pokwitowań G. L. V. W. Demińskiego: na 330 talarów odsetek za rok 1745/1746 od kapitału 5500 florenów pożyczonych miastu oraz podobnego z 25 czerwca 1748 r.",
+ "osoby": [
+  [
+   "G.L.V.W.Demiński",
+   "G. L. V. W. Demiński",
+   "wierzyciel miasta, pokwitował odbiór odsetek",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1746-06-16",
+  "1748-06-25"
+ ],
+ "uwagi": "Karta 162a to współczesny maszynopis archiwum. Po lewej karta 162, pusty odwrót karty 161 (skan 98), której tekst lekko przebija. Data „16 czerwca 1746” jest w maszynopisie; w rękopisie na skanie 100 stoi 26 czerwca. Pierwszy numer „/29/” zapewne skrócony, na rękopisie stary przekreślony numer to raczej 129."
+}
