@@ -1,0 +1,51 @@
+{
+ "skan": 109,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "235",
+   "tekst": [
+    "Odebrałem z Tunkiel alias z Thłuchowskiego[?] Młyna Piecdziesiątą y drugą-",
+    "Pułroczną płace, na Regiment konny Naysz[?] Króle: Jmc pro Anno 1742 et 15",
+    "7bris przypadaiącą, a to za Assygnacyą JWJmcPana Leduchowskiego Podko-",
+    "morzego Krzemienieckiego, a na ten czas Marszałka Seymowego, tudziesz",
+    "za Repartycyą Ziem Prowincyi Pruskiey wydaną y Assygnowaną Złotych",
+    "Polskich cztery groszy pietnascie dico 4 gr 15, iakom tę zwysz pomienio-",
+    "[n]ą Summe odebrał, tak tez Generalnie z Piecdziesiątey y drugiey Pułroczney",
+    "[P]łacy kwituie. Działosię w Choynicach d 4ta 8bris. Roku 1742.",
+    "AK Hartwich",
+    "Wachtmeister"
+   ]
+  }
+ ],
+ "streszczenie": "Wachmistrz A. K. Hartwich kwituje w Chojnicach 4 października 1742 r. odbiór 4 złotych polskich 15 groszy z młyna Tunkel. Jest to pięćdziesiąta druga półroczna rata na regiment konny królewicza, płatna 15 września, z asygnacji Ledóchowskiego i repartycji ziem pruskich.",
+ "osoby": [
+  [
+   "AK Hartwich",
+   "A. K. Hartwich",
+   "wachmistrz, wystawca kwitu",
+   ""
+  ],
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "podkomorzy krzemieniecki, „na ten czas” marszałek sejmowy, wystawca asygnacji",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1742-09-15",
+  "1742-10-04"
+ ],
+ "uwagi": "Nazwa „Thłuchowskiego” niepewna: druga litera może być „k”; chodzi zapewne o młyn „człuchowski”. Skrót „Naysz” to Najjaśniejszego, końcówka niepewna. Pierwsze litery dwóch ostatnich wierszy giną w oprawie, uzupełniono je w nawiasach kwadratowych. Podpis innym pismem, inicjały splecione, A i K prawdopodobne; pierwszy zawijas to początek litery A. Wachmistrz Hartwich bez imienia występuje też w jednostce 68 (skan 17), zapewne ta sama osoba. Strona lewa pusta: karta 234 (odwrocie karty 233), spod niej wystaje karta z uciętym numerem 23[...], zapewne 232 (odwrocie maszynopisu) lub 230. Ołówkiem „52” (numer raty). Skreślone dawne numery karty 235: 225 i słaby, zapewne 23. Tunkel to młyn należący do Chojnic (skan 21). Królewicza nie wpisano do osób, bo to tylko nazwa oddziału."
+}
