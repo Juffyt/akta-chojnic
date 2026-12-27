@@ -1,0 +1,391 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "70",
+   "tekst": [
+    "Auff Deß Stoltzenberg A(nn)o: 1752 d 16 Febr:",
+    "ist Nach gegeben Worden Einen umb",
+    "gang zu thun und Nach belieben zu geben",
+    "| gl",
+    "Jacob Plake | 2",
+    "Frantz Klein | 6[?] gl",
+    "Dangel Beier | 3 gl",
+    "Heinrich Dünkel | 15 gl",
+    "Michel Kancke[?] | 3 gl",
+    "Petrus Neiman | 9 gl",
+    "Johan Friederich Sperling | 6 gl",
+    "Christyan Strepoffsckin[?] | 3",
+    "Johan Keler | 6 gl",
+    "Erdtman Röseler | 6 gl",
+    "Fr Stehroffscke[?] | 3 gl",
+    "Johan Dilmer[?] | 3",
+    "Christ yan Gen[...]nen[?] | 6 gl",
+    "Joha Persau[?] | 15 gl",
+    "Michel Nitz | 3",
+    "Georg Gordan[?] | 3",
+    "Johan Bordt | 3",
+    "Mattes Steffan | 3",
+    "Johan Gerber | 3",
+    "Johan Leman | 3",
+    "Benjamin Plehn | 12",
+    "Mariaelisabeth Conratten[?] | 15",
+    "Johan Klincke | 15",
+    "Michael Moring | 3[?]",
+    "Summa | f. 6 gl 27."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "71",
+   "tekst": [
+    "Jackob Delschin[?] | 1 f 6 gl",
+    "Johan Lascke | 3 gl",
+    "Johann Rogaß[?] | 3 g",
+    "Christian Broman[?] | 3 gl",
+    "Johan Casemir Rogalli | 3 gl",
+    "Jackob Jackobscke | 3 gl",
+    "Johan Schlichtinck[?] | 6 gl",
+    "Adam Nickolas | 3",
+    "Paul Elias | 12 gl",
+    "Jochem Lau | 3 gl",
+    "Abram[?] Fockinck | 18 gl",
+    "Jacob Schrader | 3 gl",
+    "Johan Chrstoff Leck[?] | 3 g",
+    "Grecherer[?] Hoch | 3",
+    "Adam Billas | 6",
+    "Jochem Liebcke | 3",
+    "Johan̄ Francicichus[?] Laskowitzs[?] | 6 gl",
+    "Salomon Kuth[?] | 6 gl",
+    "Jacob Palais[?] ~~9 gl~~ | 9 gl",
+    "Pauel Dötlof | 6 gl",
+    "Johan Nicolauß Abß | 6 gl",
+    "Friedrich Dreier | 3 gl",
+    "Mattes Donner[?] | 3 gl",
+    "Antonÿ Jacobsen | 6 gl",
+    "Geore Marckschie[?] | 3 g",
+    "Corn: Sprunck | f 1 6 gl",
+    "[...] | 3 gl",
+    "Summa | f. 6 gl 18."
+   ]
+  }
+ ],
+ "streszczenie": "Początek listy ofiarodawców ze Stolzenbergu pod Gdańskiem (dziś Chełm). 16 lutego 1752 r. pozwolono tam na obchód i zbieranie dobrowolnych datków. Lewa strona daje 6 złotych 27 groszy, prawa 6 złotych 18 groszy. Najwięcej, 2 złote, dał Jacob Plake.",
+ "osoby": [
+  [
+   "Jacob Plake",
+   "Jacob Plake",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Frantz Klein",
+   "Frantz Klein",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Dangel Beier",
+   "Dangel Beier",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Heinrich Dünkel",
+   "Heinrich Dünkel",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Michel Kancke[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Petrus Neiman",
+   "Petrus Neiman",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Friederich Sperling",
+   "Johan Friederich Sperling",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Christyan Strepoffsckin[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Keler",
+   "Johan Keler",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Erdtman Röseler",
+   "Erdtman Röseler",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Fr Stehroffscke[?]",
+   "",
+   "ofiarodawczyni",
+   "Gdańsk"
+  ],
+  [
+   "Johan Dilmer[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Christ yan Gen[...]nen[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Joha Persau[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Michel Nitz",
+   "Michel Nitz",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Georg Gordan[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Bordt",
+   "Johan Bordt",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Mattes Steffan",
+   "Mattes Steffan",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Gerber",
+   "Johan Gerber",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Leman",
+   "Johan Leman",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Benjamin Plehn",
+   "Benjamin Plehn",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Mariaelisabeth Conratten[?]",
+   "",
+   "ofiarodawczyni",
+   "Gdańsk"
+  ],
+  [
+   "Johan Klincke",
+   "Johan Klincke",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Michael Moring",
+   "Michael Moring",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Jackob Delschin[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Lascke",
+   "Johan Lascke",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johann Rogaß[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Christian Broman[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Casemir Rogalli",
+   "Johan Casemir Rogalli",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Jackob Jackobscke",
+   "Jackob Jackobscke",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Schlichtinck[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Adam Nickolas",
+   "Adam Nickolas",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Paul Elias",
+   "Paul Elias",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Jochem Lau",
+   "Jochem Lau",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Abram[?] Fockinck",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Jacob Schrader",
+   "Jacob Schrader",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Chrstoff Leck[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Grecherer[?] Hoch",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Adam Billas",
+   "Adam Billas",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Jochem Liebcke",
+   "Jochem Liebcke",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan̄ Francicichus[?] Laskowitzs[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Salomon Kuth[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Jacob Palais[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Pauel Dötlof",
+   "Pauel Dötlof",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Nicolauß Abß",
+   "Johan Nicolauß Abß",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Friedrich Dreier",
+   "Friedrich Dreier",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Mattes Donner[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Antonÿ Jacobsen",
+   "Antonÿ Jacobsen",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Geore Marckschie[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Corn: Sprunck",
+   "Corn: Sprunck",
+   "ofiarodawca",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk"
+ ],
+ "daty": [
+  "1752-02-16"
+ ],
+ "uwagi": "Znak złotego oddano jako „f” (floren), znak grosza jako „gl” (raz „g”). Kreski, kropki i cudzysłowy łączące nazwisko z kwotą pominięto. Nowsze numery ołówkiem: 78 i 79. Na dole lewej strony pieczątka Archiwum Państwowego w Bydgoszczy z numerem 6. Kwoty zgadzają się z sumami obu stron. Cyfra przy Frantzu Kleinie zamazana, a przy Michaelu Moringu poprawiana (wygląda też na 13 lub 15); 6 i 3 wynikają z sumy. „2” przy Jacobie Plake stoi w kolumnie złotych. Przez „6 gl” przy Sprunck idzie kreska, ale suma liczy tę kwotę. Nazwisko „Rogaß” wpisano w kolumnie kwot, możliwe też „Rogahtz” lub „Nogaß”. Ostatni ofiarodawca podpisał się nieczytelnym zakrętasem. Początek imienia przy „Fockinck” zamazany. Kleksy w nazwiskach „Gen[...]nen” (może „Gendenen” lub „Gensen”) i „Gordan” (może „Gordon”). Możliwe też odczyty: „Rancke” (Kancke), „Ditmer” (Dilmer), „Kroman” (Broman), „Muth” (Kuth), „Domin” (Donner). Zapisy „Joha”, „Chrstoff”, „Geore” i „Francicichus” tak w rękopisie."
+}

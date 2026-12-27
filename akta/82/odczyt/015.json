@@ -1,0 +1,415 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "72",
+   "tekst": [
+    "Michel Frost | 3 gl",
+    "Johan Poltzin | 3 gl",
+    "Johan Neÿ Mann | 3 gl",
+    "Davit Mein | 3 gl",
+    "Hans Hintz[?] | 6",
+    "Antony Conrint[?] | 6",
+    "Peter Riesop | 3 gl",
+    "Tempel Mann | 3 gl",
+    "Ertman Bro[?] Kramer | 2 gl",
+    "Joha Jackob[?] West[?] | 1",
+    "Albrecht Kalischeffsch[?] | 3 gl",
+    "Hinrich Plen | 3 gl",
+    "Albrecht Paretzcke | 3 gl",
+    "Peter Brinn[?] | 6 gl",
+    "Friedrich Bunck Zu Gottes Ehren | 6 gl",
+    "Friedrich Til | 3 gl",
+    "Erdtman Börckman[?] | 15 gl {Sage 15 gl}",
+    "Hans Reimer | 3 gl",
+    "Fr Bielrin[?] | 6 gl",
+    "Jackob Malck | 6 gl",
+    "Bernhardt Räscht[?] | 0",
+    "Abram Liedtcke | 1 f 6",
+    "Johan Wilhelm Lambrecht | 3",
+    "~~Ch~~ Mattes Paul | 6",
+    "Cornelegus[?] Zinck | 3",
+    "Mehel[?] Eihman[?] | 3 gl",
+    "Johann Trosell[?] | 3 gl",
+    "Suma | f. 4 gl 21."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "73",
+   "tekst": [
+    "| gl",
+    "Johan Gottlieb Losse | gl 6",
+    "Johan Conrat Aldorff | 3 g",
+    "Johan Gottlieb Samzolla[?] | 3",
+    "An mieres[?] Karsche[?] | 3",
+    "Andres Kniet[?] | 3",
+    "Jackob Samel | 3",
+    "Chrstiya[?] Mirrau[?] | 6",
+    "Fedohr Macki | 3",
+    "Gaberyel Hiese[?] | 3",
+    "Conrat Tomsen | 3 gl",
+    "Johan Günther | 6",
+    "Johan George Hertzen Berch | 6 gl",
+    "Eliß Kesse | 3",
+    "Anna Mari Doberan | 3 gl",
+    "Martin Scheminscke[?] | 3 gl",
+    "Adam Rode | 3",
+    "Christian Hopp | 6",
+    "Salomon Horn[?] | 6",
+    "Johan Carckel[?] Dierenck[?] | 3",
+    "Michel Marckewietz | 3",
+    "Siemon Linck | 3",
+    "Joseffe Meÿer | 6",
+    "Christian Rod | 3",
+    "Isack Rackau | 3",
+    "Martin Retz[?] | 3",
+    "Carl Ch Schlüter | 3",
+    "Chrstoff Gaberyel | 3",
+    "Suma | f. 3. gl 12."
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg listy ofiarodawców ze Stolzenbergu pod Gdańskiem (dziś Chełm), rozpoczętej 16 lutego 1752 r. na poprzednim skanie. Lewa strona daje 4 złote 21 groszy, prawa 3 złote 12 groszy. Najwięcej, 1 złoty 6 groszy, dał Abram Liedtcke. Friedrich Bunck dopisał, że daje na chwałę Bożą.",
+ "osoby": [
+  [
+   "Michel Frost",
+   "Michel Frost",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Poltzin",
+   "Johan Poltzin",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Neÿ Mann",
+   "Johan Neÿ Mann",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Davit Mein",
+   "Davit Mein",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Hans Hintz[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Antony Conrint[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Peter Riesop",
+   "Peter Riesop",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Tempel Mann",
+   "Tempel Mann",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Ertman Bro[?] Kramer",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Joha Jackob[?] West[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Albrecht Kalischeffsch[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Hinrich Plen",
+   "Hinrich Plen",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Albrecht Paretzcke",
+   "Albrecht Paretzcke",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Peter Brinn[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Friedrich Bunck",
+   "Friedrich Bunck",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Friedrich Til",
+   "Friedrich Til",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Erdtman Börckman[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Hans Reimer",
+   "Hans Reimer",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Fr Bielrin[?]",
+   "",
+   "ofiarodawczyni",
+   "Gdańsk"
+  ],
+  [
+   "Jackob Malck",
+   "Jackob Malck",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Bernhardt Räscht[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Abram Liedtcke",
+   "Abram Liedtcke",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Wilhelm Lambrecht",
+   "Johan Wilhelm Lambrecht",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Mattes Paul",
+   "Mattes Paul",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Cornelegus[?] Zinck",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Mehel[?] Eihman[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johann Trosell[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Gottlieb Losse",
+   "Johan Gottlieb Losse",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Conrat Aldorff",
+   "Johan Conrat Aldorff",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Gottlieb Samzolla[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "An mieres[?] Karsche[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Andres Kniet[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Jackob Samel",
+   "Jackob Samel",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Chrstiya[?] Mirrau[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Fedohr Macki",
+   "Fedohr Macki",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Gaberyel Hiese[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Conrat Tomsen",
+   "Conrat Tomsen",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Günther",
+   "Johan Günther",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan George Hertzen Berch",
+   "Johan George Hertzen Berch",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Eliß Kesse",
+   "Eliß Kesse",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Anna Mari Doberan",
+   "Anna Mari Doberan",
+   "ofiarodawczyni",
+   "Gdańsk"
+  ],
+  [
+   "Martin Scheminscke[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Adam Rode",
+   "Adam Rode",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Christian Hopp",
+   "Christian Hopp",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Salomon Horn[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Carckel[?] Dierenck[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Michel Marckewietz",
+   "Michel Marckewietz",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Siemon Linck",
+   "Siemon Linck",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Joseffe Meÿer",
+   "Joseffe Meÿer",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Christian Rod",
+   "Christian Rod",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Isack Rackau",
+   "Isack Rackau",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Martin Retz[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Carl Ch Schlüter",
+   "Carl Ch Schlüter",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Chrstoff Gaberyel",
+   "Chrstoff Gaberyel",
+   "ofiarodawca",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk"
+ ],
+ "daty": [
+  "1752-02-16"
+ ],
+ "uwagi": "Znak złotego oddano jako „f” (floren), znak grosza jako „gl” (raz „g”). Kreski, kropki i cudzysłowy łączące nazwisko z kwotą pominięto. Daty i miejsca nie ma na tym skanie, pochodzą z nagłówka na skanie 14. Nowsze numery ołówkiem: 80 i 81. Kwoty zgadzają się z sumami obu stron. Kwota przy Börckmanie poprawiana i powtórzona słowami „Sage 15 gl”. Przy Bernhardzie Räscht zamiast kwoty stoi kółko, oddane jako „0”. Przed „Mattes” zamazane „Ch”. Zapisy „Gaberyel”, „Chrstiya”, „Chrstoff” i „Joha” tak w rękopisie. Możliwe też odczyty: „Vintz” (Hintz), „Böckman” (Börckman), „Bulrin” (Bielrin), „Fihlman” (Eihman), „Samrolla” (Samzolla), „Hinse” (Hiese), „Zorn” (Horn), „Zetz” (Retz), „Mirau” (Mirrau). „Eliß” może być imieniem męskim lub żeńskim."
+}

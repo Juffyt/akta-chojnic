@@ -1,0 +1,74 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "68",
+   "tekst": [
+    "Sl:[?] Casper Tierffeldt | 9 gl",
+    "Christian Kulkowskÿ | 6 gl",
+    "Jacob Baling | 6 gl",
+    "Johan Bagdach | 6 gl",
+    "Frau Storchsche | 3 gl",
+    "Andras Kober[?] | 12 gl",
+    "Carol Fararij | 15 gl",
+    "Suma | f. 1. gl 27."
+   ]
+  }
+ ],
+ "streszczenie": "Krótka lista siedmiu ofiarodawców, razem 1 złoty 27 groszy. Miejsca nie podano. Johan Bagdach występuje też na liście ze Starych Szkotów pod Gdańskiem (skan 11), więc to może być jej uzupełnienie.",
+ "osoby": [
+  [
+   "Casper Tierffeldt",
+   "Casper Tierffeldt",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Christian Kulkowskÿ",
+   "Christian Kulkowskÿ",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Jacob Baling",
+   "Jacob Baling",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Johan Bagdach",
+   "Johan Bagdach",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Frau Storchsche",
+   "Frau Storchsche",
+   "ofiarodawczyni",
+   ""
+  ],
+  [
+   "Andras Kober[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Carol Fararij",
+   "Carol Fararij",
+   "ofiarodawca",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": "Znak złotego oddano jako „f” (floren), znak grosza jako „gl” (raz „g”). Kreski, kropki i cudzysłowy łączące nazwisko z kwotą pominięto. Prawa strona (stary numer 69, ołówkiem 77) jest pusta. Nowszy numer lewej strony ołówkiem: 76. Bez daty i miejsca; sąsiednie listy są z 14 i 16 lutego 1752 r. Kwoty zgadzają się z sumą. „Sl:” to niepewny skrót, jak na skanie 11. „Kober”: możliwe też „Rober”. Zapis „Andras” tak w rękopisie."
+}

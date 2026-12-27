@@ -1,0 +1,385 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "64",
+   "tekst": [
+    "Gottlieb Mertz | 1 f",
+    "Peter Frentz | 6 gl",
+    "Jacob Ecker | 1",
+    "Isaac Ecker | 1",
+    "Johann Lehepaldt[?] Wollenberck[?] | 3 gl",
+    "Carol: Mrodezkowskÿ[?] und F: Hērinck[?] | 9 gl",
+    "Anth: Dunckel | f 1",
+    "Gottfried Krüsz | 9 gl",
+    "Johann Böhm | 6 gl",
+    "Johan̄ Reincke | 1 f",
+    "Johann Schröder | 3 gl",
+    "Pauel Lietke[?] | 6 gl",
+    "Gottfried Krackau | 15 gl",
+    "Gregorius Simon | 15 gl",
+    "Geörge Berent | 6 gl",
+    "Geörge Marszian | 3 gl",
+    "Casper Wiegman | f 1 : 6 gl",
+    "Sl:[?] Martin Bolhagen | 3 gl",
+    "Michael Cassian[?] | 6 gl",
+    "Johann Peter Wahnich | 6 gl",
+    "Christoff Dose | 9 gl",
+    "Mathias Rudnick | 3 gl",
+    "Michael Hepner | 3 gl",
+    "[suma] | f 9 : 27 gl"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "65",
+   "tekst": [
+    "Geörge Populun | 18 gl",
+    "Sl:[?] Michael: Wichert | 12 gl",
+    "Dirck Kauenhowen | 6 gl",
+    "Johann Jantzen[?] | f 1",
+    "Willhelm Focking | 15 gl",
+    "Johann Maszke | 12 gl",
+    "Heÿnrich Wÿebe | f 2",
+    "Jacob Grüffel | 6 gl",
+    "Peter Farcka[?] | 3 gl",
+    "Johan Feÿst[?] | 15 gl",
+    "Adolff Müller | 15 gl",
+    "Arendt Kauen Howen | 1",
+    "Frau Panckertin | 6 gl",
+    "Christorff[?] Lindtke[?] | 6 gl",
+    "Siem̄on Ehlszner | 2",
+    "Johan Haack | f 1",
+    "Peter Nietz[?] | 9 gl",
+    "Johann Wolkenstein | 3 gl",
+    "Johan Bagdach | 3 gl",
+    "Christian Dalm̄er | 15 gl",
+    "Frau: Deverin | 18 gl",
+    "Martinus Alex | 9 gl",
+    "Abram Rovendt[?] | 6 gl",
+    "Jacob Von Dÿck | 6",
+    "Frau Eggerahten[?] | 6 gl",
+    "Jacob Ehllert | 3 gl",
+    "Suma | f. 13. gl 12."
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg listy ofiarodawców ze Starych Szkotów pod Gdańskiem, rozpoczętej 14 lutego 1752 r. na poprzednim skanie. Lewa strona daje 9 złotych 27 groszy, prawa 13 złotych 12 groszy. Najwięcej, po 2 złote, dali Heÿnrich Wÿebe i Siemmon Ehlszner.",
+ "osoby": [
+  [
+   "Gottlieb Mertz",
+   "Gottlieb Mertz",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Peter Frentz",
+   "Peter Frentz",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Jacob Ecker",
+   "Jacob Ecker",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Isaac Ecker",
+   "Isaac Ecker",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johann Lehepaldt[?] Wollenberck[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Carol: Mrodezkowskÿ[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "F: Hērinck[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Anth: Dunckel",
+   "Anth: Dunckel",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Gottfried Krüsz",
+   "Gottfried Krüsz",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johann Böhm",
+   "Johann Böhm",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan̄ Reincke",
+   "Johann Reincke",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johann Schröder",
+   "Johann Schröder",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Pauel Lietke[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Gottfried Krackau",
+   "Gottfried Krackau",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Gregorius Simon",
+   "Gregorius Simon",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Geörge Berent",
+   "Geörge Berent",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Geörge Marszian",
+   "Geörge Marszian",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Casper Wiegman",
+   "Casper Wiegman",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Martin Bolhagen",
+   "Martin Bolhagen",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Michael Cassian[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johann Peter Wahnich",
+   "Johann Peter Wahnich",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Christoff Dose",
+   "Christoff Dose",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Mathias Rudnick",
+   "Mathias Rudnick",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Michael Hepner",
+   "Michael Hepner",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Geörge Populun",
+   "Geörge Populun",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Michael: Wichert",
+   "Michael: Wichert",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Dirck Kauenhowen",
+   "Dirck Kauenhowen",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johann Jantzen[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Willhelm Focking",
+   "Willhelm Focking",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johann Maszke",
+   "Johann Maszke",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Heÿnrich Wÿebe",
+   "Heÿnrich Wÿebe",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Jacob Grüffel",
+   "Jacob Grüffel",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Peter Farcka[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Feÿst[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Adolff Müller",
+   "Adolff Müller",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Arendt Kauen Howen",
+   "Arendt Kauen Howen",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Frau Panckertin",
+   "Frau Panckertin",
+   "ofiarodawczyni",
+   "Gdańsk"
+  ],
+  [
+   "Christorff[?] Lindtke[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Siem̄on Ehlszner",
+   "Siemmon Ehlszner",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Haack",
+   "Johan Haack",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Peter Nietz[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johann Wolkenstein",
+   "Johann Wolkenstein",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Johan Bagdach",
+   "Johan Bagdach",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Christian Dalm̄er",
+   "Christian Dalmmer",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Frau: Deverin",
+   "Frau: Deverin",
+   "ofiarodawczyni",
+   "Gdańsk"
+  ],
+  [
+   "Martinus Alex",
+   "Martinus Alex",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Abram Rovendt[?]",
+   "",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Jacob Von Dÿck",
+   "Jacob Von Dÿck",
+   "ofiarodawca",
+   "Gdańsk"
+  ],
+  [
+   "Frau Eggerahten[?]",
+   "",
+   "ofiarodawczyni",
+   "Gdańsk"
+  ],
+  [
+   "Jacob Ehllert",
+   "Jacob Ehllert",
+   "ofiarodawca",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk"
+ ],
+ "daty": [
+  "1752-02-14"
+ ],
+ "uwagi": "Znak złotego oddano jako „f” (floren), znak grosza jako „gl” (raz „g”). Kreski, kropki i cudzysłowy łączące nazwisko z kwotą pominięto. Daty i miejsca nie ma na tym skanie, pochodzą z nagłówka listy na skanie 10 („Im Alten bischöffl: Schottlandt”, 14 lutego 1752). Nowsze numery ołówkiem: 72 i 73. Kwoty zgadzają się z sumami obu stron. Kwoty „1” i „2” bez znaku stoją w kolumnie złotych, „6” przy Jacobie Von Dÿck w kolumnie groszy. Suma lewej strony nie ma podpisu, stąd [suma]. „Sl:” przed dwoma nazwiskami to niepewny skrót, może „Sel(iger)”. „Lehepaldt”: możliwe też „Tehepaldt”; „Lietke”: możliwe „Tietke”; „Nietz”: możliwe „Wietz”; „Rovendt”: możliwe „Kovendt”; „Mrodezkowskÿ”: możliwe „Mroderkowskÿ”; „Eggerahten”: możliwe „Eggerahtin”. W „Hērinck” kreska nad „e”. Nazwisko „Lindtke” poprawiane."
+}
