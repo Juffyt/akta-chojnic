@@ -1,0 +1,105 @@
+{
+ "skan": 102,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "119",
+   "tekst": [
+    "{1735 Militär}",
+    "Actum in Curia Regia Varsa-",
+    "viensi, feria tertia post Domi-",
+    "nicam Rogationum proxima,",
+    "Anno Domini millesimo septin-",
+    "gentesimo trigesimo qvinto.",
+    "Ad Officium Actaq(ue) præsentia Castrensia Capitanealia Varsaviensia personaliter veniens",
+    "G(e)n(er)osus Josephus Jerowski[?], Præfectus Regiminis Dragonici Ser(enissi)mi Principis Regÿ Poloniæ, eidem",
+    "Officio præsenti literas ordinationis infrascriptas, manu Ill(ust)r(issi)mi Josephi Potocki, Palatini ac Gene-",
+    "ralis Terrarum Kyoviæ, Regimentarÿ Generalis Exercituum Regni subscriptas, ad ingrossan-",
+    "dum in Acta præsentia obtulit, de tenore tali. Jozef z Potoka, na Stanisławowie,",
+    "Brodach, Xięstwie Zbaraskim, y Niemierowie Potocki, Woiewoda y Generał",
+    "Ziem Kyowskich, Regimentarz Woysk Koronnych Generalny, Warszawski, Le-",
+    "zayski, Sniatynski etc Starosta. Z wladzy moiey Generalney Regimentarskiey",
+    "daię ten moy Ordynans JMCi Panu Weyherowi Oberszteleytnantowi od Regimentu Kon-",
+    "nego Nayiasnieyszego Krolewicza JMCi, a zeby za odebraniem onego zostawiwszy szescdziesiąt",
+    "Giemeyn z Ober- y Under-Officyerami pod Kommędą JMCi Pana Generala Miera, takze Chorągwie,",
+    "y Kotły Regimentowe, resztę ludzi zpod Regimentu pomienionego ordinował do Pruss, dla wy-",
+    "brania y odebrania zupelnie trzech rath zaległych, to iest Marcowey Anni millesimi septin-",
+    "gentesimi trigesimi qvarti, Semptembrowey, y Marcowey takze Anni Millesimi septingentesimi",
+    "trigesimi qvinti, na tenze Regiment ob defectum punktualney in ante płacy zadłuzoney na-",
+    "lezących, secundum Constitutionem Anni millesimi septingentesimi decimi septimi. In",
+    "spatio zas trzech naydaley miesięcy powinien byc nalezycie kompletowany w ludziach",
+    "ten Regiment strzelbą dobrą opatrzony, tudziesz[?] wszelkim ad perfectum statum nalezącym",
+    "porządkiem, serio zalecam pod animadversyą artykułow woyskowych. Datum w Warszawie,",
+    "die decima tertia Maji, Millesimo septingentesimo trigesimo qvinto Anno. J Potocki W. K.",
+    "R. G. W. K. manu propria. Locus Sigilli usitati ejusdem impressi. . Post qvarum qvidem literarum",
+    "superius præinsertarum in Acta præsentia ingrossationem, originale idem Offerens rursus ad se recepit,",
+    "et de recepto Officium præsens qvietavit qvietatq(ue) præsentibus.",
+    "Locus Sigilli Ter-",
+    "restris Castrensis Var-",
+    "saviensis.",
+    "Correxit Łempicki mppa.",
+    "Legit cum Actis Borzym.",
+    "(41)",
+    "h."
+   ]
+  }
+ ],
+ "streszczenie": "Wypis z ksiąg grodzkich warszawskich z wtorku po niedzieli Rogationum (17 maja) 1735 r. Józef Jerowski, dowódca regimentu dragonów królewicza, przedłożył do wpisania rozkaz wojewody kijowskiego i regimentarza generalnego Józefa Potockiego z 13 maja 1735 r. Podpułkownik Weyher ma zostawić sześćdziesięciu szeregowych, chorągwie i kotły pod komendą generała Miera, a resztę regimentu konnego królewicza wysłać do Prus, by ściągnąć trzy zaległe raty: marcową 1734, wrześniową i marcową 1735.",
+ "osoby": [
+  [
+   "Josephus Jerowski[?]",
+   "Józef Jerowski",
+   "dowódca regimentu dragonów królewicza, przedłożył rozkaz do akt",
+   ""
+  ],
+  [
+   "Jozef z Potoka, na Stanisławowie,\nBrodach, Xięstwie Zbaraskim, y Niemierowie Potocki",
+   "Józef Potocki",
+   "wojewoda kijowski, regimentarz generalny wojsk koronnych, starosta warszawski, leżajski i śniatyński",
+   ""
+  ],
+  [
+   "Weyherowi",
+   "Weyher",
+   "podpułkownik regimentu konnego królewicza",
+   ""
+  ],
+  [
+   "Miera",
+   "Mier",
+   "generał",
+   ""
+  ],
+  [
+   "Łempicki",
+   "Łempicki",
+   "sprawdził wypis z akt",
+   "Warszawa"
+  ],
+  [
+   "Borzym",
+   "Borzym",
+   "porównał wypis z aktami",
+   "Warszawa"
+  ]
+ ],
+ "miejsca": [
+  "Warszawa",
+  "Leżajsk"
+ ],
+ "daty": [
+  "1735-05-17",
+  "1735-05-13",
+  "1734-03",
+  "1734-09",
+  "1735-03"
+ ],
+ "uwagi": "Pierwsza litera nazwiska „Jerowski” ma poprzeczną kreskę u góry i jest niepewna; maszynopis na skanie 103 też podaje „Jerowski”. Datę wpisu (wtorek po niedzieli Rogationum, 17 maja 1735) wyliczono z Wielkanocy 10 kwietnia. Roku raty wrześniowej tekst nie podaje osobno, przyjęto 1734. „Kotły” to kotły (bębny) regimentowe, nie kuchnia, jak w maszynopisie na skanie 103. Skrót „W. K. R. G. W. K.”: wojewoda kijowski, regimentarz generalny wojsk koronnych. Koniec słowa „tudziesz” zalany atramentem. Dopisek „1735 Militär”, litera „h.” i numer 41 w kółku są ołówkowe, późniejsze. Pieczęć zastąpiono rysunkiem owalu z napisem. Strona lewa to podkład bez tekstu."
+}

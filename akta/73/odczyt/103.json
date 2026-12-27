@@ -1,0 +1,89 @@
+{
+ "skan": 103,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "120a",
+   "tekst": [
+    "Odpis rozkazu Józefa z Potoka na Stanisławowie,Brodach,",
+    "księstwie Zbaraskim i Niemirowie Potockiego,wójewody i gene-",
+    "rała ziem kijowskich,regimentarza wojsk koronnych generalne-",
+    "go,warszawskiego,leżajskiego,śniatyńskiego itd.starosty prze",
+    "dłożony w sądzie starościńskim warszawskim do wpisania i włą",
+    "czenia do akt przez JWP Józefa Jerowskiego,dowódcę pułku dra",
+    "gonów JO następcy tronu królestwa:",
+    "Potocki rozkazuje Weyherowi,obersztlejtnantowi pułku",
+    "jazdy JKM Królewicza,by sformował oddział złożony z 60 sze-",
+    "regowców z oficerami i podoficerami pod dowództwem generała",
+    "Miera,ze sztandarami i kuchnią pułkową,a resztę stanu pułku",
+    "skierował do Prus w stanie pełnego wyekwipowania w broń i",
+    "sprzęt,celem \" wybrania \" 3 zaległych rat hiberny : z mar-",
+    "ca 1734[?] r.,września 1734[?] r. i marca 1735 r.",
+    "Pułk ten powinien być w ciągu 3 m-cy wyposażony i wy-",
+    "słany do akcji.",
+    "Warszawa,dnia 13 maja 1735 r.",
+    "/-/Jan Potocki,R.G.W.K.",
+    "sprawdził: /-/Łempicki",
+    "czytał : /-/Borzym",
+    "(41)"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne maszynowe streszczenie rozkazu ze skanu 102: Józef Potocki, regimentarz generalny, każe 13 maja 1735 r. podpułkownikowi Weyherowi wysłać pułk jazdy królewicza do Prus po trzy zaległe raty hiberny.",
+ "osoby": [
+  [
+   "Józefa z Potoka na Stanisławowie,Brodach,\nksięstwie Zbaraskim i Niemirowie Potockiego",
+   "Józef Potocki",
+   "wojewoda kijowski, regimentarz generalny wojsk koronnych",
+   ""
+  ],
+  [
+   "Józefa Jerowskiego",
+   "Józef Jerowski",
+   "dowódca pułku dragonów królewicza",
+   ""
+  ],
+  [
+   "Weyherowi",
+   "Weyher",
+   "podpułkownik pułku jazdy królewicza",
+   ""
+  ],
+  [
+   "Miera",
+   "Mier",
+   "generał",
+   ""
+  ],
+  [
+   "Łempicki",
+   "Łempicki",
+   "sprawdził wypis z akt",
+   "Warszawa"
+  ],
+  [
+   "Borzym",
+   "Borzym",
+   "porównał wypis z aktami",
+   "Warszawa"
+  ]
+ ],
+ "miejsca": [
+  "Warszawa",
+  "Leżajsk"
+ ],
+ "daty": [
+  "1735-05-13",
+  "1734-03",
+  "1734-09",
+  "1735-03"
+ ],
+ "uwagi": "Współczesny maszynopis archiwum, nie źródło z epoki; oryginał na skanie 102. Ostatnia cyfra w dwóch pierwszych datach rat jest przebijana (4 na 5 albo odwrotnie); rękopis podaje ratę marcową 1734. Cyfra 3 przed „zaległych” też poprawiana. Maszynopis myli się w podpisie: „Jan Potocki” zamiast „J Potocki”, czyli Józef; w rękopisie są „Kotły Regimentowe” (bębny), nie kuchnia. Według rękopisu 60 szeregowych miało zostać pod komendą Miera, a pułk miał być w trzy miesiące uzupełniony. Numer 41 w kółku ołówkiem. Strona lewa to podkład bez tekstu."
+}

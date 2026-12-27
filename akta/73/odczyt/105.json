@@ -1,0 +1,72 @@
+{
+ "skan": 105,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "123",
+   "tekst": [
+    "Actum Conicÿ in Judicÿs Terrestribus",
+    "Schluchoviensibus Feria Secunda in",
+    "Vigilia Festi Purificationis Glori=",
+    "osissimæ Mariæ Virginis Anno",
+    "Domini Millesimo Septingentesimo",
+    "Quadragesimo.",
+    "Ad Judicium et Acta p(rae)sentia Terrestria Schlucho=",
+    "viensia Palatinatus Pomeraniæ veniens personali=",
+    "ter G(e)n(er)osus Casimirus Rekowski obtulit Judicio p(rae)senti ad",
+    "acticandum et Actis p(rae)sentibus ingrossandum quietatio=",
+    "nem certam de persolutis Contributionibus hybernalibus",
+    "per spectabilem Magistratum Conicensem G(e)n(er)oso Jacobo",
+    "Zawadzki datam cujus per Judicium p(rae)sens susceptæ tenor",
+    "est ejusmodi. Ego infrascriptus meo et totius spectabilis",
+    "Magistratus Conicen(sis) nomine omnibus et singulis quorum",
+    "interest, notum testatumq(ue) facio, G(e)n(er)osum Jacobum Zawadz=",
+    "ki Contributionem hybernalem ab Anno Millesimo Septingen=",
+    "tesimo Vigesimo Septimo de duobus Mansis ad Sortem suam",
+    "in suburbio Conicensi sitam et existentem spectantibus de",
+    "quolibet Manso sex florenos realiter et effective usq(ue) ad an=",
+    "num Millesimum Septingentesimum Trigesimum nonum exsolvis=",
+    "se ob quam realem et integram exsolutionem eundem G(e)n(er)o=",
+    "sum Jacobum Zawadzki nomine quo supra quieto absol=",
+    "vo et liberum suis cum Successoribus mitto nihil Civi=",
+    "tati amplius Juris tituli p(rae)tensionis et p(rae)textus cujus=",
+    "vis reservando aut modo quovis excipiendo imo Civita=",
+    "ti",
+    "{H. - 1740}",
+    "(42)"
+   ]
+  }
+ ],
+ "streszczenie": "Wypis z akt sądu ziemskiego człuchowskiego, sporządzony w Chojnicach 1 lutego 1740 r. Kazimierz Rekowski przedłożył kwit magistratu chojnickiego dla Jakuba Zawadzkiego: Zawadzki zapłacił hibernę od 1727 do 1739 r. z dwóch łanów swojej części na przedmieściu Chojnic, po sześć florenów z łanu. Kwit ciągnie się dalej na następnej karcie.",
+ "osoby": [
+  [
+   "Casimirus Rekowski",
+   "Kazimierz Rekowski",
+   "przedłożył kwit w sądzie ziemskim",
+   ""
+  ],
+  [
+   "Jacobum Zawadzki",
+   "Jakub Zawadzki",
+   "właściciel dwóch łanów na przedmieściu, płatnik hiberny",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1740-02-01",
+  "1727",
+  "1739"
+ ],
+ "uwagi": "Tekst urywa się na końcu karty; „ti” pod ostatnim wierszem to kustosz, dalszy ciąg i podpis powinny być na następnym skanie. Poniedziałek w wigilię Oczyszczenia NMP 1740 r. to 1 lutego. Znaki podziału wyrazów (dwukropek, przecinek, kreska) oddano jako „=”. Skrót „prae” (p z kreską) rozwinięto jako „p(rae)”. W słowie „testatumque” pisarz poprawiał środkową literę, w „Judicium” pierwszą. Słowo „hybernalem” podkreślone ołówkiem; dopisek „H. - 1740” i numer 42 w kółku też ołówkowe. Strona lewa to odwrót karty 122, bez tekstu."
+}

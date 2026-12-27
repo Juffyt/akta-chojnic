@@ -1,0 +1,31 @@
+{
+ "skan": 104,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "122",
+   "tekst": [
+    "Oblat. Literar., Ordina(ti)o(n)is pro Re-",
+    "gimine Ser(enissi)mi Principis Regÿ",
+    "Poloniæ.",
+    "Varsaviæ, 1735."
+   ]
+  }
+ ],
+ "streszczenie": "Odwrocie wypisu ze skanu 102 z tytułem: wpis do akt rozkazu dla regimentu królewicza polskiego, Warszawa 1735.",
+ "osoby": [],
+ "miejsca": [
+  "Warszawa"
+ ],
+ "daty": [
+  "1735"
+ ],
+ "uwagi": "Po prawej widać tylko lewy brzeg następnej karty (123), początki wierszy; pełny tekst tej strony jest na skanie 105, więc go tu nie przepisano."
+}
