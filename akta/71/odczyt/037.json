@@ -1,0 +1,48 @@
+{
+ "skan": 37,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "57",
+   "tekst": [
+    "Mein gewesener Krüger Jacob, weil er mir nach[?] etzlichen",
+    "Jahren schuldig für bier 91 gulden, sage einundneuntzig Floren",
+    "geblieben, und nicht mittel gehabet, es Zu Zahlen, als hatt die",
+    "Stadt mir die obengedachte Ein und neuntzig gulden richtig",
+    "geZahlet, welches ich mitt diesem Zeitel quitire. Anno 1712.",
+    "den 19 Augusti. Matheus Symoński[?] Soc(ieta)tis JESU Superior",
+    "Resid(enti)æ Conecensis mpp",
+    "{1712}"
+   ]
+  }
+ ],
+ "streszczenie": "Matheus Symoński (nazwisko niepewne), superior rezydencji jezuitów w Chojnicach, kwituje 19 sierpnia 1712 r. odbiór 91 guldenów. Tyle był mu winien za piwo jego dawny karczmarz Jacob, który nie miał z czego zapłacić, więc dług wyrównało miasto.",
+ "osoby": [
+  [
+   "Jacob",
+   "Jacob",
+   "dawny karczmarz jezuitów, dłużnik za piwo",
+   ""
+  ],
+  [
+   "Matheus Symoński[?]",
+   "Matheus Symoński",
+   "superior jezuitów, wystawca kwitu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1712-08-19"
+ ],
+ "uwagi": "„Krüger” rozumiem jako zawód (karczmarz), Jacob to imię; nazwiska karczmarza kwit nie podaje. Nazwisko superiora niepewne: między „m” a „ń” litery zlewają się z ogonkiem z wiersza wyżej (możliwe też „Symeoński”). Słowo przed „etzlichen” napisane na innym, zamazanym: „nach” (albo „noch”). „Ein” w czwartym wierszu, jedynka w „91” i pierwsza cyfra roku też poprawiane; kwotę potwierdza zapis słowny. Rok 1712 pod tekstem to późniejszy dopisek ołówkiem. Po lewej odwroty bez własnego tekstu: karta 54 (przebija lustrzanie kwit z karty 53, skan 36), karta 56 (przebija karta 55) oraz częściowo zasłonięte karty 52 i 50, które widać na skanie 36."
+}

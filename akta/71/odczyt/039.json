@@ -1,0 +1,39 @@
+{
+ "skan": 39,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "60a",
+   "tekst": [
+    "Skwitowanie odbioru kwoty 25 florenów wraz z podziękowa-",
+    "niem tymczasowym do czasu wystawienia formalnego aktu kapitu",
+    "ły.",
+    "Kamien,dnia 3 stycznia 1717 r.",
+    "/-/ks.M.Czermanowicz,proc."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne maszynopisowe streszczenie kwitu ze skanu 40: ks. M. Czermanowicz potwierdza w Kamieniu 3 stycznia 1717 r. odbiór 25 florenów, tymczasowo, do czasu wystawienia formalnego aktu kapituły.",
+ "osoby": [
+  [
+   "M.Czermanowicz",
+   "M. Czermanowicz",
+   "ksiądz, prokurator, wystawca kwitu",
+   "Kamień Krajeński"
+  ]
+ ],
+ "miejsca": [
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1717-01-03"
+ ],
+ "uwagi": "Karta 60a to współczesny maszynopis archiwum, nie rękopis z epoki; łaciński oryginał jest na skanie 40 (karta 61). W „Skwitowanie” litera „i” przebita, w „Kamien” brak kreski nad „n”. Kamień rozumiem jako Kamień Krajeński, bo tekst mówi o kapitule. Po lewej odwrót karty 59 z numerem 60: bez własnego tekstu, przebija kwit ze skanu 38 i ślad pieczęci; pod nim widać dół karty 58."
+}

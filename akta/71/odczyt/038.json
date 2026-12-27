@@ -1,0 +1,42 @@
+{
+ "skan": 38,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "59",
+   "tekst": [
+    "[I]ch untenbenanter bezeige mit eigener unterschriebener Hand",
+    "daß Ich von denen auff d(er) Stadt Conitz stehenden meinen f 2000",
+    "Capital die interesen hievon Jährlich nehmlich f 120. biß",
+    "A(nn)o 1711. Fest. Sanct. Joh. Bapt. richtig erhalten habe, weßwe-",
+    "gen diese Stadt hiemit bestermaßen biß auff dieses",
+    "Jahr inclusive qvitire. geschehen in Conitz d. 25. Junij 1711.",
+    "BWollschleger"
+   ]
+  }
+ ],
+ "streszczenie": "B. Wollschleger kwituje w Chojnicach 25 czerwca 1711 r. miasto z odsetek od swojego kapitału 2000 florenów: po 120 florenów rocznie, zapłaconych do św. Jana Chrzciciela 1711 r. włącznie. Pod kwitem lakowa pieczęć.",
+ "osoby": [
+  [
+   "BWollschleger",
+   "B. Wollszleger",
+   "wierzyciel miasta, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1711-06-24",
+  "1711-06-25"
+ ],
+ "uwagi": "Pierwsza litera tekstu ginie w oprawie. Znak złotego (florena) oddano jako „f”. Końcówki „-lich” i „-en” pisane skrótowym zawijasem. Imienia nie rozwinięto: w podpisie jest tylko „B” z dużym zawijasem z lewej, który można by też wziąć za „C”; maszynopisowy wykaz na skanie 4 podaje „B.Wollszleger”, stąd forma ujednolicona. Datę 24 czerwca przeliczono ze święta Jana Chrzciciela. Pieczęć z czarnego laku, obraz nieczytelny. Po lewej odwrót karty 57 z numerem 58: bez własnego tekstu, przebija lustrzanie kwit ze skanu 37 i kilka pionowych kresek."
+}

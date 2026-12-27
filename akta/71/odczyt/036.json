@@ -1,0 +1,70 @@
+{
+ "skan": 36,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "53",
+   "tekst": [
+    "JMC Xiądz Rulbiecki, Rezydencyi Choynickiey So",
+    "cietatis JESV dał assygnacyią na odebranie ze",
+    "trzech lat prowizyi, iemu nalezytey od Krolewskie",
+    "go Miasta Choynic, zlotych 225, ktore, ze za-",
+    "płacili (przyiąwszy długi, ktore winna była Rezy",
+    "dencyia przerzeczonemu miastu) dla tego ich z tey sum",
+    "my kwituię, tego dokładaiąc, aby Dłuznicy, ktorym",
+    "byla winna Rezydencyia, byli ukontentowani. Na co",
+    "się ręką własną podpisuię. Dzialo się w Choynicach Dnia",
+    "~~[...]~~ iedenastego Lipca 1709.",
+    "Mikołay Wąglikowski. S. Jesu",
+    "Superior"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "55",
+   "tekst": [
+    "Roku Panskiego tysiącznego siedmsetnego dziesiątego Dnia",
+    "siedmnastego Miesiąca Czerwca Odebrałem Prowizyi od Miasta",
+    "Krolewskiego Choynic złotych Pruskiey Monety sto.",
+    "X Jan Rulbiecki PZ[?] mpp",
+    "{1710}"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa polskie kwity dla miasta Chojnice. 11 lipca 1709 r. Mikołaj Wąglikowski, superior jezuitów w Chojnicach, kwituje 225 złotych: trzyletnie odsetki należne ks. Rulbieckiemu, który przekazał je rezydencji jezuitów; od sumy odliczono długi rezydencji wobec miasta. 17 czerwca 1710 r. ks. Jan Rulbiecki kwituje odbiór 100 złotych pruskich odsetek.",
+ "osoby": [
+  [
+   "Rulbiecki",
+   "Jan Rulbiecki",
+   "ksiądz, wierzyciel miasta",
+   ""
+  ],
+  [
+   "Mikołay Wąglikowski",
+   "Mikołaj Wąglikowski",
+   "superior jezuitów, wystawca kwitu",
+   "Chojnice"
+  ],
+  [
+   "Jan Rulbiecki",
+   "Jan Rulbiecki",
+   "ksiądz, wierzyciel miasta, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1709-07-11",
+  "1710-06-17"
+ ],
+ "uwagi": "Na prawej stronie dwie kartki: u góry karta 53, na dole karta 55. Po lewej odwroty: karta 50 z niemieckim dopiskiem o zegarze i jarmarku jest ta sama co na skanie 35 (tu nie przepisana), na niej leży pusty odwrót karty 52. W karcie 53 ostatnia litera „zapłacili” poprawiona, przed „iedenastego” zamazane krótkie słowo. „Dłuznicy” oznacza tu wierzycieli rezydencji. Skrót po nazwisku Rulbieckiego niepewny („PZ” albo „PL”), kleks zasłania część liter „ck”, nazwisko potwierdza karta 53. Rok 1710 pod podpisem to późniejszy dopisek ołówkiem. Przy górnym brzegu karty 55 widać dolne końce liter obciętego wiersza. Starsze numery kart skreślone."
+}
