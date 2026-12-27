@@ -1,0 +1,32 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "",
+   "tekst": [
+    "Akta m. Chojnic",
+    "Rachunki miejskie",
+    "1747. 20.I – 5.III.1749",
+    "69."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesna teczka archiwalna: rachunki miejskie od 20 stycznia 1747 do 5 marca 1749 r.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-01-20",
+  "1749-03-05"
+ ],
+ "uwagi": "Teczka archiwum, nie rękopis z epoki. „Akta m. Chojnic” to pieczątka, numer 69 w kółku. W prawym dolnym rogu słaba liczba ołówkiem, zapewne 55 (tyle stron podaje metryczka na skanie 2)."
+}

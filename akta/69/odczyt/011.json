@@ -1,0 +1,81 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "6",
+   "tekst": [
+    "Rechnung",
+    "Waß ich an Ew: Hoch Edel Gebohren den Herrn Sergeator Laut Rechnung",
+    "Habe Vor geschossen. so beÿ mir gelogiret hat d 31 January bis d 4t Febru:",
+    "1747",
+    "10 schffl: Haber der schffl zu 16 Dütchen gerechnet macht - - | 16 fl. | ~~6 Dütch~~",
+    "30 schffl. Häcksel der schffl zu 1 Dütch. macht - - - | 3. | — \" —",
+    "30 gebundt Heu daß bund zu 1 Dütchen macht - - - | 3 | — \" —",
+    "d 6t February wieder 2 schffl. Haber der schffl. 16 Dütch. macht - - | 3 | — 2.",
+    "6 schffl. Häcksel der schffl. zu 1 Dütche macht - - - | ~~[...]~~ | — 6.",
+    "10 gebundt Heu a bund 1 Dütch: macht - - - | 1 | — \"",
+    "Summa | 2[?] fl: | 4 Dütch",
+    "Vor dero Zweÿ Bedienten so des Morgen gefrustigt[?] [...] 6 [...]",
+    "a Morgen 3 Dütchen macht also - - - | 1 fl. | — 8 Dütch",
+    "Vor Essen des Mittages und abends 5 tage a tag 1 fl. macht - | 5 | — \" —",
+    "Vor bier auf 5 tage a tag 4 Stopf macht - - - | 2 | — \" —",
+    "d 6t Februarÿ Vor Essen des Mittags und abends Vor",
+    "die Zweÿ bedienten macht - - - | 1 | — \" —",
+    "d 7t Gefrüstigt ~~macht~~ und mittag gegessen | \" | — \" -",
+    "beÿde bedienten macht - - - | \" | — 8 -",
+    "Vor bier 6 Stopf macht - - - | \" | — 6",
+    "noch Ein Bedienten so beÿ dess Hoch Edelgebohren ist Eine Malzeit",
+    "gegessen macht. - - - | \" | - 2 - 1 gl.",
+    "Vor Licht - - - | \" | 2[?] -",
+    "Summa | 38 fl. | 4 Dütch[?] ~~6 gl.~~[?]",
+    "Dato Hier auf an Haber 7 scheffel Zurück",
+    "empfangen à f 1 \" 18 gl. thut | 11. | 6",
+    "Verbleibet | f 27. | 6 gr",
+    "Konitz d 8t February",
+    "1747.",
+    "Michael Warner",
+    "Obige rechnung Von f: 28 \" 24 gr.",
+    "Wird so Weit Von der Stadt gezahlet Werden",
+    "bescheinget d 18 Martÿ 1747 MKohls",
+    "mppr:",
+    "(6)",
+    "summa 62 [...] fl"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek Michaela Warnera z 8 lutego 1747 r. za kwaterę pana „Sergeatora” (zapewne surogatora) od 31 stycznia do 4 lutego: owies, sieczka i siano dla koni oraz wyżywienie i piwo dla służby. Po odliczeniu zwróconego owsa zostaje 27 złotych 6 groszy. Burmistrz Kohlß poświadczył 18 marca, że zapłaci miasto, ale podał kwotę 28 złotych 24 grosze.",
+ "osoby": [
+  [
+   "Michael Warner",
+   "Michael Warner",
+   "wystawca rachunku, gościł surogatora i jego służbę",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-01-31",
+  "1747-02-04",
+  "1747-02-06",
+  "1747-02-07",
+  "1747-02-08",
+  "1747-03-18"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, „fl” lub „frl”, zależnie od zapisu, znak grosza jako „gl” lub „gr”. „Dütchen” to moneta trzygroszowa (10 na złoty), „schffl” to korzec (scheffel). Kwoty poprawiano ciemniejszym atramentem: 16 fl, 38 fl 4 i 27 f 6 są napisane na starszych liczbach; druga cyfra pierwszej sumy jest zamazana (z pozycji wychodzi 26 fl 8 Dütchen, w rachunku stoi 4). Reszta się zgadza: 38 fl 12 gr minus 11 fl 6 gr daje 27 fl 6 gr; poświadczone 28 f 24 gr to zapewne kwota sprzed poprawki. Wiersz o śniadaniach służby przecina zagięcie, koniec prawie nieczytelny. Dopisek „summa 62” na dole ma kleks przed znakiem złotego, jego związek z rachunkiem niejasny. „Sergeator” to raczej tytuł niż nazwisko (zapewne surogator), dlatego nie ma go w wykazie osób. Stary numer karty skreślony i nieczytelny. Strona lewa pusta."
+}

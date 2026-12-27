@@ -1,0 +1,81 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "S. Tit: dHhr: Provisor Cassæ, Wird belieben, Zu Zah-",
+    "len, An Hhr: Henr. Jo. Brückner, sein anjetzo",
+    "so Weit Von der Stadt betreffende frl: 10 \" 20 gr.",
+    "Welches Hiemit bescheiniget Rahthauß",
+    "d 14 Martÿ A° 1747 MKohls",
+    "mpp",
+    "(9)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "S. Tit. dHhr: Provisor Casse Wird belieben, Vor",
+    "denen Hhr: Prädigern, als auch E: E: Magistrats",
+    "Persohnen, Ihr kommendes Oster Præsent.",
+    "betreffendt f 14. 12 gr, d 1 Aprilis 1747",
+    "MKohls",
+    "mppr",
+    "([...])"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "10",
+   "tekst": [
+    "Wegen der Margenbürsche Reÿße habe",
+    "abzurechnen vor 15 Meillen 15 f",
+    "1747 d 1 April Elias: Korn",
+    "Obige Rechnung Wird Von der Stadt",
+    "mit f 15 gezahlt Werden MKohls",
+    "mp",
+    "(10)"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy kwity z marca i kwietnia 1747 r. podpisane przez burmistrza Kohlßa. Prowizor kasy ma wypłacić Brücknerowi 10 złotych 20 groszy oraz 14 złotych 12 groszy wielkanocnego podarunku dla kaznodziejów i członków magistratu. Elias Korn rozlicza 15 złotych za 15 mil podróży do Malborka.",
+ "osoby": [
+  [
+   "Henr. Jo. Brückner",
+   "Henr. Jo. Brückner",
+   "odbiorca wypłaty z kasy miejskiej",
+   "Chojnice"
+  ],
+  [
+   "Elias: Korn",
+   "Elias Korn",
+   "rozliczył podróż do Malborka",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork"
+ ],
+ "daty": [
+  "1747-03-14",
+  "1747-04-01"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, „fl” lub „frl”, zależnie od zapisu, znak grosza jako „gl” lub „gr”. Trzy osobne kartki, każda w oddzielnym bloku, w kolejności ułożenia (9, 11, 10). Kartka 11 nosi ten sam numer co kwit Setzera na skanie 14; numer w kółku na niej zatarty. Stare numery kart: 62, 41, 42 (skreślone). Prowizor kasy nie jest nazwany. Brückner to może muzyk miejski z jednostki 68 (skan 17), a Elias Korn zapewne sukiennik i późniejszy sędzia miejski z księgi obywateli (jednostka 32, skan 88). „Margenbürsche Reÿße” to podróż do Malborka (Marienburg). Na lewym brzegu widać odwrócone urywki późniejszego druku i pisma na paskach papieru użytych przy zszyciu; nieprzepisane."
+}

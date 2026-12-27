@@ -1,0 +1,82 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "4",
+   "tekst": [
+    "Waß in der Zeit, daß Ihro Hoch-Wohl-Gebohrnen Gnaden, der",
+    "Herr Surrogator, beÿ Mir gestanden, ausgegangen, habe",
+    "auf=sgesetzet, wie folget. | f | gl",
+    "31. ten | Januarÿ. haben auf=s Mittag gespeist der Gnädige H.",
+    " | Surrogator, 3 bedienten. Aufs den Abend, der G: H Sur-",
+    " | rogator, Gubernator, noch 2 fremde Edel-Leute, 4. bedien-",
+    " | ten, machen beÿde Mahl-Zeiten. - - - | 8 \" |",
+    "1. Febr: | haben auf=s Mittag gespeist des G: H Surrogat:",
+    " | 4. bedienten, auf=s den Abend, der Gnäd: H Surrogator",
+    " | nebst 3 bedienten, machen beÿde Mahl-Zeiten. - - - | 4 \" | 15½.",
+    "[...] Febr: | haben auf=s Mittag gespeist des Gnäd: H Surrogato-",
+    " | ris, 3 bedienten, aufs den Abend, der H Surrog: Guber-",
+    " | nator, seine Gemahlin, und Fräulein, nebst einem frem-",
+    " | den v. 4. bedienten, machen beÿde Mahl-Zeiten. - - | 8 \" | 3 \"",
+    "[...] Febr: | haben auf=s Mittag gespeist der H Surrogator, 1 frem-",
+    " | der, v. 3 bedienten, auf den Abend, eben dieselben",
+    " | machen beÿde Mahl-Zeiten. - - - - | 2 \" | 24½.",
+    "4. Febr: | haben auf=s Mittag gespeist, die 4 bedienten v. 1",
+    " | frembder, auf den Abend, der H Surrog: v. 4 be-",
+    " | dienten, machen beÿde Mahl-Zeiten - - - | 2 \" | 25½",
+    "[...] Febr: | haben Mittag gespeist, der H Surrog: 3 bedienten",
+    " | 1 fremder, habe auf sein Verlang, einen Rinder-",
+    " | Braten von 15 ℔: a 10 ß[?]. v. 9 gl. Brod: ihm auf den Weg",
+    " | mit gegeben. macht zusammen. - - - | 6. \" | 2 \"",
+    "6. Febr: | Aufs Mittag haben gespeist der H Sur: 2 bedienten Auf-",
+    " | den Abend dr H Surr: 2 bedienten v. 1 fremder. machen",
+    " | beÿde Mahl-Zeiten. - - - - | 4 |",
+    "{brandwein[?].} | Vor Thee v. Zucker ist gegeben 2 f 15 gl - - | 2 \" | 15.",
+    " | Vor. Licht - - - - - | | 15.",
+    " | Summa: f. | 39 | 10.½ gl",
+    "1747. d 8 ten Februarÿ.",
+    "Johan. Friederich Felsch mppria.",
+    "Diese Rechnung Wird so Weit",
+    "Von der Stadt Bezahlt Werden mit f 39. 10½ gl",
+    "bescheinige d 25 February 1747. MKohls",
+    "mppr:",
+    "(4)"
+   ]
+  }
+ ],
+ "streszczenie": "Johan Friederich Felsch wylicza koszty goszczenia surogatora, gubernatora z żoną i córką, obcej szlachty i służby od 31 stycznia do 6 lutego 1747 r. Rachunek za posiłki, pieczeń na drogę, herbatę z cukrem i świece wynosi 39 złotych 10½ grosza. Burmistrz Kohlß polecił wypłatę z kasy miasta 25 lutego 1747 r.",
+ "osoby": [
+  [
+   "Johan. Friederich Felsch",
+   "Joann Friderich Felsch",
+   "gospodarz, u którego stał surogator, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-01-31",
+  "1747-02-01",
+  "1747-02-04",
+  "1747-02-06",
+  "1747-02-08",
+  "1747-02-25"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, znak grosza jako „gl”. Pozycje sumują się dokładnie do 39 złotych 10½ grosza. Zapis „auf=s” to osobliwość pisarza, „v.” znaczy „und”. Trzy cyfry dni na lewym marginesie są schowane w zszyciu; z kolejności wynikają 2, 3 i 5 lutego. Znak szeląga („ß”) przy cenie pieczeni i dopisek „brandwein” na marginesie niepewne. Pierwsza litera podpisu wygląda jak „T”, ale tak samo pisane jest „F” w „Friederich”; w księdze obywateli (jednostka 32) jest dwóch Joannów Friderichów Felschów, igielnik i piekarz, tekst nie rozstrzyga, który to. Stary numer karty 58 skreślony, obok 4. Strona lewa bez tekstu, widać tylko brzeg karty ze skanu 8 z kolumną kwot."
+}

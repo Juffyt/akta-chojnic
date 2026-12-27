@@ -1,0 +1,58 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "Die Stadt Conitz Soll",
+    "[A]° 1747. d. 12. Januarii. vor 2 Stoff doppelten Anniß nebst Flaschen, a 45 gl - - | 3 f — gl",
+    "d. 3. Februarii. vor 5 Scheffel Maltz an Hhr Rekowski, a 75 gl - — | 12 \" 15",
+    "Summa — | 15 f 15 gl",
+    "J G Goedtke mppa",
+    "Obige rechnung Wird so Weit",
+    "die Stadt bezahlen MKohls",
+    "mppr.",
+    "d 15 February 1747.",
+    "(5)"
+   ]
+  }
+ ],
+ "streszczenie": "Burmistrz Goedtke wystawia miastu rachunek na 15 złotych 15 groszy: za dwa sztofy podwójnej anyżówki z butelkami (12 stycznia) i pięć korców słodu dla Rekowskiego (3 lutego). Burmistrz Kohlß poświadczył zapłatę 15 lutego 1747 r.",
+ "osoby": [
+  [
+   "J G Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Rekowski",
+   "Rekowski",
+   "otrzymał od miasta słód",
+   ""
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-01-12",
+  "1747-02-03",
+  "1747-02-15"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, znak grosza jako „gl”. Początek zapisu roku („A°”) schowany w zszyciu. Stary numer karty 63 skreślony, obok 5. Strona lewa pusta."
+}

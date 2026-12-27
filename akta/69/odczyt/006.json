@@ -1,0 +1,48 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "S. Tit: Der Herr Provisor Cassæ, Wird Zu empfangen",
+    "Haben, an 85 Stück Ducaten | betreffend f 697 \"",
+    "Noch An Achthalber - - - - | f 3",
+    "Summa | f 700",
+    "Conitz d 20 January",
+    "MKohls",
+    "mp",
+    "Diese f 700. Sollen, Zu Befriedigung Der, Pro=",
+    "A° 1747. Ter[?] S. Martin, Nach dem Schloß Schlochau",
+    "Annoch betreffende Brod Gelder, außZuZahlen kommen.",
+    "85",
+    "8",
+    "680"
+   ]
+  }
+ ],
+ "streszczenie": "Burmistrz Kohlß przekazuje 20 stycznia prowizorowi kasy 85 dukatów i 3 złote drobną monetą, razem 700 złotych. Pieniądze mają pokryć zaległą opłatę chlebową („Brod Gelder”) należną zamkowi w Człuchowie za 1747 rok, z terminem na św. Marcina.",
+ "osoby": [
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1747-01-20"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, znak grosza jako „gl”. Rok przy dacie nie jest podany; 1747 według treści i opisu na okładce teczki. „Achthalber” to drobna moneta (achtehalber). Skrót przed „S. Martin” niepewny. Dolny rachunek 85 razy 8 to pomocnicze działanie. Stary numer karty 60 (słabo czytelny) skreślony, obok 1. Strona lewa pusta."
+}

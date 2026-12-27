@@ -1,0 +1,41 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "14",
+   "tekst": [
+    "S. Tit: Der Herr Provisor Casse, Wird belieben",
+    "das anjetzo, Vor die Herren Prädiger, als auch",
+    "En. Er. Magistrat, Ihnen betreffendes Pfingst",
+    "Præsent, frl: 14 \" 12 gr. d 20 Maÿ A° 1747.",
+    "MKohls",
+    "mppr",
+    "(14)"
+   ]
+  }
+ ],
+ "streszczenie": "Burmistrz Kohlß poleca 20 maja 1747 r. prowizorowi kasy wypłacić 14 złotych 12 groszy: podarunek na Zielone Świątki dla kaznodziejów i magistratu.",
+ "osoby": [
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-05-20"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, „fl” lub „frl”, zależnie od zapisu, znak grosza jako „gl” lub „gr”. Miejscowość nie jest podana w tekście; Chojnice przyjęto na podstawie całej jednostki. Prowizor kasy nie jest nazwany. „En. Er.” to skrót tytułu magistratu (Einem Ehrbaren). Stary numer karty 37 skreślony. Numer w kółku poprawiany. Na lewym brzegu widać urywki późniejszego pisma na pasku papieru użytym przy zszyciu; nieprzepisane."
+}

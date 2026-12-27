@@ -1,0 +1,62 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "abgerechnet f 2[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "Auffsatz derjenigen nach Buczig ge-",
+    "habten Unkosten | f | gl",
+    "[...]47[?] | Dem Herren Notario pro acticantia",
+    "[...]ebr: | et Extractu ejusdem Decreti: \" \" | 3 | —",
+    " | Demselben pro rela(ti)o(n)e positæ Citationis",
+    " | ejusdemq(ue) Extractu \" f \" \" | 3 | —",
+    " | Dem Land-Bothen in Friedland auf dessen",
+    " | Ansuchen \" \" \" \" | | 18",
+    " | Das Deputations Gebühr vor 2 Tage a 36 gl | 2 | 12",
+    " | Summa. | 9 | —",
+    "JA Klevert mpp",
+    "Diese rechnung Wird so Weit",
+    "Von der Stadt bezahlt Werden",
+    "d 25 February 1747 MKohls",
+    "mppr"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek rajcy Klewerta na 9 złotych za podróż do Buczig: opłaty dla notariusza za wpis i wyciąg dekretu oraz za relację o pozwie, datek dla woźnego ziemskiego w Debrznie i dieta za dwa dni. Burmistrz Kohlß polecił wypłatę z kasy miasta 25 lutego 1747 r.",
+ "osoby": [
+  [
+   "JA Klevert",
+   "Joannes Albertus Klewert",
+   "rajca, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Debrzno"
+ ],
+ "daty": [
+  "1747-02-25"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, znak grosza jako „gl”. Data na lewym marginesie rachunku schowana w zszyciu, widać tylko końcówki (zapewne luty 1747). Pozycje dają dokładnie 9 złotych. Między stronami wystają brzegi karty ze skanu 9 („31. ten”, „1. Febr”), przepisane tam. Na stronie lewej, poza odbitym atramentem, tylko dopisek o potrąceniu, z kwotą uciętą przez zszycie. Miejscowość Buczig (na skanie 7 „Butzig”) bez pewnej dzisiejszej nazwy, zapewne Buczek koło Debrzna. Stary numer karty 64[?] skreślony, obok 3."
+}

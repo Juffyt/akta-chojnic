@@ -1,0 +1,99 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "Der Ehrb: Mstr: David Setzer, Wird",
+    "Wegen 4 Mahligen umbgang beÿ den feürMauren",
+    "Zu begehen à 12 gl: Von der Stadt Zu empfan-",
+    "gen Haben f 1. 18 gl bescheinget",
+    "Conitz d 1 Aprilis: 1747 MKohls",
+    "mpp",
+    "(11)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "12",
+   "tekst": [
+    "Was die Soldaten Von der Cron arme",
+    "ver Zerth haben",
+    "zum ersten 3 vertel haber - - - | 1 fl 6 gl",
+    "1½ scheffel hecksel - - - | 4½ gl",
+    "6 bund heÿ - - - | 18 gl",
+    "und vor das essen - - - | 1 fl 7½ gl",
+    "vor bier und brantwein - - - | 16½ gl",
+    "Summa | 3 fl 22½ gl",
+    "A° 1747",
+    "d 3 Aprilis",
+    "Diese rechnung Von f 3 \" 22½ gl",
+    "Wird Die Stadt bezahlen MKohls",
+    "(12)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "S. Tit dHhr: Provisor Casse Wird belieben Zu Zahlen",
+    "An Hhr. Ludwich Adam auf die Reise Nacher Nackel",
+    "in sachen der Gnädigen frau Goltzin Von Grünau - - | f 3 \"",
+    "Ingleichen Vor den Landt bothen dahin mit",
+    "seinen pferden und Wagen gewesen komt - - | f 4 \" 15",
+    " | frl. 7 \" 15 gr",
+    "d 29 Aprilis. 1747. dHhr: Notarius Vor[?] in friedland",
+    "außgelegten Extract, als auch der reise Nacher Bützig[?] | f 3 \" —",
+    "MKohls",
+    "mppr.",
+    "(13)",
+    "bezahlt f 10 — 15"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy kwity z kwietnia 1747 r. podpisane przez burmistrza Kohlßa. Majster David Setzer dostaje 1 złoty 18 groszy za czterokrotny obchód kominów, a miasto płaci 3 złote 22½ grosza za wyżywienie żołnierzy armii koronnej. Ludwich Adam i posłaniec ziemski jeździli do Nakła w sprawie pani Goltz z Grünau; z wydatkami notariusza wypłacono 10 złotych 15 groszy.",
+ "osoby": [
+  [
+   "David Setzer",
+   "David Setzer",
+   "majster, dokonał obchodu kominów",
+   "Chojnice"
+  ],
+  [
+   "Ludwich Adam",
+   "Ludwig Adam",
+   "odbył podróż do Nakła w sprawach miasta",
+   "Chojnice"
+  ],
+  [
+   "Goltzin",
+   "Goltz",
+   "szlachcianka z Grünau, strona w sprawie w Nakle",
+   ""
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Nakło nad Notecią"
+ ],
+ "daty": [
+  "1747-04-01",
+  "1747-04-03",
+  "1747-04-29"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, „fl” lub „frl”, zależnie od zapisu, znak grosza jako „gl” lub „gr”. Trzy osobne kartki, każda w oddzielnym bloku. Rachunki się zgadzają: 4 razy 12 gl, 3 fl 22½ gl oraz 7 f 15 + 3 f = 10 f 15. David Setzer to zapewne murarz z Ulm z księgi obywateli (jednostka 32, skan 89). „Goltzin” to żeńska forma nazwiska Goltz; imienia brak. „Grünau” to zapewne Stare Gronowo koło Debrzna, „friedland” Debrzno, „Bützig” Buczek Wielki, ale tekst tego nie rozstrzyga, więc nie ma ich w wykazie miejsc. Notariusz nie jest nazwany (słowo po „Notarius” czytam „Vor”). Na kartce 12 nie ma nazwiska wystawcy rachunku. Stare numery kart (59, 40[?], 36[?]) skreślone. Na lewym brzegu widać urywki późniejszego pisma na pasku papieru użytym przy zszyciu; nieprzepisane."
+}

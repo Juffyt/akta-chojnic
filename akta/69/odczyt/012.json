@@ -1,0 +1,84 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "[...]33[?] -"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "Auff Verlangen S T: dHhr= Præsidenten habe abfolgen Laßen",
+    "A° 1747.",
+    "d 2 Januar= | 1 Hütt ff: Candisbrodt 6⅛ ℔ | f 6 \" 4:",
+    " | ¼ ℔ f. grün Thee | \" 1 \" 9:",
+    " | 1 ℔ Wachs stock | \" 1 \" 12:",
+    "Facit | f 8 \" 25 gl.",
+    "SGPahnke",
+    "mppra:",
+    "Diese rechnung Wird so Weit",
+    "Von der Stadt bezahlt Werden",
+    "d 25 February 1747 MKohls",
+    "mppr",
+    "(7)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "8",
+   "tekst": [
+    "Auff Befehl. Eine[s] HochEdl: Raths hat die",
+    "Cantzeleÿ: Beÿ mir gestanden[?] im Letzteren",
+    "Landgericht Wovor mir treffen Wird 12 f.",
+    "Verbleibet E. HochEdlen Raths ergebener Dr.",
+    "Joh. Ch. Götz.",
+    "Diese rechnung Wird so Weit Von",
+    "der Stadt bezahlt Werden mit f 12 bescheingt",
+    "A° 1747 d 14 Martÿ MKohls",
+    "mppr",
+    "(8)"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa rachunki opłacone przez miasto w 1747 r. Aptekarz Pahncke wydał 2 stycznia na życzenie prezydenta cukier kandyzowany, zieloną herbatę i świecę woskową za 8 złotych 25 groszy. Joh. Ch. Götz dostaje 12 złotych za to, że podczas ostatniego sądu ziemskiego mieściła się u niego kancelaria. Oba poświadczył burmistrz Kohlß.",
+ "osoby": [
+  [
+   "SGPahnke",
+   "Simon Gottfried Pahncke",
+   "aptekarz, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Joh. Ch. Götz",
+   "Joh. Ch. Götz",
+   "wystawca rachunku, użyczył miejsca kancelarii sądu ziemskiego",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-01-02",
+  "1747-02-25",
+  "1747-03-14"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, „fl” lub „frl”, zależnie od zapisu, znak grosza jako „gl” lub „gr”. Znak funta jako „℔”. Dwie osobne kartki, każda w oddzielnym bloku. Pozycje kartki 7 sumują się dokładnie. Ostatnia cyfra roku w poświadczeniu na kartce 7 wygląda jak 9, ale kolejność kart i data rachunku wskazują 1747. Słowo „gestanden” zapisane niewyraźnie (wygląda jak „gesanden”). „Dr.” przed podpisem to skrót od „Diener”. Joh. Ch. Götz to może introligator Joann Christoph Goetze z księgi obywateli (jednostka 32, skan 86), ale tekst tego nie rozstrzyga. Stare numery kart 40 i 61 skreślone. Na stronie lewej tylko urwany z brzegu zapis liczbowy."
+}
