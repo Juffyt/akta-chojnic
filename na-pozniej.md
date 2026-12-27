@@ -40,7 +40,7 @@ Plany miasta: 1822 (6/2255, nr 249), 1896 (6/2263/0/2/9), z lat 1920–1939 (6/4
 
 ## Na miejscu: Muzeum Historyczno-Etnograficzne w Chojnicach
 
-[Dział Zbiorów Specjalnych](https://chojnicemuzeum.pl/biblioteka-muzealna-dzial-zbiorow-specjalnych) ma m.in. „Liber Regestrorum” kościoła farnego z 1738 (jest [wydanie w internecie](https://fbc.pionier.net.pl/publication/bb64f46fb720da53fcda), więc nie trzeba jej fotografować),
+[Dział Zbiorów Specjalnych](https://chojnicemuzeum.pl/biblioteka-muzealna-dzial-zbiorow-specjalnych) ma m.in. „Liber Regestrorum” kościoła farnego z 1738 (jest wydanie w internecie, [drugie szukanie](#drugie-szukanie-27-grudnia-2026), więc nie trzeba jej fotografować),
 kronikę bernardynów z Zamartego z 1747, przedwojenne gazety, mapy i dokumenty. Udostępnia je w czytelni. Zapytać, co jeszcze mają i czy można fotografować.
 
 ## Archiwum Państwowe w Gdańsku
@@ -80,7 +80,7 @@ stare druki i rękopisy, 200 z 289 trafień na „Conitz” i wszystkie 70 na �
 | I. G. Goedtke, spis pastorów „Evangelisches Predigt-Amt”, 1753 | [skan 19–20](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/70625/edition/65222) | pastorzy Chojnic od 1555, z dopiskami piórem do 1765; są też inne miasta, m.in. Starogard, Tczew i Grudziądz |
 | Brillowski, „Geschichte der Stadt Conitz”, 1829–1830 | [tom III](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/35377/edition/33540), s. 39–55 i 221–247; początek w [tomie I](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/35376/edition/33957), s. 497–506 | tomu II (s. 313–324, 444–454, 519–532) w Elblągu nie ma, ma go [Google Books](https://play.google.com/store/books/details?id=TJOb07884BQC) |
 | Benwitz, komturstwa Człuchów i Tuchola, 1830 | [tom III](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/35377/edition/33540) od początku, ciąg dalszy w [tomie IV](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/35566/edition/33541) | cytuje księgę rady 1436–1544, czyli jednostkę 33: pomoc przy jej czytaniu |
-| Benwitz, „Kirchengeschichte der Stadt Konitz”, 1837–1838 | [tom XIX](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/35749/edition/33985), co najmniej dwa odcinki | początek w tomie XVIII, którego w Elblągu nie ma, ma go [Biblioteka Bawarska](https://www.digitale-sammlungen.de/de/view/bsb10013921?page=582); cytuje dzienniki Goedtkego |
+| Benwitz, „Kirchengeschichte der Stadt Konitz”, 1837–1838 | [tom XIX](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/35749/edition/33985), co najmniej dwa odcinki | początek w tomie XVIII, którego w Elblągu nie ma, ma go Biblioteka Bawarska ([trzecie szukanie](#trzecie-szukanie-burmistrz-goedtke-i-jego-papiery)); cytuje dzienniki Goedtkego |
 | Zabytki powiatów, m.in. chojnickiego, 1887 | [Bau- und Kunstdenkmäler](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/14073/edition/11140) | pomoc |
 | Katalog archiwum miasta Elbląga, 1875 | [Volckmann](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/24393/edition/23219) | jeden dokument z Chojnic: przystąpienie miasta do związku stanów pruskich, 1 maja 1440, z pieczęcią. W Szukaj w Archiwach go nie znaleziono; o miejsce zapytać Archiwum Państwowe w Gdańsku |
 
@@ -163,7 +163,9 @@ Gdzie jest reszta, nie ustalono, a źródła podają różne rzeczy:
 - A. Szweda wydał polskie tłumaczenie „Kościelnej historii Chojnic”: Zeszyty Chojnickie 18, 2003, s. 60–77 (podaje to [P. Kitowski](https://pressto.amu.edu.pl/index.php/cph/article/view/5737)). Z jakiego tekstu korzystał, nie sprawdzono.
 - [Strona o historii Chojnic](http://historiachojnic.com/16-z-kart-historii/xvi-xviii-wiek/36-z-burmistrzowskiego-pamietnika.html) streszcza po polsku pamiętnik z lat 1742–1748, bez podania źródła.
 
-O tomy 1, 2 i 5 zapytać archiwum w Bydgoszczy i Bibliotekę Uniwersytecką w Toruniu.
+**Ślad z 28 grudnia 2026:** A. Czapczyk w muzealnej [„Baszcie” nr 10 z 2008](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_10_242952) (s. 13–14, za L. Stoltmannem) podaje, że własny egzemplarz „Geschichte der Stadt Conitz”
+i pierwszy tom kroniki z lat 1742–1748 są w **Muzeum Piśmiennictwa i Muzyki Kaszubsko-Pomorskiej w Wejherowie**. Resztę po wojnie przekazano archiwum w Bydgoszczy.
+Najpierw zapytać więc Wejherowo o tomy 1 i 2, a Bydgoszcz o tom 5.
 
 Kościelne prace Goedtkego wydano ponownie w Hamburgu w 2010 (Verein für Familienforschung in Ost- und Westpreußen, Sonderschriften 112). To nowe wydanie: korzystać ze skanów z 1845.
 Inny trop: J. Knopek, „Chojnice w rękopisach Biblioteki Jagiellońskiej w Krakowie”, Zeszyty Chojnickie 1(15), 1997, s. 97–98. Tekstu w internecie nie znaleziono.
@@ -316,7 +318,29 @@ Dużą część ówczesnych druków stanowi antysemicka propaganda, więc trzeba
 - Teczki sądowe i policyjne tej sprawy są w Berlinie: [co-warto.md](co-warto.md).
 
 Przeszukano też treść 389 z 396 dawnych druków z Pomorskiej BC w archive.org, 77 zeszytów czasopisma historyków z Gdańska i 82 z 83 pozycji „Altpreussische Monatsschrift”.
-Bez wyniku: łacińskie i staropolskie pisownie „Choynice” i „Choynic” w FBC. Nie znaleziono skanu lustracji królewszczyzn z 1565, 1624 i 1664 ani widoku Chojnic w dziele Pufendorfa.
+Bez wyniku: łacińskie i staropolskie pisownie „Choynice” i „Choynic” w FBC. Nie znaleziono skanu wydań lustracji królewszczyzn z 1565, 1624 i 1664 ani widoku Chojnic w dziele Pufendorfa.
+
+### Dziesiąte szukanie: przekłady, pisma z Chojnic i mapy
+
+| Co | Data | Gdzie | Uwagi |
+|---|---|---|---|
+| **Księga rady 1544–1622 po polsku**, omówił i tłumaczył M. Ichnowski | XVI–XVII w. | [Historia Chojnic, 12 części, od części 1](https://www.historiachojnic.pl/artykuly/materialy/Sredniowiecze/48/kronika-sprzed-wiekow--cz1) | wypisy z księgi, nie cały tekst. Dobra pomoc dla czytających księgi rady z Bydgoszczy. Współczesny przekład: linkować, nie kopiować |
+| **J. Możdżeń, „Buch des Gedächtniß – najstarsza księga miasta Chojnic (1436–1544)”** | 2022 | [Studia z Dziejów Średniowiecza 25, s. 190–210](https://www.ceeol.com/search/article-detail?id=1080105) | naukowy opis naszej jednostki 33: jak powstała i jak jest zbudowana. Przeczytać przed odczytem tej księgi. To nie jest wydanie tekstu; samego artykułu nie otwierano |
+| **Lustracja Chojnic z 1564 roku** | 1564 | [Historia Chojnic](https://www.historiachojnic.pl/artykuly/materialy/Sredniowiecze/70/z-lustracji-chojnic-) | staropolski opis miasta: mury, 12 wież, bramy, przekopy. Wydawcy i źródła strona nie podaje, w tekście są opuszczenia |
+| Spis wiadomości o Chojnicach z czasów krzyżackich | XIV–XV w. | [Historia Chojnic](https://www.historiachojnic.pl/artykuly/materialy/Sredniowiecze/161/repertorium-wiadomosci-w-okresie-krzyzackim) | rok po roku, m.in. przywilej lokacyjny z datą 12 lipca 1310 i jego odnowienie w 1360; do sprawdzenia w źródłach |
+| „Zeszyty Chojnickie”, numery 25–41 | 2010–2025 | [strona miasta](https://miastochojnice.pl/zeszyty-chojnickie/) | całe w PDF, mają dział „Materiały źródłowe”, np. [nr 38](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-38.pdf): inwentarz wsi Polnica z 1738. Prawa zastrzeżone. Starszych numerów nie znaleziono |
+| „Baszta”, pismo muzeum w Chojnicach, numery 1–14 | 1986–2018 | [Kujawsko-Pomorska BC, kopie w archive.org](https://archive.org/search?query=identifier%3Akpbc.umk.pl.EOD_OPEN_010*) | [nr 13](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955) ma katalog starych druków muzeum i opis zabytków bractwa kurkowego |
+| Mapa Schroettera, Prusy Wschodnie i Zachodnie | 1796–1802 | [RCIN, komplet 25 arkuszy](https://rcin.org.pl/dlibra/show-content/publication/edition/829?id=829) | według katalogu domena publiczna, 28 grudnia strona miała przerwę, więc mapy nie obejrzano; Chojnice na arkuszu „Hammerstein–Conitz–Jastrow–Zempelburg” |
+| Mapa wojskowa 1:200 000, arkusz „Konitz” | 1917 | [RCIN](https://rcin.org.pl/dlibra/publication/180589/edition/204437/content) | domena publiczna |
+
+Przejrzano też tytuły 2004 wpisów w [Cyfrowej Bibliotece Druków Ulotnych](https://cbdu.ijppan.pl/): o Chojnicach jest tam tylko gazetka z 1656, którą już mamy.
+O bitwie pod Czarnem w 1627 są [cztery](https://cbdu.ijppan.pl/id/eprint/3720/) [dalsze](https://cbdu.ijppan.pl/id/eprint/3760/) [wpisy](https://cbdu.ijppan.pl/id/eprint/3770/) [z relacjami](https://cbdu.ijppan.pl/id/eprint/3780/).
+
+**Do sprawdzenia później, bo strony teraz nie wpuszczają:**
+
+- [Katalog dawnych ksiąg miejskich z Halle, strona Chojnic](https://www.stadtbuecher.de/de/stadtbuecher/polen/woiwodschaft-pommern/konitz/): zamknięty dla gości do 6 stycznia 2027. To spis zachowanych ksiąg, więc sprawdzić go jako pierwszy.
+- Archiwum brytyjskie (Kew): przerwa w działaniu. Archiwum duńskie: strona nie odpowiada.
+- Gazety amerykańskie (Library of Congress): strona sprawdza, czy to człowiek, trzeba otworzyć ją samemu. Szukać „Konitz” w latach 1900–1901.
 
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 
