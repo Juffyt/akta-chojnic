@@ -1,0 +1,68 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "Inspektorat Szkolny Chojnice",
+    "Akta osobowe nauczyciela",
+    "Redvasz[?] Waltraut[?]",
+    "1942",
+    "76"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "{1663 28/I}",
+    "Jan Ignacy Bąkowski Podkomorzy",
+    "Chełminski Ziem Pruskich Podskarbi.",
+    "Oznaymuię komu to wiedziec nalezy. Iz Miasto JKMści Choynice wnio",
+    "sło do Skarbu Ziem Pruskich wedle Rzptey Instructarza y Laudow",
+    "Seymiku Generalnego Malborskiego d. 22 Junij odprawionego po",
+    "datku generalis Subsidij Reipblcæ, Stosuiąc się do popisu Wielebnego",
+    "X. Plebana swego y przysięgi Osob trzech ze wszytkich trzech Mia",
+    "sta Ordynkow uczynioney. Naprzod od Osob N° 660 tak iako",
+    "Miasta Classis Secunde powinny od kozdey Osoby po złotemu",
+    "iednemu y gr: 15 rachuiąc Złło: 990. Item od Osob tych co Vrzędy",
+    "na sobie maią N° 15 od Vrzędu po Złło: 6 gl 20 Złotych 100. Item",
+    "Od Kupcow 4 po Złł: 10 od kozdego, Złł 40. Od Pradicantow",
+    "dwu Złł: 30 od Ich Zon N° 2 Złł: 10. Od Szulmistrza Złł: 5",
+    "A ogołem wszytkiego in vnum zniozszy Summę Złło: 1175",
+    "Na co y documenta nalezące autentica porządnie oddali. Tedy",
+    "Na to powagą Vrzędu mego dawam Kwit zupełny a dla pewno",
+    "sci y Warunku przy pieczęci Skarbowey ręką własną się pod",
+    "pisuię. Dan w Elbiągu d. 28 Msca Stycznia 1663 Roku.",
+    "JIBąkowski",
+    "PCh P Z Prus[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Jan Ignacy Bąkowski, podkomorzy chełmiński i podskarbi ziem pruskich, kwituje w Elblągu 28 stycznia 1663 r., że Chojnice wpłaciły 1175 złotych podatku (generale subsidium) uchwalonego na sejmiku generalnym w Malborku. Podstawą był spis plebana i przysięga trzech osób: zapłacono od 660 osób, 15 urzędów, 4 kupców, dwóch predykantów i ich żon oraz szulmistrza. To pogłówne (tak nazywa je odwrocie na skanie 5).",
+ "osoby": [
+  [
+   "Jan Ignacy Bąkowski",
+   "Jan Ignacy Bąkowski",
+   "podkomorzy chełmiński, podskarbi ziem pruskich, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Elbląg",
+  "Chojnice",
+  "Malbork"
+ ],
+ "daty": [
+  "1663-01-28"
+ ],
+ "uwagi": "Lewa strona to okładka teczki z 1942 r. (akta osobowe nauczyciela), użyta wtórnie i wszyta do góry nogami; nie należy do treści jednostki, dlatego nauczyciela nie ma w spisie osób, a jego nazwisko czytam niepewnie. Numer w kółku na tej okładce skreślony; „76” ołówkiem to sygnatura. Na kwicie data u góry po lewej i numer 1 to późniejsze dopiski ołówkiem, numer 1 powtórzony w kółku na dole. Rachunek się zgadza: 660 osób po 1 zł 15 gr to 990 zł, 15 urzędów po 6 zł 20 gr to 100 zł, razem z kupcami (40), predykantami (30), ich żonami (10) i szulmistrzem (5) 1175 zł. Rękopis nie podaje roku sejmiku z 22 czerwca (zapewne 1662). Znak grosza przy liczbie 20 oddano jako „gl”. „Rzptey”, „Reipblcæ”, „JKMści”, „Msca” to skróty: Rzeczypospolitej, Reipublicae, Jego Królewskiej Mości, Miesiąca. Drugi wiersz podpisu to splecione skróty, zapewne „Podkomorzy Chełmiński, Podskarbi Ziem Pruskich”; przechodzi w zakrętas. Po prawej od podpisu pieczęć odciśnięta pod papierem."
+}

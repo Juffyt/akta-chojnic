@@ -1,0 +1,67 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "Qvit über das Kopff-Geld",
+    "Von A° 1663.",
+    "{Quittung des Schatzmeisters Bąkowski über das v Konitz",
+    "zum Preuß. Landes-Schatze",
+    "gezahlte Kopfgeld}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "Zestawienie pobranego przez starszyznę miasta/Stadteldster[...]",
+    "mięsa na wyżywienie Polaków:",
+    "18czerwca | 16 funtów wołowiny | 1 fl. 18 gr.",
+    "19 \" | 1/4 wołu wagi 84 funty | 8 fl. 12 gr.",
+    "19 \" | 15 funtów wieprzowiny | 1 fl. -",
+    "19 \" | 15 \" wołowiny | 1 \" 15 \"",
+    "19 \" | 1/2 barana | 1 \" 3 \"",
+    "20 \" | 44 funty wołowiny | 4 \" 12 \"",
+    "20 \" | 14 funtów wieprzowiny | 1 \" 12 \"",
+    "20 \" | 1/2 barana | 1 \" 3 \"",
+    "28 \" | 1/4 wołu wagi 102 funty | 10 \" 6 \"",
+    "28 \" | 1 baran | 2 \" 6 \"",
+    "28 \" | 11 funtow wołowiny | 1 \" 3 \"",
+    "29 \" | 2 barany | 4 \" 12 \"",
+    "29 \" | 1/2 cielęcia | 1 \" 6 \"",
+    "29 \" | 3/4 barana/udziec/ | 2 \" - \"",
+    "29 \" | 16 funtów wołowiny | 1 \" 18 \"",
+    "29 \" | 1 wół zarżnięty | 1 \" 6 \"",
+    "30 \" | 1/4 barana | - \" 16,5 \"",
+    "30 \" | 3 funty wołowiny | - \" 9 \"",
+    "1 lipca | 1/4 barana 1 łopatka | - \" 24 \"",
+    "1 \" | 1/2 \" | 1 \" 3 \""
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu Bąkowskiego z napisem, że to pokwitowanie pogłównego za 1663 r. Po prawej współczesne tłumaczenie rachunku za mięso (wołowina, wieprzowina, baranina, cielęcina), które starsi miasta pobrali na wyżywienie Polaków od 18 czerwca do 1 lipca; rękopis jest na skanie 6.",
+ "osoby": [
+  [
+   "Bąkowski",
+   "Jan Ignacy Bąkowski",
+   "podskarbi ziem pruskich, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1663"
+ ],
+ "uwagi": "Lewa strona to odwrocie kwitu ze skanu 4: dwa pierwsze wiersze atramentem z epoki, reszta to późniejsza blada notatka ołówkiem; słowa „des Schatzmeisters Bąkowski” dopisano nad nią i wskazano linią miejsce po „Quittung”. „v” to skrót od „von”. Okrągła pieczątka archiwum. Prawa strona to współczesny maszynopis archiwum: polskie tłumaczenie rękopisu ze skanu 6, dokończone tam na odwrocie (suma 48 fl. 15 gr. i nazwisko wystawcy); koniec pierwszego wiersza zasłonięty lub obcięty. Tłumaczenie odbiega od rękopisu: 19 czerwca podaje 15 funtów wieprzowiny, a rękopis na skanie 6 ma 10. Roku nie podano."
+}
