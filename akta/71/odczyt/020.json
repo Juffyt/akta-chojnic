@@ -1,0 +1,107 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "22b",
+   "tekst": [
+    "/49/Pokwitowanie odbioru od burmistrza m.Chojnice,Salomon[...]",
+    "procentu od kwoty 700 florenów.",
+    "Chojnice,dnia 21 ~~czerwca~~marca 1697 r.",
+    "/-/Chrystian.......Kleist.",
+    "/67/Kapitał,który miasto Chojnice winne było Kleistowi,po[...]",
+    "sany otrzymał z procentem w kwocie 6390 florenow.",
+    "Gdańsk,dnia 19 lipca 1723 r.",
+    "/-/Dawid Schuller."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "Ja nyzy podpisany zeznawąm zęm od JM Pana",
+    "Burmistrza Chonickiego[?] Piotra Salomona odebrał",
+    "Złotych polskych sto trzydzescy y szesc imięnięm JMoscy",
+    "Pana Jochęm Ernesta Cicwica[?] ad rationem provisy od",
+    "roku 1684 mnie nalezący zczego JM qwituię działo",
+    "się wchonicach die 6 octobris Anno 1685 Michał",
+    "Kleist mp"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "Za dwie liecie provisią mnie od dwu Tysięcy Złotych na",
+    "lezytą Jch M Panowie Chonyczanie oddały florenow dwie",
+    "scie sterdziescy to iest pro Anno 1681mo et pro 168secundo",
+    "per sex acęntum zczego qwituię JMosciow Działo się w",
+    "Chonycach die 25 Juny nazaiutrs po S: Jąnie Anno",
+    "1682 Michał Kleist mp"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa własnoręczne kwity Michała Kleista dla Chojnic: z 25 czerwca 1682 r. na 240 florenów odsetek za dwa lata od 2000 złotych oraz z 6 października 1685 r. na 136 złotych polskich od burmistrza Piotra Salomona. Obok współczesne streszczenia kwitów Chrystiana Kleista z 1697 r. i Dawida Schullera z 1723 r.",
+ "osoby": [
+  [
+   "Salomon[...]",
+   "Petrus Salomon",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Chrystian.......Kleist",
+   "Chrystian Kleist",
+   "wierzyciel miasta, wystawca kwitu",
+   ""
+  ],
+  [
+   "Kleistowi",
+   "Kleist",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Dawid Schuller",
+   "Dawid Schuller",
+   "odebrał kapitał z procentem",
+   "Gdańsk"
+  ],
+  [
+   "Piotra Salomona",
+   "Petrus Salomon",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Jochęm Ernesta Cicwica[?]",
+   "Joachim Ernest Ciewic",
+   "w jego imieniu odebrano odsetki",
+   ""
+  ],
+  [
+   "Michał\nKleist",
+   "Michał Kleist",
+   "wierzyciel miasta, wystawca kwitów",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1682-06-25",
+  "1685-10-06",
+  "1697-03-21",
+  "1723-07-19"
+ ],
+ "uwagi": "Lewa strona to współczesny maszynopis archiwum, nie rękopis z epoki; dwa wiersze urwane przy zgięciu, a pod nim widać kartę 22 ze skanu 19. Utożsamienie Salomona z 1697 r. z burmistrzem Petrusem Salomonem (tak podpisywał się po niemiecku i łacinie) prawdopodobne, w maszynopisie nie ma tu imienia. W „Schuller” nad „u” może być umlaut. Na prawej stronie dwie kartki: u góry karta 25, pod nią karta 23. Nazwisko na karcie 25 czytam „Cicwica”, co może oznaczać rodzinę Zitzewitz; formę ujednoliconą „Ciewic” przyjęto za maszynopisem ze skanów 4 i 19. „Chonickiego” niepewne przez poprawkę w środku słowa. „168secundo” tak w rękopisie, czyli 1682. Starszy numer na karcie 23 skreślony (45)."
+}

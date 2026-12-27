@@ -1,0 +1,61 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "Ich Vnter benanter bekenne das Ich die taußent f[...]",
+    "Capital. Nebst den Zinßen Richtich Empfangen.",
+    "Könitz d(en) 18 Juny Ao 1680",
+    "~~Otto~~ Marten Mellin",
+    "MPPria",
+    "Blanqvet auff Eintausendt flor. poln. ä 30 g g[...]",
+    "rechent so die Stadt Conitz Tit. Jungfr Margareth",
+    "v. Zißsewitz[?] schuldig geword(en) v. von ihro bevoll-",
+    "mächtigtet(en) Tit. Hr. Otto Mellin bahr entf[...]",
+    "v. vom Weynachte(n) dießes 1677ste(n) Jahres anZu[...]",
+    "mit 6. p(er) Cent. Zu verinteressir(en) angewend(en)[?] cum",
+    "assecuratione prout in forma scribi potest.",
+    "Conitz d(en) 14 Decembr. ao 1677.",
+    "An gutter gianckbahrer[?] Sülberen[?] Müntze"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa zapisy na jednej karcie. Na dole opis blankietu z 14 grudnia 1677 r.: miasto Chojnice jest winne pannie Margareth von Zissewitz 1000 florenów polskich po 30 groszy, odebranych gotówką w srebrnej monecie od jej pełnomocnika Ottona Mellina, na 6 procent od Bożego Narodzenia 1677 r. U góry Marten Mellin kwituje 18 czerwca 1680 r. odbiór kapitału z odsetkami.",
+ "osoby": [
+  [
+   "Marten Mellin",
+   "Marten Mellin",
+   "odebrał kapitał z odsetkami, wystawca kwitu",
+   ""
+  ],
+  [
+   "Margareth\nv. Zißsewitz",
+   "Margareth von Zissewitz",
+   "panna, wierzycielka miasta",
+   ""
+  ],
+  [
+   "Otto Mellin",
+   "Otto Mellin",
+   "pełnomocnik wierzycielki",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1677-12-14",
+  "1680-06-18"
+ ],
+ "uwagi": "Karta 16 to odwrocie karty 15 z podpisami i pieczęcią (skan 14). Końce wierszy giną w oprawie: zapewne „f(l)”, „ge-”, „entf(angen)”, „anZu(fangen)” lub „anZu(rechnen)”. Dzień blankietu czytam 14, maszynopis na skanie 14 podaje 24. W podpisie kwitu imię „Otto” skreślone i zostawione „Marten”. Nazwisko wierzycielki można czytać też „Zitzewitz” (maszynopis: Zissewitz). Słowo „angewend(en)” niepewne. Ostatni wiersz to dopisek pod datą. Strona prawa (karta 17) pusta, ze skreślonym starszym numerem 23; przebija na niej nieczytelnie pismo z odwrotu."
+}

@@ -1,0 +1,87 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "22",
+   "tekst": [
+    "Jll(ust)ris et M(a)g(ni)ficus Ca",
+    "stellanus Gedanen(sis)",
+    "quietat Civitate(m) Co",
+    "nicen(sem) de summa",
+    "4000 flor(enorum) 1682."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "22a",
+   "tekst": [
+    "/45/Pokwitowanie za otrzymanie od miasta Chojnice prowizji",
+    "za \" dwie lecie \" od kwoty 2000 florenów.Prowizja wyniosła",
+    "240 florenow za lata 1681 i 1682 po 6 %.",
+    "Chojnice,dnia 25 czerwca nazajutrz po św.Janie 1682 r.",
+    "/-/Michał Kleist.",
+    "/27/ Pokwitowanie odbioru od burmistrza m.Chojnic,Piotra Salo-",
+    "mona,kwoty 136 zł.pol.w imieniu Joachima Ernesta Ciewica",
+    "z tytułu prowizji od roku 1684.Prowizja należy się podpi-",
+    "sanemu.",
+    "Chojnice,dnia 6 października 1685 r.",
+    "/-/Michał Kleist.",
+    "~~[...]~~/31/ Pokwitowanie odbioru od m.Chojnice kwoty 120 florenow",
+    "jako procentu od kwoty 2000 florenow pożyczonej miastu",
+    "przez podpisanego za r.1688.",
+    "/Chojnice ?/,dnia 5 stycznia 1688 r.",
+    "/-/Michał Kleist.",
+    "/29/Pokwitowanie odbioru kwoty 120 zł tytułem procentu od kwo-",
+    "ty 2000 pożyczonej miastu Chojnice przez podpisanego.",
+    "Chojnice,dnia 25 czerwca 1688 r.",
+    "/-/Michał Kleist."
+   ]
+  }
+ ],
+ "streszczenie": "Dopisek na odwrocie kwitu kasztelana gdańskiego dla Chojnic na 4000 złotych z 1682 r. Obok współczesne streszczenia czterech kwitów Michała Kleista z lat 1682-1688 na odsetki od miasta, głównie od pożyczki 2000 florenów.",
+ "osoby": [
+  [
+   "Ca\nstellanus Gedanen(sis)",
+   "Jan Piotr Tuchołka",
+   "kasztelan gdański, wierzyciel miasta",
+   ""
+  ],
+  [
+   "Michał Kleist",
+   "Michał Kleist",
+   "wierzyciel miasta, wystawca kwitów",
+   ""
+  ],
+  [
+   "Piotra Salo-\nmona",
+   "Petrus Salomon",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Joachima Ernesta Ciewica",
+   "Joachim Ernest Ciewic",
+   "w jego imieniu odebrano odsetki",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1682",
+  "1682-06-25",
+  "1685-10-06",
+  "1688-01-05",
+  "1688-06-25"
+ ],
+ "uwagi": "Prawa strona to współczesny maszynopis archiwum, nie rękopis z epoki; rękopisy kwitów są na skanie 20 i dalszych. Numer /27/ słabo odbity. Kasztelan w dopisku jest bez nazwiska, jego tożsamość wynika ze skanu 17. Pod dopiskiem pieczątka Archiwum Państwowego w Bydgoszczy."
+}

@@ -1,0 +1,126 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "14a",
+   "tekst": [
+    "/21/Oświadczenie o prawidłowym odbiorze kapitału w kwocie",
+    "1000,-florenów łącznie z procentem.",
+    "Chojnice,dnia 18 czerwca 1680 r.",
+    "/-/Marcin Mellin",
+    "PS:Blankiet na 1000 florenów pol.i 30 gr.wystawiony",
+    "przez m.Chojnice pannie Margarecie v.Zissewitz jako wierzy-",
+    "cielce.W/w kwota wypłacona została upełnomocnionemu p.Otto-",
+    "nowi Mellinowi w gotówce przed świętami Bożego Narodzenia",
+    "1677 r.-Zabezpieczenie może być wystawione.",
+    "Chojnice,dnia 24 grudnia 1677 r.",
+    "PS:w dobrej obiegowej monecie srebrnej.",
+    "/-/Izaak Wilcken,v-burmistrz | /-/Hans Köpken",
+    "/-/Jan Worleman, \" | /-/Dawid Engel",
+    "/-/Jan Erdtman,rajca | /-/nieczytelny",
+    "/-/Abraham Hankie",
+    "/-/Piotr Salomon,rajca"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "Isaac Wilcken ProConsul",
+    "Johannes Worleman ProCon(sul)",
+    "Johan Erdtman Consul",
+    "Abraham Hankie Mp.",
+    "Petrus Salomon Consul",
+    "Mp",
+    "Hanß Köpken Mppria[?]",
+    "David Engel",
+    "Töwes[?] Ka[...]kosske[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Podpisy ośmiu przedstawicieli miasta (dwóch burmistrzów, rajcy i inni) z odciśniętą pieczęcią na blankiecie zapisu dłużnego na 1000 florenów dla Margarethy von Zissewitz z grudnia 1677 r. Nad nimi współczesny maszynopis ze streszczeniem tego dokumentu i kwitu Martena Mellina z 18 czerwca 1680 r.",
+ "osoby": [
+  [
+   "Marcin Mellin",
+   "Marten Mellin",
+   "odebrał kapitał z odsetkami, wystawca kwitu",
+   ""
+  ],
+  [
+   "Margarecie v.Zissewitz",
+   "Margareth von Zissewitz",
+   "panna, wierzycielka miasta",
+   ""
+  ],
+  [
+   "Otto-\nnowi Mellinowi",
+   "Otto Mellin",
+   "pełnomocnik wierzycielki",
+   ""
+  ],
+  [
+   "Isaac Wilcken",
+   "Isaac Wilcken",
+   "burmistrz (proconsul)",
+   "Chojnice"
+  ],
+  [
+   "Johannes Worleman",
+   "Johannes Worleman",
+   "burmistrz (proconsul)",
+   "Chojnice"
+  ],
+  [
+   "Johan Erdtman",
+   "Johan Erdtman",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Abraham Hankie",
+   "Abraham Hankie",
+   "podpisał blankiet w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Petrus Salomon",
+   "Petrus Salomon",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Hanß Köpken",
+   "Hans Köpken",
+   "podpisał blankiet w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "David Engel",
+   "David Engel",
+   "podpisał blankiet w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Töwes[?] Ka[...]kosske[?]",
+   "",
+   "podpisał blankiet w imieniu miasta",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1677-12",
+  "1680-06-18"
+ ],
+ "uwagi": "Pierwszy blok to współczesny maszynopis archiwum (karta 14a) przypięty na górze karty 15; drugi blok to rękopis: podpisy po lewej, trzy ostatnie po prawej stronie, między nimi odciśnięta pieczęć pod papierem. Tekst obu dokumentów jest na odwrocie, na skanie 15, i tu tylko przebija lustrzanie. Ostatni podpis zalany atramentem, imię i nazwisko niepewne (maszynopis: „nieczytelny”). Maszynopis podaje datę 24 grudnia 1677 r., w rękopisie czytam 14 grudnia. Maszynopis myli się też przy „i 30 gr.”: w rękopisie chodzi o floreny liczone po 30 groszy. „ProConsul” maszynopis tłumaczy jako wiceburmistrz. Strona lewa (karta 14) to pusty odwrot karty 13."
+}

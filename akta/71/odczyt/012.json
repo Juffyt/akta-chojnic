@@ -1,0 +1,56 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "Ich endes benanter bescheinige hiemit v. krafft",
+    "dießes daß ich im nahm(en) v. auff Vollmacht bey",
+    "vorZeigung der Original obligation, Tit",
+    "Fraw(en) Elesabeth Stolinskin Pawlowska, von",
+    "der Stadt Conitz die weg(en) dreytausendt fl.",
+    "so die Stadt Conitz von ihr gelieh(en), ge-",
+    "bräuchliche Interesse(n) alß Einhundert",
+    "v. achtzig flor. poln. auff dießes",
+    "itzt lauffende 1678ste jahr woll",
+    "v. bahr zu mein(en) eigen(en) händ(en) empfan-",
+    "gen habe. wie ich denn vorgedachte",
+    "Stadt Conitz weg(en) solcher 180 fl.",
+    "hiemit kräfftigstermaß(en) qviti-",
+    "re. So gescheh(en) in Conitz d(en) 3 De-",
+    "cembr. Ao 1678.",
+    "Jan Friderik Dorengowsky[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Jan Friderik Dorengowsky kwituje w Chojnicach 3 grudnia 1678 r. jako pełnomocnik pani Elisabeth Stolinskiej Pawlowskiej odbiór od miasta 180 florenów polskich. To odsetki za 1678 r. od 3000 florenów, które miasto od niej pożyczyło.",
+ "osoby": [
+  [
+   "Elesabeth Stolinskin Pawlowska",
+   "Elisabeth Stolinska Pawlowska",
+   "wierzycielka miasta",
+   ""
+  ],
+  [
+   "Jan Friderik Dorengowsky",
+   "Jan Friderik Dorengowsky",
+   "pełnomocnik wierzycielki, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1678-12-03"
+ ],
+ "uwagi": "Podpis ozdobny: nazwisko można czytać także „Derengowsky” lub „Dorongowsky”; maszynopis na skanie 11 podaje „Dorengowski”. Skrót „v.” to „und”. Starszy numer karty 13 skreślony; u góry wystają brzegi dalszych kart, na jednym numer 15. Strona lewa bez tekstu: puste odwroty (numery 10 i 10b), przebija maszynopis ze skanu 11 i pismo ze skanów 9 i 10."
+}

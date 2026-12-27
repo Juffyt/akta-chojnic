@@ -1,0 +1,48 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "Daß ich endesbenanter im nahm(en) v. auff Vollmacht",
+    "der Fraw Pawlowska von der Stadt Conitz weg(en)",
+    "der ihr jährlich fallend(en) Interesse(n) auff Rechnung",
+    "entfang(en) habe Achtzig fl. poln. Solches",
+    "bescheinige hiemit: v. habe solcher mir zuge-",
+    "zehlte(n) 80 fl. weg(en) die Stadt Conitz bester-",
+    "maß(en) qvitirn woll(en). Conitz d(en) 8 Xbris",
+    "ao 1679 Henryk Backer[?] mppa"
+   ]
+  }
+ ],
+ "streszczenie": "Henryk Backer kwituje w Chojnicach 8 grudnia 1679 r. jako pełnomocnik pani Pawlowskiej odbiór od miasta 80 florenów polskich na poczet należnych jej rocznych odsetek.",
+ "osoby": [
+  [
+   "Fraw Pawlowska",
+   "Elisabeth Stolinska Pawlowska",
+   "wierzycielka miasta",
+   ""
+  ],
+  [
+   "Henryk Backer",
+   "Henryk Backer",
+   "pełnomocnik wierzycielki, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1679-12-08"
+ ],
+ "uwagi": "Kwota 80 florenów jest wyraźna (słownie „Achtzig” i cyframi), maszynopis na skanie 11 podaje błędnie 60. Maszynopis pisze też „Bacher”, w podpisie czytam „Backer”, ale litera „k” jest pisana bez pętli i może być też „h”. „Xbris” to grudzień. Tożsamość „Fraw Pawlowska” z Elisabeth Stolinską Pawlowską ze skanu 12 wynika z kontekstu (ta sama wierzycielka i maszynopis). Końcówka słowa „Interesse(n)” wyblakła. Strona lewa (karta 12) to pusty odwrot karty 11, przebija kwit ze skanu 12."
+}

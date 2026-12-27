@@ -1,0 +1,68 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20",
+   "tekst": [
+    "bonæ monetæ argenteæ ad p(raese)ns in Terris",
+    "Prussiæ Currentis, ac provisionibus sibi Re",
+    "cognoscenti per eosdem Præconsulem",
+    "Consules advocatum Seniores Civitatis",
+    "p(raese)ntis Conicensis suo et totius communi",
+    "tatis nomine. Actis præsentibus in Ju",
+    "dicijs Terrestribus Słuchoviensibus",
+    "Feria Secunda ante festum Sanctæ Cathe",
+    "rinæ Virginis et martyris proxima An",
+    "no Domini millesimo sexcentesimo Septua",
+    "gesimo Septimo. ad solvendu(m) pro tempo",
+    "re in Inscriptione expresso in vim sim",
+    "plicis et puri debiti inscripta et assecurata",
+    "eam[?] vero sibi realiter et effective exolu",
+    "ta. et per se Recognoscentem levata et",
+    "percepta ob satisfactionem quietat absol",
+    "vit emittit et liberos pronunciat",
+    "nil sibi nec suis Succoribus Juris aut",
+    "prætensionis r(ati)o(n)e præmissoru(m) reser",
+    "vanda. Imo Inscriptionem eandem authen"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "ticam contentaq(ue)[?] eius tenore{m} vadiu{m} ac vi",
+    "gorem cassat annihilat mortificat ~~et~~[?] et",
+    "perpetuu(m) imponit silentium Hac sua perso",
+    "nali Recogniti[...] ista[?] firmante",
+    "Ex Protocollo Terr(estri)",
+    "Słuchov(iensi) ex(tra)dit",
+    "Pląskowski mp[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie kwitu Jana Piotra Tuchołki z 1682 r.: miasto Chojnice spłaciło 4000 złotych polskich z odsetkami, zapisane w aktach ziemskich człuchowskich w listopadzie 1677 r. Wierzyciel zwalnia miasto z długu i unieważnia skrypt. Wypis z protokołu wydał Pląskowski.",
+ "osoby": [
+  [
+   "Pląskowski",
+   "Pląskowski",
+   "wydał wypis z protokołu sądu ziemskiego",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1677-11-22"
+ ],
+ "uwagi": "Początek tekstu na skanie 17, tam nazwisko wierzyciela i data kwitu (3 lutego 1682 r.). Papierowa osłona pieczęci zakrywa część ostatniego wiersza, zapewne koniec słowa „Recognitione”. „Succoribus” tak w rękopisie, zamiast „Successoribus”. Podpis zawiły, nazwisko zgodne z maszynopisem na skanie 16. Data 22 listopada 1677 r. wyliczona: poniedziałek przed św. Katarzyną. Starszy numer karty 65 skreślony."
+}

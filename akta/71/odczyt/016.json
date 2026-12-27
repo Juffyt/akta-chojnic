@@ -1,0 +1,56 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "18",
+   "tekst": [
+    "Blanquet auff 1000 f[?]",
+    "Pol.[?] gut geldt"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "18a",
+   "tekst": [
+    "/63/Piotr Tuchołka,kasztelan gdański,kwituje Chojnicom od-",
+    "biór pożyczonej miastu kwoty 4000,-florenów pol.i {licząc 1 flor =} 30 gr.",
+    "w dobrej i obiegowej monecie pruskiej.",
+    "Zapisano w aktach sądu ziemskiego człuchowskiego naza-",
+    "jutrz przed świętem Oczyszczenia NMP 1682 r.",
+    "Z protokolarza człuchowskiego wydał",
+    "/-/Pląskowski"
+   ]
+  }
+ ],
+ "streszczenie": "Zewnętrzna strona skryptu dłużnego na 1000 złotych polskich w dobrej monecie z krótkim opisem. Obok współczesne streszczenie kwitu Piotra Tuchołki, kasztelana gdańskiego, dla miasta Chojnice na 4000 florenów z 1682 r.",
+ "osoby": [
+  [
+   "Piotr Tuchołka",
+   "Jan Piotr Tuchołka",
+   "kasztelan gdański, wierzyciel miasta",
+   ""
+  ],
+  [
+   "Pląskowski",
+   "Pląskowski",
+   "wydał wypis z protokołu sądu ziemskiego",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1682-02-03"
+ ],
+ "uwagi": "Prawa strona to współczesny maszynopis archiwum z ręczną poprawką nad wierszem, a nie rękopis z epoki. Dopisek na lewej stronie jest odwrócony do góry nogami i zalany kleksami: znak po 1000 (zapewne złote) i „Pol.” niepewne. Należy on do skryptu na 1000 złotych polskich ze skanu 15. Maszynopis błędnie podaje „nazajutrz przed świętem”: w rękopisie (skan 17) jest „in crastino”, czyli nazajutrz po święcie, 3 lutego 1682 r., we wtorek. Formy ujednolicone nazwisk dopasowano do rękopisów z dalszych skanów tej jednostki („Piotr Tuchołka” → „Jan Piotr Tuchołka”); zapis w tekście bez zmian."
+}
