@@ -1,0 +1,61 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "",
+   "tekst": [
+    "Nr. 40.",
+    "1363 mai 11",
+    "Jan Valke z Chojnic , prezbiter archidiecezji",
+    "gnieźnieńskiej, prosi biskupa poznańskiego,",
+    "Andrzeja, o zatwierdzenie funduszu mszalnego",
+    "i jałmużniczego w wysokości 10 grzywień",
+    "rocznie w kaplicy św. Jerzego.",
+    "1363 mai 14. Franciszek Schutczel,",
+    "wikariusz kapituły tumskiej w Myśliborzu",
+    "zatwierdza wspomniane fundusze z polecenia",
+    "biskupa.",
+    "Dokument : dwa dokumenty pergaminowe.",
+    "Pieczęcie : dwie",
+    "Język : łaciński."
+   ]
+  }
+ ],
+ "streszczenie": "Powojenny opis archiwum na okładce dwóch pergaminów, z błędnym rokiem 1363.",
+ "osoby": [
+  [
+   "Jan Valke z Chojnic",
+   "Jan Valke",
+   "prezbiter archidiecezji gnieźnieńskiej",
+   "Chojnice"
+  ],
+  [
+   "Andrzeja",
+   "Andrzej",
+   "biskup poznański",
+   "Poznań"
+  ],
+  [
+   "Franciszek Schutczel",
+   "Franciszek Schutczel",
+   "wikariusz kapituły w Myśliborzu",
+   "Myślibórz"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gorzów Wielkopolski",
+  "Myślibórz",
+  "Poznań"
+ ],
+ "daty": [],
+ "uwagi": "Maszynopis na odwrocie niemieckiego druku lekarskiego, użytego wtórnie jako okładka; nadruku i stempli archiwum nie przepisano. Rok 1363 jest błędny, zob. uwagi do skanu 6. Dawne sygnatury: pergaminy 91–92."
+}

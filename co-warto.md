@@ -11,8 +11,8 @@ Kwoty z „ok.” to szacunek, bo katalogi często nie podają liczby stron. Prz
 | Gdańsk | 6 listów z lat 1454–1506 | 23 skany | przeczytane |
 | Warszawa (AGAD) | Chojnice miasto 1707–1771 i gazetka z 1705 | 91 skanów | tak, w pierwszej kolejności |
 | Poznań | przywilej dla piekarzy, 1671 | 4 skany | tak |
-| Gdańsk | [drugi glejt dla Szymona Materny na zjazd w Chojnicach, 1506](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41360374) (300,D/6,323) | 4 skany | tak, uzupełnia odczytany 300,D/6,322 |
-| Gorzów | [prośba Jana Valke z Chojnic, prezbitera, o fundusz mszalny, 1458](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/3220545) (66/30/0/24/14846) | 7 skanów | tak |
+| Gdańsk | [drugi glejt dla Szymona Materny na zjazd w Chojnicach, 1506](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41360374) (300,D/6,323) | 4 skany | przeczytane |
+| Gorzów | [prośba Jana Valke z Chojnic, prezbitera, o fundusz mszalny, 1463; w katalogu 1458](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/3220545) (66/30/0/24/14846) | 7 skanów | przeczytane częściowo, trudna łacina |
 | Szczecin | [dostawy dla Rosjan i zakładnicy zabrani z Kamienia do Chojnic, 1760–1761](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/7904944) (65/9/0/8/188) | 199 skanów | tak, o Chojnicach tylko częściowo |
 | Poznań | [majątki A. T. Grabowskiego, XVIII w.](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1614087), m.in. Nowy Dwór, Ciecholewy, Zamarte (53/5292/0/2/1) | 106 skanów | później, okolica |
 | Bydgoszcz | [druk dla duchownych powiatu chojnickiego i innych, 1803](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32601398) (6/437/0/3.6/310) | 10 skanów | później |
@@ -26,11 +26,17 @@ Kwoty z „ok.” to szacunek, bo katalogi często nie podają liczby stron. Prz
 | Berlin (GStA) | [tabela Żydów 1806–1807](https://www.archivportal-d.de/item/65BLUFGZWYDG4N6POTF3YNNNYVQL4Y3M), m.in. powiat chojnicki (I. HA Rep. 104, IV C Nr. 045) | liczba nieznana | tak, spis ludności |
 | Berlin (GStA) | [urząd budowlany w Chojnicach](https://www.archivportal-d.de/item/G5VSFOYEE24ZSKPNMQ65W5LNSSFMMR5T) 1907–1920, 2 teczki | liczba nieznana | później |
 | Sztokholm | [rysunek walki pod Chojnicami, 1656](https://sok.riksarkivet.se/arkiv/VomnHZml6qzQ1k6jRntGP1) | 1 rysunek | tak |
-| Druk | [Uppenkamp, historia Chojnic, 1873](https://www.deutsche-digitale-bibliothek.de/item/JB6NHJGGZTHTXKT6DZA2EHAC2DMHUFF2) | 66 stron | tak, jako pomoc |
+| Elbląska Biblioteka Cyfrowa | [Uppenkamp, historia Chojnic, 1873](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/69903/edition/64618) | 66 stron | tak, jako pomoc; domena publiczna |
+| Pomorska Biblioteka Cyfrowa | [gazeta „Konitzer Tageblatt”](https://pbc.gda.pl/dlibra/results?q=%22Konitzer+Tageblatt%22&action=SimpleSearchAction&type=-6&p=0), m.in. 1902 | ok. 4870 numerów | później, osobny duży temat |
+| Kujawsko-Pomorska Biblioteka Cyfrowa | [„Dziennik Pomorski” z Chojnic, sprawozdania gimnazjum i szkół](https://kpbc.umk.pl/dlibra/results?q=Konitz&action=SimpleSearchAction&type=-6&p=0) | ok. 4740 numerów gazety i kilkadziesiąt sprawozdań | później |
+| Polona | [Panske, Chojnice i Człuchowo w czasach reformacji, 1925](https://polona.pl/objects?searchCategory=objectSets&page=0&size=24&sort=RELEVANCE&copyright=false&searchLike=Chojnice), „Orędownik” powiatu 1928–1939, mapy, afisze | 735 trafień na „Chojnice”, 17 na „Konitz” | Panske tak, jako pomoc; reszta później |
 | Archion | księgi ewangelickie od 1632 | dostęp płatny | raczej do projektu z metrykami |
 
 W Toruniu i Krakowie nie znaleziono skanów o Chojnicach. Tallinn, Lubeka i Drezno nie pokazują skanów pozycji z naszej listy.
 Pod hasłami „Konitz”, „Chojnic”, „Conitz”, „Choynice” i „Choinice” przejrzano pozycje ze skanami we wszystkich archiwach serwisu Szukaj w Archiwach (27 grudnia 2026).
+
+W bibliotekach cyfrowych (Polona, Pomorska, Kujawsko-Pomorska) przejrzano tylko pierwszą stronę wyników. Nie było tam rękopisów akt miasta Chojnic.
+Prawa do gazet trzeba sprawdzić przed publikacją.
 
 W spisach podatkowych nie sprawdzono jeszcze, które wsie są w którym tomie. Samego miasta Chojnice katalog tam nie wymienia.
 Skany z GStA wolno publikować z podpisem „GStA PK” i sygnaturą.

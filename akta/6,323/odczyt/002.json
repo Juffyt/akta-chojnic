@@ -1,0 +1,77 @@
+{
+ "skan": 2,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "",
+   "tekst": [
+    "Paulus Cola von Daleiow, Woiwode von Podolien und",
+    "Albertus de Gora, oberster Sekretair, königliche Gesandte bei dem",
+    "Herzog Bogislav von Pommern, verleihen dem Simon Matern frei-",
+    "es Geleit bis Michaelis, damit er zu der Zusammenkunft der",
+    "Polnischen und Pommerschen Räthe [in Conitz] erscheinen könne, wo er",
+    "seine Klagen über das ihm von Danzig geschehene Unrecht vorbringen",
+    "soll; da auch die Bürgermeister Georg Manth und Eberhard Ferber im",
+    "Namen Danzigs sich mit diesem freien Geleit einverstanden er-",
+    "klärt hätten.",
+    "Dat. Colberg fer. IV. a. St. Stanislai in Mayo [6. Mai] 1506 Papier",
+    "zwei Siegel"
+   ]
+  }
+ ],
+ "streszczenie": "Streszczenie glejtu z 6 maja 1506 r., dopisane w archiwum.",
+ "osoby": [
+  [
+   "Paulus Cola von Daleiow",
+   "Paweł Koła z Dalejowa",
+   "wojewoda podolski, poseł królewski",
+   ""
+  ],
+  [
+   "Albertus de Gora",
+   "Wojciech (Albert) z Góry",
+   "sekretarz wielki, poseł królewski",
+   ""
+  ],
+  [
+   "Bogislav",
+   "Bogusław X",
+   "książę pomorski",
+   ""
+  ],
+  [
+   "Simon Matern",
+   "Szymon Materna",
+   "",
+   ""
+  ],
+  [
+   "Georg Manth",
+   "Jerzy Manth",
+   "burmistrz według streszczenia; tekst łaciński mówi o rajcach",
+   "Gdańsk"
+  ],
+  [
+   "Eberhard Ferber",
+   "Eberhard Ferber",
+   "burmistrz według streszczenia; tekst łaciński mówi o rajcach",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Kołobrzeg"
+ ],
+ "daty": [
+  "1506-05-06"
+ ],
+ "uwagi": "Okładka z XIX-wiecznym niemieckim streszczeniem; nie jest to tekst z epoki. Nawiasy kwadratowe przy „in Conitz” i „6. Mai” są w oryginale: miejsce zjazdu dopisał archiwista, w samym glejcie nazwa Chojnic nie pada. Dawna sygnatura VI 253b skreślona. Ołówkiem „VI und LXXX” i 20206."
+}

@@ -1,0 +1,61 @@
+{
+ "skan": 2,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "",
+   "tekst": [
+    "Akta miasta Gorzowa",
+    "sygn. 66/30/0/14846",
+    "Jan Valke z Chojnic, prezbiter archidiecezji gnieźnieńskiej prosi biskupa poznańskiego Andrzeja o",
+    "zatwierdzenie funduszu mszalnego i jałmużnego w wysokości 10 grzywien",
+    "rocznie w kaplicy św. Jerzego.",
+    "1458-05-11",
+    "Akta miasta Gorzowa",
+    "sygn. 66/30/0/14847",
+    "Franciszek Schutczel wikariusz kapituły tumskiej w Myśliborzu zatwierdza wspomniane",
+    "fundusze z polecenia",
+    "1463"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne naklejki archiwum na teczce z dwoma powiązanymi pergaminami, 14846 i 14847.",
+ "osoby": [
+  [
+   "Jan Valke z Chojnic",
+   "Jan Valke",
+   "prezbiter archidiecezji gnieźnieńskiej",
+   "Chojnice"
+  ],
+  [
+   "Andrzeja",
+   "Andrzej",
+   "biskup poznański",
+   "Poznań"
+  ],
+  [
+   "Franciszek Schutczel",
+   "Franciszek Schutczel",
+   "wikariusz kapituły w Myśliborzu",
+   "Myślibórz"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gorzów Wielkopolski",
+  "Myślibórz",
+  "Poznań"
+ ],
+ "daty": [
+  "1458-05-11",
+  "1463"
+ ],
+ "uwagi": "Współczesny opis archiwum. Data 1458 jest najpewniej błędna, zob. uwagi do skanu 6."
+}

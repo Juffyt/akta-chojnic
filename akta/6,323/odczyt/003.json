@@ -1,0 +1,97 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "1",
+   "tekst": [
+    "Uniuersis et singulis Vbilibet in Regno Polonie constitut(is) Nos Paulus Cola de",
+    "daleiow Palat(inus) podolie et Albertus de Gora Scolastic(us) Wladislauien(sis) Regius",
+    "Secretarius supre(m)us Significam(us) tenore p(rese)nciu(m) et ad noticiam cuiuslibet vestrum",
+    "deducim(us) Quia prouido Simoni Materne autoritate M(aies)t(atis) Regie dum agerem(us)",
+    "Legacio(n)em apud Illustrissimum principe(m) d(omi)n(u)m Boguslau(m) ducem Pomeranie tanq(uam)",
+    "Oratores et legati Sue M(aies)t(atis) dedim(us) Saluum Conductum Christianicu(m) [?] ab",
+    "hinc Vsq(ue) ad festum Sancti Michael(is) archangeli proxime instans duraturum",
+    "sub quo Saluo Conductu prefatus Simon secure et tute venire poterit in",
+    "Conuencio(n)em pro festo Natiuitat(is) Beatissime Marie virginis proximo Vbi Con-",
+    "siliarij Sacre M(aies)t(atis) Regie et Illustrissimi Principis d(omi)ni Boguslai Pomeranie",
+    "duc(is) sunt conuenturi, ibi q(ue) iniurias quas a Consulatu Ciuitat(is) se habe(re)",
+    "pretendit exponet cora(m) Consiliarijs M(aies)t(atis) Regie Negocijs q(ue) disposit(is) secura(m) tute",
+    "viceu(er)sa vbi placuerit redeundi habebit facultatem infra tempus aut(em) Conuen",
+    "cionis h(uius)mo(d)i dictus Simon vnacum Clientibus suis habebit sub eod(em)",
+    "Saluo Conductu omnimodam libertatem vbilibet in Regno secure manendi per",
+    "terras q(ue) Regni vbilibet transeundi agendi tractandi et omnia et singula negocia",
+    "sua honeste et sine preiudicio Regnicolarum disponendi ita t(ame)n q(uod) prefatus",
+    "Simon sub eod(em) ip(s)o tempore Conuentus celebrandi ab omnib(us) Iniurijs Mo-",
+    "lestijs et damnis in Regno et terris Prussie Presertim vero Gedanen(s)ibus infe-",
+    "rendis omnino debeat abstine(re) quemquid(em) Saluum Conductum prefato Simoni",
+    "damus et Concedim(us) autoritate Regia tenore p(rese)ncium med(ia)nte in quem et ip(s)i",
+    "Consules nonnulli v(idelice)t Georgius Manth et Ebreardus fferber nomine Ciuitat(is)",
+    "tunc p(rese)ntes consenserunt Eid(em) q(ue) Materne Simoni nomine Ciuitat(is) vsq(ue) ad",
+    "festum Sancti Michaelis prefatum de securitate promiserunt p(rese)ntibus q(ue) promittunt",
+    "Ad v(est)ram igitur Omniu(m) et Singulorum Regnicolaru(m) noticia(m) Nos Oratores",
+    "suprascripti Saluum Conductum h(uius)mo(d)i per nos concessum deducim(us) Ne",
+    "quispiam de hoc ignoranciam pretendat et ut h(uius)mo(d)i Saluus Conduct(us)",
+    "per nos autoritate M(aies)t(atis) Regie dicto Simoni Materne datus et Concessus",
+    "per vos etia(m) et quemli(be)t v(est)rum inuiolabiliter obseruetur In quorum fid(em)",
+    "et testimonium Sigilla n(ost)ra sunt subimp(re)ssa dat(um) in Colberg f(er)ia quarta",
+    "ante festum Sancti Stanislai in Mayo Anno d(omi)ni Mill(es)imo quingen(tesim)o sexto"
+   ]
+  }
+ ],
+ "streszczenie": "Paweł Koła z Dalejowa, wojewoda podolski, i Wojciech (Albert) z Góry, scholastyk włocławski i sekretarz wielki, posłowie króla u księcia Bogusława, ogłaszają wszystkim w Królestwie glejt dla Szymona Materny ważny do św. Michała (29 września). Może z towarzyszami swobodnie poruszać się po kraju i przyjechać na zjazd radców króla i księcia na Narodzenie NMP (8 września), by przedstawić krzywdy od rady miasta. Sam ma w tym czasie nie wyrządzać szkód, zwłaszcza gdańszczanom. Zgodę i bezpieczeństwo w imieniu miasta przyrzekli rajcy Jerzy Manth i Eberhard Ferber. Kołobrzeg, 6 maja 1506 r.",
+ "osoby": [
+  [
+   "Paulus Cola de",
+   "Paweł Koła z Dalejowa",
+   "wojewoda podolski, poseł królewski",
+   ""
+  ],
+  [
+   "Albertus de Gora",
+   "Wojciech (Albert) z Góry",
+   "scholastyk włocławski, sekretarz wielki, poseł królewski",
+   ""
+  ],
+  [
+   "Boguslau(m) ducem Pomeranie",
+   "Bogusław X",
+   "książę pomorski",
+   ""
+  ],
+  [
+   "Simoni Materne",
+   "Szymon Materna",
+   "otrzymuje glejt",
+   ""
+  ],
+  [
+   "Georgius Manth",
+   "Jerzy Manth",
+   "rajca",
+   "Gdańsk"
+  ],
+  [
+   "Ebreardus fferber",
+   "Eberhard Ferber",
+   "rajca",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Kołobrzeg",
+  "Włocławek"
+ ],
+ "daty": [
+  "1506-05-06"
+ ],
+ "uwagi": "Pod tekstem dwie pieczęcie pod papierem. Miejsca zjazdu tekst nie podaje; Chojnice wymienia glejt z tego samego dnia pod sygn. 300,D/6,322. Słowo „Christianicu(m)” w wierszu 6 niepewne. Inna ręka dopisała ołówkiem 1506 i 20206."
+}

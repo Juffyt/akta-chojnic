@@ -1,0 +1,70 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "Jo Rynicke [?] p(res)b(ite)r lubucen(sis) dioc(esis)",
+    "Jo halner [?]",
+    "dionisi(us) krumeno [?] [...] dioc(esis)",
+    "martin(us) mey(er) [?] cl(er)ici [?]",
+    "mercurij xj maij",
+    "hora vesperor(um)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "[...]",
+    "Fundatio",
+    "Sup(er) Elemosinis in ecclesia",
+    "S(an)ctj georgij tra(n)s pontem",
+    "Anno 1463.",
+    "1363. No 40."
+   ]
+  }
+ ],
+ "streszczenie": "Odwrocie pergaminu. Po lewej lista osób, zapewne świadków, z zapiskiem „środa 11 maja, w porze nieszporów”. Po prawej późniejszy tytuł: fundacja jałmużny w kościele św. Jerzego za mostem, rok 1463.",
+ "osoby": [
+  [
+   "Jo Rynicke [?]",
+   "Jan Rynicke (odczyt niepewny)",
+   "prezbiter diecezji lubuskiej, zapewne świadek",
+   ""
+  ],
+  [
+   "Jo halner [?]",
+   "Jan Halner (odczyt niepewny)",
+   "zapewne świadek",
+   ""
+  ],
+  [
+   "dionisi(us) krumeno [?]",
+   "Dionizy Krumeno (odczyt niepewny)",
+   "zapewne świadek",
+   ""
+  ],
+  [
+   "martin(us) mey(er) [?]",
+   "Marcin Meyer (odczyt niepewny)",
+   "zapewne świadek",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Gorzów Wielkopolski"
+ ],
+ "daty": [
+  "1463-05-11"
+ ],
+ "uwagi": "Dopisek „1363. No 40.” późniejszy, do góry nogami, z błędnym rokiem. Stempel: Zarząd Miejski w Gorzowie (Wlkp.) Archiwum. Pierwszy wiersz po prawej nieczytelny."
+}
