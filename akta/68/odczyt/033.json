@@ -1,0 +1,109 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "95",
+   "tekst": [
+    "A°. 1743. d. 24. Octobr hat Mstr Oloff Dahlstrom",
+    "sein Bürger-Geld zum vorauß erle-",
+    "get mit - - - - - | 34 f",
+    "Davon habe ich abgenommen",
+    "A°. 1743. d. 24. Octobr. zu einem Exemplar des",
+    "Culmischen Rechts auf das Rahthauß | 3 f",
+    "d. 23. Decembr. zum Weyhenachts-Ge-",
+    "schenk vor die HH(er)rn Prediger und [...] - | 18 f",
+    "A°. 1744. d. 9. Januarii nach Camin die einjährige",
+    "Provision von dem Capital der 200 f - - | 12 f",
+    "Bleibt übrig, so hierbey kommt - - | 1 f",
+    "34 f",
+    "J G Goedtke mppa",
+    "Noch Bürger-Geld eingekommen d. 9. Januarii",
+    "55 f 24 gl.",
+    "(95)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "96",
+   "tekst": [
+    "Der H Hilleÿ Provisor Cassæ wird belieben an den",
+    "H(er)rn Notarium Bieber wegen einer gewißen Angele-",
+    "genheit 6 Ducaten zu bezahlen. Conitz, d. 27. 7br. 1743.",
+    "Goedtke mppa.",
+    "(96)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "97",
+   "tekst": [
+    "Der H Cassae Provisor wird an Mohnats",
+    "Geld und Grund-Zinsen von der Hauß Stelle",
+    "so von Paul Tiede[?] herrühret, zu empfan-",
+    "gen haben 3 f 12 gl",
+    "Conitz d 14 Februarii",
+    "Ao 1744. CBiber",
+    "(97)"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy kwity z lat 1743-1744. Goedtke rozlicza 34 złote opłaty za obywatelstwo majstra Oloffa Dahlstroma: egzemplarz prawa chełmińskiego dla ratusza, gwiazdkowe podarunki dla kaznodziejów i odsetki do Kamienia. Poleca też wypłacić notariuszowi Bieberowi 6 dukatów, a Bieber przekazuje kasie 3 złote 12 groszy czynszu z parceli po Paulu Tiede.",
+ "osoby": [
+  [
+   "Oloff Dahlstrom",
+   "Olof Dahlstrom",
+   "majster, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, podpisał polecenia wypłaty",
+   "Chojnice"
+  ],
+  [
+   "Hilleÿ",
+   "Joann Wilhelm Hilley",
+   "prowizor kasy miejskiej",
+   "Chojnice"
+  ],
+  [
+   "Bieber",
+   "Christoph Bieber",
+   "notariusz miejski",
+   "Chojnice"
+  ],
+  [
+   "CBiber",
+   "Christoph Bieber",
+   "notariusz miejski, podpisał kwity",
+   "Chojnice"
+  ],
+  [
+   "Paul Tiede",
+   "Paul Tiede",
+   "dawny posiadacz parceli domowej",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1743-09-27",
+  "1743-10-24",
+  "1743-12-23",
+  "1744-01-09",
+  "1744-02-14"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, znak grosza jako „gl”. Strona lewa pusta. Na prawej stronie trzy osobne kartki, każda w oddzielnym bloku. U góry kartek są wyblakłe, przekreślone dawne numery ołówkiem (na 95 zapewne 169). Rachunek na kartce 95 się zgadza: 3 + 18 + 12 + 1 = 34. Skrótu po „Prediger und” (kolejni obdarowani) nie odczytano. „Oloff Dahlstrom” to zapewne szklarz zapisany w księdze obywateli (jednostka 32) jako „Olof Vahlstrohm[?]”; pierwsza litera nazwiska jest tu poplamiona, ale późniejsi chojniccy szklarze nazywali się Dahlstrom. Nazwisko „Tiede” niepewne, może też Linde lub Liede. „7br.” to wrzesień. „Camin” to zapewne Kamień Krajeński."
+}

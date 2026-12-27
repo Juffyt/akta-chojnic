@@ -1,0 +1,95 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "No 59."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "87",
+   "tekst": [
+    "Der Herr Cassae Provisor wird an Mohnats- und",
+    "Grundzinsen Geld von Gottfried Hegen[?] Hauß-Stelle",
+    "zu empfangen haben 19 f 20 gl. CBieber",
+    "mpp",
+    "Conitz",
+    "d 29 octobr.",
+    "A° 1743.",
+    "(87)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "88",
+   "tekst": [
+    "Der Herr Cassæ Provisor wird an Mohnats Geld und Grund-Zin-",
+    "sen, welche vormittage eingekom(m)en, zu empfangen haben 53 f 9 gl.",
+    "Conitz d 11 December | CBiber mppr",
+    "Ao 1743",
+    "(88)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "89",
+   "tekst": [
+    "Der H(err) Cassæ Provisor wird an Mohnats-Geld u. Grund-",
+    "Zinßen so nach Mittage eingekomen, zu empfangen haben,",
+    "12 f 3 gl. Conitz d 11 December A° 1743. CBiber mppr",
+    "(89)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "90",
+   "tekst": [
+    "Der H(err) Cassae Provisor wird an Mohnats Geld und Grundzinß(en)",
+    "zu erhalt(en) hab(en) so d 12 December nach Mittage eingekom(m)en 24 f - 21 gl",
+    "Conitz d 12 Decemb(e)r. | CBiber mppr",
+    "1743",
+    "(90)"
+   ]
+  }
+ ],
+ "streszczenie": "Cztery kwity notariusza Christopha Biebera dla prowizora kasy miejskiej z 1743 r. na wpływy z miesięcznego podatku (Monatsgeld) i czynszów gruntowych: 29 października 19 złotych 20 groszy z parceli Gottfrieda Hegena, 11 grudnia 53 złote 9 groszy i 12 złotych 3 grosze, 12 grudnia 24 złote 21 groszy.",
+ "osoby": [
+  [
+   "Gottfried Hegen",
+   "Gottfried Hegen",
+   "właściciel parceli pod dom, z której wpłynął czynsz",
+   "Chojnice"
+  ],
+  [
+   "CBieber",
+   "Christoph Bieber",
+   "notariusz miejski, podpisał kwit",
+   "Chojnice"
+  ],
+  [
+   "CBiber",
+   "Christoph Bieber",
+   "notariusz miejski, podpisał kwity",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1743-10-29",
+  "1743-12-11",
+  "1743-12-12"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, znak grosza jako „gl”. Strona lewa: odwrocie rachunku ze skanu 30, puste poza numerem „No 59.” zapisanym do góry nogami. Na prawej stronie cztery osobne kartki, każda w oddzielnym bloku; numery w kółkach to karty archiwum, starsze numery ołówkiem są skreślone. Nazwisko „Hegen” niepewne, końcówka to zakrętas. Prowizor kasy (w tym czasie Joann Wilhelm Hilley) nie jest tu wymieniony z nazwiska. Bieber na kwicie 87 podpisał się „Bieber”, na pozostałych „Biber”."
+}

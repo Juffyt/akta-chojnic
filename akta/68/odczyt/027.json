@@ -1,0 +1,77 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "No 64:"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "78",
+   "tekst": [
+    "1743 | Auff Befehl Tit:[?] HhEr=[?] Præsidenten habe abfollgen Laßen",
+    "26 Febr \" | 2 Hütte fein Candisbrodt wug 7⅝ ℔ a 24 gl | 6 | 3.",
+    "| ½ ℔ ff. grün Thee | 2 | 12.",
+    "25 Mrtij[?] \" | 1 Hutt ff. Candisbrodt wug 7⅛ ℔ | 5 | 21.",
+    "| 3 ℔ gr= Coffe Bohnen | 3 | —",
+    "10 Maij \" | 3½ ℔ allerhandt Eingelegte Sachen a 54 gl | 6 | 9.",
+    "| pr = Topff | — | 6.",
+    "27[?] Julij \" | 1 Hutt ff. Candisbrodt 10¾ ℔ | 8 | 18.",
+    "| ½ ℔ ff. grün Thee | 2 | 12.",
+    "30 ditto \" | 3½ ℔ allerhandt Eingelegte Sachen | 6 | 9.",
+    "| pr = Topff | — | 6.",
+    "2 Aug \" | 1 Hutt ff. Candisbrodt 6¾ ℔ | 5 | 12.",
+    "| ½ ℔ ff. grün Thee | 2 | 12.",
+    "17 7br \" | 2 Hütte ff. Candisbrodt 11⅝ ℔ | 9 | 9.",
+    "Sum(m)a f \" | 58 | 9 gl",
+    "Daß diese Rechnung von der Stadt",
+    "müsse bezahlet werden, bescheiniget",
+    "hiemit. Conitz, d. 25. 7br. A° 1743.",
+    "J G Goedtke mppa.",
+    "DstErGbstr = Dr",
+    "Siem: G: Pahncke",
+    "mpra:",
+    "(78)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek aptekarza Pahnckego za towary wydane na polecenie prezydenta od lutego do września 1743 r.: cukier kandyzowany, zielona herbata, kawa i konfitury (rzeczy „eingelegte”) z garnkami, razem 58 złotych 9 groszy. Burmistrz Goedtke poświadczył 25 września 1743 r., że zapłaci miasto.",
+ "osoby": [
+  [
+   "J G Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, poświadczył rachunek",
+   "Chojnice"
+  ],
+  [
+   "Siem: G: Pahncke",
+   "Simon Gottfried Pahncke",
+   "aptekarz, wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1743-02-26",
+  "1743-03-25",
+  "1743-05-10",
+  "1743-07-27",
+  "1743-07-30",
+  "1743-08-02",
+  "1743-09-17",
+  "1743-09-25"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, znak grosza jako „gl”, znak funta jako „℔”. Strona lewa: odwrocie rachunku ze skanu 26, puste poza numerem „No 64:” zapisanym do góry nogami; między stronami widać skrawek innej kartki z urwanymi literami. Suma się zgadza: pozycje dają 58 złotych 9 groszy. Skrót miesiąca przy dniu 25 jest niewyraźny, z kolejności to marzec albo kwiecień (przyjęto marzec). Pierwsza cyfra dnia przy lipcu jest częściowo zakryta przy grzbiecie, odczyt 27 niepewny. Skróty tytułu przed „Præsidenten” niepewne; prezydent nie jest nazwany. „DstErGbstr = Dr” to skrót od „dienstergebenster Diener”."
+}

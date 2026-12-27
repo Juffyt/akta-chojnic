@@ -1,0 +1,168 @@
+{
+ "skan": 28,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "No 65."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "79",
+   "tekst": [
+    "H(err) Cassae Provisor wird an Mohnats Geld, u. Grundzinsen,",
+    "welche von Weyland Ehrb(aren) Joann Domachowski herrühren",
+    "zu empfangen haben, und zwar 10 f 25 gl.",
+    "fehlt ./ 6 gl. CBieber",
+    "mppr.",
+    "(79)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "80",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird belieben dem Mstr Teichmann vor das",
+    "Uhr schlagen vor dieses Jahr 18 f zu zahlen. Conitz, d. 17. Aug. 1743.",
+    "Goedtke mppa.",
+    "(80)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "81",
+   "tekst": [
+    "H(err) Cassae Provisor wird vom Mstr Jacob Christian Heycke an",
+    "verseßenen Grund-Zinsen zu empfangen haben 1 f. 4 gl.",
+    "Conitz d 24.[?] Julii CBieber mppr",
+    "A° 1743.",
+    "(81)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "82",
+   "tekst": [
+    "Der H(err) Hilleÿ Provisor Cassæ wird belieben vor",
+    "ein Degen-Gehenck, so der Ammts-Diener",
+    "Splett bekommt, 1 f 15 gl einzuschicken. Conitz",
+    "d. 6. Septembr. A°. 1743. Goedtke mppa.",
+    "(82)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "83",
+   "tekst": [
+    "H(err) Cassae Provisor {wird} von Joseph Borman an",
+    "Mohnats-Geld u Grund Zinß zu empfangen",
+    "haben 6. f 15 gl.",
+    "Conitz d 9 Septembr CBieber.",
+    "1743",
+    "(83)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "84",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird belieben vor einen",
+    "Degen und Gehenck zum Gebrauch des einen Nacht-",
+    "Wächters 1 f 15 gl einzuschicken. Conitz, d. 20. 7br. 1743.",
+    "Goedtke mppa",
+    "(84)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "85",
+   "tekst": [
+    "[...]d an Grund-",
+    "Zinße(n)[?] Gelde vom Ehrb(aren) Jacob Mahlcke",
+    "zu empfangen haben 10 f 6 gl.",
+    "Conitz",
+    "d 22 Octbr CBieber",
+    "1743 mppr.",
+    "(85)"
+   ]
+  }
+ ],
+ "streszczenie": "Siedem kwitów dla prowizora kasy Hilleya z lipca-października 1743 r. Notariusz Bieber przekazuje czynsze gruntowe i pieniądze miesięczne po zmarłym Joannie Domachowskim oraz od Heyckego, Bormana i Mahlckego. Burmistrz Goedtke każe zapłacić Teichmannowi 18 złotych za roczne bicie godzin oraz kupić pas do szpady słudze urzędowemu Splettowi i szpadę z pasem stróżowi nocnemu.",
+ "osoby": [
+  [
+   "Joann Domachowski",
+   "Joann Domachowski",
+   "szewc (zmarły), po nim wpłynął czynsz gruntowy",
+   "Chojnice"
+  ],
+  [
+   "CBieber",
+   "Christoph Bieber",
+   "notariusz miejski, podpisał kwity",
+   "Chojnice"
+  ],
+  [
+   "Hilleÿ",
+   "Joann Wilhelm Hilley",
+   "prowizor kasy miejskiej",
+   "Chojnice"
+  ],
+  [
+   "Teichmann",
+   "Teichmann",
+   "majster, opłacany za bicie godzin (Uhrschlagen)",
+   "Chojnice"
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, podpisał polecenia wypłaty",
+   "Chojnice"
+  ],
+  [
+   "Jacob Christian Heycke",
+   "Jacob Christian Heycke",
+   "majster (krawiec), zalegał z czynszem gruntowym",
+   "Chojnice"
+  ],
+  [
+   "Splett",
+   "Splett",
+   "sługa urzędowy (Amtsdiener)",
+   "Chojnice"
+  ],
+  [
+   "Joseph Borman",
+   "Joseph Borman",
+   "płacił pieniądze miesięczne i czynsz gruntowy",
+   "Chojnice"
+  ],
+  [
+   "Jacob Mahlcke",
+   "Jacob Mahlcke",
+   "sukiennik, płacił czynsz gruntowy",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1743-07-24",
+  "1743-08-17",
+  "1743-09-06",
+  "1743-09-09",
+  "1743-09-20",
+  "1743-10-22"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, znak grosza jako „gl”. Strona lewa: odwrocie rachunku 78 ze skanu 27, puste poza numerem „No 65.” i przebijającym pismem. Na prawej stronie siedem osobnych kartek, każda w oddzielnym bloku; numery kart tylko ołówkiem w kółku, dawniejsze numery w prawych górnych rogach są przekreślone i słabo widoczne. Kartka 84 zasłania początek kwitu 85, pełny tekst jest na skanie 29. Kwit 79 nie ma daty; dopisek „fehlt ./ 6 gl” ma przed szóstką kropkę i ukośną kreskę. W kwicie 81 druga cyfra dnia poprawiana (24, może 29). „Zinße(n)” w kwicie 85: końcówka niepewna. Domachowski, Heycke i Mahlcke: pisownia i zawody zgodne z księgą obywateli (jednostka 32), utożsamienie prawdopodobne. Splett bez imienia, nie utożsamiono go z Adamem ani Michaelem Splettem."
+}

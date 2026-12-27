@@ -1,0 +1,114 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "91",
+   "tekst": [
+    "Der Herr Cassæ Provisor wird an Mohnats",
+    "und Grund-Zinßen zu empfangen haben,",
+    "so am heutig(en) Dato vor Mittage eingekomen 41 f",
+    "Conitz d 12 Decembr.",
+    "Ao 1743. CBiber mppr.",
+    "(91)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "92",
+   "tekst": [
+    "Was Ich Auf des Hochzu Ehrenden Herren H(er)r(n) Præsidenten",
+    "Sein befehl gemacht habe.",
+    "Ins RathHauß an die Hinterthür Ein par bender. - - - | 1 f -",
+    "Ein groß Uberfel[?] von des H(errn) eisen an den gefangnen thurm und 2. Krampfen[?] - | 15 gl",
+    "Su(mma) | 1 f. 15. gl",
+    "Mstr. J. M. Schultz.",
+    "d. 28. Januarÿ",
+    "A(n)no 1744",
+    "Diese Rechnung wird der H Hilleÿ, alß Provisor Cassæ,",
+    "belieben zu bezahlen. JGGoedtke mppa.",
+    "(92)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "93",
+   "tekst": [
+    "Der H Cassae Provisor wird an Grund Zinsen",
+    "von einem Kohl-Garten, der von Seel Schlichting",
+    "herühret, und Seel Peter Albrecht angefallen",
+    "zu empfangen haben 3 f 6 gl.",
+    "Conitz d 9 Februarii",
+    "Ao 1744. CBiber mppr.",
+    "(93)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "94",
+   "tekst": [
+    "Der H Hilleÿ Provisor Cassæ wird belieben 50 f, so nach",
+    "Byslawek gehörig sind, zu zahlen. Conitz, d. 10.[?] Febr. 1744",
+    "Goedtke mp[?]",
+    "(94)"
+   ]
+  }
+ ],
+ "streszczenie": "Kwity i polecenia dla prowizora kasy Hilleya z grudnia 1743 oraz stycznia i lutego 1744 r. Bieber przekazuje 41 złotych czynszów i 3 złote 6 groszy z ogrodu warzywnego po Schlichtingu i Peterze Albrechcie. Majster Schultz wystawia rachunek na 1 złoty 15 groszy za okucia tylnych drzwi ratusza i wieży więziennej, a Goedtke poleca zapłacić 50 złotych należnych do Bysławka.",
+ "osoby": [
+  [
+   "CBiber",
+   "Christoph Bieber",
+   "notariusz miejski, podpisał kwity",
+   "Chojnice"
+  ],
+  [
+   "J. M. Schultz",
+   "J. M. Schultz",
+   "majster, wykonał okucia do ratusza i wieży więziennej",
+   "Chojnice"
+  ],
+  [
+   "Hilleÿ",
+   "Joann Wilhelm Hilley",
+   "prowizor kasy miejskiej",
+   "Chojnice"
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, podpisał polecenia wypłaty",
+   "Chojnice"
+  ],
+  [
+   "Schlichting",
+   "Schlichting",
+   "dawny posiadacz ogrodu warzywnego (zmarły)",
+   ""
+  ],
+  [
+   "Peter Albrecht",
+   "Peter Albrecht",
+   "przejął ogród warzywny po Schlichtingu (zmarły)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Bysławek"
+ ],
+ "daty": [
+  "1743-12-12",
+  "1744-01-28",
+  "1744-02-09",
+  "1744-02"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, znak grosza jako „gl”. Strona lewa pusta. Na prawej stronie cztery osobne kartki, każda w oddzielnym bloku; kartka 94 leży bokiem. U góry kartek 91-93 i na dole kartki 94 są wyblakłe, przekreślone dawne numery ołówkiem (na 94: 143, na 91 zapewne 77, na 93 zapewne 79). „Uberfel” to zapewne Überfall, skobel do zamykania, a „Krampfen” to Krampen, klamry; zapis obu słów niepewny. Na kartce 94 dzień miesiąca jest zalany atramentem: 10 albo 20. Na kartce 92 dopisek Goedtkego stoi na prawo od podpisu i daty Schultza."
+}

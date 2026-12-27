@@ -1,0 +1,78 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "86",
+   "tekst": [
+    "A(n)no 1741 d 21 November",
+    "auff befehl deß hoch geEhrten H(errn) presidenten Kohltz haben",
+    "deß Herrn Sergator seine leite beÿ Mir gespeist",
+    "Vor Essen und trincken und Vorß frustig[?] Von der perschon",
+    "12 gl Vor die Mahl Zeitz | fl | gl",
+    "d 21 speist der Edel Man Kilcefskÿ[?] der dienehr der Kützer | 2 | \"",
+    "d 22: Zweÿ persohnen gespeist: 2: Mahl | 1 | 18",
+    "d 23 Zweÿ persohnen gespeist: der schreiber: 1: Mahl speist | 2 | \"",
+    "d 24: dreÿ persohnen gespeist | 2 | 12",
+    "d 25 der H(err) Sergator nebst seine Leite 1 Mahl gespeist | 2 | \"",
+    "d 26 Eine persohn gespeist: H(err) Kilcefskÿ[?] | \" | 12",
+    "Dito Vor Holtz und Licht waß Ver brant ist | 3 | \"",
+    "Die Zeitz ÿber weil sie beÿ Mir stunden Kahffe al[?] morg(en) | 4 | \"",
+    "Haber 3 scheffel[?] den scheffel[?]: a: 1 fl | 3 | \"",
+    "fl 20 | 12",
+    "M: Korn:",
+    "Obige rechnung Von fr[?]: 20 \" 12 ghr[?]:",
+    "Wirdt S. Tit. H(errn) Korn die Stadt bezahlen und Vergnügen",
+    "bescheinigt MKohts",
+    "mpp[?]",
+    "d 26 9br: A° 1741"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek M. Korna z 21-26 listopada 1741 r. za wyżywienie w Chojnicach ludzi pana „Sergatora”, ugoszczonych na polecenie prezydenta Kohtsa: posiłki po 12 groszy od osoby, drewno i światło, poranna kawa i owies. Razem 20 złotych 12 groszy; Kohts poświadczył 26 listopada, że zapłaci miasto.",
+ "osoby": [
+  [
+   "Kohltz",
+   "Martin Kohlß",
+   "prezydent (burmistrz), polecił ugościć przyjezdnych",
+   "Chojnice"
+  ],
+  [
+   "MKohts",
+   "Martin Kohlß",
+   "prezydent (burmistrz), poświadczył rachunek",
+   "Chojnice"
+  ],
+  [
+   "Kilcefskÿ",
+   "Kilcefsky",
+   "szlachcic, w orszaku pana „Sergatora”",
+   ""
+  ],
+  [
+   "M: Korn",
+   "M. Korn",
+   "wystawca rachunku za wyżywienie",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1741-11-21",
+  "1741-11-22",
+  "1741-11-23",
+  "1741-11-24",
+  "1741-11-25",
+  "1741-11-26"
+ ],
+ "uwagi": "Strona lewa pusta. Znak złotego oddano jako „fl”, grosza jako „gl”; znak \" w kolumnie kwot oznacza brak. Starszy numer ołówkiem (chyba 175) skreślony. Pozycje sumują się do 20 fl. 12 gr. Miasto nie jest nazwane w tekście; Chojnice przyjęto na podstawie całej jednostki. „Sergator” to raczej tytuł, zapewne zniekształcony „Surrogator” (zastępca starosty), dlatego nie ma go w wykazie osób. Nazwisko „Kilcefsky” niepewne, zapisane dwa razy podobnie. „Vorß frustig” to zapewne „fürs Frühstück”, „Kützer” to woźnica (Kutscher), „leite” to „Leute”. „Kahffe al morgen”: kawa co rano. Słowo „scheffel” (korzec) pisarz zapisał skrótowo, wygląda jak „seffel”. Inicjał przy podpisie Kohtsa spleciony z nazwiskiem; M. Kohts znany jako burmistrz z jednostki 79. M. Korn to może Martin Korn, złotnik z księgi obywateli (jednostka 32), ale rachunek tego nie rozstrzyga. Podpis czytany „MKohts” to zapewne „MKohls” (końcowe „ls” wygląda jak „ts”): księga obywateli (jednostka 32, skan 86) wymienia Martina Kohlßa, kupca, później burmistrza i prezydenta, stąd forma ujednolicona „Martin Kohlß”."
+}
