@@ -1,0 +1,60 @@
+{
+ "skan": 59,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "91",
+   "tekst": [
+    "Roku P. 1749 Odebrałem Pro[...]żyą na S. Jan należącą od Summy.",
+    "osm tysięcy Lokowanych na Rat[...]u Choynickim Miasta J K. M. R P.",
+    "to iest zło. P. 480. dico cterys[...] osmdziesiąt. rachuiąc po 6. od sta. z kto",
+    "rey to prowiżyi iako realnie ode[...]raney pomienione Miasto kwituię y",
+    "na to się własną ręką piszę w Jarcewie dnia. 25. Julii Anno ut supra",
+    "X A. Karol Czapski",
+    "mp"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "93",
+   "tekst": [
+    "Roku 1750 dnia 16 Lipca odebrałem Prowiżyą na S. Jan w tym Roku przypadaiącą",
+    "od ośmiu tysięcy dobrey monety Lokowaney na Ratuszu Miasta Choynic. J K m. R P.",
+    "to iest fl. 480. z ktorey odebraney kwituię. y własną się ręką piszę. Dat(um) w Jar.",
+    "cewie. die et Anno ut Supra.",
+    "X A Karol Czapski mp"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa kwity księdza A. Karola Czapskiego, pisane w Jarcewie 25 lipca 1749 r. i 16 lipca 1750 r. W obu potwierdza odbiór od Chojnic 480 złotych odsetek na św. Jana od 8000 złotych ulokowanych na ratuszu; pierwszy kwit podaje stopę 6 od sta.",
+ "osoby": [
+  [
+   "A. Karol Czapski",
+   "Adam Czapski",
+   "ksiądz, wierzyciel miasta, wystawca kwitu",
+   "Jarcewo"
+  ],
+  [
+   "A Karol Czapski",
+   "Adam Czapski",
+   "ksiądz, wierzyciel miasta, wystawca kwitu",
+   "Jarcewo"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Jarcewo"
+ ],
+ "daty": [
+  "1749-07-25",
+  "1750-07-16"
+ ],
+ "uwagi": "Na prawej stronie dwie kartki: u góry karta 91, na dole karta 93. Kartka 91 ma pionową zakładkę, która połknęła po kilka liter (zapewne „Prowiżyą”, „Ratuszu”, „cterysta”, „odebraney”); oznaczono „[...]”. „J K. M. R P.” to skrót tytułu miasta (zapewne Jego Królewskiej Mości i Rzeczypospolitej). Daty i kwoty zgodne z maszynopisowymi regestami na skanie 55 (/121/, /123/). Pod kwitem z 1750 r. przebijają z odwrocia litery „L: C.”, a na dolnym brzegu ucięte znaki (odwrocie na skanie 60). Utożsamienie z ks. Adamem Czapskim jak na skanie 58. Stary numer 123 skreślony, na karcie 91 widać z niego tylko „12”. Po lewej karta 90, pusty odwrót kwitu ze skanu 58, pod nią widoczne części kart 86 i 88, bez nowego tekstu."
+}

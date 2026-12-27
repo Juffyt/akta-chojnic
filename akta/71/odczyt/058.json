@@ -1,0 +1,53 @@
+{
+ "skan": 58,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "89",
+   "tekst": [
+    "L. I. C.",
+    "Testor tym Skryptem {moim} ze odebrałem od Sła",
+    "wetnego Miasta Choynickiego, in Anno 1740",
+    "d. 2da Julij prowizyi roczney nalezącey florenow",
+    "czterysta Osimdziesiąt dobrey monety, przez",
+    "Sławetnego Pana Piotra Szmyta Obywatela",
+    "Choynickiego, z ktorey punktualnie odebraney",
+    "prowizyi wzwyz pomieniony Magistrat kwi,,",
+    "tuię. Działo Się w Jarcewie die et Anno ut Supra",
+    "z podpisaniem ręki moiey własney.",
+    "X A Karol Czapski",
+    "mp"
+   ]
+  }
+ ],
+ "streszczenie": "Ksiądz A. Karol Czapski kwituje w Jarcewie 2 lipca 1740 r. odbiór od Chojnic 480 florenów rocznych odsetek. Pieniądze przekazał mu obywatel chojnicki Piotr Szmyt.",
+ "osoby": [
+  [
+   "Piotra Szmyta",
+   "Piotr Szmyt",
+   "obywatel, przekazał odsetki",
+   "Chojnice"
+  ],
+  [
+   "A Karol Czapski",
+   "Adam Czapski",
+   "ksiądz, wierzyciel miasta, wystawca kwitu",
+   "Jarcewo"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Jarcewo"
+ ],
+ "daty": [
+  "1740-07-02"
+ ],
+ "uwagi": "Dzień czytam „2da” (secunda, tak samo pisana dwójka jak „z”); maszynopisowy regest na skanie 55 (/119/) podaje 8 lipca. W roku 1740 siódemka i czwórka nietypowe, z kropkami; rok zgodny z regestem. W „Piotra” litery „io” zlane, imię potwierdza regest. „X” przed podpisem to skrót „Xiądz”. „A Karol” utożsamiono z ks. Adamem Czapskim, bo pobiera te same 480 złotych od tej samej sumy 8000 co jego pełnomocnik rok wcześniej (skan 57). Stary numer 119 skreślony. Po lewej karta 88 (stary numer 148 skreślony), pusty odwrót kwitu ze skanu 57 z przebijającym tekstem, a pod nią karta 86, przepisana na skanie 57."
+}

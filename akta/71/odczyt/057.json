@@ -1,0 +1,63 @@
+{
+ "skan": 57,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "86",
+   "tekst": [
+    "Kwit z Prowizyi z Złotych",
+    "dobrey monety. 480.",
+    "A°. 1736."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "87",
+   "tekst": [
+    "L. I. C.",
+    "Za plenipotencyą y konsensem mnie danym od",
+    "Wielmoznego Jmci Xiędza Adama Czapskiego kusto,,",
+    "sza Kathedralnego Kujawskiego odebrałem od Sławe",
+    "tney rady Miasta Choynickiego od Summy osmiu",
+    "Tysięcy Pruskiey monety w roku 1739 na S. Jan na",
+    "lezącey, prowizyi złotych Czterysta Osimdziesiąt di",
+    "co 480. ktorą w dobrey monecie odebrawszy rzetel[?],,",
+    "nie, kwituię wzwyz wyrazęnie. Działo się w Choy",
+    "nicach d. 9 Julij A°. ut Supra z podpisaniem moim",
+    "PCzapski mp"
+   ]
+  }
+ ],
+ "streszczenie": "Piotr Czapski, pełnomocnik księdza Adama Czapskiego, kustosza katedry kujawskiej, kwituje w Chojnicach 9 lipca 1739 r. odbiór od rady miasta 480 złotych odsetek od sumy 8000 złotych, należnych na św. Jana 1739 r. Po lewej napis na odwrocie poprzedniego kwitu na 480 złotych z 1736 r.",
+ "osoby": [
+  [
+   "Adama Czapskiego",
+   "Adam Czapski",
+   "ksiądz, kustosz katedry we Włocławku, wierzyciel miasta",
+   "Włocławek"
+  ],
+  [
+   "PCzapski",
+   "Piotr Czapski",
+   "pełnomocnik ks. Adama Czapskiego, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Włocławek"
+ ],
+ "daty": [
+  "1736",
+  "1739-06-24",
+  "1739-07-09"
+ ],
+ "uwagi": "Napis na karcie 86 jest odwrócony do góry nogami; „z” po „Kwit” zamazane. Karta 86 to odwrót kwitu z 1736 r. (karta 85, skany 55 i 56); obok wielki stary numer, chyba 110. Koniec wiersza „rzetel” poprawiany i zalany atramentem, niepewny. „L. I. C.” na górze to zapewne pobożna formuła (Laudetur Iesus Christus). Kwit z 1736 r. nazywa Adama Czapskiego kanclerzem, ten kustoszem. Imię Piotr z pełnego podpisu na karcie 85 i z maszynopisowego regestu na skanie 55 (/147/). Datę 24 czerwca przeliczono ze święta Jana. Stary numer 147 skreślony."
+}

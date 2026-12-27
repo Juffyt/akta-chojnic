@@ -1,0 +1,63 @@
+{
+ "skan": 60,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "92",
+   "tekst": [
+    "N: 25."
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "94",
+   "tekst": [
+    "L: C.",
+    "M. [...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "95",
+   "tekst": [
+    "Anno Dni 1751 ię[?] 13 Juny Odebrałem",
+    "Prowizią od Summy osmiu Tysięcy Do",
+    "brey Monety od Miasta Choynickiego z.",
+    "Rozkazu Pryncypała Mego WJMści[?] Pana",
+    "Jozefa Czapskiego Kasztelanica Gdanskiego",
+    "Złotych dobrey monety czterysta Osiem",
+    "dziesiąt dico 480. na co się podpisuię",
+    "F Klasicki[?] mpp"
+   ]
+  }
+ ],
+ "streszczenie": "F. Klasicki (nazwisko niepewne) potwierdza 13 czerwca 1751 r., że z rozkazu swego pryncypała Józefa Czapskiego, kasztelanica gdańskiego, odebrał od Chojnic 480 złotych odsetek od sumy 8000 złotych w dobrej monecie. Po lewej drobne znaki na odwrociach kwitów z 1749 i 1750 r.",
+ "osoby": [
+  [
+   "Jozefa Czapskiego",
+   "Józef Czapski",
+   "kasztelanic gdański, wierzyciel miasta",
+   ""
+  ],
+  [
+   "F Klasicki[?]",
+   "F. Klasicki",
+   "działał z rozkazu Józefa Czapskiego, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1751-06-13"
+ ],
+ "uwagi": "Podpis czytam „Klasicki” (możliwe „Kłasicki”): po K stoi wysoka litera jak l, inna niż r w „Pryncypała” i „dobrey”; maszynopisowy regest na skanie 56 (/143/) podaje „F.Krasicki”. Pierwsza litera, F, ozdobna. Krótkie słowo między rokiem a dniem niepewne (może „die”). Tytuł przed „Pana” poprawiany, zakończenie nieczytelne. Miejsca wystawienia kwit nie podaje. Numer karty 95 słabo widoczny, stary numer 143 pod tekstem. Karta 92 to odwrót kwitu z 1749 r.; „N: 25.” pisane bokiem. Karta 94 to odwrót kwitu z 1750 r.: przebija jego tekst (skan 59), a u dołu ucięte brzegiem duże litery, z których czytelne jest tylko „M.”."
+}

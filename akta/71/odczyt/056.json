@@ -1,0 +1,70 @@
+{
+ "skan": 56,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "84b",
+   "tekst": [
+    "/143/Pokwitownie odbioru kwoty 480 fl.od m.Chojnice jako pro-",
+    "wizji od sumy 8000 fl.",
+    "/Chojnice ?/,dnia 13 czerwca 1751 r.",
+    "Z rozkazu pryncypała JW Pana Józefa Czapskieg[...]",
+    "kasztelanica gdańskiego",
+    "/-/F.Krasicki.",
+    "/133/Pokwitowanie odbioru kwoty 8000 fl od m.Chojnice jak ró[...]",
+    "nież należnych odsetek w całości.",
+    "Pozostaje do skwitowania kwota 4000 fl.,której wierzyc[...]",
+    "z powodu \"dla mnie niesposobnego czasu szukania ich teraz \"",
+    "przez zwrot membrany wymazać nie ma czasu,oświadczając,że je[...]",
+    "\"we wszystkim uspokojony \".",
+    "Jarcewo,dnia 29 czerwca 1752 r.",
+    "/-/Józef Czapski",
+    "/piczęć herbowa w czarnym laku/"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "85",
+   "tekst": [
+    "{1736}"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne maszynopisowe streszczenia dwóch kwitów dla Chojnic. 13 czerwca 1751 r. F. Krasicki (tak w maszynopisie) kwituje w imieniu Józefa Czapskiego 480 florenów odsetek od 8000 florenów. 29 czerwca 1752 r. w Jarcewie sam Józef Czapski kwituje zwrot 8000 florenów z odsetkami i oświadcza, że jest całkowicie zaspokojony, choć nie zdążył odszukać i zwrócić dokumentu na 4000 florenów.",
+ "osoby": [
+  [
+   "Józefa Czapskieg",
+   "Józef Czapski",
+   "kasztelanic gdański, wierzyciel miasta",
+   ""
+  ],
+  [
+   "F.Krasicki",
+   "F. Klasicki",
+   "działał z rozkazu Józefa Czapskiego, wystawca kwitu",
+   ""
+  ],
+  [
+   "Józef Czapski",
+   "Józef Czapski",
+   "wierzyciel miasta, wystawca kwitu",
+   "Jarcewo"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Jarcewo"
+ ],
+ "daty": [
+  "1751-06-13",
+  "1752-06-29"
+ ],
+ "uwagi": "Karta 84b to współczesny maszynopis archiwum, nie rękopis z epoki; prawy brzeg kartki ucina końce wierszy. Pisownia „Pokwitownie” i „piczęć” jak w maszynopisie. Oryginał kwitu /143/ jest na skanie 60; podpis wygląda tam na „Klasicki”, nie „Krasicki”, stąd forma ujednolicona (niepewna). Karta 85 po prawej, kwit Piotra Czapskiego na 480 złotych z 25 czerwca 1736 r., to ta sama strona co na skanie 55, więc jej tekstu tu nie przepisano. Nowy jest tylko dolny, na skanie 55 zasłonięty fragment karty: pusty, z bladym późniejszym dopiskiem ołówkiem „1736”. Nad maszynopisem pusty odwrót karty 84."
+}
