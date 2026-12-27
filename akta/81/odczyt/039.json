@@ -1,0 +1,69 @@
+{
+ "skan": 39,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "42",
+   "tekst": [
+    "Sub dato Warschau d(en) 26t(e)n Feb: 1720 e[...]",
+    "händiglich auch relaxiret worden, daß [...]",
+    "auch nachgehens die Interessen gehobe[...]",
+    "und itzund Von Neuens wieder quæst[...]",
+    "gemachet werden die uhrsache deßen",
+    "worum solches geschicht, Kann nicht b[...]",
+    "greiffen, da der Hoch Seelige Fürstli[...]",
+    "Durchlauchtickeiten wegen Meines Se[...]",
+    "H Vatters Administration Völlig n[...]",
+    "gehaltenen Commissionen Vergnüget u[...]",
+    "darüber auch quitiret worden, daß de[...]",
+    "stalt alles seine richtickeit hat Was [...]",
+    "des angegebenes Schatzes Betrifft sein[...]",
+    "unterschiedene Commissionen Bevor M[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "45",
+   "tekst": [
+    "Vatter Von Schlochau abgereiset gehalten",
+    "Worden, und dieserwegen auch ~~[...]~~ {Von der}",
+    "Gnädigsten Fürstin an uns Keine præ",
+    "tension Kann formiret werden, dehm allen",
+    "[...]geachtet habe Beÿ der Gnädigste",
+    "[...]stlich Durchlauchtickeiten durch den",
+    "[...]errn Majoren de Grabowski von Pack=",
+    "Dantzig[?] Supplicando eingehalten[?],",
+    "Welcher Von unserer Seel: Mama alß",
+    "gebehtener Vormundt diese function",
+    "aufgetragen worden, Welcher auch Persön",
+    "lich dagewesen, aber abschlägige antwort",
+    "erhalten dennoch Nochmahlen Beÿ der Gnä=",
+    "digste Fürstin einKommen Wirt. Weis alßo"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg oryginału listu spadkobierców Sonnenberga z 19 sierpnia 1730 r. (początek na skanie 38, koniec na skanie 40). Areszt zniesiono pismem z Warszawy z 26 lutego 1720 r., odsetki potem pobierano, a zarząd zmarłego ojca zbadały komisje i skwitowano go przed jego wyjazdem z Człuchowa. Opiekun rodziny, major Grabowski, osobiście prosił księżnę, dostał odmowę i spróbuje jeszcze raz.",
+ "osoby": [
+  [
+   "Majoren de Grabowski",
+   "Grabowski",
+   "major, opiekun spadkobierców Sonnenberga",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Warszawa",
+  "Człuchów"
+ ],
+ "daty": [
+  "1720-02-26"
+ ],
+ "uwagi": "Końce wierszy lewej strony giną w oprawie; pełny tekst daje odpis na skanie 37 (m.in. eigen-, wir, gehoben, quæstiones, begreiffen, Fürstlichen, Seeligen, nach, und, dergestalt, nun, sind auch, Mein). Po prawej plama starła początki trzech wierszy (według odpisu: ungeachtet, Fürstlichen, Herrn). Skreślone słowo jest zamazane, kończy się chyba na „-chts”. „eingehalten” poprawiane, odpis ma „angehalten”. „Pack=Dantzig” czytelne, lecz znaczenia nie ustalono (maszynopis na skanie 37: „z Pucka-Gdańska”). „Warschau” poprawiane w środku. Końcówki -en to często sam zakrętas. Pod numerem 45 starszy, skreślony numer, słabo czytelny."
+}

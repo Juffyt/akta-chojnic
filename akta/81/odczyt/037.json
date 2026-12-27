@@ -1,0 +1,96 @@
+{
+ "skan": 37,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina, francuski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "nana p.majora de Grabowskiego z Pucka-Gdanska.Autor listu",
+    "nie wie,dlaczego ma miastu przedłożyć obligację,tym bardzi[...]",
+    "że wszystko,zarówno w rachunkach jak i w deponowanej kwoci[...]",
+    "znajduje się w zupełnym porządku.",
+    "Przedstawiciel spadkobierców",
+    "Sonnenberga.",
+    "Klotzen,dnia 19 sierpnia 1730 r."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "Copia epistolæ ad Magistratum Conicens(em)",
+    "HochEdler Herr,",
+    "insonders HochZuehrender H(err) Burgermeister.",
+    "Auß E. HochEdl. abgelassenes vom 17ten hujus ersehe mit mehrerem, daß wegen unse-",
+    "res auf ihrer Stadt stehendes Capital dieselben von der Durchlauchtigsten Fürstin viele turba-",
+    "tiones leiden müssen, welches beklage, Zumahlen der arrest vom Hochseeligen Fürsten nicht allein",
+    "unter seiner eigenen Hand, sondern auch von der gnädigsten Fürstin selbsten sub dato Warschau",
+    "d. 26. Febr. 1720. eigenhändiglich auch relaxiret worden, daß wir auch nachgehends die interes-",
+    "sen gehoben, und jetzund von neües wieder qvæstiones gemachet werden. Die Ursache dessen war-",
+    "umb solches geschicht, kan nicht begreiffen, da der Hochseeligen Fürstlichen Durchlauchtigkeiten",
+    "wegen meines seeligen H(er)rn Vaters Administration völlig nach gehaltenen Commissionen ver-",
+    "gnüget und darüber qvitiret worden, daß dergestalt alles seine Richtigkeit hat. Was nun",
+    "des angegebenes Schatzes betrifft, sind auch unterschiedene Commissionen, bevor mein Vater",
+    "von Schlochau abgereiset, gehalten worden, und dieser wegen auch von der gnädigsten Fürstin",
+    "an uns keine prætension kan formiret werden. Dem allen ungeachtet habe beÿ der gnädigsten",
+    "Fürstlichen Durchlauchtigkeiten durch den H(er)rn Majoren de Grabowski von PackDantzig[?] suppli-",
+    "cando angehalten, welcher von unserer seeligen Mama alß gebetener Vormund diese fun-",
+    "ction aufgetragen worden, welcher auch persönlich da gewesen, aber abschlägige Antword",
+    "erhalten, dennoch nochmahlen beÿ der gnädigsten Fürstin einkommen wird. Weiß also",
+    "nicht, warumb die obligation übersenden soll, zumahlen alles sowohl wegen der Rechnung alß",
+    "formirten Schatzes seine vollkommene Richtigkeit hat, so hoffentlich auch E. HochEdl. wohl wird",
+    "bekandt seÿn. Und daß E. HochEdl. dieser wegen viel beschwerden leiden, beklage von Her-",
+    "tzen, hieran seind wir nicht schuldig, was können wir davor, daß die gnädigste Fürstin",
+    "so hart mit ihnen verfahren thut. Die wir in aller æstimation verharren,",
+    "E. HochEdlen,",
+    "meines HochZuehrenden Herrn Burgermeisters,",
+    "ergebenste Diener",
+    "sämtliche Sonnenbergische Erben.",
+    "Klotzen, d. 19. Aug.",
+    "1730.",
+    "À Monsieur,",
+    "Monsieur Wolff, Bourgemaitre de la Ville de Conitz et præsent",
+    "à Conitz."
+   ]
+  }
+ ],
+ "streszczenie": "Odpis listu wszystkich spadkobierców Sonnenberga z Klotzen do burmistrza Chojnic Wolffa z 19 sierpnia 1730 r. Ubolewają nad naciskami księżnej na miasto, ale przypominają, że areszt na ich pieniądzach zniesiono 26 lutego 1720 r. w Warszawie, a rachunki ojca z zarządu starostwem skwitowano po komisjach. Nie chcą odesłać zapisu dłużnego; do księżnej wstawiał się bez skutku ich opiekun major Grabowski i ma prosić ponownie. Po lewej koniec maszynopisowego streszczenia tego listu.",
+ "osoby": [
+  [
+   "Majoren de Grabowski",
+   "Grabowski",
+   "major, opiekun spadkobierców Sonnenberga",
+   ""
+  ],
+  [
+   "Sonnenbergische Erben",
+   "Sonnenberg",
+   "spadkobiercy wierzyciela, nadawcy listu",
+   "Klotzen"
+  ],
+  [
+   "Monsieur Wolff",
+   "Wolff",
+   "burmistrz, adresat listu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Warszawa"
+ ],
+ "daty": [
+  "1730-08-19",
+  "1730-08-17",
+  "1720-02-26"
+ ],
+ "uwagi": "Lewa strona: współczesny maszynopis archiwum (dalszy ciąg ze skanu 36) leżący na pustej karcie 40; końce słów „bardzi[...]” (bardziej) i „kwoci[...]” (kwocie) giną w oprawie; „ź” użyte zamiast „ż” oddano jako „ż”. Prawa strona: odpis listu, którego oryginał jest na skanach 38-40. „PackDantzig” (w oryginale „Pack=Dantzig”) czytelne, ale znaczenie niejasne; maszynopis oddaje je jako „z Pucka-Gdańska”, czego nie potwierdzono, więc nie wpisano do miejsc. W słowie „übersenden” początek poprawiany i zalany. Pierwsza litera „Klotzen” częściowo w oprawie. Wolff to zapewne Joann Wolff znany ze skanu 21; tutaj podano tylko nazwisko. Księżna to Radziwiłłowa, starościna człuchowska; tekst nie podaje nazwiska, więc nie wpisano jej do osób. „HochEdl.” zostawiono bez rozwinięcia. Miejscowości „Klotzen” nie ustalono."
+}
