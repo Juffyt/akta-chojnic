@@ -1,0 +1,85 @@
+{
+ "skan": 88,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, francuski, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "142",
+   "tekst": [
+    "Qvietatio G. Wolszleger super exolutionem",
+    "provisionum de summa originali 950 flor(enorum) pro Annis",
+    "1742. 1743. et 1744. sibi competentium.",
+    "1743."
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "142",
+   "tekst": [
+    "bytu",
+    "prawi",
+    "ch o [...]",
+    "[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "143",
+   "tekst": [
+    "Monsieur",
+    "Hiebeÿ schicke Mhghn. die quietance über",
+    "den abtrag der zinsen, welchen ihre Stadt",
+    "der Collegiat Kirch zu Kamin zu folge der",
+    "stifftung meines Vaters seel. anden-",
+    "kens schuldig ist, daß also diese schuld biß",
+    "zu künfftigem Sts Johannis Fest entrichtet",
+    "ist. Ubrigens verbleibe mit vieler",
+    "estime",
+    "Meines Hochgeehrten Herrn Burgermeisters",
+    "[...]lsberg d. 7. Febr. 1743.",
+    "willigster",
+    "A.[?] St. Eveque de Varmie",
+    "[...] Goedtke"
+   ]
+  }
+ ],
+ "streszczenie": "Po prawej list biskupa warmińskiego Adama Stanisława Grabowskiego do burmistrza Goedtkego z 7 lutego 1743 r. Biskup przesyła pokwitowanie odsetek, które Chojnice są winne kolegiacie w Kamieniu z fundacji jego zmarłego ojca: dług jest zapłacony do najbliższego św. Jana. Po lewej kancelaryjny dopisek na odwrocie kwitu Wolschlägera ze skanu 87.",
+ "osoby": [
+  [
+   "Wolszleger",
+   "Theodor Wolszleger",
+   "wierzyciel miasta, wystawca kwitu",
+   ""
+  ],
+  [
+   "A.[?] St. Eveque de Varmie",
+   "Adam Stanisław Grabowski",
+   "biskup warmiński, nadawca listu",
+   "Lidzbark Warmiński"
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, adresat listu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Kamień Krajeński",
+  "Lidzbark Warmiński",
+  "Chojnice"
+ ],
+ "daty": [
+  "1742",
+  "1743",
+  "1743-02-07",
+  "1744"
+ ],
+ "uwagi": "Dopisek na karcie 142 jest odwrócony do góry nogami. „G.” przed nazwiskiem to zapewne „Generosi” (tytuł), nie imię. Drugi blok po lewej to mały skrawek współczesnego maszynopisu, naklejony bokiem jako podklejka, bez związku z treścią. Skrót „Mhghn.” to zapewne „Meinem hochgeehrten Herrn”. Początek nazwy miejsca ginie w oprawie: zapewne Heilsberg, czyli Lidzbark Warmiński, siedziba biskupów (tak też maszynopis na skanie 89, ze znakiem zapytania). Początek wiersza z nazwiskiem Goedtke też w oprawie; maszynopis podaje „P.G.Goedtke”. Pierwszy inicjał biskupa wygląda jak „H” (tak maszynopis), ale biskupem warmińskim w 1743 r. był Adam Stanisław Grabowski (jednostka 79, skan 35), więc to „A”. Ojca biskupa list nie nazywa. Obok podpisu jego lustrzany odcisk. Starszy numer 47 skreślony. Samego pokwitowania na tym skanie nie ma. Formę ujednoliconą dopasowano do rękopisu ze skanu 76 („Teodor Wollszleger” → „Theodor Wolszleger”); zapis w tekście bez zmian."
+}

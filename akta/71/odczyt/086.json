@@ -1,0 +1,56 @@
+{
+ "skan": 86,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "139",
+   "tekst": [
+    "Auff befehl und ordre Ihro Hoch fürstl. Durchl. meiner gnädigen",
+    "fürstine und frauen, Hiesiger Schlochauscher Starostine Habe Ich",
+    "Endes unterschriebener, Von der Königl. Stadt Conitz Laut dero",
+    "Ihro Hoch fürstl Durchl gegebener Verschreibung, Wegen desola-",
+    "tion der Stadt, Von Capital der f 3970. die Provision à",
+    "Sieben procent. Vor Ein Jahr das ist Von ostern Ao. 1744. biß",
+    "ostern Ao. 1745. richtig und Zu Eigenen Händen Empfangen",
+    "Zweÿ Hundert Sieben und Siebentzig gulden, Sieben und",
+    "Zwantzig groschen, dico f. 277 – 27 gl. Wor über gebührend",
+    "die ob erwöhnte Stadt Conitz qvitire. Datt. Schloß",
+    "Schlochau d 27. Aug. Anno. 1745 — \" — \" — \" —",
+    "Lud: Kulesza mp",
+    "Gub: St: Człoph [?]"
+   ]
+  }
+ ],
+ "streszczenie": "Ludwik Kulesza, gubernator starostwa człuchowskiego, kwituje na zamku w Człuchowie 27 sierpnia 1745 r. z polecenia księżnej starościny odbiór od Chojnic odsetek od kapitału 3970 florenów. Za rok od Wielkanocy 1744 do Wielkanocy 1745, po 7 procent, miasto zapłaciło 277 florenów 27 groszy.",
+ "osoby": [
+  [
+   "Lud: Kulesza",
+   "Ludwik Kulesza",
+   "gubernator starostwa człuchowskiego, wystawca kwitu",
+   "Człuchów"
+  ],
+  [
+   "fürstine und frauen, Hiesiger Schlochauscher Starostine",
+   "Anna Radziwiłł",
+   "księżna, starościna człuchowska, wierzycielka miasta",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Chojnice"
+ ],
+ "daty": [
+  "1744",
+  "1745",
+  "1745-08-27"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, znak grosza jako „gl”. Strona lewa (karta 138b) to pusty odwrót maszynopisu ze skanu 85, przebija tylko jego lustrzany tekst. Kwota zgadza się z rachunkiem: 7 procent od 3970 to 277 florenów 27 groszy. Ostatnie słowo podpisu zlewa się z zakrętasem „mp” i jest niepewne; zapewne skrót od „Człuchowski”. Imię Ludwik rozwinięto za maszynopisem na skanie 85, który tytuł oddaje jako „administrator starostwa człuchowskiego”. Księżnej tekst nie nazywa: formę „Anna Radziwiłł” podano, bo ten sam dług 3970 florenów opisuje jednostka 79, skany 45 i 46. Przed numerem karty skreślony ołówkiem starszy numer, być może 1."
+}

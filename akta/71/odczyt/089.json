@@ -1,0 +1,49 @@
+{
+ "skan": 89,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "144a",
+   "tekst": [
+    "Pokwitowanie na spłatę czynszu,który miasto Chojnice win-",
+    "~~nyk~~ ne było kolegiacie w Kamieniu na pamiątkę fundacji śp.",
+    "ojca autora listu.Pokwitowanie zawiera warunek,że dług spła-",
+    "cony zostanie do św.Jana przyszłego roku.",
+    "Heilsberg/?/,dnia 7 lutego 1743 r.",
+    "najżyczliwszy H.ST.biskup warmijski",
+    "P.G.Goedtke."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne maszynopisowe streszczenie listu ze skanu 88: biskup warmiński przesyła 7 lutego 1743 r. pokwitowanie odsetek, które Chojnice były winne kolegiacie w Kamieniu z fundacji jego ojca.",
+ "osoby": [
+  [
+   "H.ST.biskup warmijski",
+   "Adam Stanisław Grabowski",
+   "biskup warmiński, autor listu",
+   "Lidzbark Warmiński"
+  ],
+  [
+   "P.G.Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, adresat listu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Kamień Krajeński",
+  "Lidzbark Warmiński"
+ ],
+ "daty": [
+  "1743-02-07"
+ ],
+ "uwagi": "Prawa strona to współczesny maszynopis archiwum, nie rękopis z epoki. Strona lewa (karta 144) to pusty odwrót listu ze skanu 88, przebija tylko jego lustrzany tekst. Skreślone słowo zabite na maszynie, czytelne niepewnie. Inicjały „H.ST.” i „P.G.” są tak w maszynopisie, zapewne błędnie: biskupem był Adam Stanisław Grabowski, burmistrzem Isaac Gottfried Goedtke. Streszczenie jest niedokładne: według listu dług jest już zapłacony do najbliższego św. Jana."
+}

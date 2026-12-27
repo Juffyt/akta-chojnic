@@ -1,0 +1,49 @@
+{
+ "skan": 87,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "141",
+   "tekst": [
+    "In, an Sehen deß erlietenen feur Schadens So die Stadt",
+    "Conitz Anno 1742. Erlütten Habe. aus mit Leiden-",
+    "gegen die armme. Stadt. Von meinem Capital florren",
+    "neun Hundert funfftzig Zweÿ Jerigen Intres. pro Anno 1742",
+    "und. Anno 1743. Summa gulden Hundert fier [?] gulden auch 15 gl",
+    "ge Schencket pro Anno 1744 San Johanis die Ver",
+    "floßene Intresen, mit gulden 52 auch 7 1/2 gl bin bahr und",
+    "Richtich Ver gnüget worden weß Halben, uber oben Er-",
+    "wente deÿ [?] Jahre. ge bürrent hiemit quitire: Conitz d 20 [?] Decemb",
+    "Anno 1743",
+    "Theado v [?] Wolschläger",
+    "Mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Teodor Wolschläger ze współczucia dla Chojnic po pożarze z 1742 r. daruje miastu odsetki od swojego kapitału 950 florenów za lata 1742 i 1743, razem 104 guldeny 15 groszy. Zarazem kwituje w Chojnicach w grudniu 1743 r. odbiór gotówką odsetek za rok 1744 (do św. Jana): 52 guldeny 7 1/2 grosza.",
+ "osoby": [
+  [
+   "Theado v [?] Wolschläger",
+   "Theodor Wolszleger",
+   "wierzyciel miasta, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1742",
+  "1743",
+  "1743-12-20",
+  "1744-06-24"
+ ],
+ "uwagi": "Znak grosza oddano jako „gl”. Pisarz dzieli wyrazy („an Sehen”, „ge Schencket”, „Ver gnüget”), zostawiono tak jak w tekście. Dzień jest poprawiany grubym piórem; czytam 20, tak samo maszynopis na skanie 85. Koniec nazwy miesiąca ginie przy brzegu. „deÿ” to zapewne „dreÿ” (trzy lata: 1742, 1743, 1744). Kwoty zgadzają się z rachunkiem: 52 guldeny 7 1/2 grosza rocznie, za dwa lata 104 guldeny 15 groszy (30 groszy w guldenie), czyli 5 1/2 procent od 950. Maszynopis na skanie 85 mówi o odbiorze 104 guldenów, w rękopisie są one darowane („ge Schencket”). Znak po „Theado” stoi osobno i wygląda jak „v” (von), ale może to być końcowe „r” imienia (Theador). Pierwsza litera słowa „fier” jest poprawiana. Forma ujednolicona według wykazu na skanie 4 (Teodor Wollszleger, 950 florenów). Pod datą plama. Starszy numer 53 skreślony. Strona lewa (karta 140), odwrót kwitu ze skanu 86, jest pusta. Formę ujednoliconą dopasowano do rękopisu ze skanu 76 („Teodor Wollszleger” → „Theodor Wolszleger”); zapis w tekście bez zmian."
+}
