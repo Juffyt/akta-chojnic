@@ -1,0 +1,66 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, francuski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "HochEdler Herr,",
+    "insonders hochgeehrter Herr.",
+    "Ungeachtet wir zu zweyen unterschiedlichen mahlen E. HochEdl. den ernstlichen Befehl der Fürstin Radziwillin Hochfürstl. Durchl.",
+    "wegen des alhier stehenden Sonnenbergischen Geldes zulänglich bekandt gemachet, so haben wir dennoch biß auf gegenwärtige",
+    "Zeit von Ihnen keine rechte deutliche und zu unserem Zweck dienliche Erklärung erhalten können. Alß nun hierauf hochgedachte",
+    "Durchl. Fürstin uns nicht allein ad Judicia Surrogatorialia deßwegen evociret, und sothane Summe an Dieselbe zu bezahlen uns zuer-",
+    "kandt worden, sondern auch nachgehends diese Stadt mit ziemlicher execution beleget, und wir solches Geldes wegen vielfältiges Beschwer er-",
+    "leiden, auch merckliche Geld-Kosten tragen müssen, zu geschweigen, daß wir um dieser Sache willen die Hochfürstliche Huld und Gnade,",
+    "in welcher wir sonsten beständig gestanden zu haben uns rühmen können, nunmehro gäntzlich und auf einmahl völlig verschertzet, dahinge-",
+    "gen in Deroselben höchste Ungnade zu unserem unwiederbringlichen Schaden verfallen sind, anbey kein einiges Mittel, wie wir allem be-",
+    "vorstehenden Unglück und besorglichem Untergang dieser Stadt entfliehen möchten, zu erdencken und außzufinden mehr wissen. So se-",
+    "hen wir uns genöthiget gedrungen und gezwungen, so wohl solches alles E. HochEdl. zu berichten, damit Sie sich in zukünfftigen Zeiten nicht mit",
+    "der Unwissenheit entschuldigen dürffen, alß auch Dieselben zugleich hiermit und in Krafft dieses unseres Brieffes auf alle geziemende zu",
+    "Rechte bestehende Arth und Weise zu ersuchen, und von Ihnen zu begehren, damit Sie alsobald auf das allerschleunigste die hocherwehnte",
+    "Hochfürstl. Durchl. mit der gehörigen satisfaction vergnügen, und unsere in Händen habende schrifftliche obligation zu unserer Sicherheit und",
+    "Abwendung derer hierauß entstehenden übelen Folgen uns jetzund einliefferen mögen. Wiedrigenfalß dieses aber von Ihnen nicht geschehen",
+    "solte, so versicheren wir hiemit gantz heilig und gewiß, daß wir, damit wir dem ruin dieser Stadt vorbeugen mögen, so gleich Dero alhier seyendes",
+    "Geld an die hochgemeldete Durchl. Fürstin außzahlen werden sollen und müssen, übrigens auch alle um E. HochEdl. willen erlittene Scha-",
+    "den und Unkosten cum solennissima protestatione aller Orthen von Ihnen suchen und fordern wollen. Auf diesen unseren letzten Bericht",
+    "bitten wir uns eine gründliche außdrückliche schrifftliche Antword durch gegenwärtigen Bothen einzuschicken, mit dem Anhange, es erfol-",
+    "ge dieselbe oder nicht, wir dennoch zu deme, was obstehet, würcklich ohne den geringsten Verzug schreiten werden. Schlüßlich verharren",
+    "wir mit aller consideration,",
+    "E. HochEdl. und insonders hochgeehrten Herrn,",
+    "Conitz, d(en) 17. Augusti A. 1730. | {dienstergebene} BurgerMeistere und Raht der Königl. Stadt Conitz.",
+    "À Monsieur Sonnenberg,",
+    "à Klotzen."
+   ]
+  }
+ ],
+ "streszczenie": "Czystopis lub odpis listu burmistrzów i rady Chojnic do Sonnenberga w Klotzen z 17 sierpnia 1730 r. Miasto zostało pozwane przez księżnę Radziwiłłową o jego pieniądze i obciążone egzekucją, żąda więc, by zaspokoił księżnę i oddał miejski zapis dłużny. W przeciwnym razie wypłaci jej pieniądze i będzie od niego dochodzić szkód i kosztów.",
+ "osoby": [
+  [
+   "Monsieur Sonnenberg",
+   "Sonnenberg",
+   "adresat listu, właściciel pieniędzy leżących w Chojnicach",
+   "Klotzen"
+  ],
+  [
+   "Fürstin Radziwillin",
+   "Anna Radziwiłł",
+   "księżna",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1730-08-17"
+ ],
+ "uwagi": "Ten sam list co pierwszy koncept na skanie 17, tu na czysto, z drobnymi różnicami: „Judicia Surrogatorialia” zamiast „Judicium Surrogatoriale”, „unwiederbringlichen” zamiast słowa niepewnego w koncepcie, inny szyk w zakończeniu. Kartka mniejsza od pozostałych; prawy brzeg jest przyciemniony i zatarty, dlatego końcówki kilku wierszy (m.in. „Durchl.”, „zuer-”, „dahinge-”, „be-”, „se-”, „seyendes”, „erfol-”) odczytano z pomocą konceptu. „dienstergebene” stoi nad słowem „BurgerMeistere”. Podpisów osobowych nie ma. „HochEdl.” to skrót tytułu grzecznościowego. Miejscowości Klotzen nie ustalono, dlatego nie ma jej w miejscach. Imię księżnej według pozwu na skanach 11-13. Obok numeru 31 starszy, skreślony i nieczytelny numer. Po lewej pusta karta 30, na niej odwrocie maszynopisu ze skanu 29 (tekst prześwituje lustrzanie), nie przepisano go."
+}

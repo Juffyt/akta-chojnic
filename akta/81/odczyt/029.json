@@ -1,0 +1,44 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "Kopia listu burmistrza chojnickiego  z dnia 17 sierp-",
+    "nia 1730 r.do Sonnenberga w Klotzen.",
+    "Wezwanie skierowne do Sonnenberga,by tenźe wystawił pi-",
+    "semne zobowiązanie co do zdeponowanej w mieście kwoty.Od-",
+    "powiedź ma być natychmiastowa i odwrotna(t.zn.wysłana prze[...]",
+    "tego samego posłanca).W przeciwnym razie miasto,celem uni-",
+    "knięcia ruiny gospodarczej i źeby nie stracić zachwianej",
+    "łaski księźnej-starościny,wypłaci jej kwotę zdeponowaną.",
+    "Burmistrz i rada król.miasta Choj-",
+    "nice."
+   ]
+  }
+ ],
+ "streszczenie": "Maszynopisowe streszczenie listu burmistrzów i rady Chojnic do Sonnenberga w Klotzen z 17 sierpnia 1730 r.; sam list jest na skanie 30. Miasto grozi, że wypłaci księżnej pieniądze złożone w Chojnicach, jeśli nie dostanie natychmiastowej odpowiedzi.",
+ "osoby": [
+  [
+   "Sonnenberga",
+   "Sonnenberg",
+   "adresat listu",
+   "Klotzen"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1730-08-17"
+ ],
+ "uwagi": "Współczesny maszynopis archiwum leżący na karcie 31. Widoczny nad nim i obok niego niemiecki rękopis jest w całości na skanie 30, więc go tu nie powtórzono. Streszczenie jest niedokładne: w rękopisie Sonnenberg ma zaspokoić księżnę i zwrócić miastu jego zapis dłużny, a nie wystawić nowe zobowiązanie. „skierowne” tak w maszynopisie; „do”, „stracić” i „zdeponowaną” poprawiane na maszynie; koniec słowa „prze[...]” (zapewne „przez”) zasłonięty. Maszynopis pisze „ź” zamiast „ż”; zachowano. Miejscowości Klotzen nie ustalono, dlatego nie ma jej w miejscach. Po lewej pusta karta 30 (odwrocie karty 29)."
+}
