@@ -1,0 +1,111 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "Was Ich auf befehl des HochgeEhrten H(er)rn Klewerten An H(er)rn",
+    "Pastor Hewelcken seinem Hause habe mach(en) Laßen.",
+    "Ein Gegitter von meinem Eÿsen, gewog(en) 24 ℔ â 6 g ℔: | f 4 | 24 gl:",
+    "Wittwe Schultzen",
+    "1743 d 26 7br(is)",
+    "richtig bezahlt mitt f 4",
+    "(21)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "Waß ich Auff deß Hochgehrten Herren Kleverten sein Befehl Zum",
+    "Prediger Hauß an Nägel Gegeben Wie folget. | fl | gl",
+    "Erstl: 75. st Verzinte Schilt Nagel | - | 9",
+    "100. Schillings Nagel | 1 | -",
+    "100. Dito | 1 | -",
+    "200. Dito | 2 | -",
+    "50. Dito | - | 15",
+    "50. halbe Dito | - | 7½",
+    "3. gl Verzinte Gantze Schloß Ngl | - | 3",
+    "S(umm)a | 5 fl | 4½ gl",
+    "Ephraim Fleisschauer",
+    "Ao. 1743 d 2 Deb:",
+    "(25)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "24",
+   "tekst": [
+    "Anno. 1743 d 27 NoFemb: auff be Vähl des Hoch ge | fl | gl",
+    "Ehrten Hl Kle Wert Ein fenster ge Macht bei dem",
+    "Hl Pastohr Hü Welck[?] oben der gang tühr a 2 fl | 2",
+    "Noch 2 fenster in Giebel ge Macht a 2 fl | 4",
+    "Summa | 6",
+    "8 Eisen a ge Strichen | | 8",
+    "dießeß Zu danck beZahlt",
+    "Mit 4 fl 23 gl",
+    "(24)"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy rachunki z 1743 r. za dom pastora Hevelkego, zlecone przez Klewerta. Wdowa Schultz policzyła 26 września 4 złote 24 grosze za kratę żelazną, a gwoździarz Ephraim Fleischhauer 2 grudnia 5 złotych 4½ grosza za gwoździe. Niepodpisany rachunek z 27 listopada dotyczy trzech okien za 6 złotych i pomalowania ośmiu żelaz za 8 groszy; zapłacono 4 złote 23 grosze.",
+ "osoby": [
+  [
+   "Klewerten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Hewelcken",
+   "Hevelke",
+   "pastor, mieszkaniec domu",
+   "Chojnice"
+  ],
+  [
+   "Wittwe Schultzen",
+   "Schultz",
+   "wdowa, wystawczyni rachunku za kratę żelazną",
+   "Chojnice"
+  ],
+  [
+   "Kleverten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Ephraim Fleisschauer",
+   "Ephraim Fleischhauer",
+   "gwoździarz, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Kle Wert",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Hü Welck",
+   "Hevelke",
+   "pastor, mieszkaniec domu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1743-09-26",
+  "1743-11-27",
+  "1743-12-02"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „gl” lub „g”, znak funta jako „℔”. Kreski i znaki łączące opis z kwotą pominięto. Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Trzy osobne kartki, każda w oddzielnym bloku, w kolejności ułożenia (21, 25, 24). Numer 24 w kółku jest zamazany, odczytany z kolejności. Na kartce 25 kwoty stoją o pół wiersza niżej niż opisy; przypisano je po kolei, suma się zgadza. „Deb:” to zapewne grudzień (Dezember), „7bris” wrzesień. Kartka 24 nie ma podpisu; pismo i pisownia („be Vähl”, „ge Macht”) są jak na rachunku szklarza Eberhardta Hasta ze skanu 9, więc to zapewne on. Na niej „Summa” i „8 Eisen” stoją po prawej, obok pokwitowania. Koniec nazwiska „Hü Welck” to zawijas, może „Welcken”. Pastor to zapewne Hevelke z jednostki 68 (skan 13); na skanie 19 jego nazwisko odczytano „Hawelg”. Wdowa Schultz jest też w jednostce 68 (skan 5), imienia brak. Skrót spod znaku sumy oddano jako „S(umm)a”. Zawód Fleischhauera według księgi obywateli (jednostka 32). Stare numery kart ołówkiem (33, 95 i jeden nieczytelny) przekreślone. Na lewej stronie tylko niewyraźnie przebijające pismo."
+}

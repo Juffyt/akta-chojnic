@@ -1,0 +1,55 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Auff befehl des WollEdlen Herren | fl | gl",
+    "Kleewerten Habe in dem Neüen Priester",
+    "Hause Gearbeitet wie folget",
+    "In des Herren Pastors Studir Stube Einen",
+    "Neüen Weißen ohfen gesetzt dar zu seint",
+    "gekom(m)en Kacheln 5 Schock 21 Stück das",
+    "Stück 4½ gl | 48 | 4½",
+    "Noch in dem Kleinen Stübgen Einen neüen",
+    "weißen ohfen gesetzt dar zu seind gekom(m)en",
+    "Kacheln 3 Sock 42 Stück das Stück 4½ gl | 33 | 9",
+    "Sum(m)a | 81 fl | 13½ gl",
+    "Anno 1744",
+    "d 9 Octobr:",
+    "Mstr Johan(n) Friedrich",
+    "Hen(n)iger",
+    "Zu Hohen Danck mit",
+    "70 fl bezahlt"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek mistrza Johanna Friedricha Hennigera z 9 października 1744 r. za dwa nowe białe piece w nowym domu pastora, zlecone przez Klewerta: w gabinecie pastora (321 kafli) i w małej izdebce (222 kafle). Razem 81 złotych 13½ grosza; zapłacono 70 złotych.",
+ "osoby": [
+  [
+   "Kleewerten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Johan(n) Friedrich\nHen(n)iger",
+   "Johann Friedrich Henniger",
+   "garncarz (zdun), mistrz, wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1744-10-09"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „gl” lub „g”, znak funta jako „℔”. Kreski i znaki łączące opis z kwotą pominięto. Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Atrament bardzo wyblakły, ale kwoty zgadzają się z liczbą kafli i z sumą. Pokwitowanie ciemniejszym atramentem. „Sock” zapisano bez „ch” (Schock, kopa). Kreski nad „m” i „n” rozwinięto w nawiasach. Henniger to zapewne „Joann Friderich Henniger, von Lauenburg, Töpffer” z księgi obywateli (jednostka 32, skan 88), stąd zawód. Numeru karty nie widać; z kolejności to zapewne karta 26. Stary numer ołówkiem przekreślony. Przy grzbiecie wystaje brzeg współczesnej kartki z maszynopisem (pojedyncze ucięte litery), strona lewa bez tekstu."
+}

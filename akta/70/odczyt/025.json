@@ -1,0 +1,67 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": [
+    "Auff Befehl des HochEdlen Herren Kleverten Zum Prister Hauß an Arbeit",
+    "Gemacht habe Wie folget. | fl | gl",
+    "Erstl. 2. Hacken in die Maur Wiegen 4. ℔ â 6 gl | - | 24",
+    "7. Ram. fenster beschlag â 21 gl | 4 | 27",
+    "32. st WindEisen â 3 gl | 3 | 6",
+    "Aveneisen[?] auff d(er) Oberstub | 8 | -",
+    "14. ℔ Eisen in den Aven Gepleht[?] daß Eisen von H. Kocken | - | 12",
+    "12. st. Aveneisen[?] in die Kleinestub | 6 | -",
+    "14. ℔ Eisen Gepleth[?] | - | 12",
+    "die Eisernetühr d(er) Rahm vom Meinen Eisen daß blech von H. Kocken | 2 | 15",
+    "die WindKlab den Stangen von Meinen Eisen | - | 24",
+    "Oben an die Kam(m)er ein schloß u. bend u. Handgrüff | 3 | -",
+    "Ein Pahr bender Unter an die stub | 1 | 6",
+    "An die Tühr ein schloß Zurecht einen schlüßel schlüßhacken schilt u. Handgriff | 1 | 15",
+    "An die Kam(m)er ein Pahr Hacken u. schlüßhacken | - | 18",
+    "Oben ein stuben beschlag | 8 | -",
+    "2. Pahr bender in den Köller Wiegen 15. ℔. â 6 gl | 3 | -",
+    "2. Riegel Gemacht â 18 gl | 1 | 6",
+    "S(umm)a | 45 fl | 15 gl",
+    "Joachim. Starbuse[?]",
+    "Ao. 1744 d 21. Octob:",
+    "Mit [...] Bezahlt. 36 fl.",
+    "(27)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek Joachima Starbuscha (odczyt nazwiska niepewny) z 21 października 1744 r. za okucia do domu pastora na polecenie Klewerta: okucia okien, żelaza do pieców, żelazne drzwiczki, zamki, zawiasy i rygle. Część żelaza i blachy pochodziła od Kocha. Razem 45 złotych 15 groszy; zapłacono 36 złotych.",
+ "osoby": [
+  [
+   "Kleverten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Kocken",
+   "Koch",
+   "dostawca żelaza i blachy",
+   "Chojnice"
+  ],
+  [
+   "Joachim. Starbuse",
+   "Joachim Stahlbusch",
+   "ślusarz, wystawca rachunku za okucia",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1744-10-21"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „gl” lub „g”, znak funta jako „℔”. Kreski i znaki łączące opis z kwotą pominięto. Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Końcówka podpisu niewyraźna: „Starbuse” albo „Starbusc”, zapewne Starbusch. To zapewne ten sam rzemieślnik, który na skanie 19 podpisany jest „Joachim Stahlbursch[?]”; w spisie mieszkańców (jednostka 32a, skan 21) jest późniejszy ślusarz Joh: Joachim Starbusch, stąd forma nazwiska i zawód. Kwoty stoją nieco niżej niż opisy; przypisano je po kolei, suma się zgadza. „Aveneisen” to zapewne żelaza do pieca (Ofeneisen), „Aven” piec. Słowo „Gepleht” jest poprawiane, znaczenie niepewne. Skrót „d” z zawijasem rozwinięto jako „d(er)”; przy „Rahm” może też znaczyć „den”. Słowo po „Mit” w pokwitowaniu rozmazane, może „Danck”. Koch to zapewne Christoph Koch, dostawca żelaza ze skanu 10. Skrót spójnika „und” oddano jako „u.”. Stary numer karty ołówkiem przekreślony. Strona lewa bez tekstu. Forma ujednolicona „Joachim Stahlbusch”: nazwisko ślusarza zapisywane różnie (tu, na skanach 19 i 25 tej jednostki, oraz „Stahlbusch” w jednostkach 68 i 32a); przyjęto, że to jedna osoba."
+}

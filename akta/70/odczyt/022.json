@@ -1,0 +1,54 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "Auff befehl des WollEdlen Herren Klevert",
+    "Habe in dem Neüen Prister Hause 2 Neüe",
+    "ohfen setzen laßen wie folget",
+    "Einen Weißen ohfen dazu sind gekom(m)en",
+    "Kachlen 3 Schock 57 Stück das Stück 4 gl | fl | gl",
+    "macht 31 fl - 18 gl | 31 | 18[?]",
+    "Noch Einen Neüen gemahlten ohfen",
+    "gemacht da zu sind gekom(m)en Kacheln",
+    "5 Schock 36 Stück das Stück 5 gl",
+    "macht 56 fl | 56",
+    "Sum(m)a | 87 fl | 18 gl",
+    "Anno 1743 | Mestr Johan(n) Friedrich",
+    "Hen(n)iger",
+    "diese Rechung bezahlt",
+    "mit 87 fl",
+    "(23)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek mistrza Johanna Friedricha Hennigera z 1743 r. za postawienie dwóch nowych pieców w nowym domu pastora na polecenie Klewerta. Biały piec z 237 kafli kosztował 31 złotych 18 groszy, malowany z 336 kafli 56 złotych. Z sumy 87 złotych 18 groszy zapłacono 87 złotych.",
+ "osoby": [
+  [
+   "Klevert",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Johan(n) Friedrich\nHen(n)iger",
+   "Johann Friedrich Henniger",
+   "garncarz (zdun), mistrz, wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1743"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „gl” lub „g”, znak funta jako „℔”. Kreski i znaki łączące opis z kwotą pominięto. Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Rachunki się zgadzają (kopa to 60 sztuk). Kwota 31 | 18 w kolumnach jest poprawiana i zalana atramentem, potwierdza ją tekst obok i suma. Kreski nad „m” i „n” rozwinięto w nawiasach. Henniger to zapewne „Joann Friderich Henniger, von Lauenburg, Töpffer” z księgi obywateli (jednostka 32, skan 88), stąd zawód. Rachunek bez dnia i miesiąca. Stary numer karty ołówkiem przekreślony. Strona lewa bez tekstu."
+}

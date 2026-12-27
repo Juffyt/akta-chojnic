@@ -1,0 +1,63 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "No ~~12~~[?] 29"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "22",
+   "tekst": [
+    "Waß Ich Auff Befehl des Hochzuehrenden Herrenn.",
+    "Herren Kleewert noch an dem Prister Hause gemacht.",
+    "2. pahr bend(e)r: an dz Thorweg haben gewog. 32. ℔. a 6 g: | f 6: | 12 g:",
+    "1. pahr bend(e)r: zu der Pfort haben gewog: 6. ℔ a 6 g: | 1: | 6",
+    "1. nen Schubriegel zu dem Thorweg Einen Schubrie-",
+    "gel mit dem Stangen | 1: | -",
+    "1. Überfell zu dem Thorweg mit 2. Krampen | - | 15.",
+    "1. ne Klinck an die Pfort 1. steg den grieff dz. Hacken | - | 24.",
+    "Aus provat 1. paar bend(e)r: 1. ne Klinck 1. nen Hacken",
+    "Einen grieff 1. stech | 1: | 9:",
+    "Facit | f 11: | 6 g:",
+    "D W K r[?]:",
+    "Johan M: Schultz.",
+    "Anno 1743. Conitz die 28[?]. Stembr[?]:",
+    "Mit Allem Danck bezahlet 11 f.",
+    "(22)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek kowala Johanna M. Schultza z 1743 r. (zapewne z 28 września) za dalsze okucia do domu pastora, zrobione na polecenie Klewerta: zawiasy do bramy i furtki, zasuwy, skobel, klamki i haki. Razem 11 złotych 6 groszy; dopisek potwierdza zapłatę 11 złotych.",
+ "osoby": [
+  [
+   "Kleewert",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Johan M: Schultz",
+   "Johan Michael Schultz",
+   "kowal, wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1743-09"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, znak grosza jako „g”, znak funta jako „℔”. Kropki, kreski i znaki powtórzenia łączące opis z kwotą pominięto. Suma zgadza się z pozycjami. Data pod podpisem niepewna: dzień 28, może 25; nazwa miesiąca wygląda jak „Stembr” albo „7tembr”, zapewne wrzesień. Skrót nad podpisem niepewny, zapewne formuła grzecznościowa. „Aus provat” to zapewne „fürs Privet” lub „privat”, znaczenia nie ustalono; „steg” i „stech” to część zamka. Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Schultz podpisał rachunek ze skanu 12 pełnym imieniem. Strona lewa: odwrocie poprzedniej kartki, stary numer zamazany (zapewne 12), obok 29. Stary numer karty ołówkiem przekreślony."
+}
