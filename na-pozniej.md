@@ -110,7 +110,7 @@ Poza GStA (883) i Bundesarchiv (171) to głównie akta osobowe z XX wieku. Cieka
 - **Księgi ewangelickie z Chojnic**, chrzty i pogrzeby od 1632, śluby od 1641, „inne spisy” 1555–1881:
   [Archion](https://www.archion.de/en/alle-archive/berlin-/-brandenburg/evangelisches-zentralarchiv-in-berlin/kreis-konitz-provinz-westpreussen/konitz) (dostęp płatny, przed publikacją sprawdzić warunki).
 - **Bundesarchiv**: głównie okupacja 1939–1945 i powojenne spisy mieszkańców. Nie stwierdzono skanów w katalogu.
-- **Druk**: A. Uppenkamp, [Geschichte der Stadt Konitz](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/69903/edition/64618), 1873, 66 stron. Skan z Elbląga jest w domenie publicznej;
+- **Druk**: A. Uppenkamp, [Geschichte der Stadt Konitz](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/69903/edition/64618), 1873, 66 stron. [Przepisana w całości](ksiazki/uppenkamp-1873/README.md) ze skanu z Elbląga (domena publiczna);
   [skan z Monachium](https://www.deutsche-digitale-bibliothek.de/item/JB6NHJGGZTHTXKT6DZA2EHAC2DMHUFF2) tylko do użytku niekomercyjnego.
 
 ## Szwecja (Riksarkivet, Sztokholm)
