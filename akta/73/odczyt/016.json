@@ -1,0 +1,40 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "8a",
+   "tekst": [
+    "Pokwitowanie odebrania od miasta Chojnice kwoty 100 zł.pol",
+    "podatku prowincjalnego za grudzień dla garnizonu.",
+    "Elbląg,dnia ~~2~~5 grudnia 1660 r.",
+    "/-/Jan Ignacy Bąkowski",
+    "podkomorzy chełmiński i komisarz."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie kwitu ze skanu 17: podkomorzy chełmiński i komisarz Jan Ignacy Bąkowski potwierdza w Elblągu w grudniu 1660 r. odbiór od Chojnic 100 złotych polskich dla garnizonu.",
+ "osoby": [
+  [
+   "Jan Ignacy Bąkowski",
+   "Jan Ignacy Bąkowski",
+   "podkomorzy chełmiński, komisarz królewski, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Elbląg",
+  "Chojnice"
+ ],
+ "daty": [
+  "1660-12-05"
+ ],
+ "uwagi": "W całości współczesny maszynopis archiwum, nie rękopis z epoki; numer karty dopisany ręcznie. W dacie „25” cyfra 2 przekreślona ręcznie, zostaje 5 grudnia; na skanie 17 dzień jest zakryty papierem pieczęci, więc nie da się tego sprawdzić. „Podatek prowincjalny” to zapewne błędne odczytanie słowa ze skanu 17, które czytam „prowiziey” (zaopatrzenie). Na dole numer 5 w kółku. Strona lewa bez tekstu."
+}

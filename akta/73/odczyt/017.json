@@ -1,0 +1,42 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "{1660}",
+    "Ja nizey podpisany Daię ten Kwit Miasteczku Je(go) K(rólewskiej) Mci Choinicom na złotych Polskich",
+    "sto ktore wedle woli Je(go) K(rólewskiej) Mci na assignatią moię dla prowiziey[?] Garnizanow Pruskich",
+    "pro Decembre nalezały poniewasz zupełnie są zapłacone. Na co dla pewnosci",
+    "się podpisuię Dan w Elbiągu d. [...] Decembra 1660 roku",
+    "Jan Ignacy Bąkowski Podk(omorz)y",
+    "Chełmiń(ski) Je(go) K(rólewskiej) Mci Commis(sarz)"
+   ]
+  }
+ ],
+ "streszczenie": "Jan Ignacy Bąkowski, podkomorzy chełmiński i komisarz królewski, kwituje w Elblągu w grudniu 1660 r. miasteczko Chojnice z zapłaty 100 złotych polskich, należnych za grudzień na zaopatrzenie garnizonów pruskich.",
+ "osoby": [
+  [
+   "Jan Ignacy Bąkowski",
+   "Jan Ignacy Bąkowski",
+   "podkomorzy chełmiński, komisarz królewski, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Elbląg",
+  "Chojnice"
+ ],
+ "daty": [
+  "1660-12"
+ ],
+ "uwagi": "Dzień miesiąca zakryty papierem pieczęci (widać tylko kropkę po liczbie); maszynopis na skanie 16 podaje 5 grudnia (poprawione z 25). Słowo „prowiziey” niepewne w końcówce. Środek słowa „nalezały” w zagięciu papieru. Nazwisko „Bąkowski” częściowo zalane kleksem, ale czytelne, ten sam podpis na skanach 15 i 20. „Commis(sarz)” przechodzi w zakrętas. Rok „1660” w lewym górnym rogu to późniejszy dopisek ołówkiem, na dole numer 5 w kółku. Po prawej od podpisu pieczęć odciśnięta pod papierem. Strona lewa bez tekstu."
+}
