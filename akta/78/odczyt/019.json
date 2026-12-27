@@ -1,0 +1,33 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "Denen WohlEhrenVesten,",
+    "Nahmhafften und Wohlweisen Herren",
+    "Herren BürgerMeisteren und Rath",
+    "Königl(iche)r Stadt Conitz, Insonders Hoch-",
+    "geehrten Herren und Nachbarlich",
+    "geliebten Freunden.",
+    "Zu",
+    "Conitz."
+   ]
+  }
+ ],
+ "streszczenie": "Koperta listu rady Malborka z 12 kwietnia 1757 r. (skany 17-18), zaadresowana do burmistrzów i rady królewskiego miasta Chojnice.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Po lewej leży odwrocie maszynopisu ze skanu 18 (tekst prześwituje lustrzanie), nie przepisano go. Dolna część koperty jest też widoczna na skanie 18. Daty na kopercie nie ma, przypisanie do listu z 12 kwietnia 1757 r. wynika z kolejności kart."
+}
