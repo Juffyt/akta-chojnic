@@ -1,0 +1,49 @@
+{
+ "skan": 79,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "72a",
+   "tekst": [
+    "Pokwitowanie dowódcy pułku piechoty \" hr.~~von~~ {Wac}Kerbarth \"",
+    "wystawione miastu Chojnice za prawidłowe i terminowe uisz-",
+    "czenie wszystkich 4 rat kwoty 5500 guldenów pruskich tytu-",
+    "łem ustalonej przez generalnego komisarza wojennego daniny",
+    "hibernalnej.",
+    "Toruń,dnia 16 marca 1716 r.",
+    "piczęć herbowa",
+    "/-/K.A.Preuss/?/"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie archiwalne kwitu ze skanu 78: dowódca pułku piechoty hrabiego Wackerbartha kwituje w Toruniu 16 marca 1716 r. zapłatę przez Chojnice wszystkich czterech rat hiberny, razem 5500 guldenów pruskich.",
+ "osoby": [
+  [
+   "{Wac}Kerbarth",
+   "Wackerbarth",
+   "hrabia, szef pułku piechoty",
+   ""
+  ],
+  [
+   "K.A.Preuss",
+   "Preuß",
+   "dowódca pułku, wystawca kwitu (nazwisko i inicjały niepewne)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Toruń"
+ ],
+ "daty": [
+  "1716-03-16"
+ ],
+ "uwagi": "Współczesna maszynopisowa kartka archiwum, nie zapis z epoki; treść zgadza się z kwitem na skanie 78 (tam nie widać numeru 32 w kółku). Napisane na maszynie „von Kerbarth” poprawiono ołówkiem na „WacKerbarth”. Znak zapytania przy podpisie pochodzi od autora maszynopisu. „piczęć” tak w maszynopisie; w „komisarza” i „dowódcy” litery przebijane. Na dole numer 32 w kółku. Lewa strona bez tekstu."
+}
