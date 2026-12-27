@@ -1,0 +1,70 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "Endes benanter bescheinige hiemit, daß",
+    "die WolEhrenveste Wolbenahmte undt",
+    "Wolweise Herren, H(err) Simon Andreas Polzin",
+    "Burgermeister und H(err) Johan Mogge Rahts",
+    "Verwannter der Königl(ichen) Stadt Conitz alß",
+    "Deputirte[?] zu dem heutiges alhie ge:",
+    "haltenen gremio Minorum Civitatum die",
+    "bewilligte erste ratha der 10 Simplen",
+    "in vim prænumerationis zum Muntau",
+    "schen Spitzen: bau mit Einhundert Eilff",
+    "Floren 3[?] gl 1 ß an mich richtig abgege",
+    "ben. Welche 111 f 3[?]. g 1. ß denen Königl(ichen)",
+    "Herren Commissarijs soforth zugestellet",
+    "und hierüber eine qvietantz procuri:",
+    "ret werden soll. Mewe d(en) 14 Aug. 1719",
+    "Samuel Wilhelmi",
+    "Burgermeister und De",
+    "putirter der Königl(ichen)",
+    "Stadt Marienburg ad",
+    "Gremium Minor(um) Civita",
+    "tum mpp",
+    "ria"
+   ]
+  }
+ ],
+ "streszczenie": "Kwit wystawiony w Gniewie 14 sierpnia 1719 r. przez Samuela Wilhelmiego, burmistrza i deputowanego Malborka na zjazd mniejszych miast. Burmistrz Chojnic Simon Andreas Polzin i rajca Johan Mogge wpłacili pierwszą ratę z uchwalonych dziesięciu sympli, 111 florenów 3 [?] grosze 1 szeląg, jako przedpłatę na budowę przy cyplu mątowskim („Muntauscher Spitzenbau”). Pieniądze miały od razu trafić do komisarzy królewskich.",
+ "osoby": [
+  [
+   "Simon Andreas Polzin",
+   "Simon Andreas Poltzin",
+   "burmistrz, deputowany miasta",
+   "Chojnice"
+  ],
+  [
+   "Johan Mogge",
+   "Johann Mogge",
+   "rajca, deputowany miasta",
+   "Chojnice"
+  ],
+  [
+   "Samuel Wilhelmi",
+   "Samuel Wilhelmi",
+   "burmistrz i deputowany miasta, wystawca kwitu",
+   "Malbork"
+  ]
+ ],
+ "miejsca": [
+  "Gniew",
+  "Chojnice",
+  "Malbork"
+ ],
+ "daty": [
+  "1719-08-14"
+ ],
+ "uwagi": "Na karcie po lewej leży odwrocie maszynopisu ze skanu 4 (tekst prześwituje lustrzanie), nie przepisano go. Liczba groszy jest w obu miejscach poprawiana grubym atramentem i z kształtu może być 3 albo 5 (maszynopis na skanie 4 podaje 5). Przyjęto 3, bo zgadza się z rachunkiem: dalsza wpłata Chojnic z 12 października, 222 floreny 6 2/3 grosza (skan 6), to dokładnie dwa razy po 111 florenów 3 grosze 1 szeląg (szeląg to 1/3 grosza), a razem daje to dziesięć sympli po 33 floreny 10 groszy. Trzecia cyfra roku jest gruba i zalana, ale rok 1719 potwierdza zapiska na odwrocie (skan 6). Końcówka słowa „Deputirte” poprawiana i rozmazana, „Wolbenahmte” też poprawiane. „Muntausche Spitze” to cypel mątowski (niem. Montauer Spitze) przy rozwidleniu Wisły i Nogatu. „ß” przy kwocie oznacza szeląg, „mppria” to manu propria. Starszy numer karty 229 przekreślony. W dolnej połowie prześwituje zapiska z odwrocia (skan 6). Forma „Johann Mogge” według księgi obywateli (jednostka 32, skan 82)."
+}
