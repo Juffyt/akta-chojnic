@@ -1,0 +1,37 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "10",
+   "tekst": [
+    "Des",
+    "Königl(ichen) Krieges und Steuer Raths",
+    "Herrn Michalowskÿ Wohlgebohren",
+    "zu",
+    "Conitz"
+   ]
+  }
+ ],
+ "streszczenie": "Adres listu do radcy wojennego i podatkowego Michalowskiego w Chojnicach, na zewnętrznej stronie złożonego arkusza z resztkami pieczęci.",
+ "osoby": [
+  [
+   "Michalowskÿ",
+   "Michalowski",
+   "radca wojenny i podatkowy, adresat",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Adres pisany w poprzek strony (skan obrócony). Bez daty; ręka jak w adresie na skanie 8, więc to zapewne strona zewnętrzna listu Calsowa z 30 grudnia 1794 r. (skany 4-5). Po „Raths” ozdobny zakrętas. Blady znak ołówkiem na lewym brzegu nieczytelny. Pieczęć archiwum pominięto. Strona prawa to pusta wewnętrzna strona okładki."
+}

@@ -1,0 +1,100 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "{Praesent(atum) Conitz den 21ten[?] Novembr 1794.}",
+    "Wohlgebohrner Herr,",
+    "Besonders Hochzuehrender Herr Krieges und Steuer Rath!",
+    "{dieses Attest eingesandt. und die nötige[?] Ausschreibung[?]",
+    "erlassen sub dat.. praesent: Conitz den 24ten 9br: 1794.",
+    "Michalow[...]",
+    "in Schlochau Tobaks Spinner Samuel[?] Israel",
+    "und Baruch Casper; in Schwetz Abraham Israel und",
+    "Wolff Lewin.}",
+    "{Für Baruch Casper aus Schlochau",
+    "eingesandt. für 1/2. Jahr",
+    "11 Rthlr: 28. gl",
+    "Conitz d(en) 25ten Decbr: 1794.",
+    "Michalowski}",
+    "Ew. Wohlgebohren ersuche ich gantzergebenst, mir",
+    "zum Behuf der 17 93/94 sten Rechnung von den",
+    "aufgekommenen jüdischen Præstationen, folgendes",
+    "Attest:",
+    "Daß in denen zum Conitzschen Kreyse gehörigen",
+    "Städten, exclusive Schlochau, in dem",
+    "17 93/94 sten Jahre 18 ordinaire und 2 extra-",
+    "ordinaire Schutz Juden vorhanden gewesen",
+    "sind, welche die festestehende præstanda zu",
+    "berichtigen gehabt haben, wird von mir",
+    "attestiret.",
+    "mit der nächsten Post gefälligst zu übersenden.",
+    "Da übrigens der Schlochausche Jude, welcher",
+    "vor der Hand in Conitz wohnet, und der Jude",
+    "welcher zum Tobaksspinnen concessionirt ist,",
+    "für das currente Jahr noch nichts auf die",
+    "præstanda bezahlt haben; so ersuche ich Ew.",
+    "Wohlgebohren zugleich gantzergebenst, gefälligst",
+    "zu verfügen, daß der Betrag ihrer præstandorum",
+    "für das halbe Jahr vom 1t(en) Juny bis ultimo",
+    "Novembr. c. von der Behörde aufs fordersamste",
+    "an"
+   ]
+  }
+ ],
+ "streszczenie": "Początek listu Calsowa z Kwidzyna z 18 listopada 1794 r. do radcy wojennego i podatkowego Michalowskiego w Chojnicach. Prosi on o zaświadczenie, że w miastach okręgu chojnickiego (bez Człuchowa) było w roku 1793/94 18 zwyczajnych i 2 nadzwyczajnych Żydów ochronnych, oraz o ściągnięcie opłat za półrocze od czerwca do listopada od dwóch Żydów człuchowskich. Dopiski Michalowskiego wymieniają Samuela Israela i Barucha Caspera z Człuchowa oraz Abrahama Israela i Wolffa Lewina ze Świecia; 25 grudnia 1794 r. zapisał on odesłanie za Caspera 11 talarów 28 groszy.",
+ "osoby": [
+  [
+   "Michalowski",
+   "Michalowski",
+   "radca wojenny i podatkowy, adresat listu i autor dopisków",
+   "Chojnice"
+  ],
+  [
+   "Samuel[?] Israel",
+   "",
+   "Żyd ochronny, przędzarz tytoniu (imię niepewne)",
+   "Człuchów"
+  ],
+  [
+   "Baruch Casper",
+   "Baruch Casper",
+   "Żyd ochronny, płatnik",
+   "Człuchów"
+  ],
+  [
+   "Abraham Israel",
+   "Abraham Israel",
+   "Żyd ochronny",
+   "Świecie"
+  ],
+  [
+   "Wolff Lewin",
+   "Wolff Lewin",
+   "Żyd ochronny",
+   "Świecie"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Świecie"
+ ],
+ "daty": [
+  "1794-06-01",
+  "1794-11",
+  "1794-11-21",
+  "1794-11-24",
+  "1794-12-25"
+ ],
+ "uwagi": "Lewa strona to puste odwrocie kwitu pocztowego ze skanu 5, z numerem 4. W klamrach dopiski odbiorcy, inną ręką: data wpływu u góry, adnotacja z 24 listopada z podpisem i nazwiskami oraz zapis z 25 grudnia na lewym marginesie, wpisany obok początku listu. Druga cyfra dnia wpływu (21) jest poprawiana i zalana atramentem. Słowa „nötige Ausschreibung” niepewne (pierwsze może być „übrige”). Podpis pod adnotacją skrócony, końcówka nieczytelna; pełny podpis „Michalowski” jest na marginesie. Imię „Samuel” niepewne; listy na skanach 4 i 5 jako człuchowskiego Żyda od przędzenia tytoniu podają Jacoba Salomona. Rok obrachunkowy zapisany jako 17 z ułamkiem 93/94. „9br” to listopad. „an” na dole to kustosz; dalszy ciąg listu, data i podpis nadawcy (Calsow) są na skanie 7. Kupiec Baruch Casper z Człuchowa, zapewne ta sama osoba, przyjął w 1810 r. prawo miejskie w Chojnicach (jednostka 32a, skan 36). Przy „Samuel[?] Israel” nie podano formy ujednoliconej, bo imię jest niepewne."
+}

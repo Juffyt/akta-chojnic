@@ -1,0 +1,50 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "an mich eingesandt werde. Um eine gleiche",
+    "gefällige Verfügung an den Magistrat zu",
+    "Schwetz, muß ich ebenfalls bitten, da derselbe",
+    "für die dortigen beyden Schutz Juden auf deren præstanda",
+    "des abgelaufenen halben Jahres noch nichts einge-",
+    "sandt hat, auch deren Beytrag zu Uebertragung",
+    "einiger verarmten Juden aus dem vorigen Jahre,",
+    "noch rückständig ist.",
+    "Mit der vollkommensten Hochachtung habe ich die",
+    "Ehre zu seyn",
+    "Ew. Wohlgebohren",
+    "gantzergebenster Diener",
+    "Calsow.",
+    "Marienwerder",
+    "den 18t(en) Novembr 1794."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie listu Calsowa z Kwidzyna z 18 listopada 1794 r. (początek na skanie 6). Prosi on też o nakaz dla magistratu Świecia, bo dwaj tamtejsi Żydzi ochronni nie zapłacili za minione półrocze i zalegają ze składką na pokrycie opłat za zubożałych Żydów z poprzedniego roku.",
+ "osoby": [
+  [
+   "Calsow",
+   "Calsow",
+   "urzędnik przyjmujący opłaty od Żydów, nadawca listu",
+   "Kwidzyn"
+  ]
+ ],
+ "miejsca": [
+  "Kwidzyn",
+  "Świecie"
+ ],
+ "daty": [
+  "1794-11-18"
+ ],
+ "uwagi": "Strona lewa to odwrocie listu ze skanu 6. Strona prawa, z numerem 7, jest pusta; przebijają na niej ślady adresu z drugiej strony (skan 8). Nad podpisem długa kreska grzecznościowa."
+}
