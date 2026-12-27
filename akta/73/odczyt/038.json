@@ -1,0 +1,44 @@
+{
+ "skan": 38,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "32a",
+   "tekst": [
+    "Pismo burmistrza i rady królewskiego miasta ~~Chojnice~~[?] {Starogard}",
+    "stwierdzające niesprawiedliwy rozkład daniny na zaopatrze-",
+    "nie żywnościowe i kwaterunkowe garnizonu wojskowego,w któ-",
+    "rej miasto ponosić ma część ciężarów ad hoc wspólnie z po-",
+    "wiatem.",
+    "Miasto Starogard stwierdza,że nie ma w tym zakresie nic",
+    "wspólnego ze starostwem starogardzkim.",
+    "Starogard,dnia 6 czerwca 1666 r.",
+    "/-/Jerzy Essinius",
+    "notariusz miasta przysięgły"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie pisma burmistrza i rady Starogardu z 1666 r. (rękopis na skanie 39): miasto stwierdza, że w sprawie danin na wojsko nie ma nic wspólnego ze starostwem starogardzkim.",
+ "osoby": [
+  [
+   "Jerzy Essinius",
+   "Georgius Essinius",
+   "przysięgły notariusz miejski",
+   "Starogard Gdański"
+  ]
+ ],
+ "miejsca": [
+  "Starogard Gdański"
+ ],
+ "daty": [
+  "1666-07-06"
+ ],
+ "uwagi": "Współczesny maszynopis archiwum, nie rękopis z epoki. Maszynopis podaje datę 6 czerwca, ale rękopis na skanie 39 ma wyraźnie „6. July”, dlatego w polu daty wpisano 6 lipca. Wyraz pod dopisanym „Starogard” jest zabity na maszynie, zapewne „Chojnice”. Forma ujednolicona imienia według rękopisu (Georgius). Po lewej odwrocie poprzedniej karty z przebijającym znakiem „H” i część numeru 18 w kółku."
+}

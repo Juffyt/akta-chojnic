@@ -1,0 +1,40 @@
+{
+ "skan": 36,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "31a",
+   "tekst": [
+    "Ich Endes benendter bekenne hiermit, das Ich von der Stadt Conitz",
+    "ad rationem empfangen, Zwölff Hundert gülden polnisch, welches",
+    "Ich hiermit quittire Dat: Conitz den 22. 9bris A(nn)o 1662.",
+    "Elyyasz Łącky",
+    "O. b. L. J. K. M",
+    "(15)"
+   ]
+  }
+ ],
+ "streszczenie": "Eliasz Łącki kwituje w Chojnicach 22 listopada 1662 r. odbiór od miasta 1200 złotych polskich na poczet należności (ad rationem).",
+ "osoby": [
+  [
+   "Elyyasz Łącky",
+   "Eliasz Łącki",
+   "pułkownik (oberszter) króla polskiego, wystawca pokwitowania",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1662-11-22"
+ ],
+ "uwagi": "Mała kartka wklejona do poszytu, strona lewa bez tekstu. Starsze numery „27” i „29” skreślone, u góry ołówkiem „20”; „(15)” to ołówkowy numer w kółku. Data „9bris” to listopad. Druga cyfra dnia jest mała, ale ma kształt dwójki; maszynopis archiwum na skanie 33 też podaje 22 listopada i kwotę 1200 złotych. Litery pod podpisem to zapewne skrót tytułu: ob(erszter) L. J(ego) K(rólewskiej) M(ości); znaczenie litery L niepewne. Drugie pokwitowanie Łąckiego, z 24 listopada 1662 r., jest na skanie 35."
+}
