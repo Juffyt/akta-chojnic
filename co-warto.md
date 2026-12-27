@@ -39,6 +39,7 @@ Kwoty z „ok.” to szacunek, bo katalogi często nie podają liczby stron. Prz
 | Kujawsko-Pomorska Biblioteka Cyfrowa | [Röpell, statystyka powiatu, 1846](https://fbc.pionier.net.pl/publication/b95388120d1366ccb12f) | 108 stron | tak, spis miejscowości; domena publiczna |
 | Polona, Halle, Monachium, Toruń | przywilej z 1454, kazanie, druki ślubne i pogrzebowe z XVII i XVIII wieku, [lista](na-pozniej.md#inne-biblioteki-cyfrowe-polska-i-niemcy) | kilkanaście druków i pergamin | później |
 | Halle (biblioteka uniwersytecka) | [J. D. Tietz o zdobyciu Chojnic i pokoju z 1466](https://opendata.uni-halle.de/handle/1981185920/74098), druk z 1766 dla rady miasta | 16 stron | **tak, w pierwszej kolejności**, domena publiczna |
+| Halle (biblioteka uniwersytecka) | [opis Chojnic Zeillera z 1657 i wzmianki w innych drukach](na-pozniej.md#szóste-szukanie-druki-xvii-wieku-z-halle) | po kilka zdań | tak, przy okazji |
 | Monachium (Biblioteka Bawarska) | [Goedtke, historia kościelna Chojnic](https://www.digitale-sammlungen.de/de/view/bsb10013931?page=312), druk z 1845 | 30 stron | **tak, w pierwszej kolejności** |
 | Monachium (Biblioteka Bawarska) | Benwitz 1837–1838 i brakująca część Brillowskiego z 1829, [lista](na-pozniej.md#trzecie-szukanie-burmistrz-goedtke-i-jego-papiery) | kilka artykułów | tak, zaraz po Goedtkem |
 | Monachium (Biblioteka Bawarska) | [przywileje augustianów z Chojnic, prawdziwy z 1365 i podrobiony z datą 1205](https://www.digitale-sammlungen.de/de/view/bsb10013264?page=364) | ok. 10 stron druku | **tak, w pierwszej kolejności** |

@@ -218,7 +218,7 @@ Tietz (Titius, 1729–1796) urodził się w Chojnicach. To ten uczony od reguły
 Obejrzano kartę tytułową i s. 16. Na s. 16 pisze o swoim mieście: księgi rady zaczynają się w 1466, księga sierot w 1666, a dawne kroniki ukrywano i zamurowywano.
 Chwali burmistrzów Hoppego i Goedtkego oraz wspomina koszty pobytu wojsk rosyjskich.
 
-W Halle „Conitz” daje 71 trafień; przejrzano tytuły pierwszych 50. Drugi zbiór z Halle (opendata2, druki XVII wieku) wymaga testu „nie jestem robotem” i nie został sprawdzony.
+W Halle „Conitz” daje 71 trafień; przejrzano tytuły pierwszych 50. Drugi zbiór z Halle (druki XVII wieku i gazety) opisany jest niżej.
 
 Francja: Gallica nadal zablokowana. Spis stron w archiwum internetu (web.archive.org) nie odpowiedział.
 Inną drogą sprawdzono:
@@ -227,6 +227,20 @@ Inną drogą sprawdzono:
 - „Gazette de France” z lat 1765–1768 i spis jej treści z lat 1631–1765 w archive.org: w odczycie maszynowym nie ma ani jednego trafienia. Roczników 1772 i 1774 nie udało się otworzyć.
 
 Gazety wiedeńskie w ANNO też wymagają testu „nie jestem robotem” przy otwieraniu numeru. Musi go przejść człowiek.
+
+### Szóste szukanie: druki XVII wieku z Halle
+
+Zbiór [opendata2.uni-halle.de](https://opendata2.uni-halle.de/simple-search?query=Conitz) wymaga testu „nie jestem robotem”, który przeszedł człowiek. „Conitz” daje 648 trafień, „Konitz” 4563, głównie gazety z XIX i XX wieku, których nie przeglądano.
+Sprawdzono tekst sześciu druków z lat 1627–1698. Tylko wpis Zeillera obejrzano na skanie, reszta jest z odczytu maszynowego. Druk Zeillera jest w domenie publicznej; przy pozostałych trzeba to sprawdzić.
+
+| Druk | Co o Chojnicach |
+|---|---|
+| [Martin Zeiller, „Anderte Beschreibung deß Königreichs Polen”](https://opendata2.uni-halle.de/handle/1516514412012/20784), 1657 | s. 174 (skan 194): opis miasta. Szwedzi je zajęli, w 1656 Polacy spalili przedmieścia, w mieście byli jezuici, potem odzyskał je Jan Kazimierz. Wzmianki także na skanach 200 i 201 |
+| [„Historischer Bericht von dem Marianisch-Teutschen Ritter-Orden”](https://opendata2.uni-halle.de/handle/1516514412012/26761), 1680 | skany 209, 271, 272, 274, 275, 277, 307: sześciotygodniowe oblężenie, bitwa z 18 września (1454), oblężenie z 1461, zdobycie miasta przez Polaków i walki w XVI wieku |
+| [„Curieuser Geschichts-Calender” o Polsce 1500–1697](https://opendata2.uni-halle.de/handle/1516514412012/22048), 1698 | skany 28 i 118: zajęcie miasta przez Krzyżaków i odzyskanie przez Jana Kazimierza |
+| [kalendarz gdański Eichstadta na rok 1658](https://opendata2.uni-halle.de/handle/1516514412012/20543) | skan 53: jarmarki w Chojnicach na św. Jana i na Szymona i Judy |
+
+Uwaga: „Conitz Poltzki” w drukach z lat 1627 i 1628 to hetman Koniecpolski, nie Chojnice.
 
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 
