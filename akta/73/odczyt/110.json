@@ -1,0 +1,48 @@
+{
+ "skan": 110,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "128",
+   "tekst": [
+    "trzy Groszy Dwadzieśćia y siedem. Powtarzam wolą moią",
+    "y zostawam WMWMPana y Brata życzliwą y uni[...]",
+    "żoną sługą A. X. Radziwiłłowa W. W. H. W. W. X. [...]",
+    "ię [?] 30. Julij 1764 A° [...] Ch[...]nic. Ex Actis Arcen(sibus)",
+    "Schloch(oviensibus) extradit",
+    "B. [?] Nehring",
+    "mpp [?]"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie listu księżnej A. Radziwiłłowej do komisarza Zabłockiego (początek na skanie 109) o opuszczeniu Chojnicom 503 złotych pruskich i 27 groszy hiberny rocznie, z datą 30 lipca 1764 r. Wypis z akt zamkowych człuchowskich wydał Nehring i opatrzył pieczęcią.",
+ "osoby": [
+  [
+   "A. X. Radziwiłłowa",
+   "Anna Radziwiłł z Mycielskich",
+   "księżna, wojewodzina wileńska, hetmanowa wielka litewska",
+   ""
+  ],
+  [
+   "Nehring",
+   "Nehring",
+   "wydał wypis z akt zamkowych",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1764-07-30"
+ ],
+ "uwagi": "Końce wierszy giną w oprawie. Skrót tytułów „W. W. H. W. W. X.” to zapewne „Wojewodzina Wileńska, Hetmanowa Wielka W(ielkiego) X(ięstwa)”, dalej powinno być „L(itewskiego)”. Początek czwartego wiersza („ię” lub „ią”) niejasny. Papierowa nakładka pieczęci zasłania środek nazwy miejscowości po dacie; maszynopis na skanie 111 podaje Chojnice. Inicjał imienia Nehringa zawiły: wygląda na „B.”, maszynopis podaje „S.”. „A. X.” przy nazwisku to zapewne „A(nna) X(iężna)”. Z prawej widać brzeg maszynopisu, który jest w całości na skanie 111."
+}

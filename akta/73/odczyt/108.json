@@ -1,0 +1,46 @@
+{
+ "skan": 108,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "126",
+   "tekst": [
+    "{- 56 -}",
+    "Oblata Quietationis",
+    "de persolutis Contribu=",
+    "onibus Hybernalibus",
+    "per Spectabilem Mages=",
+    "tratum Con(icensem) in Personam",
+    "G(e)n(er)osi Zawadzki factæ",
+    "1740",
+    "In Jud(icio) Terr(estri) Schluch(oviensi).",
+    "No 220.",
+    "L [?] 188 [?]"
+   ]
+  }
+ ],
+ "streszczenie": "Strona tytułowa (adnotacja na odwrocie) wypisu ze skanów 105-106: oblata kwitu magistratu chojnickiego dla szlachetnego Zawadzkiego z zapłaconej hiberny, 1740 r., w sądzie ziemskim człuchowskim, numer 220.",
+ "osoby": [
+  [
+   "Zawadzki",
+   "Jakub Zawadzki",
+   "szlachcic, płatnik hiberny",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1740"
+ ],
+ "uwagi": "Pisownia „Contribu=onibus” (bez „ti”) i „Magestratum” jak w rękopisie. Numer „56” u góry ołówkiem. Znaki u dołu strony („L” i „188”) to dawne sygnatury, odczyt niepewny. Imię Zawadzkiego wzięto ze skanu 105. Karty 125 na skanach nie ma: po karcie 124 i maszynopisie 124a następuje od razu 126 (zapewne 125 jest pusta). Z prawej widać brzeg karty 127, która jest w całości na skanie 109."
+}

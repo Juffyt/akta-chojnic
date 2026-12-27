@@ -1,0 +1,62 @@
+{
+ "skan": 106,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "124",
+   "tekst": [
+    "ti perpetuum impono Silentium hac mea recognitione",
+    "p(rae)missa firmante. Datum Conicÿ Die quinta Mensis",
+    "Februarÿ Anno Domini Millesimo Septingentesimo",
+    "Quadragesimo. Joannes Mathias Lese meo et Specta=",
+    "bilis Magistratus Conicensis nomine manu propria /:",
+    "Locus Sigilli :/ Originale vero ejusdem quietationis Is",
+    "Idem offerens post ingrossationem in Acta denuo",
+    "ad se recepit et de [...]to Judicium p(rae)sens et Cancel=",
+    "lariam ejus quiet[...]ietatq(ue) p(rae)sentibus.",
+    "Ex Actis Terr(estribus) Schlovin(ensibus) [?]",
+    "Pal(atina)tus Pom(eraniae) Extradidit.",
+    "M. Grąbczewski",
+    "mpp",
+    "{Quittung für den Edelman(n) Zawadzki 1740)}"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie wypisu z akt sądu ziemskiego człuchowskiego (początek na skanie 105). Kwit magistratu chojnickiego dla Jakuba Zawadzkiego z zapłaconej hiberny nosi datę 5 lutego 1740 r. i podpis Joannesa Mathiasa Lessego w imieniu własnym i magistratu; oryginał po wpisaniu do akt zabrał z powrotem okaziciel. Wypis wydał M. Grąbczewski.",
+ "osoby": [
+  [
+   "Joannes Mathias Lese",
+   "Joann Matthias Lesse",
+   "podpisał kwit w imieniu magistratu",
+   "Chojnice"
+  ],
+  [
+   "M. Grąbczewski",
+   "M. Grąbczewski",
+   "wydał wypis z akt ziemskich człuchowskich",
+   ""
+  ],
+  [
+   "Zawadzki",
+   "Jakub Zawadzki",
+   "szlachcic, płatnik hiberny",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1740-02-05",
+  "1740"
+ ],
+ "uwagi": "Papierowa nakładka pieczęci zasłania środek dwóch wierszy: w pierwszym ginie zapewne „recepto”, w drugim „quietavit quietatque”. Data kwitu (5 lutego) jest późniejsza niż data wpisu do akt na skanie 105 (poniedziałek w wigilię Oczyszczenia NMP, czyli 1 lutego 1740 r.); w rękopisie wyraźnie „quinta Mensis Februarÿ”, więc w jednej z dat jest zapewne pomyłka pisarza. Skrót „Schlovin.” nietypowy, chodzi o akta człuchowskie. Nazwisko „Lese” w odpisie z jednym „s”. Podpis wydającego zawiły, odczyt „Grąbczewski” zgodny z maszynopisem na skanie 107. Ostatni wiersz to późniejszy dopisek ołówkiem, po niemiecku. Znak podziału wyrazów oddano jako „=”. Z prawej widać brzeg maszynopisu, który jest w całości na skanie 107."
+}
