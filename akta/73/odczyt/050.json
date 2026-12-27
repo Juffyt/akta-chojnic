@@ -1,0 +1,29 @@
+{
+ "skan": 50,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "46",
+   "tekst": [
+    "A(nn)o. 1676.",
+    "Quitanc von den H(erren) deputir=",
+    "ten auf 2200 f. hiberne",
+    "auch Zehllgeldt 110. f."
+   ]
+  }
+ ],
+ "streszczenie": "Odwrót kwitu ze skanu 48 z niemieckim dopiskiem: pokwitowanie panów deputatów z 1676 r. na 2200 złotych hiberny i 110 złotych opłaty od liczenia pieniędzy.",
+ "osoby": [],
+ "miejsca": [],
+ "daty": [
+  "1676"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”. Ostatni wiersz bledszym atramentem; „Zehllgeldt” (pieniądze za liczenie) pisane z odstępem, druga litera może być też „a”. Kwota 110 zł odpowiada półtora grosza od każdego z 2200 złotych, czyli „półtorakom na odwóz” z kwitu na skanie 48. Na prawym brzegu widać skrawek maszynopisu następnej karty (numer 23 w kółku): „Pok…”, „Humięni…”, „zaopatr…”, „Choj…”."
+}
