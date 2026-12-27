@@ -1,0 +1,72 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "Accepi a Ciuitate Choinicen(si) Contributio(nem) ducillar(em)",
+    "bifariam Akciza vulgo vocat(am) Summa(m) Trecentor(um)",
+    "duodecem flor(enorum) polon(icalium) grossos duodecem num(mos) 6",
+    "in anno 1630 Die 17 Januarij Culmens(i) laudat(am)",
+    "qua(m) in thesauru(m) Terraru(m) Prussiæ importari",
+    "Deb(uit)[?] Die 22 Februar(ij) A(nn)o 1631",
+    "Jacobus Gostowski[?] The-",
+    "sauri Terraru(m) Prussiæ No(ta)rius[?]",
+    "mp[?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "4a",
+   "tekst": [
+    "Pozew Zygmunta III/w odpisie/",
+    "doręczony przez woźnego dnia 9 maja 1631 r.w Chojnicach",
+    "na stole w domu burmistrza w sprawie stawienia się przed-",
+    "stawicielstwa miasta w instancji instygatora krolewskiego,",
+    "a to wskutek nie uiszczenia w terminie podatku od produk-",
+    "cji piwa zwanej pospolicie akcyzą,a uchwalonej przez sta",
+    "ny na sejmiku generalnym ziem pruskich w dniu 17 stycznia",
+    "1630 r.",
+    "Pozew grozi zalegającym z podatkiem karą banicji i pro",
+    "skrypcji.",
+    "Warszawa,w poniedziałek po niedzieli Laetare najbliż-",
+    "szej 40_stnicy 1731 r."
+   ]
+  }
+ ],
+ "streszczenie": "Na odwrocie królewskiego kwitu ze skanu 5 urzędnik skarbu ziem pruskich Jacobus Gostowski (nazwisko niepewne) kwituje 22 lutego 1631 r. odbiór od Chojnic 312 złotych polskich, 12 groszy i 6 drobnych monet podwójnej akcyzy piwnej, uchwalonej w Chełmnie 17 stycznia 1630 r. Po prawej współczesny maszynopis archiwum streszcza pozew Zygmunta III ze skanu 7.",
+ "osoby": [
+  [
+   "Jacobus Gostowski",
+   "Jacobus Gostowski",
+   "urzędnik (zapewne pisarz) skarbu ziem pruskich, wystawca kwitu",
+   ""
+  ],
+  [
+   "Zygmunta III",
+   "Zygmunt III Waza",
+   "król, wystawca pozwu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Chełmno",
+  "Warszawa"
+ ],
+ "daty": [
+  "1630-01-17",
+  "1631-02-22",
+  "1631-03-31",
+  "1631-05-09"
+ ],
+ "uwagi": "Kwit po lewej zapisany w poprzek karty (obrócony o 90 stopni), na śladzie pieczęci odciśniętej z drugiej strony. Nazwisko wystawcy niepewne: pierwsza litera może być też „K” lub „Sz”, środek „st” z długą kreską nad literami. Słowo po „Prussiæ” to zapewne „Notarius” (pisarz skarbu) ze znakiem skrótu, dotyka krawędzi. „Deb(uit)” zapisane skrótem z zawijasem, rozwinięcie niepewne. „ducillar(em)” to podatek od wyszynku (czopowe). Skrót „num” przed szóstką rozwinięto jako „nummos” (drobne monety, zapewne denary); ta sama kwota jest w kwicie króla na skanie 5. Strona prawa: współczesna kartka maszynopisowa archiwum, przebitki maszynowe pominięto; rok „1731” to pomyłka maszynopisu, na skanie 7 jest 1631 (poniedziałek po niedzieli Laetare wypadł 31 marca). Pieczątkę archiwum z liczbą 6 pominięto."
+}

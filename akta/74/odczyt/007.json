@@ -1,0 +1,76 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski, niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "{1631}",
+    "{Akzise[?]}",
+    "Sigismundus Tertius Dei Gratia Rex Poloniæ",
+    "Magnus Dux Lithuaniæ Russiæ Prussiæ Masouiæ Samogitiæ",
+    "Liuoniæq(ue) nec non Suæcorum Gottorum Vandalorumq(ue) Hæ-",
+    "reditarius Rex",
+    "Vobis Famatis Proconsuli cum Consulibus Sculteto cum Scabinis atq(ue) toti communi-",
+    "cati Ciuitatis nostræ Chonnicien(sis) de persona bonisq(ue) v(est)ris[?] omnib(us) ubiuis sitis et locatis",
+    "ac summ(is) pecuniar(ijs) per uos ubil(ibe)t et quomodol(ibe)t habitis et possis mandamus ut",
+    "Varsauiæ uel ubi pro tunc cum curia nostra feliciter constituti fuerim(us) coram",
+    "nobis uel certe Consiliarijs nostris lateri nostro assessur(is)[?] a positione pr(aese)ntis citt(atio)-",
+    "nis recte in duabus Septimanis aut certe tum dum et quando causa infrascr(ipt)a",
+    "inter Causas fisci primum et prox(im)e ad iudicandum incider(i)t p(er)s(ona)l(i)t(e)r et per(em)pt(ori)e com-",
+    "p(are)atis ad Instantiam Instigatoris N(ost)ri Actoris qui uos ex dellatione Thæs(aur)arii[?]",
+    "Terrarum Prussiæ Cittat pro pœnna bannitionis et de Regno Polloniæ D(omi)nijsq(ue)",
+    "illi annexis proscr(ipti)onis per uos succubita ideo quia uos contribu(ti)onem Cereuisia-",
+    "ram Akciza uulgo uocatam per status et ordines Terrarum Prussiæ in Conuentu",
+    "Generali Culmen(si) die decima septima Mensis Januarij Anno Mill(esi)mo Sex-",
+    "cen(tesi)mo Trig(esi)mo a Sacra Regia Maiest(a)te indicto laudatam in Thæsaurum",
+    "Terrarum Prussiæ pro tempore in eodem laudo spæcificato non intullistis nec",
+    "persoluistis per quod eandem pœnam bannitionis et proscr(ipti)onis succubuistis",
+    "Pro qua quidem pœnna super uobis bonisq(ue) uestris ac o(mn)ib(us) fautorib(us)q(ue) auxili-",
+    "atorib(us)q(ue) uobis clam uel aperta(m)[?] Patrocinan(tibus) decernenda et solito more publi-",
+    "canda tum pro ulteriori super uobis in præmissis fienda executione cittamini",
+    "sitis Præmissa attentaturi et si quid de iure venerit responsuri Datum",
+    "Varsauiæ Færia Sæcunda post Dominicam Lætare Quadragæsimalem",
+    "prox(im)a Anno Domini Millesimo Sexcen(tesi)mo Trigesimo Primo",
+    "jan Lącynski[?] zeznawam yzem",
+    "ten pozew dnia 9 maia w Roku",
+    "1631 w choynicach w domu",
+    "na stole u pana burmistrza",
+    "{A[?] -1631}"
+   ]
+  }
+ ],
+ "streszczenie": "Król Zygmunt III pozywa burmistrza, radę, sołtysa, ławników i całą gminę Chojnic przed sąd królewski w Warszawie, bo miasto nie wpłaciło do skarbu ziem pruskich akcyzy piwnej uchwalonej na sejmiku generalnym w Chełmnie 17 stycznia 1630 r.; grozi za to banicja i proskrypcja. Pozew wydano w Warszawie w poniedziałek po niedzieli Laetare 1631 r. (31 marca). Pod spodem woźny zeznaje po polsku, że 9 maja 1631 r. położył pozew na stole w domu burmistrza w Chojnicach.",
+ "osoby": [
+  [
+   "Sigismundus Tertius",
+   "Zygmunt III Waza",
+   "król, wystawca pozwu",
+   ""
+  ],
+  [
+   "jan Lącynski",
+   "Jan Łącyński",
+   "woźny, doręczył pozew",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Warszawa",
+  "Chełmno"
+ ],
+ "daty": [
+  "1630-01-17",
+  "1631-03-31",
+  "1631-05-09"
+ ],
+ "uwagi": "Strona lewa to ta sama karta 4 co na skanie 6, przykryta odwróconym maszynopisem (4b), którego tekst przebija lustrzanie. Nazwisko woźnego niepewne: pierwsza litera to „L” lub „Ł” złączone z następną, dalej wyraźne „cynski”; forma ujednolicona też niepewna, a funkcja woźnego pochodzi z maszynopisu na skanie 6. Dzień 9 z długim ogonkiem, tak samo w maszynopisie. Rozwinięcia licznych skrótów prawniczych są moje; „possis” (possessis), „cittat”, „dellatione”, „Cereuisiaram” zostawiono jak w tekście. Data 31 marca obliczona z niedzieli Laetare (Wielkanoc 20 kwietnia 1631 r.). „1631” i „Akzise” na marginesie u góry oraz „A -1631” na dole to późniejsze dopiski (znak przed rokiem może być też liczbą 17). W zeznaniu woźnego brakuje orzeczenia (zapewne „położył”). Po lewej od zeznania pieczęć pod papierem."
+}

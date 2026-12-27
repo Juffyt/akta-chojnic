@@ -1,0 +1,69 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "10",
+   "tekst": [
+    "Manifestatio Civitatis Conicensis",
+    "ratione rescripti regij, de A(nn)o 1660.",
+    "Num. 82[?]."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "10a",
+   "tekst": [
+    "Jan Ignacy Bąkowski,wojewoda pomorski,podskarbi ziem prus-",
+    "kich,starosta skarszewski i brodnicki.",
+    "Pokwitowanie wpłacenia przez Chojnice akcyz uchwalonych",
+    "na sejmiku generalnym ziem pruskich w Malborku w dniu 17 paź-",
+    "dziernika 1660 r.",
+    "Wpłaty dokonał sławetny p.Maciej Welk za 4223 korce wywa-",
+    "rzonego w Chojnicach słodu po 20 szelągów od korca = 1313 zł.",
+    "24 gr.12 szel.",
+    "/-/J.I.Bąkowski,wojewoda,",
+    "com.ziem prus.podskarbi | /-/Kasper Zembrzuski",
+    "/wielka pieczęć/"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: odwrocie oświadczenia Chojnic z 1660 r. (skany 8-9) z notatką registraturalną. Prawa strona: współczesny maszynopis archiwum streszcza kwit ze skanu 11, w którym podskarbi ziem pruskich Jan Ignacy Bąkowski potwierdza wpłatę akcyzy od 4223 korców słodu, 1313 złotych i 24 grosze, przywiezioną przez Macieja Welka.",
+ "osoby": [
+  [
+   "Jan Ignacy Bąkowski",
+   "Jan Ignacy Bąkowski",
+   "wojewoda pomorski, podskarbi ziem pruskich, wystawca kwitu",
+   ""
+  ],
+  [
+   "Maciej Welk",
+   "Mathias Welk",
+   "wpłacił akcyzę w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Kasper Zembrzuski",
+   "Kasper Zembrzuski",
+   "pisarz skarbu ziem pruskich, podpisał kwit",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork",
+  "Skarszewy",
+  "Brodnica"
+ ],
+ "daty": [
+  "1660"
+ ],
+ "uwagi": "W numerze registraturalnym cyfra 8 zalana atramentem. Strona prawa: współczesna kartka maszynopisowa archiwum, przebitki maszynowe pominięto. Maszynopis różni się od rękopisu na skanie 11: stawka to tam 28 szelągów (4223 × 28 szelągów daje dokładnie 1313 złotych 24 grosze 2 szelągi, czyli 12 denarów), końcowe 12 to więc denary, a nie szelągi; rok uchwały wygląda na 1668, nie 1660 (kwit jest z grudnia 1669 r.), dlatego daty uchwały nie wpisano do pola dat. Funkcję Zembrzuskiego i imię Welka („Mathyasza”) wzięto ze skanu 11."
+}
