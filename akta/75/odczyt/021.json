@@ -1,0 +1,276 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "42, 44",
+   "tekst": [
+    "Qvitantz über den rest von",
+    "dem subsidio charitativo a 133 f",
+    "10 gl. imgleichen über 2 lau-",
+    "dirte simplen von 66 f 20 gl.",
+    "de Anno 1718. und A° 1731.",
+    "Qvitantz über 300 f, so die Städte,",
+    "Conitz, Friedland, Schlochau, Ham-",
+    "merstein und Baldenburg, zu einem",
+    "gewissen[?] subsidio charitativo gegeben.",
+    "A° 1733."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "45",
+   "tekst": [
+    "{~~259~~}",
+    "{1734}",
+    "{S.}",
+    "Von der tax An(n)o 1733 d(en) 19 December | f | gl",
+    "H Tahnto[?] | 1 | 6",
+    "H Gabriel Paul | 3",
+    "H Konig | 7 | 6",
+    "H Georg Nietze | – | 18",
+    "H Goltze",
+    "H Kohlß | 9",
+    "H Kresin | 3 | 18",
+    "H Buchholtz | 1 | 24",
+    "H Hülleÿ",
+    "H B Wohlff | 7 | 6",
+    "H Weeber | 4 | – | ~~Restirt 24 gl~~",
+    "H Hütte | 1 | 24",
+    "Klein Schlunckin",
+    "Frau M Schlunckin | 1 | 6",
+    "Johan Mundt | 1 | 6",
+    "Fenrich[?] Lentz[?] | 2 | 12",
+    "Allexander Kühn | – | 15 | Restirt 3",
+    "Georg Hasen | 1 | 6",
+    "Domacoffskÿ | 2 | 12",
+    "Teichman | – | 12[?] | ~~Restirt 6~~",
+    "Fridrich Klebag | 1 | 6",
+    "Borgart Garitzius[?] | – | 18",
+    "H Jacob Mahlcke | 3",
+    "Phielip Hoffman | 1 | 6",
+    "H Jung[?] Hülleÿ | 6",
+    "H Martin Zadack | 3 | 18",
+    "Frau Puschmanin | 6",
+    "Daniel Sehmrag | 1 | 6",
+    "H Spielman | 4 | 24",
+    "H Adam Rück",
+    "H Fridrich Achterberg | 3",
+    "H Fridrich Kohlß | 4 | 15"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej późniejsze napisy na odwrociach dwóch kwitów: na resztę dobrowolnej zapomogi (subsidium charitativum) i dwa podatki z lat 1718 i 1731 oraz na 300 florenów od Chojnic, Debrzna, Człuchowa, Czarnego i Białego Boru z 1733 r. Po prawej początek spisu podatku (tax) z 19 grudnia 1733 r. z kwotami od mieszczan i zaległościami; ciąg dalszy na skanie 22.",
+ "osoby": [
+  [
+   "Tahnto",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Gabriel Paul",
+   "Gabriel Pauli",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Konig",
+   "König",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Georg Nietze",
+   "George Martin Nitz",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Goltze",
+   "",
+   "podatnik, bez wpisanej kwoty",
+   "Chojnice"
+  ],
+  [
+   "Kohlß",
+   "Kohlß",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Kresin",
+   "Kresin",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Buchholtz",
+   "Buchholtz",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Hülleÿ",
+   "Hilley",
+   "podatnik, bez wpisanej kwoty",
+   "Chojnice"
+  ],
+  [
+   "B Wohlff",
+   "Joann Wolff",
+   "zapewne burmistrz, podatnik",
+   "Chojnice"
+  ],
+  [
+   "Weeber",
+   "Weber",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Hütte",
+   "Hutt",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Klein Schlunckin",
+   "Schlunck",
+   "podatniczka, bez wpisanej kwoty",
+   "Chojnice"
+  ],
+  [
+   "Frau M Schlunckin",
+   "Schlunck",
+   "podatniczka",
+   "Chojnice"
+  ],
+  [
+   "Johan Mundt",
+   "Johann Mundt",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Fenrich Lentz",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Allexander Kühn",
+   "Alexander Kühn",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Georg Hasen",
+   "George Haase",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Domacoffskÿ",
+   "Domachowski",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Teichman",
+   "Teichmann",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Fridrich Klebag",
+   "Friederich Klebau",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Borgart Garitzius",
+   "Burchard Charitius",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Jacob Mahlcke",
+   "Jacob Mahlcke",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Phielip Hoffman",
+   "Philipp Hoffmann",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Jung Hülleÿ",
+   "Hilley junior",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Martin Zadack",
+   "Martin Zaddak",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Frau Puschmanin",
+   "Puschmann",
+   "podatniczka",
+   "Chojnice"
+  ],
+  [
+   "Daniel Sehmrag",
+   "Daniel Semrau",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Spielman",
+   "Spielman",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Adam Rück",
+   "Adam Rick",
+   "podatnik, bez wpisanej kwoty",
+   "Chojnice"
+  ],
+  [
+   "Fridrich Achterberg",
+   "Friederich Achterberg",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Fridrich Kohlß",
+   "Christian Friderich Kohlß",
+   "podatnik",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Człuchów",
+  "Czarne",
+  "Biały Bór"
+ ],
+ "daty": [
+  "1733-12-19"
+ ],
+ "uwagi": "Kolumny: nazwisko, floreny (f), grosze (gl), ewentualny dopisek; „–” oznacza puste miejsce lub kreskę w kolumnie. „Restirt”, „Rest”, „Resti” to zaległość. Pisarz pisze „-ag” zamiast „-au” (Klebag = Klebau, Sehmrag = Semrau, Vangerag = Fangerau). Formy ujednolicone, także imiona przy osobach zapisanych samym nazwiskiem, przyjęto z porównania z sąsiednimi spisami tej jednostki i z jednostek 32, 68, 69 i 71; to ustalenia prawdopodobne, nie z samego tekstu. Gdzie nie było podstawy, forma jest pusta. Na lewej stronie widać dwa odwrocia: karta 42 (pierwszych pięć wierszy) i karta 44 (dalsze). Ostatnia cyfra roku „1731” jest poprawiana. Liczba „259” i rok „1734” ołówkiem to dopiski późniejsze; rok niezgodny z nagłówkiem spisu. Nagłówek rozpisany w rękopisie na kilka wierszy obok kolumn. Imię przy Lentzu niepewne (Henrich lub Fridrich), nazwisko może też brzmieć „Leetz”. Druga cyfra kwoty Teichmana poprawiana (12 lub 18). „Jung” to zapewne „młodszy”. „H B Wohlff”: B to zapewne Bürgermeister. Przy osobach zapisanych samym nazwiskiem forma ujednolicona to tylko nazwisko: imion z innych spisów nie dopisano, bo w mieście żyło po kilka osób o tym samym nazwisku. Imiona drugie dodano tylko tam, gdzie rękopis podaje pierwsze."
+}

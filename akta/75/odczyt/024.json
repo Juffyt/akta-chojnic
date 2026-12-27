@@ -1,0 +1,480 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "50",
+   "tekst": [
+    "| f | gl",
+    "H Pehbre(ne)r[?] | 3 | 18 | 3 f 18 Rest",
+    "H Tüschler | 1 | 24",
+    "H Behncke | 2 | 12",
+    "H Semffe | 10 | 24",
+    "H Seelig | 15 | 18",
+    "H Götze | – | 18",
+    "Frau Meratzein[?] | – | 18[?]",
+    "H Felsche | – | 15 | 3 gl Rest",
+    "H Holtze | – | 24 | 12 gl Rest",
+    "H Klewe | 3",
+    "H Klein | 1 | – | 6 gl Rest",
+    "H Stefflück[?] | – | 18",
+    "H Mertzel[?] | 1 | 6",
+    "H Külgan | – | 18 | 18 gl Rest",
+    "H Zimmerman | 1 | – | 6 gl Rest",
+    "H Glagau | 1 | 15 | 27 gl Rest",
+    "H Dreueck[?] | – | 18 | 18 gl Rest",
+    "H Bettin | [...] | 18[?] | ~~1 f 6 gl Rest~~ hüner[?] 3 stück 18 gl",
+    "Adam Vangerag | 1 | 6",
+    "M Sender[?] | – | 18",
+    "Spielman | – | – | 1 f 6 gl Rest",
+    "F(rau) Schluchtern[?] | – | – | 1 f 6 gl Rest",
+    "Gertzke | – | – | 1 f 6 gl Rest",
+    "Frau Klein Schlun",
+    "Adam Romp | – | 12",
+    "Gergen Meller | – | 9",
+    "Christian Meger[?] | – | 15",
+    "Jacob Masche | – | 9",
+    "Mel[?] Ihßen[?] | – | 6",
+    "Mützneck[?] | – | 18"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "51",
+   "tekst": [
+    "{~~247~~}",
+    "| gl | gl",
+    "M Seeder[?] | 18",
+    "Bestcke[?] | 18",
+    "Peter Kran | 9 | Haber ab Rehnig[?] 18 gl",
+    "Jacob Kreger | 9",
+    "Lebeke[?] | 9",
+    "M Haberman | 9",
+    "Maltzmül | 12",
+    "Peter Kreg | 12",
+    "David Griesholt[?] | 9",
+    "Christoff Patriotz[?] | 12",
+    "Michel Splett | 12",
+    "Pehman | 15",
+    "A Kunde | 18",
+    "A Krusinskÿ | 18",
+    "Christian[?] Vangerag | 18",
+    "Gerg Stotzke[?] | 15",
+    "M Polck | 18",
+    "Jacob Schultk[?] | 18",
+    "M Schumanskÿ[?] | 18",
+    "Gerg Knetter | 18",
+    "H Kohbre(ne)r[?] | 15",
+    "M Rusche[?] | 6",
+    "H Hüleÿs bre(ne)r[?] | 18",
+    "Mathias Masche | 15",
+    "Dreueck[?] | 6",
+    "St Fogel | 6",
+    "H Leßbre(ne)r[?] | 15",
+    "H Lehn[?] bre(ne)r[?] | 18",
+    "H Paltzin bre(ne)r[?] | 18",
+    "Gergen Specht | 18",
+    "Christian Reßander[?] | 18",
+    "Frau Kohnsche | 18",
+    "Patrotz[?] | 12",
+    "Klewenhagen[?] | 18",
+    "Dem wechter",
+    "Lauffgelt gegeben",
+    "1 f 15 gl"
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy spisu podatku z 3 lutego 1734 r. (początek na skanie 23): kwoty od mieszczan, zaległości oraz drobne wpłaty w groszach. Część należności rozliczono w naturze, najpewniej trzema kurami (Bettin) i owsem (Peter Kran). Na końcu zapis o wypłacie stróżowi 1 florena 15 groszy „Lauffgelt”.",
+ "osoby": [
+  [
+   "Pehbre(ne)r",
+   "Pechbrenner",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Tüschler",
+   "Tischer",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Behncke",
+   "Bähncke",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Semffe",
+   "Senff",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Seelig",
+   "Seelig",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Götze",
+   "Götze",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Frau Meratzein",
+   "",
+   "podatniczka",
+   "Chojnice"
+  ],
+  [
+   "Felsche",
+   "Felsch",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Holtze",
+   "",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Klewe",
+   "Kläbe",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Klein",
+   "Klein",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Stefflück",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Mertzel",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Külgan",
+   "",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Zimmerman",
+   "Zimmermann",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Glagau",
+   "Glagau",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Dreueck",
+   "",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Bettin",
+   "Betthin",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Adam Vangerag",
+   "Adam Fangerau",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "M Sender",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Spielman",
+   "Spielmann",
+   "podatnik, zalega z podatkiem",
+   "Chojnice"
+  ],
+  [
+   "F(rau) Schluchtern",
+   "",
+   "podatniczka, zalega z podatkiem",
+   "Chojnice"
+  ],
+  [
+   "Gertzke",
+   "Gertzke",
+   "podatnik, zalega z podatkiem",
+   "Chojnice"
+  ],
+  [
+   "Frau Klein Schlun",
+   "Schlunck",
+   "podatniczka, bez wpisanej kwoty",
+   "Chojnice"
+  ],
+  [
+   "Adam Romp",
+   "Adam Romb",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Gergen Meller",
+   "George Müller",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Christian Meger",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Jacob Masche",
+   "Jacob Maschke",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Mel Ihßen",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Mützneck",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "M Seeder",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Bestcke",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Peter Kran",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Jacob Kreger",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Lebeke",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "M Haberman",
+   "Haberman",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Peter Kreg",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "David Griesholt",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Christoff Patriotz",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Michel Splett",
+   "Michael Splett",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Pehman",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "A Kunde",
+   "Andreas Kunde",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "A Krusinskÿ",
+   "Andreas Krusinsky",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Christian Vangerag",
+   "Christian Fangerau",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Gerg Stotzke",
+   "George Stutzke",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "M Polck",
+   "Martin Polck",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Jacob Schultk",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "M Schumanskÿ",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Gerg Knetter",
+   "George Knetter",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Koh",
+   "",
+   "pan, którego gorzelnik (?) płaci podatek",
+   "Chojnice"
+  ],
+  [
+   "M Rusche",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Hüleÿs",
+   "Hilley",
+   "pan, którego gorzelnik (?) płaci podatek",
+   "Chojnice"
+  ],
+  [
+   "Mathias Masche",
+   "Matthias Maschke",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Dreueck",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "St Fogel",
+   "Stentzel Vogel",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Leß",
+   "Lesse",
+   "pan, którego gorzelnik (?) płaci podatek",
+   "Chojnice"
+  ],
+  [
+   "Lehn",
+   "",
+   "pan, którego gorzelnik (?) płaci podatek",
+   "Chojnice"
+  ],
+  [
+   "Paltzin",
+   "Poltzin",
+   "pan, którego gorzelnik (?) płaci podatek",
+   "Chojnice"
+  ],
+  [
+   "Gergen Specht",
+   "George Specht",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Christian Reßander",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Frau Kohnsche",
+   "",
+   "podatniczka",
+   "Chojnice"
+  ],
+  [
+   "Patrotz",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Klewenhagen",
+   "",
+   "podatnik",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Kolumny: nazwisko, floreny (f), grosze (gl), ewentualny dopisek; „–” oznacza puste miejsce lub kreskę w kolumnie. „Restirt”, „Rest”, „Resti” to zaległość. Pisarz pisze „-ag” zamiast „-au” (Klebag = Klebau, Sehmrag = Semrau, Vangerag = Fangerau). Formy ujednolicone, także imiona przy osobach zapisanych samym nazwiskiem, przyjęto z porównania z sąsiednimi spisami tej jednostki i z jednostek 32, 68, 69 i 71; to ustalenia prawdopodobne, nie z samego tekstu. Gdzie nie było podstawy, forma jest pusta. Zakończenie „bre(ne)r” to rozwinięcie domyślne: w rękopisie „brer” lub „breer”, zapewne „brener”, czyli gorzelnik danego pana. Po prawej kwoty stoją w pierwszej kolumnie groszy, druga jest pusta. Dopisek przy Peterze Kranie stoi w dwóch wierszach („Haber ab / Rehnig 18 gl”), zapewne „Haber-Abrechnung”, rozliczenie owsem; dopisek przy Bettinie też w dwóch wierszach, słowo „hüner” (kury) niepewne. Przy Bettinie kwota florenów zatarta, groszy poprawiana; przy Meratzein cyfra poprawiana (15 lub 18). „Maltzmül” to zapewne młyn słodowy, więc nie ma go wśród osób. „Meger” może oznaczać Meyera. „Mel Ihßen” może też brzmieć „Mich Jhsen”. Przy „Frau Klein Schlun” tylko kreski. Zapis o stróżu stoi po prawej, na wysokości środkowych wierszy. Data z nagłówka na skanie 23. Liczba „247” ołówkiem to dawna numeracja. Przy osobach zapisanych samym nazwiskiem forma ujednolicona to tylko nazwisko: imion z innych spisów nie dopisano, bo w mieście żyło po kilka osób o tym samym nazwisku. Imiona drugie dodano tylko tam, gdzie rękopis podaje pierwsze."
+}

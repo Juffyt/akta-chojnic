@@ -1,0 +1,249 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "48",
+   "tekst": [
+    "{Simpeltaxe}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "49",
+   "tekst": [
+    "An(n)o 1734 | f | gl | d(en) 3 Februarÿ taxÿ[?]",
+    "| | | Restirt",
+    "{~~245~~}",
+    "{1734}",
+    "H Tahtau[?] | 1 | 6",
+    "H Paull | 3",
+    "H König | 7 | 6",
+    "H Nietze | – | – | 18 Rest",
+    "H S[?] Kohlß | 9 | – | ~~9 f Resti~~",
+    "H Kresin | 3 | 18",
+    "H Buchholtz | 1 | 24",
+    "H Hülleÿ | 6 | – | 3 f 18 Resti",
+    "H B Wohlff | 7 | 6",
+    "H Weeber | 4 | – | 1 f 18 Restirt",
+    "H Hütte | 1 | 24",
+    "H Mundt | [...] | 24 | 12 gl Rest",
+    "Frau Schlunckin | 1 | 6",
+    "H Lentze[?] | 2 | 12",
+    "H Kühn | – | 15 | 3 Rest",
+    "H Haßen | 1 | 6",
+    "H Domacoffßkÿ | 1 | 15 | 27 gl Rest",
+    "{Teichman}",
+    "H Klebag | 1 | 6",
+    "H Borgart | – | 9 | 9 gl Rest",
+    "H Mahlcke | 2 | – | 1 f Rest",
+    "H Hoffman | 1 | 6",
+    "H Ju(ng)[?] Hülleÿ | 4 | – | 2 f Rest",
+    "H Zadack | 3 | – | 18 gl Resti",
+    "Frau Puschmanin | 6",
+    "H Sehmrag | 1 | – | 6 gl Rest",
+    "H Spielman | 4 | 24",
+    "H Rück | 3 | 18 | 2 f 12 gl Restirt",
+    "H Achterberg | – | – | 3 f Restirt",
+    "H Kohlß | 4 | 15"
+   ]
+  }
+ ],
+ "streszczenie": "Początek spisu podatku (tax) z 3 lutego 1734 r.: kwoty wpłacone przez mieszczan Chojnic we florenach i groszach oraz zaległości. Ciąg dalszy na skanie 24.",
+ "osoby": [
+  [
+   "Tahtau",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Paull",
+   "Pauli",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "König",
+   "König",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Nietze",
+   "Nitz",
+   "podatnik, zalega z podatkiem",
+   "Chojnice"
+  ],
+  [
+   "S Kohlß",
+   "Martin Kohlß",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Kresin",
+   "Kresin",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Buchholtz",
+   "Buchholtz",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Hülleÿ",
+   "Hilley",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "B Wohlff",
+   "Joann Wolff",
+   "zapewne burmistrz, podatnik",
+   "Chojnice"
+  ],
+  [
+   "Weeber",
+   "Weber",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Hütte",
+   "Hutt",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Mundt",
+   "Mundt",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Frau Schlunckin",
+   "Schlunck",
+   "podatniczka",
+   "Chojnice"
+  ],
+  [
+   "Lentze",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Kühn",
+   "Kühn",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Haßen",
+   "Haase",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Domacoffßkÿ",
+   "Domachowski",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Teichman",
+   "Teichmann",
+   "podatnik, bez wpisanej kwoty",
+   "Chojnice"
+  ],
+  [
+   "Klebag",
+   "Klebau",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Borgart",
+   "",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Mahlcke",
+   "Mahlcke",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Hoffman",
+   "Hoffmann",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Ju(ng) Hülleÿ",
+   "Hilley junior",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Zadack",
+   "Zaddak",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Frau Puschmanin",
+   "Puschmann",
+   "podatniczka",
+   "Chojnice"
+  ],
+  [
+   "Sehmrag",
+   "Semrau",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Spielman",
+   "Spielman",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Rück",
+   "Rick",
+   "podatnik, zalega z częścią podatku",
+   "Chojnice"
+  ],
+  [
+   "Achterberg",
+   "Achterberg",
+   "podatnik, zalega z podatkiem",
+   "Chojnice"
+  ],
+  [
+   "Kohlß",
+   "Kohlß",
+   "podatnik",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1734-02-03"
+ ],
+ "uwagi": "Kolumny: nazwisko, floreny (f), grosze (gl), ewentualny dopisek; „–” oznacza puste miejsce lub kreskę w kolumnie. „Restirt”, „Rest”, „Resti” to zaległość. Pisarz pisze „-ag” zamiast „-au” (Klebag = Klebau, Sehmrag = Semrau, Vangerag = Fangerau). Formy ujednolicone, także imiona przy osobach zapisanych samym nazwiskiem, przyjęto z porównania z sąsiednimi spisami tej jednostki i z jednostek 32, 68, 69 i 71; to ustalenia prawdopodobne, nie z samego tekstu. Gdzie nie było podstawy, forma jest pusta. Lewa karta pusta, tylko późniejszy podpis „Simpeltaxe”. Liczba „245” i rok „1734” ołówkiem są późniejsze. Przy Mundcie kwota florenów zatarta. „Teichman” dopisany drobno nad wierszem Klebaga, bez kwoty. „Ju” z kreską to zapewne „jung”, młodszy. „H B Wohlff”: B to zapewne Bürgermeister. Przy osobach zapisanych samym nazwiskiem forma ujednolicona to tylko nazwisko: imion z innych spisów nie dopisano, bo w mieście żyło po kilka osób o tym samym nazwisku. Imiona drugie dodano tylko tam, gdzie rękopis podaje pierwsze."
+}

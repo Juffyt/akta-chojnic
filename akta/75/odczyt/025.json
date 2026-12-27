@@ -1,0 +1,236 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "52",
+   "tekst": [
+    "Das Ich Von d(en) H(erren) Stadtältesten als Von H(err) Joann",
+    "Pihnern[?] undt H. Joann Norden wegen dieser gegebenen[?] Tax.",
+    "f 130. 6 gl sage floren Ein Hundert dreÿsig undt Sechß",
+    "groschen. Empfang(en) Solches bescheine Dat. Conitz d(en) 8",
+    "Febr. 1734. Johann Wolff mppa"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "53",
+   "tekst": [
+    "Anno 1734 | Haben wir Stadtltste[?]",
+    "d(en) 8 Martzÿ | Die tax gefordtert | f | gl",
+    "{~~249~~}",
+    "H Tahtau[?] | 1 | 6",
+    "H Paull | 3",
+    "H König | 7 | 6",
+    "H S[?] M Kohlß | 9",
+    "H G Nietze",
+    "H Buchholtz | 1[?] | 12",
+    "H Hülleÿ",
+    "H B Wohlff | 7 | 6",
+    "H Weeber | 4",
+    "H Hütte | 1 | 24",
+    "Frau Schlunckin",
+    "H Mundt | – | 24",
+    "H Lentze[?] | 2 | 12",
+    "H Kühn | – | 15",
+    "H G Haßen | 1 | 6",
+    "H Teichman",
+    "H Domacoffskÿ | 1 | 6",
+    "H Klebag | 1",
+    "H Borgart | – | 6",
+    "H Mahlcke | 2",
+    "H Hoffman | 1 | 6",
+    "H J Hülleÿ",
+    "H Zadack",
+    "H Külgan",
+    "Frau Puschmanin | 6"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej kwit Johanna Wolffa z 8 lutego 1734 r. na 130 florenów 6 groszy podatku, odebrane od starszych miasta Joanna Pihnera i Joanna Nordena. Po prawej początek spisu podatku, którego starsi miasta zażądali 8 marca 1734 r., z kwotami od mieszczan.",
+ "osoby": [
+  [
+   "Joann Pihnern",
+   "Joann Pichner",
+   "starszy miasta, oddaje zebrany podatek",
+   "Chojnice"
+  ],
+  [
+   "Joann Norden",
+   "Joann George Norden",
+   "starszy miasta, oddaje zebrany podatek",
+   "Chojnice"
+  ],
+  [
+   "Johann Wolff",
+   "Joann Wolff",
+   "burmistrz, wystawca kwitu",
+   "Chojnice"
+  ],
+  [
+   "Tahtau",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Paull",
+   "Pauli",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "König",
+   "König",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "S M Kohlß",
+   "Martin Kohlß",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "G Nietze",
+   "George Martin Nitz",
+   "podatnik, bez wpisanej kwoty",
+   "Chojnice"
+  ],
+  [
+   "Buchholtz",
+   "Buchholtz",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Hülleÿ",
+   "Hilley",
+   "podatnik, bez wpisanej kwoty",
+   "Chojnice"
+  ],
+  [
+   "B Wohlff",
+   "Joann Wolff",
+   "zapewne burmistrz, podatnik",
+   "Chojnice"
+  ],
+  [
+   "Weeber",
+   "Weber",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Hütte",
+   "Hutt",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Frau Schlunckin",
+   "Schlunck",
+   "podatniczka, bez wpisanej kwoty",
+   "Chojnice"
+  ],
+  [
+   "Mundt",
+   "Mundt",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Lentze",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Kühn",
+   "Kühn",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "G Haßen",
+   "George Haase",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Teichman",
+   "Teichmann",
+   "podatnik, bez wpisanej kwoty",
+   "Chojnice"
+  ],
+  [
+   "Domacoffskÿ",
+   "Domachowski",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Klebag",
+   "Klebau",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Borgart",
+   "",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Mahlcke",
+   "Mahlcke",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "Hoffman",
+   "Hoffmann",
+   "podatnik",
+   "Chojnice"
+  ],
+  [
+   "J Hülleÿ",
+   "Hilley junior",
+   "podatnik, bez wpisanej kwoty",
+   "Chojnice"
+  ],
+  [
+   "Zadack",
+   "Zaddak",
+   "podatnik, bez wpisanej kwoty",
+   "Chojnice"
+  ],
+  [
+   "Külgan",
+   "",
+   "podatnik, bez wpisanej kwoty",
+   "Chojnice"
+  ],
+  [
+   "Frau Puschmanin",
+   "Puschmann",
+   "podatniczka",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1734-02-08",
+  "1734-03-08"
+ ],
+ "uwagi": "Kolumny: nazwisko, floreny (f), grosze (gl), ewentualny dopisek; „–” oznacza puste miejsce lub kreskę w kolumnie. „Restirt”, „Rest”, „Resti” to zaległość. Pisarz pisze „-ag” zamiast „-au” (Klebag = Klebau, Sehmrag = Semrau, Vangerag = Fangerau). Formy ujednolicone, także imiona przy osobach zapisanych samym nazwiskiem, przyjęto z porównania z sąsiednimi spisami tej jednostki i z jednostek 32, 68, 69 i 71; to ustalenia prawdopodobne, nie z samego tekstu. Gdzie nie było podstawy, forma jest pusta. Podpis pod kwitem stoi po prawej stronie, obok daty. Słowo przed „Tax” wygląda jak „gegaunen”, odczyt „gegebenen” z sensu, możliwe też „gegangenen”. Urząd burmistrza Wolffa podano za skanem 20 i innymi jednostkami, w kwicie go nie ma. „Stadtltste” to zapewne skrócone Stadtälteste. Cyfra florenów przy Buchholtzu poprawiana (1 lub 2). Osoby bez kwoty mają puste kolumny. Kwit może dotyczyć podatku z 19 grudnia 1733 r. (skany 21 i 22): suma odczytanych tam wpłat, 131 f 21 gl, po odjęciu 1 f 9 gl dla stróża daje 130 f 12 gl, czyli tylko 6 gl więcej niż w kwicie; spis z 3 lutego (skany 23 i 24) daje około 151 f. Liczba „249” ołówkiem to dawna numeracja. Przy osobach zapisanych samym nazwiskiem forma ujednolicona to tylko nazwisko: imion z innych spisów nie dopisano, bo w mieście żyło po kilka osób o tym samym nazwisku. Imiona drugie dodano tylko tam, gdzie rękopis podaje pierwsze."
+}
