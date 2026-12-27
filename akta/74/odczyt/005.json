@@ -1,0 +1,49 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "Sigismundus III Dei gr(ati)a Rex Poloniæ Magnus Dux Lethu(ani)æ Russiæ Prussiæ",
+    "Masouiæ Samog(iti)æ Liuon(iæ)q(ue) nec non Suecor(um) Gottor(um) Vandalorumq(ue) hær(editar)ius Rex.",
+    "Significamus p(raese)ntibus l(itte)ris n(ost)ris quorum interest vniuersis et singulis. Quia Ciuitas N(ost)ra Choinicen(sis) pro Contributione",
+    "publica dupla ceruisiria vulgo accisa vocatam in Conuentu G(e)n(er)ali Culmensi die 17. Mensis Januarij",
+    "Anno Millesimo sexcentesimo Trigesimo per Ordines, et Status Terrarum Prussiæ laudata summam Trecentor(um)",
+    "duodecem flor(enorum) grossor(um) duodec(im) num 6. integre et realiter in Thesaurum Regni N(ost)ri intulit. Idcirco eandem Ciuitatem Choinicen(sem)",
+    "de supramemorata percepta summa omnimodè quietamus, et liberam facimus. In cuius rei fidem p(raese)ntes manu",
+    "N(ost)ra subscriptas sigillo Regni communiri iussimus. Datum Varsauiæ die 22 Men(sis) Februar(ii) Anno D(omi)ni",
+    "MDCXXXI Regnorum N(ost)rorum Poloniæ XXXXIIII Sueciæ XXXVII[?].",
+    "Sigismundus Rex",
+    "{akcyza}",
+    "{17[?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Król Zygmunt III kwituje Chojnice z podwójnej akcyzy piwnej, uchwalonej przez stany pruskie na sejmiku generalnym w Chełmnie 17 stycznia 1630 r.: miasto wpłaciło do skarbu 312 florenów, 12 groszy i 6 denarów. Wystawiono w Warszawie 22 lutego 1631 r., z podpisem króla i pieczęcią.",
+ "osoby": [
+  [
+   "Sigismundus III",
+   "Zygmunt III Waza",
+   "król, wystawca pokwitowania",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Chełmno",
+  "Warszawa"
+ ],
+ "daty": [
+  "1630-01-17",
+  "1631-02-22"
+ ],
+ "uwagi": "Zdjęcie obrócone: u góry lewa strona z odwrotem maszynopisu ze skanu 4 (numer II, tekst tylko przebija), na dole prawa strona z dokumentem. Nazwa miasta, dzień i miesiąc uchwały, kwota i miesiąc wystawienia są wpisane inną ręką lub innym atramentem w zostawione miejsca. „num 6” to 6 denarów (nummi); maszynopis na skanie 4 je pomija. Rok panowania w Szwecji zapisany niewyraźnie, końcówka wygląda jak „va”, czytam „vii”. „vocatam” i „duodecem” tak w rękopisie. Pod podpisem w poprzek strony późniejsze dopiski ołówkiem: „akcyza” i liczba, zapewne 17. Numer 1 w prawym dolnym rogu, także w poprzek. Pod tekstem duża pieczęć wyciśnięta przez papier, napisu w otoku nie odczytano. Na dolnej krawędzi ślady górnych części liter jednego uciętego lub zagiętego wiersza, nie do odczytania."
+}

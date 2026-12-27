@@ -1,0 +1,44 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "I",
+   "tekst": [
+    "Pokwitowanie Zygmunta III dla Chojnic.",
+    "Król kwituje miastu spłatę podwójnej akcyzy piwnej uchwa-",
+    "lonej na sejmiku generalnym w Chełmnie dnia 17 stycznia 1630.",
+    "w sumie 312 fl.12 gr.",
+    "Warszawa,dnia 22 lutego 1631 r.",
+    "/-/Zygmunt król.",
+    "/wielka pieczęć królestwa/"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie dokumentu ze skanu 5: król Zygmunt III kwituje Chojnicom 22 lutego 1631 r. w Warszawie zapłatę podwójnej akcyzy piwnej, uchwalonej na sejmiku generalnym w Chełmnie 17 stycznia 1630 r., w sumie 312 florenów 12 groszy.",
+ "osoby": [
+  [
+   "Zygmunta III",
+   "Zygmunt III Waza",
+   "król, wystawca pokwitowania",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Chełmno",
+  "Warszawa"
+ ],
+ "daty": [
+  "1630-01-17",
+  "1631-02-22"
+ ],
+ "uwagi": "Maszynopisowa kartka archiwum, nie rękopis z epoki. W wyrazie „Chojnic” ostatnia litera (zapewne „z”) zabita na maszynie. Kwota pomija 6 denarów, które podaje oryginał na skanie 5. Po lewej wewnętrzna strona okładki teczki z pieczątką producenta (Spółdzielnia Inwalidów „Świt”, Prabuty), bez treści historycznej."
+}
