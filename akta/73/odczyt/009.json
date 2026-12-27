@@ -1,0 +1,32 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "2a",
+   "tekst": [
+    "Pozew JKM do Miasta Chojnice z powodu podatku pobranego",
+    "od poddanych włóczęgów.",
+    "Radom,dnia 18 czerwca 1635 r.",
+    "bez podpisu."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie pozwu królewskiego z Radomia z 18 czerwca 1635 r. przeciw miastu Chojnice w sprawie podatku pobranego od wędrownych poddanych (włóczęgów).",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Radom"
+ ],
+ "daty": [
+  "1635-06-18"
+ ],
+ "uwagi": "Współczesny maszynopis archiwum, nie rękopis z epoki. Oryginał pozwu zaczyna się na skanie 10 i kończy na skanie 11. Po lewej skrawek odwrocia karty 2 (skan 8), bez nowego tekstu."
+}

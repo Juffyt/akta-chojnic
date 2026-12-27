@@ -1,0 +1,55 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Vladislaus quartus Dei gra(tia) Rex Poloniæ",
+    "magnus Dux Lithuaniæ Russiæ Prussiæ",
+    "Masoviæ Samogitiæ Livoniæq(ue) nec non",
+    "Smolen(sciæ) Severien(siæ) Czerniechoviæq(ue)[?] Ducatuum per-",
+    "petuus administrator atq(ue) Suecor(um) Gottor(um) Vanda(lo)-",
+    "rumq(ue) hæred(itarius)[?] Rex Vobis Famatis Pro[?]consuli Consulibus Advocato et",
+    "Scabinis totiq(ue) Communitati Civitatis Honicensis de bonis v(est)ris g(e)n(er)ali-",
+    "bus mandamus Vt in Conventu g(e)n(er)ali Radomien(si) sive Judicij[?] [...]",
+    "Conventus prime et immediate in Radom celebrand(i) coram eisdem[?]",
+    "Judic(ibus)[?] personaliter ac peremptorie compareatis Ad Instantiam Instig-",
+    "atoris eiusq(ue) Dellatoris G(e)n(er)osi Joannis Smuczynsky[?] Exactoris[?] cer-",
+    "tor(um)[?] districtuum Pallatinatus Pomeraniæ Qui vos citat pro eo quia vos",
+    "iuxta Constitutiones seu literas Vniversales de Consensu omnium",
+    "Civitatum [...]lat(as)[?] à subditis vagabundis quorum[?] magna copia apud vos"
+   ]
+  }
+ ],
+ "streszczenie": "Początek pozwu króla Władysława IV do burmistrza, rajców, wójta, ławników i całej gminy miasta Chojnice: mają stawić się osobiście w Radomiu na skargę instygatora i donosiciela Jana Smuczyńskiego (nazwisko niepewne), zapewne poborcy w województwie pomorskim. Chodzi o podatek od wędrownych poddanych, których w mieście ma być wielu.",
+ "osoby": [
+  [
+   "Vladislaus quartus",
+   "Władysław IV Waza",
+   "król polski, wystawca pozwu",
+   ""
+  ],
+  [
+   "Joannis Smuczynsky[?]",
+   "",
+   "donosiciel, zapewne poborca w województwie pomorskim",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Radom"
+ ],
+ "daty": [
+  "1635-06-18"
+ ],
+ "uwagi": "Tekst urywa się w pół zdania; dalszy ciąg i data (Radom, 18 czerwca 1635 r.) są na odwrocie, na skanie 11, stąd data w polu „daty”. Pismo pospieszne i mocno skrócone, rozwinięcia w nawiasach według kontekstu. Nazwisko donosiciela niepewne: możliwe też „Smoczynsky”, „Smudzynsky”, „Smordzynsky”. Słowo „Exactoris” zalane atramentem. Na końcu ósmego wiersza po „Judicij” nieodczytany skrót (coś jak „Ceuor”). Początek słowa „Pro” w szóstym wierszu zalany. W lewym górnym rogu puste miejsce ze śladem pieczęci. Lewe brzegi wierszy wchodzą w oprawę. Strona lewa bez tekstu."
+}

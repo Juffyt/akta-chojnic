@@ -1,0 +1,48 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "I",
+   "tekst": [
+    "Poświadczenie wystawione Chojnicom przez rotmistrza JKM ,",
+    "Jana Złotowskiego,bawiącego na kwaterze z Chorągwią w Chojni-",
+    "cach iodprawionego gdzieindziej na rozkaz hetmana.",
+    "Rotmistrz zrezygnował na piśmie z hiberny,motywując rezy-",
+    "nację bardzo gościnnym przyjęciem zarówno wojska jak i jego",
+    "samego osobiście przez władze i ludność miasta.",
+    "Rotmistrz zwaraca się w niniejszym piśmie do swoich na-",
+    "stępców wojskowych z prośbą i apelem o niesprawianie miastu",
+    "kłopotów/\"turbatiey\"/.Za życzliwość względem miasta będzie",
+    "się czuł zobowiązany.",
+    "Chojnice,dnia 20 listopada 1629 r.",
+    "/-/Jan Złotowski",
+    "rotmistrz JKM",
+    "/pieczątka herbowa/"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie poświadczenia, które rotmistrz królewski Jan Żołtowski wystawił Chojnicom w listopadzie 1629 r. Rotmistrz rezygnuje z hiberny, chwali przyjęcie w mieście i prosi innych wojskowych, by nie sprawiali miastu kłopotów.",
+ "osoby": [
+  [
+   "Jana Złotowskiego",
+   "Jan Żołtowski",
+   "rotmistrz królewski, wystawca poświadczenia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1629-11-10"
+ ],
+ "uwagi": "Współczesny maszynopis archiwum, nie rękopis z epoki; w lewym dolnym rogu numer 1 w kółku. Błędy maszynopisu („iodprawionego”, „rezynację”, „zwaraca”) zachowano. Oryginał jest na skanie 7: podpis brzmi tam „Zołtowsky”, nie „Złotowski”, a dzień czytam 10, nie 20 listopada; formę ujednoliconą i datę podano za rękopisem. Strona lewa bez tekstu."
+}
