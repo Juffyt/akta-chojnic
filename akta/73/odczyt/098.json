@@ -1,0 +1,37 @@
+{
+ "skan": 98,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "91",
+   "tekst": [
+    "Notatnik rotmistrza Borzysławskiego,w którym miasto Choj",
+    "nice notowało nakłady na zaopatrzenie wojska w r.1734 r.",
+    "Nakłady obejmują także podopieczne miasta Chojnic."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesny maszynowy opis archiwum do rachunków z 1734 r., które zaczynają się na skanie 99: wydatki miasta Chojnice na wojsko rotmistrza Borzysławskiego.",
+ "osoby": [
+  [
+   "Borzysławskiego",
+   "Borzysławski",
+   "rotmistrz",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1734"
+ ],
+ "uwagi": "Współczesny maszynopis archiwum, nie źródło z epoki. Numer dokumentu 40 w kółku. Lewa strona to odwrót karty 89, bez tekstu. Opis jest nieścisły: na skanach 99-100 są rachunki prowadzone przez miasto, a nie notatnik rotmistrza."
+}

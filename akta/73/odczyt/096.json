@@ -1,0 +1,48 @@
+{
+ "skan": 96,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "87",
+   "tekst": [
+    "Znam tym Skryptem moim nizey podpisany. Iz",
+    "Według Assekuracyi daney Sobie od Miasta J°K(ró)Mci",
+    "Choynic Anno Millesimo Septingentesimo Septimo.",
+    "d(ie) 5. January wChoynicach na trzy tysiące Tynfow,",
+    "Zgodziłem się Zapułtora Tysiąca Tynfow, ktore rea„",
+    "liter odebrawszy, Zpomienioney Assekuracyi y Preten",
+    "syi, wZwyz wyrazone Miasto Choynice Kwituię; y po„",
+    "mienioną Assekuracyą Mieyską inperpetuum Anni",
+    "hiluię y abroguię. A dla lepszey Wagi y Wiary przy",
+    "Pieczęci moiey ręką Własną podpisuię się Datt. d(ie) 3. Apri",
+    "lis 1717. Anno we Gdansku",
+    "Michał H[?] Garbowiecki mp"
+   ]
+  }
+ ],
+ "streszczenie": "Michał Garbowiecki kwituje miasto Chojnice. Zobowiązanie na 3000 tynfów, dane mu przez miasto 5 stycznia 1707 r., zamknął ugodą na 1500 tynfów, odebrał je i unieważnił zapis miejski. Podpisał w Gdańsku 3 kwietnia 1717 r.",
+ "osoby": [
+  [
+   "Michał H[?] Garbowiecki",
+   "Michał Garbowiecki",
+   "wystawca pokwitowania, wierzyciel miasta",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1707-01-05",
+  "1717-04-03"
+ ],
+ "uwagi": "W podpisie między imieniem a nazwiskiem stoi litera lub ligatura, „H” albo „K”, niepewna. Obok podpisu dwie plamy pieczęci lakowej. Numer dokumentu 38 w kółku; starszy numer karty przekreślony. Lewa strona to odwrót kart ze skanu 95, bez tekstu. Maszynowy opis archiwum jest na skanie 95; rękopis mówi dokładniej, że zamiast 3000 tynfów wypłacono z ugody 1500. Samo zobowiązanie z 5 stycznia 1707 r. jest na skanach 71-72."
+}
