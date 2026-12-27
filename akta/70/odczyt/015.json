@@ -1,0 +1,52 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "12",
+   "tekst": [
+    "Auff Befehl des HochgeEhrten H.",
+    "{[...]} Klebere[?] ist in Priester Hauße Ge-",
+    "Arbeitet worden.",
+    "4 tage Ein Maurer iedten tag. 10. titgen[?]",
+    "4 tage. Ein Handlanger. ied. tag. 5. titg.",
+    "thut. 2 rthl. - -",
+    "Conitz.",
+    "Den. 15. August.",
+    "an. 1744.",
+    "David Fetzner",
+    "Maurer Meister",
+    "(12)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek mistrza murarskiego Davida Pfetzera z 15 sierpnia 1744 r. za cztery dni pracy murarza i pomocnika w domu pastora, na polecenie Klewerta. Dniówki wynosiły zapewne 10 i 5 dydków, razem 2 talary.",
+ "osoby": [
+  [
+   "David Fetzner",
+   "David Pfetzer",
+   "majster murarski, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Klebere",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1744-08-15"
+ ],
+ "uwagi": "Inna ręka niż na rachunkach murarza ze skanów 6 i 7, a podpis wygląda tu na „Fetzner” (może „Fetzer”); to zapewne ten sam mistrz, który na tamtych skanach podpisuje się „Davidt Pfetzer” (w jednostce 69 „David Setzer”). Nazwisko zlecającego zapisane niewyraźnie „Klebere” albo „Kleber”, z krótkim nieczytelnym dopiskiem nad początkiem; z innych rachunków wynika, że to zapewne rajca Joannes Albertus Klewert. „titgen” to zapewne dydki (Düttchen, 3 grosze): 4 razy 10 i 4 razy 5 daje 60, czyli 2 talary po 30 dydków, co zgadza się z sumą. Znak talara oddano jako „rthl.”. Stary numer karty ołówkiem (zapewne 55) przekreślony. Na lewej stronie tylko odwrocia z przebijającym pismem."
+}

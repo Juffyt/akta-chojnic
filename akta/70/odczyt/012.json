@@ -1,0 +1,54 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "9",
+   "tekst": [
+    "Von Voriger seit Transport | fl 33 | 15[?]",
+    "An den Keller ein Paar bender von des Herren",
+    "Eisen haben gewogen 9 ℔. | - | 27[?]",
+    "an den Keller ein neues schlos gemacht | 1 | 15[?]",
+    "26. Rahm fenster beschlag verzinnt vor dem Rahm 1 fl. | 26 | -",
+    "Von des Herren eisen. wind eisen gemacht 34 stück dz stück 3 gl | 3 | 1[...]",
+    "Noch 30 Stück. von meinem Eisen dz Stück 6. gl | 6 | -",
+    "Ein Stuben beschlag. ein Schlos ein par bend. 2. Knöpff | 7 | -",
+    "Ein par bender Zu der Vorder Stube. Zweÿ Knöpff | 3 | 1[...]",
+    "2 Paar Hacken Zur Großen stube Zur fensterlade | 3 | -",
+    "1 Paar Schwalbend Zur fenster laden 4 Nitt Nagel | 1 | -",
+    "2 Schrauben Zur fenster laden | 1 | 6[?]",
+    "Summa fl | 87 | ~~[...]~~",
+    "Conitz d 29 Julius.",
+    "ANNO 1743.",
+    "Verbleibe MHHl: Dienstwillig[...]",
+    "Johann Müchel Schultz",
+    "[...]",
+    "Diese. Rechnung mit 80 f Zu danck beZahl[...]",
+    "(9)"
+   ]
+  }
+ ],
+ "streszczenie": "Druga strona rachunku kowala Johanna Michaela Schultza z 29 lipca 1743 r. za okucia do domu pastora: między innymi okucia 26 ram okiennych, 64 żelaza okienne (wiatrownice), zamki i zawiasy. Suma 87 złotych; dopisek potwierdza zapłatę 80 złotych.",
+ "osoby": [
+  [
+   "Johann Müchel Schultz",
+   "Johan Michael Schultz",
+   "kowal, wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1743-07-29"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „gl”, znak funta jako „℔”. Kreski i cudzysłowy łączące opis z kwotą pominięto. Odwrocie karty 9, dalszy ciąg skanu 11. Prawy brzeg wchodzi w zszycie, więc ostatnie cyfry groszy i końce wierszy są ucięte. Z rachunku wynika: 9 funtów po 3 grosze daje 27, 34 sztuki po 3 grosze dają 3 złote 12 groszy; przy zawiasach do przedniej izby zapewne 15. Druga cyfra sumy poprawiona na 7, grosze w sumie zamazane; z tymi uzupełnieniami pozycje dają 87 złotych i drobną resztę. W przeniesieniu poprawiane cyfry. Pod nazwiskiem ucięty zawijas. Pierwsza cyfra w „80” poprawiana. Schultz to zapewne kowal Johan Michael Schultz z jednostki 69. Stary numer karty ołówkiem przekreślony. Strona prawa pusta."
+}

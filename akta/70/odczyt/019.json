@@ -1,0 +1,100 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "No 37."
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "No 1[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "19",
+   "tekst": [
+    "Waß ich Auff deß Hochgehrten Herren Kleverten sein Befehl",
+    "Zum Prediger Hauß an Nägel hab Volgen Laßen",
+    "Erstl: 100. st. Pölchen Nägel | fl 1 | gl 15",
+    "100. st Schillings Nägel | 1 | -",
+    "20. st Dito | - | 6",
+    "20. st Pölchen Ngl | - | 10",
+    "120. stück Dito | 2 | -",
+    "60. st. Dito | 1 | -",
+    "80. st Verzinte Schilt Nägel | - | 12",
+    "60. st Pölchen Nägel | 1 | -",
+    "6. gl Halbe u. Gantze Schloß Ngl Verzinte | - | 6",
+    "30. st Halbe Schl[?] Ngl u. 10. st Gantze Schloß Ngl | - | 6",
+    "S(umm)a | 7. fl | 25 gl",
+    "Ephraim Fleisschauer",
+    "Ao. 1743. d 26. September",
+    "(19)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "18",
+   "tekst": [
+    "Auff Befehl des HochGeEhrten Hrn Klewerten in Past: Hawelg[?]",
+    "seinem Hause Gearbeitet;",
+    "2 Stuben Beschläg â f 8, 15 gl p(er) stück - [...] f 17 \" gl -",
+    "Ao. 1743 d 24 Sept:",
+    "Joachim Stahlbursch[?]",
+    "Zu danck bezahlt mit f 14:",
+    "(18)"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa rachunki z września 1743 r. za wyposażenie domu pastora, zlecone przez Klewerta. Gwoździarz Ephraim Fleischhauer policzył 26 września 7 złotych 25 groszy za gwoździe. Joachim Stahlbursch policzył 24 września 17 złotych za dwa okucia do izb w domu pastora Hawelga; zapłacono mu 14 złotych.",
+ "osoby": [
+  [
+   "Kleverten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Ephraim Fleisschauer",
+   "Ephraim Fleischhauer",
+   "gwoździarz, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Klewerten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Hawelg",
+   "Hawelg",
+   "pastor, mieszkaniec domu",
+   "Chojnice"
+  ],
+  [
+   "Joachim Stahlbursch",
+   "Joachim Stahlbursch",
+   "rzemieślnik, wystawca rachunku za okucia",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1743-09-24",
+  "1743-09-26"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „gl”. Kreski i cudzysłowy łączące opis z kwotą pominięto. Dwie osobne kartki, każda w oddzielnym bloku, w kolejności ułożenia (19, 18). Nazwisko pastora czytam „Hawelg” z zawijasem na końcu, który może być skrótem (np. „Hawelgen”, „Hawelcke”). Podpis na kartce 18 czytam „Stahlbursch”, możliwe też „Stahlbusch” (H. Stahlbusch jest w jednostce 68, skan 5). Przed kwotą 17 złotych ozdobny znak sumy (zapewne „Facit”) nieczytelny. Suma na kartce 19 zgadza się z pozycjami, 2 razy 8 złotych 15 groszy daje 17 złotych. Znak spójnika „und” oddano jako „u.”, znak sumy jako „S(umm)a”. Zawód Fleischhauera według księgi obywateli (jednostka 32). Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Stare numery ołówkiem (97 i zapewne 75 lub 95) przekreślone. Na lewej stronie odwrocia dwóch poprzednich kartek: na górnym „No 37.”, na dolnym ucięty numer do góry nogami."
+}

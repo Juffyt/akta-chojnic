@@ -1,0 +1,55 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "10",
+   "tekst": [
+    "Waß ich auff des Hochgehrten Herren Kleverten sein",
+    "befehl Zum Prisster Hauß an Nägel Gegeben d 26. Julij[?]",
+    "a. c. | f | gl",
+    "Erstl 6. gl Schillings Ngl | - | 6",
+    "6. gl Pölchen Nägel | - | 6",
+    "200. Dito â 1 f 15 gl | 3 | -",
+    "50. st Schillings Nägel | - | 15",
+    "50. st Pölchen Ngl | - | 22½",
+    "40. st Schillings Ngl | - | 12",
+    "50. st Dito | - | 15",
+    "100. Pölchen Nägel | 1 | 15",
+    "S(umm)a | 7 f | 1½ gl",
+    "Ephraim. Fleisschauer",
+    "A. 1744 d 30. Julÿ",
+    "Zu danck bezahlt",
+    "(10)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek gwoździarza Ephraima Fleischhauera z 30 lipca 1744 r. za gwoździe szelągowe i „Pölchen” wydane na dom pastora na polecenie Klewerta. Razem 7 złotych 1½ grosza, zapłacono.",
+ "osoby": [
+  [
+   "Kleverten",
+   "Joannes Albertus Klewert",
+   "rajca, na jego polecenie wydano gwoździe na dom pastora",
+   "Chojnice"
+  ],
+  [
+   "Ephraim. Fleisschauer",
+   "Ephraim Fleischhauer",
+   "gwoździarz, wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1744-07-26",
+  "1744-07-30"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „gl”, znak funta jako „℔”. Kreski i cudzysłowy łączące opis z kwotą pominięto. Suma zgadza się z pozycjami. Nazwa miesiąca przy 26 jest zalana atramentem i poprawiana: Julij, może Junij. Rok 1744 czytelny, choć rachunki przed i po tej karcie są z 1743 r. „6. gl” przed nazwą gwoździ znaczy zapewne: za 6 groszy. Zawód Fleischhauera według księgi obywateli (jednostka 32). Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Znak sumy w kształcie litery S rozwinięto jako „S(umm)a”. Znaczenia nazwy „Pölchen” nie ustalono. Stary numer karty ołówkiem (zapewne 93) przekreślony. Strona lewa bez tekstu."
+}

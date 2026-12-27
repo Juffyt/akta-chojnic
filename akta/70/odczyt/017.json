@@ -1,0 +1,62 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "No 6:."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "Auff Befehl des HochgeEhrten Herrn",
+    "Klebern ist in Priester Hauße Gearbeitet",
+    "worden.",
+    "Ein Mauer 6 tage iden tag 10 titg[?]",
+    "Ein Mauer 6 tag. - tag. 10. titg[?].",
+    "Ein Handlanger 5 tage. ied. tag. 5 titg[?].",
+    "Ein Handlanger 4 tag. ied. tag. 5 titg[?].",
+    "Summa.",
+    "5 rthl. 15 titg[?]. -",
+    "Coniz",
+    "Den. 5. Septembr",
+    "Anno. 1744.",
+    "David Fetzner",
+    "Mauer Meister.",
+    "(15)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek mistrza murarskiego Davida Pfetzera z 5 września 1744 r. za pracę dwóch murarzy i dwóch pomocników w domu pastora na polecenie Klewerta. Razem 5 talarów i zapewne 15 dydków.",
+ "osoby": [
+  [
+   "David Fetzner",
+   "David Pfetzer",
+   "majster murarski, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Klebern",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1744-09-05"
+ ],
+ "uwagi": "Znak talara oddano jako „rthl.”. „titgen”, „titg.” to zapewne dydki (Düttchen, 3 grosze; 30 na talar); przy tym czytaniu rachunek się zgadza (165 dydków to 5 talarów 15 dydków). Podpis czytam „Fetzner”; to zapewne ten sam mistrz, który na skanach 6 i 7 podpisuje się „Davidt Pfetzer” (w jednostkach 32 i 69 odczytany jako „David Setzer”). Nazwisko zlecającego zapisane „Klebern”; z innych rachunków wynika, że to zapewne rajca Joannes Albertus Klewert. Stary numer karty ołówkiem (49) przekreślony. Na lewej stronie odwrocie poprzedniej kartki z numerem „No 6:.”, z lewej lekko uciętym."
+}

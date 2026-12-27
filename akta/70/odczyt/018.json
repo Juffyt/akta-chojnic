@@ -1,0 +1,87 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "No [...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "Anno 1744. d 17. Septemb: auff be Vähl des Hochge Ehrten Hl | fl | gl",
+    "Klewert bei seiner Würden Hl Hä[...]lck[?] 4 Fenstern",
+    "ge Macht iedes 1 fl - 12[?] gl Von Stadt Glaß | 5 | 18",
+    "Noch 2 Fenster ~~in die Küchge~~ {auf[?] die Studier-Stube} ge Macht iedes 1 fl 6 gl | 2 | 12",
+    "Noch 1 Fenster in die Küchge ge Macht a 27 gl | - | 27",
+    "Zu Danck be Zahlt mit 8 f 27 gl. Summa | 8 | 27",
+    "Eber Hardt Haste",
+    "(17)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "16",
+   "tekst": [
+    "Auff Befehl des Hoch[...] Herren Kleverten Zum Prister Hauß an",
+    "Nägel hab Volgen Laßen",
+    "Erstl: 50. Schillings Nägel | fl - | gl 15",
+    "20. st. Gantze Schloß Nägel | - | 3",
+    "60. st. Pölchen Nägel | 1 | -",
+    "60. st. Schillings Ngl | - | 18",
+    "30. st Dito | - | 9",
+    "200. Halbe Schloß Ngl â 9 gl | - | 18",
+    "50. Verzinte Dito | - | 9",
+    "50. Gantze Dito | - | 12",
+    "S(umm)a | 3 fl | 24 gl",
+    "Ao. 1744 d 7. Sept.",
+    "Ephraim. Fleisschauer",
+    "Zu Danck Bezahlt.",
+    "(16)"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa zapłacone rachunki z września 1744 r. wystawione na polecenie Klewerta. Szklarz Eberhardt Hast policzył 17 września 8 złotych 27 groszy za siedem okien u pastora (cztery ze szkła miejskiego, dwa do gabinetu, jedno do kuchni). Gwoździarz Ephraim Fleischhauer policzył 7 września 3 złote 24 grosze za gwoździe do domu pastora.",
+ "osoby": [
+  [
+   "Klewert",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Eber Hardt Haste",
+   "Eberhardt Hast",
+   "szklarz, wystawca rachunku za okna",
+   "Chojnice"
+  ],
+  [
+   "Kleverten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Ephraim. Fleisschauer",
+   "Ephraim Fleischhauer",
+   "gwoździarz, wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1744-09-07",
+  "1744-09-17"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „gl”. Kreski i cudzysłowy łączące opis z kwotą pominięto. Dwie osobne kartki, każda w oddzielnym bloku, w kolejności ułożenia (17, 16). Nazwisko po „seiner Würden Hl” (zapewne pastor) jest poprawiane i nieczytelne w środku, dlatego nie ma go w osobach; może to ten sam pastor, którego skan 19 nazywa „Hawelg”. Na kartce 17 cena jednego okna jest zalana atramentem; 12 groszy wynika z kwoty 5 fl 18 gl za cztery. Słowa „in die Küchge” podkreślono lub skreślono i dopisano nad nimi pokój do pracy. U dołu kolumn dwa krótkie znaki do góry nogami, zapewne próby pióra lub część innego zapisu. Obie sumy zgadzają się z pozycjami. Na kartce 16 skrót przy „Hoch” (zapewne „HochEdlen” lub „Hochgeehrten”) nieczytelny. Podpis „Haste” to zapewne szklarz Eberhardt Hast z księgi obywateli (jednostka 32), skąd też zawód Fleischhauera. Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Stare numery ołówkiem nieczytelne, przekreślone. Na lewej stronie odwrocie z uciętym numerem „No”, do góry nogami."
+}

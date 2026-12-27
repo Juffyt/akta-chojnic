@@ -1,0 +1,77 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "~~[...] 25.~~"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "14",
+   "tekst": [
+    "Auff Befehl des HochgeEhrten Herrn",
+    "Klebern ist in Priester Hauße Gearbeit",
+    "worden.",
+    "Zweÿ Mauer jeder 5 tage ieden tag 10. titgen[?]",
+    "Zweÿ Handlanger. jeder 5 tag. ied. - \" 5. titgen[?]",
+    "Thut 5 rthl. - -",
+    "Conitz",
+    "Den. 29. August.",
+    "Anno. 1744.",
+    "David Fetzner",
+    "Mauer Meister",
+    "14"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "Auff Befehl des HochgeEhrten Herrn Klebern",
+    "ist in Priester Hauße Gearbeitet worden",
+    "Ein Mauer 6 tage iedes tages 10. titgen[?]",
+    "Ein Handlanger 6. tage jeten tag 5 titgen[?]",
+    "thut 3 rthl. - -",
+    "Conitz",
+    "den. 23. August.",
+    "an. 1744.",
+    "David Fetzner",
+    "Mauer Meister.",
+    "([...]3)"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa rachunki mistrza murarskiego Davida Pfetzera za roboty w domu pastora na polecenie Klewerta. 23 sierpnia 1744 r. policzył 3 talary za 6 dni pracy murarza i pomocnika, a 29 sierpnia 5 talarów za 5 dni pracy dwóch murarzy i dwóch pomocników.",
+ "osoby": [
+  [
+   "David Fetzner",
+   "David Pfetzer",
+   "majster murarski, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Klebern",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1744-08-23",
+  "1744-08-29"
+ ],
+ "uwagi": "Znak talara oddano jako „rthl.”. „titgen”, „titg.” to zapewne dydki (Düttchen, 3 grosze; 30 na talar); przy tym czytaniu oba rachunki się zgadzają (150 dydków to 5 talarów, 90 to 3 talary). Podpis czytam „Fetzner”; to zapewne ten sam mistrz, który na skanach 6 i 7 podpisuje się „Davidt Pfetzer” (w jednostkach 32 i 69 odczytany jako „David Setzer”). Nazwisko zlecającego zapisane „Klebern”; z innych rachunków wynika, że to zapewne rajca Joannes Albertus Klewert. Dwie osobne kartki, każda w oddzielnym bloku, w kolejności ułożenia (14, 13). Numer dolnej kartki wchodzi w zszycie, widać tylko cyfrę 3; 13 wynika z kolejności. Stare numery ołówkiem: na górnej 51, na dolnej częściowo zasłonięty (zaczyna się od 5), oba przekreślone. Na lewej stronie na odwrociu poprzedniej kartki skreślony stary numer, ucięty z lewej."
+}

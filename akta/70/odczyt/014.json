@@ -1,0 +1,65 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "Waß ich auch[?] deß Hochgehrten Herren Kleverten seinen Nahmen",
+    "Zu Prädiger Hauß an Nägel Gegeben / wie folget. | f | gl",
+    "Erstl: 6. st Großen Nägel | - | 6",
+    "50. st Schillings Nägel | - | 15",
+    "25. Dito u. 20 Pölchen Nägel | - | 17½",
+    "40. st. Schillings Nägel u. 9. st halbe Dito | - | 13½",
+    "9. st Dito u. 9 st. ½ Dito | - | 4½",
+    "50. st Dito u. 100. halbe Dito | 1 | -",
+    "100. st Pölchen Nägel | 1 | 15",
+    "100. st Dito | 1 | -",
+    "100. st. Verzinte halbe Schloß Nägel | - | 18[?]",
+    "20. st. Pölchen Nägel | - | 10",
+    "9. st. Schillings Nägel u. 6. st ½ Dito | - | 4",
+    "30. st. Dito. u. 30. st Pölchen Nägel | - | 24",
+    "50. st Dito. u. 50. st halbe Dito | - | 22½",
+    "12. st Pölchen Ngl u. 4. st Großen Nägel | - | 10",
+    "50. st. Gantze Schloß Ngl Verzinte | - | 12",
+    "{+} 100. st. Schillings Nägel",
+    "100. st. halbe schloß Ngl Verzinte u. 39. st schilt Ngl Verzinte | - | 22½",
+    "4. st. düttchen Nägel | - | 12",
+    "100. st Schillings Nagel | 1 | -",
+    "50. st. Pölchen Nägel | - | 22½",
+    "2. Schock Zihr. Nägel â st 1 gl | 4 | -",
+    "S(umm)a | 15 f | 18½ gl",
+    "Ephraim Fleisschauer",
+    "Ao. 1743. d 19 August",
+    "(11)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek gwoździarza Ephraima Fleischhauera z 19 sierpnia 1743 r. za gwoździe wydane na dom pastora w imieniu Klewerta: duże, szelągowe, „Pölchen”, cynowane do zamków i tarczek oraz ozdobne. Razem 15 złotych 18½ grosza.",
+ "osoby": [
+  [
+   "Kleverten",
+   "Joannes Albertus Klewert",
+   "rajca, w jego imieniu brano gwoździe na dom pastora",
+   "Chojnice"
+  ],
+  [
+   "Ephraim Fleisschauer",
+   "Ephraim Fleischhauer",
+   "gwoździarz, wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1743-08-19"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „gl”, znak funta jako „℔”. Kreski i cudzysłowy łączące opis z kwotą pominięto. Kwota przy 100 cynowanych gwoździach do zamka jest poprawiana (18, może 16); z 18 groszami pozycje dają 15 złotych 19 groszy, o pół grosza więcej niż podana suma. Cyfra 8 w sumie też poprawiana. Pierwsza pozycja „100. st. Schillings Nägel” nie ma kwoty, a nad nią stoi krzyżyk; ta sama pozycja z ceną jest trzy wiersze niżej. „auch” w nagłówku tak wygląda, sens wymaga „auff”. Dzień można czytać 19, mniej prawdopodobnie 14. Skrót spójnika „und” oddano jako „u.”, znak sumy w kształcie litery S jako „S(umm)a”. „düttchen Nägel” to zapewne gwoździe po dydku (3 grosze), „Zihr. Nägel” gwoździe ozdobne. Zawód Fleischhauera według księgi obywateli (jednostka 32). Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Stary numer karty ołówkiem nieczytelny, przekreślony. Strona lewa bez tekstu."
+}
