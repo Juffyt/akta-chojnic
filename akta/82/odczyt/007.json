@@ -1,0 +1,145 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "łacina, polski, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "Pag. 1.",
+    "Ad M. D. Gloriam",
+    "Anno D(omi)ni 1752 d(ie) 11ma January pro posse meo tribui in repara=",
+    "tionem Ecclesiæ Paroch(ialis) Conen(sis). florenos duos montæ Prutenicæ",
+    "Xdz Antoni Montawski[?] Pleban No=",
+    "wocerkiewski mpp",
+    "Eodem Anno d(ie) 12ma January tribui quantum potui",
+    "florenum unum mon(etæ) Pruth(enicæ). Xiądz Jakub Więckowski S: W[?] mpp.",
+    "Tegoż Roku d 12 Stycznia dałem ile moznosci Tynfow dwa dico 2",
+    "Franciszek Więchowski[?]. S: W mpp.",
+    "Anno 1752 d 12 January habe 1 rth[?].",
+    "Zur Pfar Kirch gegeben, Peterckau[?]",
+    "Pollmarcky[?]",
+    "1752 Die 13 January pro posse meo dd[?]",
+    "Eleemosinam[?] pro Ecclesia f 1 g 15",
+    "X J [...]utowski[?]",
+    "Z Blęweldu fl 6. Ihro Wohlgebohrne gnaden der H. Pawlowski",
+    "Z Chwarszna fl 4. der Herr v. Lind.",
+    "Z Polaszk[?] fl 9. d 17 beÿ Ihro Exelenz d(em) H. General Skorszewski",
+    "Contribuj pro ead(em) Ecclesia fl 1 m(onetæ) Pruth(enicæ)",
+    "Etiam Contribui gr 12.",
+    "W Skarszewach Tynfow 3 N.[?] Klonowsk[i]",
+    "W Skarszewach gr 15 d Orig[?]",
+    "d 22 Jener In Mittel golmko von Ihro Hochwohlgeb. d. H(er)rn Obrist Bÿstram 12 g.",
+    "W Golębiewie f 1",
+    "Katzke Madame Steklinksche[?] 3 g.",
+    "Jerzy Krzystoff Haudring na Chwale",
+    "Boską dałem tynff",
+    "Suma f 33. g 15."
+   ]
+  }
+ ],
+ "streszczenie": "Pierwsza strona wpisów ofiarodawców na odbudowę fary w Chojnicach, od 11 do 22 stycznia 1752 r. Dają księża, między innymi pleban z Nowej Cerkwi, oraz szlachta i oficerowie z Chwarzna, Polaszek, Skarszew i okolic Gołębiewa. Suma strony: 33 floreny 15 groszy.",
+ "osoby": [
+  [
+   "Antoni Montawski[?]",
+   "",
+   "ksiądz, pleban w Nowej Cerkwi, ofiarodawca",
+   "Nowa Cerkiew"
+  ],
+  [
+   "Jakub Więckowski",
+   "Jakub Więckowski",
+   "ksiądz, ofiarodawca",
+   ""
+  ],
+  [
+   "Franciszek Więchowski[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Pollmarcky[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "[...]utowski[?]",
+   "",
+   "zapewne ksiądz, ofiarodawca",
+   ""
+  ],
+  [
+   "Pawlowski",
+   "Pawłowski",
+   "szlachcic, ofiarodawca",
+   ""
+  ],
+  [
+   "v. Lind",
+   "von Lind",
+   "szlachcic, ofiarodawca",
+   "Chwarzno"
+  ],
+  [
+   "General Skorszewski",
+   "Skórzewski",
+   "generał, ofiarodawca",
+   "Polaszki"
+  ],
+  [
+   "Klonowsk[i]",
+   "",
+   "ofiarodawca",
+   "Skarszewy"
+  ],
+  [
+   "Bÿstram",
+   "Bystram",
+   "pułkownik, ofiarodawca",
+   "Gołębiewo Średnie"
+  ],
+  [
+   "Madame Steklinksche[?]",
+   "",
+   "ofiarodawczyni",
+   "Kaczki"
+  ],
+  [
+   "Jerzy Krzystoff Haudring",
+   "Jerzy Krzysztof Haudring",
+   "ofiarodawca",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Nowa Cerkiew",
+  "Chwarzno",
+  "Polaszki",
+  "Skarszewy",
+  "Gołębiewo Średnie",
+  "Gołębiewo",
+  "Kaczki"
+ ],
+ "daty": [
+  "1752-01-11",
+  "1752-01-12",
+  "1752-01-13",
+  "1752-01-17",
+  "1752-01-22"
+ ],
+ "uwagi": "Lewa strona bez tekstu, widać tylko odcisk pieczęci z karty 5. Każdy wpis inną ręką. U góry prawej strony pojedynczy znak podobny do „w”. „montæ” (zamiast „monetæ”) tak w rękopisie. Nazwisko plebana wygląda też jak „Montłacoski”: pisarz łączy „ws” tak, że przypomina „cos”, tak samo w „Nowocerkiewski”. „Więchowski” może być tym samym nazwiskiem co „Więckowski” z poprzedniego wpisu. Skrót „S: W” nierozwiązany. Kwota przy Pollmarcky'm odczytana jako 1 talar (3 floreny): przy tynfie po 18 groszy tylko wtedy zgadza się suma strony. „Blęweld” to zapewne Blumfelde, miejsca nie ustalono. Wpis „d Orig” może być podpisem."
+}

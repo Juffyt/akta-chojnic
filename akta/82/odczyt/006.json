@@ -1,0 +1,75 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "tung der allerhöchsten Göttlichen Ehre,",
+    "darzureichen geruhen wird, in gegen=",
+    "wärtiges Buch zu verzeichnen, und sel=",
+    "biges ihnen zu treuen Händen anzu=",
+    "befehlen und anzuvertrauen.",
+    "Der Grundgütige Gott, um des=",
+    "sen allerheiligsten Verherrligung",
+    "willen dieses geschiehet, wolle alle",
+    "Höchste und Hohe Wohlthäter, die durch",
+    "Ihren milden Beytrag den vorhabenden",
+    "Bau mehrgedachter Pfarr-Kirche hie=",
+    "selbst zu bewürcken und zu unter=",
+    "stützen helffen werden, mit rei=",
+    "cher Belohnung krönen, und Ihnen",
+    "aus der Fülle seines Göttlichen See=",
+    "gens alle Hohe Glückseeligkeit und",
+    "Wohlfahrt in vollem Maaße ange=",
+    "deyen laßen. Uhrkundlich",
+    "ist"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "ist hierauf das gewöhnliche",
+    "Insiegel dieser Stadt gedrucket",
+    "worden, so geschehen in Conitz",
+    "den 23sten December A(n)no 1751.",
+    "JMLesse pt Præs(es)[?]",
+    "mppr.",
+    "CBiber,",
+    "Notarius R(egi)æ",
+    "C(i)v(ita)tis Conicen(sis)",
+    "iuratus mpria"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie pisma rady Chojnic z 23 grudnia 1751 r. dla mieszczan zbierających datki na odbudowę fary: datki mają być wpisywane do tej księgi, ofiarodawcom życzy się Bożego błogosławieństwa. Uwierzytelnione pieczęcią miasta oraz podpisami prezydenta Lessego i notariusza Biebera.",
+ "osoby": [
+  [
+   "JMLesse",
+   "Joann Matthias Lesse",
+   "urzędujący prezydent miasta, podpisany",
+   "Chojnice"
+  ],
+  [
+   "CBiber",
+   "Christoph Bieber",
+   "przysięgły notariusz miejski, podpisany",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1751-12-23"
+ ],
+ "uwagi": "Dokończenie pisma ze skanów 4-5. „ist” na dole lewej strony to kustosz. Na prawej stronie pośrodku pieczęć pod papierem wyciętym w ozdobny kształt; podpisy stoją po jej bokach (Lesse z lewej, Biber z prawej). Skrót po „pt” w podpisie Lessego jest zalany atramentem, odczyt „Præses” niepewny. Litery „mb” w „December” częściowo zatarte."
+}

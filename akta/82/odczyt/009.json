@@ -1,0 +1,94 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "68",
+   "tekst": [
+    "60.",
+    "Ao: 1752. d. 21. Febr: Civitas Dirsaviæ ad Reædificationem Ecclesiæ",
+    "Parochial(is) Conicensis offert per Michaelem Hildebrandum, pro tem=",
+    "pore Præsidem Civitatis dictæ, | 6 fl.",
+    "Anno 1752 d 21 Feridar[?] Hat E E gewerck der schumach",
+    "Von Dirschau Ein klein beisteier geben Vnd begabet",
+    "Mit 18 gl die Lielige[?], Brieder Schaft auch 24 gl",
+    "A 1752 d 21 Febr hat Ein Erb ge werk der schneider",
+    "Eine kleine beisteur gegeben | 1 fl",
+    "A 1752 d 21 Febr hat Ein Erb gewerk der kuch und",
+    "Loß beker Ein klein beisteier gegeben | 1 f 15. gl",
+    "A(n)no 1752 d 22 Febr: hat Ein Erb: gewerk der huff und =",
+    "waffen schmied, eine kleine beÿsteur gegeben 1 fl. 6 gl.",
+    "Anno 1752 d 23 Febr. hat ein E. Gewerk.",
+    "der fleischer, eine beÿ= Steur gegeben 1 fl 6 gl.",
+    "Summa f. 12. g 9."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "69",
+   "tekst": [
+    "61.",
+    "[...]",
+    "Anno 1752 d 19 January Civitas Nostra",
+    "Skarszeviensis in reparationem Parochi(alis) Connec(ensis)[?]",
+    "tribuit 4 fl. p: t: Camerari(us) Mich: Miltenberger[?]",
+    "Anno 1752 d 19 January hat E. E. Gewerck der(en) Küch=",
+    "und Loosbecker aus Mitleiden geg(en) die H(erren) Conitzer weg(en) auffbau=",
+    "ung der dasig(en) PfarKirch contribuiret | 1 fl 15 gl",
+    "Von ~~E~~ E Ebahren[?] Gewerck der Grob und Klein Schmi=",
+    "den, in Schöneck 2 fl.",
+    "Anno 1752. d 20 January hat daß. E. E Gewerck der Zücher=",
+    "u. Leinweber. Zur auf bauung der benachbahrten Stadt Connitz",
+    "auf die Pfar. Kirche. 2. fl. 15. gl. die Gesellen 15 gl",
+    "Anno 1752. d 20 January hat daß E. E. Gewerck der Fleischer",
+    "zur erbauung[?] der benach bahrten Stadt Conitz auf die Pfar",
+    "Kirche . 1 fl.",
+    "Anno 1752 d 20 January hatt das Ehr bahre Gewerck",
+    "der Tuchmacher auß Schöneck zur auff bauung",
+    "der benachbarten Stadt Conitz auff die Pfaar",
+    "Kirche . . . 2 fl",
+    "Ann(o) 1752 d 20 January hat EE gewerck",
+    "der Schümacher Eine kleine beÿ steÿr ge",
+    "geben und begabet mit 1 fl 15 g und die",
+    "lobliche brüder schafft 1 f der königlichen",
+    "stadt Conitz",
+    "Summa f. 16. ="
+   ]
+  }
+ ],
+ "streszczenie": "Datki miast i cechów na odbudowę fary w Chojnicach z początku 1752 r. Po lewej Tczew (21-23 lutego): miasto oraz cechy szewców, krawców, piekarzy, kowali i rzeźników, razem 12 florenów 9 groszy. Po prawej Skarszewy (19-20 stycznia): miasto oraz cechy piekarzy, kowali, tkaczy, rzeźników, sukienników i szewców, razem 16 florenów.",
+ "osoby": [
+  [
+   "Michaelem Hildebrandum",
+   "Michael Hildebrandt",
+   "urzędujący prezydent miasta",
+   "Tczew"
+  ],
+  [
+   "Mich: Miltenberger[?]",
+   "",
+   "kamlarz miejski",
+   "Skarszewy"
+  ]
+ ],
+ "miejsca": [
+  "Tczew",
+  "Skarszewy",
+  "Chojnice"
+ ],
+ "daty": [
+  "1752-01-19",
+  "1752-01-20",
+  "1752-02-21",
+  "1752-02-22",
+  "1752-02-23"
+ ],
+ "uwagi": "Między tym skanem a poprzednim numeracja stron skacze z 3 na 60, a kart z 9 na 68. Wpisy cechów różnymi rękami, z błędami pisowni („Feridar” to luty, „Lielige” zapewne „löbliche”). U góry prawej strony kilka nieczytelnych znaków. Pierwsza litera i końcówka nazwiska kamlarza niepewne. Słowo „erbauung” przerabiane. Sumy obu stron zgadzają się z wpisami. Prawa strona jest wcześniejsza niż lewa."
+}

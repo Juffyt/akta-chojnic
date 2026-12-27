@@ -1,0 +1,107 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "8",
+   "tekst": [
+    "2.",
+    "a Præposito S. Adalberti prope Gedanu(m) | f 1",
+    "d(ie) 24. Febr(uarii) | fl 2.",
+    "Parochus Krokol(iensis)[?] {Ermland} | fl 1",
+    "In Kiewiten der Priester | 18",
+    "Prszdworski[?] | 15",
+    "In Bischhoffstein beÿm H Prop. | 1.—",
+    "Josephus Zett P Auwahl[?] | 1 6",
+    "In Rössel der E. Priester | 9",
+    "Prop. In Seeburg | 6",
+    "In Nikkelsdorff Pan Grszimal | 3",
+    "In Traucig[?] P. Grszimal | 6",
+    "Auß[?] dem Altensteinschen Schloß der Schloß Herr | 6",
+    "der Altensteinsche Prop. | 3",
+    "In Ditto der Rosen Krantz Priester | 6",
+    "der 2te Rosen Krantz Priester | 3",
+    "In Diewiten der Pfar Herr | 6",
+    "In Gutstadt beÿ den Thum-herren von 3en | f 1. 18.",
+    "beÿ den 5 unter Priestern | = 27.",
+    "In ArendsDorff der Pfarr-Herr | 15",
+    "In Wormut Burg-Graff | 3.",
+    "In Ditto H Caplan Peterkowski | 18.",
+    "der Andere H Caplan | 3",
+    "H Gertz in Wormut | 3",
+    "21 Martÿ ad Eccl(esi)a(m) Cath(e)d(ra)lem Varm(iensem) | f 21 ~~21[?]~~",
+    "Item | f 5. g 15",
+    "24. Ditto Im Jungfer Kloster BraunsBürg | f 1 —",
+    "Summa f 40 g 9."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "3."
+   ]
+  }
+ ],
+ "streszczenie": "Druga strona wpisów: datki zebrane w lutym i marcu 1752 r. pod Gdańskiem i na Warmii, głównie od proboszczów, kanoników i innych księży. Najwięcej, 21 florenów i jeszcze 5 florenów 15 groszy, dała katedra warmińska. Suma strony: 40 florenów 9 groszy.",
+ "osoby": [
+  [
+   "Prszdworski[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Josephus Zett P Auwahl[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Pan Grszimal",
+   "Grszimal",
+   "ofiarodawca",
+   "Nikielkowo"
+  ],
+  [
+   "Caplan Peterkowski",
+   "Peterkowski",
+   "kapelan, ofiarodawca",
+   "Orneta"
+  ],
+  [
+   "H Gertz",
+   "Gertz",
+   "ofiarodawca",
+   "Orneta"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Kiwity",
+  "Bisztynek",
+  "Reszel",
+  "Jeziorany",
+  "Nikielkowo",
+  "Olsztyn",
+  "Dywity",
+  "Dobre Miasto",
+  "Lubomino",
+  "Orneta",
+  "Frombork",
+  "Braniewo"
+ ],
+ "daty": [
+  "1752-02-24",
+  "1752-03-21",
+  "1752-03-24"
+ ],
+ "uwagi": "Prawa strona pusta, ma tylko numer „3.”. Kwoty opadają ukośnie względem wierszy; przypisanie ich do nazw potwierdza suma strony (40 f 9 g). W „Prszdworski” litery po P są zatarte, może „Presz-” lub „Prosz-”. Kwoty bez jednostki to grosze, przy zapisie „1 6” i „1.—” floren i grosze. „Krokol” to zapewne parafia Krekole, a „Traucig” (Trautzig) Track pod Olsztynem, oba niepewne. S. Adalbertus prope Gedanum to Święty Wojciech, dziś część Gdańska. Rok 1752 wynika z sąsiednich stron. Obok kwoty 21 florenów zamazana, przekreślona liczba."
+}
