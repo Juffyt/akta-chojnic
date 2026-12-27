@@ -1,0 +1,60 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "24",
+   "tekst": [
+    "Kwit Generalne od",
+    "Aciis 27. de A(nn)o. 67. et 68."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "24a",
+   "tekst": [
+    "List do burmistrza Chojnic,Piotra Salomona,w sprawie spła",
+    "ty zaległych taks kacyzy,których kolator z powodu swej cho-",
+    "roby nie mógł odprowadzić do skarbca.",
+    "Księgowy/der Schatzschreiber/donosi ponadto,że akcyzy bę-",
+    "dą musiały być odprowadzone do Tczewa na dzień 2 maja.",
+    "Przy okazji autor listu prosi o 4 do 5 łokci sukna na sur",
+    "dut/Krissrock/.",
+    "Skarszewy,dnia 8 kwietnia r.",
+    "/-/Adrian Bütlicher."
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: odwrocie kwitu ze skanu 20 z tytułem (kwit generalny z 27 akcyz z lat 1667 i 1668). Prawa strona: współczesny maszynopis archiwum streszcza list ze skanów 22 i 23, pisany w Skarszewach 8 kwietnia do burmistrza Chojnic Piotra Salomona o zaległych akcyzach i z prośbą o sukno.",
+ "osoby": [
+  [
+   "Piotra Salomona",
+   "Petrus Salomon",
+   "burmistrz, adresat listu",
+   "Chojnice"
+  ],
+  [
+   "Adrian Bütlicher",
+   "Adrian Bütticher",
+   "autor listu",
+   "Skarszewy"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Tczew",
+  "Skarszewy"
+ ],
+ "daty": [
+  "1667",
+  "1668"
+ ],
+ "uwagi": "Strona prawa to współczesna kartka maszynopisowa archiwum; w miejscu roku zostawiono pustą lukę. Maszynopis w kilku miejscach mija się z rękopisem (skany 22 i 23): do Tczewa wysłano uniwersały o rozliczeniu akcyz, a nie same akcyzy, „Krissrock” to w rękopisie „Reiß Rock” (płaszcz podróżny), a nazwisko autora czytam tam „Bütticher”. „kacyzy” i „kolator” tak w maszynopisie. „Aciis” po lewej: tak zapisane „Accisis”. Na odwrociu widać odcisk pieczęci ze skanu 20 i przebijający tekst."
+}

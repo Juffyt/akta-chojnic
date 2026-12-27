@@ -1,0 +1,59 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "29",
+   "tekst": [
+    "Daß der WollEhrenveste Nahmhaffte und",
+    "wollweise Herr Peter Salomon Bürger-",
+    "meister Königlicher Stadt Chonitz die",
+    "Zu Marienburg d(en) 20 Januarÿ Anno 1685",
+    "Von denen Kleinern Städten deß Königlich Preuß(en)",
+    "bewilligte simpel taxa {NB.} allhie in Graudentz",
+    "richtig abgegeben, welche auch nach Vor angeführter",
+    "anordnung so fort Sr. Großm. Gnaden dem Herrn",
+    "Woiwoden Von Pommern außgegeben, bescheinige hie-",
+    "mit; Graudentz, d(en) 20 Aug. Ao. 1685.",
+    "{NB.",
+    "Dreÿ und dreißig gül-",
+    "den Zehen groschen.}",
+    "Johannes Fridr: Horstman[?]",
+    "mppria",
+    "{17[?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Johannes Friderich Horstman poświadcza w Grudziądzu 20 sierpnia 1685 r., że burmistrz Chojnic Peter Salomon wpłacił tam pojedynczą taksę, uchwaloną przez małe miasta Prus Królewskich w Malborku 20 stycznia 1685 r. Według dopisku na marginesie było to 33 guldeny 10 groszy. Pieniądze od razu wypłacono wojewodzie pomorskiemu.",
+ "osoby": [
+  [
+   "Peter Salomon",
+   "Petrus Salomon",
+   "burmistrz, wpłacił taksę",
+   "Chojnice"
+  ],
+  [
+   "Johannes Fridr: Horstman",
+   "Johannes Friderich Horstman",
+   "wystawca pokwitowania",
+   "Grudziądz"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork",
+  "Grudziądz"
+ ],
+ "daty": [
+  "1685-01-20",
+  "1685-08-20"
+ ],
+ "uwagi": "Kwota dopisana na lewym marginesie, odsyłacz NB. nad słowem „taxa”. Dokument to pokwitowanie, nie przypomnienie, jak podaje maszynopis na skanie 24; maszynopis pomija też 10 groszy. Koniec podpisu ginie na ciemnym brzegu karty, środek nazwiska („rst”) niepewny; maszynopis podaje „Horstmann”. „Sr. Großm. Gnaden” to Seiner Großmächtigen Gnaden. Wojewody pomorskiego nie nazwano. „17” to późniejszy dopisek ołówkiem, niepewny. Po lewej odwrót maszynopisu ze skanu 24 (numer 28b), tekst tylko przebija."
+}

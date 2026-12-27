@@ -1,0 +1,73 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "28",
+   "tekst": [
+    "Dem Ehrenvesten Achtbaren Vnd",
+    "Wolweÿsen Herren Petro Salomon.",
+    "Wolverordnetem Bürgermeister König(licher)",
+    "Stadt Conitz, Meinem insonders Günsti[?]",
+    "gem Hochgeehrtem H(er)rn Vnd geneigtem[?]",
+    "wehrtem Freünde werden[?] [...]",
+    "in",
+    "Conitz.",
+    "Amicus Lumowskÿ[?] ~~Moscj~~[?] Panie",
+    "Inhonorificabilitudinationibusq(ue)",
+    "1141",
+    "4"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "28a",
+   "tekst": [
+    "Przypomnienie skierowane do burmistrza królewskiego mias-",
+    "ta Chojnice,Piotra Salomona,o wpłaceniu taksy akcyzowej uchwa-",
+    "lonej w Malborku dnia 20 stycznia 1685 r.w kwocie nb.33 gul-",
+    "denów.",
+    "Grudziądz,dnia 20 sierpnia 1685 r.",
+    "/-/Jan Fryderyk Horstmann."
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: adres listu ze skanów 22 i 23 do Petrusa Salomona, burmistrza królewskiego miasta Chojnice, z resztką pieczęci, oraz próby pióra inną ręką. Prawa strona: współczesny maszynopis archiwum streszcza dokument ze skanu 25 z 20 sierpnia 1685 r. o taksie akcyzowej uchwalonej w Malborku 20 stycznia 1685 r.",
+ "osoby": [
+  [
+   "Petro Salomon",
+   "Petrus Salomon",
+   "burmistrz, adresat listu",
+   "Chojnice"
+  ],
+  [
+   "Lumowskÿ",
+   "",
+   "nazwisko w próbie pióra",
+   ""
+  ],
+  [
+   "Jan Fryderyk Horstmann",
+   "Johannes Friderich Horstman",
+   "wystawca pokwitowania",
+   "Grudziądz"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork",
+  "Grudziądz"
+ ],
+ "daty": [
+  "1685-01-20",
+  "1685-08-20"
+ ],
+ "uwagi": "Adres zapisany w poprzek karty. Załamania papieru zasłaniają końce wierszy, koniec szóstego wiersza nieczytelny. Wiersze od „Amicus” są zapisane w odwrotnym kierunku, ozdobnym pismem innej ręki; to zapewne próby pióra (długie łacińskie słowo to znany żart szkolny, tu w zmienionej postaci). Pierwsza litera nazwiska „Lumowskÿ” niepewna, może „Z”. Liczby 1141 i 4 bez objaśnienia. Strona prawa to współczesna kartka maszynopisowa archiwum. Maszynopis nazywa dokument przypomnieniem, ale rękopis na skanie 25 to pokwitowanie, a kwota wynosi tam 33 guldeny 10 groszy; „nb.” w maszynopisie to odsyłacz NB z rękopisu."
+}
