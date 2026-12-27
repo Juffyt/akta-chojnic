@@ -1,0 +1,266 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "110",
+   "tekst": [
+    "102.",
+    "Ano 1752. d 2ten Mertz Im Ermländschen, gesamlet wie folget",
+    "In Margeweim[?] beÿm Schultzen Martin Greiff | f. \" | gl: 24",
+    "Ditto In Rogenhausen | | 18",
+    "Ditto In Maraunen[?] Baron Schim(m)el Pfennig | | 18",
+    "Ditto In Nappratten | | 18",
+    "Ditto Krekollen | f. 1 | -",
+    "Ditto Ke[...]dorff beÿm Schultzen Andreas Kräm(m)er | | 9",
+    "d 3ten Mertz. Springborn Lau: Tudiegk[?] | 1. f. | g. 6",
+    "Kiewieten Schultz Tiedick | - | 9",
+    "Schullen. H(err) Schultz Bartholomeus Ahnhut | f. 1 | =",
+    "Vuslac Scholtz Schmit | f. 1 | 15",
+    "Linglack. Petrus Gerke[?] | f. 1 | 7",
+    "Plausen H(err) Joh. Cinck. Landschöp[?] | f. 2 | -",
+    "Sturmhübell | 2 | 15",
+    "d 7. Mertz Müntzdorff[?] Joh. Gros | f. 1 | =",
+    "Comiene Michael Parchau[?] | 1 | 18",
+    "Daß dorff Cobiene | = | 3",
+    "Kutzkeim Arendator George Ehm | | 15",
+    "Zerbom Im umgangk 15 gl d. Schultz 9 gl | - | 24",
+    "Bürgerdorff Schultz Jacob Klein | f. 1 | 6",
+    "Frantz Orlowski | - | 6",
+    "Lukowski[?] | - | 3",
+    "Spiegelberg der Schultz Hintz | - | 6",
+    "Johan Lukas | - | 3",
+    "Stanislaw Kochaneck | - | 3",
+    "Niederkapkan[?] beÿm Schultzen Mathias Hoppe | f. 1 | -",
+    "Daß dorff allkirch hat gegeben | 1 fl | 15 g",
+    "Martinus Nahser[?] Schultz",
+    "Arensdorff Franciscus Tolcksdorff | 1 f | 1[...] g",
+    "Sum(m)a | f 23 | gl 16"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "111",
+   "tekst": [
+    "103.",
+    "Kreckhausen[?] | 1 f | 15 g | Andreas Bucholtz",
+    "Agstein[?] Petrus Asman[?] | | 3 gl",
+    "bornit | 1 floren",
+    "Langwald daß dorff | 1 fl | | Jacobus Salditt[?]",
+    "Schultz[?]",
+    "Plastvich Joan Schönenberg | 1 fl | 6 gr",
+    "schelgenen | | 18 g",
+    "Fohsdorff[?] | 1 fl | | Johan Poschman[?]",
+    "Zhogan[?] dorf | | 24 grosen | Zogatz[?] belgard[?]",
+    "bor Wol[?] | | 3 gl",
+    "Sonwaldt daß dorff | 1 f",
+    "Millenberg die Dorfftschafft | 1 f",
+    "Das dorf Rosschaunen[?] | | 21 gl",
+    "Die dorffschafft bergewalde | | 21 gl",
+    "Peter Aölsnan[?] | | 3 gl",
+    "das dorf Bogen | 1 fl",
+    "Sum(m)a | f 11 | gl 24"
+   ]
+  }
+ ],
+ "streszczenie": "Datki na odbudowę chojnickiej fary zebrane na Warmii od 2 marca 1752 r. Wpisano głównie całe wsie i ich sołtysów, między innymi Springborn, Kiewieten, Plausen, Sturmhübel, Langwald i Bornitt, a także barona Schimmelpfenniga. Lewa strona daje 23 floreny 16 groszy, prawa 11 florenów 24 grosze.",
+ "osoby": [
+  [
+   "Martin Greiff",
+   "Martin Greiff",
+   "sołtys, ofiarodawca",
+   ""
+  ],
+  [
+   "Baron Schim(m)el Pfennig",
+   "Schimmelpfennig",
+   "baron, ofiarodawca",
+   ""
+  ],
+  [
+   "Andreas Kräm(m)er",
+   "Andreas Krämmer",
+   "sołtys, ofiarodawca",
+   ""
+  ],
+  [
+   "Lau: Tudiegk",
+   "",
+   "ofiarodawca",
+   "Stoczek Klasztorny"
+  ],
+  [
+   "Tiedick",
+   "Tiedick",
+   "sołtys, ofiarodawca",
+   "Kiwity"
+  ],
+  [
+   "Bartholomeus Ahnhut",
+   "Bartholomeus Ahnhut",
+   "sołtys, ofiarodawca",
+   "Sułowo"
+  ],
+  [
+   "Schmit",
+   "Schmit",
+   "sołtys, ofiarodawca",
+   "Wozławki"
+  ],
+  [
+   "Petrus Gerke",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Joh. Cinck",
+   "Johann Cinck",
+   "ofiarodawca, zapewne ławnik ziemski (Landschöppe)",
+   "Paluzy"
+  ],
+  [
+   "Joh. Gros",
+   "Johann Gros",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Michael Parchau",
+   "",
+   "ofiarodawca",
+   "Kominki"
+  ],
+  [
+   "George Ehm",
+   "George Ehm",
+   "dzierżawca, ofiarodawca",
+   ""
+  ],
+  [
+   "Jacob Klein",
+   "Jacob Klein",
+   "sołtys, ofiarodawca",
+   ""
+  ],
+  [
+   "Frantz Orlowski",
+   "Frantz Orlowski",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Lukowski",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Hintz",
+   "Hintz",
+   "sołtys, ofiarodawca",
+   ""
+  ],
+  [
+   "Johan Lukas",
+   "Johan Lukas",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Stanislaw Kochaneck",
+   "Stanislaw Kochaneck",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Mathias Hoppe",
+   "Mathias Hoppe",
+   "sołtys, ofiarodawca",
+   ""
+  ],
+  [
+   "Martinus Nahser",
+   "",
+   "sołtys",
+   ""
+  ],
+  [
+   "Franciscus Tolcksdorff",
+   "Franciscus Tolcksdorff",
+   "ofiarodawca",
+   "Lubomino"
+  ],
+  [
+   "Andreas Bucholtz",
+   "Andreas Bucholtz",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Petrus Asman",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Jacobus Salditt",
+   "",
+   "zapewne sołtys",
+   "Długobór"
+  ],
+  [
+   "Joan Schönenberg",
+   "Joan Schönenberg",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Johan Poschman",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Zogatz[?] belgard",
+   "",
+   "przy datku wsi Zhogan",
+   ""
+  ],
+  [
+   "Peter Aölsnan",
+   "",
+   "ofiarodawca",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Rogiedle",
+  "Napraty",
+  "Krekole",
+  "Stoczek Klasztorny",
+  "Kiwity",
+  "Sułowo",
+  "Wozławki",
+  "Paluzy",
+  "Grzęda",
+  "Kominki",
+  "Żerbuń",
+  "Lubomino",
+  "Bornity",
+  "Długobór"
+ ],
+ "daty": [
+  "1752-03-02",
+  "1752-03-03",
+  "1752-03-07"
+ ],
+ "uwagi": "Numery stron w księdze: 102 i 103 (atrament), karty 110 i 111 ołówkiem (przy 111 skreślone 109). Wiele wpisów własną ręką ofiarodawców, stąd niejednolita pisownia; atrament miejscami bardzo blady. Kreski i kropki prowadzące do kwot pominięto. „f”, „fl” to floren, „g”, „gl”, „gr” grosz; w wielu wpisach cyfra 1 wygląda jak „π”. Sumy sprawdzono: prawa strona zgadza się co do grosza, lewa zgadza się, gdy Arensdorff dał 1 floren 15 groszy (końcówka kwoty ginie w oprawie, widać „1” i dół litery „g”). Przy Johanie Lukasie przed „3” jest kreska, ale suma wymaga 3, a nie 13 groszy. W nazwie „Ke[...]dorff” środek zalany atramentem. „21” przy „Rosschaunen” i „24” przy „Zhogan” poprawiane, potwierdza je suma. Niepewne nazwy i nazwiska oznaczono „[?]”; „Zogatz belgard” może być nazwiskiem przy datku wsi, a „bor Wol” osobą albo miejscem. „Nahser” wygląda też jak „Nauser” lub „Nakser”; stoi pod wpisem „allkirch” i zapewne do niego należy. „Asman” wygląda też jak „Agman”, „Parchau” jak „Paschau”. Dopisek „Schultz” pod Saldittem można czytać „Schütz”. „Plastvich” to zapewne Plaßwich (Płoskinia), „Niederkapkan” Niederkapkeim, „allkirch” Altkirch, ale nie wpisano ich do miejsc."
+}
