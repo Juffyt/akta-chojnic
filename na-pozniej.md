@@ -70,6 +70,23 @@ Bez skanów w internecie:
 | Rachunki kościoła i szpitala Świętego Ducha | 1784–1804 | 10/10/0/27/10073–10092 |
 | Nadzór nad polskim ruchem w powiecie | 1875–1903 | 10/10/0/28/10174–10175 |
 
+## Elbląska Biblioteka Cyfrowa
+
+Przejrzano 27 grudnia 2026. „Konitz” daje 2392 trafienia, w tym ponad 1300 numerów elbląskiej gazety. Przejrzano tytuły 200 z 238 książek,
+stare druki i rękopisy, 200 z 289 trafień na „Conitz” i wszystkie 70 na „Chojnice”. Rękopisów z Chojnic nie znaleziono.
+
+| Co | Gdzie | Uwagi |
+|---|---|---|
+| I. G. Goedtke, spis pastorów „Evangelisches Predigt-Amt”, 1753 | [skan 19–20](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/70625/edition/65222) | pastorzy Chojnic od 1555, z dopiskami piórem do 1765; są też inne miasta, m.in. Starogard, Tczew i Grudziądz |
+| Brillowski, „Geschichte der Stadt Conitz”, 1829–1830 | [tom III](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/35377/edition/33540), s. 39–55 i 221–247; początek w [tomie I](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/35376/edition/33957), s. 497–506 | tomu II (s. 313–324, 444–454, 519–532) w Elblągu nie ma, ma go [Google Books](https://play.google.com/store/books/details?id=TJOb07884BQC) |
+| Benwitz, komturstwa Człuchów i Tuchola, 1830 | [tom III](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/35377/edition/33540) od początku, ciąg dalszy w [tomie IV](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/35566/edition/33541) | cytuje księgę rady 1436–1544, czyli jednostkę 33: pomoc przy jej czytaniu |
+| Benwitz, „Kirchengeschichte der Stadt Konitz”, 1837–1838 | [tom XIX](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/35749/edition/33985), co najmniej dwa odcinki | początek w tomie XVIII, którego w Elblągu nie ma; cytuje dzienniki Goedtkego |
+| Zabytki powiatów, m.in. chojnickiego, 1887 | [Bau- und Kunstdenkmäler](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/14073/edition/11140) | pomoc |
+| Katalog archiwum miasta Elbląga, 1875 | [Volckmann](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/24393/edition/23219) | jeden dokument z Chojnic: przystąpienie miasta do związku stanów pruskich, 1 maja 1440, z pieczęcią. W Szukaj w Archiwach go nie znaleziono; o miejsce zapytać Archiwum Państwowe w Gdańsku |
+
+Numery stron z tomów I–III podaje [westpreussen.de](http://www.westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=3507).
+Przy tych skanach nie znaleziono informacji o prawach. Autorzy nie żyją od ponad 70 lat, ale przed kopiowaniem skanów lepiej zapytać bibliotekę.
+
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 
 Katalog: [Archivportal-D, hasło „Konitz”](https://www.archivportal-d.de/objekte?query=Konitz). Prawie nic z tego nie ma skanów w internecie.
@@ -147,6 +164,8 @@ Katalog nie pokazuje treści ani skanu. To jedyne trafienie, pisownie „Conitz�
 ## Tropy z literatury
 
 - Księgi grodzkie z Nakła (AP Poznań) mają potwierdzać pożar Chojnic z 15 kwietnia 1742.
+- I. G. Goedtke, [„Geschichte der Stadt Conitz”](https://sachsen.digital/werk/66095/9), 1724, 67 stron, domena publiczna. Z tej książki korzystali później Brillowski, Benwitz i Uppenkamp.
+- J. Kaufmann, „Der Zustand von Konitz zur Zeit der polnischen Besitzergreifung”, Mitteilungen des Westpreußischen Geschichtsvereins 5, 1906: jeszcze nie odszukane.
 - Goedtke spisał w latach 1747–1748 księgi i dokumenty miasta. Gdzie są te spisy, nie wiadomo. Jego kronika „Bedenck-Buch” to jednostki 154 i 155 w tym repozytorium.
 - Z. Kratochwil, „Inwentarz regestrów – streszczeń akt chojnickich opracowanych przez M. Ichnowskiego”, Gdańsk 1991: gotowe streszczenia, warto znaleźć przed dalszym czytaniem.
 - E. Kloß, „Das Bürgerbuch der Stadt Konitz von 1550–1850”, 1927: druk księgi z jednostek 32 i 32a, dobry do sprawdzania nazwisk.
