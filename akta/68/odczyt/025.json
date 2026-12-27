@@ -1,0 +1,171 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "71",
+   "tekst": [
+    "Empfangen",
+    "Von Christoph Splittgarfe Bürger-Geld | 34 f",
+    "Von Carl Friderich Letze[?] dito | 34",
+    "Von Christoph Gottlieb Mertens dito | 7",
+    "Von Jacob Cwikowski dito | 34",
+    "Summa | 109 f",
+    "Außgezahlt | f. | gl",
+    "A. 1743. d. 13. Apr(il) das Oster-Fest-Geld | 18 \" -",
+    "dem Conventui PP. Augu-",
+    "stin(ianorum) das Oster-quartal | 88 \" 15",
+    "baar eingeschickt | 2 \" 15",
+    "Summa | 109 f",
+    "J G Goedtke mppa",
+    "(71)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "72",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird belieben vor den H(er)rn",
+    "Notarium Bieber wegen der Miethe 24 f einzusenden.",
+    "Conitz, d. 8. Julii, A°. 1743. Goedtke mppa",
+    "(72)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "73",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird wegen Beniamin Stolt-",
+    "mann zu empfangen haben an verseßener Contribu-",
+    "tion 13 f 20 gl. Conitz, d. 21. Maii A°. 1743.",
+    "Goedtke mppa.",
+    "(73)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "74",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird belieben einzu-",
+    "schicken 50 f, so ich vor die Stadt an Mstr David Henrich",
+    "Mentzel wegen seiner Buden-Stelle d. 26. Apr(il) a. c.",
+    "gezahlet und vorgeschoßen: es kan diese summa in",
+    "die Außgabe auf Mstr Mentzel selbst angeschrie-",
+    "ben werden, welcher die Helffte empfangen, die",
+    "andere Helffte, nemlich noch 50 f, soll er künfftig",
+    "bekommen. Conitz, d. 13. Julii, 1743.",
+    "Goedtke mppa.",
+    "(74)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "75",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird be-",
+    "lieben einzusenden 2 f vor den",
+    "neuen Diener, und 1 f vor den neuen",
+    "Nachtwächter zum Angelde. Conitz,",
+    "d. 24. Julii, 1743.",
+    "Goedtke mppa.",
+    "(75)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird wegen des an die Residentz laut Contract verkaufften Stadt-Hoffes",
+    "zu empfangen haben, an # 176 St. a 8⅕ f | 1443 f \" 6 gl",
+    "an FrantzGeld[?] | 485 \" -",
+    "an Polnisch Geld | 71 \" 24",
+    "Summa | 2000 f",
+    "davon er die von dem H(er)rn BMstr Lesse zur Bezahlung der vorigten September-rathe an die",
+    "Cron-Völlcker erhaltene 1050 f [...]",
+    "[...]"
+   ]
+  }
+ ],
+ "streszczenie": "Kwity i polecenia burmistrza Goedtkego dla prowizora kasy Hilleya z kwietnia, maja i lipca 1743 r.: opłaty czterech nowych obywateli, wypłaty dla augustianów, czynsz za notariusza Biebera, zaległa kontrybucja Stoltmanna i pieniądze za parcelę pod budę Mentzela. Ostatnia kartka rozlicza 2000 złotych za dwór miejski sprzedany rezydencji.",
+ "osoby": [
+  [
+   "Christoph Splittgarfe",
+   "Christoph Splitgarbe",
+   "nowy obywatel, sukiennik",
+   "Chojnice"
+  ],
+  [
+   "Carl Friderich Letze",
+   "Carl Friderich Lötzer",
+   "nowy obywatel, kowal (podkuwacz)",
+   "Chojnice"
+  ],
+  [
+   "Christoph Gottlieb Mertens",
+   "Christoph Gottlieb Mertens",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Cwikowski",
+   "Jacob Cwikowski",
+   "nowy obywatel, pasamonik",
+   "Chojnice"
+  ],
+  [
+   "J G Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, podpisał polecenia",
+   "Chojnice"
+  ],
+  [
+   "Hilleÿ",
+   "Joann Wilhelm Hilley",
+   "prowizor kasy miejskiej",
+   "Chojnice"
+  ],
+  [
+   "Bieber",
+   "Christoph Bieber",
+   "notariusz miejski",
+   "Chojnice"
+  ],
+  [
+   "Beniamin Stolt-\nmann",
+   "Beniamin Stoltmann",
+   "zalegał z kontrybucją",
+   ""
+  ],
+  [
+   "David Henrich\nMentzel",
+   "David Henrich Mentzel",
+   "majster (powroźnik), właściciel parceli pod budę",
+   "Chojnice"
+  ],
+  [
+   "Lesse",
+   "Lesse",
+   "burmistrz",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1743-04-13",
+  "1743-04-26",
+  "1743-05-21",
+  "1743-07-08",
+  "1743-07-13",
+  "1743-07-24"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, znak grosza jako „gl”, znak funta jako „℔”. Strona lewa pusta. Na prawej stronie sześć osobnych kartek, każda w oddzielnym bloku; na kartce 71 najpierw wpływy (lewa kolumna), potem wydatki (prawa). Kwity 72-75 nie mają numeru karty poza numerem w kółku. Ostatnia kartka jest podwinięta: brak dołu z numerem, datą i podpisem, na skanie 26 dalszego ciągu nie ma (jest tam już karta 77), więc to zapewne karta 76. Znak # to dukaty (176 po 8⅕ złotego daje 1443 złote 6 groszy). „FrantzGeld” niepewne. Nazwisko „Letze” niepewne; utożsamienie z Lötzerem oraz zawody nowych obywateli i Mentzela według księgi obywateli (jednostka 32), gdzie Splitgarbe, Lötzer i Cwikowski są wpisani razem 9 stycznia 1744 r."
+}

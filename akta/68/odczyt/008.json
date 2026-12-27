@@ -1,0 +1,60 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "87",
+    "8",
+    "696",
+    "~~48~~[?]",
+    "9 . 12",
+    "5 . 12",
+    "88",
+    "8",
+    "704",
+    "9[?]",
+    "713",
+    "287",
+    "713",
+    "2[?][...]6"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "Waß ich Vor den Hochgeerten | f | gl",
+    "Herrn gearbeitt Ao. 1742",
+    "Kette gemaht Von 9 Klaffter",
+    "die hat gewogen 130 ℔ a 5 gl | 21 | 20",
+    "Summa | 21 | 20",
+    "Anthon. Kriegler.",
+    "Zu danck bezahlt",
+    "(4)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek Anthona Krieglera z 1742 r. za wykonanie łańcucha długości 9 sążni i wagi 130 funtów, razem 21 f 20 gl, z adnotacją o zapłacie. Na odwrocie poprzedniego rachunku są luźne obliczenia.",
+ "osoby": [
+  [
+   "Anthon. Kriegler",
+   "Anthon Kriegler",
+   "rzemieślnik, wykonał łańcuch (zapewne kowal)",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1742"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, znak grosza jako „gl”, znak funta jako „℔”. Strona lewa: odwrocie rachunku ze skanu 7, tekst przebija lustrzanie i nie przepisano go drugi raz. Obliczenia zapisano w poprzek kartki, kolejność słupków umowna, kilka cyfr poprawianych i niepewnych. W kółku numer rachunku 4 (cyfra poprawiana); dawny numer karty 153 przekreślony."
+}

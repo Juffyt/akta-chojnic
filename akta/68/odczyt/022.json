@@ -1,0 +1,132 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "No 53:."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "58",
+   "tekst": [
+    "Der H. Hilleÿ wird belieben, in das Haupt-Buch,",
+    "unter dem Nahmen Adam Ißberner testament-Geld,",
+    "150 f Capital einzuschreiben, so die Stadt jährlich a 6 f",
+    "pro centum verzinsen wird, und zwar dergestalt, daß",
+    "die Stadt 100 f, so sie dem Mstr Joann Diering wegen sei-",
+    "ner zwey Buden-Stellen schuldig worden, hierauf an-",
+    "schlägt, und 50 f baar # empfängt, welche ich jetzund ein-",
+    "sende. Conitz, d. 12. Febr. A°. 1743. Goedtke mppa.",
+    "# von seel. H(er)rn BMstr Wolffs Erben, auf deren",
+    "Hauß-Stelle diese 150 f gestanden.",
+    "(58)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "59",
+   "tekst": [
+    "Der H. Cassæ Provisor Hilleÿ wird belieben, denen",
+    "Herren Patribus Augustinianis auf Rechnung ihres",
+    "Oster-quartals 30 f abfolgen zu laßen. Conitz,",
+    "d. 18. Febr. A°. 1743. Goedtke mppa",
+    "(59)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "61",
+   "tekst": [
+    "A° 1743.",
+    "d 11 Febr: | 3 Hütte fein Candisbrodt",
+    "wieg 15⅜ ℔ a 24 gl | f 12 \" 9 gl",
+    "¼ ℔ ff. grün Thee | \" 1 \" 6 \"",
+    "1 ℔ Wachs stock | \" 1 \" 6 -",
+    "15 ditto | 2 Hütte fein Candisbrodt",
+    "wieg 13⅜ ℔ | \" 10 \" 21 \"",
+    "Facit | f 25 \" 12 gl",
+    "Diese Rechnung wird von der Stadt zu",
+    "bezahlen angenommen. Goedtke mppa.",
+    "Siem: G: Pahncke",
+    "mpra",
+    "(61)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "63",
+   "tekst": [
+    "Tit/ H. J. W Hilley Cassae Provisor d 1. Martii 1743 {wird} an",
+    "Mohnats Geld und Grund Zinßen zu empfangen",
+    "haben - - 93 f 9 gl CBieber mppr.",
+    "(63)"
+   ]
+  }
+ ],
+ "streszczenie": "Luźne kwity i polecenia dla prowizora kasy Hilleya z lutego i marca 1743 r. Miasto przyjmuje 150 złotych kapitału z testamentu Adama Ißbernera na 6 procent i wypłaca augustianom 30 złotych. Pahncke wystawia rachunek na 25 złotych 12 groszy za cukier kandyzowany, herbatę i świecę woskową, a Bieber przekazuje kasie czynsze.",
+ "osoby": [
+  [
+   "Hilleÿ",
+   "Joann Wilhelm Hilley",
+   "prowizor kasy miejskiej",
+   "Chojnice"
+  ],
+  [
+   "Adam Ißberner",
+   "Adam Isberner",
+   "fundator kapitału testamentowego",
+   "Chojnice"
+  ],
+  [
+   "Joann Diering",
+   "Joann Diering",
+   "majster, właściciel dwóch parceli pod budy",
+   "Chojnice"
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, podpisał polecenia wypłaty",
+   "Chojnice"
+  ],
+  [
+   "Wolffs",
+   "Wolff",
+   "burmistrz (zmarły)",
+   "Chojnice"
+  ],
+  [
+   "Siem: G: Pahncke",
+   "Simon Gottfried Pahncke",
+   "aptekarz, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "CBieber",
+   "Christoph Bieber",
+   "notariusz miejski, podpisał kwity",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1743-02-11",
+  "1743-02-12",
+  "1743-02-15",
+  "1743-02-18",
+  "1743-03-01"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, znak grosza jako „gl”, znak funta jako „℔”. Strona lewa: odwrocie rachunku ze skanu 21, puste poza numerem „No 53:.”. Na prawej stronie sześć osobnych kartek, każda w oddzielnym bloku. Kartki 60 i 62 są tu częściowo zasłonięte, ich pełny tekst jest na skanie 23. Znak # w kwicie 58 odsyła do dopisku pod tekstem. Pahncke i Goedtke znani z księgi obywateli (jednostka 32), Christoph Bieber to zapewne tamtejszy „Christoph Biber”, notariusz miejski. Inicjał przy podpisie Biebera odczytany jako C."
+}

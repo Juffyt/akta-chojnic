@@ -1,0 +1,107 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "Die Em̃ers haben gewogen 31 ℔ a 33 gl | 34 fl 3 gl",
+    "Zu danck bezahlt   Johann. Berg",
+    "(9)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "10",
+   "tekst": [
+    "Es wird der H. Provisor Cassæ Hilleÿ belieben dem Kuh-Hirten das S. Joannis quartal mit",
+    "11 f 7½ gl, imgleichen dem Schwein-Hirten eben dasselbe quartal mit 7 f 15 gl zu bezahlen.",
+    "Conitz, d. 20. Junii, A°. 1742.   J G Goedtke mppa.",
+    "(10)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Der H. Joann Wilelm Hilleÿ, alß jetziger Provisor Cassæ wird denen beyden Ammts-",
+    "Dienern zusamen 28 f, und denen beyden Nachtwächtern ebenfals zusamen",
+    "9 f, vor ihr Joannis-quartal belieben außzuzahlen. Conitz, d. 20. Junii, A°. 1742.",
+    "J G Goedtke mppa.",
+    "(11)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "12",
+   "tekst": [
+    "Der H. Provisor Cassæ H. Hilleÿ wird dem Wald-Knecht sein Joannis-",
+    "quartal mit 12 f 15 gl belieben zu bezahlen. Conitz, d. 21. Junii, 1742.",
+    "J G Goedtke mppa.",
+    "(12)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird belieben dem",
+    "Vorstädtischen Schultzen Rennwantz[?] wegen der",
+    "Reise mit d HHn[?] Mozanski nach Cämin 2 f",
+    "zu bezahlen. Conitz, d. 22. Junii, 1742.",
+    "J G Goedtke mppa.",
+    "(13)"
+   ]
+  }
+ ],
+ "streszczenie": "Pięć kartek kasowych. Johann Berg pokwitował 34 fl 3 gl za wiadra ważące 31 funtów, a burmistrz Goedtke w czterech poleceniach z 20-22 czerwca 1742 r. kazał prowizorowi kasy Hilleyowi wypłacić kwartał świętojański pastuchom, sługom urzędowym, stróżom nocnym i pachołkowi leśnemu oraz 2 f sołtysowi przedmieścia za podróż z Mozanskim do Kamienia.",
+ "osoby": [
+  [
+   "Johann. Berg",
+   "Johann Berg",
+   "rzemieślnik, wystawca rachunku za wiadra",
+   ""
+  ],
+  [
+   "Joann Wilelm Hilleÿ",
+   "Joann Wilhelm Hilley",
+   "prowizor kasy miejskiej",
+   "Chojnice"
+  ],
+  [
+   "J G Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, podpisał polecenia wypłaty",
+   "Chojnice"
+  ],
+  [
+   "Rennwantz",
+   "Rennwantz",
+   "sołtys przedmieścia",
+   "Chojnice"
+  ],
+  [
+   "Mozanski",
+   "David Mozanski",
+   "uczestnik podróży do Kamienia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1742-06-20",
+  "1742-06-21",
+  "1742-06-22"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, znak grosza jako „gl”, znak funta jako „℔”. Strona lewa: puste odwrocia kartek ze skanów 8 i 9. Na prawej stronie pięć osobnych kartek, każda przepisana jako oddzielny blok. Kartka z numerem rachunku 11 nie ma nowego numeru karty, dawny przekreślony. Na ostatnich dwóch początek słowa „Der” częściowo ukryty w zszyciu. Nazwisko sołtysa Rennwantz (Renwantz?) niepewne, tytuł przed Mozanskim zapisany splecionym skrótem. Suma na pierwszej kartce zgadza się (31 × 33 gl = 34 fl 3 gl). Liczby w kółkach to numery rachunków."
+}

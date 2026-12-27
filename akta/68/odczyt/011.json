@@ -1,0 +1,161 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "14",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird belieben an den HHn Propst",
+    "Trzebiatowski das S. Joannis-quartal mit 50 f zu",
+    "entrichten. Conitz, d. 23. Junii, A. 1742.",
+    "Goedtke mppa."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird belieben dem Landbothen vor die zweÿ-",
+    "mahlige publication der Königlichen Befreÿung und des sicheren Geleits-Brieffes",
+    "2 f zu bezahlen. Conitz, d. 25. Junii, A. 1742.",
+    "Goedtke mppa."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "[...]eÿ Provisor Cassæ wird 3 Personen zu 7½ gl, und",
+    "[...]dern zu 6 gl belieben zu bezahlen, die den Schutt beÿ",
+    "[...] aufgeladen haben. Conitz, d. 28. Junii, A. 1742.",
+    "Goedtke mppa.",
+    "(6)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "16",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird einem Diener, beÿden Nachtwächtern, und zweÿen Taglöh-",
+    "nern, wegen der am Joannis-Marckte beÿ denen Ämmtern gehabten Aufwartung, jedem 15 gl,",
+    "imgleichen beÿden Nachtwächtern vor den Sonnabend zuvor, jedem 7½ gl, belieben zu bezahlen.",
+    "Conitz, d. 27. Junii, A. 1742.",
+    "Goedtke mppa.",
+    "Sum̃a 3 f."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird dem David Grünwald",
+    "vor 2 quartale wegen Reinigung der Schorsteine in Priester-",
+    "Häusern, Rahthause und Schule, 3 f zu zahlen belieben.",
+    "Conitz, d. 28. Junii, A°. 1742.",
+    "Goedtke mppa."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "18",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird dem Bothen, so mit Stadt-",
+    "Brieffen nach Dantzig geschickt worden, belieben 3 f zu",
+    "bezahlen. Conitz, d. 29. Junii, A°. 1742.",
+    "Goedtke mppa."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "19",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird dem Kuh- und Schwein-Hirten",
+    "jedem 1 f zum Mieths-Groschen, nach altem Gebrauch zu",
+    "zahlen belieben. Conitz, d. 30. Junii, A°. 1742.",
+    "Goedtke mppa.",
+    "(19)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "20",
+   "tekst": [
+    "Joann Ehlert hat vom Stadt-Kruge, nach Ab-",
+    "rechnung 3 f wegen einiger Verbesserung, die halb-",
+    "jährige Krug-Miethe abgezahlet mit 22 f,",
+    "so ich einsende. Conitz, d. 2. Julii, A°. 1742.",
+    "Goedtke mppa.",
+    "(20)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird dem HwHn[?]",
+    "Præposito Trzebiatowski wegen der Radziwillischen",
+    "Fundation belieben 50 f zu bezahlen. Conitz, d. 30.",
+    "Junii, A°. 1742.   Goedtke mppa.",
+    "d 30 Junÿ wegen ermangel des Geldes, zahlte",
+    "Jhm[?] | 35 f 18.",
+    "23 Julii zahlte den über rest | 14 „ 12.",
+    "Sum̃a 50 f"
+   ]
+  }
+ ],
+ "streszczenie": "Dziewięć kartek kasowych z 23 czerwca - 2 lipca 1742 r., podpisanych przez burmistrza Goedtkego. Prowizor kasy Hilley ma wypłacić m.in. po 50 f proboszczowi Trzebiatowskiemu (kwartał świętojański i fundacja radziwiłłowska), zapłacić za dwukrotne ogłoszenie królewskiego zwolnienia i listu żelaznego, za ładowanie gruzu, czyszczenie kominów i posłańca do Gdańska. Joann Ehlert wpłacił 22 f półrocznego czynszu za karczmę miejską.",
+ "osoby": [
+  [
+   "Hilleÿ",
+   "Joann Wilhelm Hilley",
+   "prowizor kasy miejskiej",
+   "Chojnice"
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, podpisał polecenia kasowe",
+   "Chojnice"
+  ],
+  [
+   "Trzebiatowski",
+   "Trzebiatowski",
+   "proboszcz",
+   "Chojnice"
+  ],
+  [
+   "David Grünwald",
+   "David Grünwald",
+   "czyścił kominy w budynkach miejskich",
+   "Chojnice"
+  ],
+  [
+   "Joann Ehlert",
+   "Joann Ehlert",
+   "najemca karczmy miejskiej",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1742-06-23",
+  "1742-06-25",
+  "1742-06-27",
+  "1742-06-28",
+  "1742-06-29",
+  "1742-06-30",
+  "1742-07-02",
+  "1742-07-23"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, znak grosza jako „gl”; splecione skróty tytułu „Herr” jako „H.”, „Hn”, „HHn”. Liczby w kółkach to numery rachunków. Strona lewa pusta; przy zszyciu wystają urwane końcówki wierszy innej karty. Każda kartka przepisana jako osobny blok. Początki wierszy rachunku 6 zasłania kartka 15; pełny tekst jest na skanie 12. Na kartkach 16-18 skreślone dawne numery (9/13, 10/14, 11/15). Skrót tytułu przed „Præposito” i słowo „Jhm” na kartce 21 niepewne. Dopisek o wypłacie w dwóch ratach pisała inna ręka, raty dają razem 50 f."
+}

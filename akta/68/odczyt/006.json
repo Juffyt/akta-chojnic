@@ -1,0 +1,97 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "No. 1:",
+    "Von 101 f. 14½ gl. geht abgang",
+    "Die beyde Stattdiener | 2 f. |",
+    "Die beyde Hirten | 2 f. | 6",
+    "Die beyde Nachtwächter | 3 f. | 6",
+    "denen bedienten zu bier",
+    "v andern außgaben | 1 f. | 15",
+    "Suma | 8 f | 27 gl.",
+    "Lieffere[?] an Statt",
+    "Cassa. | 92 f | 17½ gl.",
+    "Sum̃ | 101 | 14½ gl.",
+    "An Viehgelt Einkomen",
+    "| 88 | 21",
+    "An Pflantzen[?] v. garten gelt | 12 | 23",
+    "Einnahme an Kühe und Schwein-Geld | 92 f | 17½ [...]",
+    "Noch von den restanten | 1[?] | 24",
+    "Imgleichen rest vom Kopff-Geld | 1 | —",
+    "Summa | 95[?] f | 11½[?]",
+    "Befinde zu wenig | | 2½",
+    "An Cassa geliefert | 95 f | 9 gl",
+    "A°. 1742. d. 19. Junii haben die H.[?] Stadt-Eltesten einge-",
+    "schickt Kopff-Geld vom alten Maurer Herman | 1 f",
+    "Rechnung die Stadt- Cassa betreffend",
+    "von Anno 1742 et 1743.",
+    "9 f[?] [...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "d 30t Julij A°. 1741 Brieff=Porto nach Ja=",
+    "strau bezahlet | 1 fl. | 12 gl",
+    "d 27t October eine Reise mit meinen",
+    "Pferde nach Zandersdorff gethan | 1 | -",
+    "d 8t January A°. 1742 mit meinem Wa-",
+    "gen und Pferden nach Camin | 3 | \"",
+    "d 19 January wiederum mit meinem Wa-",
+    "gen und Pferden in Camin gewesen | 3 | \"",
+    "d 24t January ½ Kalb der Stadt überlaßen | 3 | 18",
+    "d 31 January abermahlen mit meinem Wa-",
+    "gen und Pferden in Camin gewesen | 2 | 15",
+    "Summa | 14 fl | 15 gl.",
+    "Obige rechnung Wirdt so Weit",
+    "Von der Stadt Vergnügdt[?] Worden Bescheinigt[?]",
+    "J M Lohts[?]",
+    "[...]",
+    "(1)"
+   ]
+  }
+ ],
+ "streszczenie": "Karta tytułowa rachunków kasy miejskiej z lat 1742 i 1743 z podliczeniem wpływów z opłat od bydła, świń i ogrodów oraz potrąceń dla sług miejskich, pastuchów i stróżów nocnych. Obok rachunek na 14 fl 15 gl za porto do Jastrowia, podróże do Zandersdorff i Camin oraz pół cielęcia dla miasta, od lipca 1741 do stycznia 1742 r.",
+ "osoby": [
+  [
+   "Herman",
+   "Herman",
+   "murarz (stary)",
+   "Chojnice"
+  ],
+  [
+   "J M Lohts",
+   "J. M. Lohts",
+   "wystawca rachunku za podróże",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Jastrowie",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1741-07-30",
+  "1741-10-27",
+  "1742-01-08",
+  "1742-01-19",
+  "1742-01-24",
+  "1742-01-31",
+  "1742-06-19",
+  "1743"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, znak grosza jako „gl”, znak funta jako „℔”. Strona lewa pisana kilkoma rękami; tytuł biegnie przez całą szerokość składki, każdy jego wiersz przepisano jako jeden. Plama zakrywa część kwot: „1 | 24” i „95 f 11½” potwierdza rachunek (92 f 17½ + 1 f 24 + 1 f = 95 f 11½). Rachunek główny też się zgadza (8 f 27 + 92 f 17½ = 101 f 14½). Na dole blady dopisek ołówkiem, prawie nieczytelny. Na lewym brzegu wystają litery z karty pod spodem (skan 5). Podpis pod prawym rachunkiem bardzo niepewny (Lohts, Lokts?), pod nim zawijas lub skrót nie do odczytania. Miejscowości Zandersdorff nie utożsamiono. Numer karty na prawej kartce przekreślony (dawny numer ołówkiem 1[...]), w kółku numer rachunku 1. Pieczątka archiwum."
+}

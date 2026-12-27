@@ -1,0 +1,92 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "N° 28."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "33",
+   "tekst": [
+    "[...]was[?] vor d Stadt Conitz ausgelegt auch zu fordern habe",
+    "Anno 1741 d 29[?] Decembr: nach",
+    "Posen verreÿset vor meine",
+    "Bemühung, Täglich 1 fl. 6 gl.",
+    "9 Tage unterwegens gewesen | 10 fl. 24 gl",
+    "Anno 1742 nach Dantzig meine",
+    "Chaise[?] gelehnet[?]. | 8 —",
+    "d 27 Junij nach Thorn. mit S. T.:",
+    "HE Burgerm. Lessen gereÿset",
+    "Vor meine Bemühung. 1 fl 6 gl.",
+    "9 Tage unterwegens | 10 — 24.",
+    "Vor die Chaise[?] | 8 —",
+    "d 21 Septembr: nach Graudentz gereÿset.",
+    "Vor Pferde und Wag[?] | 12 —",
+    "Vor Futter und andern Unkosten[?] | 14 — 18 —",
+    "Vor jeden Tag â 1 fl. 6 gl. 6 Tage",
+    "unterwegens gewesen | 7 — 6.",
+    "Summa. — 71 fl. 12 gl.",
+    "Verbleibe Dero Dwilligster[?]",
+    "diener",
+    "Conitz d 28 Septembr.   D Mosanski.",
+    "1742",
+    "Obige Rechnung wird d H. Hilleÿ Provisor Cassæ belieben zu bezahlen.",
+    "Goedtke mppa.",
+    "(33)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek D. Mosanskiego dla miasta z 28 września 1742 r. na 71 fl 12 gl za podróże: do Poznania (od grudnia 1741 r.), do Torunia z burmistrzem Lessenem i do Grudziądza oraz za użyczenie pojazdu do Gdańska. Burmistrz Goedtke poleca prowizorowi kasy Hilleyowi zapłacić.",
+ "osoby": [
+  [
+   "D Mosanski",
+   "David Mozanski",
+   "wystawca rachunku za podróże dla miasta",
+   "Chojnice"
+  ],
+  [
+   "Lessen",
+   "Lesse",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Hilleÿ",
+   "Joann Wilhelm Hilley",
+   "prowizor kasy miejskiej",
+   "Chojnice"
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, podpisał polecenia kasowe",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Poznań",
+  "Gdańsk",
+  "Toruń",
+  "Grudziądz"
+ ],
+ "daty": [
+  "1741-12-29",
+  "1742",
+  "1742-06-27",
+  "1742-09-21",
+  "1742-09-28"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, grosza jako „gl”; kreski wypełniające pominięto. Suma pozycji zgadza się z podaną (71 fl 12 gl). Rachunek pisał Mosanski, dwa ostatnie wiersze z poleceniem zapłaty Goedtke. Początek pierwszego wiersza zatarty, dzień 29 grudnia poprawiany. Słowo „Chaise” (dwukrotnie) ma nietypowo zapisane s, odczyt z sensu zdania. David Mozanski znany jest z ksiąg prawa miejskiego. Strona lewa: odwrocie rachunku ze skanu 14 z numerem „N° 28.” zapisanym do góry nogami; przy zszyciu wystają skrawki współczesnego maszynopisu i obliczenia, nieczytelne. Liczba w kółku to numer rachunku."
+}

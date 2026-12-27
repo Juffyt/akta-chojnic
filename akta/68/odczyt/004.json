@@ -1,0 +1,602 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "2",
+   "tekst": [
+    "Anno 1742 d(en) 12 Junÿ Ist beÿ Treibung derer Schweine",
+    "Ein komen",
+    "Pag: 1 | gr: Schw: | m: | kl: | fl: | gr:",
+    "George. Zim̄erman. | 2 | \" | \" | \" | 12",
+    "Draheim | 2 | 2 | \" | \" | 21",
+    "Pater Prior – Liber | 7 St: | \" | \" | \"",
+    "Adam Splet | 2 | 3 | 3 | 1 | 1½",
+    "Mich: Fangerau | \" | \" | 2 | \" | 6",
+    "Dav: Dussinsky[?] | 1 | 2 | \" | \" | 15",
+    "H. Probst – Liber | 15 St:",
+    "Joh: Klöschig[?] | 1 | 2 | \" | \" | 15",
+    "Wittw: Stentzels | \" | 1 | \" | \" | 4½",
+    "Jacob Semerau | \" | 2 | \" | \" | 9",
+    "H: Adam Ludwig | 1 | 11 | \" | 1 | 27½",
+    "Jacob Berg | 1 | 2 | \" | \" | 15",
+    "H: Jochim Hütt[?] | \" | 1 | 4 | \" | 15",
+    "H. Mich: Dahlke: | \" | 1 | \" | \" | 4½",
+    "Math: Maschke: | \" | 1 | \" | \" | 4½",
+    "Fried: Dess[?] | \" | \" | 3 | \" | 9",
+    "Gerge: Rim̄er[?] | \" | \" | 2 | \" | 6",
+    "H. Höckert | \" | \" | 1 | \" | 3",
+    "H. Dan: And: Kohlß Wittw: | 1 | 2 | 4 | \" | 27",
+    "Gerge: Neulau[?] | \" | 1 | \" | \" | 4½",
+    "Jacob Zodell. | \" | 2 | \" | \" | 9",
+    "Chr: Scholinsky[?] | \" | 1 | 2 | \" | 10½",
+    "Hentzel | \" | 1 | \" | \" | 4½",
+    "Fr Wittw: Tischlern | \" | \" | 3 | \" | 9",
+    "Hackert[?] | | 1 | 3 | \" | 13½",
+    "Adam | \" | 2 | \" | \" | 9",
+    "H. Kosserau | \" | 2 | 5 | \" | 24",
+    "Wittw: Polacks[?] | \" | 1 | \" | \" | 4½",
+    "Adam Milkossky | \" | 2 | \" | \" | 9",
+    "Joh: Nossky[?] | \" | 1 | \" | \" | 4½",
+    "H. Klewe: – – NB | 8 | 4 | \" | 2 | 4",
+    "Krüsels[?] | \" | \" | 1 | \" | 3",
+    "Gerge: Bucholtz | \" | 1 | \" | \" | 4½",
+    "Mich: Bentwitz | 2 | 3 | \" | \" | 25½",
+    "Rentwantz[?] – Lieb: | 10",
+    "Siemon | \" | 3 | 3 | \" | 22½",
+    "Werner | 10 | \" | 5 | 2 | 15",
+    "Kloss | | 3 | 6 | 1 | 1½",
+    "Mich: Rüwalt | \" | 1 | \" | \" | 4½",
+    "Wittw: Rüwalts | \" | \" | 2 | \" | 6",
+    "Sum̄a | – | | | 20 | 4",
+    "Pag: 2 | gr Schw: | m: | kl: | fl: | gr:",
+    "H: König | \" | 2 | \" | \" | 9",
+    "H: Schultz | 1 | \" | \" | \" | 6",
+    "H: Bentwitz | \" | \" | 4 | \" | 12",
+    "Golgossky[?] | \" | \" | 1 | \" | 3",
+    "Paull Hopp: | \" | 2 | \" | \" | 9",
+    "H: Pet: Schmidt | 1 | 2 | 4 | \" | 27",
+    "H: Joh: Hassman ~~lieb[?]:~~ | 2 | \" | \" | \" | \"",
+    "Jacob Hahlweg. | \" | 2 | 3 | \" | 18",
+    "Steinacker[?]. | 1 | \" | \" | \" | 6",
+    "Glawitter | \" | 2 | 2 | \" | 15",
+    "H. Hilleÿ. sen: Lieb: | 8 | \" | \" | \" | \"",
+    "Dolleÿssen[?] | 6 | \" | 4 | 1 | 18",
+    "H. Jer: Less | 6 | \" | \" | 1 | 6",
+    "H. Baltzer Lix[?] | \" | \" | 2 | \" | 6",
+    "H. Koch: – | vor 9 St: | \" | \" | 21",
+    "H: Achterberg: | 1 | \" | 3 | \" | 15",
+    "Wintmüller ½ lib: | 6 St: | \" | \" | 18",
+    "H: Chr: Schmidt | \" | \" | 3 | \" | 9",
+    "Voit Senger | \" | 2 | 4 | \" | 21",
+    "Wittw: Fr: Leschkin | \" | 5 | 4 | 1 | 4½",
+    "H. Pahnke: lieb: | 2 | \" | \" | \" | [...]",
+    "Maltzmüller ½ lieb: | 5 St: | \" | \" | 15",
+    "Ehlert, der Träger | \" | 3 | 3 | \" | 22½",
+    "Mich Rück[?] | \" | \" | 1 | \" | 3",
+    "Christ: Reichau | \" | 3 | 3 | \" | 22½",
+    "Timean | \" | 1 | 1 | | 7½",
+    "Stentzel Vogel. | \" | 1 | \" | \" | 4½",
+    "Frantz Sänger | \" | \" | 2 | \" | 6",
+    "Joh: Rüwalt | \" | 1 | 2 | \" | 10½",
+    "H. Spielman Lieb: | \" | 6",
+    "H. Gollnik: | 1 | \" | 3 | \" | 15",
+    "H: Olbeter | \" | 1 | 1",
+    "Prehlsche[?] | \" | 1 | \" | \" | 4½",
+    "H. Klewert lieb: | 27 St:",
+    "H. Hütt Jun: | \" | 2 | \" | \" | 9",
+    "Fr: Wittw: Richtern | \" | 4 | 4 | 1",
+    "H. Schöning | 1 | \" | 2 | \" | 12",
+    "Renck[?] | \" | \" | 1 | \" | 3",
+    "Fr: Wittw Müllern | \" | 4 | 4 | 1",
+    "Michel Döring | \" | 4 | 3 | \" | 27",
+    "Wittw: Kloss[?] | \" | \" | 2 | \" | 6",
+    "Dav Henckelman[?] | \" | 1 | \" | \" | 4½[?]",
+    "Sum̄a | \" | – | 18 | 5"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek z 12 czerwca 1742 r.: opłaty pobrane w Chojnicach za wypędzanie świń. Przy każdym mieszczaninie liczba świń dużych, średnich i małych oraz kwota w florenach i groszach. Przeor, proboszcz i kilka osób było zwolnionych. Suma strony 1: 20 fl 4 gr, strony 2: 18 fl 5 gr.",
+ "osoby": [
+  [
+   "George. Zim̄erman",
+   "George Zimmerman",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Draheim",
+   "Draheim",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Pater Prior",
+   "",
+   "przeor",
+   "Chojnice"
+  ],
+  [
+   "Adam Splet",
+   "Adam Splett",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mich: Fangerau",
+   "Michael Fangerau",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Dav: Dussinsky",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Probst",
+   "",
+   "proboszcz",
+   "Chojnice"
+  ],
+  [
+   "Joh: Klöschig",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Wittw: Stentzels",
+   "Stentzel",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Jacob Semerau",
+   "Jacob Semerau",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Adam Ludwig",
+   "Ludwig Adam",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Jacob Berg",
+   "Jacob Berg",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Jochim Hütt",
+   "Joachim Hutt",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mich: Dahlke",
+   "Michael Dahlke",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Math: Maschke",
+   "Matthias Maschke",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Fried: Dess",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Gerge: Rim̄er",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Höckert",
+   "Höckert",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Dan: And: Kohlß Wittw:",
+   "Daniel Andreas Kohlß",
+   "występuje wdowa po nim",
+   "Chojnice"
+  ],
+  [
+   "Gerge: Neulau",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Jacob Zodell",
+   "Jacob Zodell",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Chr: Scholinsky",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Hentzel",
+   "Hentzel",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Fr Wittw: Tischlern",
+   "Tischler",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Hackert",
+   "Hackert",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Kosserau",
+   "Kosserau",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Wittw: Polacks",
+   "",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Adam Milkossky",
+   "Adam Milkofsky",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Joh: Nossky",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Klewe",
+   "Klewe",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Krüsels",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Gerge: Bucholtz",
+   "George Bucholtz",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mich: Bentwitz",
+   "Michael Bentwitz",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Rentwantz",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Siemon",
+   "Siemon",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Werner",
+   "Werner",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Kloss",
+   "Kloß",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mich: Rüwalt",
+   "Michael Rüwalt",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Wittw: Rüwalts",
+   "Rüwalt",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "König",
+   "König",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Schultz",
+   "Schultz",
+   "",
+   "Chojnice"
+  ],
+  [
+   "H: Bentwitz",
+   "Bentwitz",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Golgossky",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Paull Hopp",
+   "Paul Hopp",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Pet: Schmidt",
+   "Peter Schmidt",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Joh: Hassman",
+   "Johann Hassman",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Jacob Hahlweg",
+   "Jacob Hahlweg",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Steinacker",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Glawitter",
+   "Klawitter",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Hilleÿ. sen:",
+   "Hilley senior",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Dolleÿssen",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Jer: Less",
+   "Jeremias Lesse",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Baltzer Lix",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Koch",
+   "Koch",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Achterberg",
+   "Achterberg",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Wintmüller",
+   "",
+   "młynarz z wiatraka",
+   "Chojnice"
+  ],
+  [
+   "Chr: Schmidt",
+   "Chr. Schmidt",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Voit Senger",
+   "Voit Senger",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Wittw: Fr: Leschkin",
+   "Leschke",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Pahnke",
+   "Pahnke",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Maltzmüller",
+   "",
+   "młynarz słodowy",
+   "Chojnice"
+  ],
+  [
+   "Ehlert",
+   "Ehlert",
+   "tragarz",
+   "Chojnice"
+  ],
+  [
+   "Mich Rück",
+   "Michael Rück",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Christ: Reichau",
+   "Chr. Reichau",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Timean",
+   "Tiemean",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Stentzel Vogel",
+   "Stentzel Vogel",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Frantz Sänger",
+   "Frantz Sänger",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Joh: Rüwalt",
+   "Johann Rüwalt",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Spielman",
+   "Spielman",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Gollnik",
+   "Gollnick",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Olbeter",
+   "Olbeter",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Prehlsche",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Klewert",
+   "Klewert",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Hütt Jun:",
+   "Hutt junior",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Fr: Wittw: Richtern",
+   "Richter",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Schöning",
+   "Schöning",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Renck",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Fr: Wittw Müllern",
+   "Müller",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Michel Döring",
+   "Michael Döring",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Wittw: Kloss",
+   "",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Dav Henckelman",
+   "",
+   "",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1742-06-12"
+ ],
+ "uwagi": "Strona lewa: wnętrze teczki z numerem 68. Na jednej karcie dwie kolumny (Pag: 1 i Pag: 2), przepisane jedna po drugiej. Kolumny: świnie duże (gr: Schw:), średnie (m:), małe (kl:), floreny, grosze; stawki 6, 4½ i 3 gr. Znak \" oznacza brak pozycji. „Liber”, „Lieb:” znaczy zwolniony z opłaty, „½ lieb:” w połowie. Znak przy liczbie sztuk czytam jako „St:” (Stück). Długie s z okrągłym oddano jako „ss”. Kwoty Adama Spleta (1 fl 1½) i Klewego (2 fl 4, z NB) są przepisane jak w rękopisie, choć nie zgadzają się ze stawkami. U góry wystaje skrawek następnej karty (skan 5). Przy Pahnkem ostatnia kolumna zamazana. Skrótu „Chr:” nie rozwinięto (Christian albo Christoph). Miejsce zamieszkania osób wynika z charakteru spisu, nie jest wpisane. Forma „Lesse”, „Kohlß”, „Hutt” ujednolicona według spisów z jednostki 32. Liczba 2 w kółku i 2 ołówkiem to numeracja archiwalna."
+}

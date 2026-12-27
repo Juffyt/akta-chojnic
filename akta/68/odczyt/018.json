@@ -1,0 +1,121 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "44-49",
+   "tekst": [
+    "44",
+    "Der H(err) Hilleÿ wird zu empfangen haben auß E. David Liebenau concursu wegen rück-",
+    "ständiger contribution laut protocoll | 158 f | 6 gl",
+    "noch wegen letzteren Monahts-Geldes | 13 | -",
+    "imgleichen wegen provision | 3 | -",
+    "item von H(err)n Christian Webern 2 Gärten 2jährige Grund-Zinsen | 1 | 2",
+    "Summa | 175 f | 8 gl",
+    "Conitz, d. 7. Novbr. 1742.",
+    "Goedtke mppa.",
+    "45",
+    "Der H(err) Hilleÿ Provisor Cassæ wird dem Ammts-",
+    "diener vor die Reise nach Thorn und Graudentz",
+    "belieben 4 f zu bezahlen. Conitz, d. 7. 9br. 1742.",
+    "Goedtke mppa.",
+    "46",
+    "Der H(err) Hilleÿ Provisor Cassæ wird belieben vor ein geschrie-",
+    "benes Culmisches Recht, so zum Gebrauch auf dem Raht-",
+    "hause gekaufft worden, 9 f einzuschicken. d. 8. Novbr. 1742.",
+    "Goedtke mppa.",
+    "47",
+    "Der H(err) Hilleÿ Provisor Cassæ wird belieben",
+    "die beÿgehende Rechnung mit 200 f 21 gl zu",
+    "bezahlen an den H(err)n Jeremias Lesse, und sel-",
+    "bige beÿzulegen. Conitz, d. 21. 9br. 1742.",
+    "Goedtke mppa",
+    "48",
+    "Der H(err) Hilleÿ Provisor Cassæ wird belie-",
+    "ben dem Vorstädtischen Schultzen Christian",
+    "Straß vor die Reise in die Freÿheit, so er",
+    "mit zweÿen Herren Rahts-Deputirten ge-",
+    "than, 1 f zu zahlen. Conitz, d. 23.[?] 9br. 1742.",
+    "Goedtke mppa",
+    "49",
+    "Vor die Stadt Conitz auß gezahlt vor 2 Brun(n)en Kett(en)",
+    "haben gewogen 213 ℔ a 5 gl | fl 35 | 15 gl.",
+    "Noch vor Ein eÿsern Radt nebst den gehörigen beschlag",
+    "hat gewogen 140 ℔ a 6 gl | 28 | -",
+    "2 Kupfferne Em(m)er 31 ℔ a 33 gl | 34 | 3 gl.",
+    "den Schmidtgesellen Trinckglt | 1 |",
+    "Noch Eine brun(n) Kette vor H(errn) Korn 130 ℔ a 5 gl | 21 | 15 gl",
+    "Vor Einen wage balcken in Dantzig beZahlt | 80 | -",
+    "die Träger | - | 18.",
+    "Sum(m)a | fl. 200 | 21 gl",
+    "Vor daß Fuhrlon ist nichts gerechnet",
+    "Jeremias Lesse"
+   ]
+  }
+ ],
+ "streszczenie": "Pięć kwitów Goedtkego dla prowizora kasy Hilleya z listopada 1742 r.: wpływy z masy upadłościowej Davida Liebenaua, podróż woźnego do Torunia i Grudziądza, zakup rękopisu prawa chełmińskiego dla ratusza, zapłata dla Jeremiasa Lessego i sołtysa przedmieścia Christiana Straßa. Niżej rachunek Jeremiasa Lessego na 200 fl. 21 gr za łańcuchy studzienne, żelazne koło, miedziane wiadra i belkę wagi kupioną w Gdańsku.",
+ "osoby": [
+  [
+   "Hilleÿ",
+   "Joann Wilhelm Hilley",
+   "prowizor kasy miejskiej",
+   "Chojnice"
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "wystawca poleceń wypłaty, burmistrz",
+   "Chojnice"
+  ],
+  [
+   "David Liebenau",
+   "David Liebenau",
+   "dłużnik w upadłości, zalegał z kontrybucją",
+   "Chojnice"
+  ],
+  [
+   "Christian Webern",
+   "Christian Weber",
+   "płacił czynsz gruntowy z 2 ogrodów",
+   "Chojnice"
+  ],
+  [
+   "Jeremias Lesse",
+   "Jeremias Lesse",
+   "wystawca rachunku, dostawca łańcuchów i sprzętu dla miasta",
+   "Chojnice"
+  ],
+  [
+   "Christian\nStraß",
+   "Christian Straß",
+   "sołtys przedmieścia",
+   "Chojnice"
+  ],
+  [
+   "Korn",
+   "Korn",
+   "dostał łańcuch do studni",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Toruń",
+  "Grudziądz",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1742-11-07",
+  "1742-11-08",
+  "1742-11-21",
+  "1742-11-23"
+ ],
+ "uwagi": "Strona lewa pusta. Liczby 44-49 przed dokumentami to numery kart archiwum (w kółkach); starsze numery ołówkiem (m.in. 105, 109) skreślone. Rachunek z karty 49 jest bez daty, należy do kwitu 47. Dzień na kwicie 48 niewyraźny (23, może 25). Ostatnia cyfra groszy w sumie na karcie 49 zamazana; 21 potwierdza kwit 47 i zliczenie pozycji. 130 funtów po 5 groszy dałoby 21 fl. 20 gr, w rękopisie stoi 15 gr. „9br.” to listopad."
+}

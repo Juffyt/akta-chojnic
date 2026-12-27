@@ -1,0 +1,88 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "56",
+   "tekst": [
+    "Aufsatz desjenigen, so ich der Stadt wegen vorgeschossen. | f | gl",
+    "Ao. 1742. d. 4. Octobr. denen Unter-Officiers an Wein und Weißbrod | - | 15",
+    "d. 14. dito. Brieff-porto vor einen Brieff über Bütau | - | 6",
+    "d. 24. dito. beÿ der vision in der Freÿheit 1 Stoff Frantzwein | - | 24",
+    "d. 4. Novbr. dem Bothen nach Kromsee[?] | 1 | 6",
+    "d. 29. dito. auf die Reise nach Schlochau 1 Stoff Frantzwein | - | 24",
+    "d. 6. Decbr. Post-Geld vor einen Brieff über Bütau | - | 6",
+    "d. 7. dito. vor einen Hasen nach Dantzig | - | 21",
+    "d. 14. dito. vor eine Auer-Henne nebst Accise 1 f 24 gl, vor 8 schfl Roggen",
+    "a 54 gl, 1 schfl Erbßen 51 gl, 1 schfl Buchweitzen Grütz 4 f nach Dantzig | 25 | 27",
+    "Fuhrlohn vor dieses alles nach Dantzig | 5 | -",
+    "d. 19. dito. ein Achtel Frantzwein nach Buczek, auch einen Stoff dito | 10 | 27",
+    "d. 31. dito. 2 Stoff Frantzwein vor die Viertel-Meister wegen der Schorsteine | 1 | 18",
+    "1743. d. 4. Januarii 2 Stoff Frantzwein nebst Flaschen vor den H(err)n Surrogator | 2 | -",
+    "d. 5. dito. Bothen-Lohn nach Tauchel vor denselben Herrn | - | 18",
+    "d. 9. dito. vor desselben Herrn Leute und 7 Pferde im Kruge | 6 | -",
+    "d. 21. biß 25. dito. demselben Herrn 4 Stoff Frantzwein | 3 | 6",
+    "d. 28. dito. dem Reuter auß Dantzig, so Brieffe gebracht | 2 | -",
+    "d. 1. Februarii. Post-Geld vor einen Brieff auß Bautzen | - | 22",
+    "d. 5. und 6. dito. dem H(err)n Grabowski 3 schfl Haber und Hexel | 2 | 18",
+    "- - - dem H(err)n Surrogator 3 1/2 Stoff Frantzwein | 2 | 24",
+    "d. 11. dito. demselben ein Krug candirte Sachen und Caneel-Wasser | 3 | -",
+    "- - - ein Achtel Frantzwein und 3 Stoff dito nach Camin | 12 | 24",
+    "Summa | 83 f | 16 gl",
+    "J G Goedtke mppa."
+   ]
+  }
+ ],
+ "streszczenie": "Zestawienie wydatków, które Goedtke wyłożył za miasto od 4 października 1742 do 11 lutego 1743 r., razem 83 fl. 16 gr. Są tu porto listów przez Bytów, gońcy, wino francuskie i słodycze dla surogatora, zboże i dziczyzna wysłane do Gdańska oraz obrok dla pana Grabowskiego.",
+ "osoby": [
+  [
+   "J G Goedtke",
+   "Isaac Gottfried Goedtke",
+   "wystawca rachunku, burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Grabowski",
+   "Grabowski",
+   "otrzymał owies i sieczkę",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Bytów",
+  "Człuchów",
+  "Gdańsk",
+  "Tuchola",
+  "Budziszyn"
+ ],
+ "daty": [
+  "1742-10-04",
+  "1742-10-14",
+  "1742-10-24",
+  "1742-11-04",
+  "1742-11-29",
+  "1742-12-06",
+  "1742-12-07",
+  "1742-12-14",
+  "1742-12-19",
+  "1742-12-31",
+  "1743-01-04",
+  "1743-01-05",
+  "1743-01-09",
+  "1743-01-21",
+  "1743-01-25",
+  "1743-01-28",
+  "1743-02-01",
+  "1743-02-05",
+  "1743-02-06",
+  "1743-02-11"
+ ],
+ "uwagi": "Strona lewa pusta. Kwoty zgadzają się z sumą. Nazwa „Kromsee” niepewna. „Buczek” i „Camin” (zapewne Kamień Krajeński) zostawione bez utożsamienia. „Surrogator” wymieniony bez nazwiska. Imię Goedtkego rozwinięte na podstawie innych akt miasta (jednostka 32), w podpisie tylko inicjały. Starszy numer karty ołówkiem skreślony."
+}

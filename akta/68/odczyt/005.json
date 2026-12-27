@@ -1,0 +1,988 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "Item vor Schwein Ein komen",
+    "P: 3. | gr Schw: | Mitt: | kl: | fl: | gr",
+    "Kuchenbecker. | \" | 1 | \" | \" | 4½",
+    "H: Georg: Less lieb: | 5 St: | \" | \" | \" | \"",
+    "Gergen Wollenberg | \" | \" | 1 | \" | 3",
+    "Chr: Zadack[?] | \" | \" | 1 | \" | 3",
+    "Hans Brock[?]: | \" | 2 | \" | \" | 9",
+    "Mich: Ott: | \" | 1 | \" | \" | 4½",
+    "Christ: Reichau | \" | \" | 1 | \" | 3",
+    "Math: Ißbrener | \" | 1 | \" | \" | 4½",
+    "Mich Stüfft[?]. | \" | \" | 1 | \" | 3",
+    "Schatinsky[?] | \" | 1 | \" | \" | 4½",
+    "Behman[?] | \" | \" | 2 | \" | 6",
+    "Maschke sen: | \" | 3 | \" | \" | 9",
+    "Neuman | \" | 1 | \" | \" | 4½",
+    "Piechanky[?] | \" | \" | 1 | \" | 3",
+    "Grünwalt | \" | \" | 3 | \" | 9",
+    "Mart: Gasnoch: | \" | \" | 2 | \" | 6",
+    "Chr: Lehman. | \" | \" | 2 | \" | 6",
+    "Chr Jacob: | \" | \" | 1 | \" | 3",
+    "Richter[?] wittw: | \" | \" | 1 | \" | 3",
+    "Anna Pollokossky | \" | 1 | 2 | | 10½",
+    "Adam Fangeraus",
+    "Palcker[?] | \" | \" | 3 | \" | 9",
+    "Joseph Dambrinsky[?] | \" | \" | 1 | \" | 3",
+    "H. Tietel | \" | \" | 1 | \" | 3",
+    "Hans Schwartz | \" | \" | 1 | \" | 3",
+    "Mich Splett | \" | \" | 1 | \" | 3",
+    "Groms | \" | \" | 1 | \" | 3",
+    "Else beÿ Zigel[...]er | \" | 1 | \" | \" | 4½",
+    "Frantz Sänger | 1 | \" | \" | \" | 6",
+    "Sum̄a | \" | \" | \" | 3 | 27",
+    "Dato Ein komen Pflantzen",
+    "P: 4 u. gartz gelt | Pfl: | St.g:[?] | gr",
+    "H. Korn ½ Rücken | \" | \" | 3",
+    "Chr: Fangerau | \" | 1 | 3",
+    "H. Rÿeman[?] | ½ | \" | 3",
+    "H. Nort | \" | 1 | 12",
+    "H. Düring | \" | 1 | 12",
+    "Jac: Cwiekossky[?] | \" | 1 | 6",
+    "Dav: Grünewalt | \" | 1 | 1½",
+    "Groms | \" | 1 | 12",
+    "Wilh: Dollheim[?] | \" | 1 | 12",
+    "H. Mentzel[?] [...] | \" | 1 | 9",
+    "H: Dahlke: Jun: | ½ | \" | 3",
+    "H. Hilleÿ Jun: | \" | 1 | 9",
+    "H. Klewert | ½ | \" | 3",
+    "H. John | ½ | \" | 3",
+    "Mich Jacob Kossonoss[?] | \" | 1 | 12",
+    "Fr: Wittw: Schultzin | ½ | \" | 3",
+    "H. Bertram | ½ | 1 | 9",
+    "H. Ferber[?] | ½ | \" | 3",
+    "H. Stahlbusch | ½ | \" | 3",
+    "H. Chr. Schmidt | \" | 1 | 24",
+    "H. Hennig | ½ | \" | 3",
+    "H. Haste[?] | \" | 1 | 3",
+    "Fr Wittw: Leschkin | ½ | \" | 3",
+    "H. Weber | ½ | 1 | 9",
+    "H. Hassman. | \" | 1 | 9",
+    "H. George: Less | ½ | \" | 3",
+    "H. Jer: Less | 1 | \" | 6",
+    "H. Wobermin | ½ | \" | 3",
+    "H. Schmitt. | ½ | \" | 3",
+    "H. Schultz | ½ | 1 | 15",
+    "H. Lix | ½ | 1 | 15",
+    "H. Kosserau | ½ | \" | 3",
+    "Fr Wittw: Richtern | ½ | \" | 3",
+    "H. Pichner | ½ | \" | 3",
+    "F: Wittw: Müntin[?] | ½ | \" | 15",
+    "Dolleÿsen[?] | ½ | \" | 3",
+    "H. Hilleÿ Sen: | ½ | \" | 3",
+    "H. Koch: | \" | 1 | 12",
+    "George Haberman | \" | ½ | 3",
+    "H. Maschke | ½ | \" | 3",
+    "Adam Romb | \" | 1 | 12",
+    "Mich: Döring | \" | 1 | 12",
+    "Draheim | \" | 1 | 9",
+    "H. Kühn | \" | 1 | 9",
+    "Adam Splett. | \" | 1 | 6",
+    "H. Ludw Adam | ½ | \" | 3",
+    "Chr: Reichau | ½ | \" | 3",
+    "H. Lentz | \" | 1 | [...]",
+    "Sum̄a – | \" | 10 fl [...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "4",
+   "tekst": [
+    "[...]em vor Pflantz und",
+    "[...] gartz gelt Ein kom̄en | Pfl.g: | St.g:[?] | fl: | gr",
+    "[...] Kraschin[?] | ½ | \" | \" | 3",
+    "[...] Stuman[?] | ¼ | \" | \" | 1½",
+    "[...] Werner | ½ | \" | \" | 3",
+    "[...] Lessing | ½ | \" | \" | 3",
+    "[...] Mossanzky[?] | ½ | \" | \" | 3",
+    "Ehlert[?] | \" | 1 | \" | 15",
+    "Gerge Marx | \" | 1 | 1 | \"",
+    "Sum̄a – | 1 | 28½",
+    "Verzeichnüß Ferner Was Dato vor die",
+    "Küh ist Folgentes ist Ein komen",
+    "Dido[?] P: 5: | Küh | Stärck:[?] | fl: | gr:",
+    "[...]dam Romb | 1 | \" | \" | 18",
+    "[...] Ludw: Adam | 2 | \" | \" | 24",
+    "Draheim | 4 | \" | 1 | 18",
+    "[...]dam Splett. | 3 | 1 | 1 | 12",
+    "[...] Maschke | 1 | \" | \" | 12",
+    "Christ: Leske | 1 | \" | \" | 18",
+    "Jacob Hackert[?] | 2 | \" | \" | 24",
+    "Kosserau | 3 | 1 | 1 | 12",
+    "Martin Giss[?] | 2 | \" | \" | 24",
+    "[...]ttw: Schmittin | 1 | \" | \" | 18",
+    "Voit Senger | 2 | \" | \" | 24",
+    "Joh: Neutzel[?] | 2 | \" | \" | 24",
+    "Hans Roth | 1 | \" | \" | 18",
+    "Peter Bursch[?] | 1 | \" | \" | 18",
+    "Mich: Döring | 1 | \" | \" | 12",
+    "Mich Hahlweg | 1 | \" | \" | 18",
+    "Mich Hildebrandt | 1 | \" | \" | 18",
+    "Joh: Grosch[?] | 1 | \" | \" | 18",
+    "Bentwitz | 2 | \" | \" | 24",
+    "Gerge. Bucholtz | 2 | \" | \" | 24",
+    "Fr: Wittw: Müllern | 2 | \" | \" | 21",
+    "[...] Achterberg. | 1 | \" | \" | 12",
+    "Mich Fangerau | 1 | \" | \" | 18",
+    "Mich Rüwalt | 1 | \" | \" | 12",
+    "Joh: Jac: Berg | 2 | \" | \" | 24",
+    "[...] Koch. | 2 | \" | \" | 24",
+    "Chr: Reichau | 3 | \" | 1 | 6",
+    "Mart: Buß | 1 | \" | \" | 12",
+    "Kloß | 1 | \" | \" | 18",
+    "Klawitter | 1 | 1 | \" | 18",
+    "H. Götz | 1 | \" | \" | 12",
+    "H. Dom̄akossky | 1 | \" | \" | 12",
+    "Wittw: Fr Richtern | 3 | 1 | 1 | 12",
+    "Hentzeler[?] | | 1 | \" | 6",
+    "Sum̄a | \" | \" | 24 | 15",
+    "P. 6. Item | Küh | Stärc:[?] | fl: | gr:",
+    "Bertnet[?] | 2 | \" | \" | 24",
+    "Chr: Stüfft[?]. | 1 | \" | \" | 18",
+    "Jßbren̄er | 1 | 1 | \" | 18",
+    "H. Chr. Schmitt. | 1 | \" | \" | 12",
+    "Chr. Müller | 1 | \" | \" | 12",
+    "Galkofsky | 1 | \" | \" | 12",
+    "Mich Ott. | 1 | \" | \" | 12",
+    "Frantz Senger | 1 | \" | \" | 12",
+    "Pan: Sowatzky | 2 | \" | \" | 24",
+    "Mich Bentwitz | 2 | \" | \" | 24",
+    "Vom Mönch: Ang:[?] Lorentz | 1 | \" | \" | 18",
+    "Jacob Hahlweg | 3 | 1 | 1 | 12",
+    "Fr: Wittw: Tischlern | 1 | \" | \" | 12",
+    "Straß der Schultz. NB. | 1 | 2",
+    "H. Elias Korn | 1 | \" | \" | 12",
+    "H. König | 1 | 1 | \" | 18",
+    "H. Werner | 2 | \" | \" | 24",
+    "Math: Löbcke[?] | 1 | \" | \" | 18",
+    "Adam Mülkofsky | 1 | \" | \" | 18",
+    "Ertm: Steincke | 2 | 1 | 1",
+    "Chr: Fangerau | 1 | \" | \" | 18",
+    "Beckarsky[?] | 1 | \" | \" | 18",
+    "Tiemean | 1 | \" | \" | 12",
+    "Fr Wittw: Kohlsin | 1 | \" | \" | 12",
+    "Fr wittw: Leskin | 2 | 1 | 1",
+    "Gerge Behrent | 1 | \" | \" | 18",
+    "Fr: Wittw: Lützinckern[?] | 1 | \" | \" | 12",
+    "Sim: Pahtzky | 1 | \" | \" | 18",
+    "Pan: Kläst[?] | 1 | \" | \" | 18",
+    "H. Mosolw | 2 | \" | \" | 24",
+    "Mizingek[?] | \" | 1 | \" | 9",
+    "Brillsche[?] | 1 | \" | \" | 18",
+    "Anna Pollokosskin | 1 | \" | \" | 18",
+    "Adam Fangerau | 1 | \" | \" | 12",
+    "Richert[?] der Malt Müller | 1 | \" | \" | 9",
+    "Mich Stüfft[?] | 1 | \" | \" | 18",
+    "H Joh Gort: ½ Lieb: | 2 | \" | \" | 12",
+    "H. Jeremias Less | 2 | \" | \" | 24",
+    "Sum: | \" | \" | 22 | \"",
+    "Transport der Sum̄",
+    "Pagn: – 1. fl. 20 – 4 gr.",
+    "Pag: – 2 – 18 – 5",
+    "Pag: – 3 – 3 – 27",
+    "Pag – 4 – 10 – 25[?]",
+    "Pag – 5 – 1 – 28½",
+    "Pag – 5 vor Küh 24 – 15",
+    "Pag – 6 – 22 – \"",
+    "Sum̄a Sumar: 101 fl. 14½ gr."
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg rachunku z czerwca 1742 r.: reszta opłat za świnie (3 fl 27 gr), opłaty od zagonów i ogrodów (10 fl 25 gr i 1 fl 28½ gr) oraz opłaty za krowy i jałówki (24 fl 15 gr i 22 fl). Na końcu podsumowanie wszystkich stron: 101 florenów 14½ grosza.",
+ "osoby": [
+  [
+   "Kuchenbecker",
+   "Kuchenbecker",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Georg: Less",
+   "George Lesse",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Gergen Wollenberg",
+   "Gergen Wollenberg",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Chr: Zadack",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Hans Brock",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mich: Ott",
+   "Michael Ott",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Christ: Reichau",
+   "Chr. Reichau",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Math: Ißbrener",
+   "Matthias Isbrener",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mich Stüfft",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Schatinsky",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Behman",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Maschke sen:",
+   "Maschke senior",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Neuman",
+   "Neuman",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Piechanky",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Grünwalt",
+   "Grünwalt",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mart: Gasnoch",
+   "Martin Gasnoch",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Chr: Lehman",
+   "Chr. Lehman",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Chr Jacob",
+   "Chr. Jacob",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Anna Pollokossky",
+   "Anna Pollokofsky",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Joseph Dambrinsky",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Tietel",
+   "Tietel",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Hans Schwartz",
+   "Hans Schwartz",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mich Splett",
+   "Michael Splett",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Groms",
+   "Gromsch",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Else",
+   "Else",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Frantz Sänger",
+   "Frantz Sänger",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Korn",
+   "Elias Korn",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Chr: Fangerau",
+   "Chr. Fangerau",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Rÿeman",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Nort",
+   "Nort",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Düring",
+   "Düring",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Jac: Cwiekossky",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Dav: Grünewalt",
+   "David Grünwald",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Wilh: Dollheim",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mentzel",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Dahlke: Jun:",
+   "Dahlke junior",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Hilleÿ Jun:",
+   "Hilley junior",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Klewert",
+   "Klewert",
+   "",
+   "Chojnice"
+  ],
+  [
+   "John",
+   "John",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mich Jacob Kossonoss",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Fr: Wittw: Schultzin",
+   "Schultz",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Bertram",
+   "Bertram",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Ferber",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Stahlbusch",
+   "Stahlbusch",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Chr. Schmidt",
+   "Chr. Schmidt",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Hennig",
+   "Hennig",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Haste",
+   "Hast",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Fr Wittw: Leschkin",
+   "Leschke",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Weber",
+   "Weber",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Hassman",
+   "Johann Hassman",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Jer: Less",
+   "Jeremias Lesse",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Wobermin",
+   "Wobermin",
+   "",
+   "Chojnice"
+  ],
+  [
+   "H. Schmitt",
+   "Schmidt",
+   "",
+   "Chojnice"
+  ],
+  [
+   "H. Schultz",
+   "Schultz",
+   "",
+   "Chojnice"
+  ],
+  [
+   "H. Lix",
+   "Lix",
+   "",
+   "Chojnice"
+  ],
+  [
+   "H. Kosserau",
+   "Kosserau",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Fr Wittw: Richtern",
+   "Richter",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Pichner",
+   "Pichner",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Wittw: Müntin",
+   "",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Dolleÿsen",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Hilleÿ Sen:",
+   "Hilley senior",
+   "",
+   "Chojnice"
+  ],
+  [
+   "H. Koch",
+   "Koch",
+   "",
+   "Chojnice"
+  ],
+  [
+   "George Haberman",
+   "George Haberman",
+   "",
+   "Chojnice"
+  ],
+  [
+   "H. Maschke",
+   "Maschke",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Adam Romb",
+   "Adam Romb",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mich: Döring",
+   "Michael Döring",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Draheim",
+   "Draheim",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Kühn",
+   "Kühn",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Adam Splett",
+   "Adam Splett",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Ludw Adam",
+   "Ludwig Adam",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Lentz",
+   "Lentz",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Kraschin",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Stuman",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Werner",
+   "Werner",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Lessing",
+   "Lessing",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mossanzky",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Gerge Marx",
+   "George Marx",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Christ: Leske",
+   "Chr. Leske",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Jacob Hackert",
+   "Jacob Hackert",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Martin Giss",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Schmittin",
+   "Schmidt",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Voit Senger",
+   "Voit Senger",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Joh: Neutzel",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Hans Roth",
+   "Hans Roth",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Peter Bursch",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mich Hahlweg",
+   "Michael Hahlweg",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mich Hildebrandt",
+   "Michael Hildebrandt",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Joh: Grosch",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Bentwitz",
+   "Bentwitz",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Gerge. Bucholtz",
+   "George Bucholtz",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Fr: Wittw: Müllern",
+   "Müller",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Achterberg",
+   "Achterberg",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mich Fangerau",
+   "Michael Fangerau",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mich Rüwalt",
+   "Michael Rüwalt",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Joh: Jac: Berg",
+   "Johann Jacob Berg",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mart: Buß",
+   "Martin Buß",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Kloß",
+   "Kloß",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Klawitter",
+   "Klawitter",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Götz",
+   "Götz",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Dom̄akossky",
+   "Dommakofsky",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Hentzeler",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Bertnet",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Chr: Stüfft",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Jßbren̄er",
+   "Isbrener",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Chr. Müller",
+   "Chr. Müller",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Galkofsky",
+   "Galkofsky",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Pan: Sowatzky",
+   "Sowatzky",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mich Bentwitz",
+   "Michael Bentwitz",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Lorentz",
+   "Lorentz",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Jacob Hahlweg",
+   "Jacob Hahlweg",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Fr: Wittw: Tischlern",
+   "Tischler",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Straß der Schultz",
+   "Christian Straß",
+   "sołtys",
+   "Chojnice"
+  ],
+  [
+   "H. König",
+   "König",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Math: Löbcke",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Adam Mülkofsky",
+   "Adam Milkofsky",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Ertm: Steincke",
+   "Ertman Steincke",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Beckarsky",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Tiemean",
+   "Tiemean",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Fr Wittw: Kohlsin",
+   "Kohlß",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Gerge Behrent",
+   "George Behrent",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Fr: Wittw: Lützinckern",
+   "",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Sim: Pahtzky",
+   "Simon Pahtzky",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Pan: Kläst",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mosolw",
+   "Mosolff",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Mizingek",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Brillsche",
+   "",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Adam Fangerau",
+   "Adam Fangerau",
+   "",
+   "Chojnice"
+  ],
+  [
+   "Richert",
+   "",
+   "młynarz słodowy",
+   "Chojnice"
+  ],
+  [
+   "Joh Gort",
+   "Johann Gort",
+   "",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1742-06"
+ ],
+ "uwagi": "Na każdej stronie dwie kolumny (P: 3 i P: 4 po lewej, P: 5 i P: 6 po prawej), przepisane jedna po drugiej. Data ze skanu 4. Lewy brzeg kolumny P: 5 schowany w zszyciu, stąd ucięte „Item”, „Adam”, „Wittw:” i skróty „H.”. Przy H. Lentz i w sumie strony 4 grosze zakryte; podsumowanie podaje 10 fl 25 gr (za 25 kleks, może ½). Suma końcowa zgadza się z sumami stron. Kolumny ogrodowe: „Pfl.g:” to Pflantzgarten, druga niepewna: „St.g:” albo „B.g:” (Baumgarten). Kolumna obok krów to zapewne Stärcken (jałówki). „Lieb:” znaczy zwolniony z opłaty. Długie s z okrągłym w nazwiskach na -kossky może też być czytane jako -kofsky. „Adam Fangeraus Palcker[?]” to dwa wiersze jednego wpisu, sens drugiego słowa niejasny. Wpis H. Mentzel jest blady, za nazwiskiem nieczytelne słowo. „Mönch: Ang:” to może Mönchanger, nazwa miejsca. Schatinsky i Scholinsky ze skanu 4 to zapewne jedna osoba. Obok numeru 4 starszy, przekreślony numer ołówkiem. Skrótu „Chr:” nie rozwinięto (Christian albo Christoph). Miejsce zamieszkania osób wynika z charakteru spisu, nie jest wpisane."
+}

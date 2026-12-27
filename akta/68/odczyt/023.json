@@ -1,0 +1,85 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "[...]",
+    "3 f 25½",
+    "1",
+    "d 28 Febru[?] 174[?]",
+    "Vor Mittage eingekom(en) 85 f:",
+    "33",
+    "13",
+    "20",
+    "24",
+    "24 {3[?]}",
+    "48 | f 1",
+    "30",
+    "3[?]",
+    "No 54:"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "60",
+   "tekst": [
+    "Tit H. Cassae Provisor wird von der George",
+    "Stutzkens Wittibe. an Mohnats- und Grund-",
+    "Zinse zu empfangen hab(en) 6 f.",
+    "d 26. Februarii 1743",
+    "G. L.[?] CBieber.",
+    "mppr",
+    "(60)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "62",
+   "tekst": [
+    "H. Cassae Provisor J. W Hilley hat d 28 Febr 1743",
+    "an Mohnats Geld u. Grund Zinß empfang(en) 191 f - 19½ gl",
+    "CBieber",
+    "mppr",
+    "(62)"
+   ]
+  }
+ ],
+ "streszczenie": "Te same kartki co na skanie 22, z odsłoniętymi kwitami 60 i 62. Notariusz Bieber przekazuje kasie miejskiej 6 złotych czynszu od wdowy po George'u Stutzkem (26 lutego 1743 r.) oraz 191 złotych 19½ grosza opłat miesięcznych i czynszu gruntowego (28 lutego 1743 r.). Na odwrocie kwitu 63 są podręczne obliczenia.",
+ "osoby": [
+  [
+   "George\nStutzkens",
+   "George Stutzke",
+   "zmarły, wdowa po nim płaci czynsz",
+   "Chojnice"
+  ],
+  [
+   "J. W Hilley",
+   "Joann Wilhelm Hilley",
+   "prowizor kasy miejskiej",
+   "Chojnice"
+  ],
+  [
+   "CBieber",
+   "Christoph Bieber",
+   "notariusz miejski, podpisał kwity",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1743-02-26",
+  "1743-02-28"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, znak grosza jako „gl”, znak funta jako „℔”. Przepisano tylko to, czego nie widać na skanie 22: kwity 60 i 62 oraz odwrocie odchylonego kwitu 63, leżące na lewej stronie. Kwity 58, 59 i 61 (tu częściowo zagięty) oraz numer „No 53:.” na lewej stronie są na skanie 22. Górny wiersz odwrocia jest ucięty, ostatnia cyfra roku nieczytelna, kolejność słupków obliczeń umowna. Litery „G. L.” przy kwicie 60 niepewne. Na kwicie 62 u góry stoi współczesny numer 63, w kółku 62."
+}

@@ -1,0 +1,81 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "N 50:"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "57",
+   "tekst": [
+    "An der Stadt zu verrechnen, habe. | f | gl",
+    "pro A° 1742: d 15 Aprill | Bey dem erlittenen Brande, mir zugleich, Ein",
+    "Stück gemahlen Maltz verbrennet: wo vor die Ac=",
+    "cise bezahlet | 13 |",
+    "Año 1743: d 24 Januarÿ | Den (vor Ehrb: Hoffman Hauß Stelle) lie=",
+    "genden Brunnen repariren laßen.",
+    "1 Stück Bau Holtz pro | 1 f 6 gl",
+    "8 Stück Bohlen a 18 gl | 4 \" 24",
+    "2 Stück Spahr Holtz a 15 gl | 1 \"",
+    "Einen Pfosten mit der Schwanck[?] Ruhte[?] | 7 \" 15",
+    "2 Schwengel Ruhten[?] pro | 18",
+    "Einen Ruhe[?] oder lange Pfosten | 1 \"",
+    "50 Stück Nagel pro | \" 16⅔",
+    "Denen Zimmerleuten gezahlet | 8 \" 9",
+    "24 stoff Bier a 3 gl | 2 \" 12",
+    "56½ ℔ Eysen a 3½ gl | 6 \" 18",
+    "Dem Schmidt Arbeits=Lohn | 2 \"",
+    "Vors ausreinigen | 4 \"",
+    "| 39 | 28⅔",
+    "Suma. | f 52 | 28⅔ gl",
+    "Obenstehende Rechnung, die Accise außgenommen,",
+    "wird mit 39 f 28⅔ gl zu bezahlen angenommen. Conitz,",
+    "d. 5. Martii A° 1743. Goedtke mppa.",
+    "(57)",
+    "JWHilleÿ",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek J. W. Hilleya dla miasta: 13 złotych akcyzy za słód spalony w pożarze 15 kwietnia 1742 r. oraz naprawa studni przed parcelą Hoffmana 24 stycznia 1743 r. za 39 złotych 28⅔ grosza. Burmistrz Goedtke 5 marca 1743 r. przyjął rachunek do zapłaty bez akcyzy.",
+ "osoby": [
+  [
+   "Hoffman",
+   "Hoffman",
+   "właściciel parceli, przed którą leży studnia",
+   "Chojnice"
+  ],
+  [
+   "JWHilleÿ",
+   "Joann Wilhelm Hilley",
+   "prowizor kasy miejskiej, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, podpisał polecenia wypłaty",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1742-04-15",
+  "1743-01-24",
+  "1743-03-05"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, znak grosza jako „gl”, znak funta jako „℔”. Strona lewa: odwrocie rachunku ze skanu 20, puste poza numerem „N 50:” napisanym do góry nogami. Prawy brzeg rachunku zagięty: ułamki przy sumach widać tylko częściowo, potwierdza je rachunek i dopisek Goedtkego. Nazwy części żurawia studziennego („Schwanck Ruhte”, „Ruhe”) niepewne. Dawny numer karty, zapewne 184, przekreślony. Pełne imiona Goedtkego i Hilleya z innych skanów i jednostek."
+}

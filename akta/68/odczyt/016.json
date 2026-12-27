@@ -1,0 +1,51 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "No 30."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "34",
+   "tekst": [
+    "Specification",
+    "Waß des Herrn Commissarii von Schlochow",
+    "seine Leuthe in dem Stadt Kruge beÿ mir Endes",
+    "unterschriebenen Verzehret haben als,",
+    "Zum Ersten mahl | fl. | gl",
+    "2 Schfl: Haber und 2 Schfl Hexel 5 bund Heu",
+    "macht zusamen | 2 | 18",
+    "3 Persohnen 2 Mahl zuspeisen | 1 | 6",
+    "auch 7 Stopff Bier | - | 21",
+    "Zum andern mahl",
+    "1 Schfl. Haber 2 Schfl Hexel 3 bundt Heu fac: | 1 | 15",
+    "1 Persohn 4 mahl gespeiset | - | 24",
+    "4 Stopff Bier und 1 dütch:[?] Brandtwein fac: | - | 15",
+    "Zum dritten mahl",
+    "4 Schfl Haber 4 Schfl Hexel 30 bundt Heu 6 bundt",
+    "Streu Stroh fac: | 8 | -",
+    "2 Persohnen 6 mahl gespeiset fac: | 2 | 12",
+    "12 Stopff Bier und 3 dütchn[?] Brandtwein fac: | 1 | 15",
+    "Machet in Summa | 19 fl | 6 gl"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek karczmarza z karczmy miejskiej (Stadt Krug) za to, co w trzech pobytach zużyli ludzie komisarza ze Człuchowa: owies, sieczka, siano, słoma, posiłki, piwo i wódka. Razem 19 florenów 6 groszy.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [],
+ "uwagi": "Rachunek bez daty i bez podpisu, choć wystawca nazywa się „Endes unterschriebenen”; odwrocie z drugim rachunkiem i rozliczeniem jest na skanie 17. Strona lewa to odwrocie karty 33 z samym numerem „No 30.” (pismo obrócone), przebija tekst ze skanu 15. Przy pierwszej pozycji cyfra 2 ma ozdobną kreskę, wygląda jak 12. Liczba 6 groszy przy posiłkach poprawiona. Kwoty zgadzają się z sumą. Skrót „dütch” to zapewne „Düttchen”. Starszy numer karty skreślony."
+}

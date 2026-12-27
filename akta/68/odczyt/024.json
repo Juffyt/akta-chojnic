@@ -1,0 +1,149 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "64",
+   "tekst": [
+    "H. Cassae Provisor wird an Grund Zinß zu empfang(en) hab(en)",
+    "3 f 19½ gl",
+    "d 1. Martii 1743 CBieber mppr.",
+    "(64)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "65",
+   "tekst": [
+    "H. Cassae Provisor wird an Grund Zinsen 6 f.",
+    "18 gl zu empfangen haben d 15 Maii Ao 1743",
+    "CBieber.",
+    "mppr.",
+    "(65)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "66",
+   "tekst": [
+    "Waß ich Zum[?] befehl des Hoch Zuehren=",
+    "den Herren Presidenten befol=",
+    "gen laßen dem Herren Fenrich[?]",
+    "Vor Eßen trincken die stube",
+    "Ein Zu Hitzen über 8 tage auß[?]=",
+    "in Suma auß[?] trifft[?] f 6:",
+    "Diese Rechnung beliebe der H. Hilleÿ Provisor Cassæ",
+    "zu bezahlen. Conitz, d. 29. Maii, 1743. Goedtke mppa.",
+    "(66)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "67",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ beliebe so wohl vor 2 Huffen",
+    "6 f Weitzen-Geld, alß auch 12 f Brod-Geld von H(er)rn Za-",
+    "wadzki wegen abzunehmen. Conitz, d. 8. Martii, 1743.",
+    "Goedtke mppa.",
+    "Der H(er)r Lonski hier auff abge=",
+    "tragen daß Brod Geld 12 f",
+    "(67)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "68",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird belieben das ge-",
+    "wöhnliche Pfingst-present, an die HH. Prediger und",
+    "den Magistrat, mit 18 f einzutheilen. d. 30. Maii 1743.",
+    "Goedtke mppa",
+    "(68)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "69",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird belieben einzuschicken",
+    "30 f zu dem Brunnen bey der Schule, welcher soll ge-",
+    "bauet werden. Conitz, d. 13. Julii A°. 1743.",
+    "Goedtke mppa.",
+    "(69)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "70",
+   "tekst": [
+    "Der H. Hilleÿ Provisor Cassæ wird belie-",
+    "ben George Renwantz vor zwey",
+    "Reisen nach Bruss und Elsenow 6 f",
+    "zu bezahlen. Conitz, d. 19. Martii A°. 1743.",
+    "Goedtke",
+    "mppa.",
+    "(70)"
+   ]
+  }
+ ],
+ "streszczenie": "Siedem kwitów i poleceń dla prowizora kasy Hilleya z marca, maja i lipca 1743 r. Wpływają czynsze gruntowe oraz pieniądze za pszenicę i chleb (Zawadzki, Lonski). Miasto płaci za utrzymanie chorążego, dary na Zielone Świątki dla kaznodziejów i magistratu, studnię przy szkole oraz podróże George'a Renwantza do Brus i Elsenow.",
+ "osoby": [
+  [
+   "CBieber",
+   "Christoph Bieber",
+   "notariusz miejski, podpisał kwity",
+   "Chojnice"
+  ],
+  [
+   "Hilleÿ",
+   "Joann Wilhelm Hilley",
+   "prowizor kasy miejskiej",
+   "Chojnice"
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, podpisał polecenia wypłaty",
+   "Chojnice"
+  ],
+  [
+   "Za-\nwadzki",
+   "Zawadzki",
+   "za niego kasa ma przyjąć pieniądze za pszenicę i chleb",
+   ""
+  ],
+  [
+   "Lonski",
+   "Lonski",
+   "wpłacił 12 złotych za chleb",
+   ""
+  ],
+  [
+   "George Renwantz",
+   "George Rennwantz",
+   "odbył podróże dla miasta",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Brusy"
+ ],
+ "daty": [
+  "1743-03-01",
+  "1743-03-08",
+  "1743-03-19",
+  "1743-05-15",
+  "1743-05-29",
+  "1743-05-30",
+  "1743-07-13"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, znak grosza jako „gl”, znak funta jako „℔”. Strona lewa pusta. Na prawej stronie siedem osobnych kartek, każda w oddzielnym bloku; kwity 66-70 nie mają numeru karty poza numerem w kółku. „Fenrich” w rachunku 66 to zapewne chorąży (Fähnrich), a nie nazwisko; pismo nieporadne, początek wytarty, kilka słów niepewnych. „Elsenow” to może Olszanowo (Elsenau), tego nie potwierdzono. Rok w kwicie 70 poprawiany, prawie zalany atramentem. Dopisek o Lonskim zrobiła inna ręka."
+}
