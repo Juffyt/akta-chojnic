@@ -1,0 +1,33 @@
+{
+ "skan": 126,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "144",
+   "tekst": [
+    "21",
+    "2 7",
+    "1 [?] 7 [?] | 7",
+    "[?] [?]",
+    "7 27 [?]",
+    "3",
+    "Moscowitische Rats [?] Quit(tun)g",
+    "{1707?}"
+   ]
+  }
+ ],
+ "streszczenie": "Odwrocie kwitu pisanego cyrylicą (skan 125): niemiecki napis kancelaryjny określający go jako kwit moskiewski (rosyjski) oraz drobny rachunek. Późniejsza notatka ołówkiem datuje go ze znakiem zapytania na 1707 r.",
+ "osoby": [],
+ "miejsca": [],
+ "daty": [
+  "1707"
+ ],
+ "uwagi": "Karta leży na zdjęciu do góry nogami; napis i rachunek odczytano po obróceniu o 180 stopni. Pismo cyrylicą ze strony 143 prześwituje, nie przepisano go tu. Słowo między „Moscowitische” a „Quit(tun)g” niepewne: pierwsza litera jest niejasna, dalej wyraźnie „-ats”. Końcówkę ostatniego słowa odczytano jako skrót. Cyfry rachunku rozmazane, część nieczytelna: nad kreską 21 i 27, pod nią liczba trzycyfrowa i 7 za pionową kreską, pod nimi dwa niepewne znaki; niżej osobno 7, 27 i 3. Ostatni wiersz to blada notatka obok numeru 144, w położeniu zgodnym z tym numerem, czyli odwrotnie niż napis: zapewne późniejsza próba datowania kwitu na rok 1707; znak zapytania jest w oryginale. Pieczątka archiwum w Bydgoszczy z numerem 6."
+}
