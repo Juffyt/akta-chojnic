@@ -1,0 +1,65 @@
+{
+ "skan": 62,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "100a",
+   "tekst": [
+    "/85/Pokwitowanie odbioru 60 zł wierzytelności obciążającej domo-",
+    "stwo \" po Baurze \" jako zapłaconej przez prezydenta m.Chojnice w/g",
+    "wszelkich obowiązujących norm prawnych i administracyjnych.",
+    "Chojnice,dnia 6 sierpnia 1733 r.",
+    "/-/Franciszek Lutomski."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "98a",
+   "tekst": [
+    "/73/Pokwitowanie własnoręcznie odbioru od magistratu m.Choj-",
+    "nice kwoty 100 fl.z powodu domu/ratione Domus/,do którego,mimo",
+    "iż jest w posiadaniu podpisanego,nie będzie miał na przyszłość",
+    "żadnej pretensji.",
+    "~~Jar[...]~~,Jastrowie,dnia 9 października 1731 r.",
+    "/-/Jan Ressel z Jastrowia."
+   ]
+  }
+ ],
+ "streszczenie": "Dwie współczesne kartki maszynopisu streszczają kwity ze skanu 63. Franciszek Lutomski kwituje 6 sierpnia 1733 r. 60 zł długu ciążącego na domu po Baurze, a Jan Ressel z Jastrowia 9 października 1731 r. 100 florenów z tytułu domu.",
+ "osoby": [
+  [
+   "Baurze",
+   "Baur",
+   "dawny właściciel obciążonego domu",
+   "Chojnice"
+  ],
+  [
+   "Franciszek Lutomski",
+   "Franciszek Lutomski",
+   "wierzyciel, wystawca kwitu",
+   ""
+  ],
+  [
+   "Jan Ressel",
+   "Joannes Ressel",
+   "duchowny z Jastrowia, wystawca kwitu",
+   "Jastrowie"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Jastrowie"
+ ],
+ "daty": [
+  "1733-08-06",
+  "1731-10-09"
+ ],
+ "uwagi": "Współczesny maszynopis archiwum, nie rękopis z epoki; imiona są w nim spolszczone, a formy ujednolicone podano według podpisów w rękopisach. Drobne ręczne poprawki w maszynopisie. Słowo przed „Jastrowie” zabite na maszynie. Strona lewa to pusty odwrot karty 97 (numer 98); przebija kwit ze skanu 61."
+}

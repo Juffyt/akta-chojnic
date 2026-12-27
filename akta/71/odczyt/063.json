@@ -1,0 +1,80 @@
+{
+ "skan": 63,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "101",
+   "tekst": [
+    "Nizey wyrazony Zeznaię Iz maiąc dług pewny resztu,",
+    "iący na Domostwie {po} Baurze wynoszący złotych szesc[?]",
+    "dziesiąt dobrey monety ktore in concursum Credi,",
+    "torum weszły a przez JPana Jana Andrzeia Woychta",
+    "Prezydenta Miasta Choynic wypłacone z ktorych",
+    "iako rzetelnie odebranych in optima Juris & Cancel-",
+    "lariæ forma kwituię Zadney Sobie pretensyi Nie",
+    "Zachowuiąc Na co się Ręką własną podpisuię w Choyni-",
+    "cach d(ie) 6ta Augusti 1733 Anno",
+    "Franciszek Lutomski mpp"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "99",
+   "tekst": [
+    "Hoc manuali Scripto recognosco quod",
+    "â Spectabili ac famato Magistratu Conecensi",
+    "perceperim ratione Domûs 100 florenos",
+    "Pruthenicæ Monetæ, super quos quietatur",
+    "Spectabilis Magistratus Conecensis, nullam",
+    "in futurum habens prætensionem ad hanc Domum",
+    "â me possessam.",
+    "Joannes Ressel Pr(æpositus) Jastrovien(sis)",
+    "Dat. Jastroviæ 9 8bris",
+    "A(nn)o D(omi)ni: 1731."
+   ]
+  }
+ ],
+ "streszczenie": "Franciszek Lutomski kwituje 6 sierpnia 1733 r. w Chojnicach odbiór 60 złotych reszty długu ciążącego na domu po Baurze, wypłaconych przez prezydenta miasta Jana Andrzeja Voigta. Joannes Ressel, proboszcz w Jastrowiu, potwierdza 9 października 1731 r. odbiór od magistratu 100 florenów pruskich z tytułu domu i zrzeka się dalszych roszczeń.",
+ "osoby": [
+  [
+   "Baurze",
+   "Baur",
+   "dawny właściciel obciążonego domu",
+   "Chojnice"
+  ],
+  [
+   "Jana Andrzeia Woychta",
+   "Joann Andreas Voigt",
+   "prezydent miasta",
+   "Chojnice"
+  ],
+  [
+   "Franciszek Lutomski",
+   "Franciszek Lutomski",
+   "wierzyciel, wystawca kwitu",
+   ""
+  ],
+  [
+   "Joannes Ressel",
+   "Joannes Ressel",
+   "proboszcz w Jastrowiu, wystawca kwitu",
+   "Jastrowie"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Jastrowie"
+ ],
+ "daty": [
+  "1733-08-06",
+  "1731-10-09"
+ ],
+ "uwagi": "Strona lewa to puste odwroty (numery 98, 100b, 98b), przebija maszynopis ze skanu 62. Końcówka słowa „szesc” zalana kleksem; kwotę 60 zł potwierdza dopisek na odwrocie (skan 64). W dopisku na skanie 64 nazwisko właściciela domu wygląda raczej na „Bahren”. Starsze numery kart (85 i 73) skreślone. „8bris” to październik."
+}

@@ -1,0 +1,45 @@
+{
+ "skan": 61,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "97",
+   "tekst": [
+    "Nizey na podpisie wyrazony zeznaię tym skryptem iako odebrałem",
+    "rzetelnie od Miasta Choynic złotych Dobrey Pruski monety 8000",
+    "dico osm tysięcy z ktorych iako præsentibus kwituię tak z zwysz[?]",
+    "wyrazoney Summy tak y authentice w Mieyskich Xięgach",
+    "kwitowac przyrzekam tak z Summy iako prowizyi oraz",
+    "circa quitationem authenticam mambrany na cztery tysią",
+    "ce ktore ieszcze hærent u mnie dla niesposobnego czasu",
+    "szukanja ich teraz oddac będąc we wszystkim uspokojony",
+    "Datt(um) w Jarcewie d(ie) 29na Jan(uarii) 1752.",
+    "Jozef Czapski K G[?] mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Józef Czapski kwituje 29 stycznia 1752 r. w Jarcewie odbiór od miasta Chojnice 8000 złotych dobrej monety pruskiej. Obiecuje pokwitować kwotę i odsetki także w księgach miejskich oraz oddać skrypty dłużne („membrany”) na 4000 złotych, których teraz nie może odszukać.",
+ "osoby": [
+  [
+   "Jozef Czapski",
+   "Józef Czapski",
+   "wierzyciel miasta, wystawca kwitu",
+   "Jarcewo"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Jarcewo"
+ ],
+ "daty": [
+  "1752-01-29"
+ ],
+ "uwagi": "Strona lewa to puste odwroty kart 92 i 96; na karcie 92 tylko pionowy zapis „N: 29.” (cyfra niepewna), z boku wystaje pasek z przebijającym pismem. Na karcie 97 starszy numer jest skreślony, a na zagiętym górnym brzegu przebija nieczytelny dopisek z odwrocia. Przy podpisie czarna pieczęć lakowa. Skrót po nazwisku niepewny, być może „K G” = Kasztelanic Gdański (tak nazwano Józefa Czapskiego w kwicie z 1751 r. na skanie 60)."
+}

@@ -1,0 +1,430 @@
+{
+ "skan": 65,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "102b",
+   "tekst": [
+    "-6-",
+    "S.G.Pahncke | Jerzy A.Mosolff | E.C.Koch",
+    "Dawid W.Schöning | Ernest Erdtmann Kläbe | Chrystian Hutt",
+    "Jan Fryderyk Henniger.",
+    "/139/Skrypt dłużny m.Chojnice wystawiony Walentemu Vieweg,najs[...]",
+    "szemu pastorowi gminy ewangelickiej w miejscu,na kwotę 1000 gu[...]",
+    "itd.jak wyżej.",
+    "Chojnice,dnia 25 czerwca 1749 r.",
+    "I.G.Goedtke | I.M.Lesse | M.Kohls | Jan Spielman",
+    "I.A.Klevert | Jerzy Lesse | C.D.Lembcke | H.G.Pahnke",
+    "Fryd.Achterberg | Jerzy Giese/?/ | E.C.Koch | D.W.Schöning",
+    "Izajasz Senff | I.G.Ewerbeck | Ern.Erdtmann Kläbe | Chryst.Hut[...]",
+    "/103/Skrypt dłużny m. Chojnice wystawiony Jakubowi Fryderykowi",
+    "Hilleyowi na kwotę 1500 guld.itd.jak wyżej.",
+    "Chojnice,dnia 21 lipca 1752 r.",
+    "I.M.Lesse | M.Kohls | I.G.Goedtke | H.G.Pahnke",
+    "Fryd.Achterberg | G.A.Mosolff | Izajasz Senff | I.G.Ewerbeck",
+    "P.Zachert | Jan Steinhauer | Fryderyk Wobermin"
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "102b",
+   "tekst": [
+    "-2-",
+    "/87/Pergamin m.Chojnice wydany Janowi Jakubowi Semrau itd j.w[...]",
+    "Chojnice,dnia 24 czerwca 1733 r.",
+    "Podpisy j.w.",
+    "/89/Pergamin m.Chojnice wystawiony Marcinowi Pflug,kaznodziei",
+    "ewangelickiemu w Olszanowie/p.Człuchów/,na kwotę 250 guld.pr.",
+    "którą miasto w ciężkim położeniu o-trzymało i którą oprocento[...]",
+    "ło na 6 % a ponadto zgodziło się spłacić za kwartalnym wypowi[...]",
+    "dzeniem w obiegowej dobrej monecie.",
+    "Chojnice,dnia 25 czerwca 1733 r.",
+    "I.A.Voigt,pt prez. | Jan Wolff | G.Giese",
+    "F.Kohls | Marcin Kohls | Jan H.Kühn",
+    "Stefan Seelig | Marcin Klatt | Ludwik Nitardi",
+    "/91/Pergamin m.Chojnice wystawiony Joachimowi Gotfrydowi Hoff[...]",
+    "mannowi,pastorowi z Bincza/Bärenwalde - pow.Człuchów/na kwotę",
+    "300 fl.pr.przeznaczonych dla wdów po duchownych.Kwotę otrzyma[...]",
+    "ło miasto w gotówce i oprocentowało na 6 % za kwartalnym wypo[...]",
+    "wiedzeniem.",
+    "Chojniee,dnia 26 sierpnia 1735 r.",
+    "Podpisy jak wyżej."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "102c",
+   "tekst": [
+    "-7-",
+    "/105/Skrypt dłużny miasta Chojnice wystawiony Pawłowi Rhode,soł-",
+    "tysowi w Granowie,na kwotę 1000 fl.oprocentowanej na 5 %/!/",
+    "itd.j.w.",
+    "Chojnice,dnia 27 czerwca 1752 r.",
+    "Podpisy jak wyżej",
+    "/107[?]/Skrypt dłużny m.Chojnice wystawiony Danielowi Hevelcke,naj-",
+    "starszemu pastorowi miejscowej gminy,na kwotę 300 guld.itd.",
+    "Chojnice,dnia 25 czerwca 1753 r.",
+    "Podpisy jak wyżej.",
+    "/141/Skrypt dłużny miasta Chojnice wystawiony pani Karolinie Lä-",
+    "gritz,wdowie po pastorze Walentynie Vieweg,na kwotę 1000 guld.",
+    "itd.",
+    "Chojnice,dnia 4 lipca 1755 r.",
+    "I.G.Goedtke | I.M.Lesse | M.Kohls | I.A.Klevert",
+    "H.G.Pahnke | Jerzy B.Mosolff | Izajasz Senff",
+    "I.G.Ewerbeck | Ernest Erdtmann Kläbe | Karol August Falck",
+    "Samuel Zimmer,najstarszy gminy."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "102c",
+   "tekst": [
+    "-3-",
+    "/79/Skrypt dłużny wystawiony przez m.Chojnice przewodniczącemu",
+    "kościoła szpitalnego św.Ducha w miejscu na sumę 350 guld.w/g kwitu",
+    "Daniela Hanke z dnia 14 kwietnia 1704 r.jako szwedzkiej kontry-",
+    "bucji w ciężkiej biedzie miasta.",
+    "Powyższą kwotę przyrzeka miasto oprocentować na 5 %a ponadto",
+    "oddać ewangelickiemu kościołowi szpitalnemu za kwartalnym wypowie-",
+    "dzeniem.",
+    "Chojnice,dnia 12 lipca 1731 r.",
+    "podpisy jak wyżej.",
+    "/97/Skrypt dłużny m.Chojnice wystawiony Wawrzyńcowi ks.Tomaszew-",
+    "skiemu,proboszczowi kościoła pruszyńskiego,na kwotę 600 fl.pol.pr.",
+    "itd jak wyżej.",
+    "Chojnice,dnia 23 czerwca 1738 r.",
+    "Marcin Kohls,pt prez. | J.M.Lesse | /-/Jan Pretor",
+    "Jan Wolff | Jerzy Lesse | Piotr Natsel/?/",
+    "J.G.Goedtke | Jerzy Werner | Jan Haasemann",
+    "Jan Spielman | Szymon G.Pahncke",
+    "B.F.Pechbrenner | Marcin Brukwitz",
+    "Jakub Tisa | Jerzy Mosolff"
+   ]
+  }
+ ],
+ "streszczenie": "Cztery kartki współczesnego maszynopisu streszczają skrypty dłużne miasta Chojnice z lat 1731-1755. Wierzycielami są m.in. pastorzy Walenty Vieweg, Marcin Pflug, Joachim Gotfryd Hoffmann i Daniel Hevelcke, wdowa Karolina Lägritz, sołtys Paweł Rhode z Granowa, ks. Wawrzyniec Tomaszewski i kościół szpitalny św. Ducha. Kwoty wynoszą od 250 do 1500 guldenów, a pod częścią skryptów podano podpisy władz miasta.",
+ "osoby": [
+  [
+   "S.G.Pahncke",
+   "Simon Gottfried Pahncke",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "H.G.Pahnke",
+   "H. G. Pahnke",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jerzy A.Mosolff",
+   "George Abraham Mosolff",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "E.C.Koch",
+   "Christoph Ernst Koch",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Dawid W.Schöning",
+   "Dawid W. Schöning",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Ernest Erdtmann Kläbe",
+   "Ernest Erdtmann Kläbe",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Chrystian Hutt",
+   "Christian Hutt",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jan Fryderyk Henniger",
+   "Jan Fryderyk Henniger",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Walentemu Vieweg",
+   "Walenty Vieweg",
+   "pastor, wierzyciel miasta",
+   "Chojnice"
+  ],
+  [
+   "I.G.Goedtke",
+   "Isaac Gottfried Goedtke",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "I.M.Lesse",
+   "Joann Matthias Lesse",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Marcin Kohls",
+   "Martin Kohlß",
+   "podpisany pod skryptami, prezydent miasta w 1738 r.",
+   "Chojnice"
+  ],
+  [
+   "Jan Spielman",
+   "Johan Spielman",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "I.A.Klevert",
+   "Joannes Albertus Klewert",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Lesse",
+   "George Lesse",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "C.D.Lembcke",
+   "Carolus Detlaus Lembcke",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Fryd.Achterberg",
+   "Friederich Achterberg",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Giese/?/",
+   "Jerzy Giese",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Izajasz Senff",
+   "Esaias Senff",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "I.G.Ewerbeck",
+   "Joann George Ewerbeck",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jakubowi Fryderykowi\nHilleyowi",
+   "Jakub Fryderyk Hilley",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "P.Zachert",
+   "Peter Zachert",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jan Steinhauer",
+   "Joann Steinhauer",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Fryderyk Wobermin",
+   "Friderich Wobermin",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Janowi Jakubowi Semrau",
+   "Jan Jakub Semrau",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Marcinowi Pflug",
+   "Marcin Pflug",
+   "kaznodzieja ewangelicki, wierzyciel miasta",
+   "Olszanowo"
+  ],
+  [
+   "I.A.Voigt",
+   "Joann Andreas Voigt",
+   "prezydent miasta w 1733 r.",
+   "Chojnice"
+  ],
+  [
+   "Jan Wolff",
+   "Joann Wolff",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "G.Giese",
+   "Gottfried Giese",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "F.Kohls",
+   "Christian Friderich Kohlß",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jan H.Kühn",
+   "Jan H. Kühn",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Stefan Seelig",
+   "Stefan Seelig",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Marcin Klatt",
+   "Martin Klatt",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Ludwik Nitardi",
+   "Ludwik Nitardi",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Joachimowi Gotfrydowi Hoff[...]\nmannowi",
+   "Joachim Gotfryd Hoffmann",
+   "pastor, odbiorca skryptu na kwotę dla wdów po duchownych",
+   "Bińcze"
+  ],
+  [
+   "Pawłowi Rhode",
+   "Paweł Rhode",
+   "sołtys, wierzyciel miasta",
+   "Granowo"
+  ],
+  [
+   "Danielowi Hevelcke",
+   "Daniel Hevelcke",
+   "pastor, wierzyciel miasta",
+   "Chojnice"
+  ],
+  [
+   "Karolinie Lä-\ngritz",
+   "Karolina Lägritz",
+   "wdowa po pastorze Walentym Viewegu, wierzycielka miasta",
+   "Chojnice"
+  ],
+  [
+   "Karol August Falck",
+   "Carl August Falck",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Samuel Zimmer",
+   "Samuel Zimmer",
+   "najstarszy gminy, podpisany pod skryptem",
+   "Chojnice"
+  ],
+  [
+   "Daniela Hanke",
+   "Daniel Hancke",
+   "wystawca kwitu z 1704 r.",
+   "Chojnice"
+  ],
+  [
+   "Wawrzyńcowi ks.Tomaszew-\nskiemu",
+   "Wawrzyniec Tomaszewski",
+   "ksiądz, proboszcz, wierzyciel miasta",
+   ""
+  ],
+  [
+   "Jan Pretor",
+   "Jan Pretor",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Piotr Natsel/?/",
+   "Piotr Natsel",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Werner",
+   "George Werner",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jan Haasemann",
+   "Johann Haasemann",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "B.F.Pechbrenner",
+   "B. F. Pechbrenner",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Marcin Brukwitz",
+   "Marcin Brukwitz",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jakub Tisa",
+   "Jakub Tisa",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Olszanowo",
+  "Człuchów",
+  "Bińcze",
+  "Granowo"
+ ],
+ "daty": [
+  "1704-04-14",
+  "1731-07-12",
+  "1733-06-24",
+  "1733-06-25",
+  "1735-08-26",
+  "1738-06-23",
+  "1749-06-25",
+  "1752-06-27",
+  "1752-07-21",
+  "1753-06-25",
+  "1755-07-04"
+ ],
+ "uwagi": "Współczesny maszynopis archiwum, nie rękopis z epoki; imiona są w nim spolszczone, a formy ujednolicone podano według podpisów w rękopisach. Kartki „-6-” i „-7-” są ciągiem dalszym kartki „-5-” ze skanu 64, a „-2-” i „-3-” kartki „-1-”; podpisy na początku „-6-” należą do skryptu /101/. Prawy brzeg lewych kartek ginie w oprawie. Znaki /?/ i /!/ oraz „Chojniee” są tak w maszynopisie. Numer /107/ ma ostatnią cyfrę poprawioną ręcznie. „H.G.Pahnke” to być może błędny odczyt S.G. Pahnckego, „Jerzy B.Mosolff” zapewne George Abraham Mosolff, a „B.F.Pechbrenner” być może Joann Friderich Pechbrenner. „Kościół pruszyński” to zapewne Pruszcz, nie rozstrzygnięto który."
+}

@@ -1,0 +1,336 @@
+{
+ "skan": 64,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "102",
+   "tekst": [
+    "Die andere inliegende Quittanc ist Von",
+    "dem R(evere)ndissimo Præposito Joanni Röÿseln",
+    "ehemahligen Com(m)endario Loci, Vorietzo",
+    "Præposito in Jastrowie[?]",
+    "Quittance Von Ihro Wohlgeboh[...]",
+    "nen Gnaden dem Herrn Franci[...]",
+    "Lutomsky über 60. fl Preüsch. wel[...]",
+    "che die Stadt wegen Meister Bahren[?]",
+    "Hauß gezahlet. A(nn)o: 1733. d. 6. Au[...]"
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "100",
+   "tekst": [
+    "qvittanc. wegen die",
+    "von der Stadt gezahlte",
+    "fl 100 an dH. Pat: Res-",
+    "sel. wegen des Hauses",
+    "hinter H(errn) Lessen von",
+    "dehm Ehrb: Beer[?] Kierschner."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "102a",
+   "tekst": [
+    "-5-",
+    "/93/Skrypt dłużny wystawiony przez miasto Chojnice Jakubowi",
+    "Grabowicz na kwotę 200 guld.pr.otrzymanych przez miasto w cięż-",
+    "kim położeniu w gotówce,oprocentowanych na 6 %,spłacalnych zaś",
+    "za kwartalnym wypowiedzeniem.",
+    "Chojnice-ratusz,dnia śwFilipa i Jakuba apostołów 1736 r.",
+    "Jan Wolff | C.S.Kohls | Marcin Kohls | I.M.Lesse",
+    "Paweł Leinert | Jerzy Lesse | Marcin Klatt | Jan..........",
+    "/95/Skrypt dłużny wystawiony Janowi Wilck,najstarszemu i zasłu-",
+    "żonemu pastorowi chojnickiemu przez miasto Chojnice na kwotę",
+    "200 guld.pr.itd jak wyżej.      Podpisy jak wyżej.",
+    "/101/Skrypt dłużny m.Chojnice wystawiony Jeremiaszowi Lesse,",
+    "miejscowemu \" wettassessorowi \" na kwotę 400 guldenów,stanowiącej",
+    "własność panny Ewy Krystyny Gört ...itd jak wyżej.",
+    "Chojnice,dnia 27 stycznia 1749 r.",
+    "M.Kohls,prez. | I.G.Goedtke | I.M.Lesse",
+    "Jan Spielman | D.Mozański | A.Kuppisch",
+    "I.A.I.A.Klevert | Jerzy Lesse | Fryderyk Achterberg"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "102a",
+   "tekst": [
+    "-1-",
+    "/81/Skrypt dłużny wystawiony dla Michała Lipińskiego na kwotę",
+    "2400 fl.spłaconych przez miasto Chojnice w dniu 30 marca 1741 r",
+    "/-/A.Kohls,pt prezydent.",
+    "83/Pergamin król.m.Chojnice wystawiony czcigodnym Janowi Semrau",
+    "młynarzowi,Jakubowi Cellbrechtowi,młynarzowi,oraz Michałowi",
+    "Köpcke,karczmarzowi,jako opiekunom nieletnich dzieci po Adamie",
+    "Jassen,b.młynarzu,Elżbiety i Jana Chrystiana Jassen na kwotę",
+    "300 fl.,otrzymanych przez miasto w okresie biedy,a nie tylko",
+    "oprocentowanych  na 6 %,lecz także wypłacalnych za kwartalnym",
+    "wypowiedzeniem w monecie obiegowej.",
+    "Chojnice,dnia św.Marcina 1733 r.",
+    "/-/I.A.Voigt,pt prez. | /-/Jan Wolff | /-/Michał Presin",
+    "/-/Gotfryd Giese | /-/C.F.Kohls | /-/Marcin Kohls",
+    "/-/Jan Mateusz Lesse | /-/Jan.H.Kühn | /-/Jerzy M.Nitz",
+    "/-/Piotr Boehncke | /-/Stefan Seelig | /-/Marcin Klatt",
+    "/-/Jan Wichmer"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej kancelaryjne dopiski na odwrocie kwitów ze skanu 63: Lutomskiego na 60 florenów za dom majstra Bahra (odczyt niepewny) i proboszcza Ressela na 100 florenów za dom za domem Lessego. Po prawej dwie kartki współczesnego maszynopisu streszczają skrypty dłużne miasta z lat 1733-1749, m.in. dla Jakuba Grabowicza, pastora Jana Wilcka, Jeremiasa Lessego, Michała Lipińskiego i opiekunów dzieci młynarza Adama Jassena.",
+ "osoby": [
+  [
+   "Joanni Röÿseln",
+   "Joannes Ressel",
+   "proboszcz w Jastrowiu, dawny komendarz w Chojnicach",
+   "Jastrowie"
+  ],
+  [
+   "Lutomsky",
+   "Franciszek Lutomski",
+   "wierzyciel, wystawca kwitu",
+   ""
+  ],
+  [
+   "Meister Bahren[?]",
+   "Bahr[?]",
+   "majster, dawny właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "Lessen",
+   "Lesse",
+   "właściciel sąsiedniego domu",
+   "Chojnice"
+  ],
+  [
+   "Beer[?]",
+   "Beer[?]",
+   "kuśnierz, poprzedni właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "Jakubowi\nGrabowicz",
+   "Jakub Grabowicz",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Jan Wolff",
+   "Joann Wolff",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "C.S.Kohls",
+   "Christian Friderich Kohlß",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Marcin Kohls",
+   "Martin Kohlß",
+   "podpisany pod skryptami, w 1749 prezydent miasta",
+   "Chojnice"
+  ],
+  [
+   "I.M.Lesse",
+   "Joann Matthias Lesse",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Paweł Leinert",
+   "Paul Leinert",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Lesse",
+   "George Lesse",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Marcin Klatt",
+   "Martin Klatt",
+   "podpisany pod skryptami w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Janowi Wilck",
+   "Jan Wilck",
+   "pastor, wierzyciel miasta",
+   "Chojnice"
+  ],
+  [
+   "Jeremiaszowi Lesse",
+   "Jeremias Lesse",
+   "asesor wety, odbiorca skryptu dłużnego",
+   "Chojnice"
+  ],
+  [
+   "Ewy Krystyny Gört",
+   "Ewa Krystyna Gört",
+   "panna, właścicielka pożyczonej kwoty",
+   ""
+  ],
+  [
+   "I.G.Goedtke",
+   "Isaac Gottfried Goedtke",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jan Spielman",
+   "Johan Spielman",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "D.Mozański",
+   "David Mozanski",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "A.Kuppisch",
+   "Kuppisch",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "I.A.I.A.Klevert",
+   "Joannes Albertus Klewert",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Fryderyk Achterberg",
+   "Friederich Achterberg",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Michała Lipińskiego",
+   "Michał Lipiński",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "A.Kohls",
+   "A. Kohls",
+   "prezydent miasta w 1741 r. według maszynopisu",
+   "Chojnice"
+  ],
+  [
+   "Janowi Semrau",
+   "J. Semrau",
+   "młynarz, opiekun dzieci Jassenów",
+   ""
+  ],
+  [
+   "Jakubowi Cellbrechtowi",
+   "J. Cekbrecht",
+   "młynarz, opiekun dzieci Jassenów",
+   ""
+  ],
+  [
+   "Michałowi\nKöpcke",
+   "M. Köpcke",
+   "karczmarz, opiekun dzieci Jassenów",
+   ""
+  ],
+  [
+   "Adamie\nJassen",
+   "Adam Jassen",
+   "zmarły młynarz",
+   ""
+  ],
+  [
+   "Elżbiety",
+   "Elżbieta Jassen",
+   "nieletnia córka Adama Jassena",
+   ""
+  ],
+  [
+   "Jana Chrystiana Jassen",
+   "Jan Chrystian Jassen",
+   "nieletni syn Adama Jassena",
+   ""
+  ],
+  [
+   "I.A.Voigt",
+   "Joann Andreas Voigt",
+   "prezydent miasta w 1733 r.",
+   "Chojnice"
+  ],
+  [
+   "Michał Presin",
+   "Michel Kresin",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Gotfryd Giese",
+   "Gottfried Giese",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "C.F.Kohls",
+   "Christian Friderich Kohlß",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jan.H.Kühn",
+   "Jan H. Kühn",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jerzy M.Nitz",
+   "George Martin Nitz",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Piotr Boehncke",
+   "Piotr Boehncke",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Stefan Seelig",
+   "Stefan Seelig",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jan Wichmer",
+   "Jan Wichmer",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Jastrowie"
+ ],
+ "daty": [
+  "1731-10-09",
+  "1733-08-06",
+  "1733-11-11",
+  "1736-05-01",
+  "1741-03-30",
+  "1749-01-27"
+ ],
+ "uwagi": "Karta 102 to odwrot karty 101 (dwa dopiski obok siebie: najpierw lewy, potem prawy, którego końce wierszy giną w oprawie), karta 100 to odwrot karty 99, dopisek pionowy. Nazwisko „Bahren” jest poprawiane grubym piórem i niepewne (w kwicie na skanie 63 „po Baurze”), „Beer” też niepewne (może „Boor”). Być może oba dopiski mówią o tej samej osobie, kuśnierzu Augustinusie Ursinusie zwanym Bähr, obywatelu od 1718 r. (jednostka 32, skan 86); to tylko przypuszczenie. Ostatnia cyfra roku 1733 poprawiana. Prawa strona: Współczesny maszynopis archiwum, nie rękopis z epoki; imiona są w nim spolszczone, a formy ujednolicone podano według podpisów w rękopisach. „C.S.Kohls” to zapewne pomyłka za C.F., a „Presin” za Kresin; „A.Kohls” z 1741 r. to być może Martin Kohlß. „Cellbrecht” na skanie 4 zapisano „Cekbrecht”. Kartka „-5-” ma ciąg dalszy na skanie 65 („-6-”), kartka „-1-” także („-2-”). Dni świętych: Filipa i Jakuba = 1 maja, Marcina = 11 listopada."
+}
