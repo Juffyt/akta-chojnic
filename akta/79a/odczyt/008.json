@@ -1,0 +1,40 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "8",
+   "tekst": [
+    "62"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "63.",
+    "Specielle Forst-Rechnung",
+    "der Stadt Conitz",
+    "Von Trinitatis 1782",
+    "biß dahin - 1783."
+   ]
+  }
+ ],
+ "streszczenie": "Karta tytułowa szczegółowego rachunku leśnego miasta Chojnic za rok od święta Trójcy Świętej 1782 do tego samego święta 1783. Lewa strona jest pusta.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1782",
+  "1783"
+ ],
+ "uwagi": "Lewa strona pusta, ma tylko numery: starszy 62 i nowszy 8. Na prawej starszy numer 63 i nowszy 9."
+}

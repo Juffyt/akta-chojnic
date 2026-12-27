@@ -1,0 +1,182 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "10",
+   "tekst": [
+    "64.",
+    "Einnahme | Hartz Holtz a 1 rf. pro Klaffter | Weich Holtz a 60 gr pro Klaffter | Betrag [...] rf | gr | pf",
+    "ex Anno 1781/2 blieben im Bestande | - | -",
+    "In diesem 1782/3sten Jahre sind geschlagen worden | 90. | 100",
+    "Summa | 90. | 100",
+    "1, Davon sind pro 1782/3 verkauffet",
+    "1, Burgermeister Heÿoff | 4. | 8. | 9. | 30 | -",
+    "2, Carl Lesse | 2 | - | 2 | - | -",
+    "3. Carl august. Falck | 4 | - | 4 | - | -",
+    "4 Gottfr: oberreich | 2 | - | 2 | - | -",
+    "5 Creÿß[?] Steuer Einnehmer Kellermeier | - | 11 | 7. | 30 | -",
+    "6 zu den 7. ofen Kalk | - | 49. | 32. | 60 | -",
+    "7 abram[?] Huth | 2. | 10 | 8. | 60 | -",
+    "Summa | 14. | 78. | 66 | - | -",
+    "2, An Deputat Holtz ist denen officianten pro 1782/3 verabreichet",
+    "Nro der Belag(e) | Nahmen der Empfänger | Hartz Holtz | Weich Holtz | Haben dafür das Schlag u(nd) aufsetzer Lohn bezahlet a 18 gr: pro Klaffter rf | gr | pf",
+    "165 | Krieges-Rath Michalowski laut Quittung vom 30t(en) Maii 1783 | 24 | - | 4. | 72 | -",
+    "166 | Kreis[?] Calculator Hein[?] gemaes Quittung vom 12t(en) apr(ilis): 1783 | 8 | - | 1. | 54 | -",
+    "167 | Polic: Burgermeister Heÿoff besage Quittung vom 15t(en) Maii 1783 | 8 | - | 1. | 54 | -",
+    "168 | Just: Burgermeister Schepna[?] laut Quitt: vom 1t(en) Jun[?]: 1783 | 8 | - | 1. | 54 | -",
+    "169 | Stadt Kammerer Wilamovius[?] Inhalts Quitt: vom 20t(en) apr: 1783 | 12 | - | 2. | 36 | -",
+    "170 | Raths Verwandter Senff laut Quitt: vom 15t(en) Febr: 1783 | 2 | - | - | 36 | -",
+    "171 | Raths Verwandter Lesse gemaes Quitt: vom 15t(en) Febr. 1783. | 2 | - | - | 36 | -",
+    "172 | Stadt Secr: Niese besage Quitt: vom 24t(en) Maii 1783 | 4 | - | - | 72 | -",
+    "173 | Prediger From laut Quittung vom 11t(en) Maii 1783. | 8. | 8 | ist freÿ",
+    "~~[...]~~ | 76. | 8. | 13 | 54 | -",
+    "Summa | 90. | 86. | 79. | 54 | -",
+    "Obige Holtz Einnahme ist in Summa | 90. | 100",
+    "Bleiben im Bestande | - | 14",
+    "Daß im Cam(m)ereÿ Walde pro 1782/3 nicht mehr als",
+    "Neunzig Klaffter Hartz und",
+    "Hundert Klaffter Weich Holtz geschlagen, und in der",
+    "nachgewiesenen Arth[?] verausgabet worden, attestiret",
+    "Conitz den 15t(en) apr(ilis): 1783",
+    "Burgermeistere und Rath."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "65",
+    "Nro der Belagen | Ausgabe | rf | gr | pf",
+    "174. | dem Waldt Koch[?], für 90. Klaffter Hartz Holtz zu schlagen und auf zu setzen a 18 gr - pro Klaffter. laut Quittung vom 12ten apr: 1783 | 18 | - | -",
+    "175 | demselben für 100 Klaffter Weichholtz zu schlagen und auf zu setzen a 15 gr: pro Klaffter besage Quittung vom 6ten apr: 1783 | 16. | 60 | -",
+    "Summa | 34. | 60 | -",
+    "Balance",
+    "Die Einnahme von vorigter Seite ist | 79 rf | 54 gr | -",
+    "Die Ausgabe ist wie vorstehet | 34. rf | 60 | -",
+    "Bleiben zu verrechnen | 44 rf | 84 gr | -",
+    "vide Pag: 8",
+    "Daß beÿ der Forst-Rechnung pro 1782/3 nach Abzug der",
+    "Ausgaben nicht mehr als Vier und Vierzig Thaler",
+    "84 gr - zu verrechnen sind, attestiret hiemit",
+    "Conitz den 15ten apr. 1783.",
+    "Burgermeistere und Rath."
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek leśny miasta Chojnic za rok 1782/83. W lesie miejskim ścięto 90 sążni drewna twardego i 100 miękkiego; część sprzedano za 66 talarów, część dostali urzędnicy i kaznodzieja jako deputat, a 14 sążni miękkiego zostało w zapasie. Z opłat za ścięcie i ułożenie drewna wpływy wyniosły razem 79 talarów 54 grosze, robocizna kosztowała 34 talary 60 groszy, zostały więc 44 talary 84 grosze, co burmistrzowie i rada poświadczyli 15 kwietnia 1783 r.",
+ "osoby": [
+  [
+   "Heÿoff",
+   "Heyoff",
+   "burmistrz policyjny, kupujący drewno i odbiorca deputatu",
+   "Chojnice"
+  ],
+  [
+   "Carl Lesse",
+   "Carl Lesse",
+   "kupujący drewno",
+   ""
+  ],
+  [
+   "Carl august. Falck",
+   "Carl August Falck",
+   "kupujący drewno",
+   ""
+  ],
+  [
+   "Gottfr: oberreich",
+   "Gottfried Oberreich",
+   "kupujący drewno",
+   ""
+  ],
+  [
+   "Kellermeier",
+   "Kellermeier",
+   "poborca podatku, kupujący drewno",
+   ""
+  ],
+  [
+   "abram[?] Huth",
+   "Huth",
+   "kupujący drewno",
+   ""
+  ],
+  [
+   "Michalowski",
+   "Michalowski",
+   "radca wojenny, odbiorca deputatu",
+   ""
+  ],
+  [
+   "Hein[?]",
+   "",
+   "kalkulator, odbiorca deputatu",
+   ""
+  ],
+  [
+   "Schepna[?]",
+   "",
+   "burmistrz sprawiedliwości, odbiorca deputatu",
+   "Chojnice"
+  ],
+  [
+   "Wilamovius[?]",
+   "",
+   "kamlarz miejski, odbiorca deputatu",
+   "Chojnice"
+  ],
+  [
+   "Senff",
+   "Senff",
+   "rajca, odbiorca deputatu",
+   "Chojnice"
+  ],
+  [
+   "Lesse",
+   "Lesse",
+   "rajca, odbiorca deputatu",
+   "Chojnice"
+  ],
+  [
+   "Niese",
+   "Niese",
+   "sekretarz miejski, odbiorca deputatu",
+   "Chojnice"
+  ],
+  [
+   "From",
+   "From",
+   "kaznodzieja, odbiorca deputatu bez opłaty",
+   ""
+  ],
+  [
+   "Koch[?]",
+   "",
+   "ścinał i układał drewno w lesie",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1783-02-15",
+  "1783-04-06",
+  "1783-04-12",
+  "1783-04-15",
+  "1783-04-20",
+  "1783-05-11",
+  "1783-05-15",
+  "1783-05-24",
+  "1783-05-30"
+ ],
+ "uwagi": "Skrót „rf” oddaje znak talara, „gr” znak grosza, „pf” znak feniga; talar liczy 90 groszy. Wszystkie pozycje i sumy się zgadzają. Lata obrachunkowe zapisane jako 178 z ułamkiem 1/2 lub 2/3. Kropki wypełniające wiersze pominięto, puste pola oznaczono „-”. Pod słowem „Betrag” jest rozmazane, nieczytelne słowo. Skreślenie przed 76 to zakrętas bez czytelnej treści; w tym wierszu stoi suma deputatu. Imię przy nazwisku Huth niepewne: „abram” albo „adrian”. Nazwisko burmistrza sprawiedliwości bardzo niepewne: możliwe „Schepna”, „Schesma”, „Schesina”. „Wilamovius” ma niejasną literę przed końcowym „-us”. „Hein” może być „Heim”. W pozycji 174 „Waldt Koch” albo „Waldt Kosch”; nie wiadomo, czy to nazwisko, czy nazwa zajęcia. Miesiąc w pozycji 168 to raczej czerwiec („Jun”), ale możliwy jest styczeń („Jan”), dlatego tej daty nie ma na liście. Kwity z 20 kwietnia, maja (i może czerwca) 1783 r. są późniejsze niż poświadczenie z 15 kwietnia; tak jest w rękopisie. Raths-Verwandte Senff i Lesse zapisani bez imion. „vide Pag: 8” odsyła do dalszej strony rachunku. Pod poświadczeniami nie ma podpisów imiennych."
+}
