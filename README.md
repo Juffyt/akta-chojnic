@@ -46,7 +46,7 @@ Claude ma całą instrukcję w [AGENTS.md](AGENTS.md): zajmie jednostkę, pobier
 
 ## Dodanie jednostki
 
-Gotowe do czytania są jednostki 32, 32a i 80. Kolejną dodaje się raz:
+Gotowe do czytania są jednostki, które `python akta.py stan` tak oznacza. Kolejną dodaje się raz:
 
 1. W [jednostki.tsv](jednostki.tsv) znajdź numer jednostki (pierwsza kolumna, np. `30988065`).
 2. Otwórz w przeglądarce, wstawiając ten numer w obu miejscach:
