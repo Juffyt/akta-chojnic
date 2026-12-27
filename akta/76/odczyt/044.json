@@ -1,0 +1,67 @@
+{
+ "skan": 44,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "82",
+   "tekst": [
+    "Die 10 ratha der halbjährigen bezahlung",
+    "vom Tunkel, de A° 1721."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "83",
+   "tekst": [
+    "Oddebrałem z Miasta J. K. Mći Choynitce na Regiment Dragonyi",
+    "Najasnieyszego Krolewicza Jego Mosci Dziesiątą pułroczney",
+    "puncktualney płacy przypadaiącą d 15. Septembris in Anno",
+    "1721. Trzy Tysiątce Dziewięcseth Złotych Polskich dico fl 3900 –",
+    "według Assignacyi JW Jego Mći Pana Marszałka Konfæderatskieg[...]",
+    "tudziesz y za reparticyą Skarbu Prowincyi Pruskiey na co",
+    "vigore funckcyi moiey tosz Miasto J K. Mći Choynitce Jako z",
+    "realnie oddebranney Summy nalezyscie kwituię we Gdansku",
+    "d 15. Decembris in Anno 1721",
+    "Kwit na Miasto Choynice na Dziesiątą",
+    "Rathę in A° 1721 d. 15 7bris przypadaiącą",
+    "Rgmtowi Drago: Nayjaśn: Krolewicza JKMśći:",
+    "na Zło: Pol: 3900 dico trzyty„",
+    "[...]iące dziewięćseth.",
+    "Bogl: Złotnicki",
+    "Kap: y Rgmts Kwatermistrz",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Bogusław Złotnicki kwituje w Gdańsku 15 grudnia 1721 r. odbiór od Chojnic 3900 złotych polskich dziesiątej półrocznej raty na regiment dragonów królewicza, płatnej 15 września 1721 r. Po lewej notatka na odwrocie kwitu ze skanu 43 o dziesiątej racie z Tunkla.",
+ "osoby": [
+  [
+   "Krolewicza",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Bogl: Złotnicki",
+   "Bogusław Złotnicki",
+   "kapitan i kwatermistrz regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1721-09-15",
+  "1721-12-15"
+ ],
+ "uwagi": "Prawą stronę pisały dwie ręce: Złotnicki dał podpis i notę po lewej u dołu na blankiecie, treść wpisał ktoś inny (ta sama ręka co na skanie 41). Dzień wystawienia to 15: piątka wygląda jak 3, ale ma ten sam kształt co w „15. Septembris” i na skanie 41, a trójka w „3900” jest inna. Termin 15 września potwierdza nota Złotnickiego („7bris” to wrzesień). Koniec piątego wiersza ginie przy brzegu (zapewne „Konfæderatskiego”), początek ostatniego wiersza noty w oprawie (zapewne „siące”). „Tysiątce” i „Choynitce” tak w rękopisie. Marszałek konfederacki bez nazwiska; na skanach 41 i 45 to Ledóchowski. Imię Złotnickiego według skanów 35 i 45. Obok podpisu pieczęć lakowa. Tunkel to młyn należący do Chojnic (skan 21). Starsze numery karty 55 i 75 skreślone."
+}

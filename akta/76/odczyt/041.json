@@ -1,0 +1,66 @@
+{
+ "skan": 41,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "76",
+   "tekst": [
+    "Qvitance über die p(rae)numerirte 2000 f poln(isch).",
+    "auff die neündte halbjährige Bezahlung",
+    "in Anno 1721."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "77",
+   "tekst": [
+    "Ja nizey podpisany zeznaię zem odebrał z Miasta J. K. Mći Choynice Resztę puł„",
+    "roczney płatcy„ z dziewiątey Rathy przypadaiącey d 15 Marty Anno 1721 na Regie„",
+    "ment Krolewiczowski, A to Dziewięcset pięcdziesiąt Złotych według repartityi",
+    "JW Jmć Pana Marszałka Leduchowskiego Starosty Krzemienieckiego",
+    "z ktorey Summy vigore Funckcyi moiey Kwituię we Gdansku d 28. Marty",
+    "Anno 1721",
+    "[...] fl 950: B(on)a Moneta resta dziewiątey Rathy",
+    "Blankiet na Miasto J. K. M Choynice na",
+    "resztę pozostałą Zło Pr: 950 dico Dzie„",
+    "więćseth piendziesiąt a to na Dziewią„",
+    "tą Rathę terasnieyszą in A° 1721 d.",
+    "15 Martij przypadaiącey.",
+    "Bogl: Złotnicki",
+    "Kap: y Rgmts Kmrs[?]",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Bogusław Złotnicki kwituje w Gdańsku 28 marca 1721 r. odbiór od Chojnic 950 złotych pruskich, czyli reszty dziewiątej półrocznej raty na regiment królewicza, płatnej 15 marca 1721 r. według podziału marszałka Ledóchowskiego. Po lewej notatka na odwrocie kwitu ze skanu 40: 2000 złotych polskich wpłaconych z góry na tę samą ratę.",
+ "osoby": [
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "marszałek, starosta krzemieniecki",
+   ""
+  ],
+  [
+   "Bogl: Złotnicki",
+   "Bogusław Złotnicki",
+   "kapitan i kwatermistrz regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1721-03-15",
+  "1721-03-28"
+ ],
+ "uwagi": "Prawą stronę pisały dwie ręce: Złotnicki dał podpis i notę po lewej u dołu na blankiecie, treść wpisał ktoś inny. „Zło Pr:” to zapewne złote pruskie: 950 pruskich to 1900 polskich (tak odwrocie na skanie 42), a z 2000 zł ze skanu 40 daje to 3900 zł, czyli całą ratę. Przed „fl 950” zawijas podobny do „q” lub „g” w kółku, nieodczytany. „Ba Moneta” z wyniesionym „a” rozwinięto jako „Bona Moneta”. Skrót „Rgmts Kmrs” to zapewne Regiments-Kwatermistrz (skan 44 ma „Kwatermistrz”). Imię Złotnickiego w pełnej formie według skanu 35. Obok podpisu pieczęć lakowa. Początkowe „Q” w „Qvitance” wyblakłe. Na karcie 76 przebija tekst karty 75. Starsze numery karty 77 skreślone: 53 i zapewne 69."
+}

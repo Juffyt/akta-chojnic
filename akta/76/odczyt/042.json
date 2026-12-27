@@ -1,0 +1,53 @@
+{
+ "skan": 42,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "78",
+   "tekst": [
+    "Qvitance über 1900 f poln(isch) als den rest",
+    "der neündten halbjährigen Bezahlung, in A° 1721."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "79",
+   "tekst": [
+    "Die Tunckelsche Mühle hat an mich gezahlet auf",
+    "die Pogluwne der Neünt(en) Rata auf das löbliche",
+    "Prebendausch. Dragoner Regimet mit gulden Pohln(isch)",
+    "vier u(nd)[?] gl. fünfftzehn Quittier",
+    "JGvFlotow[?]",
+    "Tunckell d. 15 Aprilis",
+    "1721"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej notatka na odwrocie kwitu ze skanu 41: reszta dziewiątej półrocznej raty z 1721 r., 1900 złotych polskich. Po prawej kwit wystawiony w Tunklu 15 kwietnia 1721 r.: młyn Tunkel zapłacił 4 złote polskie 15 groszy pogłównego dziewiątej raty na regiment dragonów Przebendowskiego.",
+ "osoby": [
+  [
+   "Prebendausch",
+   "Przebendowski",
+   "pułkownik, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "JGvFlotow",
+   "J. G. v. Flotow",
+   "wystawca kwitu, nazwisko niepewne",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1721-04-15"
+ ],
+ "uwagi": "Podpis niepewny: inicjały „JGv” są splecione, początek nazwiska „Flot” dość czytelny, końcówka z zawijasem może być też „er” („Floter”). „Pogluwne” to polskie „pogłówne” w niemieckim kwicie. Po „vier” znak z haczykiem, zapewne „u(nd)”; kwota 4 zł 15 gr zgadza się z kwitami tego młyna za inne raty (skany 38, 39, 43). „Regimet” tak w rękopisie. Haczyk nad „u” to zwykły znak odróżniający u. Tunkel to młyn należący do Chojnic (skan 21); „Tunckell” to miejsce wystawienia. Kwota 1900 zł polskich odpowiada 950 zł pruskim z kwitu na skanie 41. Rok na odwrocie ściśnięty. Starszy numer 209 skreślony, drugi u góry zamazany."
+}

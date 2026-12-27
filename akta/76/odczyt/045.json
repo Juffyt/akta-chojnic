@@ -1,0 +1,69 @@
+{
+ "skan": 45,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "84",
+   "tekst": [
+    "Qvitance über die Zehente Rathe der halb-",
+    "jährigung bezahlung, in A° 1721 [...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "85",
+   "tekst": [
+    "Odebrałem z Miasta J. K. M. Choynic Jedenastą Rathę",
+    "pułroczniey płacy in A° 1722 d. 15 Martij przypadaiącą",
+    "vigore Assignacij W. JmP. Leduchowskiego Marszałka",
+    "Seymowego tudziesz y za Reparticią z Skarbu Ziem",
+    "Prowincij Pruskiey wydaną Regimentowi Dragons: Nay„",
+    "jaśnieyszego Krwcza[?] JKMśći: Augusta naznaczoną iakom",
+    "tedy odebrał Zło: Pol: 3900 dico trzy tysiące dziewięćseth",
+    "realnie: tak y tos Miasto J. K. M. Choynice z tey",
+    "Rathy vigore funkcij moiey generalnie Kwituię Datum",
+    "we Gdansku d. 10ma Aprilis A° 1722.",
+    "Bogusl: Złotnicki",
+    "Kap: y Rgmts Kmrs[?] tegoz",
+    "Rgmtu mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Bogusław Złotnicki kwituje w Gdańsku 10 kwietnia 1722 r. odbiór od Chojnic 3900 złotych polskich jedenastej półrocznej raty na regiment dragonów królewicza Augusta, płatnej 15 marca 1722 r. z polecenia marszałka sejmowego Ledóchowskiego. Po lewej notatka na odwrocie kwitu ze skanu 44 o dziesiątej racie z 1721 r.",
+ "osoby": [
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "marszałek sejmowy",
+   ""
+  ],
+  [
+   "Augusta",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Bogusl: Złotnicki",
+   "Bogusław Złotnicki",
+   "kapitan i kwatermistrz regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1722-03-15",
+  "1722-04-10"
+ ],
+ "uwagi": "Cały kwit pisany ręką Złotnickiego. „Krwcza” ze znakiem skrótu to „Krolewicza”, litery w środku niepewne. Na końcu notatki po roku 1721 splecione znaki, nieodczytane (może „und.”). „jährigung” z końcówką jak „-ung”, z sensu powinno być „jährigen”. Tekst na odwrocie karty 83 zapisany bokiem. Skrót „Rgmts Kmrs” to zapewne Regiments-Kwatermistrz (skan 44 ma „Kwatermistrz”). „Choynice” w ósmym wierszu poprawiane grubą kreską. Obok podpisu pieczęć lakowa. Starsze numery karty 57 i 77 skreślone."
+}

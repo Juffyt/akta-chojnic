@@ -1,0 +1,56 @@
+{
+ "skan": 43,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "80",
+   "tekst": [
+    "Qvit auff die neündte halbjäh-",
+    "rige bezahlung wegen des Tun-",
+    "kels, in Anno 1721."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "81",
+   "tekst": [
+    "Tunckiel hat auff daß löbl(iche) Prebendausche[?] Regiment Dragounner sein",
+    "Conntingent der Laudirten Kopfgelder, der 10te ratha laut Assignation mit",
+    "4 f. Pohl(nisch) 15 gr(oschen) Pohl(nisch) richtig an mir abgetragen quittire Klein Konitz.",
+    "d. 24. [...] 1721",
+    "4 f. Pohl(nisch) 15 gr(oschen) Pohl(nisch)",
+    "JKuntzendorff[?]",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Kwatermistrz Kuntzendorff kwituje w Chojniczkach 24. dnia nieodczytanego miesiąca 1721 r., że młyn Tunkel oddał 4 złote polskie 15 groszy pogłównego dziesiątej raty na regiment dragonów Przebendowskiego. Po lewej notatka na odwrocie kwitu ze skanu 42 o dziewiątej racie z Tunkla.",
+ "osoby": [
+  [
+   "Prebendausche",
+   "Przebendowski",
+   "pułkownik, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "JKuntzendorff",
+   "J. Kuntzendorff",
+   "kwatermistrz, wystawca kwitu, inicjał niepewny",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojniczki"
+ ],
+ "daty": [
+  "1721"
+ ],
+ "uwagi": "Miesiąca w dacie nie odczytano: skrót ma poziomą kreskę przez środek, podobną jak w „9br” tego pisarza na skanach 38 i 39; możliwe „9br” (listopad), „8br” (październik), „Xbr” (grudzień) albo „A°” bez miesiąca. Dlatego w datach jest sam rok. „Klein Konitz” to zapewne Chojniczki, na skanie 38 ten sam pisarz podał „Male Choynice”. Koniec nazwiska „Prebendausche” niewyraźny, czytany z pomocą skanów 38 i 39. W podpisie „J” przed „K” niepewne, jak na skanach 32 i 38; kwatermistrzem nazywa Kuntzendorffa skan 34. Kwota powtórzona ukośnie po lewej, między kreskami. Tekst na odwrocie karty 79 zapisany bokiem. Kwit pisany bladym atramentem. Tunkel to młyn należący do Chojnic (skan 21). Starsze numery karty 71 i zapewne 73 skreślone."
+}
