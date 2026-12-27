@@ -1,0 +1,67 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "62",
+   "tekst": [
+    "Qvitance über die siebente rathe der halbjäh-",
+    "rigen bezahlung, de Anno 1720."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "63",
+   "tekst": [
+    "Tunkiel hat daß an dem löbl(ichen) Prebendowschen",
+    "Dragouner Regiment assignirte",
+    "Kopffgeldt der 7ten ratha so den 15 Mart(ii)",
+    "1720 fällig gewesen mit",
+    "4 f 15 gr polnisch richtig an",
+    "mir abgetrag(en), muß deshalben",
+    "der quartirmstr[?] Kuntzendorff",
+    "dießes nicht exequir(en), wegen des",
+    "Empfangs thue hiermit quitir(en)",
+    "Dantzig d. 22 Aprily 1720[?]",
+    "CWFrühling[?]",
+    "Regimquartirm(eister)[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu na siódmą półroczną ratę z 1720 r. Po prawej kwatermistrz regimentu, zapewne Frühling, kwituje w Gdańsku 22 kwietnia 1720 r. odbiór 4 złotych 15 groszy polskich siódmej raty pogłównego z Tunkla, płatnej 15 marca 1720 r. na regiment dragonów Przebendowskiego. Dodaje, że kwatermistrz Kuntzendorff nie ma więc jej ściągać egzekucją.",
+ "osoby": [
+  [
+   "Prebendowschen",
+   "Przebendowski",
+   "pułkownik, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Kuntzendorff",
+   "J. Kuntzendorff",
+   "kwatermistrz, miał ściągać ratę",
+   ""
+  ],
+  [
+   "CWFrühling",
+   "C. W. Frühling",
+   "kwatermistrz regimentu, wystawca kwitu, nazwisko i inicjały niepewne",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk"
+ ],
+ "daty": [
+  "1720-03-15",
+  "1720-04-22"
+ ],
+ "uwagi": "Karta 62 to odwrocie karty 61 (skan 33), zapisane do góry nogami. Rok w dacie kwitu jest wyblakły i leży na zagięciu; 1720 wynika z treści i z odwrocia na skanie 35. Podpis niepewny: inicjały splecione, możliwe też CM lub GM; skróty stopni w obu miejscach niewyraźne. Tunkiel to Tunkel, młyn należący do Chojnic (skan 21). Starsze numery karty (55 i zapewne 47) skreślone, na dole cyfra w kółku."
+}

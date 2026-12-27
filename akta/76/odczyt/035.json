@@ -1,0 +1,60 @@
+{
+ "skan": 35,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "64",
+   "tekst": [
+    "Qvitance über den Tunkel wegen der 7 rathe des",
+    "Kopff Geldes, de A° 1720."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "65",
+   "tekst": [
+    "EinTausendt Einhundert und Funfftzig Gulden Preüsisch bekenne",
+    "Endes benandter auf Verordnung deß Wohlgeb(ohrnen) H(er)rn Boguslaw Zlotnicki",
+    "Capitain bey denn Dragounern etc Von der Königl: Stadt Konitz",
+    "Vor die Siebende Halbjährige richtige Zahlung ratha Empfangen zu",
+    "haben; Welche meine Qvitung hochgedachter herr Hauptmann",
+    "gegen deßen original Qvitanz Einzulößen gehalten seyn",
+    "wird weil solche gelder unter deßen distribution Einverlei",
+    "bet stehen Dantzig d. 15 Aprilis Anno 1720",
+    "Gültig p(er) f 1150:—",
+    "Johann Baptista Von Rosenroll"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu z Tunkla na siódmą ratę pogłównego z 1720 r. Po prawej Johann Baptista von Rosenroll potwierdza w Gdańsku 15 kwietnia 1720 r., że z polecenia kapitana dragonów Bogusława Złotnickiego odebrał od Chojnic 1150 złotych pruskich siódmej półrocznej raty. Złotnicki ma ten kwit wymienić na własny, oryginalny.",
+ "osoby": [
+  [
+   "Boguslaw Zlotnicki",
+   "Bogusław Złotnicki",
+   "kapitan i kwatermistrz regimentu dragonów",
+   ""
+  ],
+  [
+   "Johann Baptista Von Rosenroll",
+   "Johann Baptista von Rosenroll",
+   "odbiorca raty, wystawca kwitu",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Chojnice"
+ ],
+ "daty": [
+  "1720",
+  "1720-04-15"
+ ],
+ "uwagi": "Karta 64 to odwrocie karty 63 (skan 34). Rachunek się zgadza: 800 złotych pruskich ze skanu 33 i 1150 stąd daje 1950 pruskich, czyli 3900 polskich, pełną ratę. Przy podpisie pieczęć lakowa. Starszy numer karty 47 skreślony."
+}

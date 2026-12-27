@@ -1,0 +1,46 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "59",
+   "tekst": [
+    "Tuncken[?] Hagen[?] hat auff daß hoch löbl(ich). Prebendousche Dragouner",
+    "Regiment ein[?] Pogłowny der 6[?] rahta laut der Assignation",
+    "mit Vier gulden 15 groschen Polnisch richtig an mir abgetragen",
+    "quitire Klein Konitz d. 17 9br 1719",
+    "JKuntzendorff[?]",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Kuntzendorff kwituje w Chojniczkach 17 listopada 1719 r. odbiór 4 złotych 15 groszy polskich pogłównego, zapewne szóstej raty z Tunkla, na regiment dragonów Przebendowskiego. Pozostałe kartki na skanie powtarzają się ze skanu 27.",
+ "osoby": [
+  [
+   "Prebendousche",
+   "Przebendowski",
+   "pułkownik, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "JKuntzendorff",
+   "J. Kuntzendorff",
+   "kwatermistrz, wystawca kwitu, inicjał niepewny",
+   "Chojniczki"
+  ]
+ ],
+ "miejsca": [
+  "Chojniczki"
+ ],
+ "daty": [
+  "1719-11-17"
+ ],
+ "uwagi": "Nowa jest tylko karta 59, u góry po prawej. Karta 54 po lewej oraz widoczne po prawej karty 57 i 55 są przepisane na skanie 27. Pierwsze dwa słowa czytam „Tuncken Hagen”: to zapewne nazwa Tunkla (młyn należący do Chojnic, skan 21), ewentualnie płatnik; odwrocie kwitu na skanie 33 mówi o Tunklu. Cyfra raty jest zawijasowata, „6” potwierdza odwrocie na skanie 33. Słowo „ein” niepewne, przed nim kreska. „Klein Konitz” to Chojniczki; „9br” to listopad. Pierwsza litera podpisu splata się z nazwiskiem. Kwatermistrzem nazywa Kuntzendorffa skan 34. Liczba 51 przy brzegu to zapewne starszy numer karty; druga liczba ołówkiem skreślona."
+}

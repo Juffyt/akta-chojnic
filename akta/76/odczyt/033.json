@@ -1,0 +1,78 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "60",
+   "tekst": [
+    "Qvitance über den Tunkel der 6 ratha",
+    "wegen der halbjährigen bezahlung."
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "58",
+   "tekst": [
+    "Qvitance über die halbjährige Bezah-",
+    "lung wegen Tunkel, vierdter rathe."
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "56",
+   "tekst": [
+    "Die Stadt Conitz 390 fl. poln(isch)",
+    "oder 195 f preüßisch wegen der Groszowen",
+    "qvietiret, de A° 1719."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "61",
+   "tekst": [
+    "Ich Endes unterschriebener bescheunige hiermit, daß ich auf",
+    "gegenwärtiges Blanquet vom H(errn) Capitain Zlotnicki ~~die~~ Von",
+    "der Stadt Conitz die assignirte 800 f. sage Achthundert",
+    "Preuß(isch). richtig empfangen, weßwegen auch wegen rich„",
+    "tigen Empfangs gebührend quittire, geschehen Conitz",
+    "den 2. Febr: Ao: 1720.",
+    "[...] Hin[...]berg[?]",
+    "Blanqvet Der Königl: Stadt Conitz",
+    "welches ich Derselben gebe auf Die 800",
+    "fl sage achthundert Preüsch undt submi",
+    "[...]e mich hiemit nicht allein Diese Summam in",
+    "[...]er siebend(en) halbjähriger bezahlung zu",
+    "[...]nificiren sondern wan(n) auch wiedrigen falls",
+    "[...]n andere disposition kom(m)en möchte als eine",
+    "[...]ale schuldt baar zu bezahl(en).",
+    "Bogl: Złotnicki",
+    "Cap: undt Rgmts Quar[?]",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocia trzech kwitów: za szóstą i czwartą ratę z Tunkla oraz na 390 złotych polskich, czyli 195 pruskich, „groszowego” z 1719 r. Po prawej blankiet Złotnickiego dla Chojnic na 800 złotych pruskich na poczet siódmej półrocznej raty, z obietnicą spłaty jako długu, gdyby pieniądze rozdysponowano inaczej. Nad nim oficer o nieczytelnym nazwisku potwierdza w Chojnicach 2 lutego 1720 r., że na ten blankiet odebrał od miasta całe 800 złotych.",
+ "osoby": [
+  [
+   "Zlotnicki",
+   "Bogusław Złotnicki",
+   "kapitan i kwatermistrz regimentu dragonów, wystawca blankietu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1719",
+  "1720-02-02"
+ ],
+ "uwagi": "Karta 60 to odwrocie karty 59 (skan 32), karta 58 odwrocie karty 57, a karta 56, pisana bokiem, odwrocie karty 55 (skan 27). Na karcie 61 dwa pisma różnych rąk: blankiet Złotnickiego na dole jest wcześniejszy, potwierdzenie odbioru dopisano nad nim. Podpis pod potwierdzeniem jest bardzo niepewny: splecione inicjały (może J F), potem nazwisko podobne do „Hinrlsberg” lub „Hindelsberg”; nie wpisuję go do osób. Pod podpisem plama, zapewne pieczęć. Początki wierszy blankietu giną w oprawie; z sensu: „submittire”, „der”, „bonificiren”, „in”, „reale”. Pełne imię Złotnickiego podaje skan 35. „Rgmts Quar” urwane przy brzegu: Regiments-Quartiermeister. Starsze numery karty 53 i 45."
+}
