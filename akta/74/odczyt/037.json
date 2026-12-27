@@ -1,0 +1,82 @@
+{
+ "skan": 37,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "44",
+   "tekst": [
+    "Laudum Mag(i)st(ra)tus Conicen(sis) de taxa",
+    "cerevisiæ & augmento Accisæ polen-",
+    "tariæ. A° 1723.",
+    "Præsens Laudum per ipsum Ill(ust)r(issi)mum Exc(el)l(entissi)mum",
+    "D(omi)num Joannem ~~Lipski[?]~~ {Szembek} Supremum R(eg)ni Can-",
+    "cellarium, coram qvo Varsaviæ A° 1726.",
+    "mense Febr. per Deputatos Sp(ecta)b(i)lis Magistra-",
+    "tus Civitatis Conicensis, nempe Sp(ecta)b(i)les Vergin",
+    "et Goedtke, idem Laudum est reproductum,",
+    "approbatum, et per Mag(nifi)cum Sebastianum",
+    "Rybczynski revisum, testantibus lineolis",
+    "infra textum ductis."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "PREZYDIUM",
+    "Powiatowej Rady Narodowej",
+    "w Tucholi",
+    "Powiatowa Komisja Planowania Gospodarczego",
+    "[...]",
+    "OKŁADKA DO AKT",
+    "Plany wieloletnie",
+    "1955. obr. tow[?]",
+    "Sprawdzono dnia 21. X. 2003 r.",
+    "nie/stwierdzono brak(u) stron nr 0"
+   ]
+  }
+ ],
+ "streszczenie": "Opis na odwrocie uchwały rady Chojnic z 1723 r. o cenie piwa i podwyższeniu akcyzy od słodu (skan 34). W lutym 1726 r. w Warszawie wysłannicy rady Vergin i Goedtke przedstawili ją kanclerzowi wielkiemu koronnemu Janowi Szembekowi, który ją zatwierdził, a Sebastian Rybczynski ją przejrzał, co poświadczają podkreślenia w tekście. Po prawej tylna okładka jednostki, użyta wtórnie okładka z Tucholi z 1955 r.",
+ "osoby": [
+  [
+   "Szembek",
+   "Jan Szembek",
+   "kanclerz wielki koronny, zatwierdził uchwałę",
+   ""
+  ],
+  [
+   "Vergin",
+   "Joann Vergin",
+   "wysłannik rady",
+   "Chojnice"
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "wysłannik rady",
+   "Chojnice"
+  ],
+  [
+   "Sebastianum\nRybczynski",
+   "Sebastian Rybczynski",
+   "przejrzał uchwałę",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Warszawa"
+ ],
+ "daty": [
+  "1723",
+  "1726-02"
+ ],
+ "uwagi": "Nazwisko kanclerza poprawione: pierwotne, grubo skreślone, to zapewne „Lipski” (początek zamazany), nad nim dopisano „Szembek”. Litera „b” w „Rybczynski” zalana atramentem. Imię Vergina (Joann, notariusz, potem rajca i burmistrz) oraz imiona Goedtkego według księgi obywateli (jednostka 32), w rękopisie są same nazwiska. „lineolis infra textum ductis” odnosi się do podkreśleń widocznych na skanie 34. Po lewej wystaje brzeg karty 42; na dole karty 44 okrągła pieczęć Archiwum Państwowego w Bydgoszczy. Strona prawa to współczesna okładka z pieczątkami, nie źródło z epoki; pod pieczątką nieczytelna sygnatura ołówkiem, podpis kontrolującego pominięto."
+}
