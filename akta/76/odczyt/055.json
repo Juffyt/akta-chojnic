@@ -1,0 +1,55 @@
+{
+ "skan": 55,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "106",
+   "tekst": [
+    "Qvit(ance) über die 16 rathe der halbjährigen Be-",
+    "zahlung, in A° 1724."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "107",
+   "tekst": [
+    "Tunkiel hat auff daß löbl(iche) Prebendausche Regiment Dragoner daß Conting:",
+    "der Laudirten Kopfgelder, der 16ten ratha laut Assignation mit vier Pohl(nisch)",
+    "gulden vonfftzehen groschen richtig an mir abgetragen quittire Datum",
+    "Konitz d. 25. octobr 1724",
+    "4 f. gr(oschen) 15",
+    "JKuntzendorff",
+    "mppria"
+   ]
+  }
+ ],
+ "streszczenie": "Kuntzendorff kwituje w Chojnicach 25 października 1724 r., że młyn Tunkel oddał 4 złote polskie 15 groszy pogłównego szesnastej raty na regiment dragonów Przebendowskiego. Po lewej notatka na odwrocie kwitu Rybińskiego ze skanu 54 o szesnastej półrocznej racie z 1724 r.",
+ "osoby": [
+  [
+   "Prebendausche",
+   "Przebendowski",
+   "pułkownik, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "JKuntzendorff",
+   "J. Kuntzendorff",
+   "kwatermistrz, wystawca kwitu, inicjał niepewny",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1724-10-25"
+ ],
+ "uwagi": "Koniec słowa „Prebendausche” wyblakły, czytany z pomocą skanów 51 i 53. „vonfftzehen” to „fünfzehn”. W podpisie „J” przed „K” niepewne, jak na skanach 32 i 38; kwatermistrzem nazywa Kuntzendorffa skan 34. Tunkel to młyn należący do Chojnic (skan 21). Na karcie 106 u góry po prawej starszy numer 95 (nieskreślony), na karcie 107 skreślone 85 i 99."
+}

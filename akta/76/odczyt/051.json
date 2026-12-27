@@ -1,0 +1,47 @@
+{
+ "skan": 51,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "97",
+   "tekst": [
+    "Tunkiel hat auff daß löbl(iche) Prebendausche Regiment Drag:",
+    "daß Conntingens der Laudirten Kopfgelder, der 14ten ratha laut",
+    "Assignation mit vier gulden Pohl(nisch) 15 gr(oschen) richtig an mir",
+    "abgetragen quittire Konitz d. 30. octob[?] 1723",
+    "4 f. gr(oschen) 15 Pohl(nisch)",
+    "JKuntzendorff",
+    "mppria"
+   ]
+  }
+ ],
+ "streszczenie": "Kuntzendorff kwituje w Chojnicach 30 października 1723 r., że młyn Tunkel oddał 4 złote polskie 15 groszy pogłównego czternastej raty na regiment dragonów Przebendowskiego.",
+ "osoby": [
+  [
+   "Prebendausche",
+   "Przebendowski",
+   "pułkownik, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "JKuntzendorff",
+   "J. Kuntzendorff",
+   "kwatermistrz, wystawca kwitu, inicjał niepewny",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1723-10-30"
+ ],
+ "uwagi": "Lewa strona (karta 96) pusta. Miesiąc zapisany skrótem przekreślonym długą kreską litery „t”; „octob” przez porównanie z wyraźniejszym „octobr” tego samego pisarza na skanie 55. Rok i numer raty potwierdza odwrocie na skanie 52. W podpisie „J” przed „K” niepewne, jak na skanach 32 i 38; kwatermistrzem nazywa Kuntzendorffa skan 34. Tunkel to młyn należący do Chojnic (skan 21). Starsze numery karty 81 i 89 skreślone."
+}

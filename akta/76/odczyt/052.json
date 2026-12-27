@@ -1,0 +1,73 @@
+{
+ "skan": 52,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "98",
+   "tekst": [
+    "Die 14 ratha der halbjährigen Be-",
+    "zahlung vom Tunkel, de A° 1723."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "99",
+   "tekst": [
+    "Odebrałem z Miasta J. K. M. Choynic Złotych Polskich",
+    "3900 dico trzy tyśiące dziewięćseth: to iest Piętnastą",
+    "Pułrocznią Płacą in A°: 1724 d. 15 Martij przypada„",
+    "iącą Regimentowi Dragonskiemu Nayjaśnieyszego Krole„",
+    "wicza JKMśći[?]: Augusta naznaczoną vigore Assignacij",
+    "Wmnego JmPana Leduchowskiego Marszałka Seymo„",
+    "wego tudziesz y za Reparticią z Skarbu Ziem Prowin„",
+    "cij Pruskiey wydaną iakom tedy realnie tę sum̅ę",
+    "odebrał tak y generalnie toż Miasto J. K. M Choy„",
+    "nice z odebraney Piętnastey Rathy kwituię vigore",
+    "funkcij mojey y mnie powierzoney Kassy. Na co się",
+    "dla lepszey wagi y waloru ręką własną przy przyćiśnie„",
+    "niu pieczęći moiey podpisuię Datum we Gdansku",
+    "d. 8. Aprilis A°. 1724.",
+    "Bogusław Złotnicki",
+    "Major J. K. M. mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Bogusław Złotnicki, major królewski, kwituje w Gdańsku 8 kwietnia 1724 r. odbiór od Chojnic 3900 złotych polskich piętnastej półrocznej raty na regiment dragonów królewicza Augusta, płatnej 15 marca 1724 r. z asygnacji marszałka sejmowego Ledóchowskiego. Po lewej notatka na odwrocie kwitu ze skanu 51 o czternastej racie z Tunkla.",
+ "osoby": [
+  [
+   "Krole„\nwicza JKMśći[?]: Augusta",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "marszałek sejmowy",
+   ""
+  ],
+  [
+   "Bogusław Złotnicki",
+   "Bogusław Złotnicki",
+   "major królewski, wystawca kwitu",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1723",
+  "1724-03-15",
+  "1724-04-08"
+ ],
+ "uwagi": "Skrót przed imieniem „Augusta” ściśnięty i przecięty zawijasami. „Wmnego” to skrót „Wielmożnego”. Przy podpisie pieczęć lakowa. Złotnicki na kwitach z 1720 r. (skany 33 i 37) jest kapitanem i kwatermistrzem regimentu, tu majorem. Tunkel to młyn należący do Chojnic (skan 21). Starsze numery karty 87 i 91 skreślone. Odwrocie tego kwitu jest na skanie 53 (karta 102); stron z numerami 100 i 101 na skanach 52 i 53 nie widać."
+}

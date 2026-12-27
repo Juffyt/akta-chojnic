@@ -1,0 +1,48 @@
+{
+ "skan": 53,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "102",
+   "tekst": [
+    "Qvitance über die 15 rathe der halb-",
+    "jährigen Bezahlung von der Stad",
+    "Conitz, de A° 1724."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "103",
+   "tekst": [
+    "Tunckiel hat auff daß löbl(iche) Prebendausche Regiment Dragoner daß Conntingens der Laudirt[...]",
+    "Kopfgelder der 15ten ratha Laut Assignation mit f. 4 Pohl(nisch) gr(oschen) 15 Pohl(nisch) richtig an mir ab„",
+    "getragen Worüber quittire Konitz. d. 2. Maÿ 1724",
+    "4 f. gr(oschen) 15",
+    "2 f 15 [...]"
+   ]
+  }
+ ],
+ "streszczenie": "Kwit wystawiony w Chojnicach 2 maja 1724 r.: młyn Tunkel oddał 4 złote polskie 15 groszy pogłównego piętnastej raty na regiment dragonów Przebendowskiego; podpisu brak. Po lewej notatka na odwrocie kwitu miasta ze skanu 52 o piętnastej półrocznej racie z 1724 r.",
+ "osoby": [
+  [
+   "Prebendausche",
+   "Przebendowski",
+   "pułkownik, szef regimentu dragonów",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1724-05-02"
+ ],
+ "uwagi": "Kwit nie ma podpisu; pismo i formuła są takie same jak na kwitach Kuntzendorffa (skany 51 i 55), ale nazwisko w tekście nie pada, więc nie wpisano go do osób. Koniec pierwszego wiersza przy brzegu zatarty, z sensu „Laudirten”. Ostatni wiersz to drobny rachunek u dołu po prawej, zapewne inną ręką: po „2”, znaku złotego i „15” jest zamazany znak, może ułamek z groszami; z kwotą kwitu się nie wiąże w oczywisty sposób. Tunkel to młyn należący do Chojnic (skan 21). Starsze numery karty 83 i 95 skreślone."
+}

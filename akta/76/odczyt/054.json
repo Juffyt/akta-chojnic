@@ -1,0 +1,71 @@
+{
+ "skan": 54,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "104",
+   "tekst": [
+    "Die 15 ratha der halbjährigen Bezahlung",
+    "vom Tunkel, de A° 1724."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "105",
+   "tekst": [
+    "Ja nizey podpisanny zeznaię, zem odebrał z Miasta Jego krolew„",
+    "skiey Mosci Choynice na Regiement Dragoniey krolewitza[?]",
+    "Jego Mosci Złotych Trzy Tyziątce[?] Dziewięc seth polskich Szelą„",
+    "gami, Za Rathę Szescnastą pulroczney puncktualney",
+    "płacy przypadaiątcey die 15. Septembris in Anno 1724",
+    "A to Według Assignacyi Wielmoznego Jego Mosci Pana",
+    "Leduchowskiego Marszalka Seymowego Tudziesz według",
+    "reparticyi Skarbu Prowincyi Pruskiey, z ktorych ode„",
+    "brannych Dico f 3900 - Polskich Szeląghami Tosz",
+    "Miasto Jego krolewskiey Mosci Choynitce z pomienion„",
+    "ney Szescnastey Rathy pulroczney Puncktualney",
+    "Płatcy, Jako realniey odebranney, tak Vigore powaghy",
+    "kommendy maiątcey na tym Regimentcie, kwituię",
+    "We Gdansku die 25. Augusti Anno 1724",
+    "JZ[?] Rybinski"
+   ]
+  }
+ ],
+ "streszczenie": "Rybiński, dowodzący regimentem dragonów królewicza, kwituje w Gdańsku 25 sierpnia 1724 r. odbiór od Chojnic 3900 złotych polskich w szelągach za szesnastą półroczną ratę, płatną 15 września 1724 r., z asygnacji marszałka sejmowego Ledóchowskiego. Po lewej notatka na odwrocie kwitu ze skanu 53 o piętnastej racie z Tunkla.",
+ "osoby": [
+  [
+   "krolewitza",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "marszałek sejmowy",
+   ""
+  ],
+  [
+   "Rybinski",
+   "Rybiński",
+   "dowodzący regimentem dragonów królewicza, wystawca kwitu",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1724-08-25",
+  "1724-09-15"
+ ],
+ "uwagi": "Kwit wystawiono przed terminem raty (25 sierpnia, rata na 15 września). Przy „5” w dacie dziennej przechodzi długa kreska z podpisu, ale kształt jest taki sam jak w „15.” wyżej. Pisownia pisarza niezwykła (wstawia „t” przed „c”: „przypadaiątcey”, „Płatcy”), zapis zachowano. Litery przed nazwiskiem w podpisie splecione z zakrętasami: „JZ” niepewne, możliwe „JD”; jeśli „JZ”, to może Jakub Zygmunt Rybiński, wojewoda chełmiński i generał (jednostki 71 i 74), ale tekst tego nie mówi. Nad inicjałami falisty zakrętas, zapewne ozdobny. Obok pieczęć lakowa. Tunkel to młyn należący do Chojnic (skan 21). Starszy numer karty w rogu skreślony, zapewne 97."
+}
