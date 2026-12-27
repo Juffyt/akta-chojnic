@@ -1,0 +1,77 @@
+{
+ "skan": 40,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "74",
+   "tekst": [
+    "Die 12. ratha der halbjährigen Bezahlung",
+    "vom Tunkel, de A° 1722."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "75",
+   "tekst": [
+    "Ja Nizey podpisany in Vim tego Blankietu, Odebrałem z Dyspo„",
+    "zycyiey Jmść Pana Kapitana Złotnickiego ad rationem dziewiątey",
+    "Pułroczney płacy, in Anno 1721 d 15 Martij przypadaiącey, od",
+    "Miasta Choynic, przez S T Jmść Pana Consiliarza JKMśći, Da„",
+    "wida Schullera, Złotych Polskiey Monety Dwa Tysiąca",
+    "dico 2000 f. Zktorey realnie Exsolucyi, toz Miasto Choynice",
+    "ad proximum Calculum Kwituię.",
+    "Bogl: Złotnicki",
+    "Kapitan y Rgmts Kmrs[?]",
+    "Regmtu Dragons: Nayjaśn[?]:",
+    "Krolews: JKMśći",
+    "Kwit na Prænumeratę",
+    "Dziewiątey Pułroczniey",
+    "Płacy in A° 1721mo",
+    "d. 15 Martij przypadaiącey",
+    "[...]a Miasto J. K. M. Choynice."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 39: dwunasta rata półroczna z Tunkla za 1722 r. Po prawej kwit na blankiecie podpisanym przez kapitana Złotnickiego: na poczet dziewiątej półrocznej raty, przypadającej 15 marca 1721 r., odebrano od Chojnic 2000 złotych polskich, które wpłacił radca królewski David Schüller.",
+ "osoby": [
+  [
+   "Kapitana Złotnickiego",
+   "Bogusław Złotnicki",
+   "kapitan i kwatermistrz regimentu dragonów królewicza, podpisał blankiet",
+   ""
+  ],
+  [
+   "Bogl: Złotnicki",
+   "Bogusław Złotnicki",
+   "kapitan i kwatermistrz regimentu dragonów królewicza, podpisał blankiet",
+   ""
+  ],
+  [
+   "Da„\nwida Schullera",
+   "David Schüller",
+   "radca królewski, wpłacał za miasto",
+   ""
+  ],
+  [
+   "Krolews: JKMśći",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1721-03-15",
+  "1722"
+ ],
+ "uwagi": "Prawą stronę pisały dwie ręce: podpis z tytułem i nota po lewej u dołu są blade, tej samej ręki co kwity Złotnickiego, a treść wpisał ciemnym atramentem ktoś inny na gotowym blankiecie. Daty i miejsca wystawienia nie podano; 15 marca 1721 to termin raty. Ostatnia cyfra roku 1721 jest poprawiana w obu miejscach (w nocie grubą kreską na innej cyfrze), rok zgadza się z kolejnością rat (ósma we wrześniu 1720, skan 37). „S T” to zapewne „salvo titulo”. Początki wierszy noty przy oprawie częściowo ucięte, ostatni zapewne „na Miasto”. Skrót „Rgmts Kmrs” to zapewne Regiments-Kwatermistrz, „Nayjaśn: Krolews:” to Najjaśniejszego Królewicza; pełne imię Złotnickiego podaje skan 35. Schüllera z Gdańska jako radcę akcyzowego znamy ze skanu 10 (1715 r.). Obok podpisu pieczęć lakowa. U góry przebija tekst odwrocia. Starsze numery karty 57 i 67 skreślone. Rolę Schüllera podano według tego skanu („Consiliarza JKMśći”); inne skany jednostki nazywają go radcą akcyzowym w Gdańsku."
+}

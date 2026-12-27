@@ -1,0 +1,62 @@
+{
+ "skan": 37,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "68",
+   "tekst": [
+    "Qvietatio r(ati)o(n)e Contribut. Capital.",
+    "Pastorum Coniz. de A° 1720."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "69",
+   "tekst": [
+    "Odebrałem z Miasta J. K. M. Choynic Osmą Pułrocznią",
+    "płacą in A° 1720 d. 15 Septembris przypadaiącą vigore",
+    "Assignacij Wielmoznego JmPana Leduchowskiego Marszałka",
+    "Seymowego tudziesz y za Repartitią z Skarbu Ziem Prowincy[...]",
+    "Pruskiey wydaną iakom tedy 3900 fl dico trzytysiące dzie",
+    "więćseth złotych Polskich realnie z tegoż Miasta odebrał",
+    "tak y toz Miasto vigore funkcij mey generalnie kwituię z[?]",
+    "tey Osmey pułroczniey płacy Datum we Gdansku d.",
+    "15 Septembris A° 1720",
+    "Bogl: Złotnicki",
+    "Kap y Rgmts Kmrs[?] mpp",
+    "tegoż Rgmtu"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitów ze skanu 36: pokwitowanie pogłównego od pastorów chojnickich z 1720 r. Po prawej Złotnicki, kapitan i kwatermistrz regimentu, kwituje w Gdańsku 15 września 1720 r. odbiór 3900 złotych polskich od Chojnic jako ósmej półrocznej raty, według asygnacji marszałka sejmowego Leduchowskiego i rozdziału ze skarbu pruskiego.",
+ "osoby": [
+  [
+   "Bogl: Złotnicki",
+   "Bogusław Złotnicki",
+   "kapitan i kwatermistrz regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ],
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "marszałek sejmowy",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1720",
+  "1720-09-15"
+ ],
+ "uwagi": "Tekst na odwrocie karty 67 zapisany do góry nogami, pod nim ozdobny znak. W „roe” nad literami znak skrótu, rozwinięto „ratione”. Kwit po prawej pisany bardzo bladym atramentem, czytany po wzmocnieniu kontrastu. Koniec czwartego wiersza ginie przy brzegu (zapewne „Prowincyi”). Na końcu siódmego wiersza poprawka: na innym, krótkim słowie napisano ciemnym atramentem „z”. Ostatnia cyfra roku 1720 pod datą częściowo zakryta pieczęcią lakową, rok potwierdza drugi wiersz i odwrocie na skanie 38. Skrót „Rgmts Kmrs” to zapewne Regiments-Kwatermistrz (na skanie 40 ta sama osoba pisze „Kapitan y Rgmts Kmrs Regmtu Dragons:”), pisownia końcówek niepewna. „tegoż Rgmtu”: regimentu dragonów królewicza, nazwanego na skanach 26 i 40. Pełne imię Złotnickiego podaje skan 35. Dwa starsze numery karty skreślone: 49 i drugi zamazany, nieczytelny."
+}

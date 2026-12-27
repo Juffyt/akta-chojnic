@@ -1,0 +1,56 @@
+{
+ "skan": 38,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "70",
+   "tekst": [
+    "Qvitance wegen der achten halbjährigen Bezah-",
+    "lung über 3900 f poln(isch), de A° 1720."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "71",
+   "tekst": [
+    "Tunkiel hat auff daß löbl(iche) Prebendausche Regiment Dragouner sein",
+    "Conntingens, der Laudirten Kopfgelder, der 8ten ratha laut Assignat:",
+    "mit vier gulden Pohl(nisch) Vonfftzehen gr(oschen) Pohl(nisch) richtig an mir abgetragen",
+    "quittire Male Choynice d. 1 9br(is) 1720",
+    "4 f Pohl(nisch) 15 gr(oschen) Pohl(nisch)",
+    "JKuntzendorff[?]",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 37: ósma półroczna rata za 1720 r., 3900 złotych polskich. Po prawej Kuntzendorff kwituje 1 listopada 1720 r. w miejscowości „Male Choynice” ósmą ratę pogłównego z Tunkla, 4 złote polskie 15 groszy, na regiment dragonów Przebendowskiego.",
+ "osoby": [
+  [
+   "Prebendausche",
+   "Przebendowski",
+   "pułkownik, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "JKuntzendorff",
+   "J. Kuntzendorff",
+   "kwatermistrz, wystawca kwitu, inicjał niepewny",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojniczki"
+ ],
+ "daty": [
+  "1720",
+  "1720-11-01"
+ ],
+ "uwagi": "„Male Choynice” to zapewne Chojniczki (Klein Konitz) pod Chojnicami. Dzień czytam „1” (kreska z grubą kropką u dołu, taka sama jedynka jest w kwocie 15), górna kreska skrótu „9bris” go dotyka. „9bris” to listopad. Początek podpisu to splecione zakrętasy: „J” przed „K” niepewne; to samo nazwisko jest na skanach 32 i 39, a kwatermistrzem nazywa go skan 34. Haczyk nad „u” to zwykły znak odróżniający u, a nie umlaut. „Vonfftzehen” to „fünfzehn”. Kwota powtórzona ukośnie po lewej, między kreskami. Tunkel to młyn należący do Chojnic (skan 21). Przebendowskiego skan 24 nazywa pułkownikiem. Końcówki skrótów „löbl.”, „Pohl.”, „gr.” oddaje zakrętas. Starsze numery karty 69 i 63 skreślone. Odwrocie tego kwitu jest na skanie 39."
+}

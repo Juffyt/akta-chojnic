@@ -1,0 +1,56 @@
+{
+ "skan": 39,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "72",
+   "tekst": [
+    "Qvitance über den Tunkel wegen",
+    "der halbjährigen Bezahlung der",
+    "achten rathe, de A° 1720."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "73",
+   "tekst": [
+    "Tunkiel hat auff daß löbl(iche) Prebendausche Regiment Dragonner daß Conntin̅g:",
+    "der Laudirten Kopfgelder, der 12ten ratha laut Assignation mit vier gulden",
+    "Pohl(nisch) vonfftzehen gr(oschen) Pohl(nisch) richtig an mir abgetragen quittire Konitz d. 1. 9br(is) 1722",
+    "4 f. gr(oschen) 15",
+    "Kuntzendorff",
+    "mppria"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 38: ósma rata półroczna z Tunkla za 1720 r. Po prawej Kuntzendorff kwituje w Chojnicach 1 listopada 1722 r. dwunastą ratę pogłównego z Tunkla, 4 złote polskie 15 groszy, na regiment dragonów Przebendowskiego.",
+ "osoby": [
+  [
+   "Prebendausche",
+   "Przebendowski",
+   "pułkownik, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Kuntzendorff",
+   "J. Kuntzendorff",
+   "kwatermistrz, wystawca kwitu, inicjał niepewny",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1720",
+  "1722-11-01"
+ ],
+ "uwagi": "Tekst na odwrocie karty 71 zapisany bokiem (obrócony o 90 stopni), pod nim ozdobny znak. Haczyk nad „u” w podpisie to zwykły znak odróżniający u, a nie umlaut. „9bris” to listopad. Rok 1722 ściśnięty przy brzegu, potwierdza go odwrocie na skanie 40. „vonfftzehen” to „fünfzehn”. Tunkel to młyn należący do Chojnic (skan 21). Przebendowskiego skan 24 nazywa pułkownikiem. Końcówki skrótów oddaje zakrętas. Inicjał J według skanów 32 i 38, tu go nie widać. Kwota powtórzona po lewej u dołu między kreskami. Starsze numery karty 65 i 75 skreślone."
+}
