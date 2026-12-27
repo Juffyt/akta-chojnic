@@ -1,0 +1,387 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "54",
+   "tekst": [
+    "| f | gl",
+    "H Sehmrag | |",
+    "H Spielman | 4 | 24",
+    "H Rück | |",
+    "H Achterberg | 2 |",
+    "H J[?] Kohlß | |",
+    "H Pehbrer | |",
+    "H Tüschler | 1 | 24",
+    "H Behncke | 2 | 12",
+    "H Seelig | 7 | 15",
+    "H Götze | | {dieser Tax Ist Zu Rathhauß Erleght[?] mit 18 gl}",
+    "H Kessin | 3 | 18",
+    "Frau Miratzkÿ[?] | – | 15",
+    "H Felsche | – | 12",
+    "H Holtze | – | 24",
+    "H Klewe | 3 |",
+    "H Klein | – | 24",
+    "H Stefflieck[?] | – | 18",
+    "H Mentzel | 1 | 6",
+    "H Zimmerman | 1[?] |",
+    "H Dierick | – | 18",
+    "H Glagau | 1 | 15",
+    "H Betin | |",
+    "Adam Vangrag | 1 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "55",
+   "tekst": [
+    "| gl",
+    "Kreiwißkÿ[?] | 12",
+    "M Hülbrandt | 15",
+    "Christian Vangrag | 15",
+    "Borscheke[?] | 9",
+    "Mehel Wohlff | 12",
+    "Gergen Statzke | 12",
+    "Anders Künde | 12",
+    "Martin Palck | 12",
+    "Peter Kreeg | 12",
+    "David Grühalt[?] | 9",
+    "Mehel Splett | 12",
+    "Jacob Schüttke | 18",
+    "Gergen Specht | 18",
+    "Gergen Knetter[?] | 12",
+    "H Paltzig[?] Brer | 12",
+    "H Kahen[?] Brer | 12",
+    "H Leß[?] Brer | 15",
+    "H Lenhart[?] Brer | 12",
+    "H Kühn Brer | 7½",
+    "H Hülleÿ Brer | 9",
+    "Christian Reßander[?] | 9",
+    "Jacob Kreger | 9",
+    "Mathias Lübeke[?] | 15",
+    "Peter Kran | 12",
+    "Martin Rüsche[?] | 6",
+    "Mathias Masche | 15",
+    "Jacob Masche | 6",
+    "Hanß[?] Ladewig | 6",
+    "{Dem Wehter laüffgelt}",
+    "{gezahlt 1 f 9 gl}"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg spisu taksy zebranej w Chojnicach przez starszych miejskich, zaczętego na skanie 25 (8 marca 1734 r.). Przy nazwiskach mieszczan stoją kwoty w florenach i groszach, a na prawej stronie drobne wpłaty w samych groszach. Dopisek podaje, że strażnikowi wypłacono 1 floren 9 groszy za chodzenie („Laufgeld”).",
+ "osoby": [
+  [
+   "H Sehmrag",
+   "Semrau",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Spielman",
+   "Spielman",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Rück",
+   "Rick",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Achterberg",
+   "Achterberg",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H J[?] Kohlß",
+   "Kohlß",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Pehbrer",
+   "Pechbrenner",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Tüschler",
+   "Tischer",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Behncke",
+   "Bähncke",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Seelig",
+   "Seelig",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Götze",
+   "Götze",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Kessin",
+   "Kessin",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Frau Miratzkÿ[?]",
+   "",
+   "płatniczka taksy",
+   "Chojnice"
+  ],
+  [
+   "H Felsche",
+   "Felsch",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Holtze",
+   "Holtze",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Klewe",
+   "Kläbe",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Klein",
+   "Klein",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Stefflieck[?]",
+   "",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Mentzel",
+   "Mentzel",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Zimmerman",
+   "Zimmermann",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Dierick",
+   "Dierick",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Glagau",
+   "Glagau",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Betin",
+   "Betthin",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Adam Vangrag",
+   "Adam Fangerau",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Kreiwißkÿ[?]",
+   "",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "M Hülbrandt",
+   "Michael Hildebrandt",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Christian Vangrag",
+   "Christian Fangerau",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Borscheke[?]",
+   "",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Mehel Wohlff",
+   "Michel Wolff",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Gergen Statzke",
+   "George Stutzke",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Martin Palck",
+   "Martin Polck",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Peter Kreeg",
+   "Peter Kreeg",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "David Grühalt[?]",
+   "",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Mehel Splett",
+   "Michael Splett",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Jacob Schüttke",
+   "Jacob Schüttke",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Gergen Specht",
+   "George Specht",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Gergen Knetter[?]",
+   "",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Paltzig[?] Brer",
+   "",
+   "płatnik taksy, zapewne pracownik wymienionego pana",
+   "Chojnice"
+  ],
+  [
+   "H Kahen[?] Brer",
+   "",
+   "płatnik taksy, zapewne pracownik wymienionego pana",
+   "Chojnice"
+  ],
+  [
+   "H Leß[?] Brer",
+   "",
+   "płatnik taksy, zapewne pracownik wymienionego pana",
+   "Chojnice"
+  ],
+  [
+   "H Lenhart[?] Brer",
+   "",
+   "płatnik taksy, zapewne pracownik wymienionego pana",
+   "Chojnice"
+  ],
+  [
+   "H Kühn Brer",
+   "",
+   "płatnik taksy, zapewne pracownik wymienionego pana",
+   "Chojnice"
+  ],
+  [
+   "H Hülleÿ Brer",
+   "",
+   "płatnik taksy, zapewne pracownik wymienionego pana",
+   "Chojnice"
+  ],
+  [
+   "Christian Reßander[?]",
+   "",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Jacob Kreger",
+   "Jacob Kreger",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Mathias Lübeke[?]",
+   "",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Peter Kran",
+   "Peter Kran",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Martin Rüsche[?]",
+   "",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Mathias Masche",
+   "Matthias Maschke",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Jacob Masche",
+   "Jacob Maschke",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Hanß[?] Ladewig",
+   "",
+   "płatnik taksy",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Pisarz zapisuje końcówkę -au/-ow jak „-ag” („Vangrag” = Vangerow, „Sehmrag” = Semerau). „Brer” po nazwisku to zapewne skrót (Brauer lub Brenner?), nierozwinięty; chodzi chyba o pracownika danego pana. Puste pola kwot są puste także w rękopisie. Utożsamienie osób znanych tylko z nazwiska opiera się na innych listach chojnickich z tych lat. Ciąg dalszy karty 53 ze skanu 25; data 8 marca 1734 r. stoi tylko tam. Dopisek przy nazwisku Götze jest inną ręką. Kwota przy Zimmermanie poprawiana, wygląda też na 4 (na skanie 28 ma 1 f). „Borscheke” można czytać też „Berscheke” lub „Behseke”, „Lübeke” też „Läbeke”, „Kahen” też „Kahsen”. Nad kwotą Petera Krana mała cyfra 3. Na karcie 55 skreślony stary numer 253. Formy ujednolicone dopasowano do spisów ze skanów 21-25 i do jednostki 68 (np. Vangerag = Fangerau, Masche = Maschke, Klewe = Kläbe, Gergen = George). Przy osobach zapisanych samym nazwiskiem forma ujednolicona to tylko nazwisko: imion z innych spisów nie dopisano, bo w mieście żyło po kilka osób o tym samym nazwisku. Zapis w tekście bez zmian."
+}

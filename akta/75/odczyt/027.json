@@ -1,0 +1,229 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "56",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "57",
+   "tekst": [
+    "An̅o 1734",
+    "Die Taxÿ",
+    "Wochentlich[?]",
+    "d(en) 30 Martzÿ",
+    "| f | gl",
+    "H Tohntau[?] | 1 | 6",
+    "H Paull | 3 |",
+    "H König | 7 | 6",
+    "H Nietze | |",
+    "H S[?] Kohlß | 9 |",
+    "H Kessin | 3 | 18",
+    "H Buchholtz | 1 | 12",
+    "H Hülleÿ | 3 |",
+    "H B Wohlff | 10 | 24",
+    "H Werber[?] | 4 |",
+    "H Hütte[?] | 1 | 24",
+    "Frau Schlunckin | – | 18",
+    "H Mundt | – | 24",
+    "H Tietze[?] | 2 | 12",
+    "H Kühn | – | 15",
+    "H Hasen[?] | 1 | 6",
+    "H Domachoffskÿ | 1 | 6",
+    "H Teichman | – | 6",
+    "H Klebag | 1 | –",
+    "H Borgadt | – | 6 ~~6~~",
+    "H Mohleck[?] | 2 |",
+    "H Hoffman | 1 | 6",
+    "H J Hülleÿ | |",
+    "H Zadack | |",
+    "Frau Puschmanin | 6 |",
+    "H Sehmerag | |",
+    "H Spielman | 4 | 24",
+    "{1734 d(en) 7 April 58 f 3 gl}"
+   ]
+  }
+ ],
+ "streszczenie": "Spis taksy z 30 marca 1734 r. w Chojnicach: nazwiska mieszczan i kwoty w florenach i groszach. Największą kwotę, 10 florenów 24 grosze, zapłacił burmistrz Wolff. Zebrane 58 florenów 3 grosze podsumowano 7 kwietnia 1734 r.; ciąg dalszy jest na skanie 28.",
+ "osoby": [
+  [
+   "H Tohntau[?]",
+   "",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Paull",
+   "Pauli",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H König",
+   "König",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Nietze",
+   "Nitz",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H S[?] Kohlß",
+   "Kohlß",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Kessin",
+   "Kessin",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Buchholtz",
+   "Buchholtz",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Hülleÿ",
+   "Hilley",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H B Wohlff",
+   "Joann Wolff",
+   "burmistrz, płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Werber[?]",
+   "",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Hütte[?]",
+   "",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Frau Schlunckin",
+   "Schlunck",
+   "płatniczka taksy",
+   "Chojnice"
+  ],
+  [
+   "H Mundt",
+   "Mundt",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Tietze[?]",
+   "",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Kühn",
+   "Kühn",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Hasen[?]",
+   "",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Domachoffskÿ",
+   "Domachowski",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Teichman",
+   "Teichmann",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Klebag",
+   "Klebau",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Borgadt",
+   "",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Mohleck[?]",
+   "",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Hoffman",
+   "Hoffmann",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H J Hülleÿ",
+   "Hilley junior",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Zadack",
+   "Zaddak",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "Frau Puschmanin",
+   "Puschmann",
+   "płatniczka taksy",
+   "Chojnice"
+  ],
+  [
+   "H Sehmerag",
+   "Semrau",
+   "płatnik taksy",
+   "Chojnice"
+  ],
+  [
+   "H Spielman",
+   "Spielman",
+   "płatnik taksy",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1734-03-30",
+  "1734-04-07"
+ ],
+ "uwagi": "Pisarz zapisuje końcówkę -au/-ow jak „-ag” („Vangrag” = Vangerow, „Sehmrag” = Semerau). „Brer” po nazwisku to zapewne skrót (Brauer lub Brenner?), nierozwinięty; chodzi chyba o pracownika danego pana. Puste pola kwot są puste także w rękopisie. Utożsamienie osób znanych tylko z nazwiska opiera się na innych listach chojnickich z tych lat. Karta 56 pusta. Pozycje dają razem 67 f 3 gl, a zapisana suma to 58 f 3 gl: różnica to dokładnie 9 f przy Kohlßu. Inicjał Kohlßa niepewny. „Werber” można czytać też „Weeber”, „Tietze” też „Lietze”, „Hasen” też „Hase”. Kwota Domachoffskiego rozmazana. Pod sumą zamazany znak. Na karcie 57 skreślony stary numer 255. Formy ujednolicone dopasowano do spisów ze skanów 21-25 i do jednostki 68 (np. Vangerag = Fangerau, Masche = Maschke, Klewe = Kläbe, Gergen = George). Przy osobach zapisanych samym nazwiskiem forma ujednolicona to tylko nazwisko: imion z innych spisów nie dopisano, bo w mieście żyło po kilka osób o tym samym nazwisku. Zapis w tekście bez zmian."
+}

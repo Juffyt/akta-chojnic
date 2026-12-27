@@ -1,0 +1,122 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "60",
+   "tekst": [
+    "1734 d(en) 7 April. hab(en) d(ie) H(erren) Stadt ältest(en) als H. Joan Pi[...]",
+    "undt H. Joann Norden an Tax geldt Mir abgegeb(en)",
+    "an gg. – | f 42. 22½",
+    "2/3tel. | f 62. 6",
+    "Sechß[?] | f 39. 27",
+    "Achteß[?]. | f 35 —",
+    "Summa 179 f 25½",
+    "Welches weg(en) Empfang bescheine",
+    "Joann Wolff mp[?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "61",
+   "tekst": [
+    "Berechnung, der von Sämbtlichen Kleinen Städten",
+    "in Dirschau gewilligten 16. Simplen.",
+    "Taxa zur einfachen Simple. | Summa der Simplen | Ex Palatinatu Mariaburgensi | Haben gezahlet | Rest",
+    "f | grl | f | grl | | f | grl | f | grl",
+    "53 | 10 | 853 | 10 | Marienburg | 426 | 20 | 426 | 20",
+    "20 | – | 320 | – | Neuteich nach der neuen taxa | 213 | 10 | 106 | 20",
+    "13 | 10 | 213 | 10 | Christburg | 40 | – | 173 | 10",
+    "10 | – | 160 | – | Stuhm nach der neuen Taxa | 30 | – | 130 | –",
+    "10 | – | 160 | – | Tolckemith | 30 | – | 130 | –",
+    "| | | | Ex Palatinatu Culmensi | | | |",
+    "40 | – | 640 | – | Graudentz hat gezahlt und zu Verrechnen | 578 | – | 62 | –",
+    "33 | 10 | 533 | 10 | Straßburg nach der neuen taxa | 200 | – | 333 | 10",
+    "10 | – | 160 | – | Rheden nach der neuen taxa | – | – | 160 | –",
+    "16 | 20 | 266 | 20 | Leßen | 16 | – | 250 | 20",
+    "20 | – | 320 | – | Golub | – | – | 320 | –",
+    "26 | 20 | 426 | 20 | Neumarck | 300 | – | 126 | 20",
+    "13 | 10 | 213 | 10 | Lautenberg | – | – | 213 | 10",
+    "10 | – | 160 | – | Schönsee nach der neuen taxa | 80 | – | 80 | –",
+    "| | | | Ex Palat: Pomeraniæ | | | |",
+    "40 | – | 640 | – | Dirschau gezahlt baar | 158 | – | 482 | –",
+    "| | | | NB hat gegen den Rest der ex conclu= | | | |",
+    "| | | | so Civitt Verschenkten Hafer zu Verrechn(en) | | | |",
+    "30 | – | 480 | – | Mewa nach der neuen taxa | 240 | – | 240 | –",
+    "16 | 20 | 266 | 20 | Putzig | 133 | 10 | 133 | 10",
+    "16 | 20 | 266 | 20 | Neuenburg | – | – | 266 | 20",
+    "20 | – | 320 | – | Schwetz | 100 | – | 220 | –",
+    "30 | – | 480 | – | Stargard | 240 | – | 240 | –",
+    "20 | – | 320 | – | Schöneck | 50 | – | 270 | –",
+    "10 | – | 160 | – | Behrent | 160 | – | – | –",
+    "33 | 10 | 533 | 10 | Conitz | 266 | 20 | 266 | 20",
+    "6 | 20 | 106 | 20 | Baldenburg | 53 | 10 | 53 | 10",
+    "10 | – | 160 | – | Tauchel | 80 | – | 80 | –",
+    "16 | 20 | 266 | 20 | Friedland | 106 | 20 | 160 | –",
+    "6 | 20 | 106 | 20 | Ham̅erstein | 42 | – | 64 | 20",
+    "6 | 20 | 106 | 20 | Schlochau | 53 | 10 | 53 | 10"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej kwit burmistrza Joanna Wolffa z 7 kwietnia 1734 r.: starsi miejscy oddali mu 179 florenów 25½ grosza taksy w różnych gatunkach monet. Po prawej rozliczenie 16 „simpli” (podatków jednostkowych) uchwalonych w Tczewie przez małe miasta Prus Królewskich, ułożone według województw malborskiego, chełmińskiego i pomorskiego. Chojnice miały zapłacić 533 floreny 10 groszy, zapłaciły połowę, czyli 266 florenów 20 groszy.",
+ "osoby": [
+  [
+   "H. Joan Pi[...]",
+   "",
+   "starszy miejski, oddał zebraną taksę",
+   "Chojnice"
+  ],
+  [
+   "H. Joann Norden",
+   "Joann Norden",
+   "starszy miejski, oddał zebraną taksę",
+   "Chojnice"
+  ],
+  [
+   "Joann Wolff",
+   "Joann Wolff",
+   "burmistrz, wystawca kwitu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Nowy Staw",
+  "Dzierzgoń",
+  "Sztum",
+  "Tolkmicko",
+  "Grudziądz",
+  "Brodnica",
+  "Radzyń Chełmiński",
+  "Łasin",
+  "Golub",
+  "Nowe Miasto Lubawskie",
+  "Lidzbark",
+  "Kowalewo Pomorskie",
+  "Tczew",
+  "Gniew",
+  "Puck",
+  "Nowe",
+  "Świecie",
+  "Starogard Gdański",
+  "Skarszewy",
+  "Kościerzyna",
+  "Chojnice",
+  "Biały Bór",
+  "Tuchola",
+  "Debrzno",
+  "Czarne",
+  "Człuchów"
+ ],
+ "daty": [
+  "1734-04-07"
+ ],
+ "uwagi": "Nazwisko pierwszego starszego ucięte na brzegu karty; na skanie 25 stoi „H Joann Pihren[?]”, zapewne ta sama osoba. Słowa „Sechß” i „Achteß” (gatunki monet: szóstaki, ósmaki?) niepewne; suma kwitu się zgadza. Tabela na karcie 61 nie ma daty: odpis na skanie 30 podaje 7 lipca 1738 r. Rachunkowo tabela się zgadza (suma = 16 × taksa, zapłacone + reszta = suma). Na karcie 61 słaby dopisek ołówkiem, zapewne „1738”, oraz ołówkowe znaki. U góry wystaje brzeg karty 63, przepisanej przy skanie 30."
+}
