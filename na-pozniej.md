@@ -103,10 +103,8 @@ Opisy pochodzą z katalogów, samych skanów jeszcze nie otwierano. „DP” to 
 | [Mowa na pogrzeb Christiny Hevelke, żony pastora w Chojnicach](https://fbc.pionier.net.pl/publication/6ce14f506f8350098ab1) | 1741 | Kujawsko-Pomorska BC | druk; DP |
 | [Druki na ślub pastora Hevelkego](https://fbc.pionier.net.pl/results?action=AdvancedSearchAction&type=-3&p=0&val1=q:Conitz&ipp=100) | 1740 | FBC, hasło „Conitz” | pięć różnych tytułów; prawa niesprawdzone |
 | [Druk na ślub chojnickiego muzyka H. J. Brücknera](https://fbc.pionier.net.pl/publication/421e205395187f9c10f5) | 1 czerwca 1734 | FBC | prawa niesprawdzone |
-| Druki na śluby w Chojnicach: [Bennwitz i Senff](https://www.deutsche-digitale-bibliothek.de/item/KBW54YEPRQZWER4F74I4MBA64VNOWGZZ), [Hesse i Senff](https://www.deutsche-digitale-bibliothek.de/item/6MVJB2CK3FO6TAMWBBUL7IGPNHEICRBP) | 25 stycznia 1776, 11 listopada 1777 | biblioteka uniwersytecka w Halle | po 2 karty; DP |
 | [List weselny G. D. Koschwitza z Chojnic do Torunia](https://fbc.pionier.net.pl/publication/abca9c5b10057802c528) | 1672 | FBC | druk; prawa niesprawdzone |
-| [Tietz (Titius), „Nachricht von den Gelehrten…”, uczeni rodem z Chojnic](https://www.deutsche-digitale-bibliothek.de/item/JZEM33OEXPQQRRBLLA4OP4J5XFCMV73N) | 1763 | Biblioteka Bawarska, 4 H.lit.p. 214 | druk |
-| [Tietz, o pokoju z 1466 roku po zdobyciu Chojnic](https://www.deutsche-digitale-bibliothek.de/item/CMNGSSZNYEEGBNVI4L6ENFUUDC5LWRKX) | 1766 | biblioteka uniwersytecka w Halle | 16 stron; DP |
+| [Tietz (Titius), „Nachricht von den Gelehrten…”, uczeni rodem z Chojnic](https://www.deutsche-digitale-bibliothek.de/item/JZEM33OEXPQQRRBLLA4OP4J5XFCMV73N) | 1763 | Biblioteka Bawarska, 4 H.lit.p. 214 | druk; kopie w [Google Books](https://play.google.com/store/books/details?id=41xcAAAAcAAJ) i [archive.org](https://archive.org/details/bub_gb_5WRosJAwko4C) |
 | [Obwieszczenie o składach soli, m.in. w Chojnicach](https://fbc.pionier.net.pl/publication/fdbee9491f7024c03dce) | 14 października 1772 | FBC | po niemiecku i polsku; prawa niesprawdzone |
 | [Instrukcja dla sądów ziemskich, m.in. w Chojnicach](https://fbc.pionier.net.pl/publication/29da5187b0e82d7223de) | 1773 | FBC | prawa niesprawdzone |
 | [Röpell, statystyka powiatu chojnickiego ze spisem miejscowości](https://fbc.pionier.net.pl/publication/b95388120d1366ccb12f) | 1846 | Kujawsko-Pomorska BC | 108 stron; DP |
@@ -122,7 +120,7 @@ Akt miejskich z Chojnic w tych wynikach nie było.
 |---|---|---|---|
 | [P. Jaenichen, „Meletemata Thorunensia”, strony 62–69](https://www.digitale-sammlungen.de/de/view/bsb10013264?page=364) | druk 1726–1731 | Biblioteka Bawarska, Bor. 102 bl | dwa przywileje klasztoru augustianów w Chojnicach: z Tucholi, 1365, potwierdzony przez króla Władysława IV w 1642, oraz drugi, z datą 1205. Ten drugi Jaenichen uważa za fałszerstwo Krzysztofa Janikowskiego, użyte od 1646 w sporze z miastem. Tekst zaczyna się przed stroną 62 i trwa po 69 |
 | [List z Chojnic o walce ze Szwedami pod Pawłowem](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl48) | po 3 stycznia 1657 | Pomorska BC, kopia w archive.org | 8 skanów, druk po niemiecku |
-| [Gazetka o oblężeniu Chojnic przez króla polskiego](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl45) | po 29 października 1656 | Pomorska BC, kopia w archive.org | 4 skany, druk po niemiecku, także o bitwie morskiej pod Gdańskiem |
+| [Gazetka o oblężeniu Chojnic przez króla polskiego](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl45) | po 29 października 1656 | Pomorska BC, kopia w archive.org | 4 skany, druk po niemiecku, także o bitwie morskiej pod Gdańskiem; to samo w bazie druków ulotnych jako [nr 570](https://cbdu.ijppan.pl/view/number/570.html) |
 | [List z Tucholi o walce Czarnieckiego](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl50) | 1657 | Pomorska BC, kopia w archive.org | 8 skanów, druk po niemiecku, okolica |
 | [D. Runaw, kronika wojny trzynastoletniej](https://www.digitale-sammlungen.de/de/view/bsb10983542?page=186) | 1582 | Biblioteka Bawarska, 4 Bor. 43 s | 232 skany; na skanie 186 oblężenie Chojnic od lipca 1466 |
 | [Księga rejestrów fary w Chojnicach z 1738 roku](https://fbc.pionier.net.pl/publication/bb64f46fb720da53fcda) | wydanie 2001 | Kujawsko-Pomorska BC | 174 strony, łacina, polski i niemiecki; wydało muzeum w Chojnicach; **wszystkie prawa zastrzeżone, tylko do czytania** |
@@ -275,7 +273,7 @@ Najlepsze jest „Stadt Conitz” w cudzysłowie: tylko 77 numerów, przejrzane 
 | 30 kwietnia 1770 | [Augsburgische Ordinari Postzeitung](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WULZYZHFUIAYTKPZ6ZTYRD5SMDCPUFMF?query=Konitz&issuepage=2) | krwawa potyczka pruskiego oddziału z konfederatami w „Sehlen” (zapewne Żalno), półtorej mili od Chojnic | tak |
 | 10 października 1772 | [Staats- und gelehrte Zeitung](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZ6W5WJLSY7FH3ETWK27I4A3FHTMRJ5L?query=Konitz&issuepage=3) | nowa pruska poczta przez Chojnice do Gniewu | nie |
 | 2 października 1800 | [Berlinische Nachrichten](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EEXVFEN6K7NZHWW2NSAPEAI7Z7B4Y7K5?query=%22Stadt%20Conitz%22&issuepage=11) | obwieszczenie burmistrza i rady Chojnic | nie |
-| **12 lutego 1807** | [Berlinische Nachrichten](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TCLJ3T6JUFDPTIOWBO2LKTMFOWWXQTTY?query=%22Stadt%20Conitz%22&issuepage=2) | **wyciąg z listu generała Kosińskiego z kwatery głównej w Chojnicach, 27 stycznia 1807**; prowadził przednią straż korpusu Dąbrowskiego na Gdańsk | tak, początek |
+| **12 lutego 1807** | [Berlinische Nachrichten](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TCLJ3T6JUFDPTIOWBO2LKTMFOWWXQTTY?query=%22Stadt%20Conitz%22&issuepage=2) | **wyciąg z listu generała Kosińskiego z kwatery głównej w Chojnicach, 27 stycznia 1807**; prowadził przednią straż korpusu Dąbrowskiego na Gdańsk | [przepisany](gazety/1807-02-12-berlinische-nachrichten.md) |
 | 9 i 14 maja 1807 | [9 maja](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A3ECRKBQ2ZOW4FM7BAEILSN2AKSK67KU?query=%22Stadt%20Conitz%22&issuepage=6), [14 maja](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NTP7RFQFX4F6QPBUA4MZJAAMZ2FN374Y?query=%22Stadt%20Conitz%22&issuepage=10) | miasto szuka pożyczki na dostawy dla armii francuskiej | nie |
 | 10 września 1816 | [Berlinische Nachrichten](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZT5V3IF3BI2LFH3MLBEV5C2SWN6JAOW?query=%22Stadt%20Conitz%22&issuepage=13) | zakładanie ksiąg hipotecznych dla posiadłości w mieście i okolicy | nie |
 | 5 i 7 października 1846 | [apel magistratu](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UKZFAOAUKSAFT26BCF6CO2B5X2RD3ZUE?query=%22Stadt%20Conitz%22&issuepage=4), [opis](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EQ7RZYHGJ37WZYOJG334F532UZL6L3SO?query=%22Stadt%20Conitz%22&issuepage=2) | pożary 29 i 30 września: ponad 20 budynków w mieście i ponad 30 na przedmieściu | nie |
@@ -286,6 +284,39 @@ Tak samo w dwóch numerach z 13 czerwca 1758 z generałem Laudonem, które wysz�
 
 Inne biblioteki: [Drezno](https://sachsen.digital/suche?tx_find_find%5Bcontroller%5D=Search&tx_find_find%5Bq%5D%5Bdefault%5D=Conitz) ma trzy druki, w tym znanego już Goedtkego 1724.
 Getynga ma jedno trafienie, matematyczne. Ogólnoniemieckie katalogi druków XVII i XVIII wieku (VD17, VD18), a z nimi Wolfenbüttel, nie zostały sprawdzone, bo serwer nie odpowiadał.
+
+### Dziewiąte szukanie: audyt, czego brakowało na liście
+
+28 grudnia 2026 sprawdzono, jakich rodzajów źródeł lista nie obejmowała: wydań średniowiecznych dokumentów, czasopism historycznych, prasy regionalnej,
+źródeł żydowskich, książek adresowych i sprawozdań powiatu. Przeszukano treść, a nie tylko tytuły, na podstawie odczytu maszynowego, który gubi część nazw.
+
+| Co | Data | Gdzie | Uwagi |
+|---|---|---|---|
+| **H. Freytag, „Die Reformation in der Starostei Schlochau”** | 1905 | [czasopismo historyków z Gdańska, zeszyt 48, od s. 57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft48.15875721) | reformacja w Chojnicach na podstawie ksiąg miejskich. Cytuje je pod dawnymi numerami gdańskimi: Westpr. Fol. 961, 962, 947, 980 i 1033a, co pomoże dopasować je do naszych jednostek |
+| **„Zabory”, pismo regionalne z Chojnic** | 1935–1938 | Pomorska BC, kopie w archive.org: [spis treści](https://archive.org/details/pbc.gda.pl.SPIS_TRESCI_86294) i [numery](https://archive.org/search?query=identifier%3Apbc.gda.pl*+AND+title%3AZabory) | m.in. lustracje starostwa człuchowskiego, statut miasta z 1810, wiadomości o Chojnicach z 1656, dawny opis miasta, polskie teksty w pamiętniku Goedtkego, zbiór dokumentów starostwa. Część autorów mogła umrzeć po 1956: przed przepisywaniem sprawdzić prawa |
+| „Niwa Pomorska”, dodatek do „Dziennika Pomorskiego” | 1926–1927 | [Pomorska i Kujawsko-Pomorska BC](https://archive.org/search?query=title%3A%22Niwa+Pomorska%22) | historia i ludoznawstwo; treści numerów nie przeglądano |
+| „Brevis Relatio Victoriae…”, zwycięstwo hetmana Koniecpolskiego pod Czarnem | 1627 | [Pomorska BC, kopia](https://archive.org/details/pbc.gda.pl.Nl_7_8_adl13_107979) | druk po łacinie; Szwedzi szli na Człuchów albo Chojnice, a miastu, według autora, „z wielu powodów mniej ufano” |
+| P. Simson, Gdańsk w wojnie trzynastoletniej | 1891 | [zeszyt 29 tego samego czasopisma](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft29.11426637) | Chojnice wspomniane 55 razy: oblężenie, bitwa, koszty Gdańska |
+| Studia Prusaków w Lipsku (zeszyt 44) | 1902 | [archive.org](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft44.18110260) | studenci z Chojnic, m.in. Gregor Breitkopf |
+| Akta zjazdów stanów pruskich (Toeppen) | 1436–1446 i 1458–1525 | archive.org: [tom 2, część 2](https://archive.org/details/actenderstndet22tp), [tom 5, część 1](https://archive.org/details/actenderstndet51tp) | Chojnice m.in. w 1446. Tomu 4 z latami 1453–1457 tam nie znaleziono |
+| Akta stanów Prus Królewskich (Thunert) | druk 1896 | [archive.org](https://archive.org/details/actenderstaende00prusgoog) | delegaci Chojnic na zjazdach po 1466 |
+| „Scriptores rerum Prussicarum”, tomy 3 i 5 | druk 1866–1874 | [tom 3](https://archive.org/details/bub_gb_-4AOAAAAYAAJ_2), [tom 5](https://archive.org/details/scriptoresrerum00stregoog) | kroniki z epoki, m.in. o bitwie w 1454 |
+| Adresy miasta Chojnic i Czerska | 1925 | [Kujawsko-Pomorska BC, kopia](https://archive.org/details/kpbc.umk.pl.Sponsorzy_060_03_215654) | książka adresowa: nazwiska i ulice |
+| Sprawozdania i budżety powiatu chojnickiego | 1918–1939 | [Kujawsko-Pomorska BC, kopie](https://archive.org/search?query=identifier%3Akpbc*+AND+title%3A%28chojnickiego+OR+chojnicach%29) | co najmniej 9 druków, m.in. 1920, 1922, 1924, 1926, 1928, 1930 |
+| Pamiętnik Stanisława Węclewskiego, nauczyciela gimnazjum | wyd. 1933 | [RCIN, kopia](https://archive.org/details/rcin.org.pl.WA248_90904_F-13-688_pamietniki-weclew_o_69650) | wspomnienia z XIX wieku |
+| Raporty wywiadu USA o garnizonie w Chojnicach | 1951–1955 | archive.org: [1951](https://archive.org/details/CIA-RDP82-00457R006900580008-9), [1953](https://archive.org/details/cia-readingroom-document-cia-rdp80-00810a001300050005-7), [1955](https://archive.org/details/CIA-RDP82-00046R000400320001-1) | po angielsku, odtajnione |
+| Notatki o mistrzach kuśnierskich z Chojnic | 1575 i 1781 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:History_of_Chojnice) | Samuel Belicke i Johann Behm; notatki badacza z XX wieku. Tam też pieczęcie urzędów i dawne pocztówki |
+
+**Chojniccy Żydzi i sprawa z 1900 roku.** Po zabójstwie Ernsta Wintera miejscowych Żydów fałszywie oskarżono o mord rytualny i doszło do zamieszek.
+Dużą część ówczesnych druków stanowi antysemicka propaganda, więc trzeba je czytać jako świadectwo nagonki, a nie opis faktów.
+
+- [Biblioteka Uniwersytecka we Frankfurcie](https://sammlungen.ub.uni-frankfurt.de/search/quick?query=Konitz): 5055 trafień na „Konitz”, w dużej części prasa żydowska z XIX i XX wieku. To najważniejszy zbiór głosów strony oskarżanej.
+  Jest tam też 13 pozycji z XVIII wieku, m.in. gazety z Altony (6 sierpnia 1765) i Frankfurtu (1778–1798), oraz relacja z procesu o podpalenie synagogi w Szczecinku, sądzonego także w Chojnicach (1884). Skanów nie otwierano.
+- [Leo Baeck Institute w Nowym Jorku](https://search.cjh.org/primo-explore/search?query=any,contains,Konitz%20West%20Prussia&vid=beta&search_scope=LBI&tab=default_tab): zbiór o oskarżeniach z 1901 (AR 3476), dostępny w internecie, i praca W. Bahra z 1976.
+- Teczki sądowe i policyjne tej sprawy są w Berlinie: [co-warto.md](co-warto.md).
+
+Przeszukano też treść 389 z 396 dawnych druków z Pomorskiej BC w archive.org, 77 zeszytów czasopisma historyków z Gdańska i 82 z 83 pozycji „Altpreussische Monatsschrift”.
+Bez wyniku: łacińskie i staropolskie pisownie „Choynice” i „Choynic” w FBC. Nie znaleziono skanu lustracji królewszczyzn z 1565, 1624 i 1664 ani widoku Chojnic w dziele Pufendorfa.
 
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 
@@ -370,7 +401,6 @@ Katalog nie pokazuje treści ani skanu. To jedyne trafienie, pisownie „Conitz�
 - Z. Kratochwil, „Inwentarz regestrów – streszczeń akt chojnickich opracowanych przez M. Ichnowskiego”, Gdańsk 1991: gotowe streszczenia, warto znaleźć przed dalszym czytaniem.
 - E. Kloß, „Das Bürgerbuch der Stadt Konitz von 1550–1850”, 1927: druk księgi z jednostek 32 i 32a, dobry do sprawdzania nazwisk.
 - J. Knopek, „Poczet jezuitów chojnickich”, Chojnice 2006. P. Panske, „Handfesten der Komturei Schlochau”, 1921.
-- J. D. Titius, [„Nachricht von den Gelehrten… Conitz”](https://play.google.com/store/books/details?id=41xcAAAAcAAJ), 1763. [Druk ulotny o zdobyciu Chojnic](https://cbdu.ijppan.pl/view/number/570.html), 1656.
 - M. Grala, „Źródła kartograficzne do historii Chojnic”, Zeszyty Chojnickie 24, 2009.
 - Archiwum Diecezjalne w Pelplinie: wizytacje i metryki, bez katalogu w internecie.
 - Kronika jezuitów, „Historia residentiae Conecensis Societatis Iesu”: łaciński tekst wydał ks. P. Panske w serii Fontes, polski przekład L. Stoltmann (Bielefeld 2006). Skanu nie znaleziono.
