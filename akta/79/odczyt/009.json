@@ -1,0 +1,43 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "Secretarium dahin instruiren, daß er Dero",
+    "aufs Senatus-Consilium nach Fraustadt an Ihro",
+    "Königl(iche): Maÿtt. U. A. K. und Herrn abge=",
+    "schickten Herren Deputirten nach aller Möglich",
+    "keit assistiren möge. Die Ew. E. N. W. wir das",
+    "jenige, was zu Erleichterung und Beßerung",
+    "Ihrer beklagens-würdigen Umbstände nur",
+    "immer gereichen kan, von Hertzen anwün\"",
+    "schen, und dieselbe im übrigen der getreüen",
+    "Obhut Gottes empfehlen. Gegeben, Dantzig",
+    "den 7. May 1742.",
+    "E. E. N. W.",
+    "freündwillige",
+    "Bürgermeistere und Rath",
+    "der Stadt Dantzig."
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie odpowiedzi rady Gdańska dla rady Chojnic, datowane w Gdańsku 7 maja 1742 r. Sekretarz gdański jadący do Wschowy ma tam pomagać chojnickim delegatom wysłanym do króla na radę senatu.",
+ "osoby": [],
+ "miejsca": [
+  "Gdańsk",
+  "Wschowa"
+ ],
+ "daty": [
+  "1742-05-07"
+ ],
+ "uwagi": "Dalszy ciąg listu ze skanu 8. Prawa strona (k. 7, ołówkiem też dawny numer 11) jest pusta: ślad pieczęci i przebijający z odwrotu adres, czytelny na skanie 10. Końcówki niektórych wierszy k. 6 wchodzą w grzbiet („Ihro”, „das”). Skróty „Maÿtt.”, „U. A. K.” i „E. E. N. W.” zostawiono bez rozwinięcia."
+}

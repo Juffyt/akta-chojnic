@@ -1,0 +1,34 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Akta m. Chojnic",
+    "Pożar miasta - 15 kwietnia 1742",
+    "1742.4.V. - 13.II.1744",
+    "79",
+    "79"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesna teczka archiwalna akt o pożarze Chojnic z 15 kwietnia 1742 r.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1742-04-15",
+  "1742-05-04",
+  "1744-02-13"
+ ],
+ "uwagi": "Pierwszy wiersz to pieczątka, dwa następne to późniejszy, blady maszynopis na naklejce, a sygnatura 79 jest dopisana ręcznie dwa razy. Strona lewa (tył teczki) pusta."
+}

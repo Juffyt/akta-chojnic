@@ -1,0 +1,74 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "Akt z zamku nakielskiego z/dnia/wtorku po niedzieli Canta-",
+    "te 1742 r.",
+    "Zeznąnie pod przysięgą Fryderyka Hilleya oraz Jana Alber-",
+    "ta Kleywerta,radnych chojnickich,że dnia 15 kwietnia 1742 r",
+    "o godz 24 pożar strawił miasto prawie zupełnie,za wyjątkiem",
+    "19 ocalałych budynków.Z tychże ocalałych 19 budynkow 15 ocala-",
+    "ło jeszcze z poprzedniego pożaru z r.1733.",
+    "Wskutek w/w pożarow miasto było czasowo zwolnione od kon-",
+    "trybucji względem krola i starosty.",
+    "Pożar strawił jeszcze oratorium i szkołę dysydentów,8 spi-",
+    "chrzow,2 karczmy,2 stodoły oraz kilka małych domkow.",
+    "Radni zeznali pod przysięgą,że spopieleniu uległy rownież",
+    "długi miasta w/g regestrow na kwotę 70733 zł.pr.,nie wliczając",
+    "w to wynagrodzenia dla proboszcza i innych urzędnikow miejs-",
+    "kich.",
+    "Z protokolarza akt zamkowych nakielskich",
+    "wydał",
+    "/-/Danielewski",
+    "czytał /-/Bogusz"
+   ]
+  }
+ ],
+ "streszczenie": "Późniejsze streszczenie zeznania pod przysięgą, które rajcy chojniccy Fryderyk Hilley i Jan Albert Kleywert złożyli w grodzie nakielskim po pożarze z 15 kwietnia 1742 r. Ocalało 19 budynków; spłonęły m.in. oratorium i szkoła dysydentów, 8 spichrzów, 2 karczmy i 2 stodoły.",
+ "osoby": [
+  [
+   "Fryderyka Hilleya",
+   "Fridericus Hilley",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Jana Alber-\nta Kleywerta",
+   "Joannes Albertus Kleywert",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Danielewski",
+   "Danieleski",
+   "wydał wypis z akt grodzkich",
+   "Nakło nad Notecią"
+  ],
+  [
+   "Bogusz",
+   "Bogusz",
+   "czytał (sprawdził) wypis z akt grodzkich",
+   "Nakło nad Notecią"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Nakło nad Notecią"
+ ],
+ "daty": [
+  "1742-04-24",
+  "1742-04-15",
+  "1733"
+ ],
+ "uwagi": "Tekst to późniejszy maszynopis archiwum, leżący na stronie 21. Widoczny pod nim rękopis jest cały na skanie 20 i tam go przepisano. Strona lewa (20) pusta, z pieczątką archiwum. Nazwisko z maszynopisu „Danielewski” w rękopisie na skanie 16 ma postać „Danieleski”. Datę 24 kwietnia 1742 obliczono (wtorek po niedzieli Cantate)."
+}

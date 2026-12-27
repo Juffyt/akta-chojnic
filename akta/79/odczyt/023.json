@@ -1,0 +1,74 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "Actum in Castro Naclensi Feria",
+    "Quarta intra Octavas Festi Sacra",
+    "tissimi Corporis Christi Domi",
+    "ni proxima Anno Ejusdem Mil",
+    "lesimo Septingentesimo Quadra",
+    "gesimo Secundo.",
+    "Ad Officium actaq(ue) præsentia Castrensia Naclensia persona",
+    "liter veniens Famatus ac Spectabilis Joannes Albertus duoru(m)",
+    "Nominum Klevert Consul S(acr)æ R(egi)æ. Ma(jes)t(a)tis ac Reipublicæ Civi",
+    "tatis Conecum n(omi)ne Cujus interest obtulit eidem Officio ad",
+    "acticandum et actis ingrossandum Literas Moratorias Civib(us)",
+    "Conicen(sibus) benigniter a S(acr)a R(egi)a Ma(jes)t(a)te collatas manibusq(ue)",
+    "tam Serenissimi Regis n(ost)ri Augusti Tertij quam",
+    "etiam Illu(st)rissimi et R(evere)ndissimi Theodori de Howel Sigil",
+    "li magni Regij Secretarij proprijs Subscriptas, Sigilloq(ue)",
+    "majoris Securitatis ergo, Cancellariæ R(eg)ni Communitas Sa",
+    "nas Salvas et illæsas Omniq(ue) Suspitionis nota prout ex",
+    "ejsdem apparebat Carentes Tenoris talis. Augustus Ter",
+    "tius DEi Gratia Rex Poloniæ Magnus Dux Lithvaniæ",
+    "Russiæ Prussiæ Masoviæ Samogitiæ Kijoviæ Volhyniæ",
+    "Podoliæ Podlachiæ Livoniæ Smolensciæ Severiæ Czer",
+    "niechoviæq(ue) nec non Hæreditarius Dux Saxoniæ et Prin",
+    "ceps Elector. Significamus præsentibus literis n(ost)ris",
+    "quorum interest Universis et Singulis Expositum nobis esse",
+    "n(omi)ne Famatorum Consulum Scabinorum ac totius Communita",
+    "tis Civitatis n(ost)ræ Conicen(sis). Qualiter ipsi ex occasione nu",
+    "pernæ Conflagrationis ad eam facultatum Suarum"
+   ]
+  }
+ ],
+ "streszczenie": "Wpis do ksiąg grodzkich nakielskich z 1742 r. Rajca chojnicki Joannes Albertus Klevert przedłożył list moratoryjny Augusta III dla mieszczan Chojnic, podpisany przez króla i sekretarza pieczęci wielkiej Theodora de Howel. Na tej stronie zaczyna się treść listu: miasto powołuje się na ubóstwo po niedawnym pożarze.",
+ "osoby": [
+  [
+   "Joannes Albertus duoru(m) Nominum Klevert",
+   "Joannes Albertus Kleywert",
+   "rajca (consul)",
+   "Chojnice"
+  ],
+  [
+   "Augusti Tertij",
+   "August III",
+   "król polski",
+   ""
+  ],
+  [
+   "Theodori de Howel",
+   "Theodorus de Howel",
+   "sekretarz wielkiej pieczęci królewskiej",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Nakło nad Notecią",
+  "Chojnice"
+ ],
+ "daty": [
+  "1742-05-30"
+ ],
+ "uwagi": "Strona lewa (karta 24) jest identyczna ze skanem 22 i tam ją przepisano; prześwituje na niej odwrócona kartka maszynopisu. Pierwszy z trzech odpisów tego samego dokumentu (następne na skanach 24 i 25); dalszy ciąg na skanie 24, strona lewa. Data 30 maja przeliczona ze środy w oktawie Bożego Ciała. Przy prawym brzegu widać strzępy tekstu następnych kart, których nie przepisywano. W słowie „Communitas” poprawka pisarza."
+}

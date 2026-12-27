@@ -1,0 +1,44 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "Magnifici,",
+    "HochEdle Gestrenge Vest und Hochwei[...]",
+    "Insonders Hochzuehrende Herren.",
+    "Es hat der Ort unseres Auffenthalts in keinen",
+    "glückseeligeren Zustand gesetzet werden könen, als",
+    "wir Ihro Magnificences anietzo anzudeuten un[...]",
+    "müssiget sehen, dieweilen derselbe d(en) 15 Mohnaths[?]",
+    "Aprilis durch eine fast ausserordentliche Feu[...]",
+    "brunst nicht allein gäntzlich eingeäschert worden, [...]",
+    "dern auch unsere Haabseeligkeiten im Rauche a[...]",
+    "gangen sind, und wir kaum unsere eigene [...]",
+    "ber der Gefahr des Feuers zuentreissen vermö[?]",
+    "gend waren. Ihro Magnificences werden",
+    "leichtlich die zuerbarmende Beschaffenheit",
+    "unseres",
+    "{4 5 1742}"
+   ]
+  }
+ ],
+ "streszczenie": "Początek listu burmistrzów i rady Chojnic z 4 maja 1742 r. do rady miejskiej Gdańska (adresat i data według dalszego ciągu i regestu na skanach 5-6). Donoszą, że 15 kwietnia niezwykły pożar obrócił miasto w popiół, a mieszkańcy stracili dobytek i ledwie uszli z życiem.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1742-04-15",
+  "1742-05-04"
+ ],
+ "uwagi": "Prawy brzeg karty jest zaklejony paskiem konserwatorskim, końce wierszy są pod nim zakryte lub ledwie widoczne. Z sensu wynikają uzupełnienia: Hochweise, uns ge-müssiget, Feuers-brunst, son-dern, auffge-gangen, Lei-ber. Ostatnie słowo „unseres” to kustosz, tekst biegnie dalej na skanie 5. Data „4 5 1742” to późniejszy dopisek ołówkiem pod tekstem. U góry jest też ołówkiem liczba „5.”. Na stronie lewej (wnętrze teczki) tylko nadruk producenta teczki, spółdzielni z Prabut, pominięty w odczycie."
+}

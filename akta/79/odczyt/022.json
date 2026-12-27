@@ -1,0 +1,77 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "24",
+   "tekst": [
+    "Juramentum Spe",
+    "ctabilium ac Fama",
+    "torum Oppidano",
+    "rum Conicensium",
+    "Super Conflagra",
+    "tionem {et debita publica}",
+    "{70733 floren(orum) prutheni[?] mon(etae)}",
+    "{de Ao} 1742",
+    "Num. 237."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "Miasto Chojnice przedłożyło na zamku nakielskim w środę",
+    "wśród oktawy Bożego Ciała 1742 r.reskrypt królewski Augusta",
+    "III,w którym król udzielił miastu moratorium na zaległości",
+    "podatkowe,uwzględniając ciężkie położenie miasta,zniszczone-",
+    "go pożarami.",
+    "Zezwala król również miastu na swobodne uprawianie handl",
+    "/wykluczając stąd jednak stan szlachecki/.",
+    "Wschowa,dnia 21 maja 1742 r.",
+    "Z akt ziemskich nakielskich wyciąg-",
+    "nął",
+    "/-/Danielewski",
+    "czytał /-/Bobolecki"
+   ]
+  }
+ ],
+ "streszczenie": "Na stronie lewej tytuł na odwrocie dokumentu: przysięga mieszczan chojnickich o pożarze i długach publicznych wynoszących 70 733 floreny pruskie, z 1742 r. Na prawej maszynopisowe streszczenie reskryptu Augusta III (Wschowa, 21 maja 1742), dającego miastu moratorium i swobodę handlu.",
+ "osoby": [
+  [
+   "Augusta III",
+   "August III",
+   "król polski",
+   ""
+  ],
+  [
+   "Danielewski",
+   "Danieleski",
+   "sporządził wyciąg z ksiąg nakielskich",
+   "Nakło nad Notecią"
+  ],
+  [
+   "Bobolecki",
+   "Bobolecki",
+   "sprawdził wyciąg",
+   "Nakło nad Notecią"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Nakło nad Notecią",
+  "Wschowa"
+ ],
+ "daty": [
+  "1742-05-21",
+  "1742-05-30",
+  "1742"
+ ],
+ "uwagi": "Tekst strony prawej to późniejsza maszynopisowa kartka archiwum, leżąca na rękopisie; koniec słowa „handl[u]” zasłonięty. Rękopis pod kartką widać tylko w części, a w całości jest on na skanie 23 i tam go przepisano. Dopisek o długach na stronie lewej jest inną ręką. Środa w oktawie Bożego Ciała 1742 r. przeliczona na 30 maja. Według łacińskiego tekstu (skany 24 i 25) moratorium dotyczy długów wobec wierzycieli, a szlachta jest wyłączona jako wierzyciele; streszczenie w maszynopisie jest więc nieścisłe. Na karcie 25 przekreślone starsze numery 7 i 29."
+}

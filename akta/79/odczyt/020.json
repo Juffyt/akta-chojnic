@@ -1,0 +1,67 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "Actum in Castro Naclensi Feria Tertia",
+    "post Dominicam Cantate proxima An",
+    "no Domini Millesimo Septingente",
+    "simo Quadragesimo Secundo.",
+    "Ad Officium actaq(ue) præsentia Castrensia Naclensia",
+    "personaliter venientes Spectabiles ac Famati Fridericus",
+    "Hilley, atq(ue) Joannes, Albertus, duorum Nominum Kley",
+    "wert, Consules Civitatis S(acr)æ R(egi)æ Mattis Conecii, Inhæ",
+    "rendo Legibus, et Constitutionibus Regni, r(atio)ne infrascri",
+    "ptorum Sancitt(is), observata debita Juramentorum Solen",
+    "nitate, ad Immaginem Crucifixi Domini Nostri Jesu",
+    "Christi, in facie Offij præsentis, Castren(sis) Naclensi(s)",
+    "vacantibus ad præsens actis, proprijs C(ast)ren(sibus) Skarsze",
+    "vien(sibus), Palatinatus Pomeraniæ, in quo Palatinatu præli",
+    "batum Oppidum Conecum Consistit./ Corporale Suum",
+    "Juramentum in eam Rotham. Ja Fryderyk, Ja",
+    "Jan Woyciech dwoch Jmion Przysięgamy, Panu Bo",
+    "gu wszechogącemu w Troycy Swiętey iedynemu. Jz",
+    "w roku teraznieyszym Tysiącznym Siedmsetnym Czter",
+    "dziestym wtorym, dnia piętnastego kwietnia w nocy",
+    "o dwunasty przesz przypadkowy Ogien nigdy nie",
+    "odzałowana Całego Miasta Choynic stała się kle",
+    "ska; w ktorym to prawie funditus pogorzałym",
+    "Mieyscie"
+   ]
+  }
+ ],
+ "streszczenie": "Początek wpisu w aktach grodzkich nakielskich z wtorku po niedzieli Cantate 1742 r. Rajcy chojniccy Fridericus Hilley i Joannes Albertus Kleywert zeznają pod przysięgą o przypadkowym pożarze, który 15 kwietnia 1742 r. o północy zniszczył prawie całe Chojnice.",
+ "osoby": [
+  [
+   "Fridericus\nHilley",
+   "Fridericus Hilley",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Joannes, Albertus, duorum Nominum Kley\nwert",
+   "Joannes Albertus Kleywert",
+   "rajca",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Nakło nad Notecią",
+  "Chojnice",
+  "Skarszewy"
+ ],
+ "daty": [
+  "1742-04-24",
+  "1742-04-15"
+ ],
+ "uwagi": "Strona lewa: pusta strona 20 z pieczątką archiwum, przykryta odwróconym maszynopisem ze skanu 19. Ostatnie słowo „Mieyscie” to kustosz, tekst biegnie dalej na następnej stronie. Drugie imię w łacinie „Albertus”, w polskiej rocie „Woyciech”. Rozwinięcia skrótów w wierszach o aktach nakielskich i skarszewskich są prawdopodobne, nie pewne. Datę 24 kwietnia 1742 obliczono (wtorek po niedzieli Cantate). Starszy numer 25 skreślony."
+}

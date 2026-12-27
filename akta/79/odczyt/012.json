@@ -1,0 +1,45 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "10",
+   "tekst": [
+    "lime rogamus, dignetur insigniori gratioso suo affectu miserrimam hanc et ad inci[...]",
+    "redactam Civitatem complecti, et maximo patrocinio suo tueri benignissime, atq(ue) illud [?]",
+    "apud Sacram Regiam Maiestatem Dominum nostrum clementissimum efficere, ut allevia[...]",
+    "qvindecennalis ordinariæ [?] contributionis semestris, eorundemq(ue) annorum remissio ce[...]",
+    "um de summis originalibus publico nomine penes varias Spiritualis Eqvestris et Civici Or[...]",
+    "personas contractis, et qvicqvid demum Regiarum gratiarum nomine potest venire, aliqvo s[...]",
+    "emolumento nobis esse qveat.",
+    "Supremum Numen faustissimos consiliorum publicorum successus, nec non omnige[...]",
+    "absolutæ felicitatis incrementa largiatur. Dab. Conicii, d. 2. Maii, A. 1742.",
+    "Celsitudinis Suæ,",
+    "Domini nobis gratiosissimi,",
+    "Illustrissimæ Reverendissimæ Excellentiæ Suæ,",
+    "Domini nobis gratiosissimi.",
+    "Illustrissimæ Excellentiæ Suæ,",
+    "Domini nobis gratiosissimi,",
+    "obseqviosissimi servi,",
+    "Præconsules et Consules",
+    "Regiæ Civitatis Conicensis."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie supliki rady Chojnic z 2 maja 1742 r. Miasto prosi adresatów o wstawiennictwo u króla: o ulgę w zwykłej kontrybucji na piętnaście lat i o ulgę w długach zaciągniętych w imieniu miasta u osób stanu duchownego, rycerskiego i miejskiego.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1742-05-02"
+ ],
+ "uwagi": "Ciąg dalszy ze skanu 11. Końce wierszy 1-6 i 8 giną w zszyciu, brakujących liter nie uzupełniano ([...]). Strona prawa (s. 11, starszy numer 15 i skreślony numer ołówkiem) jest pusta."
+}

@@ -1,0 +1,59 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "Celsissime Princeps ac Domine, | Primati Regni.",
+    "Domine gratiosissime. | Episcopo Varmiensi.",
+    "Illustrissime Reverendissime et Excellentissime Domine, | Episcopo Culmensi.",
+    "Domine gratiosissime.",
+    "Illustrissime et Excellentissime Domine, | Palatino & Castellano cuiusvis Palatinatus.",
+    "Domine gratiosissime.",
+    "Celsissime Princeps ac Domine, | Principi Radziwiłł.",
+    "Domine gratiosissime.",
+    "Neqve enim tristiora unqvam nobis fata poterant accidere, qvam lugubre illud",
+    "conflagratæ Civitatis nostræ spectaculum, qvod præter cinerum et pruinarum",
+    "lapidumq(ue) combustorum ac dispersorum inconditam congeriem, nil nisi flebilem",
+    "Civitatis hactenus satis bene ordinatæ memoriam nobis reliqvit. Incendium",
+    "etenim improvisum, qvod die 15. Aprilis nocturno tempore in eadem exortum est,",
+    "nihil qvicqvam reliqvit intactum, imo omne adeo penitus consumpsit ac devoravit,",
+    "ut sola tantum R R. P P. Societatis Jesu Ecclesia conspiciatur, qvæ circa perpaucas",
+    "domunculas in contiguitate eiusdem constituta, de loco hocce funditus everso ali-",
+    "qvod perhiberet posteritati testimonium.",
+    "Civitas illa desolata adeo atq(ue) deserta neq(ue) amplius est nobis idoneo receptaculo neq(ue)",
+    "ullo aliqvo solatio, qvin imo derelinqvere prorsus eandem, et aliorsum migrare urgens [?]",
+    "calamitatis nostræ inenarrabilis necessitas nos non permoveret sane sed cogeret po-",
+    "tius, nisi firmissimum præsidium in clementia Serenissimi Regis qværere nobis esset",
+    "integrum. Qva fiducia proinde qvam certissime freti, Celsitudinem Suam /: Illustris-",
+    "simam Reverendissimam Excellentiam, Illustrissimam Excellentiam Suam :/ humil-",
+    "lime",
+    "{12. V. [?] 1742}"
+   ]
+  }
+ ],
+ "streszczenie": "Początek łacińskiej supliki rady Chojnic, jednego wzoru dla kilku adresatów: prymasa, biskupa warmińskiego, biskupa chełmińskiego, wojewodów i kasztelanów oraz księcia Radziwiłła. Rada opisuje nocny pożar z 15 kwietnia 1742 r., po którym ocalał tylko kościół jezuitów z kilkoma domkami obok, i odwołuje się do łaski króla.",
+ "osoby": [
+  [
+   "Radziwiłł",
+   "Radziwiłł",
+   "książę, adresat supliki",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1742-04-15"
+ ],
+ "uwagi": "Strona lewa (s. 8) jest identyczna ze skanem 10 (tam odczyt): pieczęć i odwrócona notatka „Responsoriæ ... Senatus Gedanensis ...”; tu adres zasłania odwrócona kartka. Znak | oddziela nagłówki od adresatów dopisanych za klamrami. Na stronie prawej także starszy numer 13 i skreślony numer ołówkiem. Data ołówkiem u dołu to późniejszy dopisek, słabo czytelny; sama suplika ma na skanie 12 datę 2 maja 1742 r. W oryginale „pruinarum” (sens: prunarum). Początek słowa „urgens” zamazany atramentem. Tekst ciągnie się na skanie 12."
+}

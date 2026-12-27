@@ -1,0 +1,62 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "12",
+   "tekst": [
+    "[...]ellus supplex Celmis [?] et Illrmis Dni [?] Senato-",
+    "ribus ex parte Cittis Conicens(is) combustæ oblatus",
+    "Vschovæ. 1742."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Oryginał moratorium króla Augusta III dla miasta Chojnice",
+    "uwalniającego miasto na przeciąg 4 lat od obowiązkowych podat",
+    "ków,danin i zobowiązań wskutek klęski pożaru,jaka nawiedziła",
+    "miasto w dniu 15 kwietnia 1742 r..Król udziela miastu całkowi",
+    "tej swobody uprawiania handlu/za wyjątkiem szlachty/oraz swo",
+    "body poruszania się po drogach publicznych/salvus conductus/",
+    "Wschowa,dnia 21 maja 1742 r.",
+    "/-/August król",
+    "miejsce w.pieczęci król.",
+    "/-/Teodor de Howel",
+    "kanclerz w.pieczęci król."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej łacińska notatka z odwrotu supliki: podanie spalonego miasta Chojnic wręczone senatorom we Wschowie w 1742 r. Po prawej kartka ze współczesnym streszczeniem moratorium Augusta III dla Chojnic z 21 maja 1742 r.",
+ "osoby": [
+  [
+   "August król",
+   "August III",
+   "król Polski",
+   ""
+  ],
+  [
+   "Teodor de Howel",
+   "Theodorus de Howel",
+   "według maszynopisu kanclerz wielkiej pieczęci królewskiej",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Wschowa"
+ ],
+ "daty": [
+  "1742-04-15",
+  "1742-05-21"
+ ],
+ "uwagi": "Tekst polski po prawej to późniejszy maszynopis archiwum, leżący na oryginale moratorium; widoczne pod nim fragmenty oryginału przepisano w całości ze skanu 14. Maszynopis mówi o 4 latach ulgi, ale oryginał daje rok i sześć tygodni. W maszynopisie poprawki przebite na literach w słowach „jaka” i „swo(body)”. Notatka po lewej jest pisana prostopadle do strony, a początek jej pierwszego wiersza zasłania kartka (zapewne „Libellus”)."
+}

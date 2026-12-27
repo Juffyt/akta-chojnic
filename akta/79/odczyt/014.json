@@ -1,0 +1,63 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "Augustus Tertius DEI Gratia Rex Poloniæ Magnus Dux Lithvaniæ Russiæ Prussiæ Masoviæ Samogitiæ Kijoviæ",
+    "Volhiniæ Podoliæ Podlachiæ Livoniæ Smolensciæ Severiæ Czerniechoviæq(ue) necnon Hæreditarius Dux Saxoniæ Et Princeps Elector.",
+    "Significamus præsentibus Literis Nostris Qvorum interest Universis et Singulis. Expositum Nobis esse Nomine Famatorum Consu",
+    "lum Scabinorum ac Totius Communitatis Civitatis N(ost)ræ Conicensis, Qvaliter Ipsi ex occasione nupernæ Conflagrationis ad eam facultatum",
+    "Suarum devenerunt inopiam ut Creditoribus Suis contracta debita provisionesq(ue) stipulatas nullatenus Solvere possint, Supplicatumq(ue) est",
+    "pro ijsdem Civibus Conicensibus Qvatenus per Protectionem N(ost)ram Regiam rationibus eorum Subvenire, eisq(ue) Literas N(ost)ras moratorias concedere",
+    "dignaremur. Cui Supplicationi benigne annuentes Legibusq(ue) R(eg)ni adhærendo, ac inopiæ eorum /: qvo facilius ad meliorem fortunam redire possint/",
+    "Subvenire cupientes, Ipsos in Protectionem N(ost)ram Regiam una cum omnibus Bonis illor(um) accipiendos, illisq(ue) Literas N(ost)ras moratorias à non Solvendis",
+    "debitis dandas et concedendas esse duximus, uti qvidem accipimus damus et concedimus, Eosq(ue) a Solutione omnium Debitorum ad Spatium Unius",
+    "anni et Sex Septimanar(um) â data P(ræ)sentium computando Liberos facim(us) hisce Literis Nostris: Qvibus illi muniti tuto Libere ac Secure in R(eg)ni",
+    "et Dominijs N(ost)ris præcipue in Civitate Conicensi versari Negotia Sua qvævis Licita et honesta peragere ac mercatura(m) ex{er}cere poterint, nec cuiqvam ex Credi-",
+    "toribus Suis /: exceptis ordinis Eqvestris hominib(us) :/ ulla debita ad temporis Suprascri(pti) Spatium Solvere, aut etia(m) coram qvibusvis Judicior(um) et Officior(um)",
+    "Subsellijs Judicatum aut executionem illius pati tenebunt(ur). Personis, rebusq(ue) illorum Sub hac protectione N(ost)ra Salvis manentib(us). Qvod omnib(us)",
+    "Qvorum interest præsertim vero Capitaneis N(ost)ris aut eor(um) Loca tenentib(us) tum Magistratib(us) qvibusvis notum esse volentes mandam(us) ut has Mo",
+    "ratorias et Protectionis N(ost)ræ Literas in acta Sua inscribi et voce Ministerialis publicari faciant, easq(ue) et Ipsi observent et ab alijs observari curent",
+    "pro Gratia Nostra Regia. In Qvorum Fidem præsentes manu N(ost)ra Subscriptas [?] Sigillo Regni communiri jussim(us). Datt(um) [?] Vschovæ Die XXI",
+    "Mensis Maij A(nn)o D(omi)ni MDCCXLII Regni vero N(ost)ri IX Anno.",
+    "Augustus Rex",
+    "Theodorus de Howel Can(onic)us Metropol G[...]",
+    "Coaq. [?] SæRæMtis et [?] Sigilli [?] major(is) [?] Reg[...]",
+    "Se[...]",
+    "Literæ [?] Moratoriæ Civibus et Incolis Civitatis Conicensis ad decursum Unius anni et Sex Septimanar(um)."
+   ]
+  }
+ ],
+ "streszczenie": "Moratorium króla Augusta III dla Chojnic, wydane we Wschowie 21 maja 1742 r. po pożarze miasta. Król bierze mieszczan pod opiekę i na rok i sześć tygodni zwalnia ich ze spłaty długów, z wyjątkiem długów wobec szlachty; w tym czasie mogą bezpiecznie podróżować i handlować.",
+ "osoby": [
+  [
+   "Augustus Tertius",
+   "August III",
+   "król Polski, wystawca moratorium",
+   ""
+  ],
+  [
+   "Theodorus de Howel",
+   "Theodorus de Howel",
+   "kanonik metropolitalny, podpisał dokument z ramienia kancelarii królewskiej",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Wschowa"
+ ],
+ "daty": [
+  "1742-05-21"
+ ],
+ "uwagi": "Oryginał z podpisem króla i odciskiem pieczęci, pisany prostopadle do strony. Prawy dolny róg uszkodzony i ciemny: tytuły w podpisie de Howela czytelne tylko częściowo, dlatego urząd jest niepewny. Kleks na słowie „Subscriptas”. Starszy numer karty 17; na lewym brzegu znak „C.” lub „6.”. Strona lewa (s. 12) jest identyczna ze skanem 13, a notatkę częściowo zasłania odwrócona kartka z maszynopisem."
+}

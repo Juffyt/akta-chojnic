@@ -1,0 +1,80 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "unseres Schicksaals mit Dero Gedancken ver[?]",
+    "folgen könen, und unser demühtigst bittliches Ansuch[...]",
+    "um Dero heylsame Rahtschläge, wie wir uns dabey",
+    "werden zubetragen haben geneigst zuerhören geruhen",
+    "Wie wir aber zu ieder Zeit Dero besondere",
+    "Huld und Geneigheit gegen unsere nunmehro in",
+    "der Asche liegende Stadt gespühret; so haben wir",
+    "auch das feste Vertrauen Ihro Magnificences wer",
+    "den auf unsere flehentliche Bittschrifft mit erwünsch[...]",
+    "Erfolge Dero Rahtspflege uns beglücken, und aus",
+    "Dero milden Hand ein Beysteuer solcher gäntzlich",
+    "verwüsteten Stadt zuflüssen lassen. Wir hoffen",
+    "von Ihro Magnificences die Erlaubniß zuerhalt[...]",
+    "daß uns bey Denenselben unsere persönliche Auffwar",
+    "tung deßwegen zumachen und unsere Noht mündl[...]",
+    "vorzutragen frey stehen werde; wie dann auch zwey[?]",
+    "Deputirte aufs Senatus Consilium naher Frau",
+    "stadt an Ihre Ihro Königl(iche) Maiestät abgeordnet",
+    "worden"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "List błagalny miasta Chojnice z dnia 4 maja 1742 r.",
+    "do senatu miasta Gdańska",
+    "donoszący o nieszczęściu pożaru,jkaiemu uległo miasto Choj-",
+    "nice w dniu 15 kwietnia 1742 r.,z prośbą o poradę prawną",
+    "oraz interwencję na dworze królewskim w sprawie wyjednania",
+    "pomocy dla pogorzelców.",
+    "Chojnice,dnia 4 maja 1742 r.",
+    "Burmistrze i rada miasta Choj-",
+    "nice.",
+    "[...]gen dern Sena",
+    "[...] einige Jahre",
+    "[...]en. So groß",
+    "[...]igen Stand[?]",
+    "[...] seyn vor das",
+    "[...] für dergleichen",
+    "[...]wischen getrö",
+    "[...] und haben",
+    "[...]tion zu seyn,",
+    "[...] Hochweise",
+    "[...] Herren",
+    "Dero",
+    "ergebenste",
+    "Bürgermeistere und",
+    "Raht der Königl(ichen) Stadt",
+    "Conitz."
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg listu burmistrzów i rady Chojnic do rady Gdańska z 4 maja 1742 r. Proszą o radę i wsparcie dla spalonego miasta oraz o zgodę na osobiste przedstawienie swojej biedy, donoszą też o wysłaniu deputowanych do króla na radę senatu we Wschowie. Na stronie prawej leży kartka z polskim streszczeniem listu.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Wschowa"
+ ],
+ "daty": [
+  "1742-04-15",
+  "1742-05-04"
+ ],
+ "uwagi": "Pierwszych dziewięć wierszy strony prawej to późniejszy maszynopis archiwum (regest) na kartce, która zakrywa większość listu; literówka „jkaiemu” jest w oryginale, a w słowach „pożaru”, „prawną” i „oraz” poprawiano litery na maszynie. Spod kartki widać tylko końce wierszy i podpis, cała strona 3 jest odsłonięta na skanie 6. Na stronie lewej końce wierszy giną w grzbiecie. Fraustadt to Wschowa. „Ihre Ihro” powtórzone tak w oryginale. „worden” na dole strony 2 to kustosz. Na stronie 3 u góry duży znak ołówkiem, może „7”. Pieczęć archiwum pominięta."
+}

@@ -1,0 +1,57 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "Denen Magnificis Hoch",
+    "Edlen Gestrengen Vest und",
+    "Hochweisen Herren, Herren",
+    "Bürgermeisteren und Raht",
+    "der Stadt Dantzig unseren in",
+    "sonders Hochzuehrenden Herren",
+    "in",
+    "Dantzig",
+    "Epistola Magistratus Conicens(is) ad M. Senatum Gedanens(em) intuitu",
+    "conflagratæ Civitatis Conicens(is) directa, sed alia in eius locum",
+    "transmissa. 1742."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "Odpowiedź senatu miasta Gdańska z dnia 7 maja 1742 r. na",
+    "list błagalny miasta Chojnice z dnia 2 maja 1742 r. w sprawie",
+    "udzielenia pomocy pogorzelcom chojnickim po pożarze z dnia 15.",
+    "kwietnia 1742 r.",
+    "Oprócz wyrażenia Chojnicom kondolencji Gdańsk zleca swemu",
+    "sekretarzowi,będącemu w podróży na dwór królewski we Wschowie",
+    "poczynienie odpowiednich starań o zapomogę dla pogorzelców.",
+    "Gdańsk,dnia 7 maja 1742 r."
+   ]
+  }
+ ],
+ "streszczenie": "Strona adresowa listu rady Chojnic do burmistrzów i rady Gdańska z 1742 r. Łacińska notatka kancelaryjna mówi, że list dotyczył spalonego miasta, ale na jego miejsce wysłano inny. Obok współczesne streszczenie odpowiedzi Gdańska z 7 maja 1742 r.",
+ "osoby": [],
+ "miejsca": [
+  "Gdańsk",
+  "Chojnice",
+  "Wschowa"
+ ],
+ "daty": [
+  "1742",
+  "1742-04-15",
+  "1742-05-02",
+  "1742-05-07"
+ ],
+ "uwagi": "Lewa strona (k. 4) jest zapisana do góry nogami; na niej ślad po pieczęci. Ostatni wiersz notatki łacińskiej jest częściowo ucięty przez brzeg karty. Tekst na prawej stronie to późniejszy maszynopis archiwum położony na k. 5. Zasłania on górną część listu Gdańska, a dół tej strony jest identyczny ze skanem 8, gdzie przepisano ją w całości."
+}

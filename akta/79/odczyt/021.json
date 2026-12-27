@@ -1,0 +1,76 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "22",
+   "tekst": [
+    "Mieyscie na upadek y ruinę, nader wielką więcy",
+    "nie zostało Domow Mieyskich, przesz pożar ogni",
+    "jak Dziewiętnaście, podleyszych, Między ktor",
+    "mi piętnascie ieszcze od niedawno przeszłego",
+    "roku Tysiącznego Siedmsetnego Trzydziesteg",
+    "Trzeciego pogorzenia, znayduią się y mało co",
+    "z racyi tey wyrażoney Kontrybucyi Rzeczypo[?]",
+    "spolitey y Zamkowi Człucho(w)skiemu wypłacac ni",
+    "mogli, Przytym iz tymże fatalnym roszsze",
+    "rzeniem się ognia Oratorium y Szkoła Dys",
+    "sydentow, Osiem Spichrzow, dwie Karczmy",
+    "dwie Stodoły y kilka małych Domow w popioł",
+    "się obrocieło[?], Tudziesz ze długow Mieyskich od",
+    "dawnych lat na tym w popiele leżącym Mieysc",
+    "znayduie się, według Regestrow naszych Siedm",
+    "dziesiąt Tysięcy, Siedmset Trzydziesci y Trzy",
+    "Złotych Pruskiey Monety nierachuiąc Solariu(m)",
+    "co Jmć Xiądz Proboszcz Choynicki, y insi potrze",
+    "bni Miastu Urzędnicy odbieraią, Tak Panie B",
+    "że pomosz, y Syna JEgo niewinna Męka. pr[?]",
+    "stiterun[...]tu[?] Sibi ab off(ic)io præsen(ti) extr",
+    "di [...]t obtinuerunt",
+    "Ex Prot(oco)llo Castren",
+    "Naclen(si) Extract",
+    "Danieleski",
+    "mpp",
+    "Legit Bogusz[?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "Eid über den Brand der Stadt v. J. 1733"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie przysięgi chojniczan o skutkach pożaru: ocalało najwyżej dziewiętnaście pośledniejszych domów, w tym piętnaście z czasu po pożarze z 1733 r.; spłonęły oratorium i szkoła dysydentów, osiem spichrzów, dwie karczmy, dwie stodoły i kilka małych domów. Miasto nie może płacić kontrybucji Rzeczypospolitej i zamkowi człuchowskiemu, a jego dawne długi wynoszą 70 733 złote pruskie. Wyciąg z protokołu grodzkiego nakielskiego podpisał Danielewski.",
+ "osoby": [
+  [
+   "Danieleski",
+   "Danieleski",
+   "wystawił wyciąg z ksiąg grodzkich",
+   "Nakło nad Notecią"
+  ],
+  [
+   "Bogusz",
+   "Bogusz",
+   "sprawdził wyciąg (legit)",
+   "Nakło nad Notecią"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Nakło nad Notecią"
+ ],
+ "daty": [
+  "1733"
+ ],
+ "uwagi": "Początek dokumentu jest na wcześniejszym skanie. Końce wierszy giną w oprawie i podano tylko widoczne litery. Papierowa pieczęć zakrywa część formuły łacińskiej (zapewne „extradi”). Nazwisko w podpisie „Legit” niepewne. Na stronie prawej jest tylko późniejszy niemiecki dopisek ołówkiem; podany w nim rok 1733 dotyczy pożaru wspomnianego w tekście, a sam dokument według dorsum na skanie 22 jest z 1742 r. Na prawej stronie przekreślony starszy numer 27."
+}
