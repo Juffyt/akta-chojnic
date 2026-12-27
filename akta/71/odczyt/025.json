@@ -1,0 +1,50 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "37",
+   "tekst": [
+    "Ja niezey podpisana Zeznawąm. zem w Roku 1682 od",
+    "JE Mści[?] Pana Hans Herttmana Burmistrza Choynickie-",
+    "go odebrała po szesciu Złotych Interess od 4000 danych",
+    "na Ratusz Ich Mściow P.P. Choyniczanow w Roku",
+    "1681 rachuiąc dzien od S. Jana Chrzciciela pomię-",
+    "nionego Roku.",
+    "Datt W Choynicach 18 stycz: 1683",
+    "Joanna Więckowska."
+   ]
+  }
+ ],
+ "streszczenie": "Joanna Więckowska kwituje w Chojnicach 18 stycznia 1683 r., że w 1682 r. odebrała od burmistrza Hansa Herttmana odsetki po sześć złotych od sta od 4000 złotych danych na ratusz w 1681 r., licząc od św. Jana Chrzciciela tegoż roku.",
+ "osoby": [
+  [
+   "Hans Herttmana",
+   "Hans Herttman",
+   "burmistrz, wypłacił odsetki",
+   "Chojnice"
+  ],
+  [
+   "Joanna Więckowska",
+   "Joanna Więckowska",
+   "wierzycielka miasta, wystawczyni kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1681-06-24",
+  "1682",
+  "1683-01-18"
+ ],
+ "uwagi": "Kwit nie podaje łącznej kwoty odsetek, tylko stopę „po szesciu Złotych” (6 procent). Maszynopis tego kwitu na skanie 24 pisze „Hartmann”, w rękopisie jest wyraźnie „Herttmana” (dopełniacz). Wykaz na skanie 4 wymienia Joannę Więckowską z kwotą 4000 i datą tego kwitu. Skrót tytułu przed „Pana” splątany, czytany jako „JE Mści”. U góry drobny skreślony znak lub numer (może 28), obok skreślony starszy numer 47. Strona lewa: karta 34 (pusty odwrot jak na skanie 24) i na niej odwrot maszynopisu z numerem 36, przebija tekst ze skanu 24."
+}

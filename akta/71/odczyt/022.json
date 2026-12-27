@@ -1,0 +1,82 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "28",
+   "tekst": [
+    "Kleist",
+    "Zinsenquittung"
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "30",
+   "tekst": [
+    "Mich. Kleist",
+    "Zinsenquittung.",
+    "über 120 Gulden v 2000 Gulden Kapital.",
+    "auf d. Rathaus v. {en} Könitzer Herren",
+    "Quit H. Michael Kleiß",
+    "Ao. 88 S Johany"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "Daß mihr Endes benanten heute zu unten gesetzetem Dato",
+    "(:Tit:) der H. Burgmeister Salmon die Interressen.",
+    "von dehnen 700[?] fl. Capital. so wol von dem verfloßenen",
+    "wie auch von dem itzlauffenden. Jahre biß vorstehen",
+    "den Johan. wol v. richtig bezahlet solches wirdt hie",
+    "mit bescheiniget. v. gebührendt quittiret. gege-",
+    "ben In Conitz d(en). 21[?] Martij 1697.",
+    "Christian Vedig v. Kleist",
+    "MPP[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Christian Vedig von Kleist kwituje w Chojnicach w marcu 1697 r. (zapewne 21 marca), że burmistrz Salmon zapłacił mu odsetki od 700 florenów kapitału za rok miniony i za bieżący do nadchodzącego św. Jana. Po lewej odwroty dwóch kwitów Michała Kleista z 1688 r. z napisami.",
+ "osoby": [
+  [
+   "Mich. Kleist",
+   "Michał Kleist",
+   "wierzyciel miasta, wystawca kwitów",
+   ""
+  ],
+  [
+   "Michael Kleiß",
+   "Michał Kleist",
+   "wierzyciel miasta, wystawca kwitów",
+   ""
+  ],
+  [
+   "Salmon",
+   "Petrus Salomon",
+   "burmistrz, wypłacił odsetki",
+   "Chojnice"
+  ],
+  [
+   "Christian Vedig v. Kleist",
+   "Christian Vedig von Kleist",
+   "wierzyciel miasta, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1688",
+  "1697-03-21"
+ ],
+ "uwagi": "Pierwsza cyfra kwoty kapitału nietypowa, można ją czytać jako 7 albo 4; „700” przyjęto za maszynopisem na skanie 20 (/49/). Druga cyfra dnia poprawiana i zalana atramentem, 21 także za maszynopisem. Maszynopis nie odczytał drugiego imienia („Chrystian.......Kleist”); czytam „Vedig” (dziś zwykle Wedig). Wykaz wierzycieli na skanach 4-5 nie wymienia tej pożyczki. Burmistrz jest podany tylko nazwiskiem „Salmon”; utożsamienie z Petrusem Salomonem prawdopodobne. „v.” w tekście to „und”, w podpisie „von”. Pod podpisem splątany skrót, zapewne „manu propria”. Starszy numer karty 49 skreślony. Napisy na kartach 28 i 30 są ołówkiem i późniejsze, oprócz dwóch ostatnich wierszy karty 30 (atrament, z epoki: „Ao. 88 S Johany”, czyli św. Jan 1688 r.); dopisek „en” nad wierszem (pod nim znak wstawki) uzupełnia zapewne „v. den”. Dawny napis ma „Kleiß”, inaczej niż podpisy Kleista. Karty 28 i 30 to odwroty kwitów ze skanu 21."
+}

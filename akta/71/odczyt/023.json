@@ -1,0 +1,56 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "33",
+   "tekst": [
+    "Edle",
+    "Hochge Ehrte Herren",
+    "Das Capital so Sie dH. von Kleist schuldig",
+    "gewesen habe ich mit Intresse zu sammen",
+    "f 6390 wohl empfangen, und dagegen die",
+    "membrane[?] wie auch meinen Schein dem",
+    "abgeber zugestelt; vor dero promptitud[?].",
+    "ich sehr obligirt seynde offerire in",
+    "andern Gelegenheiten wieder zu dienen",
+    "der Ich bin",
+    "Edle",
+    "M H G E Herren",
+    "[...]antzig d(en) 19. Juli",
+    "1723.",
+    "dienstwilliger D(iene)r",
+    "pr David Schüller"
+   ]
+  }
+ ],
+ "streszczenie": "List Davida Schüllera z Gdańska z 19 lipca 1723 r. do władz Chojnic: potwierdza odbiór 6390 florenów, czyli kapitału z odsetkami, które miasto było winne panu von Kleist, i zawiadamia, że oddał doręczycielowi listu dokument dłużny oraz swój kwit.",
+ "osoby": [
+  [
+   "Kleist",
+   "Kleist",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "David Schüller",
+   "David Schüller",
+   "odebrał kapitał z odsetkami, autor listu",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk"
+ ],
+ "daty": [
+  "1723-07-19"
+ ],
+ "uwagi": "Początek nazwy miejscowości zakrywa karta obok; „Dantzig” pewne z reszty słowa i z maszynopisu na skanie 20 (/67/). Adresat nienazwany, chodzi o władze miasta (tak maszynopis). „M H G E” to „Meiner Hochgeehrten”. Imienia Kleista brak. Wykaz na skanie 4 podaje tę samą kwotę 6390 florenów pod Michałem Kleistem i datą 25.06.1682; według tego listu 6390 to kapitał razem z odsetkami spłacony w 1723 r., a nie sama kwota pożyczki. „membrane” (pergamin, dokument dłużny) i „promptitud” z ozdobnym zakończeniem niepewne w końcówkach. „pr” przed podpisem może znaczyć „per”. Starszy numer karty 67 skreślony. Strona lewa: karty 28 i 30 te same co na skanie 22 (na karcie 28 napis częściowo zakryty), między nimi pusty odwrot z numerem 32 (karta 31 ze skanu 22)."
+}

@@ -1,0 +1,82 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "26",
+   "tekst": [
+    "Kleist.",
+    "Zinsen",
+    "quittung."
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "24",
+   "tekst": [
+    "H. Michel Kleist sein quii[...]",
+    "~~von~~ wegen der Interes vo[...]",
+    "2 Jahren"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": [
+    "Ja nyzy podpisany zeznawąm zęm od JMPanow",
+    "Chonycząn odebrał fl: sto dwadzescia prouisy od dwu",
+    "tysięcy na ratuszu mnie nalezących na rok 1688 zkto",
+    "rych JMsciow quituię działosię na S[?] Jąn Roku",
+    "1688 Michał Kleist mp"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "29",
+   "tekst": [
+    "Ja nyzy podpisany zeznawąm zem od Pana Techy[?]",
+    "odebrał sto dwadzescia {złotych} prouisią od dwu Tysięcy złotych",
+    "na ratuszu od JMPanow Chomicząn mnie nalezytą,",
+    "zczego Jch Msciow quituię działosię w chonicach",
+    "w Chonicach na zaiutsz po S: Jąnie Roku 1688",
+    "Michał Kleist mp"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa polskie kwity Michała Kleista dla miasta Chojnice z 1688 r., oba na 120 złotych odsetek od 2000 złotych ulokowanych na ratuszu: jeden wystawiony prawdopodobnie na św. Jana, drugi nazajutrz po św. Janie, z odbiorem przez pana Techy. Po lewej niemieckie napisy na odwrotach starszych kwitów Kleista.",
+ "osoby": [
+  [
+   "Michel Kleist",
+   "Michał Kleist",
+   "wierzyciel miasta, wystawca kwitów",
+   ""
+  ],
+  [
+   "Michał Kleist",
+   "Michał Kleist",
+   "wierzyciel miasta, wystawca kwitów",
+   ""
+  ],
+  [
+   "Techy",
+   "Techy",
+   "wypłacił odsetki w imieniu miasta",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1688",
+  "1688-06-25"
+ ],
+ "uwagi": "Cztery kartki: po lewej odwroty z numerami 26 (dopisek ołówkiem, późniejszy) i 24 (napis pionowy, końce wierszy zakrywa karta obok, zapewne „quittung” i „von”), po prawej karty 27 i 29. Kleist pisze „ą” także w miejscu samego „a”. Datę kwitu z karty 29 przeliczono ze święta: „na zaiutsz po S: Jąnie” to 25 czerwca. Na karcie 27 czytam „na S Jąn”, ale maszynopis na skanie 19 podaje 5 stycznia 1688 r., czyli odczytał znak S jako cyfrę 5; dzień tego kwitu jest więc niepewny i w datach podano sam rok (św. Jan to 24 czerwca). Oba kwity mówią o tej samej kwocie 120 złotych od 2000 złotych; nie wiadomo, czy to dwie wpłaty, czy powtórzony kwit na tę samą. Nazwisko „Techy” niepewne. W karcie 29 pisownia „Chomicząn” (z „m”) jak w rękopisie, „w Chonicach” napisane dwa razy. W lewym górnym rogu karty 29 wytarty dopisek ołówkiem, nieczytelny; pod tekstem przebija lustrzanie napis z odwrotu, m.in. nazwisko Kleist. Wykaz maszynopisowy na skanie 4 podaje Michała Kleista z pożyczką 6390 florenów z 25.06.1682. Przy oprawie widać brzeg kartki maszynopisowej z poprzedniego skanu („lomon”, „lest.”)."
+}

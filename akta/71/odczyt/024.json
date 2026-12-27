@@ -1,0 +1,46 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "/47/ Pokwitowanie odbioru od burmistrza m.Chojnice,Hansa",
+    "Hartmanna,odsetek po 6 % od wypożyczonego w r.1681 w dniu",
+    "sw.Jana Chrzciciela Chojnicom kapitału w kwocie 4000 zł.",
+    "Chojnice,dnia 18 stycznia 1683 r.",
+    "/-/Joanna Więckowska."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesny maszynopis archiwum: streszczenie kwitu Joanny Więckowskiej z 18 stycznia 1683 r. na odsetki 6 procent od 4000 złotych pożyczonych Chojnicom na św. Jana 1681 r., odebrane od burmistrza Hansa Hartmanna.",
+ "osoby": [
+  [
+   "Hansa\nHartmanna",
+   "Hans Herttman",
+   "burmistrz, wypłacił odsetki",
+   "Chojnice"
+  ],
+  [
+   "Joanna Więckowska",
+   "Joanna Więckowska",
+   "wierzycielka miasta, wystawczyni kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1681-06-24",
+  "1683-01-18"
+ ],
+ "uwagi": "Współczesna kartka maszynopisowa, nie rękopis z epoki; rękopis kwitu jest na skanie 25 i ma pisownię „Hans Herttmana”, stąd forma ujednolicona. Kilka liter przebitych na innych („Hartmanna”, „odsetek”, „Chojnice”, „Joanna”). Wykaz na skanie 4 podaje przy Joannie Więckowskiej datę kwitu (18.01.1683), a nie pożyczki z 1681 r. Strona lewa (karta 34) to pusty odwrot karty 33 ze skanu 23."
+}
