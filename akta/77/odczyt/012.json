@@ -1,0 +1,66 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "Transport. von voriger Seite | f 100 | 5 g",
+    "d 5 9br. beÿ unser Zurückreÿse sindt wir kon(n)voiht [?] worden biß Rederitz",
+    "alda habe gekaufft auf jeden wagen 5. Matzen {Rocken} 25. Matzen à 9 g | f 7 | 15",
+    "15 Schöffel höcksel à 6 g | 3 | –",
+    "in Schlochau gekaufft 3. Scheffel. gersten à f 1 „ 15 g | 4 | 15",
+    "15. Schöffel höcksel. à 3 g | 1 | 15",
+    "Denen knechts köstgeldt 3 tag einen jeden 6 g à f [...] | 3 | –",
+    "12 tag. köstgeldt à f 2 „ 15 g | 30 | –",
+    "Unkosten an die Cosacken Laudt gewisen Zum Wenisten [?] | 6 | –",
+    "vor mich kostgeldt. 15. tag. à f 1 | f 15 | –",
+    "A: 1758 d 8. 9br. Eph: Fleischhauer | S(umma) f 170 | 20 g",
+    "habe noch an geldt behalten | f 1 | 25 g",
+    "S(umma) | f 172 | 15 g",
+    "beÿ untersuchung obiger rechnung in gegenwart der Schultzen un[d]",
+    "Ältesten der Vorstädter, ist selbige richtig befunden. Conitz d 6 Febr",
+    "A: 1759. JM Lesse Præses",
+    "NB. f 1 „ 25 g. ist an der Stadt Cassa gezahlt [?] word(en)."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": []
+  }
+ ],
+ "streszczenie": "Dokończenie rachunku Ephraima Fleischhauera z podróży pięcioma wozami do obozu: droga powrotna przez Nadarzyce i Człuchów, wyżywienie parobków i jego własne, wydatek na Kozaków. Razem 170 złotych 20 groszy, reszta 1 złoty 25 groszy wróciła do kasy miejskiej. Rachunek sprawdzono 6 lutego 1759 r. przy sołtysach i starszych przedmieszczan.",
+ "osoby": [
+  [
+   "Eph: Fleischhauer",
+   "Ephraim Fleischhauer",
+   "prowadzący pięć wozów, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "JM Lesse",
+   "Joann Matthias Lesse",
+   "prezydent miasta",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Nadarzyce",
+  "Człuchów",
+  "Chojnice"
+ ],
+ "daty": [
+  "1758-11-05",
+  "1758-11-08",
+  "1759-02-06"
+ ],
+ "uwagi": "Karta 17 (prawa) pusta, tylko kleksy. Data „d 5 9br.” stoi na marginesie. Zapis od „beÿ untersuchung” do podpisu jest ręką prezydenta; ostatnia cyfra roku 1759 poprawiona, koniec podpisu ginie przy grzbiecie. Suma 170 f 20 g i 172 f 15 g zgadzają się z pozycjami. Stawka za 3 dni wyżywienia parobków zakryta kleksem (z rachunku wychodzi 1 f). „kon(n)voiht” to zapewne „konwojowani”, a „Zum Wenisten” „co najmniej”."
+}

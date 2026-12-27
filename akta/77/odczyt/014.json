@@ -1,0 +1,102 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "Rejestr Expensu co Miasto JKMci Choynickie na komendę",
+    "Regimentu Dragonÿ Nayiasnieyszego krolewicza Jmci, Pułroczną",
+    "Płacę wtymze Mieyscie odbieraiącą, tak na Zywnosc JchmPP. Offi-",
+    "cyerow y zołnierzy iako y dla koni ich, tudziesz kwitowego",
+    "{od Miasta wymuszonego,}",
+    "na każdą rathę effective wydało. od 12 ~~[...]~~ lat proxime ela-",
+    "psis spisany.",
+    "A° 1754. Mense Martio.",
+    "Na pożywienie JmP. kapitana",
+    "Mieleckiego | f 29 | 21 gl",
+    "Temusz kwitowego ~~wymuszona~~ | 30 | –",
+    "Dla zywnosci zołnierzy | 20 | 18",
+    "Zołnierzowi kwitowego | 1 | –",
+    "Mense Septbri. Na pozywienie JmcP. Chorązego",
+    "Jaroszewskiego | 27 | 27",
+    "Temusz kwitowego | 30 | –",
+    "Dla zywnosci Zołnierzy | 20 | 18½",
+    "Zołnierzowi kwitowego | 1 | –",
+    "Efficit Expens pro anno 1754 | f 160 | 24½ gl",
+    "A° 1755. Mense Martio. Na pozywienie JmcP. kapitana",
+    "krygszteina | 22 | 6",
+    "Temusz kwitowego | 30 | –",
+    "Dla Zołnierzy na zywnosc | 10 | –",
+    "Zołnierzowi kwitowego | 1 | –",
+    "Mense Septbri. Na pozywienie JmcP. kapitana",
+    "wzwysz wyrazonego | 45 | –",
+    "Onemusz kwitowego | 30 | –",
+    "Dla Zołnierzy na pozywienie | 20 | 15",
+    "Zołnierzowi kwitowego | 1 | –",
+    "Efficit pro anno 1755 | f 159 | 21 gl",
+    "A° 1756. Mense Martio. Dla Zywnosci JmP. Chorązego Łabowskiego | 57 | 9",
+    "Temusz kwitowego musiało się dac | 30 | –",
+    "Dla Zywnosci Zołnierzy | 28 | 8",
+    "Tymze zołnierzom kwitowego | 1 | 18",
+    "Mense Septbri. Dla Zywnosci JmcP. kapitana krygszteina | 42 | –",
+    "Onemuz kwitowego | 30 | –",
+    "Dla Zywnosci Zołnierzy | 22 | –",
+    "kwitowego dla nich wymuszono | 2 | –",
+    "Efficit pro an: 1756. in Sum(m)a | f 213 | 5 gl",
+    "Latus | f 533 | 20½"
+   ]
+  }
+ ],
+ "streszczenie": "Początek rejestru wydatków miasta Chojnic z dwunastu lat na oddział regimentu dragonów królewicza, który co pół roku odbierał w mieście płacę: żywność oficerów, żołnierzy i koni oraz wymuszone „kwitowe”. Lata 1754–1756 kosztowały razem 533 złote 20½ grosza.",
+ "osoby": [
+  [
+   "Mieleckiego",
+   "Anton Mielęcki",
+   "kapitan regimentu dragonów królewicza",
+   ""
+  ],
+  [
+   "Jaroszewskiego",
+   "Jaroszewski",
+   "chorąży regimentu dragonów królewicza (1754)",
+   ""
+  ],
+  [
+   "krygszteina",
+   "J. Kriegstein",
+   "kapitan regimentu dragonów królewicza",
+   ""
+  ],
+  [
+   "Łabowskiego",
+   "J. Łabowski",
+   "chorąży regimentu dragonów królewicza (1756)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1754-03",
+  "1754-09",
+  "1755-03",
+  "1755-09",
+  "1756-03",
+  "1756-09"
+ ],
+ "uwagi": "Karta 20 (lewa) to puste odwrocie karty 19, prześwituje na niej tamten rachunek. Na karcie 21 stary numer 25 skreślony, u góry późniejsza notatka ołówkiem, chyba „Militärleistung[en]”. „Kwitowe” to opłata wymuszana przy wystawieniu kwitu z pogłównego. Sumy roczne i suma strony zgadzają się z pozycjami. Dalszy ciąg na skanach 15 i 16. „Królewicz” to nazwa regimentu, dlatego nie wpisano go do osób."
+}

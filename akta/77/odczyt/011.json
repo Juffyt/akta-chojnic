@@ -1,0 +1,76 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "14",
+   "tekst": [
+    "Rechnung über 5. Podwodwagen",
+    "A° 1758. 8br 23.",
+    "Nom(m) [?]."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "Specification, der kosten ins Lager, mit 5 Wagen",
+    "1758",
+    "d 23. 8br: Abgefahren nach Fridland, biß nach der Güntergaszenmihl",
+    "alda habe nur 2 wagen. mit grütz beladen u. haben 3 nacht",
+    "gestanden die Übrigen 3 wagen haben wier geladen ins",
+    "Radvitzschen [?] mihl u. in Lobesenst haben wir uns allen",
+    "versamlet aus Camin u. Ham(m)ersteinschen gebitt biß 41.",
+    "wägen Reÿsten Ab von Lobesenst d 31. 8br, u. Reÿsten durch",
+    "Flatau biß Gause [?] Alda stunden wir Nacht von da durch",
+    "Gastrau nach Rederitz da bekam(m)en wir nachricht daß die",
+    "Arme auf gerickt were nach Tempelburck ihren Marsch zu",
+    "nehmen so Reÿsten wir grade nach tempelburch alda die",
+    "Arme de(n) 2te(n) tag ankam Ehe daß Lager sich in Ordnung",
+    "wahr, konten wir nicht abgefertig werden also sindt wir",
+    "3 tag auf gehalten worden u. haben auf einen jeden wagen Empfang(en)",
+    "nach unsern gelde 4 f 15 g 5 wagen | f 22 | 15 g",
+    "von unser Stadt Empfangen | f 150 |",
+    "S(umma) | f 172 | 15 g",
+    "d 25te 8br. in der Güntergottschen mihl an Rocken [?] gekaufft 10 vertel à f 2 | f 20 | – g",
+    "4 virtel sollen 3. Scheffel halten macht 7½ Sch. daß sindt auf 3 tag",
+    "an höcksel gekaufft 15. Sack à 9 g | f 4 | 15",
+    "10. bundt stro. à 2 g | – | 20",
+    "In Lobesens an Rocken gekaufft 10. vertel à f 2 „ 15 g | f 25 | –",
+    "Item 16. Sack höcksel à 12 g | 6 | 12",
+    "in Gastru gekaufft 8. Scheffel à f 4 „ 6 g | f 33 | 18",
+    "15. Scheffel höcksel à 6 g | 3 | –",
+    "in Rederitz gekaufft 15 Sack höcksel à 12 g | 6 | –",
+    "im Letzten dorff vor tempelburch gekaufft 10. bundt heÿ à 3 g | f 1 | –",
+    "also haben Sich die knechts beholffen biß wir auß dem Lager | S(umma) f 100 | 5 g",
+    "wech fuhren"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek z podróży pięciu wozów z Chojnic do obozu wojska w październiku 1758 r.: ładowanie kaszy i zboża w młynach, zbiórka 41 wozów w Łobżenicy, wyjazd 31 października przez Złotów, Jastrowie i Nadarzyce do Czaplinka. Wpływy to 172 złote 15 groszy (150 złotych od miasta), a wydatki na żyto, sieczkę, słomę i siano do przeniesienia 100 złotych 5 groszy.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Łobżenica",
+  "Kamień Krajeński",
+  "Czarne",
+  "Złotów",
+  "Jastrowie",
+  "Nadarzyce",
+  "Czaplinek"
+ ],
+ "daty": [
+  "1758-10-23",
+  "1758-10-25",
+  "1758-10-31"
+ ],
+ "uwagi": "Karta 14 to odwrocie z tytułem zapisanym do góry nogami, obok drugi numer ołówkiem (10 albo 16). Na karcie 15 stary numer (chyba 21) skreślony, na marginesie ołówkiem „1758”. Dalszy ciąg rachunku i podpis (Ephraim Fleischhauer) są na skanie 12. Suma 172 f 15 g i suma wydatków 100 f 5 g zgadzają się z pozycjami. Skany 9 i 13 podają dla tych wozów datę 28 października. Młyn „Güntergaszen”, dalej „Güntergottschen”, leżał koło Łobżenicy (skan 9: „Günthergauische Mühle”); „Radvitzschen” i „Gause” nie są pewne i nie wpisano ich do miejsc. Słowa „also haben” częściowo pod kleksem."
+}

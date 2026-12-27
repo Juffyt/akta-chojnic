@@ -1,0 +1,58 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "18",
+   "tekst": [
+    "Costen, mit 5 Wagen",
+    "So im Lager gewesen",
+    "A: 1758. 8br 28.",
+    "Rechnung von 5. Podwodwagen",
+    "Nom(m) [?]."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "19",
+   "tekst": [
+    "Rechnung wegen",
+    "Podwoden.",
+    "Die Vorstädter haben an | f | gl",
+    "59½ Huffen a f 3. 12 gl | 202 | 9",
+    "40½ Städtische Huffen à f. 3. 12 gl | 137 | 21",
+    "macht die Sum(m)e | 340 | –",
+    "Hierzu kom(m)t zu guthe, was hierzu",
+    "ist von der armee gezahlt worden | 62 | 15",
+    "Summa | 402 | 15",
+    "5. Wagen haben gekostet 14. Tage a f 3. | 210 | –",
+    "5. Wagen haben gekostet 13. Tage à f 3. | 195 | –",
+    "Der Unkost(en) Sum(m)a | 405 | –",
+    "Die Stadt hat vorgeschoßen an baaren | 309 | –",
+    "Der Stadt trifft zu von 40½ Huffen zu geb(en) | 137 | 21",
+    "Summa | 171 | 9",
+    "Hier kom(m)t zu gutte | 62 | 15",
+    "Verbleibt den Vorstädtern noch an",
+    "die Stadt zu zahlen | 108 f | ~~24~~ {3½} gl",
+    "d 6. Febr. 1759."
+   ]
+  }
+ ],
+ "streszczenie": "Rozliczenie z 6 lutego 1759 r. kosztów dziesięciu wozów podwodowych wysłanych do obozu. Składka od 59½ włók przedmieszczan i 40½ włók miejskich dała 340 złotych, wojsko zapłaciło 62 złote 15 groszy, a wozy kosztowały 405 złotych. Przedmieszczanie mają jeszcze oddać miastu nieco ponad 108 złotych.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1758-10-28",
+  "1759-02-06"
+ ],
+ "uwagi": "Karta 18 to odwrocie rachunku ze skanów 11–12 z tytułem zapisanym do góry nogami, na dole pieczątka archiwum. Na karcie 19 ołówkiem „1759”, stary numer 23 skreślony. Kwoty zgadzają się przy stawce 3 f 12 gl z włóki i dają resztę 108 f 24 gl; liczbę 24 skreślono i innym atramentem wpisano 3½, tak jak na skanie 9, gdzie stawka wynosi 3 f 13 g. Pierwsza cyfra liczby 40½ jest ucięta przy lewym brzegu, potwierdza ją rachunek i dalszy tekst."
+}
