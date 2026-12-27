@@ -1,0 +1,89 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "30",
+   "tekst": [
+    "den 14 appriel 1747",
+    "Ihro hoch wohl gebohren Gnaden Ihre leite",
+    "haben verzert 4 Man reiter 3 fl 12 gl",
+    "wie der gnädstigter Herr amtman nach den",
+    "wieder hie war ist ver Zerth worden",
+    "einen halben scheffel haber ein scheffel hecksel",
+    "und Zwei bund heÿ - - - | 1 fl 3 gl",
+    "Summa 4 fl 15 gl",
+    "d 15[?] Junÿ 1747.",
+    "Diese rechnung Wirdt Bezahlt Worden mit f 4½. MKohls"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "Auf Meine komende, Von der Stadt Rechnung so Betrief Suma | f 35. 9 ghr",
+    "A° 1747 d 23 7br: | Hierauf gehet ab Meine jetzige Contribution mit | f: 20.",
+    " | Nachsende[?] An die Casse Eingekomen Von dem Phesanen[?]",
+    "pr. A° 46 Ter. Maÿ | Ulrich Linde, Wegen in der Stadt fischereÿ Zahlt . . | 3",
+    " | Laut Register Von Einigen auf rechnung",
+    "A° 46 Ter Mai[?] | Martini gezahlten Pfeffer geldt . . . | f 5 \" 15",
+    "pr. A° 4[...] | An restanten der Kopfgelder Nachgezahlt",
+    "Ter. Februarÿ | Laut Register dHhr. Stadt Eltesten - - - | 3 \" 10",
+    " | 31 = 25 gr. | 31 \" 25 gl",
+    "Kompt Mir also noch | 3 \" 14",
+    " | f 35 - 9",
+    "A° 1747 d 28 7br:",
+    "MKohls"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "32",
+   "tekst": [
+    "Pro A° 1746. Biß A° 1747",
+    "Termin S. Johan, der Stadt",
+    "gehörige Krug Zinse mit f 60",
+    "Hierauf Laut des Krügers",
+    "habenden Rechnung à 12 f \" 12 gl Und",
+    "9 f: 9 gl: item 4 f. thut Sum(m)a f 25 \" 21 ghr",
+    "Darzu Wird gezahlt Bahr | 34 \" 9",
+    "d 12 Junÿ 1747 thut | f: 60. \" gl"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy rozliczenia z 1747 r. Pierwsze to rachunek na 4 złote 15 groszy za wyżywienie czterech jeźdźców i paszę dla koni. W drugim Kohlß potrąca ze swojego rachunku na 35 złotych 9 groszy kontrybucję i wpływy należne kasie, między innymi od Ulricha Linde za rybołówstwo. Trzecie rozlicza 60 złotych czynszu z karczmy miejskiej do św. Jana 1747 r.",
+ "osoby": [
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, rozliczył swój rachunek z miastem i podpisał",
+   "Chojnice"
+  ],
+  [
+   "Ulrich Linde",
+   "Ulrich Linde",
+   "zapewne bażantnik, płacił za rybołówstwo miejskie",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1746",
+  "1746-05",
+  "1747-04-14",
+  "1747-06-12",
+  "1747-06-15",
+  "1747-09-23",
+  "1747-09-28"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu, znak grosza jako „gl” lub „ghr”. Trzy osobne kartki, każda w oddzielnym bloku. Miejscowość nie jest podana; Chojnice przyjęto na podstawie całej jednostki. Kartka 30: wystawca rachunku i starosta (amtman) nie są nazwani; dzień w dacie 15 czerwca poprawiany, może 12. Kartka 31 rozlicza rachunek za wino ze skanu 22; sumy się zgadzają. „Nachsende” (zapewne „nachstehende”) i „Phesanen” (zapewne bażantnik, Fasaner) niepewne; dopiski z datami stoją na lewym marginesie, rok przy „Ter. Februarÿ” zamazany. Kartka 32 ma dwie kolumny: najpierw przepisano lewą, potem prawą; kwoty 12 złotych 12 groszy i 4 złote odpowiadają rachunkom Pechmanna ze skanu 19. Karczmarz nie jest nazwany. Stare numery kart 12, 22 i 31[?] skreślone."
+}

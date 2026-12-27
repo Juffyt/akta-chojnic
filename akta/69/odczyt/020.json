@@ -1,0 +1,73 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "20",
+   "tekst": [
+    "S. Tit: dHhr: Provisor Casse, Wird belieben, Zu Zahlen",
+    "An Jetzigen Schützen König, Hhr Elias Korn, auf rech-",
+    "nung, seines Ihm Von der Stadt betreffenden Hono-",
+    "rarium f 96 Conitz d 10 Julÿ 1747",
+    "MKohls",
+    "p.t: Præses",
+    "mppr.",
+    "(20)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "Laut Meine Verrichtung des ampts",
+    "Geschäffeten halben ist mir Versprochen",
+    "Von dem Ehren Festen Rath des",
+    "Jahrs 3 fl und habe zu Fodern",
+    "Vor ~~[...]~~ 4 Jahr thut f. 12",
+    "Noch Vor Ein Neüen Tüsch aufs Rahthauß 3 \" —",
+    "f 15 —",
+    "A° 1747 d 10 July Zu Rahthause in Abrechnung [...] 1",
+    "Komt ~~[...]~~ also[?] An Ehrb. Mstr Johann Haußman",
+    "Noch Zu Zahlen Von der Stadt f: 14.",
+    "bescheinget MKohls",
+    "mppr",
+    "(21)"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa dokumenty z 10 lipca 1747 r. podpisane przez burmistrza Kohlßa. Prowizor kasy ma wypłacić 96 złotych honorarium obecnemu królowi kurkowemu, Eliasowi Kornowi. Majster Johann Haußman upomina się o 15 złotych: 12 za cztery lata urzędu i 3 za nowy stół do ratusza; po rozliczeniu miasto ma mu dopłacić 14 złotych.",
+ "osoby": [
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "król kurkowy, odbiorca honorarium od miasta",
+   "Chojnice"
+  ],
+  [
+   "Johann Haußman",
+   "Johann Haußmann",
+   "majster, pełnił płatny urząd dla miasta, dostarczył stół do ratusza",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-07-10"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, „fl” lub „frl”, zależnie od zapisu, znak grosza jako „gl” lub „gr”. Dwie osobne kartki, każda w oddzielnym bloku. Na kartce 21 rachunek pisał jeden pisarz, a dopiski od słów „Noch Vor Ein Neüen Tüsch” burmistrz Kohlß. Słowo po „Abrechnung” zasłonięte kreską i plamą; z kwot (15 i 14) wynika, że odliczono 1 złoty. Po „Komt” słowo zamazane atramentem. Nazwisko „Haußman” zapisane grubym atramentem, pierwsza litera poprawiana. Rodzaj urzędu Haußmana nie jest podany. Prowizor kasy nie jest nazwany. Stare numery kart 29 i 26 skreślone. Na lewym brzegu widać urywki późniejszego pisma na paskach papieru użytych przy zszyciu; nieprzepisane."
+}

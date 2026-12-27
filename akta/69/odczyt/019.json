@@ -1,0 +1,76 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "18",
+   "tekst": [
+    "A° 1746 | Beÿ dem gehalten Landgerich vor deß Hl Gubernater Kutzer",
+    "d 23 9bris | Verzehrt 1 f \" 12 ghr. und vor die Schloßreiter haben ver-",
+    " | zehrt 2 f: 18 gl thut Zusamen | f 4",
+    "Hanß G: Pechman",
+    "Diese rechnung Wird Von der Stadt",
+    "bezahlt Werden mit f 4 MKohls",
+    "mppr",
+    "d 12 Junÿ 1747.",
+    "(18)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "19",
+   "tekst": [
+    "Waß die Schloß Reuter im Stadt Kruge",
+    "verzehret haben wie folget.",
+    "4 Scheffl haaber den Schffl à 1 fl 18 gl. | 6 fl 12 gl.",
+    "hexsel - - - | 2 fl \" = \"",
+    "heu - - - | 1 fl 15 gl.",
+    "Vor bier und brandtwein - - - | 2 fl 15 gl.",
+    "Facit 12 fl 12 gl.",
+    "Hanß George Pechman.",
+    "A°. 1746 | Obige rechnung Wirdt Von der Stadt",
+    "d 23. Xbr | gezahlt Werden mit f 12. 12 ghr",
+    "d 12 Junÿ 1747 MKohls",
+    "mppr",
+    "(19)"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa rachunki Hanßa George'a Pechmana z końca 1746 r. Za wyżywienie woźnicy gubernatora i jeźdźców zamkowych podczas sądu ziemskiego należą się 4 złote, a za owies, sieczkę, siano, piwo i wódkę dla jeźdźców zamkowych w karczmie miejskiej 12 złotych 12 groszy. Burmistrz Kohlß poświadczył oba 12 czerwca 1747 r.",
+ "osoby": [
+  [
+   "Hanß G: Pechman",
+   "Hans George Pechmann",
+   "wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Hanß George Pechman",
+   "Hans George Pechmann",
+   "wystawca rachunku za wyżywienie w karczmie miejskiej",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1746-11-23",
+  "1746-12-23",
+  "1747-06-12"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, „fl” lub „frl”, zależnie od zapisu, znak grosza jako „gl” lub „gr”. Miejscowość nie jest podana w tekście; Chojnice przyjęto na podstawie całej jednostki. Dwie osobne kartki, każda w oddzielnym bloku. Rachunki się zgadzają. „Kutzer” (poprawiane atramentem) odczytano jako „Kutscher”, woźnica gubernatora; mniej prawdopodobne, że to nazwisko, więc nie ma go w osobach. Początek słowa „Verzehrt” poprawiany i zamazany, tak samo imię w podpisie na kartce 18. Data na kartce 18 częściowo w zszyciu, odczytana jako 23 listopada (9bris). Kartka 19 mocno wyblakła. Gubernator nie jest nazwany. Stare numery 35[?] i 34 oraz 20 w kółku skreślone."
+}

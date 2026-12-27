@@ -1,0 +1,88 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": [
+    "S. Tit: dHhr: Provisor Casse, Wirdt BeLieben",
+    "An S. Tit: dHhr. J: A: Klevert, Auf die Nackelsche",
+    "Reise, in Stadt sachen Zu Zahlen | f: 100.",
+    "Als auch Zum bau, des auf Unserer",
+    "Vor Stadt gelegenen VorWerck . . | f: 15.",
+    "Summa f 115.",
+    "Bescheinigt d 20 July A°: 1747. MKohls",
+    "mppr:",
+    "(27)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "28",
+   "tekst": [
+    "S. Tit: dHhr. Provisor Casse Wird belieben, An",
+    "Unseren Schultzen Rendwantz Vor die Reise Nacher",
+    "Nackel in Stadt sachen Zu Zahlen f: 6[?] \" bescheinigt",
+    "MKohls",
+    "mppr",
+    "Conitz d. 9 Augustÿ 1747."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "29",
+   "tekst": [
+    "Auff befehl S. T. Herren Præsident Kohlssen.",
+    "habe einen Sarg verfertiget vor die Alte",
+    "Bettel-Voigtin. davor soll komen f. 1. gl. 15.",
+    "Conitz d 27. 7br. 1747. Johann Friedrich Paul",
+    "Obige rechnung Wirdt Von der Stadt bezahlt Werden mit f 1½ beschei[...]",
+    "MKoh[...]"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy polecenia i rachunki z lata i jesieni 1747 r. Rajca Klewert ma dostać 100 złotych na podróż do Nakła w sprawach miasta i 15 złotych na budowę folwarku na przedmieściu, a sołtys Rennwantz pieniądze na podróż do Nakła. Johann Friedrich Paul wystawia rachunek na 1 złoty 15 groszy za trumnę dla starej żony wójta żebraczego.",
+ "osoby": [
+  [
+   "J: A: Klevert",
+   "Joannes Albertus Klewert",
+   "rajca, podróżował do Nakła w sprawach miasta",
+   "Chojnice"
+  ],
+  [
+   "Rendwantz",
+   "Rennwantz",
+   "sołtys, podróżował do Nakła w sprawach miasta",
+   "Chojnice"
+  ],
+  [
+   "Kohlssen",
+   "Martin Kohlß",
+   "burmistrz i prezydent, zlecił trumnę i podpisał",
+   "Chojnice"
+  ],
+  [
+   "Johann Friedrich Paul",
+   "Johann Friedrich Paul",
+   "rzemieślnik, wykonał trumnę",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Nakło nad Notecią"
+ ],
+ "daty": [
+  "1747-07-20",
+  "1747-08-09",
+  "1747-09-27"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu, znak grosza jako „gl” lub „ghr”. Trzy osobne kartki, każda w oddzielnym bloku. Na kartce 28 kwota poprawiana grubym atramentem: 6, może 8 złotych. „Schultzen” też poprawiane. Na kartce 29 prawy dolny róg zagięty, zasłania koniec słowa „bescheinigt” i podpisu Kohlßa. „Bettel-Voigtin” to żona lub wdowa po wójcie żebraczym (Bettelvogt), nie nazwisko. Prowizor kasy nie jest nazwany. Stare numery kart 25[?], 24 i 23 skreślone. Na lewym brzegu widać urywki późniejszego pisma na paskach papieru użytych przy zszyciu; nieprzepisane."
+}

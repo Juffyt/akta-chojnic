@@ -1,0 +1,121 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "A° 1746 | Ist beÿ dem Mühlen Thor, in der | frl: \" ghr.",
+    "d 28 octbr: | Maur, so offen gewesen, Zu gemacht",
+    " | Worden, da beÿ Verunkostet, an die Zim-",
+    " | mer Leüte, dem Meister Vor 3 tage mit bier, à 24 ghr: | 2 \" 12",
+    " | 3en Handt Langern Vor 3 tage à ghr 18 thut | 5 \" 12",
+    " | Noch Einem Handt Langer dabeÿ 2 tage à 18 gl | 1 \" 6",
+    " | Von Mir ohne daß Kürchen holtz, so dazu gebracht",
+    " | Worden, 1 Stück, und Noch Von Mstr Ohlbetern",
+    " | 3 Stück holtz gekom̄en à 24 ghr thut - - - | 3 \" 6",
+    "A° 1747. | An: S. Tit. dHl: Guberator Kulesza beÿ forde-",
+    "d 16 Febr: | rung der Rückständigen Brodt Gelder bekom̄en",
+    " | 2 Stoff frantz Wein a 24 ghr - - - | 1 \" 18",
+    "d 26 eodm | Noch An Selben gekom̄en 2 stoff fr: Wein | 1 \" 18",
+    "d 2 Martÿ | An die S. T. Hhl. Deputirten Nacher Marienburg",
+    " | auf die Reise 2 Stoff frantz Wein - - - | 1 \" 18",
+    "d 23 dito | Zu[?] dHl: Deminski Nacher Rutenberg[?], in sachen",
+    " | der Capitalien, dahin gekom̄en 5. Stoff Wein 1 flasch | 4 \" 6",
+    "d 25 Marty | beÿ hier sein dHl: Gubernatori empf: 2 stoff Wein | 1 \" 18",
+    "d 27 dito | An dHhr Gubern: Deputiret Worden 5½ stoff Wein",
+    " | Vors gefäß 9 ghr Und auf die Reise 1 stoff that | 5 \" 15",
+    "d 6 April. | An dHl: Gubernator gekom̄en 2 stof fr Wein | 1 \" 18",
+    "d 9 Aprilis | An. S. Tit, dHhr Sur: Bogusz, Auf bewilligung",
+    " | E: E: Magistrats 6 stoff frantz Wein gefäß 9 ghr | 5 \" 3",
+    "d 14 dito | Noch An dHhr Gubernator 2 stoff frantz Wein | 1 \" 18",
+    "d 15 eod: | An dHhr Notarien beÿ der Reise Nacher Bützig 1 st Wein | — \" 24",
+    "d 27 dito | An. S Tit dHhr Gubernator in Stadt sachen",
+    " | hier An Ihr fürstl Durchl: Geschrieben empfangen",
+    " | 6 stoff frantz Wein mit gefäß 9 noch à parto 1 stoff thut | 5 \" 27",
+    "d 20 Maÿ | Vor Einen brief über Dantzig An Ihr fürstl: Von Ermlandt postgeldt | \" 12",
+    "d 31 Maÿ | An Unsern Landt bothen Vor gelegte Citation",
+    " | und blankets in sachen des Römers[?] nacher Berglau[?] | 1 \" 9",
+    "d 2 Junÿ | beÿ Unter suchung der drifften und gräntzen in der",
+    " | freÿheit, gekomen 2 flaschen Wein f 1. 18 5 stoff bier",
+    " | An brodt, item Weiß brot ¼ Kalbfleisch 1 hun [...] | 5 \" —",
+    "Suma f: 50 \" —",
+    "Obige Rechnung wird von der Stadt vergnüget werden.",
+    "Conitz, d. 9. Junii, a. 1747. Goedtke mppa",
+    "MKohls",
+    "mppr.",
+    "(15)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek burmistrza Kohlßa na 50 złotych za wydatki na rzecz miasta od 28 października 1746 do 2 czerwca 1747 r. Obejmuje zamurowanie otworu przy Bramie Młyńskiej, wino dla gubernatora Kuleszy, Bogusza i delegatów jadących do Malborka, a także koszty listu do księcia warmińskiego i badania granic wolnizny miejskiej. Goedtke 9 czerwca 1747 r. poświadczył, że miasto go zapłaci.",
+ "osoby": [
+  [
+   "Kulesza",
+   "Kulesza",
+   "gubernator, dostawał od miasta wino",
+   ""
+  ],
+  [
+   "Ohlbetern",
+   "Olbeter",
+   "majster, dostarczył drewno",
+   "Chojnice"
+  ],
+  [
+   "Deminski",
+   "Deminski",
+   "uczestnik podróży w sprawie kapitałów",
+   ""
+  ],
+  [
+   "Bogusz",
+   "Bogusz",
+   "zapewne surogator, dostał od miasta wino",
+   ""
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, poświadczył rachunek",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1746-10-28",
+  "1747-02-16",
+  "1747-02-26",
+  "1747-03-02",
+  "1747-03-23",
+  "1747-03-25",
+  "1747-03-27",
+  "1747-04-06",
+  "1747-04-09",
+  "1747-04-14",
+  "1747-04-15",
+  "1747-04-27",
+  "1747-05-20",
+  "1747-05-31",
+  "1747-06-02",
+  "1747-06-09"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, „fl” lub „frl”, zależnie od zapisu, znak grosza jako „gl” lub „gr”. Pozycje sumują się dokładnie do 50 złotych. Pisownia „Guberator” jak w rękopisie. Kwota 1 \" 9 jest poprawiana, cyfra 9 pogrubiona. „Ohlbetern” to odmieniona forma nazwiska Olbeter (H. Olbeter występuje w jednostce 68, skan 4). „Sur:” to zapewne skrót od Surrogator (urząd wspomniany na skanach 7 i 9). Początek wpisu z 23 marca poprawiany. „Rutenberg” może być miejscem „Rutenberg bey Conitz” z jednostki 32a (skan 23); „Bützig” to zapewne Buczek Wielki, „Berglau” zapewne Barkowo (Bergelau). Tekst tego nie rozstrzyga, więc nie ma ich w wykazie miejsc. „Römers” to może nazwisko Römer, niepewne, więc bez wpisu w osobach. Dwóch ostatnich słów przy kurze (po „1 hun”) nie udało się odczytać. „Ihr fürstl: Von Ermlandt” to biskup warmiński, nienazwany. Stary numer karty skreślony. Pieczątka archiwum. Na lewym brzegu widać urywki późniejszego pisma na paskach papieru użytych przy zszyciu; nieprzepisane."
+}

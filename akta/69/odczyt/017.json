@@ -1,0 +1,49 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "16",
+   "tekst": [
+    "Ihro hoch wohl gebohrene Gnaden Ihre leite",
+    "haben ver zehret wie folget",
+    "An futter vor die ferde 1½ Scheffel haber | 2 fl 1[...]",
+    "2 scheffel hecksel - - - | 6 gl",
+    "5 bund heÿ - - - | 15 gl",
+    "Zweÿ man haben gegessen dreÿ Mahl Zeiten | 1 fl 15 gl",
+    "an bier 6 stof und 6 gl brantwein - - - | 24 gl",
+    "Summa 5 fl 12 gl",
+    "Vor hero ist Ein ¼ haber und Einen halben scheffel",
+    "hecksel gegeben vor die Zowoden[?] da vor Komt 15 gl",
+    "Diese rechnung Wird so Weit Von der Stadt bezahlt Werden",
+    "mit f 5 - 12 ghr:",
+    "d 15 Junÿ 1747 MKohls",
+    "mppr.",
+    "(16)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek za paszę dla koni oraz posiłki, piwo i wódkę dla ludzi nienazwanego szlachcica, razem 5 złotych 12 groszy. Burmistrz Kohlß 15 czerwca 1747 r. poświadcza, że miasto go zapłaci.",
+ "osoby": [
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-06-15"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, „fl” lub „frl”, zależnie od zapisu, znak grosza jako „gl” lub „gr”. Miejscowość nie jest podana w tekście; Chojnice przyjęto na podstawie całej jednostki. Prawy brzeg kartki obcięty: z kwoty za owies widać „2 fl 1”, z sumy wynika 2 fl 12 gl. Dopłata 15 gl za wcześniej wydany owies i sieczkę nie weszła do sumy. „Zowoden” niepewne, z sensu może chodzić o podwody (Podwoden). Rachunek nie wymienia ani wystawcy, ani szlachcica. W kółku skreślony numer 19, nad nim skreślony 21, obok dopisane 16; u góry skreślony stary numer 11."
+}

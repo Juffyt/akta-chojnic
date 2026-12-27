@@ -1,0 +1,67 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "Waß die Schloß Reuther hier im Stadt Kruge",
+    "verzehret haben.",
+    "3 Schffl haaber - - - | 4 fl 24 gl",
+    "Dito vor hexsel heu bier und brandtwein | 4 fl 15 gl",
+    "Facit 9 fl 9 gl.",
+    "[...] 1747",
+    "[...]3 January",
+    "Hanß George Pechman.",
+    "Diese rechnung Wirdt die Zahlen mit frl 9. 9 ghr",
+    "d 12 Junÿ 1747. MKohls",
+    "mppr.",
+    "(17)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "Zu Meiner rechnung so bestend f 50",
+    "gehet hie beÿ[?] noch bahr - - 7 \" 15 ghr",
+    "so beÿ gehende rechnung Von f. 57 \" 15 gl: auß Machen",
+    "MKohls",
+    "mppr",
+    "d 9 Junÿ 1747.",
+    "(17)"
+   ]
+  }
+ ],
+ "streszczenie": "Hanß George Pechman wylicza, co jeźdźcy zamkowi zjedli i wypili w karczmie miejskiej w styczniu 1747 r.: 9 złotych 9 groszy, które burmistrz Kohlß każe zapłacić 12 czerwca. Na drugiej kartce, z 9 czerwca, Kohlß dolicza do swojego rachunku na 50 złotych jeszcze 7 złotych 15 groszy gotówką, razem 57 złotych 15 groszy.",
+ "osoby": [
+  [
+   "Hanß George Pechman",
+   "Hans George Pechmann",
+   "wystawca rachunku za wyżywienie w karczmie miejskiej",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-01",
+  "1747-06-09",
+  "1747-06-12"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”, „fl” lub „frl”, zależnie od zapisu, znak grosza jako „gl” lub „gr”. Miejscowość nie jest podana w tekście; Chojnice przyjęto na podstawie całej jednostki. Dwie osobne kartki, każda w oddzielnym bloku; obie noszą numer 17. Lewy brzeg pierwszej kartki schowany w zszyciu: z daty dziennej widać tylko „3 January” (może 3, 13 lub 23), a „3” przy szeflach częściowo zasłonięte, potwierdza je cena 1 fl 18 gl za szefel na skanie 19. W poświadczeniu pisarz opuścił słowo „Stadt” po „die”. Rachunek na 50 złotych jest na skanie 16. Słowo „beÿ” na drugiej kartce poprawiane. Stare numery: 33 (skreślony), 56, w kółku skreślony numer nieczytelny. Na lewym brzegu widać urywki późniejszego pisma na paskach papieru użytych przy zszyciu; nieprzepisane."
+}

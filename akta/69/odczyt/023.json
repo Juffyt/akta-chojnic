@@ -1,0 +1,79 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "26",
+   "tekst": [
+    "Waß Ich Auff befehl des Wohl Edlen Herren Kuppisch",
+    "in die Schule gemacht habe. wie folget..",
+    " | f \" | gl \"",
+    "Vor den Herren Rector Eine Thür mit Einem rahm",
+    "Ein Blech in den offen Eine Klab un Blech von Meinen",
+    "Eisen . . . | 4. | \"=\"",
+    "Dito 12 ancker Eisen im offen daß Eisen geholet",
+    "beÿ den hochgeEhrten Herren Pancken . . . | 3. | \"=\"",
+    "Zur Röhr un deck 5 stück macht. . . | \"=\" | 15.",
+    "vor den Herren ConRector in den offen 1 Klab.",
+    "un Blech von seinem Eisen . . . | 1. |",
+    "Ein Eisen in den Kamin von seinem Eisen . . | \"=\" | 18.",
+    "In die Röhr im offen von 3 Eisen 2 gemacht . . | \"=\" | 6.",
+    "In der Tunckershagen Mühl ist auff befehl. des",
+    "Wohl Edlen Herren Kuppisch folgendes gemacht.",
+    "6 alte ancker Eisen Zu recht gemacht in den offen | \"=\" | 21.",
+    "3 Neue ancker Eisen daß Eisen geholet beÿ dem",
+    "hochgeEhrten Herren Pancken . . . | 1 | 15.",
+    "3 Eisen in die röhre 4 Eisen Zur deck. daß Eisen",
+    "von dem hochgeEhrten Herren Pancken . . . | \"=\" | 21",
+    "verbleibe Ew Diener",
+    "Johan Michael Schultz | Facit | 12 f | 6 gl.",
+    "Conitz 1747 d 25 Septembr",
+    "Obige rechnung Wird Von der Stadt Bezahlt werden mit f. 12",
+    "bescheinigt MKohls",
+    "mppr"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek Johana Michaela Schultza z 25 września 1747 r. na 12 złotych 6 groszy za roboty żelazne wykonane z polecenia pana Kuppischa. Schultz zrobił drzwiczki, blachy i żelaza do pieców rektora i konrektora w szkole oraz naprawił piec w młynie w Topolu. Kohlß poświadczył, że miasto zapłaci 12 złotych.",
+ "osoby": [
+  [
+   "Kuppisch",
+   "Kuppisch",
+   "zlecił roboty w szkole i w młynie",
+   "Chojnice"
+  ],
+  [
+   "Pancken",
+   "Pahncke",
+   "dostarczył żelazo",
+   "Chojnice"
+  ],
+  [
+   "Johan Michael Schultz",
+   "Johan Michael Schultz",
+   "rzemieślnik (roboty żelazne), wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Topole"
+ ],
+ "daty": [
+  "1747-09-25"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu, znak grosza jako „gl” lub „ghr”. Znaki równości w cudzysłowie w kolumnach oznaczają brak kwoty. Rachunek się zgadza (12 złotych 6 groszy), miasto zapłaciło 12 złotych. „Kuppisch” to zapewne Michäel Kuppisch, dawny rektor szkoły i później rajca (księga obywateli, jednostka 32, skan 88), ale imienia tu nie ma. „Pancken” to zapewne aptekarz Simon Gottfried Pahncke, również bez imienia. „Tunckershagen” to Dunkershagen, dziś Topole koło Chojnic. „Klab” to zapewne klapa. Rektor i konrektor nie są nazwani. Stary numer karty 14 skreślony. Na lewym brzegu widać urywki późniejszego pisma na paskach papieru użytych przy zszyciu; nieprzepisane."
+}

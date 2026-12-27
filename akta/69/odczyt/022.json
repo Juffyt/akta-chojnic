@@ -1,0 +1,97 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "A° 1747 | Ist Vor die Stadt abgefolget Worden",
+    "d 4 Julÿ | Beÿ abLieverung der Intressen. S. Tit dHl: Czapski",
+    " | Gekomen ½ Achtheil frantz Wein 5½ stoff mit gefäß | f 4 = 21 ghr.",
+    "d 8 dito | Nacher Camin An dHhr: Patr.[?] Schreiber durch dHhr",
+    " | Notarien gekomen 3 stoff frantz Wein - - - | 2 \" 12",
+    " | Nacher Nackel An S. H. Tit dHhr LandtRichter, als",
+    " | dHhr. Advocat. in sachen der frau Goltzin gekomen",
+    " | 17¼ Stoff frantz Wein à 24 ghr 2 gefäßer 18 ghr, noch",
+    " | 2 Stoff Auf die reise dHl. Deputierten betroffen | 16 \" -",
+    "d 16 Julÿ | An dHhr Gubernator gekomen 4 Stoff frantz Wein",
+    " | Noch Auf reise dHhr Deput: H Kupis[?] 1 stoff | 4 \" -",
+    "d 29 dit. | An dHhr Gubernator beÿ der durch reise Nacher Dantzig",
+    " | empfangen 2 stoff frantz Wein - - - | 1 \" 18",
+    "d 5 Augustÿ | Noch 2 stoff frantz Wein empfangen 1 flasche dabeÿ 6 ghr | 1 \" 24",
+    "d 18 dito | Beÿ Untersuchung in der freÿheit dHHl. Deput: 1 stoff fr Wein | - 24",
+    "d 19 7br: | An dHl Gubernator gekomen in sachen des brieves",
+    " | Von Ihr fürstl Durchl. Empfangen 5 stoff frantz Wein | 4 \" -",
+    " | f 35 = 9 ghr",
+    "Daß diese Rechnung ihre Richtigkeit habe, und deswegen",
+    "von der Stadt müße vergütiget werden, solches wird hierdurch",
+    "bescheiniget. Conitz, d. 23. Septembr. a. 1747.",
+    "J G Goedtke mppa",
+    "MKohls"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek burmistrza Kohlßa na 35 złotych 9 groszy za wino francuskie wydane na koszt miasta od lipca do września 1747 r. Wino dostali między innymi Czapski, sędzia ziemski i adwokat w Nakle w sprawie pani Goltz, gubernator oraz deputowani. Rachunek poświadczył Goedtke 23 września 1747 r.",
+ "osoby": [
+  [
+   "Czapski",
+   "Czapski",
+   "otrzymał od miasta wino przy oddaniu odsetek",
+   ""
+  ],
+  [
+   "Schreiber",
+   "Schreiber",
+   "otrzymał wino od miasta",
+   "Kamień Krajeński"
+  ],
+  [
+   "Goltzin",
+   "Goltz",
+   "szlachcianka, strona procesu w Nakle",
+   ""
+  ],
+  [
+   "Kupis",
+   "Kuppisch",
+   "deputowany miasta w podróży",
+   "Chojnice"
+  ],
+  [
+   "J G Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, poświadczył rachunek",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Kamień Krajeński",
+  "Nakło nad Notecią",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1747-07-04",
+  "1747-07-08",
+  "1747-07-16",
+  "1747-07-29",
+  "1747-08-05",
+  "1747-08-18",
+  "1747-09-19",
+  "1747-09-23"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu, znak grosza jako „gl” lub „ghr”. Jedna kartka, pismo miejscami wyblakłe i poprawiane. Rachunki się zgadzają (stof wina po 24 grosze, suma 35 złotych 9 groszy). „Patr. Schreiber”: skrót niepewny, a „Schreiber” może być nazwiskiem albo urzędem (pisarz). „Kupis” niepewne; zapewne pan Kuppisch ze skanu 23. Kwota przy 29 lipca poprawiana z innej na 18. Gubernator, sędzia ziemski, adwokat i notariusz nie są nazwani. Kohlß potrącił ten rachunek ze swoich należności na skanie 25 (kartka 31), stąd wiadomo, że to on go wystawił. Stary numer karty 21 skreślony. Na lewym brzegu widać urywki późniejszego pisma na paskach papieru użytych przy zszyciu; nieprzepisane."
+}

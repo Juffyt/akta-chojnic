@@ -1,0 +1,114 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "22",
+   "tekst": [
+    "Davon Wird Ein Behalten",
+    "an die Stadt Casse gehorige Contribution",
+    "MKohls Rest | f 20",
+    "Elias Korn | 36 \" 20",
+    "Christ. Weber | 20 \" -",
+    "MUeller[?] | 13 \" 10",
+    " | 90 -",
+    "Baar aus der Casse gezahlt | f 6 -"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "Auff Befehl S. T. dHhr: Præsidenten habe abfollgen Laßen",
+    "A°: 1747.",
+    "d 21 Julÿ: | 3 Hütte fein Candisbrodt",
+    "wiegen 20⅛ ℔ | f 20 \" 4 gl",
+    "SG Pahnke",
+    "mppra:",
+    "Obige rechnung so gekomen Vor. S. H. Tit dem Hhr Landt Richter",
+    "Von Nackel, in sachen mit der frau Goltzin Ihren Process",
+    "Wird die Stadt bezahlen mit f. 20 \" 4 ghr bescheinigt",
+    "Conitz d 21 July 1747. MKohls p. t. Præses"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "24",
+   "tekst": [
+    "Der H. Provisor Cassæ wird an d. H(er)rn Orlikowski das Capital",
+    "von 3000 f dergestalt belieben außzuzahlen, daß ihme die ducaten",
+    "wegen 2000 f polnisch Geld vor 8 f, wegen der letzteren 1000 f Frantz-",
+    "Geld aber vor 8 f 3 gl angegeben, zugleich auch die provisiones",
+    "von dem Capital gereichet[?] werden. Conitz, d. 23. Junii, 1747.",
+    "Goedtke mppa."
+   ]
+  }
+ ],
+ "streszczenie": "Trzy kartki z czerwca i lipca 1747 r. Pierwsza potrąca z wypłaty 90 złotych kontrybucji należnej od czterech osób i dopłaca 6 złotych z kasy. Druga to rachunek Pahnckego na 20 złotych 4 grosze za cukier kandyzowany dla sędziego ziemskiego z Nakła w związku z procesem pani Goltz. W trzeciej Goedtke każe wypłacić Orlikowskiemu kapitał 3000 złotych z prowizją.",
+ "osoby": [
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, płacił kontrybucję, podpisał rachunek",
+   "Chojnice"
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "płacił kontrybucję (król kurkowy)",
+   "Chojnice"
+  ],
+  [
+   "Christ. Weber",
+   "Christ. Weber",
+   "płacił kontrybucję",
+   "Chojnice"
+  ],
+  [
+   "MUeller",
+   "Müller",
+   "płacił kontrybucję",
+   "Chojnice"
+  ],
+  [
+   "SG Pahnke",
+   "Simon Gottfried Pahncke",
+   "aptekarz, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Goltzin",
+   "Goltz",
+   "szlachcianka, strona procesu w Nakle",
+   ""
+  ],
+  [
+   "Orlikowski",
+   "Orlikowski",
+   "odbiorca kapitału 3000 złotych",
+   ""
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, podpisał polecenie",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Nakło nad Notecią"
+ ],
+ "daty": [
+  "1747-06-23",
+  "1747-07-21"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu, znak grosza jako „gl” lub „ghr”. Trzy osobne kartki, każda w oddzielnym bloku. Kartka 22 nie ma daty ani podpisu; 90 i 6 złotych daje 96, czyli honorarium króla kurkowego Eliasa Korna z kartki 20 (skan 20), więc to zapewne jej rozliczenie. Suma na niej się zgadza. „MUeller” można też czytać „M Veller”; przyjęto nazwisko Müller, bez imienia. Przed Orlikowskim splecony skrót tytułu, rozwinięty niepewnie. „gereichet” częściowo pod kleksem. „Goltzin” to żeńska forma nazwiska Goltz. Sędzia ziemski i prowizor kasy nie są nazwani. Stare numery kart 28, 19 i 32 skreślone. Na lewym brzegu widać urywki późniejszego pisma na paskach papieru użytych przy zszyciu; nieprzepisane."
+}
