@@ -1,0 +1,43 @@
+{
+ "skan": 115,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "132",
+   "tekst": [
+    "Oblata Dispositio-",
+    "nis Certæ Celsissimæ",
+    "Principissæ Radziwił",
+    "łowa Civitati Conicensi",
+    "Servien(tis) 1764.",
+    "In Jud(ic)jo Civili Scabinali",
+    "Tucholien(si)",
+    "[...]ro [?] 300."
+   ]
+  }
+ ],
+ "streszczenie": "Napis kancelaryjny na odwrocie wypisu ze skanów 112 i 113: wniesienie do akt sądu ławniczego w Tucholi dyspozycji księżnej Radziwiłłowej na rzecz miasta Chojnice, 1764 r.",
+ "osoby": [
+  [
+   "Principissæ Radziwił\nłowa",
+   "Anna Radziwiłł z Mycielskich",
+   "księżna, wystawczyni dyspozycji",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Tuchola"
+ ],
+ "daty": [
+  "1764"
+ ],
+ "uwagi": "Napis na karcie 132 jest do góry nogami względem numeru karty. Z boku, przy oprawie, osobny zapis tą samą orientacją: liczba 300, przed nią ucięte litery, zapewne „Nro” lub oznaczenie opłaty. Po prawej widać tylko początki wierszy następnego dokumentu (1764, „My B[...] Miasta [...]”, numer 45 w kółku); nie przepisano ich, bo karta powinna być w całości na skanie 116. Karty 131 na zdjęciach nie ma, zapewne jest pusta. Imię i nazwisko rodowe księżnej ze skanu 112. To nie ta sama osoba co „Anna Radziwiłł” z lat 40. XVIII w. (z domu Sanguszkówna), dlatego forma ujednolicona zawiera nazwisko rodowe."
+}

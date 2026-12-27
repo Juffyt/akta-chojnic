@@ -1,0 +1,73 @@
+{
+ "skan": 112,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "129",
+   "tekst": [
+    "{1764}",
+    "Actum Tucholiæ coram Judicio",
+    "Civili Scabinali Die Sexta",
+    "Mensis Augusti Annô Do",
+    "mini: Millesimô Septingentesi",
+    "mo Sexagesimô Quarto.",
+    "{(44)}",
+    "Ad Judicium Actaq(ue) p(rae)sen(tia) Civilia Scabinalia Tucholien(sia) Veniens",
+    "p(ersona)l(i)t(e)r Sp(ecta)b(i)lis Henricus Benniamin Ksepka Notarius Civi-",
+    "tatis S(acr)æ R(egi)æ M(ajes)t(a)tis Conicensis obtulit Jud(ic)jo p(rae)sen(ti) ad acticandum",
+    "Actisq(ue) p(rae)sen(tibus) ingrossandum Dispositionem Certam de diminuta et",
+    "in Inventarium Arcis Schluchovien(sis) non inducenda Tertia Par",
+    "te Summæ hibernalis per Celsissimam Principissem Annam",
+    "de Comitibus Mycielskie Radziwiłłowa Palatinam Vilnen(sem)",
+    "Supremam Exercituum Magni Ducatus L(i)t(uani)æ Ducem Schlucho",
+    "vien(sem) Novodarnien(sem) [?] Cap(ita)neam confectam ad M(a)g(nifi)cum Casimirum",
+    "Zabłocki Commissarium Cap(itanea)tus Schluchovien(sis) directam Civitati",
+    "Conicen(si) Servien(tem) Sanam Salvam illæsam Subscriptione pro-",
+    "pria Celsissimæ Principissæ munitam ac Sigillo Volanti robora-",
+    "tam adeoq(ue) omni Suspitionis Nota Carentem. Cujus per Jud(iciu)m p(rae)sens",
+    "Susceptæ est Tenor de Verbo ad verbum talis: Mnie Wielce",
+    "M(oś)ci Panie y Bracie. Maiąc wzgląd na Wielorakie Miasta",
+    "Choy",
+    "{[...] 1764}"
+   ]
+  }
+ ],
+ "streszczenie": "Początek wypisu z akt sądu ławniczego w Tucholi: 6 sierpnia 1764 r. notariusz chojnicki Henryk Beniamin Ksepka wniósł do akt dyspozycję księżnej Anny z Mycielskich Radziwiłłowej do Kazimierza Zabłockiego, komisarza starostwa człuchowskiego. Księżna zmniejsza Chojnicom hibernę o trzecią część i nie każe wpisywać tej części do inwentarza zamku człuchowskiego. Na końcu zaczyna się polski tekst dyspozycji (dalej skan 113).",
+ "osoby": [
+  [
+   "Henricus Benniamin Ksepka",
+   "Heinrich Benjamin Ksepka",
+   "notariusz miejski, wniósł dyspozycję do akt",
+   "Chojnice"
+  ],
+  [
+   "Annam\nde Comitibus Mycielskie Radziwiłłowa",
+   "Anna Radziwiłł z Mycielskich",
+   "księżna, wojewodzina wileńska, hetmanowa wielka litewska, starościna człuchowska",
+   ""
+  ],
+  [
+   "Casimirum\nZabłocki",
+   "Casimir Zabłocki",
+   "komisarz starostwa człuchowskiego",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Tuchola",
+  "Chojnice",
+  "Człuchów",
+  "Wilno"
+ ],
+ "daty": [
+  "1764-08-06"
+ ],
+ "uwagi": "Dalszy ciąg na skanie 113; „Choy” na dole to kustosz. Rok 1764 u góry, numer 44 w kółku i dopisek na dole to późniejszy ołówek; znaku przed dolnym „1764” nie odczytano. Podkreślenie pod słowami „hibernalis per Celsissimam” też ołówkiem. Haczyki nad „u” pominięto. „Novodarnien(sem)” to drugie starostwo księżnej: litery dość wyraźne, ale miejscowości nie ustalono. „Principissem” tak w rękopisie. Notariusz jest znany z księgi obywateli (jednostka 32, skan 92) jako Heinrich Benjamin Ksepka, stąd forma ujednolicona. Na lewym brzegu widać skrawek karty 128, która w całości jest na skanie 110. To nie ta sama osoba co „Anna Radziwiłł” z lat 40. XVIII w. (z domu Sanguszkówna), dlatego forma ujednolicona zawiera nazwisko rodowe."
+}
