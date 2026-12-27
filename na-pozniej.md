@@ -172,6 +172,39 @@ Inny trop: J. Knopek, „Chojnice w rękopisach Biblioteki Jagiellońskiej w Kra
 
 Przejrzano do końca „Stadt Conitz” w Bibliotece Bawarskiej (127 trafień) i „Conitz” w Europeanie (66, reszta to głównie ceramika projektantki o tym nazwisku), a także tytuły w archive.org.
 
+### Czwarte szukanie: dawne gazety holenderskie i szwedzkie
+
+Holenderski [Delpher](https://www.delpher.nl/nl/kranten/results?query=Conitz&coll=ddd&sortfield=date) i szwedzkie [Svenska tidningar](https://tidningar.kb.se/) mają skany gazet od XVII wieku, z wyszukiwaniem w treści.
+Chojnice zapisywano „Conitz” albo „Konitz”. To krótkie wiadomości, po kilka lub kilkanaście wierszy. Poniższe opisy są z odczytu maszynowego, który ma błędy.
+Na samym skanie sprawdzono wiadomość z 1656, początek wiadomości z 20 grudnia 1768 i część wiadomości z 1769 ze Sztokholmu.
+
+| Data wydania | Gazeta | O czym |
+|---|---|---|
+| 21 listopada 1656 | [Ordinaris dingsdaeghse courante](https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=ddd:010680543:mpeg21:a0009) | Polacy zdobyli Chojnice i poszli na Człuchów |
+| 13 stycznia 1657 | [Weeckelycke courante van Europa](https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=ddd:010634155:mpeg21:a0003) | polska jazda cofnęła się przed królem szwedzkim do Chojnic |
+| 27 grudnia 1661 | [Ordinaris dingsdaeghse courante](https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=ddd:010680557:mpeg21:a0011) | związek wojskowy pod Czarnem i Chojnicami ścigał 140 królewskich jeźdźców |
+| 25 listopada 1702 | [Posttidningar, Sztokholm](https://tidningar.kb.se/p71gxfj118c6fc6/part/1/page/6?q=Konitz) | przemarsz przez Stargard na Chojnice |
+| 5 maja 1734 | ['s Gravenhaegse courant](https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=ddd:010724561:mpeg21:a0002) | wojewoda Tarło w Tucholi i Chojnicach, rusza na niego generał Lacy |
+| 11 lipca 1758 | [Amsterdamse courant](https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=ddd:010715610:mpeg21:a0003) | armia rosyjska generała Fermora zebrana pod Chojnicami |
+| 18 marca 1760 | [Middelburgsche courant](https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=ddd:010200610:mpeg21:a0005) | rosyjski rozkaz wydany w Chojnicach 3 lutego: Pomorze ma tu przysyłać pieniądze i delegatów |
+| 20 grudnia 1768 | [Opregte Groninger courant](https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=ddd:010260430:mpeg21:a0002) | pruscy huzarzy rozbili w Chojnicach konfederatów 3 grudnia; ponad stu schowało się w kolegium jezuitów |
+| 3 stycznia 1769 | [Rotterdamse courant](https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=MMKB19:002077001:mpeg21:a00001) | to samo zajście: żądali od miasta 2000 dukatów i grozili spaleniem kościoła ewangelickiego |
+| 7 stycznia 1769 | [Dagligt allehanda, Sztokholm](https://tidningar.kb.se/4ngw1sxg1jdwp2x/part/1/page/1?q=Conitz) | to samo zajście, krótko |
+| 19 grudnia 1769 | [Oprechte Haerlemsche courant](https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=ddd:010799651:mpeg21:a0002) | konfederaci znów zabrali miastu 1200 dukatów |
+| 15 listopada 1771 | ['s Hertogenbossche courant](https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=ddd:010063868:mpeg21:a0003) | pruski generał Belling ma w Chojnicach kwaterę główną i żąda dostaw na rok |
+| 9 marca 1775 | [Gazette d'Utrecht](https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=MMKB32:164621038:mpeg21:a00004) | trzęsienie ziemi w Grunau, dwie mile od Chojnic; pęknięta góra pod Sępólnem |
+| 16 marca 1775 | [Stockholms weckoblad](https://tidningar.kb.se/dsklw6plbqhz0jg8/part/1/page/1?q=Conitz) | chyba o tym samym trzęsieniu ziemi, odczyt maszynowy jest tu zepsuty |
+
+Uwaga przy szukaniu: „Konitz” z wiosny i lata 1758 to często Konice na Morawach, a z lat 1780–1791 także pruski generał o tym nazwisku.
+
+Co jeszcze sprawdzono 27 grudnia 2026:
+
+- Wiedeń, [ANNO](https://anno.onb.ac.at/anno-suche/simple?query=Conitz&from=1&sort=date%20asc): 282 trafienia, najstarsze z 1706. Kilkanaście sprzed 1800, m.in. Wiener Zeitung 31 grudnia 1768 i 11 stycznia 1769. Treści nie czytano.
+- Berlin, [Staatsbibliothek](https://digital.staatsbibliothek-berlin.de/suche?queryString=Conitz): 309 trafień, głównie kalendarze i książki prawnicze. Przejrzano tylko początek listy.
+- Szwecja, Alvin (rękopisy i mapy bibliotek): nic pod „Conitz” ani „Konitz”.
+- Szwedzkie gazety z lat 1656–1657: wyszukiwarka nic nie pokazuje, ale stary druk czyta słabo. Można je kiedyś przejrzeć numer po numerze.
+- Francja, Gallica: strona zablokowała dostęp, nie sprawdzono.
+
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 
 Katalog: [Archivportal-D, hasło „Konitz”](https://www.archivportal-d.de/objekte?query=Konitz). Prawie nic z tego nie ma skanów w internecie.

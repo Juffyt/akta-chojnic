@@ -42,6 +42,7 @@ Kwoty z „ok.” to szacunek, bo katalogi często nie podają liczby stron. Prz
 | Monachium (Biblioteka Bawarska) | Benwitz 1837–1838 i brakująca część Brillowskiego z 1829, [lista](na-pozniej.md#trzecie-szukanie-burmistrz-goedtke-i-jego-papiery) | kilka artykułów | tak, zaraz po Goedtkem |
 | Monachium (Biblioteka Bawarska) | [przywileje augustianów z Chojnic, prawdziwy z 1365 i podrobiony z datą 1205](https://www.digitale-sammlungen.de/de/view/bsb10013264?page=364) | ok. 10 stron druku | **tak, w pierwszej kolejności** |
 | Gdańsk (Pomorska BC, kopie w archive.org) | [list z Chojnic, 1657](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl48) i [gazetka o oblężeniu, 1656](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl45) | 8 i 4 skany | **tak**, krótkie |
+| Holandia i Szwecja (gazety) | [wiadomości o Chojnicach 1656–1775](na-pozniej.md#czwarte-szukanie-dawne-gazety-holenderskie-i-szwedzkie) | 14 krótkich notatek | **tak**, potrzebne tłumaczenie z holenderskiego, szwedzkiego i francuskiego |
 | Kujawsko-Pomorska Biblioteka Cyfrowa | [księga fary z 1738, wydanie muzeum z 2001](https://fbc.pionier.net.pl/publication/bb64f46fb720da53fcda) | 174 strony | przeczytać dla siebie; prawa zastrzeżone, nie przepisywać do repozytorium |
 | Archion | księgi ewangelickie od 1632 | dostęp płatny | raczej do projektu z metrykami |
 
