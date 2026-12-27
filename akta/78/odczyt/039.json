@@ -1,0 +1,55 @@
+{
+ "skan": 39,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "50",
+   "tekst": [
+    "P. S. Wir haben zu unserer devise",
+    "genom̅en: Die K. St.",
+    "M. in Poln. Preußen: u.",
+    "so haben's auch andre gemacht",
+    "Die devisen müßen kurtz seyn."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "51",
+   "tekst": [
+    "Pismo Malborka do Chojnic zawiadamiające o puszczeniu",
+    "w ruch królewskiej saskiej loterii pieniężnej i agitujące",
+    "Chojnice w sprawiejak najszerszego zareklamowania loterii",
+    "wśród podopiecznych miast.Malborkowi nieobce jest ciężkie",
+    "położenie finansowe miast,mimo to jednak stawia za przykład",
+    "m.Gdańsk,które zakupiło 2000 losów.",
+    "Zakup jak największej ilości losów jest bardzo mile wi-",
+    "dzianym dowodem życzliwości i służbowej gorliwości względem",
+    "dworu królewskiego.",
+    "Malbork,dnia 7 stycznia 1756 r.",
+    "Burmistrz i rada m.Malborka.",
+    "-Dopisek chojnicki: z dnia 9 marca 1756 r.uchwałą stanów",
+    "zakupiono z uwagina nędzne warunki gospodarcze miasta tylko",
+    "10 losów w ciężar kasy miejskiej za kwotę 80 talarów."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej dopisek (P. S.) do listu Krokisiusa z 31 marca 1756 r.: Malbork wziął na swoje losy dewizę „Królewskie miasto M. w Prusach Polskich”, inni zrobili podobnie, a dewizy muszą być krótkie. Po prawej maszynopisowe streszczenie listu Malborka z 7 stycznia 1756 r. o saskiej loterii i uchwały Chojnic z 9 marca o zakupie dziesięciu losów.",
+ "osoby": [],
+ "miejsca": [
+  "Malbork",
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1756-01-07",
+  "1756-03-09"
+ ],
+ "uwagi": "Prawa strona to współczesna kartka archiwum (maszynopis) leżąca na karcie 51; rękopis spod niej (koniec listu Malborka i chojnicki dopisek) jest cały na skanie 40 i tam go przepisano. Literówki maszynopisu („sprawiejak”, „uwagina”) zostawiono. Skrót „K. St. M.” to zapewne „Königliche Stadt Marienburg”. Na lewej stronie prześwituje karta 49."
+}
