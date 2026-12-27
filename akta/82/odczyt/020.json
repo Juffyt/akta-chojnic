@@ -1,0 +1,214 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "100",
+   "tekst": [
+    "1752. d(en) 12 Jan: dedit ad n[?] D[?]. G. Benjamin Kloss | 2 f",
+    "1752 d(en) 12 Jan: dedit ad n[?] D Daniel Bernau | 2 f 15 g",
+    "d(en) 13 Ditto gab Christian Gerke zum bau der Pfark. | 2 f.",
+    "Ditto sein Schwieger Sohn. Mattias Michlien | 2 f:",
+    "dessen Magdt Maria Caspronka | 3",
+    "d(en) 14 Jener Czersk. die gerichten gaben zusammen | 1.",
+    "Ao. ut supra. d. 14. Januarii Wieś Łąg złożyła",
+    "na teraznieyszą kontrybucyą złotych | 3",
+    "P[?] Plutowski mpp",
+    "d(en). 15ten giebt H. Michael Kahn Arrendator in Lanken | f 2.",
+    "d(en) 15ten Pan Christof Ossowski od Zawada dał. | f. 1. 15.",
+    "Sein Bruder Bartholomeus giebt | 6",
+    "Lucas Heÿger, In Wodro | 1.",
+    "Ditto Johan Christian Kalk In Wodro | 1.",
+    "Ditto Christian Poch | 7½",
+    "1752 d(en) 15 Janvrj Peter Künckel | 15",
+    "1752 d(en) 15 Janu Pan Franciszek",
+    "Cisewski dał Groszy 15",
+    "d(en) 16. Johan Zielke Im Bartel gab | 15",
+    "Ditto dessen Mutter und Knecht gaben | 9",
+    "Ditto Im Krug bekomen | 6",
+    "Ditto George Perlich in Cecork | 6",
+    "Ditto Casmirius Stephanus Müller in Palbien[?] gab | f 1.",
+    "d(en). 17. Johann George Fenner[?] | 15.",
+    "dito Johann Christoph Itzenblitz | 7½",
+    "dito ~~[...]~~ Gottlieb Nicklaus Schneider Gesell | 9",
+    "dito Johann Flierauß[?] Paruqvier in Alt Paleschke. | 15",
+    "Suma | f. 23. gl 9."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "101",
+   "tekst": [
+    "d(en). 18 Janu auß Kircher K[?]. | 1 f",
+    "vom Dorff Neu Pall[...]che[?] | 1 f 6 gl",
+    "Kirchen vater von Pogock[?] | 6 gl",
+    "Marcin Klimkowski arandarz w Kamierowie[?] | f 1",
+    "Christian Haba[?]. Arrendator in Miro gab. | 3 f:",
+    "Suma | f. 6 gl 12."
+   ]
+  }
+ ],
+ "streszczenie": "Datki zebrane od 12 do 18 stycznia 1752 r. w Czersku, Łęgu i okolicznych wsiach Borów Tucholskich i Kociewia: od sądu (gerichten) w Czersku, wsi Łąg, dzierżawców, młynarza i rzemieślników. Strona lewa daje 23 floreny 9 groszy, prawa 6 florenów 12 groszy.",
+ "osoby": [
+  [
+   "Benjamin Kloss",
+   "Benjamin Kloss",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Daniel Bernau",
+   "Daniel Bernau",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Christian Gerke",
+   "Christian Gerke",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Mattias Michlien",
+   "Mattias Michlien",
+   "zięć Christiana Gerke, ofiarodawca",
+   ""
+  ],
+  [
+   "Maria Caspronka",
+   "Maria Caspronka",
+   "służąca Mattiasa Michliena, ofiarodawczyni",
+   ""
+  ],
+  [
+   "Plutowski",
+   "Plutowski",
+   "podpisał wpis wsi Łąg",
+   "Łąg"
+  ],
+  [
+   "Michael Kahn",
+   "Michael Kahn",
+   "dzierżawca (Arrendator), ofiarodawca",
+   "Lanken"
+  ],
+  [
+   "Christof Ossowski",
+   "Christof Ossowski",
+   "ofiarodawca",
+   "Zawada"
+  ],
+  [
+   "Bartholomeus",
+   "Bartholomeus Ossowski",
+   "brat Christofa Ossowskiego, ofiarodawca",
+   ""
+  ],
+  [
+   "Lucas Heÿger",
+   "Lucas Heÿger",
+   "ofiarodawca",
+   "Wodro"
+  ],
+  [
+   "Johan Christian Kalk",
+   "Johan Christian Kalk",
+   "ofiarodawca",
+   "Wodro"
+  ],
+  [
+   "Christian Poch",
+   "Christian Poch",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Peter Künckel",
+   "Peter Künckel",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Franciszek\nCisewski",
+   "Franciszek Cisewski",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Johan Zielke",
+   "Johan Zielke",
+   "ofiarodawca",
+   "Bartel"
+  ],
+  [
+   "George Perlich",
+   "George Perlich",
+   "ofiarodawca",
+   "Cecork"
+  ],
+  [
+   "Casmirius Stephanus",
+   "Casmirius Stephanus",
+   "młynarz, ofiarodawca",
+   "Palbien[?]"
+  ],
+  [
+   "Johann George Fenner[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Johann Christoph Itzenblitz",
+   "Johann Christoph Itzenblitz",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Gottlieb Nicklaus",
+   "Gottlieb Nicklaus",
+   "czeladnik krawiecki, ofiarodawca",
+   ""
+  ],
+  [
+   "Johann Flierauß[?]",
+   "",
+   "perukarz, ofiarodawca",
+   "Stare Polaszki"
+  ],
+  [
+   "Marcin Klimkowski",
+   "Marcin Klimkowski",
+   "dzierżawca (arandarz), ofiarodawca",
+   "Kamierowo[?]"
+  ],
+  [
+   "Christian Haba[?]",
+   "",
+   "dzierżawca (Arrendator), ofiarodawca",
+   "Miro"
+  ]
+ ],
+ "miejsca": [
+  "Czersk",
+  "Łąg",
+  "Stare Polaszki"
+ ],
+ "daty": [
+  "1752-01-12",
+  "1752-01-13",
+  "1752-01-14",
+  "1752-01-15",
+  "1752-01-16",
+  "1752-01-17",
+  "1752-01-18"
+ ],
+ "uwagi": "Między skanami 19 i 20 numeracja stron przeskakuje z 83 na 100. Obok numerów stron ołówkiem 108 (lewa) oraz 107 skreślone i 109 (prawa). f, fl, flo = floren (złoty) po 30 groszy; gl, gr, grl, gs = grosz. Kwoty bez znaku: przy lewej krawędzi kolumny floreny, przy prawej grosze. Obie sumy stron zgadzają się z odczytem. „Casmirius Stephanus Müller”: Müller przyjęto za zawód (młynarz), może to być jednak nazwisko. Mattias Michlien to zięć Gerkego według słów „sein Schwieger Sohn”. „Cecork” to może Cieciorka, „Neu Pall...” Nowe Polaszki, „Pogock” Pogódki, „Bartel” Bartel w Borach Tucholskich; „Lanken”, „Wodro”, „Palbien” i „Miro” nierozpoznane, dlatego nie ma ich w miejscach. Nazwa po „Neu” zalana atramentem. Wpis Klimkowskiego mocno wyblakły, jego 1 f potwierdza suma. Duży kleks na dole strony 100 zakrywa część imion „Johann” i skreślone słowo przed „Gottlieb”. Pierwsza litera nazwiska „Haba” niepewna, możliwe „Aaba”. „Pfark.”: skrót od Pfarrkirche."
+}

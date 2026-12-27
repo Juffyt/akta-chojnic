@@ -1,0 +1,95 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "82",
+   "tekst": [
+    "Töeffer in Braünß berck | 1 fl",
+    "d(en) 23 Mertz das gewerck der",
+    "becker Alsadt Braunsberg | 2 fl.",
+    "Der Müller zu brauns burch | 21 gl",
+    "Johan blindau | 18",
+    "Josephus harnau | 12 gl",
+    "d(en) 27 Martij ex Cassa Meelsaccensi | 3 f.",
+    "Von dem Meelsackschen Schuster-",
+    "Gewerck | 1 fl",
+    "Von dem fleischer Gewerck | 15 gs",
+    "Gewerck der becker | 12 gs",
+    "Gewerck der Kirschner | 15 gl",
+    "Gewerck der schneider | 12 gl",
+    "daß erbahre gewerck der schmieden | 1 f",
+    "Jacob Wermer[?] | 15 gl",
+    "Michäel Wöëlcki | 6. gl",
+    "Summa | f. 12. gl 6"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "83",
+   "tekst": [
+    "d(en): 29 Martz Ao 1752 Heilsberg.",
+    "Die Statt Casse gegeben | 15 flo",
+    "Georg Firleÿ | 5 flo | NB 2 f: gehn ab.",
+    "Suma | f. 20.",
+    "d(en) 3 April Marienburg | f. 50.",
+    "d(en) 4ten Ditto Neü Teich | f. 10. 15 gl."
+   ]
+  }
+ ],
+ "streszczenie": "Datki z końca marca i początku kwietnia 1752 r.: rzemieślnicy z Braniewa, kasa i cechy Pieniężna (razem na stronie 12 florenów 6 groszy), kasa Lidzbarka Warmińskiego (15 florenów) i Georg Firleÿ (5 florenów). Malbork dał 50 florenów, a Nowy Staw 10 florenów 15 groszy.",
+ "osoby": [
+  [
+   "Johan blindau",
+   "Johan blindau",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Josephus harnau",
+   "Josephus harnau",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Jacob Wermer[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Michäel Wöëlcki",
+   "Michäel Wöëlcki",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Georg Firleÿ",
+   "Georg Firleÿ",
+   "ofiarodawca",
+   "Lidzbark Warmiński"
+  ]
+ ],
+ "miejsca": [
+  "Braniewo",
+  "Pieniężno",
+  "Lidzbark Warmiński",
+  "Malbork",
+  "Nowy Staw"
+ ],
+ "daty": [
+  "1752-03-23",
+  "1752-03-27",
+  "1752-03-29",
+  "1752-04-03",
+  "1752-04-04"
+ ],
+ "uwagi": "Obok numerów stron ołówkiem 90 (lewa) oraz 89 skreślone i 91 (prawa). f, fl, flo = floren (złoty) po 30 groszy; gl, gr, grl, gs = grosz. Miejscowości pod nazwami dawnymi: Braunsberg, Mehlsack, Heilsberg, Marienburg, Neuteich. Kwota młynarza z Braniewa jest poprawiana; 21 gl potwierdza suma strony. Przy Firleyu inna ręka dopisała „NB 2 f: gehn ab” (2 floreny odchodzą), ale suma 20 liczy pełne 5. Datki Malborka i Nowego Stawu stoją pod sumą i nie są w niej ujęte; reszta strony 83 pusta. „Alsadt” (Altstadt) tak w rękopisie. „Wermer” poprawiane, możliwe też „Werner”."
+}

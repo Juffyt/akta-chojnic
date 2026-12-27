@@ -1,0 +1,348 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "76",
+   "tekst": [
+    "Jacob Hinrich Bock | 6 gl",
+    "Johan scha Lor | 3 gl",
+    "Jack ob bürger | 3 gl",
+    "Eüffram Hob[?] | 3 gl",
+    "Christoff Dick Meier | 6 gl",
+    "Johan schmit | 3 gl",
+    "Johan Gansen | 6 gl",
+    "Wilhelm Ling Nau | 15 gl",
+    "[...]",
+    "Adam Lange | 3 gl",
+    "Johan Wolge Mutt | 6 gl",
+    "Phillip Windorff | 6 gl",
+    "Müchel tragasske[?] | 1 fl",
+    "Johan Siebrandt | 18 gl",
+    "Mattes Lange | 6 gl",
+    "Anna Waltrin | 3 gl",
+    "Mattes Poch | 6 gl",
+    "August Großmann | 3 gl",
+    "Johan reisen berch[?] | 6 gl",
+    "Siemon Len | 3 gl",
+    "Peter Seeman | 6 gl",
+    "Wilhelm Jantzen | 3 gl",
+    "Gottfried Schneider | 3 gl",
+    "Casemirus[?] Graff | 15 gl",
+    "Andres Ehrlich | 6 gl",
+    "Gerogorius[?] Jäsche[?] | 3 gl",
+    "Johan Kramer | 3 gl",
+    "Jacob Tetzlaff | 1 fl 7½ gl",
+    "Mart van Holst[?]",
+    "Suma | f. 7. gl 1½."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "77",
+   "tekst": [
+    "Anna Mielzewska[?] | 18 grl",
+    "Gottfried Bolhagen | 12 gl",
+    "Johan Madt | 3 gl",
+    "Kranstel[?] trebkoßke[?] | 3 gl",
+    "Frau anna olsische | 3 gl",
+    "Dangel skehler[?] | 3 gl",
+    "Müchel schreder | 3 gl",
+    "Johan Robau[?] | 3 gl",
+    "Christoff recher | 3 gl",
+    "Daniel Lietz | 12 gl",
+    "Thimersen[?] | 6 gl",
+    "George Müntz[?] | 6 gl",
+    "Johan Gron Walt | 15 gl",
+    "Martin Henck | 3 gl",
+    "Johan Walter | 3 gl",
+    "Dangel Woller Mann | 3 gl",
+    "Isaac Hondenehr[?] | 3 gl",
+    "Suma | f. 3. gl 12."
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg spisu drobnych ofiarodawców na odbudowę fary, bez daty i nazwy miejscowości. Datki wynoszą od 3 groszy do 1 florena; strona lewa daje 7 florenów 1½ grosza, prawa 3 floreny 12 groszy.",
+ "osoby": [
+  [
+   "Jacob Hinrich Bock",
+   "Jacob Hinrich Bock",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Johan scha Lor",
+   "Johan scha Lor",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Jack ob bürger",
+   "Jack ob bürger",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Eüffram Hob[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Christoff Dick Meier",
+   "Christoff Dick Meier",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Johan schmit",
+   "Johan schmit",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Johan Gansen",
+   "Johan Gansen",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Wilhelm Ling Nau",
+   "Wilhelm Ling Nau",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Adam Lange",
+   "Adam Lange",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Johan Wolge Mutt",
+   "Johan Wolge Mutt",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Phillip Windorff",
+   "Phillip Windorff",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Müchel tragasske[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Johan Siebrandt",
+   "Johan Siebrandt",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Mattes Lange",
+   "Mattes Lange",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Anna Waltrin",
+   "Anna Waltrin",
+   "ofiarodawczyni",
+   ""
+  ],
+  [
+   "Mattes Poch",
+   "Mattes Poch",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "August Großmann",
+   "August Großmann",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Johan reisen berch[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Siemon Len",
+   "Siemon Len",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Peter Seeman",
+   "Peter Seeman",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Wilhelm Jantzen",
+   "Wilhelm Jantzen",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Gottfried Schneider",
+   "Gottfried Schneider",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Casemirus[?] Graff",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Andres Ehrlich",
+   "Andres Ehrlich",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Gerogorius[?] Jäsche[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Johan Kramer",
+   "Johan Kramer",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Jacob Tetzlaff",
+   "Jacob Tetzlaff",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Mart van Holst[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Anna Mielzewska[?]",
+   "",
+   "ofiarodawczyni",
+   ""
+  ],
+  [
+   "Gottfried Bolhagen",
+   "Gottfried Bolhagen",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Johan Madt",
+   "Johan Madt",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Kranstel[?] trebkoßke[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Frau anna olsische",
+   "anna olsische",
+   "ofiarodawczyni",
+   ""
+  ],
+  [
+   "Dangel skehler[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Müchel schreder",
+   "Müchel schreder",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Johan Robau[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Christoff recher",
+   "Christoff recher",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Daniel Lietz",
+   "Daniel Lietz",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Thimersen[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "George Müntz[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Johan Gron Walt",
+   "Johan Gron Walt",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Martin Henck",
+   "Martin Henck",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Johan Walter",
+   "Johan Walter",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Dangel Woller Mann",
+   "Dangel Woller Mann",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "Isaac Hondenehr[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": "Pod numerami stron dopisano ołówkiem 84 i 85. f, fl, flo = floren (złoty) po 30 groszy; gl, gr, grl, gs = grosz. Wiersz „[...]” na stronie 76 (między Ling Nau a Adamem Lange) to podpis kursywnym pismem hebrajskim, nieodczytany; nie ma przy nim kwoty liczbowej. Kwota 1 fl 7½ gl stoi obok dwóch nazwisk: Jacob Tetzlaff i Mart van Holst; nazwisko drugiego pisane po poprawce i zamazane. Kwota przy Mattes Poch poprawiana, 6 potwierdza suma. Obie sumy stron zgadzają się z odczytanymi kwotami. Nazwiska pisane z odstępem („Ling Nau”, „Wolge Mutt”, „Gron Walt”) zostawiono jak w rękopisie. „Mielzewska”: tak brzmią litery, bez widocznego „c” (możliwe Mielczewska albo Mielżewska). „Kranstel” można czytać też „Wanstel”, „Robau” też „Vobau”, „Thimersen” też „Chimersen”, „Müntz” też „Märtz”."
+}

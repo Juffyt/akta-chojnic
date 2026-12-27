@@ -1,0 +1,122 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "80",
+   "tekst": [
+    "Anno 1752 d(en) 15 Martius hatt daß Ehrbare gewerck der",
+    "Schneider zu Erbauung der Kirchen | 15 gg",
+    "Elterman Pet: Korall",
+    "Stadt Gutstadt hat zum Kirchen bau gegeben | f. 3.",
+    "Anno 1752 d(en) 16 Martius hatt daß Ehrbahre gewerck",
+    "der Schmiede zu Erbauung der Kirchen gesteiret | 1 fl 15 gr",
+    "{Guttstadt}",
+    "Wormdittum obtulit pro gloria",
+    "Dei | 6 f.",
+    "Anno 1752 d(en) 17 Martius[?] hatt",
+    "das Erbahere gewerck der Schmi-",
+    "den Contentiret | 15 gr",
+    "Daß Ehrbar gewerck der becker | 15 gl",
+    "das töffer gewerck | 18 gr",
+    "Daß gewerck der Mühler | 1 f 6 g",
+    "Das Ehrbar gewerck der kisner[?] | 6 gl",
+    "Daß Ehrbahren gewerck der schneider | 15 gl",
+    "Das gewerck der büttner | 6 gl",
+    "Daß gewerck der fleishauer | 15 gl",
+    "Daß gewerck der Leinenwöbber | 9 gl",
+    "Christi: Kilinng[?] aus Preißen[?] | 3 gl",
+    "Daß gewerck der Rahdmacher | 12 gr",
+    "Daß ehrbare geweck der tuchmacher | 15 gr",
+    "Das ehrbare gewerck der schumaer | 15 g",
+    "Non Nominans | 1 f",
+    "Suma | f. 18."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "81",
+   "tekst": [
+    "d(en) 22 Martij C Hanman | 5 f",
+    "Eod. dato aus der Stadt Cassa der Alt Stadt",
+    "Braunsberg | 10",
+    "L Habemann[?] | 12 gl",
+    "J Habe[?] | 3 gl",
+    "— | 3 f",
+    "A H | 3 f",
+    "d(en): 22 Mertz hat die statt gegeben | 4 fl.",
+    "Das gewerck der schneider aus der Altstadt",
+    "braunsberg zu aufferbauung der kirche | 2 fl",
+    "Das Gewerck der Schumacher der Neÿstat",
+    "Braunsburg zu aufferbauung der Kirche | 1 fl",
+    "eß hatt daß erbarre der Schumacher der Altstadt",
+    "braunsborg zu Aufferbauegung der körcke geben | 1 flr",
+    "daß gewerck der schneider in der neÿstadt",
+    "Braunsberg gegeben zu aufferbauung der",
+    "Kirchen | 1 fl",
+    "das gewerck der schmiden gegeben",
+    "In der Neistadt Braunsberg | 1 flo",
+    "Becker der Neistat Braunsberg | 1 fl",
+    "Suma | f 32. gl 15."
+   ]
+  }
+ ],
+ "streszczenie": "Datki miast i cechów z Warmii od 15 do 22 marca 1752 r.: Dobre Miasto (3 floreny), Orneta (6), kasa Starego Miasta Braniewa (10) oraz cechy krawców, szewców, kowali i piekarzy Starego i Nowego Miasta Braniewa. Strona lewa daje 18 florenów, prawa 32 floreny 15 groszy.",
+ "osoby": [
+  [
+   "Pet: Korall",
+   "Pet: Korall",
+   "starszy cechu krawców",
+   "Dobre Miasto"
+  ],
+  [
+   "Christi: Kilinng[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "C Hanman",
+   "C Hanman",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "L Habemann[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "J Habe[?]",
+   "",
+   "ofiarodawca",
+   ""
+  ],
+  [
+   "A H",
+   "",
+   "ofiarodawca podpisany inicjałami",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Dobre Miasto",
+  "Orneta",
+  "Braniewo"
+ ],
+ "daty": [
+  "1752-03-15",
+  "1752-03-16",
+  "1752-03-17",
+  "1752-03-22"
+ ],
+ "uwagi": "Obok numerów stron ołówkiem 88 (lewa) oraz 87 skreślone i 89 (prawa). f, fl, flo = floren (złoty) po 30 groszy; gl, gr, grl, gs = grosz. Miejscowości pod nazwami dawnymi: Guttstadt, Wormditt, Braunsberg (Altstadt i Neustadt). Przypisanie Petera Koralla do Dobrego Miasta wynika z sąsiednich wpisów, przy samym nazwisku miasta nie podano. Wpis krawców (15 gl) na stronie 80 prawie całkiem wyblakły, kwotę potwierdza suma. Miesiąc przy dacie 17 marca przykryty końcem wpisu Ornety. Na stronie 81 wiersz „— | 3 f” ma zamiast nazwiska tylko kreski i smugę atramentu. Kwoty 3 f i 4 fl częściowo nachodzą na siebie; obie sumy stron zgadzają się z odczytem. „erbarre der Schumacher”: tak w rękopisie, bez słowa „gewerck”; „geweck” i „schumaer” też tak w rękopisie. „kisner” to zapewne Kistner (skrzyniarze, stolarze), możliwe też „tisner” (Tischner)."
+}
