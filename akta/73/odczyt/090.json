@@ -1,0 +1,58 @@
+{
+ "skan": 90,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "82a",
+   "tekst": [
+    "Pokwitowanie majora de Troyffa o wywiązaniu się miasta",
+    "Chojnice z daniny z 30 łanów w naturze.",
+    "Major zaświadcza również,że obecna sytuacja gospodarcza",
+    "miasta uniemożliwia wywiązanie się z daniny z 84 łanów.",
+    "Chojnice,dnia 10 grudnia 1716 r.",
+    "Major de Troyff"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "82a",
+   "tekst": [
+    "Pokwitowanie,że miasto Chojnice odstawiło prowiantu z 60",
+    "łanów,z każdego łanu po 108 garncy zboża łącznie z odpowied-",
+    "nią ilością wędliny dla król.pol.wojsk posiłkowych.",
+    "Chojnice,dnia22 stycznia 1717 r.",
+    "/-/I.W.Dillinger/?/."
+   ]
+  }
+ ],
+ "streszczenie": "Dwa współczesne streszczenia pokwitowań dla Chojnic. Major de Troyff 10 grudnia 1716 r. potwierdza daninę w naturze z 30 łanów i zaświadcza, że miasto nie jest w stanie dać jej z 84 łanów; I. W. Dillinger (nazwisko niepewne) 22 stycznia 1717 r. kwituje prowiant z 60 łanów, po 108 garncy zboża z łanu i wędlinę, dla królewsko-polskich wojsk posiłkowych.",
+ "osoby": [
+  [
+   "Major de Troyff",
+   "de Troyff",
+   "major, wystawca pokwitowania",
+   ""
+  ],
+  [
+   "I.W.Dillinger",
+   "I. W. Dillinger",
+   "wystawca pokwitowania",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1716-12-10",
+  "1717-01-22"
+ ],
+ "uwagi": "Dwie współczesne maszynopisowe kartki archiwum, nie zapisy z epoki; obie mają ołówkiem ten sam numer 82a. Znak zapytania przy nazwisku Dillinger postawił autor maszynopisu; nazwisko, liczby i treść trzeba sprawdzić z rękopisami na następnych skanach. W pierwszym „Chojnice” drugiej kartki litera „j” nabita na inną. Numery 36 i 37 w kółkach ołówkiem. Po lewej brzeg karty 82, której napis w całości jest na skanie 89."
+}

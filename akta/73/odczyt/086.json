@@ -1,0 +1,42 @@
+{
+ "skan": 86,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "80",
+   "tekst": [
+    "Kwit J(eg)o Msci Pana",
+    "Skurskiego",
+    "z Pułku JMsci Pana",
+    "Jaroszewskiego",
+    "{Straznika}",
+    "na tynfow 200."
+   ]
+  }
+ ],
+ "streszczenie": "Napis kancelaryjny na odwrocie pokwitowania ze skanu 85: kwit pana Skurskiego z pułku pana Jaroszewskiego, strażnika, na 200 tynfów.",
+ "osoby": [
+  [
+   "Skurskiego",
+   "Jan Skurski",
+   "wystawca pokwitowania, z pułku Jaroszewskiego",
+   ""
+  ],
+  [
+   "Jaroszewskiego",
+   "Jaroszewski",
+   "strażnik, dowódca pułku",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": "Odwrocie karty 79 ze skanu 85; imię Skurskiego wzięto z podpisu na tamtym skanie. Atrament bardzo wyblakły, odczyt po wzmocnieniu kontrastu. Napis potwierdza liczbę tynfów (200), niepewną na skanie 85. „Straznika” (strażnika) dopisane ciemniej między wierszami, odnosi się do Jaroszewskiego. Na prawym brzegu początek maszynopisu, który w całości jest na skanie 87."
+}

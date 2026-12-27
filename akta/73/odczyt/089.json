@@ -1,0 +1,39 @@
+{
+ "skan": 89,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "82",
+   "tekst": [
+    "H(er)rn Major de Troyff",
+    "qvietation",
+    "über 84 Hufen, 17 1/4 Morgen.",
+    "und",
+    "Bezeügniß der nachgelassenen",
+    "42 Hufen, 8 3/4 Morgen,",
+    "de A(nn)o 1717."
+   ]
+  }
+ ],
+ "streszczenie": "Napis kancelaryjny na odwrocie dokumentu ze skanu 88: pokwitowanie majora de Troyffa na 84 łany i 17 1/4 morgi oraz poświadczenie darowania należności z 42 łanów i 8 3/4 morgi, z datą roczną 1717.",
+ "osoby": [
+  [
+   "Major de Troyff",
+   "de Troyff",
+   "major, wystawca pokwitowania",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1717"
+ ],
+ "uwagi": "Odwrocie karty 81 ze skanu 88. Napis podaje wyraźnie rok 1717, a sam dokument ma dwa razy datę 10 grudnia 1716 r. Pod napisem plama lub kreska bez treści. Na prawym brzegu początki dwóch maszynopisów, które w całości są na skanie 90."
+}
