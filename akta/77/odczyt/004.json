@@ -1,0 +1,207 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "{Consig: expensaru(m) Civit. Conec(ensis) per varios Poloniæ Milites [?]}",
+    "{infra specificatos causataru(m) [?]}",
+    "Consignatio",
+    "Casuum et Causarum quæ fermè ruina(m) enervatæ",
+    "Civitati Conecensi causaverunt.",
+    "1) Equites Confoederati Regni A(nn)o 1697. à civitate",
+    "extorserunt florenos Pruthenicos {D(omi)no Brzuchowskij [?]} | 6000 {quæ}",
+    "{Su(m)ma jam juramento Skarszeviæ [?] comprobata}",
+    "D(omi)ni Chomentowski Regimentari(us) n(omi)ne Kozerski [?] Ao 1705. | 5077",
+    "Colonellus Rzeczipski [?] sub divisione D(omi)ni Potocki 1705. | 3600",
+    "Dominus Cap(ita)neus Bobrieski [?] 1705. d. 9 Dec. | 3000",
+    "D(omi)n(us) Mikulski cum in Arce Czluchovie(nsi) extitisset 1704 [?]. | 6000",
+    "{Item Hyberny [?] A(nn)o 170[...] in [...] | [...]}",
+    "~~D(omi)nus Potocki Scriba Regni 1706.~~ | 16000",
+    "~~D(omi)nus Garbowiecki 1707.~~ | 5000",
+    "Infortuniu(m) à Gercio [?] Colonello ap. Suecos c(aus)atu(m) | 36000 {[...]}",
+    "Excell. Generalis Schulenburg 1707 ~~+6000~~ {136000 [?]} | ~~6000~~",
+    "D(omi)n(us) Colonellus Peplowski 1707. et 1710 [?] | 4696 [?]",
+    "Depredatio Moscowitica plus quam 100000 | 100000 {[...]}",
+    "D(omi)n(us) Colonellus Tarlo A(nn)o 1708. [?] | 27000",
+    "~~D(omi)ni Szmigelski Regimentari(us) 1706.~~ | 1200",
+    "D(omi)n(us) Capi(ta)n(e)us {1709} de Döben ex divisione Excell. Ribinski | 1618 [?]",
+    "Varij ~~vagabundi et~~ p(ræ)tereuntes Milites ad minimu(m) | ~~10000~~ {[...]}",
+    "~~Divisiones D(omi)ni Colonelli Horn, Meyerfeld~~",
+    "~~et alioru(m) Officialiu(m) Sueticoru(m), quantum~~",
+    "~~à nobis expresserunt impossibile fermè~~",
+    "~~est enumerare, ideoq(ue) silentio præterimus~~",
+    "Ao 1705. ferme maxima pars Civiu(m) præcipu-",
+    "orum gravibus morbis deleta est.",
+    "Præsenti hoc Anno 1711mo. secundum reparti-",
+    "tionem Gedani facta(m), Civitas nostra, Excell.",
+    "D(omi)no G(e)n(er)ali de Saint Paul. non propria sed",
+    "aliunde mutuo data pecunia, exsolvere coacta | 5542 [?]",
+    "Insuper semper onera totius Capitaneatus",
+    "Nostri ratione hospicioru(m) Militu(m) nostris hume-",
+    "ribus sunt imposita, et licetsi illi nullam",
+    "ad nos p(ræ)tensionem aut assignatione(m) habeant,",
+    "attamen Civitatem Nostra(m) miserrima(m) evacuare",
+    "detrectant.",
+    "{p(er) Commissariu(m) Biber | 2000}",
+    "NB. Obr[...] [...] Rozdrazewski [?] A(nn)o 1706 ~~7~~ | ~~3123~~ f.",
+    "{Secundum [?] obligat(ionem) eiusd(em) Commissarii | [.]123 [?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Zestawienie szkód i wydatków, które niemal zrujnowały miasto Chojnice w latach 1697-1711, z kwotami wymuszonymi przez wojska: konfederatów z 1697 r., oddziały polskie (m.in. Chomentowskiego, Potockiego, Mikulskiego, Tarły), Sasów, Szwedów i Moskwę, której grabież oszacowano na ponad 100 000. Dopisano, że w 1705 r. większość znaczniejszych mieszczan zmarła na ciężkie choroby, a w 1711 r. miasto musiało pożyczyć pieniądze, by zapłacić generałowi de Saint Paul według rozdziału dokonanego w Gdańsku.",
+ "osoby": [
+  [
+   "Brzuchowskij",
+   "",
+   "osoba wymieniona w dopisku przy kontrybucji z 1697 r. (odczyt niepewny)",
+   ""
+  ],
+  [
+   "Chomentowski",
+   "Chomentowski",
+   "dowódca, w którego imieniu pobrano kontrybucję w 1705 r.",
+   ""
+  ],
+  [
+   "Kozerski",
+   "",
+   "wymieniony przy regimentarzu Chomentowskim (odczyt niepewny)",
+   ""
+  ],
+  [
+   "Rzeczipski",
+   "",
+   "pułkownik w dywizji Potockiego (odczyt niepewny)",
+   ""
+  ],
+  [
+   "Potocki 1705",
+   "Potocki",
+   "dowódca dywizji",
+   ""
+  ],
+  [
+   "Bobrieski",
+   "",
+   "kapitan (odczyt niepewny)",
+   ""
+  ],
+  [
+   "Mikulski",
+   "Mikulski",
+   "dowódca przebywający na zamku w Człuchowie",
+   "Człuchów"
+  ],
+  [
+   "Potocki Scriba Regni",
+   "Potocki",
+   "pisarz koronny",
+   ""
+  ],
+  [
+   "Garbowiecki",
+   "Garbowiecki",
+   "dowódca, 1707 r.",
+   ""
+  ],
+  [
+   "Gercio",
+   "",
+   "pułkownik szwedzki (odczyt niepewny)",
+   ""
+  ],
+  [
+   "Schulenburg",
+   "Schulenburg",
+   "generał",
+   ""
+  ],
+  [
+   "Peplowski",
+   "Pepłowski",
+   "pułkownik",
+   ""
+  ],
+  [
+   "Tarlo",
+   "Tarło",
+   "pułkownik",
+   ""
+  ],
+  [
+   "Szmigelski",
+   "Śmigielski",
+   "regimentarz, 1706 r.",
+   ""
+  ],
+  [
+   "de Döben",
+   "de Döben",
+   "kapitan w dywizji Rybińskiego",
+   ""
+  ],
+  [
+   "Ribinski",
+   "Rybiński",
+   "dowódca dywizji",
+   ""
+  ],
+  [
+   "Horn",
+   "Horn",
+   "pułkownik szwedzki",
+   ""
+  ],
+  [
+   "Meyerfeld",
+   "Meyerfeld",
+   "dowódca szwedzki",
+   ""
+  ],
+  [
+   "de Saint Paul",
+   "de Saint Paul",
+   "generał, 1711 r.",
+   ""
+  ],
+  [
+   "Biber",
+   "Biber",
+   "komisarz",
+   ""
+  ],
+  [
+   "Rozdrazewski",
+   "",
+   "dowódca, 1706 r. (odczyt niepewny)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1697",
+  "1704",
+  "1705",
+  "1705-12-09",
+  "1706",
+  "1707",
+  "1708",
+  "1709",
+  "1710",
+  "1711"
+ ],
+ "uwagi": "Brudnopis z wieloma poprawkami i dopiskami kilku rąk. Lewa strona to wnętrze współczesnej teczki (ołówkiem 77 i nadruk producenta), nie przepisano jej. Kwoty w prawej kolumnie są bez oznaczenia waluty; pierwsza pozycja mówi o złotych pruskich (floreni). Dwa pierwsze wiersze to późniejszy dopisek inną ręką, odczyt przybliżony. Niepewne nazwiska: Brzuchowskij, Kozerski, Rzeczipski (środek poprawiany), Bobrieski (może Bobrueski), Gercio, Rozdrazewski (mocno przerabiane, słowa przed nim nieczytelne). Początek wiersza z Mikulskim przekreślony cienką linią, ostatnia cyfra roku poprawiana (1704 lub 1707). Rok 1710 przy Peplowskim przerabiany (może 1709), dopisek 136000 przy Schulenburgu odpowiada sumie dwóch podkreślonych kwot (36000 i 100000), kwoty 4696 i 1618 przerobione z innych liczb, w 5542 niepewna pierwsza cyfra. Przy 1200 i kwotach 16000 i 5000 skreślono opis, a sama liczba nie wygląda na skreśloną. Ustęp o Hornie i Meyerfeldzie ujęto klamrą i przekreślono ukośnie, bez kwoty. Wiersz o hibernie to blady ołówek, w większości nieczytelny. Na prawym marginesie obok ostatniego ustępu nieczytelny znak. Ostatni wiersz jest blady i ucięty; pasek pisma na samym dole należy do karty widocznej na skanie 5. Zapis „Skarszeviæ” rozumiem jako Skarszewy (odczyt niepewny). Ołówkiem dopisano obok nagłówka 7. Dalszy ciąg na skanie 5, lewa strona. Skarszew nie wpisano do miejsc, bo odczyt nazwy jest niepewny. Przy nazwiskach o niepewnym odczycie i przy osobie znanej tylko z urzędu nie podano formy ujednoliconej."
+}

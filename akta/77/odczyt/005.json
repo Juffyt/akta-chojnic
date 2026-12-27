@@ -1,0 +1,205 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "D(omi)n(us) Generalis Skorzewski 1709 | f. 1493.",
+    "Ao 1710. Vice Colonell(us) Unruh | f. 3600.",
+    "x Ao 1711. Illustr. D(omi)no Palatino Culmensi secun-",
+    "du(m) quieta~~tit~~tionem | 3000",
+    "x Ao 1712. D(omi)no Collonello Crocau [?] secundu(m)",
+    "quietatitionem [?] D(omi)ni Lubtow [?] | 3000.",
+    "Ao 1713. Dom. Collonello Steffens [...] quiet. | 3200.",
+    "Ao eod. G(e)n(er)ali Bölling [?] | 1617 [?] [...]",
+    "[...] anno 1697. usq(ue) 171[...]",
+    "[...] | 265763. f"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "Specification.",
+    "Was Unserer Stadt Conitz von Einigen Bürgern",
+    "So wohl. an die Pohlnische, Moscowitische, und",
+    "Säcksische Militz. Theils Kohrn Zum proviant",
+    "als auch baares Vorgeschoßen, und von den dreyen",
+    "Ordnungen beschloßen worden Zu bezahlen.",
+    "Anno 1734. | an Sch(effel) Roggen | an Sch(effel) Gerst | an Sch(effel) Haber | an Brandtwein Ohm | an Ton(nen) Saltz | f | g",
+    "25. Martij † D(er) H(err) Præsid. Joann Wolff. Laut übersehen und unterge-",
+    "schriebener Rechnung d. dat. 1734 d 18 Maij | – | – | – | – | – | f 485 | 13",
+    "† Hr Michael Kresin.",
+    "Zum Moscowittschen proviant. à 13 di:dch | 10 | – | – | – | – | f 13 | –",
+    "In das Schönfeldtsche Pohlnische Lager à 24 g | – | – | 50 | – | – | f 40 | –",
+    "Zum Säcksischen proviant. à 24 g | – | – | 20 | – | – | f 16 | –",
+    "† Hr Christian Frid: Kohls.",
+    "Zum Moscowitschen Säcksischen und Pohlnischen",
+    "Proviant Laut unterschriebenen Zeddel. | – | – | – | – | – | f 39 | 10½",
+    "† Hr Martin Kohls.",
+    "Zum Moscowitschen Säcksischen undt",
+    "Pohlnischen Ausgaben Laut unterschrieben",
+    "Rechnung. | 27 | 13 | – | – | – | f 263 | 8",
+    "~~Noch hat selbiger gegeben zum [?] Moscowitsch pro[...] | 27 | 13 | – | – | – | f 46 | 24~~",
+    "Hr Johann Math. Less.",
+    "Zum dit Laut unterschriebener Rechnung. | – | – | – | – | – | f 256 | 14",
+    "† Hr Joh. Heinrich. Kühn Stadt Richter.",
+    "[.]5 Febr: Laut unterschriebenen Zeddel. | – | – | – | – | – | f 14 | 12",
+    "[.]1 Maij: Laut unterschriebenen Zeddel | – | – | – | – | – | f 17 | 27",
+    "[.]0 dit: Laut unterschrieben Zeddel | – | – | – | – | – | f 128 | 8",
+    "[.]9 [?] dit: Zum Säcksischen proviant à 24 g | – | – | 16 | – | – | f 12 | 24",
+    "† H. Johann Spilman.",
+    "[.]3 April: Zum Moscowitschen proviant à 13 di:dch | 20 | 10 | – | – | – | f 35 | –",
+    "[...] Maij: Zur Säcksch proviant. à 13 di:dch | 10 | – | – | – | – | f 13 | –",
+    "† Hr Esaias. Senff.",
+    "Zur Moscowitsch und Säcksch à 27 g | – | 34 | – | – | – | f 30 | 18",
+    "[...] Maij: Zur Säckschen proviant à 24 g | – | – | 30 | – | – | f 24 | –",
+    "† Hr Steph. Seelig.",
+    "[.]4 April: Laut unterschrieben Zeddel vor Schinck [?] und wurst | – | – | – | – | – | f 7 | 21",
+    "Zur Säcksch proviant à 27 g | – | 50 | ~~50~~ | – | – | f 45 | –",
+    "† Hr Georg Werner.",
+    "[...] Maij: Zur Säckschen proviant. à 13 di:dch | 13½ | – | – | – | – | f 17 | 16½",
+    "Zur dit à 24 g | – | – | 23 | – | – | f 18 | 12",
+    "Januarij: Zu Rathauß vor die Pohlen à 18 g | – | – | 10 | – | – | f 6 | –",
+    "† H. Lenerth.",
+    "Januarij: vor die Pohlen Zu Rathauß à 18 g | – | – | 10 | – | – | f 6 | –",
+    "Zur Moscowitsch undt Säcksch à 13 di:dch | 70 | – | – | – | – | f 91 | –",
+    "Zur dit – à 27 f | – | – | – | 2 | – | f 54 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona kończy łacińskie zestawienie ze skanu 4: wypłaty dla dowódców z lat 1709-1713 i suma ogólna 265 763 zł od 1697 r. Po prawej niemiecki spis z 1734 r.: ile zboża, wódki i gotówki poszczególni mieszczanie wyłożyli na prowiant dla wojsk polskich, moskiewskich i saskich, co trzy ordynki postanowiły im zwrócić; największą kwotę, 485 zł 13 gr, ma prezydent Joann Wolff.",
+ "osoby": [
+  [
+   "Skorzewski",
+   "Skórzewski",
+   "generał, 1709 r.",
+   ""
+  ],
+  [
+   "Unruh",
+   "Unruh",
+   "podpułkownik, 1710 r.",
+   ""
+  ],
+  [
+   "Palatino Culmensi",
+   "",
+   "odbiorca wypłaty z 1711 r., wymieniony tylko z urzędu",
+   ""
+  ],
+  [
+   "Crocau",
+   "",
+   "pułkownik, 1712 r. (odczyt niepewny)",
+   ""
+  ],
+  [
+   "Lubtow",
+   "",
+   "wystawca pokwitowania, 1712 r. (odczyt niepewny)",
+   ""
+  ],
+  [
+   "Steffens",
+   "Steffens",
+   "pułkownik, 1713 r.",
+   ""
+  ],
+  [
+   "Bölling",
+   "",
+   "generał, 1713 r. (odczyt niepewny)",
+   ""
+  ],
+  [
+   "Joann Wolff",
+   "Joann Wolff",
+   "prezydent miasta",
+   "Chojnice"
+  ],
+  [
+   "Michael Kresin",
+   "Michel Kresin",
+   "mieszczanin, dostawca zboża",
+   "Chojnice"
+  ],
+  [
+   "Christian Frid: Kohls",
+   "Christian Friderich Kohlß",
+   "mieszczanin, dostawca prowiantu",
+   "Chojnice"
+  ],
+  [
+   "Martin Kohls",
+   "Martin Kohlß",
+   "mieszczanin, dostawca prowiantu",
+   "Chojnice"
+  ],
+  [
+   "Johann Math. Less",
+   "Joann Matthias Lesse",
+   "mieszczanin, dostawca prowiantu",
+   "Chojnice"
+  ],
+  [
+   "Joh. Heinrich. Kühn",
+   "Johann H. Kühn",
+   "sędzia miejski",
+   "Chojnice"
+  ],
+  [
+   "Johann Spilman",
+   "Johan Spielman",
+   "mieszczanin, dostawca zboża",
+   "Chojnice"
+  ],
+  [
+   "Esaias. Senff",
+   "Esaias Senff",
+   "mieszczanin, dostawca zboża",
+   "Chojnice"
+  ],
+  [
+   "Steph. Seelig",
+   "Stephan Seelig",
+   "mieszczanin, dostawca zboża i wędlin",
+   "Chojnice"
+  ],
+  [
+   "Georg Werner",
+   "George Werner",
+   "mieszczanin, dostawca zboża",
+   "Chojnice"
+  ],
+  [
+   "Lenerth",
+   "Lenertz",
+   "mieszczanin, dostawca zboża i wódki",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1697",
+  "1709",
+  "1710",
+  "1711",
+  "1712",
+  "1713",
+  "1734",
+  "1734-03-25",
+  "1734-05-18"
+ ],
+ "uwagi": "Lewa strona: ciąg dalszy zestawienia ze skanu 4, pismo miejscami wyblakłe i poplamione. Niepewne nazwiska Crocau, Lubtow i Bölling (może Belling); kwota przy tym ostatnim zalana kleksem, dopisek za nią nieczytelny. Koniec roku w wierszu z sumą wyblakły (zapewne 1713). Suma 265763 nie wynika wprost z dodania widocznych pozycji, bo wiele z nich skreślono i przerobiono. Pośrodku strony rachunki pomocnicze zapisane do góry nogami (m.in. 6875 podzielone na 1375, pomnożone przez 3 daje 4125; 1800 dzielone przez 30[...]), nie przepisano ich w tekście. Na stronie jest też pieczątka archiwum. Prawa strona: „f” to złoty, „g” grosz; „13 di:dch” to 13 dydków, czyli 39 groszy za szefel, co potwierdzają kwoty. Skróty nagłówków kolumn rozwinięto w nawiasach; daty z lewego marginesu wpisano na początku wierszy. Krzyżyki przy nazwiskach to znaki odhaczenia na marginesie. Pierwsze cyfry dni giną w oprawie. Kreski w pustych kolumnach zapisano jednolicie. Skreślony wiersz przy Martinie Kohlsie: 27 szefli żyta i 13 jęczmienia za 46 zł 24 gr. „Schönfeldtsche Lager” to polski obóz pod miejscowością Schönfeldt, której nie utożsamiono na pewno. Ołówkiem późniejsze numery 2 i 25 [?]. Spis ciągnie się dalej na skanie 6. Przy nazwiskach o niepewnym odczycie i przy osobie znanej tylko z urzędu nie podano formy ujednoliconej."
+}
