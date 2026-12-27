@@ -87,6 +87,35 @@ stare druki i rękopisy, 200 z 289 trafień na „Conitz” i wszystkie 70 na �
 Numery stron z tomów I–III podaje [westpreussen.de](http://www.westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=3507).
 Przy tych skanach nie znaleziono informacji o prawach. Autorzy nie żyją od ponad 70 lat, ale przed kopiowaniem skanów lepiej zapytać bibliotekę.
 
+## Inne biblioteki cyfrowe: Polska i Niemcy
+
+Przejrzano 27 grudnia 2026 tytuły wyników w wyszukiwarce zbiorczej [FBC](https://fbc.pionier.net.pl/) i w [Deutsche Digitale Bibliothek](https://www.deutsche-digitale-bibliothek.de/searchresults?query=Conitz&isThumbnailFiltered=true).
+Opisy pochodzą z katalogów, samych skanów jeszcze nie otwierano. „DP” to domena publiczna według katalogu.
+
+| Co | Data | Skąd | Uwagi |
+|---|---|---|---|
+| [Sztambuch Jakuba Scheerbartha z Chojnic](https://fbc.pionier.net.pl/publication/58208bcaf8fa56c7e041) | 1784–1789 | Kujawsko-Pomorska BC | rękopis po niemiecku i łacinie; w hasłach katalogu Immanuel Kant; DP |
+| [Pismo z Kalisza o walkach koło Chojnic i Gdańska](https://fbc.pionier.net.pl/publication/5037860419d2a8eeec82) | styczeń 1657 | Repozytorium Cyfrowe Poloników | rękopis po polsku; tytuł podaje 23 stycznia, katalog 21; o zgodę na użycie trzeba zapytać |
+| [Pismo z Kalisza o wyjeździe króla szwedzkiego z Torunia do Chojnic](https://fbc.pionier.net.pl/publication/1da406469c058fd69951) | 31 stycznia 1657 | Repozytorium Cyfrowe Poloników | rękopis po polsku; o zgodę trzeba zapytać |
+| [Warunki poddania Chojnic i Kalisza, „Conitzianae & Calissianae Deditionis Puncta”](https://www.deutsche-digitale-bibliothek.de/item/QKJ5XNPE4IRW47GNR7HE6I2QVD46BR7H) | 29 października 1656 | Biblioteka Państwowa w Berlinie, VD17 1:086979X | druk, 4 karty; DP |
+| [Przywilej króla Kazimierza dla Wielkopolan za pomoc w oblężeniu Chojnic](https://fbc.pionier.net.pl/publication/325cd821a00cc73831e7) | Cerekwica, 15 września 1454 | Polona, zbiory Czartoryskich | pergamin po łacinie; DP |
+| [Kazanie Michaela Crusiusa z kościoła ewangelickiego w Chojnicach, „Der Dreyfache Wechsel-Tag”](https://fbc.pionier.net.pl/publication/3101e311b21ed617f4ec) | ok. 1700–1716 | Polona | druk ze Szczecina, z czasu wojny; DP |
+| [Mowa na pogrzeb Christiny Hevelke, żony pastora w Chojnicach](https://fbc.pionier.net.pl/publication/6ce14f506f8350098ab1) | 1741 | Kujawsko-Pomorska BC | druk; DP |
+| [Druki na ślub pastora Hevelkego](https://fbc.pionier.net.pl/results?action=AdvancedSearchAction&type=-3&p=0&val1=q:Conitz&ipp=100) | 1740 | FBC, hasło „Conitz” | pięć różnych tytułów; prawa niesprawdzone |
+| [Druk na ślub chojnickiego muzyka H. J. Brücknera](https://fbc.pionier.net.pl/publication/421e205395187f9c10f5) | 1 czerwca 1734 | FBC | prawa niesprawdzone |
+| Druki na śluby w Chojnicach: [Bennwitz i Senff](https://www.deutsche-digitale-bibliothek.de/item/KBW54YEPRQZWER4F74I4MBA64VNOWGZZ), [Hesse i Senff](https://www.deutsche-digitale-bibliothek.de/item/6MVJB2CK3FO6TAMWBBUL7IGPNHEICRBP) | 25 stycznia 1776, 11 listopada 1777 | biblioteka uniwersytecka w Halle | po 2 karty; DP |
+| [List weselny G. D. Koschwitza z Chojnic do Torunia](https://fbc.pionier.net.pl/publication/abca9c5b10057802c528) | 1672 | FBC | druk; prawa niesprawdzone |
+| [Tietz (Titius), „Nachricht von den Gelehrten…”, uczeni rodem z Chojnic](https://www.deutsche-digitale-bibliothek.de/item/JZEM33OEXPQQRRBLLA4OP4J5XFCMV73N) | 1763 | Biblioteka Bawarska, 4 H.lit.p. 214 | druk |
+| [Tietz, o pokoju z 1466 roku po zdobyciu Chojnic](https://www.deutsche-digitale-bibliothek.de/item/CMNGSSZNYEEGBNVI4L6ENFUUDC5LWRKX) | 1766 | biblioteka uniwersytecka w Halle | 16 stron; DP |
+| [Obwieszczenie o składach soli, m.in. w Chojnicach](https://fbc.pionier.net.pl/publication/fdbee9491f7024c03dce) | 14 października 1772 | FBC | po niemiecku i polsku; prawa niesprawdzone |
+| [Instrukcja dla sądów ziemskich, m.in. w Chojnicach](https://fbc.pionier.net.pl/publication/29da5187b0e82d7223de) | 1773 | FBC | prawa niesprawdzone |
+| [Röpell, statystyka powiatu chojnickiego ze spisem miejscowości](https://fbc.pionier.net.pl/publication/b95388120d1366ccb12f) | 1846 | Kujawsko-Pomorska BC | 108 stron; DP |
+| [Historia gimnazjum od 1815](https://www.deutsche-digitale-bibliothek.de/item/MOXMDALJNORKRTCWAVTWG3PDP72CTQMU) i sprawozdania szkolne | 1886; 1827–1892 | Biblioteka Bawarska, FBC | druki |
+
+W FBC „Conitz” daje 87 trafień i te przejrzano prawie w całości. Z 415 trafień na „Chojnic*” i „rękopis*” przejrzano pierwszą setkę.
+Map powiatu i okolic jest kilkadziesiąt, głównie z lat 1877–1955. W Bibliotece Bawarskiej słowo „Conitz” pada w 5495 miejscach, z czego przejrzano dziesięć.
+Akt miejskich z Chojnic w tych wynikach nie było.
+
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 
 Katalog: [Archivportal-D, hasło „Konitz”](https://www.archivportal-d.de/objekte?query=Konitz). Prawie nic z tego nie ma skanów w internecie.
@@ -173,3 +202,6 @@ Katalog nie pokazuje treści ani skanu. To jedyne trafienie, pisownie „Conitz�
 - J. D. Titius, [„Nachricht von den Gelehrten… Conitz”](https://play.google.com/store/books/details?id=41xcAAAAcAAJ), 1763. [Druk ulotny o zdobyciu Chojnic](https://cbdu.ijppan.pl/view/number/570.html), 1656.
 - M. Grala, „Źródła kartograficzne do historii Chojnic”, Zeszyty Chojnickie 24, 2009.
 - Archiwum Diecezjalne w Pelplinie: wizytacje i metryki, bez katalogu w internecie.
+- Kronika jezuitów, „Historia residentiae Conecensis Societatis Iesu”: łaciński tekst wydał ks. P. Panske w serii Fontes, polski przekład L. Stoltmann (Bielefeld 2006). Skanu nie znaleziono.
+- „Liber Memorialium” chojnickich jezuitów: [Acta Pomerania nr 6](https://www.pomeraniachojnice.edu.pl/wp-content/uploads/rozne/Acta_nr6-tekst.pdf) podaje raz archiwum parafii, raz muzeum w Chojnicach. Trzeba zapytać w obu miejscach.
+- Rękopis Józefa Kujawskiego z Łęga z lat 1893–1896, odpisy korespondencji do „Gazety Gdańskiej”: [fragmenty w internecie](http://historiachojnic.com/xix-wiek/15-z-kart-historii/xix-wiek/43-rekopis-sprzed-lat-cz-2.html), oryginał znaleziono u rodziny.

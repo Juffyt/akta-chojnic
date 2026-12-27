@@ -33,12 +33,17 @@ Kwoty z „ok.” to szacunek, bo katalogi często nie podają liczby stron. Prz
 | Pomorska Biblioteka Cyfrowa | [gazeta „Konitzer Tageblatt”](https://pbc.gda.pl/dlibra/results?q=%22Konitzer+Tageblatt%22&action=SimpleSearchAction&type=-6&p=0), m.in. 1902 | ok. 4870 numerów | później, osobny duży temat |
 | Kujawsko-Pomorska Biblioteka Cyfrowa | [„Dziennik Pomorski” z Chojnic, sprawozdania gimnazjum i szkół](https://kpbc.umk.pl/dlibra/results?q=Konitz&action=SimpleSearchAction&type=-6&p=0) | ok. 4740 numerów gazety i kilkadziesiąt sprawozdań | później |
 | Polona | [Panske, Chojnice i Człuchowo w czasach reformacji, 1925](https://polona.pl/objects?searchCategory=objectSets&page=0&size=24&sort=RELEVANCE&copyright=false&searchLike=Chojnice), „Orędownik” powiatu 1928–1939, mapy, afisze | 735 trafień na „Chojnice”, 17 na „Konitz” | Panske tak, jako pomoc; reszta później |
+| Toruń (Kujawsko-Pomorska BC) | [sztambuch Jakuba Scheerbartha z Chojnic](https://fbc.pionier.net.pl/publication/58208bcaf8fa56c7e041), 1784–1789 | liczba nieznana | **tak**, rękopis z domeny publicznej |
+| Berlin (Biblioteka Państwowa) | [warunki poddania Chojnic, 1656](https://www.deutsche-digitale-bibliothek.de/item/QKJ5XNPE4IRW47GNR7HE6I2QVD46BR7H) | 4 karty | **tak**, krótkie; domena publiczna |
+| Repozytorium Cyfrowe Poloników | dwa pisma z Kalisza o wojnie koło Chojnic, 1657, [lista](na-pozniej.md#inne-biblioteki-cyfrowe-polska-i-niemcy) | liczba nieznana | tak, po polsku; najpierw zapytać o zgodę |
+| Kujawsko-Pomorska Biblioteka Cyfrowa | [Röpell, statystyka powiatu, 1846](https://fbc.pionier.net.pl/publication/b95388120d1366ccb12f) | 108 stron | tak, spis miejscowości; domena publiczna |
+| Polona, Halle, Monachium, Toruń | przywilej z 1454, kazanie, druki ślubne i pogrzebowe z XVII i XVIII wieku, [lista](na-pozniej.md#inne-biblioteki-cyfrowe-polska-i-niemcy) | kilkanaście druków i pergamin | później |
 | Archion | księgi ewangelickie od 1632 | dostęp płatny | raczej do projektu z metrykami |
 
 W Toruniu i Krakowie nie znaleziono skanów o Chojnicach. Tallinn, Lubeka i Drezno nie pokazują skanów pozycji z naszej listy.
 Pod hasłami „Konitz”, „Chojnic”, „Conitz”, „Choynice” i „Choinice” przejrzano pozycje ze skanami we wszystkich archiwach serwisu Szukaj w Archiwach (27 grudnia 2026).
 
-W bibliotekach cyfrowych (Polona, Pomorska, Kujawsko-Pomorska) przejrzano tylko pierwszą stronę wyników. Nie było tam rękopisów akt miasta Chojnic.
+W samych bibliotekach Polona, Pomorska i Kujawsko-Pomorska przejrzano tylko pierwszą stronę wyników; potem przeszukano je też przez wspólną wyszukiwarkę FBC. Nie było tam rękopisów akt miasta Chojnic.
 Prawa do gazet trzeba sprawdzić przed publikacją.
 
 W spisach podatkowych nie sprawdzono jeszcze, które wsie są w którym tomie. Samego miasta Chojnice katalog tam nie wymienia.
