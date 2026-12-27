@@ -1,0 +1,31 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "{Bitte d. Schlochauer",
+    "Burggrafen an d. Konitzer Brmstr.",
+    "um 50 Gulden.",
+    "darunter :",
+    "Quittung des Boten über 50 Gulden}"
+   ]
+  }
+ ],
+ "streszczenie": "Odwrot karty ze skanu 9 z późniejszą notatką ołówkiem po niemiecku: prośba burgrabiego człuchowskiego do burmistrza Chojnic o 50 guldenów, a pod nią kwit posłańca na 50 guldenów.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Poza notatką archiwalną ołówkiem strona jest pusta; przebija atrament kwitu ze skanu 9. Z prawej wystaje skraj maszynopisu, którego pełny tekst jest na skanie 11."
+}

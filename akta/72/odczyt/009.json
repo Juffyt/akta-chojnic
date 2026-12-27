@@ -1,0 +1,70 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "Mci Panie Prezydencie[?] Choinicki MwMci[?] Panie",
+    "y miły[?] [...].",
+    "Proszę WMM[?] P(a)na, racz JEgoMci P(a)nu Janowskem[?]",
+    "MwMci[?] Panu, z Chlebowych wydac fl pięcdziesiąt",
+    "ktore będą przyięte przy porachowaniu",
+    "WMM[?] P(a)na[?], Datum 12[?] Juny A 1686",
+    "Człochuw[?] J Bar[...]us[?] [...]",
+    "Burgraff",
+    "Zeznawam iż według pisania tego y",
+    "przekaza[?] JgoM Pana Burgrabiego",
+    "Człuchowskiego m M[?] Pana odebrałem od JMPa",
+    "na Jąna Worlemana presidenta miasta",
+    "choynickiego odebrałem fl(o) piesdziesat.",
+    "Na co podpisuie się w choynicach",
+    "die 12 Juny A 1686",
+    "Kazimierz Jaworsky",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Burgrabia człuchowski prosi prezydenta Chojnic, by wydał panu Jaworskiemu 50 florenów z pieniędzy „chlebowych”, które zostaną zaliczone przy rozrachunku. Pod spodem Kazimierz Jaworski kwituje w Chojnicach 12 czerwca 1686 r. odbiór tych 50 florenów od Jana Worlemana, prezydenta miasta.",
+ "osoby": [
+  [
+   "Janowskem",
+   "Kazimierz Jaworski",
+   "odbiorca pieniędzy z polecenia burgrabiego",
+   ""
+  ],
+  [
+   "Bar[...]us[?] [...]",
+   "",
+   "burgrabia człuchowski, autor prośby",
+   "Człuchów"
+  ],
+  [
+   "Jąna Worlemana",
+   "Johannes Worleman",
+   "prezydent miasta",
+   "Chojnice"
+  ],
+  [
+   "Kazimierz Jaworsky",
+   "Kazimierz Jaworski",
+   "odebrał pieniądze, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Chojnice"
+ ],
+ "daty": [
+  "1686-06-12"
+ ],
+ "uwagi": "Dwa teksty na jednej karcie, każdy inną ręką: prośba (wiersze 1-8) i kwit (od „Zeznawam”). Podpis burgrabiego nieodczytany: imię zaczyna się od „Bar” i kończy na „us” (może Bartholomeus), nazwisko zaczyna się chyba od „Br” albo „Str”; maszynopis na skanie 8 też go nie podaje. W prośbie nazwisko odbiorcy wygląda na „Janowskem”, ale kwit podpisał „Jaworsky” (tak też maszynopis: Jaworski), więc uznano to za tę samą osobę. Drugi wiersz to dopisek pod nagłówkiem, ostatnie słowo nieczytelne. Dzień w dacie prośby jest niewyraźny, 12 podano za maszynopisem; w kwicie „12” jest wyraźne. Skróty grzecznościowe („MwMci”, „WMM”) niepewne. Słowo „przekaza” poprawiane przez pisarza. „odebrałem” powtórzone w rękopisie. „fl(o)”: znak florena z małą literą. Starszy numer karty 2 skreślony, u góry przekreślona cyfra ołówkiem i znak #. Strona lewa to pusty odwrot maszynopisu ze skanu 8."
+}

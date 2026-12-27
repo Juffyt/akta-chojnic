@@ -1,0 +1,55 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "4a",
+   "tekst": [
+    "List dłużny bednarza chojnickiego,Hansa Kannenberga,w któ[...]",
+    "rym małżonkowie Kannenberg zaciągają u Samuela Lewalt Powal-",
+    "skiego,sędziego zamku człuchowskiego,pożyczkę w kwocie 100,-",
+    "fl.dobrej monety na przeciąg 1 roku po 6[?] % na zakup domost-",
+    "wa w Chojnicach od burmistrza i rady miasta Chojnice.",
+    "Chojnice,dnia 19 listopada 1691 r.",
+    "Hans Kannenberg trzymanym piórem",
+    "Regina Jeniken."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesny maszynopis archiwum streszczający zapis dłużny ze skanu 12: bednarz Hans Kannenberg z żoną pożycza 19 listopada 1691 r. 100 florenów od Samuela Lewalta Powalskiego, sędziego zamku człuchowskiego, na kupno domostwa od miasta Chojnice.",
+ "osoby": [
+  [
+   "Hansa Kannenberga",
+   "Hans Kannenberg",
+   "bednarz, dłużnik",
+   "Chojnice"
+  ],
+  [
+   "Samuela Lewalt Powal-\nskiego",
+   "Samuel Lewalt Powalski",
+   "sędzia zamku człuchowskiego, wierzyciel",
+   "Człuchów"
+  ],
+  [
+   "Regina Jeniken",
+   "Regina Jeniken",
+   "żona Hansa Kannenberga, dłużniczka",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1691-11-19"
+ ],
+ "uwagi": "Cała karta to współczesny maszynopis archiwum; rękopis jest na skanie 12. Maszynopis podaje odsetki 6 % (cyfra słabo odbita), a w rękopisie na skanie 12 stoi „Osm”, czyli 8 florenów rocznie od 100. Koniec pierwszego wiersza ucięty na brzegu kartki. Na lewym brzegu widać tylko skraj karty 4 ze skanu 10, bez dodatkowego tekstu."
+}

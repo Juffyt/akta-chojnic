@@ -1,0 +1,61 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "{Schloch[?]}",
+    "[...] niżij potpisani Małżonkowie znamij tijm pisaniem naszijm ze bierzem",
+    "[...] P Samuela Lewalta Powalskiego Sędziego Z. C. pożijcznijm sposobem na",
+    "[...] domostwa miedzij bramamj florenow sto monetij dobrij toiest szostak",
+    "Ort po gl 18 rachuiąc ato domostwo od PP Bormistrzow ij Radij Miasta",
+    "[...] y przy P Bormistru pieniądze odliczone y odebranę. od ktory{ch} po",
+    "[...]nem na Rok dac fl. Osm takisz monętij poko v mnię będą ij starij[?]=",
+    "[...]olwiek nagotowac apieniądze zarok na S Marcin oddac pod",
+    "[...]dem takiei drugi sum(m)ij ij winą mieską szesci talerow na",
+    "[...]zym terminię na to się trymanijmij renoma[?] potpisuiem dei[?]",
+    "[...] w chonicach d 19 Nobris Anno 1691",
+    "Hanß Kannenberg mit",
+    "gehaltener feder v. in",
+    "nahm(en) meiner fraw Regina",
+    "Jeniken."
+   ]
+  }
+ ],
+ "streszczenie": "Hans Kannenberg i jego żona Regina Jeniken zeznają w Chojnicach 19 listopada 1691 r., że pożyczają od Samuela Lewalta Powalskiego, sędziego, 100 florenów w dobrej monecie na domostwo między bramami, kupione od burmistrzów i rady miasta. Mają płacić 8 florenów rocznie, a pieniądze oddać za rok na św. Marcina, pod zakładem drugiej takiej sumy i winą miejską sześciu talarów.",
+ "osoby": [
+  [
+   "Samuela Lewalta Powalskiego",
+   "Samuel Lewalt Powalski",
+   "sędzia zamku człuchowskiego, wierzyciel",
+   "Człuchów"
+  ],
+  [
+   "Hanß Kannenberg",
+   "Hans Kannenberg",
+   "bednarz, dłużnik",
+   "Chojnice"
+  ],
+  [
+   "Regina\nJeniken",
+   "Regina Jeniken",
+   "żona Hansa Kannenberga, dłużniczka",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1691-11-19"
+ ],
+ "uwagi": "Początki wierszy giną w oprawie; „[...]” na początku wiersza oznacza brakujące litery lub słowa. Kwota roczna „Osm” (8 florenów) jest wyraźna, nad nią zamazany dopisek; maszynopis na skanie 11 podaje 6 % (cyfra słabo odbita). „Z. C.” to zapewne „Zamku Człuchowskiego” (tak maszynopis), stąd też zawód bednarza. „renoma” z kreską nad „o” to zapewne „rękoma” („trzymanymi rękoma”, tak jak niemieckie „mit gehaltener feder”). Koniec wierszy „starij=” i „dei” niepewny. Podpis niemiecki inną ręką niż tekst. Dopisek ołówkiem u góry z lewej to zapewne skrót „Schlochau” (Człuchów). Przy prawym brzegu dwie ciemne plamy (pieczęcie lub ich ślady). Starszy numer karty 3 skreślony, u góry przekreślona cyfra 1 ołówkiem i znak #. Strona lewa to pusty odwrot maszynopisu ze skanu 11."
+}

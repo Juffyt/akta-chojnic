@@ -1,0 +1,51 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "2a",
+   "tekst": [
+    "Prośba burgrabi człuchowskiego do prezydenta miasta Choj-",
+    "nice w sprawie wydania kwoty 50 fl.z \"chlebowego\".",
+    "Człuchów,dnia 12 czerwca 1686 r.",
+    "Burgrabia.",
+    "Poniżej :",
+    "Pokwitowanie odbioru od p.\"Jąna\" Worlemana,prezydenta",
+    "miasta Chojnice kwoty 50,- fl.,zażądanych przez burgrabię",
+    "człuchowskiego.",
+    "Chojnice,dnia 12 czerwca 1686 r.",
+    "/-/Kazimierz Jaworski."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesny maszynopis archiwum streszczający dokument ze skanu 9: burgrabia człuchowski prosi prezydenta Chojnic o wydanie 50 florenów z „chlebowego”, a Kazimierz Jaworski kwituje ich odbiór od Jana Worlemana 12 czerwca 1686 r.",
+ "osoby": [
+  [
+   "\"Jąna\" Worlemana",
+   "Johannes Worleman",
+   "prezydent miasta",
+   "Chojnice"
+  ],
+  [
+   "Kazimierz Jaworski",
+   "Kazimierz Jaworski",
+   "odebrał pieniądze dla burgrabiego, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Chojnice"
+ ],
+ "daty": [
+  "1686-06-12"
+ ],
+ "uwagi": "Cała karta to współczesny maszynopis archiwum; rękopis jest na skanie 9. Maszynopis nie podaje nazwiska burgrabiego. Na lewym brzegu widać tylko skraj karty 2, której tekst jest na skanie 7."
+}

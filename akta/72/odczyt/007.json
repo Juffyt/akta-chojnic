@@ -1,0 +1,58 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "J. Podstoli 70 fl.",
+    "Memu Wielie[?] Mosci[?]",
+    "Panu JE Mosci Panu",
+    "Janowy Ertmanowy radny",
+    "mu miasta choynicz",
+    "pylnie oddacz",
+    "{1677[?]",
+    "Trzebiatowski",
+    "erbittet von",
+    "Konitzer Ratsherrn",
+    "Joh Ertmann",
+    "70 Gulden}"
+   ]
+  }
+ ],
+ "streszczenie": "Odwrot listu Michała Trzebiatowskiego ze skanu 6: adres do Jana Ertmana, rajcy miasta Chojnic, z dopiskiem „Podstoli 70 fl.”. Późniejsza notatka ołówkiem po niemiecku streszcza list: Trzebiatowski prosi chojnickiego rajcę Joh. Ertmanna o 70 guldenów.",
+ "osoby": [
+  [
+   "Janowy Ertmanowy",
+   "Johan Erdtman",
+   "rajca, adresat listu",
+   "Chojnice"
+  ],
+  [
+   "Trzebiatowski",
+   "Michał Trzebiatowski",
+   "nadawca listu",
+   "Człuchów"
+  ],
+  [
+   "Joh Ertmann",
+   "Johan Erdtman",
+   "rajca (w późniejszej notatce)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1677"
+ ],
+ "uwagi": "Adres na odwrocie karty 1; treść listu jest na skanie 6. Pierwszy wiersz („J. Podstoli 70 fl.”) napisany do góry nogami względem adresu, zapewne inną ręką; początkowe „J.” to prawdopodobnie skrót „Jmć”. „Wielie” (czyli „wielce”) i „Mosci” w pierwszym wierszu adresu niepewne. Pod adresem zakrętas. Wiersze w nawiasach klamrowych to późniejsza notatka archiwalna ołówkiem na lewym skrzydle listu; jej nagłówek wyblakł, rok 1677 jest niepewny. Imię Trzebiatowskiego i Człuchów według skanu 6. Rzymska „II” na maszynopisie wystającym spod listu. Z prawej wystaje skraj karty 3 i maszynopisu, którego pełny tekst jest na skanach 8 i 9."
+}
