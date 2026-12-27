@@ -35,7 +35,9 @@ Zmyślone nazwisko szkodzi bardziej niż zaznaczona wątpliwość.
 ```
 
 - `rodzaj`: `tekst`, `tabela` (rachunki, spisy), `okładka`, `plansza` (tablice mikrofilmu: „Początek”, „Koniec”,
-  metryczka), `pusta`. Przy planszy i pustej stronie `strony` to `[]`.
+  metryczka), `pusta`, `powtórzony skan`. Przy planszy, pustej stronie i powtórzonym skanie `strony` to `[]`.
+  `powtórzony skan` to te same strony sfotografowane drugi raz. Wpisz w `uwagi`, gdzie jest tekst, np. „To samo co na skanie 92.”
+  Jeśli na nowym zdjęciu widać więcej albo tylko jedna strona jest ta sama, to zwykły `tekst` lub `tabela`.
 - `strona`: `lewa`, `prawa` albo `cała`. `karta`: numer napisany na stronie, `""` gdy go nie ma.
 - `osoby`: zapis **dokładnie jak w tekście** (program to sprawdza), forma ujednolicona w mianowniku, rola lub zawód,
   miejscowość. Puste pole to `""`. Nie tłumacz imion niemieckich na polskie.

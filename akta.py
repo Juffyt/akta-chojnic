@@ -16,7 +16,7 @@ AKTA, PACZKA, WYNIK = KATALOG / "akta", KATALOG / "paczka", KATALOG / "wynik"
 ZAJETE = KATALOG / "zajete.tsv"
 ZDJECIA = "https://photos.szukajwarchiwach.gov.pl/"
 STRONA = "https://www.szukajwarchiwach.gov.pl"
-RODZAJE = ("tekst", "tabela", "okładka", "plansza", "pusta")
+RODZAJE = ("tekst", "tabela", "okładka", "plansza", "pusta", "powtórzony skan")
 POLA = {"rodzaj", "jezyk", "strony", "streszczenie", "osoby", "miejsca", "daty", "uwagi"}
 
 
@@ -170,6 +170,8 @@ def bledy(d):
         zle.append('strony: lista {"strona": "lewa|prawa|cała", "karta": "...", "tekst": ["wiersz", ...]}')
     elif d["rodzaj"] in ("tekst", "tabela") and not any(s["tekst"] for s in d["strony"]):
         zle.append(f"rodzaj „{d['rodzaj']}”, a nie ma żadnego wiersza tekstu")
+    elif d["rodzaj"] == "powtórzony skan" and (d["strony"] or not re.search(r"\bskan\w* \d", str(d["uwagi"]))):
+        zle.append("powtórzony skan: strony mają być puste, a uwagi mają podać, który skan się powtarza, np. „To samo co na skanie 92.”")
     if not isinstance(d["osoby"], list) or not all(
         isinstance(x, list) and len(x) == 4 and all(isinstance(y, str) for y in x) and x[0] for x in d["osoby"]
     ):
