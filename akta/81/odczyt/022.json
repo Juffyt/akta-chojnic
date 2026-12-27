@@ -1,0 +1,35 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "-z niemieckiego-",
+    "Wskazówki prawnicze zawierające formułki na :",
+    "a)w wypadku zapadnięcia wyroku mówi się : pars citata",
+    "appellat ad iudicia sacrae regiae maiestatis post curi-",
+    "alia( = strona pozwana apeluje do przydworskiego sądu",
+    "JKM);",
+    "b)w wypadku niedopuszczalności apelacji mówi się :pars",
+    "citata protestatur de non admissa(=strona pozwana pro-",
+    "testuje przeciwko niedopuszczalności);",
+    "c)w wypadku nie przyjęcia mówi się :pars citata protes-",
+    "tatur de prosequenda(=strona pozwana protestuje w spr.",
+    "dalszego ciągu sprawy)."
+   ]
+  }
+ ],
+ "streszczenie": "Maszynopisowa kartka archiwum z polskim przekładem niemieckiej notatki ze skanu 23: jakie łacińskie formuły ma wypowiedzieć strona pozwana, gdy zapadnie wyrok, gdy sąd nie dopuści apelacji i gdy nie przyjmie protestu.",
+ "osoby": [],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": "Współczesny maszynopis archiwum, położony na karcie 25. Nad nim widać cały niemiecko-łaciński tekst rękopisu, przepisany ze skanu 23, więc tu go nie powtórzono. Lewa strona (karta 24) to odwrocie pełnomocnictwa ze skanu 21: pusta, z odbiciem pieczęci. Początki punktów a, b, c są w maszynopisie podkreślone. Średnik po „JKM)” poprawiany na maszynie."
+}

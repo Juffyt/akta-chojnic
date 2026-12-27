@@ -1,0 +1,70 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "26",
+   "tekst": [
+    "17",
+    "9",
+    "153[?] [...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": [
+    "- 1 -",
+    "Odpis skargi wniesionej przez delegatów Chojnic na i prze[...]",
+    "ciwko Swiętosławowi Radowickiemu,chorąźemu chełminskiemu",
+    "i sędziemu surrogatorowi starostwa człuchowskiego o to,źe",
+    "tenźe wezwał Chojnice do wypłacenia kwot zdeponowanych",
+    "w Chojnicach przez Chrystiana Sonnenberga dla następców,",
+    "mieszkających poza granicami kraju,lecz pozwał miasto do",
+    "tego z pominięciem naleźnej instancji.",
+    "Gdy zaś miasto pojawiło się przed sądem na termin,przed-",
+    "kładając przywileje,prerogatywy i zwolnienia,wyjaśnił,źe",
+    "je niepotrzebnie pozwano. Wniosło miasto o wyjątkowość fo-",
+    "rum,prosząc o zwolnienie od terminu i sprawy.",
+    "Nie zwracając na powyźsze uwagi Radowicki ośmielił i odw",
+    "waźył się wdroźyć proces miastu w naprawdę prywatnej spra-",
+    "wie księźny.Odrzuciwszy wniosek o wyjątkowość forum,parł",
+    "do rozprawy.Polecił teź dać miastu wprost odpowiedź,źe od-"
+   ]
+  }
+ ],
+ "streszczenie": "Pierwsza strona maszynopisowego streszczenia po polsku łacińskiej protestacji delegatów Chojnic przeciw Świętosławowi Radowickiemu, sędziemu surogatorowi starostwa człuchowskiego (rękopis na skanie 26). Pozwał on miasto o wypłatę pieniędzy złożonych przez Christiana Sonnenberga, odrzucił zarzut niewłaściwości sądu i prowadził sprawę dalej, choć była to w istocie prywatna sprawa księżnej.",
+ "osoby": [
+  [
+   "Swiętosławowi Radowickiemu",
+   "Świętosław Radowicki",
+   "chorąży chełmiński, sędzia surogator starostwa człuchowskiego",
+   "Człuchów"
+  ],
+  [
+   "Radowicki",
+   "Świętosław Radowicki",
+   "sędzia surogator starostwa człuchowskiego",
+   "Człuchów"
+  ],
+  [
+   "Chrystiana Sonnenberga",
+   "Christian Sonnenberg",
+   "dawny administrator starostwa człuchowskiego, złożył pieniądze w Chojnicach",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [],
+ "uwagi": "Prawa strona: współczesny maszynopis archiwum, dalsze strony na skanach 25 i 26. Leży na karcie 27; widoczne wokół niego końce wierszy i dolna połowa łacińskiego rękopisu są w całości na skanie 26, więc ich tu nie przepisano. Koniec pierwszego wiersza ucięty brzegiem kartki. „Odw” i „waźył” tak w maszynopisie; w „powyźsze” litera w ledwo odbita. Maszynopis pisze „ź” zamiast „ż”; zachowano. Lewa strona: odwrocie kartki 25, puste, z rachunkiem zapisanym bokiem (17 razy 9 daje 153); po 153 jest zakrętas albo cyfra, być może 6. Numery 22 i 24 w górnym rogu należą do kart leżących pod spodem."
+}

@@ -1,0 +1,103 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "22",
+   "tekst": [
+    "jej niedopuszczeniu.",
+    "Upowaźnienie potwierdza się wyciśnięciem pieczęci mi[...]",
+    "Działo się w Chojnicach,dnia 13 lipca 1730 r.",
+    "bez podpisów"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "Die sämmtliche dreÿ Ordnungen geben laut ihrem gemachten",
+    "Schluß denen Herren Deputirten auß denselben, nahmentlich",
+    "tit./ H(er)rn Præsidenten Joann Wolff, tit./ H(er)rn Burgermeister Simon",
+    "Buchholtz, H(er)rn Esaias Senff und H(er)rn Joann Henrich Kühn, beÿden",
+    "Gerichtsverwandten, E. Philipp Jacob Tischer und E. Martin Klatt,",
+    "Krafft gegenwärtigem die völlige Macht und Gewalt, in der",
+    "Sache derer Sonnenbergischen Gelder, beÿ des Herrn Sventoslai",
+    "Radowicki Hochwohlgebohrnen Surrogatorialischem Gerichte die recht-",
+    "liche exceptionem fori beÿzubringen, in der Haupt-Sache selbst aber",
+    "sich nicht einzulassen, auch nicht litem zu contestiren, und soferne solcher",
+    "exception ungeachtet, dennoch decretiret werden solte, von dem Decreto",
+    "an Ihro Königliche Majestät und deroselben hohes Gericht zu appelliren,",
+    "auch wenn die appellation nicht dürffe nachgegeben werden, de non admissa",
+    "zu protestiren. Zur Beglaubigun[...] dessen ist diese Vollmacht mit dem",
+    "gewöhnlichen Insiegel d[...] [...]ad[?] Con[...] bekräfftiget worden, so geschehen",
+    "in Conitz, d(en) 13. Julÿ, [...]",
+    "{13.7.173[...]}"
+   ]
+  }
+ ],
+ "streszczenie": "Pełnomocnictwo trzech ordynków Chojnic z 13 lipca 1730 r. dla sześciu deputowanych: prezydenta Joanna Wolffa, burmistrza Simona Buchholtza, ławników Esaiasa Senffa i Joanna Henricha Kühna oraz Philippa Jacoba Tischera i Martina Klatta. W sprawie pieniędzy Sonnenberga mają przed sądem surogatorskim Świętosława Radowickiego podnieść zarzut niewłaściwości sądu, nie wdawać się w spór co do istoty, a od wyroku apelować do króla. Po lewej koniec maszynopisowego streszczenia po polsku.",
+ "osoby": [
+  [
+   "Joann Wolff",
+   "Joann Wolff",
+   "prezydent miasta, deputowany",
+   "Chojnice"
+  ],
+  [
+   "Simon\nBuchholtz",
+   "Simon Buchholtz",
+   "burmistrz, deputowany",
+   "Chojnice"
+  ],
+  [
+   "Esaias Senff",
+   "Esaias Senff",
+   "ławnik, deputowany",
+   "Chojnice"
+  ],
+  [
+   "Joann Henrich Kühn",
+   "Johann H. Kühn",
+   "ławnik, deputowany",
+   "Chojnice"
+  ],
+  [
+   "Philipp Jacob Tischer",
+   "Philipp Jacob Tischer",
+   "deputowany",
+   "Chojnice"
+  ],
+  [
+   "Martin Klatt",
+   "Martin Klatt",
+   "deputowany",
+   "Chojnice"
+  ],
+  [
+   "Sventoslai\nRadowicki",
+   "Świętosław Radowicki",
+   "sędzia surogator starostwa człuchowskiego",
+   "Człuchów"
+  ],
+  [
+   "Sonnenbergischen",
+   "Christian Sonnenberg",
+   "dawny administrator starostwa człuchowskiego; spór o jego pieniądze",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1730-07-13"
+ ],
+ "uwagi": "Lewa strona: współczesny maszynopis archiwum, dokończenie streszczenia ze skanu 20; koniec słowa „mi[...]” (zapewne „miasta”) ginie w oprawie. Maszynopis pisze „ź” zamiast „ż”; zachowano. Prawa strona: oryginał z papierową pieczęcią miasta, bez podpisów. Nacięty papier pieczęci zakrywa koniec słowa „Beglaubigung”, słowa po „Insiegel” (zapewne „der Stadt Conitz”) i rok; rok 1730 podaje maszynopis i zgadza się z pozwem na skanach 11-12. Ostatni wiersz to późniejszy dopisek ołówkiem, ostatnia cyfra roku zatarta. „E.” przed nazwiskami Tischera i Klatta to skrót grzecznościowy (zapewne „Ehrbar”), nie imię. Obok numeru 23 starszy, skreślony numer, zapewne 37. „Exceptio fori” to zarzut niewłaściwości sądu; maszynopis oddaje to jako „wyjątkowość forum”."
+}
