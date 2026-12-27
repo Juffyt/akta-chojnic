@@ -1,0 +1,71 @@
+{
+ "skan": 60,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "120",
+   "tekst": [
+    "Qvitantz über die 18 Rathe wegen des Tunkels",
+    "de A° 1725."
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "118",
+   "tekst": [
+    "Qvitantz über die 20ste",
+    "ratha der halbjährigen Be-",
+    "zahlung wegen des Tunkels",
+    "von A° 1726.",
+    "6 gr hab ich",
+    "Quit geldt.",
+    "empfangen"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "121",
+   "tekst": [
+    "WohlEdle, WohlEhrenVeste, Nahmhaffte",
+    "und Wohlweise, insonders Hochge",
+    "Ehrte Herren.",
+    "Auß dehro an mich abgelaßenem",
+    "ersehe, wie Ewer WohlEdlen beküm̅ert",
+    "sind, weil Sie vormahliger Zeit das",
+    "Kopffgeld an Ihro Excellentz den H(errn)",
+    "Woiwoden gezahlt, jetzo aber an daß",
+    "CrohnPrintzische Regiment, und Com„",
+    "pagni H(errn) Captein Dreving zahlen",
+    "p."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocia dwóch kwitów ze skanu 59: osiemnasta rata z Tunkla z 1725 r. i dwudziesta z 1726 r., z dopiskiem o odebraniu 6 groszy opłaty za pokwitowanie. Po prawej początek listu do rady miasta: nadawca wie o jej niepokoju, że pogłówne płacono dawniej wojewodzie, a teraz ma iść do regimentu królewicza, na kompanię kapitana Drewinga. Dokończenie na skanie 61.",
+ "osoby": [
+  [
+   "CrohnPrintzische",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu",
+   ""
+  ],
+  [
+   "Dreving",
+   "Drewing",
+   "kapitan, dowódca kompanii w regimencie królewicza",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1725",
+  "1726"
+ ],
+ "uwagi": "List kończy się na skanie 61, gdzie jest data 12 kwietnia 1726 r. i podpis majora (zapewne Goll). Adresat na tej stronie nienazwany; tytuły wskazują na radę miasta, zapewne Chojnic. Pismo listu miejscami bardzo blade; pierwsza litera nazwiska kapitana prawie wyblakła, „D” potwierdza zapis „Drewings” na skanie 61. Wojewoda nie jest nazwany. Dopisek „6 gr hab ich Quit geldt empfangen” biegnie bokiem, inną ręką niż notatka, zapewne ręką wystawcy kwitu. Karta 120 to odwrocie karty 119, karta 118 odwrocie karty 117. Tunkel to młyn należący do Chojnic (skan 21). Starsze numery karty 121 (97 i zapewne 113) skreślone."
+}

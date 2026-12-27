@@ -1,0 +1,91 @@
+{
+ "skan": 57,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "110",
+   "tekst": [
+    "Qvit über die 17 rathe der halbjährigen",
+    "Bezahlung de A° 1725."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "113",
+   "tekst": [
+    "Ja nizey na podpisie wyrazonny, zeznaię zem odebrał, z Miasta J.",
+    "K. Mosci Choynice, na Regiement Dragonyi krolewitcza JEgo Mosci",
+    "Summę Trzy Tysiące dziewięc Seth złotych Polskich Szelągami",
+    "A to za Osmnastową Rathę przypadaiątcą die 15. Septembris",
+    "in Anno 1725 pulroczney puncktualney płacy; A to według",
+    "assignacyi JEgo Mosci Pana Leduchowskiego Marszalka Sey-",
+    "mowego, Tudziesz według repartityi Skarbu Prowincyi Pruskiey",
+    "z ktorey Summy dico f 3900: Polskich Szeląghami pomię-",
+    "nionne Miasto J. K. Mosci Choynitce z wzwyz wyrazonney",
+    "Osmnastowey Septembrowey puncktualney pulroczney płacy",
+    "Jako realnie oddebranney, tak nalezytcie powaghą kommen-",
+    "dy maiątcey na tym Regimentcie przy własney ręki moiey",
+    "podpisie kwituię we Gdansku die 4. Septembris in Anno 1725",
+    "JZ[?] Rybinski",
+    "[...]teressen f. 26: p(er) 2. monath [...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "111",
+   "tekst": [
+    "auff daß Hochlöblichen Prebendausche",
+    "Regiment hat die Mihl Tunckiel",
+    "daß kopgreldt[?] die 17 Rahte",
+    "an mich Richtig gezahlet",
+    "4 fl. 15 gl. Polnische wo auff[?]",
+    "qvitire Jarczewo[?] Ao 1725 d. 15 Apri(lis)",
+    "[...]gemundt[?] M[...]"
+   ]
+  }
+ ],
+ "streszczenie": "Rybiński, dowodzący regimentem dragonów królewicza, kwituje w Gdańsku 4 września 1725 r. odbiór od Chojnic 3900 złotych polskich w szelągach za osiemnastą półroczną ratę, płatną 15 września 1725 r. Na mniejszej kartce wojskowy o nieodczytanym nazwisku kwituje w Jarcewie 15 kwietnia 1725 r. młyn Tunkel z 4 złotych 15 groszy polskich siedemnastej raty pogłównego na regiment Przebendowskiego. Po lewej notatka na odwrocie kwitu ze skanu 56.",
+ "osoby": [
+  [
+   "krolewitcza",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "marszałek sejmowy, wystawca asygnacji",
+   ""
+  ],
+  [
+   "Rybinski",
+   "Rybiński",
+   "dowodzący regimentem dragonów królewicza, wystawca kwitu",
+   "Gdańsk"
+  ],
+  [
+   "Prebendausche",
+   "Przebendowski",
+   "pułkownik, szef regimentu dragonów",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1725-04-15",
+  "1725-09-04",
+  "1725-09-15"
+ ],
+ "uwagi": "Karta 111 to mała kartka leżąca na karcie 113; nie zasłania jej tekstu. Podpis na karcie 111 niepewny: duży zakrętas (E, C lub S), „gemundt” albo „gomundt”, potem „M” z zakrętasem, może skrót „mpp” albo początek nazwiska; możliwe imię Sigmundt lub Egmundt, dlatego nie wpisano go do osób. Nazwa miejsca wygląda na „Jarczewo” lub „Jarezewo”, przyjęto Jarcewo pod Chojnicami. „kopgreldt” to zapewne pomyłka zamiast „kopgeldt”. Inicjały przed „Rybinski” splecione: „JZ” niepewne, możliwe „JD” (ten sam podpis na skanie 54). Kwit Rybińskiego wystawiono przed terminem raty. Ostatni wiersz karty 113 to dopisek inną ręką na dolnym brzegu; początek zasłonięty, pełniej na skanie 58. Pisownię z wstawianym „t” („przypadaiątcą”, „Choynitce”) zachowano. Pod podpisem pieczęć lakowa. Tunkel to młyn należący do Chojnic (skan 21). Starsze numery: 93 na karcie 110, skreślone 101 i 105 na karcie 113, skreślony 103 na karcie 111. Miejsca „Jarczewo[?]” (może Jarcewo pod Chojnicami) nie wpisano do pola miejsc, bo odczyt jest niepewny."
+}

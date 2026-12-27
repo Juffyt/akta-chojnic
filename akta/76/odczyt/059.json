@@ -1,0 +1,83 @@
+{
+ "skan": 59,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "116",
+   "tekst": [
+    "Qvitantz über die 18de ratha der halbjährigen",
+    "Bezahlung von A° 1725.",
+    "11"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "119",
+   "tekst": [
+    "Tunkiel hat auff daß löbl(iche) Prebendausche Regiment",
+    "Dragoner daß Conntingens der Laudirt[?] Kopfgelder",
+    "der 18t[?] ratha laut Assignation mit f. 4 Pohl(nisch)",
+    "gr(oschen) 15. Pohl(nisch) richtig an mir abgetragen worüber",
+    "Quittir(e)[?] d. 19. Octb: 1725",
+    "JKuntzendorff",
+    "4 f: Pohl(nisch): gr(oschen): 15"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "117",
+   "tekst": [
+    "tunckel hat auffs das hoch Löbl: ge",
+    "Kronprensche[?] Regiment Dragoner das",
+    "Kondigenst[?] der Laudirten[?] Kopgelder Laut",
+    "Assignacion d: 20 rahta Mit",
+    "vier gulden 15 gr richtig an mir",
+    "abgetragen quitiren d. 7 8bris 1726",
+    "Dico 4 fl 15 gr",
+    "Ludwig Marund[?]",
+    "Fahnjuncker"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa kwity z pogłównego młyna Tunkel, każdy na 4 złote 15 groszy: Kuntzendorff kwituje 19 października 1725 r. osiemnastą ratę na regiment dragonów Przebendowskiego, a podchorąży Ludwig Marund 7 października 1726 r. dwudziestą ratę na regiment dragonów królewicza. Po lewej notatka na odwrocie kwitu miasta o osiemnastej półrocznej racie z 1725 r.",
+ "osoby": [
+  [
+   "Prebendausche",
+   "Przebendowski",
+   "pułkownik, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "JKuntzendorff",
+   "J. Kuntzendorff",
+   "kwatermistrz, wystawca kwitu, inicjały niepewne",
+   ""
+  ],
+  [
+   "Kronprensche",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Ludwig Marund",
+   "Ludwig Marund",
+   "podchorąży (Fahnjunker), wystawca kwitu, nazwisko niepewne",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1725",
+  "1725-10-19",
+  "1726-10-07"
+ ],
+ "uwagi": "Między inicjałem „J” a „K” w podpisie Kuntzendorffa jest dodatkowy zakrętas, możliwe „JD” lub „JW”; na wcześniejszych kwitach czytano samo „J”. Końcówka przy liczbie 18 i koniec słowa „Laudirt” niewyraźne. Kwit na karcie 119 nie podaje miejsca. Nazwisko „Marund” czytane z jednego podpisu, bez potwierdzenia. „Kronprensche” to „kronprinzische”, „Kondigenst” to „Contingent”. „8bris” = października. „11” u dołu karty 116 z kreską, inną ręką, znaczenie nieznane. Karta 116 to zewnętrzna strona arkusza z kwitem ze skanu 57; kart 114 i 115 na skanach nie pokazano. Tunkel to młyn należący do Chojnic (skan 21). Skreślone starsze numery: 105 i 111 na karcie 119, 109 i 111 na karcie 117."
+}

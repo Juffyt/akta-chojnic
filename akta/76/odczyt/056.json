@@ -1,0 +1,72 @@
+{
+ "skan": 56,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "108",
+   "tekst": [
+    "Die 16 ratha der halbjährigen Bezahlung",
+    "vom Tunkel, de A° 1724."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "109",
+   "tekst": [
+    "Odebrałem z miasta JKMśći Choynice Siedmna-",
+    "stą Pułrocznią Płacą in Anno 1725. die 15. Martij",
+    "przypadaiącą na Regiment Dragonyi Nayiasnieysze-",
+    "go krolewicza JEMśći naznaczoną Złotych Polskich",
+    "Trzytysiące Dziewięć Set Dico f 3900. ato według",
+    "assignacyi JWJmPa Leduchowskiego Marszałka",
+    "Seymowego, tudziesz y za Repartycyą z Skarbu Ziem",
+    "Prowincyi Pruskiey wydaną, iakom tedy realnie tę Sum-",
+    "mę odebrał, tak y vigore funkcyi moiey toz Mia-",
+    "sto z odebraney Sum̅y kwituię Datum W Gdansku",
+    "die      Marty A° 1725.",
+    "Bogusław Złotnicki",
+    "Miecz: Kalis: Major",
+    "tegoż Rgmentu",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Bogusław Złotnicki, miecznik kaliski i major regimentu dragonów królewicza, kwituje w Gdańsku w marcu 1725 r. odbiór od Chojnic 3900 złotych polskich siedemnastej półrocznej raty, płatnej 15 marca 1725 r., z asygnacji marszałka sejmowego Ledóchowskiego. Po lewej notatka na odwrocie kwitu ze skanu 55 o szesnastej racie z Tunkla z 1724 r.",
+ "osoby": [
+  [
+   "krolewicza",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "marszałek sejmowy, wystawca asygnacji",
+   ""
+  ],
+  [
+   "Bogusław Złotnicki",
+   "Bogusław Złotnicki",
+   "miecznik kaliski, major regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1724",
+  "1725-03-15",
+  "1725-03"
+ ],
+ "uwagi": "W dacie wystawienia zostawiono puste miejsce na dzień, więc znany jest tylko marzec 1725 r. „Miecz: Kalis:” to miecznik kaliski. Królewicz nie jest nazwany z imienia: Fryderyk August, syn Augusta II. Podpis i tytuły inną ręką niż tekst. Pod podpisem pieczęć lakowa. Tunkel to młyn należący do Chojnic (skan 21). Karta 108 to odwrocie karty 107. Starszy numer karty 109, zapewne 101, skreślony; „93” po lewej przebija z odwrocia."
+}

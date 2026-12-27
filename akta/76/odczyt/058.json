@@ -1,0 +1,34 @@
+{
+ "skan": 58,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "112",
+   "tekst": [
+    "Qvit über die 17 rathe weg(en)",
+    "des Tunkels, A° 1725."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "113",
+   "tekst": [
+    "Interessen f. 26: p(er) 2. monath [...]"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej notatka na odwrocie małego kwitu ze skanu 57: siedemnasta rata z Tunkla, 1725 r. Po prawej ten sam kwit Rybińskiego co na skanie 57; tu w całości widać początek dopisku na dolnym brzegu o 26 złotych odsetek za 2 miesiące.",
+ "osoby": [],
+ "miejsca": [],
+ "daty": [
+  "1725"
+ ],
+ "uwagi": "Karta 113 jest przepisana na skanie 57 (kwit Rybińskiego z 4 września 1725 r. na 3900 złotych); tutaj podano tylko dopisek z dolnego brzegu, bo dopiero na tym skanie widać jego początek. Koniec dopisku, dwa lub trzy słowa drobnym, pospiesznym pismem, nieczytelny. 26 złotych to dokładnie odsetki od 3900 złotych za 2 miesiące przy 4% rocznie, więc dopisek może dotyczyć tej sumy. Karta 112 to odwrocie karty 111. Tunkel to młyn należący do Chojnic (skan 21). Na karcie 112 po prawej starszy skreślony numer, ostatnia cyfra ginie w oprawie (10.)."
+}
