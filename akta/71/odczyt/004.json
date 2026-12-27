@@ -1,0 +1,238 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "I",
+   "tekst": [
+    "Wykaz wierzycieli,od których m.Chojnice w okresie klęskowym",
+    "1661 - 1755 r.zaciągnęło pożyczki na 6 % a od 1750 r. 5 %.",
+    "Data zaciągnięcia pożyczki | Wierzyciel | Kwota pożyczki w flor.pr.",
+    "12.06.1661 | Marcin Zychcki,burgrabia człuch. | 1000,-",
+    "24.12.1677 | Małgorzata v.Zissewitz | 1000,-",
+    "3.12 1678 | Stolińska - Pawłowska | 3000,-",
+    "5.08.1679 | Hors/?/Jerzy Borna | 2000,-",
+    "11.12.1679 | Elżbieta Bakerowa | 1000,-",
+    "3.02.1682 | Piotr Tuchołka,kasztelan gdański | 4000,-",
+    "25.06.1682 | Michał Kleist | 6390,-",
+    "18.01.1683 | Joanna Więckowska | 4000,-",
+    "6.10.1685 | Joachim Ernest Ciewic | 2250,-",
+    "24.06 1687 | Marcin Kruszyński | 2000,-",
+    "2.10.1694 | Więckowski | 4800,-",
+    "18.07.1707 | ks.Jan Rulbiecki/!/ | 4500,-",
+    "25.06.1711 | B.Wollszleger | 2000,-",
+    "11.06.1726 | ks.Adam Czapski | 4000,-",
+    "18.07.1727 | Katarzyna z Przewoskich Zawadzka | 2000,-",
+    "19.08.1729 | ks.Adam Czapski | 2000,-",
+    "12.07.1731 | Daniel Hancke | 350,-",
+    "1733 | J.Semrau,J.Cekbrecht,M.Köpcke | 300,-",
+    "25.06.1733 | Marcin Pflug,kaznodzieja | 250,-",
+    "26.08.1736 | ks.Adam Czapski/w zast.Piotr Cz./ | 2000,-",
+    "1736 | Jakub Grabowicz | 200,-",
+    "1736 | Jan Wilck,pastor | 200,-",
+    "23.06.1738 | ks.Wawrzyniec Tomaszewski | 600,-",
+    "25.06.1739 | Jan Klaht | 500,-",
+    "16.07.1740 | Teodor Wollszleger | 950,-",
+    "Do przeniesienia | 51290,-"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesny maszynopisowy wykaz wierzycieli, od których Chojnice pożyczały pieniądze w latach 1661-1755, część pierwsza: 25 pożyczek z lat 1661-1740 na razem 51 290 florenów pruskich. Największe dali Michał Kleist (6390), Więckowski (4800) i ks. Jan Rulbiecki (4500).",
+ "osoby": [
+  [
+   "Marcin Zychcki",
+   "Martin Żychcki",
+   "burgrabia człuchowski, wierzyciel miasta",
+   "Człuchów"
+  ],
+  [
+   "Małgorzata v.Zissewitz",
+   "Małgorzata von Zissewitz",
+   "wierzycielka miasta",
+   ""
+  ],
+  [
+   "Stolińska - Pawłowska",
+   "Stolińska-Pawłowska",
+   "wierzycielka miasta",
+   ""
+  ],
+  [
+   "Jerzy Borna",
+   "Horst Georg Borna",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Elżbieta Bakerowa",
+   "Elisabet Bakerin",
+   "wierzycielka miasta",
+   ""
+  ],
+  [
+   "Piotr Tuchołka",
+   "Piotr Tuchołka",
+   "kasztelan gdański, wierzyciel miasta",
+   ""
+  ],
+  [
+   "Michał Kleist",
+   "Michał Kleist",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Joanna Więckowska",
+   "Joanna Więckowska",
+   "wierzycielka miasta",
+   ""
+  ],
+  [
+   "Joachim Ernest Ciewic",
+   "Joachim Ernest Ciewic",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Marcin Kruszyński",
+   "Marcin Kruszyński",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Więckowski",
+   "Więckowski",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Jan Rulbiecki",
+   "Jan Rulbiecki",
+   "ksiądz, wierzyciel miasta",
+   ""
+  ],
+  [
+   "B.Wollszleger",
+   "B. Wollszleger",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Adam Czapski",
+   "Adam Czapski",
+   "ksiądz, wierzyciel miasta",
+   ""
+  ],
+  [
+   "Katarzyna z Przewoskich Zawadzka",
+   "Katarzyna Zawadzka z domu Przewoska",
+   "wierzycielka miasta",
+   ""
+  ],
+  [
+   "Daniel Hancke",
+   "Daniel Hancke",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "J.Semrau",
+   "J. Semrau",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "J.Cekbrecht",
+   "J. Cekbrecht",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "M.Köpcke",
+   "M. Köpcke",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Marcin Pflug",
+   "Marcin Pflug",
+   "kaznodzieja, wierzyciel miasta",
+   ""
+  ],
+  [
+   "Piotr Cz.",
+   "Piotr Czapski",
+   "zastępca ks. Adama Czapskiego",
+   ""
+  ],
+  [
+   "Jakub Grabowicz",
+   "Jakub Grabowicz",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Jan Wilck",
+   "Jan Wilck",
+   "pastor, wierzyciel miasta",
+   ""
+  ],
+  [
+   "Wawrzyniec Tomaszewski",
+   "Wawrzyniec Tomaszewski",
+   "ksiądz, wierzyciel miasta",
+   ""
+  ],
+  [
+   "Jan Klaht",
+   "Jan Klaht",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Teodor Wollszleger",
+   "Teodor Wollszleger",
+   "wierzyciel miasta",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1661-06-12",
+  "1677-12-24",
+  "1678-12-03",
+  "1679-08-05",
+  "1679-12-11",
+  "1682-02-03",
+  "1682-06-25",
+  "1683-01-18",
+  "1685-10-06",
+  "1687-06-24",
+  "1694-10-02",
+  "1707-07-18",
+  "1711-06-25",
+  "1726-06-11",
+  "1727-07-18",
+  "1729-08-19",
+  "1731-07-12",
+  "1733",
+  "1733-06-25",
+  "1736",
+  "1736-08-26",
+  "1738-06-23",
+  "1739-06-25",
+  "1740-07-16"
+ ],
+ "uwagi": "Współczesny maszynopis archiwum, nie rękopis z epoki; nazwiska i daty podano za nim, imiona są w nim spolszczone, a o pisowni oryginalnej rozstrzygają dokumenty na dalszych skanach. Dalszy ciąg wykazu na skanie 5. Nagłówki kolumn, w oryginale łamane na 2-3 wiersze, połączono; wykrzykniki w roli linii kolumn oddano jako „|”. Numer karty „I” dopisany ołówkiem. Znaki „/?/” przy „Hors” i „/!/” przy „Rulbiecki” są w maszynopisie: jego autor sam zaznaczył wątpliwość. W nazwisku burgrabiego brak kropki nad Z (na skanie 5 „Żychckiego”). Górne części wielu cyfr od 1731 r. są niedobite; kwoty sprawdzono sumą: pozycje dają dokładnie 51290. W imieniu „Joachim” litera o prawie niewidoczna, w „Köpcke” kropki nad o dobite na literze. W dacie 1740 siódemka poprawiona na szóstce. „Piotr Cz.” rozwinięto jako Czapski z kontekstu. Strona lewa (wnętrze teczki) pusta. Formy ujednolicone osób, których rękopisy są na dalszych skanach (Żychcki, Borna, Bakerin), wzięto z oryginalnego zapisu, nie ze spolszczonego maszynopisu."
+}

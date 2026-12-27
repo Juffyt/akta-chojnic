@@ -1,0 +1,69 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "4a",
+   "tekst": [
+    "/17/ Niżej podpisana oświadcza niniejszym,że otrzymała w po-",
+    "rządku i w pełni 60,- florenów prowizji od pożyczonej",
+    "miastu Chojnicom kwoty 1000,-florenów.",
+    "Chojnice,dnia 11 grudnia 1679 r.",
+    "/-/Elżbieta Bakerowa",
+    "/-/35/ Niżej podpisana zeznaje niniejszym,że otrzymała od kwoty",
+    "1000,-florenów 60 florenów odsetek w gotówce i w całości.",
+    "Chojnice,dnia 16 stycznia 1681 r.",
+    "/-/Elżbieta Bakerowa",
+    "/-/43/ Jak wyżej lecz",
+    "Chojnice,dnia 3 maja 1681 r.",
+    "/-/Elżbieta Bakerowa."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "Ich endes benante bekenne hierdurch daß ich von",
+    "der Stadt Conitz die von 1000 fl. jahrlich fallende",
+    "Interessen als Sechßig fl. poln. auff dießes lau-",
+    "fende jahr richtig v. woll entfangen habe.",
+    "Habe also vorgedachte Stadt Conitz wegen[?] richtig",
+    "abgegebenen 60 fl kräfftigster maßen hiemit",
+    "qvitiren wollen. Conitz d(en) 11 Decembris 1679.",
+    "Elisabet ~~Bakerin~~[?]",
+    "Bakerin"
+   ]
+  }
+ ],
+ "streszczenie": "Elisabet Bakerin kwituje 11 grudnia 1679 r. w Chojnicach odbiór 60 złotych polskich rocznych odsetek od 1000 złotych pożyczonych miastu. Powyżej maszynopisowa kartka archiwum streszcza trzy jej kwity: z 11 grudnia 1679, 16 stycznia 1681 i 3 maja 1681 r.",
+ "osoby": [
+  [
+   "Elisabet ~~Bakerin~~[?]\nBakerin",
+   "Elisabet Bakerin",
+   "wierzycielka miasta, wystawczyni kwitu",
+   ""
+  ],
+  [
+   "Elżbieta Bakerowa",
+   "Elisabet Bakerin",
+   "wierzycielka miasta, wystawczyni kwitów",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1679-12-11",
+  "1681-01-16",
+  "1681-05-03"
+ ],
+ "uwagi": "Lewa strona to pusty odwrot karty 3 (numer 4), przebija tekst ze skanu 8. Pierwszy blok to współczesny maszynopis archiwum, a drugi to rękopis. W podpisie nazwisko najpierw napisano i zamazano, potem powtórzono niżej; tam druga litera zalana kleksem, odczyt „Bakerin” wsparty podpisem na skanie 10. Starszy numer karty 17 skreślony."
+}

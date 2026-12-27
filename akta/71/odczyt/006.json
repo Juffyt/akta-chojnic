@@ -1,0 +1,78 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "{[...]}",
+    "{[...]61}",
+    "Wir Bürgermeistere Vndt Rahtt Königlicher Stadt",
+    "Konitz, Vhrkunden vndt Bekennen hirmitt vndt in Krafft",
+    "dieses, daß Vnß wohlwißendt, Waßergestaldt Vor",
+    "Weinig Jahren, Vnsere in Gott seelig ruhende Ante-",
+    "ceßores, die Weylandt Ehrenveste, Nahmhaffte",
+    "vndt Wohlweisen Herren, gewesene Bürgermeistere",
+    "auch Rhatt dieses Orttes, Zu befriedigung dieser",
+    "Stadt Notthdurfft, Von dehm Edlen Vndt Vesten",
+    "H(er)n Martin Rycheky, jetziger Zeitt deß Königlich(en)",
+    "Haußes Schlochaw, Wohl Verordneten Burggraffen",
+    "Eyntausendt fl. pol[?] a 30 gr(oschen) [...] gerechnett,",
+    "Jahrlichen mitt 8 pro Cento Zu Verrenten, entleh-",
+    "nett, empfangen, auch Zu der Stadt besten an-",
+    "gewendett haben; Wann dann aber die über",
+    "diese obengedachtte entlehnete Summa, Vntter",
+    "Vnser Stadt Insigell Ihme H(er)n Creditori gegebene",
+    "Handtschrifft, in der abgewichenen Schwedischen",
+    "Krieges Vnruhe, alß Wir Zu grundt auß auß ge[?]",
+    "raubet worden, Zugleich mitt den andern Sachen von[?]",
+    "abhanden gebracht, oder im fewer Verdorben:",
+    "Alß haben Wir vigore p(raese)ntium Vff deß H(er)n Rycheky",
+    "Vielfalltieges sollicitiren, nach dehme Wir Vnß Zu",
+    "Vorhero, wegen der Altten Interessen mitt Ihme",
+    "Zu grundt auß gäntzlich Verglichen Vndt richtig ge-",
+    "machett, die Altte Handtschrifft gleichsamb reassu-",
+    "miren sollen vndt wollen.",
+    "Geloben vndt Versprechen dehmnach Vor Vnß vndt de",
+    "rato cavirende, Vor Vnsere nach Kommende Suc-",
+    "ceßoren, daß Wir, so lange Vnß die obengenandte",
+    "Summa der Eyntausendt fl. pol: Zu dieser Vnserer",
+    "Stadt Nutzen, noch länger gelaßen wirdt, Jahr",
+    "Jährlichen pro Incidente T(ermi)no S(anc)ti Johannis Baptistæ",
+    "mitt 8 pro Cento richtig Zu Verinteressiren, auch",
+    "Wann Vnß solche Capital Summa ein halbes Jahr",
+    "Zuvorhero dem gebrauch nach, auffgekündiget",
+    "seyn wirdt, alßdann daß gantze Capitall",
+    "Völlig vndt in Eyner Summa, weill[?] die Intreßen",
+    "Voraußgegeben werden, diesem Vnserem H(er)n Creditori",
+    "oder getrewen Innhabern dieser Vnser Schrifft",
+    "Zu enttrichten Vndt abzugeben, Vndt solches alles gantz",
+    "getrewlichen sonder alle arge list vndt gefehrde."
+   ]
+  }
+ ],
+ "streszczenie": "Burmistrzowie i rada Chojnic odnawiają zapis dłużny na 1000 złotych polskich, które ich poprzednicy pożyczyli od Martina Rychekiego, burgrabiego zamku człuchowskiego, na 8 procent rocznie. Pierwszy dokument przepadł podczas wojny szwedzkiej, gdy miasto splądrowano. Odsetki mają być płacone co roku na św. Jana Chrzciciela, a kapitał zwrócony po półrocznym wypowiedzeniu. Dokończenie z datą i podpisami jest na skanie 7.",
+ "osoby": [
+  [
+   "Martin Rycheky",
+   "Martin Żychcki",
+   "burgrabia zamku człuchowskiego, wierzyciel miasta",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1661"
+ ],
+ "uwagi": "Lewa strona to pusty odwrot maszynopisowej kartki archiwum (oznaczony „VI”), przez który przebija lustrzanie tekst ze skanu 5. Na lewym marginesie rękopisu są dwa urwane dopiski: pierwszy podkreślony, nieczytelny, drugi to koniec daty „[...]61”, zapewne 1661. Nazwisko wierzyciela czytam „Rycheky” (w dalszym wierszu jego koniec jest wciśnięty przy brzegu karty); maszynopis na skanie 5 podaje „Marcin Żychcki”. Nieczytelne słowo stoi po „a 30 gr”. Końcówki wierszy z „auß ge” i „von” wciśnięte przy brzegu, niepewne. Rok według daty na skanie 7. Nazwisko burgrabiego: pierwsza litera może być też „Z” (maszynopis archiwum na skanach 4-5 czyta „Żychcki”), stąd forma ujednolicona „Martin Żychcki”."
+}

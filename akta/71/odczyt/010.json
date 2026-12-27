@@ -1,0 +1,61 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "Daß ich die Interessen von 1000 fl. so p(ro) Termino",
+    "Ostern fällig gewesen von d(er) Stadt Conitz",
+    "baar als 60 fl. woll empfangen habe solches",
+    "bescheinige hiemit Conitz d(en) 3 Maj 1681",
+    "Elisabet Baker[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "Ich Zuendes untergeschriebene bekenne Krafft dießes",
+    "das ich von der Stadt Conitz die von 1000 fl. p(ro) Ter-",
+    "mino S. Andreæ des verfloßenen 1680 st(en) Jahres",
+    "fällige Interessen als 60 fl. heute woll v.",
+    "bahr entfangen habe weßwegen ich d(ie) vorgedachte",
+    "Stadt Conitz hierdurch bester maßen qvitire",
+    "Conitz d(en) 16 Januarii 1681.",
+    "Elisabet Bakerin"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa kwity Elisabet Bakerin dla miasta Chojnice, każdy na 60 złotych odsetek od 1000 złotych: z 3 maja 1681 r. za termin wielkanocny i z 16 stycznia 1681 r. za termin św. Andrzeja 1680 r.",
+ "osoby": [
+  [
+   "Elisabet Baker",
+   "Elisabet Bakerin",
+   "wierzycielka miasta, wystawczyni kwitów",
+   ""
+  ],
+  [
+   "Elisabet Bakerin",
+   "Elisabet Bakerin",
+   "wierzycielka miasta, wystawczyni kwitów",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1680-11-30",
+  "1681-01-16",
+  "1681-05-03"
+ ],
+ "uwagi": "Dwie kartki jedna nad drugą: u góry karta 9, pod nią karta 7. Lewa strona bez tekstu: puste odwroty z numerami 4, 4b i 6, przebija tylko pismo ze skanu 8 i 9. Koniec podpisu na karcie 9 ginie przy brzegu. Starsze numery kart 43 i 35 skreślone."
+}

@@ -1,0 +1,205 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "II",
+   "tekst": [
+    "Z przeniesienia | 51290,-",
+    "30.06.1741 | Michał Lipiński | 2400,-",
+    "27.08.1745 r | ks.Radziwiłłowa | 3970,-",
+    "16.06.1745 | Demiński | 5500,-",
+    "20.11.1745 | Fritsch,wdowa | 1500,-",
+    "17.02.1748 | Jan Stomski | 1000,-",
+    "27.01.1749 | Ewa Krystyna Gört | 400,-",
+    "10.01.1749 | Jerzy Gostkowski | 500,-",
+    "25.06.1749 | Walenty Vieweg,pastor | 1000,-",
+    "10.01.1750 | ks.Jan Kiedrowski | 1000,-",
+    "21.06.1750 | Senff | 1500,-",
+    "27.06.1752 | Paweł Rhode | 1000,-",
+    "21.07.1752 | Jakub Fryderyk Hilley | 1500,-",
+    "25.06.1753 | Daniel Hevelcke | 300,-",
+    "4.07.1755 | Karolina Lägritz | 1000,-",
+    "Razem w latach 1661-1755 | 74160,-"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "III",
+   "tekst": [
+    "Pożyczka zaciągnięta przez magistrat miasta Chojnice",
+    "u burgrafa człuchowskiego,Marcina Żychckiego,na kwotę 1000,-",
+    "florenów po 8 % rocznie.",
+    "Chojnice,dnia 12 czerwca 1661 r.",
+    "/-/Daniel Bucholtz,v-burmistrz | /-/Borchardt Wolff,v-burm.",
+    "/-/Daniel Koschwitz, \" | Andrzej Klatte,skarbnik",
+    "/-/Jerzy Gursch, \" | /-/Jerzy Peter,rajca",
+    "| /-/Daniel Feldt \""
+   ]
+  }
+ ],
+ "streszczenie": "Dwie współczesne kartki maszynopisu. Na lewej koniec wykazu wierzycieli Chojnic: 14 pożyczek z lat 1741-1755, razem z poprzednimi 74 160 florenów pruskich. Na prawej regest pożyczki 1000 florenów na 8 procent, którą magistrat wziął 12 czerwca 1661 r. u burgrabiego człuchowskiego Marcina Żychckiego, z listą podpisanych członków rady.",
+ "osoby": [
+  [
+   "Michał Lipiński",
+   "Michał Lipiński",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Radziwiłłowa",
+   "Anna Radziwiłł",
+   "księżna, wierzycielka miasta",
+   ""
+  ],
+  [
+   "Demiński",
+   "Demiński",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Fritsch",
+   "Fritsch",
+   "wdowa, wierzycielka miasta",
+   ""
+  ],
+  [
+   "Jan Stomski",
+   "Jan Stomski",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Ewa Krystyna Gört",
+   "Ewa Krystyna Gört",
+   "wierzycielka miasta",
+   ""
+  ],
+  [
+   "Jerzy Gostkowski",
+   "Jerzy Gostkowski",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Walenty Vieweg",
+   "Walenty Vieweg",
+   "pastor, wierzyciel miasta",
+   ""
+  ],
+  [
+   "Jan Kiedrowski",
+   "Jan Kiedrowski",
+   "ksiądz, wierzyciel miasta",
+   ""
+  ],
+  [
+   "Senff",
+   "Senff",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Paweł Rhode",
+   "Paweł Rhode",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Jakub Fryderyk Hilley",
+   "Jakub Fryderyk Hilley",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Daniel Hevelcke",
+   "Daniel Hevelcke",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Karolina Lägritz",
+   "Karolina Lägritz",
+   "wierzycielka miasta",
+   ""
+  ],
+  [
+   "Marcina Żychckiego",
+   "Martin Żychcki",
+   "burgrabia człuchowski, wierzyciel miasta",
+   "Człuchów"
+  ],
+  [
+   "Daniel Bucholtz",
+   "Daniel Bucholtz",
+   "wiceburmistrz, podpisał zapis pożyczki z 1661 r.",
+   "Chojnice"
+  ],
+  [
+   "Borchardt Wolff",
+   "Leonhard Wolff",
+   "wiceburmistrz, podpisał zapis pożyczki z 1661 r.",
+   "Chojnice"
+  ],
+  [
+   "Daniel Koschwitz",
+   "Daniel Koschwitz",
+   "wiceburmistrz, podpisał zapis pożyczki z 1661 r.",
+   "Chojnice"
+  ],
+  [
+   "Andrzej Klatte",
+   "Andreas Klatte",
+   "skarbnik, wymieniony w zapisie pożyczki z 1661 r.",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Gursch",
+   "Georg Bursch",
+   "wiceburmistrz, podpisał zapis pożyczki z 1661 r.",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Peter",
+   "Georg Peter",
+   "rajca, podpisał zapis pożyczki z 1661 r.",
+   "Chojnice"
+  ],
+  [
+   "Daniel Feldt",
+   "Daniel Feldt",
+   "rajca, podpisał zapis pożyczki z 1661 r.",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1661-06-12",
+  "1741-06-30",
+  "1745-06-16",
+  "1745-08-27",
+  "1745-11-20",
+  "1748-02-17",
+  "1749-01-10",
+  "1749-01-27",
+  "1749-06-25",
+  "1750-01-10",
+  "1750-06-21",
+  "1752-06-27",
+  "1752-07-21",
+  "1753-06-25",
+  "1755-07-04"
+ ],
+ "uwagi": "Współczesny maszynopis archiwum, nie rękopis z epoki; imiona są w nim spolszczone, a o pisowni oryginalnej rozstrzygają dokumenty na dalszych skanach. Początek wykazu na skanie 4. Suma się nie zgadza: pozycje dają 73860, a maszynopis podaje 74160, czyli o 300 więcej; kwoty na skanie są wyraźne, więc to błąd rachunkowy albo pomyłka w jednej z pozycji. Górne części części cyfr są niedobite, dlatego daty 30.06.1741, 27.08.1745 i 25.06.1753 są mniej pewne. W „Lägritz” kropki nad a dobite na literze, podobnie ö w „Gört”. Księżną Radziwiłłową utożsamiono z Anną Radziwiłł po kwocie 3970 (zapis dłużny w jednostce 79, skany 45-46). Regest podaje 8 procent, a nagłówek wykazu na skanie 4 6 procent. Znak „/-/” oznacza podpis na oryginale; przy Klattem go nie ma. Znak \" to powtórzenie tytułu z wiersza wyżej. Podpisy stoją w dwóch kolumnach. Numery kart II i III dopisane ołówkiem. „zaciągnięta” ma w maszynopisie zbite litery „za”. Formy ujednolicone członków magistratu z 1661 r. i burgrabiego wzięto z rękopisu na skanach 6-7 (Leonhardt Wolff, Georg Bürsch, Andreas Klatte, Georg Peter), nie ze spolszczonego maszynopisu, który podaje „Borchardt Wolff” i „Jerzy Gursch”."
+}

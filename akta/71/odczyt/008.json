@@ -1,0 +1,46 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "Das Ich endes benanter von der Stadt",
+    "Conitz auff den Einhundert v. Zwantzig",
+    "flor. poln. Interessen so von denen Zweytau",
+    "sendt flor. die besagte Stadt Conitz",
+    "von mir geliehen, mir Jährlich gedachte",
+    "Stadt Conitz Zugeben schuldig Einhundert",
+    "flor. poln. heute bahr v. woll entfan-",
+    "gen habe solches bescheinige hie-",
+    "mit v. Krafft dießes. Conitz",
+    "d(en) 5 Augusti a(nn)o 1679",
+    "Horß[?] georg Borna mpp",
+    "Di ubrigen 20 fl habe ich auch empfangen"
+   ]
+  }
+ ],
+ "streszczenie": "Horst (?) Georg Borna kwituje 5 sierpnia 1679 r. w Chojnicach odbiór 100 złotych polskich ze 120 złotych rocznych odsetek od 2000 złotych, które pożyczył miastu. W dopisku potwierdza, że otrzymał też pozostałe 20 złotych.",
+ "osoby": [
+  [
+   "Horß[?] georg Borna",
+   "Horst Georg Borna",
+   "wierzyciel miasta, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1679-08-05"
+ ],
+ "uwagi": "Lewa strona to pusty odwrot maszynopisowej kartki (oznaczony „2b”), przebija lustrzanie tekst ze skanu 7. Pierwsze imię w podpisie wygląda na „Horß”, niepewne (maszynopis na skanie 7: „Hors/?/”). Starszy numer karty 15 skreślony. Przy prawym brzegu wystają skrawki dalszych kart."
+}

@@ -1,0 +1,120 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "Zu mehrer Versicherung Vndt Vrkundt der Warheit",
+    "ist diese Handtschrifft Von beyden Parthen eygen-",
+    "händig Vntterschrieben, auch dieser Stadt gewöhnl[...]",
+    "ches Insiegel hirun[...]druckt. Geschehen vndt",
+    "geben Zur Coni[...]ten Monatstag Junij 1661",
+    "Daniel Bucholtz",
+    "ProConsul mp",
+    "Leonhardt Wolff",
+    "proConsul",
+    "Daniel Koschwitz Pro",
+    "Consul mppria",
+    "Andreas Klatte",
+    "Camerarius",
+    "mppr.",
+    "Georg Bürsch",
+    "Kämerer mpp",
+    "Georgen Peter Consul",
+    "Daniel Feldt mpria Consul"
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "[...]embr. abs.[?] Recognitio D. Civit(atis)",
+    "Conicen(sis) in 1000 fl.",
+    "Num. 17.",
+    "N. 2.",
+    "Quia solutum est",
+    "ideo liberos DD Civit(atenses)",
+    "facio. 1671"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "2a",
+   "tekst": [
+    "Pokwitowanie odbioru od miasta Chojnice kwoty 120 flor.",
+    "jako odsetek od sumy 2000,-florenów,pożyczonej miastu na 6 %.",
+    "Chojnice,dnia 5 sierpnia 1679 r.",
+    "/-/Hors/?/Jerzy Borna",
+    "PS:Resztujące 20 fl w/w również otrzymał."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie zapisu dłużnego ze skanu 6: burmistrzowie, podkomorzowie (kamlarze) i rajcy Chojnic podpisali go i opatrzyli pieczęcią miasta w czerwcu 1661 r. Na odwrocie dopisek z 1671 r., że dług 1000 złotych spłacono i miasto jest wolne od zobowiązania. Po prawej maszynopisowe streszczenie kwitu Borny ze skanu 8.",
+ "osoby": [
+  [
+   "Daniel Bucholtz",
+   "Daniel Bucholtz",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Leonhardt Wolff",
+   "Leonhard Wolff",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Daniel Koschwitz",
+   "Daniel Koschwitz",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Andreas Klatte",
+   "Andreas Klatte",
+   "kamlarz (podkomorzy miejski)",
+   "Chojnice"
+  ],
+  [
+   "Georg Bürsch",
+   "Georg Bursch",
+   "kamlarz (podkomorzy miejski)",
+   "Chojnice"
+  ],
+  [
+   "Georgen Peter",
+   "Georg Peter",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Daniel Feldt",
+   "Daniel Feldt",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Hors/?/Jerzy Borna",
+   "Horst Georg Borna",
+   "wierzyciel miasta",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1661-06-12",
+  "1671",
+  "1679-08-05"
+ ],
+ "uwagi": "Papierowa osłona pieczęci zakrywa część wierszy, w tym dzień miesiąca; 12 czerwca podano według maszynopisu na skanie 5. Drugi blok to zapiski na złożonej zewnętrznej stronie tej samej karty; początek pierwszego wiersza zakleja pasek papieru, „abs.” niepewne. Maszynopis na skanie 5 podaje „Borchardt Wolff” i „Jerzy Gursch”, w podpisach czytam „Leonhardt Wolff” i „Georg Bürsch” (pierwsza litera nazwiska jak B; rodzina Bursch występuje w księdze obywateli). Prawa strona to współczesna maszynopisowa kartka archiwum; imię „Horst” niepewne (skan 8). Pominięto pieczątkę archiwum."
+}
