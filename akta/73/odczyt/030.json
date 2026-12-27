@@ -1,0 +1,44 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "24a",
+   "tekst": [
+    "Pokwitowanie wystawione Chojnicom dnia [...] sierpnia 1662 r.",
+    "przez Piotra Skąpskiego,deputata wielmożnego Józefa Lasa,",
+    "podkomorzego pomorskiego z wojska JKM,na kwotę 1000 zł.pol.",
+    "/-/Piotr Skąpski,j.w."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesny maszynopis archiwum ze streszczeniem kwitu ze skanu 31: Piotr Skąpski, deputat podkomorzego pomorskiego z wojska królewskiego, kwituje Chojnice w sierpniu 1662 r. z odbioru 1000 złotych polskich.",
+ "osoby": [
+  [
+   "Piotra Skąpskiego",
+   "Piotr Skąpski",
+   "deputat wojskowy, wystawca kwitu",
+   ""
+  ],
+  [
+   "Józefa Lasa",
+   "",
+   "podkomorzy pomorski (nazwisko według maszynopisu, wątpliwe)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1662-08"
+ ],
+ "uwagi": "Cała karta to współczesny maszynopis archiwum, nie rękopis. Dzień przebity na maszynie kilka razy i nieczytelny; w tekście zostawiono więc lukę, a w datach sam miesiąc; rękopis na skanie 31 ma „23 Augusty 1662”. „Józefa Lasa” to prawdopodobnie błąd maszynopisu: w podpisie na skanie 31 widać raczej „Jmści Pana Podkomorzego”, bez nazwiska, dlatego formy ujednoliconej nie podano. Na dole numer 13 w kółku. Strona lewa bez tekstu."
+}

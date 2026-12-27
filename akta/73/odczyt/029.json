@@ -1,0 +1,46 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "Ja nizey podpisany daię ten Kwit Miasteczku J K Mści",
+    "Chonicowi na zlotych polskich sto, ktore pro Mens(e) Augusto",
+    "wedle Ordinacyiey Ich M P P Commissarzow J K Mści w Tho=",
+    "runiu d. 25 Februarij uczynioney na prowizią Guarnizunow",
+    "Pruskich nalezaly, poniewaß są zaplacone. Na co dla pe=",
+    "wnosci przy piecięci moiey się podpisuię. Dan we Tcze=",
+    "wie dnia 9 Augusti 1661 Roku. S.[?]",
+    "Jan Ignacy Bąkowski Podk(omorz)y",
+    "Chełmiń(ski) J K Mci Commis(sarz)"
+   ]
+  }
+ ],
+ "streszczenie": "Jan Ignacy Bąkowski, podkomorzy chełmiński i komisarz królewski, kwituje w Tczewie 9 sierpnia 1661 r. miasteczko Chojnice z zapłaty 100 złotych polskich za sierpień na zaopatrzenie garnizonów pruskich, według postanowienia komisarzy królewskich w Toruniu z 25 lutego.",
+ "osoby": [
+  [
+   "Jan Ignacy Bąkowski",
+   "Jan Ignacy Bąkowski",
+   "podkomorzy chełmiński, komisarz królewski, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Tczew",
+  "Toruń",
+  "Chojnice"
+ ],
+ "daty": [
+  "1661-02-25",
+  "1661-08-09"
+ ],
+ "uwagi": "Tekst kwitu pisała ta sama ręka co na skanach 23, 25, 27 i 28, podpis własnoręczny Bąkowskiego. „Chonicowi” i „piecięci” tak w rękopisie. Jedynka na końcu roku pisana jak „j”. Znak po roku, podobny do „S.”, może być tylko zakrętasem. „Commis(sarz)” przechodzi w zakrętas. Pieczęć odciśnięta pod papierem, na dole numer 12 w kółku. Strona lewa bez tekstu."
+}
