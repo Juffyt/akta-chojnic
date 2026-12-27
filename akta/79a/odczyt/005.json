@@ -1,0 +1,167 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "56.",
+    "Einnahme | Mauer Steine | Dach- Steine | Farst Steine",
+    "Der Bestand ex A(nn)o: 1781/2 ist | - | - | -",
+    "In diesem 1782/3,ten Jahre sind zweÿ Ofen gebrandt und daraus gebracht | 28,000. | 14,300 | 600",
+    "Summa | 28,000. | 14,300. | 600.",
+    "Davon sind in A(nn)o: 1782/3 verkaufft worden",
+    "Nahmen der Käuffer | Preÿß der Mauer Steine a 6 rf. pr: mille | Dachsteine a 8 rf 30 gr pr: mil | Farst Steine a 7½ gr. pro Stück | Betrag an Gelde: rf | gr | pf",
+    "1. Johann Semff | 4000 | - | - | 24. | - | -",
+    "2 Burgermeister Heÿoff | 4000 | 2500 | - | 44. | 75 | -",
+    "3. David Lesse | 2000 | 1000 | - | 20. | 30 | -",
+    "4, George | 2000 | 1000 | - | 20. | 30 | -",
+    "5. Wittwe Semff | 2000 | 500 | - | 16 | 15 | -",
+    "6. Bäcker Liebenau | 800 | 100 | - | 5. | 57 | -",
+    "7 Salomon Hase | 2000 | 2000. | - | 28. | 60 | -",
+    "8. Quittaus | - | 7200. | 242 | 80. | 15 | -",
+    "9. Weller | 700 | - | - | 4. | 18 | -",
+    "Summa | 17,500. | 14,300. | 242 | 244. | 30 | -",
+    "Die Einnahme ist | 28,000 | 14,300. | 600.",
+    "Bleiben im Bestande | 10,500 | - | 358",
+    "Daß pro Anno 1782/3 nur würcklich zweÿ Ofen gebrant, und daraus",
+    "nicht mehr, als",
+    "28000 Mauer Steine schreibe Acht und zwanzig Tausend Mauer Steine",
+    "14300. Dach- Steine - - - . Vierzehn Tausend dreÿ Hundert Dachsteine",
+    "{und}",
+    "600 Farst- Steine sage Sechshundert Farst Steine",
+    "gebracht worden sind, attestiret. Conitz den 15t(en) apr(ilis): 1783.",
+    "Burgermeistere und Rath."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "57[?]",
+    "Nro der Beläge | Ausgabe | rf | gr | pf",
+    "150 | Dem Friedrich für 14 grosse Sümpfe[?] Lehm an zu fahren Laut Quittung vom 24t(en) oct: 1782 | 42 | - | -",
+    "151 | demselben für 16 Kleine Sümpfe[?] Lehm an zu fahren gemaes Quittung vom 30t(en) Nob(e)r 1782 | 24 | - | -",
+    "152 | demselben für 40 fuder Sand a 6 gr. die ziegelscheune aus zu streuen Laut Quitt(ung): vom 26t(en) oct: 1782 | 2 | 60 | -",
+    "153 | demselben für für 20 fuder Dampf-Erde[?] a 6 gr. gemaes Quittung vom 30ten oct: 1782 | 1. | 30 | -",
+    "154. | dem Schiebe für 20 Scheur Stangen a 3 gr gemaes Quittung vom 12ten Sept. 1782 | - | 60 | -",
+    "155 | dem Kraft für 50 Klaffter Holtz a 1 rf. 30 gr. besage Quittung vom 12t(en) Nob(e)r: 1782 | 66. | 60 | -",
+    "156 | An Accise für 50 Klaffter Holtz, Laut Quittung vom 11t(en) Decb(e)r: 1782 | 1. | 55. | 6",
+    "157. | dem Ziegler Tews für die Ziegel- arbeit gemaes Quittung vom 8ten apr(ilis): 1783 | 86 | 22. | 9.",
+    "Summa | 225 | 17. | 15",
+    "Balance",
+    "Laut der vorigten Seite beträget die Einnahme. | 244 rf. | 30 gr | -",
+    "die Ausgabe ist wie vorstehet | 225 rf. | 17 gr. | 15 pf.",
+    "Bleiben zu berechnen | 19 rf. | 12 gr. | 3 pf.",
+    "vide Pag: 8.",
+    "Daß nicht mehr als nach Abzug der Ausgaben Neunzehn Thaler",
+    "12 gr. 3 pf. zu verrechnen sind, attestiret Conitz den 15t(en)",
+    "apr(ilis) 1783",
+    "Burgermeistere und Rath."
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek cegielni miejskiej w Chojnicach za rok 1782/83. W dwóch wypałach powstało 28 000 cegieł, 14 300 dachówek i 600 gąsiorów; dziewięciu kupujących, w tym burmistrz Heÿoff, zapłaciło 244 talary 30 groszy. Wydatki (glina, piasek, drewno, akcyza, praca strycharza Tewsa) wyniosły 225 talarów 17 groszy 15 fenigów, zostało więc 19 talarów 12 groszy 3 fenigi, co burmistrzowie i rada poświadczyli 15 kwietnia 1783 r.",
+ "osoby": [
+  [
+   "Johann Semff",
+   "Johann Senff",
+   "kupujący cegłę",
+   ""
+  ],
+  [
+   "Heÿoff",
+   "Heyoff",
+   "burmistrz, kupujący cegłę i dachówkę",
+   ""
+  ],
+  [
+   "David Lesse",
+   "David Lesse",
+   "kupujący cegłę i dachówkę",
+   "Chojnice"
+  ],
+  [
+   "George",
+   "George",
+   "kupujący cegłę i dachówkę",
+   ""
+  ],
+  [
+   "Wittwe Semff",
+   "Senff",
+   "wdowa, kupująca cegłę i dachówkę",
+   ""
+  ],
+  [
+   "Liebenau",
+   "Liebenau",
+   "piekarz, kupujący cegłę i dachówkę",
+   "Chojnice"
+  ],
+  [
+   "Salomon Hase",
+   "Salomon Haase",
+   "kupujący cegłę i dachówkę",
+   "Chojnice"
+  ],
+  [
+   "Quittaus",
+   "Quitaus",
+   "murarz, kupujący dachówkę i gąsiory",
+   "Chojnice"
+  ],
+  [
+   "Weller",
+   "Weller",
+   "kupujący cegłę",
+   ""
+  ],
+  [
+   "Friedrich",
+   "Friedrich",
+   "woził glinę, piasek i ziemię dla cegielni",
+   ""
+  ],
+  [
+   "Schiebe",
+   "Schiebe",
+   "dostawca żerdzi",
+   ""
+  ],
+  [
+   "Kraft",
+   "Kraft",
+   "dostawca drewna",
+   ""
+  ],
+  [
+   "Tews",
+   "Tews",
+   "strycharz (cegielnik)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1782-09-12",
+  "1782-10-24",
+  "1782-10-26",
+  "1782-10-30",
+  "1782-11-12",
+  "1782-11-30",
+  "1782-12-11",
+  "1783-04-08",
+  "1783-04-15"
+ ],
+ "uwagi": "Skrót „rf” oddaje znak talara, „gr” znak grosza, „pf” znak feniga. Rachunek liczy talar po 90 groszy, grosz po 18 fenigów; wszystkie sumy się zgadzają. Lata obrachunkowe zapisane jako 178 z ułamkiem 1/2 lub 2/3. Kropki wypełniające wiersze pominięto, puste pola oznaczono „-”. W nagłówkach złączono wiersze jednej rubryki; pod „Farst Steine” jest u góry nieczytelny, rozmazany znak. „Farst” (tak w piśmie, może „Forst”) to gąsiory na kalenicę. Dopisane {und} stoi nad „Farst- Steine”. „Sümpfe” (doły z gliną) i „Dampf-Erde” niepewne; „für für” powtórzone przez pisarza. Nazwisko „Semff” pisarz zapisuje wyraźnie przez „m”; to zapewne rodzina Senff z księgi obywateli, stąd forma ujednolicona. Pierwsza litera nazwiska burmistrza jest taka sama jak w „Hase”; innego potwierdzenia nazwiska Heÿoff nie ma. „Quittaus”: na skanie 7 ten sam zapis z określeniem „Maurer”, a spis mieszczan (jednostka 32a, skan 20) ma murarza Christiana Quitausa. Salomon Haase i David Lesse też są w jednostce 32a (skan 22). „George” bez nazwiska albo to samo nazwisko. Numery kart 2 (atrament) i 3 (ołówek), starsze numery 56 i 57 w rogach; w drugim siódemka częściowo zakryta uszkodzonym rogiem. W dacie pod bilansem cyfra 3 w roku poprawiana. „vide Pag: 8” odsyła do dalszej strony rachunku. Pod poświadczeniami nie ma podpisów imiennych."
+}

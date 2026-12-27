@@ -1,0 +1,35 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "{Ziegelei - Kalkbrennerei - Forstrechnung}",
+    "{1782/3}",
+    "Specielle Berechnung",
+    "Von der Ziegelleÿ",
+    "der Stadt Conitz",
+    "Von Trinit(atis) 1782.",
+    "Biß dahin 1783."
+   ]
+  }
+ ],
+ "streszczenie": "Karta tytułowa szczegółowego rachunku cegielni miasta Chojnic za rok od święta Trójcy Świętej 1782 do tegoż święta 1783.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1782",
+  "1783"
+ ],
+ "uwagi": "Lewa strona to pusta wewnętrzna strona okładki. Dwa pierwsze wiersze to późniejszy dopisek ołówkiem, obejmujący całą jednostkę (cegielnia, wapiennik, lasy). Numer 1 ołówkiem; w prawym górnym rogu starszy numer 55 atramentem. Róg i prawy brzeg karty uszkodzone. Okrągła pieczątka Archiwum Państwowego w Bydgoszczy pominięta w tekście."
+}
