@@ -1,0 +1,85 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "Komisarze :",
+    "Adam Stanisław biskup warmijski i sambijski l.s.",
+    "A,de Leubnitz l.s.",
+    "F.Reyger l.s.",
+    "I.F.Krokisius l.s."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "mit der laut Hohen Ordre bereits fertig stehenden Mi-",
+    "litarischen execution unausbleiblich zu verfahren. Und",
+    "wird übrigens das Directorium deren Kleineren Städ-",
+    "te gegenwärtiges Edict in Abschrifft an Sämbtliche ge-",
+    "dachte Städte weiter zu befördern hiedurch angehalten.",
+    "Gegeben zu Dantzig den 28. Junii Monats-Tag",
+    "im Jahr 1749.",
+    "Höchstgedachten Ihro Königlichen",
+    "Majestaet verordnete Commissarii",
+    "Adam Stanislaus Episcopus Varmiensis & Sam-",
+    "bien. (L.S.)",
+    "M. Rexin Capitaneus Mariæburg. (L.S.)",
+    "A. de Leubnitz (L.S.)",
+    "F. Reyger (L.S.)",
+    "I. F. Krokisius (L.S.)"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie drukowanego edyktu komisarzy królewskich, wydanego w Gdańsku 28 czerwca 1749 r. Dyrektorium mniejszych miast ma rozesłać odpisy do wszystkich tych miast. Wystawcami są biskup warmiński Adam Stanisław Grabowski, M. Rexin z Malborka, A. de Leubnitz, F. Reyger i I. F. Krokisius.",
+ "osoby": [
+  [
+   "Adam Stanislaus",
+   "Adam Stanisław Grabowski",
+   "biskup warmiński, komisarz królewski",
+   ""
+  ],
+  [
+   "M. Rexin",
+   "M. Rexin",
+   "starosta (capitaneus) malborski, komisarz królewski",
+   "Malbork"
+  ],
+  [
+   "A. de Leubnitz",
+   "A. de Leubnitz",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "F. Reyger",
+   "F. Reyger",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "I. F. Krokisius",
+   "Joannes Fridericus Krokisius",
+   "komisarz królewski",
+   "Malbork"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Malbork"
+ ],
+ "daty": [
+  "1749-06-28"
+ ],
+ "uwagi": "Prawa strona to druk, ciąg dalszy ze skanów 7 i 8; dzień i miesiąc („28. Junii”) wpisano odręcznie w wolne miejsce. Po lewej odwrocie współczesnej maszynopisowej kartki archiwum ze skanu 8; lista komisarzy pomija tam Rexina i podaje „sambijski”. „(L.S.)” oznacza miejsce pieczęci. Nazwisko Grabowskiego nie pada w druku, dodano je na podstawie imion i urzędu. Krokisius to zapewne burmistrz Malborka znany z sąsiednich jednostek. Starszy numer karty 23 przekreślony."
+}

@@ -1,0 +1,80 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "thanen Beytrages/ zehen Simplas, laut der unter Ih-",
+    "nen anitzo gebräuchlichen Taxa, auf das nechst künff-",
+    "tige S. Michaelis Fest/ als welcher terminus Ihnen hie-",
+    "mit ultimariò angesetzet wird/ mit currenten Silber-",
+    "Gelde/ und nicht anders/ an das Directorium von",
+    "Marienburg/ gegen dessen Quittung/ abtragen sollen;",
+    "das Directorium aber obbemeldete eingesammelete Gel-",
+    "der an des Herren Hauptmans und General-Oecono-",
+    "mum daselbst zu Marienburg Hochwollgebohrnen aus-",
+    "zahlen möge. Ob Wir nun zwar hoffen/ es werden",
+    "Sämbtliche Kleinere Städte/ in Erwegung der Höch-",
+    "sten Königlichen Willens-Meinung/ als auch in An-",
+    "sehung der dringenden Nothwendigkeit/ und des aus",
+    "diesem Bau vor das allgemeine Beste herfliessenden",
+    "grossen Nutzens Sich nicht entbrechen Ihren Gehor-",
+    "sam und Eiffer vor die Gemeine Wohlfahrt/ durch wil-",
+    "ligen Beytrag dieses kleinen Subsidii an den Tag zu",
+    "legen; so müssen Wir dennoch zur Warnung vor",
+    "die wieder Vermuthen etwa befindliche renitenten Ih-",
+    "nen zugleich anzeigen/ daß Wir im Fall der Säu-",
+    "mung genugsam bevollmächtiget sind/ solche Gelder",
+    "durch Militarischen executions-Zwang beytreiben zu",
+    "lassen/ und daß Wir folglich/ so gerne man auch",
+    "denen Städten ein gutes Zeügnis Ihrer Willigkeit ge-",
+    "ben/ und Sie mit unangenehmen Zwangs Mitteln ver-",
+    "schonen möchte/ nicht unterlassen können/ sowohl das",
+    "nöthige Höchsten Ortes desfals zu melden/ als auch",
+    "mit"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "Okólnik króla polskiego zawierający apel do wszystkich",
+    "miast(pomorskich)pruskich do wpłacania konty{n}gentu pięźne-",
+    "go na zabudowę przylądka Mątawy(?)(„den Montauschen Spitze",
+    "bau\"),ustanowionej uchwałą senatu w dniu 28 listopada",
+    "1748 r.w Warszawie.",
+    "Kaźde miasteczko ma wzorem r.1719 wpłacić do dyrektorium",
+    "zabudowy w Malborku za pokwitowaniem kwotę 10 sympli(w/g",
+    "zwykłej taksy)w terminie ostatecznym w monecie srebrnej",
+    "(a nie innej !)",
+    "Okólnik apeluje do karności i zrozumienia obywatelskiego",
+    "miasteczek,by te nie wahały się wpłacać w określonym ter-",
+    "minie kontyngentu,a w razie nieuiszczenia taksy liczyły",
+    "się z represjami wojskowymi i egzekucją pieniędzy siłą.",
+    "Gdańsk,dnia 28 czerwca 1749 r."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej dalszy ciąg drukowanego edyktu komisarzy królewskich z 1749 r.: mniejsze miasta mają do najbliższego św. Michała wpłacić po dziesięć sympli w srebrnej monecie do dyrektorium w Malborku, a opornym grozi egzekucja wojskowa. Po prawej maszynopisowe streszczenie edyktu po polsku, datowane w Gdańsku 28 czerwca 1749 r.",
+ "osoby": [],
+ "miejsca": [
+  "Malbork",
+  "Warszawa",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1719",
+  "1748-11-28",
+  "1749-06-28",
+  "1749-09-29"
+ ],
+ "uwagi": "Lewa strona to druk, ciąg dalszy ze skanu 7; ostatnie słowo „mit” to kustosz powtórzony na początku karty 7. Po prawej współczesna kartka archiwum (maszynopis) leżąca na karcie 7; druk spod niej jest w całości na skanie 9, tu widać tylko ostatni podpis „I. F. Krokisius (L. S.)”. Poprawki przebijane na maszynie („miasteczko”, „sympli”, „do karności”, „represjami”, „Gdańsk”) oddano w wersji poprawionej, błędy „pięźnego” (pieniężnego) i „Kaźde” zostawiono. Maszynopis nazywa pismo okólnikiem króla, a w druku wystawcami są komisarze królewscy; dyrektorium w druku to „Directorium von Marienburg”, nie dyrektorium zabudowy. Data 1749-09-29 to termin wpłaty (św. Michał). Starszy numer karty przekreślony (na skanie 9 widać 23)."
+}
