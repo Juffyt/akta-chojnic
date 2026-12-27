@@ -1,0 +1,81 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "{[...]62 6/6}",
+    "{3[?]}",
+    "Jan Ignacÿ Bąkowski Podkomorzÿ",
+    "Chełminski Podskarbi Ziem Pruskich.",
+    "Wiadomo czÿnię Iz Miasto JKM. Choÿnice vczÿniło Rachunek",
+    "dostatecznÿ, z Iedenastu Accis, na Seÿmiku w Chełmnie d(ie) 5.",
+    "Octobris in Anno 1660. iako ÿ potÿm z Piąciu Accis, tamze",
+    "na Seÿmiku d(ie) 17 Decembr(is) in eod(em) Anno vchwalonÿch.",
+    "Ktore to 11. Accis podług ich Authentÿcznÿ Attestatieÿ",
+    "vczÿniłÿ fl. 484 – 6 – 12. A Pięc Accis podług teÿze Atte:",
+    "statieÿ vczÿniłÿ fl. 266 – 10. Co vczÿni in Suma fl 750 – 16 – 12",
+    "Na to wÿdali za Podskarbstwa JM Pana Ebbinskiego[?] fl 630.",
+    "A za kwitem Jm P. Zawackiego Burgrabi Malborskiego z roska:",
+    "zania mego na tez Accizÿ wÿdali fl. 120 – 16 – 12. Czÿni",
+    "tedÿ Suma co zapłacili fl. 750 – 16 – 12. Z tÿch tedÿ wÿzeÿ",
+    "mianowanÿch Accis pomienione Miasto kwituię. Na co się",
+    "przÿ Pieczenci Skarbowÿ ręką swą podpisałem Datt(um) w Toro:",
+    "nine[?] d(ie) 6 Junÿ, Anno. 1662.",
+    "Jan Ignacy Bąkowski Podkom(orzy)",
+    "Chełm(inski) Podskar(bi) Ziem Prus(kich)",
+    "Edward Rÿbben",
+    "Pisarz Skar(bowy) Z(iem) Prus(kich)",
+    "mpp[?]",
+    "{17[?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Jan Ignacy Bąkowski, podkomorzy chełmiński i podskarbi ziem pruskich, kwituje w Toruniu 6 czerwca 1662 r. Chojnice z 11 akcyz (484 floreny 6 groszy 12 denarów) i 5 akcyz (266 florenów 10 groszy), uchwalonych na sejmikach w Chełmnie 5 października i 17 grudnia 1660 r. Z sumy 750 florenów 16 groszy 12 denarów miasto wydało 630 za poprzedniego podskarbiego i 120 florenów 16 groszy 12 denarów za kwitem burgrabiego malborskiego Zawackiego.",
+ "osoby": [
+  [
+   "Jan Ignacÿ Bąkowski",
+   "Jan Ignacy Bąkowski",
+   "podkomorzy chełmiński, podskarbi ziem pruskich, wystawca kwitu",
+   ""
+  ],
+  [
+   "Ebbinskiego",
+   "",
+   "wcześniejszy podskarbi ziem pruskich",
+   ""
+  ],
+  [
+   "Zawackiego",
+   "Zawacki",
+   "burgrabia malborski",
+   "Malbork"
+  ],
+  [
+   "Edward Rÿbben",
+   "Edward Rybben",
+   "pisarz skarbowy ziem pruskich, podpisał kwit",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Chełmno",
+  "Malbork",
+  "Toruń"
+ ],
+ "daty": [
+  "1660-10-05",
+  "1660-12-17",
+  "1662-06-06"
+ ],
+ "uwagi": "Nazwisko poprzedniego podskarbiego niepewne: „Ebbinskiego” albo „Elbinskiego”, druga litera pogrubiona, zapewne poprawiana; formy ujednoliconej nie podano. Kwoty w układzie floreny – grosze – denary (12 denarów = 2 szelągi, tak jak w wykazie na skanie 13); rachunki się zgadzają. Maszynopis na skanie 14 podaje błędnie 1750 fl. Koniec nazwy miejsca wystawienia („Toro: nine[?]”) niewyraźny, przecina go ogonek litery z wiersza wyżej; chodzi o Toruń. U góry po lewej późniejszy dopisek ołówkiem, zapewne „1662 6/6”, po prawej na zagiętym brzegu niewyraźna cyfra; „17” u dołu to też późniejszy ołówek. Pod prawym podpisem zakrętas. Pieczęć owalna z herbem wyciśnięta przez papier, w otoku czytelne tylko „IOAN[...]”. Na prawym brzegu spod karty wystaje skrawek innej karty z urwanymi literami, nie do odczytania. Po lewej odwrót maszynopisu (14b) ze skanu 14."
+}

@@ -1,0 +1,48 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "12",
+   "tekst": [
+    "{Quittung d(es) Schatzmeisters[?]",
+    "über Accise Geld[?]}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "12a",
+   "tekst": [
+    "Wykaz-specyfikacja obliczonych i zapłaconych kwot za akcyz[...]",
+    "w poszczególnych terminach czasowych :",
+    "30.111660 r. | 11akcyz zapłacono w roku | = 484 fl.6 gr. 2 szel",
+    "3.02.1661 r. | 5 \" \" \" | = 266 fl.10 gr. -",
+    "12.10.1661 r. | 10 \" \" \" | = 524 fl.20 gr.2 szel",
+    "1662.10.04. | 7 \" \" \" | = 44 fl. 6 gr.2 \"",
+    "Suma | =1319 fl.14 gr. - szel",
+    "Chojnice,dnia          maja 1662 r.",
+    "Burmistrz i rada król.m.Chojnice."
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: odwrocie kwitu Bąkowskiego ze skanu 11 z późniejszą niemiecką notatką ołówkiem (pokwitowanie podskarbiego na pieniądze z akcyzy). Prawa strona: współczesny maszynopis archiwum streszcza wykaz akcyz ze skanu 13, razem 1319 florenów 14 groszy, wystawiony przez burmistrza i radę Chojnic w maju 1662 r.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1660-11-30",
+  "1661-02",
+  "1661-10-12",
+  "1662-04-10",
+  "1662-05"
+ ],
+ "uwagi": "Strona prawa to współczesna kartka maszynopisowa archiwum, prawy brzeg ucięty na zdjęciu. Maszynopis podaje początek pięciu akcyz jako 3.02.1661 (miesiąc poprawiany), rękopis na skanie 13 ma 1 lutego, dlatego w datach tylko miesiąc. „1662.10.04.” to 10 kwietnia 1662 r. Między „11” i „1660” brak kropki. Dzień w maju zostawiony pusty także w rękopisie. Notatka ołówkiem po lewej wyblakła, końcówki słów niepewne. Na lewej stronie przebija tekst skanu 11 i widać odwrót pieczęci; pod spodem wystaje karta 10."
+}

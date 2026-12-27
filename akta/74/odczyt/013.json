@@ -1,0 +1,54 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "{[...]cÿß[?]}",
+    "{[...]662}",
+    "Königlicher Stadt Konitz enthaltene Specificat(i)on",
+    "vndt richtige berechnung aller biß dato eingebrachten",
+    "Accisen, vnd was Selbige absonderlich getragen:",
+    "Anno 1660 den 30 Novembris, 11 Acci- | fl | gl | ß.",
+    "sen angefangen, haben per Annum getrag(en) | 484 | 6 | 2",
+    "Anno 1661 den 1 February, 5 Accisen an-",
+    "gefangen, haben per annum getragen | 266 | 10 | –",
+    "Anno 1661, den 12 Octobris, biß dato den 22",
+    "Maj Anni currentis 1662, 10 Accisen",
+    "haben getragen | 524 | 20 | 2.",
+    "Anno 1662 den 10 Aprilis angefangen",
+    "7 Accisen, haben biß dato getrag(en) | 44 | 6 | 2.",
+    "Summa thut | 1319 | 14 | –",
+    "Zu Vrkundt, Wir Kegenwertigen Schein",
+    "hievon, mit Vnserem der Stadt gewöhnlichen In-",
+    "s(iegel) versichern wollen. Datum Conicÿ,",
+    "Maj Anno 1662.",
+    "Burgermeistere undt",
+    "Rath Königl. Stadt Konitz",
+    "{17[?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Burmistrzowie i rada Chojnic wystawiają w maju 1662 r. pod pieczęcią miejską wykaz wszystkich akcyz zebranych od 30 listopada 1660 r. do 22 maja 1662 r. Cztery kolejne pobory (11, 5, 10 i 7 akcyz) przyniosły razem 1319 florenów 14 groszy.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1660-11-30",
+  "1661-02-01",
+  "1661-10-12",
+  "1662-04-10",
+  "1662-05-22",
+  "1662-05"
+ ],
+ "uwagi": "Kolumny kwot: floreny (fl), grosze (gl), szelągi (ß). Rachunek się zgadza (3 szelągi = 1 grosz). Dzień „30” listopada pisany na zamazanym miejscu, ale czytelny. Początek pięciu akcyz to 1 lutego 1661; maszynopis na skanie 12 podaje 3 lutego. Przed „Maj” w dacie wystawienia nie wpisano dnia. Dwa pierwsze wiersze to dopisek przy lewym brzegu, którego początek ginie w oprawie (zapewne „Accÿß 1662”). „17” u dołu to późniejszy dopisek ołówkiem. Kreska pod wierszem z 266 florenami (pod dwoma pierwszymi pozycjami) oddziela akcyzy rozliczone kwitem ze skanu 15. Pieczęć wyciśnięta przez papier, napisu nie odczytano. Po lewej karta 12 i odwrót maszynopisu (12b) ze skanu 12."
+}

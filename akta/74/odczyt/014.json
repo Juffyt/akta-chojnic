@@ -1,0 +1,78 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "14",
+   "tekst": [
+    "Choÿnice.",
+    "725 | 20 | d(enar) 12",
+    "150",
+    "700",
+    "[...]575",
+    "404 | 22 gl",
+    "404 | 22 gl",
+    "1 | 1",
+    "875 | 20",
+    "700",
+    "404 | [...]",
+    "1",
+    "1980",
+    "1",
+    "1981 | 12 | 12",
+    "1"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "14a",
+   "tekst": [
+    "Jan Ignacy Bąkowski,podkomorzy chełminski,podskarbi ziem",
+    "pruskich.",
+    "Pokwitowanie dla miasta Chojnice za wpłacenie 11 akcyz u[...]",
+    "chwalonych na sejmiku w Chełmnie dnia 5.października 1660 r.",
+    "oraz 5 akcyz uchwalonych tamże na sejmiku w dniu 17 grudnia",
+    "1660 r.na ogólną sumę 1750 fl.16 gr.12 szel.",
+    "Toruń,dnia 6 czerwca 1662 r.",
+    "/-/Jan Ignacy Bąkowski",
+    "Podkomorzy chełminski,podskarbi z.pr.",
+    "/-/Edward Rybben",
+    "pisarz skarbowy z.pruskich.",
+    "/piękna wielka pieczęć/"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: odwrocie wykazu akcyz ze skanu 13 z napisem „Choÿnice” i podręcznymi rachunkami (suma 1981 złotych 12 groszy 12 denarów). Prawa strona: współczesny maszynopis archiwum streszcza kwit ze skanu 15, w którym podskarbi Jan Ignacy Bąkowski potwierdza Chojnicom w Toruniu 6 czerwca 1662 r. zapłatę 11 i 5 akcyz.",
+ "osoby": [
+  [
+   "Jan Ignacy Bąkowski",
+   "Jan Ignacy Bąkowski",
+   "podkomorzy chełmiński, podskarbi ziem pruskich, wystawca kwitu",
+   ""
+  ],
+  [
+   "Edward Rybben",
+   "Edward Rybben",
+   "pisarz skarbowy ziem pruskich, podpisał kwit",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Chełmno",
+  "Toruń"
+ ],
+ "daty": [
+  "1660-10-05",
+  "1660-12-17",
+  "1662-06-06"
+ ],
+ "uwagi": "Rachunki po lewej są zapisane do góry nogami względem napisu „Choÿnice”; przepisano je po obróceniu, od góry. Początek sumy przed „575” jest zakryty paskiem papieru (725 + 150 + 700 = 1575). Drobne jedynki pod liczbami to zapewne przeniesienia lub poprawki. Groszy przy ostatnim 404 nie odczytano (zamazane), a zero w „20” przy 875 jest ucięte brzegiem karty. Strona prawa to współczesna kartka maszynopisowa archiwum, prawy brzeg ucięty na zdjęciu. Suma 1750 fl. w maszynopisie jest błędna: rękopis na skanie 15 ma 750 fl. 16 gr. 12 (denarów, nie szelągów). Na lewej stronie przebija tekst skanu 13."
+}

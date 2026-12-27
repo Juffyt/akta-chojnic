@@ -1,0 +1,73 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "Jan Ignacÿ Bąkowski Woiewoda Pomorski, Podskarbi",
+    "Zięm Pruskich. Skarszewski, Brodnicki etc[?] Starosta",
+    "Wiadomo czynię komu Wiedziec nalezÿ. Isz Miasto Je(g)o Kr(olewskiey) Mći",
+    "Choÿnice. Czyniąc w Skarbie Rachunek Czternastu –",
+    "Accyss na Generalnÿm Seymiku Zięm Pruskich w Malborku",
+    "d(ie) 17 Octobris A(nn)o 1668 Vchwalonÿch. Rationibus przez",
+    "Slawetnego Pana Mathÿasza Welka produxit Ze a d(ie) 1ma[?]",
+    "Decembris Roku przeszłego ad eandem diem roku teraznieÿszego",
+    "W tym Miescie Wywarzono Słodu korcÿ N(umer)o 4223. Od kazdego",
+    "po 28 szelągow Rachuiąc, Czym Summa Złotych Tysiąc",
+    "Trzysta Trzynascie g(roszy) 24. d(enarow) 12. Ktorą effectuè do Skarbu",
+    "wniesli. Z tey tedy Summÿ pomienione Miasto kwituię",
+    "y na to się przy Pieczęci Skarbowey ręką własną podpi-",
+    "suię. Dan w Starogardzie d(ie) 12 Decemb(ris) A(nn)o 166Nono",
+    "JIBąkowski Woiewoda",
+    "Com(is)[?] Ziem P(ruskich) Podskarb(i)",
+    "Kasper Zembrzuski",
+    "Pisarz Skarbu Z(iem) P(ruskich)",
+    "mp[?]",
+    "{17[?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Jan Ignacy Bąkowski, wojewoda pomorski i podskarbi ziem pruskich, kwituje w Starogardzie 12 grudnia 1669 r. Chojnice z czternastu akcyz uchwalonych na sejmiku generalnym w Malborku 17 października 1668 r. Rachunek złożył Maciej (Mathyasz) Welk: przez rok wywarzono w mieście 4223 korce słodu, po 28 szelągów od korca, razem 1313 złotych 24 grosze 12 denarów.",
+ "osoby": [
+  [
+   "Jan Ignacÿ Bąkowski",
+   "Jan Ignacy Bąkowski",
+   "wojewoda pomorski, podskarbi ziem pruskich, wystawca kwitu",
+   ""
+  ],
+  [
+   "Mathÿasza Welka",
+   "Mathias Welk",
+   "złożył rachunek w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Kasper Zembrzuski",
+   "Kasper Zembrzuski",
+   "pisarz skarbu ziem pruskich, podpisał kwit",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork",
+  "Starogard Gdański",
+  "Skarszewy",
+  "Brodnica"
+ ],
+ "daty": [
+  "1668-10-17",
+  "1668-12",
+  "1669-12",
+  "1669-12-12"
+ ],
+ "uwagi": "Rok uchwały czytam 1668: ostatnia cyfra ma ten sam kształt co ósemka w „28 szelągow”, a rachunek obejmuje czas od grudnia „roku przeszłego” do grudnia 1669 r.; maszynopis na skanie 10 podaje 1660. Stawkę 28 szelągów potwierdza rachunek (4223 × 28 szelągów = 1313 zł 24 gr 2 szelągi, czyli 12 denarów); maszynopis podaje 20 szelągów i na końcu 12 szelągów. Znak przed 12 jest taki sam jak skrót „d” przy datach. Rok wystawienia zapisany mieszanie: „166Nono”, czyli 1669. Dzień początku rachunku („1ma” grudnia) niepewny, cyfra poprawiana, dlatego w datach podano tylko miesiące. „Czym” tak w rękopisie, zapewne „czyni”. Podpis Bąkowskiego: pierwsze litery splecione (JI), skrót na początku drugiego wiersza niepewny. Kreski przy „ł” są nieregularne. Nad tekstem mały znak w kształcie krzyżyka. „17” u dołu to późniejszy dopisek ołówkiem. Pieczęć wyciśnięta przez papier, napisu nie odczytano. Po lewej karta 10 i odwrót maszynopisu (10b) ze skanu 10, tekst tylko przebija."
+}
