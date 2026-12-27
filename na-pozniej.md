@@ -40,7 +40,7 @@ Plany miasta: 1822 (6/2255, nr 249), 1896 (6/2263/0/2/9), z lat 1920–1939 (6/4
 
 ## Na miejscu: Muzeum Historyczno-Etnograficzne w Chojnicach
 
-[Dział Zbiorów Specjalnych](https://chojnicemuzeum.pl/biblioteka-muzealna-dzial-zbiorow-specjalnych) ma m.in. „Liber Regestrorum” kościoła farnego z 1738,
+[Dział Zbiorów Specjalnych](https://chojnicemuzeum.pl/biblioteka-muzealna-dzial-zbiorow-specjalnych) ma m.in. „Liber Regestrorum” kościoła farnego z 1738 (jest [wydanie w internecie](https://fbc.pionier.net.pl/publication/bb64f46fb720da53fcda), więc nie trzeba jej fotografować),
 kronikę bernardynów z Zamartego z 1747, przedwojenne gazety, mapy i dokumenty. Udostępnia je w czytelni. Zapytać, co jeszcze mają i czy można fotografować.
 
 ## Archiwum Państwowe w Gdańsku
@@ -121,9 +121,9 @@ Akt miejskich z Chojnic w tych wynikach nie było.
 | Co | Data | Skąd | Uwagi |
 |---|---|---|---|
 | [P. Jaenichen, „Meletemata Thorunensia”, strony 62–69](https://www.digitale-sammlungen.de/de/view/bsb10013264?page=364) | druk 1726–1731 | Biblioteka Bawarska, Bor. 102 bl | dwa przywileje klasztoru augustianów w Chojnicach: z Tucholi, 1365, potwierdzony przez króla Władysława IV w 1642, oraz drugi, z datą 1205. Ten drugi Jaenichen uważa za fałszerstwo Krzysztofa Janikowskiego, użyte od 1646 w sporze z miastem. Tekst zaczyna się przed stroną 62 i trwa po 69 |
-| [List z Chojnic o walce ze Szwedami pod Pawłowem](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl48) | po 3 stycznia 1657 | Pomorska BC, kopia w archive.org | druk po niemiecku |
-| [Gazetka o oblężeniu Chojnic przez króla polskiego](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl45) | po 29 października 1656 | Pomorska BC, kopia w archive.org | druk po niemiecku, także o bitwie morskiej pod Gdańskiem |
-| [List z Tucholi o walce Czarnieckiego](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl50) | 1657 | Pomorska BC, kopia w archive.org | druk po niemiecku, okolica |
+| [List z Chojnic o walce ze Szwedami pod Pawłowem](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl48) | po 3 stycznia 1657 | Pomorska BC, kopia w archive.org | 8 skanów, druk po niemiecku |
+| [Gazetka o oblężeniu Chojnic przez króla polskiego](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl45) | po 29 października 1656 | Pomorska BC, kopia w archive.org | 4 skany, druk po niemiecku, także o bitwie morskiej pod Gdańskiem |
+| [List z Tucholi o walce Czarnieckiego](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl50) | 1657 | Pomorska BC, kopia w archive.org | 8 skanów, druk po niemiecku, okolica |
 | [D. Runaw, kronika wojny trzynastoletniej](https://www.digitale-sammlungen.de/de/view/bsb10983542?page=186) | 1582 | Biblioteka Bawarska, 4 Bor. 43 s | 232 skany; na skanie 186 oblężenie Chojnic od lipca 1466 |
 | [Księga rejestrów fary w Chojnicach z 1738 roku](https://fbc.pionier.net.pl/publication/bb64f46fb720da53fcda) | wydanie 2001 | Kujawsko-Pomorska BC | 174 strony, łacina, polski i niemiecki; wydało muzeum w Chojnicach; **wszystkie prawa zastrzeżone, tylko do czytania** |
 | [Junker, o zmianie wyznania w Chojnicach ok. 1550 i o farze](https://archive.org/details/kpbc.umk.pl.537_konitz_jahresberichtuber_1841_001_211388) | 1841 | sprawozdanie gimnazjum 1840–1841, kopia w archive.org | druk po niemiecku |

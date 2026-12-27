@@ -39,7 +39,7 @@ Kwoty z „ok.” to szacunek, bo katalogi często nie podają liczby stron. Prz
 | Kujawsko-Pomorska Biblioteka Cyfrowa | [Röpell, statystyka powiatu, 1846](https://fbc.pionier.net.pl/publication/b95388120d1366ccb12f) | 108 stron | tak, spis miejscowości; domena publiczna |
 | Polona, Halle, Monachium, Toruń | przywilej z 1454, kazanie, druki ślubne i pogrzebowe z XVII i XVIII wieku, [lista](na-pozniej.md#inne-biblioteki-cyfrowe-polska-i-niemcy) | kilkanaście druków i pergamin | później |
 | Monachium (Biblioteka Bawarska) | [przywileje augustianów z Chojnic, prawdziwy z 1365 i podrobiony z datą 1205](https://www.digitale-sammlungen.de/de/view/bsb10013264?page=364) | ok. 10 stron druku | **tak, w pierwszej kolejności** |
-| Gdańsk (Pomorska BC, kopie w archive.org) | [list z Chojnic, 1657](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl48) i [gazetka o oblężeniu, 1656](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl45) | po kilka stron | **tak**, krótkie |
+| Gdańsk (Pomorska BC, kopie w archive.org) | [list z Chojnic, 1657](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl48) i [gazetka o oblężeniu, 1656](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl45) | 8 i 4 skany | **tak**, krótkie |
 | Kujawsko-Pomorska Biblioteka Cyfrowa | [księga fary z 1738, wydanie muzeum z 2001](https://fbc.pionier.net.pl/publication/bb64f46fb720da53fcda) | 174 strony | przeczytać dla siebie; prawa zastrzeżone, nie przepisywać do repozytorium |
 | Archion | księgi ewangelickie od 1632 | dostęp płatny | raczej do projektu z metrykami |
 

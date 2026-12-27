@@ -13,7 +13,7 @@ Kolejność i opisy źródeł: [na-pozniej.md](na-pozniej.md).
 | AP Gdańsk | 52 jednostki, w tym 3 mają razem 750 stron | tak | 2 zł, 3 zł (600 dpi), gotowa kopia 0 zł |
 | AP Toruń | 26 dokumentów, przeważnie pojedyncze listy | tak | 2 zł, 3 zł (600 dpi), większe do A1 10 zł |
 | AN Kraków | 3 jednostki, dwie mają razem 96 stron | tak | 2 zł, 3 zł (600 dpi), 10 zł A3–A0, klatka mikrofilmu 1 zł |
-| Muzeum w Chojnicach | co najmniej 2 rękopisy (1738, 1747) | nie sprawdzono | zapytać |
+| Muzeum w Chojnicach | co najmniej 2 rękopisy (1738, już wydany i dostępny w internecie, oraz 1747) | nie sprawdzono | zapytać |
 | GStA Berlin | kilkaset teczek i listów, liczby stron katalog nie podaje | tak | 0,50 € JPG, 4 € TIFF, 15 € zdjęcie, 30 € tomy i pieczęcie, minimum 4 € |
 | Lubeka, archiwum miejskie | 1 teczka | tak | 15 € od zamówienia + 0,80 € za skan |
 | Drezno, archiwum państwowe | 3 teczki, część tylko częściowo o Chojnicach | tak | stawka godzinowa: 12 € za kwadrans (stan 2019), zapytać |
