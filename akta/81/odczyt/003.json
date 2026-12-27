@@ -1,0 +1,43 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Akta m. Chojnic",
+    "Okładka do akt",
+    "Spór starostwa człuchowskiego z m. Chojnice",
+    "o wydanie depozytu złożonego przez v-starostę",
+    "Sonnenberga",
+    "1730.10.VI - 7.I.1764",
+    "81"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesna teczka archiwalna jednostki 81: spór starostwa człuchowskiego z miastem Chojnice o wydanie depozytu, który złożył wicestarosta Sonnenberg; dokumenty z lat 1730-1764.",
+ "osoby": [
+  [
+   "Sonnenberga",
+   "Sonnenberg",
+   "wicestarosta, złożył depozyt w mieście",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Chojnice"
+ ],
+ "daty": [
+  "1730-06-10",
+  "1764-01-07"
+ ],
+ "uwagi": "Teczka archiwum, nie rękopis z epoki. „Akta m. Chojnic” to pieczątka w ramce, na tym skanie w większej części wytarta, czytelne tylko „Akta” (resztę uzupełniono według teczek sąsiednich jednostek). „Okładka do akt” to druk, tytuł i daty dopisano odręcznie. Numer 81 wybity stemplem na obu okładkach i powtórzony ołówkiem w prawym dolnym rogu. Na lewej stronie (tył teczki) tylko nadruk producenta: Gdańskie Zakłady Papiernicze Przemysłu Terenowego."
+}
