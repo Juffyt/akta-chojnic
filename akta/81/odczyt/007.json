@@ -1,0 +1,56 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "in allen Zuträglichkeiten bin",
+    "Euer Hochwoll Edel Gebohren",
+    "Meines HochZuEhrenden Herren",
+    "Bürgemeisters",
+    "Klotzen",
+    "d(en) 10t(en) Junÿ",
+    "1730",
+    "gantz Ergebenster",
+    "Diener",
+    "J[?] Sonnenberg."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "List C.C.Sonnenberga do magistratu miasta Chojnice z dni[...]",
+    "10.06.1730 r.w sprawie swego wstawiennictwa u księźnej",
+    "w celu powstrzymania egzekucji(zagraźającej miastu ?)",
+    "najbardziej oddany sługa burmis-",
+    "trza I.Sonnenberg",
+    "Klocowo(?),dnia 10.06.1730 r."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej zakończenie listu ze skanu 6 z podpisem Sonnenberga: Klotzen, 10 czerwca 1730 r. Po prawej współczesne streszczenie tego listu po polsku: Sonnenberg obiecuje wstawić się u księżnej, by powstrzymać egzekucję.",
+ "osoby": [
+  [
+   "J[?] Sonnenberg",
+   "Sonnenberg",
+   "autor listu do burmistrza Chojnic",
+   "Klotzen"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1730-06-10"
+ ],
+ "uwagi": "Inicjał przed nazwiskiem jest spleciony z wielkim S i niepewny (J lub I, może z drugą literą); maszynopis raz podaje „C.C.”, raz „I.”. To nie zmarły administrator Christian Sonnenberg (skany 11-13), lecz zapewne jego spadkobierca: list na skanie 9 mówi o współspadkobiercach. „Klotzen” leżało zapewne w Brandenburgii (na Pomorzu); dzisiejszej nazwy nie ustalono, „Klocowo(?)” to domysł maszynopisu. Prawa strona to współczesna kartka archiwum (maszynopis), leży na karcie 7; koniec pierwszego wiersza zasłonięty. Nad nią widać początek listu miasta przepisanego w całości ze skanu 9, więc tu go nie powtórzono. Maszynistka pisze „ź” zamiast „ż”."
+}

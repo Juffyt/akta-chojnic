@@ -1,0 +1,74 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, francuski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "{A Monsieur Sonnenberg, a Klotzen.}",
+    "HochEdler Herr,",
+    "insonders Hochgeehrter Herr.",
+    "Wir haben nicht Umgang nehmen können, E. HochEdl. hierdurch",
+    "zu hinterbringen, was massen die Durchlauchtige Fürstin",
+    "Radziwillin, Groß-Cantzlerin in Litthauen, albereit von Dan-",
+    "tzig hieselbst glücklich angelanget, und bey dero Abreise von",
+    "hier nach dem Königlichen Hause Schlochau sich gegen uns ver-",
+    "nehmen lassen, was massen Sie die Bezahlung der alhier locirten",
+    "Gelder, so E. HochEdl. zugehörig sind, durchauß von uns verlange.",
+    "Wann nun E. HochEdl. zur Genüge wissend, daß diese Gelder schon",
+    "seit einigen Jahren unter dem Fürstlichen Arresto gestanden,",
+    "so werden Sie dahin bemühet seyn, entweder die relaxationem",
+    "arresti zu impetriren, oder unsere über das Capital außge-",
+    "stellete obligation uns zu lieffern, damit wir nicht etwan ge-",
+    "fähret, oder gar in Schaden und Unkosten gesetzet werden mögen.",
+    "Denn wir wiederhohlen hiebey mit gutem Bedacht, was wir vor",
+    "diesem ~~beygebracht~~ {Verinnert[?]} haben, daß wir nemlich auf den Fall irgend",
+    "einer Weiterung, wegen des Capitals so wohl selbst, alß auch derer",
+    "expensen, uns einen völligen regressum an E. HochEdl. und",
+    "dero sämtliche Mit-Erben hierdurch feyerlichst und auß-",
+    "drücklich vorbehalten, denn wir um solcher Gelder willen uns",
+    "in Unkosten und Schaden ~~zu~~ setzen {zu lassen} nicht gemeinet oder genöthiget",
+    "sind. E. HochEdl. werden demnach auf das geschwindeste solche Ver-",
+    "fügung zu machen belieben, damit wir mit unseren Nachkommen",
+    "mögen genungsam gesichert seyn. In Erwartung einer beliebigen",
+    "Antword und deutlichen Erklärung, verharren wir mit aller",
+    "consideration,",
+    "E. HochEdl.",
+    "Conitz, d. 28. Junÿ, 1730.",
+    "dienstergebene",
+    "Bürgermeistere und Raht in Conitz"
+   ]
+  }
+ ],
+ "streszczenie": "Brudnopis listu burmistrzów i rady Chojnic do Sonnenberga w Klotzen z 28 czerwca 1730 r. Księżna Radziwiłłowa, w drodze z Gdańska do Człuchowa, zażądała od miasta wypłaty ulokowanych tu pieniędzy Sonnenberga, od lat objętych jej aresztem. Miasto prosi, by uzyskał zniesienie aresztu albo zwrócił miejski zapis dłużny, i zastrzega sobie zwrot strat od niego i współspadkobierców.",
+ "osoby": [
+  [
+   "Monsieur Sonnenberg",
+   "Sonnenberg",
+   "adresat, współspadkobierca pieniędzy ulokowanych w Chojnicach",
+   "Klotzen"
+  ],
+  [
+   "Fürstin\nRadziwillin",
+   "Anna Radziwiłł",
+   "księżna, kanclerzyna wielka litewska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Człuchów",
+  "Chojnice"
+ ],
+ "daty": [
+  "1730-06-28"
+ ],
+ "uwagi": "Brudnopis z poprawkami. Kartka naklejona na większy arkusz: na niej numer 5, na arkuszu numer 7 (przyjęto 7, bo odwrocie na skanie 10 ma numer 8). Adres w pierwszym wierszu dopisany drobno w prawym górnym rogu. Słowo „Verinnert” (sens: przypomnieli) wpisane nad skreślonym „beygebracht” jest rozmazane i niepewne. Przed podpisem stoi mały zawijas bez znaczenia literowego. „HochEdl.” to skrót tytułu grzecznościowego (HochEdlen), zostawiony bez rozwinięcia. Dzisiejszej nazwy „Klotzen” nie ustalono. Imię księżnej według pozwu na skanach 11-13. Lewa strona to odwrocia maszynopisów i karta 4, bez nowego tekstu."
+}

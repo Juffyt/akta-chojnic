@@ -1,0 +1,55 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "List burmistrza i rady miasta Chojnice do p.Sonnenberga",
+    "w Kłocowie.",
+    "W sprawie depozytu pienięźnego stanowiącego własność ro-",
+    "dziny Sonnenbergów.Na zalecenie ks.Radziwiłłowej,która w",
+    "czasie podróźy z Gdanska do Człuchowa zatrzymała się w Choj-",
+    "nicach,miasto winno wypłacić depozyt właścicielowi.W tym",
+    "celu burmistrz wzywa Sonnenberga do dostarczenia pisemnego",
+    "cofnięcia aresztu,jakim depozyt od lat obłoźony był przez",
+    "księźnę.",
+    "Miasto obawia się,by w razie wypadków losowych niepodjęty",
+    "depozyt nie stał się źródłem strat dla miasta.",
+    "Chojnice,dnia 28 czerwca 1730 r.",
+    "Burmistrz i rada..."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie po polsku listu burmistrza i rady Chojnic do Sonnenberga z 28 czerwca 1730 r. (rękopis na skanie 9): sprawa depozytu Sonnenbergów, zajętego od lat przez księżną Radziwiłłową.",
+ "osoby": [
+  [
+   "p.Sonnenberga",
+   "Sonnenberg",
+   "adresat listu miasta, współwłaściciel depozytu",
+   "Klotzen"
+  ],
+  [
+   "ks.Radziwiłłowej",
+   "Anna Radziwiłł",
+   "księżna, obłożyła depozyt aresztem",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1730-06-28"
+ ],
+ "uwagi": "Współczesna kartka archiwum (maszynopis), położona na karcie 7; nad nią widać początek rękopisu przepisanego w całości ze skanu 9. Nazwa „Kłocowie” przebijana na maszynie; w rękopisie jest „Klotzen”. Streszczenie różni się od rękopisu: tam księżna żąda wypłaty pieniędzy, a miasto prosi Sonnenberga, by uzyskał zniesienie aresztu albo zwrócił miejski zapis dłużny. Po lewej odwrocie maszynopisu ze skanu 7 (tekst prześwituje lustrzanie), pod nim karta 4 przepisana na skanie 7. Imię księżnej według pozwu na skanach 11-13. Maszynistka pisze „ź” zamiast „ż”."
+}
