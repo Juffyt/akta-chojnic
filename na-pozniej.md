@@ -244,7 +244,7 @@ Uwaga: „Conitz Poltzki” w drukach z lat 1627 i 1628 to hetman Koniecpolski, 
 
 ### Siódme szukanie: niemiecki portal gazet
 
-[Deutsches Zeitungsportal](https://www.deutsche-digitale-bibliothek.de/newspaper/search?query=Conitz&sort=sort.publication_date%20asc&rows=100) ma 6486 numerów gazet ze słowem „Conitz” z lat 1717–1949. Przejrzano pierwszą setkę według daty, do lipca 1791. Większość to wzmianki o wojskach rosyjskich z lat 1758–1761 i ogłoszenia sądowe. Na skanie przeczytano tylko numer z 21 listopada 1769, reszta jest z urywków odczytu maszynowego. Praw do poszczególnych skanów nie sprawdzono.
+[Deutsches Zeitungsportal](https://www.deutsche-digitale-bibliothek.de/newspaper/search?query=Conitz&sort=sort.publication_date%20asc&rows=100) ma 6486 numerów gazet ze słowem „Conitz” z lat 1717–1949. Przejrzano pierwszą setkę według daty, do lipca 1791. Większość to wzmianki o wojskach rosyjskich z lat 1758–1761 i ogłoszenia sądowe. Na skanie przeczytano tylko numer z 21 listopada 1769, reszta jest z urywków odczytu maszynowego. Numer z 21 listopada 1769 jest w domenie publicznej, praw do pozostałych skanów nie sprawdzono.
 
 | Data gazety | Gazeta | O czym |
 |---|---|---|
@@ -260,8 +260,32 @@ Uwaga: „Conitz Poltzki” w drukach z lat 1627 i 1628 to hetman Koniecpolski, 
 | 3 marca 1775 | [Altonaischer Mercurius](https://www.deutsche-digitale-bibliothek.de/newspaper/item/77H3NSVIDDQT33ASBPFRL23PZQ5VZOZO?query=Conitz&issuepage=2) | trzęsienie ziemi w Gronowie, dwie mile od Chojnic |
 | 17 stycznia 1786 | [Allgemeine Literatur-Zeitung](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RDT4NTVR3HHRTDYNA2D7TC5IP34RIT3X?query=Conitz&issuepage=4) | wspomnienie o lekarzu Nathanaelu Matthäusie von Wolfie, urodzonym w Chojnicach w 1724, synu aptekarza |
 
-List z 1769 roku napisał 12 października kupiec, który wracał z Gdańska. Według niego marszałek Beklewski wszedł do miasta 30 września wieczorem i zamknął bramy. 3 października przyszedł pułkownik Morawski, a po nim z pomocą pułkownik Skurzewski, i 6 października wpuszczono ich na mocy ugody.
+List z 1769 roku jest [przepisany w całości](gazety/1769-11-21-reichs-post-reuter.md). Napisał go 12 października kupiec, który wracał z Gdańska. Według niego marszałek Beklewski wszedł do miasta 30 września wieczorem i zamknął bramy. 3 października przyszedł pułkownik Morawski, a po nim z pomocą pułkownik Skurzewski, i 6 października wpuszczono ich na mocy ugody.
 Potem Beklewski zabrał sukno bez zapłaty, zażądał 1000 dukatów i uwięził radę miasta oraz starszego, sześćdziesięcioletniego pastora. Autor ocenia straty miasta na 3000 dukatów. To relacja jednej strony, niechętna konfederatom.
+
+### Ósme szukanie: „Konitz” i „Stadt Conitz” w niemieckich gazetach
+
+W Deutsches Zeitungsportal hasło „Konitz” daje 57 400 numerów. Przejrzano pierwszą setkę według daty, do 1786.
+Najlepsze jest „Stadt Conitz” w cudzysłowie: tylko 77 numerów, przejrzane wszystkie. Praw do skanów nie sprawdzono.
+
+| Data gazety | Gazeta | O czym | Obejrzane na skanie |
+|---|---|---|---|
+| 24 lipca 1767 | [Reichs-Post-Reuter](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BII75E3WX4OSJBK3FKBOCNRVAFMOCIKB?query=Konitz&issuepage=1) | akt przystąpienia małych miast Prus, w tym Chojnic, do konfederacji toruńskiej | tak |
+| 5 stycznia 1769 | [Augsburgische Ordinari Postzeitung](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KAPSMW4U2DNAK554A3E5PNCJQVX7DSGE?query=Konitz&issuepage=2) | 120 pruskich huzarów napadło w Chojnicach konfederatów, wzięło 100 jeńców i 2000 dukatów | tak |
+| 30 kwietnia 1770 | [Augsburgische Ordinari Postzeitung](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WULZYZHFUIAYTKPZ6ZTYRD5SMDCPUFMF?query=Konitz&issuepage=2) | krwawa potyczka pruskiego oddziału z konfederatami w „Sehlen” (zapewne Żalno), półtorej mili od Chojnic | tak |
+| 10 października 1772 | [Staats- und gelehrte Zeitung](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZ6W5WJLSY7FH3ETWK27I4A3FHTMRJ5L?query=Konitz&issuepage=3) | nowa pruska poczta przez Chojnice do Gniewu | nie |
+| 2 października 1800 | [Berlinische Nachrichten](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EEXVFEN6K7NZHWW2NSAPEAI7Z7B4Y7K5?query=%22Stadt%20Conitz%22&issuepage=11) | obwieszczenie burmistrza i rady Chojnic | nie |
+| **12 lutego 1807** | [Berlinische Nachrichten](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TCLJ3T6JUFDPTIOWBO2LKTMFOWWXQTTY?query=%22Stadt%20Conitz%22&issuepage=2) | **wyciąg z listu generała Kosińskiego z kwatery głównej w Chojnicach, 27 stycznia 1807**; prowadził przednią straż korpusu Dąbrowskiego na Gdańsk | tak, początek |
+| 9 i 14 maja 1807 | [9 maja](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A3ECRKBQ2ZOW4FM7BAEILSN2AKSK67KU?query=%22Stadt%20Conitz%22&issuepage=6), [14 maja](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NTP7RFQFX4F6QPBUA4MZJAAMZ2FN374Y?query=%22Stadt%20Conitz%22&issuepage=10) | miasto szuka pożyczki na dostawy dla armii francuskiej | nie |
+| 10 września 1816 | [Berlinische Nachrichten](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UZT5V3IF3BI2LFH3MLBEV5C2SWN6JAOW?query=%22Stadt%20Conitz%22&issuepage=13) | zakładanie ksiąg hipotecznych dla posiadłości w mieście i okolicy | nie |
+| 5 i 7 października 1846 | [apel magistratu](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UKZFAOAUKSAFT26BCF6CO2B5X2RD3ZUE?query=%22Stadt%20Conitz%22&issuepage=4), [opis](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EQ7RZYHGJ37WZYOJG334F532UZL6L3SO?query=%22Stadt%20Conitz%22&issuepage=2) | pożary 29 i 30 września: ponad 20 budynków w mieście i ponad 30 na przedmieściu | nie |
+| 24 stycznia 1874 | [Bonner Zeitung](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FAX454BWIPBWKASAUNV3ABBUVD56WGSF?query=%22Stadt%20Conitz%22&issuepage=2) | adres mieszkańców Chojnic, najpewniej do Bismarcka | nie |
+
+**Uwaga na pomyłkę:** „Konitz” w gazetach z maja–lipca 1758 to często Konice na Morawach (obok Litovela i Moravskiej Třebovej), nie Chojnice.
+Tak samo w dwóch numerach z 13 czerwca 1758 z generałem Laudonem, które wyszły pod hasłem „Conitz”.
+
+Inne biblioteki: [Drezno](https://sachsen.digital/suche?tx_find_find%5Bcontroller%5D=Search&tx_find_find%5Bq%5D%5Bdefault%5D=Conitz) ma trzy druki, w tym znanego już Goedtkego 1724.
+Getynga ma jedno trafienie, matematyczne. Ogólnoniemieckie katalogi druków XVII i XVIII wieku (VD17, VD18), a z nimi Wolfenbüttel, nie zostały sprawdzone, bo serwer nie odpowiadał.
 
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 

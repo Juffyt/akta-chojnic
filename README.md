@@ -77,3 +77,7 @@ Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md).
 ## Książki pomocnicze
 
 [Uppenkamp, historia Chojnic, 1873](ksiazki/uppenkamp-1873/README.md): druk z domeny publicznej, przepisany w całości, osobno od akt.
+
+## Dawne gazety
+
+[List kupca o konfederatach w Chojnicach, 1769](gazety/1769-11-21-reichs-post-reuter.md): druk z domeny publicznej, przepisany w całości.
