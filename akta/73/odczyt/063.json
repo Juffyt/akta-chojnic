@@ -1,0 +1,40 @@
+{
+ "skan": 63,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "56a",
+   "tekst": [
+    "/13/ i /15/ Odpis pisma z Białego Boru stwierdzającego,jaki",
+    "był tradycyjny klucz rozdziału wszelkich ciężarów/danin,po-",
+    "datków zwyczajnych i nadzwyczajnych,hibern,rekrutacji itd./",
+    "wsród miast,których patronem były Chpjnice :",
+    "Chojnice płaciły połowę kwoty podatku",
+    "Debrzno płaciło 2/3 drugiej połowy podatku",
+    "Człuchów płacił 1/3 \" \" \"",
+    "Biały Bór,dnia 18 czerwca 1683 r.",
+    "Burmistrz i rada.",
+    "/miejsce pieczęci/"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie zaświadczenia burmistrza i rady Białego Boru z 18 czerwca 1683 r. o dawnym podziale podatków: połowę płaciły Chojnice, z drugiej połowy dwie trzecie Debrzno i jedną trzecią Człuchów.",
+ "osoby": [],
+ "miejsca": [
+  "Biały Bór",
+  "Chojnice",
+  "Debrzno",
+  "Człuchów"
+ ],
+ "daty": [
+  "1683-06-18"
+ ],
+ "uwagi": "Współczesna maszynopisowa kartka archiwum, nie zapis z epoki; dotyczy niemieckiego oryginału ze skanu 62 i polskiego przekładu ze skanu 64. „Chpjnice” i „wsród” to błędy maszynopisu. Rękopis nie nazywa Chojnic patronem innych miast, mówi tylko o miastach starostwa człuchowskiego. Na dole ołówkiem numery 27 i 28 w kółkach. Lewa strona bez tekstu."
+}

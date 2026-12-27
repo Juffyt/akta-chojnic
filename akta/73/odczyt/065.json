@@ -1,0 +1,32 @@
+{
+ "skan": 65,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "58",
+   "tekst": [
+    "Versio polonica Testimonij, qvod Civitas",
+    "Baldenburgensis dedit Civitati Conicens(i)",
+    "qvoad hybernalia. A(nn)o 1683.",
+    "Num. 114."
+   ]
+  }
+ ],
+ "streszczenie": "Łaciński napis kancelaryjny na odwrocie dokumentu ze skanu 64: polski przekład świadectwa, które miasto Biały Bór dało miastu Chojnice w sprawie hiberny w 1683 r., numer 114.",
+ "osoby": [],
+ "miejsca": [
+  "Biały Bór",
+  "Chojnice"
+ ],
+ "daty": [
+  "1683"
+ ],
+ "uwagi": "Odwrocie polskiego przekładu ze skanu 64. Słowo „polonica” napisane na innym, poprawionym słowie. Spod karty 58 wystaje z lewej brzeg niżej leżącej karty z początkiem numeru „5”. Prawa strona to pusty brzeg następnej karty."
+}

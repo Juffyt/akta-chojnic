@@ -1,0 +1,39 @@
+{
+ "skan": 61,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "54",
+   "tekst": [
+    "Administratoris Człuch(en)sis [?] Plaskowski Attestatum,",
+    "quod Ci(vi)tas Conic(en)sis in Contributionibus solvendis semper",
+    "dederit dimidiam partem. Anno 1683.",
+    "Num. 29."
+   ]
+  }
+ ],
+ "streszczenie": "Łaciński napis kancelaryjny na odwrocie zaświadczenia ze skanu 60: poświadczenie administratora człuchowskiego Pląskowskiego, że miasto Chojnice przy opłacaniu kontrybucji zawsze dawało połowę, z 1683 r., numer 29.",
+ "osoby": [
+  [
+   "Plaskowski",
+   "Maciej Franciszek Pląskowski",
+   "dawny administrator starostwa człuchowskiego, wystawca zaświadczenia",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Chojnice"
+ ],
+ "daty": [
+  "1683"
+ ],
+ "uwagi": "Odwrocie zaświadczenia ze skanu 60, którego tekst przebija lustrzanie. Drugie słowo ściśnięte i zamazane, ze znakiem skrótu: czytam „Człuchensis” (człuchowskiego), odczyt niepewny. W roku trzecia cyfra poprawiana, nad nią i nad czwartą dodatkowe kreski; 1683 potwierdza dopisek ołówkiem na skanie 60. Imiona Pląskowskiego podano według podpisu na skanie 60. Po prawej brzeg karty 55 ze skanu 62 (dopisek „1683 Kontribution” i numer 27 w kółku)."
+}
