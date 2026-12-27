@@ -1,0 +1,68 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "4 lipca | 1/4 barana | - fl. 16,5 gr",
+    "6 \" | 1/4 \" 1 łopatka | - \" 24 \"",
+    "Razem 48 fl.15 gr.",
+    "/-/Jan Michał Ehlert."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "Was die H(er)rn. StadtElsten[?] an fleisch",
+    "vor die H(er)rn: Pohlen von mir genomen.",
+    "d(en) 18 Junÿ. 16 ℔ Rindfleisch | 1 fl | 18 gl.",
+    "d(en) 19 Junÿ ¼ Ochsen gewogen 84 ℔: | 8 | 12.",
+    "d(en) 19 Junÿ. 15 ℔ Rindfleisch | 1 | 15 gl",
+    "d(en) 19 Junÿ. 10 ℔ schweinfleisch. | 1 | -",
+    "d(en) 19 Junÿ ½ schöpsen | 1 | 3 gl.",
+    "d(en) 20 Junÿ. 44 ℔ Rindfleisch | 4 | 12 gl.",
+    "d(en) 20 Junÿ 14 ℔: schweinfleisch | 1 | 12 gl.",
+    "d(en) 20 Junÿ. ½ schöpsen | 1 | 3 gl.",
+    "d(en) 28 Junÿ ¼ Ochsen gewogen 102 ℔: | 10 | 6 gl",
+    "d(en) 28 Junÿ. 1 schöpsen | 2 | 6 gl",
+    "d(en) 28 Junÿ 11 ℔ Rindfleisch | 1 | 3",
+    "d(en) 29 Junÿ 2 schöpsen | 4 | 12",
+    "d(en) 29 Junÿ ½ Kalb | 1 | 6",
+    "d(en) 29 Junÿ ¾ schöpsen 1 blat | 2 | -",
+    "d(en) 29 Junÿ. 16 ℔: Rindfleisch | 1 | 18 gl.",
+    "d(en) 29 Junÿ 1 Ochsen Geschlacht | 1 | 6 gl.",
+    "d(en) 30 Junÿ. ¼ schöpsen | - | 16½ gl.",
+    "d(en) 30 Junÿ 3 ℔: Rindfleisch | - | 9 gl.",
+    "d(en) 1 Julÿ. ¼ schöpsen 1 Lapatche[?]. | - | 24 gl.",
+    "d(en) 1 Julÿ: ½ schöpsen | 1 | 3 gl.",
+    "d(en) 4 Julÿ. ¼ schöpsen | - | 16½ gl.",
+    "d(en) 6 Julÿ: ¼ schöpsen 1 Lapatche[?] | - | 24 gl.",
+    "Suma 48. fl 15 gl.",
+    "Johann Michael Ehlert."
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek Johanna Michaela Ehlerta za mięso, które starsi miasta wzięli od niego dla „panów Polaków” między 18 czerwca a 6 lipca (roku nie podano): wołowina, wieprzowina, baranina i pół cielęcia, a także 1 floren 6 groszy za ubitego wołu. Razem 48 florenów 15 groszy. Po lewej koniec współczesnego tłumaczenia tego rachunku.",
+ "osoby": [
+  [
+   "Johann Michael Ehlert",
+   "Johann Michael Ehlert",
+   "wystawca rachunku za mięso, zapewne rzeźnik",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Lewa strona to współczesny maszynopis archiwum: dokończenie polskiego tłumaczenia ze skanu 5 (nazwisko podane w nim jako „Jan Michał Ehlert”), koniec wiersza częściowo zasłonięty przez rękopis. Rękopis nie podaje roku ani miejscowości; Chojnice wynikają z przynależności do akt miasta, a zawód wystawcy z treści. Suma się zgadza: pozycje dają dokładnie 48 fl 15 gl. Maszynopis ze skanu 5 podaje pod 19 czerwca 15 funtów wieprzowiny, w rękopisie jest wyraźnie 10. Znak florena oddano jako „fl”, znak grosza jako „gl”, znak funta jako „℔”; kreski prowadzące do kwot pominięto. „StadtElsten” to starsi miasta (Eltesten), litera po „El” nieczytelna, możliwe „Eltsten”. „schöpsen” to skopy (barany), „blat” to łopatka lub udziec; „Lapatche” niepewne (może „Lapatcke”), zapewne z polskiego „łopatka”. Podwojone „n” w „Johann” zapisane kreską nad literą, w „genomen” i „Suma” kreska możliwa także nad „m”. Numer 5 skreślony, na dole przekreślony znak ołówkiem."
+}

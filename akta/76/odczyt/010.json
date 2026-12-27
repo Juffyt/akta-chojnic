@@ -1,0 +1,110 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, francuski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "14",
+   "tekst": [
+    "Einliegenden brieff an den H(er)rn: Administr. v.",
+    "Dzikowski in Schlochau wolle gebethen ha[...]",
+    "ben, ohnbeschwer durch jemanden richtig abge[...]",
+    "ben zu laßen, und die bemühung darvor[?] beste[...]",
+    "zu excusiren, der ich Ew. WohlEdl. hiermi[...]",
+    "alles vergnügtes wohlseÿn anerwünsche, u[...]",
+    "der Gnaden des Allerhöchsten empfehle, auc[...]",
+    "überdieß versichere, daß ich allstetts nechs[...]",
+    "schönster begrüßung zu dero Diensten be[...]",
+    "harre,",
+    "Ew: Wohl Edl: Wohlweisen/:",
+    "Meiner insonders Hochgeehrt„",
+    "großgünstigen Herren",
+    "Dantzig",
+    "den 15. Maÿ.",
+    "ao. 1715.",
+    "dienstergebenst",
+    "pr. DSchülle[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "Ich Endes unterschriebener, bekenne hiermit, daß",
+    "ich Von Tit/: dem Herren Accis„Rath David",
+    "Schüller in Dantzieg, wegen der Königl(ichen) Stadt",
+    "Conitz, in dreÿen mahlen baar und richtig em„",
+    "„pfangen habe, die auf selbte Stadt, in dem",
+    "in Graudentz laudirten Congresso, Contribution",
+    "Von Gulden Dreÿ Tausendt, Fünffhundert,",
+    "benebest dem dazukommenden Zehlgelde davon,",
+    "in Gulden Zweÿhundert, dreÿ und dreÿßig, auch",
+    "Zehen Groschen, also die gantze Summam, in Gulden",
+    "Dreÿ Tausendt, Sieben hundert, dreÿ und dreÿßig,",
+    "auch Zehn Groschen Preusisch curr geldt/. welche ich vor",
+    "Sr: Hohen Excell: des Herren Cron Groß Feldherrens",
+    "Regiment, und Zwar vor /S: T:/ den Herren Obristen",
+    "de Casenoue[?], selbigen Regiments, erhoben,",
+    "und hiermit in bester form, bemeldte Königl(iche)",
+    "Stadt Conitz, des empfanges wegen Qvittiren",
+    "thue, mit unterschreibung meiner eigenen Hand,",
+    "und Vordruckung meines gewöhnlichen Pittschaffts",
+    "In Dantzieg, d(en) 20t(en) Aprilis Anno 1715.",
+    "De noÿelles",
+    "Capitaine",
+    "f„ 3733: 10 gr",
+    "Preusch curr ge"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej zakończenie listu Davida Schüllera z Gdańska z 15 maja 1715 r. do rady Chojnic (początek na skanie 9), z prośbą o doręczenie załączonego listu administratorowi Dzikowskiemu w Człuchowie. Po prawej kapitan de Noyelles kwituje w Gdańsku 20 kwietnia 1715 r. odbiór od radcy akcyzowego Schüllera 3733 guldenów 10 groszy kontrybucji Chojnic uchwalonej w Grudziądzu (3500 i 233 guldeny 10 groszy „Zehlgeld”). Pieniądze pobrał dla regimentu hetmana wielkiego koronnego, dla pułkownika de Casenove.",
+ "osoby": [
+  [
+   "Dzikowski",
+   "Dzikowski",
+   "administrator, adresat załączonego listu",
+   "Człuchów"
+  ],
+  [
+   "DSchülle",
+   "David Schüller",
+   "radca akcyzowy, nadawca listu",
+   "Gdańsk"
+  ],
+  [
+   "David\nSchüller",
+   "David Schüller",
+   "radca akcyzowy, wpłacał kontrybucję za miasto",
+   "Gdańsk"
+  ],
+  [
+   "de Casenoue",
+   "de Casenove",
+   "pułkownik regimentu hetmana wielkiego koronnego",
+   ""
+  ],
+  [
+   "De noÿelles",
+   "de Noyelles",
+   "kapitan, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Gdańsk",
+  "Chojnice",
+  "Grudziądz"
+ ],
+ "daty": [
+  "1715-04-20",
+  "1715-05-15"
+ ],
+ "uwagi": "Końce wierszy lewej strony giną przy zgięciu; „[...]” oznacza brakujące litery lub łączniki. „darvor” niepewne (możliwe „derer”). Nazwisko pułkownika czytam „Casenoue” (Casenove), litera „o” może być też „a”; maszynopis na skanie 11 podaje „Casenana”. Hetmana wielkiego koronnego rękopis nie wymienia z nazwiska. Kwota się zgadza: 3500 i 233 guldeny 10 groszy to 3733 guldeny 10 groszy. „Zehlgeld” to opłata od liczenia pieniędzy, tu jedna piętnasta. „/S: T:/” to salvo titulo, „curr” to courant. Cyfry roku na kwicie zlewają się (jak „vns”), rok 1715 potwierdza kwit na skanie 8. Kwota powtórzona ukośnie po lewej pod tekstem, przy podpisie lakowa pieczęć. Znak florena oddano jako „f”. Starszy numer 11 skreślony, niżej przekreślony znak ołówkiem."
+}

@@ -1,0 +1,54 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "Wohl Edle, Wohlweise,",
+    "Insonders Hochgeehrt„ großgünstige",
+    "Herren,",
+    "Ew. WohlEdl: an mich abgelaßenes angenehmes un-",
+    "term 11. Maÿ: aus Conitz habe vor einer Stundte",
+    "wohl erhalten, auch so gleich den Überrest der Ein-",
+    "tausendt, Siebenhundert, dreÿ u. dreÿßig Gulden",
+    "10. gl. benebst denen contentation Geldern 18 f.,",
+    "zusammen f. 1751. 10. gl. vor[?] dero gute Stadt durch",
+    "H(errn) Günthern allhier anitzo richtig restituiret",
+    "bekommen, dargegen gedachten H(errn). Günthern die",
+    "von Ew: WohlEdl: beÿ mir bißher in Händen gewese-",
+    "ne membran verlangtermasen auch wieder zurück",
+    "gegeben, und wolte wünschen, daß ich in noch meh-",
+    "rern capable gewesen, Ew. WohlEdl: u. dero gute",
+    "Stadt zu dienen, so ich von Hertzen gerne mich willig",
+    "darzu hätte finden laßen wollen, der ich allezeit",
+    "zu dero Diensten bereit lebe, u. mir ein plaisir",
+    "daraus mache, Ihnen mit etwas zu dienen."
+   ]
+  }
+ ],
+ "streszczenie": "Początek listu Davida Schüllera z Gdańska do rady Chojnic (zakończenie i data, maj 1715 r., na skanie 10). Potwierdza odbiór listu z 11 maja i zwrotu reszty wyłożonych za miasto pieniędzy przez pana Günthera: 1733 guldeny 10 groszy i 18 guldenów „contentation”, razem 1751 guldenów 10 groszy. Oddał Güntherowi przechowywany u siebie dokument miasta.",
+ "osoby": [
+  [
+   "Günthern",
+   "Günther",
+   "przekazał pieniądze za miasto, odebrał dokument",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1715-05-11"
+ ],
+ "uwagi": "Nadawca (David Schüller), miejsce i rok pochodzą z zakończenia listu na skanie 10. Suma się zgadza: 1733 gl. 10 i 18 daje 1751 i 10 groszy; 1733 guldeny 10 groszy to reszta z 3733 guldenów 10 groszy pokwitowanych na skanie 10. Nazwisko „Günthern” (celownik) zaczyna się taką samą literą jak „Gulden” i „Gnaden” w tym liście, więc czytam „G”, choć kształtem przypomina „B”. „membran” to dokument na pergaminie lub blankiet, zapewne zabezpieczenie pożyczki. „vor” przed „dero gute Stadt” zlewa się, możliwe „von”. Znak florena oddano jako „f”, znak grosza jako „gl”. Pismo z odwrotu przebija. Po lewej pusty odwrót (numer 12) kwitu ze skanu 8. Starszy numer 9 skreślony, obok krzyżyk ołówkiem."
+}

@@ -1,0 +1,46 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "Pokwitowanie dla radcy akcyzowego,Dawida Schüllera,za",
+    "odbiór od niego w gotówce pełnej kontrybucji od król.miasta",
+    "Chojnice.",
+    "Gdańsk,dnia 20 kwietnia 1715 r.",
+    "/-/de Noyelles"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne maszynopisowe streszczenie kwitu z Gdańska z 20 kwietnia 1715 r.: de Noyelles kwituje radcę akcyzowego Davida Schüllera z odbioru pełnej kontrybucji od miasta Chojnice. Sam rękopis jest na skanie 8.",
+ "osoby": [
+  [
+   "Dawida Schüllera",
+   "David Schüller",
+   "radca akcyzowy",
+   "Gdańsk"
+  ],
+  [
+   "de Noyelles",
+   "de Noyelles",
+   "kapitan, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Chojnice"
+ ],
+ "daty": [
+  "1715-04-20"
+ ],
+ "uwagi": "Prawa strona to współczesny maszynopis archiwum, nie rękopis z epoki. Streszczenie jest nieścisłe: kwit na skanie 8 dotyczy sześciu talarów osobnego wynagrodzenia dla de Noyellesa przy wpłacie kontrybucji, a nie samej kontrybucji (tę kwituje na skanie 10). Stopień kapitana wzięto ze skanu 10. Po lewej pusty odwrót (numer 8) rachunku za mięso ze skanu 6, pismo przebija."
+}

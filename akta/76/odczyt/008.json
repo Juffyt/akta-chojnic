@@ -1,0 +1,49 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "Daß mir Endes unterschriebenem Tit/. der Herr Accis„",
+    "Rath David Schüller, beÿ bezahlung der völligen",
+    "Contribution vor die Königl(iche) Stadt Conitz, annoch",
+    "mir à parte bezahlet hat, zu einem recompens, Sechs",
+    "Thaler curr geldt, solches bescheinige hiermit eigenhän„",
+    "dig, In Dantzieg, d(en) 20t(en) April Anno 1715",
+    "De noÿelles",
+    "6: Thl: curr"
+   ]
+  }
+ ],
+ "streszczenie": "De Noyelles poświadcza własnoręcznie w Gdańsku 20 kwietnia 1715 r., że radca akcyzowy David Schüller przy wpłacie całej kontrybucji za królewskie miasto Chojnice zapłacił mu osobno sześć talarów w monecie obiegowej jako wynagrodzenie.",
+ "osoby": [
+  [
+   "David Schüller",
+   "David Schüller",
+   "radca akcyzowy, wpłacał za miasto",
+   "Gdańsk"
+  ],
+  [
+   "De noÿelles",
+   "de Noyelles",
+   "kapitan, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Chojnice"
+ ],
+ "daty": [
+  "1715-04-20"
+ ],
+ "uwagi": "Po lewej pusty odwrót maszynopisu ze skanu 7 (numer 10), a pod nim odwrót rachunku ze skanu 6. Kwota „6: Thl: curr” stoi ukośnie po lewej pod tekstem. „Tit/.” to skrót grzecznościowy (titulo), „curr” to courant. Po „De” w podpisie kreska podobna do wykrzyknika. Stopień kapitana wzięto ze skanu 10. Obok numeru 11 przekreślony starszy numer. Maszynopis na skanie 7 błędnie streszcza kwit jako odbiór samej kontrybucji."
+}
