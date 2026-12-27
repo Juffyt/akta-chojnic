@@ -1,0 +1,83 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "33",
+   "tekst": [
+    "S. Tit: dHhr: Provisor Casse, Wirdt BeLieben,",
+    "An den Ehrsamen ReinWantz, Vor Eine Reise Nacher",
+    "Nackel Zu Zahlen, | f 6 \"",
+    "Imgleichen Vor Eine Reise Nacher Bützig | 3 \" 15",
+    " | f 9. 15",
+    "Conitz d 7 8tbr: A° 1747 bescheinigt MKohls",
+    "mppr:",
+    "(33)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "Vor das anno 1746 S. Martini und 1747 im Monath",
+    "Februario gehaltene Land-Gericht, habe von",
+    "der Stadt zu fordern, vor iedes mahl 12 f",
+    "macht 24 f. Jacob König.",
+    "Anno 1747 d 6[?] September sind damit bezahlt",
+    "14. Monath, nemlich vom Monath December",
+    "1746, biß 1747. Monath December, bleiben",
+    "ihm also noch gut 10 f.",
+    "CBiber",
+    "mpra",
+    "(35)"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa kwity z jesieni 1747 r. Burmistrz Kohlß każe wypłacić Rennwantzowi 9 złotych 15 groszy za podróże do Nakła i do Bützig. Jacob König żąda od miasta 24 złotych w związku z dwoma sądami ziemskimi, a notariusz Bieber zalicza mu na to 14 miesięcznych opłat, tak że zostaje 10 złotych.",
+ "osoby": [
+  [
+   "ReinWantz",
+   "Rennwantz",
+   "odbył podróże dla miasta",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał polecenie wypłaty",
+   "Chojnice"
+  ],
+  [
+   "Jacob König",
+   "Jacob König",
+   "miał należność od miasta za sądy ziemskie",
+   "Chojnice"
+  ],
+  [
+   "CBiber",
+   "Christoph Bieber",
+   "notariusz miejski, podpisał rozliczenie",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Nakło nad Notecią"
+ ],
+ "daty": [
+  "1746-11-11",
+  "1746-12",
+  "1747-02",
+  "1747-09-06",
+  "1747-10-07",
+  "1747-12"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu, znak grosza jako „gl” lub „ghr”. Dwie osobne kartki, każda w oddzielnym bloku. Rachunki się zgadzają. „ReinWantz” to zapewne sołtys Rennwantz ze skanu 24, wysłany do Nakła w sierpniu. „Bützig” to zapewne Buczek Wielki, tekst tego nie rozstrzyga, więc nie ma go w wykazie miejsc. Dzień w dacie września poprawiany: 6, może 5. Od grudnia 1746 do grudnia 1747 r. wypada 13 miesięcy, w tekście stoi 14. Jacob König nie podaje, za co mu się należy 12 złotych; może to postrzygacz sukna z księgi obywateli (jednostka 32). Daty 1746-11-11 użyto dla św. Marcina. U dołu kartki 35 widać tylko górne końce liter z uciętego lub zakrytego wiersza; nie do odczytania. Prowizor kasy nie jest nazwany. Stare numery 17[?] i 16 skreślone. Na lewym brzegu widać urywki współczesnego maszynopisu na paskach papieru użytych przy zszyciu; nieprzepisane."
+}

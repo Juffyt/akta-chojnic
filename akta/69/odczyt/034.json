@@ -1,0 +1,55 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "No 4[?]3"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "[...]it: dHhr: Provisor Casse, Wird belieben ein Zusenden",
+    "f 33. 10 ghr, so kom̄en sollen An dHhr Agenten",
+    "Emanuel. Weinhold Nacher Warschau gehörige Simpel[?]",
+    "Conitz d 29 Novembr: 1747.",
+    "MKohls",
+    "mppr",
+    "(43)"
+   ]
+  }
+ ],
+ "streszczenie": "Burmistrz Kohlß poleca 29 listopada 1747 r. prowizorowi kasy przysłać 33 złote 10 groszy. Pieniądze są należnością dla agenta Emanuela Weinholda w Warszawie.",
+ "osoby": [
+  [
+   "Emanuel. Weinhold",
+   "Emanuel Weinhold",
+   "agent, odbiorca należności od miasta",
+   "Warszawa"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Warszawa"
+ ],
+ "daty": [
+  "1747-11-29"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu, znak grosza jako „gl” lub „ghr”. Początek kwitu („S. Tit:”) zasłonięty przez sąsiednią kartkę. Końcówka słowa „Simpel” poprawiana; chodzi zapewne o stałą opłatę lub wynagrodzenie. Prowizor kasy nie jest nazwany. Stary numer 44 skreślony, obok 43; numer 43 w kółku ma też kwit na skanie 32. Strona lewa: odwrocie poprzedniej kartki z numerem zapisanym do góry nogami, przedostatnia cyfra zalana atramentem."
+}

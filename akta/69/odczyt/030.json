@@ -1,0 +1,62 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "39",
+   "tekst": [
+    "Anno 1747 d. 18 November.",
+    "Ist vor den Hoch Wohlgebohrnen Herren",
+    "Sorgarter geben wie folget",
+    "vor den Cützer 6 morgen früstück a 6. gl | 1 fl 6 gl",
+    "12, Mahlzeitten Essen, a.. 7½ gl | 3 fl \"",
+    "12. Stoff biehr thut | 1 f 6 \"",
+    "11, Scheffel Haber à 33 ghr: ~~11 fl 6 gl~~ | 12 fl 3 \"",
+    "18 \" Scheffel Hexel a \" 1½ gl: ~~1 fl [...]~~ | 27",
+    "Jider tag 12, bunt heÿ a 3 gl thut | 7, fl, 6 \"",
+    "Woh beÿ sindt 6 Pferde Erhalten",
+    "vor 6 gl \" liecht | \" — 6",
+    "Summa 25 fl \" — 24 gl",
+    "Conitz d 24 abgereiset",
+    "Michell Werner",
+    "Obige Rechnung Wird Von der Stadt gezahlt Werden",
+    "mit f 25 \" 24 ghr bescheiniget",
+    "MKohls",
+    "mppr:",
+    "d 4 Xbris. 1747.",
+    "(39)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek Michella Wernera na 25 złotych 24 grosze za utrzymanie woźnicy i sześciu koni pana „Sorgartera” (zapewne surogatora) w Chojnicach od 18 do 24 listopada 1747 r.: posiłki, piwo, owies, sieczka, siano i światło. Burmistrz Kohlß poświadczył 4 grudnia, że zapłaci miasto.",
+ "osoby": [
+  [
+   "Michell Werner",
+   "Michael Warner",
+   "gospodarz, wystawca rachunku za kwaterę",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, poświadczył rachunek",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-11-18",
+  "1747-11-24",
+  "1747-12-04"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu, znak grosza jako „gl” lub „ghr”. Jedna kartka. Pozycje po poprawkach sumują się dokładnie do 25 złotych 24 groszy. Kwoty za owies i sieczkę poprawiono ciemniejszym atramentem; skreślona kwota za sieczkę zamazana (1 złoty i nieczytelne grosze). „Sorgarter” to zapewne zniekształcony tytuł surogatora (jego przyjazd 18 i wyjazd 24 listopada podaje skan 29), dlatego nie ma go w wykazie osób. „Cützer” to woźnica (Kutscher). Pisownia słów „Mahlzeitten” i „früstück” częściowo niepewna. Michell Werner to zapewne ten sam gospodarz co Michael Warner ze skanu 10, który gościł surogatora w lutym 1747 r. Numer 39 w kółku poprawiany. Stary numer karty 43 skreślony. Na lewym brzegu widać urywki współczesnego maszynopisu na paskach papieru użytych przy zszyciu; nieprzepisane."
+}

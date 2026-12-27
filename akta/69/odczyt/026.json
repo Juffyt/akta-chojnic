@@ -1,0 +1,54 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "34",
+   "tekst": [
+    "S. Tit: Dem Herren JAKlevert, Wird Wegen",
+    "Der Gnäd: fr: Goltzen, in Nackel, als auch auf der",
+    "reise gehabten Unkosten, Von der Stadt Wieder",
+    "gezahlt empfangen mit f. 44. 24½ ghr. bescheinigt.",
+    "Conitz d 5 8tbr: A° 1747. MKohls",
+    "mppr",
+    "(34)"
+   ]
+  }
+ ],
+ "streszczenie": "Poświadczenie burmistrza Kohlßa z 5 października 1747 r.: rajca Klewert dostaje od miasta zwrot 44 złotych 24½ grosza za koszty poniesione w Nakle i w podróży w sprawie pani Goltz.",
+ "osoby": [
+  [
+   "JAKlevert",
+   "Joannes Albertus Klewert",
+   "rajca, dostał zwrot kosztów podróży do Nakła",
+   "Chojnice"
+  ],
+  [
+   "Goltzen",
+   "Goltz",
+   "szlachcianka, strona procesu w Nakle",
+   ""
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał poświadczenie",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Nakło nad Notecią"
+ ],
+ "daty": [
+  "1747-10-05"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu, znak grosza jako „gl” lub „ghr”. Jedna kartka. „Goltzen” to odmieniona forma nazwiska Goltz. „8tbr” to październik. Stary numer karty 20 skreślony. Na lewym brzegu widać urywki współczesnego maszynopisu na paskach papieru użytych przy zszyciu; nieprzepisane."
+}

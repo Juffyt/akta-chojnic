@@ -1,0 +1,42 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "S. Tit. dHhr: Provisor Casse, wird Wegen der bergLauer,",
+    "beÿ Jetzigen gehaltenen Landt Gericht, Ihnen Zu erkandten",
+    "Straffgelder, der Stadt Zugesprochen, Zu empfangen haben",
+    "f 22 = 12 ghr. bescheiniget.",
+    "MKohls",
+    "mppr:",
+    "Conitz d 22 Novembr: 1747.",
+    "(43)"
+   ]
+  }
+ ],
+ "streszczenie": "Burmistrz Kohlß poświadcza 22 listopada 1747 r., że prowizor kasy ma przyjąć 22 złote 12 groszy. To kary zasądzone na rzecz miasta od mieszkańców Bergelau na odbytym właśnie sądzie ziemskim.",
+ "osoby": [
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-11-22"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu, znak grosza jako „gl” lub „ghr”. Górna kartka (40) jest identyczna ze skanem 31, nie przepisano jej drugi raz. Numer 43 jest tylko w kółku; ten sam numer nosi kwit z 29 listopada na skanie 34. U góry ołówkiem widoczna tylko cyfra 3 starego numeru. „bergLauer” to zapewne mieszkańcy wsi Bergelau (Barkowo), nie nazwisko. Prowizor kasy nie jest nazwany. Na lewym brzegu widać urywki współczesnego maszynopisu na paskach papieru użytych przy zszyciu; nieprzepisane."
+}

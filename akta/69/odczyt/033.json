@@ -1,0 +1,59 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "42",
+   "tekst": [
+    "Waß die Schloß Reuther hier im Stadt Kruge",
+    "verzehret haben wie folget.",
+    "6 Tage hier gewesen, haben 6 scheffl Haaber â scheffl | 1 fl — 3 gl.",
+    "Macht vor den Haber | 6 fl — 18 gl.",
+    "6 Scheffl Hexsel | \" = \" 18 gl.",
+    "12 bundt Heu | 1 fl — 6 gl.",
+    "6 bundt Streu Stroh | \" = \" — 9 gl.",
+    "2 Man gespeist am Mittwoch 3 Mahl | 1 fl — 6 gl.",
+    "Am Don̄erstag wieder gespeist | 1 fl — 6 gl.",
+    "Am Freÿtag wieder gespeist | 1 fl — 6 gl.",
+    "Am Sonabendt wieder gespeist | 1 fl — 6 gl.",
+    "Am Sontage 2 Mahl gespeist | \" = \" — 24 gl.",
+    "Am Montage Wieder 2 Mahl gespeist 2 Man | \" = \" — 24 gl.",
+    "Vor Bier und Brandtwein Macht | 7 fl. \" = \"",
+    "Conitz 1747 d 18 December | Facit 22 fl — 3 gl.",
+    "Hans George Pechman",
+    "Obige Rechnung Wird, Von der Stadt gezahlt Werden mit f 22 \" 3 gl",
+    "Conitz d 15 Januarÿ 1748 bescheiniget MKohls"
+   ]
+  }
+ ],
+ "streszczenie": "Hans George Pechman wylicza 18 grudnia 1747 r., co przez sześć dni zużyli jeźdźcy zamkowi w karczmie miejskiej: owies, sieczkę, siano, słomę, posiłki dla dwóch ludzi, piwo i wódkę, razem 22 złote 3 grosze. Burmistrz Kohlß poświadczył 15 stycznia 1748 r., że zapłaci miasto.",
+ "osoby": [
+  [
+   "Hans George Pechman",
+   "Hans George Pechmann",
+   "wystawca rachunku za wyżywienie w karczmie miejskiej",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-12-18",
+  "1748-01-15"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu, znak grosza jako „gl” lub „ghr”. Pozycje sumują się dokładnie do 22 złotych 3 groszy. Dzień i miesiąc rachunku dopisane bledszym atramentem, znak „d” przed dniem zamazany; 18 grudnia 1747 r. był poniedziałkiem, co zgadza się z ostatnim dniem w rachunku. Po podpisie Kohlßa drobny, nieczytelny skrót (zapewne mppr). Stary numer karty 57[?] skreślony, obok 42. Pod rachunkiem wystaje brzeg innej kartki z początkiem liczby i kółkiem numeru, poza tym zasłoniętej. Strona lewa pusta."
+}

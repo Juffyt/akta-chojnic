@@ -1,0 +1,83 @@
+{
+ "skan": 28,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "36",
+   "tekst": [
+    "Auff befehl des Ehren Vesten",
+    "Hl: Herren Achterberg habe an den brunen",
+    "vor dem Hl Everbeken gearbeit so wie folget",
+    "Ein Neues Radt mit 8 bender 2 büchsen 2 boltzen",
+    "Und einen dubelten würbel etc thut | f 5 —",
+    "Sum̄a thut | f 5 —",
+    "1747 d 13 7br[?]: Johannes Ferber",
+    "Obige rechnung Wird Mit f 5 bezahlt Werden d 13 7br MKohls",
+    "(36)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "37",
+   "tekst": [
+    "Der Herr Cassæ Provisor wird an den Ehrsamen",
+    "Dega zu zahlen gelieben.",
+    "wegen 3 Schffl Gersten Aussaat à 2 f | 6 f",
+    "wegen bearbeitung eines Morgens | 3",
+    "Conitz d 24 Octobris Sum̄a | 9 f.",
+    "1747.",
+    "MKohls",
+    "mppr.",
+    "(37)"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa rachunki z jesieni 1747 r. Johannes Ferber na polecenie pana Achterberga naprawił studnię przed domem pana Everbekena (nowe koło z okuciem) za 5 złotych. Burmistrz Kohlß każe wypłacić Dedze 9 złotych za wysiew jęczmienia i uprawę morgi ziemi.",
+ "osoby": [
+  [
+   "Achterberg",
+   "Achterberg",
+   "zlecił naprawę studni",
+   "Chojnice"
+  ],
+  [
+   "Everbeken",
+   "Everbeken",
+   "przed jego domem stała studnia",
+   "Chojnice"
+  ],
+  [
+   "Johannes Ferber",
+   "Johann Ferber",
+   "rzemieślnik, wykonał koło do studni (zapewne kowal)",
+   "Chojnice"
+  ],
+  [
+   "Dega",
+   "Dega",
+   "obsiał i uprawił ziemię dla miasta",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał rachunek i polecenie wypłaty",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-09-13",
+  "1747-10-24"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu, znak grosza jako „gl” lub „ghr”. Dwie osobne kartki, każda w oddzielnym bloku. Skrót miesiąca przy podpisie Ferbera niewyraźny, czytany jako 7br (wrzesień), bo tak samo datowany jest dopisek Kohlßa. Słowo „bezahlt” w dopisku zamazane. Dopiero następny kwit podaje Chojnice jako miejsce, dla kartki 36 przyjęto je na podstawie całej jednostki. Johann Ferber występuje też na skanie 7; może to kowal Joann Ferber z księgi obywateli (jednostka 32). Nazwiska „Everbeken” i „Dega” zapisane wyraźnie, imion brak; „Everbeken” może być formą odmienioną. Cyfra 3 w kwocie na kartce 37 poprawiana, suma ją potwierdza. Prowizor kasy nie jest nazwany. Stare numery 13 i 65[?] skreślone. Na lewym brzegu widać urywki współczesnego maszynopisu na paskach papieru użytych przy zszyciu; nieprzepisane."
+}

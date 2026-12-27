@@ -1,0 +1,72 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "40",
+   "tekst": [
+    "S. Tit. dHhr: Provisor Cassæ Wird beLieben Zu Zahlen",
+    "Vor eingekom̄ene brieff Von Marienburg gezahlt[?] | f 2 \" 9 ghr",
+    "Noch Wegen der Zweÿ Stadt Huben Von der Frx:[?]",
+    "Pechbrännerin die Säden[?] Auszubringen 2 Leuten Zahlt | 1 \" —",
+    "Noch darinnen Vor 26 scheffel Roggen Zu Seen a 1 ghr | — 26 —",
+    "Sum̄a f: 4 — 5 ghr",
+    "A° 1747 d 9 October. Conitz",
+    "MKohls",
+    "mppr",
+    "(40)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "41",
+   "tekst": [
+    "S. Tit: dHhr: Provisor Casse, Wird beLieben",
+    "An Hhr: Elias Korn, Als Jetzigen Schützen König",
+    "seinen Ihm annoch Von der Stadt betreffenden rest",
+    "f 54 Zu Zahlen bescheiniget",
+    "Conitz d 8 Novembr: A° 1747.",
+    "MKohls",
+    "mppr",
+    "(41)"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa polecenia wypłaty burmistrza Kohlßa dla prowizora kasy. 9 października 1747 r. chodzi o 4 złote 5 groszy za listy z Malborka i za obsianie dwóch łanów miejskich od pani Pechbrännerin (26 korców żyta). 8 listopada 1747 r. Elias Korn jako obecny król kurkowy ma dostać resztę należności od miasta, 54 złote.",
+ "osoby": [
+  [
+   "Pechbrännerin",
+   "Pechbrenner",
+   "kobieta (pani), związana z dwoma łanami miejskimi",
+   "Chojnice"
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "król kurkowy (Schützenkönig)",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork"
+ ],
+ "daty": [
+  "1747-10-09",
+  "1747-11-08"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu, znak grosza jako „gl” lub „ghr”. Dwie osobne kartki, każda w oddzielnym bloku. Pozycje na kartce 40 sumują się dokładnie do 4 złotych 5 groszy. Słowo „gezahlt” poprawiane i zalane atramentem. Skrót przed „Pechbrännerin” (zapewne „Frau”) i słowo „Säden” (zapewne zasiewy) niepewne. Imienia Pechbrännerin tekst nie podaje; może należy do rodziny kupca Joanna Friderica Pechbrennera z księgi obywateli (jednostka 32). Prowizor kasy nie jest nazwany. Druga cyfra numeru 41 w kółku poprawiana. Stare numery kart 18 i drugi, nieczytelny, skreślone. Na lewym brzegu widać urywki współczesnego maszynopisu na paskach papieru użytych przy zszyciu; nieprzepisane."
+}
