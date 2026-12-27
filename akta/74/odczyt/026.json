@@ -1,0 +1,59 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "30a",
+   "tekst": [
+    "Pokwitowanie Władysława ~~[...]~~ z Krzywonóg Łosia,wojewody po-",
+    "morskiego,podskarbiego ziem pruskich,starosty skarszewskiego,",
+    "pokrzywinskiego,latowickiego.",
+    "Podskarbi kwituje odbiór do skarbu ziem pruskich pełnej",
+    "raty 20 zł.z akcyz nr 40 uchwalonych dnia 30 czerwca 1687 r.",
+    "w Grudziądzu.Łączna suma wpłat ratalnych wyniosła,poczynając",
+    "od dnia 1 marca 1688 r.do ostatniego lutego 1689 r.zgodnie",
+    "z weryfikacją zaopatrzoną w pieczęć miasta,1584,-zł.",
+    "Taką to właśnie sumę kwituje podskarbi Chojnicom.",
+    "Gdansk,dnia 5 kwietnia 1689 r.",
+    "/-/W.Łoś,wojewoda pomorski",
+    "/pieczęć herbowa/",
+    "/-/ Teodor Grobecki,podsta-",
+    "rości rzeczycki itd."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne maszynopisowe streszczenie kwitu ze skanu 27: Władysław Łoś, wojewoda pomorski i podskarbi ziem pruskich, potwierdza w Gdańsku 5 kwietnia 1689 r. odbiór od Chojnic 1584 złotych akcyzy uchwalonej w Grudziądzu 30 czerwca 1687 r., za czas od 1 marca 1688 r. do końca lutego 1689 r.",
+ "osoby": [
+  [
+   "Władysława ~~[...]~~ z Krzywonóg Łosia",
+   "Władysław Łoś",
+   "wojewoda pomorski, podskarbi ziem pruskich, starosta skarszewski, pokrzywnicki i latowicki",
+   ""
+  ],
+  [
+   "Teodor Grobecki",
+   "Theodor Grobecki",
+   "urzędnik podpisany pod kwitem",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Grudziądz",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1687-06-30",
+  "1688-03-01",
+  "1689-02-28",
+  "1689-04-05"
+ ],
+ "uwagi": "Prawa strona: kartka maszynopisu archiwum, streszczenie rękopisu ze skanu 27; po imieniu Władysława dwa zabite znaki. Maszynopis mylnie mówi o „racie 20 zł. z akcyz nr 40”: w rękopisie jest druga rata dwudziestu akcyz pochodzących z czterdziestu uchwalonych. Tytuł „podstarości” niepewny, w rękopisie raczej skrót „Podcz:”. Lewa strona bez nowego tekstu: odwrót maszynopisu z numerem 28b (tekst przebija lustrzanie: przypomnienie dla burmistrza Chojnic Piotra Salomona o wpłacie akcyzy, Grudziądz 1685) i czysta karta 30, odwrót wcześniejszego dokumentu. Forma ujednolicona „Theodor Grobecki” według podpisu na skanie 27."
+}

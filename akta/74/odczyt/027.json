@@ -1,0 +1,62 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "Władysław z Krzywonogi Łos Woiewoda Pomorski Podskarbi",
+    "Ziem Pruskich, Skarszewski, Pokrzywinski Latowicki etc(etera)",
+    "Starosta.",
+    "Oznaymuię Jże Miasto JKMśći[?] Choynice wniosło do Skarbu",
+    "Ziem Pruskich zupełną Wtorą Ratę Dwudziestu Akcyz",
+    "pochodzących z Akcyz N° 40 w Grudziądzu d(ie) 30 Juny 1687",
+    "uchwalonych. Ktorych Summa uczyniła poczynaiąc a die",
+    "prima Martij anni 1688. ad ultimam Februarij anni præ-",
+    "sentis, iuxta Verificationem sub sigillo Civitatis (ut moris est)",
+    "{f 1584.} extraditam, złotych Tysiąc Pięcseth osmdziesiąt cztery",
+    "Z ktorey to pomienioney Summy tosz Miasto in per-",
+    "petuum qvituiąc Natosię dlawiększey pewnosci przy",
+    "Pieczęci Skarbowey własną ręką podpisuię. Datt we",
+    "Gdansku die 5ta Mensis Aprilis An(n)o D(omi)ni 1689no",
+    "W Łoś W Pom",
+    "Theodor Grobecky[?] Podcz:[?]",
+    "Rzeczycki P L R P[?] mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Władysław Łoś, wojewoda pomorski i podskarbi ziem pruskich, kwituje w Gdańsku 5 kwietnia 1689 r. odbiór od Chojnic 1584 złotych. Jest to druga rata dwudziestu akcyz (z czterdziestu uchwalonych w Grudziądzu 30 czerwca 1687 r.), liczona od 1 marca 1688 r. do końca lutego 1689 r. Obok podpisu wojewody pieczęć i podpis Theodora Grobeckiego.",
+ "osoby": [
+  [
+   "Władysław z Krzywonogi Łos",
+   "Władysław Łoś",
+   "wojewoda pomorski, podskarbi ziem pruskich, starosta skarszewski, pokrzywnicki i latowicki, wystawca kwitu",
+   ""
+  ],
+  [
+   "Theodor Grobecky",
+   "Theodor Grobecki",
+   "urzędnik podpisany pod kwitem, zapewne podczaszy rzeczycki",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Grudziądz",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1687-06-30",
+  "1688-03-01",
+  "1689-02-28",
+  "1689-04-05"
+ ],
+ "uwagi": "Kwota „f 1584.” stoi na lewym marginesie przy słowach „złotych Tysiąc…”; znak złotego (florena) oddano jako „f”. Nazwisko drugiego podpisu odczytane zgodnie z maszynopisem na skanie 26 („Grobecki”), w rękopisie pierwsza litera i końcówka niejasne. Skrót tytułu wygląda na „Podcz:” (podczaszy), maszynopis podaje „podstarości”; czterech liter przed „mpp” nie rozwiązano, druga może być też „Z”. Skrót „JKMśći” (Jego Królewskiej Mości) prawdopodobny. Pod tekstem pieczęć wyciśnięta przez papier, napisu w otoku nie odczytano. Lewa strona: odwrót maszynopisu ze skanu 26 (numer 30b, tekst tylko przebija)."
+}

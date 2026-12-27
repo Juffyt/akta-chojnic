@@ -1,0 +1,74 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "34",
+   "tekst": [
+    "{str. 25}",
+    "{Rundschr. d. Woiwod v Pomerellen",
+    "an die Städte Konitz Tuchel Schlochau Friedl[...]",
+    "über die beschlossenen Steuer neu[?] quoten zum Schatz.",
+    "(auf d. Landtagen)}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "34a",
+   "tekst": [
+    "Kopia asygnacji wystawionej przez Tomasza z Działynia",
+    "Działyńskiego,wojewody chełmińskiego,podskarbiego ziem prus-",
+    "kich,podkomorzego malborskiego,starosty kowalewskiego,łąkoń-",
+    "skiego/?/,bratiańskiego/?/.",
+    "Wiadomo,że na sejmiku generalnym ziem pruskich w Malbor",
+    "ku uchwalono w dniu 22 maja 1713 r. spłatę podatku wojskowe-",
+    "go na cele chorągwi pod dowództwem Jakuba Zygmunta Rybińskie",
+    "go,łowczego koronnego i generała-porucznika JKM,na kwotę 700",
+    "florenów dobrej monety pruskiej.",
+    "Kwotę tę wyznaczył Działyński do wypłaty ze zbiórki",
+    "akcyz z miasta Chojnice.",
+    "Asygnacja niniejsza stanowić będzie podstawę do wypłat[...]",
+    "kwoty,na któraą opiewa asygnacja,ze skarbu ziem pruskich na",
+    "poczet akcyz chojnickich.",
+    "Gdańsk,dnia 14 lipca 1713 r.",
+    "/-/T.Działyński",
+    "/pieczęć podskarbiego ziem pruskich/"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie uniwersału ze skanu 29 z późniejszym niemieckim opisem: okólnik wojewody pomorskiego do miast o uchwalonych kwotach podatku. Po prawej współczesne streszczenie asygnacji Tomasza Działyńskiego, wojewody chełmińskiego i podskarbiego ziem pruskich, z Gdańska z 14 lipca 1713 r.: 700 florenów z chojnickiej akcyzy na chorągiew Jakuba Zygmunta Rybińskiego, według uchwały sejmiku generalnego w Malborku z 22 maja 1713 r.",
+ "osoby": [
+  [
+   "Tomasza z Działynia\nDziałyńskiego",
+   "Tomasz Działyński",
+   "wojewoda chełmiński, podskarbi ziem pruskich, wystawca asygnacji",
+   ""
+  ],
+  [
+   "Jakuba Zygmunta Rybińskie\ngo",
+   "Jakub Zygmunt Rybiński",
+   "łowczy koronny, generał-porucznik, dowódca chorągwi",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Tuchola",
+  "Człuchów",
+  "Debrzno",
+  "Malbork",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1713-05-22",
+  "1713-07-14"
+ ],
+ "uwagi": "Prawa strona: kartka maszynopisu archiwum, streszczenie dokumentu z następnych skanów; przebija przez nią lustrzanie tekst z innej kartki. Znaki zapytania w ukośnikach są w maszynopisie, podobnie „któraą”; końce kilku wierszy obcięte. Lewa strona: karta 34 leży na karcie 32 (tekst na skanie 28); jej opis i „str. 25” to późniejsze dopiski. Koniec drugiego wiersza ucięty, zapewne „Friedl(and)”, czyli Debrzno. Słowo „neu” wpisane drobno nad „quoten”, niepewne. Rybiński to zapewne późniejszy wojewoda chełmiński z jednostki 71-73."
+}

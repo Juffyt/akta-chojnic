@@ -1,0 +1,68 @@
+{
+ "skan": 28,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "32",
+   "tekst": [
+    "Kwit za 20 Akcyz Ostatniey Raty",
+    "w Grudziądzu 1687 Uchwalonych",
+    "Miastu Choynice[?]",
+    "1689",
+    "{Quittung über Accise",
+    "beitrag v Konitz zu[m][?]",
+    "Preß[?] Schatze[?]}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "32a",
+   "tekst": [
+    "Odpis reskryptu Władysława z Krzywonóg Łosia,wojewody",
+    "pomorskiego,podskarbiego ziem pruskich,starosty pokrzywnic-",
+    "kiego i skarszewskiego.",
+    "Okólnik/-=uniwersał/ do miast w sprawie spłacania rat",
+    "akcyzy,których termin upłynął.Wpłaty uskuteczniać należy",
+    "w Grunfeld/?/.",
+    "Pokrzywno,dnia 10 lipca 1691 r.",
+    "/-/W.Łoś,wojewoda pomorski.",
+    "Dopisek: uniwersał przesłać z Kościerzyny do Chojnic,Tu-",
+    "choli,Człuchowa,Debrzna,Czarnego i Białego Boru.",
+    "/miejsce pieczęci/"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 27 z adnotacją, że dotyczy ostatniej raty dwudziestu akcyz uchwalonych w Grudziądzu w 1687 r., i późniejszym niemieckim dopiskiem. Po prawej współczesne streszczenie uniwersału wojewody pomorskiego Władysława Łosia z 10 lipca 1691 r. (rękopis na skanie 29), wzywającego miasta do zapłaty zaległych rat akcyzy.",
+ "osoby": [
+  [
+   "Władysława z Krzywonóg Łosia",
+   "Władysław Łoś",
+   "wojewoda pomorski, podskarbi ziem pruskich, starosta pokrzywnicki i skarszewski, wystawca uniwersału",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Grudziądz",
+  "Pokrzywno",
+  "Kościerzyna",
+  "Tuchola",
+  "Człuchów",
+  "Debrzno",
+  "Czarne",
+  "Biały Bór"
+ ],
+ "daty": [
+  "1687",
+  "1689",
+  "1691-07-10"
+ ],
+ "uwagi": "Prawa strona: kartka maszynopisu archiwum, w słowie „Grunfeld” litery poprawiane przez zabicie; miejscowości nie ustalono. Na lewej stronie przebija lustrzanie tekst i podpis ze skanu 27. Po „Choynice” zakrętas, może litera lub skrót. Trzy ostatnie wiersze lewej strony to późniejszy dopisek ołówkiem; koniec niepewny, zapewne „zum Preuß(ischen) Schatze” (do skarbu pruskiego). Między stronami widać wąski skrawek dalszej karty z początkami słów i kwotą „700”; to dokument z dalszych skanów, nie przepisano go tutaj."
+}
