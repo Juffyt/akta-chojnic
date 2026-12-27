@@ -76,4 +76,4 @@ Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md).
 
 ## Książki pomocnicze
 
-[Uppenkamp, historia Chojnic, 1873](ksiazki/uppenkamp-1873/README.md): druk z domeny publicznej, przepisywany osobno od akt.
+[Uppenkamp, historia Chojnic, 1873](ksiazki/uppenkamp-1873/README.md): druk z domeny publicznej, przepisany w całości, osobno od akt.
