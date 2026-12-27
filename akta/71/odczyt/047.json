@@ -1,0 +1,124 @@
+{
+ "skan": 47,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "74",
+   "tekst": [
+    "G(e)n(er)osa Zawadzka",
+    "quietat Civitatem",
+    "Fridlanden(sem) de",
+    "Summa 800. flor(enorum)",
+    "pruth.",
+    "Conicii Anno",
+    "1727."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "74a",
+   "tekst": [
+    "/57/Pergamin/skrypt dłużny/,w którym miasto Chojnice zobowią-",
+    "zuje się wobec kanclerza prałata katedralnego kujawskiego we",
+    "Włocławku i prepozyta łubnieńskiego,ks.Adama Czapskiego,do u-",
+    "iszczania rok rocznie odsetek po 6 % na św.Jan od pożyczonej",
+    "sumy 4000 fl.pr./licząc każdy floren po kursie 5 szóstek/,a po",
+    "upływie 3 lat do zwrotu całej kwoty w terminie na św.Jan w do-",
+    "brej obiegowej monecie,bez jakichkolwiek wybiegów i protestów,",
+    "a dla większej pewności obiecuje miasto niniejszy skrypt dłuż-",
+    "ny wprowadzić i wpisać do akt cywilnych chojnickich.",
+    "/-/Paweł Schnase,p.t.w-burm. | /-/Jan Wolff,v-burm.",
+    "/-/I.A.Voigt,v-komornik | /-/Michał Kresin",
+    "/-/Daniel Mosolff | /-/Jan Fricius",
+    "/-/Gotfryd Giese | /-/Marcin Lecz",
+    "/-/Chrystian Jonas",
+    "/opłatkowa pieczęć miasta/"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej napis na odwrocie kwitu z 1727 r.: Zawadzka kwituje miasto Debrzno z 800 florenów pruskich. Po prawej współczesny maszynopisowy regest skryptu dłużnego, w którym Chojnice zobowiązują się płacić księdzu Adamowi Czapskiemu 6 procent rocznie od pożyczonych 4000 florenów i po trzech latach zwrócić całość.",
+ "osoby": [
+  [
+   "Zawadzka",
+   "Katarzyna Zawadzka z domu Przewoska",
+   "wierzycielka miasta Debrzna, pokwitowała odbiór 800 florenów",
+   ""
+  ],
+  [
+   "Adama Czapskiego",
+   "Adam Czapski",
+   "ksiądz, kanclerz i prałat katedry we Włocławku, wierzyciel miasta",
+   "Włocławek"
+  ],
+  [
+   "Paweł Schnase",
+   "Paulus Schnase",
+   "burmistrz, podpisał skrypt dłużny",
+   "Chojnice"
+  ],
+  [
+   "Jan Wolff",
+   "Joann Wolff",
+   "burmistrz, podpisał skrypt dłużny",
+   "Chojnice"
+  ],
+  [
+   "I.A.Voigt",
+   "Joann Andreas Voigt",
+   "wicekamlarz, podpisał skrypt dłużny",
+   "Chojnice"
+  ],
+  [
+   "Michał Kresin",
+   "Michel Kresin",
+   "podpisał skrypt dłużny",
+   "Chojnice"
+  ],
+  [
+   "Daniel Mosolff",
+   "Daniel Mosolff",
+   "podpisał skrypt dłużny",
+   "Chojnice"
+  ],
+  [
+   "Jan Fricius",
+   "Johann Fricius",
+   "podpisał skrypt dłużny",
+   "Chojnice"
+  ],
+  [
+   "Gotfryd Giese",
+   "Gottfried Giese",
+   "podpisał skrypt dłużny",
+   "Chojnice"
+  ],
+  [
+   "Marcin Lecz",
+   "Martin Lecz",
+   "podpisał skrypt dłużny",
+   "Chojnice"
+  ],
+  [
+   "Chrystian Jonas",
+   "Christian Jonas",
+   "podpisał skrypt dłużny",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Włocławek"
+ ],
+ "daty": [
+  "1727"
+ ],
+ "uwagi": "Lewa strona: krótki napis (dorsum) do kwitu ze skanów 45-46, pod nim ozdobny zakrętas; reszta karty pusta. „Fridland” to Debrzno (Preußisch Friedland). Prawa strona: współczesny maszynopis archiwum, nie rękopis z epoki; oryginał łaciński jest na skanie 48 i stamtąd wzięto formy ujednolicone imion. Maszynopis nie podaje daty skryptu (w oryginale czerwiec 1726 r.), a oryginalne „Vice Camerarius” tłumaczy jako „v-komornik”. Kilka liter poprawionych na maszynie lub słabo odbitych („Adama”, „monecie”, „cywilnych”). Miejscowości, od której pochodzi „prepozyt łubnieński” („Lubnensis”), nie ustalono."
+}

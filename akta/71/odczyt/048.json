@@ -1,0 +1,110 @@
+{
+ "skan": 48,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "75",
+   "tekst": [
+    "Membrana Civitatis Sacræ Regiæ Majestatis Conicensis data Illustrissimo Reverendissimo",
+    "Domino Adamo Czapski Cancellario Prælato Cathedrali Cujaviensi Vladislaviensi et Præposito",
+    "Lubnensi, super summa qvatuor millium florenorum monetæ pruthenicæ, qvemlibet florenum pro",
+    "qvinqve sextarijs computando, qvam summam eadem Civitas realiter tulit et levavit, de qva provisio-",
+    "nes per sex florenos a qvolibet centum numerando qvotannis pro Festo S. Joannis Baptistæ pendebit,",
+    "eandemq(ue) post trium annorum expirium pro eodem Festo in bona et currenti moneta sine ullis diffugijs",
+    "et protelationibus restituet atq(ue) enumerabit, nec non præsentem Membranam majoris securitatis causa ad Acta",
+    "Civilia Conicensia inducere eisdemq(ue) inscribere promittit. In qvorum fidem Sigillum ejusdem Civitatis præ-",
+    "senti Membranæ est subappressum. Dat. Conicij, d[...] mensis Junij, Anno Domini millesimo se-",
+    "ptingentesimo vigesimo sexto.",
+    "Paulus Schnase",
+    "p. t. procons:",
+    "Johannes Wolff præ Consul mpp",
+    "mp[?]",
+    "JAVoigt. Vice Camerari(us) manu ppria.",
+    "Michael Kresin",
+    "Daniel Mosolff mpp",
+    "Johann Fricius mpp.",
+    "Gottfried Giese mpp",
+    "Martin Lecz",
+    "Christian Jonas"
+   ]
+  }
+ ],
+ "streszczenie": "Skrypt dłużny Chojnic z czerwca 1726 r. dla księdza Adama Czapskiego, kanclerza i prałata katedry włocławskiej, na 4000 florenów pruskich. Miasto będzie płacić 6 od sta rocznie na św. Jana Chrzciciela, a po trzech latach zwróci całą sumę. Podpisali burmistrzowie Schnase i Wolff, wicekamlarz Voigt oraz sześć innych osób; odciśnięto pieczęć miasta.",
+ "osoby": [
+  [
+   "Adamo Czapski",
+   "Adam Czapski",
+   "ksiądz, kanclerz i prałat katedry we Włocławku, wierzyciel miasta",
+   "Włocławek"
+  ],
+  [
+   "Paulus Schnase",
+   "Paulus Schnase",
+   "urzędujący burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Johannes Wolff",
+   "Joann Wolff",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "JAVoigt",
+   "Joann Andreas Voigt",
+   "wicekamlarz",
+   "Chojnice"
+  ],
+  [
+   "Michael Kresin",
+   "Michel Kresin",
+   "podpisał skrypt dłużny",
+   "Chojnice"
+  ],
+  [
+   "Daniel Mosolff",
+   "Daniel Mosolff",
+   "podpisał skrypt dłużny",
+   "Chojnice"
+  ],
+  [
+   "Johann Fricius",
+   "Johann Fricius",
+   "podpisał skrypt dłużny",
+   "Chojnice"
+  ],
+  [
+   "Gottfried Giese",
+   "Gottfried Giese",
+   "podpisał skrypt dłużny",
+   "Chojnice"
+  ],
+  [
+   "Martin Lecz",
+   "Martin Lecz",
+   "podpisał skrypt dłużny",
+   "Chojnice"
+  ],
+  [
+   "Christian Jonas",
+   "Christian Jonas",
+   "podpisał skrypt dłużny",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Włocławek"
+ ],
+ "daty": [
+  "1726-06"
+ ],
+ "uwagi": "Tekst na prawej stronie biegnie pionowo; przepisano go po obróceniu. Podpisy Martina Lecza i Christiana Jonasa stoją osobno, po prawej stronie pod tekstem. Dzień w dacie jest nieczytelny: po literze „d” zostaje puste miejsce przy pieczęci opłatkowej (papier wokół niej ma wyraźny obrys); maszynopisowy regest na skanie 47 daty nie podaje, a brudnopis na skanie 50 ma dzień po św. Janie, czyli 25 czerwca 1726 r. Z tego samego powodu z „In” przed „qvorum” widać tylko część pierwszej litery. Inicjały „JA” przy Voigcie są splecione z nazwiskiem. Końcowa litera nazwiska „Lecz” wygląda jak z z zakrętasem, maszynopis też podaje „Lecz”. Drobny znak pod nazwiskiem Wolffa („mp”) niepewny. Utożsamienie Wolffa (aptekarz, burmistrz od 1726 r.), Voigta, Kresina, Mosolffa, Giesego i Jonasa według księgi obywateli (jednostka 32, skany 82 i 84). „Lubnensi” ma poprawianą literę b; miejscowości nie ustalono. Starszy numer 57 skreślony. Lewa strona to karta 74 ze skanu 47, przykryta odwrociem maszynopisu (karta 74b), nie przepisano jej drugi raz."
+}

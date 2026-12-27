@@ -1,0 +1,73 @@
+{
+ "skan": 50,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "77",
+   "tekst": [
+    "Membrana Civitatis Sacræ",
+    "Regiæ Majestatis Conicensis",
+    "data Illustrissimo et Reveren-",
+    "dissimo Domino Adamo Czapski",
+    "Cancellario Prælato Cathedrali",
+    "Cujaviensi Vladislaviensi et Præ-",
+    "posito Lubnensi, super summa",
+    "~~trium~~[?] {qvatuor} millium florenorum monetæ",
+    "pruthenicæ, qvemlibet florenum pro",
+    "qvinqve sextarijs computando, qvam",
+    "summam eadem Civitas realiter tulit",
+    "et levavit, de qva provisiones per sex",
+    "florenos a qvolibet centum {numerando} qvotannis",
+    "pro Festo S. Joannis Baptistæ pendebit,",
+    "eandemq(ue) post trium annorum expi",
+    "rium pro eodem Festo in bona et cur-",
+    "renti moneta sine ullis diffugijs et pro-",
+    "telationibus restituet atq(ue) enumerabit, ‡ ~~[...]~~",
+    "Dat. Conicij, in crastino Festi S. Joannis",
+    "Baptistæ, Anno D(omi)ni 1726.",
+    "{‡ [...] non præsentem Membranam majoris securitatis}",
+    "{ca(us)a ad Acta Civilia Conicensia inducere ~~et~~[?] eisdemq(ue)[?] inscribere}",
+    "{promittit. In qvorum fidem [...]}",
+    "{Propter vero majorem Securitatem et robur Spondet Civitas Sub}",
+    "{honore et fide Statem[?] post receptionem Summæ dare membranam}",
+    "{# ingrosandam in Acta Civitatis in assistencia deputati nobilis ali}",
+    "{Cuius ab Illus: D(omi)no Cancellario in quorum etiam maiorem fi}",
+    "{dem Seu totus Magistratus et binatus[?] propriis manibus}",
+    "{Subscribunt adq(ue) Scigilum[?] Regiæ Civitatis Conecensis apponant}",
+    "{Eine dergleichen obligation über 2000 f auf 3 Jahr ist tit: H(er)rn Cantzler Czap[...]}",
+    "{gegeben worden Ao: 1728. in crastino Festi S. Joannis Baptistæ.}"
+   ]
+  }
+ ],
+ "streszczenie": "Brudnopis skryptu dłużnego Chojnic dla kanclerza Adama Czapskiego na 4000 florenów pruskich, z datą 25 czerwca 1726 r., z poprawkami (czystopis na skanie 48). Obok dopisek innej treści: miasto przyrzeka wydać po odbiorze pieniędzy dokument, który zostanie wpisany do akt miejskich, podpisany i opieczętowany. Niemiecka notatka mówi, że podobną obligację na 2000 florenów na 3 lata dano kanclerzowi 25 czerwca 1728 r.",
+ "osoby": [
+  [
+   "Adamo Czapski",
+   "Adam Czapski",
+   "ksiądz, kanclerz i prałat katedry we Włocławku, wierzyciel miasta",
+   "Włocławek"
+  ],
+  [
+   "Czap[...]",
+   "Adam Czapski",
+   "kanclerz, otrzymał drugą obligację na 2000 florenów",
+   "Włocławek"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Włocławek"
+ ],
+ "daty": [
+  "1726-06-25",
+  "1728-06-25"
+ ],
+ "uwagi": "Daty podano w tekście jako dzień po święcie Jana Chrzciciela, czyli 25 czerwca. Skreślone słowo przed „millium” zalane atramentem, chyba „trium”; nad nim poprawka „qvatuor”. Znak ‡ odsyła do trzech drobnych wierszy na samym dole; są wytarte, odczytane z pomocą czystopisu ze skanu 48, a koniec ostatniego jest nieczytelny. Dopisek „Propter vero...” biegnie pionowo na lewym skrzydle kartki, inną ręką; znak # na jego marginesie nie ma pewnego odpowiednika w tekście. „Statem” to zapewne „statim”, „Scigilum” sigillum, „binatus” może „senatus”, ale tak napisano. Niemiecka notatka biegnie pionowo na prawym skrzydle; koniec nazwiska kanclerza zakrywa zagięty róg. Znak złotego oddano jako „f”. Rok 1728 odczytany z rękopisu, wykaz wierzycieli na skanie 4 podaje pożyczkę 2000 florenów od Czapskiego pod 19 sierpnia 1729 r. Obok ołówkiem stary numer 55. Miejscowości „Lubnensis” nie ustalono. Lewa strona to karta 76 ze skanu 49 z odwrociem maszynopisu (karta 76b), bez nowego tekstu."
+}

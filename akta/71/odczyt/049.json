@@ -1,0 +1,59 @@
+{
+ "skan": 49,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "76a",
+   "tekst": [
+    "/51/Polecenie i upoważnienie pisemne udzielone przez magis-",
+    "trat król.m.Chojnice sławetnemu Janowi Maciejowi Less,kupco-",
+    "wi i mieszkancowi Chojnic,do odbioru kwoty 4000 florenów pr.",
+    "od przewielebnego ks.Adama Czapskiego,kanclerza prałata kuja-",
+    "wskiego we Włocławku i prepozyta łubnienskiego oraz wydania",
+    "pergaminu/skryptu dłużnego/przechowywanego przez miasto ks.",
+    "kanclerzowi.",
+    "Chojnice,dnia 11 czerwca 1726 r.",
+    "Dopisek:dnia 17 czerwca odebrałem 4000 \"tinfamy\" y\" szos-",
+    "takamy w ktory[?] Monety one tyż byli oddany.\"",
+    "/-/Jan Mateusz Lesse."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesny maszynopisowy regest pełnomocnictwa z 11 czerwca 1726 r.: magistrat Chojnic upoważnia kupca Jana Macieja Lessego do odebrania 4000 florenów pruskich od księdza Adama Czapskiego i wydania mu skryptu dłużnego. W dopisku Lesse potwierdza, że 17 czerwca odebrał 4000 w tynfach i szóstakach.",
+ "osoby": [
+  [
+   "Janowi Maciejowi Less",
+   "Joann Matthias Lesse",
+   "kupiec, pełnomocnik magistratu",
+   "Chojnice"
+  ],
+  [
+   "Jan Mateusz Lesse",
+   "Joann Matthias Lesse",
+   "kupiec, potwierdził odbiór 4000 florenów",
+   "Chojnice"
+  ],
+  [
+   "Adama Czapskiego",
+   "Adam Czapski",
+   "ksiądz, kanclerz i prałat katedry we Włocławku, wierzyciel miasta",
+   "Włocławek"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Włocławek"
+ ],
+ "daty": [
+  "1726-06-11",
+  "1726-06-17"
+ ],
+ "uwagi": "Współczesny maszynopis archiwum, nie rękopis z epoki; oryginału na tym skanie nie ma. Maszynopis raz pisze „Maciej”, raz „Mateusz”; forma „Joann Matthias Lesse” według księgi obywateli (jednostka 32, skan 87: kupiec sukienny, później burmistrz). Cudzysłowy w dopisku przepisano tak, jak je nabito; końcówka słowa „ktory” poprawiana na maszynie, niepewna. „Tinfamy” to tynfy. Łącznik po „kuja” ucięty brzegiem kartki. Lewa strona (karta 76) to pusty odwrót skryptu ze skanu 48: przebijają tylko dwa podpisy (Lecz, Jonas) i pieczęć."
+}

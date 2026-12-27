@@ -1,0 +1,87 @@
+{
+ "skan": 46,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "72",
+   "tekst": [
+    "sionis aut cuiusvis prætextus sibi et Succ(ess)oribus suis",
+    "reservando aut modo qvovis excipiendo, imo sibi",
+    "et Succ(ess)oribus suis perpetuum imponit silentium",
+    "salvo tamen manente residuo præmemoratæ Sum",
+    "mæ originalis duorum millium floren(orum) polon(icalium)",
+    "mon(etæ) pruthen(icæ), videlicet Summa Mille Ducento",
+    "rum floren(orum) polon(icalium) eiusdem monetæ, nec non Summa",
+    "provisionali per sex a centum Sibi Recognoscenti",
+    "per dictam Civitatem Fridlanden(sem) de residuitate",
+    "dicta eiusdem originalis Summæ annuatim pen",
+    "denda, mediante hac sua personali recogni",
+    "tione præmissa omnia et singula firmante.",
+    "Ex Actis Scabina(libus)",
+    "R(egi)æ Civit(a)tis Conicen(sis)",
+    "extradidit,",
+    "Biber, Notarius",
+    "iuratus mpra."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "72a",
+   "tekst": [
+    "/69/Katarzyna z Przewoskich Zawadzka,ślubna żona Jakuba Za-",
+    "wadzkiego,w towarzystwie męża i brata swego,przewielebnego",
+    "Władysława Jakuba Przewoskiego,członka kanoników Regular-",
+    "nych,zeznała przed sądem ławniczym w Chojnicach w dniu 18",
+    "lipca 1727 r.,że otrzymała kwotę 800 fl.pol.pr. od pierwot-",
+    "nej sumy 2000 fl.pol.pr.zabezpieczonej do płacenia na dzień",
+    "25 czerwca 1715 r.jej osobistym podpisem w Debrznie........",
+    "Chojnice,dnia 18 lipca 1727 r.",
+    "Z akt ławniczych chojnickich wydał",
+    "/-/Biber,notariusz zaprzysiężony."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie kwitu z 18 lipca 1727 r. (początek na skanie 45), wydanego z akt ławniczych Chojnic przez notariusza Bibera: Katarzyna Zawadzka zrzeka się dalszych roszczeń co do spłaconych 800 florenów, ale zachowuje prawo do reszty kapitału, 1200 florenów, i do odsetek 6 od sta, które płaci miasto Debrzno. Po prawej współczesny maszynopisowy regest całego kwitu.",
+ "osoby": [
+  [
+   "Biber",
+   "Christoph Bieber",
+   "notariusz przysięgły, wydał wypis z akt ławniczych",
+   "Chojnice"
+  ],
+  [
+   "Katarzyna z Przewoskich Zawadzka",
+   "Katarzyna Zawadzka z domu Przewoska",
+   "wierzycielka miasta Debrzna, pokwitowała odbiór 800 florenów",
+   ""
+  ],
+  [
+   "Jakuba Za-\nwadzkiego",
+   "Jakub Zawadzki",
+   "mąż Katarzyny Zawadzkiej",
+   ""
+  ],
+  [
+   "Władysława Jakuba Przewoskiego",
+   "Władysław Jakub Przewoski",
+   "kanonik regularny, brat Katarzyny Zawadzkiej",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno"
+ ],
+ "daty": [
+  "1715-06-25",
+  "1727-07-18"
+ ],
+ "uwagi": "Lewa strona: rękopis łaciński, pod tekstem ślad pieczęci. Skróty rozwinięto w nawiasach. Przed „Biber” duży ozdobny zakrętas, może to inicjał C (Christoph); utożsamienie z notariuszem Christophem Bieberem, znanym z lat 40. XVIII w., prawdopodobne. „Fridland” to Debrzno (Preußisch Friedland), tak też w maszynopisie: dłużnikiem jest Debrzno, a nie Chojnice. Prawa strona: współczesny maszynopis archiwum, nie rękopis z epoki; w słowie „ławniczym” jedna litera zabita na maszynie, w „podpisem” poprawka, kropka po „1715 r” słabo odbita. Maszynopis leży na pustej karcie 73 (starszy numer 71 skreślony). Przy prawym brzegu wystają podpisy z karty 75 (Fricius, Giese); pełny tekst na skanie 48, tu ich nie przepisano."
+}
