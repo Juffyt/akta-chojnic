@@ -1,0 +1,71 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "52",
+   "tekst": [
+    "Qvitance über das Kopff-Geld de A° 1718. von 3900 f",
+    "poln(isch). vierdter und letzterer rathe."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "53",
+   "tekst": [
+    "Odebrałem z Miasta J. K. M Choynic na Regiment Dra",
+    "gonski Nayjaśnieyszego Krolewicza JKMśći na piątą puł„",
+    "rocznią płacą d. 15 Martij in A° 1719 przypada„",
+    "iącą vigore Assignacij Wielmoznego JmPana",
+    "Leduchowskiego Marszałka Seymowego tudziesz y",
+    "za Reparticyą z Skarbu Pruskiego wydaną Złotych",
+    "Polskich trzytysiące dziewięćszeth dico 3900 fl iakom",
+    "tedy tę Sum(m)ę na piątą pułrocznią płacą odebrał",
+    "tak y z tey Sum(m)y toz Miasto J. K. M. generalnie",
+    "kwituię vigore funkcij mey Datum we Gdansku",
+    "d. 15 Martij A° 1719",
+    "3900 fl",
+    "Bogl: Złotnicki",
+    "R. Q. M.",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 25: czwarta i ostatnia rata pogłównego za 1718 r., 3900 złotych polskich. Po prawej Złotnicki, kwatermistrz regimentu dragonów królewicza, kwituje w Gdańsku 15 marca 1719 r. odbiór 3900 złotych polskich od Chojnic jako piątej półrocznej raty, według asygnacji marszałka sejmowego Leduchowskiego i rozdziału ze skarbu pruskiego.",
+ "osoby": [
+  [
+   "Bogl: Złotnicki",
+   "B. Złotnicki",
+   "kwatermistrz regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ],
+  [
+   "Krolewicza JKMśći",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "marszałek sejmowy",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Chojnice"
+ ],
+ "daty": [
+  "1718",
+  "1719-03-15"
+ ],
+ "uwagi": "Ostatnia cyfra roku 1718 na odwrocie jest poprawiana i zalana atramentem; rok zgadza się z kwitem na skanie 25. Wystawca skraca imię „Bogl:” (na skanach 21-25 samo „B.”), zapewne Bogusław, ale pełnego imienia w tekście nie ma. „R. Q. M.” to zapewne Regiments-Quartiermeister (tak nazywa go odwrocie na skanie 27). Imię królewicza (August) podaje kwit na skanie 25; to późniejszy król August III. „pułrocznią” i „dziewięćszeth” tak w rękopisie. Kwota „3900 fl” powtórzona ukośnie po lewej pod datą, obok podpisu pieczęć lakowa. Koniec pierwszego wiersza („Dra”) dochodzi do krawędzi karty. Starsze numery karty 43 i 45 skreślone. Ten sam skan powtórzony jako skan 30."
+}

@@ -1,0 +1,100 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "54",
+   "tekst": [
+    "Qvit dH(er)rn Regim(en)ts Qvartier-Meisters",
+    "Złotnicki über die fünffte halbjähri-",
+    "ge bezahlung von f 3900 poln(isch), de A°",
+    "1719."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "57",
+   "tekst": [
+    "Daß Tunkel hat daß Kopffgelt der 4ten",
+    "Rahta auff daß Löbl(iche) Prebpendows Drago„",
+    "ner Regiement 4 f & 15 gr Polnisch richtig",
+    "abgeliewert, wor mit quittire[?]",
+    "Konitz d. 1 Augusti",
+    "Anno 1719",
+    "Johann Ruhde[?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "55",
+   "tekst": [
+    "Odebrałem z Miasta J. K. M Choynic groszowe uchwalone vigore",
+    "Seymu Warszawskiego Anni 1717 a to od kazdego złotego",
+    "Polskiego po groszy trzy Polskie rachuiąc, ktora Sum(m)a",
+    "nalezy Wielmoznemu JmPanu Leduchowskiemu Marszał„",
+    "kowi Seymowemu iakom tedy odebrał złotych Polskich",
+    "390 dico trzysta dziewiendziesiąt (a to od tey Sum(m)y zło:",
+    "Polskich 3900 ktora co pułroka nalezy na punktualną",
+    "płacą Regimentowi Dragonskiemu Nayjaśnieyszego",
+    "Krolewicza JKMśći:) tak y toz Miasto z odebranego gro",
+    "szowego realnie kwituię vigore funkcii mey. Da„",
+    "tum we Gdansku d. 16 Martij 1719",
+    "390 fl:",
+    "Bogl: Złotnicki",
+    "R. Q. M.",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 26: piąta półroczna rata za 1719 r., 3900 złotych polskich. Po prawej u góry Johann Ruhde (nazwisko niepewne) kwituje w Chojnicach 1 sierpnia 1719 r. czwartą ratę pogłównego z Tunkla, 4 złote 15 groszy, na regiment dragonów Przebendowskiego. Niżej Złotnicki kwituje w Gdańsku 16 marca 1719 r. odbiór od Chojnic 390 złotych „groszowego” (po 3 grosze od każdego złotego z raty 3900 złotych), należnego marszałkowi sejmowemu Leduchowskiemu z uchwały sejmu warszawskiego 1717 r.",
+ "osoby": [
+  [
+   "Złotnicki",
+   "B. Złotnicki",
+   "kwatermistrz regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ],
+  [
+   "Prebpendows",
+   "Przebendowski",
+   "pułkownik, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Johann Ruhde",
+   "Johann Ruhde",
+   "wystawca kwitu za Tunkel, nazwisko niepewne",
+   ""
+  ],
+  [
+   "Leduchowskiemu",
+   "Ledóchowski",
+   "marszałek sejmowy, odbiorca „groszowego”",
+   ""
+  ],
+  [
+   "Krolewicza JKMśći",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Warszawa"
+ ],
+ "daty": [
+  "1717",
+  "1719-03-16",
+  "1719-08-01"
+ ],
+ "uwagi": "Tekst na odwrocie karty 53 zapisany do góry nogami. Na prawej stronie dwie kartki: u góry karta 57, pod nią karta 55. Nazwisko na karcie 57 czytam „Ruhde”: nad „u” jest haczyk i plama atramentu, więc możliwe też „Rühde”; ostatnia litera zamazana. Słowo „quittire” ma nad literami kilka kropek, pisownia niepewna. Znak między „f” a „15” czytam jako „&”. „Prebpendows” to Przebendowski (skan 24 nazywa go pułkownikiem). Tunkel to młyn należący do Chojnic (skan 21). Rachunek się zgadza: 3 grosze z 30 od 3900 złotych daje 390. Wystawca drugiego kwitu skraca imię „Bogl:”, zapewne Bogusław. Kwota „390 fl:” powtórzona ukośnie po lewej u dołu. Na odwrocie „ł” w nazwisku przekreślone. Starsze numery kart 49 (karta 57) oraz 39 i 47 (karta 55), a także liczba 207 ołówkiem skreślone."
+}
