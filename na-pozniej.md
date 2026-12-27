@@ -242,6 +242,27 @@ Sprawdzono tekst sześciu druków z lat 1627–1698. Tylko wpis Zeillera obejrza
 
 Uwaga: „Conitz Poltzki” w drukach z lat 1627 i 1628 to hetman Koniecpolski, nie Chojnice.
 
+### Siódme szukanie: niemiecki portal gazet
+
+[Deutsches Zeitungsportal](https://www.deutsche-digitale-bibliothek.de/newspaper/search?query=Conitz&sort=sort.publication_date%20asc&rows=100) ma 6486 numerów gazet ze słowem „Conitz” z lat 1717–1949. Przejrzano pierwszą setkę według daty, do lipca 1791. Większość to wzmianki o wojskach rosyjskich z lat 1758–1761 i ogłoszenia sądowe. Na skanie przeczytano tylko numer z 21 listopada 1769, reszta jest z urywków odczytu maszynowego. Praw do poszczególnych skanów nie sprawdzono.
+
+| Data gazety | Gazeta | O czym |
+|---|---|---|
+| 18 lutego 1717 | [Hamburger Relations-Courier](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HIUNSUXOPTIYRSQ7OE5BRAZLX4YLSNPG?query=Conitz&issuepage=2) | przemarsz wojska z Chojnic do Saksonii |
+| 1 sierpnia 1727 | [Stats- u. gelehrte Zeitung](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZSAXLOPPWZQ7E2QTRYQ2XOVSX5PEU7SA?query=Conitz&issuepage=3) | oszust w Gronowie koło Debrzna i Chojnic |
+| 4 i 8 maja 1734 | [Hamburg, 4 maja](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BAVRERBCAIHFX7T5C3MOQNATKW2IBCIA?query=Conitz&issuepage=3), [8 maja](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6SPOPRGZ4U7R3C3XVPB72CIJZET5WMA6?query=Conitz&issuepage=3) | oddziały polskie zbierają się w Chojnicach, ścigane przez Rosjan |
+| 12 marca 1760 | [Staats- und gelehrte Zeitung](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7OFEOT22HNECDJQJDASHBYMAUKGEH27?query=Conitz&issuepage=2) | manifest generała Tottlebena do Pomorza, wydany z kwatery w Chojnicach |
+| 11 listopada 1768 | [Wittenbergsches Wochenblatt](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SYFDCO4FRFS7SXDKEMJCOL4YWZWYDYJZ?query=Conitz&issuepage=6) | życiorys Johanna Ernsta Gotzkowsky’ego, urodzonego w Chojnicach w 1710 |
+| 17 grudnia 1768 | [Courier du Bas-Rhin](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JIFU3EUFJ7LZLIWUCY2KXZJCIUV7MMYY?query=Conitz&issuepage=4) | rozbicie konfederatów; ponad stu ukryło się w kolegium jezuitów |
+| **21 listopada 1769** | [Reichs-Post-Reuter](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TDWELEQ4CUEPVGHD4E5NKIAPXHWFMC32?query=Conitz&issuepage=2), s. 2–3 | **list naocznego świadka o konfederatach w Chojnicach**, opis niżej |
+| 30 listopada 1769 | [Augsburgische Ordinari Postzeitung](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IKHVRLCA7HFR6D3WQZTPCTGJGRVAW36P?query=Conitz&issuepage=3) | o tym samym zdarzeniu |
+| 14 listopada 1771 | [Münchner Zeitung](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5Z7XNQ4N5JKC3CRENK62ZWYL7AONE3ZY?query=Conitz&issuepage=2) | oficer wysłany z Chojnic przez generała Bellinga żąda dostaw od rady innego miasta |
+| 3 marca 1775 | [Altonaischer Mercurius](https://www.deutsche-digitale-bibliothek.de/newspaper/item/77H3NSVIDDQT33ASBPFRL23PZQ5VZOZO?query=Conitz&issuepage=2) | trzęsienie ziemi w Gronowie, dwie mile od Chojnic |
+| 17 stycznia 1786 | [Allgemeine Literatur-Zeitung](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RDT4NTVR3HHRTDYNA2D7TC5IP34RIT3X?query=Conitz&issuepage=4) | wspomnienie o lekarzu Nathanaelu Matthäusie von Wolfie, urodzonym w Chojnicach w 1724, synu aptekarza |
+
+List z 1769 roku napisał 12 października kupiec, który wracał z Gdańska. Według niego marszałek Beklewski wszedł do miasta 30 września wieczorem i zamknął bramy. 3 października przyszedł pułkownik Morawski, a po nim z pomocą pułkownik Skurzewski, i 6 października wpuszczono ich na mocy ugody.
+Potem Beklewski zabrał sukno bez zapłaty, zażądał 1000 dukatów i uwięził radę miasta oraz starszego, sześćdziesięcioletniego pastora. Autor ocenia straty miasta na 3000 dukatów. To relacja jednej strony, niechętna konfederatom.
+
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 
 Katalog: [Archivportal-D, hasło „Konitz”](https://www.archivportal-d.de/objekte?query=Konitz). Prawie nic z tego nie ma skanów w internecie.
