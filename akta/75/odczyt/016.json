@@ -1,0 +1,79 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "33",
+   "tekst": [
+    "A(nn)o 1721. d(en) 11. Junii Zahlete H(er)r Bürgm(eister) Poltzin",
+    "in Nahmen der Stadt Conitz die auf dem",
+    "Gremio alhier heüte gewilligte 1 Simpel Taxam",
+    "Zu Bestellung eines Agenten zu Warschau und an-",
+    "dern Außgaben mit 33 f. 10 gl sage Dreÿ-",
+    "und dreÿßig f 10 gl. weshalb gebührend",
+    "quittire",
+    "Stargard",
+    "d. 11. Junii.",
+    "1721",
+    "JWWeinreich.",
+    "Secr(etarius) der Stadt Mari-",
+    "enburg."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "Anno 1702 d(en) 3t(en) February hat die Stadt Conitz, das,",
+    "Von sämbtlichen Kleinern Städten der Lande Preüs,",
+    "sen, auff dem jüngst alhier gehaltenen Gremio",
+    "Minorum Civitatum, Zur Fundirung eines Ærarii",
+    "Publici, gewilligte Contingent der Tripel Taxa",
+    "mit abtragung 100 f im Directorio richtig",
+    "erleget, so hiemit bescheiniget und gebüh,",
+    "rend quietiret wird. Marienburg",
+    "im Jahr und Tag wie oben.",
+    "Daniel Hahn p. t. P(rae)sident[?] mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa kwity z opłat Chojnic na rzecz związku mniejszych miast Prus Królewskich. Górny: 11 czerwca 1721 r. w Starogardzie J. W. Weinreich, sekretarz Malborka, kwituje burmistrza Poltzina z 33 florenów 10 groszy (pojedyncza taksa, „simpla”) na agenta w Warszawie i inne wydatki. Dolny: 3 lutego 1702 r. w Malborku Daniel Hahn kwituje miasto ze 100 florenów potrójnej taksy na założenie wspólnej kasy.",
+ "osoby": [
+  [
+   "Poltzin",
+   "Simon Andreas Poltzin",
+   "burmistrz, wpłacił taksę w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "JWWeinreich",
+   "Joann Wilhelm Weinreich",
+   "sekretarz miasta, wystawca kwitu",
+   "Malbork"
+  ],
+  [
+   "Daniel Hahn",
+   "Daniel Hahn",
+   "zapewne urzędujący prezydent miasta, wystawca kwitu",
+   "Malbork"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Warszawa",
+  "Starogard Gdański",
+  "Malbork"
+ ],
+ "daty": [
+  "1702-02-03",
+  "1721-06-11"
+ ],
+ "uwagi": "Po prawej dwie kartki: karta 33 u góry i 31 u dołu. Karta 33 jest jeszcze raz na skanie 17. Inicjały Weinreicha splecione, pełne imię według podpisów na skanach 18 i 19. Imiona Poltzina według skanu 19. Słowo po „p. t.” (pro tempore) w podpisie Hahna to zbity skrót, najpewniej „Psident”, czyli Praesident; odczyt niepewny. „Stargard” to Starogard Gdański, miejsce zjazdu mniejszych miast pruskich (tak wynika z treści). Na karcie 33 starszy numer przekreślony i starty, nieczytelny. Pod kwitem z 1702 r. słaby znak ołówkiem. Lewa strona: puste odwrocia kart 25, 29 i 27 (numery 26, 30, 28, pieczątka archiwum), tekst tylko przebija; z głębszej karty wystają pojedyncze litery, nie przepisano ich."
+}

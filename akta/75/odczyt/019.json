@@ -1,0 +1,63 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "38",
+   "tekst": [
+    "Qvitantz über die in Gremio Civi-",
+    "tatum Minorum A(nn)o 1726. zu Mewe[?]",
+    "laudirte simpel-taxe."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "39",
+   "tekst": [
+    "In heütigem Conventu Minorum Civitatum in Ma-",
+    "rienburg hat (Tit) H(er)r Simon Andr. Poltzin Bürger-",
+    "meister Königl. Stadt Conitz die A(nn)o 1713. d. 30 Maji.",
+    "Von Sämptl. Kleineren Städten laudirte 2 Simplen",
+    "Vor gedachte Stadt Conitz richtig abgetragen mit",
+    "66 f. 20. gl worüber hiemit gebührend quittire",
+    "Marienburg",
+    "[d.] 11. Maji. 1720[?].",
+    "Joannes Wilhelmus Weinreich",
+    "Secr(eta)rius Mariæburgens(is)"
+   ]
+  }
+ ],
+ "streszczenie": "Joannes Wilhelmus Weinreich, sekretarz Malborka, kwituje 11 maja, zapewne 1720 r., burmistrza Chojnic Simona Andreasa Poltzina z 66 florenów 20 groszy, czyli dwóch „simpli” uchwalonych przez mniejsze miasta 30 maja 1713 r. Po lewej dopisek na odwrocie kwitu z 1726 r. (skan 18).",
+ "osoby": [
+  [
+   "Simon Andr. Poltzin",
+   "Simon Andreas Poltzin",
+   "burmistrz, wpłacił taksę",
+   "Chojnice"
+  ],
+  [
+   "Joannes Wilhelmus Weinreich",
+   "Joann Wilhelm Weinreich",
+   "sekretarz miasta, wystawca kwitu",
+   "Malbork"
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Chojnice",
+  "Gniew"
+ ],
+ "daty": [
+  "1713-05-30",
+  "1720-05-11",
+  "1726"
+ ],
+ "uwagi": "Ostatnia cyfra roku wystawienia niepewna: jest niska i ma kreskę u góry w prawo, jak zero w „20. gl”, a szóstki w „66” są wysokie, dlatego czytam 1720; nie można wykluczyć 1726. Litera przed „11.” ucięta w oprawie. W roku 1713 trzecia cyfra poprawiana; rok potwierdza dopisek na odwrocie (skan 20). Karta 38 wyblakła; początkowe „Q” ledwo widoczne, nazwa miejsca na końcu drugiego wiersza przekreślona lub poprawiana, „Mewe” (Gniew) przyjęto według kwitu na skanie 18 („Gremio zu Mewa”). Kart 36 i 37 na skanie nie widać. Według metryczki mikrofilmu (skan 1) puste strony 36-37 wyłączono z mikrofilmowania. Starszy numer karty 39 przekreślony, zapewne 195. U dołu słaby znak ołówkiem."
+}

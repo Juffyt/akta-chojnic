@@ -1,0 +1,92 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "40",
+   "tekst": [
+    "Qvietance über die in Gremio A(nn)o 1713. lau-",
+    "dirte 2 simplen."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "41",
+   "tekst": [
+    "Die Erbb. von Conitz sind zu dem A(nn)o: 1718. gewilligten",
+    "Subsidio charitativo, nachdem Sie A(nn)o: 1721. d(en): 10. Junii ad",
+    "rationem 100 f. abgeführet, annoch schuldig einen Nachrest",
+    "von 133 f. 10 gl. Marienburg d(en): 3. Aug. 1731.",
+    "Joannes Fridericus Krokisius. Secr(eta)rius.",
+    "mppria",
+    "Vorstehender Nachrest der 133 f. 10 gl. ist von Tit) Herrn",
+    "BMr Johann Wolff am heütigen Tage richtig bezahlt worden,",
+    "weßfals gebührend qvietire. Marienburg ut supra.",
+    "An eben demselben dato hat wohlgedachter H(er)r BMr die heüte",
+    "von den versam̅leten Evangelischen Städten laudirte 2. Simplen[?]",
+    "mit Sechs- und Sechzig Gülden, Zwantzig Groschen richtig abgeführet,",
+    "weßfals ihn gebührend q(vi)etiret. Marienburg ut supra.",
+    "Joannes Fridericus Krokisius. Secr(eta)rius",
+    "mppria"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "Daß die Erbb. von Conitz an das Directorium",
+    "vor sich und die Erbb. von Friedland, Schlochau,",
+    "Hammerstein und Baldenburg in vim eines",
+    "gewißen subsidii charitativi Dreÿ Hundert",
+    "Gülden, sage 300 f. eingesandt, solches wird",
+    "hiedurch bescheiniget. Marienburg d(en): 7.",
+    "Maÿ Anno 1733.",
+    "JFKrokisius. Secr(eta)rius mppria"
+   ]
+  }
+ ],
+ "streszczenie": "Kwity sekretarza Malborka Joannesa Fridericusa Krokisiusa. 3 sierpnia 1731 r. burmistrz Chojnic Johann Wolff zapłacił resztę 133 floreny 10 groszy z dobrowolnego zasiłku uchwalonego w 1718 r. oraz 66 florenów 20 groszy (dwie „simple” uchwalone tego dnia przez miasta ewangelickie). 7 maja 1733 r. Chojnice przysłały 300 florenów za siebie, Debrzno, Człuchów, Czarne i Biały Bór.",
+ "osoby": [
+  [
+   "Joannes Fridericus Krokisius",
+   "Joannes Fridericus Krokisius",
+   "sekretarz miasta, wystawca kwitów",
+   "Malbork"
+  ],
+  [
+   "Johann Wolff",
+   "Joann Wolff",
+   "burmistrz, zapłacił zaległość i taksę",
+   "Chojnice"
+  ],
+  [
+   "JFKrokisius",
+   "Joannes Fridericus Krokisius",
+   "sekretarz miasta, wystawca kwitu",
+   "Malbork"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork",
+  "Debrzno",
+  "Człuchów",
+  "Czarne",
+  "Biały Bór"
+ ],
+ "daty": [
+  "1713",
+  "1718",
+  "1721-06-10",
+  "1731-08-03",
+  "1733-05-07"
+ ],
+ "uwagi": "Po prawej dwie kartki: karta 41 u góry i 43 u dołu. Karta 40 to odwrocie kwitu ze skanu 19, tekst tamtego kwitu przebija. W roku 1718 trzecia cyfra poprawiana lub z daszkiem, czytam 1. „Erbb.” to skrót tytułu rady (Ehrbare), „BMr” to Bürgermeister. Końcówka słowa „Simplen” na karcie 41 niewyraźna, może „Simpler”. W „q(vi)etiret” skrót przy q. „mppria” pod pierwszym podpisem stoi na wysokości następnego wiersza. Starsze numery kart przekreślone: zapewne 201 i 211. U dołu obu kartek słabe znaki ołówkiem."
+}

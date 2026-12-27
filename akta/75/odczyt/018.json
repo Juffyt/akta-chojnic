@@ -1,0 +1,72 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "34",
+   "tekst": [
+    "Qvitance über eine Simpel-taxa z[...]",
+    "gard laudiret, wegen des Agenten,[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "A(nn)o 1726. d(en) 16. Julii hatt Tit. H(er)r Johann Fritius,",
+    "wohlmeritirter RahtsVerwandter Königl. Stadt",
+    "Conitz, die auff dem neülichen Gremio zu",
+    "Mewa dieses Jahrs gewilligte eine Sim-",
+    "plam vor nachfolgende Städte in das",
+    "Ærarium Minorum Civitatum abgeführet.",
+    "Alß nehmlich:",
+    "Vor die Stadt Conitz 50. M(a)rk, thut – | f 33. – 10. gl",
+    "Vor die Stadt Friedlandt 10. M(a)rk – – | 6 – 20",
+    "Vor die Stadt Ham̅erstein 10. M(a)rk — | 6 – 20.",
+    "Vor die Stadt Baldenburg 10. M(a)rk — | 6 – 20.",
+    "Vor die Stadt Schlochau 10. M(a)rk — | 6 – 20.",
+    "Summa | f 60 – \" –",
+    "worüber hiemit im Nahmen des Directorii ge-",
+    "bührend quittire Marienburg ut supra.",
+    "Joann Wilhelm Weinreich.",
+    "Secr(etarius) mpp",
+    "ria"
+   ]
+  }
+ ],
+ "streszczenie": "Joann Wilhelm Weinreich, sekretarz Malborka, kwituje 16 lipca 1726 r. chojnickiego rajcę Johanna Fritiusa z pojedynczej taksy uchwalonej na zjeździe mniejszych miast w Gniewie. Chojnice dały 50 marek (33 floreny 10 groszy), a Debrzno, Czarne, Biały Bór i Człuchów po 10 marek (6 florenów 20 groszy), razem 60 florenów. Po lewej dopisek na odwrocie kwitu z 1721 r.",
+ "osoby": [
+  [
+   "Johann Fritius",
+   "Johann Fricius",
+   "rajca, wpłacił taksę za pięć miast",
+   "Chojnice"
+  ],
+  [
+   "Joann Wilhelm Weinreich",
+   "Joann Wilhelm Weinreich",
+   "sekretarz miasta, wystawca kwitu",
+   "Malbork"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gniew",
+  "Debrzno",
+  "Czarne",
+  "Biały Bór",
+  "Człuchów",
+  "Malbork"
+ ],
+ "daty": [
+  "1726-07-16"
+ ],
+ "uwagi": "Karta 34 to odwrocie kwitu z 11 czerwca 1721 r. (karta 33, skan 16); końce obu wierszy giną w oprawie, z treści kwitu wynika „zu Star-gard”. Suma się zgadza: 33 fl. 10 gr i 4 × 6 fl. 20 gr = 60 fl. Skrót marki ma postać „Mrk” z przekreślonym zakończeniem. W „Marienburg” litery poprawiane. Nazwisko zapisane „Fritius”, to zapewne ten sam Johann Fricius, który podpisał skrypty dłużne w jednostce 71. Starszy numer karty przekreślony, zapewne 213. U dołu słaby znak ołówkiem."
+}
