@@ -1,0 +1,90 @@
+{
+ "skan": 37,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "48",
+   "tekst": [
+    "Laut beÿ gehender rechnung betrieft | f 22 \" 3 ghr",
+    "Wor Zu noch über kom̄et bahr | 7 \" 27",
+    "Thut | f 30 \" —",
+    "So die Gehörige Krug Zinse außmachen",
+    "und Zu Notiren ersuchet Wirdt. MKohls",
+    "(48)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "49",
+   "tekst": [
+    "Der Herr Cassæ Provisor wird an Grund-Zinsen von",
+    "dem H. Joann Jacob Schmiedt aus Friedland, so von",
+    "dem Baum Garten, welchen die verwittibte Fr.",
+    "Wernerin, gekauffet, zu empfangen haben",
+    "1 f 24 gl",
+    "Conitz d 20 Januarii | CBiber mpra",
+    "Anno 1748",
+    "(49)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "50",
+   "tekst": [
+    "H. Elias Korn giebet An Contribut: | f 36 \" 20",
+    "Und übriges Wirdt Bahr Zu senden | 17 \" 10",
+    " | f 54 \"",
+    "Die oben benante f 36 \" 20 g seindt im",
+    "Contribution buch abgeschriben",
+    "(50)"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy kwity kasowe. Kohlß rozlicza 30 złotych czynszu z karczmy: rachunkiem na 22 złote 3 grosze i gotówką 7 złotych 27 groszy. Notariusz Biber poświadcza 20 stycznia 1748 r. 1 złoty 24 grosze czynszu gruntowego od Joanna Jacoba Schmiedta za sad kupiony przez wdowę Werner, a Elias Korn płaci 54 złote, w tym 36 złotych 20 groszy kontrybucji.",
+ "osoby": [
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, podpisał",
+   "Chojnice"
+  ],
+  [
+   "Joann Jacob Schmiedt",
+   "Joann Jacob Schmiedt",
+   "płacił czynsz gruntowy od sadu",
+   "Friedland"
+  ],
+  [
+   "Wernerin",
+   "Werner",
+   "wdowa, kupiła sad",
+   "Chojnice"
+  ],
+  [
+   "CBiber",
+   "Christoph Bieber",
+   "notariusz miejski, podpisał kwit",
+   "Chojnice"
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "płacił kontrybucję",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1748-01-20"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu, znak grosza jako „gl” lub „ghr”. Trzy osobne kartki, każda w oddzielnym bloku; 48 i 50 bez daty. Kartka 48 odnosi się zapewne do rachunku na 22 złote 3 grosze ze skanu 33. Na kartce 50 suma 36 złotych 20 groszy i 17 złotych 10 groszy daje 54 złote. Dwa ostatnie wiersze kartki 50 dopisała inna ręka. „Friedland” to Debrzno albo Mirosławiec, więc nie ma go w wykazie miejsc. Skrót „H.” przed Schmiedtem odczytany z trudem. „Wernerin” to żeńska forma nazwiska Werner; związku z Michaelem Warnerem ze skanów 10 i 30 tekst nie potwierdza. Prowizor kasy nie jest nazwany. Stary numer 58 na kartce 48 skreślony, na kartce 50 obok skreślona cyfra 9; na kartce 49 stary numer wytarty."
+}

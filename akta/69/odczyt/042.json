@@ -1,0 +1,84 @@
+{
+ "skan": 42,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "55",
+   "tekst": [
+    "Anno 1747 d 31 Martz: der Herr Haubtman",
+    "Albertus Trzebinskÿ auf an Langen des Edlen",
+    "Herren Presidenten angenomen welcher die Mertz Raht abnahm[?]",
+    "am Stillen freitag gekomen Manschafft gehabt",
+    "beÿ sich 1 Korprahl[?] item Schreiber 1 Lukeien",
+    "et Kutscher - nebst 6 Pferd",
+    "[...]n Stillen | freitag wi si gekomen, brandtwein et Semel | \" | 12",
+    " | das mitag gespeist 4 man Esen und Trinck | 1 | -",
+    " | den Pferden, 2 Sch haber fl 1 - 15 | 3",
+    " | hacksel 4 Scheffel a 3 g heÿ 6 bundt | 1 | -",
+    "dito | des abends die benanten Perschonen gespeist",
+    " | rechne an Esen und Trincken | 1 | -",
+    " | dem H haubt man Ein Wein Sup gemacht | - | 15",
+    "dito | den Sonabendt 4 Perschonen fristick a | \" | 15",
+    " | dem H Haubt man Koffe | \" | 18",
+    "dito | das Mittag der H nebst bedinten gespeist | 1 | 15",
+    " | rechne an Esen und Trincken",
+    "dito | 2 Sch haber vor die Pferd a fl 1 - 15 | 3 | -",
+    " | heÿ et Hacksel | 1 | -",
+    "dito | das abent brodt Esen et Trincken | 1 | 15",
+    "dito | den Ersten feir Tag den bedinten brandtwein",
+    " | semel et butter, | \" | 15",
+    " | der H Koffe getruncken | - | 15",
+    " | das Mitag der H et bedinten gespeist, Nebst",
+    " | Trincken | 1 | 18",
+    " | das abendt brodt Esen et Trinck | 1 | 18",
+    "dito | 2 Sch haber fl 3 Hacksel et Heÿ fl 1 | 4 | -",
+    "den | andern feir Tag haben si gefristickt 5 Perscho | - | -",
+    " | vor bir et brandtwein Rechne | - | 21",
+    " | dem H nebst unter Ofitzir Koffe gemacht | \" | 18",
+    "dito | 1 Sch Haber ~~2 Sch Hacksel gegeben~~ | 1 | 15",
+    " | Summ fl | 26 | -",
+    "~~an Stube Licht~~",
+    "~~an Stellung et Stro Rechne nichts~~",
+    "~~soldaten[?] haben [...]~~",
+    "Conitz Anno 1747 ist dies verzehrt",
+    "Diese rechnung Wird die Stadt bezahlen",
+    "mit f. 26. d 12 Martÿ A° 1748",
+    "MKohls mppr[?]",
+    "(55)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek na 26 złotych za utrzymanie na prośbę prezydenta kapitana Albertusa Trzebinskiego, który przyjechał w Wielki Piątek 31 marca 1747 r. po marcową ratę, z kapralem, pisarzem, lokajem, woźnicą i sześcioma końmi. Obejmuje posiłki, wódkę, kawę, owies, siano i sieczkę do drugiego dnia Wielkanocy. Burmistrz Kohlß przyjął go do zapłaty przez miasto 12 marca 1748 r.",
+ "osoby": [
+  [
+   "Albertus Trzebinskÿ",
+   "Albertus Trzebinski",
+   "kapitan (Hauptmann), odbierał marcową ratę",
+   ""
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, przyjął rachunek do zapłaty",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-03-31",
+  "1747-04-01",
+  "1747-04-02",
+  "1747-04-03",
+  "1748-03-12"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu. Pozycje sumują się dokładnie do 26 złotych; potwierdza to poprawianą kwotę 1 złoty 15 groszy w ostatniej pozycji. Wystawca się nie podpisał; pismo i układ są takie jak w rachunku E. C. Kocha na skanie 41, który też wspomina kwaterunek z 31 marca 1747 r. Daty 1-3 kwietnia obliczono z określeń „Sonabendt” i dni świątecznych (Wielkanoc 2 kwietnia 1747 r.). „Raht” to zapewne Rate, rata; koniec słowa „abnahm” niewyraźny. „Korprahl” (kapral) poprawiane atramentem. „Lukeien” to zapewne lokaj. „Sch” to skrót od Scheffel (korzec). Początek słowa przed „Stillen” ukryty w zszyciu (zapewne „am” lub „den”). Trzy wiersze pod rachunkiem skreślone, trzeci starty i w większości nieczytelny. Kreski wypełniające wiersze pominięto. Stary numer karty 30 skreślony, obok 55. Strona lewa pusta."
+}

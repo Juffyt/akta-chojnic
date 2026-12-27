@@ -1,0 +1,81 @@
+{
+ "skan": 41,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "54",
+   "tekst": [
+    "Anno 1747 d 15 Octobr: Auff befehl des",
+    "Edlen Herren Presidenten hat beÿ mir der",
+    "H Leitnant nebst 3 Soldaten gestanden",
+    "d 15 Octobr | den Soldaten zum fristick semel et put[?] | - | 9",
+    "dito | brandtwein | \" | 6",
+    " | dem H Leitnant Koffe machen Laßen et dubelten[?] | -",
+    " | brandwein | - | 18",
+    "dito | daß mittag gespeist der H Leitnant nebst 3 man | 1 | -",
+    " | an bir rechne 4 Stoff | \" | 12",
+    "dito | vor die Pferd 2 Sch haber a fl 1 - 15 | 3 | -",
+    " | 4 bund heÿ - et 4 Sch Hacksel | \" | 21",
+    "dito | das abent brodt gespeist, der H et Soldaten, 3 | 1 | -",
+    " | an bir et Tobac die Soldaten | \" | 18",
+    " | der H 2 Stoff bir | \" | 6",
+    "d 16 dito | das fristick den Soldaten, nebst bir und brantw[?] | \" | 18",
+    "dito | der H Leitnant nebst den Soldaten gespeist",
+    " | das mitag | 1",
+    "dito | an bir d Herr: nebst Sohldaten | \" | 24",
+    "dito | das abent brodt gespeiset an Esen und Trincken Rech[?] | 1 | 24",
+    "dito | 1 Sch haber fl 1 - 15 item heÿ et Hacksel | 2 | 6",
+    "d 17 dito | des Morgens fristick Et brandtwein den Soldaten | \" | 18",
+    " | die Heren The et semel dubelten brandtwein | - | 18",
+    "dito | das Mittag gespeist Esen und bir rechne | 1 | 18",
+    " | dem herren Leitnant ½[?] Wein hollen Laßen | \" | 12",
+    "dito | 1 Scheffel haber fl 1 - 15 item 2 Sch Hacksel 2 bundt hei | 1 | 27",
+    " | Laut Jegen wertigen Zettel Zahlte im Krug | 1 | 19½",
+    " | Von Anno 1747 d 31 Martz vor Stellung, Stub Licht",
+    " | et Stro Toback et Peiffen | 3 | -",
+    "dito | d 15 Octobr: vor stub Licht Stellung Stro Toback Peiffen | 2 | -",
+    " | Suma fl | 26 | 4½",
+    "Conitz 1748 d 8 Mertz",
+    "E C Koch",
+    "Obige rechnung Wird die Stadt bezahlen",
+    "mit f: 26 \" 4½ d 12 Martÿ A° 1748",
+    "MKohls",
+    "(54)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek E. C. Kocha na 26 złotych 4½ grosza za utrzymanie na polecenie prezydenta porucznika z trzema żołnierzami od 15 do 17 października 1747 r.: posiłki, piwo, kawa, wódka, tytoń, owies, siano i sieczka, a także stajnia, izba i światło, również za 31 marca 1747 r. Koch wystawił go 8 marca 1748 r., a burmistrz Kohlß przyjął do zapłaty przez miasto 12 marca 1748 r.",
+ "osoby": [
+  [
+   "E C Koch",
+   "E. C. Koch",
+   "gospodarz, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, przyjął rachunek do zapłaty",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-03-31",
+  "1747-10-15",
+  "1747-10-16",
+  "1747-10-17",
+  "1748-03-08",
+  "1748-03-12"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu. Pozycje sumują się dokładnie do 26 złotych 4½ grosza; potwierdza to poprawiane lub niewyraźne cyfry, w tym dwukrotne 24 z 16 października. „Sch” to skrót od Scheffel (korzec). Końce kilku wierszy przy linii kolumny zamazane: „put” (zapewne Putter, masło), „dubelten”, „brantw”, „Rech”. Ilość wina 17 października zapisana znakiem podobnym do ½. Porucznik nie jest nazwany. „Stellung” to zapewne stajnia (Stallung). Kreski wypełniające wiersze pominięto. Stary numer karty 6[?] skreślony, obok 54. Strona lewa pusta."
+}

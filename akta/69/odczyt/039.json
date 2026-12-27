@@ -1,0 +1,50 @@
+{
+ "skan": 39,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "52",
+   "tekst": [
+    "Anno 1748. d 3 maÿ",
+    "Auf befehl des wohl Edlen Herren Presidenten",
+    "zu Sa.watzKen huben, abfolgen Laßen 3½ Schef:",
+    "Erbsen, a fl 3 . . macht fl 10 - 15",
+    "E C Koch",
+    "Obige Rechnung Wird die Stadt",
+    "bezahlen mit f 10 \" 15 ghr. MKohls mppr",
+    "d 5 Martÿ A° 1749.",
+    "(52)"
+   ]
+  }
+ ],
+ "streszczenie": "E. C. Koch wydał 3 maja 1748 r. na polecenie prezydenta 3½ korca grochu na łany Sawatzkena, za 10 złotych 15 groszy. Burmistrz Kohlß przyjął rachunek do zapłaty przez miasto 5 marca 1749 r.",
+ "osoby": [
+  [
+   "E C Koch",
+   "E. C. Koch",
+   "dostawca grochu, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, przyjął rachunek do zapłaty",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1748-05-03",
+  "1749-03-05"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu, znak grosza jako „gl” lub „ghr”. Jedna kartka w dolnej części strony; na lewo widoczny tylko brzeg innych kart. Rachunek się zgadza (3½ po 3 złote). „Sa.watzKen huben” to zapewne łany nazwane od nazwiska (Sawatzki?); nazwa niepewna, więc bez wpisu w osobach. Miejscowość nie jest podana; Chojnice przyjęto na podstawie całej jednostki. Prezydentem był Martin Kohlß."
+}

@@ -1,0 +1,83 @@
+{
+ "skan": 40,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "53",
+   "tekst": [
+    "Anno 1748 d 4 April Vor mitag",
+    "Auf befehl des Edlen Herren Presedenten angenom̄en",
+    "den herren Krick Stein nebst 2 Soldaten.. | fl | -",
+    "et Kutzscher und 5 Pferde Ver almentirt",
+    "der Hr Leitnant Koffe getruncken nebst dem unter ofitzirer | - - | 24",
+    "den Soldatten brandwein et weis brodt | - - | 15",
+    "zu Mittage gespeist, den Hl Leitnant nebst 3 Mahn | 1 | 15",
+    "an bir .. 18 gl | - | 18",
+    "dem Hl Leitnant ½ wein hollen Laßen | \" | 12",
+    "haber 2 Scheffel a fl 1 - 15 gl | 3 | -",
+    "hacksel 4 Scheffel a 3 gl | \" | 12",
+    "heÿ - et Stro | \" | 24",
+    "das abendt brodt gespeist 4 Man et bir | 1 | 15",
+    "d 5 April wider dem Hl Leitnant an dubetten[?] brantwein | \"",
+    "et The. und Zucker des morgens | \" | 15",
+    "denen Soldaten an bir und brandtwein,",
+    "et Putter und brodt zum früstick | \" | 18",
+    "zu Mittag der Hl Leitnant nebst soldatten gespeist",
+    "Rechne Esen et bir | 1 | 15",
+    "nach Mittag der Hl Leitnant Coffe getruncken | \" | 18",
+    "das abendt wider alle gespeist Vor Esen und Trin-ken | 1 | 6",
+    "dito haber 2 Sch ~~haber~~ | 3 | -",
+    "hacksel et heÿ stroh | 1 | -",
+    "d 6 dito. des morgens an fristick et brandtwein Ver zehrt | .",
+    "die soldaten | \" | 12",
+    "der herr Leitnant Koffe | \" | 18",
+    "dito wider das mitag gespeist also Rechne eßen und Trincken {Ein Stoff meht} | 1 | 12[?]",
+    "stube Licht et Stellung Rechne [...] Nächt[?] | 1 | 15 gl",
+    "Summa fl | 21 | 24 gl",
+    "Conitz Anno: 1749 d 4 January | E C Koch",
+    "Obige Rechnung Wird Die Stadt Vergnügen mit f. 21 \" 24 ghr",
+    "A° 1749 d 5 Martÿ. | MKohls",
+    "(53)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek E. C. Kocha na 21 złotych 24 grosze za utrzymanie na polecenie prezydenta porucznika, zapewne Kricksteina, z żołnierzami, woźnicą i pięcioma końmi od 4 do 6 kwietnia 1748 r.: posiłki, piwo, kawa, wódka, herbata, owies, siano i kwatera. Koch wystawił go 4 stycznia 1749 r., a burmistrz Kohlß przyjął do zapłaty przez miasto 5 marca 1749 r.",
+ "osoby": [
+  [
+   "Krick Stein",
+   "Krickstein",
+   "wojskowy (zapewne porucznik), kwaterował z żołnierzami",
+   ""
+  ],
+  [
+   "E C Koch",
+   "E. C. Koch",
+   "gospodarz, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, przyjął rachunek do zapłaty",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1748-04-04",
+  "1748-04-05",
+  "1748-04-06",
+  "1749-01-04",
+  "1749-03-05"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f” lub „fl”, zależnie od zapisu, znak grosza jako „gl” lub „ghr”. Pozycje sumują się do 21 złotych 24 groszy, jeśli za obiad 6 kwietnia przyjąć 1 złoty 12 groszy; tę kwotę poprawiano (z 15 na 12) przy dopisku o stofie „meht” (zapewne miód pitny). Cyfra 1 przy sieczce i sianie 5 kwietnia zalana atramentem, potwierdza ją suma. Nazwisko „Krick Stein” pisane rozdzielnie; że chodzi o wspominanego dalej porucznika („Leitnant”), wynika tylko z kontekstu. Słowo „dubetten” niepewne (może podwójna wódka). W wierszu o izbie, świetle i stajni fragment po „Rechne” zamazany (zapewne liczba nocy). Kreski wypełniające wiersze pominięto. Stary numer karty 4[?] skreślony."
+}
