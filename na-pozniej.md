@@ -164,7 +164,7 @@ Katalog nie pokazuje treści ani skanu. To jedyne trafienie, pisownie „Conitz�
 ## Tropy z literatury
 
 - Księgi grodzkie z Nakła (AP Poznań) mają potwierdzać pożar Chojnic z 15 kwietnia 1742.
-- I. G. Goedtke, [„Geschichte der Stadt Conitz”](https://sachsen.digital/werk/66095/9), 1724, 67 stron, domena publiczna. Z tej książki korzystali później Brillowski, Benwitz i Uppenkamp.
+- I. G. Goedtke, [„Geschichte der Stadt Conitz”](https://sachsen.digital/werk/66095/9), 1724, 67 stron, domena publiczna. Z tej książki korzystali później Benwitz i Uppenkamp.
 - J. Kaufmann, „Der Zustand von Konitz zur Zeit der polnischen Besitzergreifung”, Mitteilungen des Westpreußischen Geschichtsvereins 5, 1906: jeszcze nie odszukane.
 - Goedtke spisał w latach 1747–1748 księgi i dokumenty miasta. Gdzie są te spisy, nie wiadomo. Jego kronika „Bedenck-Buch” to jednostki 154 i 155 w tym repozytorium.
 - Z. Kratochwil, „Inwentarz regestrów – streszczeń akt chojnickich opracowanych przez M. Ichnowskiego”, Gdańsk 1991: gotowe streszczenia, warto znaleźć przed dalszym czytaniem.
