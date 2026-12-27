@@ -1,0 +1,54 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "1",
+   "tekst": [
+    "Ffamosi Domin(i) amici n(ost)ri carissimi, Is validus Brzezek qui in negociis",
+    "circa hanc obsidion(em) Choynicen(sem) diligenci(am) semp(er) operos(am) exercebat, Eatenus",
+    "v(est)ris suplicam(us) Caritatib(us), ip(su)m Brzesskone(m) [?] p(rese)nci(um) ostensor(em), vnacum",
+    "sua Comittiva, mox post D(omi)n(u)m Janussiu(m) Ducem, velit(is) expedire,",
+    "eius p(ro) s(er)uicio [?] demerito et dampnis, Dat(um) in Choynicze f(e)r(ia) s(e)c(un)da [?] post sancti",
+    "Egidij Anno D(omi)ni etc. liiij(to)",
+    "Nicolaus de Sciborze [?]",
+    "pallatin(us) Bresten(sis)"
+   ]
+  }
+ ],
+ "streszczenie": "Mikołaj ze Ściborza, wojewoda brzeski, poleca radzie Gdańska dzielnego Brzezka, który stale i pilnie służył przy oblężeniu Chojnic. Prosi, by okaziciela listu wraz z jego oddziałem szybko wyprawiono za księciem Januszem. List napisano pod Chojnicami w poniedziałek po św. Idzim, 2 września 1454 r.",
+ "osoby": [
+  [
+   "Brzezek",
+   "Brzezek",
+   "walczący przy oblężeniu Chojnic, okaziciel listu",
+   ""
+  ],
+  [
+   "Janussiu(m) Ducem",
+   "Janusz",
+   "książę",
+   ""
+  ],
+  [
+   "Nicolaus de Sciborze",
+   "Mikołaj ze Ściborza",
+   "wojewoda brzeski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1454-09-02"
+ ],
+ "uwagi": "Dzień tygodnia zapisany silnym skrótem; rozwinięty zgodnie z XIX-wieczną okładką (f. II.). Niepewne: druga forma imienia Brzezka w wierszu 3 i słowo „seruicio”. Rok podany skrótem, bez tysięcy i setek. Pieczęć pod papierem przy krawędzi."
+}

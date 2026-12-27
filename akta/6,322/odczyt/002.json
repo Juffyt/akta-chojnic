@@ -1,0 +1,62 @@
+{
+ "skan": 2,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "",
+   "tekst": [
+    "Paulus Cola de Daleiow, Woiwode von Podolien und",
+    "Albertus {de Gora}, oberster Sekretair, königliche Gesandte bei Bogislaw,",
+    "dem Herzoge von Pommern, verleihen dem Simon Matern",
+    "freies Geleit, um in Conitz zum Feste nativitat. Mar.",
+    "zu erscheinen, woselbst seine Klage über das ihm von Danzig",
+    "geschehene Unrecht entschieden werden soll.",
+    "Dat. Colberg fer. IV. a. St. Stanislai [6. Mai] 1506. Papier",
+    "zwei Siegel"
+   ]
+  }
+ ],
+ "streszczenie": "Streszczenie glejtu z 6 maja 1506 r., dopisane w archiwum.",
+ "osoby": [
+  [
+   "Paulus Cola de Daleiow",
+   "Paweł Koła z Dalejowa",
+   "wojewoda podolski",
+   ""
+  ],
+  [
+   "Albertus {de Gora}",
+   "Wojciech (Albert) z Góry",
+   "sekretarz wielki",
+   ""
+  ],
+  [
+   "Bogislaw",
+   "Bogusław X",
+   "książę pomorski",
+   ""
+  ],
+  [
+   "Simon Matern",
+   "Szymon Materna",
+   "",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Kołobrzeg"
+ ],
+ "daty": [
+  "1506-05-06"
+ ],
+ "uwagi": "Okładka z XIX-wiecznym niemieckim streszczeniem listu; nie jest to tekst z epoki. Dawna sygnatura VI.253a skreślona."
+}

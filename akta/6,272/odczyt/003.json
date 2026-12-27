@@ -1,0 +1,43 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "czeski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "1",
+   "tekst": [
+    "Sluzba ma naprzied wassie mylosty vrozeny pany awiedieti(t) [?] wassie",
+    "mylosty dawam zet smy yaly noczy wieznie gednoho od tiech lidy kte",
+    "rzyz chonyczem tahnu atak nas ten wiezen zprawugye ze tahnu proty",
+    "mystru nyemeczkemu aze magy ~~nast~~ [?] natysicz gezneho ypiessieho ana",
+    "sto wozow protoz racztez sie wassie mylost ktomu przyczyniti abichom gym",
+    "mohly sskodu yhanbu vdielaty asczyem [?] zdalyt sie wassie mylosty kralewu",
+    "mylost obeslaty ze bisste raczyli nanie sspehy myety kdyz myely by zasie",
+    "tahnuty dan nassterkardie [?] ten patek ponowem lietie",
+    "zezkowecz pusskarz",
+    "zdobrzieczan"
+   ]
+  }
+ ],
+ "streszczenie": "Zezkowecz Puszkarz z Dobrzieczan pisze po czesku do rady Gdańska. W nocy pojmano jeńca z oddziału, który ciągnie ku Chojnicom. Jeniec zeznał, że idą „proti” mistrzowi niemieckiemu i mają około tysiąca konnych i pieszych oraz około stu wozów. Puszkarz prosi o pomoc, by im zaszkodzić, o zawiadomienie króla i o wysłanie szpiegów na wypadek, gdyby oddział wracał. List dano prawdopodobnie w Starogardzie w piątek po Nowym Roku.",
+ "osoby": [
+  [
+   "zezkowecz pusskarz zdobrzieczan",
+   "Zezkowecz Puszkarz z Dobrzieczan",
+   "puszkarz",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Starogard Gdański"
+ ],
+ "daty": [],
+ "uwagi": "List nie podaje roku. Katalog archiwum umieszcza go w latach 1454–1466. Datę dzienną odczytano jako „ten patek po nowem lietie”, czyli w piątek po Nowym Roku. Miejsce „nassterkardie” to najpewniej Starogard, co wspiera notatka na odwrocie. Słowo „proti” może znaczyć „przeciw” albo „naprzeciw, na spotkanie”, więc z samego listu nie wynika pewnie, po czyjej stronie był oddział. Katalog nazywa autora Andrzejem, ale w tym liście takiego imienia nie widać."
+}

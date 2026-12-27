@@ -1,0 +1,40 @@
+{
+ "skan": 2,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "",
+   "tekst": [
+    "Nicolaus v. Stiborze Woiwode von Brzesc hat durch den Herzog von Stolpe und seine Kundschafter Nachricht, daß der HM.",
+    "mit einem großen Heere dem belagerten Konitz zu Hülfe komme und fordert den Danziger Rath deshalb auf, ihm ~~mit~~",
+    "Munition und Mannschaft schleunigst zuzusenden.",
+    "d. vor Conitz [14]54. Pap. Siegel."
+   ]
+  }
+ ],
+ "streszczenie": "Streszczenie listu z 1454 r., dopisane w archiwum.",
+ "osoby": [
+  [
+   "Nicolaus v. Stiborze",
+   "Mikołaj ze Ściborza",
+   "wojewoda brzeski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Słupsk",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1454"
+ ],
+ "uwagi": "Okładka z XIX-wiecznym niemieckim streszczeniem listu; nie jest to tekst z epoki. HM. to Hochmeister, wielki mistrz krzyżacki. Okładka nie podaje dnia. Dawna sygnatura VI.43 skreślona."
+}

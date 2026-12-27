@@ -1,0 +1,37 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "czeski, niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "2",
+   "tekst": [
+    "Vrozenym panom purkmystru",
+    "aradie myesta Gdanska [?] panom",
+    "nanass laskawym bud list d(an)",
+    "{Vo(n) puschkarss auss Stargard}"
+   ]
+  }
+ ],
+ "streszczenie": "Odwrocie listu: adres do burmistrza i rady miasta Gdańska oraz niemiecka notatka kancelarii: od Puszkarza ze Starogardu.",
+ "osoby": [
+  [
+   "puschkarss",
+   "Puszkarz",
+   "puszkarz",
+   "Starogard Gdański"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Starogard Gdański"
+ ],
+ "daty": [],
+ "uwagi": "Notatka niemiecka inną ręką. Tekst obrócony o 90 stopni względem skanu."
+}

@@ -1,0 +1,57 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "1",
+   "tekst": [
+    "Ffamosi domi(ni) amicj optimi Venit ad me Terrena Regie Maie(sta)t(is) Tenutte",
+    "mee Nobilis Petrus dictus Szlyepycza de przadzyona [?] Querulans",
+    "contra ff(amositatem) v(estram) Quod vestra famositas iussit ip(su)m inscriber(e) in librum",
+    "maleficiorum p(ro) quodam ffurticinio pro qua re predictus petrus Szlye-",
+    "pycza coram me om(n)imodo vlt iustificari et Si neccessarium fuerit",
+    "et coram vestra ffamositate vnicuiq(ue) vlt iustus effici Rogo igitur",
+    "v(estram) ff(amositatem) si itaest quod est inscriptus ad sup(ra)dictum libru(m) dignentur ff(amositates)",
+    "v(estre) intuitu mei facere et Eundem Terrenam adiustificandum seu",
+    "ad satisfaccio(n)em si a(li)quid cuipiam esset culpabilis ad pacifice et tran-",
+    "quiliter admitter(e) Cum hoc peto Responsum Datum in Szlochow",
+    "fferia t(er)cia incrastino Assumcio(n)is Marie virginis anno do(min)i",
+    "Millesimoquadringentesimononagesimoprimo",
+    "Andreas Gorskij Succamerarius",
+    "Poznanien(sis) et Capitaneus Szlochowien(sis)",
+    "et Choynyczyen(sis)"
+   ]
+  }
+ ],
+ "streszczenie": "Andrzej Górski, podkomorzy poznański, starosta człuchowski i chojnicki, wstawia się u rady Gdańska za szlachcicem Piotrem Szlyepyczą. Rada kazała wpisać go do księgi złoczyńców za kradzież. Piotr chce się oczyścić z zarzutu przed starostą, a w razie potrzeby także przed radą, więc starosta prosi, by mu na to pozwolono. List wysłano z Człuchowa we wtorek po Wniebowzięciu, 16 sierpnia 1491 r.",
+ "osoby": [
+  [
+   "Petrus dictus Szlyepycza de przadzyona",
+   "Piotr zwany Szlyepycza",
+   "szlachcic oskarżony o kradzież",
+   "Prądzona [?]"
+  ],
+  [
+   "Andreas Gorskij",
+   "Andrzej Górski",
+   "podkomorzy poznański, starosta człuchowski i chojnicki",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1491-08-16"
+ ],
+ "uwagi": "Nazwa „przadzyona” z ogonkiem przy a (ą); dziś może to być Prądzona, ale to przypuszczenie. Pisarz konsekwentnie pisze „Terrena”, „Terrenam” o szlachcicu (terrigena)."
+}

@@ -24,12 +24,12 @@ Starostwo 1772–1919, klasztor augustianów 1623–1808, cechy młynarzy, murar
 
 Hasło „Konitz” daje w katalogu 1239 pozycji, część przypadkowych. Poniżej wybór.
 
-Listy ze skanami (po 3–4 skany), zespół 10/300 Akta miasta Gdańska:
+Listy ze skanami, zespół 10/300 Akta miasta Gdańska. **Przeczytane**, w folderach `akta/6,48` itd. (numer to końcówka sygnatury):
 
 | Data | O czym | Sygnatura |
 |---|---|---|
 | [2.09.1454](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41360086) | Żołnierz zasłużony przy oblężeniu Chojnic | 300,D/6,48 |
-| [18.09.1454](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41360091) | Ostrzeżenie o odsieczy krzyżackiej dla Chojnic, w dniu bitwy pod Chojnicami | 300,D/6,53 |
+| [18.09.1454](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41360091) | Ostrzeżenie o odsieczy krzyżackiej dla Chojnic; dzień podaje katalog, w odczytanym tekście jest tylko rok | 300,D/6,53 |
 | [1454–1466](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41360318) | Zeznania jeńca z oddziału idącego ku Chojnicom | 300,D/6,272 |
 | [30.06.1489](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41354294) | Król każe miastu przyjąć 200 jeźdźców i 100 pieszych | 300,D/3,409 |
 | [16.08.1491](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41360264) | List starosty człuchowskiego i chojnickiego | 300,D/6,220 |

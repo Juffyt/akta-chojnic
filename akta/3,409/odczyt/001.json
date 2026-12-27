@@ -1,0 +1,46 @@
+{
+ "skan": 1,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "",
+   "tekst": [
+    "König Kasimir fordert ~~Danzig~~ {Konitz} auf den Garbacz Jassenssky mit 200 z. Pf. und 100 Mann z. F. in die",
+    "Stadt aufzunehmen.",
+    "d. Cracov. f. III. ante Visitac. Marie 1489. Pap. Siegel",
+    "(30 Juni)"
+   ]
+  }
+ ],
+ "streszczenie": "Streszczenie listu króla z 30 czerwca 1489 r., dopisane w archiwum.",
+ "osoby": [
+  [
+   "Kasimir",
+   "Kazimierz IV Jagiellończyk",
+   "król Polski",
+   ""
+  ],
+  [
+   "Garbacz Jassenssky",
+   "Garbacz Jasieński",
+   "",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Kraków"
+ ],
+ "daty": [
+  "1489-06-30"
+ ],
+ "uwagi": "Okładka z XIX-wiecznym niemieckim streszczeniem listu; nie jest to tekst z epoki. Autor opisu wpisał najpierw Gdańsk, potem poprawiono na Chojnice. Dawna sygnatura III.341 skreślona. Obok leży wzornik barw."
+}

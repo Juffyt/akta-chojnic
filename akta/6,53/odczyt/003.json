@@ -1,0 +1,51 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "1",
+   "tekst": [
+    "Ffamosi Domin(i) Amici n(ost)ri carissimi, Infallent(er) p(er) d(omi)n(u)m Ducem Stolpen(sem),",
+    "Ac d(omi)n(u)m Episcopu(m) Camyenen(sem), ceterosq(ue) Amicos n(ost)ros, Ac relacion(em) Explo-",
+    "ratoru(m) n(ost)ror(um), quos iam [?] ibi miseramus, sumus erudit(i), q(uod) [?] M(a)g(iste)r Theutunicor(um)",
+    "cu(m) genciu(m) copiositate no(n) modica in auxilium hijs in Choynicze existe(n)tib(us)",
+    "p(ro)cedu(n)t [?], in Regales Exercitus irruere volen(tes), quor(um) Aduentu(m) dietenus",
+    "sup(er) nos p(re)stolam(ur). Eatenus, Amicor(um) carissimi, v(est)ras precam(ur) [?] Caritates,",
+    "velit(is) pixides, pulueres, Tela, ho(m)i(n)es ecia(m) si quos habet(is), nob(is) in",
+    "auxilium t(ra)nslegare, vt tempestiue et decenter p(re)fat(is) hostib(us) resister(e) possem(us).",
+    "Postq(uam) eni(m) ordinante deo victoria(m) in eis optinebimus, honore(m) com(m)odu(m)q(ue) d(omi)no [?]",
+    "[...]q(ue) n(ost)ro [?] Regi g(rac)iosissimo, vobisq(ue) pacem p(er)petua(m) consequem(ur), Confidim(us)",
+    "en(im) v(est)ris Caritatib(us), quia ad id vera(m) faciet(is) diligencia(m) p(ro) co(mmu)ni bono",
+    "et t(er)re hui(us) com(m)odo [?]. D(atum) [...] in loco Campestri obsidionis Choyniczen(sis)",
+    "Anno Domin(i) etc. liiij(to), Eciam [?] Ciu(es) [?] in Thschewien [?] de p(re)dict(is) hostib(us) auisate [?].",
+    "Nicolaus De Sciborze [?]",
+    "pallatin(us) Bresten(sis)"
+   ]
+  }
+ ],
+ "streszczenie": "Mikołaj ze Ściborza, wojewoda brzeski, pisze z obozu pod oblężonymi Chojnicami do rady Gdańska. Od księcia słupskiego, biskupa kamieńskiego i własnych zwiadowców wie na pewno, że mistrz krzyżacki idzie z dużym wojskiem na pomoc ludziom w Chojnicach i chce uderzyć na wojska królewskie, które spodziewają się go lada dzień. Prosi o działa, proch, pociski i ludzi. Na końcu prawdopodobnie prosi, by ostrzec też Tczew.",
+ "osoby": [
+  [
+   "Nicolaus De Sciborze",
+   "Mikołaj ze Ściborza",
+   "wojewoda brzeski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Słupsk",
+  "Kamień Pomorski"
+ ],
+ "daty": [
+  "1454"
+ ],
+ "uwagi": "W odczytanym tekście jest rok, ale nie ma dnia. Datę 18 września 1454 podaje dzisiejszy katalog archiwum, a jej podstawy nie widać na skanie. Ostatni wiersz jest niepewny, także nazwa odczytana jako Tczew (Thschewien). Początek wiersza 10 nieczytelny. Na zgięciu ubytek przy słowie „Datum”."
+}

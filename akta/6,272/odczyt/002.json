@@ -1,0 +1,35 @@
+{
+ "skan": 2,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "",
+   "tekst": [
+    "Ein Brief des Zezkowecz Pusskarz zdobrzieczan an den Danziger Rath (Polnisch).",
+    "s. d. [15 Jh.].",
+    "{böhmisch}"
+   ]
+  }
+ ],
+ "streszczenie": "Opis listu dopisany w archiwum: list Puszkarza do rady Gdańska, bez daty, XV wiek.",
+ "osoby": [
+  [
+   "Zezkowecz Pusskarz zdobrzieczan",
+   "Zezkowecz Puszkarz z Dobrzieczan",
+   "puszkarz",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk"
+ ],
+ "daty": [],
+ "uwagi": "Okładka z XIX-wiecznym niemieckim streszczeniem listu; nie jest to tekst z epoki. Autor opisu uznał język za polski, a ktoś dopisał ołówkiem „böhmisch”, czyli czeski. Dawna sygnatura VI.203 skreślona."
+}

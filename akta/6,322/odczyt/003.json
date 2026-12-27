@@ -1,0 +1,70 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "1",
+   "tekst": [
+    "Nos Paulus Cola de daleiow Palat(inus) Podolie et Albertus de Gora Secretarius Supremus",
+    "Significamus tenore p(rese)ncium quom(od)o agentibus nob(is) legacion(em) nomine Sacre M(aies)t(atis)",
+    "Regie apud Illustrissim(um) principe(m) domin(um) Boguslaum ducem Pomeranie affuit cora(m)",
+    "nob(is) Simon Materna Petens Vt ope et intercessione n(ost)ram iusticiam consequi",
+    "posset super iniurijs suis quas se pretendebat habere a domin(i)s Consulibus",
+    "Gedanen(s)ibus Volens et promittens stare Cognicioni et decreto Regie M(aies)t(atis)",
+    "aut Consiliarior(um) sue M(aies)t(atis) Petijtq(ue) Saluum Conductum Veniendi in Choinicz",
+    "pro festo Natiuitat(is) B(ea)te Marie Virginis, Vbi Iniurias suas expon(er)e posset",
+    "cora(m) Consiliares [?] Regie M(aies)t(atis) tunc p(rese)ntibus Nos igitur eid(em) Simoni Ma-",
+    "terne autoritate M(aies)t(atis) Regie Saluum Conductum dedimus abhinc vsq(ue) ad",
+    "festum Sancti Michaelis proxime instans duraturu(m) sub quo secure et tute",
+    "in terris Regni manebit in Choynicze q(ue) Veniet Iniurias suas exposi",
+    "turus et decretum Consiliarior(um) suscepturus, hec q(ue) ita acta fuisse fatemur",
+    "et attestamur In quorum fid(em) et testimoniu(m) Sigilla n(ost)ra sunt imp(re)ssa",
+    "dat(um) in Colberg f(er)ia q(ua)rta ante festu(m) Sancti Stanislai in Mayo Anno d(omi)ni",
+    "Millesimo quingentesimo sexto"
+   ]
+  }
+ ],
+ "streszczenie": "Paweł Koła z Dalejowa, wojewoda podolski, i Wojciech (Albert) z Góry, sekretarz wielki, byli posłami króla u księcia pomorskiego Bogusława. Przyszedł do nich Szymon Materna ze skargą na krzywdy od rady Gdańska i obiecał poddać się wyrokowi króla lub jego radców. W imieniu króla dają mu glejt do św. Michała (29 września). Może z nim bezpiecznie być w kraju i przyjechać do Chojnic na Narodzenie NMP (8 września), by przedstawić sprawę i przyjąć wyrok. Wystawiono w Kołobrzegu 6 maja 1506 r.",
+ "osoby": [
+  [
+   "Paulus Cola de daleiow",
+   "Paweł Koła z Dalejowa",
+   "wojewoda podolski, poseł królewski",
+   ""
+  ],
+  [
+   "Albertus de Gora",
+   "Wojciech (Albert) z Góry",
+   "sekretarz wielki, poseł królewski",
+   ""
+  ],
+  [
+   "Boguslaum ducem Pomeranie",
+   "Bogusław X",
+   "książę pomorski",
+   ""
+  ],
+  [
+   "Simon Materna",
+   "Szymon Materna",
+   "skarżący się na radę Gdańska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Kołobrzeg"
+ ],
+ "daty": [
+  "1506-05-06"
+ ],
+ "uwagi": "Pod tekstem dwie pieczęcie pod papierem. „nostram” w wierszu 4 zapisane tak w źródle, choć gramatyka wymaga „nostra”."
+}

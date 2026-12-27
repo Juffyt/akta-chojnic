@@ -1,0 +1,54 @@
+{
+ "skan": 2,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "1",
+   "tekst": [
+    "Kazimirus dei gra(cia) Rex Polonie Magnus dux",
+    "Lythwanie Russie Prussie q(ue) d(omi)n(u)s et heres etc.",
+    "Famosi fideles n(ost)ri dilecti Intelligentes a nonnull(is) hostibus n(ost)ris nobis et d(omi)nijs nostris",
+    "bellum inferri debere Generosum Garbacz Jassenskij Campiductorem nostrum",
+    "cum certo Equitium et peditum numero ad propulsand(as) huiusmo(d)i hostilitates",
+    "ac pro co(mmun)is pacis conseruac(i)on(e) istic misimus Ideo vobis Committimus Man-",
+    "dantes q(ua)t(e)n(us) p(re)dictum Jassenskij cum ducentis Equitibus et Centum peditib(us)",
+    "in Ciuitatem i(n)mittatis qui pro deffensione v(est)ra quoad opus fuerit vobiscu(m)",
+    "manebit Cui eciam pro pecunijs victualia non denegetis dat(um) Cracouie",
+    "feria t(er)cia ante festum Visitac(i)o(n)is b(ea)tissime virg(in)is Marie Anno d(omi)ni mill(es)i(m)o quad(ringentesi)mo",
+    "octogesimo Nono",
+    "Ad mandatum",
+    "d(omi)ni Regis"
+   ]
+  }
+ ],
+ "streszczenie": "Król Kazimierz IV pisze do rady Chojnic. Wie, że nieprzyjaciele chcą wydać wojnę jemu i jego ziemiom, więc wysłał swojego dowódcę Garbacza Jasieńskiego. Nakazuje wpuścić go do miasta z 200 konnymi i 100 pieszymi, by bronił Chojnic tak długo, jak trzeba, i nie odmawiać mu żywności za pieniądze. Kraków, 30 czerwca 1489 r.",
+ "osoby": [
+  [
+   "Kazimirus",
+   "Kazimierz IV Jagiellończyk",
+   "król Polski",
+   ""
+  ],
+  [
+   "Garbacz Jassenskij",
+   "Garbacz Jasieński",
+   "dowódca wojsk królewskich",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Kraków"
+ ],
+ "daty": [
+  "1489-06-30"
+ ],
+ "uwagi": "Katalog archiwum podaje imię dowódcy jako Grabacz, ale w liście wyraźnie stoi Garbacz. Pieczęć pod papierem przy lewej krawędzi. Podkreślenia ołówkiem są późniejsze."
+}
