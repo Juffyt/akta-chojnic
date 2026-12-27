@@ -1,0 +1,66 @@
+{
+ "skan": 52,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "81",
+   "tekst": [
+    "Nos PræConsules et Consules Regiæ Civitatis",
+    "Conicensis significamus præsentibus litteris nostris,",
+    "qvia Famato Joanni Matthiæ Less Mercatori",
+    "et Incolæ Conicensi plenariam facultatem omnimo-",
+    "damq(ue) potestatem dedimus et concessimus, summam",
+    "qvatuor millium florenorum monetæ pruthenicæ ab",
+    "Illustrissimo Reverendissimo Domino Adamo Czapski",
+    "Cancellario Prælato Cathedrali Cujaviensi Vladislavi-",
+    "ensi et Præposito Lubnensi recipiendi levandi atq(ue) per-",
+    "cipiendi, et Membranam sive obligationem litteralem",
+    "super eadem summa sibi concreditam alte memorato Illustris-",
+    "simo Domino Cancellario extradendi. In qvorum fidem",
+    "præsentibus Sigillum Civitatis hujus est subappressum.",
+    "Dat. Conicÿ, die undecima mensis Junÿ, Anno Domini",
+    "millesimo septingentesimo vigesimo sexto.",
+    "Die 17 Junÿ Odebralem. Czterÿ Tysząćy Tinfamÿ ÿ Szostakamÿ",
+    "W Ktorÿ Monetÿ ona [?] tyz byli [?] Oddenÿ.",
+    "Jan. Mat. Lesse [?]"
+   ]
+  }
+ ],
+ "streszczenie": "Burmistrzowie i rajcy Chojnic upoważniają 11 czerwca 1726 r. kupca Jana Macieja Lessego (Joannes Matthias Less) do odebrania 4000 złotych monety pruskiej od Adama Czapskiego, kanclerza katedralnego kujawskiego, i do wydania mu pisemnego zapisu dłużnego miasta. Pod spodem Lesse poświadcza po polsku, że 17 czerwca odebrał cztery tysiące w tynfach i szóstakach.",
+ "osoby": [
+  [
+   "Joanni Matthiæ Less",
+   "Joann Matthias Lesse",
+   "kupiec, pełnomocnik miasta",
+   "Chojnice"
+  ],
+  [
+   "Adamo Czapski",
+   "Adam Czapski",
+   "kanclerz i prałat katedralny kujawski, wierzyciel miasta, prepozyt „Lubnensis”",
+   "Włocławek"
+  ],
+  [
+   "Jan. Mat. Lesse",
+   "Joann Matthias Lesse",
+   "kupiec, potwierdził odbiór pieniędzy",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Włocławek"
+ ],
+ "daty": [
+  "1726-06-11",
+  "1726-06-17"
+ ],
+ "uwagi": "Strona lewa: pusty odwrót kartki maszynopisu (80b, przebija tekst ze skanu 51) leżący na karcie 80; napis z karty 80 jest na skanie 51. Pod dokumentem łacińskim papierowa pieczęć miasta, napis otokowy nieczytelny. Starszy numer 51 skreślony. Współczesne streszczenie tego dokumentu jest na skanie 49. W dopisku „Czterÿ” poprawiane w trakcie pisania; początek „Die” zachodzi na brzeg karty; „ona” i „byli” niepewne (maszynopis na skanie 49 ma „one tyż byli oddany”). Końcówka podpisu rozmazana: „Lesse” lub „Lessa”; maszynopis podaje „Lesse”. Nie ustalono, o jaką prepozyturę chodzi („Lubnensi”)."
+}

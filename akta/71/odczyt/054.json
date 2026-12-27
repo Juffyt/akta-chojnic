@@ -1,0 +1,52 @@
+{
+ "skan": 54,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "83",
+   "tekst": [
+    "Ego infrascriptus notum testatumq(ue) facio præsentibus literis meis,",
+    "a Civitate Regia Conicensi summam septingentorum viginti",
+    "florenorum bonæ monetæ pruthenicæ provisionalem per tres",
+    "annos, a summa qvatuor millium florenorum ejusdem monetæ",
+    "originali provenientem, tum qvoq(ue) aliam summam provisiona-",
+    "lem centum viginti florenorum itidem pruthenicæ monetæ a sum-",
+    "ma duorum millium florenorum ejusdem monetæ originali prove-",
+    "nientem, me realiter et effective levasse atq(ue) accepisse. De qvibus",
+    "binis summis provisionalibus suprascriptis memoratam Civitatem",
+    "Conicensem plenarie usq(ue) ad Annum præsentem 1729. pro crastino",
+    "S. Joannis Baptistæ qvieto absolvo liberamq(ue) facio. In qvorum",
+    "fidem præsentem Qvietationem manu mea propria subscribo.",
+    "Dat. in Bonis Hæreditarÿs Jarcewo, die 19. mensis Augusti,",
+    "Anno Domini 1729.",
+    "ACzapski",
+    "mp"
+   ]
+  }
+ ],
+ "streszczenie": "Adam Czapski kwituje 19 sierpnia 1729 r. w dziedzicznych dobrach Jarcewo odbiór od Chojnic 720 złotych pruskich odsetek za trzy lata od 4000 złotych oraz 120 złotych odsetek od 2000 złotych. Zwalnia miasto z odsetek po dzień po św. Janie Chrzcicielu 1729 r.",
+ "osoby": [
+  [
+   "ACzapski",
+   "Adam Czapski",
+   "wierzyciel miasta, wystawca pokwitowania",
+   "Jarcewo"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Jarcewo"
+ ],
+ "daty": [
+  "1729-06-25",
+  "1729-08-19"
+ ],
+ "uwagi": "Strona lewa: karta 82 (pusta) i leżący na niej pusty odwrót kartki maszynopisu (82b, przebija tekst ze skanu 53). Starszy numer 61 skreślony. Współczesne streszczenie tego kwitu jest na skanie 51. W podpisie litera „z” zlewa się z ozdobnym „C”; imię Adam według skanów 52 i 55. Data 25 czerwca 1729 r. to „crastino S. Joannis Baptistæ” (dzień po św. Janie)."
+}

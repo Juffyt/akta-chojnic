@@ -1,0 +1,47 @@
+{
+ "skan": 53,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "82a",
+   "tekst": [
+    "/109/Pokwitowanie na odbior od magistratu m.Chojnice w dniu",
+    "24 czerwca 1736 r.kwoty 480 fl.tytułem odsetek od sumy 8000",
+    "fl.dobrej monety pożyczonej miastu.",
+    "Chojnice,dnia 25 czerwca 1736 r.",
+    "Z upoważnienia  kanclerza Adama Czapskie",
+    "go /-/Piotr Czapski."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie maszynowe kwitu z 25 czerwca 1736 r.: Piotr Czapski w imieniu kanclerza Adama Czapskiego potwierdza odbiór 480 złotych odsetek od 8000 złotych pożyczonych Chojnicom.",
+ "osoby": [
+  [
+   "Adama Czapskie\ngo",
+   "Adam Czapski",
+   "kanclerz, wierzyciel miasta",
+   ""
+  ],
+  [
+   "Piotr Czapski",
+   "Piotr Czapski",
+   "pełnomocnik Adama Czapskiego, wystawca pokwitowania",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1736-06-24",
+  "1736-06-25"
+ ],
+ "uwagi": "Kartka 82a to współczesny maszynopis archiwum, nie rękopis z epoki; sam kwit jest na skanie 55. Strona lewa (karta 82) pusta, widać tylko ślad pieczęci z drugiej strony."
+}

@@ -1,0 +1,59 @@
+{
+ "skan": 51,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "80",
+   "tekst": [
+    "Qŭtanz H(errn) Cano",
+    "nick SZopken [?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "80a",
+   "tekst": [
+    "/61/Poświadczenie pisemne o rzeczwistym pożyczeniu i otrzy-",
+    "maniu przez n.podpisanego od król.m.Chojnice kwoty 720 fl.",
+    "dobrej monety pr.tytułem odsetek za 3 lata od sumy 4000 fl.",
+    "w takiejże moniecie,a ponadto rownież innej kwoty odsetkowej",
+    "= 120 fl.pr.od sumy 2000 fl.pr.",
+    "Z obydwu w/w kwot odsetkowych podpisany kwituje i zwalni[...]",
+    "całkowicie miasto Chojnice aż do r.1729.",
+    "W dobrach dziedzicznych Jarcewo,dnia 19 sierpnia 1729 r.",
+    "/-/A.Czapski."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu z krótkim napisem kancelaryjnym: pokwitowanie pana kanonika (nazwisko niepewne, „SZopken”). Po prawej współczesne streszczenie maszynowe kwitu A. Czapskiego z 19 sierpnia 1729 r. na 720 i 120 złotych pruskich odsetek od 4000 i 2000 złotych pożyczonych Chojnicom.",
+ "osoby": [
+  [
+   "SZopken",
+   "Szopken",
+   "kanonik, wystawca pokwitowania",
+   ""
+  ],
+  [
+   "A.Czapski",
+   "Adam Czapski",
+   "wierzyciel miasta, wystawca pokwitowania",
+   "Jarcewo"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Jarcewo"
+ ],
+ "daty": [
+  "1729-08-19",
+  "1729"
+ ],
+ "uwagi": "Kartka 80a to współczesny maszynopis archiwum (streszczenie), nie rękopis z epoki; sam kwit jest na skanie 54. Prawy brzeg maszynopisu ucięty („zwalni[...]”). Nazwisko kanonika niepewne: trzecią literę („o” lub „a”) przecina ogonek z wiersza wyżej, możliwe też „SZapken”; niewykluczone, że to zniemczone nazwisko Czapskiego, ale tekst tego nie rozstrzyga. Na dole karty 80 kilka odbitych kleksów bez czytelnego tekstu."
+}
