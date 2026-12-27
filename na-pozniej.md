@@ -2,12 +2,17 @@
 
 Rozpoznanie z 27 grudnia 2026. Najpierw czytamy akta miasta (98 jednostek w tym repozytorium).
 Lista nie jest pełna: opiera się na katalogach w internecie, a część zbiorów nie ma tam opisu.
+Co nie ma skanów, ile tego jest i ile kosztuje zeskanowanie: [bez-skanow.md](bez-skanow.md).
 
 ## Polska, ze skanami
 
 | Zbiór | Lata | Skany | Sygnatura |
 |---|---|---|---|
-| Chojnice miasto, Archiwum Główne Akt Dawnych | 1707–1771 | 86 | 1/354/0/5/2104 |
+| [Chojnice miasto, Archiwum Główne Akt Dawnych](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28271880) | 1707–1771 | 86 | 1/354/0/5/2104 |
+| [Gazetka z 1705, Archiwum Główne Akt Dawnych](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17910780) | 1705 | 5 | 1/354/0/34/206 |
+| Przywilej króla Michała dla piekarzy, AP Poznań | 1671 | 4 | 53/938/0/5.1/4203 |
+| Sprawa dyscyplinarna burmistrza Hanuli, AP Bydgoszcz | 1935 | 30 | 6/4/0/1.1.3.8/1165 |
+| Zdjęcia, Narodowe Archiwum Cyfrowe | XX w. | są | 3/1/0/9/575–586 |
 | [Powiatowa Rada Ludowa i delegat w Chojnicach](https://www.szukajwarchiwach.gov.pl/seria?p_p_id=Seria&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_Seria_nameofjsp=jednostki&_Seria_id_serii=662277) | 1909–1920 | 744 | 6/3/0/2.3 |
 | Zachodnia Straż Obywatelska, komenda Chojnice | 1920–1921 | 1796 | 6/171/0/3 |
 | [Archiwum Sikorskich z Wielkich Chełmów](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/145514) | 1770–1939 | 1240 | 6/813/0 |
@@ -19,6 +24,21 @@ lepiej pasują do projektu [Otwarte metryki](https://github.com/freezer3/otwarte
 ## Polska, bez skanów w internecie (Archiwum Państwowe w Bydgoszczy)
 
 Starostwo 1772–1919, klasztor augustianów 1623–1808, cechy młynarzy, murarzy, bednarzy i piekarzy (od 1679), gimnazjum 1818–1936, notariusze.
+Pełna tabela z liczbą jednostek: [bez-skanow.md](bez-skanow.md#ap-bydgoszcz-inne-zespoły).
+Plany miasta: 1822 (6/2255, nr 249), 1896 (6/2263/0/2/9), z lat 1920–1939 (6/4/0/10/124, 1486 i 1507).
+
+## Toruń, Kraków i Warszawa
+
+- **AP Toruń**: 26 dokumentów z lat 1400–1850. Najciekawszy to list z 15 lutego 1454: cechy i pospólstwo Chojnic
+  odebrały władzę swojej radzie i wypowiedziały posłuszeństwo komturowi. Spis: [bez-skanow.md](bez-skanow.md#ap-toruń).
+- **Archiwum Narodowe w Krakowie**: inwentarz chojnickich augustianów z 1757 (90 stron) i list mieszczan do Augusta II.
+- **Archiwum Akt Nowych**: drobne sprawy z XX wieku, m.in. policja powiatowa 1919–1928 (2/1392/0/5).
+- Kielce, PAN w Warszawie i „Chojnica” w Poznaniu dotyczą innych miejscowości.
+
+## Na miejscu: Muzeum Historyczno-Etnograficzne w Chojnicach
+
+[Dział Zbiorów Specjalnych](https://chojnicemuzeum.pl/biblioteka-muzealna-dzial-zbiorow-specjalnych) ma m.in. „Liber Regestrorum” kościoła farnego z 1738,
+kronikę bernardynów z Zamartego z 1747, przedwojenne gazety, mapy i dokumenty. Udostępnia je w czytelni. Zapytać, co jeszcze mają i czy można fotografować.
 
 ## Archiwum Państwowe w Gdańsku
 
@@ -64,9 +84,68 @@ Katalog: [Archivportal-D, hasło „Konitz”](https://www.archivportal-d.de/obj
 
 Ze skanami znalezione: urząd budowlany (Hochbauamt) w Chojnicach 1907–1920, I. HA Rep. 93 B, Nr. 75 i 76.
 
+Plany miasta: 1810 (XI. HA, E 51113) i 1822 (E 51114). Wiadomości o miastach powiatu z 1792: XX. HA Rep. 1 Nr. 228.
+Dochody jezuitów i augustianów 1772–1773: II. HA Abt. 9, Tit. 84 Nr. 43.
+
 ## Niemcy: pozostałe
+
+W portalu przejrzano wszystkie 1314 trafień dla „Konitz” oraz pisownie Conitz, Conicz, Chonitz i Chojnice.
+Poza GStA (883) i Bundesarchiv (171) to głównie akta osobowe z XX wieku. Ciekawsze wyjątki:
+
+| Temat | Lata | Gdzie |
+|---|---|---|
+| [Prośba Chojnic o pomoc prawną](https://www.archivportal-d.de/item/IVBCX3U2I73GSWZVQWHXZFD2NRL3CQC4) | 1652 | Lubeka, 01.1-03.05 Nr. 069 |
+| [Rachunki podróży ludzi Konrada z Weinsbergu, przejazd przez Chojnice](https://www.archivportal-d.de/item/YHU74NRPKOCOBFJKHTTTJ44CI7JUVAI7) | 1440–1441 | Neuenstein, GA 15 Nr. 914 |
+| [Wojna Zakonu z miastami i Polską](https://www.archivportal-d.de/item/CIGROKZN5M6NS6I2QGVWMKHSJ5GHKY3F) | 1447–1455 | Ludwigsburg, JL 425 Bd 4 Qu. 35 |
+| [Marsz artylerii saskiej z Chojnic](https://www.archivportal-d.de/item/Y5CNK34JUUIGX5YCJ64W2QZHME4DD3ME) | 1701 | Drezno, 11237 Loc. 10843/18 |
+| Manewry kawalerii pod Chojnicami, z mapami | 1881 | Drezno, 11250 Nr. 030 i 104 |
+| [Zbiór wspomnień i dokumentów](https://www.archivportal-d.de/item/GRMUSLVZILMCKIEDTXN7663ZE7YAVDKT), listy 1940–1944, zdjęcia | XX w. | Marburg, Herder-Institut, DSHI 140 Wpr 027,20; 100 Müller A. 035; 110 Welding 34, 322, 338, 341 |
+
+- **Heimatkreis Konitz**: związek dawnych mieszkańców pisze w biuletynie z 2024 o własnym archiwum. Nie wiadomo, gdzie ono jest.
 
 - **Księgi ewangelickie z Chojnic**, chrzty i pogrzeby od 1632, śluby od 1641, „inne spisy” 1555–1881:
   [Archion](https://www.archion.de/en/alle-archive/berlin-/-brandenburg/evangelisches-zentralarchiv-in-berlin/kreis-konitz-provinz-westpreussen/konitz) (dostęp płatny, przed publikacją sprawdzić warunki).
 - **Bundesarchiv**: głównie okupacja 1939–1945 i powojenne spisy mieszkańców. Nie stwierdzono skanów w katalogu.
 - **Druk**: A. Uppenkamp, [Geschichte der Stadt Konitz](https://www.deutsche-digitale-bibliothek.de/item/JB6NHJGGZTHTXKT6DZA2EHAC2DMHUFF2), 1873, 66 stron, skan (tylko użytek niekomercyjny).
+
+## Szwecja (Riksarkivet, Sztokholm)
+
+- **Rysunek walki pod Chojnicami**, 25.12.1656, „Einfall bei Cuniz in Pomerellen”, [ze skanem](https://sok.riksarkivet.se/arkiv/VomnHZml6qzQ1k6jRntGP1), SE/KrA/0437/8 2.
+- **Plan Chojnic**, ok. 1656, 31,5 × 38,5 cm, [bez skanu](https://sok.riksarkivet.se/arkiv/bpGWRxuzkoVK31o8QNBOQ6), SE/RA/754/2/XV/~/0007:00001.
+- **Plan Człuchowa**, [bez skanu](https://sok.riksarkivet.se/arkiv/C1jMaIXbS4MpLwYLyFGkl3), …/0011:00001.
+- **Wywiezione polskie archiwa** (Extranea IX, SE/RA/2415/IX): głównie papiery króla i kancelarii. W opisie nie ma Chojnic.
+  Są w nim listy miast pruskich z 1609 (tomy 89 i 90), których opis nie wymienia miast z nazwy.
+- **Rachunki szwedzkie z Pomorza** 1656–1657, SE/RA/55409/1657/4.
+
+Nie znaleziono śladu, że Szwedzi zabrali księgi miejskie Chojnic.
+
+## Estonia (archiwum miejskie w Tallinnie)
+
+**Dokument „Konitz” z 1420 roku** w listach niemieckich miast do Rewla (dziś Tallinn): [TLA.230.1.BB_39/III](https://ais.ra.ee/et/description-unit/view?id=124090070303).
+Katalog nie pokazuje treści ani skanu. To jedyne trafienie, pisownie „Conitz” i „Chojnice” nic nie dały.
+
+## Pozostałe kraje
+
+| Kraj | Wynik |
+|---|---|
+| Austria | „Chojnice”: brak. „Konitz”: 76 trafień, przeczytano 20 (Konice na Morawach, rodzina von Könitz, osoby). Dalsze strony zablokowały dostęp |
+| Czechy, archiwum narodowe | 60 trafień, żadne nie dotyczy Chojnic |
+| Finlandia | 1 trafienie: arkusz mapy niemieckiej „161. Konitz” |
+| Holandia | 3 archiwa, wszystkie z XX wieku; jedno wspomina parę urodzoną w Chojnicach (archiwum H. D. Salingera, 2.21.199) |
+| Francja | 14 trafień; pokazane na początku to osoby o nazwisku Konitz z XX wieku, reszty nie przeczytano |
+| Wielka Brytania (Kew) | katalog nie działał, **niesprawdzone** |
+| Dania, Łotwa | strony nie odpowiadały, **niesprawdzone**. W Kopenhadze szukać w Tyske Kancelli, Udenrigske Afdeling, dział Polska |
+| Litwa, Archives Portal Europe, Uppsala i Lund (Alvin) | strony nie wpuszczają programów, **niesprawdzone** |
+| Norwegia | wyszukiwarka nie przyjęła hasła, **niesprawdzone** |
+| Watykan, jezuici w Rzymie (ARSI) | brak katalogu do przeszukania po miejscowości, **niesprawdzone** |
+
+## Tropy z literatury
+
+- Księgi grodzkie z Nakła (AP Poznań) mają potwierdzać pożar Chojnic z 15 kwietnia 1742.
+- Goedtke spisał w latach 1747–1748 księgi i dokumenty miasta. Gdzie są te spisy, nie wiadomo. Jego kronika „Bedenck-Buch” to jednostki 154 i 155 w tym repozytorium.
+- Z. Kratochwil, „Inwentarz regestrów – streszczeń akt chojnickich opracowanych przez M. Ichnowskiego”, Gdańsk 1991: gotowe streszczenia, warto znaleźć przed dalszym czytaniem.
+- E. Kloß, „Das Bürgerbuch der Stadt Konitz von 1550–1850”, 1927: druk księgi z jednostek 32 i 32a, dobry do sprawdzania nazwisk.
+- J. Knopek, „Poczet jezuitów chojnickich”, Chojnice 2006. P. Panske, „Handfesten der Komturei Schlochau”, 1921.
+- J. D. Titius, [„Nachricht von den Gelehrten… Conitz”](https://play.google.com/store/books/details?id=41xcAAAAcAAJ), 1763. [Druk ulotny o zdobyciu Chojnic](https://cbdu.ijppan.pl/view/number/570.html), 1656.
+- M. Grala, „Źródła kartograficzne do historii Chojnic”, Zeszyty Chojnickie 24, 2009.
+- Archiwum Diecezjalne w Pelplinie: wizytacje i metryki, bez katalogu w internecie.
