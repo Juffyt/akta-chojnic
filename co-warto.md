@@ -38,6 +38,9 @@ Kwoty z „ok.” to szacunek, bo katalogi często nie podają liczby stron. Prz
 | Repozytorium Cyfrowe Poloników | dwa pisma z Kalisza o wojnie koło Chojnic, 1657, [lista](na-pozniej.md#inne-biblioteki-cyfrowe-polska-i-niemcy) | liczba nieznana | tak, po polsku; najpierw zapytać o zgodę |
 | Kujawsko-Pomorska Biblioteka Cyfrowa | [Röpell, statystyka powiatu, 1846](https://fbc.pionier.net.pl/publication/b95388120d1366ccb12f) | 108 stron | tak, spis miejscowości; domena publiczna |
 | Polona, Halle, Monachium, Toruń | przywilej z 1454, kazanie, druki ślubne i pogrzebowe z XVII i XVIII wieku, [lista](na-pozniej.md#inne-biblioteki-cyfrowe-polska-i-niemcy) | kilkanaście druków i pergamin | później |
+| Monachium (Biblioteka Bawarska) | [przywileje augustianów z Chojnic, prawdziwy z 1365 i podrobiony z datą 1205](https://www.digitale-sammlungen.de/de/view/bsb10013264?page=364) | ok. 10 stron druku | **tak, w pierwszej kolejności** |
+| Gdańsk (Pomorska BC, kopie w archive.org) | [list z Chojnic, 1657](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl48) i [gazetka o oblężeniu, 1656](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl45) | po kilka stron | **tak**, krótkie |
+| Kujawsko-Pomorska Biblioteka Cyfrowa | [księga fary z 1738, wydanie muzeum z 2001](https://fbc.pionier.net.pl/publication/bb64f46fb720da53fcda) | 174 strony | przeczytać dla siebie; prawa zastrzeżone, nie przepisywać do repozytorium |
 | Archion | księgi ewangelickie od 1632 | dostęp płatny | raczej do projektu z metrykami |
 
 W Toruniu i Krakowie nie znaleziono skanów o Chojnicach. Tallinn, Lubeka i Drezno nie pokazują skanów pozycji z naszej listy.
@@ -59,7 +62,7 @@ Skany z GStA wolno publikować z podpisem „GStA PK” i sygnaturą.
 | Berlin | 34 listy rady, sądu, plebana i mieszczan Chojnic oraz listy do miasta, 1410–1457 | ok. 34 € (151 zł) skanerem; ok. 1020 € (4530 zł), jeśli archiwum uzna, że trzeba je fotografować |
 | Tallinn | dokument „Konitz” z 1420 | ok. 9 € (40 zł) za 2 strony |
 | Sztokholm | plan Chojnic z ok. 1656 | cena nieznana, zapytać |
-| Chojnice, muzeum | księga fary 1738, kronika z Zamartego 1747 | zapytać o własne zdjęcia |
+| Chojnice, muzeum | kronika z Zamartego 1747; księga fary 1738 jest już wydana i dostępna w internecie | zapytać o własne zdjęcia kroniki |
 
 **Razem ok. 300 zł** plus dojazd do Bydgoszczy i plan ze Sztokholmu. Warunek: Berlin zgodzi się na zwykły skaner.
 Dokumentów z pieczęciami tam nie skanują, tylko fotografują (15 lub 30 € za zdjęcie), więc przed zamówieniem trzeba zapytać.

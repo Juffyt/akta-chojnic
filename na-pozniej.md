@@ -116,6 +116,26 @@ W FBC „Conitz” daje 87 trafień i te przejrzano prawie w całości. Z 415 tr
 Map powiatu i okolic jest kilkadziesiąt, głównie z lat 1877–1955. W Bibliotece Bawarskiej słowo „Conitz” pada w 5495 miejscach, z czego przejrzano dziesięć.
 Akt miejskich z Chojnic w tych wynikach nie było.
 
+### Drugie szukanie, 27 grudnia 2026
+
+| Co | Data | Skąd | Uwagi |
+|---|---|---|---|
+| [P. Jaenichen, „Meletemata Thorunensia”, strony 62–69](https://www.digitale-sammlungen.de/de/view/bsb10013264?page=364) | druk 1726–1731 | Biblioteka Bawarska, Bor. 102 bl | dwa przywileje klasztoru augustianów w Chojnicach: z Tucholi, 1365, potwierdzony przez króla Władysława IV w 1642, oraz drugi, z datą 1205. Ten drugi Jaenichen uważa za fałszerstwo Krzysztofa Janikowskiego, użyte od 1646 w sporze z miastem. Tekst zaczyna się przed stroną 62 i trwa po 69 |
+| [List z Chojnic o walce ze Szwedami pod Pawłowem](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl48) | po 3 stycznia 1657 | Pomorska BC, kopia w archive.org | druk po niemiecku |
+| [Gazetka o oblężeniu Chojnic przez króla polskiego](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl45) | po 29 października 1656 | Pomorska BC, kopia w archive.org | druk po niemiecku, także o bitwie morskiej pod Gdańskiem |
+| [List z Tucholi o walce Czarnieckiego](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl50) | 1657 | Pomorska BC, kopia w archive.org | druk po niemiecku, okolica |
+| [D. Runaw, kronika wojny trzynastoletniej](https://www.digitale-sammlungen.de/de/view/bsb10983542?page=186) | 1582 | Biblioteka Bawarska, 4 Bor. 43 s | 232 skany; na skanie 186 oblężenie Chojnic od lipca 1466 |
+| [Księga rejestrów fary w Chojnicach z 1738 roku](https://fbc.pionier.net.pl/publication/bb64f46fb720da53fcda) | wydanie 2001 | Kujawsko-Pomorska BC | 174 strony, łacina, polski i niemiecki; wydało muzeum w Chojnicach; **wszystkie prawa zastrzeżone, tylko do czytania** |
+| [Junker, o zmianie wyznania w Chojnicach ok. 1550 i o farze](https://archive.org/details/kpbc.umk.pl.537_konitz_jahresberichtuber_1841_001_211388) | 1841 | sprawozdanie gimnazjum 1840–1841, kopia w archive.org | druk po niemiecku |
+| [B. Borowka, podania i historia Chojnic](https://fbc.pionier.net.pl/publication/e2106e1ba8946f15ad3f) | 1919 | Kujawsko-Pomorska BC | domena publiczna według katalogu |
+| [Panegiryk jezuitów dla prymasa Potockiego, m.in. od rezydencji w Chojnicach](https://fbc.pionier.net.pl/publication/07eb166d3606eb1d9edc) | 1724 | Polona | łacina; domena publiczna według katalogu |
+| [Augsburska gazeta o zajściu w Chojnicach](https://www.digitale-sammlungen.de/de/search?query=%28%22Stadt+Conitz%22%29&sortField=date&sortOrder=asc&pageSize=100) | 30 listopada 1769 | Biblioteka Bawarska, 4 Eph.pol. 53-1769 | krótka wiadomość, w wynikach pozycja 15 |
+
+Księga obywateli Chojnic 1550–1850 (E. Kloss, 1927) ma [skan w Toruniu](https://fbc.pionier.net.pl/publication/b7c21b4f3d159e72a24d), ale czytać go można tylko na miejscu w UMK, a prawa są zastrzeżone.
+Biblioteka Bawarska pozwala używać swoich skanów niekomercyjnie. Przy gazetkach z archive.org praw nie podano, zbiór nazywa się tam „polishpublicdomain”.
+Archive.org ma kopie wielu skanów z polskich bibliotek cyfrowych. Przydaje się, gdy strona biblioteki nie działa.
+Przejrzano: nazwy łacińskie i dawne w FBC (11 trafień), pierwsze 24 z 66 trafień na „Conitz” w Europeanie, 66 z 127 trafień na „Stadt Conitz” w Bibliotece Bawarskiej (do 1862 roku).
+
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 
 Katalog: [Archivportal-D, hasło „Konitz”](https://www.archivportal-d.de/objekte?query=Konitz). Prawie nic z tego nie ma skanów w internecie.
