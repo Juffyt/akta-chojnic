@@ -1,0 +1,44 @@
+{
+ "skan": 70,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "64",
+   "tekst": [
+    "Oblig na Cztery St[...] [?]",
+    "Zł[...] [?]",
+    "[...]",
+    "Oblig Ordinum na fl 400",
+    "na Chibernÿ [?] Zapłatę pozyczo",
+    "nych",
+    "d 2 Nouembris An(n)o 1686",
+    "Agnitio Ze dla niektorych",
+    "nieposłusznych woddaniu",
+    "Kwoty na zapłatę Hiberny",
+    "pozyczyli V Pana Krafer=",
+    "ta fl 400"
+   ]
+  }
+ ],
+ "streszczenie": "Zewnętrzna strona zapisu dłużnego ze skanów 67-68 z opisem: oblig ordynków na 400 złotych, pożyczonych 2 listopada 1686 r. od pana Krafferta na zapłatę hiberny, bo niektórzy nie oddali swojej części.",
+ "osoby": [
+  [
+   "Krafer=\nta",
+   "Sebestian Kraffert",
+   "burmistrz, wierzyciel miasta",
+   "Nowe"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1686-11-02"
+ ],
+ "uwagi": "Opis jest na zdjęciu odwrócony do góry nogami. Pierwsze trzy wiersze to bardzo wyblakły starszy dopisek, częściowo przykryty późniejszym tekstem: zapewne „Oblig na Cztery Sta Złotych”, z trzeciego wiersza widać tylko dużą literę (Z lub L). Znak złotego oddano jako „fl”. Koniec słowa „Chibernÿ” poprawiany i zalany. „nych” dopisane pod końcem wiersza. Imię Krafferta i miasto (Nowe) ze skanu 67. Po prawej widać tylko początki wierszy następnego dokumentu (numer 30 w kółku), którego nie przepisano, bo całość powinna być na skanie 71."
+}

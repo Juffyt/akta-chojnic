@@ -1,0 +1,31 @@
+{
+ "skan": 66,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "60",
+   "tekst": [
+    "Attestatum Civitatis Baldenburg(ensis), ratione Hybernalium,",
+    "qvorum dimidiam partem Civitas Conicensis solvit. A(nn)o 1683.",
+    "Num. 113."
+   ]
+  }
+ ],
+ "streszczenie": "Odwrocie dokumentu z łacińskim regestem: zaświadczenie miasta Białego Boru z 1683 r. w sprawie hiberny, której połowę płaci miasto Chojnice.",
+ "osoby": [],
+ "miejsca": [
+  "Biały Bór",
+  "Chojnice"
+ ],
+ "daty": [
+  "1683"
+ ],
+ "uwagi": "Poza regestem karta jest pusta; widać zagięcia i okrągły ślad po pieczęci. Wyrazy „Civitatis”, „Civitas” i „Conicensis” są w rękopisie skrócone („Cittis”, „Cittas”, „Conicsis” ze znakiem skrótu), nazwa „Baldenburg” kończy się zakrętasem, który rozumiem jako „-ensis”. „Baldenburg” to Biały Bór. Polski przekład tego świadectwa (Num. 114) ma regest na skanie 65. Po prawej widać tylko brzeg pustej strony."
+}
