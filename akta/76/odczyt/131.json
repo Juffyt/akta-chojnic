@@ -1,0 +1,48 @@
+{
+ "skan": 131,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "296",
+   "tekst": [
+    "Akt zawiera stron",
+    "22.",
+    "Bydgoszcz d. 12.[?] XI 60.[?]",
+    "Supplex Libellus",
+    "Illustri Mag(nifi)co Mareschallo",
+    "Ordinis Eqvestris Conventus",
+    "Generalis Mariæburgens(is)",
+    "1766ti anni",
+    "porrectus",
+    "ex parte Regiæ",
+    "Civitatis Conicensis"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Sprawdzono dnia 21. X. 2003 r.",
+    "nie/stwierdzono brak(u) stron nr 0[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Odwrocie supliki ze skanu 130 z łacińskim tytułem: prośba podana w 1766 r. przez królewskie miasto Chojnice marszałkowi stanu rycerskiego na sejmiku generalnym w Malborku. Obok tylna okładka z pieczątką kontroli stron z 2003 r.",
+ "osoby": [],
+ "miejsca": [
+  "Malbork",
+  "Chojnice",
+  "Bydgoszcz"
+ ],
+ "daty": [
+  "1766"
+ ],
+ "uwagi": "Trzy pierwsze wiersze lewej strony to współczesna notatka archiwum ołówkiem o liczbie stron; dzień (12 lub 18) i rok niepewne. Prawa strona to tylna okładka ze współczesną pieczątką kontroli stron. Podpisy pracowników archiwum pominięto, dat archiwalnych nie wpisano do pola „daty”. Marszałek nie jest wymieniony z nazwiska. Prześwitujący, odwrócony tekst to strona 295 ze skanu 130. Między częściami tytułu ślad po pieczęci, z prawej okrągła pieczątka archiwum w Bydgoszczy."
+}
