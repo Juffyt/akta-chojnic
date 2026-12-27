@@ -1,0 +1,87 @@
+{
+ "skan": 28,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "36",
+   "tekst": [
+    "S(acr)æ R(egi)æ M(ajes)tis Consiliarii a Commissionibus Essenii consilium,",
+    "ut pecuniæ ex dono gratuito provenientes ad Directorium",
+    "Mariæburgense transmittantur. A(nn)o 1757.",
+    "N(umer)o 46."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "37",
+   "tekst": [
+    "Stanislaus Augustus Dei gratia Rex Poloniæ, Ma-",
+    "gnus Dux Lithvaniæ, Russiæ, Prussiæ, Masoviæ, Samo-",
+    "gitiæ, Kijoviæ, Volhyniæ, Podoliæ, Podlachiæ, Livoniæ",
+    "Smolensciæ, Severiæ, Czerniechoviæqve,",
+    "Spectabiles ac Famati fideliter Nobis dilecti. Inter ea qvæ Sere-",
+    "nissimi Prædecessores Nostri laudabiliter peregerunt pro Feli-",
+    "citate Regni Nostri et præsertim pro incremento Vestrarum",
+    "Civitatum Fidelitatibus Vestris notum certissimè erit, eos",
+    "pluries cogitasse de reparando Promontorio montaviense",
+    "vulgo Montaver Spitze. Sed cum ad finem suum reparatio",
+    "hæc ob varias temporum vicissitudines nunqvam perve-",
+    "nerit Nos utilitati Vestræ pro Paterna Sollicitudine Nostra",
+    "Consulentes reparationem Eiusdem Promontorij qvam",
+    "primum perfici jubemus. ut hoc promptius faciliusqvè",
+    "exeqvatur. Commissioni Thesauri Regni mandavimus,",
+    "ut ex eorum numero Commissarium eligeret. opportuna",
+    "munitum facultate qvi dicti Promontorij statum diligen-",
+    "tissimè consideraret, et postea vobiscum conferret. adhibi-",
+    "tis in Consilium peritissimis de hac re Professoribus ut se-",
+    "curum tutumq(ue) per Vistulam navigantibus iter Reddatur",
+    "Qvare delecto ad hunc finem Magnifico Andrea Mosz-",
+    "czenski Palatino Junivladislaviensi optimé de Nobis et",
+    "de Republica merito Fidelitatibus Vestris pro Suprema",
+    "Nostra Regali Authoritate jubemus. ut laudatum Ma-",
+    "gnificum Palatinum a Commissione Thesauri Regni",
+    "electum ad prædictum finem Cognoscatis. et Statim",
+    "ac ab eo reqvisitæ fueritis per Deputatos vestros qvos",
+    "statim deligetis Eidem impertiemini ea auxilia qvibus",
+    "pro"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej łacińska notatka kancelarii na odwrocie listu radcy Esseniusa z 1757 r.: rada, by pieniądze z dobrowolnego daru przesyłać do dyrektorium w Malborku. Po prawej początek pisma króla Stanisława Augusta do Chojnic z 25 czerwca 1766 r. (data na skanie 29): król każe jak najszybciej naprawić cypel mątowski („Montaver Spitze”), by żegluga po Wiśle była bezpieczna. Komisja Skarbu wyznaczyła do tego wojewodę inowrocławskiego Andrzeja Moszczeńskiego, a miasta mają przez swoich deputowanych udzielić mu pomocy.",
+ "osoby": [
+  [
+   "Essenii",
+   "Essenius",
+   "radca komisyjny królewski, autor listu",
+   ""
+  ],
+  [
+   "Stanislaus Augustus",
+   "Stanisław August Poniatowski",
+   "król Polski, wystawca pisma",
+   "Warszawa"
+  ],
+  [
+   "Andrea Mosz-\nczenski",
+   "Andrzej Moszczeński",
+   "wojewoda inowrocławski, komisarz Komisji Skarbu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Inowrocław",
+  "Chojnice"
+ ],
+ "daty": [
+  "1757"
+ ],
+ "uwagi": "Pisarz zaznacza dzielenie słów dwukropkiem lub kropkami, często dopiero na początku następnego wiersza; oddano je kreską. Prawy brzeg karty 37 jest ciemny, zagięty i podklejony: końcówki słów „Samogitiæ”, „Livoniæ”, „Nostra”, „diligentissimè”, „adhibitis”, „Reddatur”, „et” i „qvibus” czytelne częściowo, ustalone z resztek liter i sensu. „Moszczenski”: litery „sz” na zagięciu są słabe. „Montaver Spitze” podkreślone w rękopisie. „pro” na dole to kustosz (pierwsze słowo następnej strony, skan 29), pod nim ozdobny zakrętas. Zapis „qv” zachowano. W numerze karty 36 druga cyfra poprawiana. List Esseniusa jest na skanach 24-27. Nazwisko króla (Poniatowski) dodano w formie ujednoliconej. Chojnice jako adresat według skanu 30."
+}

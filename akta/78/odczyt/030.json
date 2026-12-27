@@ -1,0 +1,70 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "40",
+   "tekst": [
+    "Spectabilibus ac Famatis",
+    "PræConsuli, Consulibus",
+    "totiq(ue) Magistratui Civitatis",
+    "Nostræ Choynicensis fide-",
+    "liter Nobis Dilectis",
+    "per Bromberg",
+    "Stanislai Augusti Königes von Pohlen Rescript",
+    "an den Rah(t) in Conitz wegen Reparirung der Mon=",
+    "tauer Spitze.",
+    "N(ume)ro 315."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Pokwitowanie odbioru od burmistrza miasta Chojnice,Pol-",
+    "tzina,kontyngentu z tytułu subsydium religijnego w gotówce",
+    "w kwocie 100 florenów 80 gr.",
+    "Malbork,dnia 24 sierpnia 1720 r.",
+    "/-/A.Bliwernitz,prepozyt i v-",
+    "prezydent malborski"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej zewnętrzna strona pisma króla Stanisława Augusta z 25 czerwca 1766 r. (skany 28 i 29): adres do burmistrza, rajców i całego magistratu Chojnic, dopisek o drodze przez Bydgoszcz, wielka pieczęć i notatka kancelarii o treści pisma. Po prawej maszynopisowe streszczenie archiwum innego dokumentu: kwitu z Malborka z 24 sierpnia 1720 r. na 100 florenów od burmistrza Poltzina na wsparcie w sprawie religii.",
+ "osoby": [
+  [
+   "Stanislai Augusti",
+   "Stanisław August Poniatowski",
+   "król Polski, wystawca pisma",
+   ""
+  ],
+  [
+   "Pol-\ntzina",
+   "Simon Andreas Poltzin",
+   "burmistrz, wpłacający",
+   "Chojnice"
+  ],
+  [
+   "A.Bliwernitz",
+   "A. Bliwernitz",
+   "burmistrz i wiceprezydent (w maszynopisie „prepozyt”), wystawca kwitu",
+   "Malbork"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Bydgoszcz",
+  "Malbork"
+ ],
+ "daty": [
+  "1720-08-24"
+ ],
+ "uwagi": "Adres na karcie 40 i dopisek „per Bromberg” są napisane do góry nogami względem notatki kancelarii. Obok odciśnięta przez papier wielka okrągła pieczęć z orłem i herbami ziem; z napisu w otoku widać tylko części, m.in. „POLONIA M. DVX LITH. RVS”. Słowo „Raht” zapisano skrótem „Rah:”. Karta uszkodzona i podklejona przy lewym brzegu. Prawa strona to współczesna maszynopisowa kartka archiwum; spod niej wystają końce wierszy niemieckiego kwitu i skreślony stary numer 233, nie przepisano ich, bo cały kwit jest na skanie 31. Kwota „80 gr.” w maszynopisie to najpewniej błędny odczyt: na skanie 31 po „Einhundert” stoi „f. Pr. So” (sto florenów pruskich; „So” zaczyna następne zdanie). Tak samo „prepozyt” to w rękopisie skrót „Præcos.”, czyli burmistrz (Præconsul). Imię Poltzina według skanu 5."
+}
