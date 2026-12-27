@@ -1,0 +1,719 @@
+{
+ "skan": 45,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "98",
+   "tekst": [
+    "Register. v. die Taglöhner",
+    "Simpel Tax. d: 21 April.",
+    " | f | gl.",
+    "Michäel Scherau Rest | 2:12",
+    "Christian Faß | – 1:15",
+    "Jacob Duchorau[?] Rest | 2 –",
+    "Stoffer Thom Rest | 1[?]:28 gl.",
+    "Stelmacher Rest | dt 1:[...]",
+    "Brauer Bartel | dt 3 –",
+    "Michael Schöntzel[?] | dt 1[?] –15.",
+    "Domcka[?] d. Krüger | 3",
+    "ditto 1 Knecht |",
+    "Martin Feiho[?] Rest Rest | dt 2[...] gl.",
+    "Christian Fad[?] Rest | dt 15 gl.",
+    "Hanß Fad[?] | dt 2 –",
+    "H. Hülleÿ Krüger | 3.",
+    "ditto altz Rest. |",
+    "Greger Frentz | – 1:15",
+    "Peter Köpcke Rest | dt :15",
+    "Hanß Klaß Rest | – 27 gl.",
+    "Christian Streÿ | dt 2 –",
+    "Hanß Feiho[?] | 3",
+    "Math: Ißberner Rest | – 2:15 gl",
+    "Hanß Schultz Rest | 1:15",
+    "H. Korn bren̅er Rest | 1:15",
+    "Pauel Nitz Rest | dt – 15 gl",
+    "~~Kleinsche~~ Rest | – 24",
+    "Hanß Wolff Rest | dt 2[?] –"
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "98",
+   "tekst": [
+    "Moscoviter Adam | 1:15",
+    "Grantz {dt 1 f 15 gl} | 3 –",
+    "Rest | f 1:15",
+    "Hanß Firndall[?] | 3 {dt 2[?] f 5[?] gl.}",
+    "Christian Dalichen[?] Rest | 1",
+    "Cartun Rest | – 2[...]",
+    "Windt Müller | – 3",
+    "H. B. W: Krüger |",
+    "Grabowsche Rest | – 21",
+    "Daniel Stüff | dt 2 15",
+    "Peter Zadach Rest | 1:12",
+    "Christian Feiho[?] 1 Knecht 1 M[...] |",
+    "Grantz zahlt | f 1:15",
+    "Michael Bendwitz vor die Magdt | f [...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "99",
+   "tekst": [
+    "{55}",
+    "Michael Halweg",
+    "Jacob Post et Jochim",
+    "Pawel",
+    "Christoph",
+    "Michaleske[?]",
+    "Hochteutsche Mältzer",
+    "Kam̅ Macher et George",
+    "Specht",
+    "{Joseph} Klewenhagen et Johann",
+    "Siedske",
+    "Oltflecker[?]",
+    "der Polnsche Schuster",
+    "Jan",
+    "beyde Rywolts",
+    "Michael Wolff",
+    "beyde Fangraus",
+    "Hans George Potratz",
+    "Michael Splett",
+    "Stofer Potratz",
+    "Michael Wilbrandt",
+    "Michael Jacob",
+    "Peter Kräge",
+    "Martin Polck",
+    "Stutzke",
+    "der Polnsche Bräuer",
+    "David",
+    "~~Rywolt~~",
+    "Mich. Scherok",
+    "Martin Knütter Göergen Schwager",
+    "Bartel Bädtke",
+    "Christian in Domakowsken Hause",
+    "der Mekelburger",
+    "H Voigts Krüger",
+    "Kartun",
+    "Christian Splett",
+    "Joachim Reichau"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "99",
+   "tekst": [
+    "Martin Schultz",
+    "der Alte Michael",
+    "Peter Zadack",
+    "der RadeMacher in unserm[?] Kruge",
+    "Daniel Staf",
+    "Fr Mixiasin[?] Bren̅er",
+    "H. Königs Bren̅er",
+    "Grantz",
+    "Hans Wolff",
+    "Mosqviter Adam",
+    "Paul Nitz",
+    "Brissau",
+    "Christia Kobath",
+    "Matthes Jisbarner[?] et Schultz",
+    "Lincks Christian",
+    "Hans Reichau",
+    "Christian Streÿ",
+    "Spöncke",
+    "Hans Kloss",
+    "Frentz Greger",
+    "Peter Köbske",
+    "Vorhans[?]",
+    "Kocken becker",
+    "der Mältzer Schlochauschen Thor et Johann",
+    "Prochnau",
+    "Fr. Schnaasin Bren̅er",
+    "H. Poltzins Bren̅er",
+    "Peter Meller",
+    "George Knütter",
+    "H. Kochs Breuer Vallentin",
+    "Martin Jsbarner et Michael Fleming",
+    "et Jochim Totz",
+    "Peter Kron",
+    "Christian Grünwolt",
+    "der Breuer Jacob",
+    "Christian Megger",
+    "maurer Riske",
+    "George Meller"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej wykaz podatku („Simpel Tax”) od robotników dziennych w Chojnicach z 21 kwietnia (rok nie podany): około 40 pozycji, zwykle po 1-3 floreny, wśród nich karczmarze, stelmach, piwowar i młynarz. Po prawej, inną ręką, spis nazwisk bez kwot, zapewne komorników i czeladzi; wiele osób określa tylko imię, zawód lub pracodawca.",
+ "osoby": [
+  [
+   "Michäel Scherau",
+   "Michael Scherau",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Christian Faß",
+   "Christian Faß",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Jacob Duchorau",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Stoffer Thom",
+   "Christoph Thom",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Brauer Bartel",
+   "Bartel",
+   "piwowar, płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Michael Schöntzel",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Domcka",
+   "",
+   "karczmarz, płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Martin Feiho",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Christian Fad",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Hanß Fad",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H. Hülleÿ",
+   "Hilley",
+   "właściciel karczmy",
+   "Chojnice"
+  ],
+  [
+   "Greger Frentz",
+   "Gregor Frentz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Peter Köpcke",
+   "Peter Köpcke",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Hanß Klaß",
+   "Hans Kloß",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Christian Streÿ",
+   "Christian Strey",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Hanß Feiho",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Math: Ißberner",
+   "Matthias Isberner",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Hanß Schultz",
+   "Hans Schultz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H. Korn",
+   "Korn",
+   "pracodawca gorzelnika",
+   "Chojnice"
+  ],
+  [
+   "Pauel Nitz",
+   "Paul Nitz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Kleinsche",
+   "Klein",
+   "płatniczka podatku (skreślona)",
+   "Chojnice"
+  ],
+  [
+   "Hanß Wolff",
+   "Hans Wolff",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Moscoviter Adam",
+   "Adam",
+   "płatnik podatku, „Moskwicin”",
+   "Chojnice"
+  ],
+  [
+   "Grantz",
+   "Grantz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Hanß Firndall",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Christian Dalichen",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Cartun",
+   "Cartun",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Grabowsche",
+   "Grabow",
+   "płatniczka podatku",
+   "Chojnice"
+  ],
+  [
+   "Daniel Stüff",
+   "Daniel Stüff",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Peter Zadach",
+   "Peter Zaddak",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Christian Feiho",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Michael Bendwitz",
+   "Michael Bendwitz",
+   "płatnik podatku za służącą",
+   "Chojnice"
+  ],
+  [
+   "Michael Halweg",
+   "Michael Halweg",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Jacob Post",
+   "Jacob Post",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Michaleske",
+   "",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Specht",
+   "Specht",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Joseph",
+   "Joseph Klewenhagen",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Siedske",
+   "Siedske",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Oltflecker",
+   "",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Rywolts",
+   "Rüwalt",
+   "dwie osoby ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Michael Wolff",
+   "Michael Wolff",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Fangraus",
+   "Fangerau",
+   "dwie osoby ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Hans George Potratz",
+   "Hans George Potratz",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Michael Splett",
+   "Michael Splett",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Stofer Potratz",
+   "Christoph Potratz",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Michael Wilbrandt",
+   "Michael Wilbrandt",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Michael Jacob",
+   "Michael Jacob",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Peter Kräge",
+   "Peter Kräge",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Martin Polck",
+   "Martin Polck",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Stutzke",
+   "Stutzke",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Mich. Scherok",
+   "Michael Scherau",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Martin Knütter",
+   "Martin Knetter",
+   "osoba ze spisu, szwagier Georga",
+   "Chojnice"
+  ],
+  [
+   "Bartel Bädtke",
+   "Bartel Bädtke",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Domakowsken",
+   "Domachowski",
+   "właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "H Voigts",
+   "Voigt",
+   "właściciel karczmy",
+   "Chojnice"
+  ],
+  [
+   "Kartun",
+   "Cartun",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Christian Splett",
+   "Christian Splett",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Joachim Reichau",
+   "Joachim Reichau",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Martin Schultz",
+   "Martin Schultz",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Peter Zadack",
+   "Peter Zaddak",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Daniel Staf",
+   "Daniel Stüff",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Fr Mixiasin",
+   "",
+   "właścicielka gorzelni",
+   "Chojnice"
+  ],
+  [
+   "H. Königs",
+   "König",
+   "pracodawca gorzelnika",
+   "Chojnice"
+  ],
+  [
+   "Hans Wolff",
+   "Hans Wolff",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Mosqviter Adam",
+   "Adam",
+   "osoba ze spisu, „Moskwicin”",
+   "Chojnice"
+  ],
+  [
+   "Paul Nitz",
+   "Paul Nitz",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Brissau",
+   "Brissau",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Christia Kobath",
+   "Christian Kobath",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Matthes Jisbarner",
+   "Matthias Isberner",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Lincks Christian",
+   "Christian Lincks",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Hans Reichau",
+   "Hans Reichau",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Spöncke",
+   "Spöncke",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Hans Kloss",
+   "Hans Kloß",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Frentz Greger",
+   "Gregor Frentz",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Peter Köbske",
+   "Peter Köpcke",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Vorhans",
+   "",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Kocken becker",
+   "Kuchenbecker",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Prochnau",
+   "Prochnau",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Fr. Schnaasin",
+   "Schnase",
+   "pracodawczyni gorzelnika",
+   "Chojnice"
+  ],
+  [
+   "H. Poltzins",
+   "Poltzin",
+   "pracodawca gorzelnika",
+   "Chojnice"
+  ],
+  [
+   "Peter Meller",
+   "Peter Meller",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "George Knütter",
+   "George Knetter",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "H. Kochs",
+   "Koch",
+   "pracodawca piwowara",
+   "Chojnice"
+  ],
+  [
+   "Vallentin",
+   "Valentin",
+   "piwowar u Kocha",
+   "Chojnice"
+  ],
+  [
+   "Martin Jsbarner",
+   "Martin Isberner",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Michael Fleming",
+   "Michael Fleming",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Jochim Totz",
+   "Joachim Totz",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Peter Kron",
+   "Peter Kron",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Christian Grünwolt",
+   "Christian Grünwolt",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Breuer Jacob",
+   "Jacob",
+   "piwowar",
+   "Chojnice"
+  ],
+  [
+   "Christian Megger",
+   "Christian Megger",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Riske",
+   "Riske",
+   "murarz",
+   "Chojnice"
+  ],
+  [
+   "George Meller",
+   "George Meller",
+   "osoba ze spisu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Każda strona ma dwie szpalty, zapisane tu jako osobne bloki. Karta 98 pisana tą samą ręką co wykaz mieszczan na skanach 43 i 44, karta 99 inną ręką; jej ciąg dalszy jest na skanie 46. Roku nie podano. Skrót z przekreślonych lasek oddano jako „dt” (dedit, zapłacił). Podkreślone, zapewne na znak zapłaty: Stelmacher, Brauer Bartel, Schöntzel, Martin Feiho, Christian i Hanß Fad, Köpcke, Streÿ, Nitz, Hanß Wolff i Stüff. W nazwiskach „Feiho”, „Fad”, „Firndall” duża litera ma kreskę przez środek; przyjęto F, ale w „Faß” i „Frentz” pisarz robi F inaczej, więc możliwe też N lub inna litera. „Duchorau” (może Duchrok ze skanu 46), „Schöntzel”, „Domcka” i „Dalichen” niepewne. Cyfry przy Thomie, Stelmacherze, Martinie Feiho i Firndallu poprawiane lub zakleksowane; końce wierszy drugiej szpalty karty 98 giną w oprawie. W „Taglöhner” pierwsze „a” słabo widoczne. „H. Hülleÿ Krüger” i „H Voigts Krüger” to karczmarze tych panów, „H. B. W: Krüger” zapewne karczmarz burmistrza W. „Oltflecker” to może zawód (łatacz butów). „Mixiasin” można czytać „Mixiusin”, „Vorhans” też „Voshans”, „Jisbarner” to ten sam Isberner co „Ißberner” na karcie 98. „George Knütter” stoi w tym samym wierszu co „Martin Knütter Göergen Schwager”. Pisarze zapisują te same osoby różnie: Scherau i Scherok, Köpcke i Köbske, Stüff i Staf, Zadach i Zadack. „Bren̅er” (kreska nad literami) to gorzelnik, „Breuer” piwowar. Dawny numer karty 55 ołówkiem. Znak złotego (florena) zapisano jako „f”. Formy ujednolicone „Zaddak” i „Knetter” (w tekście Zadach, Zadack, Knütter) dostosowano do spisów ze skanów 21-28 tej jednostki."
+}

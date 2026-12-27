@@ -1,0 +1,76 @@
+{
+ "skan": 41,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "88",
+   "tekst": [
+    "Conitz wird qvietiret über die dritte rathe",
+    "vor den Agenten. an. 1746."
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "86",
+   "tekst": [
+    "Conitz qvietiret über eine rathe vor",
+    "den Agenten. an. 1744."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "91",
+   "tekst": [
+    "{~~215~~}",
+    "Daß die Stadt Conitz vor Sich die Sechste Simplam",
+    "vor dHen[?] Agenten mit 33 f. 10 gl. und vor die Stadt",
+    "Schlochau die 3te. 4te. 5te. und 6te mit 26 f: 20 gl.",
+    "ans Directorium abgetragen, wird hiedurch qvietando",
+    "bescheiniget. Marienburg d(en): 8. Martii 1747.",
+    "JFKrokisius. p. t. Præs."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "89",
+   "tekst": [
+    "{~~217~~}",
+    "Daß die Erbb. von Tauchel Ihre dritte",
+    "Simplam pro Agente mit 10 f. an das",
+    "Directorium richtig abgetragen, Be-",
+    "scheinige hiemit. Marienburg",
+    "d(en): 30. May. 1746.",
+    "JFKrokisius. Præs. mp[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa kwity burmistrza Malborka J. F. Krokisiusa za składki na agenta mniejszych miast. 30 maja 1746 r. Tuchola zapłaciła trzecią symplę (10 florenów), a 8 marca 1747 r. Chojnice szóstą symplę za siebie (33 floreny 10 groszy) i cztery symple za Człuchów (26 florenów 20 groszy). Po lewej dopiski na odwrociach wcześniejszych kwitów Chojnic z lat 1744 i 1746.",
+ "osoby": [
+  [
+   "JFKrokisius",
+   "Joannes Fridericus Krokisius",
+   "przewodniczący (praeses) związku mniejszych miast, wystawca kwitów",
+   "Malbork"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Tuchola",
+  "Malbork"
+ ],
+ "daty": [
+  "1744",
+  "1746",
+  "1746-05-30",
+  "1747-03-08"
+ ],
+ "uwagi": "Na każdej stronie po dwie kartki. Po lewej odwrocia kart 87 i 85 (skan 40), dopiski biegną pionowo przy brzegu. „dHen” (den Herren) ściśnięte. „Erbb.” to skrót od „Ehrbaren” lub podobnego tytułu rady. Zakrętas po podpisie na karcie 89 to zapewne „mp” (manu propria). Kwota za Człuchów zgadza się z czterema symplami po 6 f 20 gl. Tauchel to Tuchola, Schlochau to Człuchów. Na karcie 91 plama. Dawne numery kart 215 i 217 przekreślone. Słabe znaki ołówkiem. Znak złotego (florena) zapisano jako „f”."
+}

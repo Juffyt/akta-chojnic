@@ -1,0 +1,237 @@
+{
+ "skan": 43,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "94",
+   "tekst": [
+    "Qvitantz über einige simplas vor den",
+    "Agenten von Conitz, Baldenburg, Fried-",
+    "land, Hammerstein Schlochau pro",
+    "anno 1748.",
+    "Qvitantz über ein donativum zur Kirchen",
+    "in Jungfer Elbingischen Gebiets von",
+    "der Stadt Conitz, de An. 1748."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "95",
+   "tekst": [
+    "{~~[...]~~}",
+    "Restirendes Simpel Tax",
+    "D. v. 21 April v. die H. Bürger",
+    "H. Bauck | f 3 |",
+    "H. Feiman[?] | 9 |",
+    "H Haseman | 3 | dt f 3 –",
+    "H. Krüger | 3 | dt f 3 –",
+    "H. John | 6 | dt f 6",
+    " | | {[...] rest. 24 [...]}",
+    "H Haske[?] | 3 |",
+    "H. Heÿcke | 3 |",
+    "ditto Ein Mädchen | |",
+    "Jmanuel[?] Leßing Rest | f 1 | dt f 1 –",
+    "~~ditto 1 Magdt~~ | |",
+    "H Fleißhauer Junior | 3 |",
+    "H Tiede Rest | 2 |",
+    "H. Heinrich Schultz | 3 |",
+    "H Jochim Hage | 3 |",
+    "Christian Schmidt Rest | 1:24 |",
+    "ditto Altz rest | |",
+    "H Martin Hage | 3 |",
+    "H Ehlerdt | 3 | dt f 3. –",
+    "ditto 1 Gesel ~~1 Mädchen~~ | |",
+    "H Libenau | 3 |",
+    "H Schuman | 3 |",
+    "H. Löschcke | 9[?] | {5 12 gl[?] wegen [...]}",
+    "H Goßman Rest | – :15 gl |",
+    "H Marcks[?] Rest | 1:15 |",
+    "ditto 1 Gesel | |",
+    "H Martin Bendwitz | 6 |",
+    "~~1 Knecht 1 Magdt~~ | |",
+    "Fr: Kochin. Rest | 3 |",
+    "H. Mosolff Rest | 4 |",
+    "1 Gesel | |",
+    "H Zachert Rest | 6 | dt 6 f –",
+    "1 Gesel | |",
+    "H Wobermin | 9 |",
+    "diese f 9 sindt wegen König schießen",
+    "abgerechnet.",
+    "{378:24[?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Po prawej początek wykazu zaległości podatku od mieszczan Chojnic („Simpel Tax”) według stanu na 21 kwietnia, bez podanego roku: 26 nazwisk z kwotami, adnotacjami o zapłacie i informacją o czeladnikach i służbie. Wobermin nie musiał płacić 9 florenów, bo rozliczono je za strzelanie królewskie. Po lewej dopisek na odwrociu kwitów za 1748 r., w tym na dar Chojnic dla kościoła we wsi Jungfer (Marzęcino).",
+ "osoby": [
+  [
+   "H. Bauck",
+   "Bauck",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H. Feiman",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Haseman",
+   "Haasemann",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H. Krüger",
+   "Krüger",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H. John",
+   "John",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Haske",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H. Heÿcke",
+   "Heycke",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Jmanuel Leßing",
+   "Immanuel Lessing",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Fleißhauer Junior",
+   "Fleischhauer junior",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Tiede",
+   "Tiede",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H. Heinrich Schultz",
+   "Heinrich Schultz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Jochim Hage",
+   "Joachim Hage",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Christian Schmidt",
+   "Christian Schmidt",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Martin Hage",
+   "Martin Hage",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Ehlerdt",
+   "Ehlert",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Libenau",
+   "Liebenau",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Schuman",
+   "Schumann",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H. Löschcke",
+   "Löschcke",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Goßman",
+   "Gossmann",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Marcks",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Martin Bendwitz",
+   "Martin Bendwitz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Fr: Kochin",
+   "Koch",
+   "płatniczka podatku",
+   "Chojnice"
+  ],
+  [
+   "H. Mosolff",
+   "Mosolff",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Zachert",
+   "Zachert",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Wobermin",
+   "Wobermin",
+   "płatnik podatku, zwolniony z zapłaty za strzelanie królewskie",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Biały Bór",
+  "Debrzno",
+  "Czarne",
+  "Człuchów",
+  "Marzęcino",
+  "Elbląg"
+ ],
+ "daty": [
+  "1748"
+ ],
+ "uwagi": "Karta 94 to odwrocie karty 93 (skan 42), blady atrament. Rok wykazu nie jest podany („21 April”); dalszy ciąg na skanach 44 i 45. Kwoty w florenach i groszach. Skrót z przekreślonych lasek oddano jako „dt” (dedit, zapłacił); przy Johnie i Löschckem zamazany. Podkreślone, zapewne na znak zapłaty: Haseman, Krüger, John, Ehlerdt, Löschcke, Zachert, Wobermin. „Feiman”: duża litera ma kreskę przez środek, możliwe też „Neiman” lub inna litera (w „Fleißhauer” F wygląda inaczej). „Haske” można czytać „Haste”. Imię Leßinga ściągnięte, „Jmanuel” prawdopodobne. „Marcks” niepewne. Przy Johnie dopisek o reszcie 24 (zapewne groszy) częściowo zamazany. Przy Löschckem kwota poprawiana, a drobny dopisek po „wegen” nieczytelny. Cyfra 2 przy Tiedem poprawiona z 3. Liczba 378:24 dopisana u dołu strony, zapewne suma; cyfra 4 podobna do 9. Dawny numer karty skreślony i nieczytelny (może 53 lub 63). Znak złotego (florena) zapisano jako „f”."
+}

@@ -1,0 +1,84 @@
+{
+ "skan": 42,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "92",
+   "tekst": [
+    "Conitz wird qvietiret über die sechste rathe",
+    "vor den Agenten. an. 1747."
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "90",
+   "tekst": [
+    "Tauchel wird qvietiret über die dritte rate",
+    "vor den Agenten. an. 1746."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "93",
+   "tekst": [
+    "{~~191~~}",
+    "Daß die Stadt Conitz in die AgentenCassa",
+    "folgende Simplas abgetragen:",
+    "Sich die Zweÿte und dritte des",
+    "zweÿten triennii à 33 f. 10 gl. | f: 66: 20.",
+    "Baldenburg die 2te des 2ten triennii | \" 6: 20.",
+    "Friedland. dieselbe | \" 13: 10.",
+    "Hammerstein. dito | \" 6: 20.",
+    "Schlochau die 1ste und 2te. ejusd. triennii | \" 13: 10",
+    "Summa | f: 106: 20",
+    "Solches wird hiemit qvietirend Bescheiniget.",
+    "Marienburg d(en): 3. Januar. 1749.",
+    "JFKrokisius. Præcons mp[?]",
+    "Sub eodem Dato hat die Stadt Conitz an hiesiges præsidir. Ambte",
+    "vor die Dorffschafft Jungfer, im Elbingschen Territ. gelegen, eine",
+    "Sum̅a von 41 f 10 gl abgetragen",
+    "testor",
+    "MEggert p. t. Præs mp[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Kwit z Malborka z 3 stycznia 1749 r. na 106 florenów 20 groszy, które Chojnice wpłaciły do kasy agenta za siebie, Biały Bór, Debrzno, Czarne i Człuchów. Pod spodem przewodniczący M. Eggert potwierdza, że Chojnice dały też 41 florenów 10 groszy dla wsi Jungfer (Marzęcino) na terytorium Elbląga. Po lewej dopiski na odwrociach kwitów z lat 1746 i 1747.",
+ "osoby": [
+  [
+   "JFKrokisius",
+   "Joannes Fridericus Krokisius",
+   "burmistrz, wystawca kwitu",
+   "Malbork"
+  ],
+  [
+   "MEggert",
+   "M. Eggert",
+   "przewodniczący pro tempore, wystawca kwitu",
+   "Malbork"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Biały Bór",
+  "Debrzno",
+  "Czarne",
+  "Człuchów",
+  "Tuchola",
+  "Malbork",
+  "Marzęcino",
+  "Elbląg"
+ ],
+ "daty": [
+  "1746",
+  "1747",
+  "1749-01-03"
+ ],
+ "uwagi": "Po lewej odwrocia kart 91 i 89 (skan 41). Suma 106 f 20 gl się zgadza. Końcówka słowa „Simplas” poprawiana. Po tytułach obu podpisów zakrętas, zapewne „mp” (manu propria); „Præcons” to praeconsul (burmistrz), „Præs” praeses (przewodniczący). Dopisek na odwrociu (skan 43) wyjaśnia, że pieniądze dla wsi Jungfer były darem na kościół. Baldenburg to Biały Bór, Friedland to Debrzno, Hammerstein to Czarne, Schlochau to Człuchów, Tauchel to Tuchola. Dawny numer karty 191 przekreślony. Znak złotego (florena) zapisano jako „f”."
+}

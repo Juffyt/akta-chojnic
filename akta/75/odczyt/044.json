@@ -1,0 +1,318 @@
+{
+ "skan": 44,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "96",
+   "tekst": [
+    "H. Heÿman | f 6 | dt 6 –",
+    "H Klein | 9 | dt 9 –",
+    "H Dalcke | 6 | dt f 6 –",
+    "Peter. Wandt[?] | 3 | dt f 3 –",
+    "H Haseman Rest | 3 |",
+    "Fr. Luqnidorsche[?] | 9 | dt f 9",
+    "ditto 1 Gesel | |",
+    "Fr. Görsin[?] | 12 | dt f 12 –",
+    "H Martin Korn Rest | 12 | dt f 12 –",
+    "H Feimer[?] | 12 |",
+    "H Peter. Schmidt | 15 |",
+    "H Frantz Schultz | 15 | dt f 15 –",
+    " | | Rest dt f 3 –",
+    "H Werner | 8 | dt 8 –",
+    "H. Schöneyck[?] Rest | 12 | dt 12",
+    "ditto 1 Gesel | | dt 1",
+    "H Golnick Rest | f 6 | d. 22 Maÿ",
+    " | | abgerechnet in",
+    " | | den Cass:[?] weg(en) brod.",
+    "H Vigant | 6 |",
+    "ditto 1 Gesel 1 Mädchen | |",
+    "Koserau Rest | 3 |",
+    "Fr Michael Rüchstins[?] | 6 | verrechnet",
+    "ditto 1 Gesel | | verrechnet",
+    "H. B. M. Voigt Rest | 9 | dt f 9 –",
+    "H Ludwig Adam | 30 | dt f 48 –",
+    "H Ohlbeter | dt f ~~15~~ | f 15 [...]",
+    " | dt f [...] | f 9[?]",
+    "Fr. Müllersche Rest | 2 |",
+    "H Michael Bendwitz | 6 |",
+    "~~ditto 1 Magdt~~ | | dt [...] 15 gl[?]",
+    "H Math: Heÿcke | 3 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "97",
+   "tekst": [
+    "{~~61~~}",
+    "H. Conopatzkÿ Rest | 2 | dt 2",
+    "H Storbuß[?] | 12 | dt 12 f –",
+    "ditto 1 Gesel | |",
+    "H Fleißhauer Rest | 1 |",
+    "H Jacob Schmidt | 6 |",
+    "H Haffman[?] | 6 |",
+    "H Krafft | 6 |",
+    "H Albrecht | 6 |",
+    "ditto 1 Gesel 1 Magdt | |",
+    "H Lomitz | 6 |",
+    "Pauel Dalcke {Rest} | 2 |",
+    "Klieg[?] | 3 |",
+    "H Schmidt | 15 |",
+    "ditto Eine Amsche | |",
+    "H Strauß | 6 | dt f 3",
+    "Fr. Schultzin | 3 |",
+    "H Puschman | |",
+    "Baltzer Försch | 2 |",
+    " | 7 | –",
+    " | 11 | 6",
+    " | 17 | –",
+    " | 155 | 27",
+    " | 67 | 24",
+    " | 28 f | 6½",
+    " | f 287: | 3½"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg wykazu zaległości podatku od mieszczan Chojnic z 21 kwietnia (rok nie podany): około 40 nazwisk z kwotami we florenach i adnotacjami o zapłacie. Golnickowi 6 florenów rozliczono 22 maja za chleb, a burmistrz Voigt dopłacił 9 florenów. U dołu karty 97 podliczenie: razem 287 florenów 3½ grosza.",
+ "osoby": [
+  [
+   "H. Heÿman",
+   "Heymann",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Klein",
+   "Klein",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Dalcke",
+   "Dahlcke",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Peter. Wandt",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Haseman",
+   "Haasemann",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Fr. Luqnidorsche",
+   "",
+   "płatniczka podatku",
+   "Chojnice"
+  ],
+  [
+   "Fr. Görsin",
+   "",
+   "płatniczka podatku",
+   "Chojnice"
+  ],
+  [
+   "H Martin Korn",
+   "Martin Korn",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Feimer",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Peter. Schmidt",
+   "Peter Schmidt",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Frantz Schultz",
+   "Frantz Schultz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Werner",
+   "Werner",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H. Schöneyck",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Golnick",
+   "Golnick",
+   "płatnik podatku, dostawca chleba",
+   "Chojnice"
+  ],
+  [
+   "H Vigant",
+   "Vigant",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Koserau",
+   "Kosserau",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Fr Michael Rüchstins",
+   "",
+   "płatniczka podatku",
+   "Chojnice"
+  ],
+  [
+   "H. B. M. Voigt",
+   "Voigt",
+   "burmistrz, płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Ludwig Adam",
+   "Ludwig Adam",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Ohlbeter",
+   "Olbeter",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Fr. Müllersche",
+   "Müller",
+   "płatniczka podatku",
+   "Chojnice"
+  ],
+  [
+   "H Michael Bendwitz",
+   "Michael Bendwitz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Math: Heÿcke",
+   "Matthias Heycke",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H. Conopatzkÿ",
+   "Konopacki",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Storbuß",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Fleißhauer",
+   "Fleischhauer",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Jacob Schmidt",
+   "Jacob Schmidt",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Haffman",
+   "Hoffmann",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Krafft",
+   "Krafft",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Albrecht",
+   "Albrecht",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Lomitz",
+   "Lomnitz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Pauel Dalcke",
+   "Paul Dahlcke",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Klieg",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Schmidt",
+   "Schmidt",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Strauß",
+   "Strauß",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Fr. Schultzin",
+   "Schultz",
+   "płatniczka podatku",
+   "Chojnice"
+  ],
+  [
+   "H Puschman",
+   "Puschmann",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Baltzer Försch",
+   "Balthasar Försch",
+   "płatnik podatku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Rok nie podany; nagłówek na skanie 43. Skrót z przekreślonych lasek oddano jako „dt” (dedit, zapłacił); przy Wandcie i Storbußie dodatkowo zamazany. Podkreślone, zapewne na znak zapłaty: Heÿman, Klein, Dalcke, Wandt, Luqnidorsche, Görsin, Korn, Schultz, Werner, Schöneyck z czeladnikiem, Golnick, Rüchstins z czeladnikiem, Voigt, Adam i Conopatzkÿ. „B. M.” to burmistrz. „Luqnidorsche” odczytane litera po literze, może chodzi o wdowę po Nitardim, ale to tylko domysł. „Feimer” można czytać „Neimer”, „Görsin” inaczej zaczęte, „Schöneyck” też „Schöneck”, „Haffman” też „Hoffman”, „Storbuß” i „Klieg” niepewne. Kwoty przy Ohlbeterze skreślone i zamazane. Dopisek za skreśloną służącą Bendwitza: kleks, potem 15 i znak groszy, możliwe też „15½”. Przy Puschmanie nie ma kwoty. Kwota Pauela Dalckego poprawiana; dopisane „Rest” stoi między nim a Kliegiem i może należeć do Kliega. „Amsche” to zapewne mamka (Amme). Słupek u dołu karty 97: cyfry w 155 poprawiane; suma 287 f 3½ gl się zgadza. Dół karty naddarty. Dawny numer karty 61 skreślony. Znak złotego (florena) zapisano jako „f”."
+}
