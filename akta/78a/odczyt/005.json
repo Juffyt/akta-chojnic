@@ -1,0 +1,86 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "des Jacob Salomon vom 1t(en) Juny bis ultimo Novembr. c.[?]",
+    "mit 11 rf 28 gr binnen 8 Tagen an mich eingesandt",
+    "werden.",
+    "Die beyden Schutz Juden zu Schwetz haben ebenfalls",
+    "ihre rückständige præstanda noch nicht berichtiget,",
+    "obgleich ich dem dortigen Magistrat bekandt",
+    "gemacht, daß solche nicht erlaßen werden könten.",
+    "Ew. Wohlgebohren muß ich dahero um die gemeßenste",
+    "Verfügung an den Magistrat zu Schwetz, und allen-",
+    "falls um die executive Beytreibung durch den",
+    "Policey-Ausreuter bitten, damit der Rest be-",
+    "richtiget werden möge.",
+    "Daß Ew. Wohlgebohren das neue Jahr bey voll-",
+    "kommenem Wohlergehen antreten und beendigen",
+    "mögen, wünsche ich herzlich, und habe die Ehre",
+    "mit vollkommener Hochachtung zu beharren",
+    "Ew. Wohlgebohren",
+    "gantzergebenster Diener",
+    "Calsow.",
+    "Marienwerder",
+    "den 30t(en) December 1794."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "Daß dato ein Schreiben mit Gelde ~~sign.~~ worin",
+    "11 rf 28 gr pr.[?] nach Marienwerder an H(errn) Calsow",
+    "in dem Königlichen Post-Hause wohl eingeliefert worden, attestiret",
+    "hiemit. Konitz den 22t[?] Decbr 1794",
+    "Kg. Preuß. Post A[mt]",
+    "Pohl[?]",
+    "18½ L(oth)[?]",
+    "fr[?] 16 gr"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie listu Calsowa z Kwidzyna z 30 grudnia 1794 r.: Jacob Salomon ma w ciągu 8 dni wpłacić 11 talarów 28 groszy za czas od 1 czerwca do końca listopada, a dwaj Żydzi ochronni w Świeciu nadal zalegają, więc prosi o nakaz dla magistratu i w razie potrzeby egzekucję. Obok kwit poczty w Chojnicach z grudnia 1794 r. na list z 11 talarami 28 groszami wysłany do Calsowa.",
+ "osoby": [
+  [
+   "Jacob Salomon",
+   "Jacob Salomon",
+   "Żyd ochronny, zalegał z opłatami",
+   "Człuchów"
+  ],
+  [
+   "Calsow",
+   "Calsow",
+   "urzędnik przyjmujący opłaty od Żydów, nadawca listu i adresat przesyłki",
+   "Kwidzyn"
+  ],
+  [
+   "Pohl",
+   "",
+   "urzędnik poczty, podpisał kwit",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Kwidzyn",
+  "Świecie",
+  "Chojnice"
+ ],
+ "daty": [
+  "1794-06-01",
+  "1794-11",
+  "1794-12",
+  "1794-12-30"
+ ],
+ "uwagi": "Lewa strona to dokończenie listu ze skanu 4. Koniec pierwszego wiersza wchodzi w oprawę (po „Novembr.” mały skrót, zapewne „c.”, czyli bieżącego roku). Pieczęć archiwum pominięto. Strona prawa: mały drukowany kwit pocztowy wypełniony ręcznie; druk i pismo zachodzą na siebie, słowo „sign.” przekreślone. Druga cyfra dnia na kwicie jest poprawiana i zalana atramentem (21 albo 22, może inna); list na skanie 4 wspomina pismo z 25 grudnia. Podpis urzędnika poczty niepewny (Pohl lub Pohle), dlatego bez formy ujednoliconej. „18½” z lewej to zapewne waga przesyłki w łutach, „16 gr” to zapewne porto; znak przed 16 niepewny. Skrót „rf” oddaje znak talara, „gr” znak grosza."
+}

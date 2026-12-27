@@ -1,0 +1,76 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "{Schutzjudengelder[?]}",
+    "Wohlgebohrner Herr,",
+    "Besonders Hochzuehrender Herr Krieges und Steuer Rath!",
+    "{Die Original Quittung dem Magistrate Schlochau zugesandt, das",
+    "Porto mit 24 gl:[?] durch die Post eingehoben, Wegen des Juden",
+    "Jacob Salomon[?] mit Execution belangt.[?] Conitz d(en) 2ten Jan: 1795.[?]",
+    "Michalow[...]:}",
+    "Ew. Wohlgebohren dancke ich auf die gefällige Zuschrift",
+    "vom 25t(en) hujus gantzergebenst, daß dieselben Sich",
+    "mit Einziehung der præstandorum des Schutz Juden",
+    "Baruch Casper gefälligst bemühet, und den Betrag",
+    "mit 11 rf 28 gr an mich eingesandt haben. Ich",
+    "ermangele nicht, beyliegende Quitung darüber im",
+    "Anschluß gantzergebenst zu übermachen, und sind",
+    "durch die 11 rf 28 gr die præstanda für das gantze",
+    "17 94/95 ste Jahr berichtiget, indem der Baruch Casper",
+    "blos den extraordinairen Schutz hat, und dahero mehr",
+    "nicht bezahlen darf. Es ist in der an Ew. Wohlgebohren",
+    "wegen dieses Juden ergangenen Verfügung blos",
+    "ein Versehen vorgekommen, wenn derselbe als ein",
+    "Ordinairer Schutz Jude angenommen ist, welches er nicht",
+    "ist, und ich habe dieses Versehen hier bereits redressiret.",
+    "Der Ordinarius Jacob Salomon zu Schlochau, der",
+    "wegen der ihm nachgelaßenen Tobaks spinnerey præstanda",
+    "præstiren soll, hat für das currente Jahr noch nichts",
+    "bezahlet, weshalb Ew. Wohlgebohren um die gefällige",
+    "Verfügung gantzergebenst ersuche, daß die præstanda",
+    "des"
+   ]
+  }
+ ],
+ "streszczenie": "Początek listu Calsowa z Kwidzyna z 30 grudnia 1794 r. do radcy wojennego i podatkowego w Chojnicach. Potwierdza on odbiór 11 talarów 28 groszy opłat Żyda ochronnego Barucha Caspera za rok 1794/95 i wyjaśnia, że ma on tylko ochronę nadzwyczajną; prosi też o ściągnięcie zaległości od Jacoba Salomona z Człuchowa, który ma pozwolenie na przędzenie tytoniu. Adnotacja odbiorcy z 2 stycznia 1795 r. mówi o odesłaniu kwitu do magistratu Człuchowa.",
+ "osoby": [
+  [
+   "Baruch Casper",
+   "Baruch Casper",
+   "Żyd z ochroną nadzwyczajną, płatnik",
+   "Człuchów"
+  ],
+  [
+   "Jacob Salomon",
+   "Jacob Salomon",
+   "Żyd z ochroną zwyczajną, zajmował się przędzeniem tytoniu",
+   "Człuchów"
+  ],
+  [
+   "Michalow[...]",
+   "Michalowski",
+   "radca wojenny i podatkowy, odbiorca listu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1794-12-25",
+  "1795-01-02"
+ ],
+ "uwagi": "Lewa strona to pusta wewnętrzna strona okładki. Pierwszy wiersz to późniejszy dopisek ołówkiem. Trzy wiersze pod nagłówkiem i podpis to adnotacja odbiorcy listu (inną ręką), wpisana między nagłówek a treść; początek jej pierwszego wiersza jest wyblakły. Podpis pod nią jest skrócony i zachodzi na siebie; pełniej ten sam podpis widać na skanie 6 („Michalowski”). W adnotacji niepewne są zakończenie nazwiska Salomon, kwota porta i słowo „belangt”. Skrót „rf” oddaje znak talara, „gr” znak grosza. Rok obrachunkowy zapisany jako 17 z ułamkiem 94/95. „des” na dole to kustosz; dalszy ciąg i podpis nadawcy (Calsow) są na skanie 5. Rok w dacie adnotacji (1795) zamazany, ale wynika też z daty listu."
+}
