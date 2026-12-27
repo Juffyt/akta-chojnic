@@ -1,0 +1,69 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "19",
+   "tekst": [
+    "Himitt bescheine ich, daß der Accis Rb:[?] Ab: Brici",
+    "der Millerschen von Dunckershagen den rest",
+    "auß der Mihlen auß Bertzalet[?] alß Nämlich",
+    "121 f A(nn)o: 1683 d(en) 29 Maij",
+    "Johann Erdtman",
+    "P. C. mp[?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "20a",
+   "tekst": [
+    "Poświadczenie,że miasto Debrzno wpłaciło do skarbu ziem",
+    "pruskich całkowicie 9 akcyz uchwalonych na sejmiku generalny[...]",
+    "w Malborku w dniu 27 października 1682 r.a płatnych w termin[...]",
+    "od 1.01.do 31.12.1683 r.",
+    "W całości suma wpłat miasta Debrzna,jak to wynika z we-",
+    "ryfikacji zaopatrzonej w pieczęć miejską/zgodnie ze zwycza-",
+    "jem/wynosi 230 zł.i 6 groszy.",
+    "Sumę powyższą na zamku \"kościerzynskim\" dnia 10 stycz-",
+    "nia 1684 r.kwituje",
+    "/-/Teodor Grabański..............",
+    "/ pieczątka herbowa w czarnym laku /"
+   ]
+  }
+ ],
+ "streszczenie": "Johann Erdtman poświadcza 29 maja 1683 r., że młynarka z Dunkershagen zapłaciła resztę akcyzy z młyna, 121 florenów. Niżej współczesny maszynopis archiwum streszcza kwit ze skanu 18: miasto Debrzno wpłaciło do skarbu ziem pruskich 230 złotych 6 groszy z dziewięciu akcyz za rok 1683.",
+ "osoby": [
+  [
+   "Johann Erdtman",
+   "Johan Erdtman",
+   "wystawca kwitu, zapewne burmistrz (P. C.)",
+   "Chojnice"
+  ],
+  [
+   "Teodor Grabański",
+   "",
+   "wystawca kwitu dla Debrzna według maszynopisu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Topole",
+  "Debrzno",
+  "Malbork",
+  "Kościerzyna"
+ ],
+ "daty": [
+  "1682-10-27",
+  "1683",
+  "1683-05-29",
+  "1684-01-10"
+ ],
+ "uwagi": "Na prawej stronie dwie kartki: u góry rękopis (karta 19), u dołu współczesny maszynopis archiwum (20a, numer poprawiany), prawy brzeg maszynopisu ucięty na zdjęciu. Skrót przed „Ab: Brici” niepewny: „Rb:”, „Bb:” albo „Hb:”; „Ab Brici” to zapewne „od św. Brykcjusza” (13 listopada). Słowo „Bertzalet” ma początek poprawiany i zalany atramentem, z „auß” znaczy zapewne „ausbezahlt” (wypłacono). „Himitt” tak w rękopisie, czyli „hiermit”. „P. C.” to zapewne „Proconsul” (burmistrz). Miasto Erdtmana podano za jednostkami 71-73, na tym skanie go nie ma. Dunkershagen to dziś Topole koło Chojnic. Nazwisko „Grabański” pochodzi z maszynopisu i nie zgadza się dobrze z podpisem na skanie 18, dlatego formy ujednoliconej nie podano. U góry rękopisu przebija z odwrotu „N.B.”, pośrodku niewyraźny znak ołówkiem. Po lewej karta 16 (tekst na skanie 16) i odwrót maszynopisu ze skanu 16 (karta 18), tekst tylko przebija."
+}

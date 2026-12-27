@@ -1,0 +1,71 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "Jan Ignacÿ Bąkowski Woiewoda Pomorski Podskarbi",
+    "Zięm Pruskich Skarszewski, Brodnicki etc[?] Starosta.",
+    "{~~39~~[?]}",
+    "Wiadomo czynię. Isz Miasto Je(g)o Kr(olewskiey) Mći Choynice. Czyniąc dosyc",
+    "Laudo Seymiku Generalnego Zięm Pruskich w Grudziądzu d(ie) 21",
+    "Nouembris 1667 Wnosi do Skarbu tychze Zięm Pruskich Ratione",
+    "Piętnastu Accyss a d(ie) prima Decemb: 1667 per decursum Anni od",
+    "korcy Słodu 3873 od kazdego po 30 szelągach rachuiąc czyni –",
+    "Summę fl 1291, Zas Ratione Dwunastu a d(ie) 1ma May 1668 Anni –",
+    "takze per Decursum Anni od korcy N(umer)o 3924 od kazdego korca Słodu",
+    "po 24 szelągi co czyni Summę fl 1046 // 12. In Summa wniesli",
+    "Dwudziestu Siedmi Accyss Złotych Dwa Tysiąca Trzysta Trzydzie",
+    "sci y Siedm. Groszy Dwanascie Z ktorych iako realiter do Skarbu wy",
+    "liczonych powagą Vrzędu mego pomienione kwituię Miasto, y na to",
+    "się dla pewnosci ręką moią przy pieczęci Skarbowey podpisuię",
+    "Dan w Starogardzie dnia Osmego Miesiąca Maia Roku",
+    "Tysiącnego Szescsetnego Szescdziesiątego Dziewiątego.",
+    "JIBąkowski Woie[...]",
+    "Pomor(ski) Z(iem) P(ruskich) Podskar[...]",
+    "mp[?]",
+    "Kasper Zembrzusk[...]",
+    "Pisarz Skarbu Z(iem) Pr(uskich)",
+    "mp[?]",
+    "{17[?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Jan Ignacy Bąkowski, wojewoda pomorski i podskarbi ziem pruskich, kwituje w Starogardzie 8 maja 1669 r. Chojnice z 27 akcyz, płaconych na mocy uchwały sejmiku generalnego w Grudziądzu z 21 listopada 1667 r. Piętnaście akcyz od 3873 korców słodu po 30 szelągów dało 1291 florenów, dwanaście akcyz od 3924 korców po 24 szelągi 1046 florenów 12 groszy, razem 2337 złotych 12 groszy.",
+ "osoby": [
+  [
+   "Jan Ignacÿ Bąkowski",
+   "Jan Ignacy Bąkowski",
+   "wojewoda pomorski, podskarbi ziem pruskich, starosta skarszewski i brodnicki, wystawca kwitu",
+   ""
+  ],
+  [
+   "Kasper Zembrzusk",
+   "Kasper Zembrzuski",
+   "pisarz skarbu ziem pruskich, podpisał kwit",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Grudziądz",
+  "Starogard Gdański",
+  "Skarszewy",
+  "Brodnica"
+ ],
+ "daty": [
+  "1667-11-21",
+  "1667-12-01",
+  "1668-05-01",
+  "1669-05-08"
+ ],
+ "uwagi": "Rachunki się zgadzają (90 szelągów = 1 złoty): 3873 × 30 = 1291 zł, 3924 × 24 = 1046 zł 12 gr. Druga cyfra liczby 3873 jest niewyraźna, ale rachunek potwierdza ósemkę; maszynopis na skanie 19 podaje 3073. Końce obu wierszy podpisu Bąkowskiego zakrywa papierowa nakładka pieczęci, pierwsze litery (JI) są splecione. Koniec nazwiska Zembrzuskiego ginie przy brzegu karty, uzupełniono je w formie ujednoliconej według skanów 10, 11 i 19. Kreski przy „ł” są nieregularne. Przekreślona liczba pod nagłówkiem (zapewne 39) i „17” u dołu to późniejsze dopiski ołówkiem. Napisu w otoku pieczęci nie odczytano. Po lewej odwrót maszynopisu (22b) ze skanu 19, tekst tylko przebija."
+}

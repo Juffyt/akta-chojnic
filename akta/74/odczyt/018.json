@@ -1,0 +1,62 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20",
+   "tekst": [
+    "N.B."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "{Akzise[?]}",
+    "Znaymuię Isz Miasto JKMsci Fridland wniosło do Skarbu",
+    "Ziem Pruskich zupełne Dziewięc Accys w Malbor=",
+    "ku na Seymiku G(e)n(er)alnym die 27 Octobris A(nn)o 1682",
+    "uchwalone. Ktorych cursus był à die prima Januarij",
+    "usq(ue) ad ultimam Decembris anni 1683. Sum(m)a zas",
+    "przez ten Rok cały z nich proveniens iuxta Verificatio=",
+    "nem sub sigillo Civitatis (ut moris est) extraditam",
+    "uczyniła złotych Dwiescie Trzydziesci, groszy szesc",
+    "Z ktorey pomienione Miasto præsentibus in perpe=",
+    "tuum qvituię, y na to się własną ręką podpisuię",
+    "Datt(um) w Zamku Koscierzynskim die 10 Januarij",
+    "A(nn)o 1684",
+    "Theodor Grosbecky[?] Pisarz",
+    "S(karbu) Z(iem) P(ruskich) mpp[?]",
+    "{17[?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Pisarz skarbu ziem pruskich Theodor (nazwisko niepewne) kwituje na zamku w Kościerzynie 10 stycznia 1684 r. miasto Debrzno (Fridland) z dziewięciu akcyz uchwalonych na sejmiku generalnym w Malborku 27 października 1682 r. Za cały rok 1683 miasto wniosło 230 złotych 6 groszy.",
+ "osoby": [
+  [
+   "Theodor Grosbecky",
+   "",
+   "pisarz skarbu ziem pruskich, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Debrzno",
+  "Malbork",
+  "Kościerzyna"
+ ],
+ "daty": [
+  "1682-10-27",
+  "1683-01-01",
+  "1683-12-31",
+  "1684-01-10"
+ ],
+ "uwagi": "Nazwisko wystawcy bardzo niepewne: pewne są tylko „Gr” na początku i „y” na końcu, środek może brzmieć też „Grodbecky”, „Gradzecky” lub podobnie; maszynopis na skanie 17 podaje „Grabański”, co słabo pasuje do podpisu. Formy ujednoliconej nie podano. „Akzise” przy lewym brzegu i „17” u dołu to późniejsze dopiski ołówkiem. Przy podpisie czarna pieczęć lakowa. Po lewej odwrót kwitu Erdtmana ze skanu 17 (karta 20) z napisem „N.B.”, poza tym tekst tylko przebija; pod nim odwrót maszynopisu (20b) ze skanu 17 i wystający brzeg karty 16 (tekst na skanie 16)."
+}

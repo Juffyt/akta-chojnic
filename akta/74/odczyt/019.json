@@ -1,0 +1,69 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "22",
+   "tekst": [
+    "Qviet(atio) G(e)n(er)alis Civit(atis) Fridland",
+    "9. Accisar(um)",
+    "{Quittung ü(ber) Accisen-Leistung[?]",
+    "d(er) Stadt Friedland",
+    "zum Schatz.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "22a",
+   "tekst": [
+    "Pokwitowanie Jana Ignacego Bąkowskiego,wojewody pomorskie-",
+    "go,podskarbiego ziem pruskich,starosty skarszewskiego i brod-",
+    "nickiego.",
+    "B.kwituje miastu wpłacenie ekwiwalentu za 15 akcyz uchwa-",
+    "lonych dnia 1 grudnia 1667 r.za 3073 korce słodu po 30 szel.",
+    "=1291 fl. oraz za 12 akcyz od dnia 1.maja 1668 r.do konca ro-",
+    "ku od 3924 korców po %ń[?] szel.=1046 fl.12 szel.",
+    "Ogółem miasto Chojnice wpłaciło za 27 akcyz 2337 fl.12[?] gr.",
+    "Starogard,dnia 8 maja 1669 r.",
+    "I.J.Bąkowski,woj. | /-/Kasper Zembrzuski",
+    "podskarbi itd. | pisarz skarbowy z.pr.",
+    "/wielka pieczęć woj./"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: odwrocie kwitu dla Debrzna ze skanu 18 z łacińskim tytułem (pokwitowanie generalne z dziewięciu akcyz) i późniejszą niemiecką notatką ołówkiem. Prawa strona: współczesny maszynopis archiwum streszcza kwit ze skanu 20, w którym podskarbi Jan Ignacy Bąkowski potwierdza Chojnicom w Starogardzie 8 maja 1669 r. zapłatę 27 akcyz, razem 2337 florenów 12 groszy.",
+ "osoby": [
+  [
+   "Jana Ignacego Bąkowskiego",
+   "Jan Ignacy Bąkowski",
+   "wojewoda pomorski, podskarbi ziem pruskich, wystawca kwitu",
+   ""
+  ],
+  [
+   "Kasper Zembrzuski",
+   "Kasper Zembrzuski",
+   "pisarz skarbu ziem pruskich, podpisał kwit",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Debrzno",
+  "Chojnice",
+  "Starogard Gdański",
+  "Skarszewy",
+  "Brodnica"
+ ],
+ "daty": [
+  "1667-12-01",
+  "1668-05-01",
+  "1669-05-08"
+ ],
+ "uwagi": "Tytuł łaciński po lewej jest zapisany do góry nogami względem notatki ołówkiem. Strona prawa to współczesna kartka maszynopisowa archiwum. Maszynopis myli się: rękopis na skanie 20 ma 3873 korce (nie 3073), a 1 grudnia 1667 r. to początek poboru, nie dzień uchwały (21 listopada 1667 r. w Grudziądzu). „%ń” to przebitka maszynowa w miejscu stawki, w rękopisie 24 szelągi; „12 szel.” to w rękopisie 12 groszy. W „12 gr.” pierwsza cyfra jest przebijana (1 i 2). Pieczątkę archiwum z liczbą 6 pominięto. Po lewej wystaje brzeg karty 16."
+}

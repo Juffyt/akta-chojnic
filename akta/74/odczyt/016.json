@@ -1,0 +1,55 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "{Schatzmeister",
+    "Bąkawski",
+    "Quittung über",
+    "Zahl(un)g v(on) Accisegeldern",
+    "zum Schatz}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "Poświadczenie zapłaty akcyzy piwnej/\"Brici \"/jako reszty",
+    "od młynarza z Dunckershagen/=Doliny/z młyna..................",
+    "a mianowicie 121 florenow dnia 29 maja 1683 r.",
+    "/-/Jan Erdtman,p.c./?/"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: odwrocie kwitu Bąkowskiego ze skanu 15 z późniejszą niemiecką notatką ołówkiem (pokwitowanie podskarbiego Bąkowskiego na wpłatę pieniędzy z akcyzy do skarbu). Prawa strona: współczesny maszynopis archiwum streszcza kwit ze skanu 17, w którym Johann Erdtman poświadcza 29 maja 1683 r. zapłatę 121 florenów reszty akcyzy z młyna w Dunkershagen.",
+ "osoby": [
+  [
+   "Bąkawski",
+   "Jan Ignacy Bąkowski",
+   "podskarbi ziem pruskich, wystawca kwitu",
+   ""
+  ],
+  [
+   "Jan Erdtman",
+   "Johan Erdtman",
+   "wystawca kwitu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Topole"
+ ],
+ "daty": [
+  "1683-05-29"
+ ],
+ "uwagi": "Notatka po lewej to późniejszy ołówek; nazwisko zapisane „Bąkawski”, tak w tekście. Strona prawa to współczesna kartka maszynopisowa archiwum. Kropki po „z młyna” są w maszynopisie: jego autor nie odczytał dalszego słowa. Maszynopis mówi o młynarzu, rękopis o młynarce („der Millerschen”), i objaśnia Dunckershagen jako „Doliny”; według skanów z jednostek 68-70 Dunkershagen to dziś Topole koło Chojnic. „Brici” to zapewne dzień św. Brykcjusza (13 listopada), a nie nazwa akcyzy piwnej."
+}
