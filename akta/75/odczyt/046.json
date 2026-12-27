@@ -1,0 +1,320 @@
+{
+ "skan": 46,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "100",
+   "tekst": [
+    "Michael Zipol",
+    "Adam Rompp",
+    "Voss",
+    "der pom̅ersche George in Fr. Hilleuen[?] Hauß",
+    "Duchrok[?]",
+    "StellerMacher",
+    "Lübcke Stofferschen Man̅",
+    "der Breuer Bartel",
+    "Proch[?], Christian Reckes[?], Christian in Hancken Brandh[...]",
+    "Stentzel",
+    "Martin Däring[?]",
+    "Martin et George in Kläben Hause",
+    "Pechbrenners Bren̅er[?]",
+    "Matthes Masch",
+    "Fangrau et Jab[?]",
+    "Jacob in H. Poltzins Garten[?]",
+    "H. Leinerts Breuer"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "101",
+   "tekst": [
+    "{~~8~~[?]}",
+    "{~~105~~[?]}",
+    " | f | gl",
+    "H Nietze[?] | 1 | 24",
+    "Halse[?] | 1 | 18",
+    "Zimerman |  | 24",
+    "Glagau | 3 | 18",
+    "Da(nie)l[?] Spielman | 2 | 12",
+    "frau Schlutzin[?] | 2 | 12",
+    "Xstian[?] Gertzke[?] | 2 | 12",
+    "H Hülleÿ | 9 | 6",
+    "Mundt[?] | 1 | 6",
+    "Domacoffskÿ | 3 | 6",
+    "Borgadt | – | 24",
+    "Mahleke[?] | 3 |",
+    "Jung Hülleÿ | 14 |",
+    "Sehmrag | 3 | 18[?]",
+    "Rücke | 8 | 12",
+    "H Seelig | 13[?] |",
+    "frau Meratzin[?] | – | 9",
+    "Felsche |  | 18[?]",
+    "Klein | 1 | 6",
+    "Külgan | 1 | 24",
+    "Diereck[?] | 1 | 24",
+    "Teichman | 3 | 18"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa spisy mieszkańców Chojnic bez daty i nagłówka. Po lewej same nazwiska, zapewne ciąg dalszy spisu ze skanu 45: czeladź i komornicy, często określeni tylko imieniem i domem, w którym mieszkają, a także piwowarzy i gorzelnicy. Po prawej 22 nazwiska z kwotami w florenach i groszach (podatek albo zaległości), od 9 groszy do 14 florenów.",
+ "osoby": [
+  [
+   "Michael Zipol",
+   "",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Adam Rompp",
+   "Adam Romb",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Voss",
+   "Voss",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "George",
+   "George",
+   "osoba ze spisu, „pomorski”, mieszka w domu pani Hilleyowej",
+   "Chojnice"
+  ],
+  [
+   "Hilleuen",
+   "Hilley",
+   "właścicielka domu",
+   "Chojnice"
+  ],
+  [
+   "Duchrok",
+   "",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Lübcke",
+   "",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Bartel",
+   "Bartel",
+   "piwowar",
+   "Chojnice"
+  ],
+  [
+   "Proch",
+   "",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Christian Reckes",
+   "",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Hancken",
+   "Hancke",
+   "właściciel domu lub gorzelni",
+   "Chojnice"
+  ],
+  [
+   "Stentzel",
+   "Stentzel",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Martin Däring",
+   "",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Kläben",
+   "Kläbe",
+   "właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "Pechbrenners",
+   "Pechbrenner",
+   "pracodawca gorzelnika",
+   "Chojnice"
+  ],
+  [
+   "Matthes Masch",
+   "Matthias Maschke",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Fangrau",
+   "Fangerau",
+   "osoba ze spisu",
+   "Chojnice"
+  ],
+  [
+   "Poltzins",
+   "Poltzin",
+   "właściciel ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Leinerts",
+   "Leinert",
+   "pracodawca piwowara",
+   "Chojnice"
+  ],
+  [
+   "H Nietze",
+   "Nitz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Halse",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Zimerman",
+   "Zimmermann",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Glagau",
+   "Glagau",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Spielman",
+   "Daniel Spielmann",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "frau Schlutzin",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Gertzke",
+   "Christian Gertzke",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Hülleÿ",
+   "Hilley",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Mundt",
+   "Mundt",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Domacoffskÿ",
+   "Domachowski",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Borgadt",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Mahleke",
+   "Mahlcke",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Jung Hülleÿ",
+   "Hilley junior",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Sehmrag",
+   "Semrau",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Rücke",
+   "Rick",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H Seelig",
+   "Seelig",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "frau Meratzin",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Felsche",
+   "Felsch",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Klein",
+   "Klein",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Külgan",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Diereck",
+   "Dierick",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Teichman",
+   "Teichmann",
+   "płatnik podatku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Brak daty; po prawej w większości te same nazwiska co w spisach z lat 1733-1734 (skany 21-28). Karta 101 zapisana tylko w prawej, zagiętej części; sumy nie podano. Podkreślone grubą kreską (zapewne na znak zapłaty) są pozycje: Halse, Glagau, H Hülleÿ, Jung Hülleÿ, Rücke i H Seelig; przy Jung Hülleÿ i Seelig kreska częściowo przechodzi przez pismo, dlatego może to być skreślenie. Na nazwisku Nietze kleks, można też czytać „Nitze”. „Halse” można czytać też „Haase” lub „Holtze”. „Da(nie)l” i „Xstian” (Christian) to odczyty prawdopodobne, wsparte spisami ze skanów 22 i 24, gdzie stoją obok siebie Daniel Spielman, Frau Schluchtern i Christian Gertzke; „Schlutzin” to może ta sama kobieta co Schluchtern. „Mundt” zakończone tym samym znakiem co „Borgadt”; można je czytać też „Murck”. „Meratzin” można czytać „Mertzin”. Kwota Seeliga (13) i cyfra florenów Glagaua (3) zakleksowane, 24 przy Nietzem i Zimermanie poprawiane. Grosze przy Sehmragu poprawiane, a przy Felschem niedomknięte: możliwe też 15. Pisarz pisze „-ag” zamiast „-au” (Sehmrag = Semrau). Po lewej: „Hilleuen” to zapewne Hilley (pani Hilleyowa), „Duchrok” można czytać „Düchrok”, „Proch” też „Prock”, „Reckes” też „Recker”, „Däring” też „Döring” lub „Düring”; „Jab” to zapewne skrót imienia Jacob. Koniec wiersza „Brandh[...]” ginie w oprawie (Brandhauß, gorzelnia?). „Lübcke Stofferschen Man̅” to może mąż Stofferowej. Słowo przy Pechbrennerze ma kreskę nad literami, stąd „Bren̅er” (gorzelnik), możliwe też „Breuer” (piwowar). „StellerMacher” (stelmach) to zawód zamiast nazwiska. Formy ujednolicone dobrano z sąsiednich spisów; przy osobach zapisanych samym nazwiskiem bez dopisywania imion. Znak złotego (florena) oddano jako „f”, grosza jako „gl”. Dawne numery ołówkiem przekreślone."
+}
