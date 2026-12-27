@@ -1,0 +1,195 @@
+{
+ "skan": 46,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "82",
+   "tekst": [
+    "Petter Hierusalem ein Schuster,",
+    "Anno 1594 Denn 12 Tag Decembris, hat",
+    "Petter Hierusalem, Des Anthonius Hierusalems",
+    "Sohnn Aus dem dorffe Gitlant, so ihm Stiblauschenn",
+    "werder gelegenn, Mit gegebenem gelde, vnnd geleistem",
+    "eide sein Burgerrecht gewonnenn, Act(um) Vt Supra. &c.",
+    "Andres Woike ein Schneider,",
+    "Anno Dominj 95 Denn Monntag Nach Pauli Bekerunge",
+    "hat Andres Woike, des Kerstenn Woykenn Sohnn vohnn",
+    "paulo[?], Mit gegebenem gelde, vnnd abgelegettenn Eide",
+    "sein Burgerrecht erhaltenn, Act(um) Vt Supra &c.",
+    "Hieremias Flegell ein Schneider",
+    "Anno Dominj 95 Denn MonnTag Nach pauli Bekerunge",
+    "Hat Hieremias Flegell, eines Burgerenn ~~Sohnn~~ Mit",
+    "Nahmenn des Nickell Flegelenn Sohnn Auß der Stat Chonitz,",
+    "Mit geleistem Eide, vnnd Abgegebenem gelde sein",
+    "Burgerrecht erhaltenn, Act(um) Vt Supra &c.",
+    "Jacob Lipste[?] vohnn der Lawenburgk",
+    "ein Leinweber.",
+    "Anno Dominj 95. Denn MonnTag Nach Jubilate",
+    "hat Jacob Lipste[?], des Christoff Lipstenn[?] Sohnn vohnn der",
+    "Lauenburg, Mit gegebenem gelde, vnnd geleistem Eide",
+    "sein Burgerrecht gewonnenn, Act(um) Vt Supra:"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "83",
+   "tekst": [
+    "Michell Degener, Des Tonies ~~Dege~~ Degeners",
+    "~~Degenerß~~ Sohnn Auß der",
+    "~~Gunterj~~ Gunterbergischen Mulen",
+    "ihnn Pommerenn gelegenn &c.",
+    "Anno Dominj 95, Denn MonnTag Nach Jubilate, hat",
+    "Michell Degener, seynes hanttwerckes ein Leinweber, sein",
+    "Burgerrecht, Mit gegebenem gelde, vnnd geleistenn Eide,",
+    "sein Burgerrecht gewonnenn, Act(um) Vt Supra:",
+    "Michell Schmet, ein Leinweber",
+    "Anno Dominj 95. Denn MonnTag Nach Jubilate, hat",
+    "~~Michel~~ Michell Schmett, Des Lorentz Schmets Sohnn Auß der",
+    "Stat Chonitz, Mit gegebenem gelde, vnnd verrichtem Eide,",
+    "sein Burgerrecht gewonnenn, Actum Vt Supra &c.",
+    "Greger Teche ein Tuchmacher,",
+    "Anno Dominj Denn Dinstag Nach Trinitatis, hat",
+    "Greger Teche, des Casper Techenn Sohnn, Mit gegebenem",
+    "gelde. vnnd abgelegettenn Eide, sein Burgerrecht gewonn(en)",
+    "Act(um) Vt Supra:",
+    "Jtem Jurgenn Sabin ein Tuchmacher.",
+    "Anno Dominj, Als Denn Dinstag Nach Trinitatis {des 95 Jares}",
+    "hatt Jurgenn Sabin. Des herrn Hanssenn Sabinenn",
+    "Sohnn. sein Burgerrecht gewonnen, Act(um) Vt Supra.",
+    "Franntz Radicke ein Tuchmacher",
+    "Anno ~~eodem et~~ {et} die eodem, Hat frantz Radicke des",
+    "Simonn Radickenn Sohnn Mit gegebenem gelde, vnd",
+    "getanem Eide sein Burgerrecht erhaltenn, Act(um) Vt Supra &c."
+   ]
+  }
+ ],
+ "streszczenie": "Dziewięć przyjęć do prawa miejskiego w Chojnicach z lat 1594-1595: szewc z Żuław, dwóch krawców, trzech tkaczy płótna i trzech sukienników.",
+ "osoby": [
+  [
+   "Petter Hierusalem",
+   "Peter Hierusalem",
+   "szewc, nowy obywatel, syn Anthoniusa, pochodził z „Gitlant”",
+   "Chojnice"
+  ],
+  [
+   "Anthonius Hierusalems",
+   "Anthonius Hierusalem",
+   "ojciec Petera",
+   ""
+  ],
+  [
+   "Andres Woike",
+   "Andres Woike",
+   "krawiec, nowy obywatel, syn Kerstena",
+   "Chojnice"
+  ],
+  [
+   "Kerstenn Woykenn",
+   "Kersten Woike",
+   "ojciec Andresa",
+   ""
+  ],
+  [
+   "Hieremias Flegell",
+   "Hieremias Flegel",
+   "krawiec, nowy obywatel, syn obywatela Nickela",
+   "Chojnice"
+  ],
+  [
+   "Nickell Flegelenn",
+   "Nickel Flegel",
+   "obywatel, ojciec Hieremiasa",
+   "Chojnice"
+  ],
+  [
+   "Jacob Lipste",
+   "Jacob Lipste",
+   "tkacz płótna, nowy obywatel, syn Christoffa, pochodził z Lęborka",
+   "Chojnice"
+  ],
+  [
+   "Christoff Lipstenn",
+   "Christoff Lipste",
+   "ojciec Jacoba",
+   "Lębork"
+  ],
+  [
+   "Michell Degener",
+   "Michel Degener",
+   "tkacz płótna, nowy obywatel, syn Toniesa, pochodził z Pomorza",
+   "Chojnice"
+  ],
+  [
+   "Tonies ~~Dege~~ Degeners",
+   "Tonies Degener",
+   "ojciec Michela",
+   ""
+  ],
+  [
+   "Michell Schmet",
+   "Michel Schmet",
+   "tkacz płótna, nowy obywatel, syn Lorentza",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Schmets",
+   "Lorentz Schmet",
+   "ojciec Michela",
+   "Chojnice"
+  ],
+  [
+   "Greger Teche",
+   "Greger Teche",
+   "sukiennik, nowy obywatel, syn Caspera",
+   "Chojnice"
+  ],
+  [
+   "Casper Techenn",
+   "Casper Teche",
+   "ojciec Gregera",
+   ""
+  ],
+  [
+   "Jurgenn Sabin",
+   "Jurgen Sabin",
+   "sukiennik, nowy obywatel, syn Hansa",
+   "Chojnice"
+  ],
+  [
+   "Hanssenn Sabinenn",
+   "Hans Sabin",
+   "tytułowany panem, ojciec Jurgena",
+   ""
+  ],
+  [
+   "Franntz Radicke",
+   "Frantz Radicke",
+   "sukiennik, nowy obywatel, syn Simona",
+   "Chojnice"
+  ],
+  [
+   "Simonn Radickenn",
+   "Simon Radicke",
+   "ojciec Frantza",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Lębork"
+ ],
+ "daty": [
+  "1594-12-12",
+  "1595-01-30",
+  "1595-04-17",
+  "1595-05-23"
+ ],
+ "uwagi": "„Gitlant” w okręgu Steblewa na Żuławach to zapewne Koźliny (Gütland). Niepewne: „Paulo”, „Gunterbergischen Mulen” (młyn na Pomorzu) i nazwisko Lipste. Przy Gregerze Teche brakuje roku, przyjęto 1595 z następnego wpisu. Daty liczone od świąt przeliczono według kalendarza gregoriańskiego."
+}

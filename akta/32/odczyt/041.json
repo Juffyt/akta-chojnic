@@ -1,0 +1,159 @@
+{
+ "skan": 41,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "72",
+   "tekst": [
+    "Michell Geschke ein Rademacher,",
+    "Anno et die eodem, hat Michell Geschke, Mit abgegebenem",
+    "gelde vnnd geleistem eide Sein Burgerrecht erhaltenn",
+    "Actu(m) Vt Supra",
+    "&c.",
+    "Jurgenn Hase vonn Rosenfelde,",
+    "Anno Dominj 1591 Den 15 Tag Octobris hat",
+    "Jurgenn Hase vonn Rosenfelde Sein Burger-",
+    "recht erhaltenn Vt Supra &c.",
+    "Mertenn Krasche",
+    "vonn Damen Aus Pommernn,",
+    "Anno et die eodem hat Mertenn krasche ein",
+    "Arbeitsmann Mit geleistem eide, vnnd gegebenem",
+    "gelde Sein Burgerrecht gewonnenn, Vt Supra &c.",
+    "Mertenn Farwell vonn Buboltz,",
+    "Anno Dominj 1591 Denn 15 Tag Octobris",
+    "hat Martenn ferwell Sein Burgerrecht erhaltenn",
+    "Actu(m) Vt Supra &c.",
+    "Hanns Schubertt ein Schwartzferber",
+    "vonn der Neykirchenn Aus Sachsenn,",
+    "Anno Dominj 1591 Denn 15 Tag des Monats",
+    "Octobris hat hanns Schubertt ein Schwartzferber Mit",
+    "geleistenn eide, vnnd abgegebenem gelde Sein",
+    "Burgerrecht gewonnen(n) Act(um) Vt Supra",
+    "&c."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "73",
+   "tekst": [
+    "Hans hornn vonn franckfurt",
+    "Ahnn der Oder,",
+    "Eodem Anno et die hat hanns hornn, Mit getanem eyde,",
+    "vnnd entrichtenn gelde Sein Burgerrecht erworbenn Actu(m)",
+    "Vt Supra &c.",
+    "Tewes Bartmann,",
+    "Anno Dominj 1591 Denn 15 Tag Octobris hat ihnn",
+    "dergleichenn gestalt Tewes Bartmann Mit getanem eide,",
+    "vnnd gegebenem gelde Sein Burgerrecht gewonnenn,",
+    "Actu(m) Vt Supra &c.",
+    "Tomas Meybohm,",
+    "ein Wasser Treger,",
+    "Anno Dominj 1591 Denn funffzehendenn Tagk",
+    "Octobris hat Tomas Meybom vonn Danntzig Aus",
+    "dem hoppenbruch, Mit abgelegtem gelde, vnnd",
+    "getanem eide Sein Burgerrecht erhaltenn, Act(um) Vt Supra",
+    "Bartholomeus Lubnow[?]",
+    "Anno Dominj 1591 Denn 15 Tag Octobris hat",
+    "Bartholomeus Lubenow[?] Sein Burgerrecht erworbenn",
+    "Act(um) Vt Supra &c.",
+    "Jochim Ost ein Zimmermann",
+    "Anno Dominj 1591 Denn funfzehendenn Tagk",
+    "Octobris. hat Jochim Ost vonn Korto Aus der Neyenn",
+    "Marcke, Mit geleistenn eide. vnnd abgelegtem gelde",
+    "Sein Burgerrecht erhaltenn, Act(um) Vt Supra &c.",
+    "Seine geburtt aber noch nicht bewisenn &c.",
+    "Jacob Woyke vonn Ostrowigk.",
+    "Anno D(omi)nj 1591 Den 19 Octobris hat Jacob",
+    "woyke Mit abgelegttem ~~gelde~~ gelde. vnnd geleistem",
+    "eide Sein Burgerrecht erhaltenn, Act(um) Vt Supra &c."
+   ]
+  }
+ ],
+ "streszczenie": "Jedenaście przyjęć do prawa miejskiego w Chojnicach z października 1591 r. Są wśród nich przybysze z Saksonii, Frankfurtu nad Odrą i Gdańska, a cieśla Jochim Ost nie udowodnił jeszcze pochodzenia.",
+ "osoby": [
+  [
+   "Michell Geschke",
+   "Michel Geschke",
+   "kołodziej, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jurgenn Hase",
+   "Jurgen Hase",
+   "nowy obywatel, pochodził z „Rosenfelde”",
+   "Chojnice"
+  ],
+  [
+   "Mertenn Krasche",
+   "Merten Krasche",
+   "robotnik, nowy obywatel, pochodził z „Damen” na Pomorzu",
+   "Chojnice"
+  ],
+  [
+   "Mertenn Farwell",
+   "Merten Farwell",
+   "nowy obywatel, pochodził z „Buboltz”",
+   "Chojnice"
+  ],
+  [
+   "Hanns Schubertt",
+   "Hans Schubert",
+   "farbiarz na czarno, nowy obywatel, pochodził z „Neykirchenn” w Saksonii",
+   "Chojnice"
+  ],
+  [
+   "Hans hornn",
+   "Hans Horn",
+   "nowy obywatel, pochodził z Frankfurtu nad Odrą",
+   "Chojnice"
+  ],
+  [
+   "Tewes Bartmann",
+   "Tewes Bartmann",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Tomas Meybohm",
+   "Thomas Meybohm",
+   "nosiwoda, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Bartholomeus Lubnow",
+   "Bartholomeus Lubnow",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jochim Ost",
+   "Jochim Ost",
+   "cieśla, nowy obywatel, pochodził z „Korto” w Nowej Marchii",
+   "Chojnice"
+  ],
+  [
+   "Jacob Woyke",
+   "Jacob Woyke",
+   "nowy obywatel, pochodził z „Ostrowigk”",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Frankfurt nad Odrą",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1591-10-14",
+  "1591-10-15",
+  "1591-10-19"
+ ],
+ "uwagi": "Pierwszy wpis nie ma daty, tylko odesłanie do dnia poprzedniego wpisu (14 października 1591 r., skan 40). „Buboltz” to może Bobolice, „Ostrowigk” może Ostrowite; „Rosenfelde”, „Damen”, „Korto” i „Neykirchenn” nie ustalono. „Hoppenbruch” to miejsce w Gdańsku lub tuż pod nim. Niepewne nazwisko: Lubnow."
+}

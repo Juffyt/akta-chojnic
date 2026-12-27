@@ -1,0 +1,156 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "48",
+   "tekst": [
+    "Symon Musolff, schuster,",
+    "Anno 1578. Montages noch petri vnd Pauli hatt Simon Musolff",
+    "von Lichtenow sein burgerrecht gewonne(n), mit gegebene(m) gelde vndt",
+    "gethanem Aide, wie recht ist, Actum vt sup(r)a.",
+    "Tomas Gercke Tuchmacher",
+    "Anno 1578 Montages fur Jacobi hatt Thomas Gercke eins",
+    "burgers Soen, sein burgerrecht erhalten mit gethanem Aide vnd gege-",
+    "bene(m) gelde, wie gebreuchlich Actu(m) vt sup(r)a.",
+    "Gorgen Borkenhagen tuchmacher",
+    "Anno 1578 Montages noch Nicolaj hatt Gorgen Borkenhag[...]",
+    "seiner geburt von gros Jentznick, sein burgerRecht erhaltt(en)",
+    "mit gethane(m) Aide vnd gegebenen gelde, wie gebreuchlichen",
+    "Actu(m) vt supra. &c.",
+    "Burchart Lendin tuchmacher",
+    "Anno 1578 Montages fur dem Newen Jaer hatt Burchart",
+    "Lendin sein Ehelich geburt bewisen vnter dem sigill der stadt",
+    "Berwalde, danebest sein burgerrecht, mit gethanem Aide vndt,",
+    "gegebene(m) gelde, erhalten wie recht ist, Actum vt sup(r)a.",
+    "1.5.7.9.",
+    "Orban Lueder Tuchmach(er)",
+    "Anno 1579 Montages fur Matthiæ hatt orban Lueder ein burgers",
+    "Soen sein burgerrecht erhalte(n) mit gethane(m) Aide vnd gegebene(m) gelde,",
+    "wie recht vnd gebreuchlich ist, Actu(m) vt sup(r)a."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "49",
+   "tekst": [
+    "Symon Risop. Tuchmach(er)",
+    "Eodem Anno et die hatt Symon Risop burgers Soen sein burgerrechtt",
+    "mit gethanem Aide vnd gegebenen gelde erhalte(n) wie gebreuchlich Act(um) vt sup(ra):",
+    "Hans karnupe, kangisser,",
+    "Anno 1579 Montages noch Oculi, hatt hans karnupe ein",
+    "kannegisser geselle von Arnewalde mit einlegung seines",
+    "geburt briefes, gegebene(m) gelde vnd gethane(m) Aide sein burgerrecht",
+    "wie gewonlich erhalten. Actu(m) vt sup(r)a.",
+    "Marten koller der becker,",
+    "Anno 1579 Montages noch Jubilate hatt Marte(n) koller sein",
+    "geburt brief vnter seines Junckern Niclaus knuter[?] Sigill",
+    "beigebrocht vnd sein burgerrecht mit gethane(m) Aide vnd gegebe-",
+    "nem gelde erhalten, wie recht ist, Actu(m) vt sup(r)a",
+    "Mats Biberow der nagelschmidt",
+    "Anno 1579 Montages noch Jubilate hatt Matz Biberow",
+    "ein nagelschmit von Trapaela[?] vnter der stadt Pantzick[?] sigil sein",
+    "geburt briefe eingebrocht sein burgerrecht mit gethane(m) Aide vndt",
+    "gegebene(m) gelde erhalten. Actu(m) vt sup(r)a,",
+    "Jacob wandow, von furstenbergk",
+    "aus Niderlausitz ein Schneider",
+    "Anno 1579 Montages noch Cantate, hatt Jacob wandow",
+    "ein Schneider sein geburt briefe vnter der stadt furstenbergk",
+    "Sigill eingebrocht, sein burgerrecht, mit gelegtem gelde vnd ge-",
+    "thanen Aide, wie recht ist erhalten, Actu(m) vt sup(r)a."
+   ]
+  }
+ ],
+ "streszczenie": "Dziesięć przyjęć do prawa miejskiego w Chojnicach z lat 1578-1579. Są tu sukiennicy z miasta i z Jęcznik Wielkich, konwisarz z Choszczna, piekarz, gwoździarz i krawiec z Dolnych Łużyc.",
+ "osoby": [
+  [
+   "Symon Musolff",
+   "Symon Musolff",
+   "szewc, nowy obywatel, pochodził z „Lichtenow”",
+   "Chojnice"
+  ],
+  [
+   "Tomas Gercke",
+   "Tomas Gercke",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Borkenhagen",
+   "Gorgen Borkenhagen",
+   "sukiennik, nowy obywatel, pochodził z Jęcznik Wielkich",
+   "Chojnice"
+  ],
+  [
+   "Burchart Lendin",
+   "Burchart Lendin",
+   "sukiennik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Orban Lueder",
+   "Orban Lueder",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Symon Risop",
+   "Symon Risop",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hans karnupe",
+   "Hans Karnupe",
+   "konwisarz, nowy obywatel, pochodził z Choszczna",
+   "Chojnice"
+  ],
+  [
+   "Marten koller",
+   "Marten Koller",
+   "piekarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Niclaus knuter",
+   "Niclaus Knuter",
+   "szlachcic, dawny pan Martena Kollera",
+   ""
+  ],
+  [
+   "Mats Biberow",
+   "Mats Biberow",
+   "gwoździarz, nowy obywatel, pochodził z „Trapaela”",
+   "Chojnice"
+  ],
+  [
+   "Jacob wandow",
+   "Jacob Wandow",
+   "krawiec, nowy obywatel, pochodził z Fürstenbergu na Łużycach",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Jęczniki Wielkie",
+  "Choszczno"
+ ],
+ "daty": [
+  "1578-06-30",
+  "1578-07-21",
+  "1578-12-08",
+  "1578-12-29",
+  "1579-02-23",
+  "1579-03-23",
+  "1579-05-11",
+  "1579-05-18"
+ ],
+ "uwagi": "Niepewne: nazwisko Knuter (może Kruter), nazwy „Trapaela” i „Pantzick”. „Lichtenow” to może Lichnowy koło Chojnic, „Berwalde” to może Barwice, „Furstenbergk” to dziś część miasta Eisenhüttenstadt. Atrament miejscami wyblakły."
+}

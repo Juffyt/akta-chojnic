@@ -1,0 +1,150 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "40",
+   "tekst": [
+    "Anno 1575 haben burgerrecht",
+    "gewonne(n) als volget,",
+    "Tewes Casschube Tuchmacher.",
+    "Anno 1575 Montage noch Circu(m)cisionis domini hat Tewes",
+    "Casschube burgers Soen, sein burgerrecht mit gegebene(m) gelde vndt",
+    "gethane(m) Aide erhalte(n) wie Recht ist, Actu(m) vt sup(r)a.",
+    "Samuel Bulicke, kursner,",
+    "Anno 1575 Montages noch Philippi vnd Jacobi hatt Samuel",
+    "Bulicke ein kursner vnd burgers soen sein burgerrecht erhalten",
+    "mit gethane(m) Aide vnd gegebene(m) gelde wie recht ist, Actu(m) vt sup(r)a.",
+    "Marten Jenner festebecker",
+    "Anno 1575 Montages fur auffartt Christj hatt Marten Jenner",
+    "sein burgerrecht mit gethanem Aide vnd erlegeten gelde erhalten wie",
+    "recht ist, Actum vt sup(r)a.",
+    "Greger Schonebeke festbecker",
+    "Eodem Anno et die hatt Greger Schonebecke von Daber aus pom-",
+    "meren sein burgerrecht mit abgelegtem Aide vnd gegebenen gelde",
+    "erhalten wie gewonlich vndt recht ist, Actum vt sup(r)a.",
+    "Greger Viephie[?] der Maller[?]",
+    "Anno 1575 Montages noch Trinitatis hatt Greger Viephie[?] sein",
+    "burgerrecht mit gethanem Aide, vnd gegebene(m) gelde, erhalte(n) wie",
+    "recht ist, Actum vt supra. &c."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "41",
+   "tekst": [
+    "Gorgen Stolpman Schultzen Soen",
+    "von Czeckzin Tuchmacher",
+    "Anno 1575 Montages noch Burchardj hatt Gorgen Stholpman,",
+    "Schultzen Soen von Czeckzin sein burgerrech mit gethanen Aide vndt",
+    "gegebenen gelde erhalten wie gewonlich Actum vt sup(r)a.",
+    "Greger Bochenn oder Bosipolskj.",
+    "Anno 1575 Montages fur Martinj hatt Greger Bochen von Bosipoll",
+    "seine geburt ehrwisen vnter der herren von Lowenburgk Sigill, dane-",
+    "best sein burgerrecht mit gethane(m) Aide vnd gegebene(m) gelde erhalten",
+    "wie recht ist, Actum vt sup(r)a.",
+    "Dauidt konnick leinweber",
+    "Anno 1575 Montages fur Tomæ ap(osto)lj hatt dauidt konnigk seine Ehe-",
+    "lich geburt, schrifftlichen vnter der stadt Stolpe Secret beigebrocht, sein bur-",
+    "gerrecht mit gethanen Aide vnd gegebenen gelde erhalten wie recht ist, Act(um) vt sup(ra).",
+    "Anno 1576.",
+    "Hans Vöge glaser von Colleberck",
+    "Anno 1576 Montages fur pawel bekerung hatt Hans Vöge ein",
+    "glaser gesell von Colleberck sein Ehelich geburt vnter der stadt Colleberck",
+    "Sigill bewiesen, vnd sein burgerrecht mit abgelegeten gelde vnd gethane(n)",
+    "Aide erhalten, wie recht ist, Actum vt sup(r)a.",
+    "Orban Semerow von kramtzick",
+    "Eodem Anno Montages noch Jnuocauit hatt Orban Semerow von"
+   ]
+  }
+ ],
+ "streszczenie": "Dziesięć przyjęć do prawa miejskiego w Chojnicach z lat 1575-1576. Wśród nowych obywateli są sukiennicy, kuśnierz, dwaj piekarze, malarz, tkacz z dokumentem ze Słupska i szklarz z Kołobrzegu.",
+ "osoby": [
+  [
+   "Tewes Casschube",
+   "Tewes Casschube (Kaszuba)",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Samuel Bulicke",
+   "Samuel Bulicke",
+   "kuśnierz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Marten Jenner",
+   "Marten Jenner",
+   "piekarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Greger Schonebeke",
+   "Greger Schonebeke",
+   "piekarz, nowy obywatel, pochodził z „Daber” na Pomorzu",
+   "Chojnice"
+  ],
+  [
+   "Greger Viephie",
+   "Greger Viephie",
+   "malarz (niepewne), nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Stolpman",
+   "Gorgen Stolpman",
+   "sukiennik, nowy obywatel, syn sołtysa z „Czeckzin”",
+   "Chojnice"
+  ],
+  [
+   "Greger Bochenn",
+   "Greger Bochen (Bosipolski)",
+   "nowy obywatel, pochodził z Bożegopola",
+   "Chojnice"
+  ],
+  [
+   "Dauidt konnick",
+   "David Konnick",
+   "tkacz płótna, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Vöge",
+   "Hans Vöge",
+   "szklarz, nowy obywatel, pochodził z Kołobrzegu",
+   "Chojnice"
+  ],
+  [
+   "Orban Semerow",
+   "Orban Semerow",
+   "nowy obywatel, pochodził z „kramtzick”",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Bożepole",
+  "Lębork",
+  "Słupsk",
+  "Kołobrzeg"
+ ],
+ "daty": [
+  "1575-01-03",
+  "1575-05-02",
+  "1575-05-09",
+  "1575-05-30",
+  "1575-10",
+  "1575-11-07",
+  "1575-12-19",
+  "1576-01-23",
+  "1576-03-12"
+ ],
+ "uwagi": "Niepewne: nazwisko Viephie i jego zawód (Maller, malarz). „Festbecker” to piekarz twardego pieczywa. „Daber” to zapewne Dobra koło Nowogardu, „Czeckzin” to Ciechocin koło Chojnic albo Cekcyn, „kramtzick” to może Krępsk koło Człuchowa. Przy wpisie Gorgena Stolpmana podano sam miesiąc, bo dzień św. Burcharda obchodzono w różnych terminach. Ostatni wpis kończy się na następnym skanie."
+}

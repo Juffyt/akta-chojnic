@@ -1,0 +1,179 @@
+{
+ "skan": 52,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "94",
+   "tekst": [
+    "Vrban Köppe.",
+    "Anno D(omi)ni. 1600. den 1 Augustj, hatt Vrban Köp-",
+    "pe mitt gegebenem gelde vndt abgelegten eide",
+    "sein burgerrecht erhalten wie recht ist.",
+    "Jacob Grönewaldt.",
+    "Anno D(omi)ni. 1600. den 1 Augustj, hatt Jacob Grö-",
+    "newaldt mit erlegtem gelde vndt geleisteten",
+    "eide wie recht ist sein burgerrecht gewo(n)nen",
+    "Valtin Wille",
+    "Anno D(omi)ni. 1601. Mitwochs nach Ostern, hatt Val-",
+    "tin Wille mit gegebenem gelde vnndt geleisteten",
+    "eide sein burgerrecht erhalten wie recht ist.",
+    "Thomes Rickepfennig",
+    "Anno D(omi)ni. 1601. Mitwochs nach Ostern, hatt Tho-",
+    "mes Rickepfennig mit erlegtem gelde vnndt geta-",
+    "nem eide sein burgerrecht gewonnen, wie recht ist.",
+    "Adam Bülcke",
+    "Anno D(omi)ni. 1601. Mitwochs nach Ostern hat Adam",
+    "Bölcke mit erlegtem gelde vndt gethanem eide",
+    "sein Burgerrecht erhalten wie recht ist.",
+    "Jacob Newman",
+    "Anno D(omi)ni. 1601. Mitwochs nach Ostern hatt",
+    "Jacob Newman mit abgelegten gelde vnndt ge-",
+    "leisteten eide wie recht ist sein Burgerrecht",
+    "gewonnen.",
+    "Jacob Junter der Nagelschmitt.",
+    "Anno D(omi)ni. 1602[?]. Mitwochs nach Ostern hat",
+    "Jacob Junter mit geleisteten eide vndt abgelegten",
+    "gelde wie recht ist sein burgerrecht gewo(n)nen"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "95",
+   "tekst": [
+    "Marten Reddosse.",
+    "Anno D(omi)ni 1601. Montags nach Quasi modo geniti hat",
+    "Marten Reddosse mit geleistem eide vnndt abgelegte(m) gelde",
+    "wie recht ist sein Burgerrecht gewonne(n).",
+    "Frantz Boeneman.",
+    "Anno D(omi)ni 1601 Montags nach Quasi modo geniti hat",
+    "Frantz Boeman mit geleistem eide vnndt abgelegtem",
+    "gelde wie recht ist sein Burgerrecht gewonne(n)",
+    "Bartel Lange. von Gorlitz.",
+    "Anno D(omi)ni 1601. Montags nach Quasi modo geniti",
+    "hat Bartel Lange mit geleiste(m) eide vndt abgelegte(m) gelde",
+    "wie recht ist sein Burgerrecht gewonne(n).",
+    "Simo(n) Wolter von Mossenitz.",
+    "Anno D(omi)ni 1601 Montags nach Quasi modo geniti",
+    "hat Simo(n) Wolter mit geleiste(m) eide vnndt abgelegtem",
+    "gelde wie recht ist sein Burgerrecht gewonne(n)",
+    "Simon Swake.",
+    "Anno D(omi)ni 1601 Montags nach Quasi modo geniti",
+    "hat Simon Swake mit geleiste(m) eide vndt abgelegte(m)",
+    "gelde wie recht ist sein Burgerrecht gewonne(n).",
+    "Vallentin Patzke.",
+    "Anno D(omi)ni 1601 Montags nach Quasi modo geniti",
+    "hat Vallentin Patzke mit geleiste(m) eide vnndt erlegtem",
+    "gelde wie recht ist sein Burgerrecht gewonne(n)",
+    "Adam Kafcke[?].",
+    "Anno D(omi)ni 1601 Montags nach Cantate. hat Adam",
+    "Kafcke mit geleistene eide vnndt erlegte(m) gelde sein",
+    "Burgerrecht gewonne(n) wie recht ist"
+   ]
+  }
+ ],
+ "streszczenie": "Czternaście przyjęć do prawa miejskiego w Chojnicach z lat 1600-1601. Wśród nowych obywateli jest gwoździarz Jacob Junter i Bartel Lange z Görlitz.",
+ "osoby": [
+  [
+   "Vrban Köppe",
+   "Urban Köppe",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Grönewaldt",
+   "Jacob Grönewaldt",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Valtin Wille",
+   "Valtin Wille",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Thomes Rickepfennig",
+   "Thomas Rickepfennig",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Adam Bülcke",
+   "Adam Bülcke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Newman",
+   "Jacob Newman",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Junter",
+   "Jacob Junter",
+   "gwoździarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marten Reddosse",
+   "Marten Reddosse",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Frantz Boeneman",
+   "Frantz Boeneman",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Bartel Lange",
+   "Bartel Lange",
+   "nowy obywatel, pochodził z Görlitz",
+   "Chojnice"
+  ],
+  [
+   "Simo(n) Wolter",
+   "Simon Wolter",
+   "nowy obywatel, pochodził z „Mossenitz”",
+   "Chojnice"
+  ],
+  [
+   "Simon Swake",
+   "Simon Swake",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Vallentin Patzke",
+   "Valentin Patzke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Adam Kafcke",
+   "Adam Kafcke",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Görlitz"
+ ],
+ "daty": [
+  "1600-08-01",
+  "1601-04-25",
+  "1601-04-30",
+  "1601-05-21"
+ ],
+ "uwagi": "Przy Jacobie Junterze stoi raczej 1602 (wtedy byłby to 10 kwietnia 1602 r.), ale wpis jest między wpisami z 1601 r., więc to może pomyłka pisarza. „Mossenitz” to zapewne Moszczenica koło Chojnic. Bülcke zapisano też jako Bölcke, a Boeneman jako Boeman. Niepewne nazwiska: Bülcke (może Gülcke) i Kafcke. Daty liczone od świąt przeliczono według kalendarza gregoriańskiego."
+}

@@ -1,0 +1,173 @@
+{
+ "skan": 42,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "74",
+   "tekst": [
+    "Caspar Borck vonn Riwalde[?]",
+    "Aus Pommernn,",
+    "Anno Dominj 1591 Den Montag Nach Simonis",
+    "Judę hat Casper Borck Mit gegebenem gelde vnnd",
+    "geleistenn eide Sein Burgerrecht erhaltenn Act(um) Vt Supra:",
+    "Jurgenn Hintze ein",
+    "Tuchmacher",
+    "Anno D(omi)nj 1591 Denn 16 Tag Decembris hatt Jurgen",
+    "hintze seines hantwercks ein Tuchmacher vnd der geburtt",
+    "vohnn {Stassin[?]} ~~Rechschin[?]~~ Mit gegebenenn gelde, vnnd getanem",
+    "eyde, Sein Burgerrecht gewonnenn Act(um) Vt Supra &c.",
+    "Valtenn Keppe ein Tuchmacher",
+    "Anno D(omi)nj 1591 Denn 16 Tagk Decembris hatt",
+    "Valtenn keppe eines Burgers Sohnn dieser Stat Chonitz,",
+    "Mit gegebenem gelde vnd getanem eyde Sein Burgerrecht",
+    "gewonnenn, Act(um) Vt Supra &c.",
+    "Jacob Rump ein Schuster",
+    "vohnn Hermessdorff.",
+    "Anno D(omi)nj 1592 Denn Anderenn Montag",
+    "Nach Trium Regum, hat Jacob Rump Mit",
+    "Abgelegtenn gelde vnnd geleistem eyde Sein",
+    "Burgerrecht gewonnenn. Act(um) Vt",
+    "Supra &c.",
+    "Abraham Germann ein Töpffer",
+    "Anno D(omi)nj Denn Montag Nach der heiligenn Drej",
+    "könige, hat Abraham Germann vonn Stargartt",
+    "ihnn Preussen, Mit gegebenem gelde vnnd geleistenn",
+    "eide Sein Burgerrecht erhaltenn, Donebenn Seine Geburt",
+    "vnter der Stat Stargart Innsigell Dargetann, vnd bewisenn",
+    "Act(um) Vt Supra &c."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "75",
+   "tekst": [
+    "Asmus kruger ein",
+    "Schneider vohnn Dirschow,",
+    "Anno D(omi)nj {92} Denn Monntag Nach Reminiscere Des",
+    "zwei vnnd Neunzigstenn Jahrs, hat Asmus kruger",
+    "vohnn Dirscho Mit gegebenem Gelde, vnnd geleistenn",
+    "eide Sein Burgerrecht gewonnenn, Act(um) Vt Supra &c.",
+    "Lorentz Semero ein Tuchmacher,",
+    "Anno D(omi)nj 1592 Denn Montag Nach Judica",
+    "hat lorentz Semero, eines Mitburgers Sohnn der Stat",
+    "Chonitz Mit Nahmenn Teues Semerouenn Sohnn,",
+    "Mit geleistenn eide, vnnd Abgegebenem gelde Sein",
+    "Burgerrecht gewonnenn Actu(m) Vt Supra &c.",
+    "Jacob Ertmann",
+    "ein Schuster.",
+    "Anno D(omi)nj {des 92} Montag nach Quasimodogeniti, hat",
+    "Jacob Ertmann eines Mitburgers des hanß Ertmans",
+    "Sohnn, Mit geleistem eide vnnd gegebenem gelde Sein",
+    "Burgerrecht gewonnenn, Act(um) Vt Supra:",
+    "Mertenn Berner",
+    "ein Schuster vonn Gros Jentznick",
+    "Anno D(omi)nj 1592 Denn Montag Nach Quasimodogeniti",
+    "hat Mertenn Berner, Mit abgegebenem Gelde, vnnd geleisten",
+    "eyde Sein Burgerrecht gewonnenn, Act(um) Vt Supra &c.",
+    "Andres Schmet Sonsten",
+    "Polteri[?] genantt ein Leinweber vohnn der Chonitz",
+    "Anno D(omi)nj 1592 vff Simonis vnnd Judę",
+    "hatt Andres Schmet ein Leinweber Mit gegebenem"
+   ]
+  }
+ ],
+ "streszczenie": "Dziesięć przyjęć do prawa miejskiego w Chojnicach z lat 1591-1592: sukiennicy, szewcy, garncarz ze Starogardu, krawiec z Tczewa i tkacz płótna. Ostatni wpis kończy się na następnym skanie.",
+ "osoby": [
+  [
+   "Caspar Borck",
+   "Caspar Borck",
+   "nowy obywatel, pochodził z „Riwalde” na Pomorzu",
+   "Chojnice"
+  ],
+  [
+   "Jurgenn Hintze",
+   "Jurgen Hintze",
+   "sukiennik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Valtenn Keppe",
+   "Valten Keppe",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Jacob Rump",
+   "Jacob Rump",
+   "szewc, nowy obywatel, pochodził z „Hermessdorff”",
+   "Chojnice"
+  ],
+  [
+   "Abraham Germann",
+   "Abraham Germann",
+   "garncarz, nowy obywatel, pochodził ze Starogardu Gdańskiego",
+   "Chojnice"
+  ],
+  [
+   "Asmus kruger",
+   "Asmus Kruger",
+   "krawiec, nowy obywatel, pochodził z Tczewa",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Semero",
+   "Lorentz Semerow",
+   "sukiennik, nowy obywatel, syn obywatela Tewesa",
+   "Chojnice"
+  ],
+  [
+   "Teues Semerouenn",
+   "Tewes Semerow",
+   "obywatel, ojciec Lorentza",
+   "Chojnice"
+  ],
+  [
+   "Jacob Ertmann",
+   "Jacob Ertmann",
+   "szewc, nowy obywatel, syn obywatela Hansa",
+   "Chojnice"
+  ],
+  [
+   "hanß Ertmans",
+   "Hans Ertmann",
+   "obywatel, ojciec Jacoba",
+   "Chojnice"
+  ],
+  [
+   "Mertenn Berner",
+   "Merten Berner",
+   "szewc, nowy obywatel, pochodził z „Gros Jentznick”",
+   "Chojnice"
+  ],
+  [
+   "Andres Schmet",
+   "Andres Schmet",
+   "tkacz płótna, nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Starogard Gdański",
+  "Tczew",
+  "Jęczniki Wielkie"
+ ],
+ "daty": [
+  "1591-11-04",
+  "1591-12-16",
+  "1592-01-13",
+  "1592-01-20",
+  "1592-02-24",
+  "1592-03-16",
+  "1592-04-06",
+  "1592-10-28"
+ ],
+ "uwagi": "We wpisie Germanna brakuje roku, przyjęto 1592 z sąsiednich wpisów. Niepewne: „Stassin” i przekreślone „Rechschin” (miejsce pochodzenia Hintzego) oraz przydomek Polteri. „Riwalde” i „Hermessdorff” nie ustalono. Daty liczone od świąt przeliczono według kalendarza gregoriańskiego; 28 października 1591 r. sam był poniedziałkiem, więc wpis Borcka datowano na poniedziałek następny."
+}

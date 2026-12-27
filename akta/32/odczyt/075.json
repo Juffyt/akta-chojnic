@@ -1,0 +1,393 @@
+{
+ "skan": 75,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "140",
+   "tekst": [
+    "Heinrich Von Santen ein Tischler von Altenburg auß frießlandt",
+    "Casper Kokofski ein Böttcher vndt Burgers Sohn",
+    "Valentin Schlegelmehl ein Schlößer Von Doel der gebuhrt",
+    "Hanß Sivert Wolff leutnant der gebuhrt von Königsburgk {in Preüßen.}",
+    "Daniel Reydinger ein Tischler der gebuhrt von Dantzig {in Preüßen.}",
+    "Christian Binder ein Töpfer der gebuhrt von Gartz aus Pommern",
+    "Michel Schlee ein Rademacher der gebuhrt von Rußencin bey Dantzig.",
+    "A(nn)o 1660 d(en) 15 Novembr(is) haben mitt geleistetem Eyde vndt",
+    "erlegtem gelde so weit Ihr BurgerRecht gewonnen.",
+    "Adam Kurofski ein Tuchmacher vndt frembder geburtigk von Menczikal in",
+    "dem Tauchelschen",
+    "Hanß Giczki[?] ein Riemer vndt frembder geburtig von der Memel aus",
+    "Preußen",
+    "Hanß Kujath ein Schneider vndt Burgers Sohn.",
+    "Isaac Wilcke eines Burgers Sohn, {Kauffmann, hernach Kirchen Vorsteher,",
+    "Schöppe, Rahtsverwandter, und zuletzt Burgermeister hieselbst.}",
+    "Ludwig Dargast ein Schneider der gebuhrt von Lümtzow aus Pommern",
+    "Fridrich Kollath ein Nättler der gebuhrt von greiffenbergk aus Pommern",
+    "Leonhardt Perschin[?] ein Schneider gebuhrtig von Guntzenhausen",
+    "A(nn)o 1661 d(en) 14 Junij Seindt folgende Persohnen erschienen",
+    "vndt haben mitt geleistetem eyde vndt erlegtem gelde ihr Burger",
+    "Recht erhalten wie recht ist.",
+    "Hanß Mathias Schlotke Kauffman der gebuhrt von Bütaw {in Preüßen.}",
+    "Peter Schultz ein Kurschner vndt Burgers Sohn",
+    "Georg Biberauw ein Nagelschmidt vndt Burgers Sohn",
+    "Hanß Bock ein fleischawer der gebuhrt von Elsterwehr aus Sachsen",
+    "Hanß Pichel ein Kleinschmidt vndt Burgers Sohn",
+    "Hanß Schuman ein Schuhmacher vndt Burgers Sohn.",
+    "Hanß Helflingk ein Schuhmacher vndt Burgers Sohn.",
+    "Hanß Eckkert ein Reifschläger geburtig von Newstadt an d(er) Ohrle außm",
+    "frißlandt",
+    "Nickel Seldenschlee ein Kupfferschmidt der gebuhrt von Hamburg {im Holsteinischen.}",
+    "Paul Großman ein Becker der gebuhrt von Schöneck {in Preüßen}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "141",
+   "tekst": [
+    "A(nn)o 1658 d(en) 18 Mensis Novembris erschienen folgende",
+    "Persohnen vndt haben mit geleistetem eyde vndt erlegtem",
+    "gelde ihr BurgerRecht erhalten wie Recht ist.",
+    "Jacob Wilcke Eines Burgers Sohn, {Kauffmann, begab sich nach Lobsentz.}",
+    "Martin Ißberner Eines Burgers Sohn, Tuchmacher, {nachhero ein Schöppe.}",
+    "Peter Kopman ein Tuchmacher, vndt Burgers Sohn.",
+    "Georg Lubnau ein Tuchmacher, vndt Burgers Sohn.",
+    "Jacob Heimß[?] ein Tischler, vndt Burgers Sohn.",
+    "Georg Ludwich Hengeherr ein Kupfferschmidt, Von Tubingen {im Würtenbergisch(en).}",
+    "Daniel Fasell ein Töpffer, der gebuhrt von Dantzig {in Preüßen.}",
+    "Christoff Leynert ein Hufschmidt, Von Langen Wolßdorf aus Sachsen",
+    "Michel Norden ein Zimmerman, geburtig von Marienburgk {in Preüßen.}",
+    "Amandus Pächell Ein Zimmerman, geburtig von Königsberg {in Preüßen.}",
+    "A(nn)o 1661 d(en) 15 Junij Haben ihr BurgerRecht mit erlegtem",
+    "gelde, geleisteten eyde erhalten folgende Persohnen.",
+    "Georg Biberaw ein Nagelschmidt, vndt Burgers Sohn",
+    "Tobias PiPer ein Dreßler, vndt Burgers Sohn",
+    "Jacob Dose[?] ein Messerschmidt, vndt Burgers Sohn.",
+    "A(nn)o 1663 d(en) 29 Januarij Haben ihr BürgerRecht mit",
+    "erlegtem gelde vndt geleistetem eyde erhalten folgende",
+    "Persohnen.",
+    "Michael Schepler ein Tuchmacher, vndt Burgers Sohn.",
+    "Davidt Spielman ein Tuchmacher, vndt Bürgers Sohn, {nachheriger Schöppe.}",
+    "Michael Schmidt ein Schuhmacher, der gebuhrt von Bütaw",
+    "Simon Zart ein Tuchmacher, geburtig von Ratzbuhr aus Pommern",
+    "Jacob Kudel ein Schuhmacher, geburtig von Schöneck {in Preüßen.}",
+    "Georg Kestner ein Schneider, der gebuhrt von Geven aus Meißen",
+    "Christoph Cirzan[?] ein Schneider, geburtig von Polnitz aus Slochawschen ambte {Päpstisch}",
+    "Christian Blößingk ein Meürer, Von Zeitz aus Meissen geburtig.",
+    "Hans Jacob Baschke ein Becker, Von Guben aus Sachsen geburtig."
+   ]
+  }
+ ],
+ "streszczenie": "Przyjęcia do prawa miejskiego w Chojnicach z lat 1658-1663. Późniejsza ręka dopisała zawody i kariery, na przykład że Isaac Wilcke został starszym kościelnym, ławnikiem, rajcą i burmistrzem.",
+ "osoby": [
+  [
+   "Heinrich Von Santen",
+   "Heinrich Von Santen",
+   "stolarz, nowy obywatel, pochodził z „Altenburg” we Fryzji",
+   "Chojnice"
+  ],
+  [
+   "Casper Kokofski",
+   "Casper Kokowsky",
+   "bednarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Valentin Schlegelmehl",
+   "Valentin Schlegelmehl",
+   "ślusarz, nowy obywatel, pochodził z „Doel”",
+   "Chojnice"
+  ],
+  [
+   "Hanß Sivert Wolff",
+   "Hans Sivert Wolff",
+   "porucznik, nowy obywatel, pochodził z Królewca",
+   "Chojnice"
+  ],
+  [
+   "Daniel Reydinger",
+   "Daniel Reydinger",
+   "stolarz, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Christian Binder",
+   "Christian Binder",
+   "garncarz, nowy obywatel, pochodził z „Gartz” na Pomorzu",
+   "Chojnice"
+  ],
+  [
+   "Michel Schlee",
+   "Michel Schlee",
+   "kołodziej, nowy obywatel, pochodził z „Rußencin” koło Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Adam Kurofski",
+   "Adam Kurowski",
+   "sukiennik, nowy obywatel, pochodził z Męcikała",
+   "Chojnice"
+  ],
+  [
+   "Hanß Giczki",
+   "Hans Giczki",
+   "rymarz, nowy obywatel, pochodził z Kłajpedy",
+   "Chojnice"
+  ],
+  [
+   "Hanß Kujath",
+   "Hans Kujath",
+   "krawiec, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Isaac Wilcke",
+   "Isaac Wilcke",
+   "kupiec, nowy obywatel, syn obywatela, później ławnik, rajca i burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Ludwig Dargast",
+   "Ludwig Dargast",
+   "krawiec, nowy obywatel, pochodził z „Lümtzow” na Pomorzu",
+   "Chojnice"
+  ],
+  [
+   "Fridrich Kollath",
+   "Fridrich Kollath",
+   "igielnik, nowy obywatel, pochodził z „greiffenbergk” na Pomorzu",
+   "Chojnice"
+  ],
+  [
+   "Leonhardt Perschin",
+   "Leonhard Perschin",
+   "krawiec, nowy obywatel, pochodził z Gunzenhausen",
+   "Chojnice"
+  ],
+  [
+   "Hanß Mathias Schlotke",
+   "Hans Matthias Schlotke",
+   "kupiec, nowy obywatel, pochodził z Bytowa",
+   "Chojnice"
+  ],
+  [
+   "Peter Schultz",
+   "Peter Schultz",
+   "kuśnierz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Georg Biberauw",
+   "Georg Biberaw",
+   "gwoździarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hanß Bock",
+   "Hans Bock",
+   "rzeźnik, nowy obywatel, pochodził z „Elsterwehr” w Saksonii",
+   "Chojnice"
+  ],
+  [
+   "Hanß Pichel",
+   "Hans Pichel",
+   "ślusarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hanß Schuman",
+   "Hans Schuman",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hanß Helflingk",
+   "Hans Helfling",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hanß Eckkert",
+   "Hans Eckert",
+   "powroźnik, nowy obywatel, pochodził z „Newstadt an der Ohrle”",
+   "Chojnice"
+  ],
+  [
+   "Nickel Seldenschlee",
+   "Nickel Seldenschlee",
+   "kotlarz, nowy obywatel, pochodził z Hamburga",
+   "Chojnice"
+  ],
+  [
+   "Paul Großman",
+   "Paul Grossman",
+   "piekarz, nowy obywatel, pochodził ze Skarszew",
+   "Chojnice"
+  ],
+  [
+   "Jacob Wilcke",
+   "Jacob Wilcke",
+   "kupiec, nowy obywatel, syn obywatela, później w Łobżenicy",
+   "Chojnice"
+  ],
+  [
+   "Martin Ißberner",
+   "Martin Isberner",
+   "sukiennik, nowy obywatel, syn obywatela, później ławnik",
+   "Chojnice"
+  ],
+  [
+   "Peter Kopman",
+   "Peter Kopman",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Georg Lubnau",
+   "Georg Lubnau",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Jacob Heimß",
+   "Jacob Heims",
+   "stolarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Georg Ludwich Hengeherr",
+   "Georg Ludwig Hengeherr",
+   "kotlarz, nowy obywatel, pochodził z Tybingi",
+   "Chojnice"
+  ],
+  [
+   "Daniel Fasell",
+   "Daniel Fasell",
+   "garncarz, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Christoff Leynert",
+   "Christoff Leynert",
+   "kowal, nowy obywatel, pochodził z „Langen Wolßdorf” w Saksonii",
+   "Chojnice"
+  ],
+  [
+   "Michel Norden",
+   "Michel Norden",
+   "cieśla, nowy obywatel, pochodził z Malborka",
+   "Chojnice"
+  ],
+  [
+   "Amandus Pächell",
+   "Amandus Pächell",
+   "cieśla, nowy obywatel, pochodził z Królewca",
+   "Chojnice"
+  ],
+  [
+   "Georg Biberaw",
+   "Georg Biberaw",
+   "gwoździarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Tobias PiPer",
+   "Tobias Piper",
+   "tokarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Jacob Dose",
+   "Jacob Dose",
+   "nożownik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Michael Schepler",
+   "Michael Schepler",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Davidt Spielman",
+   "David Spielman",
+   "sukiennik, nowy obywatel, syn obywatela, później ławnik",
+   "Chojnice"
+  ],
+  [
+   "Michael Schmidt",
+   "Michael Schmidt",
+   "szewc, nowy obywatel, pochodził z Bytowa",
+   "Chojnice"
+  ],
+  [
+   "Simon Zart",
+   "Simon Zart",
+   "sukiennik, nowy obywatel, pochodził z Okonka",
+   "Chojnice"
+  ],
+  [
+   "Jacob Kudel",
+   "Jacob Kudel",
+   "szewc, nowy obywatel, pochodził ze Skarszew",
+   "Chojnice"
+  ],
+  [
+   "Georg Kestner",
+   "Georg Kestner",
+   "krawiec, nowy obywatel, pochodził z „Geven” w Saksonii",
+   "Chojnice"
+  ],
+  [
+   "Christoph Cirzan",
+   "Christoph Cirzan",
+   "krawiec, nowy obywatel, pochodził z Polnicy",
+   "Chojnice"
+  ],
+  [
+   "Christian Blößingk",
+   "Christian Blössing",
+   "murarz, nowy obywatel, pochodził z Zeitz",
+   "Chojnice"
+  ],
+  [
+   "Hans Jacob Baschke",
+   "Hans Jacob Baschke",
+   "piekarz, nowy obywatel, pochodził z Guben",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Królewiec",
+  "Gdańsk",
+  "Męcikał",
+  "Kłajpeda",
+  "Gunzenhausen",
+  "Bytów",
+  "Hamburg",
+  "Skarszewy",
+  "Łobżenica",
+  "Tybinga",
+  "Malbork",
+  "Okonek",
+  "Polnica",
+  "Zeitz",
+  "Guben"
+ ],
+ "daty": [
+  "1658-11-18",
+  "1660-11-02",
+  "1660-11-15",
+  "1661-06-14",
+  "1661-06-15",
+  "1663-01-29"
+ ],
+ "uwagi": "Pierwsze wpisy na stronie 140 należą do listy z 2 listopada 1660 r. z poprzedniego skanu. Wpisy z 1658 r. umieszczono dopiero na stronie 141, po wpisach z 1661 r. Na marginesie przy Christophie Cirzanie dopisano „Päpstisch”, czyli katolik. „Rußencin” to zapewne Rusocin. „Newstadt an der Ohrle” wygląda na Neustadt an der Orla, choć pisarz podaje Fryzję. Niepewne nazwiska: Giczki, Perschin, Heimß, Dose i Cirzan (może Kirzan)."
+}

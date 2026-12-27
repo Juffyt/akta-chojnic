@@ -1,0 +1,186 @@
+{
+ "skan": 39,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "68",
+   "tekst": [
+    "Friderich Ludike.",
+    "Anno Dominj 1591 Den Monntag Nach Oculi,",
+    "hatt friderich Ludike eines Burgernn des herrn Seligernn",
+    "Michell Ludikenn Sohnn Mit getanem eyde, vnnd gegebenem",
+    "gelde Sein Burgerrecht gewonn(en) Actu(m) Vt Supra: &c.",
+    "Adam Semerow",
+    "Anno Dominj 1591 Denn Montag Nach Cantate",
+    "hat Adam Semerow eines Mitburgers Seligernn Petter",
+    "Semerowenn Sohnn, Mit getanem eyde, vnnd gegebenem",
+    "gelde Sein Burgerrecht gewonnenn, Actu(m) Vt Supra:",
+    "Michell Scheffike",
+    "Anno 1591 Montag Nach Cantate hat ihnn gleicher",
+    "gestalt vf ahnngezogenenn Tag Michell Scheffike, eines",
+    "Burgers Sohnn dieser Stat Chonitz Mit Nahmenn Jost Scheffekenn Sohn",
+    "Mit gegebenem gelde vnnd getanem eyde Sein Burgerrecht",
+    "gewonnenn.",
+    "Melchior Schönnfelt,",
+    "Anno Dominj 1591 Monntag Nach Cantate hat Melchior",
+    "Schönnfelt eines Burgers Sohnn Aus der Stat Chonitz, Mit",
+    "gegebenem gelde, vnnd getanem eide, Sein Burgerrecht ge-",
+    "wonnenn, Act(um) Vt Supra.",
+    "Simonn Floch ein Schuster,",
+    "Anno dominj 1591 Monntag Nach Cantate hat",
+    "Simonn floch eines Burgers Sohnn vohnn Camin, vnter",
+    "der Stat Camin Brieff vnnd Sigell Seine geburt bewisenn,",
+    "vnnd mit gegebenem gelde vnnd getanem eide Sein",
+    "Burgerrecht gewonnenn Actu(m) Vt Supra &c."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "69",
+   "tekst": [
+    "Jurgenn Störmer ein Tuchmacher,",
+    "Anno Dominj 1591 Denn Monntag Nach Rogationum",
+    "hatt Jurgenn Störmer eines Burgers Mit Nahmenn Mertenn",
+    "Störmers Sohnn Aus der Stat Chonitz, Mit gegebenem gelde,",
+    "vnnd geleistem eyde Sein Burgerrecht gewonnenn, Actu(m) Vt",
+    "Supra &c.",
+    "Jacob Hellwelnigk[?].",
+    "Anno 1591 Denn 10 July hat Jacob Hell-",
+    "welnigk[?], Des Casper helwelniges Sohnn vohnn der",
+    "vorstat[?] Mit gegebenem gelde, vnnd geleistenn eyde",
+    "Sein Burgerrecht gewonnenn, Act(um) Vt",
+    "Supra &c.",
+    "Bartell Freindt der Bader,",
+    "Anno D(omi)nj 1591 Denn 14 Octobris hat Bartolomeus",
+    "freindt der Bader der geburd Aus Pommern vonn .N.",
+    "Mit getanem eide, vnnd abgegebenem gelde Sein",
+    "Burgerrecht erhaltenn, Actu(m) Vt Supra,",
+    "Tomas Börnngreber ein Bötticher,",
+    "Anno Dominj 1591 Den 14 Tag Octobris hat",
+    "Tomas Bornngreber vonn Landsberg ahnn der Wartte,",
+    "Sein geburt vnter der Stat Lantsberg Briff vnnd Sigell",
+    "bewisenn, Mit getanem eide vnnd abgelegtenn gelde",
+    "Sein Burgerrecht erhaltenn Actu(m) Vt Supra &c.",
+    "Casper Wegener[?] ein Balbirer,",
+    "~~Anno Dominj 1591 Den 14 Tag Octobris~~",
+    "~~hat ihnn dergleichenn gestalt, Casper Wegener vohnn~~",
+    "~~Stargertt ihnn Preussenn der geburt, Mit geleistem~~",
+    "~~eide, vnnd gegebenem gelde Sein Burgerrecht~~",
+    "~~gewonnenn Actum Vt Supra &c.~~"
+   ]
+  }
+ ],
+ "streszczenie": "Dziewięć przyjęć do prawa miejskiego w Chojnicach z 1591 r. oraz jeden wpis w całości przekreślony, cyrulika Caspera Wegenera ze Starogardu. Wśród nowych obywateli są szewc z Kamienia, łaziebnik z Pomorza i bednarz z Gorzowa.",
+ "osoby": [
+  [
+   "Friderich Ludike",
+   "Friderich Ludike",
+   "nowy obywatel, syn Michella",
+   "Chojnice"
+  ],
+  [
+   "Michell Ludikenn",
+   "Michel Ludike",
+   "obywatel, nieżyjący, ojciec Friedricha",
+   "Chojnice"
+  ],
+  [
+   "Adam Semerow",
+   "Adam Semerow",
+   "nowy obywatel, syn obywatela Petera",
+   "Chojnice"
+  ],
+  [
+   "Petter Semerowenn",
+   "Peter Semerow",
+   "obywatel, nieżyjący, ojciec Adama",
+   "Chojnice"
+  ],
+  [
+   "Michell Scheffike",
+   "Michel Scheffike",
+   "nowy obywatel, syn obywatela Josta",
+   "Chojnice"
+  ],
+  [
+   "Jost Scheffekenn",
+   "Jost Scheffike",
+   "obywatel, ojciec Michela",
+   "Chojnice"
+  ],
+  [
+   "Melchior Schönnfelt",
+   "Melchior Schönfelt",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Simonn Floch",
+   "Simon Floch",
+   "szewc, nowy obywatel, pochodził z „Camin”",
+   "Chojnice"
+  ],
+  [
+   "Jurgenn Störmer",
+   "Jurgen Störmer",
+   "sukiennik, nowy obywatel, syn obywatela Mertena",
+   "Chojnice"
+  ],
+  [
+   "Mertenn Störmers",
+   "Merten Störmer",
+   "obywatel, ojciec Jurgena",
+   "Chojnice"
+  ],
+  [
+   "Jacob Hellwelnigk",
+   "Jacob Hellwelnigk",
+   "nowy obywatel, syn Caspera",
+   "Chojnice"
+  ],
+  [
+   "Casper helwelniges",
+   "Casper Hellwelnigk",
+   "ojciec Jacoba",
+   "Chojnice"
+  ],
+  [
+   "Bartell Freindt",
+   "Bartel Freindt",
+   "łaziebnik, nowy obywatel, pochodził z Pomorza",
+   "Chojnice"
+  ],
+  [
+   "Tomas Börnngreber",
+   "Thomas Börngreber",
+   "bednarz, nowy obywatel, pochodził z Gorzowa Wielkopolskiego",
+   "Chojnice"
+  ],
+  [
+   "Casper Wegener",
+   "Casper Wegener",
+   "cyrulik, wpis przekreślony, pochodził ze Starogardu Gdańskiego",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gorzów Wielkopolski",
+  "Starogard Gdański"
+ ],
+ "daty": [
+  "1591-03-18",
+  "1591-05-13",
+  "1591-05-20",
+  "1591-07-10",
+  "1591-10-14"
+ ],
+ "uwagi": "„.N.” przy łaziebniku to puste miejsce na nazwę miejscowości, której pisarz nie znał. „Camin” to Kamień Krajeński albo Kamień Pomorski. Niepewne: nazwisko Hellwelnigk i słowo „vorstat” (przedmieście). Daty liczone od świąt przeliczono według kalendarza gregoriańskiego."
+}

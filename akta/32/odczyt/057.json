@@ -1,0 +1,192 @@
+{
+ "skan": 57,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "104",
+   "tekst": [
+    "Tewes Wolff.",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Tewes Wolff mit ge-",
+    "thanem eide vndt gegebenem gelde sein Bürgerrecht",
+    "erhalten wie recht ist.",
+    "Nickel Jan Weyßgerber",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Nickel Jan mit getha-",
+    "nem eide vndt erlegtem gelde sein Bürgerrecht",
+    "gewonnen, wie recht ist.",
+    "Marten Bleidank Rimer.",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Marten Bleidank",
+    "mit gethanem eide vndt gegebenem gelde sein Bür-",
+    "gerrecht erhalten, wie recht ist.",
+    "Georg Maner[?] Beker.",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Georg Maner[?] mit ge-",
+    "thanem eide vndt erlegten gelde sein Bürgerrecht er-",
+    "halten, wie recht ist.",
+    "Thomes Damenitz Beker.",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Thomes Damenitz",
+    "mit geleistetem eide vndt erlegetem gelde sein Bür-",
+    "gerrecht, gewonnen wie recht ist",
+    "Paul Bruder.",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Paul Bruder",
+    "mit geleistetem eide vndt gegebenem gelde sein",
+    "Bürgerrecht gewonnen, wie recht ist",
+    "Casper Funke",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Casper Funke mit",
+    "geleistetem eide vndt erlegtem gelde sein Bürger-",
+    "recht gewonnen, wie recht ist.",
+    "Jochim [Str]uk[?] Brawer.",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Jochim ~~[...]~~ {Struk}",
+    "mit geleistetem eide vndt erlegtem gelde sein Bür-",
+    "gerrecht gewonnen wie recht ist"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "105",
+   "tekst": [
+    "Georgius Feld.",
+    "A(nn)o Domini 1606 den 16 Monats July hat Georgen",
+    "Feld der herr Stadschreiber mit geleistem Eyde vnd abge-",
+    "gebenem gelde sein bürgerrecht gewonnen wie recht ist",
+    "Georgius Sabin Rahts person scripsi",
+    "Joannes Barentius.",
+    "A(nn)o D(omi)ni 1606 den 16 Monatstag Julij, hat Joannes Barent",
+    "mit geleistetem eide vndt erlegtem Gelde sein",
+    "Bürgerrecht gewonnen wie recht ist",
+    "Daniel Schmelian[?] Tischler.",
+    "A(nn)o D(omi)ni 1606 den 16 Monatstag Julij, hat Daniel",
+    "Schmelian[?] mit gethanem eide vndt gegebenem",
+    "gelde sein Bürgerrecht erhalten wie recht ist.",
+    "Marten Broder[?].",
+    "A(nn)o D(omi)ni 1606 den 16 Monatstag Julij, hat Marten",
+    "Broder[?] mit gethanem eide vndt erlegtem gelde",
+    "sein Bürgerrecht erhalten wie recht ist.",
+    "Casper Musolff",
+    "A(nn)o D(omi)ni 1606 den 16 Monatstag Julij, hat Casper Mu-",
+    "solff mit geleistetem eide vndt abgegebenem gelde",
+    "sein Bürgerrecht gewonnen wie recht ist.",
+    "Burchardt Heinitz",
+    "A(nn)o D(omi)ni 1606 den 16 Monatstag Julij, hat Burchardt",
+    "Heinitz mit geleistetem eide vndt abgegebenem",
+    "gelde sein Bürgerrecht erhalten wie recht ist.",
+    "Marcus Klos",
+    "A(nn)o D(omi)ni 1606 den 16 Monatstag Julij, hat Burchardt Hei-",
+    "nitz mit geleistetem eide vndt abgegebenem gelde",
+    "sein Bürgerrecht erhalten wie recht ist."
+   ]
+  }
+ ],
+ "streszczenie": "Piętnaście przyjęć do prawa miejskiego w Chojnicach z 10 kwietnia i 16 lipca 1606 r. Obywatelem zostaje między innymi pisarz miejski Georg Feld; jego wpis własnoręcznie sporządził rajca Georg Sabin.",
+ "osoby": [
+  [
+   "Tewes Wolff",
+   "Tewes Wolff",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Nickel Jan",
+   "Nickel Jan",
+   "białoskórnik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marten Bleidank",
+   "Marten Bleidank",
+   "rymarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Georg Maner",
+   "Georg Maner",
+   "piekarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Thomes Damenitz",
+   "Thomas Damenitz",
+   "piekarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Paul Bruder",
+   "Paul Bruder",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Casper Funke",
+   "Casper Funke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Struk",
+   "Jochim Struk",
+   "piwowar, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Georgius Feld",
+   "Georg Feld",
+   "pisarz miejski, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Georgius Sabin",
+   "Georg Sabin",
+   "rajca, autor wpisu",
+   "Chojnice"
+  ],
+  [
+   "Joannes Barentius",
+   "Johannes Barent",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Daniel Schmelian",
+   "Daniel Schmelian",
+   "stolarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marten Broder",
+   "Marten Broder",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Casper Musolff",
+   "Casper Musolff",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Burchardt Heinitz",
+   "Burchardt Heinitz",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marcus Klos",
+   "Marcus Klos",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1606-04-10",
+  "1606-07-16"
+ ],
+ "uwagi": "Pod nagłówkiem Marcusa Klosa pisarz przez pomyłkę powtórzył nazwisko Burchardta Heinitza. W nagłówku Struka początek nazwiska zalany jest atramentem. Niepewne: Maner, Schmelian i Broder."
+}

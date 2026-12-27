@@ -1,0 +1,180 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "34",
+   "tekst": [
+    "Bastian ~~Schumacher~~ {Worleman.} Schuster",
+    "Anno 1571 Montags noch Martini hatt Bastian",
+    "~~Schumacher~~ {Worleman} burgers Soen sein burgerrecht mit gethane(m)",
+    "Aide ehrhalten wie recht ist Actum vt sup(r)a.",
+    "Gorgen Eggert Tuchmacher",
+    "Eodem Anno Montages fur Thomæ hatt Gorgenn",
+    "Eggert sein burgerrecht mit abgelegtem Aidt vnd gegebene(m)",
+    "gelde wie gewonlich erhalten, Actu(m) vt sup(r)a.",
+    "Lorintz Woiwan tuchmacher.",
+    "Anno 1572. Montags noch Mathiæ hat Lorintz Woi-",
+    "wan burgerrecht mit abgelegte(n) eidt vnndt gegebne(m) gelde",
+    "wie gewonlich erhalten. Dartzu das er von seine(m) vater",
+    "Mathias vnndt Gerdrut {der Mutter} ehelich vnndt echt gebore(n), solchs habe(n)",
+    "besworen Michael Wilcke vnndt Jurg(en) Wardner. Actu(m) ut",
+    "supra.",
+    "Andres Benefitz kramer",
+    "Anno 1572 Montages noch Michaelis hat Andres Be-",
+    "nefitz sein burgerrecht gewonnen wie recht ist, seine geburt",
+    "beigebracht, seine(n) Aidt gethan vnd gelt erleget, Actu(m) vt sup(r)a",
+    "Hans Schuma(n) Tuchmacher,",
+    "Anno 1572 Montages fur Andreæ hat hans",
+    "Schuman sein burgerrecht mit gethanem Aide vnd",
+    "abgelegtem gelde, wie gebreuchlich erhalten, Actu(m) vt sup(ra)."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "Tewes Lendin von Berwalde",
+    "Tuchmacher",
+    "Anno 1573 Montags noch Oculj hatt Tewes Len-",
+    "din ein Tuchmacher geselle von Berwalde, seine geburt",
+    "briefe ehrwisenn vnd sein burgerrecht mit abgelegetenn",
+    "Aide vnd gegebene(n) gebuer erhalten, Actu(m) vt sup(r)a",
+    "Gorgen Allex Schneider,",
+    "Anno 1573 Montags fur Bartolomej hat Gorgen Allex",
+    "burgers Soen, sein burgerrecht mit abgelegten Aide vnd gege-",
+    "benen gelde wie recht vnd gewonlich erhalte(n), Actu(m) vt sup(r)a.",
+    "Valtin Friegenow Tuchmacher",
+    "Anno 1573 den tag Michaelis hatt Valtin Friegenow",
+    "des herren Richters Soen, mit gethanem Aide vnd gelegtem",
+    "gelde sein burgerrecht erhalten wie recht vnd gewonlich Actu(m) vt sup(ra)",
+    "Michel Grassej Tuchmacher hatt",
+    "die engelkesche ein kramerin genomen,",
+    "Eodem Anno et die hatt Michel Grassej seine(n) Aidt abgeleget,",
+    "vnd noch erlegtem gelde sein burgerrecht erhalte(n) wie recht ist",
+    "sein geburtt haben Jm beschworen Casper Lubenow vnd pawel",
+    "Muderhake, Actum vt sup(r)a."
+   ]
+  }
+ ],
+ "streszczenie": "Dziewięć przyjęć do prawa miejskiego w Chojnicach z lat 1571-1573, w większości sukienników. Wśród nich jest Valtin Friegenow, syn sędziego, oraz Michel Grassey, który ożenił się z miejscową kramarką.",
+ "osoby": [
+  [
+   "Bastian ~~Schumacher~~ {Worleman.}",
+   "Bastian Worleman",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Eggert",
+   "Gorgen Eggert",
+   "sukiennik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Lorintz Woiwan",
+   "Lorintz Woiwan",
+   "sukiennik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Mathias",
+   "Mathias Woiwan",
+   "ojciec Lorintza",
+   ""
+  ],
+  [
+   "Gerdrut",
+   "Gerdrut Woiwan",
+   "matka Lorintza",
+   ""
+  ],
+  [
+   "Michael Wilcke",
+   "Michael Wilcke",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Jurg(en) Wardner",
+   "Jurgen Wardner",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Andres Benefitz",
+   "Andres Benefitz",
+   "kramarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Schuma(n)",
+   "Hans Schuman",
+   "sukiennik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Tewes Lendin",
+   "Tewes Lendin",
+   "sukiennik, nowy obywatel, pochodził z „Berwalde”",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Allex",
+   "Gorgen Allex",
+   "krawiec, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Valtin Friegenow",
+   "Valtin Friegenow",
+   "sukiennik, nowy obywatel, syn sędziego",
+   "Chojnice"
+  ],
+  [
+   "Michel Grassej",
+   "Michel Grassey",
+   "sukiennik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "die engelkesche",
+   "Engelke (żona)",
+   "kramarka, żona Michela Grasseya",
+   "Chojnice"
+  ],
+  [
+   "Casper Lubenow",
+   "Casper Lubenow",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "pawel Muderhake",
+   "Pawel Muderhake",
+   "świadek pochodzenia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1571-11-12",
+  "1571-12-17",
+  "1572",
+  "1572-10-06",
+  "1572-11-24",
+  "1573-02-23",
+  "1573-08-17",
+  "1573-09-29"
+ ],
+ "uwagi": "Wpis Lorintza Woiwana jest inną ręką. Rok 1572 był przestępny i dzień św. Macieja przypadał wtedy 25 lutego, w poniedziałek, więc „poniedziałek po” to najpewniej 3 marca, ale podano sam rok. „Die engelkesche” to kobieta z rodziny Engelke, imienia nie podano. „Berwalde” to może Barwice."
+}

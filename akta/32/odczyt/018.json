@@ -1,0 +1,163 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "26",
+   "tekst": [
+    "Anno 1568 haben burgerrecht",
+    "gewonnen als volget.",
+    "Peter Gleser.",
+    "Anno 1568 den 15 Januarij hatt peter Gleser",
+    "fleischawer sein burgerrecht mit ausgesagtem Aidt",
+    "wie gebreuchlichen erhalten, Actum vt sup(ra).",
+    "Casper Rotertt",
+    "Anno et die eodem hatt Casper Rotertt sein burger-",
+    "recht mit aufgelegtem geburtbrief vnd gethanem Aid",
+    "wie recht ist erhalten. Actum vt sup(ra).",
+    "Hans Mincklej oder Weckebrot[?]",
+    "Anno et die eodem hatt hans Mincklej sein burgerrecht",
+    "mit gethanem Aide wie recht ist erhalten, soll auf",
+    "Joannis die geburtt beweisen. Actum vt sup(ra).",
+    "Valtin Flodars polnisch kursner",
+    "Anno 1568 den 14 Januarij hatt valtin flodars ein",
+    "polnischer huter sein geburt brief von seine(m) herre(n) Andres",
+    "Kruzewskj[?] eingebrocht vnd mit gethanem Aid sein",
+    "burgerrecht wie gewonlich ehrhalten. Actum vt sup(ra).",
+    "Greger Koppe Meltzer.",
+    "Anno et die eodem hatt Greger Koppe ein Meltzer",
+    "sein burgerrecht mit abgelegtem Aidt wie gebreuchlich",
+    "erhalten, Actum vt sup(ra)."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": [
+    "Simon Czegenhagen",
+    "Anno 1568 Mittwochs noch Lichtmessen hatt Simon Cze-",
+    "genhagen mitt gethanem Aidt sein burgerrecht wie ge-",
+    "wonlichen ehrhalten. Actum vt sup(ra).",
+    "Valtin Frieenwoldt",
+    "Eodem Anno et die hatt valtin Frigenwolt sein burger-",
+    "recht mitt abgelegtem Aide wie gewonlichen erhaltenn",
+    "Matts Krueger",
+    "Eodem Anno et die hatt Matts kruger sein burgerrecht",
+    "mitt gethanem vnd abgelegtem Aide wie gewonlichenn",
+    "ehrhalten. Actum vt supra.",
+    "Casper Staske.",
+    "Eodem Anno et die hatt Casper Staske sein burgerrecht",
+    "wie gewonlichen erhalten, Actum vt sup(ra).",
+    "Peter Schluncke",
+    "Eodem Anno et die hatt peter Schluncke sein burger-",
+    "recht mit abgelegtem, Aide wie gewonlichen ehrhal-",
+    "ten. Actum vt sup(ra).",
+    "Peter Hueser",
+    "Eodem Anno et die hatt peter Hueser sein burgerrecht",
+    "mitt gethanem Aidt wie gewonlich vnd Recht ist ehr-",
+    "halten, soll zwischen hier vnd pfingsten ein harnisch",
+    "haben bej verlust des burgerrechts Actum vt sup(ra).",
+    "Simon Virchow",
+    "Eodem Anno et die hatt Simon Virchow sein burgerrecht",
+    "mit abgelegtem Aide wie gewonlichen ehrhalten. Actu(m) vt sup(ra)."
+   ]
+  }
+ ],
+ "streszczenie": "Dwanaście przyjęć do prawa miejskiego w Chojnicach z początku 1568 r. Są tu rzeźnik, słodownik oraz „polski” kuśnierz lub kapelusznik Valtin Flodars, który pokazał list od swojego pana.",
+ "osoby": [
+  [
+   "Peter Gleser",
+   "Peter Gleser",
+   "rzeźnik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Casper Rotertt",
+   "Casper Rotertt",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Mincklej",
+   "Hans Minckley",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Valtin Flodars",
+   "Valtin Flodars",
+   "polski kuśnierz lub kapelusznik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Andres Kruzewskj",
+   "Andres Kruzewski",
+   "pan Valtina Flodarsa",
+   ""
+  ],
+  [
+   "Greger Koppe",
+   "Greger Koppe",
+   "słodownik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Simon Czegenhagen",
+   "Simon Czegenhagen",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Valtin Frieenwoldt",
+   "Valtin Frigenwoldt",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Matts Krueger",
+   "Matts Krueger",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Casper Staske",
+   "Casper Staske",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Peter Schluncke",
+   "Peter Schluncke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Peter Hueser",
+   "Peter Hueser",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Simon Virchow",
+   "Simon Virchow",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1568-01-14",
+  "1568-01-15",
+  "1568-02-04"
+ ],
+ "uwagi": "Niepewne: przydomek „Weckebrot” i nazwisko Kruzewski (może Kniazewski). Valtin Flodars raz jest nazwany kuśnierzem (kursner), raz kapelusznikiem (huter)."
+}

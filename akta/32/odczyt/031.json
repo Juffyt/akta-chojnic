@@ -1,0 +1,147 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "52",
+   "tekst": [
+    "von Christfelde, sein burgerrecht gewonne(n) mit gegebene(m) gelde vndt",
+    "gethanen Aide wie gebreuchlich Actu(m) vt sup(r)a.",
+    "Jochim Stamme tischler",
+    "Anno 1580 Montages fur[?] Galli. hat Jochim Stamme Tischler",
+    "von Newe Stettin sein burgerrecht mit gethane(m) Aide vndt gegebene(m)",
+    "gelde wie gebreuchlich erhalte(n), Actum vt sup(r)a.",
+    "Gorgen Musolff. ein kaufma(n)",
+    "Anno 1580. Montages fur Andreæ hatt Gorgen Musolff",
+    "des Richters Soen, mit gethane(m) Aide vnd gegebenen gelde",
+    "wie gewonlich erhalten. Actu(m) vt sup(ra).",
+    "Gorgen Erdtmer grobschmit",
+    "Anno 1581 Montages noch Trinitatis hat Gorgen Erdtmer",
+    "burgers Soen, vnd grobschmit, mit gethane(m) Aide vnd gege-",
+    "benen gelde, sein burgerrecht erhalten, Actu(m) vt sup(r)a.",
+    "Nickel Jaen. Reimer.",
+    "Anno 1581 Montages noch fronleichnam hatt Nickel Jaen",
+    "ein Riemer seine geburt briefe vnter der stadt Bunczlaw sigill",
+    "eingebrocht, vnd sein burgerrecht mit gethanem Aide vnd gegebe-",
+    "nen gelde, wie gebreuchlich erhalten, Actu(m) vt sup(r)a.",
+    "Hans hasenicht ein schuster",
+    "Anno 1581 Dinstages fur Margarethen, hatt ~~peter~~ {hans} hasenicht",
+    "eins burgers Soen sein burgerrecht erhalten, mit gegebenen",
+    "gelde vnd gethanen Aide wie gebreuchlich Actu(m) vt sup(r)a"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "53",
+   "tekst": [
+    "Michel Stutzke, tuchmacher",
+    "Anno 1581 Dinstages noch Michaelis hatt Michel Stutzke ein",
+    "tuchmacher burgers Soen, sein burgerrecht mit gegebenem",
+    "gelde vnd gethane(m) Aide erhalte(n), wie gebreuchlich",
+    "Eodem Anno & die hatt ~~Jacob worle~~ Lorentz worleme(n) tuch-",
+    "macher sein burgerrecht mit gegebene(m) gelde vnd gethanem",
+    "Aide wie gebreuchlich erhalten, Actu(m) vt sup(r)a.",
+    "1582",
+    "Tewes Radicke Tuchmacher,",
+    "Anno 1582 Montages den 8 Octobris, hatt Tewes Radicke",
+    "vnter der stadt Gerdrawen Jn Preusen Sigill seine geburt",
+    "erwisen, vnd sein burgerrecht mit gethanem Aide ~~erhalten~~ vndt",
+    "gegebenen gelde erhalten wie gebreulich Actu(m) vt sup(ra)",
+    "Matz Semerow Tuchmach(er).",
+    "Anno 1582 Montages fur hedewigis hatt Matz Semerow bur-",
+    "gers Soen, mit gegebene(m) gelde vnd gethanen Aide wie ge-",
+    "breuchlich erhalten, Actu(m) vt sup(r)a.",
+    "Lorentz Berger Tuchmach(er)",
+    "Anno 1582 Montages fur hedwigis hatt Lorentz Berger vnter",
+    "der stadt Goltperk ~~sein geburt~~ schreiben vnd sigill sein geburtt",
+    "erwiesen, vnd sein burggerrecht mit gegeben gelde vnd gethane(m)",
+    "Aide erhalten wie gebreuch, Actu(m) vt sup(r)a."
+   ]
+  }
+ ],
+ "streszczenie": "Dziesięć przyjęć do prawa miejskiego w Chojnicach z lat 1580-1582. Wśród nich są kupiec Gorgen Musolff, syn sędziego, stolarz ze Szczecinka oraz rymarz z dokumentem z miasta Bunczlaw.",
+ "osoby": [
+  [
+   "Jochim Stamme",
+   "Jochim Stamme",
+   "stolarz, nowy obywatel, pochodził ze Szczecinka",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Musolff",
+   "Gorgen Musolff",
+   "kupiec, nowy obywatel, syn sędziego",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Erdtmer",
+   "Gorgen Erdtmer",
+   "kowal, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Nickel Jaen",
+   "Nickel Jaen",
+   "rymarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans hasenicht",
+   "Hans Hasenicht",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Michel Stutzke",
+   "Michel Stutzke",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Lorentz worleme(n)",
+   "Lorentz Worleman",
+   "sukiennik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Tewes Radicke",
+   "Tewes Radicke",
+   "sukiennik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Matz Semerow",
+   "Matz Semerow",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Berger",
+   "Lorentz Berger",
+   "sukiennik, nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Szczecinek"
+ ],
+ "daty": [
+  "1580-10",
+  "1580-11-28",
+  "1581-05-22",
+  "1581-05-29",
+  "1581-07",
+  "1581-10-03",
+  "1582-10",
+  "1582-10-08"
+ ],
+ "uwagi": "Pierwsze dwa wiersze należą do wpisu Jacoba Hoppe z poprzedniego skanu. „Christfelde” to zapewne Chrząstowo koło Człuchowa, „Bunczlaw” to może Bolesławiec, „Gerdrawen Jn Preusen” to Gerdauen (dziś Żeleznodorożnyj w obwodzie królewieckim), „Goltperk” to może Złotoryja. Słowo „fur” przed „Galli” jest poprawiane, możliwe też „noch”, dlatego podano sam miesiąc. 8 października 1582 r. wypada w poniedziałek w starym kalendarzu juliańskim. Przy wpisach od św. Jadwigi podano sam miesiąc, bo w tych dniach w Polsce zmieniano kalendarz."
+}

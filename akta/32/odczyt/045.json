@@ -1,0 +1,163 @@
+{
+ "skan": 45,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "80",
+   "tekst": [
+    "Jtem",
+    "Dawit Hoppe ein",
+    "Tuchmacher.",
+    "Anno D(omi)nj 94 Denn 19 Tag January, Hatt Dawit Hoppe",
+    "Des Casper Hoppenn Sohnn, Mit gegebenem gelde, vnd",
+    "getanem eide Sein Burgerrecht gewonn(en), Act(um) Vt Supra:",
+    "Claus Schultz ein Wasser Treger,",
+    "des Wintmöllers Sohnn,",
+    "Jtem Anno D(omi)nj 94 Denn 19 Tag January, hat",
+    "Claus Schultz des Hanns Schultzenn Sohnn, Mit gegebenem",
+    "gelde vnnd abgelegtenn eide Sein Burgerrecht erhaltenn",
+    "Act(um) Vt Supra:",
+    "Sirach Sallwer[?]",
+    "ein Meyrer.",
+    "Jtem Anno Dominj 94 Denn 19 Tag January,",
+    "Hatt Sirach Sallwer[?] des Valtenn Sallwers[?] Sohnn,",
+    "Mit gegebenem gelde, vnnd abgelegtem eide Sein",
+    "Burgerrecht erhaltenn, Anno 94.",
+    "Salomonn Hantzschell. ein kurschner",
+    "Anno D(omi)nj 94 Denn 19 Tag January, Hat",
+    "Salomonn Hantzschell vonn der Schweinitz, Mit",
+    "gegebenem gelde, vnnd getanem eide Sein Bur-",
+    "gerrecht erhalten Act(um) Vt Supra &c."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "81",
+   "tekst": [
+    "Matthias Vrbanus ein kurschner.",
+    "Anno Dominj 94 Denn 31 Tag January hat",
+    "Mathias Vrbanus ein kurschner ~~des~~ {der} geburt vom Tauchell",
+    "des Anndres Vrbans Sohnn, Seine geburtt vntter der Stat",
+    "Tauchell Briff vnnd Sigell Seine Geburt bewisenn",
+    "Mit gegebenem gelde, vnnd Geleistem eide Sein Burgerrecht",
+    "erhaltenn, Actu(m) Vt Supra",
+    "&c.",
+    "~~Andres Bucholtz[?]~~",
+    "~~ein Tuchmacher~~",
+    "~~Anno Dominj 94. Denn~~ Monntag Nach oculj hat",
+    "Tomas Rautte ein Schlösser,",
+    "Anno Dominj 94. Denn Monntag Nach Quasimodogenitj",
+    "hatt Tomas Rautte vohnn der guttstatt, ein Schlösser, Mit",
+    "Aufzeichnuge Seiner geburtt, wie dann auch mit gegebenem",
+    "gelde. vnnd geleistem eide Sein Burgerrecht gewonn(en) Act(um) Vt",
+    "Supra:",
+    "Petter Semerow, ein Tuchmacher",
+    "Anno D(omi)nj 94 Denn 19 Tag Septembris, hat",
+    "Peter Semerow, des Orbenn Semerowenn seligenn Sohnn",
+    "Mit entrichttem gelde, vnnd erhaltenem eyde Sein",
+    "Burgerrecht erhaltenn, Actu(m) Vt Supra &c."
+   ]
+  }
+ ],
+ "streszczenie": "Siedem przyjęć do prawa miejskiego w Chojnicach z 1594 r.: dwóch sukienników, nosiwoda, murarz, dwóch kuśnierzy (jeden z Tucholi) i ślusarz z Dobrego Miasta. Jeden wpis zaczęto i przekreślono.",
+ "osoby": [
+  [
+   "Dawit Hoppe",
+   "David Hoppe",
+   "sukiennik, nowy obywatel, syn Caspera",
+   "Chojnice"
+  ],
+  [
+   "Casper Hoppenn",
+   "Casper Hoppe",
+   "ojciec Davida",
+   ""
+  ],
+  [
+   "Claus Schultz",
+   "Claus Schultz",
+   "nosiwoda, nowy obywatel, syn młynarza Hansa",
+   "Chojnice"
+  ],
+  [
+   "Hanns Schultzenn",
+   "Hans Schultz",
+   "młynarz w wiatraku, ojciec Clausa",
+   ""
+  ],
+  [
+   "Sirach Sallwer",
+   "Sirach Sallwer",
+   "murarz, nowy obywatel, syn Valtena",
+   "Chojnice"
+  ],
+  [
+   "Valtenn Sallwers",
+   "Valten Sallwer",
+   "ojciec Siracha",
+   ""
+  ],
+  [
+   "Salomonn Hantzschell",
+   "Salomon Hantzschel",
+   "kuśnierz, nowy obywatel, pochodził z „Schweinitz”",
+   "Chojnice"
+  ],
+  [
+   "Matthias Vrbanus",
+   "Matthias Urbanus",
+   "kuśnierz, nowy obywatel, syn Andresa, pochodził z Tucholi",
+   "Chojnice"
+  ],
+  [
+   "Anndres Vrbans",
+   "Andres Urban",
+   "ojciec Matthiasa",
+   "Tuchola"
+  ],
+  [
+   "Andres Bucholtz",
+   "Andres Bucholtz",
+   "sukiennik, wpis przekreślony",
+   ""
+  ],
+  [
+   "Tomas Rautte",
+   "Thomas Rautte",
+   "ślusarz, nowy obywatel, pochodził z Dobrego Miasta",
+   "Chojnice"
+  ],
+  [
+   "Petter Semerow",
+   "Peter Semerow",
+   "sukiennik, nowy obywatel, syn Urbana",
+   "Chojnice"
+  ],
+  [
+   "Orbenn Semerowenn",
+   "Urban Semerow",
+   "nieżyjący, ojciec Petera",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Tuchola",
+  "Dobre Miasto"
+ ],
+ "daty": [
+  "1594-01-19",
+  "1594-01-31",
+  "1594-03-14",
+  "1594-04-18",
+  "1594-09-19"
+ ],
+ "uwagi": "Niepewne nazwisko: Sallwer. „Meyrer” odczytano jako murarza. „Schweinitz” to może Świdnica na Śląsku. Daty liczone od świąt przeliczono według kalendarza gregoriańskiego."
+}

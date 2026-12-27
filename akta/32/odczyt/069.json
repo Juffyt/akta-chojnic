@@ -1,0 +1,212 @@
+{
+ "skan": 69,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "128",
+   "tekst": [
+    "8. Christian Teßmer ein Huttmacher vnd Burgerß sohn.",
+    "9. Marten Patzcke ein Nagellschmidtt vnd Burgerß sohn.",
+    "10. Georgen Witzcke ein Schneider der gebuhrtt von Friedelandt",
+    "im Sluchawschen gebiete gelegen.",
+    "11. Hanß Peter Luther von Lahr im Breyßgaw ein Kleinschmitt",
+    "vnd Schloßer.",
+    "Anno 1640 die 14. Mens(is) Maij haben hernach geschrie-",
+    "bene Persohnen in facie Sp(ectabi)lis[?] Senatus dieser Stadtt",
+    "Conitz gewohnlichen burgereydt observatis jurisjurandi",
+    "solennitatib(us) p(ræ)stiret, die gelder ublichem gebrauch",
+    "nach richtigk erlegett, die Extranei auch ihrer ehe-",
+    "lichen vnd freyen gebuhrt Kundtschafften glaubwurdige",
+    "auffgezeiget, vnd also ihr burgerRechtt erhalten wie",
+    "Recht ist",
+    "1. Erstlich Simon Peter ein Schuster vnd Burgermeisters sohn.",
+    "2. Paull Ertman ein Schuster vnd Scheppen H(er)rn sohn.",
+    "3. Peter Landtmeßer ein Schuster vnd Burgerß sohn.",
+    "4. Michaell Erttman ein Schuster vnd Burgerß sohn.",
+    "5. Michaell Luttgardt ein Schuster vnd Burgers sohn.",
+    "6. Georgen Gesell[?] ein Tuchmacher vnd Burgers sohn.",
+    "7. Hanß Semerow ein Huttmacher vnd Burgerß sohn.",
+    "8. Bartell Helflingk ein Schuster vnd Vorstädters sohn.",
+    "9 Valentin Bursch ein Tuchmacher vnd Burgerß sohn.",
+    "10. Daviedt Straß ein Reifschleger von Lembergk auß d(er) Slesij.",
+    "11. Marten Lentz ein Leineweber der gebuhrt von Retz auß der",
+    "Newmarck."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "129",
+   "tekst": [
+    "Anno 1640 den 21. Monatßtagk May haben",
+    "coram frequenti Consulari Residentia Conicensi",
+    "hernacht specificirte Persohnen mit erlegtem ge-",
+    "wohnlichem burgerrecht gelde vnd vorschoße",
+    "wie den auch geleistetem burgereyde ihr",
+    "burgerRecht alhie in Conitz erhalten vnd",
+    "gewonnen so wie Recht ist.",
+    "Erstlich Marten Sabin deß weilandt Ehrenvhesten",
+    "vnd Wollweisen H(er)rn Georg Sabins gewesenen Eltesten",
+    "Stadts Cämmerers alhie hinderlaßener Sohn.",
+    "Item Casper Klaar ein Riemer vnd Burgerß sohn.",
+    "Anno 1641. den 16 Monatstagk July",
+    "haben vnten geschriebene Persohnen in volli-",
+    "ger Rahtßversamblung Königl(icher) Stadt Co-",
+    "nitz ihr burgerrecht mit erlegtem gelde vnd",
+    "gethanem eyde, die frembden auch mit vff-",
+    "gelegtem schein ihrer ehelichen vnd freyen ge-",
+    "buhrt erhalten so wie Recht ist",
+    "Erstlich Andreas Klatt ein Tuchmacher ~~Andreæ~~ {H(er)rn Thomæ} Klatten {Schepmeisters alhie Eheleiblicher} sohn.",
+    "Jacob Gesell[?] ein Tuchmacher vnd Burgerß sohn."
+   ]
+  }
+ ],
+ "streszczenie": "Przyjęcia do prawa miejskiego w Chojnicach z lat 1639-1641. Wśród nowych obywateli są syn burmistrza Simon Peter, syn dawnego podskarbiego Marten Sabin i ślusarz z Lahr w Badenii.",
+ "osoby": [
+  [
+   "Christian Teßmer",
+   "Christian Tessmer",
+   "kapelusznik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Marten Patzcke",
+   "Marten Patzcke",
+   "gwoździarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Georgen Witzcke",
+   "Georg Witzcke",
+   "krawiec, nowy obywatel, pochodził z Debrzna",
+   "Chojnice"
+  ],
+  [
+   "Hanß Peter Luther",
+   "Hans Peter Luther",
+   "ślusarz, nowy obywatel, pochodził z Lahr",
+   "Chojnice"
+  ],
+  [
+   "Simon Peter",
+   "Simon Peter",
+   "szewc, nowy obywatel, syn burmistrza",
+   "Chojnice"
+  ],
+  [
+   "Paull Ertman",
+   "Paul Erttman",
+   "szewc, nowy obywatel, syn ławnika",
+   "Chojnice"
+  ],
+  [
+   "Peter Landtmeßer",
+   "Peter Landtmesser",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Michaell Erttman",
+   "Michael Erttman",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Michaell Luttgardt",
+   "Michael Luttgardt",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Georgen Gesell",
+   "Georg Gesell",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hanß Semerow",
+   "Hans Semerow",
+   "kapelusznik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Bartell Helflingk",
+   "Bartel Helfling",
+   "szewc, nowy obywatel, syn mieszkańca przedmieścia",
+   "Chojnice"
+  ],
+  [
+   "Valentin Bursch",
+   "Valentin Bursch",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Daviedt Straß",
+   "David Strass",
+   "powroźnik, nowy obywatel, pochodził z „Lembergk” na Śląsku",
+   "Chojnice"
+  ],
+  [
+   "Marten Lentz",
+   "Marten Lentz",
+   "tkacz płótna, nowy obywatel, pochodził z Recza",
+   "Chojnice"
+  ],
+  [
+   "Marten Sabin",
+   "Marten Sabin",
+   "nowy obywatel, syn Georga",
+   "Chojnice"
+  ],
+  [
+   "Georg Sabins",
+   "Georg Sabin",
+   "najstarszy podskarbi miejski, nieżyjący, ojciec Martena",
+   "Chojnice"
+  ],
+  [
+   "Casper Klaar",
+   "Casper Klaar",
+   "rymarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Andreas Klatt",
+   "Andreas Klatt",
+   "sukiennik, nowy obywatel, syn Thomasa",
+   "Chojnice"
+  ],
+  [
+   "Thomæ",
+   "Thomas Klatt",
+   "starszy ławnik, ojciec Andreasa",
+   "Chojnice"
+  ],
+  [
+   "Jacob Gesell",
+   "Jacob Gesell",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Lahr",
+  "Recz"
+ ],
+ "daty": [
+  "1639-06-27",
+  "1640-05-14",
+  "1640-05-21",
+  "1641-07-16"
+ ],
+ "uwagi": "Numery 8-11 na początku strony należą do listy z 27 czerwca 1639 r. z poprzedniego skanu. „Lembergk” na Śląsku to zapewne Lwówek Śląski. We wpisie Andreasa Klatta poprawiono imię ojca i dopisano jego urząd. Niepewne nazwisko: Gesell (może Gebell)."
+}

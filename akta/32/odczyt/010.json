@@ -1,0 +1,190 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "10",
+   "tekst": [
+    "Lorentz Grzanike",
+    "hatt sein burgerRecht gewonnen mit erweisung seiner",
+    "geburt den 27 Septembris Anno 1557",
+    "Andres Lubenow",
+    "hatt sein burgerRecht erhalten wie gewonlich vnd Recht",
+    "den 27 Septembris Anno 1557",
+    "Hans Witte.",
+    "hatt sein burgerRecht gewonnen den 15 Januarij",
+    "Anno 1558",
+    "Jacob Schobbe",
+    "hatt sein burgerRecht erhalten den 15 Januarij",
+    "Anno 1558",
+    "Matz Humel.",
+    "Denn Montag noch Exaudj hatt Matz Humel aus dem",
+    "Sagnischen[?] burtigk vnter dem Apt[?] gesessen sein bur-",
+    "gerrecht wie gewonlich erhalten, vnd sein geburt durch",
+    "offentlich vrkund bewisen, Anno 1558",
+    "Greger Jsbarner",
+    "hatt den Montag fur Nicolaj den 5 Decembris sein",
+    "burgerRecht erhalten Anno 1558",
+    "Lorentz Landmesser",
+    "hatt sein burgerRecht gewonnen den 5 Decemb(ris) vt supra",
+    "Hans Brodde.",
+    "hatt sein burgerRecht gewonnen den Montag fur ~~M~~",
+    "Nicolaj Anno 1558."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "Anno 1559",
+    "Hans Labentze",
+    "hatt sein burgerRecht gewonnen postridie Conuersio(n)is Paulj",
+    "Anno 1558[?]",
+    "Stentzel Gerke",
+    "hatt sein burgerRecht gewonnen wie Recht den 2 Octobris",
+    "Anno 1559.",
+    "Thomas Köppe",
+    "hatt Thomas Koppe sein burgerRecht gewonnen wie",
+    "Recht den Montag fur Natiuitatis Ch(rist)j Anno 1559.",
+    "Marten Burse[?]",
+    "hatt sein burgerRecht gewonnen den Montag fur vitj",
+    "Anno 1559",
+    "Thomas Fuchs",
+    "hatt sein burgerrecht gewonne(n) eodem die et anno",
+    "Thewes Hofeman.",
+    "hatt sein burgerRecht gewonnen wie Recht den Donner-",
+    "stag noch Conceptio(n)is Mariæ",
+    "Hans Moltzaen.",
+    "hatt sein burgerRecht gewonnen Jn vigilia Natiuitatis",
+    "Anno 1559",
+    "Anno 1560.",
+    "Peter Cziske",
+    "hatt sein burgerRecht gewonnen wie Recht den Montag",
+    "noch Trium Regum Anno 1560."
+   ]
+  }
+ ],
+ "streszczenie": "Szesnaście przyjęć do prawa miejskiego w Chojnicach z lat 1557-1560. Matz Humel, urodzony „w Sagnischen” i osiadły pod opatem, udowodnił pochodzenie dokumentem.",
+ "osoby": [
+  [
+   "Lorentz Grzanike",
+   "Lorentz Grzanike",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Andres Lubenow",
+   "Andres Lubenow",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Witte",
+   "Hans Witte",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Schobbe",
+   "Jacob Schobbe",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Matz Humel",
+   "Matz Humel",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Greger Jsbarner",
+   "Greger Isbarner",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Landmesser",
+   "Lorentz Landmesser",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Brodde",
+   "Hans Brodde",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Labentze",
+   "Hans Labentze",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Stentzel Gerke",
+   "Stentzel Gerke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Thomas Koppe",
+   "Thomas Koppe",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marten Burse",
+   "Marten Burse",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Thomas Fuchs",
+   "Thomas Fuchs",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Thewes Hofeman",
+   "Thewes Hofeman",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Moltzaen",
+   "Hans Moltzaen",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Peter Cziske",
+   "Peter Cziske",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1557-09-27",
+  "1558-01-15",
+  "1558-05-23",
+  "1558-12-05",
+  "1559-01-26",
+  "1559-06-12",
+  "1559-10-02",
+  "1559-12-14",
+  "1559-12-18",
+  "1559-12-24",
+  "1560-01-08"
+ ],
+ "uwagi": "„Sagnischen” to może ziemia żagańska, a „Apt” opat w Żaganiu, ale to tylko domysł. Słowo „Apt” jest zamazane. Przy Hansie Labentze ostatnia cyfra roku jest poprawiana (1558 lub 1559); wpis stoi pod nagłówkiem 1559 i taki rok przyjęto w datach. Przy „Natiuitatis” u Hansa Moltzaen przyjęto Boże Narodzenie."
+}

@@ -1,0 +1,167 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "42",
+   "tekst": [
+    "kramptzick ein grobschmidt sein burgerrecht, mit gegebenen gelde",
+    "vnd gethanen Aidt erhalten wie recht ist, Actu(m) vt sup(r)a.",
+    "Erdtman Ronike[?]",
+    "Anno 1576 Montages noch Judica hatt Erdtma(n) Ronike[?], ein grob-",
+    "Schmidt von fridelandt sein burgerrecht gewonne(n) mit gethanem Aide",
+    "vndt abgelegten gelde, wie gewonlich, Actum vt sup(r)a",
+    "Jacob Rademacher oder",
+    "kollodzej Tischler,",
+    "Anno 1576 Mitwochs Jn den Ostern hat Jacob kollodzej",
+    "oder Rademacher seine geburts briefe vnter der stadt Butow",
+    "Sigill, dergleichen sein lherbriefe, vnter der wercker Sigill von",
+    "Dantzick, vnd seiner Eberherre(n)[?] der purchen[?] Sigill Quitantz",
+    "briefe eingeleget, sein burgerrecht, mit gethane(m) Aide vnd gege-",
+    "gebenem gelde erhalten wie recht ist, Actu(m) vt sup(r)a.",
+    "Hans Hirte wassertreger,",
+    "Anno 1576. Montages noch Cantate, hatt hans hirte sein burger-",
+    "recht gewonnen mit abgelegtem Aide wie recht ist, Actu(m) vt sup(ra).",
+    "Jacob Minglej Schopenbruwer",
+    "Eodem Anno & die hatt Jacob Minglej ein bierbrewer sein bur-",
+    "gerrecht mit gethanem Aidt vnd gegebene(m) gelde erhalte(n) wie rech ist",
+    "Actum Montages noch Cantate, Anno vt sup(r)a.",
+    "Gorgen Bulicke wassertreg(er)",
+    "Eodem Anno & die hatt Gorgen Bulicke wassertreger sein",
+    "burgerrecht mit abgelegtem Aide erhalte(n) wie recht ist Actum vt sup(r)a."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "Friderich Schmitt Taschner",
+    "Anno 1576 die vt sup(r)a als Montages noch Cantate hat friderich",
+    "Schmit sein burgerrecht erhalte(n) mit gethane(m) Aide wie recht ist, &c.",
+    "Gorgen Gleser Rademacher",
+    "Eodem Anno & die hat Gorgen Gleser sein burgerrecht mit abgelegtem",
+    "Aide erhalten wie gewonlich vnd recht ist, Actu(m) vt sup(r)a.",
+    "Hans Wedige Natler,",
+    "Anno 1576 Dinstages noch Cantate, hatt hans wedige der natler",
+    "sein burgerrecht mit gethanem Aide erhalte(n) wie recht ist, Actu(m) vt sup(r)a.",
+    "Marten harbart wassertreg(er).",
+    "Eodem Anno & die hatt Marten harbart sein burgerrecht mit getha-",
+    "nen Aide wie gebreuchlich erhalte(n), Actu(m) vt sup(r)a.",
+    "Gorgen Bartsch. Meltzer.",
+    "Eodem Anno & die hatt Gorgen Bartsch sein burgerrecht, mit ge-",
+    "thanem Aide vnd gegebenen gelde erhalte(n) wie recht ist, Actu(m) vt sup(r)a.",
+    "Pawel Reimer arbeitsman,",
+    "Anno 1576 Montags fur ascensionis Chr(ist)i hat pawel Reimer eins",
+    "burgers Soen sein burgerrecht gewo(n)nen mit gegebenen Aide vnd gegebene(m)",
+    "gelde. wie gewonlich ist, Actum vt sup(r)a.",
+    "Andres Köll, furma(n)",
+    "Eodem Anno & die hatt Andres koell von Gertsdorff sein burgerrecht",
+    "wie gewonlich erhalte(n), mit gethanem Aide vnd gegebenen gelde Actu(m) vt sup(r)a.",
+    "Pawel Nicles, Zimmerma(n).",
+    "Anno 1576 Montags fur pfingsten, hat pawel Nicles Zimmerma(n)"
+   ]
+  }
+ ],
+ "streszczenie": "Trzynaście przyjęć do prawa miejskiego w Chojnicach z wiosny 1576 r. Najciekawszy jest wpis stolarza Jacoba Kołodzieja: po niemiecku zapisano go też jako Rademacher, a papiery miał z Bytowa i Gdańska.",
+ "osoby": [
+  [
+   "Erdtman Ronike",
+   "Erdtman Ronike",
+   "kowal, nowy obywatel, pochodził z „fridelandt”",
+   "Chojnice"
+  ],
+  [
+   "Jacob Rademacher",
+   "Jacob Kollodzey (Rademacher)",
+   "stolarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Hirte",
+   "Hans Hirte",
+   "nosiwoda, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Minglej",
+   "Jacob Mingley",
+   "piwowar, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Bulicke",
+   "Gorgen Bulicke",
+   "nosiwoda, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Friderich Schmitt",
+   "Friderich Schmitt",
+   "kaletnik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Gleser",
+   "Gorgen Gleser",
+   "kołodziej, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Wedige",
+   "Hans Wedige",
+   "igielnik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marten harbart",
+   "Marten Harbart",
+   "nosiwoda, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Bartsch",
+   "Gorgen Bartsch",
+   "słodownik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Pawel Reimer",
+   "Pawel Reimer",
+   "robotnik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Andres Köll",
+   "Andres Köll",
+   "woźnica, nowy obywatel, pochodził z „Gertsdorff”",
+   "Chojnice"
+  ],
+  [
+   "Pawel Nicles",
+   "Pawel Nicles",
+   "cieśla, nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Bytów",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1576-04-09",
+  "1576-04-25",
+  "1576-05-21",
+  "1576-05-22",
+  "1576-05-28",
+  "1576-06-04"
+ ],
+ "uwagi": "Niepewne: nazwisko Ronike (może Romke) i słowa „Eberherre(n) der purchen”, chodzi chyba o starszych związku czeladników. Pierwsze dwa wiersze należą do wpisu Orbana Semerowa z poprzedniego skanu. „Fridelandt” to Debrzno albo Mirosławiec, „Gertsdorff” to zapewne Ogorzeliny koło Chojnic. „Schopenbruwer” to piwowar warzący piwo jopejskie. Pisarz dwa razy napisał sylabę „ge” w słowie „gegebenem”."
+}

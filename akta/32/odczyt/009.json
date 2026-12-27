@@ -1,0 +1,191 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "8",
+   "tekst": [
+    "Gorge Gleser.",
+    "Gorge Gleser hatt sein burgerRecht gewonnen wie Recht",
+    "den ersten Aprilis Anno 1555",
+    "Hans Haese.",
+    "Hans Hase hatt sein burgerRecht gewonnen wie Recht",
+    "mit genugsamer erweisung seiner geburt vnd hant-",
+    "werkes Montages fur Corporis Chr(ist)j Anno 1555",
+    "Matthias Hardeknake.",
+    "Matthis Hardeknake hatt sein burgerRecht gewonnen",
+    "Jn vigilia visitatio(n)is Marie Anno 1555",
+    "Andres Luedicke",
+    "Andres Ludicke hatt sein burgerRecht gewonnen",
+    "eodem Anno et die quo supra.",
+    "Marten Molner",
+    "hatt sein burgerRecht gewonnen Jn vigilia visita-",
+    "tatio(n)is Marie Anno 1555",
+    "Augustin Galaw",
+    "hatt sein burgerRecht gewonnen den 5 Julij Anno 1555",
+    "Jacob Kartlow",
+    "hat sein burgerRecht gewonnen den Montag noch",
+    "Margarethe Anno 1555",
+    "Hans Hoppe",
+    "hatt sein burgerRecht gewonnen den Montag noch",
+    "Michaelis Anno 1555."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "Joseph Olschewskj",
+    "Jost Olschewskj hatt sein burgerRecht gewonne(n) mit er-",
+    "weisung seiner ehrlichen geburt aus der stad Launse[?],",
+    "Montags noch Andreæ Anno 1555.",
+    "Anno 1556",
+    "Bartolomeus Peddigk",
+    "hatt sein burgerRecht erhalten den Montag noch Jubilate.",
+    "Christof Schuman.",
+    "hatt sein burgerRecht gewonnen postridie petrj vnd paulj",
+    "Anno 1556.",
+    "Orban Somerow",
+    "hatt sein burgerRecht erhalten den 28 Septemb(ris) 1556",
+    "Peter Felt.",
+    "hatt sein burgerRecht gewonnen den 14 Decemb(ris) 1556",
+    "Anno 1557.",
+    "Andreiss Thait[?]",
+    "Andres Thait[?] ein Schotte hatt sein burgerRecht erhalten",
+    "wie Recht den 20 Februarij Anno 1557",
+    "Casper Stengel",
+    "hatt sein burgerrecht gewonnen mit genugsamer erwei-",
+    "sung seiner ehelich geburt den 5 Junij Anno 1557",
+    "Michel Lollaw",
+    "hatt sein burgerRecht gewonnen den 27 Septemb(ris)",
+    "Anno 1557"
+   ]
+  }
+ ],
+ "streszczenie": "Szesnaście przyjęć do prawa miejskiego w Chojnicach z lat 1555-1557. Wśród nowych obywateli jest Szkot Andres Thait. Jost Olschewski udowodnił pochodzenie z miasta zapisanego jako „Launse”.",
+ "osoby": [
+  [
+   "Gorge Gleser",
+   "Gorge Gleser",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Haese",
+   "Hans Haese",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Matthias Hardeknake",
+   "Matthias Hardeknake",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Andres Luedicke",
+   "Andres Luedicke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marten Molner",
+   "Marten Molner",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Augustin Galaw",
+   "Augustin Galaw",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Kartlow",
+   "Jacob Kartlow",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Hoppe",
+   "Hans Hoppe",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Joseph Olschewskj",
+   "Joseph (Jost) Olschewski",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Bartolomeus Peddigk",
+   "Bartolomeus Peddigk",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Christof Schuman",
+   "Christof Schuman",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Orban Somerow",
+   "Orban Somerow",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Peter Felt",
+   "Peter Felt",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Andres Thait",
+   "Andres Thait",
+   "Szkot, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Casper Stengel",
+   "Casper Stengel",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Michel Lollaw",
+   "Michel Lollaw",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1555-04-01",
+  "1555-06-10",
+  "1555-07",
+  "1555-07-01",
+  "1555-07-05",
+  "1555-09-30",
+  "1555-12-02",
+  "1556-04-27",
+  "1556-06-30",
+  "1556-09-28",
+  "1556-12-14",
+  "1557-02-20",
+  "1557-06-05",
+  "1557-09-27"
+ ],
+ "uwagi": "Nazwy miasta „Launse” (może Lauinse) nie rozpoznano. Nazwisko Thait można też czytać Thail. Dzień św. Małgorzaty obchodzono w różnych terminach, dlatego przy wpisie Jacoba Kartlow podano sam miesiąc. Pisarz powtórzył sylabę: „visita-tationis”."
+}

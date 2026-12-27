@@ -1,0 +1,181 @@
+{
+ "skan": 35,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "60",
+   "tekst": [
+    "mit gegebene(m) gelde vndt gethanem Aide, sein burgerrecht erhal-",
+    "ten wie gebreulich, Actum vt sup(r)a.",
+    "Andres Tese Tuchmacher,",
+    "Anno 1586 Montages noch Reminiscere, hatt Andres Tese Tuch-",
+    "macher, seiner geburt von Gertsdorf[?], Welche Jme Casper Repkow",
+    "vnd Symon Berkenhagen beschworen, sein burgerrecht, mit gegebenem",
+    "gelde vnd gethanem Aide, wie gebreuchlich, erhalten. Actum vt sup(r)a",
+    "Gorgen Schuman Schuster {der Junior[?]}",
+    "Anno 1586. Montages noch S: Veit, hatt Gorgen Schuman",
+    "der Junger aus der vorstadt der geburtt, sein burgerrecht",
+    "mit gegebene(m) gelde vnd gethanem Aide, gewonnen, wie",
+    "gebreuchlichen, Actum vt sup(r)a.",
+    "Matz Helwich Tuchmacher",
+    "Anno 1586 Mitwochs noch Francisci hatt Matz helwich, Tewes",
+    "helwichs Sohn von Gertsdorf[?], fur eine Erbaren Rade furgebrocht",
+    "seine(n) geburts vnd Quitantz briefe vnd der Geldene[?] sigill, welche",
+    "krefftig erkandt, darauf sein burgerrecht gewonne(n) mit gethanem",
+    "Aide vnd gegebenen gelde wie gebreuchlich. Actum vt sup(r)a.",
+    "Lorentz Symon Botcher",
+    "Anno 1586 den tagk Symonis Jude hatt Lorentz Symon ein bot-",
+    "cher von Parcham aus dem Lande Mekelburck, sein geburt briefe",
+    "beygebrocht vndt sein burgerrecht, mit gethane(m) Aide vnd gegebene(m)",
+    "gelde erhalte(n), wie gebreuchlich, Actum vt sup(r)a.",
+    "ANNO 1.5.87."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "61",
+   "tekst": [
+    "Bartholomeÿ ~~Andreß~~ Wreuell",
+    "Anno 1587. Montags nach Judica, hatt ~~Andres~~ {Bartholmeuß} Wreuel",
+    "Eyneß Burgerß Sohn Allhier sein BurgerRecht mit gegebe-",
+    "nen gelde vnd gethanen Eyde gewonnen wie gewonlich, Actu(m) Vt sup(ra).",
+    "Hanß Öleschleger",
+    "Am Montagk Qvasimodogeniti A(nn)o 87 hatt Hanß Öle-",
+    "schleger eyneß Burgers Sohn Allhier seyn BurgerRecht mit",
+    "gegebenen gelde vnd gethanen ~~gelde~~ Eyde gewonen wie gewonlich,",
+    "Actum Vt sup(ra)",
+    "Orban Sabien. Eodem die & A(nn)o",
+    "Montages nach Qvasimodogeniti hatt Orban Sabien eynes",
+    "Burgerß Sohn sein BurgerRecht mit gegebenen gelde vnd",
+    "gethanem Aide gewonnen, wie gebreuchlich, Actu(m) Vt sup(ra).",
+    "Karsten Newman. von Falckenburgk.",
+    "Anno 1587 Montages nach Exaudi sein BurgerRecht, mit",
+    "gegebenen gelde vnd gethanem Eyde gewonnen, wie gebreuchlich Vt sup(ra)",
+    "Batholomeuß Wögener",
+    "Montags nach Trinitatis hatt Bartholomeuß Wögener sein Burger",
+    "Recht, mit gegebenen gelde vnd gethanem Eyde gewonnen, wie gebreuchlich Vt sup(ra).",
+    "George Rode von Granow.",
+    "Anno 1587. Montags 21. Trinitatis George Rode sein Bur-",
+    "gerRecht mit gegebenen gelde vnd gethanen Eyde gewonnen wie",
+    "gebreuchlich. Vt sup(ra)",
+    "Jacob Gerschke. eyns Burgerß Sohn.",
+    "Anno 1587 Am tage Thomæ Apostoli Jacob Gerschke sein Bur-",
+    "gerRecht mit gegebenen gelde wie gebreuchlich gewonnen, den eydt",
+    "belangend soll nachn heylig(en) tag(en) abgelegt werden Vt sup(ra)."
+   ]
+  }
+ ],
+ "streszczenie": "Jedenaście przyjęć do prawa miejskiego w Chojnicach z lat 1586-1587. Bednarz Lorentz Symon przybył z Parchimia w Meklemburgii i pokazał list urodzenia. Jacob Gerschke zapłacił od razu, a przysięgę miał złożyć po świętach Bożego Narodzenia.",
+ "osoby": [
+  [
+   "Andres Tese",
+   "Andres Tese",
+   "sukiennik, nowy obywatel, pochodził z „Gertsdorf”",
+   "Chojnice"
+  ],
+  [
+   "Casper Repkow",
+   "Casper Repkow",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Symon Berkenhagen",
+   "Symon Berkenhagen",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Gorgen Schuman",
+   "Gorgen Schuman",
+   "szewc, nowy obywatel, syn mieszkańca przedmieścia",
+   "Chojnice"
+  ],
+  [
+   "Matz Helwich",
+   "Matz Helwich",
+   "sukiennik, nowy obywatel, pochodził z „Gertsdorf”",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Symon",
+   "Lorentz Symon",
+   "bednarz, nowy obywatel, pochodził z Parchimia w Meklemburgii",
+   "Chojnice"
+  ],
+  [
+   "Wreuel",
+   "Bartholomeus Wreuell",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hanß Öleschleger",
+   "Hans Öleschleger",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Orban Sabien",
+   "Orban Sabien",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Karsten Newman",
+   "Karsten Newman",
+   "nowy obywatel, pochodził ze Złocieńca",
+   "Chojnice"
+  ],
+  [
+   "Batholomeuß Wögener",
+   "Bartholomeus Wögener",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "George Rode",
+   "George Rode",
+   "nowy obywatel, pochodził z Granowa",
+   "Chojnice"
+  ],
+  [
+   "Jacob Gerschke",
+   "Jacob Gerschke",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Tewes helwichs",
+   "Tewes Helwich",
+   "ojciec Matza",
+   "„Gertsdorf”"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Parchim",
+  "Złocieniec",
+  "Granowo"
+ ],
+ "daty": [
+  "1586-03-03",
+  "1586-06-16",
+  "1586-10-08",
+  "1586-10-28",
+  "1587-03-16",
+  "1587-04-06",
+  "1587-05-11",
+  "1587-05-25",
+  "1587-10-19",
+  "1587-12-21"
+ ],
+ "uwagi": "Dwie pierwsze linijki kończą wpis Dauidta Schultzego z poprzedniego skanu. „Gertsdorf” to może Ogorzeliny koło Chojnic (niem. Görsdorf). „ANNO 1.5.87.” na dole lewej strony zapowiada następny rok. Przy pierwszym wpisie z 1587 r. pisarz poprawił imię Andres na Bartholomeus. Dopisek przy Gorgenie Schumanie jest zatarty. Niepewne: „Geldene sigill” i nazwisko Wreuell. Daty liczone od świąt przeliczono według kalendarza gregoriańskiego."
+}

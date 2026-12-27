@@ -1,0 +1,199 @@
+{
+ "skan": 47,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "84",
+   "tekst": [
+    "Greger Werner ein Tuchmacher.",
+    "Anno Dominj {95} Denn Dinstag Nach Trinitatis, hat greger Werner",
+    "Des Simonn Wernerß Sohnn vonn Bucholtz, Mit geleistem",
+    "Eide, vnnd Abgelegettem gelde sein Burgerrecht erhaltenn. Act(um)",
+    "Vt Supra &c.",
+    "Michell Semerow ein Tuchmacher",
+    "Anno Dominj 95. Denn Dinstag Nach Trinitatis, hat",
+    "Michell Semero eines Burgerß ~~Sohnn~~, des Teues Semerowen",
+    "Sohnn, Mit geleistem Eide, vnnd abgelegettem gelde",
+    "Sein Burgerrecht erhaltenn. Act(um) Vt Supra &c.",
+    "Melchior Stutzke[?] ein Tuchmacher.",
+    "Anno Dominj 95. Denn Dinstag Nach Trinitatis,",
+    "hat Melchior Stutzke[?], eines Burgerß des greger Stutzken[?]",
+    "Sohnn Mit gegebenem gelde. vnnd getanem Eide",
+    "sein Burgerrecht geworbenn, Anno D(omi)nj 95 &c.",
+    "Anndres Bucholtz ein Tuchmacher.",
+    "Anno Dominj 95. Denn Dinstag Nach Trinitatis.",
+    "hat Anndres Bucholtz, Mit gegebenem gelde, vnd",
+    "erhaltenem Eide sein Burgerrecht gewonnenn. Act(um)",
+    "Vt Supra &c.",
+    "Greger Nitze ein Tuchmacher.",
+    "Anno Dominj 95 Denn Dinstag. Nach Trinitatis",
+    "hat Greger Nitze, Des Berner Nitzenn Sohnn, Mit",
+    "geleistem Eide, vnnd gegebenem gelde sein Burger-",
+    "recht erhaltenn. Act(um) Vt Supra &c."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "85",
+   "tekst": [
+    "Pauell Lemmann ein Schneider",
+    "Anno Dominj 95 Denn 26 Tag Nouembris,",
+    "hatt Pauell Lemmann, eines Burgerß Mit Nahmenn",
+    "Jochim Lemmannes Sohnn, Mit gegebenem gelde,",
+    "vnnd geleistenn Eide sein Burgerrecht ge-",
+    "wonnenn &c.",
+    "Jacob Labenntze ein Tuchmacher,",
+    "Anno Dominj 96, Denn Zehendenn Tag Januarij",
+    "hat Jacob Labenntze, eines Burgerenn Des Jacob Labentzen",
+    "Sohnn, Mit gegebenem gelde, vnnd Geleistem Eyde.",
+    "Sein Burgerrecht gewonnenn, Act(um) Vt Supra &c.",
+    "Petter kremer.",
+    "Anno 96 Denn Monntag Nach Rogationum",
+    "hatt petter kremer vohnn fichtenhagenn[?]. seines",
+    "Hanttwerckes ein Leinweber, Mit gegebenem gelde.",
+    "vnnd geleistem Eide sein Burgerrecht gewonnenn,",
+    "Act(um) Vt Supra &c.",
+    "Jurgen Soffkj der Schmidt",
+    "Anno 96 Denn Monntag Nach Johannis hatt Jurgen",
+    "Soffkj, Des Albrecht Soffkenn vohnn petzentin {sonn}, seines",
+    "hanttwerckes ein grobschmitt, ~~ha~~ Mit gegebenem gelde.,",
+    "vnnd geleistem Eide sein Burgerrecht gewonnenn",
+    "Act(um) Vt Supra &c.",
+    "Hanns Taubenheim,",
+    "Anno Dominj 96 Denn Monntag Nach Johannis",
+    "Baptistę hat Hans Taubenheim, des herrn petri Tauben-",
+    "{Petri Taubenheim Pasto-}",
+    "ris filius.}"
+   ]
+  }
+ ],
+ "streszczenie": "Dziesięć przyjęć do prawa miejskiego w Chojnicach z lat 1595-1596, głównie sukienników. Jest też krawiec, tkacz płótna, kowal i Hans Taubenheim, syn pastora Petera Taubenheima.",
+ "osoby": [
+  [
+   "Greger Werner",
+   "Greger Werner",
+   "sukiennik, nowy obywatel, syn Simona, pochodził z „Bucholtz”",
+   "Chojnice"
+  ],
+  [
+   "Simonn Wernerß",
+   "Simon Werner",
+   "ojciec Gregera",
+   ""
+  ],
+  [
+   "Michell Semerow",
+   "Michel Semerow",
+   "sukiennik, nowy obywatel, syn obywatela Tewesa",
+   "Chojnice"
+  ],
+  [
+   "Teues Semerowen",
+   "Tewes Semerow",
+   "obywatel, ojciec Michela",
+   "Chojnice"
+  ],
+  [
+   "Melchior Stutzke",
+   "Melchior Stutzke",
+   "sukiennik, nowy obywatel, syn obywatela Gregera",
+   "Chojnice"
+  ],
+  [
+   "greger Stutzken",
+   "Greger Stutzke",
+   "obywatel, ojciec Melchiora",
+   "Chojnice"
+  ],
+  [
+   "Anndres Bucholtz",
+   "Andres Bucholtz",
+   "sukiennik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Greger Nitze",
+   "Greger Nitze",
+   "sukiennik, nowy obywatel, syn Bernera",
+   "Chojnice"
+  ],
+  [
+   "Berner Nitzenn",
+   "Berner Nitze",
+   "ojciec Gregera",
+   ""
+  ],
+  [
+   "Pauell Lemmann",
+   "Paul Lemmann",
+   "krawiec, nowy obywatel, syn obywatela Jochima",
+   "Chojnice"
+  ],
+  [
+   "Jochim Lemmannes",
+   "Jochim Lemmann",
+   "obywatel, ojciec Paula",
+   "Chojnice"
+  ],
+  [
+   "Jacob Labenntze",
+   "Jacob Labentze",
+   "sukiennik, nowy obywatel, syn obywatela Jacoba",
+   "Chojnice"
+  ],
+  [
+   "Jacob Labentzen",
+   "Jacob Labentze",
+   "obywatel, ojciec Jacoba",
+   "Chojnice"
+  ],
+  [
+   "Petter kremer",
+   "Peter Kremer",
+   "tkacz płótna, nowy obywatel, pochodził z „fichtenhagenn”",
+   "Chojnice"
+  ],
+  [
+   "Jurgen Soffkj",
+   "Jurgen Soffky",
+   "kowal, nowy obywatel, syn Albrechta, pochodził z „petzentin”",
+   "Chojnice"
+  ],
+  [
+   "Albrecht Soffkenn",
+   "Albrecht Soffky",
+   "ojciec Jurgena",
+   ""
+  ],
+  [
+   "Hanns Taubenheim",
+   "Hans Taubenheim",
+   "nowy obywatel, syn pastora Petera",
+   "Chojnice"
+  ],
+  [
+   "Petri Taubenheim",
+   "Peter Taubenheim",
+   "pastor, ojciec Hansa",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1595-05-23",
+  "1595-11-26",
+  "1596-01-10",
+  "1596-05-20",
+  "1596-07-01"
+ ],
+ "uwagi": "Dopisek na marginesie strony 85 („syn pastora Petera Taubenheima”) jest późniejszą ręką. Ostatni wpis kończy się na następnym skanie. Niepewne: Stutzke i „fichtenhagenn”. „Bucholtz” i „petzentin” nie ustalono. Daty liczone od świąt przeliczono według kalendarza gregoriańskiego; 24 czerwca 1596 r. sam był poniedziałkiem, więc podano poniedziałek następny."
+}

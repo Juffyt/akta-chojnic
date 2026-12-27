@@ -1,0 +1,190 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "18",
+   "tekst": [
+    "Jacob Labentze.",
+    "Anno 1564 den Montag fur Nicolaj hatt Jacob Labentze",
+    "mit Rechtlicher erweisung seiner ehelichen geburt, seins[?] Eides",
+    "pflicht wie Recht sein burgerrecht gewonnen. Actu(m) vt supra.",
+    "Jochiem Kuebitter",
+    "Anno 1564 den Montag fur Luciæ hatt Jochim Koebiter",
+    "von Rugenwalde mit erlegung seiner geburtsbriefe, vnd ehr-",
+    "licher verhaltung beweis, sein burgerrecht gewonnen wie",
+    "billich vnd Recht. Actum vt supra. &c.",
+    "Adam Treutel(er)[?]",
+    "Anno 1564 Dinstages noch Luciæ hatt Adam Treutler",
+    "mit stadlichem beweis seiner geburtsbrief sein burger-",
+    "recht gewonnen wie gebreuchlich vnd Recht Actu(m) vt supra.",
+    "~~Matz Lindow~~",
+    "Anno 1565. haben volgende",
+    "Jr Burgerrecht gewonnen.",
+    "{Matz Lindow.}",
+    "Anno 1565 den Montag noch Jnuocauit hatt Matz Lin-",
+    "dow. sein Burgerrecht gewonnen wie Recht. Actu(m) vt sup(ra)",
+    "Jgnatius Luedicke.",
+    "Eodem Anno et die, hatt Jgnatius Luedicke sein burger-",
+    "recht noch gewonlichen gebrauch vnd herkomen, wie Recht",
+    "ist gewonnen. Actum vt supra.",
+    "Jochim Wolff Zimmerma(n)",
+    "Eodem Anno et die hatt Jochim Wolf sein burgerrecht",
+    "wie gewonlichen erhalten. Actum vt sup(ra)."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "19",
+   "tekst": [
+    "Marten Fresser von Bauczen",
+    "oder Budissin",
+    "Anno 1565 den Montag noch Judica hatt Merten Fresser mit",
+    "einbrengung seiner ehrlichen geburtt, gutter verhalt, vnd Lher-",
+    "briefe, sein burgerrecht wie gebreuchlich vnd gewonlich erhalte(n).",
+    "Actum vt supra.",
+    "Casper Mitke.",
+    "Anno 1565 den montag noch Judica ~~fur~~ ist Casper Mitken",
+    "fur einem erbaren Rath durch hans Wilme[?] vnd Pawel Kirchof",
+    "sein eid[?] beschworen, hatt auch ferner sein burgerrecht gewonnen,",
+    "noch gewonlichem gebrauch. Actum vt supra.",
+    "Lorentz Jeschke",
+    "Anno 1565 den Mitwoch noch Quasimodogenitj hatt Lorentz",
+    "Geschke von Kladaw, mit erweisung seiner geburtt vnd Quytantz[?]",
+    "briefe vnter seines gewesenen herren Georgij Lewalts insigell, erhal-",
+    "ten vnd gewonnen wie gebreuchlich vnd Recht. Actum vt supra.",
+    "Peter Klatte.",
+    "Anno 1565 den Sontag Trinitatis hatt Peter Klatte sein",
+    "burgerrecht wie gebreuchlich vnd gewonlich gewonnen. Sein",
+    "geburt hatt ihm der her Richter Bernhart Frigenow vnd Peter Se-",
+    "merow beschworen. Actum vt supra.",
+    "Greger Buchweitt",
+    "Anno 1565 den Montag noch petrj vnd paulj hatt Greger",
+    "Buchweitt wie gebreuchlich vnd gewonlich sein burgerrecht gewonne(n)",
+    "soll Jn Jaer vnd tag sein harnisch haben. Actu(m) vt supra."
+   ]
+  }
+ ],
+ "streszczenie": "Jedenaście przyjęć do prawa miejskiego w Chojnicach z lat 1564-1565. Przybysze pochodzą między innymi z Darłowa i Budziszyna, a Lorentz Jeschke pokazał list zwalniający od dawnego pana. Greger Buchweitt ma w ciągu roku i dnia sprawić sobie zbroję.",
+ "osoby": [
+  [
+   "Jacob Labentze",
+   "Jacob Labentze",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jochiem Kuebitter",
+   "Jochiem Kuebitter",
+   "nowy obywatel, pochodził z Darłowa",
+   "Chojnice"
+  ],
+  [
+   "Adam Treutler",
+   "Adam Treutler",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Matz Lindow",
+   "Matz Lindow",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jgnatius Luedicke",
+   "Ignatius Luedicke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jochim Wolff",
+   "Jochim Wolff",
+   "cieśla, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marten Fresser",
+   "Marten Fresser",
+   "nowy obywatel, pochodził z Budziszyna",
+   "Chojnice"
+  ],
+  [
+   "Casper Mitke",
+   "Casper Mitke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "hans Wilme",
+   "Hans Wilme",
+   "świadek",
+   ""
+  ],
+  [
+   "Pawel Kirchof",
+   "Pawel Kirchof",
+   "świadek",
+   ""
+  ],
+  [
+   "Lorentz Jeschke",
+   "Lorentz Jeschke",
+   "nowy obywatel, pochodził z „Kladaw”",
+   "Chojnice"
+  ],
+  [
+   "Georgij Lewalts",
+   "Georg Lewalt",
+   "dawny pan Lorentza Jeschke",
+   ""
+  ],
+  [
+   "Peter Klatte",
+   "Peter Klatte",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Bernhart Frigenow",
+   "Bernhart Frigenow",
+   "sędzia, świadek pochodzenia",
+   ""
+  ],
+  [
+   "Peter Semerow",
+   "Peter Semerow",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Greger Buchweitt",
+   "Greger Buchweitt",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Darłowo",
+  "Budziszyn"
+ ],
+ "daty": [
+  "1564-12-04",
+  "1564-12-11",
+  "1564-12-19",
+  "1565-03-12",
+  "1565-04-09",
+  "1565-05-02",
+  "1565-06-17",
+  "1565-07-02"
+ ],
+ "uwagi": "Niepewne: nazwisko Wilme (może Wilno) i słowo „Quytantz”. „Kladaw” to jedna z miejscowości o nazwie Kłodawa. „Rugenwalde” to Darłowo, „Bauczen oder Budissin” to Budziszyn."
+}

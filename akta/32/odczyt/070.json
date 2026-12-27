@@ -1,0 +1,249 @@
+{
+ "skan": 70,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "130",
+   "tekst": [
+    "Georgen Willcke ein Schumacher vnd Burgers sohn.",
+    "Hanß Engell ein Kürßner vnd Burgerß sohn.",
+    "Lorentz Barckenhagen ein Tuchmacher v(nd) Burgerß sohn",
+    "Michaell Kinßberger[?] ein Riemer vnd Burgerß sohn.",
+    "Hanß Adollff ein Becker vnd Burgerß sohn.",
+    "Michaell Priebe ein Schumacher vnd Vorstädters sohn.",
+    "Hanß Schultz ein Kleinschmiedt d(er) gebuhrt von Butow.",
+    "Andreas Schonecke ein Tischler der gebuhrt von Riwalde",
+    "auß Pommern.",
+    "Bartell Patzwaldt ein Schumacher der gebuhrt von Gei-",
+    "lenfelde",
+    "Jacob Voycke ein Tuchknap eines Burgerß sohn.",
+    "Anno 1642 den 13. Monatßtagk Octobris",
+    "haben vor einem Ehrb(aren) Rahte Königl(icher) Stadt",
+    "Conitz vnten gemelte Persohnen mit erlegtem",
+    "gebuhr gethanem eyde vnd die frembden mit",
+    "vffgewiesenem gebuhrts- vnd freybriefe ihr",
+    "burgerrecht erhalten wie recht ist.",
+    "Erstlich Daniell Bucholtz deß Ehrenvhesten vnd Woll-",
+    "weisen H(er)rn Burchardt Bucholtzen Burgermeisterß",
+    "Sohn.",
+    "Georgen Bursch ein Tuchmacher vnd Burgerß sohn.",
+    "Simon Leggin ein Tuchmacher vnd Burgerß sohn.",
+    "Marten Barckenhagen ein Tuchmacher vnd Burgerß sohn.",
+    "Georgen Zegenhagen ein Rademacher der gebuhrt von",
+    "Granow im Tauchelschen gebiete gelegen."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "131",
+   "tekst": [
+    "Hanß Braasch ein Tuchscherer der gebuhrt von Lübsch in Meckell-",
+    "burgk gelegen.",
+    "Michaell Poschilt[?] ein Mewrer der gebuhrt von Plawen im",
+    "Voigtlande.",
+    "Michaell Arenth von Friedlandt im Sluchawschen gebiete ge-",
+    "legen.",
+    "Vrban Koppe ein Tuchmacher eineß Burgerß sohn.",
+    "Eodem quo supra anno d(ie) 24. Mens(is) Novembris",
+    "haben hernach geschriebene persohnen mit erleg-",
+    "tem gelde, gethanem eyde vnd die frembden",
+    "mit vffgewisenem gebuhrtß: vnd freybri-",
+    "fe ihr burgerrecht erhalten wie Recht ist.",
+    "Erstlich Georg Luder ein Tuchmacher vnd eines Rahtßherrn",
+    "Sohn.",
+    "Greger Labancke ein Tuchmacher vnd Burgerß sohn.",
+    "Tobias Zimmerman ein Riemer vnd Burgerß sohn.",
+    "Georgen Semrow ein Tuchmacher vnd Burgerß sohn.",
+    "Hanß Ernst Krauße der gebuhrt von Schlokenaw auß",
+    "Behmen ein Fleischer.",
+    "Peter Drege ein Reiffschläger der gebuhrt von Berge",
+    "in der Marck Brandenburgk geleg(en), hatt mit getha-",
+    "nem eyde, erlegtem gelde vnd vffgewiesenem gebuhrtß-",
+    "briefe sey(n) Burgerrecht gewonnen vnd erhalten",
+    "in frequenti Consulari Conicens(i) Consessu pro die 25.",
+    "Mensis Novembris anni ut supra 1642."
+   ]
+  }
+ ],
+ "streszczenie": "Przyjęcia do prawa miejskiego w Chojnicach z lat 1641-1642. Obywatelem zostaje między innymi syn burmistrza Daniel Bucholtz, a przybysze pochodzą z Bytowa, Plauen, Debrzna i czeskiego Šluknova.",
+ "osoby": [
+  [
+   "Georgen Willcke",
+   "Georg Willcke",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hanß Engell",
+   "Hans Engel",
+   "kuśnierz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Barckenhagen",
+   "Lorentz Barckenhagen",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Michaell Kinßberger",
+   "Michael Kinsberger",
+   "rymarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hanß Adollff",
+   "Hans Adolff",
+   "piekarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Michaell Priebe",
+   "Michael Priebe",
+   "szewc, nowy obywatel, syn mieszkańca przedmieścia",
+   "Chojnice"
+  ],
+  [
+   "Hanß Schultz",
+   "Hans Schultz",
+   "ślusarz, nowy obywatel, pochodził z Bytowa",
+   "Chojnice"
+  ],
+  [
+   "Andreas Schonecke",
+   "Andreas Schonecke",
+   "stolarz, nowy obywatel, pochodził z „Riwalde” na Pomorzu",
+   "Chojnice"
+  ],
+  [
+   "Bartell Patzwaldt",
+   "Bartel Patzwaldt",
+   "szewc, nowy obywatel, pochodził z „Geilenfelde”",
+   "Chojnice"
+  ],
+  [
+   "Jacob Voycke",
+   "Jacob Voycke",
+   "czeladnik sukienniczy, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Daniell Bucholtz",
+   "Daniel Bucholtz",
+   "nowy obywatel, syn burmistrza Burcharda",
+   "Chojnice"
+  ],
+  [
+   "Burchardt Bucholtzen",
+   "Burchard Bucholtz",
+   "burmistrz, ojciec Daniela",
+   "Chojnice"
+  ],
+  [
+   "Georgen Bursch",
+   "Georg Bursch",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Simon Leggin",
+   "Simon Leggien",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Marten Barckenhagen",
+   "Marten Barckenhagen",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Georgen Zegenhagen",
+   "Georg Zegenhagen",
+   "kołodziej, nowy obywatel, pochodził z „Granow” koło Tucholi",
+   "Chojnice"
+  ],
+  [
+   "Hanß Braasch",
+   "Hans Braasch",
+   "postrzygacz sukna, nowy obywatel, pochodził z „Lübsch” w Meklemburgii",
+   "Chojnice"
+  ],
+  [
+   "Michaell Poschilt",
+   "Michael Poschilt",
+   "murarz, nowy obywatel, pochodził z Plauen",
+   "Chojnice"
+  ],
+  [
+   "Michaell Arenth",
+   "Michael Arenth",
+   "nowy obywatel, pochodził z Debrzna",
+   "Chojnice"
+  ],
+  [
+   "Vrban Koppe",
+   "Urban Koppe",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Georg Luder",
+   "Georg Luder",
+   "sukiennik, nowy obywatel, syn rajcy",
+   "Chojnice"
+  ],
+  [
+   "Greger Labancke",
+   "Greger Labancke",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Tobias Zimmerman",
+   "Tobias Zimmerman",
+   "rymarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Georgen Semrow",
+   "Georg Semrow",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hanß Ernst Krauße",
+   "Hans Ernst Krause",
+   "rzeźnik, nowy obywatel, pochodził ze Šluknova",
+   "Chojnice"
+  ],
+  [
+   "Peter Drege",
+   "Peter Drege",
+   "powroźnik, nowy obywatel, pochodził z „Berge” w Brandenburgii",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Bytów",
+  "Granowo",
+  "Plauen",
+  "Debrzno",
+  "Šluknov"
+ ],
+ "daty": [
+  "1641-07-16",
+  "1642-10-13",
+  "1642-11-24",
+  "1642-11-25"
+ ],
+ "uwagi": "Pierwsze wpisy na stronie 130 należą do listy z 16 lipca 1641 r. z poprzedniego skanu. „Lübsch” w Meklemburgii to może Lübz, „Geilenfelde” zapewne Wyczechy, „Riwalde” nie ustalono. Niepewne nazwiska: Kinßberger i Poschilt."
+}

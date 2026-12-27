@@ -1,0 +1,187 @@
+{
+ "skan": 50,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "90",
+   "tekst": [
+    "Casper kruger ein Leinweber,",
+    "des Matthias krugerenn Sohnn",
+    "vohnn der Chonitz.",
+    "Anno Dominj 1598, Denn Dinstag",
+    "Nach Jnuocauit hat Casper kruger, Mit gegebenem",
+    "gelde, vnnd abgelegettem. eide sein Burgerrecht",
+    "erhaltenn Act(um) vt Supra &c",
+    "Teues Bugdann ein",
+    "kleinschmidt.",
+    "Anno Dominj 1598 Denn Vierdenn",
+    "Tag Mäy, hat Teues Bugdann, des Andreß",
+    "Bugdans eines Burgers Sohnn. Mit gegebenem",
+    "gelde. vnnd abgelegettem. eide sein Burgerding[?]",
+    "erhalt(en). Act(um) vt Supra &c",
+    "~~Teues Aschebörner~~",
+    "Daniell Aschebörner",
+    "Anno Dominj ~~Denn~~ 98 Denn Vierdenn",
+    "Tag Mäy, hat Daniell Aschebörner, eines",
+    "Burgers Sohnn Mit gegebenem gelde. vnd",
+    "abgelegettenn eide sein Burgerrecht gewonnenn,",
+    "Act(um) vt Supra:",
+    "Greger Rertmann[?]",
+    "Anno Dominj 98 Denn Vierdenn Tag",
+    "Mäy hat Greger Rertmann[?]. des Tomas Rertmans[?]",
+    "Sohnn. mit gegebenem gelde, vnnd abgelegettem.",
+    "Eyde sein Burgerrecht erhaltenn. Act(um) vt",
+    "Supra &c."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "91",
+   "tekst": [
+    "Michell Michell. des Simonn. Michelenn Sohenn.",
+    "Anno Dominj 98 Denn 24 Mäy, hat Michell",
+    "Michell, mit gegebenem gelde, vnnd abgelegettem eide",
+    "sein Burgerrecht gewonnenn Act(um) vt Supra &c:",
+    "Tomas Welant",
+    "vohnn Camin,",
+    "Anno Dominj 98 Denn Annderenn Tag No-",
+    "uembris, hat Tomas welandt mit gegebenem gelde,",
+    "vnnd abgelegettenn eide sein Burgerrecht gewonnenn,",
+    "Act(um) vt Supra &c.",
+    "petter Tede ein Beutler vonn der Lebe",
+    "Anno Dominj 1598 Denn 23 Nouembris",
+    "hat petter Tede ein Beutler, mit gegebenem gelde",
+    "vnnd verrichtenn eide sein Burgerrecht erhaltenn.",
+    "Act(um) vt Supra:",
+    "Jacob habock ein kurschner vom eichernn[?], Aus preuß(en)",
+    "Anno Dominj 1598 Denn 23 Tag Nouembris",
+    "hat Jacob habock ein kurschner, sein Burgerrecht,",
+    "Mit gegebenem gelde vnnd abgelegettenn eide",
+    "~~sein Burgerrecht erhalt(en)~~ erhaltenn. Act(um)",
+    "vt Supra.",
+    "Michell pattin, des fabienn",
+    "pattinenn Sohnn.",
+    "Anno Dominj 1598 Denn 23 Nouembris",
+    "hat Michell pattin, Mit gegebenem gelde. vnd ab-",
+    "gelegettenn ~~eide~~ eide sein Burgerrecht erhaltenn",
+    "Jurgenn Caschube",
+    "Anno Dominj 1598 Denn 23 Tag No-",
+    "uembris hat Jurgenn. Caschube mit gegebenenn.",
+    "gelde, vnnd verrichtem eide sein Burgerrecht",
+    "erhalt(en)."
+   ]
+  }
+ ],
+ "streszczenie": "Dziesięć przyjęć do prawa miejskiego w Chojnicach z 1598 r. Są tu tkacz płótna, ślusarz, kaletnik z Łeby, kuśnierz z Prus i Jurgen Caschube, którego nazwisko znaczy Kaszuba.",
+ "osoby": [
+  [
+   "Casper kruger",
+   "Casper Kruger",
+   "tkacz płótna, nowy obywatel, syn Matthiasa",
+   "Chojnice"
+  ],
+  [
+   "Matthias krugerenn",
+   "Matthias Kruger",
+   "ojciec Caspera",
+   "Chojnice"
+  ],
+  [
+   "Teues Bugdann",
+   "Tewes Bugdan",
+   "ślusarz, nowy obywatel, syn obywatela Andreasa",
+   "Chojnice"
+  ],
+  [
+   "Andreß Bugdans",
+   "Andreas Bugdan",
+   "obywatel, ojciec Tewesa",
+   "Chojnice"
+  ],
+  [
+   "Daniell Aschebörner",
+   "Daniel Aschebörner",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Greger Rertmann",
+   "Greger Rertmann",
+   "nowy obywatel, syn Thomasa",
+   "Chojnice"
+  ],
+  [
+   "Tomas Rertmans",
+   "Thomas Rertmann",
+   "ojciec Gregera",
+   ""
+  ],
+  [
+   "Michell Michell",
+   "Michel Michel",
+   "nowy obywatel, syn Simona",
+   "Chojnice"
+  ],
+  [
+   "Simonn. Michelenn",
+   "Simon Michel",
+   "ojciec Michela",
+   ""
+  ],
+  [
+   "Tomas Welant",
+   "Thomas Welant",
+   "nowy obywatel, pochodził z „Camin”",
+   "Chojnice"
+  ],
+  [
+   "petter Tede",
+   "Peter Tede",
+   "kaletnik, nowy obywatel, pochodził z Łeby",
+   "Chojnice"
+  ],
+  [
+   "Jacob habock",
+   "Jacob Habock",
+   "kuśnierz, nowy obywatel, pochodził z Prus",
+   "Chojnice"
+  ],
+  [
+   "Michell pattin",
+   "Michel Pattin",
+   "nowy obywatel, syn Fabiana",
+   "Chojnice"
+  ],
+  [
+   "fabienn pattinenn",
+   "Fabian Pattin",
+   "ojciec Michela",
+   ""
+  ],
+  [
+   "Jurgenn Caschube",
+   "Jurgen Caschube",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Łeba"
+ ],
+ "daty": [
+  "1598-02-10",
+  "1598-05-04",
+  "1598-05-24",
+  "1598-11-02",
+  "1598-11-23"
+ ],
+ "uwagi": "Niepewne: nazwisko Rertmann (może Bertmann), miejscowość „eicherenn” i słowo „Burgerding” (w innych wpisach stoi tu „Burgerrecht”). „Camin” to Kamień Krajeński albo Kamień Pomorski. Wtorek po Invocavit przeliczono według kalendarza gregoriańskiego."
+}

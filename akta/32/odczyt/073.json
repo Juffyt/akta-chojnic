@@ -1,0 +1,306 @@
+{
+ "skan": 73,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "136",
+   "tekst": [
+    "Johan Apitz Von Friedlandt auß Preußen der Geburth",
+    "Peter Bartman auß dem dorffe NeWkirch im SchlochWischen",
+    "Gebieth gelegen",
+    "Marten Leusnitzer Von der polnischen lißa gebürthigk",
+    "Paul Wollenschläger eines InWohners alhie Sohn",
+    "Quirinus Fischer der Geburt Von Vogelsburgk auß dem",
+    "Lande Duringen",
+    "Michael Schuman der Stadtschreiber alhie Consulis filiu(s)",
+    "Michael Benfitz eines VorStädters Sohn alhie",
+    "Andreas Priebe ein Tuchmacher Vndt Vorstädters Sohn",
+    "Daniel Hoppe ein Tuchmacher Vndt Bürgers Sohn",
+    "Hans Dobe[?] Von BerenWolde auß der NeWmarck ein",
+    "Backer",
+    "Christoph Helm ein Kupfferschmiedt Von Alphers hauß",
+    "aus Francken",
+    "Matthis Zegenhagen hat sein BürgerRecht erhalten",
+    "Anno Domini 1648 d(en) 9 Junij St(ylo) nov(o)",
+    "haben drey folgende persohnen mit gelei-",
+    "stetem eyde Vndt erlegtem gelde ihr",
+    "BürgerRecht erhalten Wie folget.",
+    "Georgen Foege ein Tuchmacher so allbereit Vor Diesem",
+    "d(a)ß BurgerRecht erhalten",
+    "Marten Vndt Simon, die Hasenläger beyde Tuchmacher",
+    "Vndt InWohners Söhne",
+    "NB. Die Jahr welche hier mangeln, undt welche darin",
+    "daß bürger Recht gewonnen, müssen in E. E. Rahts-",
+    "Acten gesuchet werden.",
+    "In den Raths-Acten ist gar nichts von neu-gewor-",
+    "denen Bürgern zu finden, dahero vermuthlich, daß in der",
+    "Zeit niemand das Bürger-Recht werde gewonnen haben.",
+    "Oder, daß vielmehr ein volumen Actorum Consularium in der",
+    "Plünderung und Feuersbrunst verlohren gegangen."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "137",
+   "tekst": [
+    "A(nn)o 1650 d(en) 12 MonathsTag Octobris haben Vntengeschrie",
+    "bene Persohnen mitt erlegtem gelde gethanen eyde, vndt die",
+    "frembden mitt aufgewiesenen Gebuhrtsbrieffen ihr Burger",
+    "Recht erhalten, wie Recht ist.",
+    "Daniel Feldt ein Kramer vndt Rahtsh(er)rn Sohn d(e)d(it) 6 fl 13 gl 6 d(en)",
+    "Casper Welandt ein Tuchmacher vndt Burgers sohn.",
+    "Matthees Drom ein Kürschner vndt Burgers sohn.",
+    "Georg Priebe ein Schuhmacher vndt VorStädters sohn d(e)d(it) 27 fl 10 gl 12 d(en)",
+    "Peter Klatte ein Tuchmacher vndt Burgers sohn.",
+    "Georg Anspach ein Tischler vndt frembder",
+    "Christian Tork ein Hufschmidt vndt frembder.",
+    "A(nn)o 1650 d(en) 31 Octobris Haben ihr BurgerRecht",
+    "mitt erlegtem gelde vndt geleistetem eyde erhalten,",
+    "folgende Persohnen.",
+    "Johan Bucholtz Jun. ein Tuchmacher vndt Burgermeisters Sohn.",
+    "Vallentin Bursch ein Tuchmacher vndt Richters Sohn.",
+    "Johan Worleman ein Tuchmacher vndt Burgers Sohn.",
+    "Johan Pichner ein Tuchmacher vndt Burgers Sohn",
+    "Michel Labentz ein Tuchmacher vndt Burgers Sohn.",
+    "Georg Meybaum ein Tuchmacher vndt Burgers Sohn.",
+    "Paul Schmidt ein Klempner vndt frembder gebuhrtig von Dantzig",
+    "Elias Risop ein Tuchmacher vndt Gerichtsverwandten Sohn.",
+    "A(nn)o 1651 d(en) 24 Aprilis Haben ihr BurgerRecht",
+    "mit erlegtem gelde vndt geleistetem eyde erhalten",
+    "folgende Persohnen.",
+    "Georg Musolff ein Schuhmacher vndt Burgers Sohn",
+    "Hanß Kruse ein Schuhmacher vndt Burgers Sohn",
+    "Marten Klatte ein Tuchmacher vndt Vorstädters Sohn.",
+    "Marten Algaß[?] ein Glaser vndt Burgers Sohn."
+   ]
+  }
+ ],
+ "streszczenie": "Przyjęcia do prawa miejskiego w Chojnicach z lat 1648-1651. Późniejsze dopiski wyjaśniają brak wpisów z części lat: w aktach rady nic nie znaleziono, a jeden tom mógł przepaść podczas grabieży i pożaru.",
+ "osoby": [
+  [
+   "Johan Apitz",
+   "Johan Apitz",
+   "nowy obywatel, pochodził z „Friedlandt” w Prusach",
+   "Chojnice"
+  ],
+  [
+   "Peter Bartman",
+   "Peter Bartman",
+   "nowy obywatel, pochodził z „NeWkirch” koło Człuchowa",
+   "Chojnice"
+  ],
+  [
+   "Marten Leusnitzer",
+   "Marten Leusnitzer",
+   "nowy obywatel, pochodził z Leszna",
+   "Chojnice"
+  ],
+  [
+   "Paul Wollenschläger",
+   "Paul Wollenschläger",
+   "nowy obywatel, syn mieszkańca",
+   "Chojnice"
+  ],
+  [
+   "Quirinus Fischer",
+   "Quirinus Fischer",
+   "nowy obywatel, pochodził z „Vogelsburgk” w Turyngii",
+   "Chojnice"
+  ],
+  [
+   "Michael Schuman",
+   "Michael Schuman",
+   "pisarz miejski, nowy obywatel, syn burmistrza",
+   "Chojnice"
+  ],
+  [
+   "Michael Benfitz",
+   "Michael Benfitz",
+   "nowy obywatel, syn mieszkańca przedmieścia",
+   "Chojnice"
+  ],
+  [
+   "Andreas Priebe",
+   "Andreas Priebe",
+   "sukiennik, nowy obywatel, syn mieszkańca przedmieścia",
+   "Chojnice"
+  ],
+  [
+   "Daniel Hoppe",
+   "Daniel Hoppe",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hans Dobe",
+   "Hans Dobe",
+   "piekarz, nowy obywatel, pochodził z „BerenWolde” w Nowej Marchii",
+   "Chojnice"
+  ],
+  [
+   "Christoph Helm",
+   "Christoph Helm",
+   "kotlarz, nowy obywatel, pochodził z „Alphershauß” we Frankonii",
+   "Chojnice"
+  ],
+  [
+   "Matthis Zegenhagen",
+   "Matthis Zegenhagen",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Georgen Foege",
+   "Georg Foege",
+   "sukiennik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marten",
+   "Marten Hasenläger",
+   "sukiennik, nowy obywatel, syn mieszkańca",
+   "Chojnice"
+  ],
+  [
+   "Daniel Feldt",
+   "Daniel Feldt",
+   "kramarz, nowy obywatel, syn rajcy",
+   "Chojnice"
+  ],
+  [
+   "Casper Welandt",
+   "Casper Welandt",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Matthees Drom",
+   "Matthes Drom",
+   "kuśnierz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Georg Priebe",
+   "Georg Priebe",
+   "szewc, nowy obywatel, syn mieszkańca przedmieścia",
+   "Chojnice"
+  ],
+  [
+   "Peter Klatte",
+   "Peter Klatte",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Georg Anspach",
+   "Georg Anspach",
+   "stolarz, nowy obywatel, przybysz",
+   "Chojnice"
+  ],
+  [
+   "Christian Tork",
+   "Christian Tork",
+   "kowal, nowy obywatel, przybysz",
+   "Chojnice"
+  ],
+  [
+   "Johan Bucholtz Jun.",
+   "Johan Bucholtz junior",
+   "sukiennik, nowy obywatel, syn burmistrza",
+   "Chojnice"
+  ],
+  [
+   "Vallentin Bursch",
+   "Valentin Bursch",
+   "sukiennik, nowy obywatel, syn sędziego",
+   "Chojnice"
+  ],
+  [
+   "Johan Worleman",
+   "Johan Worleman",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Johan Pichner",
+   "Johan Pichner",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Michel Labentz",
+   "Michel Labentz",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Georg Meybaum",
+   "Georg Meybaum",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Paul Schmidt",
+   "Paul Schmidt",
+   "blacharz, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Elias Risop",
+   "Elias Risop",
+   "sukiennik, nowy obywatel, syn ławnika",
+   "Chojnice"
+  ],
+  [
+   "Georg Musolff",
+   "Georg Musolff",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hanß Kruse",
+   "Hans Kruse",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Marten Klatte",
+   "Marten Klatte",
+   "sukiennik, nowy obywatel, syn mieszkańca przedmieścia",
+   "Chojnice"
+  ],
+  [
+   "Marten Algaß",
+   "Marten Algaß",
+   "szklarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Simon",
+   "Simon Hasenläger",
+   "sukiennik, nowy obywatel, syn mieszkańca",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Leszno",
+  "Człuchów",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1648-05-26",
+  "1648-06-09",
+  "1650-10-12",
+  "1650-10-31",
+  "1651-04-24"
+ ],
+ "uwagi": "Wpisy na początku strony 136 należą do listy z 26 maja 1648 r. z poprzedniego skanu. „St(ylo) nov(o)” oznacza datę według nowego kalendarza. Przy dwóch osobach zapisano wpłatę w złotych, groszach i denarach. Niepewne nazwiska: Dobe i Algaß."
+}

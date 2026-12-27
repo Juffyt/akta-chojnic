@@ -1,0 +1,165 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "58",
+   "tekst": [
+    "Jsaac kokowskj Ein Meurer.",
+    "Anno 1584 den tagk om(nium) sanctoru(m) hatt Jsaac kokowskj",
+    "sein burgerrecht mit gegebene(m) gelde vnd gethane(m) Aide erhalten Actu(m) vt sup(r)a",
+    "Jeronimus kohel ein kursner",
+    "Anno 1584 Montagk noch Martini hatt Jeronimus kohel ein",
+    "kursner sein burgerrecht erhalte(n) mit gethanem Aide vnd gegebene(m)",
+    "gelde, hatt vrkundlich schein vnd beweis vom hoppenbruch das sein",
+    "geburtsbrieff ver[?] Jm Dantzker krige vorbrant, Actum vt sup(r)a.",
+    "Bendict Burse Tuchmach(er)",
+    "Anno 1584 Montages fur S Thomas hatt Bendict Burse",
+    "ein Tuchmacher vnd burgers sohn sein burgerrecht gewonne(n), mit",
+    "gethanem Aide vnd gegebenen gelde, Actu(m) vt sup(r)a.",
+    "Peter Stutzke Tuchmacher",
+    "Anno 1584 Montagk fur S Thomas hatt peter Stutzke eins burgers",
+    "Sohn vnd Tuchmacher sein burgerrecht erhalten, mit gethane(m) Aide vnd",
+    "gegebenen gelde, Actum vt sup(r)a",
+    "1585",
+    "Gorgen Schroder",
+    "Anno 1585 Montages noch hilarij hatt Gorgen Schroder ein Zimmerma(n)",
+    "sein burgerrecht mit gethane(m) Aide vnd gegebene(m) gelde erhalte(n) &c.",
+    "Steffen Lemme Schneider",
+    "Anno 1585 Montages noch Cantate, hatt Steffen Lemme",
+    "burgers Soen sein burgerrecht, mit gethane(m) Aide vnd gege-",
+    "benen gelde wie gebreuchlich erhalten,"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "59",
+   "tekst": [
+    "Lucas Roß Tischler",
+    "Anno 1585 Montages fur pfingstenn, hatt Lucas Roß seine ge-",
+    "burtt briefe eingebrocht, vnter der stadt kneiphoff konigsbergk",
+    "Sigill genugsam eingebrocht vnd seine Eheliche geburdt erwiesenn,",
+    "danebest mit gegebene(m) gelde vndt gethanen Aide, sein burgerRechtt",
+    "genugsam erhaltenn, Actum vt supra. &c.",
+    "Marte(n) Niesewantz Tuchmacher",
+    "Anno 1585 Montages noch Michaelis hatt Marten Niesewantz",
+    "burgers Sohn sein burgerrecht mit gegebene(m) gelde vnd gethane(m)",
+    "Aide erhalten wie gebreuchlichen, Actu(m) vt sup(r)a",
+    "Hans Boese Tuchmacher",
+    "Anno 1585 Montages noch Michaelis hatt hans Boese burgers",
+    "Sohn sein burgerrecht, mit gegebenem gelde vndt gethanen",
+    "Aide erhalte(n), wie gebreuchlich Actum vt sup(r)a",
+    "Bartholomes Luedicke Schneider",
+    "Anno 1585 Montages noch Michaelis hatt Bartholomes Ludicke",
+    "eins burgers Sohn, sein burgerrecht mit gegebene(m) gelde vndt",
+    "gethane(m) Aidt, wie gebreuchliche(n) erhalte(n), Actum vt sup(r)a.",
+    "Bastian Boese grobschmit",
+    "Anno 1585 Montages fur Lucien, hatt Bastian Boese, burgers Sohn",
+    "sein burgerrecht erhalten mit gethanem Aide vndt gegebene(m) gelde,",
+    "wie recht vnd gebreulich, Actum vt sup(r)a.",
+    "1586",
+    "Dauidt Schultze burgers Sohn",
+    "Anno 1586 {Montages noch Reminiscere} hatt dauidt Schultze ein leinweber vnd burgers Sohn"
+   ]
+  }
+ ],
+ "streszczenie": "Dwanaście przyjęć do prawa miejskiego w Chojnicach z lat 1584-1586. Kuśnierz Jeronimus Kohel nie miał listu urodzenia, bo spłonął mu w czasie wojny gdańskiej. Stolarz Lucas Ross pokazał papiery z Królewca.",
+ "osoby": [
+  [
+   "Jsaac kokowskj",
+   "Isaac Kokowski",
+   "murarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jeronimus kohel",
+   "Jeronimus Kohel",
+   "kuśnierz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Bendict Burse",
+   "Bendict Burse",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Peter Stutzke",
+   "Peter Stutzke",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Schroder",
+   "Gorgen Schroder",
+   "cieśla, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Steffen Lemme",
+   "Steffen Lemme",
+   "krawiec, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Lucas Roß",
+   "Lucas Ross",
+   "stolarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marte(n) Niesewantz",
+   "Marten Niesewantz",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hans Boese",
+   "Hans Boese",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Bartholomes Luedicke",
+   "Bartholomes Luedicke",
+   "krawiec, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Bastian Boese",
+   "Bastian Boese",
+   "kowal, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Dauidt Schultze",
+   "David Schultze",
+   "tkacz płótna, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Królewiec"
+ ],
+ "daty": [
+  "1584-11-01",
+  "1584-11-12",
+  "1584-12-17",
+  "1585-01-14",
+  "1585-05-20",
+  "1585-06-03",
+  "1585-09-30",
+  "1585-12-09",
+  "1586-03-03"
+ ],
+ "uwagi": "„Hoppenbruch” to dawne przedmieście Gdańska, dziś Chmielniki. „Dantzker krig” to wojna króla Stefana Batorego z Gdańskiem z lat 1576-1577. Kneiphof był osobnym miastem w Królewcu. Słowa „Montages noch Reminiscere” dopisano pod ostatnim wpisem ze znakiem wstawki. Daty przeliczono według kalendarza gregoriańskiego. Ostatni wpis kończy się na następnym skanie."
+}

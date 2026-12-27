@@ -1,0 +1,200 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "Andres Reske",
+    "hatt sein burgerRecht gewonnen mit genugsamen erweis-",
+    "sung seiner ehelich geburt, den 15 Nouembris 63",
+    "Samuel Rast.",
+    "hatt sein burgerrecht erhalten den 13 Dece(m)bris. 63.",
+    "Valtin Tymme",
+    "hatt sein ~~g~~ burgerrecht gewonnen neben kundschaft",
+    "seiner geburt den 13 decembris Anno 1563.",
+    "Hans Krolle",
+    "Eodem die et Anno hat hans Krolle sein burger-",
+    "recht gewonne(n), soll ihn Jar vnd tag kundschaft",
+    "seiner geburt beibringen.",
+    "Mathis Moderow",
+    "hatt sein burgerrecht gewonnen wie Recht den 20",
+    "Decemb(ris) Anno 1563.",
+    "Hæc ex veteri Codice et dilaceratis folijs",
+    "collecta sunt, a D(omi)no Georgio Hofman",
+    "sacra apostolica Authoritate Notario",
+    "publico conscripta. Quæ sequuntur",
+    "meis temporibus ~~agebantur~~ acta s(un)t.",
+    "Michael Ludicke",
+    "Notarius propria manu"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "Acta sunt hæc Anno 1564. Consulibus Bene-",
+    "dicto Schepelher et ~~Ludouico~~ Paulo Ludouico,",
+    "Quæstoribus Joanne Tengel et Vrbano Techenn",
+    "Senatoribus Jacobo Harbart Joanne Sabien, Vallen",
+    "tino Musolf et Gregorio Jsbarner. Notario",
+    "Michaele Luedicken.",
+    "Matthias Griesse",
+    "Anno 1564 Montages noch Quasimodogenitj",
+    "hatt Matthis Grisse seyn burgerRecht mit gethanem Aid",
+    "wie gewonlichen erhalten.",
+    "Gorge Buchholtz.",
+    "Anno 1564 den Montag noch Laurentij hatt Gorge",
+    "Buchholtz sein burgerrecht mit gethanem eid gewonnen",
+    "vnd erhalten.",
+    "Cosman Grose",
+    "Anno 1564 den Montag noch Bartholomej hatt",
+    "Cosman Grose mit erhaltung vnd genugsamen vrkund",
+    "seiner ehelichen geburt vnd herkomens, sein burgerrecht",
+    "wie gebreuchlichen erhalten.",
+    "Bernet Nitze",
+    "Anno 1564 den Montag noch Natiuitatis Mariæ",
+    "hatt der Erbare vnd gelherte Bernehartt Nitze noch lob-",
+    "lichem gebrauch mit gethanem Aid sein burgerrecht",
+    "erhalten vnd gewonnen &c Actum vt supra."
+   ]
+  }
+ ],
+ "streszczenie": "Ostatnie przyjęcia do prawa miejskiego z 1563 r. i pierwsze z 1564 r. Notariusz Michael Luedicke zaznacza, że dotąd przepisywał ze starego, poszarpanego kodeksu Georga Hofmana, a dalsze wpisy są już z jego czasów. Podano władze miasta w 1564 r.",
+ "osoby": [
+  [
+   "Andres Reske",
+   "Andres Reske",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Samuel Rast",
+   "Samuel Rast",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Valtin Tymme",
+   "Valtin Tymme",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Krolle",
+   "Hans Krolle",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Mathis Moderow",
+   "Mathis Moderow",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Georgio Hofman",
+   "Georg Hofman",
+   "notariusz publiczny, dawniejszy pisarz księgi",
+   "Chojnice"
+  ],
+  [
+   "Michael Ludicke",
+   "Michael Luedicke",
+   "notariusz",
+   "Chojnice"
+  ],
+  [
+   "Benedicto Schepelher",
+   "Benedict Schepeler",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Paulo Ludouico",
+   "Paul Ludwig",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Joanne Tengel",
+   "Johann Tengel",
+   "kamlarz",
+   "Chojnice"
+  ],
+  [
+   "Vrbano Techenn",
+   "Urban Techen",
+   "kamlarz",
+   "Chojnice"
+  ],
+  [
+   "Jacobo Harbart",
+   "Jacob Harwart",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Joanne Sabien",
+   "Johann Sabien",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Vallentino Musolf",
+   "Valentin Musolf",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Gregorio Jsbarner",
+   "Gregor Isbarner",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Matthias Griesse",
+   "Matthias Griesse",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Gorge Buchholtz",
+   "Gorge Buchholtz",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Cosman Grose",
+   "Cosman Grose",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Bernehartt Nitze",
+   "Bernehartt Nitze",
+   "„uczony”, nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1563-11-15",
+  "1563-12-13",
+  "1563-12-20",
+  "1564-04-10",
+  "1564-08-14",
+  "1564-08-28",
+  "1564-09-11"
+ ],
+ "uwagi": "Pod podpisem notariusza jest jego znak ręczny."
+}

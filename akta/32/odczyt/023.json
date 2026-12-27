@@ -1,0 +1,147 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "36",
+   "tekst": [
+    "Christof Nebelin von Welsnack goltschmi[...]",
+    "Anno 1573 Montags noch Martini hatt Christof Nebelin",
+    "von Welsnack sein geburtsbriefe beigebracht vnd das bur-",
+    "gerrecht wie gewonlich mit gethane(m) Aidt vnd gegebenen",
+    "Aide erhalten. Actum vt sup(r)a.",
+    "Pawel Peterke heckselschnider",
+    "Anno 1573 Montages noch Nicolaj hatt Pawel Peter-",
+    "ke von Zampolno Jacob pultzen schwesters soen sein bur-",
+    "gerrecht, mit abgelegtem Aide vnd gegebene(m) gelde er-",
+    "halten wie recht vnd breuchlichen ist, Actum vt sup(r)a.",
+    "Gorgen Becker ein schuster",
+    "Anno 1573 Montags noch dem heiligen Christage hatt",
+    "Gorgen Becker ein schuster, mit gethane(m) Aide vnd gege-",
+    "benem gelde sein burgerrecht erhalten, Actu(m) vt sup(r)a.",
+    "Bartelt Dauidt barbier",
+    "Eodem Anno et die hatt Bartelt Dauidt ein barbier",
+    "von Dantzick der geburt, sein burgerrecht, mit abgeleg-",
+    "tem Aide vnd gegebenen gelde wie recht ist erhaltenn,",
+    "Actu(m) vt sup(ra).",
+    "Peter Werner Kursner,",
+    "Eodem Anno et die hat Peter Werner von Mitweide"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "37",
+   "tekst": [
+    "ein kursner sein geburtbriefe eingebrocht, sein burger-",
+    "recht mit gethanem Aide vnd gegebenen gelde erhalten.",
+    "Actum vt sup(r)a.",
+    "Marten Finger ein Meltzer",
+    "Anno 1574 Montages noch Triu(m) regu(m) hatt Marten Fin-",
+    "ger sein burgerrecht mit abgelegte(m) Aide vnd gelde wie",
+    "recht ist erhalten, Actu(m) vt sup(r)a.",
+    "Jochim Grunewolt, Wassertreger",
+    "Anno 1574 Montags noch Triu(m) regu(m) hat Jochim Grune-",
+    "wolt wassertreger sein burgerrecht mit abgelegten gelde",
+    "vnd Aide erhalten, wie recht ist, Actu(m) vt sup(r)a.",
+    "Christoff Tabbert schosseldreg(er)[?]",
+    "Eodem Anno et die hatt Christof Tabbert sein burgerrecht",
+    "mit gethanem Aide vnd gegeben gelde erhalte(n) wie recht ist,",
+    "Pawel Laser Bechler",
+    "Eodem die et Anno hatt pawel laser ein bechler von",
+    "Neunburgk sein burgerrecht erhalte(n) wie recht ist, mit",
+    "gegebene(m) gelde vnd abgelegten Aide &c.",
+    "Hans Herttwich Taschner",
+    "Eodem Anno et die hatt hans hertwich ein taschner",
+    "sein burgerrecht erhalte(n) wie recht ist mit gegebene(m)",
+    "gelde vnd gethanen Aide, Actu(m) vt sup(r)a."
+   ]
+  }
+ ],
+ "streszczenie": "Dziesięć przyjęć do prawa miejskiego w Chojnicach z przełomu 1573 i 1574 r. Lista zawodów jest barwna: złotnik, siekacz sieczki, szewc, cyrulik z Gdańska, kuśnierz, słodownik, nosiwoda, tokarz misek, wytwórca kubków i kaletnik.",
+ "osoby": [
+  [
+   "Christof Nebelin",
+   "Christof Nebelin",
+   "złotnik, nowy obywatel, pochodził z „Welsnack”",
+   "Chojnice"
+  ],
+  [
+   "Pawel Peterke",
+   "Pawel Peterke",
+   "siekacz sieczki, nowy obywatel, pochodził z „Zampolno”",
+   "Chojnice"
+  ],
+  [
+   "Jacob pultzen",
+   "Jacob Pultz",
+   "wuj Pawela Peterke",
+   ""
+  ],
+  [
+   "Gorgen Becker",
+   "Gorgen Becker",
+   "szewc, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Bartelt Dauidt",
+   "Bartelt David",
+   "cyrulik, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Peter Werner",
+   "Peter Werner",
+   "kuśnierz, nowy obywatel, pochodził z „Mitweide”",
+   "Chojnice"
+  ],
+  [
+   "Marten Finger",
+   "Marten Finger",
+   "słodownik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jochim Grunewolt",
+   "Jochim Grunewolt",
+   "nosiwoda, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Christoff Tabbert",
+   "Christoff Tabbert",
+   "tokarz misek, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Pawel Laser",
+   "Pawel Laser",
+   "wytwórca kubków, nowy obywatel, pochodził z „Neunburgk”",
+   "Chojnice"
+  ],
+  [
+   "Hans Herttwich",
+   "Hans Herttwich",
+   "kaletnik, nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1573-11-16",
+  "1573-12-07",
+  "1573-12-28",
+  "1574-01-11"
+ ],
+ "uwagi": "Słowo „schosseldreg(er)” (tokarz misek) jest niepewne. Koniec słowa „goltschmidt” ginie w oprawie. W pierwszym wpisie pisarz powtórzył „Aide” zamiast „gelde”. „Zampolno” to prawdopodobnie Sępólno Krajeńskie, „Welsnack” to Wilsnack w Brandenburgii, „Mitweide” to może Mittweida w Saksonii. Miejscowości „Neunburgk” nie ustalono."
+}

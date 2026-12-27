@@ -1,0 +1,186 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "Gabriel Schonefelt.",
+    "Gabriel Schonefelt hatt sein burgerRecht gewonnen",
+    "wie Recht Jn vigilia Michaelis Anno 1552",
+    "Caspar Burse[?]",
+    "Anno 1552 den 19 Sontag Trinitatis hatt",
+    "Casper Burse[?] sein burgerRecht gewonnen.",
+    "Leonart Niesewantz.",
+    "Lenart Niesewantz hatt sein burgerRecht erhalten den",
+    "tag Thomę Anno 1552.",
+    "Hans Kalaw",
+    "Hans Kalaw hatt sein burgerRecht gewonnen wie",
+    "Recht den tag Thome Anno 1552",
+    "Thewes Milike",
+    "Thewes Milike hatt sein burgerRecht gewonnen",
+    "postridie conuersionis Paulj Anno 1553",
+    "Pauel Priebe",
+    "Pauel Priebe hatt sein burgerRecht gewonnen wie",
+    "gewonlich mitwoch noch Lætare. Anno 1553.",
+    "Benedicte[?] Priebe",
+    "Anno 1553 hatt Benedict Priebe sein",
+    "burgerRecht gewonnen wie Recht die quo supra.",
+    "Jacob Nitze",
+    "Jacob Nitze hat sein burgerRecht erhalten den frei-",
+    "tag noch Trinitatis Anno 1553."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "Orban Time.",
+    "Orban Thime hat sein burgerRecht gewonnen wie Recht",
+    "freitags noch Trinitatis Anno 1553",
+    "Jochim Kueblanck",
+    "Jochim Khueblanck hatt sein burgerRecht gewonnen wie",
+    "Recht ist freitags noch Trinitatis Anno 1553.",
+    "Pawel Peter.",
+    "Pauel Peter hatt sein burgerRecht gewonnen wie",
+    "gewonlich Montags noch Joannis Anno 1553",
+    "Marten Harbartt.",
+    "Marten Harbartt hatt sein burgerRecht gewonnen",
+    "wie Recht ist den 10 Septemb(ris) Anno 1553.",
+    "Jacob Pollitzien",
+    "Jacob Poltzien hatt sein burgerRecht gewonnen whie",
+    "Recht ist Anno et die quo supra.",
+    "Thewes Kopman.",
+    "Thewes Kopman hatt sein burgerRecht gewonnen wie",
+    "billich Anno et die quo supra.",
+    "Thomas Dauid.",
+    "Thomas Dauid hatt sein burgerRecht gewonnen wie Recht",
+    "den 10 Septemb(ris) Anno 1553.",
+    "Hans Erdmer.",
+    "Hans Erdmer hatt sein burgerRecht gewonnen. whie",
+    "Recht ist den Montag noch Michaelis Anno 1553."
+   ]
+  }
+ ],
+ "streszczenie": "Szesnaście przyjęć do prawa miejskiego w Chojnicach z lat 1552-1553.",
+ "osoby": [
+  [
+   "Gabriel Schonefelt",
+   "Gabriel Schonefelt",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Caspar Burse",
+   "Caspar Burse",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Leonart Niesewantz",
+   "Leonart Niesewantz",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Kalaw",
+   "Hans Kalaw",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Thewes Milike",
+   "Thewes Milike",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Pauel Priebe",
+   "Pauel Priebe",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Benedict Priebe",
+   "Benedict Priebe",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Nitze",
+   "Jacob Nitze",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Orban Thime",
+   "Orban Thime",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jochim Kueblanck",
+   "Jochim Kueblanck",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Pawel Peter",
+   "Pawel Peter",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marten Harbartt",
+   "Marten Harbartt",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Pollitzien",
+   "Jacob Pollitzien",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Thewes Kopman",
+   "Thewes Kopman",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Thomas Dauid",
+   "Thomas David",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Erdmer",
+   "Hans Erdmer",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1552-09-28",
+  "1552-10-23",
+  "1552-12-21",
+  "1553-01-26",
+  "1553-03-15",
+  "1553-06-02",
+  "1553-06-26",
+  "1553-09-10",
+  "1553-10-02"
+ ],
+ "uwagi": "Nazwisko Burse odczytano z porównania z wyraźnym wpisem na stronie 13. We wpisie Thewesa Milike poprawiono ostatnią cyfrę roku."
+}

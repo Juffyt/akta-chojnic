@@ -1,0 +1,168 @@
+{
+ "skan": 54,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "98",
+   "tekst": [
+    "Thomes Gleser",
+    "A(nn)o D(omi)ni 1602. den 10 Monatstag Junij, hatt Thomes",
+    "Gleser mitt gethanem eide vndtt abgelegtem gel-",
+    "de sein Bürgerrecht gewonnen wie recht ist.",
+    "Bernhard Olbricht.",
+    "A(nn)o D(omi)ni 1602 den 10 Monatstag Junij hatt Bern-",
+    "hardt Olbricht mitt erlegtem gelde vndt ge-",
+    "leistetem eide sein Bürgerrecht gewonnen",
+    "wie recht ist.",
+    "Simon Lubenaw",
+    "A(nn)o D(omi)ni 1603. den 28 Aprilis, hatt Simon Lubenaw",
+    "mitt geleistetem eide vndt erlegten gelde sein Bür-",
+    "gerrecht gewonnen wie recht ist.",
+    "Sub eodem Actu.",
+    "Paul Hanke",
+    "Eodem A(nn)o & die, hatt Paul Hanke mitt getha-",
+    "nem eide vnndt abgelegten gelde, wie recht ist,",
+    "sein Bürgerrecht gewonnen.",
+    "Sub eodem Actu.",
+    "Eodem A(nn)o & die hatt Hans Sabin mitt gelei-",
+    "stetem eide vnndtt erlegtem gelde sein Bürger-",
+    "recht gewonnen, wie recht ist.",
+    "Peter vnndtt Matthis",
+    "die Marungen.",
+    "A(nn)o D(omi)ni 1604 den 13. Monatstag Januarij, haben",
+    "Peter vndt Matthis die Marungen mitt",
+    "geleisteten eide vndt abgelegten gelde, Jr",
+    "Bürgerrecht gewonnen wie Recht ist"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "99",
+   "tekst": [
+    "Sub eodem Actu. Leonardtt Wolff.",
+    "Eodem die & A(nn)o hatt Leonardt Wolff",
+    "mitt geleisteten eide vnndt abgegebenen",
+    "gelde sein Bürgerrecht gewonnen wie",
+    "Recht ist",
+    "Christoff Wilke.",
+    "A(nn)o D(omi)ni 1604. den 22 Januarij, hatt Christoff",
+    "Wilke mitt geleistetem eide vndt abgegebenem",
+    "gelde sein Bürgerrecht gewonnen wie recht ist.",
+    "Greger Schuman",
+    "A(nn)o 1604 den 22 Januarij, hatt Greger Schuman",
+    "mit gethanem eide vndt erlegtem gelde sein Bür-",
+    "gerrecht gewonnen wie recht ist.",
+    "Greger Labentze.",
+    "A(nn)o 1604 den 22 Januarij, hat Greger Labentze mit",
+    "geleistetem eide vndt abgegebenem gelde sein Bür-",
+    "gerrecht gewonnen wie Recht ist.",
+    "Ernst Wolff.",
+    "A(nn)o 1604 den 22 Januarij, hatt Ernst Wolff",
+    "mit geleistetem eide vndt erlegtem gelde sein",
+    "Bürgerrecht gewonnen wie Recht ist.",
+    "Thomes Keppe.",
+    "A(nn)o 1604, den 22 Januarij, hatt Thomes Keppe",
+    "mitt geleistetem eide vndt erlegtem gelde sein Bür-",
+    "gerrecht gewonnen wie Recht ist"
+   ]
+  }
+ ],
+ "streszczenie": "Trzynaście osób przyjętych do prawa miejskiego w Chojnicach w latach 1602-1604, w tym Peter i Matthis Marungowie razem w jednym wpisie.",
+ "osoby": [
+  [
+   "Thomes Gleser",
+   "Thomas Gleser",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Bernhard Olbricht",
+   "Bernhard Olbricht",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Simon Lubenaw",
+   "Simon Lubenaw",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Paul Hanke",
+   "Paul Hanke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Sabin",
+   "Hans Sabin",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Peter",
+   "Peter Marung",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Matthis",
+   "Matthis Marung",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Leonardtt Wolff",
+   "Leonhard Wolff",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Christoff Wilke",
+   "Christoff Wilke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Greger Schuman",
+   "Greger Schuman",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Greger Labentze",
+   "Greger Labentze",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Ernst Wolff",
+   "Ernst Wolff",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Thomes Keppe",
+   "Thomas Keppe",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1602-06-10",
+  "1603-04-28",
+  "1604-01-13",
+  "1604-01-22"
+ ],
+ "uwagi": "„Die Marungen” to Peter i Matthis o wspólnym nazwisku Marung, może bracia. Gleser może być nazwiskiem albo zawodem (szklarz)."
+}

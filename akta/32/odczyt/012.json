@@ -1,0 +1,198 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "14",
+   "tekst": [
+    "Pawel Klatte",
+    "hatt sein burgerRecht gewonnen mit bezeugung seiner",
+    "geburt den 30 Decembris Anno 1561",
+    "Anno 1562",
+    "Hans OsterReicher",
+    "hatt sein burgerRecht gewonne(n) den Montag noch",
+    "Trium Regum Anno 1562",
+    "Marten Kalaw",
+    "Eodem Anno et die hatt Marten Kalaw ~~be~~ mit er-",
+    "weisung seiner geburt das burgerRecht erhalten.",
+    "Peter Hoppe.",
+    "hatt sein burgerRecht erhalten den 19 Januarij",
+    "Anno 1562",
+    "Pawel Schnelle",
+    "hatt sein burgerRecht gewonnen mit ehelicher geburt",
+    "vnd freiheit kundschaft erweisung. 16 Februarij.",
+    "Hans Stahel.",
+    "hatt ~~hans~~ sein burgerRecht mit erweisung ehelich",
+    "geburt erhalten den 8 Aprilis Anno 1562.",
+    "Peter Fritze",
+    "hatt sein burgerRecht erhalten den Montag noch",
+    "Exaudj Anno 1562",
+    "Lorentz Reimer",
+    "hat sein burgerRecht erhalten Mitwochs noch Vitj",
+    "Anno 1562"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "Stentzel Fhas",
+    "hatt sein burgerRecht gewonne(n) eodem die et Anno.",
+    "Orbaen Koppe",
+    "hatt sein burgerRecht erhalten den 14 Septemb(ris) 62",
+    "Casper Teche",
+    "hatt sein burgerRecht erhalten eodem die et Anno",
+    "Marten Pattien",
+    "hatt sein burgerRecht wie gewonlich erhalten den 18",
+    "Septemb(ris) Anno 1562",
+    "Clement Diderick",
+    "hatt sein burgerRecht erhalten den tag Thome 1562",
+    "Jacob Vitkow",
+    "hatt sein burgerRecht gewonnen den tag Jnnocentum",
+    "Vrban Nitze.",
+    "hatt sein burgerRecht wie gewonlich erhalten Jn vigilia",
+    "purificatio(n)is Mariæ Anno 1563",
+    "Anno 1563",
+    "Hans Milte oder Dantzker.",
+    "hatt sein burgerRecht gewonnen mit genugsamer seiner",
+    "ehelichen geburt erweisung den Montag noch",
+    "Quasimodogenitj Anno 1563",
+    "Greg Pattien",
+    "hatt sein burgerRecht erhalten Montags noch Corporis",
+    "Ch(rist)j Anno 1563."
+   ]
+  }
+ ],
+ "streszczenie": "Siedemnaście przyjęć do prawa miejskiego w Chojnicach z lat 1561-1563. Pawel Schnelle przedstawił świadectwo ślubnego pochodzenia i wolności osobistej.",
+ "osoby": [
+  [
+   "Pawel Klatte",
+   "Pawel Klatte",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans OsterReicher",
+   "Hans Osterreicher",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marten Kalaw",
+   "Marten Kalaw",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Peter Hoppe",
+   "Peter Hoppe",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Pawel Schnelle",
+   "Pawel Schnelle",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Stahel",
+   "Hans Stahel",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Peter Fritze",
+   "Peter Fritze",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Reimer",
+   "Lorentz Reimer",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Stentzel Fhas",
+   "Stentzel Fhas",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Orbaen Koppe",
+   "Orbaen Koppe",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Casper Teche",
+   "Casper Teche",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marten Pattien",
+   "Marten Pattien",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Clement Diderick",
+   "Clement Diderick",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Vitkow",
+   "Jacob Vitkow (Witkow)",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Vrban Nitze",
+   "Urban Nitze",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Milte oder Dantzker",
+   "Hans Milte (Dantzker)",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Greg Pattien",
+   "Greg Pattien",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1561-12-30",
+  "1562-01-12",
+  "1562-01-19",
+  "1562-02-16",
+  "1562-04-08",
+  "1562-05-11",
+  "1562-06-17",
+  "1562-09-14",
+  "1562-09-18",
+  "1562-12-21",
+  "1562-12-28",
+  "1563-02-01",
+  "1563-04-19",
+  "1563-06-14"
+ ],
+ "uwagi": "Rok przy Vrbanie Nitze poprawiono z 1562 na 1563. Wpis stoi jeszcze nad nagłówkiem 1563."
+}

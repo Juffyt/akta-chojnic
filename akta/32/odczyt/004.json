@@ -1,0 +1,136 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "Formular des Eydes/",
+    "Welchen ein jedweder leisten muß/",
+    "Der das Bürger-Recht in der Königl. Stadt Conitz",
+    "gewinnen will:",
+    "Auff Verordnung",
+    "E. E. Hochw. Rahts daselbst/",
+    "Durch den Druck publiciret Anno 1719.",
+    "JCh N. N. schwere und gelobe GOtt",
+    "dem Allmächtigen/ daß ich Jhro Königlichen",
+    "Majestät in Pohlen/ dem Ampte Schlochau/",
+    "und E. E. Raht {und Gericht} dieser Stadt Conitz wil ge-",
+    "treu und gehorsam seyn/ Jhre Gesetze/ Be-",
+    "fehle/ Ordnung/ Geboth und Verboth halten/ ihren",
+    "Frommen/ Ehr und Nutzen fordern/ Schaden war-",
+    "nen und wenden nach meinem höchsten Vermögen/",
+    "und so ich irgend Sachen höre und erfahre/ daraus",
+    "den Herren Bürgermeisteren und Rahts-Personen",
+    "Unehr/ der Stadt Schaden und Unheil entstehen",
+    "möchte/ wil ich solches nicht verschweigen/ sondern",
+    "ohne Verzug anzeigen und offenbaren: so ich auch mit",
+    "jemand in Jrrung käme/ darum wil ich bey gebühren-",
+    "der Obrigkeit bin(n)en Landes Recht fordern und Recht",
+    "leiden/ bürgerliche und nachbarliche Pflicht/ und al-",
+    "les was mir wegen gemeiner Stadt-Noth aufferleget",
+    "und anbefohlen wird/ mit aller Unterthänigkeit fleis-",
+    "sig ausrichten/ auff alle Gebothe und Forderung mei-",
+    "ner Obrigkeit gehorsamst erscheinen/ dergleichen",
+    "Ober- und Unter-Gewehr/ wie ich jetzund erscheine/",
+    "mein eigenes haben/ auch die Monathliche und an-",
+    "dere Contributiones treulich entrichten/ und sonsten",
+    "mich halten/ wie einem getreuen und gehorsamen",
+    "Bürger zugehöret: als mir GOtt helffe/ und",
+    "sein heiliges Evangelium!"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Anno 1564 Consulibus Benedicto",
+    "Schepeler et Paulo Ludowico, Quęstoribus Jo-",
+    "anne Tengel et Vrbano Techenn, Senatoribus",
+    "Jacobo Harwart. Joanne Sabienn. Vallentino Mu-",
+    "solf et Gregorio Jsbarner, Notario Michaele",
+    "Luedicken, In hunc librum, Ciues iuramento",
+    "Ciuitatj Chonicz obligatj, conscriptj sunt, ex ve-",
+    "teri Codice diruptis folijs, collectj.",
+    "Actum feria secunda post",
+    "festum Natiuit: Mariæ",
+    "Anno quo supra.",
+    "Bürger Buch. C.[?]",
+    "Zu Konitz Von Ao 1550."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej drukowana w 1719 r. rota przysięgi, którą składał każdy, kto chciał dostać prawo miejskie w Chojnicach. Po prawej wpis z 1564 r.: obywateli spisano w tej księdze na nowo ze starego kodeksu, z którego wypadały karty.",
+ "osoby": [
+  [
+   "Benedicto Schepeler",
+   "Benedict Schepeler",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Paulo Ludowico",
+   "Paul Ludwig",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Joanne Tengel",
+   "Johann Tengel",
+   "kamlarz",
+   "Chojnice"
+  ],
+  [
+   "Vrbano Techenn",
+   "Urban Techen",
+   "kamlarz",
+   "Chojnice"
+  ],
+  [
+   "Jacobo Harwart",
+   "Jacob Harwart",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Joanne Sabienn",
+   "Johann Sabien",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Vallentino Musolf",
+   "Valentin Musolf",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Gregorio Jsbarner",
+   "Gregor Isbarner",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Michaele Luedicken",
+   "Michael Luedicke",
+   "notariusz",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564-09-11",
+  "1719"
+ ],
+ "uwagi": "Lewa strona to druk, dopisek „und Gericht” zrobiono piórem na marginesie. Tytuł „Bürger Buch” dopisała późniejsza ręka. Pominięto późniejsze numery archiwalne ołówkiem. Data: poniedziałek po Narodzeniu Marii 1564, czyli 11 września."
+}

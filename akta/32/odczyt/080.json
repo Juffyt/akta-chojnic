@@ -1,0 +1,470 @@
+{
+ "skan": 80,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "150",
+   "tekst": [
+    "Anno 1686 d(en) 16 Decembr(is): haben folgende",
+    "Persohnen ihr Bürger Recht durch ablegun[g]",
+    "des gewöhnlichen Bürger Eydes erhalten",
+    "H(err): Phielipp Tischler, von alt-Gesnitz, {Kauffmann, nachhero Sch[öppe].}",
+    "Lucas Schram, von Cörlin, {Barbier.}",
+    "Matthis Heycke: ~~Becker~~",
+    "Jacob Fretter, von Dantzig, ~~ein Tischer.~~",
+    "Michel Königsberger, ein einheimischer, {Seiler.}",
+    "Christoph Lange, von Königberg {aus Preüssen}",
+    "Nathanael Jentsch, von Dantzig, {Loß-becker.}",
+    "Hanß Kolbe, von Keben auf er oder",
+    "Martin Laube, von Friedberg auß der Neumar[ck]",
+    "Anno 1688. d(en) 25 Octobr(is) Sind Bürger",
+    "geworden, haben ihren Eydt gethan",
+    "vnd ihr gewehr gelöset",
+    "Martin Woyk, ~~Tuchmacher~~ {Schuster} }",
+    "Martin Benwitz, {Tuchmacher.} }",
+    "Christian Post, {Tuchmacher.} }",
+    "Georg Landmeßer {Schuster} } Ein heimische.",
+    "Jacob Landmeßer, {Schuster} }",
+    "Martin Wolschläger, {Tuchmacher.} }",
+    "Paul Tech[?], {Tuchmacher.} }",
+    "Martin Tosin, von Elbing, Kunstpfeiffer",
+    "Martin Trautman, von Brieg {aus Schlesien} Kunstpfeifer.",
+    "Christian Greitsch, von Landsberck auß Preüsen, {Tuch[macher].}",
+    "Christian Goldfried, von Dantzig, ein Tischer",
+    "Matthis Heicke, von Schöneck, Loß becker.",
+    "Hanß Kannenberg, von Insterburg auß Preüßen",
+    "Gürgen Krück, von der Liegnitz, tuchscherrer.",
+    "Peter Liebnau, von der Schlop {in Groß-Polen} Loß-becker",
+    "Johan Kohnstehn, auß Dantzig, höcker",
+    "Anno 1688 d(en): 3 Novembr(is): sind Bürger ge-",
+    "worden haben geeydiget, v(nd): Ihr gewehr geleset.",
+    "Hanß Bleßing, Einheimischer, {Schuster.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "151",
+   "tekst": [
+    "Heinrich Schlüter, von Falckenburg, handelsman",
+    "Jacob Wolff, von Neustadt {auß Preüssen} Riemer",
+    "Zacharias Dickel, von Belgardt, Kirschner",
+    "Anno 1690 d(en) 2[.] April Bürger geworden",
+    "haben geeydiget und ihr gewehr",
+    "gelöset. als",
+    "H(err): Jacob Wilcke von Friedland, L L. Studiosus, {erstlich Schöppe alhier, zuletzt",
+    "Rahtsverwandter und Notarius in Friedland.}",
+    "Adam Böse, Sattler, von Schlochau, {aus Preüssen.}",
+    "Michel Schuman Schuster, Einheimischer",
+    "Abraham Schön, Kupferschmidt, von Dantzig {aus Preüssen.}",
+    "Friedrich Jacob Woyke, Riemer aus Goldingen {von Curland.}",
+    "Paul Posenau, Weißgärber, aus ~~Mitau von Curland~~ {Niedau bey Marienburg.}",
+    "Daniel Düringer, Leinweber von Pirna {in Meissen.}",
+    "Johan Alexandrowitz, Pohln(ischer): Schuster von ~~heisen~~ {Gnisen aus Pohlen} {Päpstisch}",
+    "Caspar Sanfftleben, von Groß-Glogau, Riemer.",
+    "Anno 1691 d(en) 2 April: Sind Bürger",
+    "geworden haben geeydiget und",
+    "Ihr gewehr gelöset:",
+    "H(err): Andreas Klatt, Patricius, {Kriegs-Bedienter,",
+    "nachheriger Schöppe und Vice-Schöppen-Altermann.} {Nahm die Päpstische religion ungefehr drey",
+    "Stunden vor seinem Tode an A(nn)o 1720. d. 19. Junij}",
+    "H(err) Daniel Hancke, Patritius Apothecker, {hernach",
+    "Schöppe, Rahtsverwandter und Burgermeister.}",
+    "Andres Kohls, tuchmacher, {Einheimischer.}",
+    "David Zahrt, tuchmacher, {Einheimischer.}",
+    "Samuel Klander, {Seiden-}färber, {von Dantzig in Preüssen. Ward relegirt von der Stad.}",
+    "Georg Jensch, Weißgärber, {von Dantzig in Preüssen. Lieff weg.}",
+    "Anno 1692 d(en) 28 July: sind Bürger",
+    "geworden haben geeydiget und",
+    "Ihr gewehr gelöset:",
+    "Phielipp Andres Zinck[?], Uhrmacher, {von Glücksburg in Holstein.}",
+    "Heinrich Lockkelwitz[?], Orgelbauer {von Rostock aus Meckelburg}",
+    "Johan Bergien[?], Kauffman, {von Friedland aus Preussen, hernach Vorsteher der Stad-Kirche,",
+    "Schöppe, Rahtsverwandter und ältester Cämmerer.}",
+    "Carl Christoph Petzel, Mahler, {von Leipzig in Meissen.}",
+    "David Pauli, Schneider, {von Birnbaum aus Groß-Pohlen, hernach Vorsteher der Hospital-Kirche zum H. Geist.}",
+    "Nathanael Pföhrtner, Bohrtenmacher, {Einheimischer.}",
+    "Nathanael Paap, Violenmacher, {von Dantzig in Preüssen, nachhero Vorsteher der Stad-Kirche.}",
+    "Johan Phielipp Knoll, Maurer, {von Memmingen in Schwaben.}",
+    "Jochim Erdtman, Leinweber, {von Cößlin in Pommern.}",
+    "Johan Horst, töpfer, {von Neuenburg in Preüssen.}"
+   ]
+  }
+ ],
+ "streszczenie": "Przyjęcia do prawa miejskiego w Chojnicach z lat 1686-1692. Nowi obywatele wykupywali broń. Wśród nich są zegarmistrz, organmistrz, lutnik i miejscy muzykanci. O Andreasie Klatcie dopisano, że trzy godziny przed śmiercią w 1720 r. przeszedł na katolicyzm.",
+ "osoby": [
+  [
+   "Phielipp Tischler",
+   "Phielipp Tischler",
+   "kupiec, nowy obywatel, później ławnik, pochodził z „alt-Gesnitz”",
+   "Chojnice"
+  ],
+  [
+   "Lucas Schram",
+   "Lucas Schram",
+   "cyrulik, nowy obywatel, pochodził z Karlina",
+   "Chojnice"
+  ],
+  [
+   "Matthis Heycke",
+   "Matthis Heycke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Fretter",
+   "Jacob Fretter",
+   "nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Michel Königsberger",
+   "Michel Königsberger",
+   "powroźnik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Christoph Lange",
+   "Christoph Lange",
+   "nowy obywatel, pochodził z Królewca",
+   "Chojnice"
+  ],
+  [
+   "Nathanael Jentsch",
+   "Nathanael Jentsch",
+   "piekarz, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Hanß Kolbe",
+   "Hans Kolbe",
+   "nowy obywatel, pochodził z Chobieni",
+   "Chojnice"
+  ],
+  [
+   "Martin Laube",
+   "Martin Laube",
+   "nowy obywatel, pochodził ze Strzelec Krajeńskich",
+   "Chojnice"
+  ],
+  [
+   "Martin Woyk",
+   "Martin Woyk",
+   "szewc, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Martin Benwitz",
+   "Martin Benwitz",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Christian Post",
+   "Christian Post",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Georg Landmeßer",
+   "Georg Landmesser",
+   "szewc, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Jacob Landmeßer",
+   "Jacob Landmesser",
+   "szewc, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Martin Wolschläger",
+   "Martin Wolschläger",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Paul Tech",
+   "Paul Tech",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Martin Tosin",
+   "Martin Tosin",
+   "muzyk miejski, nowy obywatel, pochodził z Elbląga",
+   "Chojnice"
+  ],
+  [
+   "Martin Trautman",
+   "Martin Trautman",
+   "muzyk miejski, nowy obywatel, pochodził z Brzegu",
+   "Chojnice"
+  ],
+  [
+   "Christian Greitsch",
+   "Christian Greitsch",
+   "sukiennik, nowy obywatel, pochodził z Górowa Iławeckiego",
+   "Chojnice"
+  ],
+  [
+   "Christian Goldfried",
+   "Christian Goldfried",
+   "stolarz, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Matthis Heicke",
+   "Matthis Heicke",
+   "piekarz, nowy obywatel, pochodził ze Skarszew",
+   "Chojnice"
+  ],
+  [
+   "Hanß Kannenberg",
+   "Hans Kannenberg",
+   "nowy obywatel, pochodził z Insterburga",
+   "Chojnice"
+  ],
+  [
+   "Gürgen Krück",
+   "Gürgen Krück",
+   "postrzygacz sukna, nowy obywatel, pochodził z Legnicy",
+   "Chojnice"
+  ],
+  [
+   "Peter Liebnau",
+   "Peter Liebnau",
+   "piekarz, nowy obywatel, pochodził z Człopy",
+   "Chojnice"
+  ],
+  [
+   "Johan Kohnstehn",
+   "Johan Kohnstehn",
+   "kramarz, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Hanß Bleßing",
+   "Hans Blessing",
+   "szewc, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Heinrich Schlüter",
+   "Heinrich Schlüter",
+   "kupiec, nowy obywatel, pochodził ze Złocieńca",
+   "Chojnice"
+  ],
+  [
+   "Jacob Wolff",
+   "Jacob Wolff",
+   "rymarz, nowy obywatel, pochodził z Wejherowa",
+   "Chojnice"
+  ],
+  [
+   "Zacharias Dickel",
+   "Zacharias Dickel",
+   "kuśnierz, nowy obywatel, pochodził z Białogardu",
+   "Chojnice"
+  ],
+  [
+   "Jacob Wilcke",
+   "Jacob Wilcke",
+   "student prawa, nowy obywatel, ławnik, później rajca i notariusz w Debrznie, skąd pochodził",
+   "Chojnice"
+  ],
+  [
+   "Adam Böse",
+   "Adam Böse",
+   "siodlarz, nowy obywatel, pochodził z Człuchowa",
+   "Chojnice"
+  ],
+  [
+   "Michel Schuman",
+   "Michel Schuman",
+   "szewc, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Abraham Schön",
+   "Abraham Schön",
+   "kotlarz, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Jacob Woyke",
+   "Friedrich Jacob Woyke",
+   "rymarz, nowy obywatel, pochodził z Kuldygi",
+   "Chojnice"
+  ],
+  [
+   "Paul Posenau",
+   "Paul Posenau",
+   "białoskórnik, nowy obywatel, pochodził z Nidowa",
+   "Chojnice"
+  ],
+  [
+   "Daniel Düringer",
+   "Daniel Düringer",
+   "tkacz płótna, nowy obywatel, pochodził z Pirny",
+   "Chojnice"
+  ],
+  [
+   "Johan Alexandrowitz",
+   "Johan Alexandrowitz",
+   "szewc, nowy obywatel, polski szewc, pochodził z Gniezna",
+   "Chojnice"
+  ],
+  [
+   "Caspar Sanfftleben",
+   "Caspar Sanfftleben",
+   "rymarz, nowy obywatel, pochodził z Głogowa",
+   "Chojnice"
+  ],
+  [
+   "Andreas Klatt",
+   "Andreas Klatt",
+   "nowy obywatel, z rodziny patrycjuszy, później ławnik, zmarł w 1720 po przejściu na katolicyzm",
+   "Chojnice"
+  ],
+  [
+   "Daniel Hancke",
+   "Daniel Hancke",
+   "aptekarz, nowy obywatel, z rodziny patrycjuszy, później ławnik, rajca i burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Andres Kohls",
+   "Andres Kohls",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "David Zahrt",
+   "David Zahrt",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Samuel Klander",
+   "Samuel Klander",
+   "farbiarz jedwabiu, nowy obywatel, wydalony z miasta, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Georg Jensch",
+   "Georg Jensch",
+   "białoskórnik, nowy obywatel, pochodził z Gdańska, uciekł",
+   "Chojnice"
+  ],
+  [
+   "Phielipp Andres Zinck",
+   "Phielipp Andres Zinck",
+   "zegarmistrz, nowy obywatel, pochodził z Glücksburga",
+   "Chojnice"
+  ],
+  [
+   "Heinrich Lockkelwitz",
+   "Heinrich Lockkelwitz",
+   "organmistrz, nowy obywatel, pochodził z Rostocku",
+   "Chojnice"
+  ],
+  [
+   "Johan Bergien",
+   "Johan Bergien",
+   "kupiec, nowy obywatel, później przełożony kościoła miejskiego, ławnik, rajca i najstarszy kamlarz, pochodził z Debrzna",
+   "Chojnice"
+  ],
+  [
+   "Carl Christoph Petzel",
+   "Carl Christoph Petzel",
+   "malarz, nowy obywatel, pochodził z Lipska",
+   "Chojnice"
+  ],
+  [
+   "David Pauli",
+   "David Pauli",
+   "krawiec, nowy obywatel, później przełożony kościoła szpitalnego św. Ducha, pochodził z Międzychodu",
+   "Chojnice"
+  ],
+  [
+   "Nathanael Pföhrtner",
+   "Nathanael Pföhrtner",
+   "pasamonik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Nathanael Paap",
+   "Nathanael Paap",
+   "lutnik, nowy obywatel, później przełożony kościoła miejskiego, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Johan Phielipp Knoll",
+   "Johan Phielipp Knoll",
+   "murarz, nowy obywatel, pochodził z Memmingen",
+   "Chojnice"
+  ],
+  [
+   "Jochim Erdtman",
+   "Jochim Erdtman",
+   "tkacz płótna, nowy obywatel, pochodził z Koszalina",
+   "Chojnice"
+  ],
+  [
+   "Johan Horst",
+   "Johan Horst",
+   "garncarz, nowy obywatel, pochodził z Nowego",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Karlino",
+  "Gdańsk",
+  "Królewiec",
+  "Chobienia",
+  "Strzelce Krajeńskie",
+  "Elbląg",
+  "Brzeg",
+  "Górowo Iławeckie",
+  "Skarszewy",
+  "Czerniachowsk",
+  "Legnica",
+  "Człopa",
+  "Złocieniec",
+  "Wejherowo",
+  "Białogard",
+  "Debrzno",
+  "Człuchów",
+  "Kuldīga",
+  "Nidowo",
+  "Malbork",
+  "Pirna",
+  "Gniezno",
+  "Głogów",
+  "Glücksburg",
+  "Rostock",
+  "Lipsk",
+  "Międzychód",
+  "Memmingen",
+  "Koszalin",
+  "Nowe"
+ ],
+ "daty": [
+  "1686-12-16",
+  "1688-10-25",
+  "1688-11-03",
+  "1690-04",
+  "1691-04-02",
+  "1692-07-28",
+  "1720-06-19"
+ ],
+ "uwagi": "Dzień w dacie z kwietnia 1690 r. jest poprawiony, widać tylko cyfrę 2 na początku. „Alt-Gesnitz” to może Altjeßnitz w Saksonii. „Loß-becker” to piekarz luźnego pieczywa. „Kunstpfeiffer” to miejski muzyk grający na instrumentach dętych. Przy Matthisie Heycke i Jacobie Fretterze zawód przekreślono. Niepewne: Tech, Zinck, Lockkelwitz (może Tockkelwitz) i Bergien (może Vergien)."
+}

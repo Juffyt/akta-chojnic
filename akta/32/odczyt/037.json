@@ -1,0 +1,166 @@
+{
+ "skan": 37,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "64",
+   "tekst": [
+    "Petter Sabinskj. ein Schmitt",
+    "Anno 89 den 16 Januarij, hatt Petter",
+    "Sabinskj vohnn Schabin, Mitt Brieff vnnd",
+    "Sigell Seyne geburtt bewysenn Sein Burger-",
+    "recht Mitt getanem eyde, vnd gegebenem",
+    "gelde, wie gebreuchlich erhaltt(en) Actum Vt Supra &c.",
+    "Hans Letzell. ein Schmitt",
+    "Anno 89 den Montag Nach Laetare hatt Hans",
+    "Letzell vohnn der Neysse Mit Brieff vnnd Sigell",
+    "Seyne geburtt bewysenn. Sein Burgerrecht Mit",
+    "getanem eyde, vnd gegebenem gelde, wie ge-",
+    "breuchlich erhalt(en). Actum Vt Supra &c.",
+    "Tewes Mosolff.",
+    "Anno 89 den 4 July hat Tewes Mosolff eines Burgers",
+    "herrn Valtenn Mosolff Seligernn Sohnn. Mit abgegebenem",
+    "gelde ~~Sein~~ vnnd abgelegttem eyde Sein Burgerrecht",
+    "gewonnenn. Actum Vt Supra &c.",
+    "Michell krackaw.",
+    "Anno 89 den 21 Augustj hatt Michell krackaw",
+    "vohnn Stargartt ahnn der Jhne Aus Pommernn,",
+    "Mit abgegebenem gelde vnnd abgelegttenn eyde",
+    "Sein Burgerrecht gewonnenn: Act(um) Vt Supra &c."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "65",
+   "tekst": [
+    "Michell klatte",
+    "Anno 1589 Den 21 Octobris hatt Michell klatte",
+    "des herrn petter klattenn Sohnn, Sein Burgerrechtt",
+    "Mitt getanem eyde vnnd gegebenem gelde wie ge-",
+    "breuchlichenn erhaltt(en).",
+    "Simonn Lyder",
+    "Anno 1589 Den 21 Octobris hat in gleicher gestalt",
+    "Simonn Lider eines Burgers Sohnn vonn der Conitz",
+    "Mit erlegung Seiner gebur vnnd getanem eyde",
+    "Sein Burgerrecht gewonn(en) Actum Vt Supra:",
+    "Petter Lindo",
+    "Anno 1589 Den 21 Octobris hatt pett(er) Lindo Matz",
+    "Lindo Sohn[?] Sein Burgerrecht Mit getanem eyde vnnd gegebenem",
+    "gelde wie gebreuchlichenn gewonnenn, Actum Vt Supra.",
+    "Burchartt Bucholtz.",
+    "Anno 1589 Den 21 Octobris hat Burchartt Bucholtz",
+    "Jurgenn Bucholtzenn Sein Sohnn Mit Abgegebenem",
+    "gelde vnnd Abgelegttem eyde Sein Burgerrechtt",
+    "gewonne(n). Act(um) Vt Supra.",
+    "Jurgenn krop.",
+    "Anno 1589 Den 21 Octobris hatt Jurgenn",
+    "kroppe vonn Belgarttenn Aus Pommernn, Mit",
+    "briffe vnnd Sigell Seine geburtt bewisenn, Sein",
+    "Burgerrecht Mit getanem eyde vnnd gegebenem gelde",
+    "Sein burgerrecht gewonne(n). Actum Vt Supra"
+   ]
+  }
+ ],
+ "streszczenie": "Dziewięć przyjęć do prawa miejskiego w Chojnicach z 1589 r., w tym pięć z jednego dnia, 21 października. Przybysze pochodzili z Nysy, Stargardu i Białogardu.",
+ "osoby": [
+  [
+   "Petter Sabinskj",
+   "Petter Sabinski",
+   "kowal, nowy obywatel, pochodził ze „Schabin”",
+   "Chojnice"
+  ],
+  [
+   "Hans Letzell",
+   "Hans Letzell",
+   "kowal, nowy obywatel, pochodził z Nysy",
+   "Chojnice"
+  ],
+  [
+   "Tewes Mosolff",
+   "Tewes Mosolff",
+   "nowy obywatel, syn Valtena",
+   "Chojnice"
+  ],
+  [
+   "Valtenn Mosolff",
+   "Valten Mosolff",
+   "obywatel, nieżyjący ojciec Tewesa",
+   "Chojnice"
+  ],
+  [
+   "Michell krackaw",
+   "Michel Krackaw",
+   "nowy obywatel, pochodził ze Stargardu",
+   "Chojnice"
+  ],
+  [
+   "Michell klatte",
+   "Michel Klatte",
+   "nowy obywatel, syn Pettera",
+   "Chojnice"
+  ],
+  [
+   "petter klattenn",
+   "Petter Klatte",
+   "ojciec Michela",
+   "Chojnice"
+  ],
+  [
+   "Simonn Lyder",
+   "Simon Lyder",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Petter Lindo",
+   "Petter Lindo",
+   "nowy obywatel, syn Matza",
+   "Chojnice"
+  ],
+  [
+   "Matz Lindo",
+   "Matz Lindo",
+   "ojciec Pettera",
+   "Chojnice"
+  ],
+  [
+   "Burchartt Bucholtz",
+   "Burchartt Bucholtz",
+   "nowy obywatel, syn Jurgena",
+   "Chojnice"
+  ],
+  [
+   "Jurgenn Bucholtzenn",
+   "Jurgen Bucholtz",
+   "ojciec Burchartta",
+   "Chojnice"
+  ],
+  [
+   "Jurgenn krop",
+   "Jurgen Krop",
+   "nowy obywatel, pochodził z Białogardu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Nysa",
+  "Stargard",
+  "Białogard"
+ ],
+ "daty": [
+  "1589-01-16",
+  "1589-03-13",
+  "1589-07-04",
+  "1589-08-21",
+  "1589-10-21"
+ ],
+ "uwagi": "Słowa „Matz Lindo Sohn” są dopisane na skraju i ścieśnione. „Schabin” to może Szubin albo Żabin. „Stargartt ahnn der Jhne” to Stargard nad Iną. W ostatnim wpisie pisarz powtórzył słowa „Sein Burgerrecht”. Poniedziałek po niedzieli Laetare przeliczono według kalendarza gregoriańskiego."
+}

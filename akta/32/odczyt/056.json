@@ -1,0 +1,195 @@
+{
+ "skan": 56,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "102",
+   "tekst": [
+    "Dauid Liße.",
+    "A(nn)o D(omi)ni 1604 den 28 Septembris hat Dauid Liße",
+    "mitt geleistetem eide vndt erlegtem gelde sein",
+    "Bürgerrecht gewonnen wie recht ist",
+    "Marten Patin",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Marten Patin mit",
+    "geleistetem eide vndt erlegtem gelde sein Bürgerrecht",
+    "gewonnen wie recht ist.",
+    "Burchardt Hase",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Burchardt Hase mit",
+    "erlegtem gelde vndt gethanem eide sein Bürgerrecht",
+    "wie recht ist gewonnen.",
+    "Michel Vchalle[?].",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Michel Vchale[?] mit ge-",
+    "leistetem eide vndt erlegtem gelde sein Bürgerrecht",
+    "gewonnen wie recht ist.",
+    "Thomes Werner",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Thomes Werner mit",
+    "geleisteten eide vndt gethanem eide sein Bürgerrecht",
+    "gewonnen wie recht ist.",
+    "Greger Semraw.",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat ~~Thomes~~ Greger Sem-",
+    "raw mit abgegebenem gelde vndt gethanem eide wie",
+    "recht ist sein Bürgerrecht gewonnen.",
+    "Bartel Luder.",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Bartel Luder mit ge-",
+    "leistetem eide vndt erlegtem gelde sein Bürgerrecht",
+    "gewonnen wie recht ist.",
+    "Michel Gleser",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Michel Gleser mit ge-",
+    "leistetem eide vndt erlegtem gelde sein Bürgerrecht",
+    "gewonnen wie recht ist."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "103",
+   "tekst": [
+    "Abraham Wandaw.",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Abraham Wandaw",
+    "mit geleistetem eide vndt erlegtem gelde sein Bür-",
+    "gerrecht gewonnen wie recht ist",
+    "Hans Dauid",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Hans Dauid mit er-",
+    "legtem gelde vndt gethanem eide sein Bürgerrecht",
+    "gewonnen wie recht ist",
+    "Michel Bileke[?]",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Michel Bileke[?] mit ge-",
+    "leistetem eide vndt erlegtem gelde sein Bürgerrecht",
+    "gewonnen wie recht ist.",
+    "Ernst Klare.",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Ernst Klare mit erlegtem",
+    "gelde vndt gethanem eide sein Bürgerrecht gewon-",
+    "nen wie recht ist.",
+    "Paul Bartman.",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Paul Bartman mit",
+    "geleistetem eide vndt gegebenem gelde sein Bürgerrecht",
+    "gewonnen, wie recht ist.",
+    "Matz Damaschke.",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Matz Damaschke mit",
+    "gethanem eide vndt erlegtem gelde sein Bürger-",
+    "recht gewonnen, wie recht ist.",
+    "Casper Harbart.",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Casper Harbart mit ge-",
+    "leistetem eide vndt erlegtem gelde sein Bürgerrecht",
+    "gewonnen, wie recht ist.",
+    "Casper Biberaw",
+    "A(nn)o D(omi)ni 1606 den 10 Aprilis, hat Casper Biberaw mit",
+    "gethanem eide vndt erlegtem gelde sein Bürgerrecht",
+    "gewonnen, wie recht ist"
+   ]
+  }
+ ],
+ "streszczenie": "Szesnaście przyjęć do prawa miejskiego w Chojnicach: jedno z września 1604 r. i piętnaście z jednego dnia, 10 kwietnia 1606 r.",
+ "osoby": [
+  [
+   "Dauid Liße",
+   "David Liße",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marten Patin",
+   "Marten Patin",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Burchardt Hase",
+   "Burchardt Hase",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Michel Vchalle",
+   "Michel Uchalle",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Thomes Werner",
+   "Thomas Werner",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Greger Semraw",
+   "Greger Semraw",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Bartel Luder",
+   "Bartel Luder",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Michel Gleser",
+   "Michel Gleser",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Abraham Wandaw",
+   "Abraham Wandaw",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Dauid",
+   "Hans David",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Michel Bileke",
+   "Michel Bileke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Ernst Klare",
+   "Ernst Klare",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Paul Bartman",
+   "Paul Bartman",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Matz Damaschke",
+   "Matz Damaschke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Casper Harbart",
+   "Casper Harbart",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Casper Biberaw",
+   "Casper Biberaw",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1604-09-28",
+  "1606-04-10"
+ ],
+ "uwagi": "Niepewne nazwiska: Vchalle i Bileke (może Büleke). Przy Wernerze pisarz dwa razy wpisał przysięgę („eide”), zapewne zamiast pieniędzy."
+}

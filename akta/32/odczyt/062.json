@@ -1,0 +1,296 @@
+{
+ "skan": 62,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "114",
+   "tekst": [
+    "Simon Hessing Ein Meltzer d(er) Geburt Von Mosintz[?].",
+    "A(nn)o eodem & die hatt Simon Hessing mit geleistetem Eide vndt erlegtem",
+    "gelde sein Burgerrecht gewonnen, Wie Recht ist.",
+    "Christoff Adolff Von Bartelsdorff aus der Schlesy Ein",
+    "Becker",
+    "A(nn)o eodem & die hatt Christoff Adolff mit geleistetem Eide vndt gegebenem",
+    "gelde sein Burgerrecht erhallten, Wie Recht Ist.",
+    "Jacob Dobrick Ein Meltzer.",
+    "Anno eodem & die hatt Jacob Dobrick mit gethanem Eide vndt gegebenem",
+    "gelde sein Burgerrecht gewonnen, Wie Recht ist.",
+    "Hans Wichman ein Schwerdtfeger der Geburt Von Wollgast",
+    "aus Pommernn.",
+    "Anno eodem & die hatt Hans Wichman mit gethanem Eide vndt erleg-",
+    "tem gelde sein Burgerrecht erhallten vndt gewonnen, Wie Recht ist.",
+    "Lucas Meilan Ein Nadeler der Geburt Von",
+    "StrallSundt.",
+    "Anno eodem & die hatt Lucas Meiland mit gethanem Eide vndt erleg-",
+    "tem gelde sein Burgerrecht erhallten vndt gewonnen, Wie Recht ist.",
+    "Mattheus Berger Ein Schneider der Geburt Vom",
+    "Heiligenbeile.",
+    "Anno eodem & die hatt Mattheus Berger mit geleistetem Eide",
+    "vndt gegebenem Gelde sein Burgerrecht gewonnen Wie Recht ist.",
+    "Hans Labanke ein Tuchmacher.",
+    "A(nn)o eodem & die hatt Hans Labanke mit geleistetem Eide vndt",
+    "erlegtem gelde sein Burgerrecht gewonnen, Wie Recht ist.",
+    "Georg Ludke Ein Tuchmacher vndt Burgers Sohn.",
+    "A(nn)o eodem & die hat Georg Ludke mit erlegtem gelde vndt gelei-",
+    "stetem Eide sein Burgerrecht erhallten Wie Recht ist.",
+    "Paull Ost Eines Burgers Sohn.",
+    "A(nn)o eodem & die hatt Paull Ost mit geleistetem Eide vndt er-",
+    "legtem gelde sein Burgerrecht gewonnen, Wie Recht ist.",
+    "Hans Schilling Ein Tischler vndt Burgers Sohn.",
+    "A(nn)o eodem & die hatt Hans Schilling mit erlegtem gelde vndt gelei-",
+    "stetem Eide sein Burgerrecht erhallten Wie Recht ist."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "115",
+   "tekst": [
+    "Jacob Kremer ein Dreher der Geburt Von Starogardt an",
+    "der Ine aus Pomern.",
+    "A(nn)o eodem & die hatt Jacob Kremer mit geleistetem Eide vndt gege-",
+    "benem gelde sein Burgerrecht gewonnen, Wie Recht ist.",
+    "Hans Worleman Ein Tuchmacher vndt Burgers Sohn",
+    "Greger Schmit Ein Tuchmacher vndt Burgers Sohn.",
+    "Simon Nitze Ein Tuchmacher vndt Burgers Sohn.",
+    "Bartell Peter Ein Tuchmacher vndt Burgers Sohn.",
+    "Vallentin Burße Ein Tuchmacher vndt Burgers Sohn.",
+    "Abraham Luder Ein Tuchmacher vndt Burgers Sohn.",
+    "Hans Ißberner Ein Tuchmacher vndt Burgers Sohn.",
+    "Hans Klatte Ein Tuchmacher vndt Burgers Sohn.",
+    "Martten Gebell Ein Tuchmacher.",
+    "Diese obgeschriebene Neune haben Anno Domini 1615 den 19 January",
+    "semptlichem mit gegebenem gelde vndt geleistetem Ihrem Corperlichenn",
+    "Eyde das Burgerrecht gewonnen vndt erhallten Wie Recht ist.",
+    "Dauidt Wollff Ein Schuester vndt Burgers Sohn.",
+    "Greger Schmidt Ein Schuester vndt Von der Vorstadt Burtigk,",
+    "Vrban Hanke Ein Schuester vndt Burgers Sohn.",
+    "Hans Ludgart Ein Schuester vndt Von der Vorstadt",
+    "Simon Peter der Junger Ein Schuester } beide Burgmeisters Söhne",
+    "Daniell Schueman Ein Schuester }",
+    "Andreas Kruse Ein Schuester vndt Von Granow d(er) Geburt,",
+    "Greger Cuyat Ein Schuester vndt Von d(er) Vorstadt Burtigk",
+    "Peter Schmitt Ein Fuhrman d(er) Geburt aus Pommern bey Colberg.",
+    "Diese obgeschriebene Neune haben Anno Domini 1615 den 6 July sempt-",
+    "lichem mit gegebenem gelde vndt geleistetem Ihrem Corperlichenn Eyde das",
+    "Burgerrecht gewonnen vndt erhallten Wie Recht ist.",
+    "Anno Domini 1617 den 6 Monatstagk Nouembris habenn",
+    "diese Vntengeschriebene Zwey vndt Dreissigk, Alle semptlichenn mitt",
+    "gegebenem gelde vndt Ihrem geleisteten Corperlichenn Eyde das",
+    "Burgerrecht gewonnen vndt erhalltenn Wie Recht ist.",
+    "1. Burchartt Bucholtz des Herrn Burgermeisters Burchartt",
+    "Bucholtzenn Sohn."
+   ]
+  }
+ ],
+ "streszczenie": "Przyjęcia do prawa miejskiego w Chojnicach z lat 1614-1617, od 1615 r. zapisywane listami. Są tu dwie grupy po dziewięć osób z 1615 r. (sukiennicy i szewcy) oraz początek listy 32 osób z 6 listopada 1617 r.",
+ "osoby": [
+  [
+   "Simon Hessing",
+   "Simon Hessing",
+   "słodownik, nowy obywatel, pochodził z „Mosintz”",
+   "Chojnice"
+  ],
+  [
+   "Christoff Adolff",
+   "Christoff Adolff",
+   "piekarz, nowy obywatel, pochodził z „Bartelsdorff” na Śląsku",
+   "Chojnice"
+  ],
+  [
+   "Jacob Dobrick",
+   "Jacob Dobrick",
+   "słodownik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Wichman",
+   "Hans Wichman",
+   "miecznik, nowy obywatel, pochodził z Wolgast",
+   "Chojnice"
+  ],
+  [
+   "Lucas Meilan",
+   "Lucas Meiland",
+   "igielnik, nowy obywatel, pochodził ze Stralsundu",
+   "Chojnice"
+  ],
+  [
+   "Mattheus Berger",
+   "Mattheus Berger",
+   "krawiec, nowy obywatel, pochodził z „Heiligenbeile” (Mamonowo)",
+   "Chojnice"
+  ],
+  [
+   "Hans Labanke",
+   "Hans Labanke",
+   "sukiennik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Georg Ludke",
+   "Georg Ludke",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Paull Ost",
+   "Paul Ost",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hans Schilling",
+   "Hans Schilling",
+   "stolarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Jacob Kremer",
+   "Jacob Kremer",
+   "tokarz, nowy obywatel, pochodził ze Stargardu",
+   "Chojnice"
+  ],
+  [
+   "Hans Worleman",
+   "Hans Worleman",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Greger Schmit",
+   "Greger Schmit",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Simon Nitze",
+   "Simon Nitze",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Bartell Peter",
+   "Bartel Peter",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Vallentin Burße",
+   "Valentin Burse",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Abraham Luder",
+   "Abraham Luder",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hans Ißberner",
+   "Hans Isberner",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hans Klatte",
+   "Hans Klatte",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Martten Gebell",
+   "Marten Gebel",
+   "sukiennik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Dauidt Wollff",
+   "David Wolff",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Greger Schmidt",
+   "Greger Schmidt",
+   "szewc, nowy obywatel, pochodził z przedmieścia",
+   "Chojnice"
+  ],
+  [
+   "Vrban Hanke",
+   "Urban Hanke",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hans Ludgart",
+   "Hans Ludgart",
+   "szewc, nowy obywatel, pochodził z przedmieścia",
+   "Chojnice"
+  ],
+  [
+   "Simon Peter der Junger",
+   "Simon Peter młodszy",
+   "szewc, nowy obywatel, syn burmistrza",
+   "Chojnice"
+  ],
+  [
+   "Daniell Schueman",
+   "Daniel Schueman",
+   "szewc, nowy obywatel, syn burmistrza",
+   "Chojnice"
+  ],
+  [
+   "Andreas Kruse",
+   "Andreas Kruse",
+   "szewc, nowy obywatel, pochodził z Granowa",
+   "Chojnice"
+  ],
+  [
+   "Greger Cuyat",
+   "Greger Cuyat",
+   "szewc, nowy obywatel, pochodził z przedmieścia",
+   "Chojnice"
+  ],
+  [
+   "Peter Schmitt",
+   "Peter Schmitt",
+   "furman, nowy obywatel, pochodził spod Kołobrzegu",
+   "Chojnice"
+  ],
+  [
+   "Burchartt Bucholtz",
+   "Burchart Bucholtz",
+   "nowy obywatel, syn burmistrza Burcharta",
+   "Chojnice"
+  ],
+  [
+   "Burchartt Bucholtzenn",
+   "Burchart Bucholtz",
+   "burmistrz, ojciec Burcharta",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Wolgast",
+  "Stralsund",
+  "Stargard",
+  "Granowo",
+  "Kołobrzeg"
+ ],
+ "daty": [
+  "1614-07-07",
+  "1615-01-19",
+  "1615-07-06",
+  "1617-11-06"
+ ],
+ "uwagi": "Wpisy ze strony 114 odsyłają do daty z poprzedniego skanu (7 lipca 1614 r.); na marginesie ktoś dopisał później ołówkiem „1614”. Klamra łączy Simona Petera i Daniela Schuemana jako synów burmistrzów. „Mosintz” to może Moszczenica koło Chojnic. Lista z 1617 r. ciągnie się na następnym skanie."
+}

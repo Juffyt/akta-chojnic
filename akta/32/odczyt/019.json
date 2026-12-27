@@ -1,0 +1,173 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "28",
+   "tekst": [
+    "Joachim Plankow leinweber.",
+    "Anno 1568 den Montag noch Sexagesima hatt Joachim",
+    "Plankow sein geburt brief von New Stargard auf der Jna",
+    "eingebracht vnd mit ablegtem Aid sein burgerrecht wie",
+    "gewonlichen ehrhalten. Actum vt sup(ra).",
+    "Peter Luedicke",
+    "Anno vt sup(ra) den Montag noch Esto mihi hatt peter Lue-",
+    "dicke sein burgerrecht wie gewonlichen mit abgelegtem",
+    "Aide erhalten Actum vt supra. &c.",
+    "Tewes Aschebarner",
+    "Anno 1568 den Montag noch Jnuocauit hatt Tewes Asche-",
+    "barner sein burgerrecht wie gewonlichen mit abgelegtem",
+    "oder gethanem Aidt erhalten, Soll binnen Jaer vnd tage ein",
+    "harnisch haben bej peen 10 taler. Actum vt sup(ra).",
+    "Mats Vchala[?] der beutner",
+    "Anno 1568 ~~ha~~ den Montag noch Oculj hatt Matts Vchala[?]",
+    "eins Erbaren Rats beutner mit gethanem Aide wie ge-",
+    "wonlichen sein burgerrecht ~~gebreuch~~ erhalten. Actu(m) vt sup(ra).",
+    "Brosius Pliske",
+    "Anno 1568 Montags noch vocem iucunditatis hatt Brosi(us) pliske",
+    "von Damesdorf, seine geburt ~~briefe~~ vnter der herre(n) von Butow",
+    "briefe vnd sigill bewisenn vnd sein burgerrecht wie gewonlichen",
+    "ehrhalten, Actum vt sup(ra).",
+    "Michel Frantzke Fleischer",
+    "Eodem Anno den Montag noch Trinitatis hatt Michell"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "29",
+   "tekst": [
+    "Frantzke von Thorn der geburtt sein geburt briefe vnd",
+    "ehrliche vorhaltung beigebrocht, vnd sein burgerrecht mit",
+    "abgelegtem Aide wie gewonlichen erhalten Actu(m) vt sup(ra).",
+    "Simon Hannicke der Junger",
+    "Anno 1568 denn Montag fur Margarethe hatt Simon Han-",
+    "nike mit abgelegtem Aide sein burgerrecht wie gewonlichen",
+    "erhalten, sein geburtt haben Jm hans Witte vnd Michell",
+    "Gers[?] beschworen, Actum vt supra.",
+    "Simon Molczaen",
+    "Anno 1568 den Montag Jn vigilijs Matthej hatt Simon",
+    "Moltzaen mitt abgelegtem Aide sein burgerrecht wie gewonlichen",
+    "erhalten, Actum vt supra.",
+    "Tewes Buelicke kannegisser",
+    "Anno 1568 Montages fur Simonis vnd Jude hatt",
+    "Tewes Bulicke kannegisser mit abgelegtem Aide sein",
+    "burgerrecht wie gewonlichen erhalten, soll bej verlust",
+    "des burgerrechts Jn Jaer vnd tagk sein ~~handwerck~~ har-",
+    "nisch haben, Actu(m) vt sup(ra). &c.",
+    "Jacob Weinman Riemer",
+    "Eodem Anno et die hatt Jacob Weinman sein burger-",
+    "recht, mit abgelegten Aide, wie gewonlichen erhalten Actu(m) vt sup(ra).",
+    "sol Jn zwen Jaren 2 taler ablegen thut ers nicht sollens 3 sein.",
+    "George Schwartzenbergk huter",
+    "Eodem Anno et die hatt Gorge Schwartzenberger sein ge-",
+    "burt bewisen vnd sein burgerrecht wie gewonlichen mit"
+   ]
+  }
+ ],
+ "streszczenie": "Jedenaście przyjęć do prawa miejskiego w Chojnicach z 1568 r. Są tu tkacz ze Stargardu, bartnik rady miejskiej, rzeźnik z Torunia i kapelusznik. Niektórzy musieli w ciągu roku sprawić sobie zbroję.",
+ "osoby": [
+  [
+   "Joachim Plankow",
+   "Joachim Plankow",
+   "tkacz płótna, nowy obywatel, pochodził ze Stargardu",
+   "Chojnice"
+  ],
+  [
+   "Peter Luedicke",
+   "Peter Luedicke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Tewes Aschebarner",
+   "Tewes Aschebarner",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Mats Vchala",
+   "Mats Vchala",
+   "bartnik rady miejskiej, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Brosius Pliske",
+   "Brosius Pliske",
+   "nowy obywatel, pochodził z „Damesdorf”",
+   "Chojnice"
+  ],
+  [
+   "Michel Frantzke",
+   "Michel Frantzke",
+   "rzeźnik, nowy obywatel, pochodził z Torunia",
+   "Chojnice"
+  ],
+  [
+   "Simon Hannicke",
+   "Simon Hannicke młodszy",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "hans Witte",
+   "Hans Witte",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Michell Gers",
+   "Michel Gers",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Simon Molczaen",
+   "Simon Molczaen",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Tewes Buelicke",
+   "Tewes Buelicke",
+   "konwisarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Weinman",
+   "Jacob Weinman",
+   "rymarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "George Schwartzenbergk",
+   "George Schwartzenberg",
+   "kapelusznik, nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Stargard",
+  "Bytów",
+  "Toruń"
+ ],
+ "daty": [
+  "1568-02-23",
+  "1568-03-01",
+  "1568-03-08",
+  "1568-03-22",
+  "1568-05-24",
+  "1568-06-14",
+  "1568-07",
+  "1568-09-20",
+  "1568-10-25"
+ ],
+ "uwagi": "Niepewne nazwiska: Vchala, Gers. „New Stargard auf der Jna” to Stargard nad Iną. „Damesdorf” to prawdopodobnie Niezabyszewo koło Bytowa. Przy wpisie Simona Hannicke podano sam miesiąc, bo dzień św. Małgorzaty obchodzono w różnych terminach. Ostatni wpis kończy się na następnym skanie."
+}

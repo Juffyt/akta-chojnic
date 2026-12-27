@@ -1,0 +1,182 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "Nota. Ein jeder, welcher bey der Königl(ichen) Stad Conitz",
+    "das Bürger-Recht gewinnen will, muß zu Rath-Hause",
+    "mit Ober- und Unter-Gewehr erscheinen, kniende mit demselben",
+    "den Bürger-Eyd ablegen, und so er ein einheimischer ist, f 6 gl 26 ß[?] 2,",
+    "so er aber ein fremder ist, f 33 gl 26 ß[?] 2, erlegen.",
+    "Vide in hoc Volumine Conclusum Spl(abi)lis[?] Magistratus sub Anno 1566",
+    "NB. Vor den gedruckten Bürger-Eyd giebet ein jeder dem Notario drey Groschen, [...]",
+    "welcher, (nemlich Isaac Gottfried Goedtke, Conicensis Borussus) die exemplaria",
+    "auff seine eigene Kosten in Dantzig hat drucken lassen, {sodaß nunmehro ein Ein-",
+    "heimischer 7 f, ein Fremder aber 34 f giebet.}",
+    "Nota. Wenn jemand soll zum Bürger-Recht gefordert werden, so saget der",
+    "Præsident denen Eltesten der Gemeine an, ihme einen Auffsatz dererjeni-",
+    "gen Personen, welche solches Bürger-Recht gewinnen sollen, einzuhändi-",
+    "gen, die alsdann auf eine gewiße Zeit einige Tage vorhero durch die",
+    "Ammts-Diener auf das Rahthauß mit Ober- und Unter-Gewehr zu",
+    "erscheinen geladen werden, worauf der Magistrat in Mänteln, die El-",
+    "testen der Gemeine ohne dieselbe, zusamen kommend, denen Personen",
+    "den Bürger-Eyd vorstaben läßet, nachhero derselben Geburths-Brieffe",
+    "zu sehen verlanget, und nach abgelegetem Eyde und bezahletem Bürger-",
+    "Rechts-Gelde, ihnen viermahlige Lösung des Gewehres, im Nahmen",
+    "Jhro Königlichen Majestät, des Hauptmanns auf Schlochau, des Rahts hie-",
+    "selbst, und der Bürger, vor beyden Thüren des Rahthauses zu thun andeutet,",
+    "wobey einer von denen Eltesten der Gemeine das Commando führet. Vorhero",
+    "aber wird einem jeden neuen Bürger ein exemplar des gedruckten Bür-",
+    "ger-Eydes durch den Notarium eingehändiget. Denen Dienern wird von denen",
+    "neuen Bürgern etwas an Gelde, denen Stadt-Eltesten aber ein Trunck Wein",
+    "gegeben."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "Anno 1550. Consulibus Benedicto Schepeler, Christo",
+    "phoro Reiniken et Paulo Musolf, Quęstoribus",
+    "Georgio Witten et Mathia Techen, Senatoribus",
+    "Adamo Nitzkowskj. Simone Gercken Paulo Ludo",
+    "uico Thoma Lindow et Jodoco Herczen-",
+    "bergk. Notario Georgio Hofman, ius Ciuile",
+    "iuramento sustinuerunt.",
+    "Jost Jenner",
+    "Anno 1550 den 16 Junij hatt Jost Jenner ein fleisch-",
+    "hawer wie gewonlich erhalten",
+    "Thomas Bartlow ein goltschmidt",
+    "Anno 1550 den Montag noch visitationis Mariæ hat",
+    "Thomas Bartlow sein burgerrecht erhalt wie Recht",
+    "Augustinus Nitze",
+    "Augstin Nitze hat sein burgerrecht erhalten wie gewon",
+    "lich Sontags noch Michaelis Anno q(u)o sup(ra).",
+    "Mechior Saleskj",
+    "Anno 1550 den Sontag noch Michaelis hat Melchior",
+    "Saleskj sein burgerrecht gewhonnen wie Recht vnd",
+    "gewhonlich Actum vt supra."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej XVIII-wieczny opis przyjęcia do prawa miejskiego: przysięga na klęczkach z bronią, opłata 6 złotych od miejscowego i 33 od obcego, salwy przed ratuszem i wino dla starszych gminy. Po prawej władze miasta w 1550 r. i pierwsze cztery przyjęcia: rzeźnik, złotnik i dwóch bez podanego zawodu.",
+ "osoby": [
+  [
+   "Isaac Gottfried Goedtke",
+   "Isaac Gottfried Goedtke",
+   "notariusz miejski",
+   "Chojnice"
+  ],
+  [
+   "Benedicto Schepeler",
+   "Benedict Schepeler",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Christophoro Reiniken",
+   "Christoph Reinike",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Paulo Musolf",
+   "Paul Musolf",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Georgio Witten",
+   "Georg Witte",
+   "kamlarz",
+   "Chojnice"
+  ],
+  [
+   "Mathia Techen",
+   "Matthias Techen",
+   "kamlarz",
+   "Chojnice"
+  ],
+  [
+   "Adamo Nitzkowskj",
+   "Adam Nitzkowski",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Simone Gercken",
+   "Simon Gerke",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Paulo Ludouico",
+   "Paul Ludwig",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Thoma Lindow",
+   "Thomas Lindow",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Jodoco Herczenbergk",
+   "Jodocus Herczenberg",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Georgio Hofman",
+   "Georg Hofman",
+   "notariusz",
+   "Chojnice"
+  ],
+  [
+   "Jost Jenner",
+   "Jost Jenner",
+   "rzeźnik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Thomas Bartlow",
+   "Thomas Bartlow",
+   "złotnik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Augstin Nitze",
+   "Augustin Nitze",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Melchior Saleskj",
+   "Melchior Saleski",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Człuchów"
+ ],
+ "daty": [
+  "1550-06-16",
+  "1550-07-07",
+  "1550-10-05",
+  "1566"
+ ],
+ "uwagi": "Lewa strona pisana ręką z XVIII w., bez daty. Zdanie o opłacie 7 i 34 złotych dopisano później. Pisarz używa „noch” w znaczeniu „nach”. Daty liczone ze świąt według kalendarza juliańskiego."
+}

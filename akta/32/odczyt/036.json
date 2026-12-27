@@ -1,0 +1,183 @@
+{
+ "skan": 36,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "62",
+   "tekst": [
+    "Berneth Rephun. von Guttstadtt.",
+    "Anno 1587. Den tagk Thomæ Apostoli hatt Berneth Rep-",
+    "hun ein Nagelschmidtt mit gegebenen gelde sein BurgerRecht",
+    "erhalten, den eydt Aber soll er zu thun nach den feyrtag(en) schul-",
+    "digk sein. Actum Vt sup(ra).",
+    "Anno 1588.",
+    "Marten Jsbarner.",
+    "Anno 1588 Den Montag nach Oculi hatt Merten Jsbarner",
+    "eynes BurgersSohn mitt gegebenen gelde sein BurgerRecht er-",
+    "halten, Auch mitt gethanen Eyde, wie gebreuchlich, Actum Vt sup(ra).",
+    "Hanß Gericke.",
+    "Anno 1588. Den Montagk nach Oculi hatt Hanß geri-",
+    "cke eynes BurgerßSohn mitt gegebenen gelde, vnd mitt ge-",
+    "thanen Eyde wie gebreuchlich sein BurgerRecht erhalten.",
+    "Actum Anno & die Vt sup(ra).",
+    "Michell Brödde.",
+    "Anno 1588. Den Montagk nach Oculi hatt Michell",
+    "Brödde eynes BurgersSohn mitt gegebenen gelde vnd getha-",
+    "nen Eyde wie gebreuchlich sein BurgerRecht erhalten",
+    "Actum Vt sup(ra).",
+    "Thomaß Sabien.",
+    "Anno 88. Montagk nach Qvasimodogeniti hatt Thomaß",
+    "Sabien eynes BurgerßSohn mitt gegebenen gelde, vnd getha-",
+    "nen eyde sein BurgerRecht erhalten. Vt sup(ra).",
+    "Orban Olschleger",
+    "Anno 1588 den 26 Junij hatt Orban Olschleger eines",
+    "burgers Sohn mitt gebenem gelde vnnd gethanen Eide",
+    "sein burgerrecht erhalten vt sup(r)a"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "63",
+   "tekst": [
+    "Niclaus Bers",
+    "Anno 1588 den 26 Junij hatt Claus Bers",
+    "von Gentzenick, mitt gegebenen Eide vnnd",
+    "gelde sein burgerecht gewonnen Actum vt sup(r)a.",
+    "Michel Schrentz vom Schnebergk",
+    "Anno 1588 den 26 July hatt Michael",
+    "Schrentz vom Schneberge in dem landt",
+    "Meissenn, mitt gegebenem gelde vnndt",
+    "gethanen Aide sein burgerrecht alhie zur",
+    "Conitz gewonnenn. Actum vt sup(r)a",
+    "Paul Jander",
+    "Anno 1588 den 9 Octobris hatt Paul Jander",
+    "mitt gegebenem gelde vnnd gethanen Eide",
+    "sein burgerrecht gewonnen. Actum vt sup(r)a.",
+    "Jurgenn Woyfann[?].",
+    "Anno 1588 den 16 decembris, hatt Jurgenn",
+    "Woyfann[?] Sein Burgerrechtt Mit gegebenem",
+    "gelde, vnnd getanem eyde erhaltenn Act(um) vt supra:",
+    "Simonn Lubenaw",
+    "Anno 1588. den 16 decembris. hatt Symonn",
+    "Lubenaw eines Burgernn Sohnn vohnn der",
+    "Conitz, Mitt gegebenem gelde vnnd getanem",
+    "eyde Sein Burgerrecht erhaltt(en) Act(um) vt supra &c.",
+    "Greger Bernett.",
+    "Anno 1588 den 16 decembris hatt Greg(er)",
+    "Bernett der geburtt vohnn ~~Po~~ Breysenn[?], welch(s)",
+    "Jme h(er) pett(er) felt[?] vnd h(er) pett(er) klatte beschworenn.",
+    "Sein Burgerrecht Mit gegebene(m) gelde vnd getanem",
+    "eyde erhaltt(en) Act(um) vt supra &c."
+   ]
+  }
+ ],
+ "streszczenie": "Dwanaście przyjęć do prawa miejskiego w Chojnicach z lat 1587-1588. Gwoździarz Berneth Rephun z Dobrego Miasta zapłacił od razu, a przysięgę odłożono mu na czas po świętach. Michel Schrentz przybył z Schneebergu w Saksonii.",
+ "osoby": [
+  [
+   "Berneth Rephun",
+   "Berneth Rephun",
+   "gwoździarz, nowy obywatel, pochodził z Dobrego Miasta",
+   "Chojnice"
+  ],
+  [
+   "Marten Jsbarner",
+   "Marten Isbarner",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hanß Gericke",
+   "Hans Gericke",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Michell Brödde",
+   "Michel Brödde",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Thomaß Sabien",
+   "Thomas Sabien",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Orban Olschleger",
+   "Orban Olschleger",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Niclaus Bers",
+   "Niclaus Bers",
+   "nowy obywatel, pochodził z „Gentzenick”",
+   "Chojnice"
+  ],
+  [
+   "Michel Schrentz",
+   "Michel Schrentz",
+   "nowy obywatel, pochodził z Schneebergu",
+   "Chojnice"
+  ],
+  [
+   "Paul Jander",
+   "Paul Jander",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jurgenn Woyfann",
+   "Jurgen Woyfann",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Simonn Lubenaw",
+   "Simon Lubenaw",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Greger Bernett",
+   "Greger Bernett",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "pett(er) felt",
+   "Petter Felt",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "pett(er) klatte",
+   "Petter Klatte",
+   "świadek pochodzenia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Dobre Miasto",
+  "Schneeberg"
+ ],
+ "daty": [
+  "1587-12-21",
+  "1588-03-21",
+  "1588-04-25",
+  "1588-06-26",
+  "1588-07-26",
+  "1588-10-09",
+  "1588-12-16"
+ ],
+ "uwagi": "Karta jest zapisana kilkoma nowymi rękami. Niepewne: nazwisko Woyfann (może Woysann), nazwisko Felt i miejscowość „Breysenn”, może Brzeźno koło Człuchowa (niem. Briesen). „Gentzenick” to zapewne Jęczniki koło Człuchowa. Dwie daty z Wielkiego Postu i Wielkanocy przeliczono według kalendarza gregoriańskiego."
+}

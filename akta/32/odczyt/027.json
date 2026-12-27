@@ -1,0 +1,189 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "44",
+   "tekst": [
+    "Salomon frosch topper",
+    "Anno 1576 Montages fur pfingsten hat Salomo(n) frosch ein topper",
+    "sein geburt briefe, von der Berckstadt S. Joan: Thall eingebrocht, sein bur-",
+    "gerrecht mit gegebene(m) gelde vnd gethanem Aide erhalte(n), wie gewonlich Actu(m) vt sup(ra).",
+    "Gorgen Warner von hans felde tuchmach(er)",
+    "Anno 1576 Dinstages fur Michaelis hatt Gorgen Warner von",
+    "hans felde sein burgerrecht mit gegebene(m) gelde vnd gethane(m) Aide",
+    "erhalten wie gewonlich, sein geburt hat Jm der Richter Burchardt",
+    "frigenow vndt felix Conarskj beschworen Actum vt sup(r)a.",
+    "Marten fantes heckselmacher",
+    "Eodem Anno Montages noch Simonis Judæ hat Marten fantes mit",
+    "gegebenen gelde vnd gethanem Aidt sein burgerrecht erhalten Actu(m) vt sup(r)a.",
+    "Tewes kock",
+    "Eodem Anno & die hatt Tewes kock sein burgerrecht erhalten",
+    "mit gethane(m) Aide vnd gegebenen gelde, wie gebreuchlich Actu(m) vt sup(r)a",
+    "Burchartt Czigelstreicher",
+    "Eodem Anno & die hat Burchart Czigelstreicher sein burgerrecht",
+    "erhalte(n) mit gegebene(m) gelde vnd gethane(m) Aide Actu(m) vt sup(r)a",
+    "Jacob virchow",
+    "Eodem Anno & die hat Jacob virchow sein burgerrecht gewo(n)nen",
+    "mit gethane(m) Aide vnd gegebenen gelde, Actu(m) vt sup(r)a.",
+    "Gorgen Wente Zimmerman,",
+    "Eodem Anno & die hat Gorgen Wente sein burgerrecht gewonnenn,",
+    "mit gegebene(m) gelde vnd gethane(m) Aide Actu(m) vt sup(r)a."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "45",
+   "tekst": [
+    "Gorgen karsten",
+    "Anno 1576 dinstages noch Simonis Judæ hatt Gorgen karsten mit",
+    "gegebenem gelde vnd gethanem Aide sein burgerrecht erhalte(n), Actu(m) vt sup(r)a.",
+    "Marx karsten,",
+    "Eodem Anno & die hatt Marx karsten mit gethane(m) Aide vndt",
+    "gegebene(m) gelde sein burgerrecht gewo(n)nen Actu(m) vt sup(r)a",
+    "Tewes fentzke",
+    "Eodem Anno Montage fur Martini hat Tewes fentzke sein bur-",
+    "gerrecht gewo(n)nen, mit gethane(m) Aide vnd gegebene(m) gelde, Actu(m) vt sup(ra)",
+    "Tewes Gerske",
+    "Eodem Anno & die hat Tewes Gerske sein burgerrecht gewo(n)nen",
+    "mit gegebene(m) gelde vnd gethane(m) Aide Actum vt sup(r)a.",
+    "Simon Bietzke",
+    "Anno 1576 Montages noch Martini hat Simo(n) Bitzke sein burger-",
+    "recht gewonnen wie recht ist Actu(m) vt sup(r)a",
+    "Hans krus",
+    "Eodem Anno et die hatt Hans krus sein burgerrecht gewonnen mit",
+    "gegebenen gelde vnd gethane(m) Aide, Actu(m) vt sup(r)a",
+    "Pawel Dost",
+    "Eodem Anno & die hat pawel Dost sein burgerrecht gewo(n)nen, Actu(m) vt sup(ra)",
+    "Tewes klempin",
+    "Eodem Anno & die hatt Tewes klempin sein burgerrecht gewonne(n) mit",
+    "gegebenen gelde vnd gethanen Aide, wie recht ist, Anno 1576."
+   ]
+  }
+ ],
+ "streszczenie": "Piętnaście przyjęć do prawa miejskiego w Chojnicach z 1576 r. Najdalej urodził się garncarz Salomon Frosch: przywiózł papiery z górniczego Jáchymova w Czechach.",
+ "osoby": [
+  [
+   "Salomon frosch",
+   "Salomon Frosch",
+   "garncarz, nowy obywatel, pochodził z Jáchymova",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Warner",
+   "Gorgen Warner",
+   "sukiennik, nowy obywatel, pochodził z „hans felde”",
+   "Chojnice"
+  ],
+  [
+   "Burchardt frigenow",
+   "Burchardt Frigenow",
+   "sędzia, świadek pochodzenia",
+   "Chojnice"
+  ],
+  [
+   "felix Conarskj",
+   "Felix Conarski",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Marten fantes",
+   "Marten Fantes",
+   "wytwórca sieczki, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Tewes kock",
+   "Tewes Kock",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Burchartt Czigelstreicher",
+   "Burchartt Czigelstreicher",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob virchow",
+   "Jacob Virchow",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Wente",
+   "Gorgen Wente",
+   "cieśla, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Gorgen karsten",
+   "Gorgen Karsten",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marx karsten",
+   "Marx Karsten",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Tewes fentzke",
+   "Tewes Fentzke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Tewes Gerske",
+   "Tewes Gerske",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Simon Bietzke",
+   "Simon Bietzke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans krus",
+   "Hans Krus",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Pawel Dost",
+   "Pawel Dost",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Tewes klempin",
+   "Tewes Klempin",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Jáchymov"
+ ],
+ "daty": [
+  "1576-06-04",
+  "1576-09-25",
+  "1576-10-29",
+  "1576-10-30",
+  "1576-11-05",
+  "1576-11-12"
+ ],
+ "uwagi": "„Czigelstreicher” znaczy strycharz, czyli ktoś, kto formuje cegły. Może to być zawód, a nie nazwisko. Miejscowości „hans felde” nie ustalono."
+}

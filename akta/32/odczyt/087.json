@@ -1,0 +1,510 @@
+{
+ "skan": 87,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "164",
+   "tekst": [
+    "Anno 1721. d(en) 7. Marty sind Bürgere geworden.",
+    "Stephan Selig, Einheimischer, Schön-Färber, {ward Schöppe, Stadt-Richter, Rahtsverwanter.}",
+    "Frantz Schultz, vom Weißfeldischen Hoffe bey Baldenburg in Preüssen, Kupfferschmid.",
+    "Alexander Kühn, von Schlopp in Groß-Polen, Schuchmacher. {/:ward A(nn)o 1729. auß Boßheit Päpstisch:/}",
+    "Anno 1722. d(en) 20. Maji sind Bürgere geworden.",
+    "Paul David Hancke, Einheimischer, Apothecker, {zog weg nach Friedland.}",
+    "Jacob Tietz, von Jastrau auß Groß-Polen, Tuchmacher. {ward Vorsteher bey der Stadt-Kirche, Schöppe, Rahts[verwanter]}",
+    "Daniel Schlichting, von Schneidemühl auß Polen, Tuchmacher.",
+    "Philipp Hoffmann, von Hammerstein auß Preüssen, Schuchmacher.",
+    "Friderich Lentz, von Tempelburg auß Preüssen, Schuchmacher.",
+    "Samuel John, von Franckenberg auß Sachßen, Fleischhauer.",
+    "George Hasemann, von Lauenburg auß Preüssen, Schneider. {/ward auß Boßheit päpstisch A(nn)o 17[...]",
+    "d(en) 3. July.}",
+    "Christian Friderich Klähn, von Neü-Stettin auß Pommern, Leinweber.",
+    "Joann Hoffmann, Einheimischer, Böttcher.",
+    "Christoph {Ernst} Koch, von Halle auß dem Magdeburgischen, Seiler. {ward Schöppe.}",
+    "Anno 1723. d(en) 1. Juny sind Bürgere worden",
+    "Peter Puschmann, von Lissa auß Polen, Tuchmacher.",
+    "Michäel Dahlcke, Einheimischer, Schuster.",
+    "George Schlichting, von Schneidemühl auß Polen, Tuchmacher.",
+    "Matthias Poltzin, von Bütau auß Preüßen, Huttmacher.",
+    "Anno 1723. d(en) 29. Octobr. ist Bürger worden",
+    "Michäel Benwitz, Einheimischer, Tuchmacher.",
+    "Anno 1725. d(en) 7. Juny sind Bürgere worden.",
+    "Christoph Schumann, Einheimischer, Schuchmacher.",
+    "Jacob Gentzke, von Dantzig auß Preüßen, Töpffer.",
+    "Christian Gottlieb Deichmann, von Lauben auß der Lausitz, Tuchmacher. {ward Gl[...]}",
+    "Rüdiger Böttcher, von Pistau bey Rommelsburg auß Pommern, Schneider.",
+    "Anno 1726. d(en) 14. Febr. sind Bürgere worden.",
+    "Matthias Heycke, Einheimischer, Becker. {/:ward A(nn)o 1731. Päpstisch:/}",
+    "Christian Schmidt, von Hundsüben auß Sachßen, Tuchscherer.",
+    "Martin Albrecht, von Mühlhausen auß Preüssen, Böttcher.",
+    "Joann Christoph Leschke[?], von Sommerfeld, Becker.",
+    "Ludewig Adam, von Kreÿsingen, Nadler, {ward Schöppe. Beÿ ihm kam a. 1742. d(en) 15. [April]",
+    "in Mitternacht das Feuer auß, welches die gantze Stadt, wenige Häuser außgenommen, benebst der Evangelischen [...]",
+    "Kirche, Schule, und Rahthause verzehrete: darnach ward er nicht mehr zu Rahthause gefordert, und zuletzt von de[m]",
+    "E(hrbaren) Gerichte gantz ausgeschlossen, auch seine Stelle an(no) 1744 mit einem andern besetzet.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "165",
+   "tekst": [
+    "Anno 1726. d(en) 10. Maji sind Bürgere worden.",
+    "[Ch]ristian Henrich Poltzin, Lakenhändler, Einheimischer. {ward Schöppe.}",
+    "[P]eter Puschmann junior, Tuchmacher, Einheimischer.",
+    "[P]aul Tiede, Schuchmacher, von Belgard in Pommern.",
+    "[J]acob Christian Heycke, Schneider, von Neü-Stettin in Pommern. {/ward auß Zwang Päpstisch/}",
+    "Anno 1726. d(en) 26. Septembr. sind Bürgere worden.",
+    "[Ch]ristian Gottlieb Mixius, Gewürtzhändler, von Waldow in Pommern. {ward Schöppe.}",
+    "[P]eter Zachert, Tuchscherer, Einheimischer. {ward Vorsteher zur H. Dreyfaltigkeit.}",
+    "[P]eter Hermann Golnick, Becker, von der Kupffer-Mühle im Schlochauischen Ammte.",
+    "[Er]nst Martini, Riemer, von Stargard in Preüssen.",
+    "[J]oann Friderich Felsch, Nadler, von Heilbrunn in Schwaben.",
+    "Anno 1728. d(en) 5. Maji sind Bürgere worden.",
+    "[A]dam Selig, Schönfärber, von Birnbaum auß Groß-Polen.",
+    "[G]eorge {Abraham} Mosolff, Schuchmacher, Einheimischer. {ward Schöppe.}",
+    "[J]oann George Mach[?], Musicus Instrumentalis, von Tempelburg in Preüssen. {zog nach Putzig.}",
+    "[J]oachim Stabusch, Schlosser, von Bublitz in Pommern.",
+    "[J]oann Kilian, Perruquier, von Dantzig in Preüssen. {/ward a. 1739. Päpstisch./}",
+    "Anno 1728. d(en) 18. Juny sind Bürgere worden.",
+    "[J]oann Matthias Lesse, Lakenhändler, Einheimischer. {ward Schöppe, Rahtsverwanter, und Burgermeister. oftmahliger Præsident, Kirchen-Director, starb als die älteste obrigkeitliche und bürgerliche Person d(en) 9(ten)[?] Juny[?] 1760 A(nn)o}",
+    "[J]oann Erasmus Banck, Barbierer, von Dantzig in Preüssen.",
+    "[M]atthias Wigandt, Huttmacher, von Riga in Lieffland.",
+    "Anno 1729. d(en) 7. January sind Bürgere worden.",
+    "Martin Benwitz, Lakenhändler, Einheimischer. {ward Schöppe. Vice Schöppen Eltermann}",
+    "Joann Henrich Kuhn, Tuchhändler, von Tempelburg in Preüssen. {ward dasselbe Jahr[?] ein Schöppe, hernach Stadt-Richter, Rahtsverwanter.}",
+    "Joann Abraham Römer, Buchbinder, von Halle in dem Magdeburgischen.",
+    "Jacob Mundt, Schneider, von Falckenburg in der Neü-Marck Brandenburg. {zog nach Neü-Stettin.}",
+    "Anno 1729. d(en) 3. Novembr. sind Bürgere worden.",
+    "Joann Riemann, Riemer, von Neü-Wedel in der Marck Brandenburg.",
+    "David Henrich Mentzel, ein Seiler, von Sagan in Schlesien.",
+    "Anno 1730. d(en) 4. Maji sind Bürgere worden",
+    "George Daniel Buchholtz, Gewandschneider, Einheimischer.",
+    "Joann Andreas Fritzius, Lakenhändler, Einheimischer.",
+    "Michäel Lomnitz, Huff-Schmidt, von Stargard in Preüssen. {/ward Päpstisch a. 173[.]./ zog gar weg.}",
+    "Conrad Holst, Kupffer-Schmidt, Einheimischer.",
+    "Eod(em) A(nno) den 14 Novbr. sind Bürgere geworden.",
+    "David Vilhelm Schoening von Guben, Tuchscheerer, {ward Vorsteher zur H. Dreyfaltigkeit, Schöppe,}",
+    "Johann Glagau von Königsberg in Preussen, Töpfer.",
+    "Johann Mundt von Tempelburg Schumacher.",
+    "Johann Konopacki von Sensburg in Preussen Kürschner.",
+    "Jacob Schmidt von Bütow Huf-Schmidt."
+   ]
+  }
+ ],
+ "streszczenie": "Przyjęcia do prawa miejskiego w Chojnicach z lat 1721-1730. Przy igielniku i ławniku Ludewigu Adamie dopisano, że 15 kwietnia 1742 r. o północy w jego domu wybuchł pożar, który strawił prawie całe miasto razem z kościołem ewangelickim, szkołą i ratuszem. Adama przestano potem wzywać do ratusza, wykluczono go z ławy, a w 1744 r. jego miejsce zajął ktoś inny. Joann Matthias Lesse, wielokrotny prezydent miasta, zmarł w 1760 r. jako najstarszy obywatel.",
+ "osoby": [
+  [
+   "Stephan Selig",
+   "Stephan Selig",
+   "farbiarz, nowy obywatel, miejscowy, później ławnik, sędzia miejski i rajca",
+   "Chojnice"
+  ],
+  [
+   "Frantz Schultz",
+   "Frantz Schultz",
+   "kotlarz, nowy obywatel, pochodził z dworu „Weißfeld” pod Białym Borem",
+   "Chojnice"
+  ],
+  [
+   "Alexander Kühn",
+   "Alexander Kühn",
+   "szewc, nowy obywatel, pochodził z Człopy, w 1729 r. przeszedł na katolicyzm",
+   "Chojnice"
+  ],
+  [
+   "Paul David Hancke",
+   "Paul David Hancke",
+   "aptekarz, nowy obywatel, miejscowy, wyjechał do Frydlądu",
+   "Chojnice"
+  ],
+  [
+   "Jacob Tietz",
+   "Jacob Tietz",
+   "sukiennik, nowy obywatel, pochodził z Jastrowia, później przełożony kościoła miejskiego, ławnik i rajca",
+   "Chojnice"
+  ],
+  [
+   "Daniel Schlichting",
+   "Daniel Schlichting",
+   "sukiennik, nowy obywatel, pochodził z Piły",
+   "Chojnice"
+  ],
+  [
+   "Philipp Hoffmann",
+   "Philipp Hoffmann",
+   "szewc, nowy obywatel, pochodził z Czarnego",
+   "Chojnice"
+  ],
+  [
+   "Friderich Lentz",
+   "Friderich Lentz",
+   "szewc, nowy obywatel, pochodził z Czaplinka",
+   "Chojnice"
+  ],
+  [
+   "Samuel John",
+   "Samuel John",
+   "rzeźnik, nowy obywatel, pochodził z Frankenbergu",
+   "Chojnice"
+  ],
+  [
+   "George Hasemann",
+   "George Hasemann",
+   "krawiec, nowy obywatel, pochodził z Lęborka, przeszedł na katolicyzm",
+   "Chojnice"
+  ],
+  [
+   "Christian Friderich Klähn",
+   "Christian Friderich Klähn",
+   "tkacz płótna, nowy obywatel, pochodził ze Szczecinka",
+   "Chojnice"
+  ],
+  [
+   "Joann Hoffmann",
+   "Joann Hoffmann",
+   "bednarz, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Koch",
+   "Christoph Ernst Koch",
+   "powroźnik, nowy obywatel, pochodził z Halle, później ławnik",
+   "Chojnice"
+  ],
+  [
+   "Peter Puschmann",
+   "Peter Puschmann",
+   "sukiennik, nowy obywatel, pochodził z Leszna",
+   "Chojnice"
+  ],
+  [
+   "Michäel Dahlcke",
+   "Michäel Dahlcke",
+   "szewc, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "George Schlichting",
+   "George Schlichting",
+   "sukiennik, nowy obywatel, pochodził z Piły",
+   "Chojnice"
+  ],
+  [
+   "Matthias Poltzin",
+   "Matthias Poltzin",
+   "kapelusznik, nowy obywatel, pochodził z Bytowa",
+   "Chojnice"
+  ],
+  [
+   "Michäel Benwitz",
+   "Michäel Benwitz",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Christoph Schumann",
+   "Christoph Schumann",
+   "szewc, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Jacob Gentzke",
+   "Jacob Gentzke",
+   "garncarz, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Christian Gottlieb Deichmann",
+   "Christian Gottlieb Deichmann",
+   "sukiennik, nowy obywatel, pochodził z Lubania",
+   "Chojnice"
+  ],
+  [
+   "Rüdiger Böttcher",
+   "Rüdiger Böttcher",
+   "krawiec, nowy obywatel, pochodził z Pistau pod Miastkiem",
+   "Chojnice"
+  ],
+  [
+   "Matthias Heycke",
+   "Matthias Heycke",
+   "piekarz, nowy obywatel, miejscowy, w 1731 r. przeszedł na katolicyzm",
+   "Chojnice"
+  ],
+  [
+   "Christian Schmidt",
+   "Christian Schmidt",
+   "postrzygacz sukna, nowy obywatel, pochodził z Hundsüben w Saksonii",
+   "Chojnice"
+  ],
+  [
+   "Martin Albrecht",
+   "Martin Albrecht",
+   "bednarz, nowy obywatel, pochodził z Młynar",
+   "Chojnice"
+  ],
+  [
+   "Joann Christoph Leschke",
+   "Joann Christoph Leschke",
+   "piekarz, nowy obywatel, pochodził z Lubska",
+   "Chojnice"
+  ],
+  [
+   "Ludewig Adam",
+   "Ludewig Adam",
+   "igielnik, nowy obywatel, pochodził z Kreysingen, ławnik, w 1742 r. w jego domu wybuchł wielki pożar miasta",
+   "Chojnice"
+  ],
+  [
+   "[Ch]ristian Henrich Poltzin",
+   "Christian Henrich Poltzin",
+   "kupiec sukienny, nowy obywatel, miejscowy, później ławnik",
+   "Chojnice"
+  ],
+  [
+   "[P]eter Puschmann junior",
+   "Peter Puschmann junior",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "[P]aul Tiede",
+   "Paul Tiede",
+   "szewc, nowy obywatel, pochodził z Białogardu",
+   "Chojnice"
+  ],
+  [
+   "[J]acob Christian Heycke",
+   "Jacob Christian Heycke",
+   "krawiec, nowy obywatel, pochodził ze Szczecinka, przeszedł na katolicyzm",
+   "Chojnice"
+  ],
+  [
+   "[Ch]ristian Gottlieb Mixius",
+   "Christian Gottlieb Mixius",
+   "kupiec korzenny, nowy obywatel, pochodził z Waldow na Pomorzu, później ławnik",
+   "Chojnice"
+  ],
+  [
+   "[P]eter Zachert",
+   "Peter Zachert",
+   "postrzygacz sukna, nowy obywatel, miejscowy, później przełożony kościoła św. Trójcy",
+   "Chojnice"
+  ],
+  [
+   "[P]eter Hermann Golnick",
+   "Peter Hermann Golnick",
+   "piekarz, nowy obywatel, pochodził z Kupfermühle w starostwie człuchowskim",
+   "Chojnice"
+  ],
+  [
+   "[Er]nst Martini",
+   "Ernst Martini",
+   "rymarz, nowy obywatel, pochodził ze Starogardu Gdańskiego",
+   "Chojnice"
+  ],
+  [
+   "[J]oann Friderich Felsch",
+   "Joann Friderich Felsch",
+   "igielnik, nowy obywatel, pochodził z Heilbronn",
+   "Chojnice"
+  ],
+  [
+   "[A]dam Selig",
+   "Adam Selig",
+   "farbiarz, nowy obywatel, pochodził z Międzychodu",
+   "Chojnice"
+  ],
+  [
+   "Mosolff",
+   "George Abraham Mosolff",
+   "szewc, nowy obywatel, miejscowy, później ławnik",
+   "Chojnice"
+  ],
+  [
+   "[J]oann George Mach",
+   "Joann George Mach",
+   "muzyk, nowy obywatel, pochodził z Czaplinka, wyjechał do Pucka",
+   "Chojnice"
+  ],
+  [
+   "[J]oachim Stabusch",
+   "Joachim Stabusch",
+   "ślusarz, nowy obywatel, pochodził z Bobolic",
+   "Chojnice"
+  ],
+  [
+   "[J]oann Kilian",
+   "Joann Kilian",
+   "perukarz, nowy obywatel, pochodził z Gdańska, w 1739 r. przeszedł na katolicyzm",
+   "Chojnice"
+  ],
+  [
+   "[J]oann Matthias Lesse",
+   "Joann Matthias Lesse",
+   "kupiec sukienny, nowy obywatel, miejscowy, później ławnik, rajca, burmistrz, prezydent i zwierzchnik kościoła, zmarł w 1760 r. jako najstarszy obywatel",
+   "Chojnice"
+  ],
+  [
+   "[J]oann Erasmus Banck",
+   "Joann Erasmus Banck",
+   "cyrulik, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "[M]atthias Wigandt",
+   "Matthias Wigandt",
+   "kapelusznik, nowy obywatel, pochodził z Rygi",
+   "Chojnice"
+  ],
+  [
+   "Martin Benwitz",
+   "Martin Benwitz",
+   "kupiec sukienny, nowy obywatel, miejscowy, później ławnik i zastępca starszego ławy",
+   "Chojnice"
+  ],
+  [
+   "Joann Henrich Kuhn",
+   "Joann Henrich Kuhn",
+   "kupiec sukienny, nowy obywatel, pochodził z Czaplinka, później ławnik, sędzia miejski i rajca",
+   "Chojnice"
+  ],
+  [
+   "Joann Abraham Römer",
+   "Joann Abraham Römer",
+   "introligator, nowy obywatel, pochodził z Halle",
+   "Chojnice"
+  ],
+  [
+   "Jacob Mundt",
+   "Jacob Mundt",
+   "krawiec, nowy obywatel, pochodził ze Złocieńca, wyjechał do Szczecinka",
+   "Chojnice"
+  ],
+  [
+   "Joann Riemann",
+   "Joann Riemann",
+   "rymarz, nowy obywatel, pochodził z Drawna",
+   "Chojnice"
+  ],
+  [
+   "David Henrich Mentzel",
+   "David Henrich Mentzel",
+   "powroźnik, nowy obywatel, pochodził z Żagania",
+   "Chojnice"
+  ],
+  [
+   "George Daniel Buchholtz",
+   "George Daniel Buchholtz",
+   "sukiennik (Gewandschneider), nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Joann Andreas Fritzius",
+   "Joann Andreas Fritzius",
+   "kupiec sukienny, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Michäel Lomnitz",
+   "Michäel Lomnitz",
+   "kowal, nowy obywatel, pochodził ze Starogardu Gdańskiego, w latach trzydziestych XVIII w. przeszedł na katolicyzm i wyjechał",
+   "Chojnice"
+  ],
+  [
+   "Conrad Holst",
+   "Conrad Holst",
+   "kotlarz, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "David Vilhelm Schoening",
+   "David Vilhelm Schoening",
+   "postrzygacz sukna, nowy obywatel, pochodził z Gubina, później przełożony kościoła św. Trójcy i ławnik",
+   "Chojnice"
+  ],
+  [
+   "Johann Glagau",
+   "Johann Glagau",
+   "garncarz, nowy obywatel, pochodził z Królewca",
+   "Chojnice"
+  ],
+  [
+   "Johann Mundt",
+   "Johann Mundt",
+   "szewc, nowy obywatel, pochodził z Czaplinka",
+   "Chojnice"
+  ],
+  [
+   "Johann Konopacki",
+   "Johann Konopacki",
+   "kuśnierz, nowy obywatel, pochodził z Mrągowa",
+   "Chojnice"
+  ],
+  [
+   "Jacob Schmidt",
+   "Jacob Schmidt",
+   "kowal, nowy obywatel, pochodził z Bytowa",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Biały Bór",
+  "Człopa",
+  "Jastrowie",
+  "Piła",
+  "Czarne",
+  "Czaplinek",
+  "Frankenberg",
+  "Lębork",
+  "Szczecinek",
+  "Halle (Saale)",
+  "Leszno",
+  "Bytów",
+  "Gdańsk",
+  "Lubań",
+  "Miastko",
+  "Młynary",
+  "Lubsko",
+  "Białogard",
+  "Człuchów",
+  "Starogard Gdański",
+  "Heilbronn",
+  "Międzychód",
+  "Puck",
+  "Bobolice",
+  "Ryga",
+  "Złocieniec",
+  "Drawno",
+  "Żagań",
+  "Gubin",
+  "Królewiec",
+  "Mrągowo"
+ ],
+ "daty": [
+  "1721-03-07",
+  "1722-05-20",
+  "1723-06-01",
+  "1723-10-29",
+  "1725-06-07",
+  "1726-02-14",
+  "1726-05-10",
+  "1726-09-26",
+  "1728-05-05",
+  "1728-06-18",
+  "1729-01-07",
+  "1729-11-03",
+  "1730-05-04",
+  "1730-11-14",
+  "1742-04-15"
+ ],
+ "uwagi": "Dopiski o późniejszych losach są jaśniejsze i nieraz wchodzą w grzbiet, więc brakuje ich końcówek. Początki imion na prawej stronie są w grzbiecie, uzupełniono je w nawiasach. „Päpstisch” (papieski) to niechętne określenie katolika. „Friedland”, dokąd wyjechał Hancke, to Debrzno albo Mirosławiec. Nie utożsamiono: Weißfeld, Pistau, Hundsüben, Kreysingen i Waldow. Niepewne: Leschke, Mach i dzień śmierci Lessego."
+}

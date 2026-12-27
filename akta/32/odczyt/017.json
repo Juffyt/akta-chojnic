@@ -1,0 +1,176 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "24",
+   "tekst": [
+    "Gorgen Buchweitt",
+    "Anno 1567 Montages noch Trinitatis hatt Gorgen",
+    "Buchweit sein burgerrecht, wie gewonlich mit gethane(m)",
+    "Aide ehrhalten. Actum vt sup(ra).",
+    "Symon Radicke",
+    "Anno 1567 Montags noch Trinitatis hatt Simon",
+    "Radicke sein burgerrecht mit gethane(m) Aidt, wie gewon-",
+    "lichen ehrhalten, Asmus Nitze vnd Orban Koppe haben",
+    "gutt gesaget vnd fur Jn geburget, zwischen hier vnd",
+    "dem Dominick bej verlust des burgerrechts sein harnisch",
+    "zuschaffen vnd fertig zu haben. Actu(m) vt sup(ra).",
+    "Augustin Neuhoff.",
+    "Anno 1567 Montags fur Margarethe hatt",
+    "Augustin Neuhoff sein burgerrecht wie gewonlich",
+    "vnd gebreuchlich erhalten, Actum vt supra.",
+    "Jochim Jabbe.",
+    "Anno .1.5.6.7. am tage Egidij hat Jochim Jabbe",
+    "sein Burgerrecht mit gethanem eidt wie gebreuchlich",
+    "erhalten. Actum ut supra.",
+    "Hans Hellewich.",
+    "Anno .1.5.6.7. am tage Egidij hat Hans Hellewich",
+    "sein Burgerrecht mit gethane(m) eide wie gewonlich vnndt",
+    "gebreuchlich erhalte(n). Michel Ninast vnndt Teues Kop-",
+    "man haben gut gesagt vnndt fur in geburget, zwisch(en)",
+    "einem Jare bei vorlust des Burgerrechts sein harnisch",
+    "zuschaffe(n) vnndt fertig zu habe(n) Actu(m) ut supra."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "Hans Schmidt koch vo(n) Schluchow.",
+    "Anno 1567 dinstages noch Michaelis hatt hans Schmidt",
+    "ein koch oder fleischawer, sein burgerrecht mit gethanem",
+    "Aid wie gewonlichen erhalten, soll bej verlust des burger-",
+    "rechts binnen Jaer vnd tagk sein harnisch haben. Actu(m) vt sup(ra).",
+    "Jacob Stange, kleinschmidt.",
+    "Anno 1567 Montages noch Lucæ hatt Jacob Stange sein",
+    "geburtt vnd lherbrief vnter der stadt Elbing {sigill} eingeleget",
+    "vnd damit sein burgerrecht mit ablegetem Aidt wie gewon-",
+    "lichen ehrhalten. Soll binne(n) Jaer vnd tag sein har-",
+    "nisch haben, bej verlust des burgerrechts Actu(m) vt sup(ra).",
+    "Andres Neuman Riemer.",
+    "Anno 1567 Montags noch aller heiligen tag hatt Andres",
+    "Neuman der Riemer sein lher vnd geburt briefe aufge",
+    "leget vnd sein burgerrecht mit ~~ab~~ gethanem Aide wie",
+    "gewonlich erhalten. Actum vt sup(ra).",
+    "Hans Luedicke",
+    "Anno 1567 den Montag noch Luciæ hatt hans Luedi-",
+    "ke sein burgerrecht mit gethanem Aidt der stadt vnd Erbarn",
+    "Rath trew vnd gehorsam zu sein, wie gebreuchlichen erhal-",
+    "ten. Actum vt supra",
+    "Jost Schefike[?] Emmermacher",
+    "Eodem Anno et die hat Jost Schefike[?] sein burgerrecht",
+    "erhalten wie recht ist. Actu(m) vt supra."
+   ]
+  }
+ ],
+ "streszczenie": "Dziesięć przyjęć do prawa miejskiego w Chojnicach z 1567 r. Wśród nowych obywateli są kucharz i rzeźnik z Człuchowa, ślusarz z dokumentem z Elbląga, rymarz i wytwórca wiader.",
+ "osoby": [
+  [
+   "Gorgen Buchweitt",
+   "Gorgen Buchweitt",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Symon Radicke",
+   "Symon Radicke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Asmus Nitze",
+   "Asmus Nitze",
+   "poręczyciel",
+   ""
+  ],
+  [
+   "Orban Koppe",
+   "Orban Koppe",
+   "poręczyciel",
+   "Chojnice"
+  ],
+  [
+   "Augustin Neuhoff",
+   "Augustin Neuhoff",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jochim Jabbe",
+   "Jochim Jabbe",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Hellewich",
+   "Hans Hellewich",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Michel Ninast",
+   "Michel Nienast",
+   "poręczyciel",
+   ""
+  ],
+  [
+   "Teues Kopman",
+   "Teues Kopman",
+   "poręczyciel",
+   "Chojnice"
+  ],
+  [
+   "Hans Schmidt",
+   "Hans Schmidt",
+   "kucharz lub rzeźnik, nowy obywatel, pochodził z Człuchowa",
+   "Chojnice"
+  ],
+  [
+   "Jacob Stange",
+   "Jacob Stange",
+   "ślusarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Andres Neuman",
+   "Andres Neuman",
+   "rymarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Luedicke",
+   "Hans Luedicke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jost Schefike",
+   "Jost Schefike",
+   "wytwórca wiader, nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Elbląg"
+ ],
+ "daty": [
+  "1567-05-26",
+  "1567-07",
+  "1567-09-01",
+  "1567-09-30",
+  "1567-10-20",
+  "1567-11-03",
+  "1567-12-15"
+ ],
+ "uwagi": "Wpisy Jabbe i Hellewich są inną ręką. Niepewne nazwisko: Schefike. „Kleinschmidt” to rzemieślnik od drobnych wyrobów z żelaza, zwykle ślusarz. Przy wpisie Augustina Neuhoffa podano sam miesiąc, bo dzień św. Małgorzaty obchodzono w różnych terminach. „Dominick” to dzień św. Dominika na początku sierpnia."
+}

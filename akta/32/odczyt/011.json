@@ -1,0 +1,189 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "12",
+   "tekst": [
+    "Greger Labanike.",
+    "hatt sein burgerRecht gewonnen wie Recht den 12 Fe-",
+    "bruarij Anno 1560",
+    "Gorge Schuman",
+    "hatt sein burgerRecht erhalten den 30 Junij 1560",
+    "Casper Milike",
+    "hatt sein burgerRecht erhalten eodem die quo supra",
+    "Hans Woisaen[?]",
+    "Hans Weisan hatt sein burgerRecht erhalten mit",
+    "der geburts erweisung den 23 Septembris 1560",
+    "Jacob Pawel",
+    "hatt sein burgerrecht gewonnen wie Recht den 17",
+    "Nouembris Anno 1560",
+    "Anno 1561",
+    "Pauel Buchwalt",
+    "hatt sein burgerRecht mit erweisung seiner ehr-",
+    "lichen geburt erhalten. Montags noch Jnuocauit",
+    "Matz Schlacke.",
+    "hatt sein burgerrecht gewonnen mit erweisung",
+    "seiner geburt den 16 Junij Anno 1561",
+    "Thewes Luedicke",
+    "Thewes Luedicke hatt noch Loblicher gewonheit",
+    "sein burgerrecht genugsam erhalten den 7 Julij",
+    "Anno 1561."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "Marten Buech",
+    "hatt sein burgerRecht erhalten den 7 Julij Anno 1561",
+    "Ernest Lindaw",
+    "hatt sein burgerRecht gewonnen Montags noch Exalta-",
+    "tionis Crucis Anno 1561",
+    "Andres Kokowskj",
+    "Anno 1561 den 22 Septembris hatt Andres Kokowskj",
+    "mit genugsam erweisung seiner geburt von der stadt",
+    "Janoua, sein burgerRecht erhalten",
+    "Melcher Lindner",
+    "hatt sein ~~And~~ burgerRecht gewonlich weiss erhalten",
+    "den 22 Septembris Anno 1561",
+    "Bernehart Thyme.",
+    "hatt sein burgerRecht gewonnen wie Recht ist den",
+    "22 Septemb(ris) Anno 1561",
+    "Michael Luedicke",
+    "Der Erbar vnd gelerthe Michal Luedicke hatt sein bur-",
+    "gerRecht wie gewonlich gewonnen den Montag fur",
+    "Elisabeth Anno 1561.",
+    "Clement Luedicke",
+    "hatt sein burgerrecht gewonlicher weise wie Recht er-",
+    "halten den Montag noch Aduent(us) D(omi)nj Anno 1561",
+    "Valtin Burse",
+    "hatt sein burgerrecht gewonnen Montags noch Nicolaj"
+   ]
+  }
+ ],
+ "streszczenie": "Szesnaście przyjęć do prawa miejskiego w Chojnicach z lat 1560-1561, w tym trzech Luedicków. Andres Kokowski udowodnił pochodzenie z miasta „Janoua”.",
+ "osoby": [
+  [
+   "Greger Labanike",
+   "Greger Labanike",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Gorge Schuman",
+   "Gorge Schuman",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Casper Milike",
+   "Casper Milike",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Weisan",
+   "Hans Weisan",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Pawel",
+   "Jacob Pawel",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Pauel Buchwalt",
+   "Pauel Buchwalt",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Matz Schlacke",
+   "Matz Schlacke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Thewes Luedicke",
+   "Thewes Luedicke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marten Buech",
+   "Marten Buech",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Ernest Lindaw",
+   "Ernest Lindaw",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Andres Kokowskj",
+   "Andres Kokowski",
+   "nowy obywatel, pochodził z miasta „Janoua”",
+   "Chojnice"
+  ],
+  [
+   "Melcher Lindner",
+   "Melcher Lindner",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Bernehart Thyme",
+   "Bernehart Thyme",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Michael Luedicke",
+   "Michael Luedicke",
+   "„uczony”, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Clement Luedicke",
+   "Clement Luedicke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Valtin Burse",
+   "Valtin Burse",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1560-02-12",
+  "1560-06-30",
+  "1560-09-23",
+  "1560-11-17",
+  "1561-02-24",
+  "1561-06-16",
+  "1561-07-07",
+  "1561-09-15",
+  "1561-09-22",
+  "1561-11-17",
+  "1561-12-01",
+  "1561-12-08"
+ ],
+ "uwagi": "„Janoua” to jedno z miast o nazwie Janów, Janowo lub Janowiec, nie wiadomo które. Michael Luedicke to zapewne notariusz miejski wymieniony na skanie 4."
+}

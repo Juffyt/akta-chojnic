@@ -1,0 +1,176 @@
+{
+ "skan": 43,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "76",
+   "tekst": [
+    "gelde, vnnd geleistem eide ~~Jhr~~ {Sein} Burgerrecht gewonn(en),",
+    "Act(um) Vt Supra &c.",
+    "Vrbann Schultz vohnn",
+    "Schiwellbein ein Tischler.",
+    "Anno 92. Ahm Tage Simonis vnnd Juda hat",
+    "Orbann Schultze ein Tischler, Mit abgegebenem",
+    "gelde. vnnd getanem eide Sein Burgerrecht gewonn(en)",
+    "Vt Supra,",
+    "Greger Brucken Tretter",
+    "ein Nagelschmit vohnn",
+    "Riwalde.",
+    "Anno D(omi)nj 92 Ahnn Tage Simonis vnnd Judæ",
+    "hat greger Bruckenn Tretter vohnn Riwalde, Mit",
+    "gegebenem gelde, vnnd getanem eide Sein",
+    "Burgerrecht gewonn(en). Actu(m) Vt",
+    "Supra &c.",
+    "Burchartt Schlickennpusch",
+    "ein leinweber",
+    "Anno Dominj 1592, Auff Simonis vnnd Judæ",
+    "hat Burchart Schlickennpusch ein leinweber, des frantz",
+    "Schlickennpuschin Sohnn vohnn der Chonitz Mit abgegebenem",
+    "gelde vnnd getanem eide Sein Burgerrecht gewonnenn.",
+    "Matz Wannie",
+    "vonn Gotzentin,",
+    "Anno Dominj 92 Ahnn Tage Nicolaj hat Matz",
+    "wannie vohnn gotzentin, Mit abgegebenem gelde,",
+    "vnnd getanem eide Sein ~~Burgerrecht~~ Burgerrecht",
+    "gewonne(n). Act(um)",
+    "Vt Supra &c."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "77",
+   "tekst": [
+    "Anndres tickpfennigk",
+    "ein huter,",
+    "Anno D(omi)nj 1592 Denn Monntag Nach Lucię",
+    "hat Andres tickpfennig des Lucas tickpfenniges",
+    "eines Burgers Sohnn der Stat Chonitz, Mit gegebenem",
+    "gelde, vnnd Geleistem eide Sein Burgerrecht",
+    "gewonnenn Act(um) Vt Supra &c.",
+    "Jurgenn Lindo.",
+    "Anno Dominj 1593 Denn Monntag Nach Purificationis",
+    "Mariæ hat Jurgenn Lindo, des Matz Lindouenn Seligenn",
+    "Sohnn, Mit gegebenem gelde, vnnd Geleistem eide",
+    "Sein Burgerrecht gewonnenn, Actu(m) Vt Supra &c.",
+    "Jurgenn Lubenow, ein Schuster",
+    "Anno Dominj 1593 Ahnn Tage petrj vnnd paulj",
+    "hatt Jurgenn Lubnow, des Andres Lubnouenn Sohnn vohnn",
+    "der Chonitz, Mit gegebenem gelde, vnnd getanem eide",
+    "Sein Burgerrecht gewonnenn, Act(um) Vt Supra &c.",
+    "Andres Woyke ein Budener[?],",
+    "Anno Dominj 1593 Denn Monntag Nach petrj",
+    "vnnd Paulj hat Andres Woyke vohnn Mossnitz, Mit gegebenem",
+    "Gelde, vnnd geleistem eyde, Sein Burgerrecht gewonnenn,",
+    "Act(um) Vt Supra &c.",
+    "Lorentz Semerowenn,",
+    "Anno Dominj 93 Denn 12 Tag Octobris",
+    "Hat Lorentz Semerow eines Burgers Sohnn,",
+    "Mit gegebenem gelde vnnd geleistem eide",
+    "Sein Burgerrecht gewonn(en)"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec wpisu tkacza Andresa Schmeta i dziewięć dalszych przyjęć do prawa miejskiego w Chojnicach z lat 1592-1593. Są tu między innymi stolarz ze Świdwina, gwoździarz, kapelusznik i szewc.",
+ "osoby": [
+  [
+   "Vrbann Schultz",
+   "Urban Schultz",
+   "stolarz, nowy obywatel, pochodził ze Świdwina",
+   "Chojnice"
+  ],
+  [
+   "Greger Brucken Tretter",
+   "Greger Bruckentretter",
+   "gwoździarz, nowy obywatel, pochodził z „Riwalde”",
+   "Chojnice"
+  ],
+  [
+   "Burchartt Schlickennpusch",
+   "Burchart Schlickenpusch",
+   "tkacz płótna, nowy obywatel, syn Frantza",
+   "Chojnice"
+  ],
+  [
+   "frantz Schlickennpuschin",
+   "Frantz Schlickenpusch",
+   "ojciec Burcharta",
+   "Chojnice"
+  ],
+  [
+   "Matz Wannie",
+   "Matz Wannie",
+   "nowy obywatel, pochodził z „Gotzentin”",
+   "Chojnice"
+  ],
+  [
+   "Anndres tickpfennigk",
+   "Andres Tickpfennig",
+   "kapelusznik, nowy obywatel, syn obywatela Lucasa",
+   "Chojnice"
+  ],
+  [
+   "Lucas tickpfenniges",
+   "Lucas Tickpfennig",
+   "obywatel, ojciec Andresa",
+   "Chojnice"
+  ],
+  [
+   "Jurgenn Lindo",
+   "Jurgen Lindow",
+   "nowy obywatel, syn Matza",
+   "Chojnice"
+  ],
+  [
+   "Matz Lindouenn",
+   "Matz Lindow",
+   "nieżyjący, ojciec Jurgena",
+   "Chojnice"
+  ],
+  [
+   "Jurgenn Lubenow",
+   "Jurgen Lubenow",
+   "szewc, nowy obywatel, syn Andresa",
+   "Chojnice"
+  ],
+  [
+   "Andres Lubnouenn",
+   "Andres Lubenow",
+   "ojciec Jurgena",
+   "Chojnice"
+  ],
+  [
+   "Andres Woyke",
+   "Andres Woyke",
+   "nowy obywatel, pochodził z „Mossnitz”",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Semerowenn",
+   "Lorentz Semerow",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Świdwin",
+  "Moszczenica"
+ ],
+ "daty": [
+  "1592-10-28",
+  "1592-12-06",
+  "1592-12-14",
+  "1593-02-08",
+  "1593-06-29",
+  "1593-07-05",
+  "1593-10-12"
+ ],
+ "uwagi": "Początek strony 76 należy do wpisu Andresa Schmeta z poprzedniego skanu. „Mossnitz” to zapewne Moszczenica koło Chojnic; „Riwalde” i „Gotzentin” nie ustalono. „Budener” (może budnik) jest niepewne. Daty liczone od świąt przeliczono według kalendarza gregoriańskiego."
+}

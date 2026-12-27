@@ -1,0 +1,129 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "54",
+   "tekst": [
+    "Pawel wolter Tuchmacher",
+    "Anno 1582 Montages fur hedwigis hatt ~~Jacob funcke durch~~",
+    "~~glaubwirdige leute~~ Pawel wolter seine Eheliech geburt, vnter",
+    "der Stadt New Saltzwedel schrift vndt sigill erwiesenn, vndt",
+    "sein burgerrecht mit gegebene(m) gelde vndt gethane(m) Aide erhalten.",
+    "Jacob funcke Tuchmacher",
+    "Eodem Anno et die hatt Jacob funcke seine Ehelich geburtt",
+    "mit glaubwirdigen burgere(n) als Lorentz Reimer vnd Marten",
+    "kalowen, erweisen, vnd sein burgerrecht mit gegebene(m) gelde vndt",
+    "gethanem Aide erhalten, Actum vt sup(r)a.",
+    "Hans Risop Tuchmacher",
+    "Anno 1582 Montages noch hedewigis hatt hans Risop bur-",
+    "gers soen, sein burgerrecht mit gegebene(m) gelde vnd gethane(m)",
+    "Aide, wie gebreuchlichen erhalten, Actum vt sup(ra)."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "55",
+   "tekst": [
+    "Anno 1583.",
+    "Asmus Canis von Lubick",
+    "Anno 1583 Montages noch Mariæ Lichtmessenn, hatt",
+    "Asmus Canis ein Rifschleger von Lubeck seine geburdt",
+    "briefe aufgeleget vnter der stadt Lubeck Sigill, hatt seine(n)",
+    "Aidt vnd geldt abgeleget, damit sein burgerrecht gewonne(n)",
+    "wie gewonlich, Actum vt sup(r)a.",
+    "Jacob knutt kockenmach(er).",
+    "Anno 1583 Montages noch Mariæ lichtmes hatt Jacob",
+    "knutt seine geburt briefe vnter der stadt hamerstein Sigill",
+    "beigebrocht, danebest seine(n) Aidt vnd geldt abgeleget, vnd sein",
+    "burgerrecht gewonnen wie gebreuchlich, Actum vt sup(r)a.",
+    "Pawel kols leinweber",
+    "Anno 1583 Montages noch Marie heimsuchung hatt",
+    "pawel kols, seine geburtt briefe vnter der stad Schifel-",
+    "bein Sigill beigebrocht, vnd sein burgerrecht mit getha-",
+    "nem Aide vnd gegebenen gelde erhalte(n), Actu(m) vt sup(r)a.",
+    "Orban Casschube tischler",
+    "Anno 1583 Montages noch bartholomej hatt orban Casschube",
+    "burgers Soen, ein Tischler, mit gethanem Aide vndt gegebe-",
+    "nen gelde, sein burgerrecht erhalte(n), wie gebreuchlich Actu(m) vt sup(r)a."
+   ]
+  }
+ ],
+ "streszczenie": "Siedem przyjęć do prawa miejskiego w Chojnicach z lat 1582-1583. Nowi obywatele to trzej sukiennicy, powroźnik z Lubeki, piekarz ciast z dokumentem z Czarnego, tkacz z dokumentem ze Świdwina i stolarz.",
+ "osoby": [
+  [
+   "Pawel wolter",
+   "Pawel Wolter",
+   "sukiennik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob funcke",
+   "Jacob Funcke",
+   "sukiennik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Reimer",
+   "Lorentz Reimer",
+   "obywatel, świadek pochodzenia",
+   "Chojnice"
+  ],
+  [
+   "Marten kalowen",
+   "Marten Kalow",
+   "obywatel, świadek pochodzenia",
+   "Chojnice"
+  ],
+  [
+   "Hans Risop",
+   "Hans Risop",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Asmus Canis",
+   "Asmus Canis",
+   "powroźnik, nowy obywatel, pochodził z Lubeki",
+   "Chojnice"
+  ],
+  [
+   "Jacob knutt",
+   "Jacob Knutt",
+   "piekarz ciast, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Pawel kols",
+   "Pawel Kols",
+   "tkacz płótna, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Orban Casschube",
+   "Orban Casschube (Kaszuba)",
+   "stolarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Lubeka",
+  "Czarne",
+  "Świdwin"
+ ],
+ "daty": [
+  "1582-10",
+  "1583-02-07",
+  "1583-07-04",
+  "1583-08-29"
+ ],
+ "uwagi": "„New Saltzwedel” to Salzwedel w Niemczech. Przy wpisach z 1582 r. podano sam miesiąc, bo w tych dniach w Polsce zmieniano kalendarz. Od 1583 r. daty przeliczono według kalendarza gregoriańskiego. Późniejsze wpisy z pełną datą (1589-1590) najczęściej wypadają w poniedziałek właśnie w tym kalendarzu."
+}

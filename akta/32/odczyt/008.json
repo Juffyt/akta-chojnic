@@ -1,0 +1,184 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "Jacob Bennesitze[?]",
+    "Jacob Bennesitz[?] hatt sein burgerRecht gewonnen wie",
+    "Recht den tag Burchardj Anno 1553",
+    "Frantz Schlickebusch",
+    "Anno 1553 hatt Frantz Schlikebusch sein burger-",
+    "Recht gewonnen wie Recht den 13 Nouemb(ris).",
+    "Jacob Schittke.",
+    "Jacob Schitke hatt sein burgerRecht gewonnen wie",
+    "Recht den Montag noch Conceptio(n)is Anno 1553.",
+    "Thewes Somerow.",
+    "Thewes Somerow hatt sein burgerRecht gewonnen wie",
+    "Recht ist Montags noch Conceptionis Marie 1553.",
+    "Anno 1554",
+    "Albrecht Raske.",
+    "Albrecht Raschke ein Schneider hatt sein burgerRecht gewon-",
+    "wie Recht ist den Dinstag noch Conuersionis Paulj Anno",
+    "1554. hatt danebest[?] gnugsamen schein vnd beweis",
+    "eingebracht der Loslassung seiner herschaft vnter dem",
+    "Sigill daran ein Erbar Racht[?] genugen gehabt.",
+    "Bernet Gerke",
+    "Bernet Gerke hatt sein burgerRecht gewonnen wie",
+    "Recht Anno 1554 den 1 Februarij",
+    "Baltzer These",
+    "Baltzer Thuese hat sein burgerRecht erhalten vnd",
+    "die freigebung der ~~ob~~ herschaft genugsam er-"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "wiesen den Montag noch Trinitatis Anno 1554.",
+    "Hans Heine.",
+    "Hans Heine hatt sein burgerRecht gewonnen wie gewonlich",
+    "den Montag noch Trinitatis Anno 1554.",
+    "Jacob Schultz",
+    "Anno 1554 hat Jacob Schultz sein burgerrecht ge-",
+    "wonnen Jn vigilia Margarethe.",
+    "Bartholomeus Baltzer",
+    "Bartel Baltzer hatt sein burgerRecht gewonnen wie Recht",
+    "den 15 Octobris Anno 1554",
+    "Hans Teske.",
+    "Hans Teske hatt sein burgerRecht gewonnen den Montag",
+    "noch Cattharine Anno 1554.",
+    "George Nitze.",
+    "Gorge Nitze hatt sein burgerRecht gewonnen wie Recht",
+    "den Dinstag noch Katharine Anno 1554",
+    "Bartolomeus Klempien",
+    "Bartel Klempien hatt sein burgerRecht gewonnen wie",
+    "Recht ist Montags noch Reminiscere Anno 1555",
+    "Michel Stutzke",
+    "Anno 1555 hatt Michel Stutzke sein burgerRecht",
+    "gewonnen montags noch Reminiscere",
+    "Jochim Lemme",
+    "Jochim Lemme hatt eodem die et Anno sein burgerrecht",
+    "erhalten wie Recht ist"
+   ]
+  }
+ ],
+ "streszczenie": "Piętnaście przyjęć do prawa miejskiego w Chojnicach z lat 1553-1555. Krawiec Albrecht Raschke i Baltzer These musieli wykazać, że ich pan zwolnił ich z poddaństwa.",
+ "osoby": [
+  [
+   "Jacob Bennesitze",
+   "Jacob Bennesitze",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Frantz Schlickebusch",
+   "Frantz Schlickebusch",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Schittke",
+   "Jacob Schittke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Thewes Somerow",
+   "Thewes Somerow",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Albrecht Raschke",
+   "Albrecht Raschke",
+   "krawiec, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Bernet Gerke",
+   "Bernet Gerke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Baltzer These",
+   "Baltzer These",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Heine",
+   "Hans Heine",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Schultz",
+   "Jacob Schultz",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Bartholomeus Baltzer",
+   "Bartholomeus Baltzer",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Teske",
+   "Hans Teske",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "George Nitze",
+   "George Nitze",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Bartolomeus Klempien",
+   "Bartolomeus Klempien",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Michel Stutzke",
+   "Michel Stutzke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jochim Lemme",
+   "Jochim Lemme",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1553-10",
+  "1553-11-13",
+  "1553-12-11",
+  "1554-01-30",
+  "1554-02-01",
+  "1554-05-21",
+  "1554-07",
+  "1554-10-15",
+  "1554-11-26",
+  "1554-11-27",
+  "1555-03-11"
+ ],
+ "uwagi": "Niepewne nazwisko: Bennesitze. Zapis „Racht” oznacza zapewne „Raht”. Dni św. Burcharda i św. Małgorzaty obchodzono w różnych diecezjach w różnych terminach, dlatego podano sam miesiąc. W ostatnim wpisie z datą 1555 poprawiono ostatnią cyfrę roku."
+}

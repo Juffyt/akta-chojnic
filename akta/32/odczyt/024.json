@@ -1,0 +1,144 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "38",
+   "tekst": [
+    "Simon Borkenhagen Tuchmacher,",
+    "Anno 1574 Montages noch Esto mihi hatt Simon Borken-",
+    "hagen von Lichtenhagen der geburtt sein burgerrecht, mit ge-",
+    "thane(m) Aide vnd gegebene(m) gelde erhalte(n) wie recht ist &c.",
+    "Marx Bochannike Tischler,",
+    "Anno 1574 Montages fur himmelfart Christi hatt",
+    "Marx Bochannike sein burgerrecht mit abgelegtem Aide",
+    "erhalten wie Recht ist Actum vt sup(r)a.",
+    "Peter Schmollian Tischler",
+    "Eodem anno et die hatt peter Schmollian sein burgerrecht",
+    "mit gethanem Aide erhalte(n) wie recht ist. Actu(m) vt sup(r)a.",
+    "Simon Schmollian Tischler",
+    "Eodem Anno et die hatt Simo(n) Schmollian sein burgerrecht",
+    "mit gethane(m) Aide erhalten, wie recht ist, Actu(m) vt sup(r)a",
+    "Marten Gewinner Tischler.",
+    "Eodem anno et die hat Marten Gewinner sein burgerrecht",
+    "mit gethane(m) Aide erhalte(n) wie recht ist, Actu(m) vt sup(r)a",
+    "Nota Dise vier Tischler haben den Newen Radt-",
+    "stuhel Jn der kirchen gemacht, dafur ist Jnen die",
+    "geltpflicht fur das burgerrecht nochgegeben. &c."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "39",
+   "tekst": [
+    "Jacob Worleman, Tuchmacher",
+    "Anno 1574 Montages noch Trinitatis hatt Jacob Wor-",
+    "lema(n), von Damnitz Schultze(n) Soen, sein burgerrecht",
+    "mit abgelegtem Aide vnd gegebenem gelde erhaltenn",
+    "wie gebreuchlichen. Actum vt sup(r)a.",
+    "Peter Lueder Tuchmacher",
+    "Anno 1574 Montages noch Michaelis hatt peter",
+    "Lueder, burgers Soen, sein burgerrecht, mit gethane(m) Aide",
+    "vnd gegebene(m) gelde erhalten wie recht ist, Actu(m) vt sup(r)a.",
+    "Andres Bernet Goltschmit",
+    "Anno 1574 Montages noch Burchardi hat Andres Ber-",
+    "net ein goltschmidt von Schluchow der geburt sein burgerrechtt,",
+    "mit gethane(m) Aide vnd gegebene(m) gelde erhalten Actum vt sup(r)a.",
+    "Peter Rufike",
+    "Anno 1574 Montages fur Catharinen hatt peter Rufike",
+    "sein burgerrecht mit gegebene(m) gelde vnd gethane(m) Aide wie",
+    "recht ist erhalten. Sein Ehlich[?] geburt[?] hat Jm Lorentz Reimer",
+    "vnd Marten Kalow beschworen, Actu(m) vt sup(r)a."
+   ]
+  }
+ ],
+ "streszczenie": "Dziewięć przyjęć do prawa miejskiego w Chojnicach z 1574 r. Czterem stolarzom darowano opłatę, bo zrobili w kościele nową ławę dla rady miejskiej.",
+ "osoby": [
+  [
+   "Simon Borkenhagen",
+   "Simon Borkenhagen",
+   "sukiennik, nowy obywatel, pochodził z „Lichtenhagen”",
+   "Chojnice"
+  ],
+  [
+   "Marx Bochannike",
+   "Marx Bochannike",
+   "stolarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Peter Schmollian",
+   "Peter Schmollian",
+   "stolarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Simon Schmollian",
+   "Simon Schmollian",
+   "stolarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marten Gewinner",
+   "Marten Gewinner",
+   "stolarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Worleman",
+   "Jacob Worleman",
+   "sukiennik, nowy obywatel, syn sołtysa z „Damnitz”",
+   "Chojnice"
+  ],
+  [
+   "Peter Lueder",
+   "Peter Lueder",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Andres Bernet",
+   "Andres Bernet",
+   "złotnik, nowy obywatel, pochodził z Człuchowa",
+   "Chojnice"
+  ],
+  [
+   "Peter Rufike",
+   "Peter Rufike",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Reimer",
+   "Lorentz Reimer",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Marten Kalow",
+   "Marten Kalow",
+   "świadek pochodzenia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1574-02-22",
+  "1574-05-17",
+  "1574-06-07",
+  "1574-10",
+  "1574-10-04",
+  "1574-11-22"
+ ],
+ "uwagi": "Słowa „Ehlich geburt” są zamazane. „Damnitz” to prawdopodobnie Dębnica koło Człuchowa, a „Lichtenhagen” nie ustalono. Przy wpisie Andresa Berneta podano sam miesiąc, bo dzień św. Burcharda obchodzono w różnych terminach."
+}

@@ -1,0 +1,152 @@
+{
+ "skan": 55,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "100",
+   "tekst": [
+    "Abraham Hanneke.",
+    "A(nn)o 1604, den 22 Januarij, hatt Abrahm Han-",
+    "neke mitt geleistetem eide vndtt abgegebenem",
+    "gelde sein Bürgerrecht gewonnen wie Recht",
+    "ist.",
+    "Thomes Klatte.",
+    "A(nn)o D(omi)ni 1604 den 22 Januarij hat Thomes Klatte",
+    "mit gethanem eide vndt erlegtem gelde sein Bür-",
+    "gerrecht gewonnen wie Recht ist.",
+    "Merten Gebawr",
+    "A(nn)o 1604 den 22 Januarij, hat Merten Gebaur",
+    "mit geleistetem eide vnndt erlegtem gelde",
+    "sein Bürgerrecht gewonnen wie Recht ist",
+    "Matthis Engell",
+    "A(nn)o D(omi)ni 1604 den 22 Januarij hatt Matthis",
+    "Engel mit geleistetem eide vndt erlegtem",
+    "gelde sein Bürgerrecht gewonnen wie",
+    "Recht ist.",
+    "Michel Rode",
+    "A(nn)o D(omi)ni 1604 den 22 Januarij hat Michell Ro-",
+    "de mit geleistetem eide vndt erlegtem gelde",
+    "sein Bürgerrecht gewonnen, wie Recht",
+    "ist.",
+    "Hans Goldt Apoteker.",
+    "A(nn)o D(omi)ni 1604 den 10. Februarij hat Hans Goldt",
+    "mit geleistetem eide vnndt erlegtem gelde sein"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "101",
+   "tekst": [
+    "Bürgerrecht gewonnen, wie Recht ist.",
+    "Peter Ascheborner.",
+    "A(nn)o D(omi)ni 1604. den 10 Februarij, hat Peter A-",
+    "scheborner mit geleistetem eide vndt abgegebe-",
+    "nem gelde sein Bürgerrecht gewonnen wie",
+    "Recht ist.",
+    "Hans Ascheborner.",
+    "A(nn)o D(omi)ni 1604. den 10 Februarij, hat Hans",
+    "Ascheborner mit geleistetem eide vndt er-",
+    "legtem gelde sein Bürgerrecht gewonnen",
+    "wie Recht ist.",
+    "Andres Schmidt.",
+    "A(nn)o D(omi)ni 1604 {10 Feb.} hat Andres Schmitt mit ge-",
+    "leistetem eide vnndt erlegtem gelde sein Bür-",
+    "gerrecht gewonnen wie Rest ist.",
+    "Bastian Schilling",
+    "A(nn)o D(omi)ni 1604 den 10 Febr. hat Bastian Schil-",
+    "ling mit geleistetem eide vnndt erlegtem",
+    "gelde sein Bürgerrecht gewonnen wie",
+    "Recht ist.",
+    "Hans Schultze.",
+    "A(nn)o D(omi)ni 1604 den 10 Februarij. hat Hans",
+    "Schultze mit geleistetem eide vnd erlegtem",
+    "gelde sein Bürgerrecht gewonnen wie",
+    "Recht ist"
+   ]
+  }
+ ],
+ "streszczenie": "Jedenaście przyjęć do prawa miejskiego w Chojnicach z 22 stycznia i 10 lutego 1604 r., w tym aptekarz Hans Goldt.",
+ "osoby": [
+  [
+   "Abraham Hanneke",
+   "Abraham Hanneke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Thomes Klatte",
+   "Thomas Klatte",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Merten Gebawr",
+   "Merten Gebauer",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Matthis Engell",
+   "Matthis Engel",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Michel Rode",
+   "Michel Rode",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Goldt",
+   "Hans Goldt",
+   "aptekarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Peter Ascheborner",
+   "Peter Ascheborner",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Ascheborner",
+   "Hans Ascheborner",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Andres Schmidt",
+   "Andres Schmidt",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Bastian Schilling",
+   "Bastian Schilling",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Schultze",
+   "Hans Schultze",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1604-01-22",
+  "1604-02-10"
+ ],
+ "uwagi": "„Rest” we wpisie Andresa Schmidta to pomyłka pisarza zamiast „Recht”."
+}

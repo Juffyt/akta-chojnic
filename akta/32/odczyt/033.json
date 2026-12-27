@@ -1,0 +1,212 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "56",
+   "tekst": [
+    "Gabriell Teche burgers Son Tuchmacher,",
+    "Anno 1583 Montages fur Mariæ geburts tagk hatt Gabriel",
+    "Teche burgers Son vnd Tuchmacher sein burgerrecht mitt",
+    "gethanem Aide vnd gegebenen gelde erhalten wie ge-",
+    "breuchlich vnd gewonlich Actu(m) vt sup(r)a.",
+    "Matz Burse.",
+    "Eodem Anno & die hatt Matz Burse burgers Sohn vndt",
+    "Tuchmacher, mit gethanem Aide vndt gegebenen gelde, sein",
+    "burgerrecht gewonnen vnd erhalten wie recht ist, Actu(m) vt sup(r)a.",
+    "Andres Bänike,",
+    "Eodem Anno & die hatt Andres Bänike ein arbeitsman",
+    "krugers Sohn von Gertsdorff, mit gethanem Aide, vnd gege-",
+    "benen gelde, gewonne(n) vnd erhalten, wie sie solches geburet,",
+    "vndt Recht ist, Actum vt sup(r)a.",
+    "Anno 1584.",
+    "Tewes Tese leinweber",
+    "Anno 1584 Montages noch Quasimodo geniti hatt Tewes Tese",
+    "Jost Tesen burgers Soen ein leinweber sein burgerrecht, mit gegebe-",
+    "nem gelde vndt gethane(m) Aide, erhalten wie gebreuchlich. Actu(m) vt sup(r)a",
+    "Symon Peter",
+    "Anno 1584 Montages fur Jacobi hatt Symon peter, burgers",
+    "Sohen, sein burgerrecht, mit gethanen Aide vnd gegebenen gelde",
+    "erhalten wie gebreuchlich. Actum vt sup(r)a."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "57",
+   "tekst": [
+    "Greger Martzinicke Tuchmacher.",
+    "Anno 1584 Mitwochs noch Michaelis hatt Greger Martzinicke",
+    "burgers Soen vndt Tuchmacher, mit gethanen Aide vnd gegebene(m)",
+    "gelde sein burgerrecht gewonnen wie Recht ist Actu(m) vt sup(r)a.",
+    "Peter Czegenhagen wassertreger",
+    "Anno 1584 Mitwochs noch Michaelis hatt ~~Ma~~ Peter Czegenhagen ein",
+    "wassertreger sein burgerrecht mit gegebenen gelde vnd gethanem",
+    "Aide erhalten wie gewonlich Actum vt sup(r)a.",
+    "Mats Geschke Rademacher",
+    "Anno 1584 Donnerstages noch Michaelis hatt Matz Geßke",
+    "der Rademacher, sein burgerrecht gewonnen wie gebreuchlich mit",
+    "gethanem Aide vnd gegebenen gelde, Actum vt sup(r)a.",
+    "Nota,",
+    "Anno 1584 Montages noch dem Schluchowischen Jarmarcket,",
+    "haben diese nochvolgenden, wie sie nocheinander verschrieben, wegen",
+    "Jres burgerrechts vorschosses[?] die gebuer ahn gelde abgeleget, danebest",
+    "Jren Aidt abgeleget, vnd Jr burgerrecht gewonnen wie gebreuchlich",
+    "vnd sein diese wie volget, &c. Bartel Schmit der hutter",
+    "von der Myewel[?] hatt sein geburt brief aufgeleget",
+    "Burchartt Bitzke ein hutmacher , Gorgen Schweinicke ein",
+    "Symon Moltzaen, ein arbeitsma(n) arbeitsman",
+    "Marten Wattew[?] ein Meltzer , Jacob Bitzke arbeitsman,",
+    "Orban Martzinike ein Zimmerma(n)",
+    "Hans Mager ein beutler",
+    "Symon Damaßke ein wassertreger,",
+    "Peter frantz ein arbeitsma(n), simpe(n)[?] doctor genandt,",
+    "vnd der polnisch kursner Andres Twers[?] von Czampelbork",
+    "Actum vt sup(r)a."
+   ]
+  }
+ ],
+ "streszczenie": "Przyjęcia do prawa miejskiego w Chojnicach z lat 1583-1584: osiem osobnych wpisów i lista dziesięciu osób przyjętych jednego dnia, w poniedziałek po jarmarku w Człuchowie. Jeden z robotników, Peter Frantz, miał przezwisko „doktor”.",
+ "osoby": [
+  [
+   "Gabriell Teche",
+   "Gabriell Teche",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Matz Burse",
+   "Matz Burse",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Andres Bänike",
+   "Andres Bänike",
+   "robotnik, nowy obywatel, syn karczmarza z „Gertsdorff”",
+   "Chojnice"
+  ],
+  [
+   "Tewes Tese",
+   "Tewes Tese",
+   "tkacz płótna, nowy obywatel, syn Josta",
+   "Chojnice"
+  ],
+  [
+   "Jost Tesen",
+   "Jost Tese",
+   "obywatel, ojciec Tewesa",
+   "Chojnice"
+  ],
+  [
+   "Symon Peter",
+   "Symon Peter",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Greger Martzinicke",
+   "Greger Martzinicke",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Peter Czegenhagen",
+   "Peter Czegenhagen",
+   "nosiwoda, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Mats Geschke",
+   "Mats Geschke",
+   "kołodziej, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Bartel Schmit",
+   "Bartel Schmit",
+   "kapelusznik, nowy obywatel, pochodził z „Myewel”",
+   "Chojnice"
+  ],
+  [
+   "Burchartt Bitzke",
+   "Burchartt Bitzke",
+   "kapelusznik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Schweinicke",
+   "Gorgen Schweinicke",
+   "robotnik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Symon Moltzaen",
+   "Symon Moltzaen",
+   "robotnik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marten Wattew",
+   "Marten Wattew",
+   "słodownik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Bitzke",
+   "Jacob Bitzke",
+   "robotnik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Orban Martzinike",
+   "Orban Martzinike",
+   "cieśla, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Mager",
+   "Hans Mager",
+   "kaletnik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Symon Damaßke",
+   "Symon Damaschke",
+   "nosiwoda, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Peter frantz",
+   "Peter Frantz",
+   "robotnik zwany „doktorem”, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Andres Twers",
+   "Andres Twers",
+   "polski kuśnierz, nowy obywatel, pochodził z Sępólna Krajeńskiego",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Sępólno Krajeńskie"
+ ],
+ "daty": [
+  "1583-09-05",
+  "1584",
+  "1584-04-09",
+  "1584-07-23",
+  "1584-10-03",
+  "1584-10-04"
+ ],
+ "uwagi": "Niepewne: „Myewel” (może Gniew, niem. Mewe, albo Mława, niem. Mielau), nazwisko Wattew, imię lub nazwisko „Twers” (może Tewes), słowa „vorschosses” i „simpe(n)”. „Gertsdorff” to zapewne Ogorzeliny koło Chojnic. Lista na karcie 57 jest w dwóch kolumnach. Daty przeliczono według kalendarza gregoriańskiego. Dnia jarmarku w Człuchowie nie ustalono."
+}

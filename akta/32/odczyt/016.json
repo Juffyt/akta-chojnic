@@ -1,0 +1,164 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "22",
+   "tekst": [
+    "Anno 1566.",
+    "Tewes Somerow.",
+    "Anno 1566 den Montag noch Misericordias Dominj",
+    "hatt Tewes Somerow von stoltzenfelde sein burgerrecht",
+    "wie gewonlichen erhalten, sein geburtt hat Jm Jacob Poltze[?]",
+    "vnd valtin Nisewantz beschworen, soll zwischen hier vnd Joan-",
+    "nis kunftig ein harnisch haben Actum vt supra.",
+    "Jacob Worleman.",
+    "Anno 1566 den Montag noch petrj vnd Paulj hatt",
+    "hatt Jacob worleman sein burgerrecht erhaltenn",
+    "wie gewonlichen. vnd gebreuchlich. Actum vt supra.",
+    "{Conclusum.}",
+    "Alhie ist ferner beschlossen ~~von Eim~~ Er-",
+    "baren Rath, das keinen sein burgerrecht",
+    "soll aufgeben werden, Ehr haben den sei-",
+    "nen eigenen harnisch neben beweisung",
+    "seiner Ehelichen geburtt.",
+    "Steffen Harwartt.",
+    "Anno 1566 dinstages noch Mattaj hatt Steffen",
+    "harbart sein burgerrecht wie gewonlich ehrhalten",
+    "hatt bej der hohsten stad wilkuer angelobet zwische(n)",
+    "hir vns Simonis Jude kunftig ein harnisch zu haben.",
+    "Jacob Rode.",
+    "Eodem Anno et die hat Jacob Rhode sein burger-"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "recht wie gebreuchlich ehrhalten, gelobet bej der hohsten",
+    "stadwilkhuer zwischen dato vnd Simonis Jude ein harnisch",
+    "zu haben, dafur ist hans kalaw burge. Actu(m) vt supra.",
+    "Michel Willike",
+    "Anno 1566 Montages noch Omniu(m) Sanctoru(m) hatt",
+    "Michel Willike sein burgerrecht geburlichen erhalten.",
+    "gelobet den tag Andreæ kunftig sich zu seiner rustung",
+    "zubeweisen dafur Michel Nienast burge. Actu(m) vt supra.",
+    "Hans Spilman",
+    "Anno 1566 Montags noch Luciæ hatt hans Spil-",
+    "man sein burgerrecht wie gewonlich mit seine(m) Aide",
+    "erhalten, Actu(m) vt supra. hat ein harnisch",
+    "Peter Spilman.",
+    "Eodem Anno et die hatt peter Spilma(n) sein burgerrecht",
+    "erhalten. soll zwischen hier vnd pfingsten sein harnisch",
+    "schaffen bej verlust des burggerrechts dafur Orban Nitze",
+    "vnd Peter Spilman burge. Actum vt supra.",
+    "Anno 1567. Matts Gercke.",
+    "Anno 1567 den dinstag noch Lichtmess hatt ~~[...]~~ {Matz} Ger-",
+    "ke sein burgerrecht wie Recht ehrhalte(n). sein geburt vnter",
+    "der herre(n) von Dantzick sigil eingeleget. Actu(m) vt sup(ra).",
+    "Jst ein Topper."
+   ]
+  }
+ ],
+ "streszczenie": "Osiem przyjęć do prawa miejskiego w Chojnicach z lat 1566-1567. Jest też uchwała rady: nikt nie dostanie prawa miejskiego, jeśli nie ma własnej zbroi i nie udowodni ślubnego pochodzenia. Garncarz Matts Gercke pokazał dokument z pieczęcią Gdańska.",
+ "osoby": [
+  [
+   "Tewes Somerow",
+   "Tewes Somerow",
+   "nowy obywatel, pochodził ze „stoltzenfelde”",
+   "Chojnice"
+  ],
+  [
+   "Jacob Poltze",
+   "Jacob Poltze",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "valtin Nisewantz",
+   "Valtin Nisewantz",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Jacob Worleman",
+   "Jacob Worleman",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Steffen Harwartt",
+   "Steffen Harwartt",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Rode",
+   "Jacob Rode",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "hans kalaw",
+   "Hans Kalaw",
+   "poręczyciel",
+   "Chojnice"
+  ],
+  [
+   "Michel Willike",
+   "Michel Willike",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Michel Nienast",
+   "Michel Nienast",
+   "poręczyciel",
+   ""
+  ],
+  [
+   "Hans Spilman",
+   "Hans Spilman",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Peter Spilman",
+   "Peter Spilman",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Orban Nitze",
+   "Orban Nitze",
+   "poręczyciel",
+   "Chojnice"
+  ],
+  [
+   "Matts Gercke",
+   "Matts Gercke",
+   "garncarz, nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1566-04-29",
+  "1566-07-01",
+  "1566-09-24",
+  "1566-11-04",
+  "1566-12-16",
+  "1567-02-04"
+ ],
+ "uwagi": "„Stoltzenfelde” to zapewne Stołczno koło Człuchowa. Jako poręczyciela Petera Spilmana zapisano także Petera Spilmana: to imiennik albo pomyłka pisarza. „Mattaj” przyjęto jako św. Mateusza (21 września), bo wpis stoi między lipcem a listopadem."
+}

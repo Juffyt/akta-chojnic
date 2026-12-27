@@ -1,0 +1,176 @@
+{
+ "skan": 53,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "96",
+   "tekst": [
+    "Lorentz Lutgart.",
+    "Anno 1601 Montags nach Cantate hat Lorentz Lüt-",
+    "gart mit geleistem eide vnndt erlegtem gelde sein bür-",
+    "gerrecht gewonne(n) wie recht ist.",
+    "Teues Sziekure.",
+    "Anno D(omi)ni 1601 Montags nach Cantate hat ~~Lor~~ Teues",
+    "Ziekure mit geleistem eide vnndt erlegte(m) gelde sein bur-",
+    "gerrecht gewonne(n) wie recht ist.",
+    "Nickel piper.",
+    "Anno D(omi)ni 1601 Montags nach Cantate hat Nickel",
+    "piper mit geleiste(m) eide vnndt erlegte(m) gelde sein Bürger-",
+    "recht gewonne(n) wie recht ist.",
+    "Michel Janike.",
+    "Anno D(omi)ni 1601. Montags nach Cantate hat Michel",
+    "Janike mit geleistem eide vnndt erlegte(m) gelde sein Bur-",
+    "gerrecht gewonne(n) wie recht ist.",
+    "Hans Labbentze.",
+    "Anno D(omi)ni 1601 Montags nach Cantate hat Hans",
+    "Labbentze mit geleiste(m) eide vnndt erlegte(m) gelde sein Bur-",
+    "gerrecht gewonne(n) wie recht ist.",
+    "Cristoffer Bartz.",
+    "Anno D(omi)ni 1601. Montags nach Cantate hat Cristoffer",
+    "Bartz mit geleiste(m) eide vnndt erlegte(m) gelde sein burgerrecht",
+    "gewonne(n) wie recht ist.",
+    "Michel Bürgermeister.",
+    "Anno D(omi)ni 1601 Montags vor Margarethæ",
+    "hatt Michel Bürgermeister mitt geleisteten",
+    "eide v(n)dt erlegtem gelde sein Bürgerrecht",
+    "gewonnen, wie recht ist."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "97",
+   "tekst": [
+    "Tomas plesse ein Glaser.",
+    "Anno D(omi)ni 1602. Montags nach Jubilate hat Tomas",
+    "plesse mit geleiste(m) eide vnndt erlegtem gelde sein Bür-",
+    "gerrecht gewonne(n) wie recht ist.",
+    "Baltzer Mercklein der Satler.",
+    "Anno et die eode(m) hatt Baltzer Mercklein mit geleistem",
+    "eide vnndt erlegtem gelde sein Burgerrecht gewonne(n)",
+    "wie recht ist.",
+    "Vallentin Buchholtz.",
+    "hatt Anno et die eodem sein Burgerrecht mit ge-",
+    "leiste(m) eide vnndt erlegte(m) gelde ~~sein~~ Bürgerrecht gewonne(n).",
+    "Greger Netze[?] ein Rademacher",
+    "Anno 1602. Montags vor Jubilate hatt sein Bur-",
+    "gerrecht mit geleiste(m) eide vnndt erlegte(m) eide ~~sein~~ gewone(n)",
+    "Anno et die eodem hatt Gorgen Mlazki[?] ein Zim-",
+    "merma(n) sein Burgerrecht mit geleiste(m) eide vnndt",
+    "erlegtem gelde gewonne(n) wie recht ist.",
+    "Daniel Huefener beutler.",
+    "Anno et die eode(m) hat Daniel Huefener sein Bür-",
+    "gerrecht mit geleistem eide vnndt erlegtem gelde",
+    "gewonne(n) wie recht ist,",
+    "Hans Kruse vo(n) Granau.",
+    "Anno 1602. am Montage nach Jubilate {hat} hans",
+    "Krusen sein Burgerrecht. mit geleiste(m) eide vnndt",
+    "erlegte(m) gelde ~~sein~~ gewonne(n) wie recht ist."
+   ]
+  }
+ ],
+ "streszczenie": "Czternaście przyjęć do prawa miejskiego w Chojnicach z lat 1601-1602. Wśród nowych obywateli są szklarz, siodlarz, kołodziej, cieśla i kaletnik.",
+ "osoby": [
+  [
+   "Lorentz Lutgart",
+   "Lorentz Lutgart",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Teues Sziekure",
+   "Tewes Sziekure",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Nickel piper",
+   "Nickel Piper",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Michel Janike",
+   "Michel Janike",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Labbentze",
+   "Hans Labentze",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Cristoffer Bartz",
+   "Christoffer Bartz",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Michel Bürgermeister",
+   "Michel Bürgermeister",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Tomas plesse",
+   "Thomas Plesse",
+   "szklarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Baltzer Mercklein",
+   "Baltzer Mercklein",
+   "siodlarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Vallentin Buchholtz",
+   "Valentin Buchholtz",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Greger Netze",
+   "Greger Netze",
+   "kołodziej, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Mlazki",
+   "Georg Mlazki",
+   "cieśla, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Daniel Huefener",
+   "Daniel Huefener",
+   "kaletnik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Kruse",
+   "Hans Kruse",
+   "nowy obywatel, pochodził z Granowa",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Granowo"
+ ],
+ "daty": [
+  "1601-05-21",
+  "1601-07",
+  "1602-04-22",
+  "1602-04-29"
+ ],
+ "uwagi": "Przy Michelu Bürgermeistrze podano tylko miesiąc, bo dzień św. Małgorzaty obchodzono w lipcu w różnych terminach. „Bürgermeister” jest tu nazwiskiem. Przy Netzem dwa razy stoi „eide”, za drugim razem zapewne zamiast „gelde”. Niepewne nazwiska: Netze i Mlazki. Daty liczone od świąt przeliczono według kalendarza gregoriańskiego."
+}

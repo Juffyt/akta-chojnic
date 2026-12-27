@@ -1,0 +1,38 @@
+{
+ "skan": 93,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "174",
+   "tekst": [
+    "A(nn)o 1769 d(en) 10ten Februarÿ habe ich Heinrich Benjamin Ksepka, von Neid[en-]",
+    "burg in Preußen gebürtig, und seit A(nn)o 1760 hiesiger Notarius, da ich [...]",
+    "Notariate in den Raht gewählet worden, unmittelbar vor dem Raht[s]",
+    "Eide, den gewöhnlichen Bürger-Eid geleistet.",
+    "A(nn)o 1770 d(en) 30ten Januarÿ sind Bürger geworden.",
+    "Johann Gottlieb Jantzen, Goldschmidt, }",
+    "Johann Adam Reimer Kupferschmidt } von Dantzig.",
+    "Michäel Dehring Uhrmacher }"
+   ]
+  }
+ ],
+ "streszczenie": "Drugie zdjęcie tych samych stron co na skanie 92.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Nidzica",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1769-02-10",
+  "1770-01-30"
+ ],
+ "uwagi": "To te same strony 174-175 co na skanie 92, sfotografowane drugi raz. Osoby wpisano tylko przy skanie 92, żeby nie liczyć ich podwójnie."
+}

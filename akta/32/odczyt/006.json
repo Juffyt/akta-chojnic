@@ -1,0 +1,196 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "Matthis Stolpman",
+    "Den 20 Sontag noch Trinitatis Anno 1550 hatt",
+    "Matthis Stolpman sein burgerrecht gewonnen",
+    "{Sein geburt haben Jm bezeuget Simon Grunow[?] vnd Thomas Behme[?].}",
+    "Peter Bonien",
+    "Peter Bonien hatt sein burgerrecht gewonne(n) wie ge-",
+    "whonlich den 21 Sontag noch Trinit: Anno 50 [...]",
+    "Pauel Muderhacke",
+    "Anno 1550 Jn die Conceptionis Mariæ hat Pauel",
+    "Muderhake sein burgerrecht erhalten.",
+    "Kersten Cziegenhagen",
+    "Eodem die hatt Kersten Czegenhagen sein burger-",
+    "recht wie gewonlich erhalten",
+    "Casper Breuel",
+    "Casper Wreuel hatt sein burgerrecht gewonnen den",
+    "dritten Sontag des Aduents Anno quo supra",
+    "Jacob Köler",
+    "Jacob Keler hatt sein burgerrecht gewonne(n) wie Recht",
+    "Anno 1551 do(mi)ca Jnuocauit.",
+    "Bartholomeus Garskj",
+    "Anno 1551 Dominica Jnuocauit hat Bartholomeus",
+    "Garskj sein Burgerrecht erhalten",
+    "Valtien Musolf."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "Valtien Musolf hatt sein burgerrecht gewonnen whie",
+    "Recht Anno 1551 den 5 Sontag Trinitatis",
+    "Casper Koppe",
+    "Casper Koppe hatt sein burgerRecht gewonnen wie Recht",
+    "Anno 1551 den tag Natiuit: Marie. soll bej verlust",
+    "des burgerRecht Jn Jar vnd tag sein geburt erweisen.",
+    "Greger Dirkaw[?]",
+    "Anno 1551 freitags noch Exaltatio(n)is Crucis hat Greg(er)",
+    "Dirkaw[?] sein burgerRecht erhalten wie Recht.",
+    "Merten Rock.",
+    "Anno 1551 Jn vigilia Michaelis hatt Merten Rock",
+    "sein burgerRecht erhalten wie billich.",
+    "Simon Hannicke",
+    "Anno 1551 den Sontag noch Michaelis hatt Simon",
+    "Hannicke sein burgerRecht gewonnen wie gewonlich",
+    "Jochim Hollander",
+    "Jochim Hollander hatt sein burgerRecht gewonnen wie",
+    "Recht ist Anno 1551 Jn vigilia Burchardj",
+    "Hans Buech",
+    "Hans Buech hatt sein burgerRecht gewonnen wie Recht",
+    "ist Anno 1551 den Sontag noch Martinj",
+    "Jost These",
+    "Anno 1551 Jn vigilia Matthej Apostolj hatt Jost",
+    "These noch gewonlichem gebrauch sein burgerRecht",
+    "gewonnen Actum vt supra."
+   ]
+  }
+ ],
+ "streszczenie": "Piętnaście przyjęć do prawa miejskiego w Chojnicach z lat 1550-1551. Casper Koppe musiał w ciągu roku i dnia udowodnić pochodzenie, inaczej straciłby prawo miejskie.",
+ "osoby": [
+  [
+   "Matthis Stolpman",
+   "Matthis Stolpman",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Simon Grunow",
+   "Simon Grunow",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Thomas Behme",
+   "Thomas Behme",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Peter Bonien",
+   "Peter Bonien",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Pauel Muderhacke",
+   "Pauel Muderhacke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Kersten Cziegenhagen",
+   "Kersten Cziegenhagen",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Casper Breuel",
+   "Casper Breuel",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Köler",
+   "Jacob Köler",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Bartholomeus Garskj",
+   "Bartholomeus Garski",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Valtien Musolf",
+   "Valtien Musolf",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Casper Koppe",
+   "Casper Koppe",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Greger Dirkaw",
+   "Greger Dirkaw",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Merten Rock",
+   "Merten Rock",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Simon Hannicke",
+   "Simon Hannicke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jochim Hollander",
+   "Jochim Hollander",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Buech",
+   "Hans Buech",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jost These",
+   "Jost These",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1550-10-19",
+  "1550-10-26",
+  "1550-12-08",
+  "1550-12-14",
+  "1551-02-15",
+  "1551-06-28",
+  "1551-09-08",
+  "1551-09-18",
+  "1551-09-20",
+  "1551-09-28",
+  "1551-10",
+  "1551-10-04",
+  "1551-11-15"
+ ],
+ "uwagi": "Niepewne nazwiska: Grunow, Behme, Dirkaw. Nagłówek „Valtien Musolf” na stronie 2 należy do wpisu na stronie 3. Wigilia św. Burcharda to 10 albo 13 października, zależnie od miejscowego zwyczaju, dlatego podano sam miesiąc. Jost These, wigilia św. Mateusza (20 września), jest wpisany nie po kolei."
+}

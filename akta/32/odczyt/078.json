@@ -1,0 +1,344 @@
+{
+ "skan": 78,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "146",
+   "tekst": [
+    "Anno 1677 d(en) 28 Junij haben folgende",
+    "Ihr BürgerRecht erhalt(en)",
+    "Daniel Heyns ein Kupferschmiedt von Dantzig } Zeig(en) die",
+    "Georg Zöller ein Hutmacher von Lignitz {auß Schlesien} } Geburtsbri[efe]",
+    "A(nn)o 1678 d(en) 22 July sindt folgende nach gelei-",
+    "stetem Eyde v(nd) vorgezeigt(en) Geburtsbrieff(en)",
+    "zu Bürgern auffgenom(m)en word(en).",
+    "Zacharias Zachert ein Tuchmacher von Meseritz }",
+    "Hanß Laube ein Leinweber von Schloppe. } {auß Groß Po[len]}",
+    "Christoph Krauße ein Bekker von Bartenstein auß Preuß(en)",
+    "Erdtman Wendt ein Riemer von Dantzig",
+    "Jacob Klatte ein Böttcher von Mörungen {auß Preüssen.}",
+    "Andreas Proppe ein Tuchmacher von Schneidemühl {auß Polen}",
+    "Georg Rattke {Radiginius} ein Barbirer von Mehldorff auß Holste[in]",
+    "Gerg Bettihn ein Leinweber von Hammerstein {auß Preüßen}",
+    "Hanß Raßlaff ein bawsman von Bütow {auß Preüssen.}",
+    "Jacob Benentz[?] ein Schuchmacher eines Vohrstätters Sohn.",
+    "Anno 1679 d(en) 21 Februarij hab(en) folgende",
+    "ihre BürgerRecht erhalt(en).",
+    "Herr Joann Worleman L. L. Studiosus, Herrn Bürger-",
+    "meisters Joannis Worlemans Sohn, {nachheriger Schöppe und Richter,",
+    "starb zuletzt in Riga alß polnischer Stad-Secretarius.}",
+    "Herr Joann Kneiphoff, Cantor alhie, Von Schlawe auß Pom-",
+    "mern gebürtig, {nachheriger Schöppe.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "147",
+   "tekst": [
+    "Anno 1679 d(en) 23 ~~Februarij~~ {Martij} hab(en) folgende",
+    "ihre BürgerRecht erhalt(en), wie gebreuchlich",
+    "Michael Wilcke, Einheimischer, {Schuster, nachheriger Schöppe, Rahtsver-",
+    "wandter, Cämmerer und Burgermeister. Sein Sohn Joann Wilk ward A(nn)o 1707. alhier Prediger.}",
+    "Martin Schlunck, ein heimischer, {Schuster.}",
+    "Jacob Manweiß[?], einheimischer, {Tuchmacher.}",
+    "Andreß Priebe, einheimischer, {Tuchmacher.}",
+    "Paul Zaddack, einheimischer, {Tuchmacher.}",
+    "Christoph Krickke, ein tuch~~breiter~~{scherer}, auß dem",
+    "Liegnitschen Fürstenthum auß einem dorffe",
+    "Lobendow gebührtig.",
+    "Caspar Rosentritt, ein tischler, von Laub(an) auß d(en)",
+    "Sechs-Städten gebührtig",
+    "Daniel Heill[?]",
+    "Anno 1680 d(en) 26 Februarij haben folgen-",
+    "de Persohnen ihren Bürger Eyd abge-",
+    "leget v(nd) Bürger recht erhalten. als",
+    "H(err) David Jäsche, L. L. Studiosus, {von Friedland in Preüssen, nachheriger Schöppe und Rahtsver-",
+    "wandter alhier, zuletzt Notarius und Rahtsverwandter in Friedland.}",
+    "Georg Braden[?] {Tuchmacher, von Schlochau in Preüssen, nachheriger Schöppe, Richter,",
+    "und Rahtsverwandter.}",
+    "Friederich Gynau[?], {Schneider, von Belgard aus Pommern.}",
+    "Christian Peschel, von Colberg, {Mahler. Ward von der Stad verwiesen.}",
+    "Georg Erdman, einheimischer, {Schuchmacher.}",
+    "Hanß Pichner, einheimischer, {Schuster. Starb alß ein 48jähriger Bürger d. 13.",
+    "April A(nn)o 1727, war der älteste Bürger.}",
+    "Paul Grzymal, einheimischer, {Becker.}",
+    "Daniel Helt, von Dantzig, {Schuchmacher.}",
+    "Martin Ziegenhagen, ein einheimischer, {Rademacher.}",
+    "Matthiß Meybaum, von Ham(m)erstein,",
+    "Hanß Brokk, von Bart(en)stein, {aus Preüssen.}",
+    "Anno 1681 d(en) 14 January haben folgende",
+    "Persohnen ihr BürgerRecht erhalten v(nd) ihren",
+    "Eyd abgestadtet wie gebührlich.",
+    "Johan Mittelstädt, gebürtig auß Polen von",
+    "Arends[?]-Crohn, ein Kürschner.",
+    "Andres Krüger, ein fleischer von Höyerswerda auß",
+    "Sachsen."
+   ]
+  }
+ ],
+ "streszczenie": "Przyjęcia do prawa miejskiego w Chojnicach z lat 1677-1681. Dopiski mówią m.in., że szewc Michael Wilcke doszedł do urzędu burmistrza, a malarza Christiana Peschela wydalono z miasta. Hans Pichner zmarł w 1727 r. jako najstarszy obywatel.",
+ "osoby": [
+  [
+   "Daniel Heyns",
+   "Daniel Heyns",
+   "kotlarz, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Georg Zöller",
+   "Georg Zöller",
+   "kapelusznik, nowy obywatel, pochodził z Legnicy",
+   "Chojnice"
+  ],
+  [
+   "Zacharias Zachert",
+   "Zacharias Zachert",
+   "sukiennik, nowy obywatel, pochodził z Międzyrzecza",
+   "Chojnice"
+  ],
+  [
+   "Hanß Laube",
+   "Hans Laube",
+   "tkacz płótna, nowy obywatel, pochodził z Człopy",
+   "Chojnice"
+  ],
+  [
+   "Christoph Krauße",
+   "Christoph Krause",
+   "piekarz, nowy obywatel, pochodził z Bartoszyc",
+   "Chojnice"
+  ],
+  [
+   "Erdtman Wendt",
+   "Erdtman Wendt",
+   "rymarz, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Jacob Klatte",
+   "Jacob Klatte",
+   "bednarz, nowy obywatel, pochodził z Morąga",
+   "Chojnice"
+  ],
+  [
+   "Andreas Proppe",
+   "Andreas Proppe",
+   "sukiennik, nowy obywatel, pochodził z Piły",
+   "Chojnice"
+  ],
+  [
+   "Georg Rattke",
+   "Georg Rattke",
+   "cyrulik, nowy obywatel, pochodził z Meldorfu",
+   "Chojnice"
+  ],
+  [
+   "Gerg Bettihn",
+   "Georg Bettihn",
+   "tkacz płótna, nowy obywatel, pochodził z Czarnego",
+   "Chojnice"
+  ],
+  [
+   "Hanß Raßlaff",
+   "Hans Raslaff",
+   "chłop, nowy obywatel, pochodził z Bytowa",
+   "Chojnice"
+  ],
+  [
+   "Jacob Benentz",
+   "Jacob Benentz",
+   "szewc, nowy obywatel, syn mieszkańca przedmieścia",
+   "Chojnice"
+  ],
+  [
+   "Joann Worleman",
+   "Joann Worleman",
+   "student prawa, nowy obywatel, syn burmistrza, później ławnik i sędzia, zmarł w Rydze jako polski sekretarz miejski",
+   "Chojnice"
+  ],
+  [
+   "Joannis Worlemans",
+   "Joann Worleman",
+   "burmistrz, ojciec Joanna",
+   "Chojnice"
+  ],
+  [
+   "Joann Kneiphoff",
+   "Joann Kneiphoff",
+   "kantor, nowy obywatel, później ławnik, pochodził ze Sławna",
+   "Chojnice"
+  ],
+  [
+   "Michael Wilcke",
+   "Michael Wilcke",
+   "szewc, nowy obywatel, miejscowy, później ławnik, rajca, kamlarz i burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Joann Wilk",
+   "Joann Wilk",
+   "od 1707 kaznodzieja, syn Michaela Wilckego",
+   "Chojnice"
+  ],
+  [
+   "Martin Schlunck",
+   "Martin Schlunck",
+   "szewc, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Jacob Manweiß",
+   "Jacob Manweiss",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Andreß Priebe",
+   "Andres Priebe",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Paul Zaddack",
+   "Paul Zaddack",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Christoph Krickke",
+   "Christoph Krickke",
+   "postrzygacz sukna, nowy obywatel, pochodził ze wsi Lobendow w księstwie legnickim",
+   "Chojnice"
+  ],
+  [
+   "Caspar Rosentritt",
+   "Caspar Rosentritt",
+   "stolarz, nowy obywatel, pochodził z Lubania",
+   "Chojnice"
+  ],
+  [
+   "Daniel Heill",
+   "Daniel Heill",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "David Jäsche",
+   "David Jäsche",
+   "student prawa, nowy obywatel, później ławnik i rajca, w końcu notariusz i rajca w Debrznie, skąd pochodził",
+   "Chojnice"
+  ],
+  [
+   "Georg Braden",
+   "Georg Braden",
+   "sukiennik, nowy obywatel, później ławnik, sędzia i rajca, pochodził z Człuchowa",
+   "Chojnice"
+  ],
+  [
+   "Friederich Gynau",
+   "Friederich Gynau",
+   "krawiec, nowy obywatel, pochodził z Białogardu",
+   "Chojnice"
+  ],
+  [
+   "Christian Peschel",
+   "Christian Peschel",
+   "malarz, nowy obywatel, wydalony z miasta, pochodził z Kołobrzegu",
+   "Chojnice"
+  ],
+  [
+   "Georg Erdman",
+   "Georg Erdman",
+   "szewc, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Hanß Pichner",
+   "Hans Pichner",
+   "szewc, nowy obywatel, miejscowy, zmarł w 1727 jako najstarszy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Paul Grzymal",
+   "Paul Grzymal",
+   "piekarz, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Daniel Helt",
+   "Daniel Helt",
+   "szewc, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Martin Ziegenhagen",
+   "Martin Ziegenhagen",
+   "kołodziej, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Matthiß Meybaum",
+   "Matthis Meybaum",
+   "nowy obywatel, pochodził z Czarnego",
+   "Chojnice"
+  ],
+  [
+   "Hanß Brokk",
+   "Hans Brock",
+   "nowy obywatel, pochodził z Bartoszyc",
+   "Chojnice"
+  ],
+  [
+   "Johan Mittelstädt",
+   "Johan Mittelstädt",
+   "kuśnierz, nowy obywatel, pochodził z Wałcza",
+   "Chojnice"
+  ],
+  [
+   "Andres Krüger",
+   "Andres Krüger",
+   "rzeźnik, nowy obywatel, pochodził z Hoyerswerdy",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Legnica",
+  "Międzyrzecz",
+  "Człopa",
+  "Bartoszyce",
+  "Morąg",
+  "Piła",
+  "Meldorf",
+  "Czarne",
+  "Bytów",
+  "Ryga",
+  "Sławno",
+  "Lubań",
+  "Debrzno",
+  "Człuchów",
+  "Białogard",
+  "Kołobrzeg",
+  "Wałcz",
+  "Hoyerswerda"
+ ],
+ "daty": [
+  "1677-06-28",
+  "1678-07-22",
+  "1679-02-21",
+  "1679-03-23",
+  "1680-02-26",
+  "1681-01-14",
+  "1707",
+  "1727-04-13"
+ ],
+ "uwagi": "„Arends-Crohn” odczytano jako Deutsch Krone (Wałcz), pierwsza część nazwy jest poprawiana. „Lobendow” to zapewne Lobendau koło Legnicy. Nad nazwiskiem Rattke dopisano „Radiginius”, prawdopodobnie jego łacińską formę. Niepewne nazwiska: Benentz (może Benewitz), Manweiß, Heill, Braden (zakryte dopiskiem) i Gynau."
+}

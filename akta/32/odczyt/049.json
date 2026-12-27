@@ -1,0 +1,185 @@
+{
+ "skan": 49,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "88",
+   "tekst": [
+    "Michell Lincke ein Schuster.",
+    "Anno 97 Denn 14 Aprilis, hat Michell Lincke seines",
+    "hanttwercks ein Schuster, des pauell Linckenn Sohnn",
+    "vohnn Danntzig, Mit gegebenem gelde, vnd abge-",
+    "legettem eide sein Burgerrecht erhalt(en) act(um) vt Supra:",
+    "Teues Hellwich ein Tuchmacher.",
+    "Anno 97 Denn Monntag Nach Cantate, hat Teyes",
+    "hellwich des Hanß ~~Sohnn~~ hellwiches Sohnn, Mit ge-",
+    "gebenem gelde, vnnd geleistem eide sein Burgerrecht",
+    "gewonnen Act(um) vt Supra &c",
+    "Bartell Alffter[?] ein Schumacher",
+    "Anno 97 Denn Monntag Nach exaudi, hat Bartell",
+    "Alffter[?], des herrn Berner Alffters[?] Sohnn, Mit gegeb(enem)",
+    "gelde, vnnd abgelegettenn eyde sein Burgerrecht",
+    "{Bernardi Alffter[?] Pa-}",
+    "{storis filius.}",
+    "gewonnenn, Act(um) vt Supra: &c.",
+    "Greger Schwartz ein fest Becker",
+    "vohnn ~~f[...]lande~~ ihnn preussen",
+    "{angau[?]}",
+    "Anno 97 Denn 9 Tag Junij. hat Greger Schwartze",
+    "ein Becker. mit gegebenem gelde. vnnd geleistenn",
+    "eide sein Burgerrecht gewonnenn, Act(um) vt Supra &c.",
+    "Greger Berger ein weisgerber,",
+    "Anno 97 Denn 9 Junij, hat Greger Berger,",
+    "ein weisgerber, der geburt vom Laubenn[?], mit gegebene(m)",
+    "gelde, vnnd getanem eide sein Burgerrecht erhalten",
+    "Act(um) vt Supra."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "89",
+   "tekst": [
+    "Anndres Gelow[?] ein ~~Tu~~ huttmacher",
+    "Anno Dominj 97 Denn 21 Julij hat Andreas",
+    "gelou[?], seines hanttwercks ein hutmacher, des Augstin",
+    "gelouenn[?] eines Burgers Sohnn, Mit gegebenem",
+    "gelde, vnnd abgelegettem eyde sein Burgerrecht gewonne(n),",
+    "act(um) vt Supra &c.",
+    "Greger Rodes ein kurschner",
+    "vohnn Schwibischin,",
+    "Anno Dominj 97 Denn Drittenn Tag",
+    "Nouembris, hat Greger Rodes ein kurschner",
+    "des Ambrosienn rodenn Sohn, vohnn",
+    "Schwibischenn mit gegebenem gelde, v(n)d",
+    "abgelegettenn eide sein",
+    "Burgerrecht gewonne(n) &c.",
+    "Greger Domagalek ein",
+    "kurschner vohnn Camin",
+    "Anno 97 Denn Drittenn Tag Nouembris",
+    "hat greger Domagalek ein kurschner vo(n)",
+    "Kamin des Andres Domageleken Sohn",
+    "mit gegebenem gelde vnnd geleistem eide",
+    "sein Burgerrecht erhalt(en). Anno 97.",
+    "Jurgenn Bursche.",
+    "Anno Dominj 97 Denn 16 Tag Nouembris",
+    "hat Jurgenn Bursche mit gegebenem gelde, vnd",
+    "getanem eide sein Burgerrecht erhaltenn, Act(um)",
+    "vt Supra &c"
+   ]
+  }
+ ],
+ "streszczenie": "Dziewięć przyjęć do prawa miejskiego w Chojnicach z 1597 r.: dwóch szewców (w tym syn pastora), sukiennik, piekarz, białoskórnik, kapelusznik i dwóch kuśnierzy.",
+ "osoby": [
+  [
+   "Michell Lincke",
+   "Michel Lincke",
+   "szewc, nowy obywatel, syn Paula, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "pauell Linckenn",
+   "Paul Lincke",
+   "ojciec Michela",
+   "Gdańsk"
+  ],
+  [
+   "Teues Hellwich",
+   "Tewes Hellwich",
+   "sukiennik, nowy obywatel, syn Hansa",
+   "Chojnice"
+  ],
+  [
+   "Hanß",
+   "Hans Hellwich",
+   "ojciec Tewesa",
+   ""
+  ],
+  [
+   "Bartell Alffter",
+   "Bartel Alffter",
+   "szewc, nowy obywatel, syn pastora Bernera",
+   "Chojnice"
+  ],
+  [
+   "Berner Alffters",
+   "Bernard Alffter",
+   "pastor, ojciec Bartela",
+   ""
+  ],
+  [
+   "Greger Schwartz",
+   "Greger Schwartz",
+   "piekarz, nowy obywatel, pochodził z Prus",
+   "Chojnice"
+  ],
+  [
+   "Greger Berger",
+   "Greger Berger",
+   "białoskórnik, nowy obywatel, pochodził z „Laubenn”",
+   "Chojnice"
+  ],
+  [
+   "Anndres Gelow",
+   "Andreas Gelow",
+   "kapelusznik, nowy obywatel, syn obywatela Augustina",
+   "Chojnice"
+  ],
+  [
+   "Augstin gelouenn",
+   "Augustin Gelow",
+   "obywatel, ojciec Andreasa",
+   "Chojnice"
+  ],
+  [
+   "Greger Rodes",
+   "Greger Rode",
+   "kuśnierz, nowy obywatel, syn Ambrosiusa, pochodził z „Schwibischin”",
+   "Chojnice"
+  ],
+  [
+   "Ambrosienn rodenn",
+   "Ambrosius Rode",
+   "ojciec Gregera",
+   ""
+  ],
+  [
+   "Greger Domagalek",
+   "Greger Domagalek",
+   "kuśnierz, nowy obywatel, syn Andresa, pochodził z „Camin”",
+   "Chojnice"
+  ],
+  [
+   "Andres Domageleken",
+   "Andres Domagalek",
+   "ojciec Gregera",
+   ""
+  ],
+  [
+   "Jurgenn Bursche",
+   "Jurgen Bursche",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1597-04-14",
+  "1597-05-05",
+  "1597-05-19",
+  "1597-06-09",
+  "1597-07-21",
+  "1597-11-03",
+  "1597-11-16"
+ ],
+ "uwagi": "Dopisek na marginesie („syn pastora Bernarda”) jest późniejszą ręką. Niepewne: nazwisko Alffter (może Alster), miejscowości „angau” i „Laubenn”. „Schwibischin” to może Świebodzin, a „Camin” Kamień Krajeński. „Fest Becker” oznaczał rodzaj piekarza. Daty liczone od świąt przeliczono według kalendarza gregoriańskiego."
+}

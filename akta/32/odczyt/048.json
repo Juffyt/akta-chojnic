@@ -1,0 +1,176 @@
+{
+ "skan": 48,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "86",
+   "tekst": [
+    "heimes Sohnn, Mit gegebenem gelde, vnnd geleistem Eide",
+    "Sein Burgerrecht gewonnen, Act(um) Vt Supra &c.",
+    "Abraham Gercke des Stenzell",
+    "gerckenn Sohnn,",
+    "Anno 96 Denn 2 Tag Septembris, hat Abraham",
+    "Gercke ein Tuchmacher mit gegebenem gelde, vnnd",
+    "abgelegettenn Eyde sein Burgerrecht gewonnenn Act(um)",
+    "Vt Supra &c.",
+    "Casper Weyell ein",
+    "Tuchmacher. Des Casper Weyelen Sohnn,",
+    "Anno 96 Denn 2 Sep: hat Abraham Gercke",
+    "ein Tuchmacher, hat mit geleistem Eide. vnnd",
+    "abgegebenem gelde sein Burgerrecht gewunnen,",
+    "Act(um) Vt Supra:",
+    "Matz post ein Tuchmacher",
+    "{Marcus} des ~~Matz~~ postenn Sohnn, &c.",
+    "Anno Dominj 96 Denn 2 Tag Septembris,",
+    "hatt Matz post, des Marcus postenn Sohnn vonn",
+    "falckennwalde mit gegebenem gelde, vnnd geleistem",
+    "eide sein Burgerrecht ~~gewunnenn~~ gewunnenn Act(um)",
+    "Vt Supra &c.",
+    "Christoff ~~Vircho~~ Firchow. ein Brauer",
+    "Anno 96 Denn 2 Tag Sepi hat Christoff",
+    "Vircho, des Simo(n) Virchenn Sohenn. mit gegebene(m)",
+    "gelde, vnnd geleistenn eide sein Burgerrecht",
+    "gewonne(n). Act(um) Vt Supra &c."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "87",
+   "tekst": [
+    "Caspar Ludicke ein",
+    "Schneider",
+    "Anno Dominj 96. Denn 9 Tag Sep: hat Casper",
+    "Ludicke des Teues Ludickenn Sohnn, mit gegebenem",
+    "gelde, vnnd abgelegettenn eide sein Burgerrecht",
+    "gewonnenn. Act(um) Vt Supra &c.",
+    "Tobias Ludicke, des herrn",
+    "Michell Ludickenn Sohnn,",
+    "Anno Dominj 1596 Denn 11 Tag",
+    "Nouembris, hat Tobias Ludicke, des verstabenenn",
+    "seligenn Statschreibers Michell Ludickenn Sohnn, Mit",
+    "geleistem eide, vnnd abgegebenem gelde sein",
+    "Burgerrecht gewonne(n). Act(um) Vt Supra &c",
+    "{alias Schröder}",
+    "Hanns oltmann ein huttmacher",
+    "Anno Dominj 1596 Denn 11 Tag Nouembris",
+    "hatt hans oltmann, ein huttmacher, so die kleine",
+    "filtze thut machenn, Des oltmann Schröders Sohnn vonn",
+    "Danntzig, seine eheliche geburt erweisenn, vnnd mit gegebene(m)",
+    "gelde, vnnd geleistem eide sein Burgerrecht gewonne(n). Act(um)",
+    "Vt Supra",
+    "Petter Schröter ein",
+    "Schuster, vohnn Richenow",
+    "Anno Dominj 97 Denn Vierzehenndenn Tag Aprilis",
+    "hatt petter Schröter, des Schultzenn Sohnn vo(n) richenow",
+    "Mit Nahmenn des Mertt(en) Schrötters Sohnn, Mit gegebenem",
+    "gelde, vnnd abgelegettenn eide sein Burgerrecht",
+    "gewonnenn, Actum vt Supra &c."
+   ]
+  }
+ ],
+ "streszczenie": "Koniec wpisu Hansa Taubenheima i osiem przyjęć do prawa miejskiego w Chojnicach z lat 1596-1597. Są tu sukiennicy, piwowar, krawiec, Tobias Ludicke (syn zmarłego pisarza miejskiego), kapelusznik z Gdańska i szewc.",
+ "osoby": [
+  [
+   "Abraham Gercke",
+   "Abraham Gercke",
+   "sukiennik, nowy obywatel, syn Stenzela",
+   "Chojnice"
+  ],
+  [
+   "Stenzell gerckenn",
+   "Stenzel Gercke",
+   "ojciec Abrahama",
+   ""
+  ],
+  [
+   "Casper Weyell",
+   "Casper Weyel",
+   "sukiennik, nowy obywatel, syn Caspera",
+   "Chojnice"
+  ],
+  [
+   "Casper Weyelen",
+   "Casper Weyel",
+   "ojciec Caspera",
+   ""
+  ],
+  [
+   "Matz post",
+   "Matz Post",
+   "sukiennik, nowy obywatel, syn Marcusa, pochodził z „falckennwalde”",
+   "Chojnice"
+  ],
+  [
+   "Marcus postenn",
+   "Marcus Post",
+   "ojciec Matza",
+   ""
+  ],
+  [
+   "Christoff Vircho",
+   "Christoff Firchow",
+   "piwowar, nowy obywatel, syn Simona",
+   "Chojnice"
+  ],
+  [
+   "Caspar Ludicke",
+   "Caspar Ludicke",
+   "krawiec, nowy obywatel, syn Tewesa",
+   "Chojnice"
+  ],
+  [
+   "Teues Ludickenn",
+   "Tewes Ludicke",
+   "ojciec Caspara",
+   ""
+  ],
+  [
+   "Tobias Ludicke",
+   "Tobias Ludicke",
+   "nowy obywatel, syn pisarza miejskiego Michela",
+   "Chojnice"
+  ],
+  [
+   "Michell Ludickenn",
+   "Michel Ludicke",
+   "pisarz miejski, nieżyjący, ojciec Tobiasa",
+   "Chojnice"
+  ],
+  [
+   "Hanns oltmann",
+   "Hans Oltmann alias Schröder",
+   "kapelusznik, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "oltmann Schröders",
+   "Oltmann Schröder",
+   "ojciec Hansa",
+   "Gdańsk"
+  ],
+  [
+   "Petter Schröter",
+   "Peter Schröter",
+   "szewc, nowy obywatel, syn sołtysa, pochodził z „Richenow”",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1596-09-02",
+  "1596-09-09",
+  "1596-11-11",
+  "1597-04-14"
+ ],
+ "uwagi": "Pod nagłówkiem Caspera Weyela pisarz przez pomyłkę powtórzył nazwisko Abrahama Gerckego. Michel Ludicke jest tu wprost nazwany zmarłym pisarzem miejskim. „Richenow” to zapewne Rychnowy koło Człuchowa; „falckennwalde” nie ustalono. „Schultzenn” odczytano jako urząd sołtysa. Początek strony 86 należy do wpisu Hansa Taubenheima."
+}

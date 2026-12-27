@@ -1,0 +1,457 @@
+{
+ "skan": 85,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "160",
+   "tekst": [
+    "Anno 1712. d(en) 1. Marty Bürger worden.",
+    "Gottlieb Braemer, Becker, von Neü-Stettin aus Pommern, {zog von hier weg anfän[g]-",
+    "lich nach Schlochau, hernac[h]",
+    "nach Neü-Stettin.}",
+    "Christian Beyer, Tuchmacher, von Schlopp aus Groß-Polen.",
+    "Gottfried Schultz, Bader, von Bütau aus Preüssen.",
+    "Joann Krüger, Fleischer, von Cotwitz aus Wenden.",
+    "Zacharias Tückel, Fleischer, Einheimischer.",
+    "Christian Norden, Schuster, Einheimischer.",
+    "Michäel Staade, Bötcher, von Dantzig aus Preüssen.",
+    "Paul Klich, Kürschner, von Birnbaum aus Groß-Pohlen.",
+    "Michäel Kastruh[?], Schmid, von Stegers einem Dorff aus dem Schlochauischen Ammte.",
+    "Anno 1712. d(en) 26. Juny Bürger worden.",
+    "Simon Peter Priebe, Tuchmacher, Einheimischer.",
+    "Jacob Plette, {Fast} Becker, von Thorn aus Preüssen.",
+    "Christoph Wiegemann, Schneider, von Hammerstein aus Preüssen.",
+    "Gottfried Neustad, Seiler, von Lebbegin bey Halle im Magdeburgischen.",
+    "{Entlauffen.} Friedrich Volckmann, Schneider, von Neü-Stettin aus Pommern. {/aus Zwang Päpstisch [...]}",
+    "Anno 1712. d(en) 25. Augusti Bürger worden.",
+    "Michäel Simson, ~~Kauffmann~~ {Seidenkrämer}, aus Bütau in Preüssen.",
+    "Jacob Zimmermann, Kauffmann, aus Elbing in Preüssen.",
+    "Joachim Crusius, Musicus Instrumentalis, von Memel in Preüssen, {zog weg nach Lau[...]}",
+    "Joann Lüzinger, Schuster, aus Baldenburg in Preüssen",
+    "{Joann Domachowski[?], Schuchmacher von Schöneck in Preüßen /ward auß Zwang Päpstis[ch]}",
+    "Matthias Moses, Tuchmacher, von Dantzig aus Preüssen.",
+    "Martin Juncke, Leinweber, von Lauenburg aus Preüssen.",
+    "Anno 1712. d(en) 24. Novb(ris). Bürger worden.",
+    "Daniel Semrau, ~~Kauffmann~~ {Seidenkrämer} Einheimischer, {ward Vorsteher bey der Pfarr-Kirche zu S. Joa[nn],",
+    "hernach Schöppe.}",
+    "Ludwig Nidardi, Schlosser, von Dramburg auß der Marck.",
+    "Christian Schmid, {Huf}Schmid, Einheimischer, Vorstädter.",
+    "Michäel Baasch, Schneider, von Ulem bey Landsberg in der Marck."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "161",
+   "tekst": [
+    "Anno 1713. d(en) 21. Juny Bürger worden.",
+    "Esaias Senf, Schön-Färber, von Annaeberg in ~~Meissen~~ {Curlandt[?]}, {ward Schöppe, hernach Rahtsverwannter.",
+    "geb. 1684. gest. 1735}",
+    "Jacob Lehmann, Schön-Färber, von Dantzig in Preüssen. {Zog A(nn)o 1716. weg nach Graudentz,",
+    "hernach nach Gilgenburg in Preüssen.}",
+    "Gottfried Tanton, Peruquier, von Dantzig in Preüssen.",
+    "Martin Zaddak, Tuchmacher, Einheimischer.",
+    "Joann George Schlunk, Schuster, Einheimischer, {ward Vorsteher bey der Stad-Kirche, Schöppe.}",
+    "Martin Schlunk, Schuster, Einheimischer.",
+    "Friederich Klebau, Schuster, von Dramburg auß der Marck. {/ward auß Boßheit Päpstisch/}",
+    "David Liebenau, Becker, Einheimischer.",
+    "Daniel Hein, ~~Kupfferschmid~~, Einheimischer, {Riemer.}",
+    "Erdmann Dröfke, Tischer, von Bublitz aus Pommern, {zog weg von hier.}",
+    "Michäel Richter, Schmid, Einheimischer.",
+    "Gottfried Düring, Leinweber, Einheimischer.",
+    "Peter Wend, Tuchmacher, von Baldenburg aus Preüssen.",
+    "Anno 1713. d(en) 19. Octob(ris) Bürger worden.",
+    "Martin Klatt, Seiden-Krähmer, Einheimischer. {ward Eltester der Gemeine.}",
+    "George Jeschke, Barbier, von Dantzig aus Preüssen.",
+    "George Kokowski, Schuster, Einheimischer.",
+    "Andreas ~~Liebewalde~~ {Freundstück}, Schneider, von Liebewalde auß der Marck.",
+    "Daniel Hartke, Tuchmacher, Einheimischer.",
+    "Simon Wandre, Tuchmacher, aus Schwerin an der Wartha auß der Marck.",
+    "Daniel Wobermin, Drechßler, von Bütau aus Preüssen.",
+    "Matthias Neukatt, Böttcher, von Pillau aus Preüssen. {/Ist entlauffen/}",
+    "Anno 1714. d(en) 21. Juny Bürger worden.",
+    "Joann Caspar Dannenberg, Schön-Färber, von Brandenburg auß der Marck.",
+    "Evald Daniel Behnke, Mahler, von Colberg aus Pommern, {zog weg von hier, und gieng unter die milice.}",
+    "Matthias Kuhn, Tuchmacher, von Obersitzk[o] auß Groß-Polen.",
+    "Andreas Heidenreich, Nadler, Einheimischer.",
+    "Andreas Marocki, Nadler, von Rastenburg aus Preüssen. {NB. Dunckel hat er sich auch genand.}",
+    "Joachim Hutt, Fleischer, von Tempelburg aus Preüssen.",
+    "Adam Rick, Schneider, von Schlochau in Preüssen. {/Er ist von einem catholischen Vater gezeuget,",
+    "nachhero aber die Römische religion anzunehmen anfänglich bedrohet, in den Bann gethan, und zuletzt",
+    "A(nn)o 1724. d(en) 30. July mit Gefängniß ~~[...]~~ in Camin gezwungen worden. Ist der dritte[?] nun-",
+    "mehrige päpstische Bürger alhier. Gott verhüte eine schädliche besorgliche Nachfolge./}"
+   ]
+  }
+ ],
+ "streszczenie": "Przyjęcia do prawa miejskiego w Chojnicach z lat 1712-1714. Długi dopisek przy krawcu Adamie Ricku mówi, że grożono mu, obłożono go klątwą, a 30 lipca 1724 r. więzieniem w Kamieniu zmuszono do przejścia na katolicyzm. Inni nowi obywatele uciekli, zmienili wyznanie albo, jak malarz Evald Daniel Behnke, poszli do wojska.",
+ "osoby": [
+  [
+   "Gottlieb Braemer",
+   "Gottlieb Braemer",
+   "piekarz, nowy obywatel, pochodził ze Szczecinka, wyjechał do Człuchowa, potem do Szczecinka",
+   "Chojnice"
+  ],
+  [
+   "Christian Beyer",
+   "Christian Beyer",
+   "sukiennik, nowy obywatel, pochodził z Człopy",
+   "Chojnice"
+  ],
+  [
+   "Gottfried Schultz",
+   "Gottfried Schultz",
+   "łaziebnik, nowy obywatel, pochodził z Bytowa",
+   "Chojnice"
+  ],
+  [
+   "Joann Krüger",
+   "Joann Krüger",
+   "rzeźnik, nowy obywatel, pochodził z Cotwitz",
+   "Chojnice"
+  ],
+  [
+   "Zacharias Tückel",
+   "Zacharias Tückel",
+   "rzeźnik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Christian Norden",
+   "Christian Norden",
+   "szewc, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Michäel Staade",
+   "Michäel Staade",
+   "bednarz, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Paul Klich",
+   "Paul Klich",
+   "kuśnierz, nowy obywatel, pochodził z Międzychodu",
+   "Chojnice"
+  ],
+  [
+   "Michäel Kastruh",
+   "Michäel Kastruh",
+   "kowal, nowy obywatel, pochodził z Rzeczenicy",
+   "Chojnice"
+  ],
+  [
+   "Simon Peter Priebe",
+   "Simon Peter Priebe",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Jacob Plette",
+   "Jacob Plette",
+   "piekarz (Fastbäcker), nowy obywatel, pochodził z Torunia",
+   "Chojnice"
+  ],
+  [
+   "Christoph Wiegemann",
+   "Christoph Wiegemann",
+   "krawiec, nowy obywatel, pochodził z Czarnego",
+   "Chojnice"
+  ],
+  [
+   "Gottfried Neustad",
+   "Gottfried Neustad",
+   "powroźnik, nowy obywatel, pochodził z Löbejün",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Volckmann",
+   "Friedrich Volckmann",
+   "krawiec, nowy obywatel, pochodził ze Szczecinka, z przymusu został katolikiem, uciekł",
+   "Chojnice"
+  ],
+  [
+   "Michäel Simson",
+   "Michäel Simson",
+   "kupiec jedwabny, nowy obywatel, pochodził z Bytowa",
+   "Chojnice"
+  ],
+  [
+   "Jacob Zimmermann",
+   "Jacob Zimmermann",
+   "kupiec, nowy obywatel, pochodził z Elbląga",
+   "Chojnice"
+  ],
+  [
+   "Joachim Crusius",
+   "Joachim Crusius",
+   "muzyk instrumentalista, nowy obywatel, pochodził z Kłajpedy, wyjechał",
+   "Chojnice"
+  ],
+  [
+   "Joann Lüzinger",
+   "Joann Lüzinger",
+   "szewc, nowy obywatel, pochodził z Białego Boru",
+   "Chojnice"
+  ],
+  [
+   "Joann Domachowski",
+   "Joann Domachowski",
+   "szewc, nowy obywatel, pochodził ze Skarszew, z przymusu został katolikiem",
+   "Chojnice"
+  ],
+  [
+   "Matthias Moses",
+   "Matthias Moses",
+   "sukiennik, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Martin Juncke",
+   "Martin Juncke",
+   "tkacz płótna, nowy obywatel, pochodził z Lęborka",
+   "Chojnice"
+  ],
+  [
+   "Daniel Semrau",
+   "Daniel Semrau",
+   "kupiec jedwabny, nowy obywatel, miejscowy, później przełożony kościoła farnego i ławnik",
+   "Chojnice"
+  ],
+  [
+   "Ludwig Nidardi",
+   "Ludwig Nidardi",
+   "ślusarz, nowy obywatel, pochodził z Drawska Pomorskiego",
+   "Chojnice"
+  ],
+  [
+   "Christian Schmid",
+   "Christian Schmid",
+   "kowal, nowy obywatel, miejscowy, z przedmieścia",
+   "Chojnice"
+  ],
+  [
+   "Michäel Baasch",
+   "Michäel Baasch",
+   "krawiec, nowy obywatel, pochodził z Ulimia",
+   "Chojnice"
+  ],
+  [
+   "Esaias Senf",
+   "Esaias Senf",
+   "farbiarz, nowy obywatel, pochodził z Annaberga, później ławnik i rajca, 1684-1735",
+   "Chojnice"
+  ],
+  [
+   "Jacob Lehmann",
+   "Jacob Lehmann",
+   "farbiarz, nowy obywatel, pochodził z Gdańska, w 1716 r. wyjechał do Grudziądza, potem do Dąbrówna",
+   "Chojnice"
+  ],
+  [
+   "Gottfried Tanton",
+   "Gottfried Tanton",
+   "perukarz, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Martin Zaddak",
+   "Martin Zaddak",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Joann George Schlunk",
+   "Joann George Schlunk",
+   "szewc, nowy obywatel, miejscowy, później przełożony kościoła miejskiego i ławnik",
+   "Chojnice"
+  ],
+  [
+   "Martin Schlunk",
+   "Martin Schlunk",
+   "szewc, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Friederich Klebau",
+   "Friederich Klebau",
+   "szewc, nowy obywatel, pochodził z Drawska Pomorskiego, przeszedł na katolicyzm",
+   "Chojnice"
+  ],
+  [
+   "David Liebenau",
+   "David Liebenau",
+   "piekarz, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Daniel Hein",
+   "Daniel Hein",
+   "rymarz, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Erdmann Dröfke",
+   "Erdmann Dröfke",
+   "stolarz, nowy obywatel, pochodził z Bobolic, wyjechał",
+   "Chojnice"
+  ],
+  [
+   "Michäel Richter",
+   "Michäel Richter",
+   "kowal, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Gottfried Düring",
+   "Gottfried Düring",
+   "tkacz płótna, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Peter Wend",
+   "Peter Wend",
+   "sukiennik, nowy obywatel, pochodził z Białego Boru",
+   "Chojnice"
+  ],
+  [
+   "Martin Klatt",
+   "Martin Klatt",
+   "kupiec jedwabny, nowy obywatel, miejscowy, później starszy gminy",
+   "Chojnice"
+  ],
+  [
+   "George Jeschke",
+   "George Jeschke",
+   "cyrulik, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "George Kokowski",
+   "George Kokowski",
+   "szewc, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Freundstück",
+   "Andreas Freundstück",
+   "krawiec, nowy obywatel, pochodził z Liebenwalde",
+   "Chojnice"
+  ],
+  [
+   "Daniel Hartke",
+   "Daniel Hartke",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Simon Wandre",
+   "Simon Wandre",
+   "sukiennik, nowy obywatel, pochodził ze Skwierzyny",
+   "Chojnice"
+  ],
+  [
+   "Daniel Wobermin",
+   "Daniel Wobermin",
+   "tokarz, nowy obywatel, pochodził z Bytowa",
+   "Chojnice"
+  ],
+  [
+   "Matthias Neukatt",
+   "Matthias Neukatt",
+   "bednarz, nowy obywatel, pochodził z Piławy, uciekł",
+   "Chojnice"
+  ],
+  [
+   "Joann Caspar Dannenberg",
+   "Joann Caspar Dannenberg",
+   "farbiarz, nowy obywatel, pochodził z Brandenburga",
+   "Chojnice"
+  ],
+  [
+   "Evald Daniel Behnke",
+   "Evald Daniel Behnke",
+   "malarz, nowy obywatel, pochodził z Kołobrzegu, wyjechał i wstąpił do wojska",
+   "Chojnice"
+  ],
+  [
+   "Matthias Kuhn",
+   "Matthias Kuhn",
+   "sukiennik, nowy obywatel, pochodził z Obrzycka",
+   "Chojnice"
+  ],
+  [
+   "Andreas Heidenreich",
+   "Andreas Heidenreich",
+   "igielnik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Andreas Marocki",
+   "Andreas Marocki",
+   "igielnik, nowy obywatel, pochodził z Kętrzyna, używał też nazwiska Dunckel",
+   "Chojnice"
+  ],
+  [
+   "Joachim Hutt",
+   "Joachim Hutt",
+   "rzeźnik, nowy obywatel, pochodził z Czaplinka",
+   "Chojnice"
+  ],
+  [
+   "Adam Rick",
+   "Adam Rick",
+   "krawiec, nowy obywatel, pochodził z Człuchowa, w 1724 r. więzieniem zmuszony do przejścia na katolicyzm",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Szczecinek",
+  "Człuchów",
+  "Człopa",
+  "Bytów",
+  "Gdańsk",
+  "Międzychód",
+  "Rzeczenica",
+  "Toruń",
+  "Czarne",
+  "Löbejün",
+  "Elbląg",
+  "Kłajpeda",
+  "Biały Bór",
+  "Skarszewy",
+  "Lębork",
+  "Drawsko Pomorskie",
+  "Ulim",
+  "Gorzów Wielkopolski",
+  "Grudziądz",
+  "Dąbrówno",
+  "Bobolice",
+  "Liebenwalde",
+  "Skwierzyna",
+  "Bałtijsk",
+  "Brandenburg",
+  "Kołobrzeg",
+  "Obrzycko",
+  "Kętrzyn",
+  "Czaplinek",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1712-03-01",
+  "1712-06-26",
+  "1712-08-25",
+  "1712-11-24",
+  "1713-06-21",
+  "1713-10-19",
+  "1714-06-21",
+  "1724-07-30"
+ ],
+ "uwagi": "W dopisku o Adamie Ricku jedno lub dwa słowa po „Gefängniß” zamazano na czarno. „Camin” to tu raczej Kamień Krajeński, siedziba archidiakona. „Fastbecker” to piekarz chleba ciemnego, „Losbecker” z następnych list to piekarz chleba pulchnego. Nie utożsamiono „Cotwitz aus Wenden”. Przy Esaiasie Senfie poprawiono Miśnię na inną krainę, odczyt „Curlandt” (Kurlandia) jest niepewny. Niepewne też: Kastruh i Domachowski."
+}

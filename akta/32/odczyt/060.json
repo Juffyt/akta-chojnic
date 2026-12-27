@@ -1,0 +1,185 @@
+{
+ "skan": 60,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "110",
+   "tekst": [
+    "Valtin Hellwich.",
+    "Eodem die & A(nn)o hat Valtin Hellwich mit getha-",
+    "nem eide vndt abgegebenem gelde sein Bürger-",
+    "recht gewonnen wie recht ist.",
+    "Jost Feßkenhawer[?]",
+    "Eodem die & A(nn)o hat Jost Feßkenhawer[?] mit",
+    "geleistetem eide vndt erlegtem gelde sein",
+    "Bürgerrecht gewonnen wie recht ist.",
+    "Jochim Katzke",
+    "Eodem die & A(nn)o hat Jochim Katzke mit gelei-",
+    "stetem eide vndt erlegtem gelde sein Bürger-",
+    "recht gewonnen wie recht ist.",
+    "Michel Bönefitz",
+    "Eodem die & A(nn)o hat Michel Bönefitz",
+    "mit gethanem eide vndt abgegebenem",
+    "gelde sein Bürgerrecht gewonnen wie recht ist",
+    "Peter Lengin",
+    "Eodem die & A(nn)o hat Peter Lengin mit gelei-",
+    "stetem eide vndt erlegtem gelde sein Bür-",
+    "gerrecht gewonnen wie recht ist.",
+    "Georg Lengin.",
+    "Eodem die & A(nn)o hat Georg Lengin mit getha-",
+    "nem eide vndt abgegebenem gelde sein Bürger-",
+    "recht gewonnen wie recht ist.",
+    "Georg Aschebarner",
+    "Anno 1610 den 17 May hatt Georg Aschebarner mit getha-",
+    "nem Eide vndt abgegebenem gelde sein Burgerrecht gewonnen",
+    "Wie Recht ist."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "111",
+   "tekst": [
+    "Simon Biberow.",
+    "Eodem Anno & die hatt Simon Biberow mit gethanem Eide vndt ab-",
+    "gegebenem gelde sein Burgerrecht gewonnen, Wie Recht ist",
+    "Marttenn Rölusse[?] Von Arnswollde.",
+    "Eodem A(nn)o & die hatt Marten Rolusse[?] mit gethanem Eide vndt abge-",
+    "gebenem gelde sein Burgerrecht gewonnen, Wie Recht ist.",
+    "Tewes Buleke.",
+    "A(nn)o D(omi)ni 1610. den 19. Julij. hatt Tewes Buleke",
+    "mit geleistetem eide vndt erlegten gelde sein",
+    "Bürgerrecht gewonnen wie recht ist.",
+    "Georg Semraw.",
+    "Eodem die & A(nn)o hat Georg Semraw mit",
+    "gethanem eide vndt abgegebenem gelde sein",
+    "Bürgerrecht gewonnen wie recht ist.",
+    "Hans Klatte",
+    "Eodem die & A(nn)o hat Hans Klatte mit ge-",
+    "leistetem eide vndt erlegtem gelde sein Bür-",
+    "gerrecht gewonnen wie recht ist.",
+    "Jochim Wille.",
+    "Eodem die & A(nn)o hat Jochim Wille mit ge-",
+    "thanem eide vndt erlegtem gelde sein Bür-",
+    "gerrecht gewonnen wie recht ist.",
+    "Hans Schmidt.",
+    "Anno Domini 1610 den 2 Augusti.",
+    "hatt Hans Schmidt mit geleistetem Eide vndt erlegtem gelde sein",
+    "Burgerrecht gewonnen Wie Recht Ist.",
+    "Michaell Krafft",
+    "A(nn)o eodem & die hatt Michaell Kraft mit geleistetem Eide",
+    "vndt erlegtem gelde sein Burgerrecht gewonnen Wie Recht Ist."
+   ]
+  }
+ ],
+ "streszczenie": "Piętnaście przyjęć do prawa miejskiego w Chojnicach: sześć z 8 grudnia 1608 r. i dziewięć z 1610 r. Jeden z nowych obywateli przybył z Choszczna.",
+ "osoby": [
+  [
+   "Valtin Hellwich",
+   "Valtin Hellwich",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jost Feßkenhawer",
+   "Jost Feßkenhawer",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jochim Katzke",
+   "Jochim Katzke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Michel Bönefitz",
+   "Michel Bönefitz",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Peter Lengin",
+   "Peter Lengin",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Georg Lengin",
+   "Georg Lengin",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Georg Aschebarner",
+   "Georg Ascheberner",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Simon Biberow",
+   "Simon Biberow",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Marttenn Rölusse",
+   "Marten Rolusse",
+   "nowy obywatel, pochodził z Choszczna",
+   "Chojnice"
+  ],
+  [
+   "Tewes Buleke",
+   "Tewes Buleke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Georg Semraw",
+   "Georg Semraw",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Klatte",
+   "Hans Klatte",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jochim Wille",
+   "Jochim Wille",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Schmidt",
+   "Hans Schmidt",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Michaell Krafft",
+   "Michael Krafft",
+   "nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Choszczno"
+ ],
+ "daty": [
+  "1608-12-08",
+  "1610-05-17",
+  "1610-07-19",
+  "1610-08-02"
+ ],
+ "uwagi": "Wpisy ze strony 110 bez własnej daty odsyłają do dnia ostatniego wpisu z poprzedniego skanu (8 grudnia 1608 r.). Niepewne nazwiska: Feßkenhawer i Rölusse. Z 1609 r. nie ma tu żadnego wpisu."
+}

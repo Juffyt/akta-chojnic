@@ -1,0 +1,353 @@
+{
+ "skan": 77,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "144",
+   "tekst": [
+    "Davidt Engel ein Kürschner vndt Burgers Sohn, {nachhero Schöppe und Schö[...]}",
+    "Lorentz Semerau ein Schlösser vndt Burgers Sohn",
+    "Stephan Czaddak ein Tuchmacher, {von Friedland in Preüssen.}",
+    "Jacob Woywan ein Tuchmacher",
+    "Martin Sich ein Schuhmacher von Slochaw geburtig",
+    "Hans Wolschleger ein Zimmerman von d(er) VorStadt gebürtig",
+    "Christian Conde ein {Fast-}Becker",
+    "Salomon fischer ein Tischler.",
+    "A(nn)o 1672 d(en) 26 January Haben ihr burgerRecht erwor-",
+    "ben folgende Persohnen mit erlegtem gelde vndt gelei",
+    "steter Eyde.",
+    "Hans Hancke ein Schuhmacher vndt Schöppenh(er)rn Sohn.",
+    "Casper Warner ein Tuchmacher vndt Burgers Sohn",
+    "Matthes Heyse ein Becker von Schöneck der gebuhrt",
+    "Georg Landeck ein Sattler vndt Burgers Sohn",
+    "Martin Wegner ein Tuchmacher {gebührtig auß Falckenburg in",
+    "(: der M[...]}",
+    "Hans Marx ein Schuhmacher {gebuhrtig auß Belgard in",
+    "Pommern}",
+    "Georg Wilde ein Schuhmacher vndt Burgers Sohn",
+    "Peter Priebe ein Schuhmacher vndt Burgers Sohn",
+    "Andreas Lentz ein leinweber vndt Burgers Sohn.",
+    "A(nn)o 1672 d(en) 8 February Haben folgende Persohnen",
+    "ihr BurgerRecht erhalten wie Recht ist.",
+    "Peter Tanck ein Schuhmacher vndt Burgers Sohn, {nachheriger Schö[ppe],",
+    "Vice-Richter, Rahtsverwandter und ältester Cämmerer.}",
+    "Lorentz Kokowski ein Tuchmacher vndt Burgers Sohn.",
+    "H(er)r Daniel Bucholtz Junior H(er)rn Burgerm(eister) Bucholtz Sohn, {vorheriger Notarius",
+    "und ~~hernach~~ Schöppe hieselbst.}",
+    "A(nn)o 1673 d(en) 26 Septembris hab(en) folgende person(en)",
+    "ihr BürgerRecht erhalt(en) wie Recht ist:",
+    "Leonhardt Wolff ein Riemer H(er)rn Burgerm(eister) Wolff(en) Sohn.",
+    "Johan Weiß ein Kauffman von Dantzig gebührtig",
+    "Hennerich Böhnman[?] ein KupferSchmiedt v(nd) Bürgers Sohn",
+    "Paul Aschberner ein ~~Bürgers~~[?] Tuchmacher v(nd) Bürgers Sohn",
+    "Hanß Kakowski ein Schumacher v(nd) Bürgers Sohn.",
+    "Peter Priebe ein Tuchmacher v(nd) Bürgers Sohn."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "145",
+   "tekst": [
+    "Anno 1674 d(en) 9 Martij Hatt sein Bür-",
+    "gerRecht erhalt(en)",
+    "Herr Georgius Nitze L. L. Studiosus gebürtig von",
+    "Friedlandt, Herrn Burgerm(eister) Matthæi Nitzen Sohn,",
+    "{nachheriger Schöppe, Richter, Rahtsverwandter, Cämmerer und Burgermeister.}",
+    "Anno 1675 d(en) 14 Novembris haben ihr Burger-",
+    "Recht erhalt(en)",
+    "H(er)r Petrus Salomon Notarius Juratus alhie von Schlawe",
+    "auß Pommern der geburt nach: {vorgängig Notarius in Friedland,",
+    "nachhero Rahtsverwandter und Burgermeister alhier.}",
+    "Martin Kohlß ein Tuchmacher eines Rahtherrn Sohn",
+    "Simon Poltzin eines Burgers Sohn, {Schuster, nachheriger",
+    "Schöppe und Rahtsverwandter.}",
+    "David Hoppe ein Tuchmacher eines Bürgers Sohn.",
+    "Paul Landtmeßer ein Schuchmacher eines Bürgers Sohn",
+    "Christian Majowski ein Hutmacher von Sahlfeldt {auß",
+    "Preüssen.}",
+    "Samuel Schultz ein Meßerschmiedt von der Polnisch(en) Lißa",
+    "Caspar Hartwig ein Goltschmiedt von NewMark",
+    "auß der Schlesie",
+    "Martin Daleman[?] ein Leinweber von Schloppe {auß",
+    "Groß-Polen.}",
+    "Die Frembd(en) hab(en) sämbtlich ihre geburtsbrieffe",
+    "auffgewieß(en)",
+    "Anno 1677 d(en) 15 Junij hab(en) ihr BürgerRecht",
+    "gewonn(en).",
+    "Michael Heydenreich ein Bader von Breßlaw {auß Schlesien.}",
+    "Jochim Wepß[?] ein Kleinschmiedt von Hamburg {auß Holstein.}",
+    "Diese hab(en) auch ihre geburtsbrieffe vorgezeiget."
+   ]
+  }
+ ],
+ "streszczenie": "Przyjęcia do prawa miejskiego w Chojnicach z lat 1669-1677. Są wśród nich późniejsi burmistrzowie Georg Nitze z Debrzna i Petrus Salomon ze Sławna. Przybysze musieli pokazać świadectwo urodzenia.",
+ "osoby": [
+  [
+   "Davidt Engel",
+   "David Engel",
+   "kuśnierz, nowy obywatel, syn obywatela, później ławnik",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Semerau",
+   "Lorentz Semerau",
+   "ślusarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Stephan Czaddak",
+   "Stephan Czaddak",
+   "sukiennik, nowy obywatel, pochodził z Debrzna",
+   "Chojnice"
+  ],
+  [
+   "Jacob Woywan",
+   "Jacob Woywan",
+   "sukiennik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Martin Sich",
+   "Martin Sich",
+   "szewc, nowy obywatel, pochodził z Człuchowa",
+   "Chojnice"
+  ],
+  [
+   "Hans Wolschleger",
+   "Hans Wolschleger",
+   "cieśla, nowy obywatel, pochodził z przedmieścia",
+   "Chojnice"
+  ],
+  [
+   "Christian Conde",
+   "Christian Conde",
+   "piekarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Salomon fischer",
+   "Salomon Fischer",
+   "stolarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Hancke",
+   "Hans Hancke",
+   "szewc, nowy obywatel, syn ławnika",
+   "Chojnice"
+  ],
+  [
+   "Casper Warner",
+   "Casper Warner",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Matthes Heyse",
+   "Matthes Heyse",
+   "piekarz, nowy obywatel, pochodził ze Skarszew",
+   "Chojnice"
+  ],
+  [
+   "Georg Landeck",
+   "Georg Landeck",
+   "siodlarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Martin Wegner",
+   "Martin Wegner",
+   "sukiennik, nowy obywatel, pochodził ze Złocieńca",
+   "Chojnice"
+  ],
+  [
+   "Hans Marx",
+   "Hans Marx",
+   "szewc, nowy obywatel, pochodził z Białogardu",
+   "Chojnice"
+  ],
+  [
+   "Georg Wilde",
+   "Georg Wilde",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Peter Priebe",
+   "Peter Priebe",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Andreas Lentz",
+   "Andreas Lentz",
+   "tkacz płótna, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Peter Tanck",
+   "Peter Tanck",
+   "szewc, nowy obywatel, syn obywatela, później ławnik, zastępca sędziego, rajca i najstarszy kamlarz",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Kokowski",
+   "Lorentz Kokowski",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Daniel Bucholtz Junior",
+   "Daniel Bucholtz Junior",
+   "nowy obywatel, syn burmistrza, wcześniej notariusz, później ławnik",
+   "Chojnice"
+  ],
+  [
+   "Leonhardt Wolff",
+   "Leonhard Wolff",
+   "rymarz, nowy obywatel, syn burmistrza",
+   "Chojnice"
+  ],
+  [
+   "Johan Weiß",
+   "Johan Weiss",
+   "kupiec, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Hennerich Böhnman",
+   "Hennerich Böhnman",
+   "kotlarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Paul Aschberner",
+   "Paul Aschberner",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hanß Kakowski",
+   "Hans Kakowski",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Peter Priebe",
+   "Peter Priebe",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Georgius Nitze",
+   "Georg Nitze",
+   "student prawa, nowy obywatel, syn burmistrza Debrzna, później ławnik, sędzia, rajca, kamlarz i burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Matthæi Nitzen",
+   "Matthäus Nitze",
+   "burmistrz, ojciec Georga",
+   "Debrzno"
+  ],
+  [
+   "Petrus Salomon",
+   "Petrus Salomon",
+   "notariusz przysięgły, nowy obywatel, wcześniej notariusz w Debrznie, później rajca i burmistrz, pochodził ze Sławna",
+   "Chojnice"
+  ],
+  [
+   "Martin Kohlß",
+   "Martin Kohls",
+   "sukiennik, nowy obywatel, syn rajcy",
+   "Chojnice"
+  ],
+  [
+   "Simon Poltzin",
+   "Simon Poltzin",
+   "szewc, nowy obywatel, syn obywatela, później ławnik i rajca",
+   "Chojnice"
+  ],
+  [
+   "David Hoppe",
+   "David Hoppe",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Paul Landtmeßer",
+   "Paul Landtmesser",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Christian Majowski",
+   "Christian Majowski",
+   "kapelusznik, nowy obywatel, pochodził z Zalewa",
+   "Chojnice"
+  ],
+  [
+   "Samuel Schultz",
+   "Samuel Schultz",
+   "nożownik, nowy obywatel, pochodził z Leszna",
+   "Chojnice"
+  ],
+  [
+   "Caspar Hartwig",
+   "Caspar Hartwig",
+   "złotnik, nowy obywatel, pochodził ze Środy Śląskiej",
+   "Chojnice"
+  ],
+  [
+   "Martin Daleman",
+   "Martin Daleman",
+   "tkacz płótna, nowy obywatel, pochodził z Człopy",
+   "Chojnice"
+  ],
+  [
+   "Michael Heydenreich",
+   "Michael Heydenreich",
+   "łaziebnik, nowy obywatel, pochodził z Wrocławia",
+   "Chojnice"
+  ],
+  [
+   "Jochim Wepß",
+   "Jochim Weps",
+   "ślusarz, nowy obywatel, pochodził z Hamburga",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Człuchów",
+  "Skarszewy",
+  "Złocieniec",
+  "Białogard",
+  "Gdańsk",
+  "Sławno",
+  "Zalewo",
+  "Leszno",
+  "Środa Śląska",
+  "Człopa",
+  "Wrocław",
+  "Hamburg"
+ ],
+ "daty": [
+  "1669-12-30",
+  "1672-01-26",
+  "1672-02-08",
+  "1673-09-26",
+  "1674-03-09",
+  "1675-11-14",
+  "1677-06-15"
+ ],
+ "uwagi": "Pierwsze osiem wpisów należy do listy z 30 grudnia 1669 r. z poprzedniego skanu. Od wpisów z 1673 r. pisze inna ręka. Dopiski przy prawym brzegu strony 144 częściowo wchodzą w grzbiet, przez co nieczytelna jest druga funkcja Davida Engla. Niepewne nazwiska: Böhnman, Daleman (może Dallman) i Wepß."
+}

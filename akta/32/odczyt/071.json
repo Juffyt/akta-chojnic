@@ -1,0 +1,276 @@
+{
+ "skan": 71,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "132",
+   "tekst": [
+    "Anno 1644. d(en) 20. Monatßtagk Junij",
+    "ist vor einem Ehrb(aren) Rahte Königlicher",
+    "Stadtt Conitz d(a)ß Burgerrecht mit erleg-",
+    "tem gebuhrlich(em) gelde, gethanem gewohnli-",
+    "chem burgereyde auch auff gewiesenen",
+    "Kräftig(en) gebuhrtßbriefen von den fremb-",
+    "den, von vnterschiedlich(en) persohnen so wie recht",
+    "ist erhalten worden, derer nahmen vnd",
+    "Zunahmen seyn wie folgett:",
+    "Michaell Hoppe ein Tuchmacher vnd Burgerß sohn.",
+    "Lorentz Semeraw ein Tuchmacher vnd Burgerß sohn.",
+    "Jacob Biberaw ein Nagellschmiedt v(nd) Burg(er)ß sohn.",
+    "Bartell Petri ein Tuchmacher v(nd) Burgerß sohn.",
+    "Hanß Wegner ein Tuchmacher v(nd) Burgers Sohn.",
+    "Bartell Schultz ein Kurschner v(nd) Burgerß sohn.",
+    "Greger Rode ein Kurschner vnd Burgerß sohn.",
+    "Hans Semerow ein Tuchmacher v(nd) Burgerß sohn.",
+    "Marten Ißberner ein Tuchmacher der gebuhrt von Fried-",
+    "landt im Sluchawschen Ampte geleg(en).",
+    "Andreas Conitzer von Lichtenhag ein Schuster.",
+    "Hanß Lange ein Nähtler von Grim auß Meißen",
+    "Georgen Grafe ein Reifschläger von Berglein gefelt",
+    "auß der Oberpfaltz.",
+    "Christian Runge ein Rademacher vom Kleinen Berlin",
+    "auß der Marck.",
+    "Paull Hahn ein Weißgerber gewesener Burger zu Pi-",
+    "ritz in Pommern."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "133",
+   "tekst": [
+    "Lux Brune ein Botticher von Bergen außm Lande Rugen.",
+    "Hanß Sohra ein Mewrer von Sohra bey Freybergk in Meißen",
+    "gelegen.",
+    "Anno 1645 den Andern Monatßtagk",
+    "Novembris haben vor einem Ehrbahrem",
+    "Rahte Konigl(icher) Stadtt Conitz hernach ge-",
+    "schriebene Persohnen nachdem sie ihr gebuhr",
+    "erleget vnd den gewohnlichen burger-",
+    "eydt p(ræ)stiret, mit ihrem burgerrecht voll-",
+    "fahren als Recht ist.",
+    "Erstlich Simon Petri ein Schumacher deß Ehrenvhesten vnd",
+    "Wollweisen H(er)rn Simonis Petri {Rahtßverwandten} eheleiblicher Sohn.",
+    "Johannes Worleman[?] ein Tuchmacher vnd RahtßH(er)rn sohn.",
+    "Wollffgangk Stadellman der gebuhrtt von Marckbreytt auß",
+    "Francken auff attestation deß Ehrwurdig(en) vnd Wollgelahrten",
+    "Herrn Georg Melchioris Herßheuseri Evangelischen Predigers alhie.",
+    "Johan Herman ein Apothecker der gebuhrtt auß Vffenheim",
+    "im Franckenlande gelegen.",
+    "Abraham Schuman ein Schumacher vnd Burgerß sohn.",
+    "Peter Klatte ein bedinter Rittmeister vnd burgerß sohn.",
+    "Daniell Neßell ein Fleischhawer vnd Burgerß sohn.",
+    "Andreas Klatt weylandt Andreæ Klatten sohn ein Tuch-",
+    "macher vnd burgerß sohn.",
+    "Casper Hoppe Felix Hoppen seelig hinderlaßener sohn",
+    "ein Tuchmacher vnd Burgerß sohn.",
+    "Simon Domenick ein Sahtler von der Ohlaw auß Schlesien"
+   ]
+  }
+ ],
+ "streszczenie": "Przyjęcia do prawa miejskiego w Chojnicach z 20 czerwca 1644 i 2 listopada 1645 r. Wśród nowych obywateli są syn rajcy Simon Peter, rotmistrz zaciężny Peter Klatte i aptekarz z Frankonii.",
+ "osoby": [
+  [
+   "Michaell Hoppe",
+   "Michael Hoppe",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Semeraw",
+   "Lorentz Semeraw",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Jacob Biberaw",
+   "Jacob Biberaw",
+   "gwoździarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Bartell Petri",
+   "Bartel Peter",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hanß Wegner",
+   "Hans Wegner",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Bartell Schultz",
+   "Bartel Schultz",
+   "kuśnierz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Greger Rode",
+   "Greger Rode",
+   "kuśnierz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hans Semerow",
+   "Hans Semerow",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Marten Ißberner",
+   "Marten Isberner",
+   "sukiennik, nowy obywatel, pochodził z Debrzna",
+   "Chojnice"
+  ],
+  [
+   "Andreas Conitzer",
+   "Andreas Conitzer",
+   "szewc, nowy obywatel, pochodził z „Lichtenhag”",
+   "Chojnice"
+  ],
+  [
+   "Hanß Lange",
+   "Hans Lange",
+   "igielnik, nowy obywatel, pochodził z Grimmy",
+   "Chojnice"
+  ],
+  [
+   "Georgen Grafe",
+   "Georg Grafe",
+   "powroźnik, nowy obywatel, pochodził z Burglengenfeld",
+   "Chojnice"
+  ],
+  [
+   "Christian Runge",
+   "Christian Runge",
+   "kołodziej, nowy obywatel, pochodził z „Kleinen Berlin” w Marchii",
+   "Chojnice"
+  ],
+  [
+   "Paull Hahn",
+   "Paul Hahn",
+   "białoskórnik, nowy obywatel, dawniej obywatel Pyrzyc",
+   "Chojnice"
+  ],
+  [
+   "Lux Brune",
+   "Lux Brune",
+   "bednarz, nowy obywatel, pochodził z Bergen na Rugii",
+   "Chojnice"
+  ],
+  [
+   "Hanß Sohra",
+   "Hans Sohra",
+   "murarz, nowy obywatel, pochodził z Sohry koło Freibergu",
+   "Chojnice"
+  ],
+  [
+   "Simon Petri",
+   "Simon Peter",
+   "szewc, nowy obywatel, syn rajcy Simona",
+   "Chojnice"
+  ],
+  [
+   "Simonis Petri",
+   "Simon Peter",
+   "rajca, ojciec Simona",
+   "Chojnice"
+  ],
+  [
+   "Johannes Worleman",
+   "Johannes Worleman",
+   "sukiennik, nowy obywatel, syn rajcy",
+   "Chojnice"
+  ],
+  [
+   "Wollffgangk Stadellman",
+   "Wolfgang Stadelman",
+   "nowy obywatel, pochodził z Marktbreit",
+   "Chojnice"
+  ],
+  [
+   "Georg Melchioris Herßheuseri",
+   "Georg Melchior Hersheuser",
+   "pastor ewangelicki",
+   "Chojnice"
+  ],
+  [
+   "Johan Herman",
+   "Johan Herman",
+   "aptekarz, nowy obywatel, pochodził z Uffenheim",
+   "Chojnice"
+  ],
+  [
+   "Abraham Schuman",
+   "Abraham Schuman",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Peter Klatte",
+   "Peter Klatte",
+   "rotmistrz zaciężny, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Daniell Neßell",
+   "Daniel Nessel",
+   "rzeźnik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Andreas Klatt",
+   "Andreas Klatt",
+   "sukiennik, nowy obywatel, syn Andreasa",
+   "Chojnice"
+  ],
+  [
+   "Andreæ Klatten",
+   "Andreas Klatt",
+   "nieżyjący, ojciec Andreasa",
+   "Chojnice"
+  ],
+  [
+   "Casper Hoppe",
+   "Casper Hoppe",
+   "sukiennik, nowy obywatel, syn Felixa",
+   "Chojnice"
+  ],
+  [
+   "Felix Hoppen",
+   "Felix Hoppe",
+   "nieżyjący, ojciec Caspra",
+   "Chojnice"
+  ],
+  [
+   "Simon Domenick",
+   "Simon Domenick",
+   "siodlarz, nowy obywatel, pochodził z Oławy",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Grimma",
+  "Burglengenfeld",
+  "Pyrzyce",
+  "Bergen auf Rügen",
+  "Marktbreit",
+  "Uffenheim",
+  "Oława"
+ ],
+ "daty": [
+  "1644-06-20",
+  "1645-11-02"
+ ],
+ "uwagi": "Słowo „Rahtßverwandten” przy Simonie Petrim dopisano na końcu wiersza ze znakiem wstawienia. „Berglein gefelt” w Górnym Palatynacie to Burglengenfeld. „Lichtenhag” to zapewne Lichtenhagen koło Człuchowa. Nazwisko Worleman jest tu zalane atramentem, odczyt oparto na dalszych wpisach."
+}

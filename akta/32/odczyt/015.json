@@ -1,0 +1,194 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20",
+   "tekst": [
+    "Hans Rauerstein vo(n) Aldenburgk",
+    "Anno 1565 den Montag noch petrj vnd paulj hatt hans",
+    "Rauerstein von der Aldenburgk, sein burgerRecht gewonlicher",
+    "weise ehrhalten. Soll zwischen hier vnd kunftigen tage",
+    "Michaelis bej verlust seins burgerrechts seine geburtsbriefe",
+    "einbringen, vnd ein harnisch verschaffen. Actum vt supra.",
+    "Hans Wolf ein barbier vo(n) Schwerin",
+    "Anno 1565 den Montag noch visitationis Mariæ hatt hans",
+    "wolf ein barbier geselle sein burgerrecht wie gebreuchlich",
+    "mit gethanem Eidt ehrhalten, soll seine geburts briefe",
+    "binne(n) Jaer vnd tage bej verlust seines burgerrechts",
+    "einbringen Actum vt supra.",
+    "Bastian Schumacher",
+    "Anno 1565 den Montag noch Michaelis hatt Bastian",
+    "schumacher sein burgerrechtt wie gewonlich mit Aides",
+    "pflicht ehrhalten. Actum vt supra.",
+    "Peter Krueger",
+    "Eodem Anno et die quo supra, hatt peter kruger mit",
+    "gethanem Aidt wie gebreuchlich sein burgerhalt erhalten.",
+    "Sein geburt hatt Tewes Claschleger[?] vnd hans Fritze beschwo-",
+    "ren. Actum vt supra.",
+    "Lucas Rikepfenningk",
+    "Anno 1565 den Montag noch Simonis Judę hatt Lucas",
+    "Rikepfennig ein hutter ~~ges~~ von Sydow, sein lher vnd ge-",
+    "burts briefe aufgeleget vnd sein burgerrecht mit Aides",
+    "pflicht erhalten Actum vt supra."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "Andres Neuman.",
+    "Anno 1565 den Montag noch Martini hatt Andres Neu[...]",
+    "von Lusnw[?], sein geburtt briefe aufgeleget welche fur",
+    "gut angesehen, vnd dabej sein burgerrechtt wie gebreuchlich",
+    "vnd gewonlichen erhalten, soll binne(n) Jaer sein harnisch",
+    "haben. Actum vt supra.",
+    "Orbaen Bernett.",
+    "Anno 1565 den Montag fur Thome hatt Orbaen Ber",
+    "net sein burgerrecht noch gewonheit erhalten Actu(m) vt sup(ra).",
+    "Andres Haese.",
+    "Anno eodem et die, hatt auch Andres haese sein burger-",
+    "recht gewonnen vnd ehrhalten, Actum vt supra.",
+    "Christof Nittert ein fleischer.",
+    "Eodem Anno et die, hatt Christof Nittert ein fleischer geselle",
+    "aus der schlesien sein burtbrief aufgelegt vnd sein bur-",
+    "gerecht, wie gebreuchlichen erhalten Actu(m) vt supra.",
+    "Hans Schuman.",
+    "Anno 1565 Jn vigilijs Circumcisionis hatt hans Schueman",
+    "sein burgerrecht gewonnen wie recht, soll Jn Jar vnd tag sein",
+    "harnisch haben dafur Simon Worleman vnd Peter Semerow",
+    "burge Actum vt supra",
+    "Dauid Feister",
+    "Eodem anno et die hat Dauid Feister von der Lauenburgk sein",
+    "geburtsbrief aufgelegt vnd sein burgerrecht erhalten. fur den har-",
+    "nisch den ehr Jn Jar vnd tag schaffen soll ist Christof Baltze vnd",
+    "Casper Repkow burge. Actum vt supra."
+   ]
+  }
+ ],
+ "streszczenie": "Jedenaście przyjęć do prawa miejskiego w Chojnicach z 1565 r. Nowi obywatele przychodzą z daleka, między innymi ze Schwerina i ze Śląska. Muszą w wyznaczonym czasie pokazać list o pochodzeniu i sprawić sobie zbroję, a za niektórych ręczą mieszczanie.",
+ "osoby": [
+  [
+   "Hans Rauerstein",
+   "Hans Rauerstein",
+   "nowy obywatel, pochodził z „Aldenburgk”",
+   "Chojnice"
+  ],
+  [
+   "Hans Wolf",
+   "Hans Wolf",
+   "balwierz, nowy obywatel, pochodził ze „Schwerin”",
+   "Chojnice"
+  ],
+  [
+   "Bastian Schumacher",
+   "Bastian Schumacher",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Peter Krueger",
+   "Peter Krueger",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Tewes Claschleger",
+   "Tewes Claschleger",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "hans Fritze",
+   "Hans Fritze",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Lucas Rikepfenningk",
+   "Lucas Rikepfenningk",
+   "kapelusznik, nowy obywatel, pochodził z „Sydow”",
+   "Chojnice"
+  ],
+  [
+   "Andres Neuman",
+   "Andres Neuman",
+   "nowy obywatel, pochodził z „Lusnw”",
+   "Chojnice"
+  ],
+  [
+   "Orbaen Bernett",
+   "Orbaen Bernett",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Andres Haese",
+   "Andres Haese",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Christof Nittert",
+   "Christof Nittert",
+   "rzeźnik, nowy obywatel, pochodził ze Śląska",
+   "Chojnice"
+  ],
+  [
+   "Hans Schuman",
+   "Hans Schuman",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Simon Worleman",
+   "Simon Worleman",
+   "poręczyciel",
+   ""
+  ],
+  [
+   "Peter Semerow",
+   "Peter Semerow",
+   "poręczyciel",
+   ""
+  ],
+  [
+   "Dauid Feister",
+   "David Feister",
+   "nowy obywatel, pochodził z „Lauenburgk”",
+   "Chojnice"
+  ],
+  [
+   "Christof Baltze",
+   "Christof Baltze",
+   "poręczyciel",
+   ""
+  ],
+  [
+   "Casper Repkow",
+   "Casper Repkow",
+   "poręczyciel",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1565-07-02",
+  "1565-07-09",
+  "1565-10-01",
+  "1565-10-29",
+  "1565-11-12",
+  "1565-12-17",
+  "1565-12-31"
+ ],
+ "uwagi": "Prawy górny róg strony 21 jest oderwany i brakuje końca nazwiska Neuman w pierwszym wierszu wpisu. Niepewne: Claschleger, nazwa „Lusnw”. „Lauenburgk” to zapewne Lębork. „Schwerin” może oznaczać Schwerin w Meklemburgii albo Skwierzynę."
+}

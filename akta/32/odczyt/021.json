@@ -1,0 +1,164 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "32",
+   "tekst": [
+    "Gorgen Pache huter",
+    "Anno 1570. Donnerstages noch Mariæ heimsuchung",
+    "hatt Gorgen pache sein geburt briefe von der Baldenburg",
+    "beigebracht, den burger Aidt gethan vnd burgerrecht ge-",
+    "wonnen wie gewonlich Actum vt sup(ra).",
+    "Greger Mantzej.",
+    "Eodem Anno et die hatt Greger Mantzej seinen bur-",
+    "gerlichen Aidt abgeleget vnd burgerrecht gewonnen",
+    "wie Recht ist, Actum vt sup(ra).",
+    "Jacob Schmett Pulton[?]",
+    "Eodem Anno et die hatt Jacob Schmet sein burgerrecht",
+    "wie gewonlichen mit gethanem Aide erhalte(n), Actu(m) vt sup(ra).",
+    "Tomas Moller",
+    "Eodem Anno et die hatt Tomas Moller seinen Aidt",
+    "abgeleget vnd noch gewonheit sein burgerrecht ehr-",
+    "halten, Actum vt sup(ra).",
+    "Valtin Kruger",
+    "Anno 1570 Montags fur Margarethe hatt Valtin Kru-",
+    "ger sein burgerrecht noch gewonheit mit gethane(m) Aidt",
+    "erhalten Actum vt sup(ra).",
+    "Orban Rugebart[?]",
+    "Eodem Anno et die hatt Orban Rugebart[?] mit gethanem",
+    "Aide noch gewonheit sein burgerrecht erhalten, Actu(m) vt sup(ra).",
+    "Hans Bruder",
+    "Eodem Anno Dinstages fur Michaelis hatt hans Bruder",
+    "sein burgerrecht wie gewonlich erhalten, Actum vt sup(ra)."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "33",
+   "tekst": [
+    "Jacob Kakeldej",
+    "Anno 1570 Montages noch Michaelis hatt Jacob",
+    "Kakeldej sein burgerrecht wie gewonlich mit gethanem",
+    "Aide vnd gegebener gebuer ehrhalten, Actu(m) vt sup(ra).",
+    "Gorgen Mayer Tischer,",
+    "Eodem Anno ~~dinstag~~ Donnerstages noch Luciæ hatt",
+    "Gorgen Mayer ein Tischer sein geburt vnter der stadt",
+    "Stolpe sigill erwisenn vnd sein burgerrecht erhalten ~~wie~~",
+    "mit gethane(m) eide vnd abgelegtem gelde wie gewonlich",
+    "vnd recht ist",
+    "Hans Schilling fleishawer,",
+    "Anno 1571 Montags noch Cantate hatt hans Schil-",
+    "ling ein fleischawer sein burgerrecht mit beigebrochten",
+    "geburt briefe gethanem Aide, vnd gegebenen gelde wie ge-",
+    "wonlich erhalten. Actum vt sup(r)a.",
+    "Peter Lubenow schuster von hansfelde",
+    "Anno 1571 Montages noch Margarethe hatt peter Lubenow",
+    "von hansfelde sein burgerrecht mit gethanem Aide vnd gegebe-",
+    "nem gelde wie gewonlich erhalten, Actu(m) vt sup(r)a.",
+    "Hans Hoppe Tuchmacher",
+    "Anno 1571 Montags fur Michaelis, hat hans Hoppe sein",
+    "burgerrecht mit gethanem Aide vnd gegebene(m) gelde wie recht",
+    "ist erhalte(n). Actu(m) vt sup(r)a."
+   ]
+  }
+ ],
+ "streszczenie": "Dwanaście przyjęć do prawa miejskiego w Chojnicach z lat 1570-1571, między innymi kapelusznika z Białego Boru, stolarza z dokumentem ze Słupska, rzeźnika, szewca i sukiennika.",
+ "osoby": [
+  [
+   "Gorgen Pache",
+   "Gorgen Pache",
+   "kapelusznik, nowy obywatel, pochodził z Białego Boru",
+   "Chojnice"
+  ],
+  [
+   "Greger Mantzej",
+   "Greger Mantzey",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Schmett",
+   "Jacob Schmett",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Tomas Moller",
+   "Tomas Moller",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Valtin Kruger",
+   "Valtin Kruger",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Orban Rugebart",
+   "Orban Rugebart",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Bruder",
+   "Hans Bruder",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Kakeldej",
+   "Jacob Kakeldey",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Mayer",
+   "Gorgen Mayer",
+   "stolarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Hans Schilling",
+   "Hans Schilling",
+   "rzeźnik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Peter Lubenow",
+   "Peter Lubenow",
+   "szewc, nowy obywatel, pochodził z „hansfelde”",
+   "Chojnice"
+  ],
+  [
+   "Hans Hoppe",
+   "Hans Hoppe",
+   "sukiennik, nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Biały Bór",
+  "Słupsk"
+ ],
+ "daty": [
+  "1570-07",
+  "1570-07-06",
+  "1570-09-26",
+  "1570-10-02",
+  "1570-12-14",
+  "1571-05-14",
+  "1571-07",
+  "1571-09-24"
+ ],
+ "uwagi": "Niepewne: nazwisko Rugebart (może Ringebart) i dopisek „Pulton” przy Jacobie Schmett. „Baldenburg” to Biały Bór, „Stolpe” to Słupsk. Miejscowości „hansfelde” nie ustalono. Przy wpisach liczonych od dnia św. Małgorzaty podano sam miesiąc, bo obchodzono go w różnych terminach."
+}

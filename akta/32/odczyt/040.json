@@ -1,0 +1,152 @@
+{
+ "skan": 40,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "70",
+   "tekst": [
+    "Steffenn Katule vonn {Czittenn} ~~Nisewanntz~~,",
+    "Anno dominj 1591 Denn 14 Tag Octobris, hat",
+    "Steffenn katule vonn Czittenn Mit geleistem eide, vnd",
+    "erlegetenn gelde Sein Burgerrecht erhaltenn, Act(um) Vt Supra &c.",
+    "Jurgenn Schiwe vohnn Nisewanntz,",
+    "Anno Dominj 1591 Denn vierzehenden Octobris",
+    "hat ihnn Dergleichenn gestalt Jurgenn Schiwe vo(n) Nisewantz,",
+    "Mit geleistem eide, vnnd entrichtem gelde Sein Burger-",
+    "recht gewonnen Vt Supra &c.",
+    "Greger Reymer vohnn Jentznick",
+    "Anno Dominj 1591 Denn 14 Tag Octobris,",
+    "hat Greger Reimer vohnn Jentznick der geburd, Mit",
+    "geleistem eide, vnnd Abgelegtem gelde, Sein",
+    "Burgerrecht erhaltenn, Act(um) Vt Supra &c.",
+    "Andres Gyse Sonnstenn",
+    "Gysan[?] genant ein Bötticher",
+    "vonn Czittenn,",
+    "Anno Dominj 1591 Denn vierzehenden Tagk",
+    "des Monats Octobris hat Andres Gise ein Bötticher,",
+    "Mit geleistem eide, vnnd abgelegtenn gelde, Sein",
+    "Burgerrecht gewonnenn, Act(um) Vt Supra",
+    "&c."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "71",
+   "tekst": [
+    "Greger Feide vonn Brisenn,",
+    "Eodem Anno et die hat Greger feide vonn Brisenn,",
+    "Mit geleistem eide vnnd Abgegebenem gelde Sein",
+    "Burgerrecht erhaltenn, Actu(m) Vt Supra &c.",
+    "Orbann Nitze,",
+    "Item Anno eodem et die, hat Vrbann Nitze Nach ge-",
+    "wonnheit Sein Burgerrecht erhaltenn, vnnd gewonnenn.",
+    "Meus Coyat[?]",
+    "Anno 1591 den 14 Tag Octobris, hat in gleicher",
+    "gestalt Meues Coyat[?] Sein Burgerrecht gewonnenn",
+    "Actu(m) Vt Supra &c.",
+    "Andres Dobbrig vonn",
+    "Hermesdorff ein Wasser Treger,",
+    "Anno Dominj 1591 denn vierzehendenn Tag des",
+    "Monats Octobris, hat Andres Dobbrig Mit geleistem eide,",
+    "vnnd abgegebenem gelde Sein Burgerrecht erhaltenn,",
+    "Actu(m) Vt Supra &c.",
+    "Mertenn Menningk.",
+    "Anno D(omi)nj 1591 Den 14 Octobris hat Mertenn",
+    "Mennig wie gebreuchlichenn Sein Burgerrecht erworben",
+    "Actu(m) Vt Supra &c.",
+    "Petter Teske ein Zimmermann",
+    "Anno et die eodem, hat Petter Teske Nach gewönlichem",
+    "gebrauch Sein Burgerrecht gewonnenn, Act(um) Vt Supra.",
+    "~~Greger Lepschs[?]. ein Arbeitsmann~~",
+    "~~Anno Dominj 1591 Den 14 Octobris hat Greg(er)~~",
+    "~~Lepschs[?] Sein Burgerrecht gewonnenn, Act(um) Vt Supra~~",
+    "Ist nicht Ahngenohmmen word(en)."
+   ]
+  }
+ ],
+ "streszczenie": "Dziesięć przyjęć do prawa miejskiego w Chojnicach z 14 października 1591 r., głównie ludzi z okolicznych wsi: bednarza, nosiwody i cieśli. Wpis robotnika Gregera Lepschsa przekreślono z dopiskiem, że nie został przyjęty.",
+ "osoby": [
+  [
+   "Steffenn Katule",
+   "Steffen Katule",
+   "nowy obywatel, pochodził z „Czittenn”",
+   "Chojnice"
+  ],
+  [
+   "Jurgenn Schiwe",
+   "Jurgen Schiwe",
+   "nowy obywatel, pochodził z „Nisewantz”",
+   "Chojnice"
+  ],
+  [
+   "Greger Reymer",
+   "Greger Reymer",
+   "nowy obywatel, pochodził z „Jentznick”",
+   "Chojnice"
+  ],
+  [
+   "Andres Gyse",
+   "Andres Gyse",
+   "bednarz, nowy obywatel, pochodził z „Czittenn”",
+   "Chojnice"
+  ],
+  [
+   "Greger Feide",
+   "Greger Feide",
+   "nowy obywatel, pochodził z „Brisenn”",
+   "Chojnice"
+  ],
+  [
+   "Orbann Nitze",
+   "Urban Nitze",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Meus Coyat",
+   "Meus Coyat",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Andres Dobbrig",
+   "Andres Dobbrig",
+   "nosiwoda, nowy obywatel, pochodził z „Hermesdorff”",
+   "Chojnice"
+  ],
+  [
+   "Mertenn Menningk",
+   "Merten Menningk",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Petter Teske",
+   "Peter Teske",
+   "cieśla, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Greger Lepschs",
+   "Greger Lepschs",
+   "robotnik, nieprzyjęty, wpis przekreślony",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Nieżywięć",
+  "Jęczniki"
+ ],
+ "daty": [
+  "1591-10-14"
+ ],
+ "uwagi": "Niepewne nazwiska: Coyat (może Goyat albo Loyat), Lepschs i przydomek Gysan. „Czittenn” to może Szczytno (Ziethen), a „Brisenn” Brzeźno (Briesen), obie wsie koło Człuchowa; „Hermesdorff” nie ustalono. Dopisek przy Lepschsie znaczy: nie został przyjęty."
+}

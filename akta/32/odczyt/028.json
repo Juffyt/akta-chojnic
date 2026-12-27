@@ -1,0 +1,178 @@
+{
+ "skan": 28,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "46",
+   "tekst": [
+    "Jacob klunger",
+    "Anno 1576 Montage noch Martini hatt Jacob klunger sein burgerrecht",
+    "gewo(n)nen wie recht ist, mit gethane(m) Aide vnd gegebene(m) gelde, Actu(m) vt sup(r)a",
+    "Bastian kippenbergk, beutler",
+    "Eodem Anno Montagk noch katharine(n) hatt Bastian kippenberck",
+    "sein burgerrecht gewonnen mit gethane(m) Aide vnd gegebene(m) gelde, Actu(m) vt sup(ra)",
+    "karsten Schmedt",
+    "Eodem Anno & die hat karsten Schmidt sein burgerrecht gewonne(n)",
+    "wie recht ist mit gethane(m) Aide. Actum vt sup(ra).",
+    "Pawel kattule",
+    "Anno 1576 Montages noch Andreæ, hat pawel kattule von",
+    "Czitte(n) sein geburt bewisen, sein burgerrecht mit gegebene(m) gelde",
+    "vndt gethanem Aide erhalte(n) Actu(m) vt sup(r)a.",
+    "Burchartt hueser, ein becker,",
+    "Anno 1577. Montages noch Petri vnd Pauli hatt Burchart",
+    "hueser ein festbecker, sein burgerrecht gewonne(n), mit gegebene(m) gelde",
+    "vnd gethanen Aide, wie gewonlich, Actu(m) vt sup(r)a.",
+    "Greger Pasenow ein Reifschleger[?]",
+    "Anno 1577 Montages fur Bartholomej hatt Greger Posenow ein",
+    "Rifschleger vom Tietz[?] der geburtt, sein burgerrecht, mit gegebene(m) gelde",
+    "vndt, gethanen Aide, wie gebreuchlich erhalten, Actum vt sup(r)a."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "47",
+   "tekst": [
+    "1578",
+    "Casper helwich von hamerstein",
+    "Anno 1578 Montages Jm fastnacht hatt Casper helwich von",
+    "hamerstein sein burgerrecht. mit gegebene(m) gelde vnd gethanem",
+    "Aide erhalten wie recht ist Actum vt sup(r)a.",
+    "Burchart Schultze hutmacher",
+    "Anno 1578 Montages noch Misericordias d(omi)nj. hatt Burchart Schultze",
+    "ein huttmacher sein burgerrecht erhalte(n) mit gegebene(m) gelde vndt getha-",
+    "nem Aide, Melcher Selaske[?] vndt Tomas Semerow haben Jm",
+    "seine geburt, bezeugt, Actum vt sup(r)a.",
+    "Tewes Labentze ein Schmidt",
+    "Anno 1578. Dinstages noch Trinitatis hatt Tewes Labentze",
+    "von Mossien[?] sein burgerrecht mit gegebenen gelde vnd gethanem",
+    "Aide erhalten, Sein geburtt hat Jm Baltzer These vnd Jacob Worle-",
+    "mann beschwore(n), wie recht ist, Actum vt sup(r)a.",
+    "~~Marten Jenner~~ Schuster,",
+    "Marten Sabien Schuster,",
+    "Anno 1578 Montages, noch Petri Pauli hatt Marten Sabien",
+    "sein burgerrecht gewo(n)nen, mit gegebenem gelde vndt abgelegetenn",
+    "Aide, wie recht ist, Actu(m) vt supra.",
+    "Gorgen Landmesser Schuster",
+    "Eodem Anno & die hatt Gorgen Landmesser sein burgerrecht",
+    "mit gegebenem gelde vndt gethane(m) Aide gewo(n)nen wie recht ist.",
+    "Actum vt sup(r)a."
+   ]
+  }
+ ],
+ "streszczenie": "Jedenaście przyjęć do prawa miejskiego w Chojnicach z lat 1576-1578. W 1577 r. wpisano tylko dwie osoby: piekarza i powroźnika. Wśród przyjętych w 1578 r. jest Casper Helwich z Czarnego.",
+ "osoby": [
+  [
+   "Jacob klunger",
+   "Jacob Klunger",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Bastian kippenbergk",
+   "Bastian Kippenbergk",
+   "kaletnik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "karsten Schmedt",
+   "Karsten Schmedt",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Pawel kattule",
+   "Pawel Kattule",
+   "nowy obywatel, pochodził z „Czitten”",
+   "Chojnice"
+  ],
+  [
+   "Burchartt hueser",
+   "Burchartt Hueser",
+   "piekarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Greger Pasenow",
+   "Greger Pasenow",
+   "powroźnik, nowy obywatel, pochodził z „Tietz”",
+   "Chojnice"
+  ],
+  [
+   "Casper helwich",
+   "Casper Helwich",
+   "nowy obywatel, pochodził z Czarnego",
+   "Chojnice"
+  ],
+  [
+   "Burchart Schultze",
+   "Burchart Schultze",
+   "kapelusznik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Melcher Selaske",
+   "Melcher Selaske",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Tomas Semerow",
+   "Tomas Semerow",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Tewes Labentze",
+   "Tewes Labentze",
+   "kowal, nowy obywatel, pochodził z „Mossien”",
+   "Chojnice"
+  ],
+  [
+   "Baltzer These",
+   "Baltzer These",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Jacob Worlemann",
+   "Jacob Worlemann",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Marten Sabien",
+   "Marten Sabien",
+   "szewc, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Landmesser",
+   "Gorgen Landmesser",
+   "szewc, nowy obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Czarne"
+ ],
+ "daty": [
+  "1576-11-12",
+  "1576-11-26",
+  "1576-12-03",
+  "1577-07-01",
+  "1577-08-19",
+  "1578-02-10",
+  "1578-04-14",
+  "1578-05-27",
+  "1578-06-30"
+ ],
+ "uwagi": "Niepewne: „Tietz” i nazwisko Selaske. „Czitten” wraca przy tym samym nazwisku Kattule w 1591 r. „Tietz” to może Tuczno, „Mossien” to zapewne Mosiny koło Człuchowa. Nazwa zawodu w nagłówku wpisu Pasenowa jest poprawiana i zamazana. „Montages Jm fastnacht” przyjęto jako poniedziałek przed Popielcem."
+}

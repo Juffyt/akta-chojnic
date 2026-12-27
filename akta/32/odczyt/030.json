@@ -1,0 +1,171 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "50",
+   "tekst": [
+    "Andres Sabin. Tuchmacher",
+    "Anno 1579 Montages noch Trinitatis hatt Andres Sabin,",
+    "burgers Soen, sein burgerrecht mit gethane(m) Aide vnd gege-",
+    "benem gelde wie recht ist, erhalten, Actu(m) vt sup(r)a.",
+    "Tomas wrowell, Tuchmacher.",
+    "Eodem Anno et die hatt Tomas wrowel burgers Soen, sein",
+    "burgerrecht mit gethane(m) Aide vnd gegeben gelde erhalte(n), wie recht ist",
+    "Tewes Jorges, vo(n) Geilenfelde Tuchmach(er)",
+    "Eodem Anno, et die hatt Tewes Jorges von Geigelen felde",
+    "sein burgerrecht mit gethane(m) Aide vnd gegebene(m) gelde erhalte(n),",
+    "sein geburt habe(n) Jm beschwore(n) Gorge(n) warner vnd Jorgen",
+    "becker, Actu(m) vt sup(r)a.",
+    "Baltzer Lubenow burgers Soen",
+    "Anno 1579 Montages fur Margarethen, hatt Baltzer Lu-",
+    "benow burgers Soen vnd schuster, sein burgerrecht mit gege-",
+    "benem gelde vnd gethanem Aide wie gebreuchlich erhalten",
+    "Greger Peter schuster",
+    "Eodem Anno et die hatt Greger peter burgers soen, sein",
+    "burgerrecht mit gegebene(m) gelde vnd gethanen Aide erhalten,",
+    "Michel huesers becker",
+    "Anno 1579 Montages fur Lamperti hatt Michel hueser sein",
+    "burgerrecht gewonnen mit gegebenen gelde vnd gethane(m) Aide,",
+    "wie gebreulichen, Actum vt sup(r)a."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "51",
+   "tekst": [
+    "1580",
+    "Tomas Böse grobschmit",
+    "Anno 1580 Montages fur fabiani vnd Bastiani hatt",
+    "Tomas Bose, burgers Soen sein burgerrecht gewonnen mitt",
+    "gegebene(m) gelde vnd gethane(m) Aide wie gebreuchlich Actu(m) vt sup(r)a.",
+    "Matz wranike schneider",
+    "Anno 1580 Montages fur Lichtmessen hatt Matz wranike eins",
+    "burgers Soen, sein burggerrecht gewonnen mit gegebenem,",
+    "gelde vnd gethanem Aide, wie gewonlich, Actu(m) vt sup(r)a.",
+    "Hans Schmit Schlösser",
+    "Anno 1580. Montages noch Corporis Christi, hatt hans Schmitt",
+    "ein schlosser vnd burgers Soen, sein burgerrecht gewonnen, mit gethane(m)",
+    "Aide vnd gegebenen gelde, wie gewonlich, Actu(m) vt sup(r)a",
+    "Orban Spede Schlosser",
+    "Anno 1580 Montages nach Corporis Christi, hatt orban Spede",
+    "ein schlosser vnd burgers Soen, sein burgerrecht wie gewonlichen",
+    "erhalten mit gethane(m) Aide vnd gegebenen gelde, Actu(m) vt sup(r)a.",
+    "Gorgen Pollitzien. tuchmach(er)",
+    "Anno 1580. Montages fur Viti hatt Gorgen Pollitzien ein tuch-",
+    "macher vnd burgers Soen, sein burgerrecht wie gewonlich erhal-",
+    "ten, mit gethanem Aide, vnd gegebene(m) gelde, Actu(m) vt sup(r)a.",
+    "Jacob hoppe, tuchmach(er)",
+    "Anno 1580 Montages fur Galli hat Jacob hoppe, Schultzen Soen"
+   ]
+  }
+ ],
+ "streszczenie": "Dwanaście przyjęć do prawa miejskiego w Chojnicach z lat 1579-1580. Prawie wszyscy to synowie miejscowych obywateli: sukiennicy, szewcy, kowal, krawiec i dwaj ślusarze.",
+ "osoby": [
+  [
+   "Andres Sabin",
+   "Andres Sabin",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Tomas wrowell",
+   "Tomas Wrowell",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Tewes Jorges",
+   "Tewes Jorges",
+   "sukiennik, nowy obywatel, pochodził z „Geigelen felde”",
+   "Chojnice"
+  ],
+  [
+   "Gorge(n) warner",
+   "Gorgen Warner",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Jorgen becker",
+   "Jorgen Becker",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Baltzer Lubenow",
+   "Baltzer Lubenow",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Greger Peter",
+   "Greger Peter",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Michel huesers",
+   "Michel Hueser",
+   "piekarz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Tomas Böse",
+   "Tomas Böse",
+   "kowal, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Matz wranike",
+   "Matz Wranike",
+   "krawiec, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hans Schmit",
+   "Hans Schmit",
+   "ślusarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Orban Spede",
+   "Orban Spede",
+   "ślusarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Pollitzien",
+   "Gorgen Pollitzien",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Jacob hoppe",
+   "Jacob Hoppe",
+   "sukiennik, nowy obywatel, syn sołtysa",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1579-06-15",
+  "1579-07",
+  "1579-09-14",
+  "1580-01-18",
+  "1580-02-01",
+  "1580-06-06",
+  "1580-06-13",
+  "1580-10-10"
+ ],
+ "uwagi": "„Geigelen felde” to może Wyczechy koło Człuchowa (niem. Geglenfelde). Przy wpisach liczonych od dnia św. Małgorzaty podano sam miesiąc, bo obchodzono go w różnych terminach. Ostatni wpis kończy się na następnym skanie."
+}

@@ -1,0 +1,372 @@
+{
+ "skan": 82,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "154",
+   "tekst": [
+    "Gabriel Bursch, tuchmacher }",
+    "David Wörner, tuchmacher }",
+    "Hanß Schuman, Schuster } {Einheimischer.}",
+    "Andreas Heyck, Becker, {von Schöneck in Preüssen.}",
+    "Christoph Rauwerck {Musicus Instrumentalis, von Riesenburg aus Preüssen}",
+    "Michel Fechler, Bötcher, {von Stargard in Preüssen.}",
+    "Paul Porras, Nagelschmidt, {von Schöneck in Preüssen.}",
+    "Anno 1698 d(en) 27 January sin Bürger geworden",
+    "haben geeydiget und ihr gewehr gelöset.",
+    "Christian Friedrich Ginau, Schneider, {Einheimischer.}",
+    "Martin Betthin[?], Leinweber, {Einheimischer}",
+    "Heinrich Holst, Mahler, {von Hamburg in Holstein.}",
+    "Anno 1698 d(en) 3 February sind Bürger ge-",
+    "worden haben geeydiget und ihr ge-",
+    "wehr gelöset.",
+    "Ambrosius Buchholtz tuchmacher, {Einheimischer.}",
+    "Michel Palau, tuchmacher, {~~Einheimischer~~ von Friedland in Preüssen}",
+    "Anno 1699 d(en) 20 January sind Bürger ge",
+    "worden haben geeydiget und ihr",
+    "gewehr gelöset",
+    "Michel Kresin von Schönenberg gebührtig Kauff[man] {hernach Schöppe, Schöppen-Altermann und Rahtsverwandter.}",
+    "Johan Frickius, ein Kupffer Schmit von Graudentz in [...]",
+    "{zuletzt Glöckner} Paul Kunde, {Tuchmacher} von Schivelbein auß der Neumarck {hernach ein Schöppe, Schöppen-Meister, Rahtsverw[andter]}",
+    "Christian Schlunck, ein Schuster und einheimisch[er]",
+    "David Panckenin[?], tischler, ein einheimischer",
+    "Anno 1700 d(en) 11. M. Februarij",
+    "sind Bürger geworden haben geeydig[et]",
+    "und ihr gewehr gelöset",
+    "H(err). Daniel Erdman Patricius, {Kauffmann, hernach Schöppe und Rahtsverwandter.}",
+    "Ehrb(are): Christian Pachall, gebürtig von Graudentz",
+    "Ehrb(are): Christian Rantzdorff gebürtig auß Königsberg",
+    "Ehrb(are): Gürgen Feldt, Patricius, {Riemer.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "155",
+   "tekst": [
+    "Ehrb: Peter Schütz, einheimischer, {Tuchmacher.}",
+    "[Ehrb:] Christian Conradt, von Thorn gebührtig, {Nadler.}",
+    "[Ehrb:] Andreß Großman, Einheimischer, {Schuster.} {zuletzt Glöckner}",
+    "[E]hrb: Peter Vollmerigk, gebürtig auß Lübeck, {Glaser.}",
+    "Ehrb: Adam Großman, Einheimischer, {Becker.}",
+    "Ehrb: Andreß Tesche, gebürtig von Prentzlau, {aus der Ucker Marck, Tuchmacher.}",
+    "Ehrb: Elias Thiesen, von Danzig gebürtig, {Glaser.}",
+    "Ehrb: Adam Gottschalck von Friedlandt auß Preussen, {Tuchmacher.}",
+    "Anno 1700 d(en) 25 Novembr(is) sind Bür-",
+    "ger geworden haben geeydiget und",
+    "ihr gewehr gelöset",
+    "Johann Mogge, Kauff- und Handelsman,",
+    "gebührtig von Knacksee {einem Dorff} auß Pommern {im Neü-Stettinschen Ammte,",
+    "nachhero Vorsteher bey der Stad-Kirche, Schöppe, Richter, Rahtsverwandter und Cämmerer.}",
+    "[Eh]rb: Christopffer Majowski, Huttmacher, Einheimischer.",
+    "[Eh]rb: Johann Christopff Jentschke, Becker, Einheimischer",
+    "[Eh]rb: Paul Scheffler, Tuchmacher, Einheimischer, {zog weg nach Dantzig.}",
+    "H(err) Jacob Jungius S. S. Theol(ogiae): Studios(us), von Bütau. {NB. ward hieselbst",
+    "Vorsteher bey der Stad-Kirche.}",
+    "Anno 1701 d(en) 18 Januarij sind",
+    "Bürger geworden.",
+    "Johann Stephan Römmer. Tuchscherrer. Von flatau {aus Groß-Pohlen.}",
+    "Georg Leübold. Kirschner. Von Schmiedberg {aus ~~Sachsen~~ Schlesien.}",
+    "Joh: Fridr: Bützau. Buchbinder. Von Lübeck {aus Holstein, zog weg nach",
+    "Dantzig.}",
+    "Michel Riese. Huttmacher. Von Eidenburg.",
+    "Benjamin Prahl Zajemacher. Von Dantzig {aus Preüssen.}",
+    "Paul Schröder. Leinweber. Einheimischer.",
+    "Nicolaus Göde. Schneider. Von Rostock {aus Mecklenburg.}",
+    "Christian Angermann. fleischer. Von Stolpe {aus Pommern.}"
+   ]
+  }
+ ],
+ "streszczenie": "Przyjęcia do prawa miejskiego w Chojnicach z lat 1698-1701. Późniejszą ręką dopisano zawody, pochodzenie i dalsze losy: Johann Mogge doszedł do urzędu kamlarza, a Paul Kunde i Andreß Großman kończyli jako dzwonnicy.",
+ "osoby": [
+  [
+   "Gabriel Bursch",
+   "Gabriel Bursch",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "David Wörner",
+   "David Wörner",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Hanß Schuman",
+   "Hans Schuman",
+   "szewc, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Andreas Heyck",
+   "Andreas Heyck",
+   "piekarz, nowy obywatel, pochodził ze Skarszew",
+   "Chojnice"
+  ],
+  [
+   "Christoph Rauwerck",
+   "Christoph Rauwerck",
+   "muzyk instrumentalista, nowy obywatel, pochodził z Prabut",
+   "Chojnice"
+  ],
+  [
+   "Michel Fechler",
+   "Michel Fechler",
+   "bednarz, nowy obywatel, pochodził ze Starogardu Gdańskiego",
+   "Chojnice"
+  ],
+  [
+   "Paul Porras",
+   "Paul Porras",
+   "gwoździarz, nowy obywatel, pochodził ze Skarszew",
+   "Chojnice"
+  ],
+  [
+   "Christian Friedrich Ginau",
+   "Christian Friedrich Ginau",
+   "krawiec, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Martin Betthin",
+   "Martin Betthin",
+   "tkacz płótna, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Heinrich Holst",
+   "Heinrich Holst",
+   "malarz, nowy obywatel, pochodził z Hamburga",
+   "Chojnice"
+  ],
+  [
+   "Ambrosius Buchholtz",
+   "Ambrosius Buchholtz",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Michel Palau",
+   "Michel Palau",
+   "sukiennik, nowy obywatel, pochodził z Debrzna",
+   "Chojnice"
+  ],
+  [
+   "Michel Kresin",
+   "Michel Kresin",
+   "kupiec, nowy obywatel, później ławnik, starszy ławy i rajca",
+   "Chojnice"
+  ],
+  [
+   "Johan Frickius",
+   "Johan Frickius",
+   "kotlarz, nowy obywatel, pochodził z Grudziądza",
+   "Chojnice"
+  ],
+  [
+   "Paul Kunde",
+   "Paul Kunde",
+   "sukiennik, nowy obywatel, pochodził ze Świdwina, później ławnik, mistrz ławy i rajca, na końcu dzwonnik",
+   "Chojnice"
+  ],
+  [
+   "Christian Schlunck",
+   "Christian Schlunck",
+   "szewc, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "David Panckenin",
+   "David Panckenin",
+   "stolarz, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Daniel Erdman",
+   "Daniel Erdman",
+   "kupiec, nowy obywatel, z rodziny patrycjuszy, później ławnik i rajca",
+   "Chojnice"
+  ],
+  [
+   "Christian Pachall",
+   "Christian Pachall",
+   "nowy obywatel, pochodził z Grudziądza",
+   "Chojnice"
+  ],
+  [
+   "Christian Rantzdorff",
+   "Christian Rantzdorff",
+   "nowy obywatel, pochodził z Królewca",
+   "Chojnice"
+  ],
+  [
+   "Gürgen Feldt",
+   "Gürgen Feldt",
+   "rymarz, nowy obywatel, z rodziny patrycjuszy",
+   "Chojnice"
+  ],
+  [
+   "Peter Schütz",
+   "Peter Schütz",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Christian Conradt",
+   "Christian Conradt",
+   "igielnik, nowy obywatel, pochodził z Torunia",
+   "Chojnice"
+  ],
+  [
+   "Andreß Großman",
+   "Andreas Grossman",
+   "szewc, nowy obywatel, miejscowy, na końcu dzwonnik",
+   "Chojnice"
+  ],
+  [
+   "Peter Vollmerigk",
+   "Peter Vollmerigk",
+   "szklarz, nowy obywatel, pochodził z Lubeki",
+   "Chojnice"
+  ],
+  [
+   "Adam Großman",
+   "Adam Grossman",
+   "piekarz, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Andreß Tesche",
+   "Andreas Tesche",
+   "sukiennik, nowy obywatel, pochodził z Prenzlau",
+   "Chojnice"
+  ],
+  [
+   "Elias Thiesen",
+   "Elias Thiesen",
+   "szklarz, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Adam Gottschalck",
+   "Adam Gottschalck",
+   "sukiennik, nowy obywatel, pochodził z Debrzna",
+   "Chojnice"
+  ],
+  [
+   "Johann Mogge",
+   "Johann Mogge",
+   "kupiec, nowy obywatel, pochodził z wsi Knacksee pod Szczecinkiem, później przełożony kościoła miejskiego, ławnik, sędzia, rajca i kamlarz",
+   "Chojnice"
+  ],
+  [
+   "Christopffer Majowski",
+   "Christopffer Majowski",
+   "kapelusznik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Johann Christopff Jentschke",
+   "Johann Christopff Jentschke",
+   "piekarz, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Paul Scheffler",
+   "Paul Scheffler",
+   "sukiennik, nowy obywatel, miejscowy, wyjechał do Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Jacob Jungius",
+   "Jacob Jungius",
+   "student teologii, nowy obywatel, pochodził z Bytowa, później przełożony kościoła miejskiego",
+   "Chojnice"
+  ],
+  [
+   "Johann Stephan Römmer",
+   "Johann Stephan Römmer",
+   "postrzygacz sukna, nowy obywatel, pochodził ze Złotowa",
+   "Chojnice"
+  ],
+  [
+   "Georg Leübold",
+   "Georg Leübold",
+   "kuśnierz, nowy obywatel, pochodził z Kowar",
+   "Chojnice"
+  ],
+  [
+   "Joh: Fridr: Bützau",
+   "Joh: Fridr: Bützau",
+   "introligator, nowy obywatel, pochodził z Lubeki, wyjechał do Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Michel Riese",
+   "Michel Riese",
+   "kapelusznik, nowy obywatel, pochodził z Eidenburga",
+   "Chojnice"
+  ],
+  [
+   "Benjamin Prahl",
+   "Benjamin Prahl",
+   "wytwórca sai (lekkiej tkaniny wełnianej), nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Paul Schröder",
+   "Paul Schröder",
+   "tkacz płótna, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Nicolaus Göde",
+   "Nicolaus Göde",
+   "krawiec, nowy obywatel, pochodził z Rostocku",
+   "Chojnice"
+  ],
+  [
+   "Christian Angermann",
+   "Christian Angermann",
+   "rzeźnik, nowy obywatel, pochodził ze Słupska",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Skarszewy",
+  "Prabuty",
+  "Starogard Gdański",
+  "Hamburg",
+  "Debrzno",
+  "Grudziądz",
+  "Świdwin",
+  "Królewiec",
+  "Toruń",
+  "Lubeka",
+  "Prenzlau",
+  "Gdańsk",
+  "Szczecinek",
+  "Bytów",
+  "Złotów",
+  "Kowary",
+  "Rostock",
+  "Słupsk"
+ ],
+ "daty": [
+  "1698-01-24",
+  "1698-01-27",
+  "1698-02-03",
+  "1699-01-20",
+  "1700-02-11",
+  "1700-11-25",
+  "1701-01-18"
+ ],
+ "uwagi": "Pierwsze siedem wpisów należy do listy z 24 stycznia 1698 r. z poprzedniego skanu. Miejscowości „Schönenberg”, „Knacksee” i „Eidenburg” nie utożsamiono. „Zajemacher” to najpewniej wytwórca sai, lekkiej tkaniny wełnianej. Na prawej stronie początki wierszy wchodzą w grzbiet. Niepewne: Betthin i Panckenin."
+}

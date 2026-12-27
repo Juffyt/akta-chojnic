@@ -1,0 +1,401 @@
+{
+ "skan": 74,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "138",
+   "tekst": [
+    "Hanß Pankenin ein leinweber der geburth von Dantzig",
+    "Paul Rode ein Kurschner vndt Burgers Sohn",
+    "Jacob Semeraw ein Kleinschmidt vndt Burgers Sohn.",
+    "Lorentz Katull ein leinweber vndt Burgers Sohn",
+    "Christian Lorentz ein leinweber Von Beja aus meißen der Geburth.",
+    "A(nn)o 1652 d(en) 18 Martij Haben ihr BurgerRecht",
+    "mit erlegetem gelde vndt geleistetem eyde erhalten",
+    "folgende Persohnen.",
+    "Davidt Peter eines Burgermeisters Sohn",
+    "Greger Woicke ein Schuhmacher vndt Burgers Sohn.",
+    "Greger Schmidt ein Schuhmacher vndt Burgers Sohn.",
+    "Gergen Legin ein Tuchmacher vndt Burgers Sohn.",
+    "Andreas Kolß ein Tuchmacher vndt Burgers Sohn.",
+    "A(nn)o 1654 d(en) 20 May BurgerRecht haben erhalten",
+    "mit erlegtem gelde undt geleistetem eyde Sequentes",
+    "die frembden auch mitt uffgewiesenem ehrlichen",
+    "Gebuhrtesbrieff.",
+    "Matthees Berger ein Tuchmacher vndt Burgers Sohn.",
+    "Georg Schmidt ein Tuchmacher vndt Burgers Sohn",
+    "Jacob Schmidt ein Schuhmacher vndt Burgers Sohn",
+    "Michel Haseman ein Schneider vndt Burgers Sohn",
+    "Burchardt Bucholtz ein Tuchmacher vndt Burgers Sohn",
+    "H(er)r Jacobus Lycæus ein SchuelCollega vndt Organista alhie d(e)d(it) 6 fl {Pastoris Valentini Lycæi filius.}",
+    "Michel Welandt ein Tuchmacher vndt Burgers Sohn.",
+    "Georg Gröningk ein Tuchmacher vndt Burgers Sohn.",
+    "Casper Brom ein Tuchmacher vndt Burgers Sohn",
+    "Hanß föge ein Kramer vndt Burgers Sohn",
+    "Paul Aschberner ein Tuchmacher vndt Burgers Sohn",
+    "Bartel Schewe ein leinweber vndt Burgers Sohn."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "139",
+   "tekst": [
+    "Hans Post ein Tuchmacher vndt Burgers Sohn",
+    "Marten Pasenow ein Reifschleger vndt Burgers Sohn.",
+    "Adam Bucholtz ein Schneider",
+    "Daniel Sornfest[?] ein Nähtler der gebuhrt von Thorn",
+    "Michel Stock ein Huttmacher der gebuhrt von Lißa aus großPohlen",
+    "Georg Naboht ein fleischawer der gebuhrt von Selse in der Nieder",
+    "laußitz",
+    "Tomas Warner ein Tuchmacher vndt Burgers Sohn.",
+    "Georg Weber ein fleischawer der gebuhrt von New Stetin",
+    "Peter Peitsch ein Schuhmacher der gebuhrt von Elßterwerde.",
+    "Christoff Muller ein Tuchscherer",
+    "Andreaß Berendt eineß Schultzen Sohn von Bresen.",
+    "{A(nn)o 58 videb(is) vers(o) fol(io).}",
+    "A(nn)o 1659 d(en) 30 Novembris haben Vntengeschriebene",
+    "Persohnen mitt erlegtem gelde, gethanem Eyde, ihr Burger",
+    "Recht erhalten wie Recht ist.",
+    "Henricus Leonardi Mülichius p(ro) t(empore) Notarius von der Öelß gebuhrtig",
+    "aus Schlesien.",
+    "Matthees Wilcke Eines Burgers Sohn.",
+    "Lorentz Worleman Eines Burgermeisters Sohn",
+    "Philip Wrancke der gebuhrt von Hammerstein",
+    "Hanß Ertman ein ~~Stadt Cämers[?]~~ vndt Burgers Sohn.",
+    "Georg Schuman ein Schuhmacher vndt Burgers Sohn",
+    "Otto Bennecke ein Glaser der Gebuhrt von Alten Stetin",
+    "Jacob Hollantz ein fleischawer der gebuhrt aus Luka in Niederlauß(itz).",
+    "Michel Mangelt ein Reipschleger der gebuhrt von Rotenburg an der",
+    "Tauber.",
+    "Marten Micheel ein fleischhawer vndt Burgers Sohn.",
+    "Hanß Runge ein Rademacher vndt Burgers Sohn.",
+    "A(nn)o 1660 d(en) 2 Novembr(is) haben Vntengeschriebene Persohnen",
+    "mit erlegtem gelde gethanen eyde ihr BurgerRecht erhalten",
+    "wie Recht ist.",
+    "Michael Ortung der gebuhrt von Dantzig, {Medicinae Candidatus.} {aus [...] Mannes Hause [...]uer entstanden, [...] gantze Stadt d. 17. Decembr(is) in [...]leget worden.}",
+    "Abraham Hancke ein Schuhmacher vndt Burgers Sohn",
+    "Abraham Hancke ein Becker von Großglogaw."
+   ]
+  }
+ ],
+ "streszczenie": "Przyjęcia do prawa miejskiego w Chojnicach z lat 1651-1660. Późniejszy dopisek przy Michaelu Ortungu, kandydacie medycyny z Gdańska, wskazuje, że w jego domu zaczął się pożar, który 17 grudnia strawił całe miasto.",
+ "osoby": [
+  [
+   "Hanß Pankenin",
+   "Hans Pankenin",
+   "tkacz płótna, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Paul Rode",
+   "Paul Rode",
+   "kuśnierz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Jacob Semeraw",
+   "Jacob Semeraw",
+   "ślusarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Katull",
+   "Lorentz Katull",
+   "tkacz płótna, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Christian Lorentz",
+   "Christian Lorentz",
+   "tkacz płótna, nowy obywatel, pochodził z „Beja” w Saksonii",
+   "Chojnice"
+  ],
+  [
+   "Davidt Peter",
+   "David Peter",
+   "nowy obywatel, syn burmistrza",
+   "Chojnice"
+  ],
+  [
+   "Greger Woicke",
+   "Greger Woicke",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Greger Schmidt",
+   "Greger Schmidt",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Gergen Legin",
+   "Georg Leggien",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Andreas Kolß",
+   "Andreas Kols",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Matthees Berger",
+   "Matthes Berger",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Georg Schmidt",
+   "Georg Schmidt",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Jacob Schmidt",
+   "Jacob Schmidt",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Michel Haseman",
+   "Michel Haseman",
+   "krawiec, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Burchardt Bucholtz",
+   "Burchard Bucholtz",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Jacobus Lycæus",
+   "Jacobus Lycaeus",
+   "nauczyciel szkolny i organista, nowy obywatel, syn pastora Valentina",
+   "Chojnice"
+  ],
+  [
+   "Valentini Lycæi",
+   "Valentin Lycaeus",
+   "pastor, ojciec Jacobusa",
+   "Chojnice"
+  ],
+  [
+   "Michel Welandt",
+   "Michel Welandt",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Georg Gröningk",
+   "Georg Gröning",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Casper Brom",
+   "Casper Brom",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hanß föge",
+   "Hans Föge",
+   "kramarz, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Paul Aschberner",
+   "Paul Aschberner",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Bartel Schewe",
+   "Bartel Schewe",
+   "tkacz płótna, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hans Post",
+   "Hans Post",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Marten Pasenow",
+   "Marten Pasenow",
+   "powroźnik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Adam Bucholtz",
+   "Adam Bucholtz",
+   "krawiec, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Daniel Sornfest",
+   "Daniel Sornfest",
+   "igielnik, nowy obywatel, pochodził z Torunia",
+   "Chojnice"
+  ],
+  [
+   "Michel Stock",
+   "Michel Stock",
+   "kapelusznik, nowy obywatel, pochodził z Leszna",
+   "Chojnice"
+  ],
+  [
+   "Georg Naboht",
+   "Georg Naboht",
+   "rzeźnik, nowy obywatel, pochodził z „Selse” na Dolnych Łużycach",
+   "Chojnice"
+  ],
+  [
+   "Tomas Warner",
+   "Tomas Warner",
+   "sukiennik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Georg Weber",
+   "Georg Weber",
+   "rzeźnik, nowy obywatel, pochodził ze Szczecinka",
+   "Chojnice"
+  ],
+  [
+   "Peter Peitsch",
+   "Peter Peitsch",
+   "szewc, nowy obywatel, pochodził z Elsterwerdy",
+   "Chojnice"
+  ],
+  [
+   "Christoff Muller",
+   "Christoff Muller",
+   "postrzygacz sukna, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Andreaß Berendt",
+   "Andreas Berendt",
+   "nowy obywatel, syn sołtysa z „Bresen”",
+   "Chojnice"
+  ],
+  [
+   "Henricus Leonardi Mülichius",
+   "Henricus Leonardi Mülichius",
+   "pisarz (notariusz), nowy obywatel, pochodził z Oleśnicy",
+   "Chojnice"
+  ],
+  [
+   "Matthees Wilcke",
+   "Matthes Wilcke",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Worleman",
+   "Lorentz Worleman",
+   "nowy obywatel, syn burmistrza",
+   "Chojnice"
+  ],
+  [
+   "Philip Wrancke",
+   "Philip Wrancke",
+   "nowy obywatel, pochodził z Czarnego",
+   "Chojnice"
+  ],
+  [
+   "Hanß Ertman",
+   "Hans Erttman",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Georg Schuman",
+   "Georg Schuman",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Otto Bennecke",
+   "Otto Bennecke",
+   "szklarz, nowy obywatel, pochodził ze Szczecina",
+   "Chojnice"
+  ],
+  [
+   "Jacob Hollantz",
+   "Jacob Hollantz",
+   "rzeźnik, nowy obywatel, pochodził z Luckau",
+   "Chojnice"
+  ],
+  [
+   "Michel Mangelt",
+   "Michel Mangelt",
+   "powroźnik, nowy obywatel, pochodził z Rothenburga nad Tauber",
+   "Chojnice"
+  ],
+  [
+   "Marten Micheel",
+   "Marten Michel",
+   "rzeźnik, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Hanß Runge",
+   "Hans Runge",
+   "kołodziej, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Michael Ortung",
+   "Michael Ortung",
+   "kandydat medycyny, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Abraham Hancke",
+   "Abraham Hancke",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Abraham Hancke",
+   "Abraham Hancke",
+   "piekarz, nowy obywatel, pochodził z Głogowa",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Toruń",
+  "Leszno",
+  "Szczecinek",
+  "Elsterwerda",
+  "Oleśnica",
+  "Czarne",
+  "Szczecin",
+  "Luckau",
+  "Rothenburg ob der Tauber",
+  "Głogów"
+ ],
+ "daty": [
+  "1651-04-24",
+  "1652-03-18",
+  "1654-05-20",
+  "1659-11-30",
+  "1660-11-02"
+ ],
+ "uwagi": "Pięć pierwszych wpisów należy do listy z 24 kwietnia 1651 r. z poprzedniego skanu. Dopisek o pożarze jest częściowo ukryty w zszyciu i nie podaje widocznego roku, a sens „ogień” i „w popiół” to domysł z zachowanych końcówek. Uwaga na marginesie odsyła po wpisy z 1658 r. na odwrót karty. Zawód Hansa Ertmana jest zamazany. Niepewne nazwisko: Sornfest (może Zornfest)."
+}

@@ -1,0 +1,169 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "30",
+   "tekst": [
+    "abgelegtem Aide erhalten. Soll binnen Jaer vnd tage,",
+    "bej verlust des burgerrechts sein harnisch habe(n) Actu(m) vt sup(ra).",
+    "Benedict Lincke",
+    "Anno 1568 Montags fur Andreæ hatt Orban Linke",
+    "mit gethanem Aide wie gewonlichen vnd recht ist sein",
+    "burgerrecht erhalten. Actum vt sup(ra).",
+    "Pawel Witfelt kursner",
+    "Eodem Anno Montages fur Conceptionis Mariæ hat",
+    "Pawel Witfelt sein burgerrecht wie gewonlichen erhalten",
+    "Actum vt sup(ra).",
+    "Foelix Conarskj,",
+    "Anno 1568 Donnerstages noch Conceptionis Mariæ",
+    "hatt Felix Conarskj mit abgelegtem Aide sein burger-",
+    "recht wie gewonlich ehrhaltenn, Actu(m) vt supra.",
+    "Gorgen Warner",
+    "Anno quo supra Montages fur Thome hatt Gor-",
+    "gen Warner sein burgerrecht mit abgelegtem Aide",
+    "wie gewonlichen ehrhalten, sein geburt hat Jm Michel",
+    "Nienast vnd Bernet Gerke beschworen. Actu(m) vt sup(ra).",
+    "Andres Bogdan kleinschmidt",
+    "Anno 1569 den 10 Octobris hatt Andres Bogdan",
+    "von Schluchow der geburdt vnd seins handtwerckes",
+    "ein kleinschmidt, sein burgerrecht mit gethane(m) Aidt",
+    "vnd gelegten gelde. ehrhalten. Actum vt sup(ra)."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "Anno 1570 haben Burger-",
+    "Recht gewonnen als volget.",
+    "Gabriell Raesse",
+    "Anno 1570 Montags noch dem heiligen New Jarstage hatt",
+    "Gabriel Raeße sein burgerrecht gewonnen mit gethanen",
+    "Aide vnd gewonlichen gebhuer, Sein geburt haben Jm",
+    "Simon ~~Schmalhen[?]~~ Worleman vnd Michel Nienast Actu(m) vt sup(ra).",
+    "Bastian Kube.",
+    "Eodem Anno. Montags noch Esto mihi hatt Bastian",
+    "Kube mit gethanem Aidt wie gewonlichen erhaltenn.",
+    "Actum vt sup(ra).",
+    "Orban Lincke",
+    "Anno 1570 Montags noch Oculi hatt Orban Linke sein",
+    "burgerrecht mit gethanem Aide vnd gelegtem gelde",
+    "wie gewonlichen ehrhalten. Actum vt sup(ra).",
+    "Bartolomes Nitze",
+    "Eodem anno et die hatt Bartolomes Nitze sein bur-",
+    "gerrecht mit gethanem Aidt vnd erlegten gelde wie ge-",
+    "wonlich erhalten. Actum vt sup(ra).",
+    "Gorgen Schultz.",
+    "Anno 1570 Montags noch Joannis Baptistæ hatt Gorgen",
+    "Schultz ein schuster burgers soen, sein burgerrecht mit getha-",
+    "nenn Aide vnd erlegten gelde wie gewonlichen erhaltenn",
+    "Actum vt sup(ra). &c."
+   ]
+  }
+ ],
+ "streszczenie": "Dziesięć przyjęć do prawa miejskiego w Chojnicach z lat 1568-1570. Wśród nowych obywateli są kuśnierz, Felix Konarski, ślusarz z Człuchowa i szewc, syn miejscowego obywatela.",
+ "osoby": [
+  [
+   "Benedict Lincke",
+   "Benedict Lincke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Pawel Witfelt",
+   "Pawel Witfelt",
+   "kuśnierz, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Foelix Conarskj",
+   "Felix Conarski",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Warner",
+   "Gorgen Warner",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Michel Nienast",
+   "Michel Nienast",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Bernet Gerke",
+   "Bernet Gerke",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Andres Bogdan",
+   "Andres Bogdan",
+   "ślusarz, nowy obywatel, pochodził z Człuchowa",
+   "Chojnice"
+  ],
+  [
+   "Gabriell Raesse",
+   "Gabriel Raesse",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Simon ~~Schmalhen[?]~~ Worleman",
+   "Simon Worleman",
+   "świadek pochodzenia",
+   ""
+  ],
+  [
+   "Bastian Kube",
+   "Bastian Kube",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Orban Lincke",
+   "Orban Lincke",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Bartolomes Nitze",
+   "Bartolomes Nitze",
+   "nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Schultz",
+   "Gorgen Schultz",
+   "szewc, nowy obywatel, syn obywatela",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1568-11-29",
+  "1568-12-06",
+  "1568-12-09",
+  "1568-12-20",
+  "1569-10-10",
+  "1570-01-02",
+  "1570-02-06",
+  "1570-02-27",
+  "1570-06-26"
+ ],
+ "uwagi": "Nagłówek wpisu z listopada 1568 r. podaje imię Benedict, a sam wpis Orban Linke. Orban Lincke ma osobny wpis w 1570 r., więc w spisie osób przyjęto imię z nagłówka. Skreślone nazwisko „Schmalhen” jest niepewne. „Kleinschmidt” to rzemieślnik od drobnych wyrobów z żelaza, zwykle ślusarz."
+}

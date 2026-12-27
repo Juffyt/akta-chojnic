@@ -1,0 +1,166 @@
+{
+ "skan": 38,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "66",
+   "tekst": [
+    "Jurgenn Bethke",
+    "Anno 1589 Den 21 Octobris hatt Jurgenn Bettke",
+    "vonn berckennfelde ein Schueknechtt Sein Burger-",
+    "recht gewonne(n), Mit getanem eyde vnnd gegebenem",
+    "gelde Act(um) Vt Supra:",
+    "Jurgenn Schultz vohnn",
+    "wonnenberg &c.",
+    "Anno 1590 den 29 Januarij hatt Jurgenn Schultze",
+    "vonn Wonnenburg Mit Briffe vnnd Sigell Seine",
+    "geburtt bewisenn, Seine ~~geburtt~~ Burgerrechtt Mit getanem",
+    "eyde vnnd gegebenem gelde wie gebreuchlichenn erhaltt(en)",
+    "Actum Vt Supra &c.",
+    "Jacob Labentze.",
+    "Anno 90 den Montagk Nach Reminiscere hatt Tewes",
+    "Labentze eines Burgernn Sohnn vonn der Conitz,",
+    "Mit erlegung Seiner gebur, vnnd getanem",
+    "eyde, Sein Burgerrecht gewonn(en). Act(um) Vt Supra:",
+    "Greger Töse,",
+    "Anno 90 vf Johannis hatt greger Töse vohnn gertzdorff",
+    "ein Tuchknap Sein Burgerrecht gewonne(n), Mit getanem",
+    "eyde, vnnd abgegebenem gelde, Act(um) Vt Supra &c.",
+    "Matthes Lemke Balbirer",
+    "Anno 90. Den Montag Nach Dominici hatt Matthes Lemke.",
+    "ein Balbirer Seine geburtt vntter der Stat Danntzig",
+    "brieff vnnd Sigell bewisenn, Donebenn Mit gegebenem",
+    "gelde, vnnd abgelegttem eyde Sein Burgerrechtt gewonnenn,",
+    "Actum Vt Supra &c."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "67",
+   "tekst": [
+    "Jacob Risop.",
+    "1590",
+    "Anno Dominj den Montag Nach Michaelis hatt Jacob",
+    "Risop eines Burgers Sohnn vonn der Conitz, Sein",
+    "Burgerrechtt Mit getanem eyde vnnd gegebenem",
+    "gelde erhalttenn, Act(um) Vt Supra:",
+    "Abraham Liße vohnn",
+    "der Lawenburg",
+    "Anno Dominj 1590 den 15 Octobris hatt",
+    "Abraham Liße vohnn der Lawenburg &c. Mit brieff",
+    "vnnd Sigell Seine geburd bewisenn, vnnd mit",
+    "getanem eide vnnd abgelegttem gelde Sein",
+    "Burgerrecht gewonne(n). Actum Vt Supra &c.",
+    "Pauell Tabbertt Ein Resler[?]",
+    "Anno 1590 Den 3 Decembris hatt Paull Tabbertt",
+    "eines Burgers Mit Nahmenn Christoff Tabberts Sohnn.",
+    "vohnn der Chonitz, Mit erlegung Seiner gebur, vnnd",
+    "getanem eyde Sein Burgerrecht gewonne(n). Act(um) Vt Supra:",
+    "Hanns Bucholtz.",
+    "Anno Dominj 1591 Den Montag Nach Sexagesima",
+    "hatt Hanns Bucholtz eines Burgernn Sohnn Aus der Chonitz,",
+    "Mit erlegung Seiner gebur, vnnd getanem eyde Sein",
+    "Burgerrecht gewonnenn, Actum Vt Supra.",
+    "Bartholomeus Janicke",
+    "Anno D(omi)nj 1591 Denn Montag Nach Sexagesima",
+    "hatt Jnn gleicher gestalt Bartholomeus Janike, vonn der Damero",
+    "Seines hanntwerckes ein Tuchmacher Mit gegebenem gelde,",
+    "vnnd getanem eide Sein Burgerrecht gewonne(n). Act(um)",
+    "Vt Supra &c."
+   ]
+  }
+ ],
+ "streszczenie": "Dziesięć przyjęć do prawa miejskiego w Chojnicach z lat 1589-1591. Są tu między innymi czeladnik szewski, czeladnik sukienniczy, cyrulik z dokumentem z Gdańska i Abraham Lisse z Lęborka.",
+ "osoby": [
+  [
+   "Jurgenn Bethke",
+   "Jurgen Bethke",
+   "czeladnik szewski, nowy obywatel, pochodził z „berckennfelde”",
+   "Chojnice"
+  ],
+  [
+   "Jurgenn Schultz",
+   "Jurgen Schultz",
+   "nowy obywatel, pochodził z „wonnenberg”",
+   "Chojnice"
+  ],
+  [
+   "Jacob Labentze",
+   "Jacob Labentze",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Greger Töse",
+   "Greger Töse",
+   "czeladnik sukienniczy, nowy obywatel, pochodził z „gertzdorff”",
+   "Chojnice"
+  ],
+  [
+   "Matthes Lemke",
+   "Matthes Lemke",
+   "cyrulik, nowy obywatel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Risop",
+   "Jacob Risop",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Abraham Liße",
+   "Abraham Lisse",
+   "nowy obywatel, pochodził z Lęborka",
+   "Chojnice"
+  ],
+  [
+   "Pauell Tabbertt",
+   "Paul Tabbert",
+   "nowy obywatel, syn Christoffa",
+   "Chojnice"
+  ],
+  [
+   "Christoff Tabberts",
+   "Christoff Tabbert",
+   "obywatel, ojciec Paula",
+   "Chojnice"
+  ],
+  [
+   "Hanns Bucholtz",
+   "Hans Bucholtz",
+   "nowy obywatel, syn obywatela",
+   "Chojnice"
+  ],
+  [
+   "Bartholomeus Janicke",
+   "Bartholomeus Janicke",
+   "sukiennik, nowy obywatel, pochodził z „Damero”",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Lębork"
+ ],
+ "daty": [
+  "1589-10-21",
+  "1590-01-29",
+  "1590-03-19",
+  "1590-06-24",
+  "1590-08",
+  "1590-10-01",
+  "1590-10-15",
+  "1590-12-03",
+  "1591-02-18"
+ ],
+ "uwagi": "Nagłówek wpisu z marca 1590 r. podaje imię Jacob Labentze, a sam wpis Tewes Labentze. Zawód Tabberta jest niepewny: „Resler” albo „kesler” (kotlarz). „Berckennfelde” to może Barkowo koło Człuchowa, „gertzdorff” to zapewne Ogorzeliny koło Chojnic. Miejscowości „Wonnenburg” i „Damero” nie ustalono. Daty liczone od świąt przeliczono według kalendarza gregoriańskiego. Przy św. Dominiku podano sam miesiąc, bo obchodzono go 4 albo 5 sierpnia."
+}

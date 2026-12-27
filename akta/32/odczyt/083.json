@@ -1,0 +1,368 @@
+{
+ "skan": 83,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "156",
+   "tekst": [
+    "Anno 1701 d(en) 7 Aprilis hat H(err) Fran[...]",
+    "Petersohn, Färber. sein Bürger Recht ent-",
+    "richtet; Selbigem ist der Bürger Eydt zu lei-",
+    "sten biß weiter hin Dilation ertheilet.",
+    "Anno 1702 d(en) 17 Januarij sind",
+    "Bürger geworden wie folget.",
+    "Christ: Friedr: Kohlß. Tuchmacher, ~~Einheimischer~~ {von Friedland in Preüssen,",
+    "anfänglich Vorsteher bey der Stad-Kirche, hernach Schöppe, Richter, Rahtsverwandter}",
+    "Jacob Kreÿß[?]. Kauffman. Von Danzig {in Preüssen}",
+    "Christian Martens. Riemer. Von Danzig {in Preüssen.}",
+    "Thomas Wilk. Schuster. Einheimischer, {Vorst[...]}",
+    "Thomas Dam(m), Maurer. Auß Hall in Sachssen",
+    "Heinrich Lentz Maltzer auß einem Dorffe",
+    "Wolterstorff {im Schlochauschen Ammte.}",
+    "Anno 1702 d(en) 9 Februarij sind",
+    "Bürger geworden wie folget",
+    "Georg Krohn. drechsler. Von Riga {aus Lieffland}",
+    "Daniel Starost. Einheimischer. Schuster.",
+    "~~[Johan]~~ {Joachim} Hogge. Schmidt. Von Bütau",
+    "Anno 1702 d(en) 20 Octobris sind",
+    "folgende Bürger geworden",
+    "Peter Büschman. Tuchmacher. Von der",
+    "poln(ischen): Lisse, {hernach Vorsteher bey der Stad-Kirche und Schöppe}",
+    "Gottlieb Martig. Ein bader. Von ~~Dries-~~ {Driesen}",
+    "~~den~~ auß der Marck.",
+    "Martin Stettisch[?]. Ein becker. auß der",
+    "Marck von Drossen.",
+    "David Bernstiel. Ein fleischer. Von",
+    "Danzig {in Preüssen.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "157",
+   "tekst": [
+    "Anno 1702 d(en) 29 9bris sind",
+    "Bürger geworden.",
+    "Abraham Briccius. Kauffman. Patricius.",
+    "Jacob Ginau. Kauffman. Von Belgardt {aus Pommern.}",
+    "Christian König. Chirurgus. Von Memel {aus Preüssen.}",
+    "Caspar Hoppe. Tuchmacher. Einheimischer.",
+    "Anno 1704 d(en) 24 Aprilis sind",
+    "bürger geworden:",
+    "Abraham Schloch Chirurgus von Elbing {aus Preüssen.}",
+    "Heinrich Schultz Kleinschmidt von Hamburg {aus Holstein.}",
+    "Johan Spielman Tuchmacher Einheimischer, {erst",
+    "Vorsteher der Stad-Kirche, hernach Schöppe, zuletzt Rahtsverwandter.}",
+    "{Fried: Wilh.} Tyley[?], Sattler. Von Danzig {aus Preüssen, anfänglich Vor-",
+    "steher der Stad-Kirche, nachgehends Schöppe, endlich Rahtsverwandter.}",
+    "Michel Gürgen Ginau, Kirschner, Einheimischer.",
+    "David Woycke Schuster Einheimischer",
+    "Godfrid Laub[?] Leinweber Einheimischer.",
+    "Anno 1706 d(en) 26 Februarij sind bürger word(en).",
+    "H(err) Simon Andreas Poltzin L. L. Studiosus ein",
+    "Einheimischer, {war Schöppe, Rahtsverwandter, Scholarcha und Burgermeister, starb alß Præses.}",
+    "George Poltzin, Kauffman von Bütau gebührtig, {Vorsteher",
+    "bey der Stad-Kirche.}",
+    "David Engel, Riemer, ein Einheimischer, {zog nach Lauenburg.}",
+    "Benjamin Woyke, ein Schuster, ein Einheimischer, {ward von denen",
+    "polnischen Soldaten A(nn)o 1705[?] erschoßen in dem Dantziger-Thor.}",
+    "Daniel Giese, fleischer, vom Schottland bey Danzig.",
+    "{[...] a. 1753} Eberhardt Voss[?], Glaser auß Fehren. {/Ward auß Boßheit A(nn)o 1723. d(en)",
+    "10. April päpstisch. Ist Vorsteher",
+    "bey der Pfarr-Kirche zu S. Joann}",
+    "Hanß Caspar Rosentritt, Tischer. Einheimischer.",
+    "Gergen[?] Gärtler. Seiler. Von friedlandt {aus Preüssen.}",
+    "Martin fleischhauer, Nagelschmidt von Prentzlau {aus der Ucker-Marck.}",
+    "Christian Blessing Nadler. Einheimischer.",
+    "Heinrich Feldsch[?]. Nadler. Von Hamburg {aus Holstein.}",
+    "Zacharias Brunckau, Nadler. Von Soldin {aus der Marck.}",
+    "George Werner. Tuchmacher. Einheimischer, {ward Vorsteher der Stad-Kirche",
+    "und Schöppe.}",
+    "Johan Haselbacher, Meürer. Von Preßburg {aus Ungarn, zog weg",
+    "nach Grunow.}",
+    "Johan Georg Gibczewski, fleischer. Von Schöneck {aus Preüssen.}"
+   ]
+  }
+ ],
+ "streszczenie": "Przyjęcia do prawa miejskiego w Chojnicach z lat 1701-1706. W późniejszych dopiskach m.in. śmierć szewca Benjamina Woyke, zastrzelonego przez polskich żołnierzy w Bramie Gdańskiej, i przejście szklarza Eberhardta Vossa na katolicyzm w 1723 r. Simon Andreas Poltzin został burmistrzem i zmarł na czele rady.",
+ "osoby": [
+  [
+   "Petersohn",
+   "Fran[...] Petersohn",
+   "farbiarz, nowy obywatel, przysięgę odroczono",
+   "Chojnice"
+  ],
+  [
+   "Christ: Friedr: Kohlß",
+   "Christ: Friedr: Kohlß",
+   "sukiennik, nowy obywatel, pochodził z Debrzna, później przełożony kościoła miejskiego, ławnik, sędzia i rajca",
+   "Chojnice"
+  ],
+  [
+   "Jacob Kreÿß",
+   "Jacob Kreÿß",
+   "kupiec, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Christian Martens",
+   "Christian Martens",
+   "rymarz, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Thomas Wilk",
+   "Thomas Wilk",
+   "szewc, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Thomas Dam(m)",
+   "Thomas Damm",
+   "murarz, nowy obywatel, pochodził z Halle",
+   "Chojnice"
+  ],
+  [
+   "Heinrich Lentz",
+   "Heinrich Lentz",
+   "słodownik, nowy obywatel, pochodził z Wolterstorff pod Człuchowem",
+   "Chojnice"
+  ],
+  [
+   "Georg Krohn",
+   "Georg Krohn",
+   "tokarz, nowy obywatel, pochodził z Rygi",
+   "Chojnice"
+  ],
+  [
+   "Daniel Starost",
+   "Daniel Starost",
+   "szewc, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Hogge",
+   "Joachim Hogge",
+   "kowal, nowy obywatel, pochodził z Bytowa",
+   "Chojnice"
+  ],
+  [
+   "Peter Büschman",
+   "Peter Büschman",
+   "sukiennik, nowy obywatel, pochodził z Leszna, później przełożony kościoła miejskiego i ławnik",
+   "Chojnice"
+  ],
+  [
+   "Gottlieb Martig",
+   "Gottlieb Martig",
+   "łaziebnik, nowy obywatel, pochodził z Drezdenka",
+   "Chojnice"
+  ],
+  [
+   "Martin Stettisch",
+   "Martin Stettisch",
+   "piekarz, nowy obywatel, pochodził z Ośna Lubuskiego",
+   "Chojnice"
+  ],
+  [
+   "David Bernstiel",
+   "David Bernstiel",
+   "rzeźnik, nowy obywatel, pochodził z Gdańska",
+   "Chojnice"
+  ],
+  [
+   "Abraham Briccius",
+   "Abraham Briccius",
+   "kupiec, nowy obywatel, z rodziny patrycjuszy",
+   "Chojnice"
+  ],
+  [
+   "Jacob Ginau",
+   "Jacob Ginau",
+   "kupiec, nowy obywatel, pochodził z Białogardu",
+   "Chojnice"
+  ],
+  [
+   "Christian König",
+   "Christian König",
+   "cyrulik, nowy obywatel, pochodził z Kłajpedy",
+   "Chojnice"
+  ],
+  [
+   "Caspar Hoppe",
+   "Caspar Hoppe",
+   "sukiennik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Abraham Schloch",
+   "Abraham Schloch",
+   "cyrulik, nowy obywatel, pochodził z Elbląga",
+   "Chojnice"
+  ],
+  [
+   "Heinrich Schultz",
+   "Heinrich Schultz",
+   "ślusarz, nowy obywatel, pochodził z Hamburga",
+   "Chojnice"
+  ],
+  [
+   "Johan Spielman",
+   "Johan Spielman",
+   "sukiennik, nowy obywatel, miejscowy, później przełożony kościoła miejskiego, ławnik i rajca",
+   "Chojnice"
+  ],
+  [
+   "Tyley",
+   "Friedrich Wilhelm Tyley",
+   "siodlarz, nowy obywatel, pochodził z Gdańska, później przełożony kościoła miejskiego, ławnik i rajca",
+   "Chojnice"
+  ],
+  [
+   "Michel Gürgen Ginau",
+   "Michel Gürgen Ginau",
+   "kuśnierz, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "David Woycke",
+   "David Woycke",
+   "szewc, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Godfrid Laub",
+   "Godfrid Laub",
+   "tkacz płótna, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Simon Andreas Poltzin",
+   "Simon Andreas Poltzin",
+   "student prawa, nowy obywatel, miejscowy, później ławnik, rajca, scholarcha i burmistrz, zmarł jako prezydent",
+   "Chojnice"
+  ],
+  [
+   "George Poltzin",
+   "George Poltzin",
+   "kupiec, nowy obywatel, pochodził z Bytowa, później przełożony kościoła miejskiego",
+   "Chojnice"
+  ],
+  [
+   "David Engel",
+   "David Engel",
+   "rymarz, nowy obywatel, miejscowy, wyjechał do Lęborka",
+   "Chojnice"
+  ],
+  [
+   "Benjamin Woyke",
+   "Benjamin Woyke",
+   "szewc, nowy obywatel, miejscowy, zastrzelony przez polskich żołnierzy w Bramie Gdańskiej",
+   "Chojnice"
+  ],
+  [
+   "Daniel Giese",
+   "Daniel Giese",
+   "rzeźnik, nowy obywatel, pochodził ze Starych Szkotów pod Gdańskiem",
+   "Chojnice"
+  ],
+  [
+   "Eberhardt Voss",
+   "Eberhardt Voss",
+   "szklarz, nowy obywatel, przeszedł na katolicyzm w 1723 r., przełożony kościoła farnego",
+   "Chojnice"
+  ],
+  [
+   "Hanß Caspar Rosentritt",
+   "Hans Caspar Rosentritt",
+   "stolarz, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Gergen Gärtler",
+   "Jürgen Gärtler",
+   "powroźnik, nowy obywatel, pochodził z Debrzna",
+   "Chojnice"
+  ],
+  [
+   "Martin fleischhauer",
+   "Martin Fleischhauer",
+   "gwoździarz, nowy obywatel, pochodził z Prenzlau",
+   "Chojnice"
+  ],
+  [
+   "Christian Blessing",
+   "Christian Blessing",
+   "igielnik, nowy obywatel, miejscowy",
+   "Chojnice"
+  ],
+  [
+   "Heinrich Feldsch",
+   "Heinrich Feldsch",
+   "igielnik, nowy obywatel, pochodził z Hamburga",
+   "Chojnice"
+  ],
+  [
+   "Zacharias Brunckau",
+   "Zacharias Brunckau",
+   "igielnik, nowy obywatel, pochodził z Myśliborza",
+   "Chojnice"
+  ],
+  [
+   "George Werner",
+   "George Werner",
+   "sukiennik, nowy obywatel, miejscowy, później przełożony kościoła miejskiego i ławnik",
+   "Chojnice"
+  ],
+  [
+   "Johan Haselbacher",
+   "Johan Haselbacher",
+   "murarz, nowy obywatel, pochodził z Bratysławy, wyjechał do Grunow",
+   "Chojnice"
+  ],
+  [
+   "Johan Georg Gibczewski",
+   "Johan Georg Gibczewski",
+   "rzeźnik, nowy obywatel, pochodził ze Skarszew",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Gdańsk",
+  "Halle (Saale)",
+  "Człuchów",
+  "Ryga",
+  "Bytów",
+  "Leszno",
+  "Drezdenko",
+  "Ośno Lubuskie",
+  "Białogard",
+  "Kłajpeda",
+  "Elbląg",
+  "Hamburg",
+  "Lębork",
+  "Prenzlau",
+  "Myślibórz",
+  "Bratysława",
+  "Skarszewy"
+ ],
+ "daty": [
+  "1701-04-07",
+  "1702-01-17",
+  "1702-02-09",
+  "1702-10-20",
+  "1702-11-29",
+  "1704-04-24",
+  "1706-02-26",
+  "1723-04-10"
+ ],
+ "uwagi": "Imię Petersohna kończy się w grzbiecie. Rok śmierci Benjamina Woyke w dopisku wygląda na 1705, choć na listę wpisano go w lutym 1706 r. Miejscowości „Wolterstorff”, „Fehren” i „Grunow” nie utożsamiono. Lewy dopisek z rokiem 1753 przy Eberhardcie Vossie jest częściowo zasłonięty. Niepewne: Kreÿß, Stettisch, Tyley, Laub, Voss, Gergen i Feldsch."
+}

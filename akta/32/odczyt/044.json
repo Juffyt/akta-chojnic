@@ -1,0 +1,192 @@
+{
+ "skan": 44,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "78",
+   "tekst": [
+    "Ernst Lindo",
+    "Des Ernst Lindowenn Sohnn,",
+    "Anno Dominj Denn 12 Tag Octobris, des 93, Hat",
+    "Ernst Lindow eines Burgers Sohnn, Mit gegebenem",
+    "gelde, vnnd getanem eide Sein Burgerrecht gewonn(en)",
+    "Act(um) Vt Supra &c.",
+    "Bartell Kartlow",
+    "Anno Dominj 93 Denn 12 Tag Octobris, Hat Bar-",
+    "tholomeus Kartlo[?], des Andres Kartlouenn[?] Sohnn,",
+    "Mit gegebenem gelde, vnnd Geleistem eyde Sein Bur-",
+    "gerrecht gewunnenn, Act(um)",
+    "Vt Supra:",
+    "Tomas Bernett",
+    "Anno Dominj 93 Denn 12 Tag Octobris, Hat",
+    "Tomas Bernett, des Orbenn Bernets Seligernn",
+    "Sohnn Sein Burgerrecht Mit gegebenem gelde, vnnd",
+    "getanem eide gewonn(en) Act(um) Vt Supra &c.",
+    "Ridiger Labanncke,",
+    "Anno Dominj 94 Denn 17 Tag January, Hat Ridiger",
+    "Labanncke, des Matz Labannckenn Sohnn vohnn Bergelow[?]",
+    "Mit gegebenem gelde. vnnd geleistem eide Sein Burgerrecht",
+    "Gewonne(n). Act(um) Vt Supra &c.",
+    "~~Andres Be[...]~~ Ernst Lindener ein",
+    "Jtem fleischer",
+    "Anno Dominj 94 Denn 18 Tag January Hatt",
+    "Hanns Lindener eines Burgers Mit Nahmenn",
+    "Lorenntz Lindeners Sohnn, Sein Burgerrecht Mit"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "79",
+   "tekst": [
+    "gegebenem gelde, vnnd getanem eide erhaltenn, Act(um)",
+    "Vt Supra:",
+    "Pauell Grinnigk",
+    "ein losebecker",
+    "Anno Dominj 94 Denn 18 Tag January, Hat pauell",
+    "Grinnigk Seines Hanttwerckes ein losebecker, des Fabiann",
+    "Grinniges Sohnn vohnn Neyenn Teiche Mit geleistem",
+    "eide, Vnnd Abgegebenem gelde Sein Burgerrecht ge-",
+    "wonnenn, Act(um) Vt Supra &c.",
+    "Andres Rosenstein",
+    "ein Reffennschleger",
+    "Anno Dominj 94 Denn 18 Tag January, Hatt",
+    "Andres Rosenstein eines Burgers Mit Nahmenn Teues",
+    "Rosensteins Sohnn, Mit gegebenem gelde, vnnd getanem",
+    "eide Sein Burgerrecht erhalt(en). Act(um) Vt Supra:",
+    "Jochim Klugk vom Titz.",
+    "Anno Dominj 94 Denn 18 Tag January, Hatt",
+    "Jochim Klugk Seiner geburt vom Titz, Mit entrichtem",
+    "gelde, vnnd geleistenn eide, Sein Burgerrecht erhalt(en) Act(um)",
+    "Vt Supra:",
+    "Tomas Dobberick",
+    "ein Tuchmacher",
+    "Anno D(omi)nj 94 Denn 18 Tag January Hatt Tomas",
+    "Dobberigk. Des Matz Dobbrickenn Sohnn vohnn Hermess-",
+    "dorff Mit gegebenem gelde vnnd abgelegttem eide",
+    "Sein Burgerrecht erhalt(en), Act(um) Vt Supra:"
+   ]
+  }
+ ],
+ "streszczenie": "Dziewięć przyjęć do prawa miejskiego w Chojnicach z października 1593 r. i stycznia 1594 r. Są wśród nich rzeźnik, piekarz z Nowego Stawu, powroźnik i sukiennik.",
+ "osoby": [
+  [
+   "Ernst Lindo",
+   "Ernst Lindow",
+   "nowy obywatel, syn obywatela Ernsta",
+   "Chojnice"
+  ],
+  [
+   "Ernst Lindowenn",
+   "Ernst Lindow",
+   "obywatel, ojciec Ernsta",
+   "Chojnice"
+  ],
+  [
+   "Bartell Kartlow",
+   "Bartel Kartlow",
+   "nowy obywatel, syn Andresa",
+   "Chojnice"
+  ],
+  [
+   "Andres Kartlouenn",
+   "Andres Kartlow",
+   "ojciec Bartela",
+   ""
+  ],
+  [
+   "Tomas Bernett",
+   "Thomas Bernett",
+   "nowy obywatel, syn Urbana",
+   "Chojnice"
+  ],
+  [
+   "Orbenn Bernets",
+   "Urban Bernett",
+   "nieżyjący, ojciec Thomasa",
+   ""
+  ],
+  [
+   "Ridiger Labanncke",
+   "Rüdiger Labancke",
+   "nowy obywatel, syn Matza",
+   "Chojnice"
+  ],
+  [
+   "Matz Labannckenn",
+   "Matz Labancke",
+   "ojciec Rüdigera",
+   ""
+  ],
+  [
+   "Ernst Lindener",
+   "Ernst Lindener",
+   "rzeźnik, nowy obywatel, syn obywatela Lorentza",
+   "Chojnice"
+  ],
+  [
+   "Lorenntz Lindeners",
+   "Lorentz Lindener",
+   "obywatel, ojciec Ernsta",
+   "Chojnice"
+  ],
+  [
+   "Pauell Grinnigk",
+   "Paul Grinnigk",
+   "piekarz, nowy obywatel, syn Fabiana, pochodził z Nowego Stawu",
+   "Chojnice"
+  ],
+  [
+   "Fabiann Grinniges",
+   "Fabian Grinnigk",
+   "ojciec Paula",
+   "Nowy Staw"
+  ],
+  [
+   "Andres Rosenstein",
+   "Andres Rosenstein",
+   "powroźnik, nowy obywatel, syn obywatela Tewesa",
+   "Chojnice"
+  ],
+  [
+   "Teues Rosensteins",
+   "Tewes Rosenstein",
+   "obywatel, ojciec Andresa",
+   "Chojnice"
+  ],
+  [
+   "Jochim Klugk",
+   "Jochim Klugk",
+   "nowy obywatel, pochodził z „Titz”",
+   "Chojnice"
+  ],
+  [
+   "Tomas Dobberick",
+   "Thomas Dobberick",
+   "sukiennik, nowy obywatel, syn Matza, pochodził z „Hermessdorff”",
+   "Chojnice"
+  ],
+  [
+   "Matz Dobbrickenn",
+   "Matz Dobberick",
+   "ojciec Thomasa",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Nowy Staw"
+ ],
+ "daty": [
+  "1593-10-12",
+  "1594-01-17",
+  "1594-01-18"
+ ],
+ "uwagi": "Nagłówek rzeźnika podaje imię Ernst Lindener, a sam wpis Hanns Lindener. „Titz” to zapewne Tuczno (Tütz), „Bergelow” może Barkowo koło Człuchowa (Bergelau). Dzień 17 stycznia przy Labancke może też być czytany jako 12."
+}
