@@ -1,0 +1,129 @@
+{
+ "skan": 76,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "122",
+   "tekst": [
+    "[A]o 1740. d(en) 24 Julij. die Ein Jährige Intresse Von Capit: 500„ à 6 pC: gezahlt f 30„ S: G: Pahncke.",
+    "1741. d(en) 13 Julij. die Ein Jährige Intresse Von Capit: 500„ à 6 pC: gezahlt f 30„ S: G: Pahncke.",
+    "1745 d(en) 28 Junii das Capital abgezahlet mit 500 f.",
+    "Joann Wolff Vic(e) Præs. mppria",
+    "Martin Kohls m[...]",
+    "Johan Spielman mpp",
+    "Jacob Tietz mppria",
+    "Georg Lesse Mpp.",
+    "Siem: G: Pahncke mppp:",
+    "Johan Christo[...]",
+    "Klein",
+    "Johan Haaße",
+    "Mann"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "123",
+   "tekst": [
+    "Membrana Königlicher Stadt",
+    "Conitz gegeben dem Wohlgebohr-",
+    "nen Herren Theodor Wol-",
+    "szleger. von Etlichenwalde[?] auf die",
+    "Summe der neunhundert und",
+    "funfftzig Gulden Preussisch",
+    "/. sage 950 f prß: / welche die Stadt",
+    "auf drey nacheinander folgende",
+    "Jahre baar empfangen, und davon",
+    "nicht allein jährlich und zwar das",
+    "erste Jahr a 5 pro Centum die übri-",
+    "gen zwey Jahre aber a 5 f 15 gl pro",
+    "Centum zu geben, sondern auch das",
+    "Capital selbst nach vorhergegangener",
+    "halbjährigen Aufkündigung an gu-",
+    "ter und gangbarer Müntze wiederum",
+    "zu bezahlen hierdurch versichert und",
+    "verspricht, Gegeben Rathhauß Conitz",
+    "d(en) 16t(en) Monaths Tag July Ao: 1740"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej podpisy pod zapisem dłużnym miasta na 500 florenów oraz dopiski o wypłacie rocznych odsetek (6%, po 30 florenów) w 1740 i 1741 r. i o spłacie kapitału 28 czerwca 1745 r. Po prawej grzbietowe streszczenie zapisu z 16 lipca 1740 r.: miasto Chojnice pożyczyło od Theodora Wolszlegera 950 florenów pruskich na trzy lata, na 5% w pierwszym roku i 5 florenów 15 groszy od stu w dwóch następnych.",
+ "osoby": [
+  [
+   "S: G: Pahncke",
+   "Simon Gottfried Pahncke",
+   "wypłacający odsetki w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Joann Wolff",
+   "Joann Wolff",
+   "wiceprezydent miasta, podpisany pod zapisem dłużnym",
+   "Chojnice"
+  ],
+  [
+   "Martin Kohls",
+   "Martin Kohlß",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Johan Spielman",
+   "Johan Spielman",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jacob Tietz",
+   "Jacob Tietz",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Georg Lesse",
+   "George Lesse",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Siem: G: Pahncke",
+   "Simon Gottfried Pahncke",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Johan Christo[...]\nKlein",
+   "Joann Christoph Klein",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Johan Haaße\nMann",
+   "Johann Haasemann",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Theodor Wol-\nszleger",
+   "Teodor Wollszleger",
+   "szlachcic, wierzyciel miasta",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1740-07-24",
+  "1741-07-13",
+  "1745-06-28",
+  "1740-07-16"
+ ],
+ "uwagi": "Dopiski o odsetkach są napisane do góry nogami nad podpisami. Podpisy i dopiski po lewej należą zapewne do zapisu ze skanu 75 (kapitał 500 florenów), a podpisy pod zapisem Wolszlegera są na skanie 77. Koniec imienia „Christo…” ginie przy brzegu karty. Nazwa majątku Wolszlegera jest poprawiana i niepewna (może też „Tuchenwalde” lub „Eichenwalde”), dlatego nie ma jej w miejscach. Imiona ujednolicono tak jak w skanach 4, 5, 64 i 65 (współczesny maszynopis archiwum). Na prawej stronie obok tekstu rozmazane zapiski i odbicia atramentu, m.in. cyfry „45”, oraz skreślony dawny numer „99”."
+}

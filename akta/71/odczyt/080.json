@@ -1,0 +1,144 @@
+{
+ "skan": 80,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "130",
+   "tekst": [
+    "J M Lesse. mpp",
+    "MKohls mppr",
+    "J G Goedtke mppa.",
+    "J A Klevert mpp",
+    "S G Pahnke mpria.",
+    "Fried: Achterberg",
+    "G A Molsolff",
+    "Esaias Senff mppria",
+    "JGEwerbeck mppria",
+    "P Zachert mppria",
+    "Johan̄ Steinhauer mppria",
+    "Fridrich Wobermin"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "131",
+   "tekst": [
+    "Membrana Königlicher Stadt",
+    "Conitz gegeben dem E.",
+    "Paul Knade[?], Schultzen",
+    "in Granau, auf die Sum̄e",
+    "von Tausend Gulden Preus„",
+    "sisch, /: sage 1000 f prß: / wel„",
+    "che die Stadt zu ihrer Noth„",
+    "durfft würcklich baar",
+    "empfangen, und selbige",
+    "iährlich mit 5 f. pro Cen-",
+    "tum zu verzinsen, auch nach",
+    "halbiähriger Auffkündi„",
+    "gung an gutter gangbah„",
+    "rer Müntze wiederum",
+    "zu bezahlen verspricht",
+    "und angelobet. Datum",
+    "in Conitz den 27.sten",
+    "Monaths-Tag Junii",
+    "Anno 1752."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej dwanaście podpisów i pieczęć pod zapisem dłużnym miasta. Po prawej streszczenie zapisu z 27 czerwca 1752 r.: miasto Chojnice pożyczyło 1000 florenów pruskich od Paula Knadego, sołtysa w Granowie, na 5% rocznie, z półrocznym wypowiedzeniem.",
+ "osoby": [
+  [
+   "J M Lesse",
+   "Joann Matthias Lesse",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "J G Goedtke",
+   "Isaac Gottfried Goedtke",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "J A Klevert",
+   "Joannes Albertus Klewert",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "S G Pahnke",
+   "Simon Gottfried Pahncke",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Fried: Achterberg",
+   "Friederich Achterberg",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "G A Molsolff",
+   "George Abraham Mosolff",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Esaias Senff",
+   "Esaias Senff",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "P Zachert",
+   "Peter Zachert",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Johan̄ Steinhauer",
+   "Joann Steinhauer",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Fridrich Wobermin",
+   "Friderich Wobermin",
+   "podpisany w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Paul Knade[?]",
+   "Paul Knade",
+   "sołtys, wierzyciel miasta",
+   "Granowo"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Granowo"
+ ],
+ "daty": [
+  "1752-06-27"
+ ],
+ "uwagi": "Podpisy i pieczęć po lewej należą zapewne do zapisu dla Jacoba Friedricha Hilleya (skan 79). Skrót „E.” przed nazwiskiem wierzyciela to zapewne tytuł grzecznościowy (Ehrbaren lub Ehrsamen). Imię „Paul” dopisano w zostawionym wolnym miejscu. Współczesny maszynopis (skany 5 i 65) podaje nazwisko tego wierzyciela jako „Paweł Rhode”, ale w rękopisie czytamy wyraźnie „Knade”. Podpis Mosolffa wygląda na „Molsolff”. Skreślony dawny numer „105”. Nazwisko wierzyciela jest niepewne: pierwsze litery można czytać „Kn” albo „Rh” („Knade” lub „Rhade”); maszynopis archiwum (skany 5 i 65) ma „Paweł Rhode”."
+}
