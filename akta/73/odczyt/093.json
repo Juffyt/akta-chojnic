@@ -1,0 +1,42 @@
+{
+ "skan": 93,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "85",
+   "tekst": [
+    "Die Stadt Conitz, hatt von Sechzig Huffen",
+    "den ausgeschriebenen Proviant, von ieder",
+    "Huffe 108. Garnitz Korn, nebst dem darzu",
+    "behörigen Rauch-Futter, vor die Königl.",
+    "Pohln(isch). Auxiliar= Trouppen, richtig ge„",
+    "lieffert, Worüber hiermit qvittiret wird.",
+    "Sigl. Conitz, den 22. Januarÿ 1717.",
+    "[...] Dellnger [?]"
+   ]
+  }
+ ],
+ "streszczenie": "Pokwitowanie z Chojnic z 22 stycznia 1717 r.: miasto dostarczyło nakazany prowiant z sześćdziesięciu łanów, po 108 garncy zboża z łanu wraz z należną paszą objętościową, dla królewsko-polskich wojsk posiłkowych. Podpis trudny do odczytania; napis na odwrocie przypisuje kwit majorowi Alembekowi.",
+ "osoby": [
+  [
+   "Dellnger",
+   "",
+   "wystawca pokwitowania, według napisu na odwrocie major Alembek (nazwisko niepewne)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1717-01-22"
+ ],
+ "uwagi": "Podpis niepewny: najpierw splot długich pętli z inicjałami (może „J” i „De”), potem słowo zaczynające się od „Dell” lub „All”, z „ng” w środku i zakrętasem na końcu. Maszynopis na skanie 90 podaje „I.W.Dillinger/?/”, a napis kancelaryjny na odwrocie (skan 94) „Major Alembek”; sprzeczności nie da się rozstrzygnąć z samego podpisu, dlatego forma ujednolicona pusta. „Rauch-Futter” to pasza objętościowa (siano, słoma), a nie wędlina, jak podaje maszynopis na skanie 90. Końcówka skrótu „Pohln.” to zakrętas. „Sigl.” to skrót od „Signatum”. W „Januarÿ” litery „ua” poprawiane. Haczyki nad „u” pominięto. Starszy numer karty 23 skreślony; 37 w kółku i litera „H” to późniejsze dopiski ołówkiem. W połowie karty prześwituje napis z odwrocia (skan 94). Po lewej odwrocie maszynopisów ze skanu 90."
+}

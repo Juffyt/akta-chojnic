@@ -1,0 +1,61 @@
+{
+ "skan": 95,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "86a",
+   "tekst": [
+    "Pokwitowanie odbioru od miasta Chojnice kwoty 1751 flore-",
+    "nów pruskich tytułem hiberny tudzież kwoty 900 florenów za",
+    "zboże.",
+    "Chojnice,dnia 14 lipca 1734 r.",
+    "Z rozkazu wojewody lubelskiego,regimen-",
+    "tarza",
+    "/-/Borzysławski"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "86a",
+   "tekst": [
+    "Pokwitowanie odbioru od miasta Chojnice kwoty 1500 tyn-",
+    "fów z ogólnie deklarowanej przez miasto sumy 3000 tynfów",
+    "na cele hiberny wojskowej.",
+    "Gdansk,dnia 3 kwietnia 1717 r.",
+    "/-/Michał Garbowiecki",
+    "/ pieczęć herbowa zniszczona/"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa współczesne streszczenia pokwitowań dla Chojnic. Borzysławski z rozkazu wojewody lubelskiego, regimentarza, kwituje 14 lipca 1734 r. 1751 florenów pruskich hiberny i 900 florenów za zboże; Michał Garbowiecki kwituje w Gdańsku 3 kwietnia 1717 r. 1500 tynfów z zadeklarowanych przez miasto 3000.",
+ "osoby": [
+  [
+   "Borzysławski",
+   "Borzysławski",
+   "wystawca pokwitowania z rozkazu wojewody lubelskiego, regimentarza",
+   ""
+  ],
+  [
+   "Michał Garbowiecki",
+   "Michał Garbowiecki",
+   "rotmistrz i regimentarz, wystawca pokwitowania",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1717-04-03",
+  "1734-07-14"
+ ],
+ "uwagi": "Dwie współczesne maszynopisowe kartki archiwum, nie zapisy z epoki; obie mają ołówkiem ten sam numer 86a. Nazwiska, daty i kwoty trzeba porównać z rękopisami na następnych skanach. Imię „Michał” poprawiane w maszynopisie (litery nabite jedna na drugą). Stopień Garbowieckiego według skanu 71. Numery 39 i 38 w kółkach ołówkiem. Po lewej brzeg karty 86, której napis w całości jest na skanie 94."
+}

@@ -1,0 +1,34 @@
+{
+ "skan": 94,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "86",
+   "tekst": [
+    "H(er)rn Major Alembeks qvitance",
+    "auff 60 Huffen de A(nn)o 1717."
+   ]
+  }
+ ],
+ "streszczenie": "Napis kancelaryjny na odwrocie dokumentu ze skanu 93: pokwitowanie majora Alembeka na 60 łanów z 1717 r.",
+ "osoby": [
+  [
+   "Major Alembeks",
+   "Alembek",
+   "major, wystawca pokwitowania",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1717"
+ ],
+ "uwagi": "Odwrocie karty 85 ze skanu 93, której pismo prześwituje. Nazwisko w dopełniaczu, czytelne: „Alembeks”; podpis na skanie 93 wygląda inaczej (maszynopis na skanie 90: „Dillinger” ze znakiem zapytania). Na prawym brzegu początki dwóch maszynopisów, które w całości są na skanie 95."
+}
