@@ -1,0 +1,167 @@
+{
+ "skan": 50,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "58",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "59",
+   "tekst": [
+    "Specificatio",
+    "Derer unKostungen so die Stadt",
+    "Conitz wegen H Joann Sonnenbergs",
+    "gelder so auf d. Stadt laut von",
+    "sich gegebene Membranen Stehndt",
+    "hat, und Ihro hochfürstl. Durchl.",
+    "von uns prætendieret außgezahlt",
+    "1730 | Zu haben! | f | gl",
+    "d. Junij | bohten lohn mit Einem brieff",
+    " | an dH. Sonnenberg | f 2 | 12",
+    " | bohten lohn Zum Ander mahl mit",
+    " | einem brieff an dH. Sonnenberg | f 2 | 12",
+    " | dH. Deputierten H. Christ. Fr. Kohls",
+    " | H. Joann Math. Less. H. Jac: Phylip",
+    " | Tiescher, an d(ie) Fürstin Nach Schlohau",
+    " | mit Pferde und waagen. | f 1 | 15",
+    " | dH. Deputierte H Christ. Fr: Kohls",
+    " | nach dehm H. Patr: Gjagiecki.",
+    " | Meillen[?] vor Pferdt wagen",
+    " | Futter und Andere UnKostungen. | f 17 | 19",
+    "d. 10 Julij | vor die Manifestation in Tauchel.",
+    " | wied: dH. Sonnenberg | f 2 | -",
+    "7 Julij | an dH. Surrogator wie Er d(a)s Mandat[?] erstl[?]",
+    " | [...] | f |",
+    "13 dit | dH Deputiert(e) H. Joan Wolff Præsid.",
+    " | H. Christ: Fr: Kohls. Consul.",
+    " | H. Esaias Senff. } Scabini",
+    " | H. Joann Heinr. Kühn }",
+    " | H. Jacob. Phyl. Tischer } von d. 3ten Ord(en)",
+    " | H Martin Klat }",
+    " | an d(ie) Fürstin Zum Ander mahl.",
+    " | nach Schlohau mit 3 waagen",
+    " | Pferdt Futter, undt sonsten ver",
+    " | un Kostet | f 4 | 21",
+    " | Das Præsent An d(ie) Fürstin",
+    " | ½[?] ohm wein | f 39 | -",
+    " | vor die[?] halbe ohm | f 1 | 15",
+    " | An gewürtz undt Andere sachen",
+    " | alß brod. Kirschen Schotten[?] etc: etc. | f 40 | -",
+    "13 dit. | dH Joann Gaiecki z Przechowig[?]",
+    " | vor die reis und p(ro) Labor. | f 30 | -",
+    " | ½[?] Ries Papier. 2 f. Tint[?] 12 g | f 2 | 12",
+    " | beÿ dH Kohlsen Copiert u. ver un Kostet | f 7 | 20",
+    " | dehm Student der die Suplic. ins",
+    " | reine geschrieben, auch mehr sachen",
+    " | geschrieben. | f 1 | 6",
+    "d. 14 dit. | An dH. Surrogator Radowickÿ",
+    " | wie Er das Gericht wegen dieser",
+    " | sach hielte An Eßen, trinken, wein",
+    " | Futter heu. etc. etc. ver un Kostet | f |"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek wydatków Chojnic z czerwca i lipca 1730 r. w sporze o pieniądze Sonnenberga, których żądała księżna Radziwiłłowa. Miasto płaciło za posłańców z listami, dwa wyjazdy delegatów do księżnej do Człuchowa, protestację w Tucholi, przepisywanie pism i utrzymanie sędziego Radowickiego. Księżnej zawieziono wino, przyprawy, chleb i wiśnie.",
+ "osoby": [
+  [
+   "Joann Sonnenbergs",
+   "Joann Sonnenberg",
+   "o jego pieniądze ulokowane u miasta toczył się spór",
+   ""
+  ],
+  [
+   "dH. Sonnenberg",
+   "Sonnenberg",
+   "adresat listów miasta",
+   ""
+  ],
+  [
+   "Christ. Fr. Kohls",
+   "Christian Friderich Kohlß",
+   "burmistrz lub rajca (Consul), delegat miasta do księżnej",
+   "Chojnice"
+  ],
+  [
+   "Joann Math. Less",
+   "Joann Matthias Lesse",
+   "delegat miasta do księżnej",
+   "Chojnice"
+  ],
+  [
+   "Jacob. Phyl. Tischer",
+   "Philipp Jacob Tischer",
+   "delegat miasta z trzeciego ordynku",
+   "Chojnice"
+  ],
+  [
+   "Gjagiecki",
+   "",
+   "patron (prawnik), jeździł do niego delegat miasta",
+   ""
+  ],
+  [
+   "Joan Wolff",
+   "Joann Wolff",
+   "prezydent miasta, delegat do księżnej",
+   "Chojnice"
+  ],
+  [
+   "Esaias Senff",
+   "Esaias Senff",
+   "ławnik, delegat miasta do księżnej",
+   "Chojnice"
+  ],
+  [
+   "Joann Heinr. Kühn",
+   "Johann H. Kühn",
+   "ławnik, delegat miasta do księżnej",
+   "Chojnice"
+  ],
+  [
+   "Martin Klat",
+   "Martin Klatt",
+   "delegat miasta z trzeciego ordynku",
+   "Chojnice"
+  ],
+  [
+   "Joann Gaiecki",
+   "",
+   "dostał 30 złotych za podróż i pracę w sprawie miasta",
+   ""
+  ],
+  [
+   "Radowickÿ",
+   "Świętosław Radowicki",
+   "sędzia surogator, prowadził sąd w tej sprawie",
+   ""
+  ],
+  [
+   "Fürstin",
+   "Anna Radziwiłł",
+   "księżna, żądała od miasta wypłaty pieniędzy Sonnenberga",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Tuchola"
+ ],
+ "daty": [
+  "1730-06",
+  "1730-07-07",
+  "1730-07-10",
+  "1730-07-13",
+  "1730-07-14"
+ ],
+ "uwagi": "Lewa strona to ta sama karta 58 co na skanie 49, częściowo zakryta czystą kartką, więc jej nie powtórzono. Tytuł rachunku ma wyraźnie imię „Joann” Sonnenberg, choć w innych pismach chodzi o Christiana; może to pomyłka pisarza albo spadkobierca. Wiersz z 7 lipca o surogatorze wciśnięto później i drugiej linijki nie udało się odczytać; kwoty nie wpisano ani tam, ani przy 14 lipca. „Gjagiecki” i „Gaiecki” to może ta sama osoba. Znak przed „ohm wein” i „Ries Papier” odczytano jako ½, ale może to być „vor”. Cyfra 3 u tego pisarza przypomina 9."
+}

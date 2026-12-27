@@ -1,0 +1,161 @@
+{
+ "skan": 49,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "58",
+   "tekst": [
+    "Simon Bucholtz",
+    "[?] O.",
+    "Paul. Schnaase",
+    "Johann Vergihn",
+    "Johann Mogge",
+    "J A Voigt.",
+    "Johann Wolff.",
+    "Martin Heger[?]",
+    "Wegen dieses in gegenwärtiger Obli-",
+    "gation enthaltenen Capitals der 7000 f",
+    "verbleibet die Stadt denen Herren",
+    "Creditoribus annoch an Interressen",
+    "159 f prß schuldig.",
+    "A(nn)o 1719 d(en) 6 [...] hierauf gezahlt f 60. JWolff",
+    "Eodem Anno et Dato habe Hl Sonnebergen",
+    "die übriegen f 99 entrichtet. SAPoltzin",
+    "(Locus Sigilli",
+    "Civit. Conic.)",
+    "A(nn)o 1722 Festo S Michaelis sind die dreyjährig restirende",
+    "Zinsen, von dem a Tergo specificirten Capital der 7000 f",
+    "mit 1260 f entrichtet und auf die Capital Sum(m)e 600 f be-",
+    "zahlt worden, so daß die Stadt annoch schuldig",
+    "bleibet 6400 f, sage Sechs tausend Vierhundert Gulden",
+    "P Schnaase | Goedtke",
+    "p.t. ProConsul.",
+    "A(nn)o 1724. d(en) 18ten Febr ad rationem",
+    "der von obbenannten Capital",
+    "verfloßenen Interressen gezahl[...]",
+    "Zwohundert f sage 200 Gulden",
+    "J Vergihn",
+    "Daß vorstehende Copey mit dem mir",
+    "vor-",
+    "A(nn)o 1724 d(en) 11 May ist der rest bis S. Michaelis 1723 wegen Capital",
+    "6400 mit 184 f richtig gezahlet Joh. Spielman",
+    "1724. Michael die Interessen gezahlt",
+    "mit f. - 384[?]. - P Schnaase.",
+    "A(nn)o 1726 den 25 Febr auf das vorige 1725 Jahr zahlt ad",
+    "rationen Interressen 142 f M. Kohls",
+    "Noch den 31t(en) Julii den übrie-",
+    "gen rest der rückständi-",
+    "gen Interresse des vorig",
+    "Jahres gezahlt mit - 242. f",
+    "f 382",
+    "A(nn)o 1726. d(en) 19t(en) Octbr die gefällige S. Michaelis",
+    "Termin Interressen gezahlt worden mit - f 384.",
+    "M. Kohls mppria"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "59",
+   "tekst": [
+    "Specyfikacja wydatków miejskich związanych ze sprawą depozytu",
+    "\"Sonnenberg\"."
+   ]
+  }
+ ],
+ "streszczenie": "Odpis podpisów pod skryptem dłużnym Chojnic z 1719 r. i zapisów o spłacie długu wobec spadkobierców Sonnenberga. W 1722 r. miasto zapłaciło zaległe odsetki 1260 złotych i 600 złotych kapitału, więc zostało 6400 złotych długu. Dalsze zapisy z lat 1724–1726 dotyczą odsetek, po 384 złote rocznie.",
+ "osoby": [
+  [
+   "Simon Bucholtz",
+   "Simon Buchholtz",
+   "podpisany pod skryptem dłużnym miasta",
+   "Chojnice"
+  ],
+  [
+   "Paul. Schnaase",
+   "Paulus Schnase",
+   "podpisany pod skryptem dłużnym miasta, w 1722 r. burmistrz (ProConsul)",
+   "Chojnice"
+  ],
+  [
+   "Johann Vergihn",
+   "Joann Vergin",
+   "podpisany pod skryptem dłużnym miasta, w 1724 r. zapisał wypłatę odsetek",
+   "Chojnice"
+  ],
+  [
+   "Johann Mogge",
+   "Johann Mogge",
+   "podpisany pod skryptem dłużnym miasta",
+   "Chojnice"
+  ],
+  [
+   "J A Voigt",
+   "Joann Andreas Voigt",
+   "podpisany pod skryptem dłużnym miasta",
+   "Chojnice"
+  ],
+  [
+   "Johann Wolff",
+   "Joann Wolff",
+   "podpisany pod skryptem dłużnym miasta, w 1719 r. zapisał wypłatę odsetek",
+   "Chojnice"
+  ],
+  [
+   "Martin Heger",
+   "",
+   "podpisany pod skryptem dłużnym miasta",
+   "Chojnice"
+  ],
+  [
+   "Sonnebergen",
+   "Sonnenberg",
+   "wierzyciel miasta, odebrał odsetki w 1719 r.",
+   ""
+  ],
+  [
+   "SAPoltzin",
+   "Simon Andreas Poltzin",
+   "zapisał wypłatę odsetek w 1719 r.",
+   "Chojnice"
+  ],
+  [
+   "Goedtke",
+   "Goedtke",
+   "podpisany pod zapisem o spłacie z 1722 r.",
+   "Chojnice"
+  ],
+  [
+   "Joh. Spielman",
+   "Johan Spielman",
+   "zapisał wypłatę odsetek w 1724 r.",
+   "Chojnice"
+  ],
+  [
+   "M. Kohls",
+   "Martin Kohlß",
+   "zapisał wypłaty odsetek w 1726 r.",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1719",
+  "1722-09-29",
+  "1724-02-18",
+  "1724-05-11",
+  "1724-09-29",
+  "1726-02-25",
+  "1726-07-31",
+  "1726-10-19"
+ ],
+ "uwagi": "Podpisy „Simon Bucholtz” do „Johann Wolff.” stoją w kolumnie po lewej stronie zapisów, a „Martin Heger” po prawej, nad zapisem z 1722 r.; drugą literę tego nazwiska można czytać różnie, maszynopis na skanie 48 ma „Heger”. Zapisy od „Ao 1724 den 11 May” do końca są na górnej połowie karty, do góry nogami. Nazwa miesiąca przy 1719 r. jest poprawiana i zamazana (może grudzień albo październik). W kwocie 384 z 1724 r. środkowa cyfra jest poprawiana; 6 procent od 6400 daje 384. Suma 142 i 242 to 384, ale pisarz napisał 382. Poświadczenie „Daß vorstehende Copey” ma ciąg dalszy na karcie 57 (skan 47). Prawa strona to maszynopis archiwum położony na rachunku, który przepisano na skanie 50."
+}

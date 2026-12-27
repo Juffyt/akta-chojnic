@@ -1,0 +1,82 @@
+{
+ "skan": 47,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "56",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "57",
+   "tekst": [
+    "vorgezeugten Original so wohl in Ansehung des Innhalts",
+    "als auch der wie auch der unterstehenden Rubriquen",
+    "in allem gleichlautend, solches wird hiedurch pflichtmäßig",
+    "attestiret. Colberg d(en) 3t(en) Januar 1764.",
+    "Von Königl Preußischen",
+    "Gouvernements Gerichts wegen",
+    "FGSchroener",
+    "Gouvernements und der Gar-",
+    "nison Auditeur",
+    "(Colbergsches[?]",
+    "Gouvernements",
+    "Siegel)",
+    "Odpis kopii wykazu kwot składających się na depozyt",
+    "\"Sonnenberg\".",
+    "Wykaz sporządzono na źyczenie Frantzkego,dypl.inź.",
+    "kapitana fortu kołobrzeskiego.",
+    "Klauzula o zgodności kopii z oryginałem.",
+    "(m.pieczęci rządowej",
+    "kołobrzeskiej)",
+    "(-)F.G.Schröner,audytor rzą-",
+    "dowy i garnizonowy.",
+    "Pergamin król.m.Chojnice wystawiony dla spadkobierców",
+    "Chrysziana Sonnenberga na kwotę siedmiu tysięcy(7000,-)",
+    "florenów p.mon.,którą miasto winne jest spdkobiercom po",
+    "dokonaniu sprawiedliwego przeliczenia z powodu wystawia-",
+    "nych 3-krotnie w latach 1692,1693 i 1714 obligacji,aktórą",
+    "po doliczeniu 6 % zobowiązuje się za półrocznym terminem"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie urzędowego poświadczenia z Kołobrzegu z 3 stycznia 1764 r.: audytor garnizonu F. G. Schroener stwierdza, że odpis skryptu dłużnego Chojnic zgadza się z oryginałem. Pod nim leży maszynopis archiwum, który streszcza ten odpis: miasto było winne spadkobiercom Christiana Sonnenberga 7000 złotych na 6 procent.",
+ "osoby": [
+  [
+   "FGSchroener",
+   "F. G. Schroener",
+   "audytor gubernatorstwa i garnizonu, poświadczył odpis",
+   "Kołobrzeg"
+  ],
+  [
+   "Frantzkego",
+   "",
+   "według maszynopisu inżynier i kapitan twierdzy, na jego życzenie sporządzono odpis",
+   "Kołobrzeg"
+  ],
+  [
+   "Chrysziana Sonnenberga",
+   "Christian Sonnenberg",
+   "zmarły wierzyciel miasta, dług należał się jego spadkobiercom",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Kołobrzeg",
+  "Chojnice"
+ ],
+ "daty": [
+  "1764-01-03",
+  "1692",
+  "1693",
+  "1714"
+ ],
+ "uwagi": "Poświadczenie zaczyna się na karcie 58 (skan 49) słowami „Daß vorstehende Copey mit dem mir vor-”. Napis w kółku zastępuje w odpisie pieczęć. Od słów „Odpis kopii” to maszynopis archiwum, który zakrywa dolną część strony (odsłoniętą na skanie 48) i ma ciąg dalszy na skanie 48; błędy „Chrysziana”, „spdkobiercom” i „aktórą” są w nim samym. W maszynopisie „ź” stoi w miejscu „ż”; przepisano jak w oryginale. „Frantzke” to zapewne Ludwig von Franscky ze skanu 52. Lewa strona jest pusta."
+}

@@ -1,0 +1,114 @@
+{
+ "skan": 48,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "56",
+   "tekst": [
+    "wypowiedzenia wypłacić.",
+    "Chojnice,dnia św.Michała Archanioła 1719 r.",
+    "Na odwrocie rozliczenie procentów i naleźności poszcze-",
+    "gólnym wierzycielom i dłuźnikom.",
+    "Nazwiska w/wymienionych :Szymon Buchholtz,Paweł Schnase,",
+    "Jan Vergihn,Jan Mogge,Jost Voigt,Jan Wolff,Marcin Heger,",
+    "M.Kohls."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "57",
+   "tekst": [
+    "Membrana Königl Stadt",
+    "Conitz gegeben Weyland",
+    "Herren Christian Sonnen-",
+    "bergs Erben auf die Summa der",
+    "Sieben Tausend sage 7000 f preuß",
+    "Müntze, welche nach geschehener",
+    "richtiger Verrechnung, wegen der",
+    "dreyen ehmalig de A(nn)o 1692. 1693.",
+    "und 1714. von sich gegebenen Obliga-",
+    "tionen die Stadt annoch schuldig",
+    "verbleibet und bey jähriger",
+    "Provision a 6 f pro Centum nach",
+    "halb jähriger Auffkündigung zu",
+    "restituiren versprochen. Datum",
+    "Conitz d. S. Michaelis Archangeli",
+    "Anno 1719."
+   ]
+  }
+ ],
+ "streszczenie": "Odpis nagłówka skryptu dłużnego Chojnic z dnia św. Michała 1719 r. Po rozliczeniu trzech dawnych obligacji z lat 1692, 1693 i 1714 miasto było winne spadkobiercom Christiana Sonnenberga 7000 złotych pruskich, na 6 procent rocznie i z półrocznym wypowiedzeniem. Obok koniec maszynopisowego streszczenia z listą podpisanych.",
+ "osoby": [
+  [
+   "Christian Sonnen-\nbergs",
+   "Christian Sonnenberg",
+   "zmarły wierzyciel miasta, dług należał się jego spadkobiercom",
+   ""
+  ],
+  [
+   "Szymon Buchholtz",
+   "Simon Buchholtz",
+   "podpisany pod skryptem dłużnym miasta",
+   "Chojnice"
+  ],
+  [
+   "Paweł Schnase",
+   "Paulus Schnase",
+   "podpisany pod skryptem dłużnym miasta",
+   "Chojnice"
+  ],
+  [
+   "Jan Vergihn",
+   "Joann Vergin",
+   "podpisany pod skryptem dłużnym miasta",
+   "Chojnice"
+  ],
+  [
+   "Jan Mogge",
+   "Johann Mogge",
+   "podpisany pod skryptem dłużnym miasta",
+   "Chojnice"
+  ],
+  [
+   "Jost Voigt",
+   "Joann Andreas Voigt",
+   "podpisany pod skryptem dłużnym miasta",
+   "Chojnice"
+  ],
+  [
+   "Jan Wolff",
+   "Joann Wolff",
+   "podpisany pod skryptem dłużnym miasta",
+   "Chojnice"
+  ],
+  [
+   "Marcin Heger",
+   "",
+   "podpisany pod skryptem dłużnym miasta",
+   "Chojnice"
+  ],
+  [
+   "M.Kohls",
+   "Martin Kohlß",
+   "zapisał wypłaty odsetek",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1719-09-29",
+  "1692",
+  "1693",
+  "1714"
+ ],
+ "uwagi": "Górna część prawej strony (poświadczenie z Kołobrzegu z 1764 r.) jest taka sama jak na skanie 47 i tam ją przepisano; tutaj podano tylko część dolną, na skanie 47 zakrytą maszynopisem. Lewa strona to maszynopis archiwum, dokończenie ze skanu 47. W maszynopisie „ź” stoi w miejscu „ż”; przepisano jak w oryginale. „Jost Voigt” to błąd maszynopisu: w rękopisie na skanie 49 stoi „J A Voigt”."
+}

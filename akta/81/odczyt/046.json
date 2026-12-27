@@ -1,0 +1,58 @@
+{
+ "skan": 46,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "54",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "55",
+   "tekst": [
+    "Pokwitowanie księźny A.Radziwiłłowej odbioru od miasta",
+    "Chojnice kwoty 6400,-flor.pr.tytułem odszkodowania za skra-",
+    "dzione przez Sonnenberga naleźności skarbowe starostwa człu",
+    "chowskiego.",
+    "Na pokwitowane odszkodowanie składa się zdeponowana on-",
+    "giś jako poźyczka dla miasta udzielona przez Sonnenberga",
+    "kwota 6400,-fl.pr.",
+    "Wystawiono na zamku w Białej(Podlaskiej ?),dnia 25.06.",
+    "1738 r.",
+    "(-)A.Radziwiłłowa",
+    "autograf i pieczęć"
+   ]
+  }
+ ],
+ "streszczenie": "Maszynopisowe streszczenie kwitu księżnej Anny Radziwiłłowej ze skanu 45. Księżna potwierdza, że Chojnice wypłaciły jej 6400 złotych pruskich jako odszkodowanie za pieniądze starostwa człuchowskiego, które miał przywłaszczyć Sonnenberg. Suma pochodziła z pożyczki, której Sonnenberg udzielił kiedyś miastu.",
+ "osoby": [
+  [
+   "A.Radziwiłłowej",
+   "Anna Radziwiłł",
+   "księżna, wystawiła kwit",
+   ""
+  ],
+  [
+   "Sonnenberga",
+   "Sonnenberg",
+   "oskarżony o przywłaszczenie dochodów starostwa człuchowskiego, pożyczył miastu pieniądze",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Biała Podlaska"
+ ],
+ "daty": [
+  "1738-06-25"
+ ],
+ "uwagi": "Prawa strona to maszynopis archiwum, streszczenie rękopisu ze skanu 45, a nie źródło z epoki. Znak zapytania przy „Podlaskiej” pochodzi z maszynopisu. W maszynopisie „ź” stoi w miejscu „ż”; przepisano jak w oryginale. Lewa strona to puste odwrocie kwitu: widać tylko przebijające pismo i ślad pieczęci."
+}
