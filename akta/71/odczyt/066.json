@@ -1,0 +1,183 @@
+{
+ "skan": 66,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "102d",
+   "tekst": [
+    "/113/Skrypt dłużny m.Chojnice wystawiony Janowi Klaht na kwotę",
+    "500 guldenów pr. i dalej jak uprzednio.",
+    "Chojnice,dnia 25 czerwca 1739 r.",
+    "Jan Wolff,prez. | Marcin Kohls | Jan Spielmann",
+    "Jakub Tietz | Jerzy Lesse | Szymon G.Pahncke",
+    "Jan Krzysztof Rhein | Jan Haasemann",
+    "/99/Skrypt dłużny m.Chojnice wystawiony Teodowrowi Wolszlegerow[...]",
+    "z Ruhenwalde na kwotę 950 guld.i dalej jak wyżej.",
+    "Chojnice-ratusz,dnia 16 lipca 1740 r.",
+    "I.M.Lesse,prez. | M.Kohls | Jan Spielman | A.Kuppisch",
+    "Szymon G.Pahncke | Jerzy Werner | Marcin Korn | Piotr Zacher[...]",
+    "JC.Klein | Mateusz Fleischhauer",
+    "/9/Pokwitowanie odbioru odsetek w kwocie 120 fl.od kapitału",
+    "w sumie 2000 fl.pożyczonego miastu Chojnice.",
+    "Chojnice,dnia 25 czerwca 1711 r.",
+    "/-/B Wollschleger."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "103",
+   "tekst": [
+    "Membr[...] C[...]",
+    "Conicensis data G[...]so[?] et [...]",
+    "Lipinski super summa[?] trece[...]",
+    "rum floren[...]",
+    "[...]",
+    "ter et effe[...]",
+    "[...]",
+    "sexta[?] [...] semestri[?] [...]",
+    "bona et currente moneta re[...]",
+    "ad[?] provisionem de summ[...]",
+    "à 6 flor: pro centum an[...]",
+    "[...]cipative soluturam, p[...]",
+    "se [...]s[...]it et obligat. Dat.",
+    "[...]ij, Festo SS.[?] Simonis et [...]",
+    "[...]stolorum, Anno millesimo se[...]",
+    "[...]e[...]tesimo trigesimo tertio."
+   ]
+  }
+ ],
+ "streszczenie": "Łaciński skrypt dłużny Chojnic dla Lipińskiego na 300 florenów na 6 procent, wydany w święto św. Szymona i Judy (28 października) 1733 r.; brzegi zaklejone, środek zatarty. Obok współczesny maszynopis streszcza skrypty z 1739 r. (500 guldenów) i 1740 r. (950 guldenów) oraz kwit z 1711 r. na 120 florenów odsetek.",
+ "osoby": [
+  [
+   "Lipinski",
+   "Michał Lipiński",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Janowi Klaht",
+   "Jan Klaht",
+   "wierzyciel miasta",
+   ""
+  ],
+  [
+   "Jan Wolff",
+   "Joann Wolff",
+   "prezydent miasta, podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Marcin Kohls",
+   "Martin Kohlß",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jan Spielmann",
+   "Johan Spielman",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jakub Tietz",
+   "Jakub Tietz",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Lesse",
+   "George Lesse",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Szymon G.Pahncke",
+   "Simon Gottfried Pahncke",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jan Krzysztof Rhein",
+   "Jan Krzysztof Rhein",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jan Haasemann",
+   "Johann Haasemann",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Teodowrowi Wolszlegerow[...]",
+   "Teodor Wolszleger",
+   "wierzyciel miasta",
+   "Ruhenwalde"
+  ],
+  [
+   "I.M.Lesse",
+   "Joann Matthias Lesse",
+   "prezydent miasta, podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "A.Kuppisch",
+   "Kuppisch",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Werner",
+   "George Werner",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Marcin Korn",
+   "M. Korn",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Piotr Zacher[...]",
+   "Peter Zachert",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "JC.Klein",
+   "J. C. Klein",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Mateusz Fleischhauer",
+   "Mateusz Fleischhauer",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "B Wollschleger",
+   "B. Wollszleger",
+   "wierzyciel miasta, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1711-06-25",
+  "1733-10-28",
+  "1739-06-25",
+  "1740-07-16"
+ ],
+ "uwagi": "Karta 102d to współczesny maszynopis archiwum, nie rękopis z epoki; imiona są w nim spolszczone, a wiersze urywają się w oprawie. Nad nią leży pusty odwrót innej kartki maszynopisu, też oznaczony 102d. Karta 103: pismo wyblakłe, brzegi zaklejone paskami, środek zasłania ślad pieczęci. Kwotę 300 florenów („trece[nto]rum”) potwierdzają odsetki 18 f na odwrocie (karta 104, skan 67). Imię Michał i daty porównane ze współczesnym streszczeniem na skanie 64, które podaje jednak 2400 florenów, niezgodnie z rękopisem. „Ruhenwalde” zostawiono w zapisie maszynopisu."
+}

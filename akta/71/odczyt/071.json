@@ -1,0 +1,211 @@
+{
+ "skan": 71,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "112",
+   "tekst": [
+    "JAVoigt. p.t. Præses mppria",
+    "Johann Wolff mppr[a]",
+    "GGiese mpp",
+    "C F. Kohls mpp.",
+    "Martin Kohls mppr.",
+    "Johann H Kühn",
+    "Stephan Seelig mpp",
+    "Martin Klatt",
+    "Ludwig Nitardi"
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "112",
+   "tekst": [
+    "Aō 1734 d 24 Septemt die Einjährige Intres(s) von Capital f 250. gezahlet – | f 15 Pfe[...]",
+    "Aō 1735 d(en) 24 Junÿ die Einjährige Intres(s) gezahlet mit – | f 15 Pfe[...]",
+    "Aō. 1736 d(en) 24 Junÿ die Einjährige Interes(s) gezahlet mit – | f 15 Lein[...]",
+    "Ano: 1737. d(en) 24 Júnÿ die ein Jährige Intresse gezahlt mit | f 15. G. Less[...]",
+    "Año: 1738. d 25 Junij die Ein Jährige Intresse gezahlt á 6. prC: mit | f 15. S. G. Pahn[...]",
+    "Año: 1739. d 26 Junij die Ein Jährige Intresse gezahlt á 6 prC: mit | f 15 \" S. G. Pahn[...]",
+    "Año: 1740. d 28 Junij die Ein Jährige Intresse gezahlt á 6 prC: mit | f 15 \" S. G. Pahn[...]",
+    "Año: 1741. d 30 Junij die Ein Jährige Intresse gezahlt á 6 prC: mit | f 15 \" S: G: Pahn[...]",
+    "Año 1744: d 18 Novbr Dreÿ Jahrige Intressen pro A° 1742. 43 & 44.",
+    "Die Stadt accordiret und bezahlet mit | f 15 JW Hil[...]",
+    "A° 1745 d 7 Julii die Ein Jährige Intresse à 6 pCto bezahlet mit | f 15 JW Hill[...]",
+    "A° 1746 d 19 Junÿ die Ein Jährige Intresse – a 6 procent bezahlt mit | f – 15 E C Koch:",
+    "A° 1747 d 1[?] Junÿ die Ein Jährige Intresse – a 6 procent bezahlt mit | f – 15 E C Koch:",
+    "A° 1748. d 26 Júnÿ die Ein Jährige Intress à 6 pr: gezahlt worden mit | f: 15. MKohls",
+    "A° 1749. d 10. 8tbr. die Ein Jährige Intress à 6 p. gezahlt mit – | f: 15. E: Senff.",
+    "A° 1750. & 1751. d. 6. Jul. Zweÿjährige Interess à 6 pC. gezahlt – | f. 30. JGEwerbec[...]",
+    "A° 1752. d. 25. Oct. einjährige Interesse à 6 pC. gezahlt. — | f. 15. JGEwerbeck",
+    "A°. 1753. d. 12. Sept. einjährige Provision à 6 pC. gezahlt. — | f. 15. JGEwerbeck",
+    "NB Künfftig wird laut Vergleich nur à 5 pCtum",
+    "Provision gezahlet. JGEwerbeck"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "113",
+   "tekst": [
+    "Membrana Königlicher",
+    "Stadt Conitz gegeben dem",
+    "Wohlehrwürdigen H(er)rn Joachim",
+    "Gottfried Hoffmann, Pastori zu",
+    "Bärenwalde, auf die Summe der",
+    "dreÿhundert Gulden preüssisch,",
+    "/: sage 300 f prß :/ so dem ærario derer",
+    "Priester-Wittiben zuständig ist, wel-",
+    "che Summe die Stadt baar empfan-",
+    "gen, und selbige nicht allein jährlich",
+    "mit 6 f pro centum zu verzinsen, son-",
+    "dern auch an guter gangbarer Mün-",
+    "tze, nach vierteljähriger geschehener",
+    "Auffkündigung, wiederum hierdurch",
+    "zu bezahlen versichert und verspricht.",
+    "Signatum Conitz, d. 26. Augusti,",
+    "Anno 1735."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej podpisy władz miasta oraz zapisy wypłat odsetek z lat 1734-1753 od pożyczki 250 zł (6%, rocznie 15 zł), której skrypt jest na poprzedniej karcie. Po prawej skrypt dłużny miasta z 26 sierpnia 1735 r. dla pastora Joachima Gottfrieda Hoffmanna z Bińcza na 300 złotych pruskich z kasy wdów po duchownych, na 6% rocznie.",
+ "osoby": [
+  [
+   "JAVoigt",
+   "Joann Andreas Voigt",
+   "urzędujący prezydent, podpisany pod skryptem",
+   "Chojnice"
+  ],
+  [
+   "Johann Wolff",
+   "Joann Wolff",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "GGiese",
+   "Gottfried Giese",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "C F. Kohls",
+   "Christian Friderich Kohlß",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Martin Kohls",
+   "Martin Kohlß",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Johann H Kühn",
+   "Johann H. Kühn",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Stephan Seelig",
+   "Stephan Seelig",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Martin Klatt",
+   "Martin Klatt",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Ludwig Nitardi",
+   "Ludwig Nitardi",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Lein[...]",
+   "Paul Leinert",
+   "podpisany przy wypłacie odsetek",
+   "Chojnice"
+  ],
+  [
+   "G. Less[...]",
+   "George Lesse",
+   "podpisany przy wypłacie odsetek",
+   "Chojnice"
+  ],
+  [
+   "S. G. Pahn[...]",
+   "Simon Gottfried Pahncke",
+   "podpisany przy wypłacie odsetek",
+   "Chojnice"
+  ],
+  [
+   "JW Hill[...]",
+   "Joann Wilhelm Hilley",
+   "podpisany przy wypłacie odsetek",
+   "Chojnice"
+  ],
+  [
+   "E C Koch",
+   "Christoph Ernst Koch",
+   "podpisany przy wypłacie odsetek",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "podpisany przy wypłacie odsetek",
+   "Chojnice"
+  ],
+  [
+   "E: Senff",
+   "Esaias Senff",
+   "podpisany przy wypłacie odsetek",
+   "Chojnice"
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "podpisany przy wypłacie odsetek",
+   "Chojnice"
+  ],
+  [
+   "Joachim\nGottfried Hoffmann",
+   "Joachim Gottfried Hoffmann",
+   "pastor, wierzyciel miasta",
+   "Bińcze"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Bińcze"
+ ],
+ "daty": [
+  "1734-09-24",
+  "1735-06-24",
+  "1735-08-26",
+  "1736-06-24",
+  "1737-06-24",
+  "1738-06-25",
+  "1739-06-26",
+  "1740-06-28",
+  "1741-06-30",
+  "1744-11-18",
+  "1745-07-07",
+  "1746-06-19",
+  "1748-06-26",
+  "1749-10-10",
+  "1751-07-06",
+  "1752-10-25",
+  "1753-09-12"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”. Zapisy o odsetkach stoją na karcie do góry nogami względem podpisów; dano je w osobnym bloku. Końce wierszy przy zszyciu są ucięte: nazwisko „Pfe[...]” przy latach 1734-1735 pozostaje nieustalone, „Lein[...]” to zapewne Paul Leinert, a „Pahn[...]” Pahncke. W zapisie z 1747 r. dzień jest zalany atramentem (16 lub 18). W zapisie z 1744 r. za trzy lata podano 15 zł. Pieczęć zakryta paskiem papieru. Na prawej karcie u góry przekreślony kredką numer „91”. Formy ujednolicone dopasowano do rękopisów ze skanów 71-80 („Stephan Selig” → „Stephan Seelig”); zapis w tekście bez zmian."
+}

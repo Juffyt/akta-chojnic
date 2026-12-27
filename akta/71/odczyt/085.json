@@ -1,0 +1,75 @@
+{
+ "skan": 85,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "138",
+   "tekst": [
+    "Publikata",
+    "z Slachetnego",
+    "Magistratu",
+    "Choynickiego",
+    "Kom(m)issu.",
+    "W Choynicach die 3.",
+    "Mens(is) Maji, An-",
+    "no Domini",
+    "1755to.",
+    "Publication durch den Land-Bothen geschehen,",
+    "daß kein Bürger beÿ Außwertigen solle ohne",
+    "Vorbewust des Rahts Schulden machen."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "138a",
+   "tekst": [
+    "/1/Pokwitowanie odbioru od m.Chojnice kwoty 277 guld.jako",
+    "odsetek za okres od wielkanocy 1744 r.do wielkanocy 1745 r.",
+    "od kapitału 3970 guld.ulokowanego w miejskiej kasie przez",
+    "starościnę człuchowską na rzecz zniszczonego miasta.",
+    "Człuchów,dnia 27 sierpnia 1745 r.",
+    "/-/Ludwik Kulesza,administrator",
+    "starostwa człuchowskiego",
+    "//",
+    "/53/Pokwitowanie odbioru od miasta Chojnice kwoty 104 guld.",
+    "jako odsetek od pożyczonego miastu kapitału 950 zł za lat 2",
+    "oraz przedawnionych odsetek w kwocie 52 guld.7,5 gr.w gotów-",
+    "ce.",
+    "Chojnice,dnia 20 grudnia 1743 r.",
+    "/-/Teodor Wolschläger."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrót obwieszczenia magistratu z 3 maja 1755 r. z polskim tytułem i niemiecką notatką, że woźny ogłosił zakaz zaciągania długów u obcych bez wiedzy rady. Po prawej współczesne opisy dwóch pokwitowań odsetek: Ludwika Kuleszy z 27 sierpnia 1745 r. i Teodora Wolschlägera z 20 grudnia 1743 r.",
+ "osoby": [
+  [
+   "Ludwik Kulesza",
+   "Ludwik Kulesza",
+   "administrator starostwa człuchowskiego, pokwitował odbiór odsetek",
+   "Człuchów"
+  ],
+  [
+   "Teodor Wolschläger",
+   "Teodor Wolschläger",
+   "wierzyciel miasta, pokwitował odbiór odsetek",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1755-05-03",
+  "1745-08-27",
+  "1743-12-20"
+ ],
+ "uwagi": "Karta 138 to odwrót karty 137 (skan 84), której tekst przebija. Karta 138a to współczesny maszynopis archiwum z opisami dokumentów. W nazwisku „Wolschläger” litera nadbita, zapewne ä."
+}

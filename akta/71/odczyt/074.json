@@ -1,0 +1,203 @@
+{
+ "skan": 74,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "118",
+   "tekst": [
+    "Johann Wolff pr. Consul. mppr",
+    "C F. Kohls. mpp.",
+    "M: Kohls.",
+    "JM Lesse.",
+    "J. H. Kühn",
+    "Georg Lesse",
+    "Martin Klatt",
+    "Johan Pechner[?]"
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "118",
+   "tekst": [
+    "[...]737 d 23 Maÿ: die ein Jährige Intresse a 6 pro Cent. gezahl[t]. | f 12 .gr \" G. Lesse",
+    "[...]738. d 22 Maij. die Ein Jährige Intresse á 6 prCent: gezahlt | f 12 \" S. G. Pahncke",
+    "[...]39. d 21 Maij. die Ein Jährige Intresse á 6 prCent: gezahlt | f 12 \" S. G. Pahncke.",
+    "[...]40. d 25 Maij. die Ein Jährige Intresse á 6 prCent: gezahlt | f 12 \" S. G: Pahncke:",
+    "[...]741. d 6 Junij. die Ein Jährige Intresse á 6 prCent: gezahlt | f 12 \" S: G: Pahncke",
+    "[...]744. d 18 Novbr: Dreÿ Jährige Intressen pro A° 1742: 43: & 44 ver-",
+    "accordiret und bezahlet mit — | f 12 \" JWHilleÿ",
+    "[...]745 d 7 Julii die Ein Jahrige Intresse à 6 pCto bezahlet mit | f 12 \" JWHilleÿ",
+    "[...] 1746 d 24 Maÿ. die Ein Jehrige Intrese a 6 pro Cent ge- | f. 12 E C Koch",
+    "[...] 1747 d 16 Junÿ die Ein Jährige Intrese a 6 pro Cent ge- zahlt | f 12 E C Koch:",
+    "A° 1748 d 19 Júnÿ die ein Jährige Intressen à 6 pro: gezahlt mit . | prß:[?] 12 MKohls mpp",
+    "A° 1749 d 10. Octobr. die ein Jährige Intressen a 6 p. gezahlt mit | f. 12 E: Senff.",
+    "A° 1751. d. 6. Jul. Zweÿjährige Interessen à 6 pC. gezahlt mit | f. 24. JGEwerbeck",
+    "A°. 1752. d. 25. Oct einjährige Provision entrichtet mit | f 12. JGEwerbeck",
+    "A°. 1753. d. 11. Sept einjährige Provision entrichtet mit | f. 12. JGEwerbeck",
+    "NB künfftig wird nur à 5 pCto verinteressiret. JGE."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "119",
+   "tekst": [
+    "Membrana Civitatis Regiæ",
+    "Conicensis data Illustr(i) et",
+    "Admodum Reverendo Domin[o]",
+    "Laurentio Tomaszewski",
+    "Ecclesiæ Pruszynensis",
+    "Parocho",
+    "super Summam Sexcentorum",
+    "floren: polon: mon: pruthen:",
+    "/dico 600 fl:/ quam Civitas real[i-]",
+    "ter et effective levavit et per-",
+    "cepit, et prævia trium mensium",
+    "avisatione in bona et current[i]",
+    "moneta una cum provisionibus",
+    "a quinq(ue) pro Centum pendendis",
+    "se restitu[ra]m et redditura[m]",
+    "inscribit et obligat. Datum",
+    "Conicij die 23 mensis Junij Ann[o]",
+    "Domini millesimo septingentesi-",
+    "mo trigesimo octavo."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "119",
+   "tekst": [
+    "Inducta[?] in Acta ~~[...]~~ Castrens: Walcens:[?]",
+    "Feria Secunda ante F(estu)m S(an)ctæ Mariæ Ma-",
+    "gdalenæ p(rox)i(m)a[?] Anno D(omi)ni 1738"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej podpisy pod skryptem dla pastora Joanna Wilcka (200 zł) i zapisy wypłat odsetek z lat 1737-1753, po 12 zł rocznie. Po prawej łaciński skrypt dłużny miasta z 23 czerwca 1738 r. dla proboszcza Wawrzyńca Tomaszewskiego na 600 florenów polskich w monecie pruskiej, na 5% rocznie. Boczny dopisek mówi o wpisaniu skryptu do akt grodzkich.",
+ "osoby": [
+  [
+   "Johann Wolff",
+   "Joann Wolff",
+   "burmistrz, podpisany pod skryptem",
+   "Chojnice"
+  ],
+  [
+   "C F. Kohls",
+   "Christian Friderich Kohlß",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "M: Kohls",
+   "Martin Kohlß",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "JM Lesse",
+   "Joann Matthias Lesse",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "J. H. Kühn",
+   "Johann H. Kühn",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Georg Lesse",
+   "George Lesse",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Martin Klatt",
+   "Martin Klatt",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Johan Pechner[?]",
+   "Johan Pechner",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "G. Lesse",
+   "George Lesse",
+   "podpisany przy wypłacie odsetek",
+   "Chojnice"
+  ],
+  [
+   "S. G. Pahncke",
+   "Simon Gottfried Pahncke",
+   "podpisany przy wypłacie odsetek",
+   "Chojnice"
+  ],
+  [
+   "JWHilleÿ",
+   "Joann Wilhelm Hilley",
+   "podpisany przy wypłacie odsetek",
+   "Chojnice"
+  ],
+  [
+   "E C Koch",
+   "Christoph Ernst Koch",
+   "podpisany przy wypłacie odsetek",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "podpisany przy wypłacie odsetek",
+   "Chojnice"
+  ],
+  [
+   "E: Senff",
+   "Esaias Senff",
+   "podpisany przy wypłacie odsetek",
+   "Chojnice"
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "podpisany przy wypłacie odsetek",
+   "Chojnice"
+  ],
+  [
+   "Laurentio Tomaszewski",
+   "Wawrzyniec Tomaszewski",
+   "proboszcz, wierzyciel miasta",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1737-05-23",
+  "1738-05-22",
+  "1738-06-23",
+  "1738-07-21",
+  "1739-05-21",
+  "1740-05-25",
+  "1741-06-06",
+  "1744-11-18",
+  "1745-07-07",
+  "1746-05-24",
+  "1747-06-16",
+  "1748-06-19",
+  "1749-10-10",
+  "1751-07-06",
+  "1752-10-25",
+  "1753-09-11"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”. Zapisy o odsetkach stoją na karcie do góry nogami względem podpisów; dano je w osobnym bloku. Początki dat są ucięte przy zszyciu. Ostatni podpis po lewej jest niepewny, możliwe też „Bechner”. Siedziba parafii „Ecclesiæ Pruszynensis” (zapewne Pruszcz) nie jest pewna, dlatego nie trafiła do miejsc. Dopisek przy prawym brzegu biegnie pionowo; ostatnie słowo pierwszego wiersza (nazwa grodu, może Wałcz) jest niepewne. Datę dopisku policzono jako poniedziałek przed 22 lipca 1738 r."
+}

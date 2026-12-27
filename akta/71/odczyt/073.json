@@ -1,0 +1,143 @@
+{
+ "skan": 73,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "116",
+   "tekst": [
+    "Johann Wolff pr. Consul, mppra",
+    "C: F: Kohls. mpp",
+    "Martin Kohls mppr.",
+    "JM Lesse.",
+    "Paul Leinert.",
+    "Georg Lesse.",
+    "Martin Klatt",
+    "Johan Pächner[?]"
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "116",
+   "tekst": [
+    "[...]no 1737. d 15 Maÿ die ein Jährige Intresse gezahlt | f. 12 gr[?] \" G. Lesse",
+    "[...]o 1738. d 15 Maij. die Ein Jährige Intresse gezahlt | f 12. \" S. G. Pahncke.",
+    "[...]o: 1739. d 17 Junij die Ein Jährige Intresse gezahlt | f 12 \" S. G. Pahncke.",
+    "[...]o: 1740. d 31 Maij die Ein Jährige Intresse gezahlt | f 12 \" S. G. Pahncke.",
+    "[...]o: 1741. d 2 Maij. die Ein Jährige Intresse gezahlt | f 12 \" S. G: Pahncke."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "117",
+   "tekst": [
+    "Membrana Königlicher Stadt",
+    "Conitz gegeben dem Wohlehr-",
+    "würdigen H(er)rn Joann Wilck, wohl-",
+    "verdientem ältesten Pastori al-",
+    "hier, über die Summe von zweÿ",
+    "hundert Guld[e]n preüssisch, /: sage",
+    "200 f prß :/ so de[...] derer Priester-",
+    "Wittiben zugehör[...] sind, und die Stadt",
+    "zu ihrer Nothdurf[...]t empfangen.",
+    "Selbiges Capital verspricht die Stadt",
+    "nicht allein jährlich mit 6 f pro cent",
+    "richtig zu verzinsen, sondern auch",
+    "nach vorhergegangener vierteljäh-",
+    "riger Aufkündigung an guter und",
+    "gangbarer Müntze wiederum ab-",
+    "zugeben und zu bezahlen. Gege-",
+    "ben Rahthauß Conitz, d. 18. Maji,",
+    "A° 1736.",
+    "no 3."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej podpisy pod skryptem dla Jacoba Grabowicza (200 zł) i zapisy wypłat odsetek z lat 1737-1741, po 12 zł rocznie. Po prawej skrypt dłużny miasta z 18 maja 1736 r. dla Joanna Wilcka, najstarszego pastora w Chojnicach, na 200 złotych pruskich z kasy wdów po duchownych, na 6% rocznie.",
+ "osoby": [
+  [
+   "Johann Wolff",
+   "Joann Wolff",
+   "burmistrz, podpisany pod skryptem",
+   "Chojnice"
+  ],
+  [
+   "C: F: Kohls",
+   "Christian Friderich Kohlß",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Martin Kohls",
+   "Martin Kohlß",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "JM Lesse",
+   "Joann Matthias Lesse",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Paul Leinert",
+   "Paul Leinert",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Georg Lesse",
+   "George Lesse",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Martin Klatt",
+   "Martin Klatt",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Johan Pächner[?]",
+   "Johan Pechner",
+   "podpisany pod skryptem w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "G. Lesse",
+   "George Lesse",
+   "podpisany przy wypłacie odsetek",
+   "Chojnice"
+  ],
+  [
+   "S. G. Pahncke",
+   "Simon Gottfried Pahncke",
+   "podpisany przy wypłacie odsetek",
+   "Chojnice"
+  ],
+  [
+   "Joann Wilck",
+   "Joann Wilck",
+   "najstarszy pastor, wierzyciel miasta",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1736-05-18",
+  "1737-05-15",
+  "1738-05-15",
+  "1739-06-17",
+  "1740-05-31",
+  "1741-05-02"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „f”. Zapisy o odsetkach stoją na karcie do góry nogami względem podpisów; dano je w osobnym bloku. Początki słowa „Anno” są ucięte przy zszyciu. W dacie 17 czerwca 1739 r. dzień jest przeprawiony. Ostatni podpis po lewej jest niepewny, możliwe też „Bähner”; ta sama osoba podpisała się na skanie 74. Dziura w prawej karcie zabrała kilka liter w trzech wierszach. Na lewym brzegu widać litery z sąsiedniej karty. Na prawej karcie u góry przekreślony kredką numer „95”."
+}
