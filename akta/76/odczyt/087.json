@@ -1,0 +1,69 @@
+{
+ "skan": 87,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "182",
+   "tekst": [
+    "Quittance über die 33ste Rahte wegen",
+    "der Tunckel Mühl d(en) 17. April A(nn)o: 1733."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "183",
+   "tekst": [
+    "Odebrałem Z Miasta J. K Mci Choynic Trzy",
+    "dziestą Czwartą Ratę Septembrową W roku 1733",
+    "przypadaiącą Zlotych Polskich Trzy Tysiące dzie",
+    "więcset dico 3900 ato za Assygnatią Wielmoznego",
+    "J. M. Cgo Pana Leduchowskiego Podkomorzego Krze",
+    "mieckiego Marszałka na ten Czas Seymowego",
+    "tudziesz y za Assygnatią z Skarbu Ziem Prus",
+    "kich Regimentowi Dragonskemu Na Jasnieyszego",
+    "Krolewica J. M. C. Augusta raz na Zawsze Wy",
+    "daną Ktorą Summę iakom realnie Odebrał tak",
+    "Generalnie z Trzydziesty Czwarty Raty Kwituię",
+    "Datum de[?] Golub 15 Septembris A(nno) 1733",
+    "A de Jaeski mpp Chorązÿ"
+   ]
+  }
+ ],
+ "streszczenie": "Chorąży A. de Jaeski kwituje w Golubiu 15 września 1733 r. odbiór od Chojnic 3900 złotych polskich trzydziestej czwartej raty na regiment dragonów królewicza Augusta, z asygnacji Ledóchowskiego i skarbu ziem pruskich. Po lewej notatka na odwrocie kwitu ze skanu 86 o trzydziestej trzeciej racie z Tunkla.",
+ "osoby": [
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "podkomorzy krzemieniecki, dawny marszałek sejmowy, wystawca asygnacji",
+   ""
+  ],
+  [
+   "Krolewica J. M. C. Augusta",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "A de Jaeski",
+   "A. de Jaeski",
+   "chorąży regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Golub-Dobrzyń"
+ ],
+ "daty": [
+  "1733-04-17",
+  "1733-09-15"
+ ],
+ "uwagi": "Podpis „Jaeski” (możliwe „Jacski”) tą samą formą co na skanie 80, gdzie ten sam oficer pisze się „Fenderich”. „Krzemieckiego” tak w rękopisie, chodzi o podkomorzego krzemienieckiego. Słowo „de” przed „Golub” poprawiane i zlane z „Datum”. Piszący nie zawsze stawia kreskę w „ł” („Zlotych”). Obok podpisu pieczęć lakowa i ślad po jej odbiciu. Nad tekstem przekreślony znak w kształcie #. Karta 182 to odwrocie karty 181. Tunkel to młyn należący do Chojnic (skan 21). Skreślone starsze numery karty 183: 179 i 183 (grubym ołówkiem)."
+}

@@ -1,0 +1,54 @@
+{
+ "skan": 86,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "180",
+   "tekst": [
+    "quit Na pułrocznią pła[...]",
+    "do Hoynic w Roku 1733"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "181",
+   "tekst": [
+    "Von der Konitzer Miehl Tunckel habe empfangen",
+    "An Kopffgelder Vor d(a)ß hoch Lobl(iche) Cron Printzischen Regiment",
+    "Dragouner 4 fl 15 gl pohl. Welches hiemit Quitire",
+    "d(en) 33 Ratha d(en) 17 Aprill. 1733.",
+    "Paul[?] Rybinski mpp[?]",
+    "Lieut[...]"
+   ]
+  }
+ ],
+ "streszczenie": "Rybiński, zapewne porucznik, kwituje 17 kwietnia 1733 r. odbiór 4 złotych polskich 15 groszy pogłównego z chojnickiego młyna Tunkel na regiment dragonów królewicza, trzydziesta trzecia rata. Po lewej, na odwrocie kwitu ze skanu 85, notatka o półrocznej płacy z Chojnic z 1733 r.",
+ "osoby": [
+  [
+   "Cron Printzischen",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Rybinski",
+   "Rybiński",
+   "zapewne porucznik (Lieutenant) regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1733-04-17"
+ ],
+ "uwagi": "Koniec pierwszego wiersza karty 180 ginie w oprawie (zapewne „płacę”). Przed nazwiskiem wystawcy duży zakrętas P z drobnymi literami u góry, może „Paul” lub „Paw(eł)”; imię niepewne, więc w formie ujednoliconej samo nazwisko. Podobny podpis porucznika jest na skanie 77. Stopień pod podpisem skrócony, czytelne tylko „Li” i ciąg kresek przecięty zakrętasem. Przed „33 Ratha” stoi taki sam znak jak przed dniem miesiąca (d z zakrętasem), może w znaczeniu „die”. „d(a)ß” zapisane skrótem. Kwit nie podaje miejsca. Datę potwierdza notatka na odwrocie (skan 87). Nad tekstem przekreślony znak w kształcie #. Karta 180 to odwrocie karty 179. Tunkel to młyn należący do Chojnic (skan 21). Skreślone starsze numery karty 181: 177 i 157."
+}

@@ -1,0 +1,59 @@
+{
+ "skan": 89,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "186",
+   "tekst": [
+    "Qüittance über die 34ste ratha we„",
+    "gen des Tunckels, d(en) 25. 7br: 1733."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "187",
+   "tekst": [
+    "Tunkel hat auff das hoch Löbl. Cronprensche",
+    "Regiment Dragoner das Kontigenst der Lauditen[?]",
+    "Kopffgelder Laut Asignation den 35 Rahta",
+    "Mit 4 fl. 15 gl: sage Vier gulden Venffzehn",
+    "groschen Pohl: Richtig an Mir abgetragen",
+    "Wor uber Quitire Conitz d. 19 Februar",
+    "1734",
+    "K. Powalski",
+    "Lieutenant",
+    "{Dico 4 fl. 15 gl.}"
+   ]
+  }
+ ],
+ "streszczenie": "Porucznik K. Powalski kwituje w Chojnicach 19 lutego 1734 r. odbiór 4 złotych polskich 15 groszy pogłównego z Tunkla, trzydziesta piąta rata na regiment dragonów królewicza. Po lewej notatka na odwrocie kwitu ze skanu 88 o trzydziestej czwartej racie z Tunkla.",
+ "osoby": [
+  [
+   "Cronprensche",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "K. Powalski",
+   "K. L. Powalski",
+   "porucznik regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1733-09-25",
+  "1734-02-19"
+ ],
+ "uwagi": "Wystawca to zapewne ten sam „K: L: Powalski” co na skanie 84 (tam rata 32 z 1732 r.); tu tylko inicjał K. „Lauditen” to zapewne laudirten (uchwalone), środek słowa niejasny. „Kontigenst” to Contingent, „Venffzehn” to fünfzehn (zgodnie z liczbą 15), „Cronprensche” to kronprinzische. Kreski nad „u” oddano jako zwykłe u. „Dico 4 fl. 15 gl.” napisane ukośnie w lewym dolnym rogu. Przy oprawie wystaje wąski pasek innej, dalszej karty z początkami wierszy spisu (m.in. „d. 31.”); nie przepisano go, zapewne to wykaz płatników z 31 maja 1734 r. zapowiedziany na skanie 90. Karta 186 to odwrocie karty 185. Tunkel to młyn należący do Chojnic (skan 21). Skreślone starsze numery karty 187: 183 i 161 (ostatnia cyfra niepewna)."
+}
