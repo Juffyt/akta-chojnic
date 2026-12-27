@@ -1,0 +1,55 @@
+{
+ "skan": 35,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "74",
+   "tekst": [
+    "Conitz wird qvietiret über eine simplam",
+    "an. 1736"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "71",
+   "tekst": [
+    "{~~199~~}",
+    "Der Conitzschen Plenipotentz",
+    "restirende Agenten-Simpeln.",
+    "[...]xa.",
+    "[...]3 \" 10 gl. | Conitz",
+    "[...] \" 20 \" | Baldenburg.",
+    "[...] \" – \" | Tauchel.",
+    "[...] \" 10 \" | Friedland.",
+    "[...] \" 20 \" | Hammerstein.",
+    "[...] \" 20 \" | Schlochau.",
+    "Eine jede dieser 5. ersteren",
+    "Städte restiret die 3.",
+    "letzten Simpeln; außer",
+    "Schlochau, welche 4.",
+    "Simpeln restiret."
+   ]
+  }
+ ],
+ "streszczenie": "Na karcie 74 jest dopisek o pokwitowaniu dla Chojnic za jedno simplum z 1736 r. Karta 71 to niedatowany wykaz zaległych simpli na agentów: Chojnice, Biały Bór, Tuchola, Debrzno i Czarne zalegają z trzema ostatnimi, a Człuchów z czterema.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Biały Bór",
+  "Tuchola",
+  "Debrzno",
+  "Czarne",
+  "Człuchów"
+ ],
+ "daty": [
+  "1736"
+ ],
+ "uwagi": "Karta 74 to odwrocie pokwitowania z karty 73. Pod nią leży pusta karta 70 z poprzedniego skanu. Lewy brzeg karty 71 schowany jest w oprawie, więc nie widać pełnych kwot. Nagłówek kolumny to zapewne „Taxa”, a według stawek z karty 67 chodziłoby o 33, 6, 10, 13, 6 i 6 fl. Uwaga po prawej jest objęta klamrą z nazwami miast. Rok 1736 dotyczy tylko karty 74."
+}

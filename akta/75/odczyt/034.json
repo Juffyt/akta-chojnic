@@ -1,0 +1,55 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "70",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "73",
+   "tekst": [
+    "{~~227~~[?]}",
+    "Daß die Erbb. von Conitz die von A° 1736 rück",
+    "ständige Simplam vor Sich und im Nahmen",
+    "derer unter Ihrer Plenipotentz stehenden",
+    "Erbb. Städte, Friedland, Schlochau, Ham̅erstein",
+    "und Baldenburg mit 60 f. dem Directorio",
+    "richtig eingeliefert wird hiemit quittirend",
+    "bescheiniget. Dirschau d(en) 9 Julÿ. 1738.",
+    "JG Ringeltauben",
+    "Secr(eta)rius mppria."
+   ]
+  }
+ ],
+ "streszczenie": "Pokwitowanie wystawione w Tczewie 9 lipca 1738 r. Chojnice wpłaciły dyrektorium 60 fl zaległego simplum z 1736 r. za siebie oraz za Debrzno, Człuchów, Czarne i Biały Bór, które reprezentowały.",
+ "osoby": [
+  [
+   "JG Ringeltauben",
+   "J. G. Ringeltauben",
+   "sekretarz, wystawca pokwitowania",
+   "Tczew"
+  ]
+ ],
+ "miejsca": [
+  "Tczew",
+  "Chojnice",
+  "Debrzno",
+  "Człuchów",
+  "Czarne",
+  "Biały Bór"
+ ],
+ "daty": [
+  "1736",
+  "1738-07-09"
+ ],
+ "uwagi": "Karta 70 jest pusta. Kwota 60 fl odpowiada stawkom miast: 33 fl 10 gr i cztery razy 6 fl 20 gr. Dawny numer 227 poprawiany i przekreślony, odczyt niepewny. Skrót „Erbb.” zostawiono bez rozwinięcia. Pod kartą 73, przy grzbiecie, widać skrawki pisma z dalszych kart. Na dole karty słaby znak ołówkiem."
+}

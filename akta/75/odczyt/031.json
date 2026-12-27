@@ -1,0 +1,107 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "64",
+   "tekst": [
+    "A: 1743:",
+    "Xbr 14: Hat die Stadt bald(en)burg von A: 1738. Vor Ihre[?] Simpels den",
+    "Rest bezahlt mit – f 53 : 10 g.",
+    "Von Andern seiten haben folgende abgezahlt.",
+    "A: 1744:",
+    "Junÿ 24: Zahlte die Stadt Tauchel durch die H(erren) Deputirt(en)",
+    "d(en) Alten Rest Von 16 Simpel mit – – f | 80 –",
+    "Junÿ 30: Zahlte die Stadt baldenburg Vor 2 Simpel à f 6 2/3 mit | 13 – 10 g",
+    "Julÿ 1: Zahlte die Stadt Friedlandt Vor 1½ Simpel à f 6 2/3 mit | 10 – – NB",
+    "Julÿ. 3: Zahlte die Stadt Ham̅erstein Vor 1½ Simpel à f 6 2/3 mit | 10 – – NB",
+    "July 7: Zahlte die Stadt Schlochau Vor 2 Simpel à f 6 2/3 mit | 13 – 10 NB",
+    "Septbr. 4 Zahlt die Stadt Conitz Vor 1 Simpel mit – f | 33 : 10 g.",
+    "Summa | 160 –",
+    "so an d(as) Directorium A: 1744 d(en) 4 7br[?] abgesandt word(en).",
+    "JMLesse.",
+    "p.t. Præses"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "65",
+   "tekst": [
+    "{~~43~~}",
+    "{~~267~~}",
+    "A° 1745 d(en) 13 Januarÿ an die Stadt Marienb(ur)g die f 53 : 10 g so die Stadt",
+    "bald(en)b(ur)g gezahlt, Versiegelt – abgesandt ./.",
+    "JMLesse Præses mp",
+    "die Qvitantz über obige f 53 : 10 g Ist in einem brieffe",
+    "de A: 1745: d(en) 16 Januarÿ Von Marienb(ur)g – einverleibet[?] ./.",
+    "JMLesse Præses",
+    "Vor denen[?] Laudirte 2 Simpel.",
+    "Friedland bleibet Von Altes Rest und muß in Gremio abgemacht werd(en).",
+    "Ham̅erstein bleibet Von Altes Rest",
+    "Schlochau bleibet an Altes Rest. NB 2 denen[?] Laudirte Simpel bezahlt",
+    "Titl. H(err) Johan Albrecht Kleivert, so benebst dH(err)n Notario Bieber d(en) 5 Octobr 1744",
+    "auß dem Gremio zu Dirschau als deputirte gewesen[?], statten Relation",
+    "ab wie auch in Ansehung unseres Erlittenen brandes, die Vom A: 1738",
+    "Restirende Simpels Summ[?] f 266 : 20 g. d(as) Gremium unß Erlaßen.",
+    "Conitz d(en) 12 Octobr A: 1744.",
+    "NB. auch von gegen seitigen[?] abgegebene f 160: Zugleich[?]",
+    "die Qvitantz vom Directorium abgeliefert.",
+    "JMLesse.",
+    "p.t. Præses"
+   ]
+  }
+ ],
+ "streszczenie": "Rejestr wpłat simpli z lat 1743–1745. Biały Bór spłacił zaległość 53 fl 10 gr, a Tuchola, Biały Bór, Debrzno, Czarne, Człuchów i Chojnice wpłaciły w 1744 r. razem 160 fl, odesłane do dyrektorium. Obok zapisano pokwitowania z Malborka, zaległości miast oraz relację deputatów ze zgromadzenia w Tczewie, które ze względu na pożar umorzyło Chojnicom zaległe od 1738 r. 266 fl 20 gr.",
+ "osoby": [
+  [
+   "JMLesse",
+   "Joann Matthias Lesse",
+   "urzędujący burmistrz (p.t. Præses)",
+   "Chojnice"
+  ],
+  [
+   "Johan Albrecht Kleivert",
+   "Joannes Albertus Klewert",
+   "deputat na zgromadzenie w Tczewie",
+   "Chojnice"
+  ],
+  [
+   "Bieber",
+   "Christoph Bieber",
+   "notariusz, deputat na zgromadzenie w Tczewie",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Biały Bór",
+  "Tuchola",
+  "Debrzno",
+  "Czarne",
+  "Człuchów",
+  "Malbork",
+  "Tczew"
+ ],
+ "daty": [
+  "1738",
+  "1743-12-14",
+  "1744-06-24",
+  "1744-06-30",
+  "1744-07-01",
+  "1744-07-03",
+  "1744-07-07",
+  "1744-09-04",
+  "1744-10-05",
+  "1744-10-12",
+  "1745-01-13",
+  "1745-01-16"
+ ],
+ "uwagi": "Uwagi na karcie 65 od „Vor denen Laudirte” do „Schlochau bleibet” stoją naprzeciw wpłat Białego Boru, Debrzna, Czarnego i Człuchowa z karty 64. Przy Białym Borze i Człuchowie liczbę simpli i kwotę poprawiono: 2 i 13 wpisano na wcześniejszych cyfrach, zapewne 1½ i 10. Suma 160 fl zgadza się. Niepewne: „denen” (dwa razy), „gewesen”, „Summ”, „Zugleich”, „einverleibet” oraz miesiąc „7br”. Imię notariusza Biebera uzupełniono z innych akt. Na dole karty 64 zamazane miejsce. Z prawej wystaje brzeg karty 67."
+}

@@ -1,0 +1,36 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "68",
+   "tekst": [
+    "{278.}",
+    "Akt zawiera",
+    "278 stron",
+    "Bydgoszcz, d. 11. XI. 60"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "69",
+   "tekst": []
+  }
+ ],
+ "streszczenie": "Niezapisane karty 68 i 69. Na karcie 68 jest tylko powojenna notatka archiwalna z 11 listopada 1960 r., że akta liczą 278 stron.",
+ "osoby": [],
+ "miejsca": [
+  "Bydgoszcz"
+ ],
+ "daty": [
+  "1960-11-11"
+ ],
+ "uwagi": "Karta 68 to odwrocie karty 67, karta 69 jest pusta. Pod notatką jest podpis pracownika archiwum, pominięty. U góry widać brzeg karty 66 z poprzedniego skanu."
+}
