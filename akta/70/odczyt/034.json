@@ -1,0 +1,56 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "44",
+   "tekst": [
+    "Waß Ich auff des Hochgeehrten Herren Kleverten",
+    "Befehl gemacht Habe Wie folget",
+    "18 Windt Eisen Zurecht gemacht Zum Englischen",
+    "Bleÿ Vor H. Paster Hevelken Vor daß stück 1½ gl | 27 gl",
+    "4 Eisen Zum Kachloffen in die röhr Von H. Eis[?] | 24",
+    "6 Ancker Eisen verlegt in den Kachloffen | 18",
+    "Sum(m)a | 2 f 9 gl",
+    "d 3 7br 1748 Conitz",
+    "Joh: Michaell Schültz",
+    "(44)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek kowala Johana Michaela Schultza z 3 września 1748 r. na 2 złote 9 groszy, na polecenie Klewerta. Dostosował 18 prętów okiennych (Windeisen) dla pastora Hevelkego oraz zrobił i założył żelaza do pieca kaflowego.",
+ "osoby": [
+  [
+   "Kleverten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Hevelken",
+   "Hevelke",
+   "pastor, mieszkaniec domu",
+   "Chojnice"
+  ],
+  [
+   "Joh: Michaell Schültz",
+   "Johan Michael Schultz",
+   "kowal, wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1748-09-03"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „gl”, znak funta jako „℔”. Kreski i znaki łączące opis z kwotą pominięto. Ten sam układ kartek co na skanie 33, ale odsłonięta jest cała karta 44. Karta 41 u góry jest identyczna jak na skanie 33 i tam ją przepisano. Karta 43 jest tu zagięta i pokazuje odwrocie ze starym numerem ołówkiem (zapewne 40, przekreślony) oraz ucięte końcówki liter; jej tekst jest na skanie 33. „H. Eis” to zapewne „des Herren Eisen”; „Ancker” niepewne, możliwe „Ander”. „7br” to wrzesień. „Englisch Bley” to zapewne ołów do oprawy szyb. Suma się zgadza (69 groszy). Schultz to kowal znany z jednostki 69. Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Pastor to zapewne Hevelke z jednostki 68 (skan 13). Stary numer karty 44 ołówkiem przekreślony. Przy grzbiecie wystaje brzeg współczesnej kartki z maszynopisem (ucięte litery), strona lewa bez tekstu."
+}

@@ -1,0 +1,102 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "Was Ich Auf des HochGeEhrten Herren Hl. Klöewerten Sein",
+    "befehl ins Priester Haus gemacht Habe.",
+    "10. Wind Eisen das[?] 6 gl | 2 f",
+    "Mstr. Joh. Michael. Schultz.",
+    "(35)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "34",
+   "tekst": [
+    "Waß Ich auff Befehl des Hochgeehrten Herren Klewerten",
+    "An Stadt Arbeit gemacht und verfertiget Habe.",
+    "An daß Priester Hauß 2 Winckel Eisen, Zur Mittelwandt",
+    "8 Nagel. | 1 fl",
+    "Eine offen Thür von des Herren Blech und von Meinen",
+    "Eisen belegt | 2 fl",
+    "Eine Klappe von Meinen Eisen und Mein Blech | 2 fl",
+    "Facit | 5 fl",
+    "Verbleibe DwDiener Joh: Michl Schultz",
+    "Conitz 1745 d. 1 Octobr. Zu hohen danck bezahlt: mit fl 4[?]:",
+    "(34)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "36",
+   "tekst": [
+    "Auff Befehl des Hochgeehrten Herren Kleverten.",
+    "ist auf Stadt Rechnung folgendes Verfertigt",
+    "inß Priester Hauß 2 Eÿserne offen tühren | fl: 4:",
+    "3 schieber in die Rauch Löcher | 1: 6:",
+    "fl 5: 6:",
+    "Conitz d 10: Xbr:",
+    ": 1745:",
+    "Zu hohen danck bezahlt 4 fl 6 gl | Joh: Michl. Schultz",
+    "(36)"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy rachunki kowala Johana Michaela Schultza za roboty w domu pastora na polecenie Klewerta. Bez daty: 10 prętów okiennych (Windeisen) za 2 złote. 1 października 1745 r.: kątowniki, drzwiczki do pieca i klapa za 5 złotych. 10 grudnia 1745 r.: dwoje żelaznych drzwiczek do pieca i trzy zasuwy do otworów dymowych za 5 złotych 6 groszy, zapłacono 4 złote 6 groszy.",
+ "osoby": [
+  [
+   "Klöewerten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Joh. Michael. Schultz",
+   "Johan Michael Schultz",
+   "kowal, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Klewerten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Joh: Michl Schultz",
+   "Johan Michael Schultz",
+   "kowal, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Kleverten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Joh: Michl. Schultz",
+   "Johan Michael Schultz",
+   "kowal, wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1745-10-01",
+  "1745-12-10"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „gl”, znak funta jako „℔”. Kreski i znaki łączące opis z kwotą pominięto. Trzy osobne kartki, każda w oddzielnym bloku, w kolejności ułożenia (35, 34, 36). Kartka 35 bez daty; skrót przed „6 gl” niepewny, zapewne „das (Stück)”, 10 razy 6 groszy daje 2 złote. Końcówka „Auf” zalana atramentem. Kwota pokwitowania na kartce 34 jest zamazana, zapewne 4. „DwDiener” to „Dienstwilliger Diener”, „Xbr” grudzień. Każda kartka pisana inną ręką; sumy się zgadzają. Schultz to kowal znany z jednostki 69. Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Stare numery kart ołówkiem (na 36 zapewne 21) przekreślone. Przy grzbiecie wystaje brzeg współczesnej kartki z maszynopisem (ucięte litery), strona lewa bez tekstu."
+}

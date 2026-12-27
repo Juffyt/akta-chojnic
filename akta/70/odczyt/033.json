@@ -1,0 +1,97 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "41",
+   "tekst": [
+    "Ihro WohlEhrWürden Herr: Paster Hewelk(en): haben mir An-",
+    "geWiesen Vor folgendes gemachtes Zu fordern. mach Lohn.",
+    "beÿ dehm Hoch.Ed.len Herren: Herren K.Leewert: Als:",
+    "ober dehm gange Ein paar bender: Pro: | 24 gl",
+    "Ein Kam(m)er[?] schloß mit einem Nöt[?] eingericht | fl 1: 15: gl:",
+    "Facit fl: 2: 9 gl:",
+    "Anno. 1748. | EWDr:",
+    "Conitz die 2. Apr. | Joh: Mich: Schultz",
+    "Bin heutig benants[?] dato",
+    "Zu danck bezahlt mit fl 2",
+    "JMSchultz",
+    "(41)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "Auff Befehl des HochWohlEd. Hrn[?] Kleverten",
+    "habe ich gearbeitet In des Herr Past: Hevelken Hause | fl | gl",
+    "unser 2 den Boden Zusam(m)engetrieben | 2 | 12 Vor",
+    "Einen Tag gearbeit Die Woche | Bier[?]",
+    "nach Pfingsten den[?] 10 Junÿ",
+    "Anno 1748",
+    "M. Peter Heÿmn.",
+    "(43)"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa rachunki z 1748 r. za prace u pastora Hevelkego, rozliczane przez Klewerta. Kowal Johan Michael Schultz policzył 2 kwietnia 2 złote 9 groszy za zawiasy i zamek; pokwitował 2 złote. Majster Peter Heÿmn z drugim pracownikiem przez dzień ściskał deski podłogi (10 czerwca) za 2 złote i 12 groszy na piwo.",
+ "osoby": [
+  [
+   "Hewelk(en)",
+   "Hevelke",
+   "pastor, mieszkaniec domu",
+   "Chojnice"
+  ],
+  [
+   "K.Leewert",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Joh: Mich: Schultz",
+   "Johan Michael Schultz",
+   "kowal, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "JMSchultz",
+   "Johan Michael Schultz",
+   "kowal, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Kleverten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Hevelken",
+   "Hevelke",
+   "pastor, mieszkaniec domu",
+   "Chojnice"
+  ],
+  [
+   "Peter Heÿmn",
+   "Peter Hemen",
+   "majster (zapewne stolarz), wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1748-04-02",
+  "1748-06-10"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „gl”, znak funta jako „℔”. Kreski i znaki łączące opis z kwotą pominięto. Widać trzy kartki. Środkowa (karta 44) jest tu częściowo zasłonięta, jej pełny tekst jest na skanie 34. Kartka 41: po „Hewelk” zawijas skrótu, rozwinięty jako „(en)”; „Kammer” poprawiane i zalane, „Nöt” niepewne. „EWDr:” to zapewne „Euer Wohlgeboren (Wohledlen) Diener”. Suma się zgadza. Kartka 43: koniec „Pfingsten” i „den” są zamazane; „Vor Bier” dopisano przy kwocie 12 groszy, „Bier” niewyraźne. Podpis czytam „Heÿmn”; to zapewne stolarz Peter Hemen ze skanu 9 (w księdze obywateli „Peter Hemen, Einheimischer, Tischer”), ale pisownia jest inna, więc utożsamienie ostrożne. „M.” to „Meister”. Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Pastor to zapewne Hevelke z jednostki 68 (skan 13). Schultz to kowal znany z jednostki 69. Stare numery kart ołówkiem (na 43 zapewne 39) przekreślone. Przy grzbiecie wystaje brzeg współczesnej kartki z maszynopisem (ucięte litery), strona lewa bez tekstu."
+}

@@ -1,0 +1,81 @@
+{
+ "skan": 35,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "45",
+   "tekst": [
+    "Auff Befehl des WollEdlen Hl. Klewerten ist",
+    "beÿ den Hl. Passtor Hewelcken ein ohfen umb gesetzt",
+    "dar Zu sind ge Kom(m)en Kacheln 32 Stück das Stück 5 gl",
+    "Sum(m)a 5 fl 10 gl",
+    "Conitz d 9 Novembr",
+    "1748",
+    "J F. Hen(n)iger",
+    "Zu Hohen danck beZahlt mit 5 fl",
+    "(45)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "42",
+   "tekst": [
+    "Auff Befehl des HochEdlen Herren Klöverten Zum Prister-",
+    "Hauß, an Nägel Hab Volgen Lasen.",
+    "Erstl. 30. stück Schillings Nägel u. 5 stück Pölchen Nägel | 12 gl",
+    "14 stück Dito u. 6. st: Dito | 7½",
+    "S(umm)a | 19½ gl",
+    "Ao 1748. d 27 9bris Eph: Fleisschauer",
+    "(42)"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa rachunki z listopada 1748 r. za dom pastora, zlecone przez Klewerta. J. F. Henniger policzył 9 listopada 5 złotych 10 groszy za przestawienie pieca u pastora Hevelkego i 32 kafle; zapłacono 5 złotych. Gwoździarz Ephraim Fleischhauer 27 listopada policzył 19½ grosza za gwoździe.",
+ "osoby": [
+  [
+   "Klewerten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Hewelcken",
+   "Hevelke",
+   "pastor, mieszkaniec domu",
+   "Chojnice"
+  ],
+  [
+   "J F. Hen(n)iger",
+   "Johann Friedrich Henniger",
+   "garncarz (zdun), mistrz, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Klöverten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Eph: Fleisschauer",
+   "Ephraim Fleischhauer",
+   "gwoździarz, wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1748-11-09",
+  "1748-11-27"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „gl”, znak funta jako „℔”. Kreski i znaki łączące opis z kwotą pominięto. Dwie osobne kartki, każda w oddzielnym bloku, w kolejności ułożenia (45, 42). Sumy się zgadzają. Ostatnia cyfra roku na kartce 45 nieco zamazana, zapewne 8, zgodnie z sąsiednimi kartami. „9bris” to listopad. Skrót spójnika „und” oddano jako „u.”, znak sumy w kształcie litery S jako „S(umm)a”, kreski nad „m” i „n” rozwinięto w nawiasach. Znaczenia nazwy „Pölchen” nie ustalono. Henniger to garncarz ze skanów 22 i 24, zawód według księgi obywateli (jednostka 32), tak samo zawód Fleischhauera. Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Pastor to zapewne Hevelke z jednostki 68 (skan 13). Stare numery kart ołówkiem (zapewne 65 i 82) przekreślone. Przy grzbiecie wystaje brzeg współczesnej kartki z maszynopisem (ucięte litery), strona lewa bez tekstu."
+}

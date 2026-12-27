@@ -1,0 +1,131 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "37",
+   "tekst": [
+    "Waß ich auff Befehl des Hoch geEhrten Herren",
+    "Klewerden gearbeitet habe beÿ den",
+    "Herrn Paster Hewelken oben den",
+    "Vor sahl Rebarirett und auß geweißet",
+    "d 7 Juniuß 1 gesel 1 Handl 1 Tag",
+    "d 8 Tido 1 | 1 | 1",
+    "der gesel a Tag 1 fl und 1 Stub[?] beier",
+    "der Handl a Tag 15[?] gl 1 Stub[?] beier",
+    "Sum(m)a 3 fl 12 gl",
+    "Conitz d 10 Juniuß",
+    "Anno 1747",
+    "Paul Tittel",
+    "Mauer Mstr[?]",
+    "(37)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "38",
+   "tekst": [
+    "Auff Befehl deß HochEdln Herren Kleverten Zum",
+    "Prediger Hauß an Nägel Gegeben",
+    "50. stück schillings Nägel | 15 gl",
+    "Ao 1747 d 23 Octob: Eph: Fleisschauer",
+    "(38)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "39",
+   "tekst": [
+    "Meister Schultz hat. Empfangen Vor",
+    "H. Pastor Hewelken. 22 ℔ Eisen.",
+    "Zu danck bezahlt. d. 29. Jul. 1748 J. G. Ewerbeck.",
+    "(39)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "40",
+   "tekst": [
+    "In Herr Paster Hewelcken seinem Hause Waß Meister Heyman[?]",
+    "da 1 Tag Mit dem Gesellen gearbeit hat Macht[?] 2 fl auch 2[?] 6 gl bihr",
+    "d 9. April. bezahlet",
+    "(40)"
+   ]
+  }
+ ],
+ "streszczenie": "Cztery kwity za naprawy u pastora Hevelkego. Murarz Paul Tittel policzył 10 czerwca 1747 r. 3 złote 12 groszy za naprawę i bielenie górnej sieni, a gwoździarz Ephraim Fleischhauer 23 października 1747 r. 15 groszy za gwoździe. J. G. Ewerbeck pokwitował 29 lipca 1748 r. zapłatę za 22 funty żelaza dla majstra Schultza. Majster Heyman z czeladnikiem dostał 2 złote i pieniądze na piwo za dzień pracy.",
+ "osoby": [
+  [
+   "Klewerden",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Hewelken",
+   "Hevelke",
+   "pastor, mieszkaniec domu",
+   "Chojnice"
+  ],
+  [
+   "Paul Tittel",
+   "Paul Tittel",
+   "murarz, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Kleverten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Eph: Fleisschauer",
+   "Ephraim Fleischhauer",
+   "gwoździarz, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Schultz",
+   "Schultz",
+   "majster (zapewne kowal), pobrał żelazo dla pastora",
+   "Chojnice"
+  ],
+  [
+   "J. G. Ewerbeck",
+   "Joann George Ewerbeck",
+   "aptekarz, dostawca żelaza, wystawca kwitu",
+   "Chojnice"
+  ],
+  [
+   "Hewelcken",
+   "Hevelke",
+   "pastor, mieszkaniec domu",
+   "Chojnice"
+  ],
+  [
+   "Heyman",
+   "Peter Hemen",
+   "majster (zapewne stolarz), pracował w domu pastora",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-06-07",
+  "1747-06-08",
+  "1747-06-10",
+  "1747-10-23",
+  "1748-07-29"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „gl”, znak funta jako „℔”. Kreski i znaki łączące opis z kwotą pominięto. Cztery osobne kartki, każda w oddzielnym bloku. Kartka 37: grosze dla pomocnika zalane atramentem (15 albo 16); przy 15 zostaje na 4 miarki piwa 12 groszy, czyli po 3 grosze, i suma się zgadza. „Handl” to „Handlanger”, „Tido” to „dito”, „Stub” zapewne „Stof” (miara piwa). Tittel to zapewne „Paul Tittel, von Gottleübe in Sachßen, Maurer” z księgi obywateli (jednostka 32); jego podpis i skrót po „Mauer” częściowo zalane. Ewerbeck to zapewne aptekarz Joann George Ewerbeck z tej samej księgi (też na skanie 29). Kartka 39: kwoty nie podano; pierwsza samogłoska nazwiska pastora może też być „a” (Hawelken). Kartka 40: bez roku i podpisu; końcówka nazwiska „Heyman” to zawijas, to zapewne Peter Heÿmn ze skanu 33, utożsamiony ostrożnie ze stolarzem Peterem Hemenem ze skanu 9. Blada, zamazana cyfra przed „6 gl” to zapewne 2 (dwa razy 6 groszy). Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Pastor to zapewne Hevelke z jednostki 68 (skan 13). Majster Schultz to może kowal Johan Michael Schultz, ale tekst nie podaje imienia. Stare numery kart ołówkiem przekreślone (na 39 zapewne 73). Przy grzbiecie wystaje brzeg współczesnej kartki z maszynopisem (ucięte litery), strona lewa bez tekstu."
+}
