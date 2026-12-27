@@ -14,6 +14,19 @@ cd akta-chojnic
 pip install -r requirements.txt
 ```
 
+## Kto może pomagać
+
+Każdy, bez pytania o dostęp. Potrzebne jest konto na GitHubie i [GitHub CLI](https://cli.github.com) (`gh auth login`).
+Zamiast `git clone` użyj:
+
+```
+gh repo fork Juffyt/akta-chojnic --clone
+```
+
+Powstanie Twoja kopia (fork). Odczyty trafiają do niej, a stamtąd jako propozycja zmian (pull request) tutaj.
+Claude zrobi to za Ciebie według [AGENTS.md](AGENTS.md). Zmiany przyjmuje właściciel repozytorium.
+Stali współpracownicy z prawem zapisu wysyłają odczyty bezpośrednio.
+
 ## Codzienna praca
 
 Otwórz folder w Claude Code i napisz na przykład:
