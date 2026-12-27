@@ -1,0 +1,75 @@
+{
+ "skan": 42,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "48",
+   "tekst": [
+    "przyprowadzić źyrantów(die nötige(!)Messures ?).",
+    "Prosi o odpowiedź.",
+    "(-)E.Frantzke,dypl.inź.kapitan",
+    "twierdzy Kołobrzeg",
+    "Kołobrzeg,dnia 21 listopada 1731 r."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Koncept odpowiedzi burmistrza i rady miasta Chojnice",
+    "na list(Frantzkego z Kołobrzegu).",
+    "Burmistrz donosi,źe kwota zdeponowana przez Sonnenberga",
+    "na ratuszu chojnickim wynosząca 6400 fl.pr.została dawniej",
+    "przez księźnę Radziwiłłową jako starościnę człuchowską ob-",
+    "łoźona aresztem.Obecnie kwota ta ma być wypłacona na remon[...]",
+    "chojnickiej fary.Zawiadamiano o tym przeznaczeniu owych",
+    "pieniędzy Sonnenberga,ten jednakźe nie dawał na listy mia-",
+    "sta naleźytej odpowiedzi.Na obecne przeznaczenie depozytu",
+    "przez księźnę miasto musiało dać list gwarancyjny,źe pie-",
+    "niędzy zdeponowanych uźyje wyłącznie na remont swj fary.",
+    "W sprawie odzyskania depozytu zechce Frantzke zwrócić",
+    "się do księźnej starościny.",
+    "Chojnice.dnia 5 grudnia 1731 r.",
+    "Burmistrz i rada Chojnic."
+   ]
+  }
+ ],
+ "streszczenie": "Dwie maszynopisowe kartki archiwum. Pierwsza kończy streszczenie listu E. Frantzkego z Kołobrzegu z 21 listopada 1731 r. Druga streszcza koncept odpowiedzi Chojnic z 5 grudnia 1731 r.: 6400 złotych pruskich Sonnenberga zajęła księżna Radziwiłłowa i przeznaczyła na remont fary, więc w sprawie zwrotu Frantzke ma się zwrócić do niej.",
+ "osoby": [
+  [
+   "E.Frantzke",
+   "E. Frantzke",
+   "kapitan inżynier twierdzy, autor listu",
+   "Kołobrzeg"
+  ],
+  [
+   "Sonnenberga",
+   "Sonnenberg",
+   "złożył pieniądze na ratuszu w Chojnicach",
+   ""
+  ],
+  [
+   "księźnę Radziwiłłową",
+   "Radziwiłł",
+   "księżna, starościna człuchowska",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Kołobrzeg",
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1731-11-21",
+  "1731-12-05"
+ ],
+ "uwagi": "Obie kartki to współczesny maszynopis archiwum; lewa jest dalszym ciągiem kartki ze skanu 41. Lewa leży na karcie 48 i zasłania górę listu, który w całości widać na skanie 41; prawa leży na karcie 51 (numer zasłonięty), a adres listu widoczny pod nią przepisano na skanie 43. „Przyprowadzić żyrantów” to domysł tłumacza: w rękopisie jest „die Nöhtige Messures [...] nehmen”, czyli podjąć potrzebne kroki. „Swj” i kropka po „Chojnice” tak w maszynopisie. Końcowe „t” w „remont” ucięte brzegiem kartki. Litery w „nötige” i „odpowiedź” poprawiane na maszynie. Maszynopis pisze „ź” zamiast „ż”; zachowano. Z tekstu nie wynika jasno, czy „zawiadamiano Sonnenberga” dotyczy zmarłego administratora, czy spadkobiercy, dlatego forma to samo nazwisko."
+}
