@@ -1,0 +1,75 @@
+{
+ "skan": 48,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "91",
+   "tekst": [
+    "Ja nizey podpisanny zeznáię, zem z Miasta JEgo Krolewskiey Mosci Choynitce odebrał",
+    "Trzy Tysiątce dziewięćseth Złotych Polskich, na Regiment Dragonski Krolewitcza",
+    "JEgoMosci, Trzynastą pułrocznią puncktualną płatcy, przypadaiątcy d 15. Marty",
+    "in Anno 1723 Vigore Assignacyi Wielmoznego JEgo Mosci Pana Leduchow-",
+    "skiego Marszalka Seymowego tudziesz za repartitią ze Skarbu",
+    "Ziem Prowincyi Pruskiey, z ktorych dico f 3900 Polskich Jako realnie",
+    "oddebrannych tak in vim funkcyi moiey tosz Miasto. JEgo krolewskiey",
+    "Mosci (z tey trzynastey Ratty:) Choynitcę, kwituię. Działo Się",
+    "we Gdansku d 6. Marty in Anno 1723",
+    "Blankiet na Miasto J. K. M. Choynice",
+    "na Zło: Pol: 3900 dico trzy tysiące dziewięć",
+    "set to iest na trzynastą pułrocznią pła",
+    "cą Rgmtowi Dragons: Nayjaśns: Krole:",
+    "wicza JKMśći należącą d. 15 Martij in",
+    "A°: 1723 przypadaiącą vigore Assignacij",
+    "Wiel: JmP Leduchowskiego Marszałka",
+    "Seymowego tudziesz y za Reparticią z Skarbu",
+    "Ziem Prowincij Pruskiey wydaną:",
+    "Bogusl: Złotnicki",
+    "Kap: y Rgmts Kmrz[?]",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Bogusław Złotnicki kwituje w Gdańsku 6 marca 1723 r. trzynastą ratę półrocznej płacy od miasta Chojnic, 3900 złotych polskich, na regiment dragonów królewicza. Rata przypadała na 15 marca 1723 r. i była płatna z asygnacji marszałka sejmowego Ledóchowskiego. Nota u dołu powtarza treść blankietu.",
+ "osoby": [
+  [
+   "Krolewitcza",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Leduchow-\nskiego",
+   "Ledóchowski",
+   "marszałek sejmowy, wystawca asygnacji",
+   ""
+  ],
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "marszałek sejmowy, wystawca asygnacji",
+   ""
+  ],
+  [
+   "Bogusl: Złotnicki",
+   "Bogusław Złotnicki",
+   "kapitan i kwatermistrz regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1723-03-06",
+  "1723-03-15"
+ ],
+ "uwagi": "Po lewej puste odwrocie karty 89 (numer 90). Kwit wpisała inna ręka na blankiecie Złotnickiego; nota po lewej u dołu i podpis są jego ręką. Ostatnia cyfra roku 1723 w terminie raty jest poprawiana i zalana; rok potwierdza nota oraz odwrocie na skanie 49. „płatcy, przypadaiątcy”, „Krolewitcza” i „Choynitcę” tak w rękopisie. „Kmrz” to zapewne skrót od „Kwatermistrz” (por. skan 44). Królewicz nie jest nazwany z imienia: Fryderyk August, syn Augusta II. Przy podpisie pieczęć lakowa. Starsze numery karty: 8[3?] w rogu wytarty i 59 ołówkiem."
+}

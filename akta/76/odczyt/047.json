@@ -1,0 +1,82 @@
+{
+ "skan": 47,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "88",
+   "tekst": [
+    "Die 11. ratha der halbjährigen Bezahlung",
+    "vom Tunkel, de A° 1722."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "89",
+   "tekst": [
+    "[...]",
+    "rigen Bezahlung, in A° 1722."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "89",
+   "tekst": [
+    "Odebrałem z Miasta JEgo K. Mosci Choynitce na Dwunastą pułrocznią",
+    "puncktualną płatcą, Złotych Polskich Trzy Tysiątce Dziewięćseth dico",
+    "f 3900 – Polskich Vigore Assignacyi Wielmoznego JEgo Mosci Pana",
+    "Leduchowskiego Marszalka Seymowego, tudziesz y za repartitią z",
+    "Skarbu Ziem Prowincyi Pruskiey wydaney, Jakom tedy realnie tę Summę",
+    "wzwyz wyrazonną odebrał tak y tosz Miasto generalnie z Dwunastey",
+    "przypadaiącey d 15. Septembris in Anno 1722do in Vim funck",
+    "cyi moiey. Kwituię. Datum we Gdansku d 17.[?] Septembris",
+    "in Anno Domini 1722.",
+    "Blanqvet vor den H(errn) Johan Baptista de",
+    "Roosenroll auf die Stadt Conitz 3900 fl[...]",
+    "[...]ge Dreÿtausendt neünhundert guld(en) Po[...]",
+    "[...]sch daß ist die 12te Rathe welche de[...]",
+    "[...]chlöbl: Chron[?] Printzisch(en) Dragoner Rgment",
+    "ao: 1722 d. 15 Septembris assigniret word(en)",
+    "Bogusl: Złotnicki",
+    "[...]ane[?] u. Rgmts Quar[?]",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 46: jedenasta rata z Tunkla. Po prawej Bogusław Złotnicki kwituje w Gdańsku we wrześniu 1722 r. dwunastą ratę półrocznej płacy od miasta Chojnic, 3900 złotych polskich, z asygnacji marszałka Ledóchowskiego. Niemiecka nota u dołu wyjaśnia, że to blankiet dla Johanna Baptisty von Rosenrolla na ratę dla regimentu dragonów królewicza.",
+ "osoby": [
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "marszałek sejmowy, wystawca asygnacji",
+   ""
+  ],
+  [
+   "Johan Baptista de\nRoosenroll",
+   "Johann Baptista von Rosenroll",
+   "odbiorca raty, na którego wystawiono blankiet",
+   ""
+  ],
+  [
+   "Bogusl: Złotnicki",
+   "Bogusław Złotnicki",
+   "kapitan i kwatermistrz regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1722-09-15",
+  "1722-09-17"
+ ],
+ "uwagi": "Osobny blok karty 89 to notatka kancelaryjna pisana bokiem na lewym brzegu, zapewne tytuł kwitu na dwunastą ratę; jej pierwszy wiersz jest schowany w oprawie. Kwit wpisała inna ręka na blankiecie podpisanym przez Złotnickiego; niemiecka nota po lewej u dołu jest ręką Złotnickiego. Początki wierszy noty giną w oprawie (z sensu „[sa]ge”, „[Polni]sch”, „[Ho]chlöbl:”), końce zakrywa pieczęć lakowa. „Chron Printzisch” niepewne. Pierwsza cyfra dnia „17” zalana lub poprawiana. Tytuł pod podpisem ściśnięty przy brzegu, zapewne „Capitaine u. Regiments-Quartiermeister” (por. skan 33). Imię Złotnickiego rozwinięte według skanu 35. Formy „Choynitce”, „płatcą”, „Tysiątce” tak w rękopisie. Starsze numery karty 81 i zapewne 61 skreślone."
+}

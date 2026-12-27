@@ -1,0 +1,73 @@
+{
+ "skan": 50,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "94",
+   "tekst": [
+    "Die 13. ratha der halbjährigen Bezahlung",
+    "vom Tunkel, de A° 1723."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "95",
+   "tekst": [
+    "Qvitantz über die 14de rathe der halb-",
+    "jährigen Bezahlung. A° 1723."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "95",
+   "tekst": [
+    "Odebrałem z Miasta JEoKr Mći Choynic Czternastą Pułroczną Płacą",
+    "in anno 1723. d. 15. 7bris przypadaiącą Złotych Polskich Trzy Ty",
+    "siące Dziewięcsett. dico. 3900. na Regiment Dragonskj Nayia-",
+    "snieyszego Krolewicza Jmći należącą, a to Vigore Assygnacyi WJmć",
+    "Pana Leduchowskiego Marszałka Seymowego tudziesz za Repar",
+    "tycyą z Skarbu Zm Pruskich wydaną, iakom tedy realnie tę",
+    "Summę odebrał tak y toz Miasto generalnie Kwituię Dattu.",
+    "w Gdansku d. 25.[?] 7bris 1723",
+    "Bogusl: Złotnicki"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 49: trzynasta rata z Tunkla. Po prawej Bogusław Złotnicki kwituje w Gdańsku we wrześniu 1723 r. czternastą ratę półrocznej płacy od miasta Chojnic, 3900 złotych polskich, na regiment dragonów królewicza, z asygnacji marszałka Ledóchowskiego.",
+ "osoby": [
+  [
+   "Krolewicza",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "marszałek sejmowy, wystawca asygnacji",
+   ""
+  ],
+  [
+   "Bogusl: Złotnicki",
+   "Bogusław Złotnicki",
+   "kapitan i kwatermistrz regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1723-09-15",
+  "1723-09-25"
+ ],
+ "uwagi": "Pierwszy blok karty 95 to notatka kancelaryjna do góry nogami w środku arkusza; liczba 14 jest w niej poprawiana. Pierwsza cyfra dnia wystawienia jest gruba, jakby poprawiana z 1 na 2, więc możliwe też 15 września. „7bris” = września, „Zm” = Ziem. Kwit wpisała inna ręka niż podpis. Tytułu przy podpisie brak; stopień i urząd Złotnickiego znane ze skanów 47 i 48. Królewicz nie jest nazwany z imienia: Fryderyk August, syn Augusta II. Pieczęć lakowa. Starsze numery karty 87 i 63 skreślone."
+}

@@ -1,0 +1,56 @@
+{
+ "skan": 46,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "86",
+   "tekst": [
+    "Qvitance über die eilffte rathe der halbjährigen Bezahlung",
+    "von Anno 1722."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "87",
+   "tekst": [
+    "Tunkiel hat auff daß löbl(iche) Prebendowsche Regiment",
+    "Dragounner, daß Conntingent, der Laudirt(en) Kopfgelder,",
+    "der 11ten, ratha laut Assignation mit vier, gulden",
+    "Sieben ½ gr(oschen) richtig an mir abgetrag(en) quitti[...]",
+    "Konitz d. 27. Apr: 1722",
+    "4 f. Pohl(nisch) 15 gr(oschen)",
+    "JKuntzendorff[?]",
+    "mppria"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 45: jedenasta rata półrocznej płacy z 1722 r. Po prawej Kuntzendorff kwituje w Chojnicach 27 kwietnia 1722 r. jedenastą ratę pogłównego z Tunkla na regiment dragonów Przebendowskiego, 4 złote polskie 15 groszy.",
+ "osoby": [
+  [
+   "Prebendowsche",
+   "Przebendowski",
+   "pułkownik, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "JKuntzendorff",
+   "J. Kuntzendorff",
+   "kwatermistrz, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1722-04-27"
+ ],
+ "uwagi": "Koniec słowa „quitti[re]” wyblakły przy brzegu karty. Inicjał przed nazwiskiem w podpisie niepewny. W tekście stoją 4 guldeny i 7½ grosza, a niżej, ukośnie, 4 floreny polskie 15 groszy: to zapewne ta sama kwota (7½ grosza pruskiego = 15 groszy polskich), zgodna z innymi ratami Tunkla. Słowo „eilffte” poprawiane grubym atramentem. Kwatermistrzem nazywa Kuntzendorffa skan 34, a Przebendowskiego pułkownikiem skan 24. Tunkel to młyn należący do Chojnic (skan 21). Na karcie 86 przebija tekst karty 85. Starsze numery karty 79 i 73 skreślone."
+}

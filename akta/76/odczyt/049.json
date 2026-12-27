@@ -1,0 +1,54 @@
+{
+ "skan": 49,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "92",
+   "tekst": [
+    "Qvitance über die dreÿtzehende rathe der halbjäh-",
+    "rigen Bezahlung, in Anno 1723."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "93",
+   "tekst": [
+    "Zapłaciło Miasto Choynice za Tunkel pułroczną płacą",
+    "ratę Trzynastą na Regmt Dragonski JmPana Pułko-",
+    "wnika Przebendowskiego złł Pol(skich) Cztery g(roszy) pietnascie",
+    "z Czego qwietat[?] w Skarszewach d 15 Martij AD 1723",
+    "Jan T Zukowski RGWPm[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 48: trzynasta rata półrocznej płacy z 1723 r. Po prawej Jan Żukowski kwituje w Skarszewach 15 marca 1723 r. trzynastą ratę, którą Chojnice zapłaciły za Tunkel na regiment dragonów pułkownika Przebendowskiego: 4 złote polskie 15 groszy.",
+ "osoby": [
+  [
+   "Przebendowskiego",
+   "Przebendowski",
+   "pułkownik regimentu dragonów",
+   ""
+  ],
+  [
+   "Jan T Zukowski",
+   "Jan Żukowski",
+   "regent, wystawca kwitu",
+   "Skarszewy"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Skarszewy"
+ ],
+ "daty": [
+  "1723-03-15"
+ ],
+ "uwagi": "„qwietat” ma na końcu zalany zakrętas, możliwe też „qwietatę” albo skrót od „kwituię”. „RGWP” to zapewne Regent Grodzki Województwa Pomorskiego (por. skan 24); „m” za nim przechodzi w zakrętas, zapewne „mpp”. Litera między imieniem a nazwiskiem wygląda na „T”, może inicjał drugiego imienia; urząd i miejsce wskazują tę samą osobę co na skanie 24. Tunkel to młyn należący do Chojnic (skan 21). Starsze numery karty: skreślony i zamazany (może 85) oraz 77 ołówkiem."
+}
