@@ -1,0 +1,76 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "Wyrachowanie Płacy punktualney y regularney pułroczney z dyspozycyi",
+    "Rzpltey ex massa summ(ae) curren(tis) mon(etae) floren(orum) 311858. gr. 11. z repartycyi",
+    "Warszawskiey na Prowincyą Pruską, przez Skarb teyze Prowincyi ad pro-",
+    "portionem Poglownego Anni 1676ti dysponowaney.",
+    "Miasta Biskupstwa Warminskiego | flor. 12000.",
+    "Miasta Biskupstwa Chełminskiego.",
+    "Chełmno flor. | 3200",
+    "Lubawa fl. | 2100",
+    "Chełmza fl. | 800 | flor. 7550.",
+    "Wąmbrzezno fl. | 850",
+    "Kurzętnik fl. | 600",
+    "Miasta Woiewodztwa Chełminskiego.",
+    "Thorun flor. | 17550",
+    "Grudziądz fl. | 2850",
+    "Brodnica fl. | 820",
+    "Kowalewo fl. | 150",
+    "Radzyn fl. | 350 | flor. 23083.",
+    "Nowe Miasto fl. | 800",
+    "Golub fl. | 140",
+    "Lasin fl. | 250",
+    "Lidzbark fl. | 175",
+    "Miasta Woiewodztwa Malborskiego.",
+    "Elbiąg flor. | 17275",
+    "Malbork fl. | 11775",
+    "Kiszpork fl. | 850 | flor. 32185.",
+    "Tolkmit fl. | 960",
+    "Sztum fl. | 300",
+    "Nytych fl. | 1025",
+    "Miasta"
+   ]
+  }
+ ],
+ "streszczenie": "Wyliczenie półrocznej płacy (zapewne na wojsko), którą skarb Prus Królewskich rozłożył na miasta według pogłównego z 1676 r.; podstawą jest 311 858 florenów 11 groszy z warszawskiego podziału. Na tej stronie miasta biskupstwa warmińskiego (12 000), biskupstwa chełmińskiego (7550) oraz województw chełmińskiego (23 083) i malborskiego (32 185). Ciąg dalszy z Chojnicami na skanie 15.",
+ "osoby": [],
+ "miejsca": [
+  "Warszawa",
+  "Chełmno",
+  "Lubawa",
+  "Chełmża",
+  "Wąbrzeźno",
+  "Kurzętnik",
+  "Toruń",
+  "Grudziądz",
+  "Brodnica",
+  "Kowalewo Pomorskie",
+  "Radzyń Chełmiński",
+  "Nowe Miasto Lubawskie",
+  "Golub-Dobrzyń",
+  "Łasin",
+  "Lidzbark",
+  "Elbląg",
+  "Malbork",
+  "Dzierzgoń",
+  "Tolkmicko",
+  "Sztum",
+  "Nowy Staw"
+ ],
+ "daty": [
+  "1676"
+ ],
+ "uwagi": "Sumy grup stoją przy klamrach, w zapisie dano je przy środkowym mieście grupy. Kwoty biskupstwa chełmińskiego i województwa malborskiego zgadzają się z sumami, a miasta województwa chełmińskiego dają razem 23085, choć rękopis ma 23083 (tak samo w obu egzemplarzach, skany 14 i 15). Skróty nagłówka „summ(ae) curren(tis) mon(etae) floren(orum)” rozwinięto, w rękopisie końcówki zastępuje zakrętas. „Kiszpork” (Christburg) to Dzierzgoń, „Nytych” (Neuteich) to Nowy Staw. Data spisania nie jest podana: 1676 to rok pogłównego, według którego podzielono sumę. „Miasta” na dole to zapowiedź następnej strony. Kropki i kreski prowadzące do kwot pominięto. Przeznaczenie płacy nie jest w tekście nazwane, „zapewne na wojsko” to domysł. U góry strony numer 3 atramentem; starsze numery 17 i 3 (niepewne) skreślone. Po lewej pusta karta 24. Między skanem 13 (karta 21) a tym skanem nie widać kart 22 i 23."
+}

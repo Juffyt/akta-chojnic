@@ -1,0 +1,65 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "H(err)n Capit. de Noyelles",
+    "Quitantz auf 3500 f und",
+    "Zehl Gelder aparte.",
+    "1715 [...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "Pokwitowanie na trzykrotnie pobraną od p.radcy akcyzo-",
+    "wego,Dawida Schüllera w Gdańsku kwotę w sumie 3733 guldeny",
+    "i 10 groszy w pruskiej monecie elektorskiej jakokontrybucji",
+    "dla pułku JE p.marszałka koronnego a zwłaszcza dla p.puł-",
+    "kownika de Casenana z w/w pułku od król.miasta Chojnic.",
+    "Gdańsk,dnia 20 kwoetnia 1715 r.",
+    "/-/de Noye~~l~~lles,kapitan."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej napis na odwrocie kwitu ze skanu 10: pokwitowanie kapitana de Noyelles na 3500 florenów i osobno „Zehlgelder” (opłatę od liczenia pieniędzy), 1715 r. Po prawej współczesny maszynopisowy regest tego kwitu: 3733 guldeny 10 groszy kontrybucji Chojnic, odebrane w Gdańsku od Davida Schüllera 20 kwietnia 1715 r.",
+ "osoby": [
+  [
+   "de Noyelles",
+   "de Noyelles",
+   "kapitan, wystawca kwitu",
+   ""
+  ],
+  [
+   "Dawida Schüllera",
+   "David Schüller",
+   "radca akcyzowy, wpłacał kontrybucję za miasto",
+   "Gdańsk"
+  ],
+  [
+   "de Casenana",
+   "de Casenove",
+   "pułkownik, dla którego pobrano kontrybucję",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Chojnice"
+ ],
+ "daty": [
+  "1715",
+  "1715-04-20"
+ ],
+ "uwagi": "Lewa strona: napis jest do góry nogami (przepisano go po obróceniu), reszta karty pusta, przebija pismo ze strony 15. Po roku 1715 drobny znak, zapewne skrót, nieczytelny. Prawa strona to współczesny maszynopis archiwum, nie rękopis z epoki; rękopis jest na skanie 10. Różnice wobec rękopisu: maszynopis ma „marszałka koronnego” (w rękopisie „Cron Groß Feldherr”, czyli hetman wielki koronny) i „Casenana” (w rękopisie „Casenoue”, stąd forma „de Casenove”). „jakokontrybucji” i „kwoetnia” tak w maszynopisie, brak odstępu w pierwszym słowie zaznaczono ołówkiem. „ę” w „kwotę” nabite na innej literze. Jedna litera „l” w „Noyellles” przekreślona ołówkiem."
+}

@@ -1,0 +1,66 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "19",
+   "tekst": [
+    "Das mir endes unterschriebenen, Ein Wohl Edler Magis„",
+    "=trat der Stadt Coniz, für Tit:/ des Wohlgebohrnen",
+    "Herren Obristlieut: von Kleist, Seinen Darlehn,",
+    "Groß von Sechß-Taußendt Gulden Capital und denen",
+    "annoch darauf Restirenden Interessen Zusammen",
+    "unter heütigem Dato, durch Mons. Johann Theodor.",
+    "Schnase, hat bezahlen Laßen, Sechßtaußend-Dreÿ=",
+    "hundert- und Neunzig Gulden, denn wiederumb",
+    "an Lagie von Gulden„ 865:- â 2:p C(en)to nach gegen„",
+    "wärtig Lauffendem Cours f„17:- solches thue hiemit",
+    "Gebührend, im Nahmen mehr ermelten H(errn): Obristenl[?].",
+    "von Kleistes, Quittirendt bescheinigen, Sig[?].",
+    "Danzig den 19.t(en) Julÿ A(nn)o 1723",
+    "David Schüller.",
+    "Unter Obigen Geldern hat sich 17 f",
+    "an falschen oder ungang Bahrem Gelde",
+    "befunden, welches von Mons. Schnasen",
+    "iß mit Guttem ersezet worden.",
+    "DS"
+   ]
+  }
+ ],
+ "streszczenie": "David Schüller kwituje w Gdańsku 19 lipca 1723 r. w imieniu podpułkownika von Kleista: rada Chojnic oddała przez Johanna Theodora Schnasego 6390 guldenów, czyli 6000 guldenów pożyczonego kapitału z zaległymi odsetkami, oraz 17 florenów agio od 865 guldenów po 2 procent. W dopisku stwierdza, że 17 florenów było w pieniądzu fałszywym lub nieobiegowym i Schnase wymienił je na dobre.",
+ "osoby": [
+  [
+   "von Kleist",
+   "Kleist",
+   "podpułkownik, wierzyciel miasta",
+   ""
+  ],
+  [
+   "Johann Theodor.\nSchnase",
+   "Johann Theodor Schnase",
+   "przywiózł pieniądze od miasta",
+   ""
+  ],
+  [
+   "David Schüller",
+   "David Schüller",
+   "wystawca kwitu, odebrał pieniądze w imieniu Kleista",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1723-07-19"
+ ],
+ "uwagi": "List Schüllera z tego samego dnia o tej wpłacie jest w jednostce 71 (skan 23 i sąsiednie). „Lagie” to agio (dopłata przy wymianie monety); rachunek się zgadza: 2 procent z 865 to 17,3. Pierwsza cyfra liczby 865 ma nietypowy kształt, potwierdza ją rachunek. Koniec wiersza z tytułem Kleista zniszczony i ściśnięty, zapewne skrót od „Obristenlieutenants”. Słowo przed datą to skrót z zakrętasem, zapewne „Sig(natum)”, niepewne. Kwota 17 f w dopisku ma znak florena przekreślony kreską podpisu i zalany atramentem. „DS” to splecione inicjały Davida Schüllera. Imię Kleista nie jest podane. Znak florena oddano jako „f”. Starsze numery 65 i 13 skreślone (drugi niepewny). Po lewej karta 16 (odwrocie kwitu ze skanu 10, zob. skan 11), jej napis przykryty pustym odwrociem maszynopisu z numerem 18."
+}

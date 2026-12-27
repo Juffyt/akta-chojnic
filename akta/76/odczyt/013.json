@@ -1,0 +1,63 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20",
+   "tekst": [
+    "Qvitance über 6390 f von H(err)n Obrist-",
+    "Lieutenant, de A(nn)o 1723."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "List przedstawiciela magistratu gdańskiego,Schüllera,",
+    "do magistratumiasta Chojnice.",
+    "W liście:",
+    "1/kwituje się odbiór reszty kwoty kontentacyjnej =",
+    "1733 guldeny,",
+    "2/życzy się Chojnicom rychłej odbudowy,",
+    "3/wyraża się grzeczną,choć chłodną,gotowość dalszej",
+    "pomocy w przyszłości,",
+    "4/zapowiada się wysłanie niniejszego listu przez admi-",
+    "nistratora Dzikowskiego w Człuchowie.",
+    "Do usług najskorszy /-/Schüller.",
+    "Gdańsk 15 maja 1715 r."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej napis na odwrocie kwitu ze skanu 12: pokwitowanie na 6390 florenów od pana podpułkownika (von Kleista) z 1723 r. Po prawej współczesny maszynopisowy regest listu Schüllera z Gdańska do rady Chojnic z 15 maja 1715 r. o zwrocie reszty pieniędzy, 1733 guldenów.",
+ "osoby": [
+  [
+   "Schüllera",
+   "David Schüller",
+   "nadawca listu",
+   "Gdańsk"
+  ],
+  [
+   "Dzikowskiego",
+   "Dzikowski",
+   "administrator",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1715-05-15",
+  "1723"
+ ],
+ "uwagi": "Lewa strona: poza napisem pusta, przebija pismo ze strony 19. Podpułkownik nie jest nazwany, ze skanu 12 wiadomo, że to von Kleist. Prawa strona to współczesny maszynopis archiwum, nie rękopis z epoki; rękopis listu jest na skanach 9 i 10. Maszynopis mija się z rękopisem: w liście jest 1733 guldeny 10 groszy i osobno 18 guldenów „contentation”, a do Dzikowskiego Schüller posyłał osobny, załączony list. „magistratumiasta” bez odstępu, zaznaczono to ołówkiem. Kilka liter słabo odbitych lub przebitych."
+}
