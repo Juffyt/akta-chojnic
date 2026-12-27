@@ -1,0 +1,65 @@
+{
+ "skan": 102,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "166",
+   "tekst": [
+    "N. 15."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "168a",
+   "tekst": [
+    "/145/Pokwitowanie odbioru od m.Chojnice kwoty 60 fl.jako od-",
+    "setek od kapitału 1000 fl.pożyzonego miastu.",
+    "Brda,dnia 17 lutego 1748 r.",
+    "/-/Jan Stomski."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "167",
+   "tekst": [
+    "Ich Endes unterschriebener. bekenne mit dieser mei",
+    "ner Handtschrifft daß ich Von dem Herren Koch mei-",
+    "ne mir Zu kommende provision. Von Capital 1000 f:",
+    "f 60 Empfangen habe. nehmlich Von 17 februarij 1747",
+    "biß d(en) selbigen dato A(nn)o 1748. worüber den",
+    "selben[?] bester maßen quittire Dat(um) Brahe d(en) 17.",
+    "Feb(ruarii) A(nn)o 1748 Johann: Stomski mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Johann Stomski kwituje 17 lutego 1748 r. w miejscu zwanym Brahe odbiór od pana Kocha 60 florenów odsetek od kapitału 1000 florenów, za rok od 17 lutego 1747 do 17 lutego 1748 r. Nad kwitem leży współczesny opis archiwum.",
+ "osoby": [
+  [
+   "Johann: Stomski",
+   "Johann Stomski",
+   "wierzyciel miasta, pokwitował odbiór odsetek",
+   ""
+  ],
+  [
+   "Koch",
+   "Koch",
+   "wypłacił odsetki w imieniu miasta",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-02-17",
+  "1748-02-17"
+ ],
+ "uwagi": "Karta 168a to współczesny maszynopis archiwum (pisownia „pożyzonego” jak w oryginale). Po lewej karta 166, odwrót karty 165 (skan 101): tylko „N. 15.” zapisane do góry nogami, poza tym przebija tekst z drugiej strony. Przy numerze karty 167 przekreślony stary numer 145. Maszynopis polszczy imię („Jan Stomski”); drugą literę nazwiska czytam jako t. Koch to może Christoph Ernst Koch z innych skanów jednostki. „Brahe” to niemiecka nazwa rzeki Brdy i kilku miejscowości; maszynopis podaje „Brda”, lecz tekst nie rozstrzyga, o którą chodzi, więc nie ma jej w wykazie miejsc. Koniec słowa „selben” zalany atramentem."
+}

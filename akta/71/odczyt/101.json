@@ -1,0 +1,43 @@
+{
+ "skan": 101,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "165",
+   "tekst": [
+    "Heutt dato habe Von der Königli„",
+    "chen Stadt Conitz Meine Provision",
+    "Von 5500 f: sage Fünfftäusendt",
+    "Fünff hundert floren Polnisch",
+    "Preusche Müntze ~~Meinen~~ 1[?] a 6.",
+    "procent Richtig und bahr Erhalt„",
+    "ten wohr über gebührend Quitre",
+    "Conitz 25t(en) Junij 1748",
+    "G. L. V. W. Deminski mpp"
+   ]
+  }
+ ],
+ "streszczenie": "G. L. V. W. Deminski kwituje w Chojnicach 25 czerwca 1748 r. odbiór od miasta odsetek, po 6 procent, od kapitału 5500 florenów polskich w monecie pruskiej. Samej kwoty odsetek nie podano.",
+ "osoby": [
+  [
+   "G. L. V. W. Deminski",
+   "G. L. V. W. Demiński",
+   "wierzyciel miasta, pokwitował odbiór odsetek",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1748-06-25"
+ ],
+ "uwagi": "Po lewej karta 164, pusty odwrót karty 163 (skan 100), której tekst przebija. Obok numeru karty 165 przekreślony stary numer 131. Druga cyfra kwoty 5500 jest poprawiana, ale kwotę powtórzono słownie. Po skreślonym „Meinen” stoi pionowa kreska, może cyfra 1 albo resztka skreślenia. Trzeci inicjał podpisu wygląda jak N lub V; odczyt „V” za podpisem na skanie 100 i maszynopisem na skanie 99. Skrót po nazwisku to zapewne „mpp”, przechodzi w zakrętas. Końcówka po liczbie 25 to nieczytelny skrót, rozwinięty jako „t(en)”."
+}

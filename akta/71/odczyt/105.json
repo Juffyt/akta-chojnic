@@ -1,0 +1,60 @@
+{
+ "skan": 105,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "172",
+   "tekst": [
+    "Qvitance von Ihro Wohlge-",
+    "bohrnen dem Herrn Land-",
+    "Schöppe Bogusz, über",
+    "die empfangene provision",
+    "von A(nno) 1750.",
+    "L: B."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "173",
+   "tekst": [
+    "Niżey na podpisaniu Wyrażony odebrałem",
+    "Od JMPana Semfa z Kassy Sławetnego",
+    "Magistratu Miasta J. K. Mści Choynic Pro",
+    "wizyą Roczną na Rok teraznieyszy mi",
+    "nalezącą Złotych Pruskich Osmdziesiąt",
+    "Dico 80 z ktorey kwituię w Choynicach",
+    "Die 24 Junij 1749. Kmrz Bogusz mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Kazimierz Bogusz kwituje w Chojnicach 24 czerwca 1749 r. odbiór od pana Semfa (zapewne Senffa), z kasy magistratu, 80 złotych pruskich rocznych odsetek. Po lewej niemiecka notatka kancelaryjna na odwrocie jego kwitu z 1750 r., nazywająca go ławnikiem ziemskim.",
+ "osoby": [
+  [
+   "Kmrz Bogusz",
+   "Kazimierz Bogusz",
+   "ławnik ziemski, wierzyciel, pokwitował odbiór odsetek",
+   ""
+  ],
+  [
+   "Semfa",
+   "Senff",
+   "wypłacił odsetki z kasy miejskiej",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1749-06-24",
+  "1750"
+ ],
+ "uwagi": "Karta 172 to odwrót karty 171 (skan 104), której tekst przebija; notatka jest zapisana do góry nogami. „L: B.” to zapewne oznaczenie dokumentu (litera B), nie podpis. Przy numerze karty 173 przekreślony stary numer, wygląda na 137, choć maszynopis na skanie 103 oznacza ten kwit numerem 135. „Semfa” to spolszczony dopełniacz; forma „Senff” za wykazem na skanie 5, może chodzi o Esaiasa Senffa. Imię „Kmrz” rozwinięto za maszynopisem na skanie 103. W podpisie „o” w nazwisku otwarte, wygląda jak „e”."
+}

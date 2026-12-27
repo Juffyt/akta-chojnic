@@ -1,0 +1,52 @@
+{
+ "skan": 104,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "170",
+   "tekst": [
+    "p: 18."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "171",
+   "tekst": [
+    "Odebralem Z Rąk JegoM(oś)ci P(an)a Sempfa",
+    "Zupełną provisyą od Pułtoru Tysięcy Zł(otych)",
+    "Pruskich na S. Jan Anni præsentis mnie",
+    "nalezących Dat(um) w Choynicach Die 21",
+    "Junij 1750. Kmrz Bogusz mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Kazimierz Bogusz kwituje w Chojnicach 21 czerwca 1750 r. odbiór z rąk pana Sempfa (zapewne Senffa) pełnych odsetek od półtora tysiąca złotych pruskich, należnych na świętego Jana tego roku.",
+ "osoby": [
+  [
+   "Kmrz Bogusz",
+   "Kazimierz Bogusz",
+   "wierzyciel, pokwitował odbiór odsetek",
+   ""
+  ],
+  [
+   "Sempfa",
+   "Senff",
+   "wypłacił odsetki",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1750-06-21"
+ ],
+ "uwagi": "Po lewej karta 170, odwrót karty 169 (skan 103), tylko z napisem „p: 18.”; nad nią widać puste odwroty maszynopisów 166b i 168b. Przy numerze karty 171 przekreślony stary numer 125. Pod tekstem plamy i przebijające pismo z odwrotu (skan 105). „Sempfa” to spolszczony dopełniacz; forma „Senff” za wykazem na skanie 5, może chodzi o Esaiasa Senffa z innych skanów jednostki. Imię „Kmrz” rozwinięto za maszynopisem na skanie 103."
+}
