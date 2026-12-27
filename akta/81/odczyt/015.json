@@ -1,0 +1,42 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "List C.C.Sonnenberga z dnia 3.07.1730 r.do burmistrza",
+    "miasta Chojnice.",
+    "W/w donosi o otrzymaniu listu,na który z powodu nieobec-",
+    "ności brata nie może dać odpowiedzi tak długo,aż brat po-",
+    "wróci.",
+    "Z Klocowa.",
+    "Zapis adresata : Niniejszy list otrzymano w Chojnicach",
+    "przez posłanca dnia 29.07.1730 r."
+   ]
+  }
+ ],
+ "streszczenie": "Maszynopisowe streszczenie listu C. C. Sonnenberga do burmistrza Chojnic z lipca 1730 r.; sam list jest na skanie 14.",
+ "osoby": [
+  [
+   "C.C.Sonnenberga",
+   "C. C. Sonnenberg",
+   "autor listu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1730-07"
+ ],
+ "uwagi": "Prawa strona to współczesna kartka archiwum (maszynopis) leżąca na karcie 15, z której widać tylko pusty górny brzeg z numerem. Po lewej pusta karta 14 (odwrocie listu ze skanu 14, pismo prześwituje). Miesiąc w „3.07.1730” przebijany na maszynie. Daty 3 i 29 lipca są sprzeczne; w rękopisie jest jedna data, zapis odbioru, z niepewnym dniem (3 albo 23 lipca, zob. skan 14), dlatego podano tylko miesiąc. Miejscowości „Klocowa” (w rękopisie „Klotz[?]”) nie ustalono."
+}

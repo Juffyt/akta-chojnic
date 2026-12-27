@@ -1,0 +1,50 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "HochEhdler Herr",
+    "insonders HochzuEhrender H(err) Bürgemei=",
+    "ster",
+    "In abwessenheit meines bruders habe den",
+    "brieff erbrochen, und berichte das ich da",
+    "Von Keine nachricht geben Kan, so baldt",
+    "der bruder nach Hause Kombt wirdt er",
+    "da Von andt wort schreiben im übrigen",
+    "Ver harre",
+    "Ewr HochEhdlen Meines Hochzu",
+    "Ehren den H(errn) Bürgemeisters",
+    "Ergebenster diener",
+    "C: C: Sonnenberg",
+    "{3. 7. 1730}",
+    "Von Klotz[?]",
+    "1730 d [...]3 Julij dieser brieff in Conitz durch den bohten Empfang(en) word(en)"
+   ]
+  }
+ ],
+ "streszczenie": "List C. C. Sonnenberga do burmistrza Chojnic: pod nieobecność brata otworzył list, ale sam nie może udzielić wiadomości; brat odpisze, gdy wróci do domu. Pod spodem zapis, że list odebrano w Chojnicach przez posłańca w lipcu 1730 r.",
+ "osoby": [
+  [
+   "C: C: Sonnenberg",
+   "C. C. Sonnenberg",
+   "autor listu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1730-07"
+ ],
+ "uwagi": "List nie ma własnej daty, jest tylko zapis odbioru. Dzień w tym zapisie niepewny: przed cyfrą 3 stoi cyfra zamazana lub poprawiana, może to być 3 albo 23 lipca; ołówkowy dopisek archiwum podaje „3. 7. 1730”, a maszynopis na skanie 15 raz 3, raz 29 lipca. Nazwa miejscowości „Klotz” niepewna i nieustalona (maszynopis: „Z Klocowa”), dlatego nie wpisano jej do miejsc. Inicjały autora to dwie litery C z ozdobnymi zakrętasami. Autor zapewne należy do rodziny Christiana Sonnenberga, administratora starostwa człuchowskiego (skany 11-13), ale list tego nie mówi; brat nie jest nazwany. Dwie kreski w „Bürgemei=” to znak dzielenia słowa. Po lewej pusta karta 12 (odwrocie odpisu ze skanu 13)."
+}

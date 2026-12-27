@@ -1,0 +1,98 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "nicą,świadom swego przestępstwa pozostał do konca.",
+    "Chojniczanie  natomiast,wiedząc,że kwoty,jakiekolwiek",
+    "posiadał,nie pochodzą skądinąd,lecz tylko z dochodów st[...]",
+    "rostwa człuchowskiego,mieli śmiałość kwotę około 10000",
+    "florenów przejąć od Sonnenberga i przyswoić sobie.Gdy",
+    "księżna nie dawno dowiedziała się o tej kwocie,zwróciła",
+    "się do Chojnic z żądaniem jej zwrotu łącznie z prowizj[...]",
+    "jako uzyskaną z dochodów jej starostwa.Ale miasto nie",
+    "chciało oddać żądanej kwoty,lecz wypracowało sobie syst[...]",
+    "sposobów grania na zwłokę.",
+    "O zwrot w/w kwoty,jako stanowiącej własność księżny,",
+    "łącznie z procentami,Chojnice zostają pozwane przed sąd[...]",
+    "Zamek człuchowski,dnia 7 lipca 1730 r.",
+    "bez podpisu"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "L. S.",
+    "Sventoslaus a Radowiska Radowicki, Vexillifer Palatinatus Cul-",
+    "mensis, Judex Surrogatus Capitaneatus Człuchoviensis.",
+    "Vobis Spectabilibus ac Famatis ProConsulibus, Consulibus, Judici, Scabinis,",
+    "Senioribus, totiq(ue) Communitati Civitatis S. R. M(aies)ttis Conicensis, de personis bonisq(ue)",
+    "vestris generaliter omnibus mandatur, ut coram Judicio meo Surrogatiali Conicij",
+    "legitime celebrato pro die decima qvarta mensis Julij compareatis, ad instantiam Magni-",
+    "[...] Georgij Białłozor Dapiferi Districtus Vpicensis, Celsissimæ Annæ de Lubarty Principissæ Sangusz-",
+    "[...]na Radziwiłłowa M. D. Lithniæ Cancellariæ Magnæ Człuchoviensis Premisliensis Krzyczeviensis .",
+    "[...]enecensis etc. Capitaneæ Commissarij et Plenipotentiarij, qvi vos nomine ejusdem Celsissimæ ac Illu-",
+    "[...]ssimæ Principalissæ suæ citat pro eo. Qvia vos scientes bene, qvod olim Laboriosus Christianus",
+    "[...]nenberg, Capitaneatus Człuchoviensis Administrator, acceptis tam multis summis tempore suæ",
+    "[...]ministrationis ex proventibus Capitaneatus Człuchoviensis, nullaq(ue) data calculatione Admini-",
+    "[...]tionis suæ, imo dum se reum judicavit in deprædatione Capitaneatus, ad ditiones Brandenburgicas",
+    "[...]git, ibiq(ue) in extraneis ditionibus reum se sciens cum usq(ue) ad mortem commoravit, vos vero scientes,",
+    "[...] summas qvascunq(ue) habuit, non alias, sed ex proventibus Capitaneatus Człuchoviensis acceptas,",
+    "[...] estis, summam decem millium plus vel minus ab eodem accipere et accommodare, de qva cum",
+    "[...]issima Principissa non diu rescivit, vos statim reqvisivit, qvatenus prædictam summam una",
+    "[...] provisionibus, uti ex proventibus Capitaneatus Człuchoviensis collectam, et Illustrissimæ Princi-",
+    "[...]æ propriam, et apud vos officiose arrestatam, reddere et restituere non vultis, imo tantum ex-",
+    "[...]itatis diffugijs allaboratis, pro cujus solutione summæ, uti Celsissimæ Principissæ propriæ, una",
+    "[...] provisionibus, citamini, sitis parituri, et judicialiter responsuri. Datum in Arce Człuchoviensi",
+    "[...] mensis Julij 1730. Anno.",
+    "{7. 7. 1730}"
+   ]
+  }
+ ],
+ "streszczenie": "Po prawej staranny odpis pozwu ze skanów 11-12: Świętosław Radowicki wzywa władze i gminę Chojnic na 14 lipca 1730 r. przed sąd surogatorski na skargę Jerzego Białłozora, pełnomocnika księżnej Radziwiłłowej. Chodzi o około dziesięć tysięcy, które miasto przyjęło od zbiegłego administratora Christiana Sonnenberga i których nie chce oddać. Po lewej dokończenie maszynopisowego streszczenia po polsku.",
+ "osoby": [
+  [
+   "Sventoslaus a Radowiska Radowicki",
+   "Świętosław Radowicki",
+   "chorąży chełmiński, sędzia surogator starostwa człuchowskiego, wystawca pozwu",
+   "Człuchów"
+  ],
+  [
+   "Georgij Białłozor",
+   "Jerzy Białłozor",
+   "stolnik upicki, komisarz i pełnomocnik księżnej, powód",
+   ""
+  ],
+  [
+   "Annæ de Lubarty Principissæ Sangusz-\n[...]na Radziwiłłowa",
+   "Anna Radziwiłł",
+   "księżna, kanclerzyna wielka litewska, starościna człuchowska",
+   ""
+  ],
+  [
+   "Christianus\n[...]nenberg",
+   "Christian Sonnenberg",
+   "dawny administrator starostwa człuchowskiego, zmarły",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1730-07-07",
+  "1730-07-14"
+ ],
+ "uwagi": "Lewa strona to współczesna kartka archiwum (maszynopis), dalszy ciąg kartki ze skanu 12; prawy brzeg zasłonięty. Początki wierszy prawej strony giną w oprawie, „[...]” oznacza brakujące litery lub słowa; większość da się uzupełnić z oryginału na skanie 11. Dzień miesiąca w dacie jest niewidoczny w oprawie; siódmy lipca według skanu 12, maszynopisu i dopisku ołówkiem „7. 7. 1730”. Po „Krzyczeviensis” na uszkodzonym brzegu widać tylko kropkę; następne słowo to według oryginału „Camenecensis”. „L. S.” w kole oznacza miejsce pieczęci. Pisarz pisze „qv” zamiast „qu”; „M. D. Lithniæ” to skrót od Magni Ducatus Lithuaniæ. Odpis ma „de qva cum”, oryginał „de qua dum”. Waluty rękopis nie podaje. „Dapifer” to stolnik; „Districtus Vpicensis” to powiat upicki na Litwie. Starszy numer pod tekstem skreślony, nieczytelny. Maszyna do pisania miała „ź” zamiast „ż”; oddano jako „ż”."
+}

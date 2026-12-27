@@ -1,0 +1,92 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "nio w Chojnicach kwotę około 10000 florenów.Księżna kwo",
+    "tę zarekwirowała,miasto zaś ostatnio wytacza proces o z[...]",
+    "procentów.",
+    "Człuchów,dnia 2 lipca 1730 r.",
+    "bez podpisu"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "Swentoslaus a Radowicka Ra",
+    "dowicki Vexilifer Palatinatus",
+    "Culmensis Judex Surrogatus",
+    "Capitaneatus Człuchoviensis",
+    "Vobis spectabilibus ac Fama",
+    "tis proconsulibus Consulibus,",
+    "Judici Scabinis, Senioribus to",
+    "tique communitati Civitatis",
+    "Sæ. Ræ. M(aies)ttis. Conicensis deper",
+    "[...]nis bonisque vestis, Generaliter omnibus mandatur ut coram Judicio meo",
+    "[...]rrogatiali Conicij legitime celebrato. pro die decima quarta Mensis Julij com",
+    "[...]reatis, ad Instantiam Magnifici Georgij Białłozor Dapiferi, districtus Upi",
+    "[...]nsis, Celsissimæ Annæ de Lubarti Principissæ Sanguszkowna Radziwiłłowa M. D. Li:",
+    "[...]ncellariæ Magnæ, Człuchoviensis Premisliensis Krzyczewiensis Camene",
+    "[...]nsis etc. Capitaneæ. Commissarij et Plenipotenciarij qui vos nomine eiusdem",
+    "[...]lsissimæ, ac Illussimæ Principalissæ suæ nomine citat pro eo, quia Vos",
+    "[...]ientes bene, quod olim laboriosus {cristianus} Zonnemberk capitaneatus Człucho",
+    "[...]ensis Administrator, acceptis tam multis summis, tempore suæ ad",
+    "[...]inistrationis ex proventibus Capitaneatus Człuchoviensis nullaque",
+    "[...]ta calculatione administrationis suæ, imo dum se reum Judicavit inde",
+    "[...]datione Capitaneatus ad ditiones Brandeburgicas aufugit ibique in extra",
+    "[...]is ditionibus reum se sciens cum usque ad mortem commoravit Vos vero",
+    "[...]ntes quod summas quascunque habuit, non alias sed ex proventibus Capitane",
+    "[...]s Człuchoviensis acceptas ausi estis, summam decem millium plus v(el)",
+    "[...]nus ab eodem accipere et accomodare de qua dum Celsissima Principissa",
+    "[...] diu rescivit, vos statim requisivit quatenus predictam summam una",
+    "{7. 7. 1730}"
+   ]
+  }
+ ],
+ "streszczenie": "Pozew sądowy dla burmistrzów, rady, sędziego, ławników, starszych i całej gminy Chojnic, by stawili się 14 lipca przed sądem surogatorskim starostwa człuchowskiego w Chojnicach (dokończenie i data, 7 lipca 1730 r., na skanie 12). Wydał go Świętosław Radowicki na skargę Jerzego Białłozora, pełnomocnika księżnej Anny z Sanguszków Radziwiłłowej. Zarzut: miasto przyjęło około dziesięciu tysięcy od administratora Christiana Sonnenberga, który nie rozliczył się z dochodów starostwa i uciekł do Brandenburgii. Po lewej koniec maszynopisowego streszczenia po polsku.",
+ "osoby": [
+  [
+   "Swentoslaus a Radowicka Ra\ndowicki",
+   "Świętosław Radowicki",
+   "chorąży chełmiński, sędzia surogator starostwa człuchowskiego, wystawca pozwu",
+   "Człuchów"
+  ],
+  [
+   "Georgij Białłozor",
+   "Jerzy Białłozor",
+   "stolnik upicki, komisarz i pełnomocnik księżnej, powód",
+   ""
+  ],
+  [
+   "Annæ de Lubarti Principissæ Sanguszkowna Radziwiłłowa",
+   "Anna Radziwiłł",
+   "księżna, kanclerzyna wielka litewska, starościna człuchowska",
+   ""
+  ],
+  [
+   "{cristianus} Zonnemberk",
+   "Christian Sonnenberg",
+   "dawny administrator starostwa człuchowskiego, zmarły",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1730-07-07",
+  "1730-07-14"
+ ],
+ "uwagi": "Lewa strona to współczesna kartka archiwum (maszynopis), dalszy ciąg kartki ze skanu 10; jej prawy brzeg jest zasłonięty. Data „2 lipca” w maszynopisie to pomyłka: w rękopisie (skan 12) jest 7 lipca, tak samo ma dopisek ołówkiem „7. 7. 1730” na dole karty (blady). Maszynopis myli się też w treści: w rękopisie nie ma mowy o procesie miasta. Początki wierszy prawej strony giną w oprawie; „[...]” oznacza brakujące litery, pełny tekst ma odpis na skanie 13. W rękopisie „a Radowicka”, w odpisie na skanie 13 „a Radowiska”. „inde / [...]datione” to według odpisu „in deprædatione”. Nazwisko administratora poprawiane i zalane atramentem w środku („Zonnem berk”), imię „cristianus” dopisane nad wierszem; odpis podaje „Christianus [...]nenberg”. „vestis” zapewne zamiast „vestris”. Skróty z ozdobnym zakrętasem oddano jako „æ”. Waluty dziesięciu tysięcy rękopis nie podaje, „florenów” dodaje maszynopis. „Dapifer” to stolnik, nie podczaszy, jak chce maszynopis; „districtus Upi[ce]nsis” to powiat upicki na Litwie. W lewym górnym rogu odcisk pieczęci przez papier. Starszy numer 35 (niepewny) skreślony. Maszyna do pisania miała „ź” zamiast „ż”; oddano jako „ż”."
+}

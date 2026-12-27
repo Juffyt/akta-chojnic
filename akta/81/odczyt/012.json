@@ -1,0 +1,84 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "10",
+   "tekst": [
+    "cum provisionibus uti ex Proventibus capitaneatus",
+    "Człuchoviensis collectam et Illuss(im)æ[?] Principissæ",
+    "propriam, et apud vos officiose Arestatam",
+    "reddere et restituere non vultis, imo tantum",
+    "excogitatis diffugijs allaboratis, pro cuius solu",
+    "tione summæ uti Celsissimæ. Principissæ propriæ",
+    "una cum Provisionibus citamini, sitis Parituri",
+    "et Judicialiter responsuri. Datum in Arce",
+    "Człuchoviensi d[?] 7. Mensis Julij 1730. Ano"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "Odpis pozwu Swiętosława z Radowiska Radowickiego,chorą-",
+    "żego woj.chełminskiego,sędziego surrogatora starostwa",
+    "człuchowskiego,do magistratu i społeczenstwa Chojnic,celem",
+    "stawienia się pozwanych przed sądem surrogatorskim w Choj-",
+    "nicach w dniu 14 lipca r.b.,wskutek skargi Jerzego Biało-",
+    "zora,podczaszego(dapifer ?)dystryktu upickiego,należącego",
+    "do JKsM z Lubartów księżnej Sanguszkówny Radziwiłłowej,",
+    "kanclerzyny W.Ks.Litwy,starościny człuchowskiej,przymys-",
+    "kiej,krzyczewskiej,kamienieckiej itd..Białozor skarży mia-",
+    "sto o to,,że chojniczanie,dobrze wiedząc,że pracowity Chry",
+    "stian Sonnenberg,administrator starostwa człuchowskiego,",
+    "pozyskawszy tak wiele kwot w czasie swego administrowania",
+    "z dochodów starostwa człuchowskiego,nie zdał żadnej kalku-",
+    "lacji ze swego zarządzania,owszem poczuwszy się winnym o-",
+    "grabienia starostwa,zbiegł do Brandenburgii i tam,za gra-"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej dokończenie pozwu ze skanu 11: miasto ma oddać księżnej zajętą sumę razem z odsetkami i odpowiadać przed sądem; dano na zamku w Człuchowie 7 lipca 1730 r. Po prawej początek maszynopisowego streszczenia odpisu tego pozwu (dalszy ciąg na skanie 13).",
+ "osoby": [
+  [
+   "Swiętosława z Radowiska Radowickiego",
+   "Świętosław Radowicki",
+   "chorąży chełmiński, sędzia surogator starostwa człuchowskiego, wystawca pozwu",
+   "Człuchów"
+  ],
+  [
+   "Jerzego Biało-\nzora",
+   "Jerzy Białłozor",
+   "stolnik upicki, komisarz i pełnomocnik księżnej, powód",
+   ""
+  ],
+  [
+   "księżnej Sanguszkówny Radziwiłłowej",
+   "Anna Radziwiłł",
+   "księżna, kanclerzyna wielka litewska, starościna człuchowska",
+   ""
+  ],
+  [
+   "Chry\nstian Sonnenberg",
+   "Christian Sonnenberg",
+   "dawny administrator starostwa człuchowskiego, zmarły",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1730-07-07",
+  "1730-07-14"
+ ],
+ "uwagi": "Prawa strona to współczesna kartka archiwum (maszynopis) leżąca na karcie 11. Nad nią widać pierwsze cztery wiersze odpisu pozwu; cała karta 11 jest przepisana na skanie 13, więc nie powtórzono ich tutaj. W maszynopisie kilka liter przebijanych (m.in. „14”, „Biało-”, „Białozor”, „Sanguszkówny”, „dapifer”). „Dapifer” to stolnik, nie podczaszy. Znak przed „7.” w dacie jest zalany atramentem, odczytany jako skrót „d”; dzień siódmy potwierdzają maszynopis na skanie 13 i dopisek ołówkiem na odpisie (skan 13). Cyfra 7 ma u tego pisarza kształt „z”. Skrót „Illuss(im)æ” nieczytelny w środku, odpis podaje „Illustrissimæ”. Numer 10 napisany pod tekstem. Lustrzany ślad atramentu niżej to przebicie poprawianego nazwiska ze skanu 11. Maszyna do pisania miała „ź” zamiast „ż”; oddano jako „ż”."
+}
