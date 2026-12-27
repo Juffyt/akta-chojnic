@@ -1,0 +1,63 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "{Kopfgeld}",
+    "Wyrachowanie Płacy Punktualney y Regularney Pułroczney",
+    "z Dyspozycyi Rzpl(i)t(e)y ex massa summ(ae) curren(tis) mon(etae) floren(orum)",
+    "311858. gr(oszy) 11. z Repartycyi Warszawskiey na Prowincyą Pruską",
+    "przez Skarb teyze Prowincyi ad proportionem Pogłownego Anni",
+    "1676ti dysponowaney.",
+    "Miasta Biskupstwa Warminskiego | | flor(enorum) 12000",
+    "Miasta Biskupstwa Chełminskiego",
+    "Chełmno | flor(enorum) 3200",
+    "Lubawa | fl. 2100",
+    "Chełmza | fl. 800 | flor(enorum) 7550",
+    "Wąmbrzezno | fl. 850",
+    "Kurzętnik | fl. 600",
+    "Miasta Woiewodztwa Chełminskiego",
+    "Thorun | flor(enorum) 17550",
+    "Grudziądz | fl. 2850",
+    "Brodnica | fl. 820",
+    "Kowalewo | fl. 150",
+    "Radzyn | fl. 350 | flor(enorum) 23083",
+    "Nowe Miasto | fl. 800",
+    "Golub | fl. 140",
+    "Lasin | fl. 250",
+    "Lidzbark | fl. 175"
+   ]
+  }
+ ],
+ "streszczenie": "Kolejny polski odpis wyliczenia półrocznej płacy: suma 311858 florenów 11 groszy przypadająca na Prusy z podziału warszawskiego, rozłożona przez skarb prowincji według pogłównego z 1676 r. Miasta biskupstwa warmińskiego mają dać 12000 florenów, biskupstwa chełmińskiego 7550, a województwa chełmińskiego 23083 (w tym Toruń 17550).",
+ "osoby": [],
+ "miejsca": [
+  "Chełmno",
+  "Lubawa",
+  "Chełmża",
+  "Wąbrzeźno",
+  "Kurzętnik",
+  "Toruń",
+  "Grudziądz",
+  "Brodnica",
+  "Kowalewo Pomorskie",
+  "Radzyń Chełmiński",
+  "Nowe Miasto Lubawskie",
+  "Golub-Dobrzyń",
+  "Łasin",
+  "Lidzbark"
+ ],
+ "daty": [
+  "1676"
+ ],
+ "uwagi": "Rok 1676 to rok pogłównego przyjętego za podstawę podziału, nie data dokumentu; samo wyliczenie nie jest datowane. Ciąg dalszy na skanie 20; ten sam tekst w innym odpisie na skanie 15, po niemiecku na skanie 16. Kwoty miast województwa chełmińskiego dają 23085, w rękopisie jest wyraźnie 23083 (tak samo na skanach 15, 16 i 19). Strona lewa (karta 34) pusta. „Kopfgeld” to późniejszy dopisek ołówkiem w lewym górnym rogu. W skrócie „Rzpltey” litery poprawiane. Sumy przy klamrach wpisano w trzeciej kolumnie. Starsze numery 27 i 243 skreślone. Rok podkreślony."
+}

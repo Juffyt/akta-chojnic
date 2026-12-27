@@ -1,0 +1,71 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "36",
+   "tekst": [
+    "Miasta Woiewodztwa Malborskiego",
+    "Elbiąg | flor(enorum) 17275",
+    "Malbork~~a~~ | fl. 11775",
+    "Kiszpork | fl. 850 | flor(enorum) 32185",
+    "Tolkmit | fl. 960",
+    "Sztum | fl. 300",
+    "Nytych | fl. 1025",
+    "Miasta Woiewodztwa Pomorskiego",
+    "Gdansk | flor(enorum) 78000",
+    "Tczew | fl. 4650",
+    "Starogard | fl. 1550",
+    "Gniew | fl. 1855",
+    "Nowe | fl. 600",
+    "Swiecie | fl. 2255",
+    "Skarszewo | fl. 475",
+    "Tuchola | fl. 502 | flor(enorum) 99422 gr(oszy) 22",
+    "Choynice | fl. 3900",
+    "Frydland | fl. 600",
+    "Człuchowo | fl. 385 gr(oszy) 22",
+    "Hamersztyn | fl. 500",
+    "Białembark | fl. 250",
+    "Koscierzyna | fl. 500",
+    "Puck | fl. 3400",
+    "Summa | fl. 174240 gr. 22",
+    "Ktora duplicata | fl. 174240 gr. 22",
+    "Efficit | fl. 348481 gr. 14"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie polskiego odpisu wyliczenia ze skanu 19. Miasta województwa malborskiego mają dać 32185 florenów (Elbląg 17275, Malbork 11775), a pomorskiego 99422 floreny 22 grosze (Gdańsk 78000, Chojnice 3900). Suma całej prowincji to 174240 fl 22 gr, po podwojeniu 348481 fl 14 gr.",
+ "osoby": [],
+ "miejsca": [
+  "Elbląg",
+  "Malbork",
+  "Dzierzgoń",
+  "Tolkmicko",
+  "Sztum",
+  "Nowy Staw",
+  "Gdańsk",
+  "Tczew",
+  "Starogard Gdański",
+  "Gniew",
+  "Nowe",
+  "Świecie",
+  "Skarszewy",
+  "Tuchola",
+  "Chojnice",
+  "Debrzno",
+  "Człuchów",
+  "Czarne",
+  "Biały Bór",
+  "Kościerzyna",
+  "Puck"
+ ],
+ "daty": [],
+ "uwagi": "Suma 174240 fl 22 gr zgadza się z sumami cząstkowymi (12000, 7550, 23083, 32185 i 99422 fl 22 gr), a podwojona daje 348481 fl 14 gr (30 groszy na floren). Kwoty miast obu województw zgadzają się z ich sumami. Prawa strona (karta 37) pusta; starszy numer 29 skreślony. „Elbiąg” zapisano z kreską i kropką jak „bi”, chodzi o Elbląg. W „Malborka” końcowe „a” zamazane; przed kwotą 850 przy Kiszporku starta cyfra. Sumy przy klamrach wpisano w trzeciej kolumnie. Kiszpork to Dzierzgoń, Nytych to Nowy Staw, Frydland to Debrzno, Hamersztyn to Czarne, Białembark to Biały Bór. Ciemne plamy na karcie 37 to ślady zabrudzenia."
+}
