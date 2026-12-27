@@ -1,0 +1,48 @@
+{
+ "skan": 120,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "273",
+   "tekst": [
+    "Miasto Choynice Jo Kr Mci Zapłaciło",
+    "Pułroczniey Płacy na Rattę Septembro-",
+    "wą 74tą Na Regiment Dragonyi N.",
+    "Krolewicza Jmci y Rzptey Złł. Polskich",
+    "Trzy Tysiące Dziewięc set y Z Tun:",
+    "kel młyna Złł. Polsk. 4. gr. 15. In Sum-",
+    "ma efficit wszystkich Zapłaconych",
+    "Złł. Polsk. 3904 fl 15. gl. ktore to",
+    "Miasto qvietatur Datto w Choy:",
+    "nicach d. 30. 8bris 1753. Ao",
+    "A. de. Mielęcki",
+    "Capitaine mpp",
+    "No 3904 fl 15 gl Polsk."
+   ]
+  }
+ ],
+ "streszczenie": "Kwit kapitana A. de Mielęckiego z 30 października 1753 r. na płacę półroczną za ratę wrześniową (74.) dla regimentu dragonów królewicza. Miasto Chojnice zapłaciło 3900 zł polskich, a z młyna Tunkel wpłynęło 4 zł 15 gr, razem 3904 zł 15 gr.",
+ "osoby": [
+  [
+   "A. de. Mielęcki",
+   "Anton Mielęcki",
+   "kapitan regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1753-10-30",
+  "1753-09"
+ ],
+ "uwagi": "Po lewej widać puste karty 256, 270 i 272 (na 270 przebija pismo z drugiej strony); strony z numerem 271 nie widać. Skreślone dawne numery karty: 15 i 263. Ołówkiem „8” u góry i „74” (numer raty, druga cyfra poprawiana) z boku. Ślad po pieczęci. „8bris” to październik. Znak złotego oddano jako „fl”, zawijas po stopniu jako „mpp”. Pełne imię Mielęckiego (Anton) wzięto z niemieckich notatek na skanach 114 i 115. Tunkel to młyn należący do Chojnic (skan 21)."
+}

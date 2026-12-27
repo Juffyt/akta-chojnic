@@ -1,0 +1,61 @@
+{
+ "skan": 116,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "257",
+   "tekst": [
+    "Miasto Choynice JKrolewskiey Mci zapłaciło Po-",
+    "głowne na Rattę Septembrową 70. Anni Pzen",
+    "tis na Regiment Dragonyi Nayiaśń Krolewicza",
+    "Jmci y Rzptey Złott. Polskich Trzy Tysiące",
+    "Dziewięc set Nro. 3900 fl. Ktore to Miasto",
+    "z wypłaconey[?] teyze Summy qvietat(ur) Datt.",
+    "w Choynicach d. 9. 8bris 1751 Ao",
+    "A. de Mielęcki",
+    "Capitaine mpp",
+    "[...]900 fl. Polsk."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "257",
+   "tekst": [
+    "Odebrałem z Tunkel Młyna należącego",
+    "do Miasta, Pogłownego na Rattę Septem",
+    "brową Anni Pzentis Złott. Polskich",
+    "Cztyry gl. 15. Nro. 4. fl 15 gl. Ato na",
+    "Regiment Dragonyi Nayiaśń Krolewicza",
+    "Jmci y Rzptey, ktory to Młyn qvietat(ur)",
+    "Datt w Choynicach d. 9. 8bris 1751 Ao",
+    "A. de Mielęcki",
+    "Capitaine mpp",
+    "4 fl 15 gl. Polsk[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa kwity kapitana A. de Mielęckiego z 9 października 1751 r. na pogłówne za ratę wrześniową (70.) dla regimentu dragonów królewicza. Miasto Chojnice zapłaciło 3900 zł polskich, a należący do miasta młyn Tunkel 4 zł 15 gr.",
+ "osoby": [
+  [
+   "A. de Mielęcki",
+   "Anton Mielęcki",
+   "kapitan regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1751-10-09",
+  "1751-09"
+ ],
+ "uwagi": "Lewa strona (karta 256) pusta. Skreślone dawne numery karty: 1 i 247. Ołówkiem „1” u góry i „70” (numer raty). Przy pierwszym kwicie pieczęć lakowa. Początek kwoty pod pierwszym kwitem ginie w oprawie; z tekstu wynika 3900. „Pzentis” to skrót od „praesentis”, „8bris” to październik. Znak złotego oddano jako „fl”, zawijas po stopniu jako „mpp”. Pełne imię Mielęckiego (Anton) wzięto z niemieckich notatek na skanach 114 i 115. Tunkel to młyn należący do Chojnic (skan 21)."
+}
