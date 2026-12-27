@@ -66,6 +66,8 @@ Odczyt modelu to szkic. Po porównaniu ze skanem popraw plik w `paczka/` i zapis
 `python akta.py oddaj 80 4 --model claude-opus-5-6 --sprawdzil Kuba --popraw`.
 W tekstach z `buduj` widać, co sprawdził człowiek, a czego jeszcze nie.
 
+Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md).
+
 ## Układ
 
 - `akta/NR/skany.txt` – nazwy skanów, `akta/NR/odczyt/004.json` – odczyt skanu 4
