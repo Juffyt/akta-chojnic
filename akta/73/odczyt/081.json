@@ -1,0 +1,53 @@
+{
+ "skan": 81,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "75",
+   "tekst": [
+    "Daß die Königl. Stadt Conitz an das Löbl.",
+    "General Wackerbarthische Regiment zu",
+    "Fuß, die von Sr. Königl. Maj: in Pohlen und",
+    "Churfürstl. Durchl. zu Sachßen, Hoch Löbl. Ge-",
+    "neral Kriegs Commissariat assignirte Fourage",
+    "Vor Ein und Eine halbe Compagnie auff Neun",
+    "Königl. Pferde in Natura richtig und wohl",
+    "geliefert, Wird hiermit quittierende be-",
+    "scheiniget, Sigl. Ham(m)erstein den 2.",
+    "Maÿ 1716.",
+    "HVLeipzigk.",
+    "{H.}"
+   ]
+  }
+ ],
+ "streszczenie": "Pokwitowanie z Czarnego z 2 maja 1716 r.: miasto Chojnice dostarczyło w naturze, rzetelnie i w całości, furaż na dziewięć koni królewskich dla półtorej kompanii pieszego regimentu generała Wackerbartha, wyznaczony przez saski generalny komisariat wojenny. Podpisał H. v. Leipzigk.",
+ "osoby": [
+  [
+   "Wackerbarth",
+   "Wackerbarth",
+   "generał, szef pułku piechoty",
+   ""
+  ],
+  [
+   "HVLeipzigk",
+   "H. v. Leipzigk",
+   "wystawca pokwitowania",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Czarne"
+ ],
+ "daty": [
+  "1716-05-02"
+ ],
+ "uwagi": "Inicjały w podpisie są splecione, czytam je jako „HV”, tak samo maszynopis na skanie 82 („H.v.Leipzigk”). Hammerstein to dziś Czarne; nad „m” kreska podwajająca. Obok podpisu uszkodzona pieczęć. „H.” u dołu i numer 33 w kółku dopisane ołówkiem później; starszy numer karty (chyba 15) skreślony. Po lewej widać tylko puste brzegi sąsiednich kart."
+}

@@ -1,0 +1,37 @@
+{
+ "skan": 84,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "78a",
+   "tekst": [
+    "/11/ Pokwitowanie dla miasta Chojnice za zaprowiantowanie",
+    "Chojnice,dnia 2 lipca 1710 r./?/",
+    "/-/Jan Skurski"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesny maszynopisowy regest pokwitowania ze skanu 85: Jan Skurski kwituje Chojnicom zaprowiantowanie, Chojnice, 2 lipca 1710 r. (rok w maszynopisie ze znakiem zapytania).",
+ "osoby": [
+  [
+   "Jan Skurski",
+   "Jan Skurski",
+   "wystawca pokwitowania",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1710-07-02"
+ ],
+ "uwagi": "Współczesny maszynopis archiwum, nie rękopis z epoki; oryginał jest na skanie 85. Rok 1710 niepewny także w maszynopisie („/?/”); w rękopisie ostatnia cyfra jest nieczytelna. Numer karty 78a (ósemka poprawiana) i 34 w kółku dopisane ołówkiem. Po lewej brzeg karty ze skanu 83."
+}

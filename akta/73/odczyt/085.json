@@ -1,0 +1,39 @@
+{
+ "skan": 85,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "79",
+   "tekst": [
+    "Daię ten muy Kuit Panu Burmistrzowi y Całego",
+    "Miasta Choÿnicz zem zaprowiann [?] wedłuk palletu [?] da",
+    "nege go [?] zadosÿcz mi sie stało wzięłym tÿnfuf dwsci [?]",
+    "na Cosie podpisuię",
+    "Jan Skurski",
+    "Działasie [?] w Choÿniczkah [?] dnio 2 Juli Anno 171[...] ro [?]",
+    "{H b. P. [?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Jan Skurski kwituje burmistrzowi i miastu Chojnice, że otrzymał należny prowiant, i dodaje, że wziął tynfy (liczba niepewna, zapewne dwieście). Chojnice, 2 lipca, rok drugiej dekady XVIII w., ostatnia cyfra nieczytelna.",
+ "osoby": [
+  [
+   "Jan Skurski",
+   "Jan Skurski",
+   "wystawca pokwitowania",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Atrament bardzo wyblakły, pisownia nieporadna. Liczba tynfów zapisana słowem przy zniszczonym brzegu: czytam „dwsci”, zapewne dwieście, ale dwudziestu nie da się wykluczyć. Rok: czytelne tylko 171, przy czym 7 jest blade; ostatnia cyfra przechodzi w zakrętas (możliwe 0 lub 6), dlatego daty nie wpisano; maszynopis na skanie 84 podaje „1710 r./?/”. „palletu” to zapewne palet, czyli pisemne wezwanie do wydania należności. U góry drobny znak piórem, nieodczytany. Litery u dołu i 34 w kółku dopisane ołówkiem później; starszy numer karty (chyba 11) skreślony. Po lewej brzegi kart ze skanów 83 i 84."
+}

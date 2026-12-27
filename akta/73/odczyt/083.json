@@ -1,0 +1,34 @@
+{
+ "skan": 83,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "78",
+   "tekst": [
+    "[...]ttung über die Fourage vom Wa-",
+    "Kerbartisch(en) Regiment, de A(nn)o 1716."
+   ]
+  }
+ ],
+ "streszczenie": "Odwrocie pokwitowania z dopiskiem kancelaryjnym: kwit na furaż od regimentu Wackerbartha z 1716 r. (zob. skan 81).",
+ "osoby": [
+  [
+   "Wa-\nKerbartisch",
+   "Wackerbarth",
+   "generał, szef pułku piechoty",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1716"
+ ],
+ "uwagi": "Dopisek jest odwrócony do góry nogami; początek pierwszego słowa (zapewne „Quittung”) ginie w oprawie. Zakończenie „-en” oddane zakrętasem. Reszta strony pusta. Po prawej wystaje brzeg maszynopisu, który w całości jest na skanie 84."
+}
