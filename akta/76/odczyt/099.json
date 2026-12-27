@@ -1,0 +1,66 @@
+{
+ "skan": 99,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "206",
+   "tekst": [
+    "Qvit über die 38ste Rath",
+    "der halbjährigen Bezahlung",
+    "von der Stadt Conitz 1735",
+    "d 13 Octb[?].",
+    "von dHhen Fenrich Feli Bialochowskij",
+    "abgenohmen dat ut supra ./."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "207",
+   "tekst": [
+    "bescheinige hir mit daß ich von der Stadt Conitz",
+    "Laut Ass[?]: auf das Hoch Löbliche Cron Pre: Draguner",
+    "Regiment und auf die 39 Raht 3900 fl Polschen",
+    "sage dreÿ taußen Neün hunder gulden pohl: richtig",
+    "Empfangen wor über qvitire d 28 Martz 1736",
+    "G. Wedelstädt",
+    "Fahndrich",
+    "bescheinige hiemit daß ich von der tunckel mühl",
+    "auf das hoch Löbliche Cron P: Draguner Regiment",
+    "und auf die 39 Raht 4 fl 15 gl pohl sage vier gulden",
+    "fünffzehen groschen[?] richtig Empfangen wor über",
+    "qvitire d 28 Martz 1736 G: Wedelstädt",
+    "Fahndrich"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej notatka na odwrocie kwitu ze skanu 98: trzydziesta ósma rata od Chojnic z 13 października 1735 r. Po prawej chorąży G. Wedelstädt kwituje 28 marca 1736 r. trzydziestą dziewiątą ratę na regiment dragonów następcy tronu: 3900 złotych polskich od Chojnic i 4 złote 15 groszy z młyna Tunkel.",
+ "osoby": [
+  [
+   "Feli Bialochowskij",
+   "Feli Białochowski",
+   "chorąży w regimencie dragonów królewicza, odebrał ratę",
+   ""
+  ],
+  [
+   "G. Wedelstädt",
+   "G. Wedelstädt",
+   "chorąży w regimencie dragonów królewicza, wystawca kwitów",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1735-10-13",
+  "1736-03-28"
+ ],
+ "uwagi": "Karta 206 to odwrocie karty 205 (skan 98). Skrót miesiąca zakończony zakrętasem; październik potwierdza kwit na skanie 98. Nazwisko Wedelstädt w obu podpisach tak samo, na odwrocie (skan 100) inną ręką „Wedelstett”. Skrót „Ass:” (zapewne „Assignation”) niewyraźny. „Cron Pre:” i „Cron P:” to Cron Printz. Pod podpisami zakrętasy. „Fahndrich” ma ostatnią literę podobną do „k”. Między kwitami ślad pieczęci. Tunkel to młyn należący do Chojnic (skan 21). Dawne numery karty 207: 175 i 199, skreślone. Szefa regimentu nie wpisano do osób, bo to tylko nazwa oddziału."
+}

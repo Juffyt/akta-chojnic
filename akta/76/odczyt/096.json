@@ -1,0 +1,83 @@
+{
+ "skan": 96,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "200",
+   "tekst": [
+    "| Złło | gr",
+    "Zumkiel | – | 12",
+    "Starostwo Człuchowskie | 200 |",
+    "Starostwo Hamersztynskie | 11 |",
+    "Starostwo Białemburskie | 15 |",
+    "Miasta",
+    "Chonice | 30 |",
+    "Człuchowo | 12 |",
+    "Hamersztyn | 10 |",
+    "Frydlant | 30 |",
+    "Białemburk | 10 |",
+    "450 f 15 gl.",
+    "Repartycya uczyniona do",
+    "Magazynu Swieckiego[?]",
+    "d 21. Februarij Ao: 1736. insinuirt",
+    "d 23. hujg kamen die Universalia und",
+    "wurden so gleich publicirt und durch",
+    "den Land Bothen ausgetragen"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "201",
+   "tekst": [
+    "Anno 1735 d 30 Juni odebrałem z Dunkli Pon",
+    "ktualnÿ Płacÿ za Rathe[?] Dwie należonce",
+    "toiest w roku 1734 Septembrowę Drugę zas",
+    "Roku 1735 marcowę Jakom odebrał Polski",
+    "Monetÿ na Regiment Dragonski Krolewi",
+    "czowski to Złotÿch Dziewięć[?] Dyko 9 Sczego",
+    "Zwituię. Feli Białochowski",
+    "Chorązÿ",
+    "Odebrałem ze Wsi Dunkli Ponktualny Placy",
+    "Na Regiment Dragonski Krolewiczowski Przypa",
+    "daiący[?] za Ratę 38 Septembrowę w Roku 1735",
+    "uczyni Polski monety f 4 gl 15. Jakom ode",
+    "brał Sczego Zwituię Di 13 oktobry A 1735",
+    "Feli Białochowski",
+    "Chorązy"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej koniec listy opłat ze skanów 93-95: starostwa człuchowskie, czarneńskie i bialskie oraz miasta Chojnice (30 zł), Człuchów, Czarne, Debrzno i Biały Bór, razem 450 złotych 15 groszy. Na odwrocie tytuł „Repartycja uczyniona do magazynu” (zapewne świeckiego) i niemiecka notatka, że uniwersały doręczone 21 i 23 lutego 1736 r. od razu ogłoszono i rozesłano przez posłańca. Po prawej dwa kwity chorążego Feliego Białochowskiego na pogłówne z Tunkla na regiment dragonów królewicza: 9 złotych za dwie raty (30 czerwca 1735 r.) i 4 złote 15 groszy za trzydziestą ósmą ratę (13 października 1735 r.).",
+ "osoby": [
+  [
+   "Feli Białochowski",
+   "Feli Białochowski",
+   "chorąży w regimencie dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Czarne",
+  "Biały Bór",
+  "Chojnice",
+  "Debrzno"
+ ],
+ "daty": [
+  "1734-09",
+  "1735-03",
+  "1735-06-30",
+  "1735-09",
+  "1735-10-13",
+  "1736-02-21",
+  "1736-02-23"
+ ],
+ "uwagi": "Karta 200 to odwrocie karty 199 (skan 95), po rozłożeniu widać też dolną połowę arkusza z tytułem; tytuł mówi o rozkładzie na magazyn, a nie o pogłównym, jak przypuszcza maszynopis na skanie 94. „Swieckiego” blade i na zgięciu, odczyt prawdopodobny (Świecie). Jedynka w liście pisana jak „x”. Kwoty stoją nieco wyżej niż nazwy, przyporządkowano je po kolei. Suma 450 f 15 gl dopisana inną ręką; kwoty odczytane na skanach 93-96 dają około 449 złotych 4 groszy. „Zumkiel” nie ustalono. „hujg” to skrót od „hujus”. Na karcie 201 słowo po „za” (Rathe) i „Dziewięć” poprawiane i zamazane; kwotę 9 potwierdza cyfra oraz dwie raty po 4 złote 15 groszy. „Dunkla” to Tunkel, młyn należący do Chojnic (skan 21). Imię zapisane „Feli”, zapewne Feliks. Po słowie „Chorązy” zakrętas. Dawne numery karty 201: 185[?] i 193, skreślone. „Królewiczowski” to nazwa regimentu (dawny szef, królewicz August, był już od 1733 r. królem), dlatego nie wpisano go do osób. W „daiący” litera przed „cy” może być też „ę”."
+}

@@ -1,0 +1,70 @@
+{
+ "skan": 97,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "202",
+   "tekst": [
+    "Qvit über die 36ste rathe der halbjahrigen",
+    "Bezahlung wegen des Tunkels, von Ao: 1734",
+    "item Qvit über die 37ste rathe der halbjährig:",
+    "Bezahlung wegen des Tunkels. von Ao. 1735.",
+    "item Qvit über die 38ste rathe der halbjährige",
+    "Bezahlung wegen des Tunkels alß von 1735.",
+    "von dH. Fenrich Feli Bialochowskij",
+    "abgenohmen ./."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "203",
+   "tekst": [
+    "Odebrałem z miasta Choynicy Ponktualny Płacÿ na",
+    "Regiment Dragonski Krolewiczowski ato za Rat Dwie",
+    "toiest 36 Septembrowę w Roku 1734 Drugę zas marcowę",
+    "Za Rok 1735 Przypadaiącą na Jednę Ratę Polskich Złoty[...]",
+    "3900 Za Dwie Ratÿ Facyt Polski monety Złotych",
+    "siedem tysięcÿ osiemset Dico f 7800 ato za assÿgna",
+    "cyą WJCi[?] Pana Leduchowskiego Podkomorzego",
+    "Krzemienieczkiego Marszałka naten Czas Seymo",
+    "wego tudziesz y za assÿgnacÿią Zkarbu Ziem Pru",
+    "skich Ras na zawsze wydaną ktorą summę Jakom",
+    "Realnie Odebrał tak ÿ Zwituię d 13 Juli Ao 1735",
+    "Feli Białochowski",
+    "Chorążÿ"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej notatka na odwrocie kwitów ze skanu 96: raty 36, 37 i 38 z Tunkla, odebrane przez chorążego Białochowskiego. Po prawej Feli Białochowski kwituje 13 lipca 1735 r. odbiór od Chojnic 7800 złotych polskich na regiment dragonów królewicza, czyli dwóch rat po 3900 złotych: wrześniowej z 1734 r. i marcowej z 1735 r., z asygnacji Ledóchowskiego i skarbu ziem pruskich.",
+ "osoby": [
+  [
+   "Feli Białochowski",
+   "Feli Białochowski",
+   "chorąży w regimencie dragonów królewicza, wystawca kwitu",
+   ""
+  ],
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "podkomorzy krzemieniecki, marszałek sejmowy",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1734-09",
+  "1735-03",
+  "1735",
+  "1735-07-13"
+ ],
+ "uwagi": "Karta 202 to odwrocie karty 201 (skan 96). Pod kwitem uszkodzona pieczęć lakowa, po słowie „Chorążÿ” zakrętas. Końcówka „Złotych” ucięta przy brzegu. Litery tytułu przed „Pana” splecione. „dH.” to skrót od „dem Herrn”. Imię „Feli” to zapewne Feliks. Tunkel to młyn należący do Chojnic (skan 21). Dawne numery karty 203: 179 i 195, skreślone. „Królewiczowski” to nazwa regimentu (dawny szef, królewicz August, był już od 1733 r. królem), dlatego nie wpisano go do osób."
+}

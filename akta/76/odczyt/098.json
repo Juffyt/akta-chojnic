@@ -1,0 +1,69 @@
+{
+ "skan": 98,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "204",
+   "tekst": [
+    "Qvit über die 36ste rathe der halbjährigen",
+    "Bezahlung von der Stadt Conitz von Ao. 1734.",
+    "item",
+    "Qvit über die 37ste rathe der halbjährigen",
+    "Bezahlung von der Stadt Conitz von Ao. 1735. ./.",
+    "von dHh. Fenrich Feli Bialochowsky",
+    "abgenohmen ./. 1735 d 14 July"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "205",
+   "tekst": [
+    "Odebrałem z miasta Choynicy Ponktualny Płacy",
+    "Na Regiment Dragonski Krolewiczowski Przy",
+    "Padaiącÿ[?] za Ratę 38 Septembrowę w Roku 1735",
+    "Facyt Polski Monety f 3900 ato za assygna",
+    "cyią WJmPana Leduchowskiego Podkomorzego",
+    "Krzemienieckiego Marszałka Na ten Czas Sey",
+    "mowego tudziesz y za assignacyią Skarbu Ziem",
+    "Pruskich Ras na zawsze wÿdaną ktorą Summę",
+    "Jakom Realnie odebrał tak y Zwituię",
+    "Datum w Choynicy 13 Oktobry A 1735",
+    "Feli Białochowski",
+    "Chorąży"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej notatka na odwrocie kwitu ze skanu 97: raty 36 i 37 od Chojnic, odebrane przez chorążego Białochowskiego. Po prawej Feli Białochowski kwituje w Chojnicach 13 października 1735 r. odbiór od miasta 3900 złotych polskich trzydziestej ósmej raty (wrześniowej) na regiment dragonów królewicza, z asygnacji Ledóchowskiego i skarbu ziem pruskich.",
+ "osoby": [
+  [
+   "Feli Białochowski",
+   "Feli Białochowski",
+   "chorąży w regimencie dragonów królewicza, wystawca kwitu",
+   ""
+  ],
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "podkomorzy krzemieniecki, marszałek sejmowy",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1734",
+  "1735",
+  "1735-07-14",
+  "1735-09",
+  "1735-10-13"
+ ],
+ "uwagi": "Karta 204 to odwrocie karty 203 (skan 97), notatka zapisana bokiem. Podaje ona dzień 14 lipca, a sam kwit 13 lipca 1735 r. „dHh.” to skrót od „dem Herrn”. Pod kwitem pieczęć lakowa, po słowie „Chorąży” zakrętas. Imię „Feli” to zapewne Feliks. Dawne numery karty 205: 177 i 197, skreślone. „Królewiczowski” to nazwa regimentu (dawny szef, królewicz August, był już od 1733 r. królem), dlatego nie wpisano go do osób. W „Padaiącÿ” litera przed „cÿ” może być też „ę”."
+}
