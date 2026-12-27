@@ -1,0 +1,49 @@
+{
+ "skan": 124,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "282",
+   "tekst": [
+    "dico f 4. Groszy Jedenascie z czego Kwituię Datt ut Supra",
+    "B Złotnicki mpp Locus Sigilli gentilitij Cujus Originale",
+    "Is Id(em) offerens ad se recepit et de recepto Jud(iciu)m p(rae)sens Cancel[?]",
+    "lariamq(ue) ejus quietavit quietatq(ue) p(rae)sentibus",
+    "Ex Actis Civitt[?] Sca[...]",
+    "binalibus Tuchol(iensibus) Extra[...]",
+    "Ignatius F Lukowicz",
+    "Notarius Juratus"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie wypisu ze skanu 123: 4 złote 11 groszy z młyna Tunkel, podpis B. Złotnickiego i miejsce jego pieczęci herbowej. Oryginał kwitu zabrał z powrotem wnoszący. Wypis z ksiąg ławniczych w Tucholi poświadczył notariusz przysięgły Ignatius F. Lukowicz.",
+ "osoby": [
+  [
+   "B Złotnicki",
+   "Bogusław Złotnicki",
+   "kwatermistrz regimentu dragonów królewicza, wystawca kwitu z 1717 r.",
+   ""
+  ],
+  [
+   "Ignatius F Lukowicz",
+   "Ignatius Felix Lukowicz",
+   "notariusz przysięgły sądu ławniczego",
+   "Tuchola"
+  ]
+ ],
+ "miejsca": [
+  "Tuchola"
+ ],
+ "daty": [
+  "1717-04-13",
+  "1764-03-23"
+ ],
+ "uwagi": "Karta 282 to odwrocie karty 281 (skan 123), stamtąd wzięto obie daty („ut Supra”). Końce wierszy giną w oprawie; „[...]” oznacza brakujące litery (zapewne „Scabinalibus”, „Extractum”). Skrót po „Actis” wygląda jak „Civitt”, zapewne „Civilibus”. Koniec nazwiska Lukowicz to zawijas przy oprawie; pełne imię według jednostki 73 (skany 112-114). Obok podpisu pieczęć pod papierem. Prawa strona (karta 283) pusta, skreślone na niej dawne numery 51 i 273."
+}

@@ -1,0 +1,48 @@
+{
+ "skan": 122,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "279",
+   "tekst": [
+    "Miasto J. K. MCi Choynice zapłaciło Puł Roczney Płacy Pogłownego, na",
+    "Regiment Dragonÿ Nayj: Kr(ó)l(ewi)cza JMCi y Rzpltey na Rathę Marcową w",
+    "Roku 1757. Złł: Polskich Trzy Tysiące Dziewięc Set, z ktorych wy„",
+    "płaconych toż Miasto, Qvietatur. Datt w Choynicach ię 5ta Aprilis",
+    "1757. Anno",
+    "J. Łabowski.",
+    "Chorąży",
+    "Złł. Pols: 3900.",
+    "Podobniez Tunkel Młyn zapłacił. na tęż Rathę Złotych Polskich Cztyry",
+    "groszy Piętnascie, dico f. 4. gl. 15. więc y ten qvietat(ur). sub eadem",
+    "ię. et Anno.",
+    "J. Łabowski",
+    "Chorąży"
+   ]
+  }
+ ],
+ "streszczenie": "Chorąży J. Łabowski kwituje w Chojnicach 5 kwietnia 1757 r. półroczną marcową ratę pogłównego na regiment dragonów królewicza: 3900 złotych polskich od miasta i 4 złote 15 groszy z młyna Tunkel.",
+ "osoby": [
+  [
+   "J. Łabowski",
+   "J. Łabowski",
+   "chorąży w regimencie dragonów królewicza, wystawca kwitów",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1757-03",
+  "1757-04-05"
+ ],
+ "uwagi": "Lewa strona (karta 278) to puste odwrocie karty 277 ze skanu 121, prześwituje na niej tamten kwit. Znak „ię” przed dniem zastępuje „die”. Pod podpisami zakrętasy, przy pierwszym pieczęć lakowa. Kwota „Złł. Pols: 3900.” wpisana ukośnie między dwiema liniami. Inne numery na karcie 279: 3 oraz skreślone 5 i 267 (ostatnia cyfra niepewna). Tunkel to młyn należący do Chojnic (skan 21). „Królewicz” to nazwa regimentu, dlatego nie wpisano go do osób."
+}

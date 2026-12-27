@@ -1,0 +1,63 @@
+{
+ "skan": 125,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "284",
+   "tekst": [
+    "Nro 194.",
+    "Oblata Quietationis",
+    "de Summa f 3600",
+    "Civit(a)ti Conicen(si) servien(tis)",
+    "1764.",
+    "In Jud(ic)io Civili scabinar[?]",
+    "Tucholiensi"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "285",
+   "tekst": [
+    "Illustris Magnifice Domine",
+    "Domine gratiosissime.",
+    "Civitas nostra Conflagrationibus totalibus ac alijs calamitatum generibus gra=",
+    "viter afflicta, insuper ære alieno, duris temporibus in se contracto, Sum(m)am",
+    "circiter octuaginta Millium Floren(orum) Pruthen(orum) efficiente onerata existens,",
+    "inter varia ac permulta gravamina, qvæ brevitatis studio silentio",
+    "omittuntur, circa assignationem pensionis semestris vulgo pułrocz=",
+    "ney płacy ultra omnem cum alijs Civitatibus proportionem, per",
+    "Sum(m)am Trium Millium Nongentorum Floren(orum) pro qvavis Ratha sibi im=",
+    "positam, nimium qvantum se gravatam esse sentit.",
+    "Facile igitur Ill(ust)ris M(agni)fica D(omi)na(ti)o Sua, ex his breviter præmissis",
+    "miserum Civitatis nostræ statum perspectum habebit, et respectu",
+    "ejusdem, præsentem nostram Supplicationem eo facilius exaudire",
+    "gratiosissime dignabitur. Qvod vero pro aliqvali onerum nostrorum",
+    "alleviatione, necessitate id urgente, præsentibus ad Ill(ust)ris M(agni)ficæ D(omi)na(ti)onis",
+    "Suæ Gratiam confugere audeamus, ratio est hæc: qvia nimirum",
+    "Domini Officiales et Milites Regiminis Ill(ust)ris M(agni)ficæ D(omi)na(ti)onis Suæ,",
+    "circa levationem Sum(m)æ Eidem Regimini assignatæ tam ingentes",
+    "expensas caussant, ut Civitas nostra, alias multum afflicta, haud mo=",
+    "dicum exinde patiatur damnum. Siqvidem hæ expensæ,",
+    "jam qvotannis Trecentos Florenos Pruthen(os) excedentes, realiter",
+    "computatæ"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej opis zewnętrzny wypisu ze skanów 123-124: oblata kwitu na 3600 złotych dla Chojnic w sądzie ławniczym w Tucholi, 1764 r. Po prawej początek łacińskiej supliki miasta do niewymienionego z nazwiska dowódcy regimentu. Miasto, zniszczone pożarami i zadłużone na około 80 tysięcy złotych pruskich, skarży się na półroczną ratę 3900 złotych i na koszty, które przy jej odbiorze powodują oficerowie i żołnierze (ponad 300 złotych pruskich rocznie).",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Tuchola"
+ ],
+ "daty": [
+  "1764"
+ ],
+ "uwagi": "„Nro 194.” na karcie 284 zapisano do góry nogami, dolny wiersz jest podkreślony. Ostatnia litera w „scabinar” niepewna (skrót, zapewne „scabinali”). Z lewej strony karty widać cyfrę 2 na karcie leżącej pod spodem (reszta numeru zasłonięta). Suplika kończy się w pół zdania, ostatnie słowo „computatæ” stoi osobno na dole jako kustosz. Na tej stronie nie ma daty ani nazwisk. „Ill(ust)ris M(agni)fica D(omi)na(ti)o” to tytuł adresata. Mała litera „p” ołówkiem u dołu karty 285. Dawne numery karty 285: skreślone 275 i 31."
+}

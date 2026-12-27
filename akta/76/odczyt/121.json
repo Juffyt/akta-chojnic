@@ -1,0 +1,55 @@
+{
+ "skan": 121,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "277",
+   "tekst": [
+    "Miasto J K MCi Choynice Zapłaciło Puł roczney Płacy",
+    "pogłownego na Regiment Dragonij Nay J. Kr(ólewi)cza J MCi.",
+    "y Rzpltey na Rathę Septembrową w Roku 1757. Złotych",
+    "Polskich Trzy Tysiące Dzięwiec set, z ktorych wy",
+    "płaconych toz miasto Quietatur Datt. w Choynicach ię 14ta 8brij[?]",
+    "Annô D(omi)ni 1757.",
+    "Marcin Bestenchaus[?]",
+    "Fangie[?]",
+    "Złotych Pols: 3900."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "277",
+   "tekst": [
+    "Podobniesz. Tunkel. Młyn Zapłacił na też Rathę Złotych",
+    "Polskich Cztyry groszy piętnascię, dico f 4 gro: 15 więc",
+    "y ten Quietat(ur). sub eadem ię et Anno.",
+    "M Bestenchaus[?]",
+    "Fangie[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Kwit z Chojnic z jesieni 1757 r. (dzień czytany jako 14 października): miasto zapłaciło półroczną wrześniową ratę pogłównego na regiment dragonów królewicza, 3900 złotych polskich. Na tej samej karcie, do góry nogami, kwit na 4 złote 15 groszy z młyna Tunkel. Oba podpisał Marcin Bestenchaus (nazwisko niepewne).",
+ "osoby": [
+  [
+   "Marcin Bestenchaus",
+   "",
+   "wystawca kwitów, odebrał ratę na regiment dragonów królewicza; nazwisko niepewne",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1757-09",
+  "1757-10-14"
+ ],
+ "uwagi": "Lewa strona (karta 276) to puste odwrocie. Drugi kwit zapisano na górnej połowie karty 277, odwrócony o 180 stopni; stąd osobny blok. Nazwisko niepewne: pierwsza litera w górnym podpisie wygląda jak B, w dolnym także jak D („Destenchaus”), koniec zlewa się z zakrętasem. Słowo pod nazwiskiem czytam „Fangie”, możliwe też „Zangie”; może to drugi człon nazwiska albo stopień, w obu podpisach tak samo. Miesiąc ściśnięty przy krawędzi: „8brij” (październik) prawdopodobne, ale niepewne. Znak „ię” przed dniem zastępuje „die”. W „Kr(ólewi)cza” skrót zapisany mniej więcej „Kcza” z kreską. Kwota „Złotych Pols: 3900.” wpisana ukośnie między dwiema liniami. Końce wierszy górnego kwitu dochodzą do oprawy. Ślad pieczęci. Inne numery na karcie 277: 4, 7 i dawny, zatarty 269. Tunkel to młyn należący do Chojnic (skan 21). „Królewicz” to nazwa regimentu, dlatego nie wpisano go do osób. Formy ujednoliconej nazwiska nie podano, bo odczyt jest niepewny."
+}

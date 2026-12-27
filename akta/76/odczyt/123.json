@@ -1,0 +1,75 @@
+{
+ "skan": 123,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "281",
+   "tekst": [
+    "{1764}",
+    "Actum Tucholiæ Coram Judicio",
+    "Civili Scabinali Tucholiensi",
+    "Die Vigesima Tertia Mensis",
+    "Martij Annô Domini Mille",
+    "simo Septingentesimo Sexa",
+    "gesimo Quarto.",
+    "Ad Jud(iciu)m et Acta p(rae)sen(tia) Civilia Scabinalia Tucholien(sia)",
+    "veniens p(ersona)l(ite)r Spectabilis Henricus Ksepka Notarius",
+    "Civit(a)tis Conicensis obtulit Jud(ic)io p(rae)sen(ti) ad acticandum et",
+    "Ingrossandum Quietationem super Ratham primam Pen",
+    "sionis Semestri vulgo Puł roczna Płaca Civit(a)ti Conicen(si) Ser",
+    "vientem Sanam Salvum illæsam omniq(ue) Suspitionis",
+    "Nota Carentem Cujus Susceptæ Tenor estq(ue) talis Ode-",
+    "brałem z Miasta Choynic na Regiment Dragonski",
+    "Nayiasnieyszego Krolewicza JoMści na puł roczną",
+    "Punktualną płacą ato za Assygnacyą Jasnie Wiel",
+    "moznego Jmci Pana Marszałka Seymowego tudziesz y",
+    "za repartycyą z Skarbu Ziem Prowincyi Pruskiey wy",
+    "daną Złotych Polskich Trzy Tysiące Szescset dico",
+    "f 3600. z ktorey Summy generalnie Kwituie Datt",
+    "w Grudziądzu Die Decima Tertia Aprilis Ao Mille",
+    "simo Septingentesimo Decimo Septimo B: Złotnicki",
+    "R K JKmci mppp Takze y z Młyna Tunkiel do",
+    "Miasta Choynic nalezącego Złotych Polskich Cztery.",
+    "{Pog}"
+   ]
+  }
+ ],
+ "streszczenie": "Wypis z akt sądu ławniczego w Tucholi z 23 marca 1764 r.: notariusz Chojnic Henricus Ksepka wnosi do akt kwit z 1717 r. na pierwszą półroczną ratę. B. Złotnicki poświadczył w nim w Grudziądzu 13 kwietnia 1717 r. odbiór od Chojnic 3600 złotych polskich na regiment dragonów królewicza i 4 złotych z groszami z młyna Tunkel. Dokończenie na skanie 124.",
+ "osoby": [
+  [
+   "Henricus Ksepka",
+   "Heinrich Benjamin Ksepka",
+   "notariusz miejski, wniósł kwit do akt",
+   "Chojnice"
+  ],
+  [
+   "B: Złotnicki",
+   "Bogusław Złotnicki",
+   "kwatermistrz regimentu dragonów królewicza, wystawca kwitu z 1717 r.",
+   ""
+  ],
+  [
+   "Krolewicza JoMści",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Tuchola",
+  "Chojnice",
+  "Grudziądz"
+ ],
+ "daty": [
+  "1717-04-13",
+  "1764-03-23"
+ ],
+ "uwagi": "Lewa strona (karta 280) to puste odwrocie karty 279 ze skanu 122. Oryginał kwitu jest na skanie 21, inny odpis na skanie 110; kwota i data się zgadzają. Odpis opuszcza zdanie „annihiluię kwit moj przeszły dany ad rationem” i zamiast „R. Q. J. K. M.” podaje „R K JKmci”. „Salvum” tak wygląda w rękopisie, gramatycznie powinno być „Salvam”. „mppp” to skrót „manu propria” z zakrętasem. „1764” u góry i „Pog” u dołu to późniejsze dopiski ołówkiem. Skreślone dawne numery: 49 i 271. Pełne imiona Ksepki przyjęto według jednostki 73 (skany 112-114)."
+}
