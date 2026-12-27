@@ -1,0 +1,52 @@
+{
+ "skan": 70,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "142",
+   "tekst": [
+    "Qvietantz über die 23ste rathe der halbjährigen",
+    "Bezahlung wegen des Tunkels, von A(nn)o 1728."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "143",
+   "tekst": [
+    "Die Tunkelsche Mühle hatt ihr Contingent der laudir-",
+    "ten Copgelder auff die 24 Rahte vor daß hochlöb:",
+    "liche Cronprintzsche Regiment Dragoner an mir ge:",
+    "zahlet vier fl 15 gl polnisch Welches hiemit",
+    "quitire d(en) 25ten Septembris 1728 F: L: v: Pirch"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 69 z notatką o dwudziestej trzeciej racie z Tunkla z 1728 r. Po prawej F. L. von Pirch kwituje 25 września 1728 r. odbiór 4 złotych 15 groszy polskich z młyna Tunkel, dwudziestej czwartej raty uchwalonego pogłównego na regiment dragonów następcy tronu.",
+ "osoby": [
+  [
+   "Cronprintzsche",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "F: L: v: Pirch",
+   "F. L. von Pirch",
+   "kapitan w regimencie dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1728",
+  "1728-09-25"
+ ],
+ "uwagi": "Tunkel to młyn należący do Chojnic (skan 21). Stopień kapitana według skanów 67 i 69, tu go nie podano. Koniec nazwiska przechodzi w zakreślony zakrętas. Drugi inicjał to raczej L niż Z. Nad „Mühle” mały znak podobny do przekreślonego „tt”, jak na skanie 67. W notatce po lewej za pierwszym wierszem kilka kleksów. Skreślone starsze numery karty 143: 131 i 137."
+}

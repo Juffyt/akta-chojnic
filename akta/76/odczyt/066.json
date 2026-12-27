@@ -1,0 +1,80 @@
+{
+ "skan": 66,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "134",
+   "tekst": [
+    "Qvietantz über die 21ste rathe der halbjährigen Be-",
+    "zahlung wegen des Tunkels, von A(nn)o 1727."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "135",
+   "tekst": [
+    "Qvitantz über die 22ste rathe der halb-",
+    "jährigen Bezahlung, von A(nn)o 1727."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "135",
+   "tekst": [
+    "Odebralem z Miasta JeKeMsci Choynic dwu,",
+    "dzestÿ ÿ wtorÿ Rathÿ die 15 7bris in anno 1727.",
+    "prszÿpadającÿ Regimentowi Dragoinskiemu najaszn[...]",
+    "Krolewicza JeMsci Augusta in fundamento Assignatÿ[?]",
+    "W JmP Leduchowskiego Podkomorzego Krzemenieckieg[...]",
+    "na ten Czas Marchalka[?] seÿmowego tudziesz ÿ Za",
+    "Repartitÿą z Skarbu ziem Prowinciÿ Pruski Wÿ",
+    "daną ÿ Assÿgnowaną, jakom tedÿ Realnie te",
+    "Wÿrazoną zsume[?] trszÿ Tÿszące Dziewięc sett",
+    "Zlotÿch polskich Dico 3900 odebral tak",
+    "Generalnie quittuje Dat: w Golubiu die",
+    "20 7bris an(n)o 1727",
+    "JC: Drowijk",
+    "Kapitain JKeMsci"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 65 z notatką o dwudziestej pierwszej racie z Tunkla z 1727 r. Po prawej kapitan Drowijk kwituje w Golubiu 20 września 1727 r. odbiór od Chojnic 3900 złotych polskich dwudziestej drugiej półrocznej raty na regiment dragonów królewicza Augusta, płatnej 15 września.",
+ "osoby": [
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "podkomorzy krzemieniecki, dawny marszałek sejmowy",
+   ""
+  ],
+  [
+   "Krolewicza JeMsci Augusta",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "JC: Drowijk",
+   "J. C. Drowijk",
+   "kapitan w regimencie dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Golub-Dobrzyń",
+  "Krzemieniec"
+ ],
+ "daty": [
+  "1727",
+  "1727-09-15",
+  "1727-09-20"
+ ],
+ "uwagi": "Karta 135 jest złożona: na górnej połowie notatka kancelaryjna do góry nogami (pierwszy blok), niżej kwit. Atrament kwitu bardzo wyblakły, odczytany po wzmocnieniu kontrastu. Końce trzeciego i piątego wiersza ściśnięte przy brzegu (zapewne „najasznieyszego” i „Krzemenieckiego”), tak samo koniec słowa „Assignatÿ”. „Marchalka” to marszałka, układ liter w środku niejasny. „zsume” zapewne „summę”. „7bris” to wrzesień. Piszący nie używa kreski w „ł”. Litery J i C w podpisie splecione i wyglądają jak W; to ten sam podpis co „J:C: Drowijk” na skanie 64. Tunkel to młyn należący do Chojnic (skan 21). Skreślone starsze numery karty 135: 123 i 127 (ostatnia cyfra poprawiana)."
+}

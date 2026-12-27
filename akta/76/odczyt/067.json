@@ -1,0 +1,45 @@
+{
+ "skan": 67,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "137",
+   "tekst": [
+    "Die Mülle Tunkiel hat sein Contin-",
+    "gent der laudirten Copgelder auff die",
+    "22t Rahte an mir gezahlet vier fl: polnisch",
+    "~~vor~~[?] 15zeh[?] gl polnisch. vor daß hochlobliche",
+    "Cronprintzische Regiment Dragoner",
+    "d(en). 29 Septembris 1727 F L Von Pirch",
+    "Capitain"
+   ]
+  }
+ ],
+ "streszczenie": "Kapitan F. L. von Pirch kwituje 29 września 1727 r. odbiór 4 złotych 15 groszy polskich z młyna Tunkel. Jest to dwudziesta druga rata uchwalonego pogłównego na regiment dragonów następcy tronu.",
+ "osoby": [
+  [
+   "Cronprintzische",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "F L Von Pirch",
+   "F. L. von Pirch",
+   "kapitan w regimencie dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1727-09-29"
+ ],
+ "uwagi": "Lewa strona pusta: karta 136 to odwrocie karty 135. Tunkel to młyn należący do Chojnic (skan 21). Znak po „22” przypomina „h” lub „t”, to końcówka liczebnika. Słowo przed „15” skreślone, odczyt „vor” niepewny; po „15” dopisane coś jak „zeh” (fünfzehn). W podpisie ozdobne, splecione inicjały F i L oraz P z pętlą; nazwisko potwierdzają podpisy na skanach 69 i 70. Druga litera inicjałów mogłaby być też Z, ale kształt lepiej pasuje do L. Nad pierwszym wierszem ozdobny znak podobny do przekreślonego „tt”. Kleks przy lewym brzegu. Skreślone starsze numery: 119 i 131."
+}
