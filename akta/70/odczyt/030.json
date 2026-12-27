@@ -1,0 +1,89 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "32",
+   "tekst": [
+    "Auff Befehl des HochEdlen Herren Kleverten Zum",
+    "Prister Hauß an Nägel Hab Volgen Lasen | fl | gl",
+    "Erstl. 50. st. schillings Nägel | - | 15",
+    "100. st. dito | 1 | -",
+    "S(umm)a | 1 fl | 15 gl",
+    "Ao 1745 d 14. Meÿ. Eph. Fleisschauer.",
+    "(32)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "36",
+   "tekst": [
+    "Auff Befehl deß HochEdlen Herren Kleverten Zum Prister",
+    "Hauß an Nägel Gegeben wie folget.",
+    "100. Pölchen Nägel | 1 fl | 15 gl",
+    "Eph: Fleisschauer.",
+    "Ao. 1745 d 22. Debrÿ[?]",
+    "(36)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "33",
+   "tekst": [
+    "Zu des Herren Predigers Haus ist durch Meister Schultz",
+    "geholt an Eisen 57½ ℔ a 3½ g | 6 | 21",
+    "item 1 Pack negel | 1 | -",
+    "7 Stück owen füs So vor mich machen lassen",
+    "her nach nicht gebraucht a 10½ gl | 2 | 13½ gl",
+    "Summa f | 10 | 4½",
+    "Conitz d 12 Augustÿ",
+    "1745[?]",
+    "Richtig beZahlt Christoph. Koch",
+    "(33)"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy rachunki na dom pastora z 1745 r. Gwoździarz Ephraim Fleischhauer policzył na polecenie Klewerta po 1 złotym 15 groszy za gwoździe 14 maja i zapewne 22 grudnia. Christoph Koch policzył 12 sierpnia 10 złotych 4½ grosza za żelazo pobrane przez majstra Schultza, paczkę gwoździ i siedem nóg do pieca, których nie użyto; zapłacono.",
+ "osoby": [
+  [
+   "Kleverten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Eph. Fleisschauer",
+   "Ephraim Fleischhauer",
+   "gwoździarz, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Schultz",
+   "Schultz",
+   "majster (zapewne kowal), pobrał żelazo na dom pastora",
+   "Chojnice"
+  ],
+  [
+   "Christoph. Koch",
+   "Christoph Koch",
+   "dostawca żelaza, wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1745-05-14",
+  "1745-08-12",
+  "1745-12-22"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „gl” lub „g”, znak funta jako „℔”. Kreski i znaki łączące opis z kwotą pominięto. Trzy osobne kartki, każda w oddzielnym bloku, w kolejności ułożenia (32, 36, 33). Skrót miesiąca na kartce 36 wygląda na „Debrÿ”, zapewne grudzień. Ostatnia cyfra roku na kartce 33 jest poprawiana (5, może z 3 lub 4); rok 1745 pasuje do kolejności kart. Liczba 21 przy żelazie też poprawiana; 57½ razy 3½ daje 201¼ grosza, czyli 6 złotych 21 groszy. Sumy się zgadzają. „owen füs” to nogi do pieca (Ofenfüße). Znak sumy w kształcie litery S rozwinięto jako „S(umm)a”. Znaczenia nazwy „Pölchen” nie ustalono. Majster Schultz to może kowal Johan Michael Schultz, ale tekst nie podaje imienia. Zawód Fleischhauera według księgi obywateli (jednostka 32). Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Stare numery kart ołówkiem (zapewne 87, 85 i 75) przekreślone. Przy grzbiecie wystaje brzeg współczesnej kartki z maszynopisem (ucięte litery), strona lewa bez tekstu."
+}

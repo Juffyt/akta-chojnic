@@ -1,0 +1,70 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "34",
+   "tekst": [
+    "Auff Virlangen des Hochl:[?] Hl Klewert",
+    "sein 2 Taffeln blech an das Prister",
+    "Hauß abgefolget worden.",
+    "15½ ℔: blech a 9 gl | f 4 | 19½ gl",
+    "JGEwerbeck",
+    "Zu danck entrichtet.",
+    "Conitz d. 2: Xbr[?] 1745.",
+    "(34)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "Auff Begeher des Herrn Klewert bauherr der",
+    "Stadt Habe Zum Prediger Hause an drechßler arbeit",
+    "folgendes gemachet",
+    "14 Stück große Kaptels[?] a 7½ gl | 3 f | 15 gl",
+    "14 Stück Kleine a 6 gl | 2 f | 24 gl",
+    "6 Stück ofen füß a 12 gl | 2 f | 12 gl",
+    "2 Stück grose Kaptels[?] a 9 gl | | 18 gl",
+    "Sum(m)a | 9 fl | 9 gl",
+    "Daniel. Wobermin",
+    "(35)"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa rachunki na dom pastora, zlecone przez Klewerta, nazwanego tu budowniczym miejskim (Bauherr). J. G. Ewerbeck policzył 4 złote 19½ grosza za dwie tafle blachy i pokwitował zapłatę zapewne 2 grudnia 1745 r. Tokarz Daniel Wobermin policzył 9 złotych 9 groszy za toczone głowice i sześć nóg do pieca.",
+ "osoby": [
+  [
+   "Klewert",
+   "Joannes Albertus Klewert",
+   "rajca, budowniczy miejski (Bauherr), zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "aptekarz, dostawca blachy, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Daniel. Wobermin",
+   "Daniel Wobermin",
+   "tokarz, wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1745-12-02"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „gl” lub „g”, znak funta jako „℔”. Kreski i znaki łączące opis z kwotą pominięto. Dwie osobne kartki, każda w oddzielnym bloku. Na kartce 34 skrót nazwy miesiąca jest poprawiany i zamazany, zapewne „Xbr” (grudzień); dzień 2 dość wyraźny. Ewerbeck to zapewne „Joann George Ewerbeck, von Marienburg, Apothecker” z księgi obywateli (jednostka 32, skan 89), Wobermin to „Daniel Wobermin, Drechßler, von Bütau” (tamże, skan 85). Skrót po „Hoch” niepewny. Kartka 35 jest bez daty. „Kaptels” (niepewne) to zapewne kapitele, toczone głowice. Suma zgadza się z pozycjami. Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Stare numery kart ołówkiem przekreślone (na górnej zapewne 71, na dolnej nieczytelny). Strona lewa bez tekstu."
+}

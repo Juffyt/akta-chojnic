@@ -1,0 +1,62 @@
+{
+ "skan": 28,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "Waß wir auf Befehl des Hoch geehrten Herrn",
+    "Klewert. Beÿ den Herrn Paster Häwlicken[?]",
+    "gearbeit wie foglt",
+    "Erstlich hinten die Klein Stube ausgeflort",
+    "und ausgeweist dar an gearbeit. Ein gesell",
+    "und Ein Handlanger | 2 tag",
+    "noch geweist die Grosse Stube in Hausse. Küche",
+    "und. Gang dar an gearbeit 2 gesellen, und",
+    "1 Handlanger | 2 tage",
+    "Macht vor Ein geseln | 6 tage",
+    "vor den Handlanger | 4 tage",
+    "Conitz d 10 April",
+    "Ao 1745",
+    "Johan Christoffer Wurlitzer",
+    "Maurgesell",
+    "(31)"
+   ]
+  }
+ ],
+ "streszczenie": "Wykaz robót czeladnika murarskiego Johana Christoffera Wurlitzera z 10 kwietnia 1745 r. u pastora Hevelkego, wykonanych na polecenie Klewerta: ułożenie posadzki i bielenie małej tylnej izby, bielenie dużej izby, kuchni i korytarza. Razem 6 dni pracy czeladnika i 4 dni pomocnika; kwoty nie podano.",
+ "osoby": [
+  [
+   "Klewert",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Häwlicken",
+   "Hevelke",
+   "pastor, mieszkaniec domu",
+   "Chojnice"
+  ],
+  [
+   "Johan Christoffer Wurlitzer",
+   "Joann Christoph Wurlitzer",
+   "czeladnik murarski, wystawca wykazu robót",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1745-04-10"
+ ],
+ "uwagi": "Kropki i kreski łączące opis z liczbą dni pominięto. Koniec nazwiska pastora zasłania stary numer karty ołówkiem (45, przekreślony), dlatego „Häwlicken” jest niepewne; to zapewne pastor Hevelke z jednostki 68 (na skanie 23 „Hewelcken”). Wurlitzer to zapewne „Joann Christoph Wurlitzer, aus Groß-Leinungen in Sachßen, Maurer” z księgi obywateli (jednostka 32, skan 89), stąd forma ujednolicona. „foglt” tak w tekście (folgt). „ausgeflort” to zapewne wyłożenie podłogi (Flur). Na lewym marginesie przy „Macht” zamazany znak, może 2. Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Strona lewa bez tekstu, przy grzbiecie wystaje brzeg współczesnej kartki z maszynopisem."
+}
