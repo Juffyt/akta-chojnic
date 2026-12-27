@@ -80,7 +80,7 @@ stare druki i rękopisy, 200 z 289 trafień na „Conitz” i wszystkie 70 na �
 | I. G. Goedtke, spis pastorów „Evangelisches Predigt-Amt”, 1753 | [skan 19–20](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/70625/edition/65222) | pastorzy Chojnic od 1555, z dopiskami piórem do 1765; są też inne miasta, m.in. Starogard, Tczew i Grudziądz |
 | Brillowski, „Geschichte der Stadt Conitz”, 1829–1830 | [tom III](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/35377/edition/33540), s. 39–55 i 221–247; początek w [tomie I](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/35376/edition/33957), s. 497–506 | tomu II (s. 313–324, 444–454, 519–532) w Elblągu nie ma, ma go [Google Books](https://play.google.com/store/books/details?id=TJOb07884BQC) |
 | Benwitz, komturstwa Człuchów i Tuchola, 1830 | [tom III](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/35377/edition/33540) od początku, ciąg dalszy w [tomie IV](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/35566/edition/33541) | cytuje księgę rady 1436–1544, czyli jednostkę 33: pomoc przy jej czytaniu |
-| Benwitz, „Kirchengeschichte der Stadt Konitz”, 1837–1838 | [tom XIX](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/35749/edition/33985), co najmniej dwa odcinki | początek w tomie XVIII, którego w Elblągu nie ma; cytuje dzienniki Goedtkego |
+| Benwitz, „Kirchengeschichte der Stadt Konitz”, 1837–1838 | [tom XIX](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/35749/edition/33985), co najmniej dwa odcinki | początek w tomie XVIII, którego w Elblągu nie ma, ma go [Biblioteka Bawarska](https://www.digitale-sammlungen.de/de/view/bsb10013921?page=582); cytuje dzienniki Goedtkego |
 | Zabytki powiatów, m.in. chojnickiego, 1887 | [Bau- und Kunstdenkmäler](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/14073/edition/11140) | pomoc |
 | Katalog archiwum miasta Elbląga, 1875 | [Volckmann](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/24393/edition/23219) | jeden dokument z Chojnic: przystąpienie miasta do związku stanów pruskich, 1 maja 1440, z pieczęcią. W Szukaj w Archiwach go nie znaleziono; o miejsce zapytać Archiwum Państwowe w Gdańsku |
 
@@ -135,6 +135,42 @@ Księga obywateli Chojnic 1550–1850 (E. Kloss, 1927) ma [skan w Toruniu](https
 Biblioteka Bawarska pozwala używać swoich skanów niekomercyjnie. Przy gazetkach z archive.org praw nie podano, zbiór nazywa się tam „polishpublicdomain”.
 Archive.org ma kopie wielu skanów z polskich bibliotek cyfrowych. Przydaje się, gdy strona biblioteki nie działa.
 Przejrzano: nazwy łacińskie i dawne w FBC (11 trafień), pierwsze 24 z 66 trafień na „Conitz” w Europeanie, 66 z 127 trafień na „Stadt Conitz” w Bibliotece Bawarskiej (do 1862 roku).
+
+### Trzecie szukanie: burmistrz Goedtke i jego papiery
+
+I. G. Goedtke (1691–1765) był pisarzem miejskim i burmistrzem Chojnic. Jego drukowane prace są w Bibliotece Bawarskiej, w czasopiśmie „Preussische Provinzial-Blätter”.
+Ma ona tomy 1–27 i rocznik 1845, także tomy 2 i 18, których nie było w Elblągu. Skanów można używać niekomercyjnie.
+
+| Co | Gdzie | Uwagi |
+|---|---|---|
+| I. G. Goedtke, „Kirchengeschichte der Stadt Conitz” | [rocznik 1845, s. 294–323, skany 312–341](https://www.digitale-sammlungen.de/de/view/bsb10013931?page=312) | 30 stron: ewangelicy w Chojnicach od 1545 i życiorysy pastorów, uzupełnione przez wydawcę do 1831 |
+| Benwitz, „Kirchengeschichte der Stadt Konitz” | [tom 18, s. 548–562, od skanu 582](https://www.digitale-sammlungen.de/de/view/bsb10013921?page=582); tom 19 (1838): skany [34–51](https://www.digitale-sammlungen.de/de/view/bsb10013922?page=34), [161–167](https://www.digitale-sammlungen.de/de/view/bsb10013922?page=161), [372–385](https://www.digitale-sammlungen.de/de/view/bsb10013922?page=372), [447–461](https://www.digitale-sammlungen.de/de/view/bsb10013922?page=447) | na podstawie rękopisów Goedtkego: kościoły, augustianie, fara. Może być jeszcze odcinek około skanu 262 |
+| Brillowski, „Geschichte der Stadt Conitz”, część z tomu 2 | [s. 313–324, od skanu 339](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=339), [s. 444–454, od 474](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=474), [s. 519–532, od 553](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=553) | brakująca część z 1829 |
+| Benwitz, ciekawostki obyczajowe z dawnych ksiąg | [tom 2, s. 205–211, od skanu 227](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=227) | m.in. wypis z księgi rady 1767–1770 |
+| Deiters, spis rękopisów i starych druków gimnazjum w Chojnicach | [program 1874/75, od skanu 19](https://www.digitale-sammlungen.de/de/view/bsb11308693?page=19) | na stronach 20–21 dokładny opis papierów Goedtkego |
+
+**Rękopisy Goedtkego, które w 1875 roku miało gimnazjum w Chojnicach:**
+
+1. Własny egzemplarz „Geschichte der Stadt Conitz” z dopiskami, a z nim rękopis „Conitzer Kirchen-Geschichte” z 1734, 103 strony i dodatki.
+2. Kronika „Gedenck-Buch” 1742–1744, 70 stron.
+3. „Gedenckbuch” 1749–1751 (200 stron), 1751–1754 (103 strony) i 1755 (34 strony).
+4. Dalszy ciąg: 1756–1758 (137 stron), 1759–1760 (105 stron) i 1761–1762 (90 stron).
+5. Dziennik „Tage-Buch” 1749–1756 (121, 55 i 32 strony) i 153 strony notatek Benwitza.
+
+Tomy 3 i 4 to prawdopodobnie jednostki 154 i 155 z Bydgoszczy: zgadzają się tytuły i lata początkowe. Jeśli tak, to sięgają dalej, niż podaje katalog, czyli do 1755 i 1762.
+Gdzie jest reszta, nie ustalono, a źródła podają różne rzeczy:
+
+- [Artykuł o starych drukach gimnazjów w Chojnicach i Chełmnie](https://bookhistory.uw.edu.pl/index.php/zbadannadksiazka/article/download/526/492) mówi, że te rękopisy się nie zachowały. W Bibliotece UMK w Toruniu odnotowuje 3 rękopisy z gimnazjum, bez tytułów, oraz katalog jego biblioteki.
+- [Recenzja w Gdańskim Roczniku Ewangelickim, 2013](https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-72ddc6b9-9869-44b7-b2c8-695c796aec27/c/Isaak_Gottfried_Goedtke.pdf) mówi, że archiwum w Bydgoszczy ma jego „Dziennik” z lat 1749–1756 i inne rękopisy.
+- A. Szweda wydał polskie tłumaczenie „Kościelnej historii Chojnic”: Zeszyty Chojnickie 18, 2003, s. 60–77 (podaje to [P. Kitowski](https://pressto.amu.edu.pl/index.php/cph/article/view/5737)). Z jakiego tekstu korzystał, nie sprawdzono.
+- [Strona o historii Chojnic](http://historiachojnic.com/16-z-kart-historii/xvi-xviii-wiek/36-z-burmistrzowskiego-pamietnika.html) streszcza po polsku pamiętnik z lat 1742–1748, bez podania źródła.
+
+O tomy 1, 2 i 5 zapytać archiwum w Bydgoszczy i Bibliotekę Uniwersytecką w Toruniu.
+
+Kościelne prace Goedtkego wydano ponownie w Hamburgu w 2010 (Verein für Familienforschung in Ost- und Westpreußen, Sonderschriften 112). To nowe wydanie: korzystać ze skanów z 1845.
+Inny trop: J. Knopek, „Chojnice w rękopisach Biblioteki Jagiellońskiej w Krakowie”, Zeszyty Chojnickie 1(15), 1997, s. 97–98. Tekstu w internecie nie znaleziono.
+
+Przejrzano do końca „Stadt Conitz” w Bibliotece Bawarskiej (127 trafień) i „Conitz” w Europeanie (66, reszta to głównie ceramika projektantki o tym nazwisku), a także tytuły w archive.org.
 
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 
@@ -215,7 +251,7 @@ Katalog nie pokazuje treści ani skanu. To jedyne trafienie, pisownie „Conitz�
 - Księgi grodzkie z Nakła (AP Poznań) mają potwierdzać pożar Chojnic z 15 kwietnia 1742.
 - I. G. Goedtke, [„Geschichte der Stadt Conitz”](https://sachsen.digital/werk/66095/9), 1724, 67 stron, domena publiczna. Z tej książki korzystali później Benwitz i Uppenkamp.
 - J. Kaufmann, „Der Zustand von Konitz zur Zeit der polnischen Besitzergreifung”, Mitteilungen des Westpreußischen Geschichtsvereins 5, 1906: jeszcze nie odszukane.
-- Goedtke spisał w latach 1747–1748 księgi i dokumenty miasta. Gdzie są te spisy, nie wiadomo. Jego kronika „Bedenck-Buch” to jednostki 154 i 155 w tym repozytorium.
+- Goedtke spisał w latach 1747–1748 księgi i dokumenty miasta. Gdzie są te spisy, nie wiadomo. O jego rękopisach: [trzecie szukanie](#trzecie-szukanie-burmistrz-goedtke-i-jego-papiery). Jego kronika „Bedenck-Buch” to jednostki 154 i 155 w tym repozytorium.
 - Z. Kratochwil, „Inwentarz regestrów – streszczeń akt chojnickich opracowanych przez M. Ichnowskiego”, Gdańsk 1991: gotowe streszczenia, warto znaleźć przed dalszym czytaniem.
 - E. Kloß, „Das Bürgerbuch der Stadt Konitz von 1550–1850”, 1927: druk księgi z jednostek 32 i 32a, dobry do sprawdzania nazwisk.
 - J. Knopek, „Poczet jezuitów chojnickich”, Chojnice 2006. P. Panske, „Handfesten der Komturei Schlochau”, 1921.
