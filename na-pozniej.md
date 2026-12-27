@@ -34,7 +34,7 @@ Plany miasta: 1822 (6/2255, nr 249), 1896 (6/2263/0/2/9), z lat 1920–1939 (6/4
   odebrały władzę swojej radzie i wypowiedziały posłuszeństwo komturowi. Spis: [bez-skanow.md](bez-skanow.md#ap-toruń).
 - **Archiwum Narodowe w Krakowie**: inwentarz chojnickich augustianów z 1757 (90 stron) i list mieszczan do Augusta II.
 - **Archiwum Akt Nowych**: drobne sprawy z XX wieku, m.in. policja powiatowa 1919–1928 (2/1392/0/5).
-- Hasło „Chojnice” ma w polskim katalogu ponad 5 tysięcy trafień i przejrzano je tylko częściowo. Pod nazwą „Konitz” nie sprawdzono osobno
+- Hasło „Chojnice” ma w polskim katalogu ponad 5 tysięcy trafień. Pozycje ze skanami przejrzano, te bez skanów tylko częściowo. Pod nazwą „Konitz” nie sprawdzono osobno
   archiwów w Poznaniu, Szczecinie, Koszalinie, Słupsku i Szczecinku.
 - Kielce, PAN w Warszawie i „Chojnica” w Poznaniu dotyczą innych miejscowości.
 

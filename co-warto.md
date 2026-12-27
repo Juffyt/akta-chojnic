@@ -11,6 +11,14 @@ Kwoty z „ok.” to szacunek, bo katalogi często nie podają liczby stron. Prz
 | Gdańsk | 6 listów z lat 1454–1506 | 23 skany | przeczytane |
 | Warszawa (AGAD) | Chojnice miasto 1707–1771 i gazetka z 1705 | 91 skanów | tak, w pierwszej kolejności |
 | Poznań | przywilej dla piekarzy, 1671 | 4 skany | tak |
+| Gdańsk | [drugi glejt dla Szymona Materny na zjazd w Chojnicach, 1506](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41360374) (300,D/6,323) | 4 skany | tak, uzupełnia odczytany 300,D/6,322 |
+| Gorzów | [prośba Jana Valke z Chojnic, prezbitera, o fundusz mszalny, 1458](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/3220545) (66/30/0/24/14846) | 7 skanów | tak |
+| Szczecin | [dostawy dla Rosjan i zakładnicy zabrani z Kamienia do Chojnic, 1760–1761](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/7904944) (65/9/0/8/188) | 199 skanów | tak, o Chojnicach tylko częściowo |
+| Poznań | [majątki A. T. Grabowskiego, XVIII w.](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1614087), m.in. Nowy Dwór, Ciecholewy, Zamarte (53/5292/0/2/1) | 106 skanów | później, okolica |
+| Bydgoszcz | [druk dla duchownych powiatu chojnickiego i innych, 1803](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32601398) (6/437/0/3.6/310) | 10 skanów | później |
+| Olsztyn | [mapa powiatu chojnickiego](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/15934140), bez daty (42/367/0/-/3690) | 1 skan | tak, jako pomoc |
+| Gdańsk | plany kolejowe ok. 1896–1944, m.in. dworzec w Chojnicach 1917 (10/1081/0/4/2910) | ponad 130 planów | później, mapy bez dłuższego tekstu |
+| Warszawa (NAC) | zdjęcia miasta i okolic, głównie 1960–1989 | ponad 100 pozycji | jako ilustracje, sprawdzić prawa |
 | Bydgoszcz | Archiwum Sikorskich z Wielkich Chełmów | 1240 skanów | później |
 | Bydgoszcz | Rada Ludowa, Straż Obywatelska, sprawa burmistrza Hanuli | 2570 skanów | później, XX wiek |
 | Berlin (GStA) | [spisy podatkowe z lat 1772–1773](https://www.archivportal-d.de/item/WWRV3AATL6MIBNRPPX26UJ4UVPJCTNEA): okręg człuchowski, 4 tomy (II. HA GD, Abt. 9, Tit. 93 Nr. 29) | 1076 skanów | tak, jeśli interesują nas też wsie |
@@ -20,6 +28,9 @@ Kwoty z „ok.” to szacunek, bo katalogi często nie podają liczby stron. Prz
 | Sztokholm | [rysunek walki pod Chojnicami, 1656](https://sok.riksarkivet.se/arkiv/VomnHZml6qzQ1k6jRntGP1) | 1 rysunek | tak |
 | Druk | [Uppenkamp, historia Chojnic, 1873](https://www.deutsche-digitale-bibliothek.de/item/JB6NHJGGZTHTXKT6DZA2EHAC2DMHUFF2) | 66 stron | tak, jako pomoc |
 | Archion | księgi ewangelickie od 1632 | dostęp płatny | raczej do projektu z metrykami |
+
+W Toruniu i Krakowie nie znaleziono skanów o Chojnicach. Tallinn, Lubeka i Drezno nie pokazują skanów pozycji z naszej listy.
+Pod hasłami „Konitz”, „Chojnic”, „Conitz”, „Choynice” i „Choinice” przejrzano pozycje ze skanami we wszystkich archiwach serwisu Szukaj w Archiwach (27 grudnia 2026).
 
 W spisach podatkowych nie sprawdzono jeszcze, które wsie są w którym tomie. Samego miasta Chojnice katalog tam nie wymienia.
 Skany z GStA wolno publikować z podpisem „GStA PK” i sygnaturą.
