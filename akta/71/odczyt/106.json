@@ -1,0 +1,51 @@
+{
+ "skan": 106,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "176",
+   "tekst": [
+    "No: 17."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "176a",
+   "tekst": [
+    "/127/Pokwitowanie odbioru od m.Chojnic kwoty 60 tynfów jako",
+    "rocznej prowizji po 6 % od kwoty 1000 tynfów.",
+    "Kamień,dnia 10 stycznia 1750 r.",
+    "/-/ks.Jan Kiedrowski,kanonik kamien-",
+    "ski,pisarz apostolski i konsystorski",
+    "w Kamieniu.",
+    "/111/Jak wyżej dosłownie lecz....",
+    "Kamień,dnia 5 stycznia 1751 r. podpis j.w."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesny opis archiwalny dwóch pokwitowań ks. Jana Kiedrowskiego, kanonika w Kamieniu, z 10 stycznia 1750 r. i 5 stycznia 1751 r.: roczna prowizja 60 tynfów (6 procent) od 1000 tynfów pożyczonych miastu Chojnice. Po lewej pusta karta z numerem kwitu 17.",
+ "osoby": [
+  [
+   "Jan Kiedrowski",
+   "Jan Kiedrowski",
+   "ksiądz, kanonik, pisarz apostolski i konsystorski, wierzyciel miasta",
+   "Kamień Krajeński"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1750-01-10",
+  "1751-01-05"
+ ],
+ "uwagi": "Karta 176 to odwrót; jest na niej tylko numer „No: 17.”, w którym pierwszą cyfrę poprawiono. Karta 176a to współczesny maszynopis archiwum; opisuje rękopisy z kart 177 (skan 107) i 179 (skan 108). Stron 174 i 175 na mikrofilmie nie ma (tak podaje metryczka na skanie 110)."
+}

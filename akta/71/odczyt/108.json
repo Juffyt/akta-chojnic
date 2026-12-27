@@ -1,0 +1,59 @@
+{
+ "skan": 108,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "178",
+   "tekst": [
+    "N: 41."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "179",
+   "tekst": [
+    "II[?]",
+    "Nizey na podpisie wyrazony zeznaię ninieyszym pisa„",
+    "„niem zem odebrał od Przesławetnego Magistratu Choynickiego",
+    "od Summy Originalney Tysiąca Tynfow, na wymienionym",
+    "Magistracie zapisaney, y membranem dokładnym asseku„",
+    "„rowaney; nalezącą mi prowizyą za Rok zaczynaiący",
+    "się in Anno immediate elapso 1750 Die prima",
+    "Mensis Januarii a konczący się teraznieyszego Roku",
+    "1751mo tegoz dnia pierwszego, Miesiąca Stycznia. Z ktorey",
+    "prowizyi rzetelnie y realnie zapłaconey y do Rąk moich",
+    "oddaney; pomieniony Przesławetny Magistrat Choynicki",
+    "Tzen[?] Kwituię. ię[?] w Kaminiu Dnia Piątego Miesiąca",
+    "Stycznia Roku Panskiego 1751mo",
+    "Xz Jan Kiedrowski",
+    "Kanonik kaminski Pisarz Konsys[...]"
+   ]
+  }
+ ],
+ "streszczenie": "Ks. Jan Kiedrowski, kanonik kamieński i pisarz konsystorski, kwituje w Kamieniu 5 stycznia 1751 r. magistrat chojnicki z rocznej prowizji od 1000 tynfów, za czas od 1 stycznia 1750 do 1 stycznia 1751 r. Dług był zabezpieczony skryptem miasta.",
+ "osoby": [
+  [
+   "Jan Kiedrowski",
+   "Jan Kiedrowski",
+   "ksiądz, kanonik, pisarz konsystorski, wierzyciel miasta",
+   "Kamień Krajeński"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1750-01-01",
+  "1751-01-01",
+  "1751-01-05"
+ ],
+ "uwagi": "Karta 178 to odwrót karty 177, z samym numerem kwitu. Na początku wiersza z „Kwituię” słowo niejasne, czytane „Tzen”; po „Kwituię.” stoi krótkie „ię” lub „cę”, może powtórzona końcówka. Koniec słowa „Konsys[...]” wyblakły przy brzegu, zapewne „Konsystorski”. Znak nad tekstem niepewny, „II” albo „III”. Obok numeru 179 przekreślony stary numer ołówkiem, zapewne 111, zgodny z numerem w maszynopisie (skan 106). Wysokości prowizji rękopis nie podaje. Podpis kończy ozdobny zakrętas."
+}

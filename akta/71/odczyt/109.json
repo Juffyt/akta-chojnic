@@ -1,0 +1,38 @@
+{
+ "skan": 109,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "180",
+   "tekst": [
+    "L: D."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Jednostka Inwentarzowa",
+    "179",
+    "Chojnice 10.04.74 r.",
+    "podpis [...]",
+    "Sprawdzono dnia 21. X. 2003 r.",
+    "nie/stwierdzono brak(u) stron nr 0"
+   ]
+  }
+ ],
+ "streszczenie": "Ostatnia karta tomu, odwrót kwitu z 5 stycznia 1751 r., ze znakiem „L: D.”. Po prawej wewnętrzna strona tylnej okładki z pieczątkami kontroli archiwalnej z 1974 i 2003 r.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Karta 180 to odwrót karty 179 (skan 108), której tekst przebija. Znak „L: D.” napisany bokiem, znaczenie nieustalone. Na dole okrągła pieczęć Archiwum Państwowego w Bydgoszczy z cyfrą 6. Na okładce współczesne pieczątki; podpisy pracowników archiwum pominięto. Pieczątka „Jednostka Inwentarzowa” jest częściowo odbita; dopisana ręcznie liczba 179 to zapewne liczba stron."
+}
