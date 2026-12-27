@@ -1,0 +1,59 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "34",
+   "tekst": [
+    "(-)A.Radziwiłłowa(autograf !)",
+    "(piękny odcisk pieczęci książęcej w zielonym laku)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "Oświadczenie przedstawicieli miasta Chojnice w odpisie",
+    "złożone na zamku człuchowskim  -  bez daty  -",
+    "Miasto Chojnice zobowiązuje się wypłacić zarekwirowaną",
+    "po Sonnenbergu kwotę w/g dyspozycji księżnej na remont ko-",
+    "cioła farnego(sklepienie,mury,kotwy,dachy i.i.).",
+    "W razie niedopełnienia niniejszego zobowiązania miasto",
+    "przyjmuje na siebie karę egzekucji zamkowej.",
+    "-",
+    "Oświadczenie w odpisie księżnej o przeznaczeniu depozytu",
+    "sonnenbergowskiego na remont fary i udzieleniu poparcia",
+    "miastu w wyprocesowaniu zagranicznych długów spadkobierców",
+    "Sonnenberga."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne maszynopisowe kartki archiwum. Po lewej koniec streszczenia oświadczenia księżnej Radziwiłłowej ze skanu 31 (podpis i pieczęć). Po prawej streszczenie dwóch tekstów ze skanu 34: zobowiązania Chojnic do wypłaty pieniędzy po Sonnenbergu na remont fary i oświadczenia księżnej o ich przeznaczeniu.",
+ "osoby": [
+  [
+   "A.Radziwiłłowa",
+   "Anna Radziwiłł",
+   "księżna, starościna człuchowska",
+   "Człuchów"
+  ],
+  [
+   "Sonnenbergu",
+   "Sonnenberg",
+   "dawny administrator starostwa, właściciel depozytu",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [],
+ "uwagi": "Obie strony to współczesne kartki archiwum (maszynopis), lewa na karcie 34 (dokończenie kartki ze skanu 32), prawa na karcie 35. Wystający spod prawej kartki rękopis karty 35 jest przepisany na skanie 34. Daty na kartkach nie ma; oświadczenie księżnej jest z 18 sierpnia 1730 r. (skan 31). „ko-/cioła” to błąd maszynistki, a „i.i.” tak w tekście. Maszyna do pisania miała „ź” zamiast „ż”; oddano jako „ż”."
+}

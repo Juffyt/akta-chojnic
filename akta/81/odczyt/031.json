@@ -1,0 +1,90 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "32",
+   "tekst": [
+    "1730 d 17 Augusti Copia",
+    "des brieffes an H(errn) Sonnenberg."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "33",
+   "tekst": [
+    "Niżey na podpisie wyrażona zeznaię, Ponieważ Niebo-",
+    "szcżyk Krystian Zonemberg przeszły Starostwa Mego",
+    "Człuchowskiego Administrator, nie oddawszy Rachunkow",
+    "uciekł, Pieniądze Skarbowe y Inne rzęcży pozabierał,",
+    "ktoregoż Summa że się nalazła na Ratusżu Choyni-",
+    "ckim tak od swiętey pamięci Xcia Jmci Męża y Dobrodzieia",
+    "mego Jako y odemnie Aresztowana powziętey oney Wia",
+    "domości, ktorą Summę videlicet Sześc Tysięcy Cztyrysta",
+    "Florenos Monety Pruskiey, na Chwałe Boską y Repa-",
+    "racią Kościoła Farskiego Choynickiego ordynuię y Na",
+    "Nie dnia dzisieysżego że ma byc wypłacona według",
+    "moiey dyspozycyi dana mi iest od przerzecżonego",
+    "Miasta Choynic assekuracia na ktorą Summę. Że",
+    "tegoż Zonemberka Sukcessorowie w Ręku Swoich",
+    "od Miasta Choynic Karte daną maią, tedy assekuru",
+    "ię się pomienionemu Miastu Choynicom y z Suk-",
+    "cessorami moiemi, że pomienioną Kartę o[?] tą[?] Summę",
+    "ewinkowac będę, y toż Samo Miasto in omni Foro",
+    "evincere wzglendem tey Karty powinna. A Inquan-",
+    "tumby Zas ratione tey Summy toż Miasto Choynice",
+    "przez kogo miało miec w tuteyszych Kraiach albo w Po-",
+    "morce Zatargę w Kommerciach, albo Aggrawacye Ja",
+    "kie, dla odległosci moiey, tedy ImPan Surrogator z Zwierz",
+    "chnosci Zamkowey, albo P. Administrator toż Miasto",
+    "Imjeniem Moim protegere maią. Datt. w Zamku",
+    "Człuchowskim d 18. Augusti 1730. A(nn)o.",
+    "A Radziwi",
+    "łłowa"
+   ]
+  }
+ ],
+ "streszczenie": "Księżna Radziwiłłowa zeznaje na zamku w Człuchowie 18 sierpnia 1730 r., że pieniądze zmarłego Krystiana Sonnenberga, dawnego administratora, który uciekł bez rozliczenia, znalazły się na ratuszu w Chojnicach i zostały zajęte. Sumę 6400 florenów monety pruskiej przeznacza na naprawę kościoła farnego w Chojnicach, a miastu obiecuje ochronę przed roszczeniami spadkobierców. Na lewej stronie zapis kancelaryjny na odwrocie kopii listu do Sonnenberga z 17 sierpnia 1730 r.",
+ "osoby": [
+  [
+   "H(errn) Sonnenberg",
+   "Sonnenberg",
+   "adresat listu miasta",
+   ""
+  ],
+  [
+   "Krystian Zonemberg",
+   "Christian Sonnenberg",
+   "dawny administrator starostwa człuchowskiego, zmarły",
+   "Człuchów"
+  ],
+  [
+   "A Radziwi\nłłowa",
+   "Anna Radziwiłł",
+   "księżna, starościna człuchowska",
+   "Człuchów"
+  ],
+  [
+   "Xcia Jmci Męża",
+   "",
+   "zmarły mąż księżnej, zajął pieniądze Sonnenberga",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1730-08-17",
+  "1730-08-18"
+ ],
+ "uwagi": "Oryginał z własnoręcznym podpisem księżnej i pieczęcią lakową (na zdjęciu czarny krąg); maszynopis archiwum na skanach 32-33 mówi o zielonym laku i podaje imię Anna, podpis ma tylko inicjał A. Zapis na karcie 32 (mały format, odwrocie listu ze skanu 30) jest na zdjęciu do góry nogami; nad nim widać pustą kartę 30. W wierszu „Kartę o[?] tą[?] Summę” dwa krótkie słowa są zamazane; brudnopis na skanie 34 ma tu „y summę”. „Po-morce” to Pomorze. Kropki nad „ż” pisarz stawia niekonsekwentnie, także w „cż” i „sż”. „Ewinkować, evincere” to prawnicze: odzyskać, uwolnić od roszczeń. Księżna nie nazywa męża po imieniu. Starszy numer karty skreślony, nieczytelny."
+}
