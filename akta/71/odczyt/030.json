@@ -1,0 +1,47 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "42a",
+   "tekst": [
+    "/33/Prośba p.Więckowskiego o wypłaceniu awansem kwoty 80 fl.",
+    "tytułem zaliczki na prowizję od kapitału 4800 fl.-",
+    "Zaliczka jest Więckowskiemu potrzebna na opłacenie kosz-",
+    "tów podróży do Piotrkaowa Trybunalskiego.",
+    "Chojnice,dnia 2 października 1694 R.",
+    "/-/ J.B.Salomon."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesny maszynopisowy regest listu z Chojnic z 2 października 1694 r., podpisanego przez J. B. Salomona: Więckowski prosi o wypłacenie z góry 80 florenów na poczet odsetek od kapitału 4800 florenów, bo potrzebuje pieniędzy na podróż do Piotrkowa Trybunalskiego.",
+ "osoby": [
+  [
+   "Więckowskiego",
+   "Więckowski",
+   "wierzyciel miasta, prosił o zaliczkę na odsetki",
+   ""
+  ],
+  [
+   "J.B.Salomon",
+   "J. B. Salomon",
+   "podpisał list w sprawie zaliczki",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Piotrków Trybunalski"
+ ],
+ "daty": [
+  "1694-10-02"
+ ],
+ "uwagi": "Współczesny maszynopis archiwum, nie rękopis z epoki; oryginał (list niemiecki) jest na skanie 31. Inicjały „J.B.” pochodzą z maszynopisu (B słabo odbite); w podpisie na skanie 31 mogą być jedną literą P, więc może chodzić o burmistrza Petrusa Salomona ze skanów 14-22, ale tego nie rozstrzygnięto. Maszynopis ma poprawki na maszynie: „Prośba”, „Zaliczka”, „podróży”, „Piotrkaowa” (nabite „ao”), pierwsza cyfra roku 1694 nabita na innej. Numer 42a dopisany ołówkiem. Po lewej puste odwrocie karty 42 (przebija kwit ze skanu 29)."
+}

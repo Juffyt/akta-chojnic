@@ -1,0 +1,47 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "38a",
+   "tekst": [
+    "/37/Niżej podpisany potwierdza,że ponieważ miasto Chojnice",
+    "prawidłowo i całkowicie wypłaciło go z nin.obligacji/pod",
+    "zastaw/dóbr Hansa Garbiga,odstępuje w mieście Chojnice budę",
+    "między obu bramami na wieczne czasy nie zastrzegając sobie",
+    "żadnych na przyszłość pretensji.",
+    "Chojnice,dnia 3 sierpnia 1684 r.",
+    "/-/Michał Bucholtz"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesny maszynopisowy regest kwitu z 3 sierpnia 1684 r.: Michał Bucholtz potwierdza, że miasto Chojnice w pełni go spłaciło z obligacji zabezpieczonej na dobrach Hansa Garbiga, i odstępuje miastu na zawsze budę między obiema bramami.",
+ "osoby": [
+  [
+   "Hansa Garbiga",
+   "Hans Gerbig",
+   "właściciel dóbr obciążonych obligacją",
+   ""
+  ],
+  [
+   "Michał Bucholtz",
+   "Michel Bucholtz",
+   "wierzyciel, odstąpił miastu budę między bramami",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1684-08-03"
+ ],
+ "uwagi": "Współczesny maszynopis archiwum, nie rękopis z epoki; oryginał jest na skanie 27, skąd wzięto formy ujednolicone (w rękopisie „Gerbig” i „Michel Bucholtz”, w maszynopisie „Garbig” i „Michał Bucholtz”). Numer karty dopisany ołówkiem; końcowe „a” podobne do 9, ale odwrocie tej kartki na skanie 27 ma numer 38b. Kilka liter maszynopisu jest niedobitych albo poprawionych na maszynie. Po lewej puste odwrocia kart 34 i 38 (przebija tylko pismo z drugiej strony)."
+}

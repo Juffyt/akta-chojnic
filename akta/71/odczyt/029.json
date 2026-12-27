@@ -1,0 +1,47 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "41",
+   "tekst": [
+    "Ego infrascriptus præsenti quieta(ti)one recognosco et per expræsum fateor me a Specta-",
+    "bili Magistratu Ciuitatis Regalis Choinicen(sis) a Summa Originali duo(rum) Milliu(m)",
+    "floreno(rum) Monetæ Terrarum Prussiæ per Sex a Centum Censum annum pro",
+    "uenientem pro festo Sancti Joannis Baptistæ realiter et in effectu in personam",
+    "Adm(odum) R(evere)ndi D(omi)ni Promotoris S(anctissi)mi Rosarÿ in Eccle(si)a Parochiali Zlotouien(si) fun=",
+    "dati et erecti recepisse et de receptione quietasse. In quorum præmisso(rum) omn(em)[?]",
+    "fidem etc. Datum Choineci(ae) Vigesima quarta Mensis Junÿ Anno Mill(esi)mo",
+    "Sexcent(esi)mo Octuag(esi)mo Septimo.",
+    "{24. 6. 1687}",
+    "Martinus Kruszynski",
+    "Fundator et Promotor S(anctissi)mi Rosar[...]",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Kwit z Chojnic z 24 czerwca 1687 r.: Martinus Kruszynski, fundator i promotor różańca w kościele parafialnym w Złotowie, potwierdza, że od magistratu królewskiego miasta Chojnic odebrał roczny czynsz po 6 od sta od sumy 2000 florenów pruskich, płatny na św. Jana Chrzciciela.",
+ "osoby": [
+  [
+   "Martinus Kruszynski",
+   "Martinus Kruszynski",
+   "ksiądz, fundator i promotor różańca, wierzyciel miasta",
+   "Złotów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Złotów"
+ ],
+ "daty": [
+  "1687-06-24"
+ ],
+ "uwagi": "Maszynopisowe streszczenie tego kwitu jest na skanie 28, a wzmianka w wykazie wierzycieli na skanie 4 (tam „Marcin Kruszyński”). Data „24. 6. 1687” to późniejszy dopisek ołówkiem. Słowo „omn(em)” przed „fidem” niepewne; znak po „fidem” oddano jako „etc.”. Końcówka nazwy „Choineci(ae)” niewyraźna. Koniec wyrazu „Rosar...” w podpisie ucina brzeg kartki. Skróty rozwinięto w nawiasach. Kwoty odsetek kwit nie podaje. Lewa strona to ta sama karta 40 co na skanie 28 (podpis Hansa Gerbiga), częściowo przykryta odwrociem maszynopisu (karta 40b); nie przepisano jej drugi raz."
+}

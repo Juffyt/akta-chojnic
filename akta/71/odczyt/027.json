@@ -1,0 +1,62 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "39",
+   "tekst": [
+    "Von Hanß gerbig[?]",
+    "hant schrefft auf",
+    "100 f Anno 165[...]",
+    "auf Mechel Ent=",
+    "fannen"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "39",
+   "tekst": [
+    "Ich endes benanter bekenne hiemit daß nachdem",
+    "mich alß rechtmäßig(en) in haber dießer obligation",
+    "die Stadt Conitz weg(en) Hanß Gerbig(en) gütter die-",
+    "ßer obligation weg(en) vollenkömmlich außge-",
+    "zahlet ich die bude zwisch(en) beyd(en) thoren alhie",
+    "beleg(en) d(er) Stadt Conitz zu ewig(en) zeitt(en) abgetre-",
+    "t(en) nichts hierin mir v. mein(en) Erb(en) vorbe-",
+    "haltend sondern vor alle an= v. zu sprache",
+    "Evictione(m) versprechend Conitz d(en) 3. August(i)",
+    "1684.",
+    "Michel Bucholtz"
+   ]
+  }
+ ],
+ "streszczenie": "Kwit z Chojnic z 3 sierpnia 1684 r.: Michel Bucholtz, prawny posiadacz obligacji, poświadcza, że miasto w pełni go spłaciło z tytułu dóbr Hansa Gerbiga, i odstępuje miastu na zawsze budę między obiema bramami, ręcząc za wszelkie roszczenia. Wyżej, do góry nogami, dawny napis na odwrocie: skrypt dłużny Hansa Gerbiga na 100 florenów z lat 50. XVII w.",
+ "osoby": [
+  [
+   "Hanß Gerbig",
+   "Hans Gerbig",
+   "wystawca skryptu dłużnego, właściciel obciążonych dóbr",
+   ""
+  ],
+  [
+   "Michel Bucholtz",
+   "Michel Bucholtz",
+   "wierzyciel, odstąpił miastu budę między bramami",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1684-08-03"
+ ],
+ "uwagi": "Streszczenie tego kwitu w maszynopisie jest na skanie 26 (podaje „Hans Garbig”). Pierwszy blok to napis na górnej części złożonej karty, odwrócony o 180 stopni; jego brzegi zasłaniają paski naprawcze. Zasłonięta jest ostatnia cyfra roku (165?), a w nazwisku środkowe litery zalał atrament: odczyt „gerbig” opiera się na dolnym tekście. „auf Mechel Entfannen” znaczy zapewne „odebrane na św. Michała”. W dolnym tekście początek „alß” poprawiany. Końcówki „-en” pisarz skraca zakrętasem, rozwinięto je w nawiasach; „v.” to „und”. W maszynopisie na skanie 26 nie ma mowy o rękojmi („Evictionem versprechend”). Starszy numer 37 skreślony. Po lewej odwrocie maszynopisu ze skanu 26 (karta 38b) i karta 34, bez własnego tekstu; pod nimi widać skrawek innej karty."
+}

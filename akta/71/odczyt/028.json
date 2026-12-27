@@ -1,0 +1,57 @@
+{
+ "skan": 28,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "40",
+   "tekst": [
+    "Hanß gerbig",
+    "Mein Eigen hant",
+    "bekenne Wii oben stehet"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "40a",
+   "tekst": [
+    "/41/Niżej podpisany kwituje odbiór od magistratu miasta",
+    "Chojnice od oryginalnej kwoty 2000 florenów mon.pr.po 6 %",
+    "odsetek na konto przewielebnego ks.promotora najśw.różań-",
+    "ca w złotowskim kościele parafialnym.",
+    "Chojnice,dnia 24 czerwca 1687 r.",
+    "/-/Marcin Kruszyński,fundator",
+    "i promotor św.Różańca"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie karty z własnoręcznym podpisem Hansa Gerbiga („przyznaję, jak wyżej stoi”) pod skryptem dłużnym. Po prawej współczesny maszynopisowy regest kwitu z 24 czerwca 1687 r.: Marcin Kruszyński, fundator i promotor różańca w kościele parafialnym w Złotowie, potwierdza odbiór od magistratu Chojnic odsetek 6 procent od 2000 florenów.",
+ "osoby": [
+  [
+   "Hanß gerbig",
+   "Hans Gerbig",
+   "wystawca skryptu dłużnego",
+   ""
+  ],
+  [
+   "Marcin Kruszyński",
+   "Martinus Kruszynski",
+   "ksiądz, fundator i promotor różańca, wierzyciel miasta",
+   "Złotów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Złotów"
+ ],
+ "daty": [
+  "1687-06-24"
+ ],
+ "uwagi": "Lewa strona: pismo jest do góry nogami, przepisano je po obróceniu; reszta karty pusta. Treści skryptu, do której odsyła „wie oben stehet”, na tym skanie nie ma; dotyczy zapewne skryptu na 100 florenów, o którym mówi napis na skanie 27. „Wii” (wie) napisane z dwiema kropkami. W nazwisku litery „bi” poprawiane i zalane atramentem. Na karcie jest też starszy numer 39 (dwa razy). Prawa strona: współczesny maszynopis archiwum, nie rękopis z epoki; oryginał łaciński jest na skanie 29, stamtąd forma ujednolicona „Martinus Kruszynski”. Numer 40a dopisany ołówkiem. Kilka liter poprawionych na maszynie („miasta”, „Różańca”). Między stronami widać wąski skrawek innej, zakrytej karty z pojedynczymi literami; nie przepisano go."
+}
