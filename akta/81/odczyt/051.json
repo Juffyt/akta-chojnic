@@ -1,0 +1,53 @@
+{
+ "skan": 51,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "63",
+   "tekst": [
+    "Kopia upowaźnienia udzielonego w imieniu spadkobierców",
+    "po Ch.Sonnenbergu panu von Kleistowi z Schönenwerder(?)",
+    "przez Ludwika von Franscky,król.-pruskiego inźyniera i pie",
+    "rwszego porucznika,do załatwienia wszelkich formalności",
+    "prawnych związanych z rewindykacją od miasta Chojnice kwo-",
+    "ty 6400,-fl.pr.,stanowiącej depozyt Sonnenberga o charak-",
+    "terze poźyczki,obciąźającej miasto długiem względem spad-",
+    "kobierców po Sonnenbergu.",
+    "m.p. (-)Ludwik von Franscky itd."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesny maszynopis archiwum ze streszczeniem pełnomocnictwa z 7 stycznia 1764 r. (całe na skanie 52). Ludwig von Franscky w imieniu spadkobierców Sonnenberga upoważnia pana von Kleista do odzyskania od Chojnic 6400 florenów pruskich.",
+ "osoby": [
+  [
+   "Ch.Sonnenbergu",
+   "Christian Sonnenberg",
+   "zmarły wierzyciel miasta",
+   ""
+  ],
+  [
+   "von Kleistowi",
+   "von Kleist",
+   "pełnomocnik spadkobierców Sonnenberga",
+   ""
+  ],
+  [
+   "Ludwika von Franscky",
+   "Ludwig von Franscky",
+   "królewsko-pruski inżynier i porucznik, wystawca pełnomocnictwa",
+   "Kołobrzeg"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Współczesna maszynopisowa kartka archiwum leży na karcie 63 i zasłania górną część rękopisu. Widoczny spod niej rękopis (końce wierszy i dolna połowa) to ta sama strona co na skanie 52, gdzie jest przepisana w całości. Maszyna odbija „ź” w miejscu „ż”; w „inźyniera” litera jest poprawiana. Maszynopis nie podaje daty ani miejsca wystawienia; data i Kołobrzeg pochodzą ze skanu 52. Znak zapytania przy „Schönenwerder” jest w maszynopisie. Lewa strona (karta 62) pusta."
+}
