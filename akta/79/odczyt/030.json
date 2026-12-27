@@ -1,0 +1,86 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "38",
+   "tekst": [
+    "Oblata litera",
+    "rum Moratoria",
+    "rum pro P(ar)te Ci",
+    "vitatis Conicen(sis)",
+    "1742"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "39",
+   "tekst": [
+    "jussimus Datum Vschoviæ die vigesima prima Mensis Maij Anno",
+    "Domini mill(esi)mo Septingent(esi)mo Quadragesimo Secundo R(eg)ni vero",
+    "n(ost)ri Nono, Anno Augustus Rex Theodorus de Howel Cano",
+    "nicus Metropolit(anus) Gnesnen(sis) Canc[?] Sacræ Regiæ Ma(jes)t(a)tis et",
+    "Sigilli Majoris R(eg)ni Secretarius Locus Sigilli Majoris Cancel",
+    "lariæ R(eg)ni Litt(eræ) moratoriæ Civibus et Jncolis Civitatis Conic(ensis)",
+    "ad decursum Unius Anni et Sex Septimanarum Sub numer",
+    "Cent(esi)mo quadragesimo Sexto Originale v(er)o earun(dem) Litt(er)aru(m)",
+    "Js Jd(em) Offerens denuo ad [...]ecepit et de recepto Off(iciu)m præ",
+    "sens Cancellariamq(ue) [...]ietavit quietatq(ue) p(rae)sen(tibus)",
+    "Ex Actis C(ast)ren(sibus)",
+    "Naclen(sibus) Extract(um)",
+    "Danieleski",
+    "mpp",
+    "Lectum cum Actis",
+    "per Sikorski[?]",
+    "{Königliches Moratorium v. J. 1742}",
+    "{in Folge der Verarmung durch den}",
+    "{Brand}"
+   ]
+  }
+ ],
+ "streszczenie": "Strona lewa: tytuł na odwrocie dokumentu, oblata listu moratoryjnego dla miasta Chojnic, 1742. Strona prawa: zakończenie pierwszego odpisu listu Augusta III, danego we Wschowie 21 maja 1742 r. i zapisanego pod numerem 146, z podpisem Danieleskiego. Późniejszy niemiecki dopisek objaśnia, że to królewskie moratorium z powodu zubożenia po pożarze.",
+ "osoby": [
+  [
+   "Augustus Rex",
+   "August III",
+   "król polski",
+   ""
+  ],
+  [
+   "Theodorus de Howel",
+   "Theodorus de Howel",
+   "sekretarz wielkiej pieczęci królewskiej, kanonik metropolitalny gnieźnieński",
+   "Gniezno"
+  ],
+  [
+   "Danieleski",
+   "Danieleski",
+   "wystawił wyciąg z ksiąg grodzkich",
+   "Nakło nad Notecią"
+  ],
+  [
+   "Sikorski",
+   "Sikorski",
+   "porównał wyciąg z aktami",
+   "Nakło nad Notecią"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Wschowa",
+  "Gniezno",
+  "Nakło nad Notecią"
+ ],
+ "daty": [
+  "1742-05-21",
+  "1742"
+ ],
+ "uwagi": "Strona prawa łączy się ze stroną lewą skanu 24 (karta 26): arkusze odpisów są włożone jeden w drugi. Tytuł na stronie lewej jest napisany do góry nogami. Papierowa pieczęć zakrywa część formuły końcowej. Nazwisko „Sikorski” niepewne (litera po „k” wygląda też na „e”). Skrót po „Gnesnen(sis)” czytany „Canc” niepewnie; w innych odpisach jest tu raczej „Coad”. Trzy ostatnie wiersze to późniejszy niemiecki dopisek ołówkiem. Na karcie 39 przekreślony starszy numer 43 i drugi, słabo widoczny."
+}

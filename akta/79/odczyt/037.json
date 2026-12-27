@@ -1,0 +1,56 @@
+{
+ "skan": 37,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "45",
+   "tekst": [
+    "Copia literarum per M(a)g(nifi)cum Działowski ad Mag(i)st(rat)um Conicens(em) datarum.",
+    "Spectabiles Domini,",
+    "Domini & Amici plurimum observandi.",
+    "Adversæ sorti Civitatis huius ex incendio provenienti a prima eiusdem notitia sincero",
+    "indolebam corde, vovens a Supremo Numine opem et auxilia, a terrena iurisdictione",
+    "levamen et subsidia eidem dari. Et sane deliberabat penitius, me præsente, ante-",
+    "actum Ill(ust)r(issi)mum Tribunal Fisci Radomiense anni præteriti de ferendo eidem Civitati",
+    "levamine; verum cum nulla media adinvenire poterat, expostulationi et votis Sp(ecta)b(i)lium",
+    "D(omi)na(ti)o(n)um V(est)rarum nullam præstiterat satisfactionem. Optarem de facto, ut hocce",
+    "Ill(ust)r(issi)mum Tribunal anni præsentis notabilius et certius subsidium Sp(ecta)b(i)libus D(omi)na(ti)o(n)ibus",
+    "V(est)ris provideat, qvam ex Thesauro Inclytæ Provinciæ Pruthenicæ, ubi cunctis, et",
+    "Sp(ecta)b(i)libus D(omi)na(ti)o(n)ibus V(est)ris, sufficienter compertum est, ex ratiociniis eiusdem",
+    "Thesauri in Conventu Generali huius Provinciæ non ita pridem præterito",
+    "expeditis, et Laudo publico approbatis, nullas /: ultra ordinarias expensas :/",
+    "in hocce Thesauro exstare pecunias; qvinimo hancce Provinciam antece-",
+    "daneo Ill(ust)ri et Mag(nifi)co Thesaurario Terrarum Prussiæ in eodem Conventu",
+    "circa præstitum ex Thesauro calculum, pro erogatis expensis centum",
+    "millia florenorum Laudo publico assecurasse, nec inhucusq(ue) hocce de-",
+    "bitum exolvisse. Cum itaq(ue) ordinariis expensis idem Thesaurus",
+    "sufficere non valeat, qvomodo Ill(ust)r(issi)mum Tribunal Fisci Radomiense",
+    "secum"
+   ]
+  }
+ ],
+ "streszczenie": "Kopia listu Działowskiego do magistratu Chojnic z września 1743 r. (początek). Współczuje miastu pożaru i wyjaśnia, że zeszłoroczny Trybunał Skarbowy w Radomiu nie znalazł środków na ulgę, a skarb Prus nie ma wolnych pieniędzy i jest jeszcze winien 100 000 florenów poprzedniemu podskarbiemu.",
+ "osoby": [
+  [
+   "Działowski",
+   "Laurentius Ludovicus Działowski",
+   "notariusz ziemski chełmiński i skarbu Ziem Pruskich",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Radom"
+ ],
+ "daty": [
+  "1743-09-29"
+ ],
+ "uwagi": "Data dzienna według ołówkowego dopisku archiwum u dołu („29. 9. 1743”); datę w samym liście zob. skan 38. Ostatnie słowo „secum” to kustosz, dalszy ciąg na skanie 38. Starsze numery 55 i 51 nieaktualne. Strona lewa (44) to ta sama co na skanie 36, częściowo zasłonięta białą kartką, więc jej nie powtórzono."
+}

@@ -1,0 +1,61 @@
+{
+ "skan": 36,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "44",
+   "tekst": [
+    "Libellus supplex ex parte Ci(vita)tis Conicens(is) ad Cel(sissi)mum",
+    "Princ(i)pem Ep(isco)pum Varmiensem intuitu sublevandorum",
+    "stipendiorum militarium in Ill(ust)r(issi)mo Tribunali Fisci Ra-",
+    "domiensi obtinendorum datus.",
+    "1743."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Kopia listu M.Działowskiego,notariusza skarbu Ziem Prus-",
+    "kich,do magistratu miasta Chojnice w sprawie deklaracji",
+    "w trybunale skarbowym radomskim.",
+    "Dano w Działdowie,dnia 29 września 1743 r.",
+    "/-/Wawrzyniec Ludwik Działowski",
+    "notariusz ziemwoj.chełm.i skarbu ziem[?]",
+    "pruskich."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adnotacja kancelaryjna na odwrocie supliki Chojnic z 1743 r. do biskupa warmińskiego o ulgę w podatkach wojskowych w Trybunale Skarbowym w Radomiu. Po prawej współczesny regest listu Działowskiego, notariusza skarbu Ziem Pruskich, do magistratu Chojnic.",
+ "osoby": [
+  [
+   "Cel(sissi)mum\nPrinc(i)pem Ep(isco)pum Varmiensem",
+   "Adam Stanisław Grabowski",
+   "biskup warmiński",
+   ""
+  ],
+  [
+   "Wawrzyniec Ludwik Działowski",
+   "Laurentius Ludovicus Działowski",
+   "notariusz ziemski chełmiński i skarbu Ziem Pruskich",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Radom",
+  "Działowo"
+ ],
+ "daty": [
+  "1743",
+  "1743-09-29"
+ ],
+ "uwagi": "Tekst po prawej to późniejszy maszynopis archiwum; ostatnia cyfra roku poprawiona, koniec słowa „ziem” ucięty na brzegu. Pod kartką widać fragmenty listu przepisanego w całości na skanie 37 (karta 45). Maszynopis podaje „w Działdowie”, ale list na skanie 38 ma „in Działowo”. Nazwiska biskupa nie ma na tym skanie, podaje je adres supliki na skanie 35."
+}

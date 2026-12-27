@@ -1,0 +1,49 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "42",
+   "tekst": [
+    "Epistola ex parte Ci(vi)t(a)tis Conicens(is) ad Exc(e)ll(entissi)m(um) Phy-",
+    "sicum Ordinarium Cel(sissi)mæ Pr(inci)pis Radziwiłłowa",
+    "intuitu contributionum eidem Pr(inci)pi ferendar(um) data",
+    "1742."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "Suplika miasta do JE biskupa warmijskiego w sprawie ulg",
+    "w podatku wojskowym.",
+    "Chojnice,dnia 10 maja 1743 r.",
+    "Burmistrze i rada m.Chojnice"
+   ]
+  }
+ ],
+ "streszczenie": "Strona lewa: nota kancelaryjna o liście miasta Chojnice z 1742 r. do lekarza księżnej Radziwiłłowej w sprawie świadczeń na jej rzecz. Strona prawa: kartka z regestem supliki miasta z 10 maja 1743 r. do biskupa warmijskiego o ulgi w podatku wojskowym.",
+ "osoby": [
+  [
+   "Radziwiłłowa",
+   "Anna Radziwiłł",
+   "księżna",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1742",
+  "1743-05-10"
+ ],
+ "uwagi": "Nota na stronie lewej jest na odwrocie listu ze skanów 32-33; początek słowa „Physicum” zalany atramentem lub poprawiony, rozwinięcia skrótów prawdopodobne. Imię księżnej (Anna) z maszynopisu na skanie 31. Tekst na stronie prawej to późniejszy maszynopis archiwum; zasłania dolną część supliki łacińskiej, która jest przepisana w całości przy skanie 35. Starszy numer karty 49 skreślony."
+}

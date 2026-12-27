@@ -1,0 +1,61 @@
+{
+ "skan": 42,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "54",
+   "tekst": [
+    "Libellus supplex ex parte C(ivita)tis Conicen(sis) Ill(ust)r(issi)mo Tribu-",
+    "nali Fisci Radomiensi in causa sublevandorum",
+    "~~subsidiorum[?]~~ stipendiorum militarium oblatus.",
+    "1743."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "55",
+   "tekst": [
+    "Księżna Anna Radziwiłłowa,starościna człuchowwka,zwalnia",
+    "miasto Chojnice od daniny zbożowej za czas przed i po poża-",
+    "rze miasta w r.1742.",
+    "Natomiast dostawę zboża należnego starostwu od Chojnic za",
+    "r.1743 staroscina czasowo zawiesza do czasu,aż przekona się",
+    "o zmianie stosunku miasta do siebie,gdyż Chojnice \" mi dosyć",
+    "Przykrości uczynili \".",
+    "Nalżność pieniężną z tytułu hiberny i czynszu \"za obydwie",
+    "lecie \" po pożarze miasta 1742 i 1743 mają Chojnice wpłacić",
+    "całkowicie do kasy zamkowej.",
+    "Białła-zamek,dnia 13 lutego 1744 r.",
+    "/-/A.Radziwiłłowa",
+    "pieczęć herbowa w czarnym laku."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej zapiska kancelaryjna do supliki Chojnic do Trybunału Skarbowego w Radomiu w sprawie ulgi w opłatach na żołd, 1743 r. Po prawej późniejsze streszczenie pisma Anny Radziwiłłowej, starościny człuchowskiej, z 13 lutego 1744 r. o zwolnieniu miasta z daniny zbożowej.",
+ "osoby": [
+  [
+   "Anna Radziwiłłowa",
+   "Anna Radziwiłł",
+   "księżna, starościna człuchowska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Radom",
+  "Człuchów",
+  "Biała Podlaska"
+ ],
+ "daty": [
+  "1743",
+  "1744-02-13"
+ ],
+ "uwagi": "Tekst na stronie prawej to późniejszy maszynopis archiwum (z jego literówkami), który leży na rękopisie i zasłania jego dolną część. Widocznej górnej części rękopisu nie przepisano, bo cała strona 55 jest odsłonięta na skanie 43. Po lewej początki wierszy zapiski są wyblakłe, a skreślone słowo niepewne. „Białła” to zapewne Biała Podlaska, siedziba Radziwiłłów. Numer 59 skreślony."
+}

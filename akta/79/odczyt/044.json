@@ -1,0 +1,90 @@
+{
+ "skan": 44,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "58",
+   "tekst": [
+    "Annæ Principis Radiviliæ Capitaneæ Człuchoviensis literæ, qvibus Civitatem",
+    "Conicensem a datione frumentorum Arcem Człuchoviensem spectantium",
+    "tam ante qvam post conflagrationem eiusdem Civitatis a. 1742. liberat.",
+    "de d(at)o. 1744.",
+    "Numero,",
+    "231."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "59",
+   "tekst": [
+    "List przedstawicieli magistratu i społeczeństwa miasta Chojnice",
+    "do Anny z Sanguszków księżnej Radziwiłłowej,kanclerzyny W.Księstwa Litew-",
+    "skiego,zawierający prośbę miasta o prolongatę spłaty daniny w kwocie 3792,70",
+    "florenów z powołaniem się na precedens darowania przez starościnę miastu",
+    "należnej daniny w zbożu.",
+    "Prośba zawiera również zobowiązanie miasta do spłacania w/w kwoty narazie",
+    "w formie odsetek = 7 % do czasu wpłacenia w/w kwoty do skarbu książęcego.",
+    "Płacenie odsetek ma się rozpocząć od przyszłych świąt wielkanocnych t.zn.",
+    "od 5 kwietnia 1744 r.",
+    "W razie załamania terminu wpłaty odsetek,przedstawicielstwo Chojnic zobo-",
+    "wiązuje się do natychmiastowej wpłaty całej zaległej kwoty.",
+    "Spisano ugodę na zamku Białłskim/!/ dnia 20 lutego 1744 r.",
+    "/-/M.Kohls,burmistrz",
+    "/-/I.A.Klevert,rajca.",
+    "Poniżej pokwitowanie :",
+    "10 października 1745 r.miasto wpłaciło do kasy zamku człuchowskiego",
+    "kwotę 3970 florenów.W kwocie było 484 sztuk dukatów każdy po 8 florenów.",
+    "Również w srebrze florenów 1 i 6 groszy.",
+    "Pokwitowanie wystawiono na zamku człuchowskim dnia i roku jak wyżej.",
+    "Wymienioną kwotę JW Księżna przekazała małemu/!/ panu Melickiemu.",
+    "Podpis:"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej łacińska zapiska kancelaryjna do pisma księżnej Anny Radziwiłłowej z 1744 r., zwalniającego Chojnice z daniny zbożowej dla zamku człuchowskiego. Po prawej późniejsze streszczenie ugody z 20 lutego 1744 r., w której burmistrz i rajca proszą o odroczenie długu na 7% rocznie, oraz pokwitowania spłaty z 1745 r.",
+ "osoby": [
+  [
+   "Annæ Principis Radiviliæ",
+   "Anna Radziwiłł",
+   "księżna, starościna człuchowska",
+   ""
+  ],
+  [
+   "M.Kohls",
+   "M. Kohts",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "I.A.Klevert",
+   "Joannes Albertus Kleywert",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Melickiemu",
+   "Melicki",
+   "otrzymał spłaconą kwotę od księżnej",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Biała Podlaska"
+ ],
+ "daty": [
+  "1744",
+  "1744-02-20",
+  "1744-04-05",
+  "1745-10-10"
+ ],
+ "uwagi": "Tekst na stronie prawej to późniejszy maszynopis archiwum, leżący na rękopisie; jego koniec jest na odwrocie, na skanie 45. Widocznych części rękopisu nie przepisano, bo cała strona 59 jest odsłonięta na skanie 45. Maszynopis różni się od rękopisu: podaje dług 3792,70 florenów, a rękopis (skan 45) 3970 złotych, 3 grosze i 2 szelągi. Miesiąc pokwitowania w rękopisie na skanie 46 wygląda na „Xmbr.” (grudzień), a nie październik, więc data 1745-10-10 pochodzi tylko z maszynopisu. Utożsamienie I. A. Kleverta z Joannesem Albertusem Kleywertem na podstawie inicjałów i urzędu. Na poprzednim skanie jest strona 55, stron 56 i 57 nie widać. Numer 63 skreślony."
+}

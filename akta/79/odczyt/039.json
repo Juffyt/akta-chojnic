@@ -1,0 +1,61 @@
+{
+ "skan": 39,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "50",
+   "tekst": [
+    "Copia epistolæ per M. Działowski",
+    "Notarium Thesauri Terr(arum) Pruss(iæ) ad Magistra[?]",
+    "tum Conicens(em) datæ, in puncto Declarationis in",
+    "Tribunali Fisci Radomiensi obtentæ.",
+    "1743."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Suplika Miasta Chojnice do Trybunału Skarbowego w Rado-",
+    "miu w sprawie ulg w płaceniu podatków wojskowych.",
+    "Zadłużenie miasta od czasu wojen szwedzkich wynosi 70733,",
+    "-flor.pr.dobrej monety.",
+    "Następuje kwota za hiberny 1517 florenów takiejże monety,",
+    "od której miasto na mocy ulgi z r.1717 zwolnione zostało w",
+    "1/3.Kwota powyższa została zapłacona w ten sposób,że na przes",
+    "trzeni 26 lat spłacono 13147,21 florenów do zamku człuchowski",
+    "ego.",
+    "Pozostała do spłacenia kwota 3600 florenów polskich.",
+    "Chojnice,dnia 6 maja 1743 r.",
+    "Burmistrze i radni król.miasta",
+    "Chojnice."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adnotacja kancelaryjna z 1743 r. na odwrocie kopii listu Działowskiego do magistratu Chojnic. Po prawej współczesny regest supliki Chojnic do Trybunału Skarbowego w Radomiu z 6 maja 1743 r. o ulgę w podatkach wojskowych.",
+ "osoby": [
+  [
+   "Działowski",
+   "Laurentius Ludovicus Działowski",
+   "notariusz ziemski chełmiński i skarbu Ziem Pruskich",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Radom",
+  "Człuchów"
+ ],
+ "daty": [
+  "1743",
+  "1743-05-06"
+ ],
+ "uwagi": "Tekst po prawej to późniejszy maszynopis archiwum, z poprawkami na maszynie. Leży na karcie 51, której widoczne fragmenty są identyczne ze skanem 40 i tam przepisane w całości. Regest upraszcza treść: według oryginału miasto płaciło hibernę w całości, bez ulgi jednej trzeciej z 1717 r. Koniec słowa „Magistra-” schowany w grzbiecie. Stron 48 i 49 nie widać na skanach 38-39."
+}
