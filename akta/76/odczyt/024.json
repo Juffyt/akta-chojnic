@@ -1,0 +1,59 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "48",
+   "tekst": [
+    "Qvitance wegen des halbjährigen Kopff Geldes,",
+    "der dritten rathe, de A° 1718. auff f 3900[?] p[...]",
+    "Zällgeld[?] 40 f."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "49",
+   "tekst": [
+    "według Uchwały Warszawskiey Seymu pacifica",
+    "tionis Reipub(licae) za Dyspartymentem Skarbu",
+    "Ziem Pruskich na Regiment Dragonski JmPa",
+    "na Pułkownika Przebendowskiego zapłacono",
+    "z Tunkla pułroczną punktualną płacą to iest",
+    "ratę trzecią złotych Polskich 4 gl 15 Z czego",
+    "qwiet(uię) w Skarszewach d 23 Martij 1718",
+    "Jan Zukowski RGWP",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 23: trzecia rata półrocznego pogłównego za 1718 r., 3900 złotych. Po prawej Jan Żukowski kwituje w Skarszewach 23 marca 1718 r. trzecią ratę półrocznej płacy z Tunkla, 4 złote polskie 15 groszy, na regiment dragonów pułkownika Przebendowskiego, według uchwały warszawskiego sejmu pacyfikacyjnego.",
+ "osoby": [
+  [
+   "Przebendowskiego",
+   "Przebendowski",
+   "pułkownik regimentu dragonów",
+   ""
+  ],
+  [
+   "Jan Zukowski",
+   "Jan Żukowski",
+   "regent, wystawca kwitu",
+   "Skarszewy"
+  ]
+ ],
+ "miejsca": [
+  "Skarszewy",
+  "Warszawa"
+ ],
+ "daty": [
+  "1718-03-23"
+ ],
+ "uwagi": "Koniec drugiego wiersza na odwrocie zasłania sąsiednia karta; po kwocie widać tylko „p” i ślad następnej litery. Trzecia cyfra kwoty jest poprawiana i przypomina też 6 (3960), ale sam kwit na skanie 23 podaje 3900 cyframi i słownie. „Zällgeld” (zapewne opłata za liczenie pieniędzy) niepewne, środek słowa zalany atramentem. Pod kartą 48 wystaje puste odwrocie karty 45 (numer 46). „RGWP” to zapewne Regent Grodzki Województwa Pomorskiego; odwrocie na skanie 25 nazywa wystawcę regentem. „qwiet” ma na końcu znak skrótu. Kropki nad „Z” w nazwisku nie widać osobno od zawijasa litery. Tunkel to młyn należący do Chojnic (skan 21). Starszy numer karty 41 i liczba „205” ołówkiem skreślone."
+}

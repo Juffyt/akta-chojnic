@@ -1,0 +1,62 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "41",
+   "tekst": [
+    "{1717 Kopfgeld}",
+    "Odebrałem z Miasta Choynic na Regiment",
+    "Dragonski Najaśnieyszego Krolewicza JKMśći",
+    "na pułroczną punktualną płacą a to za",
+    "Assignacyą Jaśnie Wielmoznego JMPana",
+    "Marszałka Seymowego tudziesz y za",
+    "reparticyą z Skarbu Ziem Prowincij Pru„",
+    "skiey wydaną złotych Polskich trzy tysiące",
+    "sześćset dico 3600. Z ktorey Sum(m)y",
+    "generalnie kwituię Datum w",
+    "Grudziądzu d. 13 Aprilis 1717.",
+    "B. Złotnicki",
+    "R. Q. J. K. M.",
+    "mpp",
+    "annihiluię kwit moj przeszły",
+    "dany ad rationem.",
+    "Takze y z Młyna Tunkiel do miasta Choynic nalezącego",
+    "złotych Polskich cztery dico 4 gr: 11 Z czego kwituię Da„",
+    "tum ut supra",
+    "B. Złotnicki",
+    "{Kopfgeld}"
+   ]
+  }
+ ],
+ "streszczenie": "B. Złotnicki kwituje w Grudziądzu 13 kwietnia 1717 r. odbiór 3600 złotych polskich od Chojnic na półroczną płacę regimentu dragonów królewicza, według asygnacji marszałka sejmowego i rozdziału ze skarbu pruskiego. Osobno potwierdza 4 złote 11 groszy z należącego do miasta młyna Tunkiel i unieważnia swój wcześniejszy kwit częściowy.",
+ "osoby": [
+  [
+   "B. Złotnicki",
+   "B. Złotnicki",
+   "kwatermistrz regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ],
+  [
+   "Krolewicza JKMśći",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Grudziądz",
+  "Chojnice"
+ ],
+ "daty": [
+  "1717-04-13"
+ ],
+ "uwagi": "Lewa strona pusta (numer 40 ołówkiem). „1717 Kopfgeld” u góry i „Kopfgeld” na dole to późniejsze dopiski ołówkiem. Nazwa miasta w pierwszym wierszu jest poprawiana i wygląda jak „Hoynic” z zawijasem C z przodu. „R. Q. J. K. M.” to zapewne Regiments-Quartiermeister Jego Królewskiej Mości: odwrocie na skanie 22 nazywa wystawcę kwatermistrzem regimentu. Imię królewicza (August) podają kwity na skanach 23 i 25; to późniejszy król August III. Marszałka sejmowego wymienia z nazwiska skan 25 (Leduchowski). Starszy numer karty 35 skreślony, na dole 3 w kółku. Pod drugim podpisem pieczęć lakowa."
+}

@@ -1,0 +1,51 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "47",
+   "tekst": [
+    "Odebrałem na Regiment Dragonski Najaśnieysze„",
+    "go Krolewicza JKMśći Augusta na pułroczną punktual„",
+    "ną płacą trzećia d. 15 Martij przypadaiącą z Miasta",
+    "Choynic złotych Polskich 3900 dico trzy tysiące dziewięć„",
+    "set Z ktorey Sum(m)y iako generalnie kwituię tak",
+    "y podpisuię się Datum w Grudziądzu d. 15 Martij",
+    "1718.",
+    "B Złotnicki",
+    "R. Q. M.",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "B. Złotnicki kwituje w Grudziądzu 15 marca 1718 r. odbiór 3900 złotych polskich od Chojnic na regiment dragonów królewicza Augusta. To trzecia rata półrocznej płacy, przypadająca na 15 marca.",
+ "osoby": [
+  [
+   "B Złotnicki",
+   "B. Złotnicki",
+   "kwatermistrz regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ],
+  [
+   "Krolewicza JKMśći Augusta",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Grudziądz",
+  "Chojnice"
+ ],
+ "daty": [
+  "1718-03-15"
+ ],
+ "uwagi": "Lewa strona to puste odwrocie karty 45 (numer 46 ołówkiem). „trzećia” tak w rękopisie, z sensu „trzecią”. „R. Q. M.” to zapewne Regiments-Quartiermeister. Królewicz August to późniejszy król August III. Starszy numer karty 39 skreślony (druga cyfra poprawiana), na dole 5 w kółku i cyfra 3 ołówkiem. Obok podpisu pieczęć lakowa. Odwrocie tego kwitu jest na skanie 24."
+}

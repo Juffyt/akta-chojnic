@@ -1,0 +1,66 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "44",
+   "tekst": [
+    "Qvitance dH(errn) Regiments-Qvartiermeisters",
+    "auff f 1800 preußsch Kopff Gelder, item auff",
+    "f. 4 gl 11 vom Tunkel, de A° 1717. erste rathe.",
+    "oder 3600 polnisch.",
+    "Diese Qvitance hat dH(err) Zlotnicki in einer",
+    "andern de dato d. 25. Octobr. 1717. cassiret, und",
+    "derselben rathe auffs neüe 300 f zugesetzet.",
+    "Nro 293."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "45",
+   "tekst": [
+    "Ich endes benandter bescheinige hiermitt wie[?]",
+    "daß ich von der Stadt Conitz 1200 fl Ponisch[?]",
+    "sage zwelfhundert empfangen habe und",
+    "daß ad rationem der dritten halbjähriger",
+    "bezahlung {welche} d. 15 Martij 1718 soll gezahlet werden",
+    "hiermit qvittire Sigl: Graudentz d.",
+    "12 Martij 1718",
+    "B. Złotnicki",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 21: pierwsza rata pogłównego za 1717 r., 1800 złotych pruskich, czyli 3600 polskich, i 4 złote 11 groszy z Tunkla; Złotnicki unieważnił ten kwit innym, z 25 października 1717 r., i podniósł ratę o 300 złotych. Po prawej Złotnicki kwituje w Grudziądzu 12 marca 1718 r. odbiór 1200 złotych polskich od Chojnic na poczet trzeciej półrocznej raty, płatnej 15 marca.",
+ "osoby": [
+  [
+   "Zlotnicki",
+   "B. Złotnicki",
+   "kwatermistrz regimentu dragonów",
+   ""
+  ],
+  [
+   "B. Złotnicki",
+   "B. Złotnicki",
+   "kwatermistrz regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Grudziądz",
+  "Chojnice"
+ ],
+ "daty": [
+  "1717-10-25",
+  "1718-03-12",
+  "1718-03-15"
+ ],
+ "uwagi": "Kwota 1800 na odwrocie jest poprawiana grubszym atramentem; zgadza się z dopiskiem „oder 3600 polnisch” (złoty pruski liczony za dwa polskie) i ze skanem 21. „dH.” to skrót „der Herr”, „des Herrn”. Znak złotego na odwrocie oddano jako „f”, znak grosza jako „gl”. Na kwicie końce dwóch pierwszych wierszy przy brzegu karty są niepewne; „Ponisch” to zapewne „Polnisch”. Pierwsza litera nazwy „Graudentz” ozdobna, podobna do B; trzy dni później ten sam wystawca kwituje w Grudziądzu (skan 23). Starszy numer karty 37 skreślony, na dole 4 w kółku i litera „p” ołówkiem. Między kartami 41 a 44 brakuje na zdjęciach stron 42 i 43 (zapewne puste)."
+}

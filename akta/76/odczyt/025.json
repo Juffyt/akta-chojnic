@@ -1,0 +1,72 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "50",
+   "tekst": [
+    "Qvit wegen des Tunkels der dritten",
+    "rath des Kopff Geldes, de A° 1718.",
+    "vom H(er)rn Regenten gegeben, so in loco dH(er)rn",
+    "Regiments-Qvartier-Meisters ist."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "51",
+   "tekst": [
+    "Odebrałem na Regiment Dragóński Najaśnieyszego Kro„",
+    "lewicza JKMśći Augusta z Miasta Choynic vigore Assi„",
+    "gnacij Wielmoznego JmP Leduchowskiego Marszałka Sey",
+    "mowego tudziesz y za Reparticyą z Skarbu Pruskiego",
+    "wydaną złotych Polskich 3900 dico trzy tysiące dziewięć„",
+    "set ktore iakem na czwartą pułroczną płacą in",
+    "Septembri actualiter przypadaiącą odebrał tak y z tey",
+    "czwarty ratthy generaliter kwituię ratifikuiąc ten kwit",
+    "podpisem moim Datum we Gdansku d. 15 Septem",
+    "bris. A° 1718",
+    "3900 fl.",
+    "B. Złotnicki",
+    "R. Q. M.",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 24: trzecia rata pogłównego z Tunkla za 1718 r., pokwitowana przez regenta w zastępstwie kwatermistrza regimentu. Po prawej B. Złotnicki kwituje w Gdańsku 15 września 1718 r. odbiór 3900 złotych polskich od Chojnic na regiment dragonów królewicza Augusta; to czwarta półroczna rata, wrześniowa, według asygnacji marszałka sejmowego Leduchowskiego.",
+ "osoby": [
+  [
+   "B. Złotnicki",
+   "B. Złotnicki",
+   "kwatermistrz regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ],
+  [
+   "Augusta",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "marszałek sejmowy",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Chojnice"
+ ],
+ "daty": [
+  "1718-09-15",
+  "1718-09"
+ ],
+ "uwagi": "Tekst na odwrocie karty 49 zapisany bokiem (obrócony o 90 stopni). „in loco dHrn” to „in loco des Herrn”, czyli w zastępstwie. „czwarty ratthy” tak w rękopisie. Kwota „3900 fl.” dopisana ukośnie pod datą i podkreślona. „R. Q. M.” to zapewne Regiments-Quartiermeister. Marszałek to zapewne Stanisław Ledóchowski (imienia w tekście nie ma), królewicz August to późniejszy król August III. Starsze numery karty 29 i 43 skreślone."
+}
