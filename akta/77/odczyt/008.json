@@ -1,0 +1,88 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "7 [?]",
+   "tekst": [
+    "Trans Porti | fl: | gl:",
+    "d 26 octobr den fuhrLeüten à tag 15 gl. auff 2 tage Portion | 5 | –",
+    "Dito vor mich | 1 | –",
+    "5 schefft Haber à schefft 2 fl. 15 gl | 12 | 15.",
+    "10 schefft Hexsel à schefft 6 gl | 2 | –",
+    "5 Bundt Heü à Bundt 6 gl. | 1 | –",
+    "d 27 octobr vor mich | 1 | –",
+    "Beÿ abladung der Wagen dem H. Leitnant | 3 | –",
+    "d 28 octobr den fuhr Leüten à tag 15 gl. auff 2 tage Portion | 5 | –",
+    "Dito vor mich | 1 | –",
+    "5 Bundt Heü à Bundt 6 gl. | 1 | –",
+    "Dito 5 schefft Rogen à schefft 4 fl 6 gl. | 21 | –",
+    "Hexsel 15 schefft à schefft 6 gl | 3 | –",
+    "vor begleitung den Cosaken | 1 | 6",
+    "d 29 octobr vor mich | 1 | –",
+    "Hexsel 15 schefft à schefft 3 gl | 1 | 15",
+    "5 Bundt Heü à Bundt 3 gl. | – | 15.",
+    "d 30 octobr den fuhrLeüten à tag 15 gl. | 2 | 15",
+    "Dito vor mich | 1 | –",
+    "Ein Viertel Rogen | – | 24",
+    "vor die nacht Qvartier | 2 | 6",
+    "Facit 139 fl.",
+    "A° 1758",
+    "October 26 d(es) [?] Heidenreichs Ehefrau baar gezahlet | 4",
+    "Suma | 143 | –",
+    "Johann Gottfried Heidenreich",
+    "Leistet [?] baar f | 7 | –",
+    "f | 150 | –",
+    "obige rechnung in gegenwart der Schultzen und Ältesten der Vorstädter",
+    "untersuchet, richtig befunden. Conitz d 6 Febr A° 1759",
+    "auch f. 7. an die Stadt Cassa gezahlet word(en).",
+    "JM Lesse. Præses mppr"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": []
+  }
+ ],
+ "streszczenie": "Dokończenie rachunku z wyjazdu do obozu rosyjskiego za 26-30 października 1758 r.: owies, siano, sieczka, żyto, wyżywienie woźniców, 3 zł dla porucznika przy rozładunku i opłata za kozacką eskortę. Johann Gottfried Heidenreich rozliczył całe 150 zł: 139 zł wydatków, 4 zł wypłacone jego żonie i 7 zł zwrotu. Rachunek przyjęto 6 lutego 1759 r. przy sołtysach i starszych przedmieszczan.",
+ "osoby": [
+  [
+   "Heidenreichs Ehefrau",
+   "",
+   "odbiorczyni 4 zł",
+   "Chojnice"
+  ],
+  [
+   "Johann Gottfried Heidenreich",
+   "Johann Gottfried Heidenreich",
+   "mieszczanin prowadzący wozy do obozu rosyjskiego, autor rachunku",
+   "Chojnice"
+  ],
+  [
+   "JM Lesse",
+   "Joann Matthias Lesse",
+   "prezydent miasta, zatwierdza rachunek",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1758-10-26",
+  "1758-10-27",
+  "1758-10-28",
+  "1758-10-29",
+  "1758-10-30",
+  "1759-02-06"
+ ],
+ "uwagi": "Numer karty lewej wygląda na 7, choć z kolejności wypada 8. Po zsumowaniu pozycji ze skanów 7 i 8 wychodzi 138 zł, w rękopisie jest 139 zł. Wpis o 4 zł i podpis innym atramentem, a dopisek o 7 zł i poświadczenie z 1759 r. ręką Lessego; dopisek o 7 zł częściowo zachodzi na podpis Heidenreicha. Prawa strona pusta, ze skreślonym ołówkiem starszym numerem 17. Przy nazwiskach o niepewnym odczycie i przy osobach bez nazwiska własnego nie podano formy ujednoliconej."
+}

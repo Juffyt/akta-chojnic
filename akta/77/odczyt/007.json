@@ -1,0 +1,216 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "Specification",
+    "so von Einig(en) Bürgern",
+    "Zum proviant Vor geschoßen",
+    "der Stadt",
+    "NB. Woh [?] d(a)s Zeich(en) + beÿ ge",
+    "setz(t) die sindt laut außgeschrieb(en)",
+    "Zettel. theils gantz theils",
+    "Mitt Etwaß bezahlet word(en),",
+    "auß d. Cass.",
+    "1734 d 4 Junÿ.",
+    "Einige sindt Verwießen",
+    "in der brandtweinß Accisse",
+    "Zu berechnen. /.",
+    "Specification.",
+    "die baares geldt auß d. Cass.",
+    "bekom(m)en. 1734 d 4 Junÿ",
+    "Joh: Wolff. | f 200 |",
+    "H. Christ. Fr: Kohls | f 20 |",
+    "H. Martin Kohls | f 100 |",
+    "H. Kühn Richter. | f 60 |",
+    "H. Spilman | f 24 |",
+    "H. Tischer | f 20 |",
+    "H. Weber | f 67 |",
+    "Fr. Passmanin [?] | f 50 |",
+    "H. Mart. Zadach. | f 15 |",
+    "Elert. | f 32 | 24",
+    "Ludw. Adam. | f 26 | –",
+    "Gab: [?] Paul | f 13 | –",
+    "Fr. Tokelin | f 17 | 24",
+    "H. Martin Benwitz | f 15 | 18",
+    "H. Schöning | f 16 | 9",
+    "Fr. Müllerin | f 36 | 12",
+    "H. Tietz | f 30 | –",
+    "Dambk Stadt Krüger. | f 29 | 12",
+    "f 773. | 9 g"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "Cum Deo",
+    "A(n)no 1758 d 18 octobr In das Rußische Keÿserlich Lager",
+    "mit 5 Wagen gefahren, und habe Empfangen 150 fl.",
+    "Davon Außgabe; | fl: | gl:",
+    "d 18 octobr vor mich Portion | 1 | –",
+    "d 19 octobr vor mich | 1 | –",
+    "Dito den fuhr Leüten à tag 3 gl | – | 15",
+    "d 20 octobr vor mich | 1 | –",
+    "Dito den fuhrleüten à tag 3 gl. | – | 15",
+    "den Cosaken Brandwein | – | 9",
+    "d 21 octobr vor mich | 1 | –",
+    "Dito den fuhr Leüten à tag 12 gl | 2 | –",
+    "Dito 2 Viertel Rogen | 5 | –",
+    "5 Viertel Hexsel | – | 15.",
+    "d 22 octobr vor mich | 1 | –",
+    "Dito den fuhr Leüten à tag 15 gl. auff 2 tage Portion | 5 | –",
+    "Dito 5 schefft Rogen à schefft 4 fl. 6 gl. | 21 | –",
+    "5 Bundt Heü | – | 15.",
+    "Hexsel 15 schefft à schefft 6 gl. | 3 | –",
+    "d 23 octobr vor mich | 1 | –",
+    "Hexsel 15 schefft à schefft 6 gl. | 3 | –",
+    "d 24 octobr den fuhr Leüten à tag 15 gl. auff 2 tage Portion | 5 | –",
+    "Dito vor mich | 1 | –",
+    "Hexsel 15 schefft à schefft 6 gl. | 3 | –",
+    "Dito 2½ schefft Rogen à schefft 4 fl. 6 gl. | 10 | 15.",
+    "3 Bundt Heü | – | 9.",
+    "den Cosaken Brandtwein | – | 15.",
+    "d 25 octobr vor mich | 1 | –",
+    "1 Bundt Heü | – | 6.",
+    "Hexsel 15 schefft à schefft 6 gl. | 3 | –",
+    "Trans Porti"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona zamyka spis z 1734 r.: 4 czerwca kasa miejska zwróciła gotówką 773 zł 9 gr osiemnastu mieszczanom, którzy wyłożyli pieniądze i zboże na prowiant. Po prawej zaczyna się rachunek z 18-25 października 1758 r. z wyjazdu pięcioma wozami do obozu rosyjskiego: z otrzymanych 150 zł płacono za wyżywienie, dla woźniców, za żyto, sieczkę, siano i wódkę dla Kozaków.",
+ "osoby": [
+  [
+   "Joh: Wolff",
+   "Joann Wolff",
+   "odbiorca zwrotu 200 zł",
+   "Chojnice"
+  ],
+  [
+   "Christ. Fr: Kohls",
+   "Christian Friderich Kohlß",
+   "odbiorca zwrotu 20 zł",
+   "Chojnice"
+  ],
+  [
+   "Martin Kohls",
+   "Martin Kohlß",
+   "odbiorca zwrotu 100 zł",
+   "Chojnice"
+  ],
+  [
+   "Kühn",
+   "Kühn",
+   "sędzia, odbiorca zwrotu 60 zł",
+   "Chojnice"
+  ],
+  [
+   "Spilman",
+   "Spielman",
+   "odbiorca zwrotu 24 zł",
+   "Chojnice"
+  ],
+  [
+   "Tischer",
+   "Tischer",
+   "odbiorca zwrotu 20 zł",
+   "Chojnice"
+  ],
+  [
+   "Weber",
+   "Weber",
+   "odbiorca zwrotu 67 zł",
+   "Chojnice"
+  ],
+  [
+   "Passmanin",
+   "",
+   "odbiorczyni zwrotu 50 zł (odczyt niepewny)",
+   "Chojnice"
+  ],
+  [
+   "Mart. Zadach",
+   "Martin Zaddak",
+   "odbiorca zwrotu 15 zł",
+   "Chojnice"
+  ],
+  [
+   "Elert",
+   "Ehlert",
+   "odbiorca zwrotu 32 zł 24 gr",
+   "Chojnice"
+  ],
+  [
+   "Ludw. Adam",
+   "Ludwig Adam",
+   "odbiorca zwrotu 26 zł",
+   "Chojnice"
+  ],
+  [
+   "Paul",
+   "Paul",
+   "odbiorca zwrotu 13 zł",
+   "Chojnice"
+  ],
+  [
+   "Tokelin",
+   "Tökelin",
+   "odbiorczyni zwrotu 17 zł 24 gr",
+   "Chojnice"
+  ],
+  [
+   "Martin Benwitz",
+   "Martin Bendwitz",
+   "odbiorca zwrotu 15 zł 18 gr",
+   "Chojnice"
+  ],
+  [
+   "Schöning",
+   "Schöningk",
+   "odbiorca zwrotu 16 zł 9 gr",
+   "Chojnice"
+  ],
+  [
+   "Müllerin",
+   "Müllerin",
+   "odbiorczyni zwrotu 36 zł 12 gr",
+   "Chojnice"
+  ],
+  [
+   "Tietz",
+   "Tietz",
+   "odbiorca zwrotu 30 zł",
+   "Chojnice"
+  ],
+  [
+   "Dambk",
+   "Dambke",
+   "karczmarz miejski, odbiorca zwrotu 29 zł 12 gr",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1734-06-04",
+  "1758-10-18",
+  "1758-10-19",
+  "1758-10-20",
+  "1758-10-21",
+  "1758-10-22",
+  "1758-10-23",
+  "1758-10-24",
+  "1758-10-25"
+ ],
+ "uwagi": "Górna część lewej strony („Specification … Zu berechnen”) jest zapisana do góry nogami względem dolnej. Suma 773 zł 9 gr zgadza się z pozycjami. Karczmarz Dambke ma tu 29 zł 12 gr, a na skanie 6 zostaje mu 59 zł 12 gr. Skrót imienia przy Paulu wygląda na „Gab:”, na skanie 6 jest „David Paul”. Rachunek z prawej strony ciągnie się na skanie 8. Autor rachunku podpisał się dopiero tam (Johann Gottfried Heidenreich). Ołówkiem: „1758”, 3 w kółku, skreślone 15. Przy nazwiskach o niepewnym odczycie i przy osobach bez nazwiska własnego nie podano formy ujednoliconej."
+}

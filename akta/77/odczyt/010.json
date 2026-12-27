@@ -1,0 +1,37 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "12",
+   "tekst": [
+    "Rechnung über die unKosten",
+    "der 10. Podwodwagen so an die",
+    "Russische Arme die Stadt hat",
+    "geben müßen. A° 1758. 8br 23",
+    "Nom [?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": []
+  }
+ ],
+ "streszczenie": "Strona tytułowa rachunku ze skanu 9: koszty dziesięciu wozów podwodowych, które miasto musiało dać armii rosyjskiej 23 października 1758 r. Druga strona jest pusta.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1758-10-23"
+ ],
+ "uwagi": "Na dole lewej strony osobne słowo ze znakiem skrótu, wygląda na „Nom”; znaczenie niejasne (może „Numero” bez wpisanej liczby)."
+}

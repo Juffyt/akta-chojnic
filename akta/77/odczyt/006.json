@@ -1,0 +1,237 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "1734 | An Scheff Rogg | An Scheff Gerst | An Scheff haber | Ohm Brandtwe(in) | Thon Saltz | f | g",
+    "Summa. Vom Voriger seit",
+    "d 22 Apr[il] H Jacob. Ph: Tiescher",
+    "+ Zum Moscowitsch proviant à 13 dütch | 10 | – | – | – | – | f 13 | –",
+    "19 Maÿ Zur Sächsisch dit à 24 g | – | – | 20 | – | – | f 16 | –",
+    "H Christian Weeber",
+    "+ d 4 [?] Januar(ii) laut unterschrieben Zettel vor brod f 5. 15",
+    "[2]5 Martz laut dit f 2 15",
+    "[.]7 Maÿ laut dit f 59 4",
+    "f 67: 4 g | – | – | – | – | – | f 67 | 4",
+    "+ H Jacob Titz",
+    "19 Maÿ Zur Sächsch proviant à 13 dütch | 20 | 23 | 7 | – | – | f 52 | 9",
+    "H Jacob. König",
+    "+ d 9 Januar(ii) Vor die Pohlen Zu Rathauß à 18 g | – | – | 10 | – | – | f 6 | –",
+    "6 Martz Vor die Moscowitter à 39 g | 30 | – | – | – | – | f 39 | –",
+    "1 Maÿ Vor die Pohlen inß Schönfeldtsche Lager à 24 g | – | – | 30 | – | – | f 24 | –",
+    "19 dit Vor die Sachsen à 24 g | – | – | 20 | – | – | f 16 | –",
+    "+ Frau Passmanin [?].",
+    "9 [?] Januarÿ Vor die Pohlen Zu Rathauß – à 18 g | – | – | 10 | – | – | f 6 | –",
+    "Martz Vor die Moscowitter à 39 g undt 27 g | 40 | 30 | – | – | – | f 79 | –",
+    "19 Maÿ Vor die Sachsen à 24 g | – | – | 20 | – | – | f 16 | –",
+    "+ H Martin Zadach.",
+    "10 April Vor die Moscowitter à 39 g undt 27 g | 10 | 10 | – | – | – | f 22 | –",
+    "[1]9 Maÿ Vor die Sachsen à 39 g | 5 | – | – | – | – | f 6 | 1[5]",
+    "+ E. Elert",
+    "19 Maÿ Vor die Sachsen 13½ St 7 ℔ Rindtfleisch | – | – | – | – | – | f 32 | 2[4]",
+    "+ E. Ludwig Adam.",
+    "25 Martz Zur Moscowitsch proviant à 39 g | 20 | – | – | – | – | f 26 | –",
+    "1733",
+    "d 25 Xb [?] laut unterschrieben Zettel | – | – | – | – | – | f 11 | –",
+    "1734",
+    "d 26 Januar(ii) laut dit | – | – | – | – | – | f 14 | 1[.]",
+    "d 21 Martz laut dit | – | – | – | – | – | f 4 | 2[.]",
+    "+ H. David Paul.",
+    "25 Martz Zur Moscowitsch proviant à 39 g | 10 | – | – | – | – | f 13 | –",
+    "[2]5 Martz H Georg Dan. Bischolf.",
+    "+ Zum Moscowitsch proviant à 27 | – | 24 | – | – | – | f 21 | 1[8]",
+    "Vor die Pohlen Zu Rathauß à 24 g | – | – | 3 | – | – | f 2 | 1[2]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "[1]734 | An Rogg(en) Scheff | An Scheff gerst | An Scheff haber | Ohm brandtw | Thon Saltz | f | g",
+    "Summa. Von Voriger seit.",
+    "+ H Hülleÿ [?] Jun:",
+    "[.]5 Martz Zum Moscowitsch proviant à 27 g undt 24 g | – | 20 | 10 | – | – | f 26 | –",
+    "Januarÿ Vor die Pohlen Zu Rathauß à 18 g | – | – | 10 | – | – | f 6 | –",
+    "Vor Pulver [?] laut unterschrieben Zettel | – | – | – | – | – | f 5 | 12",
+    "+ Frau Tökelin.",
+    "6. April Zum Moscowitsch proviant à 27 g | – | 10 | – | – | – | f 9 | –",
+    "Januarÿ laut unterschrieben Zettel | – | – | – | – | – | f 4 | 24",
+    "4 Maÿ laut dit | – | – | – | – | – | f 4 | –",
+    "+ H Martin Benwitz.",
+    "[2]5 Martz Zum Moscowitsch proviant à 39 g | 12 | – | – | – | – | f 15 | 18",
+    "+ E Klebe",
+    "Martz Zum Moscowitsch proviant | – | – | – | – | 1 | f 7 | –",
+    "Januar(ii) laut unterschrieben Zettel | – | – | – | – | – | f 3 | 9½",
+    "[1]733",
+    "[...] Xb [?] Noch Vor licht | – | – | – | – | – | – | 24",
+    "laut unterschrieben Zettel | – | – | – | – | – | f 1 | 14",
+    "Martz H Koch.",
+    "+ Zum Moscowitsch proviant à 27 f | – | – | – | 2 | – | f 54 | –",
+    "[.] Maÿ Zum Sächsch proviant à 39 g | 25 | – | – | – | – | f 32 | 15",
+    "+ H. Schoning.",
+    "Januarÿ Vor die Pohlen Zu Rathauß à 18 g | – | – | 5½ | – | – | f 3 | 9",
+    "Maÿ Zur Sächsch proviant à 39 g | 10 | – | – | – | – | f 13 | –",
+    "Frau Müllerin",
+    "+ Junÿ laut unterschrieben Zettel,",
+    "Vor brod. | – | – | – | – | – | f 36 | 12",
+    "+ Dambke Stadt Krüger.",
+    "Martz laut dH. Præsid [...] unterschrieben Zettel | – | – | – | – | – | f 14 | 25 [?]",
+    "dit Von mir gegeben Zettel, | – | – | – | – | – | f 5 | 15",
+    "dit dit | – | – | – | – | – | f 3 | 6",
+    "dit dit | – | – | – | – | – | f 1 | 10 [?]",
+    "dit dit | – | – | – | – | – | f 14 | 19",
+    "[.]5 April dH. Lesse [...] unterschrieben Zettel | – | – | – | – | – | f 37 | 27",
+    "beÿm Woÿwoden Lubelskÿ. /.",
+    " | 77 | 12",
+    "Hier von ist Ihm laut E. E. Raths Schluß abgezogen | f 18 | –",
+    " | 59 | 12"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg spisu z 1734 r. ze skanu 5: ile żyta, jęczmienia, owsa, wódki, soli, mięsa i gotówki poszczególni mieszczanie wyłożyli dla wojsk moskiewskich, saskich i polskich, z cenami i wartością w złotych i groszach. Zboże dla Polaków dostarczano na ratusz i do „obozu szenfeldzkiego”. Na końcu rachunek miejskiego karczmarza Dambkego, któremu z 77 zł 12 gr rada potrąciła 18 zł.",
+ "osoby": [
+  [
+   "Jacob. Ph: Tiescher",
+   "Philipp Jacob Tischer",
+   "mieszczanin, dostawca zboża",
+   "Chojnice"
+  ],
+  [
+   "Christian Weeber",
+   "Christian Weber",
+   "mieszczanin, dostawca chleba",
+   "Chojnice"
+  ],
+  [
+   "Jacob Titz",
+   "Jacob Tietz",
+   "mieszczanin, dostawca zboża",
+   "Chojnice"
+  ],
+  [
+   "Jacob. König",
+   "Jacob König",
+   "mieszczanin, dostawca zboża",
+   "Chojnice"
+  ],
+  [
+   "Passmanin",
+   "",
+   "mieszczanka, dostawczyni zboża (odczyt niepewny)",
+   "Chojnice"
+  ],
+  [
+   "Martin Zadach",
+   "Martin Zaddak",
+   "mieszczanin, dostawca zboża",
+   "Chojnice"
+  ],
+  [
+   "Elert",
+   "Ehlert",
+   "mieszczanin, dostawca wołowiny",
+   "Chojnice"
+  ],
+  [
+   "Ludwig Adam",
+   "Ludwig Adam",
+   "mieszczanin, dostawca zboża",
+   "Chojnice"
+  ],
+  [
+   "David Paul",
+   "David Paul",
+   "mieszczanin, dostawca zboża",
+   "Chojnice"
+  ],
+  [
+   "Georg Dan. Bischolf",
+   "Georg Daniel Bischoff",
+   "mieszczanin, dostawca zboża",
+   "Chojnice"
+  ],
+  [
+   "Hülleÿ",
+   "",
+   "junior, mieszczanin, dostawca zboża (odczyt niepewny)",
+   "Chojnice"
+  ],
+  [
+   "Tökelin",
+   "Tökelin",
+   "mieszczanka, dostawczyni zboża",
+   "Chojnice"
+  ],
+  [
+   "Martin Benwitz",
+   "Martin Bendwitz",
+   "mieszczanin, dostawca zboża",
+   "Chojnice"
+  ],
+  [
+   "Klebe",
+   "Kläbe",
+   "mieszczanin, dostawca soli",
+   "Chojnice"
+  ],
+  [
+   "Koch",
+   "Koch",
+   "mieszczanin, dostawca wódki i zboża",
+   "Chojnice"
+  ],
+  [
+   "Schoning",
+   "Schöningk",
+   "mieszczanin, dostawca zboża",
+   "Chojnice"
+  ],
+  [
+   "Müllerin",
+   "Müllerin",
+   "mieszczanka, dostawczyni chleba",
+   "Chojnice"
+  ],
+  [
+   "Dambke",
+   "Dambke",
+   "karczmarz miejski (Stadt Krüger)",
+   "Chojnice"
+  ],
+  [
+   "Lesse",
+   "Lesse",
+   "wystawca kwitu",
+   "Chojnice"
+  ],
+  [
+   "Woÿwoden Lubelskÿ",
+   "",
+   "wymieniony tylko z urzędu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1733",
+  "1734",
+  "1734-04-22",
+  "1734-05-19",
+  "1734-03-25",
+  "1734-04-10",
+  "1734-01-26",
+  "1734-03-21"
+ ],
+ "uwagi": "Ciąg dalszy tabeli ze skanu 5. Końcówki groszy na lewej stronie i początki dat na prawej giną w oprawie; cyfry w nawiasach uzupełniono z rachunku lub ze skanu 7. Słowo po „Præsid” i po „Lesse” (dwa razy to samo) nieodczytane. Kwotę 14 zł 25 gr przy Dambkem przerabiano, zgadza się z sumą 77 zł 12 gr. Na skanie 7 David Paul ma inny skrót imienia („Gab:”). Obozu „Schönfeldtsche Lager” nie utożsamiono z dzisiejszą miejscowością. Na prawej stronie skreślony ołówkiem starszy numer 13. Przy nazwiskach o niepewnym odczycie i przy osobach bez nazwiska własnego nie podano formy ujednoliconej."
+}

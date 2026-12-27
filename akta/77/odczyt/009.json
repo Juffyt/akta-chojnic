@@ -1,0 +1,108 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "10",
+   "tekst": [
+    "A° 1758 | die Stadt Conitz d 23 8br hat an die Russische Arme",
+    "5 Podwodwagen, wobeÿ der Erb. Heidenreich mit geschickt",
+    "d 28 dto noch 5 Wagen, Wobeÿ der Erb. Ephraim Fleishauer",
+    "mit geschickt, geben müßen, Welche auf den Tag deren [?]",
+    "Wagen f 3. fuhrlohn bekom(m)en, haben gekostet wie folget",
+    "5 Wagen 14 Tage unterwegens gewesen p Tag f 3. thut f | 210 | –",
+    "5 Wagen 13 Tage dto f 3 | 195 | –",
+    "10 Wagen Kosten Suma f. | 405 | –",
+    "Die Stadt Debet",
+    "Vor 40½ hube f 3 „ 13 g f | 139 | 1[½]",
+    "an baar so die Russen vor die 10 Wagen gezahlet | 62 | 15",
+    "noch Sollen die Vorstädter an die Stadt zahlen | 108 | 3[½]",
+    "f | 309 | 20",
+    "Die Vorstädter Sollen",
+    "Vor 59½ hube f 3 „ 13 g f | 204 | 8[½]",
+    "Suma | 204 | 8½",
+    "Proba.",
+    "Die Stadt zahlet f 139 „ 1½",
+    "Von den Russen Empfangen „ 62 „ 15",
+    "die Vorstädter zahlen an die Stadt „ 108 „ 3½",
+    "selbige haben auf den weg mit gegeben futter [?] „ 61 „ 15",
+    "dto [?] sollen den 10 wagen d(en) Rest zahlen „ 34 „ –",
+    "thut f 405 „ 5",
+    "Daß obige Rechnung ihre richtigkeit habe bescheinige dto",
+    "Conitz d 26 Febr A° 1759 JM Lesse. Præses mppr",
+    "NB. daß Proviantmehl ist auß d(er) Günthergauischen Mühle",
+    "beÿ Lobsentz geladen, und nach Pomern biß Dramburg",
+    "und Falckenburg abgelieffert."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "A° 1759",
+    "Febr. 6. | Vor E. E. Raht, die Schultzen und Eltesten der Vor-",
+    "städter erschienen, und folgende eintheillung über",
+    "die 10 Podwodwagen, welche unkosten auf die",
+    "beÿ der Stadt befindlichen 100 Zinß Huben gelegedt",
+    "worden wie folget.",
+    "40½ hube so die bürger in d. Stadt halten p hube f 3 „ 13 g f | 139 | 1½",
+    "59½ hube so die Vorstädter halten f 3 „ 13 „ | 204 | 8½",
+    "Vor die 10 Podwoden haben die Russen gezahlet baar | 62 | 15",
+    "thut gegen Seitige Suma | 405 | 25",
+    "Die Stadt Credit",
+    "der Erb. Heidenreich auß der Stadt Cassa A° 1758. 8br 23 Empfing f | 150 | –",
+    "der Erb. Ephraim Fleischauer dto a. 8br 28 baar | 150 | –",
+    "der Erb. Heidenreich dto baar | 9 | 20",
+    "f | 309 | 20.",
+    "Die Vorstädter haben gezahlet.",
+    "Laut eingegebener Rechnung den 10 Wagen an futter",
+    "und Eßen mitgegeben auf den weg f | 61 | 15",
+    "an die Stadt sollen zahlen wegen des Vorschußes „ | 108 | 3½",
+    "noch sollen zahlen an die 10 Podwodwagen den Kom- [?]",
+    "menden [?] Rest. mit „ | 34 | 20",
+    "Suma | 204 | 8½"
+   ]
+  }
+ ],
+ "streszczenie": "Rozliczenie dziesięciu wozów podwodowych, które Chojnice musiały dać armii rosyjskiej 23 i 28 października 1758 r. Koszt 405 zł rozłożono 6 lutego 1759 r. na 100 włók czynszowych po 3 zł 13 gr: 40½ włóki trzymali mieszczanie, 59½ włóki przedmieszczanie; Rosjanie dopłacili 62 zł 15 gr. Mąkę prowiantową załadowano w młynie pod Łobżenicą i zawieziono na Pomorze, do Drawska i Złocieńca.",
+ "osoby": [
+  [
+   "Heidenreich",
+   "Heidenreich",
+   "mieszczanin wysłany z pięcioma wozami, bierze 150 zł z kasy miasta",
+   "Chojnice"
+  ],
+  [
+   "Ephraim Fleishauer",
+   "Ephraim Fleischhauer",
+   "mieszczanin wysłany z pięcioma wozami, bierze 150 zł z kasy miasta",
+   "Chojnice"
+  ],
+  [
+   "JM Lesse",
+   "Joann Matthias Lesse",
+   "prezydent miasta, poświadcza rachunek",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Łobżenica",
+  "Drawsko Pomorskie",
+  "Złocieniec"
+ ],
+ "daty": [
+  "1758-10-23",
+  "1758-10-28",
+  "1759-02-06",
+  "1759-02-26"
+ ],
+ "uwagi": "Ułamki przy włókach (40½ i 59½) potwierdza rachunek: razem 100 włók, a przy stawce 3 zł 13 gr wychodzi dokładnie 139 zł 1½ gr i 204 zł 8½ gr. W „Probie” reszta dla wozów to 34 zł, na prawej stronie 34 zł 20 gr, stąd różnica 405 zł 5 gr i 405 zł 25 gr. Położenia młyna „Günthergauische Mühle” pod Łobżenicą nie ustalono. Na prawej stronie skreślony ołówkiem starszy numer 19."
+}
