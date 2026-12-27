@@ -1,0 +1,49 @@
+{
+ "skan": 42,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "Ich endes benanter bekenne, daß ich von der Stadt Conitz",
+    "Proviant empfangen habe, auff des H(er)rn Denhoffs Regiment",
+    "zu meiner vergnügung: Und gelobe daß dieser obgemelten",
+    "Stadt Conitz, nebenst allen dero pertinentien, von dem",
+    "Regiment keine anforderung, noch einige molestia mehr",
+    "soll zugefüget werden, Krafft dieser meiner assecura-",
+    "tion. So gegeben in Conitz den 3. Augusti. A°. 1669.",
+    "George Johan Von Begger[?]",
+    "I K M leitnat"
+   ]
+  }
+ ],
+ "streszczenie": "George Johan von Begger (nazwisko niepewne), porucznik królewski, kwituje w Chojnicach 3 sierpnia 1669 r. odbiór od miasta prowiantu dla pułku pana Denhoffa. Przyrzeka, że pułk nie będzie już niczego żądał od miasta i jego przyległości ani ich niepokoił.",
+ "osoby": [
+  [
+   "George Johan Von Begger",
+   "George Johan von Begger",
+   "porucznik królewski, wystawca kwitu",
+   ""
+  ],
+  [
+   "Denhoffs",
+   "Denhoff",
+   "dowódca pułku",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1669-08-03"
+ ],
+ "uwagi": "Podpis inną ręką niż tekst. Nazwisko w podpisie niepewne: początkowa litera splątana (B, może E lub R), dalej widać dwa „g”, koniec „-er” albo „-en”; możliwe też „Eggen”, „Egger”, „Beggen”. Maszynopis na skanie 41 podaje „Beger”. Skrót „I K M” to Ihrer Königlichen Majestät (Jego Królewskiej Mości), „leitnat” to porucznik (Leutnant). Pierwsza litera nazwiska „Denhoffs” poprawiana. Starszy numer 63 skreślony, na dole ołówkiem numer 19 w kółku i litera „H”. Na lewej stronie przebija lustrzanie maszynopis ze skanu 41."
+}

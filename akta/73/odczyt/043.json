@@ -1,0 +1,91 @@
+{
+ "skan": 43,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "37",
+   "tekst": [
+    "Ordynacya Chleba Zymowego na Seymiku Generalnym AnteComitialnym Gru-",
+    "dziązkim od J(eg)o K(rólewskiej) Mci die 30. Januarÿ A°: 1670. Stanom Pruskim naznaczone, od tychze",
+    "Stanom Ziem Pruskich za Assygnacyą Jasnie Wielmoznego JMPana Marszalka y Het-",
+    "mana Wielkiego Koronnego ad proportionem summy siedmdziesiąt tysięci monety polskiey na",
+    "wszytkie in genere dobra J(eg)o K(rólewskiej) Mci w Woiewodztwach Pruskich z Distributy Generalney Hyber-",
+    "norum de data 25. Novbr A°: 1669. w Tarnowie wydaną. Na Regiment pieszy JMPana Puł-",
+    "kownika Zebrowskiego, ktory się kazdy tak z JchMciow Panow Starostow y Dzierzawcow dobr",
+    "J(eg)o K(rólewskiej) Mci w oddaniu chleba[?] trzymac ma, iako JchMci. od Regimentow zwysz pomienionych, ktora",
+    "powaga Seymiku tego JchMci. nizey podpisani stwierdziaią.",
+    "Starostwo Człuchowskie | f 5850",
+    "Miasto Człuchow | f 190",
+    "Miasto Choynice | f 1100",
+    "Miasto Fridland | f 600",
+    "Summa temusz Regimentowi przychodząca facit szesc tysięci siedmset dziesięc złotych y",
+    "groszi dwadziescia, y cztery Deputatom zas Regimentowym honorarium ~~honorarium~~ dwiescie,",
+    "residuum osmset dwadziescia y dziewięc zlotych y szesc groszy przekazalo się Deputatom JMPana",
+    "Hetmana.",
+    "Stanisław Działynski",
+    "W(oje)w(o)da Malbor(ski) Præsident Seymiku mpp.",
+    "Jan Jgn(acy) Bąkowski",
+    "W(ojewoda) P(omorski) mpp.",
+    "Andrzy Laszynski Chorązy Chełm(inski)",
+    "Marszalek Seymiku G(ener)aln(eg)o Pruskiego.",
+    "{5850}",
+    "{190}",
+    "{1100}",
+    "{600}",
+    "{~~312~~}",
+    "{~~7740~~ | 1935 est quarta pars: ergo Capitane-}",
+    "{~~4444~~[?] | atus ultra tertiam partem Contributionis}",
+    "{exolvere tenetur: Civitates enim tres}",
+    "{summam 1890 flor(enorum) dederunt.}",
+    "Ex alio exemplari, qvod servatur Friedlandiæ, descriptum d. 13. Decembr. A. 1733."
+   ]
+  }
+ ],
+ "streszczenie": "Rozkład „chleba zimowego” (hiberny) uchwalony na sejmiku generalnym pruskim w Grudziądzu 30 stycznia 1670 r. na pułk pieszy pułkownika Żebrowskiego: starostwo człuchowskie 5850, Człuchów 190, Chojnice 1100, Debrzno 600 złotych. Pułk dostaje 6710 złotych 24 grosze, jego deputaci 200, a resztę, 829 złotych 6 groszy, deputaci hetmana. Podpisali Stanisław Działyński, Jan Ignacy Bąkowski i Andrzej Łaszyński; jest to odpis z 13 grudnia 1733 r. z egzemplarza przechowywanego w Debrznie.",
+ "osoby": [
+  [
+   "Zebrowskiego",
+   "Żebrowski",
+   "pułkownik, dowódca pułku pieszego",
+   ""
+  ],
+  [
+   "Stanisław Działynski",
+   "Stanisław Działyński",
+   "wojewoda malborski, prezydent sejmiku",
+   ""
+  ],
+  [
+   "Jan Jgn(acy) Bąkowski",
+   "Jan Ignacy Bąkowski",
+   "wojewoda pomorski",
+   ""
+  ],
+  [
+   "Andrzy Laszynski",
+   "Andrzej Łaszyński",
+   "chorąży chełmiński, marszałek sejmiku generalnego pruskiego",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Grudziądz",
+  "Tarnów",
+  "Człuchów",
+  "Chojnice",
+  "Debrzno"
+ ],
+ "daty": [
+  "1669-11-25",
+  "1670-01-30",
+  "1733-12-13"
+ ],
+ "uwagi": "Odpis z 1733 r., nie oryginał, także podpisy są ręką kopisty. „Fridland” to Debrzno (Preußisch Friedland). Znak złotego przed kwotami oddano jako „f”. Słowo „chleba” w wierszu 8 wyblakłe, wygląda jak „cłeba”. W wierszu 3 czytam „Stanom”, sens wymaga „Stanow”. Marszałek i hetman wielki koronny (w 1669 r. Jan Sobieski) nie jest wymieniony z nazwiska. Kwoty się zgadzają: 5850 + 190 + 1100 + 600 = 7740 oraz 6710 zł 24 gr + 200 zł + 829 zł 6 gr = 7740 zł. Rachunek w prawym dolnym rogu to dzielenie 7740 przez 4 dawnym sposobem: przekreślane w toku liczenia 312 to reszty, a 4444 to powtórzony dzielnik (druga cyfra zalana atramentem, maszynopis na skanie 45 ma 4849). W dopisku wyraźnie „tertiam partem” (trzecia część), choć z rachunku wynika, że starostwo płaci ponad trzy czwarte; tak też poprawia maszynopis. Koniec słowa „tres” na zagiętym brzegu. Starsze numery kart skreślone: u góry nieczytelny, obok kwot 269; na dole numer 20 w kółku. Lewa strona to pusty odwrot karty 35, przebija ołówkowe „H”."
+}

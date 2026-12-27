@@ -1,0 +1,37 @@
+{
+ "skan": 45,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "38b",
+   "tekst": [
+    "Odpis z innego egzemplarza,przechowywanego w Debrznie odpi-",
+    "sano dnia 13 grudnia 1733 r.następujący podział:",
+    "5850,-",
+    "190,-",
+    "1100,-",
+    "600,-",
+    "7740,-",
+    "4849",
+    "1935 stanowi 1/4 część sumy,a więc starostwo winno płacić",
+    "ponad 3/4 kontrybucji.Trzy miasta bowiem dały kwotę 1890 flor."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie współczesnego streszczenia ze skanu 44: dopiski z odpisu z 13 grudnia 1733 r. (skan 43). Czwarta część sumy 7740 florenów to 1935, a trzy miasta dały tylko 1890, więc starostwo ma zapłacić ponad trzy czwarte.",
+ "osoby": [],
+ "miejsca": [
+  "Debrzno"
+ ],
+ "daty": [
+  "1733-12-13"
+ ],
+ "uwagi": "W całości współczesny maszynopis archiwum (odwrot karty 38a), nie rękopis z epoki; numer karty dopisany ręcznie, litera „b” poprawiana. Liczba 4849 to błędne odczytanie: w rękopisie (skan 43) jest to zapewne 4444, czyli powtórzony dzielnik 4 z dzielenia 7740 przez 4. Maszynopis podaje „ponad 3/4”, w rękopisie jest „ultra tertiam partem” (ponad trzecią część), co jest pomyłką dawnego pisarza. Przebija lustrzanie tekst ze skanu 44. Na prawym brzegu skrawek następnej karty bez tekstu."
+}
