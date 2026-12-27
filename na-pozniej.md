@@ -205,6 +205,29 @@ Co jeszcze sprawdzono 27 grudnia 2026:
 - Szwedzkie gazety z lat 1656–1657: wyszukiwarka nic nie pokazuje, ale stary druk czyta słabo. Można je kiedyś przejrzeć numer po numerze.
 - Francja, Gallica: strona zablokowała dostęp, nie sprawdzono.
 
+### Piąte szukanie: Halle i Francja
+
+| Co | Gdzie | Uwagi |
+|---|---|---|
+| **Johann Daniel Tietz, „Die gänzliche Ergebung der Lande Preußen an Polen, mittelst des A. 1466, nach der Einnahme von Conitz (…) geschlossenen Friedens”**, Wittenberga 1766 | [Halle](https://opendata.uni-halle.de/handle/1981185920/74098), 23 skany, 16 stron druku | napisane na 300-lecie pokoju toruńskiego dla rady miasta. Domena publiczna |
+| J. F. Plessing, życzenia na ślub Bennwitz–Senff w Chojnicach, 25 stycznia 1776 | [Halle](https://opendata.uni-halle.de/handle/1981185920/78339), 2 karty | domena publiczna |
+| J. F. Plessing, wiersz na ślub J. C. Hessego z Renatą Christiną Senff w Chojnicach, 11 listopada 1777 | [Halle](https://opendata.uni-halle.de/handle/1981185920/69369), 2 karty | domena publiczna |
+| Mapa Pomorza „La Pomerelle tant deca que delà la reviere de Vistule…”, ok. 1566 | [Europeana, oryginał w Bibliotece Narodowej Francji](https://www.europeana.eu/en/item/9200517/ark__12148_btv1b525113847) | nie sprawdzono, czy zaznaczono na niej Chojnice |
+
+Tietz (Titius, 1729–1796) urodził się w Chojnicach. To ten uczony od reguły Titiusa-Bodego o odległościach planet.
+Obejrzano kartę tytułową i s. 16. Na s. 16 pisze o swoim mieście: księgi rady zaczynają się w 1466, księga sierot w 1666, a dawne kroniki ukrywano i zamurowywano.
+Chwali burmistrzów Hoppego i Goedtkego oraz wspomina koszty pobytu wojsk rosyjskich.
+
+W Halle „Conitz” daje 71 trafień; przejrzano tytuły pierwszych 50. Drugi zbiór z Halle (opendata2, druki XVII wieku) wymaga testu „nie jestem robotem” i nie został sprawdzony.
+
+Francja: Gallica nadal zablokowana. Spis stron w archiwum internetu (web.archive.org) nie odpowiedział.
+Inną drogą sprawdzono:
+
+- zbiory francuskiej biblioteki w Europeanie: „Conitz”, „Konitz” i „Chojnice” dają tylko 8 płyt jazzowych Lee Konitza;
+- „Gazette de France” z lat 1765–1768 i spis jej treści z lat 1631–1765 w archive.org: w odczycie maszynowym nie ma ani jednego trafienia. Roczników 1772 i 1774 nie udało się otworzyć.
+
+Gazety wiedeńskie w ANNO też wymagają testu „nie jestem robotem” przy otwieraniu numeru. Musi go przejść człowiek.
+
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 
 Katalog: [Archivportal-D, hasło „Konitz”](https://www.archivportal-d.de/objekte?query=Konitz). Prawie nic z tego nie ma skanów w internecie.
