@@ -2,6 +2,7 @@
 
 Rozpoznanie z 27 grudnia 2026. Najpierw czytamy akta miasta (98 jednostek w tym repozytorium).
 Lista nie jest pełna: opiera się na katalogach w internecie, a część zbiorów nie ma tam opisu.
+**Co warto zdobyć najpierw i ile to kosztuje: [co-warto.md](co-warto.md).**
 Co nie ma skanów, ile tego jest i ile kosztuje zeskanowanie: [bez-skanow.md](bez-skanow.md).
 
 ## Polska, ze skanami
@@ -33,6 +34,8 @@ Plany miasta: 1822 (6/2255, nr 249), 1896 (6/2263/0/2/9), z lat 1920–1939 (6/4
   odebrały władzę swojej radzie i wypowiedziały posłuszeństwo komturowi. Spis: [bez-skanow.md](bez-skanow.md#ap-toruń).
 - **Archiwum Narodowe w Krakowie**: inwentarz chojnickich augustianów z 1757 (90 stron) i list mieszczan do Augusta II.
 - **Archiwum Akt Nowych**: drobne sprawy z XX wieku, m.in. policja powiatowa 1919–1928 (2/1392/0/5).
+- Hasło „Chojnice” ma w polskim katalogu ponad 5 tysięcy trafień i przejrzano je tylko częściowo. Pod nazwą „Konitz” nie sprawdzono osobno
+  archiwów w Poznaniu, Szczecinie, Koszalinie, Słupsku i Szczecinku.
 - Kielce, PAN w Warszawie i „Chojnica” w Poznaniu dotyczą innych miejscowości.
 
 ## Na miejscu: Muzeum Historyczno-Etnograficzne w Chojnicach
@@ -82,7 +85,8 @@ Katalog: [Archivportal-D, hasło „Konitz”](https://www.archivportal-d.de/obj
 | Zabójstwo Ernsta Wintera: śledztwo, procesy, prasa | 1900–1926 | I. HA Rep. 84a, Nr. 57471–57486 |
 | Zamieszki antyżydowskie po zabójstwie | 1900–1907 | I. HA Rep. 77, Tit. 500 Nr. 50 |
 
-Ze skanami znalezione: urząd budowlany (Hochbauamt) w Chojnicach 1907–1920, I. HA Rep. 93 B, Nr. 75 i 76.
+Ze skanami: urząd budowlany (Hochbauamt) w Chojnicach 1907–1920 (I. HA Rep. 93 B, Nr. 75 i 76), tabela Żydów 1806–1807
+(I. HA Rep. 104, IV C Nr. 045) i spisy podatkowe okręgów człuchowskiego i tucholskiego 1772–1773 ([co-warto.md](co-warto.md)).
 
 Plany miasta: 1810 (XI. HA, E 51113) i 1822 (E 51114). Wiadomości o miastach powiatu z 1792: XX. HA Rep. 1 Nr. 228.
 Dochody jezuitów i augustianów 1772–1773: II. HA Abt. 9, Tit. 84 Nr. 43.
