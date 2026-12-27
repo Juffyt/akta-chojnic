@@ -1,0 +1,56 @@
+{
+ "skan": 104,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "219",
+   "tekst": [
+    "bescheinige hir mit das ich von der Stadt",
+    "Conitz auf die 42 Raht Laut Assignation auf",
+    "das hoch Löbliches Cron Pren: Draguner Regiment",
+    "habe 3900 fl pohls sage dreÿ taußen Neün",
+    "hundert gulden pohls richtig Empfangen",
+    "wor über ge bührent qvitire d 15 Octobr",
+    "1737",
+    "G: Wedelstädt",
+    "Fahndrich"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "221",
+   "tekst": [
+    "bescheinige hir mit das ich von der mühl",
+    "Tunckel Auf die 42 Raht auf das hoch Löbliche",
+    "Cron Pre: Draguner Regiment 4 fl 15 gl pohls",
+    "sage vier gulden pohls fünffzehen groschen",
+    "richtig Empfangen wor über ge bührent qvitire",
+    "d 15 Octobr 1737 G: Wedelstädt",
+    "Fahndrich"
+   ]
+  }
+ ],
+ "streszczenie": "Chorąży G. Wedelstädt kwituje na dwóch kartkach 15 października 1737 r. czterdziestą drugą ratę na regiment dragonów następcy tronu: 3900 złotych polskich od Chojnic i 4 złote 15 groszy z młyna Tunkel. Lewa strona to puste odwrocie karty ze skanu 103.",
+ "osoby": [
+  [
+   "G: Wedelstädt",
+   "G. Wedelstädt",
+   "chorąży regimentu dragonów królewicza, wystawca kwitów",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1737-10-15"
+ ],
+ "uwagi": "Po prawej dwie osobne kartki, 219 u góry i 221 niżej. Kwity starsze niż na skanach 102 i 103 (raty 43 i 44), włożone poza kolejnością. Trójka w „1737” i „3900” podobna do „2”; kwotę potwierdza zapis słowny, a rok kolejność rat (42 przed 43 z kwietnia 1738 r.). Pod „1737” pierwszego kwitu wchodzi podpis. Nad słowem „mit” w obu kwitach znak „#”. Początek słowa „Auf” poprawiany. „Cron Pren:” i „Cron Pre:” to Cron Printz. Karta 218 po lewej to puste odwrocie karty 217 (skan 103), na niej „44” ołówkiem (numer raty). Tunkel to młyn należący do Chojnic (skan 21). Skreślone dawne numery: 213 i 167 (karta 219), 169 i drugi prawie nieczytelny (karta 221)."
+}

@@ -1,0 +1,55 @@
+{
+ "skan": 103,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "217",
+   "tekst": [
+    "Die Stadt Konitz hat die halb Jährige",
+    "44 Septembr Rahtte an daß hoch Löbliche",
+    "Cron Printzisch Dragoner Regiment gezahlet",
+    "3900 fl Polnisch, wor über gebührendt,",
+    "qvitire,",
+    "Konitz d 2 Octobr",
+    "1738",
+    "Kottum[?]",
+    "Leutenant",
+    "Mppria",
+    "Die Stadt Konitz hat Vor die Tunkelsche",
+    "Mülle ihr Contingent 4 fl 15 gl Polnisch",
+    "die 44 Rahtte an daß hoch Löbliche",
+    "Cron Printzischen Dragoner Regiment bezahlet",
+    "wor über qvitire",
+    "Konitz d 2 Octobr",
+    "1738",
+    "Kottum[?]",
+    "Leutenant",
+    "Mppria"
+   ]
+  }
+ ],
+ "streszczenie": "Porucznik, którego nazwisko czytam jako Kottum (niepewne), kwituje w Chojnicach 2 października 1738 r. czterdziestą czwartą, wrześniową ratę na regiment dragonów następcy tronu: 3900 złotych polskich od miasta i 4 złote 15 groszy z młyna Tunkel. Lewa strona to puste odwrocie karty ze skanu 102.",
+ "osoby": [
+  [
+   "Kottum",
+   "",
+   "porucznik regimentu dragonów królewicza, wystawca kwitów, nazwisko niepewne",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1738-09",
+  "1738-10-02"
+ ],
+ "uwagi": "Nazwisko w obu podpisach takie samo, ale środek splątany z poprzeczką „t”: czytam „Kottum”, możliwe też „Kotdum” lub „Kotbum”. Nad końcem nazwiska łuczek (znak nad „u”). Dzień w pierwszym kwicie grubo napisany, podobny też do „3”; w drugim wyraźne „2”. Karta 216 po lewej to puste odwrocie karty 215 (skan 102), widać tylko przebijające pismo. U góry karty 217 kreski, zapewne znak „#”. Tunkel to młyn należący do Chojnic (skan 21). Skreślone dawne numery karty 217: 209 i 187. Formy ujednoliconej nazwiska nie podano, bo odczyt jest niepewny."
+}

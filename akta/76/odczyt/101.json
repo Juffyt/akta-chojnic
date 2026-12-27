@@ -1,0 +1,41 @@
+{
+ "skan": 101,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "213",
+   "tekst": [
+    "Stadt Conitz hat auff das hoch Löbl: Cronpriensche Regimet[?]",
+    "dragoner sein Kondigenst der Lauditen[?] Kopffgelder Laut",
+    "Asignation den 35 Rahta Mit 3900 fl: Pohl: sage",
+    "dreÿtaußen Neun hundert gulden Richtig an Mir ab„",
+    "getragen Wor über Quitire Conitz d: 19 Februar 1734",
+    "K: Powalski",
+    "Lieutenant"
+   ]
+  }
+ ],
+ "streszczenie": "Porucznik K. Powalski kwituje w Chojnicach 19 lutego 1734 r. odbiór 3900 złotych polskich pogłównego od miasta, trzydziesta piąta rata na regiment dragonów królewicza. Po lewej puste odwrocia dwóch kwitów ze skanu 100.",
+ "osoby": [
+  [
+   "K: Powalski",
+   "K. L. Powalski",
+   "porucznik regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1734-02-19"
+ ],
+ "uwagi": "Kwit bliźniaczy do kwitu z Tunkla na skanie 89 (ta sama ręka, data i rata), stąd utożsamienie z K. L. Powalskim. „Lauditen” to zapewne laudirten (uchwalone), środek słowa niejasny. „Regimet” na samym brzegu, litery zbite (Regiment). „Kondigenst” to Contingent, „Cronpriensche” to kronprinzische. Początki wierszy dochodzą do oprawy. Karty 212 i 210 po lewej to odwrocia kart 211 i 209 (skan 100), puste; na obu tylko „40” ołówkiem (numer raty). Kwit włożono poza kolejnością, między raty z 1736 i 1738 r. Skreślone dawne numery karty 213: 181 i 205. Szefa regimentu nie wpisano do osób, bo to tylko nazwa oddziału."
+}
