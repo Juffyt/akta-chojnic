@@ -1,0 +1,351 @@
+{
+ "skan": 91,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "190",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "191",
+   "tekst": [
+    "von[?] HH. Klatten u(nd) Nytardÿ[?]",
+    "Eingegebene Restirende",
+    "Tax. Register de ao. 1734.",
+    "d. 31. May zu[?] Rahthauß ein Cassirt",
+    "| Rest Tax. | | abgerechnet | | bezahlt | |",
+    "| f | gl | f | gl | f | gl",
+    "Hr. Bank[?] | 3 | – | ~~[...]~~ | 18 | 2 | –",
+    "dto vom Vorigen Taxen | | 18 | {weg(en) [...] [...]} | | |",
+    "Ehrb. Rymann | 9 | – | – | – | 5 | –",
+    "dto vom vorigen Taxen",
+    "Ehrb. Haßman | 3",
+    "dto vom vorigen Tax.",
+    "Ehrb. Krüger | 3 | – | – | – | 3 | –",
+    "Ehrb. John | 6 | – | – | – | 6 | –",
+    "dto vom vorigen Rest | – | 24 | – | – | – | 24",
+    "Hr. Eberh[?]: Haße | 3",
+    "dto vom vorigen rest",
+    "Ehrb. Haÿke d(er) Schmid | 3",
+    "dto vom vorigen rest",
+    "dto vor Ein Mägtchen",
+    "Ehrb. Imanuel Leßing | 1 | – | – | – | 1 | –",
+    "H. Fleischhauer junior | 3 | | | | 3 | –",
+    "dto vom vorigen rest | – | 18 | – | – | – | 15",
+    "H. Tiede | 2 | . | . | . | 1 | –",
+    "dto vom vorigen rest | – | 18",
+    "H. Heinr Schultz | 3",
+    "dto vom vorigen rest",
+    "H. Joach: Hog[?] | 3",
+    "dto vom vorigen rest",
+    "H. Christ: Schmidt | 1 | 24",
+    "dto von vorigen rest",
+    "H. Mart Hage | 3 | –",
+    "dto von vorigen rest | 1 | 6",
+    "H. Öhlert | 3 | – | – | – | 3 | –",
+    "dto vorigen rest",
+    "dto gesellen",
+    "dto Ein Mägtchen",
+    "H. Lübnau | 3",
+    "dto vom vorigen rest",
+    "H. Schuhman | 3 | – | – | – | 1 | –",
+    "dto von vorigen rest",
+    "H. Leschke [...] | 9 | – | – | – | 9 | –",
+    "dto von vorigen rest | 5 | 12 | – | – | 5 | 12",
+    "Hr. Gaßman d(er) Bader | – | 15",
+    "dto von vorigen rest"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "191",
+   "tekst": [
+    "~~Transport~~",
+    "| Rest Tax. | | abgerechnet | | bezahlt | |",
+    "| f | gl | f | gl | f | gl",
+    "Transport Sum̅a.",
+    "H. Marx | 1 | 15 | | | 1 | 15",
+    "dto von vorigen rest",
+    "dto Ein gesell",
+    "Hr. Martin Benwitz | 6 | – | – | – | 6 |",
+    "dto von vorigen rest",
+    "Fr. Kochin | 3",
+    "dto von vorigen rest",
+    "Hr. Mosolff | 4",
+    "dto von vorigen rest",
+    "dto Ein gesell",
+    "Hr. Zachert | 6 | – | – | – | 6 | –",
+    "dto. Ein gesell",
+    "H. Wobermin | 9 | – | 9",
+    "dto von vorigen rest | 1 | 24 | 1 | 24",
+    "{wegen König schießen}",
+    "H. Heymann | 6 | – | – | – | 6 | –",
+    "dto von vorigen rest | 1 | 24 | – | – | 1 | 24",
+    "H. Klein Leinweber | 9 | – | – | – | 9 | –",
+    "dto von vorigen rest",
+    "H. Dahlke | 6 | – | – | – | 6 | –",
+    "dto von vorigen rest",
+    "H. Peter Went | 3 | – | – | – | 3 | –",
+    "dto von vorigen rest",
+    "H. Haaßman d(er) Tischer | 3 | – | – | – | 3 | –",
+    "Fr: Lützindrerin[?] | 9 | – | – | – | 9 | –",
+    "dto von vorigen rest",
+    "dto Ein gesell",
+    "Fr: Giesin | 12 | – | – | – | 12 | –",
+    "Hr. Martin Korn | 12 | – | – | – | 12 | –",
+    "Hr. Joh: Kühn Stadt Richter |",
+    "H. Röhmer | 12 | – | – | – | 7 | 15",
+    "dto von vorigen rest",
+    "Hr. Peter Schmid | 15",
+    "dto von vorigen rest"
+   ]
+  }
+ ],
+ "streszczenie": "Początek rejestru zaległych podatków chojnickich mieszczan za 1734 r., złożonego przez panów Klatte i Nitardi[?] i rozliczonego 31 maja na ratuszu. Przy każdym nazwisku podano zaległość, sumę potrąconą i sumę zapłaconą (w florenach i groszach), a także zaległości z poprzednich podatków oraz czeladników i dziewczęta służebne. Woberminowi potrącono całość za strzelanie królewskie.",
+ "osoby": [
+  [
+   "Klatten",
+   "Klatte",
+   "składający rejestr zaległości podatkowych",
+   "Chojnice"
+  ],
+  [
+   "Nytardÿ",
+   "",
+   "składający rejestr zaległości podatkowych",
+   "Chojnice"
+  ],
+  [
+   "Hr. Bank",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Rymann",
+   "Reimann",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Ehrb. Haßman",
+   "Haasemann",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Ehrb. Krüger",
+   "Krüger",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "John",
+   "John",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Hr. Eberh[?]: Haße",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Haÿke",
+   "Heycke",
+   "kowal, płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Imanuel Leßing",
+   "Immanuel Lessing",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Fleischhauer junior",
+   "Fleischhauer junior",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Tiede",
+   "Tiede",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Heinr Schultz",
+   "Heinrich Schultz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Joach: Hog",
+   "Joachim Hage",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Christ: Schmidt",
+   "Christian Schmidt",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Mart Hage",
+   "Martin Hage",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Öhlert",
+   "Ehlert",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Lübnau",
+   "Liebenau",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Schuhman",
+   "Schumann",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Leschke",
+   "Löschcke",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Gaßman",
+   "Gossmann",
+   "łaziebnik (balwierz), płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Marx",
+   "Marx",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Martin Benwitz",
+   "Martin Bendwitz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Fr. Kochin",
+   "Koch",
+   "płatniczka podatku",
+   "Chojnice"
+  ],
+  [
+   "Mosolff",
+   "Mosolff",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Zachert",
+   "Zachert",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Wobermin",
+   "Wobermin",
+   "płatnik podatku, potrącenie za strzelanie królewskie",
+   "Chojnice"
+  ],
+  [
+   "Heymann",
+   "Heymann",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Klein",
+   "Klein",
+   "tkacz lnu, płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H. Dahlke",
+   "Dahlcke",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Peter Went",
+   "Peter Went",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Haaßman",
+   "Haasemann",
+   "stolarz, płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Fr: Lützindrerin",
+   "",
+   "płatniczka podatku",
+   "Chojnice"
+  ],
+  [
+   "Fr: Giesin",
+   "Giese",
+   "płatniczka podatku",
+   "Chojnice"
+  ],
+  [
+   "Martin Korn",
+   "Martin Korn",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Joh: Kühn",
+   "Johann Kühn",
+   "sędzia miejski",
+   "Chojnice"
+  ],
+  [
+   "Röhmer",
+   "Röhmer",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Peter Schmid",
+   "Peter Schmidt",
+   "płatnik podatku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1734",
+  "1734-05-31"
+ ],
+ "uwagi": "Karta 190 to pusty odwrót współczesnej kartki z maszynopisem archiwum (karta 189, skan 90). Karta 191 ma dwie szpalty; dawny numer 185 skreślony, jeszcze starszy ołówkowy nieczytelny. Ciąg dalszy na skanie 92. Ta sama lista osób, w tej samej kolejności i inną ręką, jest w jednostce 75, skany 43–45 („21 April” bez roku). Lewy górny róg naddarty, pierwsze słowo nagłówka blade; „Nytardÿ” zakreślone zawijasem, zapewne Nitardi. Niepewne: „Bank” (w jednostce 75 odczytano „Bauck”), imię przy Haße, „Hog” (może Hag), „Lützindrerin”. Nieodczytane: dopisek przy pozycji Bank i słowo po nazwisku Leschke. Skreślona cyfra przy Banku zaklejona atramentem. Potrącenie Wobermina jest „za strzelanie królewskie”."
+}

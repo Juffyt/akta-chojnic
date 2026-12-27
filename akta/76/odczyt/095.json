@@ -1,0 +1,93 @@
+{
+ "skan": 95,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "198",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "199",
+   "tekst": [
+    "33[?] | Złł[?] | gl",
+    "Ostrze | – | 6",
+    "Polenica P Maciey Kielpinski | 1 | –",
+    "Pawłowo P Fryderyk Dorengowski | – | 24",
+    "Pan Floryan Dorengowski | – | 12",
+    "Powałki y połowa Kłodawy | – | 10",
+    "Platendynkt | 1 | –",
+    "Przechlewo | 1 | –",
+    "Pawlowek | 2 | 15",
+    "Sczytno | 2 | –",
+    "Pietrzykowy | 4 | 24",
+    "Prądzona cała | 1 | 15",
+    "Rytersberk | – | 24",
+    "Rutemberk[?] | 1 | 6",
+    "Rynchwałd z Gockowamy | 1 | 24",
+    "Rocsławki | – | 6",
+    "Szomfelt | 2 | –",
+    "Szonowek | 3 ~~[...]~~ | 15",
+    "Sylberk | 1 | 6",
+    "Szotfelt | 2 | 10",
+    "Szonwart cały | 1 | 24",
+    "Sztenborna | – | 15",
+    "Sztarno | 2 |",
+    "Zamarte | 1 | 15",
+    "Zarzecze | – | 15",
+    "Zukowo | 1 | –",
+    "Zawada | 2 | –",
+    "Zychce całe | 2 | 12"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec listy opłat ze wsi okolic Chojnic i Człuchowa, od Ostrza do Zychc, z kwotami w złotych i groszach. Jako właścicieli wymieniono panów Macieja Kiełpińskiego (Polnica) oraz Fryderyka i Floriana Doręgowskich (Pawłowo).",
+ "osoby": [
+  [
+   "P Maciey Kielpinski",
+   "Maciej Kiełpiński",
+   "właściciel części Polnicy",
+   "Polnica"
+  ],
+  [
+   "P Fryderyk Dorengowski",
+   "Fryderyk Doręgowski",
+   "właściciel części Pawłowa",
+   "Pawłowo"
+  ],
+  [
+   "Pan Floryan Dorengowski",
+   "Florian Doręgowski",
+   "właściciel części Pawłowa[?]",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Polnica",
+  "Pawłowo",
+  "Powałki",
+  "Kłodawa",
+  "Przechlewo",
+  "Pawłówko",
+  "Szczytno",
+  "Pietrzykowo",
+  "Prądzona",
+  "Racławki",
+  "Starzno",
+  "Zamarte",
+  "Zarzecze",
+  "Zawada",
+  "Zychce"
+ ],
+ "daty": [
+  "1736-02"
+ ],
+ "uwagi": "Karta 198 to pusty odwrót współczesnej kartki archiwum (karta 197, skan 94); przy krawędzi widać końcówki kwot z karty 196. Na karcie 199 dawne numery 191 i 57, skreślone, u góry znak „#” i liczba „33”. Data według maszynopisu na skanie 94, na samej karcie jej nie ma. Kwota przy Szonowku poprawiana (po trójce zamazana cyfra), poprawiany też środek nazwy „Rutemberk”. Nie ustalono dzisiejszych nazw: Ostrze, Platendynkt, Rytersberk, Rutemberk, Rynchwałd, Gockowy, Szomfelt, Szonowek, Sylberk, Szotfelt, Szonwart, Sztenborna, Zukowo."
+}

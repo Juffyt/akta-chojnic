@@ -1,0 +1,93 @@
+{
+ "skan": 94,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "196",
+   "tekst": [
+    "| Złł[?] | gl",
+    "Nowa-wies z Młynamy | 4 | 18",
+    "Grabowo pospołu | 4 |",
+    "Gockowice | – | 6",
+    "Nowa Cerkiew | – | 18",
+    "Glisno | 1 | 15",
+    "Gockowy pospołu | 1 | 6[?]",
+    "Henrykfolt | – | 24",
+    "Tamże zbininy | – | 15",
+    "Tamże Czartołom | – | 24",
+    "Jeziorki P Maciey Kleyst | – | 15",
+    "Tamże z kraienek | – | 24",
+    "Tenże z połowy Kłodawy | – | 15",
+    "Kielpin P Kielpinski z połowy | 1 | –",
+    "Kielpin z połową wielkiego kielpina | 1 | –",
+    "Kiedrowice | – | 26",
+    "Klękfelt | 1 | 15",
+    "Kromza[?] | 2 | 15",
+    "Kryztfelt | – | 9",
+    "Lozageglątfelt[?] | 3 | 15",
+    "Lotyn | 1 | 6",
+    "Choniczki małe | 3 | 6",
+    "Obiezierze | – | 20",
+    "Lipienica | 1 | 6",
+    "Łąkie całe | 1 | 6",
+    "Margenfelt[?] | 4 | –",
+    "Blomfelt | 2 | 6",
+    "Mokiernica | – | 15",
+    "Menkowy | – | 15",
+    "Ostrowite | 1 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "197",
+   "tekst": [
+    "Lista przypadających na wymienione miejscowości uniwer-",
+    "salii/pogłownego ?/ z lutego 1736 r."
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg listy opłat ze wsi okolic Chojnic i Człuchowa, od Nowej Wsi do Ostrowitego, z kwotami w złotych i groszach. Wymieniono panów Macieja Kleista (Jeziorki, Krajenki, połowa Kłodawy) i Kiełpińskiego (połowa Kiełpina). Po prawej współczesna kartka archiwum z opisem listy: uniwersalia lub pogłówne z lutego 1736 r.",
+ "osoby": [
+  [
+   "P Maciey Kleyst",
+   "Maciej Kleist",
+   "właściciel w Jeziorkach, Krajenkach i części Kłodawy",
+   "Jeziorki"
+  ],
+  [
+   "P Kielpinski",
+   "Kiełpiński",
+   "właściciel połowy Kiełpina",
+   "Kiełpin"
+  ]
+ ],
+ "miejsca": [
+  "Nowa Wieś",
+  "Grabowo",
+  "Nowa Cerkiew",
+  "Glisno",
+  "Zbeniny",
+  "Czartołomie",
+  "Jeziorki",
+  "Krajenki",
+  "Kłodawa",
+  "Kiełpin",
+  "Kiedrowice",
+  "Lotyń",
+  "Chojniczki",
+  "Lipienice",
+  "Łąkie",
+  "Ostrowite"
+ ],
+ "daty": [
+  "1736-02"
+ ],
+ "uwagi": "Karta 197 to współczesny maszynopis archiwum; data (luty 1736 r.) pochodzi tylko z niego. Karta 196 jest odwrociem karty 195 (skan 93), ciąg dalszy na skanie 95. Kwoty stoją nieco niżej niż nazwy; przyporządkowano je po kolei. Nazwa „Margenfelt” poprawiana, może Mangenfelt lub Marienfelt. „Gockowy pospołu”: grosze wyglądają jak 6 lub 0. Nie ustalono dzisiejszych nazw: Gockowice, Gockowy, Henrykfolt, Klękfelt, Kromza, Kryztfelt, Lozageglątfelt, Obiezierze, Margenfelt, Blomfelt, Mokiernica, Menkowy."
+}

@@ -1,0 +1,72 @@
+{
+ "skan": 93,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "194",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "195",
+   "tekst": [
+    "gl:",
+    "| Złote. | Grosze.",
+    "Brzeźno | 1 | 16",
+    "Borzeszkowy[?] wespoł | – | 26",
+    "Brytfelt | 2 | 15",
+    "Berwałt | 2 | –",
+    "Ciecholewy y Crosnowy | 1 | 15",
+    "Czarnice całe | 1 | 15",
+    "Dąbrowka z Młynem dwukolnym | 3 | –",
+    "Dorzno | 3 | –",
+    "Dorengowice Oycow Jezuwitow | – | 24",
+    "Moszczenica Tychże | 1 | 15",
+    "Hangowice Tychże | 1 | –",
+    "Domysław | 2 | 15",
+    "Domionek | 1 | 26",
+    "Elzanowa | 1 | 6",
+    "Eberzfelt | – | 15",
+    "Frydlandu Possessorowie | – | 18",
+    "Falkenfolt P Paszkowski | – | 8",
+    "Giemły | 2 | 15",
+    "Konarzyny wielkie | 3 | 15",
+    "Konarzyny małe | 4 | –",
+    "Polenica | 6 | –",
+    "Sompolnia | 6 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Początek listy opłat przypadających na wsie okolic Chojnic i Człuchowa, ułożonej z grubsza alfabetycznie, od Brzeźna do Sąpolna, z kwotami w złotych i groszach. Przy części wsi zaznaczono właścicieli: ojców jezuitów (Doręgowice, Moszczenica, Angowice), posesorów Frydlandu i pana Paszkowskiego. Dalszy ciąg na skanach 94 i 95.",
+ "osoby": [
+  [
+   "P Paszkowski",
+   "Paszkowski",
+   "właściciel lub dzierżawca wsi Falkenfolt",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Brzeźno",
+  "Borzyszkowy",
+  "Ciecholewy",
+  "Czarnica",
+  "Dąbrówka",
+  "Doręgowice",
+  "Moszczenica",
+  "Angowice",
+  "Domisław",
+  "Konarzyny",
+  "Polnica",
+  "Sąpolno"
+ ],
+ "daty": [],
+ "uwagi": "Karta 194 jest pusta (odwrocie karty 193); przy jej lewej krawędzi widać pierwsze litery karty 192. Na karcie 195 dawne numery 189 i 55, skreślone, a u góry znak „#”. Na karcie nie ma daty ani tytułu; maszynopis archiwum na skanie 94 opisuje listę uniwersaliów lub pogłównego z lutego 1736 r. i odnosi się zapewne do tej samej listy. Jedynka pisana jest jak „x”. Końcówka „Borzeszkowy” poprawiana. Nie ustalono dzisiejszych nazw: Brytfelt, Berwałt, Crosnowy, Dorzno, Domionek, Elzanowa, Eberzfelt, Falkenfolt, Giemły; Frydland to zapewne Debrzno (Pruski Frydląd)."
+}

@@ -1,0 +1,577 @@
+{
+ "skan": 92,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "192",
+   "tekst": [
+    "| Rest der Tax. | | abgerechnet | | bezahlt | |",
+    "| f | gl | f | gl | f | gl",
+    "Transport. Sum̅a",
+    "Hr. Frantz Schultz | 15 | – | – | – | 15 | –",
+    "dto von vorigen rest | 3 | – | – | – | 3 | –",
+    "Hr. Werner | 8 | – | – | – | 8 | –",
+    "dto von vorigen rest | 9 | 18 | – | – | 9 | 18",
+    "Hr. Schöningk | 12 | – | – | – | 12 | –",
+    "dto vor den gesellen | 1 | – | – | – | 1 | –",
+    "H. Golnitz[?] | 6 | – | 6 | | – | –",
+    "| | | {wegen Brodt} | | |",
+    "H. Vigant | 6 | – | – | – | 3 | –",
+    "dto von vorigen rest",
+    "dto Ein gesellen",
+    "dto Ein Mägtchen",
+    "H. Koßrau | 3 | – | – | – | 3 | –",
+    "dto von vorigen rest",
+    "Frau Mich: Richterin | 6 | – | 7 | – | – | –",
+    "dto. Ein gesell | 1",
+    "dto. von vorigen Rest",
+    "[...] HHrn BürgerMstrn Voigt | 9 | – | – | – | 9 | –",
+    "dto von vorigen rest | 3 | – | 3 | – | – | –",
+    "Hr. Ludwig Adam | 30 | – | – | – | 30 | –",
+    "dto von vorigen rest | 18 | – | – | – | 18 | –",
+    "H. Ohlbehter | 15 | – | – | – | 15 | –",
+    "dto von vorigen rest | 9 | – | – | – | 9 | –",
+    "Fr: Müllerin | 2",
+    "dto von vorigen rest",
+    "Hr. Mich: Benwitz | 6",
+    "dto von vorigen rest",
+    "dto Ein Mägdtchen | – | 15 | – | – | – | 15",
+    "H. Matth: Häÿke | 3",
+    "dto von vorigen rest",
+    "Hr. Christ. Koch | 7 | 12 | – | – | 7 | 12",
+    "Hr. Jac. Tÿtz | 7 | 18 | – | – | 7 | 18",
+    "Hr. Leonhardt | 10 | 24 | – | – | 10 | 24"
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "192",
+   "tekst": [
+    "| Rest Tax. | | abgerechnet | | bezahlt | |",
+    "| f | gl | f | gl | f | gl",
+    "Tansport. Sum̅a",
+    "H. Konopacke | 2 | – | – | – | 2 | –",
+    "H. Starbusch[?] | 12 | – | – | – | 12 | –",
+    "dto von vorigen rest",
+    "dto Ein gesell",
+    "H. Fleischhauer Sen. | 1 | – | – | – | 1 | –",
+    "dto von vorigen rest",
+    "H. Jac. Schmit | 6 | – | – | – | 6 |",
+    "dto von vorigen rest",
+    "H. Haßman[?] d(er) Bütcher | 6",
+    "dto von vorigen rest",
+    "H. Steph: Krafft | 6",
+    "dto von vorigen rest",
+    "H. Albrecht d(er) Bütcher | 6 | . | – | – | 6 | –",
+    "dto von vorigen rest | – | 12 | – | – | – | 12",
+    "dto Ein gesell:",
+    "dto. Ein Magdt.",
+    "H. Lomnitz | 6",
+    "dto von vorigen rest",
+    "H. Paul Dahlke | 2",
+    "dto von vorigen rest",
+    "H. Klich | 3 | – | – | – | 1[?] | –",
+    "dto von vorigen rest",
+    "H. Schmidt Tuchscherer | 15",
+    "dto von vorigen rest",
+    "dto Ein Amsche[?]",
+    "H. Strauß | 6 | – | – | – | 6 | –",
+    "dto von vorigen rest",
+    "Fr: Schultzin | 3 | – | – | – | 1 | 15",
+    "dto von vorigen rest",
+    "H. Puschman",
+    "dto von vorigen rest",
+    "H. Baltzer Fürsch",
+    "H. Körner",
+    "Fr: Lorentzin",
+    "Fr: Hintzin"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "193",
+   "tekst": [
+    "| Rest Tax. | | abgerechnet | | bezahlt | |",
+    "| f | gl | f | gl | f | gl",
+    "Transport. Sum̅a",
+    "Mich: Schörau | 2 | 12 | | | 1 | 15",
+    "dto von vorigen rest",
+    "Christ Faß | 1 | 15",
+    "dto von vorigen rest",
+    "Jac. Duchrau[?] | 2 | – | – | – | 1 | –",
+    "dto von vorigen rest",
+    "Steph: Thohm | 1 | ~~18~~[?] | | | 1 | –",
+    "dto von vorigen rest",
+    "Stoltman Stelmach(er) | 1 | – | – | – | 1 | –",
+    "dto von vorigen rest",
+    "Bartell. d(er) Brauer | 3 | – | – | – | 3 | –",
+    "Mich: Schönfell. | 1 | 15 | – | – | 1 | 15",
+    "Domck d(er) Krüger. | 3 | –",
+    "dto von vorigen rest",
+    "dto. Ein Knecht",
+    "Martin Reichau | – | 21 | – | – | – | 21",
+    "Christian Rad | – | 15 | – | – | – | 15",
+    "Hanß Rhode | 2 | – | – | – | 2 | –",
+    "Hr. Hilley Krüger | 3",
+    "dto von vorigen rest",
+    "Gorgen[?] Frentz | 1 | 15",
+    "dto von vorigen rest",
+    "Peter Köpcke | – | 15 | – | – | – | 15",
+    "Hanß Kloß | – | 27 | –",
+    "Christian Streu | 2 | – | – | – | 2 | –",
+    "Hanß Reichau | 3 | – | – | – | 1 | 15",
+    "Matth: Ißberner | 2 | 15 | – | – | 1 | 15",
+    "von vorigen rest",
+    "Hanß Schultz | ~~1~~ | 15 | – | – | – | 15",
+    "Hr Korn Brenner | 1 | ~~15~~ | | | 1 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "193",
+   "tekst": [
+    "| Rest Tax. | | abgerechnet | | bezahlt | |",
+    "| f | gl | f | gl | f | gl",
+    "Transport. Sum̅a",
+    "Paul Nitz | – | 15 | – | – | – | 15",
+    "Kleinsche die[?] Krügsch[?] | – | 24 | – | – | – | 24",
+    "Hanß Wolff | 1 | – | – | – | 1 | –",
+    "Grantz | 3 | – | – | – | 1 | 15",
+    "Hanß Rerwoll[?] | 3 | – | – | – | 1 | 15",
+    "Moscowit. Adam | 1 | 15",
+    "Christ. Dehlhäußer[?] | 1",
+    "Carthun | – | 21",
+    "Windt Müller | 3",
+    "Tit(ul). HHr BürgerMstr",
+    "Wolffs[?] Krüger",
+    "Fr. Grabowsche",
+    "Dan: Stüff | 2 | 15 | – | – | 2 | 15",
+    "Peter Zadak | 1 | 12",
+    "Christian Reichau",
+    "Ein Knecht",
+    "Ein Mädtchen",
+    "| | | | | 474 | 15",
+    "| | | | | 1 | 15"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg i koniec rejestru zaległych podatków mieszczan Chojnic z 31 maja 1734 r. (początek na skanie 91). Wśród płatników są burmistrz Voigt, Ludwig Adam (najwyższa zaległość: 30 i 18 florenów), bednarze, karczmarze, kołodziej, piwowar i młynarz z wiatraka; Golnitzowi[?] potrącono 6 florenów za chleb. Na końcu wpisano 474 floreny 15 groszy, zapewne sumę wpłat.",
+ "osoby": [
+  [
+   "Frantz Schultz",
+   "Frantz Schultz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Werner",
+   "Werner",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Schöningk",
+   "Schöningk",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Golnitz",
+   "",
+   "płatnik podatku, potrącenie za chleb",
+   "Chojnice"
+  ],
+  [
+   "Vigant",
+   "Vigant",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Koßrau",
+   "Kosserau",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Frau Mich: Richterin",
+   "Richter",
+   "płatniczka podatku, żona lub wdowa po Michaelu",
+   "Chojnice"
+  ],
+  [
+   "Voigt",
+   "Voigt",
+   "burmistrz, płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Ludwig Adam",
+   "Ludwig Adam",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Ohlbehter",
+   "Olbeter",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Fr: Müllerin",
+   "Müller",
+   "płatniczka podatku",
+   "Chojnice"
+  ],
+  [
+   "Mich: Benwitz",
+   "Michael Bendwitz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Matth: Häÿke",
+   "Matthias Heycke",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Christ. Koch",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Jac. Tÿtz",
+   "Jacob Tietz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Leonhardt",
+   "Leonhardt",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Konopacke",
+   "Konopacki",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Starbusch",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Fleischhauer Sen.",
+   "Fleischhauer senior",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Jac. Schmit",
+   "Jacob Schmidt",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H. Haßman",
+   "",
+   "bednarz, płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Steph: Krafft",
+   "Stephan Krafft",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Albrecht",
+   "Albrecht",
+   "bednarz, płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Lomnitz",
+   "Lomnitz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Paul Dahlke",
+   "Paul Dahlcke",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Klich",
+   "Klich",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "H. Schmidt",
+   "Schmidt",
+   "postrzygacz sukna, płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Strauß",
+   "Strauß",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Fr: Schultzin",
+   "Schultz",
+   "płatniczka podatku",
+   "Chojnice"
+  ],
+  [
+   "Puschman",
+   "Puschmann",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Baltzer Fürsch",
+   "Balthasar Försch",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Körner",
+   "Körner",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Fr: Lorentzin",
+   "Lorentz",
+   "płatniczka podatku",
+   "Chojnice"
+  ],
+  [
+   "Fr: Hintzin",
+   "Hintz",
+   "płatniczka podatku",
+   "Chojnice"
+  ],
+  [
+   "Mich: Schörau",
+   "Michael Scherau",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Christ Faß",
+   "Christian Faß",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Jac. Duchrau",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Steph: Thohm",
+   "Stephan Thom",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Stoltman",
+   "Stoltmann",
+   "kołodziej, płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Bartell.",
+   "Bartel",
+   "piwowar, płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Mich: Schönfell",
+   "Michael Schönfell",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Domck",
+   "",
+   "karczmarz, płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Martin Reichau",
+   "Martin Reichau",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Christian Rad",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Hanß Rhode",
+   "Hans Rhode",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Hilley",
+   "Hilley",
+   "płatnik podatku, karczmarz[?]",
+   "Chojnice"
+  ],
+  [
+   "Gorgen[?] Frentz",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Peter Köpcke",
+   "Peter Köpcke",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Hanß Kloß",
+   "Hans Kloß",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Christian Streu",
+   "Christian Strey",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Hanß Reichau",
+   "Hans Reichau",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Matth: Ißberner",
+   "Matthias Isberner",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Hanß Schultz",
+   "Hans Schultz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Hr Korn",
+   "Korn",
+   "gorzelnik[?], płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Paul Nitz",
+   "Paul Nitz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Kleinsche",
+   "Klein",
+   "płatniczka podatku, karczmarka[?]",
+   "Chojnice"
+  ],
+  [
+   "Hanß Wolff",
+   "Hans Wolff",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Grantz",
+   "Grantz",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Hanß Rerwoll",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Moscowit. Adam",
+   "Adam",
+   "płatnik podatku, z przydomkiem „Moskwicin”[?]",
+   "Chojnice"
+  ],
+  [
+   "Christ. Dehlhäußer",
+   "",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Carthun",
+   "Cartun",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Wolffs",
+   "Wolff",
+   "burmistrz, właściciel karczmy",
+   "Chojnice"
+  ],
+  [
+   "Fr. Grabowsche",
+   "Grabow",
+   "płatniczka podatku",
+   "Chojnice"
+  ],
+  [
+   "Dan: Stüff",
+   "Daniel Stüff",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Peter Zadak",
+   "Peter Zaddak",
+   "płatnik podatku",
+   "Chojnice"
+  ],
+  [
+   "Christian Reichau",
+   "Christian Reichau",
+   "płatnik podatku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1734"
+ ],
+ "uwagi": "Każda karta ma dwie szpalty. Dawne numery ołówkiem na karcie 193: 187 i 51, skreślone. Druga szpalta zaczyna się pomyłkowo „Tansport.”. Rok według nagłówka na skanie 91; ta sama lista osób jest w jednostce 75, skany 44–45. Przy Richterowej 7 florenów to łączne potrącenie za nią i czeladnika (6 + 1). Słowo przed „HHrn BürgerMstrn Voigt” zniszczone na krawędzi (zapewne skrót „Tit.”). Kwoty przy Matth: Häÿke (3) i Klich (1) poprawiane, „15” przy Schultzin częściowo za krawędzią. Po „Martin Reichau” zamazana końcówka. Niepewne nazwiska: Golnitz (może Golnick), Starbusch, Haßman bednarz (w jednostce 75 „Haffman”), Duchrau, Gorgen Frentz (w jednostce 75 „Gregor”), Rerwoll (może Reiwoll), Dehlhäußer; „Wolffs” napisane grubo na poprawce. „Korn Brenner” może oznaczać Korna gorzelnika albo samo słowo „gorzelnik”; „Krüger” przy Hilleyu może być zawodem lub nazwiskiem. „Amsche” zapewne mamka lub piastunka."
+}
