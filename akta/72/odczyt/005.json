@@ -1,0 +1,32 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "",
+   "tekst": [
+    "Akta m. Chojnic",
+    "Pożyczki osób prywatnych",
+    "1667.30.IX - 19.XI.1691",
+    "72"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesna teczka archiwalna: pożyczki osób prywatnych, według opisu z lat 1667-1691.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1667-09-30",
+  "1691-11-19"
+ ],
+ "uwagi": "Teczka archiwum, nie rękopis z epoki. Pierwszy wiersz to pieczątka, tytuł i daty wpisano odręcznie, sygnatura odbita stemplem. W prawym dolnym rogu ołówkiem cyfra 3. Data początkowa 30.IX.1667 jest zapewne pomyłką archiwum: list na skanie 6 ma w rękopisie datę „30 9uenbrj 1677”, czyli 30 listopada 1677 r."
+}

@@ -1,0 +1,61 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "Mosy Panie Hans Ertman unyzienie uprasziam[?]",
+    "Waszey mosć Pana o Wydanie Tych 70 fl Ktory",
+    "Waszmosć Jg Ml[?] Panu Podstolymu obiecal",
+    "zaoddanym Ty Karty poniewasz Jg Ml[?] Potrzeba",
+    "W drogy ~~[...]~~ teraz zostawam",
+    "Zyczlywy Pryiaciel y Sluzycz gotow",
+    "W zamku 30 9uenbrj 1677",
+    "Michal Trzebiatow(ski)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "I",
+   "tekst": [
+    "Prośba Michała Trzebiatowskiego skierowana do radcy miej-",
+    "skiego chojnickiego,Hansa Ertmana,o wydanie przezen kwoty",
+    "70 fl.obiecanych \"podstolymu\",a potrzebnych Trzebiatowskiemu",
+    "na drogę.",
+    "/Człuchów/zamek,dnia 30 września 1677 r.",
+    "/-/Michał Trzebiatowski."
+   ]
+  }
+ ],
+ "streszczenie": "Michał Trzebiatowski prosi listem z zamku (według maszynopisu w Człuchowie) z 30 listopada 1677 r. Hansa Ertmana, rajcę chojnickiego, o wydanie za okazaniem tej kartki 70 florenów. Ertman obiecał je panu podstolemu, któremu pieniądze są teraz potrzebne w drogę. Pod listem współczesne maszynopisowe streszczenie.",
+ "osoby": [
+  [
+   "Hans Ertman",
+   "Johan Erdtman",
+   "rajca, adresat prośby o wypłatę",
+   "Chojnice"
+  ],
+  [
+   "Michal Trzebiatow(ski)",
+   "Michał Trzebiatowski",
+   "autor listu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1677-11-30"
+ ],
+ "uwagi": "Pierwszy blok to rękopis (karta 1), drugi to współczesny maszynopis archiwum (karta I), a nie dokument z epoki. Miesiąc w rękopisie czytam „9uenbrj”, czyli skrót „Novembris” (listopad, z cyfrą 9 na początku); maszynopis podaje błędnie wrzesień. Rok 1677 wyraźny (obie siódemki takie same), okładka na skanie 5 ma 1667. Podpis kończy się po „Trzebiatow” zakrętasem, końcówkę „ski” rozwinięto za maszynopisem. „Jg Ml” to skrót od „Jego Miłość” (Jegomość), ostatnia litera niepewna (l lub C). „Ty” znaczy „tej”. Według rękopisu pieniądze w drogę są potrzebne podstolemu („Jg Ml Potrzeba”), a nie, jak w maszynopisie, Trzebiatowskiemu; nazwiska podstolego nie podano. Hansa Ertmana utożsamiono z rajcą Johanem Erdtmanem, który podpisał skrypt miasta z grudnia 1677 r. (jednostka 71, skan 14); to samo nazwisko, rok i urząd (urząd za maszynopisem). Nazwę zamku (Człuchów) podaje tylko maszynopis, w nawiasie. Skreślony wyraz w piątym wierszu nieczytelny. Nazwisko adresata podkreślono ołówkiem, obok ołówkiem starszy numer 3, a w lewym górnym rogu nieczytelny dopisek ołówkiem. W maszynopisie słowo „wydanie” poprawiono przez nabicie liter. Strona lewa bez tekstu."
+}
