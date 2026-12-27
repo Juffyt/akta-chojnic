@@ -1,0 +1,90 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "Mitt Gott Conitz d 30 Martzius 1743 | fl | grl",
+    "Vor Zeuchnüß Was auff befehl des hoh GeEhrtten herren, Kleberten",
+    "In dem ~~Kir~~ Prister hauße, An Mauer Arbeitt ist GeMaht",
+    "Worden, Nehmlich Wie folget",
+    "Ein Mauer 5 tage des tages 27 groschen thutt {ud 1 stoff bir} | 5 | ~~15~~[?]",
+    "Ein handt langer 5 tage a 12 gl ud 1 Stoff bir thut | 2 | 15",
+    "Item Ein handt langer 2 tage a 12 gl ud 1 Stoff bir | 1",
+    "Meister lohn des tages 3 groschen thutt | - | 15",
+    "Summa | 9 | ~~[...]~~",
+    "Davidt Pfetzer",
+    "Mauer Meister",
+    "(1)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "2",
+   "tekst": [
+    "Mitt Gott Conitz d 6 Aprillÿ 1743 | fl | grl",
+    "Vor Zeuchnüß Was Auff befehl des hoh Ge-",
+    "Ehrtten herren hl N: Clebertten, Auff dehro",
+    "befehl In dem Prister hauße, An Mauer",
+    "Arbeitt Ist ge Mahtt Worden, Nehmlich",
+    "Wie folgett",
+    "Ein gesell 5 tage des tages 27 grl 1 Stoff bir",
+    "thutt | 5 | -",
+    "Ein gesell 3 tage des tages 27 grl 1 Stoff bir thutt | 3 | -",
+    "Ein gesell 3 tage des tages 27 grl 1 Stoff bir thutt | 3 | -",
+    "Ein gesell 4 tage des tages 27 grl 1 Stoff bir thutt | 4 | -",
+    "Ein gesell 2 tage des tages 27 grl 1 Stoff bir thutt | 2 | -",
+    "Ein gesell 2 tage des tages 27 grl 1 Stoff bir thutt | 2 | -",
+    "Meister lohn Vor Jeden gesellen des tages",
+    "3 grl thutt Vor alle | 1 | 27",
+    "Ein handt langer 6 tage des tages 12 grl 1 Stoff bir a | 3 | -",
+    "Ein handt langer 6 tage des tages 12 grl 1 Stoff bir a | 3",
+    "Ein handt langer 5½ tag des tages 12 grl 1 Stoff bir a | 2 | 22 ½",
+    "Ein handt langer 3 tage des tages 12 grl 1 Stoff bir | 1 | 15",
+    "Ein handt langer 2 tage des tages 12 grl 1 Stoff bir | 1 | -",
+    "Summa | 32 | 4 ½",
+    "Ist Zu danck bezahltt",
+    "Davidt Pfetzer Mauer",
+    "Meister",
+    "(2)"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa rachunki murarza Davida Pfetzera z Chojnic za roboty murarskie w domu pastora, zlecone przez Klewerta. Rachunek z 30 marca 1743 r. opiewa na 9 złotych, a z 6 kwietnia 1743 r. na 32 złote 4½ grosza. Czeladnik kosztował dziennie 27 groszy, pomocnik 12 groszy, każdy ponadto stof piwa.",
+ "osoby": [
+  [
+   "Davidt Pfetzer",
+   "David Pfetzer",
+   "majster murarski, wystawca rachunków",
+   "Chojnice"
+  ],
+  [
+   "Kleberten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Clebertten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1743-03-30",
+  "1743-04-06"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „grl” lub „gl”, zależnie od zapisu. Kreski i cudzysłowy łączące opis z kwotą pominięto. Dwie osobne kartki, każda w oddzielnym bloku. Podpis murarza czytam wyraźnie „Pfetzer” (P jak w słowie „Prister”); to zapewne ten sam murarz z Ulm, którego w księdze obywateli (jednostka 32, skan 89) i w jednostce 69 (skan 14) odczytano jako „David Setzer”. Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Rachunki się zgadzają: stof piwa liczono po 3 grosze. Na kartce 1 kwoty i słowa o piwie poprawiono ciemniejszym atramentem: w pierwszej pozycji zamazane grosze (zapewne 15), w sumie zamazane grosze, a pod cyfrą 9 starsza liczba. „Kir” przed „Prister” skreślone. Stare numery kart ołówkiem (63 i zapewne 64) skreślone."
+}

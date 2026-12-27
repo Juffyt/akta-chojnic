@@ -1,0 +1,87 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "Anno. 1743. d 2 Juhlÿ auff be Vähl | fl | gl",
+    "des Hoch ge Ehrten Hl Klaewert in Prister",
+    "Hause Fenster ge Macht Wie Folget Erstlich",
+    "in der Vohr Stube unten 4 Fenster a 3 fl 12 gl | 13 | 18",
+    "auff dem Sahl 12 fenster a. 2 fl 6 gl | 26 | 12",
+    "bei der tühr 4 Fenster a. 1 fl 24 gl | 7 | 6",
+    "oben der tühr 1 fenster. a 1 fl 12 gl | 1 | 12",
+    "im Giebel 4 Fenster a 1 fl. 18 gl | 6 | 12",
+    "Hinter Stube 6 Fenster a 2 fl 15 gl | 15",
+    "oben Nach Hinten 4 Fenster a 3 fl | 12",
+    "84 Eisen an ge Strich iedes 1 gl | 2 | 24",
+    "Summa | 84 | 24",
+    "Des Hoch ge Ehrten Hl D. W. D.",
+    "Eber Hardt Haste",
+    "Diese Rechnung ist Zu danck beZahlt",
+    "Mit 79 fl 24 gl",
+    "(7)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "6",
+   "tekst": [
+    "Auf Befehl dens Gehl.[?] Klevert Vor daß Priester Hauß",
+    "gemacht | f | gl",
+    "Einen fenster Korf[?] in dem Giebel | 1 | 15[?]",
+    "item Einen fenster Korf gemacht | 3",
+    "item Einen fenster Korf gemacht | 3",
+    "item Einen fenster Korf gemacht | 3",
+    "item Einen fenster Korf in der Vor Stube | 4 | -",
+    "item Einen fenster Korf über der Keller tühr | 2",
+    "Ao 1743 d 30. Maÿ ist dieße obige Rechnung Nom(m)er. 1",
+    "mit 16. f 15. gl Richtig beZahlet",
+    "Peter Hemen",
+    "tischer",
+    "(6)"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa rachunki za okna w domu pastora, zlecone przez Klewerta. Eberhardt Hast wystawił 2 lipca 1743 r. rachunek na 84 złote 24 grosze za 35 okien i pomalowanie 84 żelaz; zapłacono mu 79 złotych 24 grosze. Stolarz Peter Hemen dostał 30 maja 1743 r. 16 złotych 15 groszy za sześć „fenster Korf”.",
+ "osoby": [
+  [
+   "Klaewert",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Eber Hardt Haste",
+   "Eberhardt Hast",
+   "szklarz, wystawca rachunku za okna",
+   "Chojnice"
+  ],
+  [
+   "Klevert",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ],
+  [
+   "Peter Hemen",
+   "Peter Hemen",
+   "stolarz, wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1743-05-30",
+  "1743-07-02"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „grl” lub „gl”, zależnie od zapisu. Kreski i cudzysłowy łączące opis z kwotą pominięto. Dwie osobne kartki, każda w oddzielnym bloku, w kolejności ułożenia (7, 6). Podpis Hasta czytam „Haste” (końcówka niepewna); to zapewne „Eberhardt Hast ein Glaser” z księgi obywateli (jednostka 32), skąd też zawód. „D. W. D.” to zapewne „dienstwilliger Diener”. Suma na kartce 7 zgadza się z pozycjami, zapłacono o 5 złotych mniej. Na kartce 6 grosze pierwszej pozycji wyglądają jak 13, ale zapłacona kwota 16 f 15 gl wymaga 15. „Korf” to może „Korb” (kosz, krata okienna) albo inna część okna; czytanie niepewne. Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Stare numery kart ołówkiem skreślone. Strona lewa: puste odwrocie poprzedniej kartki."
+}

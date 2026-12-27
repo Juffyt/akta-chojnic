@@ -1,0 +1,57 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "No ~~6~~[?].",
+    "No. 11."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "8",
+   "tekst": [
+    "Zu des. Herren. Predigers Haus hatt Meister.",
+    "Schultz an Eisen geholtt ℔ 359 das ℔ a 3½ gl",
+    "Summa f 41 - 26½ gl.",
+    "15½ ℔ Eisern blech a 9 gl | - 4 | - 19",
+    "1 Pack[?] Ver Zinde[?] Negl[?] | 1 | -",
+    "Summa f 47 - 15½ gl.",
+    "Anno 1743 | Christopf Koch.",
+    "d 8 Julii",
+    "Richtig beZahlt erhalten mit f 47",
+    "15 gl.",
+    "(8)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek Christopha Kocha z 8 lipca 1743 r. za żelazo, które majster Schultz pobrał na dom pastora: 359 funtów żelaza, 15½ funta blachy żelaznej i zapewne paczka cynowanych gwoździ. Razem 47 złotych 15½ grosza; Koch potwierdza odbiór 47 złotych 15 groszy.",
+ "osoby": [
+  [
+   "Schultz",
+   "Schultz",
+   "majster (zapewne kowal), pobrał żelazo na dom pastora",
+   "Chojnice"
+  ],
+  [
+   "Christopf Koch",
+   "Christoph Koch",
+   "dostawca żelaza, wystawca rachunku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1743-07-08"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „grl” lub „gl”, zależnie od zapisu. Kreski i cudzysłowy łączące opis z kwotą pominięto. Znak funta oddano jako „℔”. Strona lewa: odwrocia poprzednich kartek, na dolnym (zapewne kartki 6) stare numery, pierwszy skreślony. Majster Schultz to może kowal Johan Michael Schultz z jednostki 69, ale tekst nie podaje imienia. Koch to może Christoph Ernst Koch, powroźnik i ławnik z księgi obywateli (jednostka 32), albo „E C Koch” z jednostki 69; nierozstrzygnięte. Pozycja z paczką niepewna, zapewne „verzinnte Nägel” (gwoździe cynowane). Druga cyfra sumy poprawiana; 47 potwierdza rachunek i pokwitowanie. Stary numer karty ołówkiem (78 lub 79) skreślony."
+}

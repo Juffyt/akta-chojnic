@@ -1,0 +1,76 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "Mitt Gott Conitz d: 13. Apprillÿ 1743 | fl | grl",
+    "Vor Zeuchnüß Was Auff befehl des hoh GeEhrtten",
+    "herren hl Cleberten In dem Prister hauße",
+    "An Mauer Arbeitt ist GeMahett worden",
+    "Nehmlich Wie folget, Ein Mauer 4 tage des",
+    "tages 27 groschen 1 Stoff bir thutt | 4 | -",
+    "Item Ein Mauer 1 und ½ tag des tages 27 groschen",
+    "1 Stoff bir thutt | 1 | 15",
+    "Item Ein Mauer 1 und ½ tag des tages 27 grl 1 Stoff",
+    "bir thutt | 1 | 15",
+    "Meister lohn Vor Jeden gesellen des tages 3 grl thutt | - | 21",
+    "Ein handt langer 4 tage des tages 12 groschen 1 Stoff bir a | 2 | -",
+    "Ein handt langer 2 tage des tages 12 groschen 1 Stoff bir a | 1 | -",
+    "Item Ein handt langer 2 tage des tages 12 groschen 1 Stoff bir | 1 | -",
+    "Summa | 11 | 21",
+    "Davidt Pfetzer Mauer",
+    "Meister",
+    "(3)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "4",
+   "tekst": [
+    "Mitt Gott Conitz d 20 Apprillÿ 1743",
+    "Vor Zeuchnüß was Auff befehl des hoh GeEhrtten herren hl N:",
+    "Cleberten In dem Prister hauße ist geArbeittet worden",
+    "Nehmlich Wie folget, Ein Mauer 1 tag des tages 27 grl 1 Stoff bir | 1 | -",
+    "Item Ein Mauer 1 tag des tages 27 grl 1 Stoff bir thutt | 1 | -",
+    "Ein handt langer 1 tag des tages 15 grl 1 Stuff bir thutt | ~~[...]~~ | [...]",
+    "Ein handt langer 1 tag des tages 15 grl 1 Stoff bir thutt | - | 18",
+    "Item Ein handt langer 1 tag des tages 15[?] grl thutt | - | 18",
+    "Meister groschen, des tages van Jedem gesellen 3 grl thutt | - | 6",
+    "Summa | 4 | -",
+    "(4)"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa dalsze rachunki murarskie za roboty w domu pastora, zlecone przez Klewerta. Rachunek Davida Pfetzera z 13 kwietnia 1743 r. wynosi 11 złotych 21 groszy, a niepodpisany z 20 kwietnia 1743 r. 4 złote.",
+ "osoby": [
+  [
+   "Davidt Pfetzer",
+   "David Pfetzer",
+   "majster murarski, wystawca rachunku",
+   "Chojnice"
+  ],
+  [
+   "Cleberten",
+   "Joannes Albertus Klewert",
+   "rajca, zlecił roboty przy domu pastora",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1743-04-13",
+  "1743-04-20"
+ ],
+ "uwagi": "Znak złotego (florena) oddano jako „fl” lub „f”, znak grosza jako „grl” lub „gl”, zależnie od zapisu. Kreski i cudzysłowy łączące opis z kwotą pominięto. Dwie osobne kartki, każda w oddzielnym bloku. Podpis murarza czytam wyraźnie „Pfetzer” (P jak w słowie „Prister”); to zapewne ten sam murarz z Ulm, którego w księdze obywateli (jednostka 32, skan 89) i w jednostce 69 (skan 14) odczytano jako „David Setzer”. Kartka 4 nie ma podpisu, ale pisała ją ta sama ręka. Klewert to zapewne rajca Joannes Albertus Klewert z jednostek 68 i 69; imienia tu brak. Na kartce 4 kwota pierwszego pomocnika jest zamazana i poprawiona; suma 4 złote zgadza się, jeśli wynosiła 18 groszy (15 groszy i stof piwa po 3 grosze). Liczba 15 u trzeciego pomocnika jest poprawiana. Stare numery kart ołówkiem skreślone i niewyraźne."
+}
