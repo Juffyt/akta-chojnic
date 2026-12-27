@@ -1,0 +1,40 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Akta m. Chojnic",
+    "Legat w kwocie 350 florenów",
+    "Tomasza Klatt z 1640 roku",
+    "1640.4.V.-24.X.1801",
+    "83."
+   ]
+  }
+ ],
+ "streszczenie": "Oprawa księgi legatu Tomasza Klatta: obie okładziny i grzbiet. Na przedniej okładzinie współczesna kartka archiwum z tytułem: legat 350 florenów z 1640 r., akta od 4 maja 1640 do 24 października 1801.",
+ "osoby": [
+  [
+   "Tomasza Klatt",
+   "Thomas Klatte",
+   "fundator legatu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1640-05-04",
+  "1801-10-24"
+ ],
+ "uwagi": "Cały tekst pochodzi ze współczesnej kartki archiwum: pierwszy wiersz to odcisk pieczątki, dalej maszynopis, „83.” to ołówkowa sygnatura w kółku. Sygnaturę 83 dopisano też ołówkiem u dołu okładziny. Napisów z epoki nie widać; oprawa jest przetarta, brzegi kart wystrzępione."
+}

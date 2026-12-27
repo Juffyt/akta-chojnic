@@ -1,0 +1,59 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "Des Weÿlandt Seel(igen) Herrn",
+    "Thomæ Klatten Legatum",
+    "Capitall f 350",
+    "Den Tage S. Thomæ",
+    "A(nn)o 1737 Executores gewesen",
+    "H(er)r: Jacob Tietz. {A(nn)o 1739 H. Jacob Tietz abgestor[...]}",
+    "Ehrb: Jacob Malke",
+    "H: Christoff Koch"
+   ]
+  }
+ ],
+ "streszczenie": "Karta tytułowa księgi legatu zmarłego Thomasa Klattego: kapitał 350 florenów, dzień św. Tomasza. Wykonawcami legatu w 1737 r. byli Jacob Tietz, Jacob Malke i Christoff Koch; dopisek podaje, że Tietz zmarł w 1739 r.",
+ "osoby": [
+  [
+   "Thomæ Klatten",
+   "Thomas Klatte",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Jacob Tietz",
+   "Jacob Tietz",
+   "wykonawca legatu, zmarł w 1739 r.",
+   "Chojnice"
+  ],
+  [
+   "Jacob Malke",
+   "Jacob Malke",
+   "wykonawca legatu",
+   "Chojnice"
+  ],
+  [
+   "Christoff Koch",
+   "Christoph Koch",
+   "wykonawca legatu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1737",
+  "1739"
+ ],
+ "uwagi": "Lewa strona to pusta wewnętrzna strona okładki z ołówkową sygnaturą 83 w kółku. Znak florena oddano jako „f”. Starszy numer karty 21 (cyfra 2 skreślona), obok numer 1. Koniec dopisku o śmierci Tietza ginie na ciemnym brzegu karty (zapewne „abgestorben”). Jacob Malke to zapewne sukiennik Jacob Mahlcke z jednostek 32 i 68. Christoff Koch może być Christophem Ernstem Kochem, późniejszym ławnikiem, ale karta nie podaje drugiego imienia. Przez ubytki przy prawym brzegu widać skrawki tekstu z następnej karty (skan 5); nie przepisano ich tutaj. Forma ujednolicona „Jacob Malke” według zapisu; utożsamienie z sukiennikiem Jacobem Mahlcke z innych jednostek jest prawdopodobne, ale niepewne."
+}

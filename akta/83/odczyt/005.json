@@ -1,0 +1,82 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "Gehalten Burgerdingk zur Conitz den Vierten",
+    "Monatstagk Maÿ, Anno Domini Millesi-",
+    "mo Sexcentesimo Quadrag(esi)mo.",
+    "Der Ehrenvhester, Achttbahrer vnd Wollweiser H(er)r An-",
+    "dreas Bucholtz Rahttsverwandter alhie, wie dan auch der",
+    "Ehrsahmer Andreas Klatte, des weilandtt Ehrenvhesten",
+    "vnd Wollweisen H(er)rn Thomæ Klatten gewesenen Schep-",
+    "meisterß alhie hinderlaßener Eÿdam vnd leiblicher Sohn,",
+    "sindtt heutiges tages vor einem Ehrbahrem Gerichtt ei-",
+    "nes mechtigk gehegten dinges Koniglicher Stadtt Conitz",
+    "Persohnlichen erschienen, vnd haben daselbsten sani per omnia",
+    "existentes, vnten geschriebene schrifftt mitt ihrer beÿder hän-",
+    "den vnterschrifftt vnd siegell bekräftigett, mitt sich gebracht",
+    "Bittende ein Ehrbahr Gerichtt wolle dieselbe ihren Acten",
+    "einverleiben laßen, vnd in erwegung quod nemini sint",
+    "Acta deneganda, dieselbe in ihre bucher zuschreiben anbe-",
+    "fohlen, vnd lautett dieselbe von Wortt zu Wortt wie",
+    "folgett:",
+    "Im nahmen der Hochgelobten Heiligen vnd",
+    "vnzertheileten dreÿfaltigkeitt. Amen.",
+    "Thue Ich Andreas Bucholtz Rahttsverwandtter in Co-",
+    "nitz, so woll in meinem als auch meiner Vielgeliebten ehe[...]",
+    "frawen, der Ehr- vnd Tugendttsahmen Elisabethæ Klattinnen[?]",
+    "fur welcher ratihabition Ich pro me et succ(ess)oribus solennissi[?]",
+    "me in & super bonis meis o(mn)ibus mobilibus et immobilibus in",
+    "jurisd(icti)one Civili Choniczen(si)[?] ad p(ræ)sens habitis et habendis thue",
+    "caviren, nahmen, deßgleichen auch Ich Andreas Klatten[?]",
+    "alß weilandtt des Ehrenvhesten Nahmhafften vnd Woll-",
+    "geachten H(er)rn Thomæ Klatten gewesenen Schepmei-",
+    "sters der Konigl(ichen) Stadtt Conitz hinderlaßener Eÿdam"
+   ]
+  }
+ ],
+ "streszczenie": "Wpis z posiedzenia sądu miejskiego (Burgerding) w Chojnicach z 4 maja 1640 r. Rajca Andreas Bucholtz i Andreas Klatte, zięć i syn zmarłego starszego ławników Thomasa Klattego, przedkładają podpisany i opieczętowany dokument z prośbą o wpisanie go do ksiąg. Zaczyna się odpis: Bucholtz występuje także w imieniu żony Elisabeth z domu Klatte; dalszy ciąg na następnym skanie.",
+ "osoby": [
+  [
+   "An-\ndreas Bucholtz",
+   "Andreas Bucholtz",
+   "rajca, zięć Thomasa Klattego",
+   "Chojnice"
+  ],
+  [
+   "Andreas Klatte",
+   "Andreas Klatte",
+   "syn Thomasa Klattego",
+   "Chojnice"
+  ],
+  [
+   "Thomæ Klatten",
+   "Thomas Klatte",
+   "starszy ławników, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Elisabethæ Klattinnen",
+   "Elisabeth Klatte",
+   "żona Andreasa Bucholtza",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1640-05-04"
+ ],
+ "uwagi": "Lewa strona pusta. Starszy numer karty 25 (cyfra 2 skreślona), zostaje 5. Prawy brzeg uszkodzony i podklejony: końce wierszy od „Thue Ich” są blade, stąd „[?]”; po „Vielgeliebten” zapewne „eheli-”. Imię Elisabeth czytelne, środek nazwiska słabo widoczny, ale pasuje do córki Thomasa Klattego. Znak podwojonego t z zakrętasem oddano jako „tt”, haczyk nad u pominięto. Księga obywateli (jednostka 32, skan 69) wymienia sukiennika Andreasa Klatta, syna starszego ławników Thomasa, to zapewne ta sama osoba; formę „Klatte” przyjęto za tym tekstem."
+}
