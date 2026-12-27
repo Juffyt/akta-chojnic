@@ -1,0 +1,36 @@
+{
+ "skan": 123,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "rosyjski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "141",
+   "tekst": [
+    "҂аѱі го(ду) сеньтебря въ ѕі де(нь) Варонишаго[?] по(л)ку пару(т)чи(к)[?]",
+    "Страхавъ[?] прине(л) с вѣ(с)ки[?] мужи[...] за фуражъ[?] за сено",
+    "за солому за овесъ де(н)гами со (с)ми корговъ[?] проти(в)",
+    "указу все спо(л)на квитъ[?] имъ[?] да(л) Страхавъ[?] парутчи(к)[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Rosyjski kwit wojskowy z 16 września 1710 r.: porucznik Strachow (nazwisko niepewne), zapewne z pułku woroneskiego, przyjął od wsi o nieodczytanej nazwie pieniądze za furaż: siano, słomę i owies, w całości według ukazu.",
+ "osoby": [
+  [
+   "Страхавъ",
+   "Strachow",
+   "porucznik rosyjski, wystawca kwitu (nazwisko niepewne)",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1710-09-16"
+ ],
+ "uwagi": "Rosyjska skoropis; cały odczyt wymaga sprawdzenia przez znawcę tego pisma. Litery w nawiasach okrągłych są w rękopisie nad wierszem albo opuszczone w skrócie. Rok i dzień zapisano literami cyrylicy: ҂аѱі = 1710, ѕі = 16 (data według dokumentu, zapewne kalendarz juliański). Nazwa pułku niepewna: „Варонишаго” to może pułk woroneski (Woroneż). Przed nazwiskiem duży znak podobny do X, nieprzepisany. Po „с вѣ(с)ки” (ze wsi) nazwa lub wyraz zaczynający się od „мужи”, koniec zalany atramentem. „со (с)ми корговъ” znaczy zapewne „od ośmiu ...”; jednostki „корговъ” nie udało się wyjaśnić, ten sam wyraz jest na skanie 125. Wyrazy „квитъ имъ” odczytane głównie z sensu. Kwotę po niemiecku ma odwrocie (skan 124)."
+}

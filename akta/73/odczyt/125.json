@@ -1,0 +1,40 @@
+{
+ "skan": 125,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "rosyjski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "143",
+   "tekst": [
+    "҂аѱі се(н)те(б)ря въ з де(нь) с повѣту Слухо(в)ска с вѣ(с)ки",
+    "Тучъ[?] Калъ[?] со (с)ми ко(р)говъ[?] за сено взято",
+    "днги проти(в) указу все спо(л)на",
+    "{46}",
+    "региме(н)тъ ква(р)те(р)местръ Коровае(в)[?]",
+    "f 1 – 18."
+   ]
+  }
+ ],
+ "streszczenie": "Rosyjski kwit wojskowy z 7 września 1710 r.: kwatermistrz pułku (podpis niepewny, może Korowajew) wziął pieniądze za siano z wsi w powiecie człuchowskim, w całości według ukazu. Pod spodem kwota 1 złoty 18 groszy.",
+ "osoby": [
+  [
+   "Коровае(в)",
+   "Korowajew",
+   "rosyjski kwatermistrz pułku, wystawca kwitu (nazwisko niepewne)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1710-09-07"
+ ],
+ "uwagi": "Rosyjska skoropis; cały odczyt wymaga sprawdzenia przez znawcę tego pisma. Litery w nawiasach okrągłych są w rękopisie nad wierszem albo opuszczone w skrócie. Rok i dzień zapisano literami cyrylicy: ҂аѱі = 1710, з = 7 (data według dokumentu, zapewne kalendarz juliański). „днги” to skrót od „деньги”. Nazwa wsi „Тучъ Калъ” niepewna i nierozpoznana. „со (с)ми ко(р)говъ” znaczy zapewne „od ośmiu ...”; jednostki nie udało się wyjaśnić, ten sam wyraz jest na skanie 123. W nazwisku niepewna litera po „Кор”. Nad tekstem mały krzyżyk. Numer 46 w kółku to późniejszy dopisek ołówkiem. Znak złotego oddano jako „f”. Prześwituje pismo z odwrocia (skan 126), gdzie niemiecka notatka nazywa kwit moskiewskim. Odwrót tej karty jest na skanie 126: niemiecki napis kancelaryjny nazywa tam kwit „Moscowitische ... Quittung”."
+}

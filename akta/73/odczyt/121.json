@@ -1,0 +1,56 @@
+{
+ "skan": 121,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "138",
+   "tekst": [
+    "Nro 301.",
+    "Copia Qvietationis",
+    "Civitatis Conicen(sis), de Ter-",
+    "tia Parte Sum(m)æ hybernalis",
+    "contra Dispositionem Legis",
+    "ab Ao 1717 Arci Schlochov(iensi)",
+    "effective exsoluta, in rem",
+    "et Personam Celsissimæ",
+    "Principissæ Annæ de Mycielskie",
+    "Radziwiłłowa factæ.",
+    "Notandum: Magistratum",
+    "hancce Qvietationem juncta Trans-",
+    "fusione, ex præscripta forma et",
+    "Copia, recognoscere ac subscribere",
+    "et sigillo Civitatensi communire",
+    "adactum fuisse: Qvia nullo",
+    "alio modo et sub hac tantum",
+    "Conditione realis, hujus tertiæ",
+    "Partis Sum(m)æ hybernalis, Dimi-",
+    "nutio et Alleviatio impetra-",
+    "ri poterat."
+   ]
+  }
+ ],
+ "streszczenie": "Napis na odwrocie kopii pokwitowania miasta Chojnice dla księżnej Anny z Mycielskich Radziwiłłowej (tekst na skanach 116 i 117): chodzi o trzecią część hiberny, płaconą zamkowi człuchowskiemu od 1717 r. wbrew ustawie. Dopisek wyjaśnia, że magistrat był zmuszony uznać, podpisać i opieczętować to pokwitowanie z przelewem praw według narzuconego wzoru, bo tylko pod tym warunkiem mógł uzyskać rzeczywiste obniżenie tej części podatku.",
+ "osoby": [
+  [
+   "Annæ de Mycielskie\nRadziwiłłowa",
+   "Anna Radziwiłł z Mycielskich",
+   "księżna, starościna człuchowska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1717"
+ ],
+ "uwagi": "Trzecia cyfra roku 1717 jest poprawiana i zalana atramentem; odczyt potwierdza treść dokumentu na skanie 116. Podwojone „m” w „Sum(m)æ” rozwinięto w nawiasie, tak samo końcówki skrótów. „Mycielskie” tak w rękopisie (koniec wyrazu ściśnięty przy brzegu). „Nro 301.” stoi z lewej, obok początku napisu. Ołówkowa jedynka z lewej to numer spodniej karty, widocznej tylko brzegiem. Napis bez daty. Tożsamość księżnej ze skanu 112."
+}
