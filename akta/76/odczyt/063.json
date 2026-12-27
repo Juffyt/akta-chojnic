@@ -1,0 +1,83 @@
+{
+ "skan": 63,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "128",
+   "tekst": [
+    "Qvitantz über die 19ste ratha der halb-",
+    "jährigen Bezahlung von A(nn)o 1726.",
+    "Wegen des Tunkels"
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "126",
+   "tekst": [
+    "Qvittantz über die 19de rathe der",
+    "halbjährigen Bezahlung,",
+    "von Anno 1726."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "129",
+   "tekst": [
+    "Odebralem Zmiasta JKMsci Choÿnice.",
+    "3900 Zlot: Polskich. Dico Trszÿ Tÿszące Dzie„",
+    "więczsett Zlot: Dwudziestą Pulroczną Placą",
+    "die 15ta Septemb(ris) Teraznieÿszego Roku przszÿpa",
+    "dającą Regimentowi Dragoinskiemu Najaszne(go):",
+    "Krolewicza {Msci} Augusta. in fundamentu Assigna",
+    "ticÿ W Jmsci Pana Leduchowskiego Podkomorz[...]",
+    "go Krzemenieckiego na ten Czas Marszalka seÿ",
+    "mowego, tudziesz za repartitią z Skarbu Ziem",
+    "Prowinciÿ Pruski Wÿdaną ÿ Assignowaną",
+    "iakom tedÿ realnie te w wÿsz pomienioną",
+    "Summe odebral tak ÿ Generalnie z dwudziestÿ",
+    "Rathÿ Kwÿtuje. Datum na leze w Golubiu",
+    "die 18 7bris Anno 1726",
+    "JC: Drowijk",
+    "Capitain JKMsci"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocia kwitów ze skanu 62: dziewiętnasta rata z Tunkla i dziewiętnasta rata miasta. Po prawej kapitan Drowijk kwituje na leżach w Golubiu 18 września 1726 r. odbiór od Chojnic 3900 złotych polskich dwudziestej półrocznej raty na regiment dragonów królewicza Augusta, płatnej 15 września.",
+ "osoby": [
+  [
+   "Krolewicza {Msci} Augusta",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "podkomorzy krzemieniecki, marszałek sejmowy",
+   ""
+  ],
+  [
+   "JC: Drowijk",
+   "J. C. Drowijk",
+   "kapitan w regimencie dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Golub-Dobrzyń",
+  "Krzemieniec"
+ ],
+ "daty": [
+  "1726-09-15",
+  "1726-09-18"
+ ],
+ "uwagi": "Karta 128 to odwrocie karty 127, karta 126 odwrocie karty 125 (prześwituje pismo z przodu). Liczba 19 na karcie 128 mocno poprawiana. „7bris” = września. „na leze” = na leżach, kwaterach wojska. Piszący nie używa kreski w „ł”, a „sz” po r pisze ligaturą także tam, gdzie dziś „rz” („Trszÿ”, „przszÿpadającą”). „Msci” dopisane nad wierszem. Koniec słowa „Podkomorz[...]” przy krawędzi. Ten sam kapitan to „Drewing” na skanach 60-61 i „Dröwik” na skanie 62. Skreślone starsze numery karty 129: 121 i 117."
+}

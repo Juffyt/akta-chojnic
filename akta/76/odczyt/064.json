@@ -1,0 +1,79 @@
+{
+ "skan": 64,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "130",
+   "tekst": [
+    "Qvitantz über die 20ste ratha der halb-",
+    "jährigen Bezahlung, von A(nn)o 1726."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "131",
+   "tekst": [
+    "Qvitantz über die 21ste rathe der",
+    "halbjährigen Bezahlung von A(nn)o 1727."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "131",
+   "tekst": [
+    "odebralem Zmiasta JKMsci Choÿnice Zlotÿch",
+    "polskich 3900. dico trszÿ Tÿszące[?] Dziewięcsett Punctualnÿ",
+    "pulrocznÿ Placÿ Dwudziestÿ pierwszÿ Rathÿ, in Martio",
+    "przszÿpadającÿ Za Assignatią W JMsci Pana Leduchows„",
+    "kiego Podkomorzego Krzemenieckiego na ten Czas Mar„",
+    "szalka seÿmowego Za Wÿdaną orÿgÿnalną Dÿspozÿ„",
+    "tią Ze Skarbu Ziem Pruskich, a to Na Regiment",
+    "Dragoni Najaszne(go): Krolewicza JMsci Augusta",
+    "jakom te w wÿsz wÿrazoną Summe Realnie",
+    "odebral tak Generalnie Quituje Datum",
+    "Golubiu Die 6ta Marti anno 1727",
+    "J:C: Drowijk",
+    "Capitain JKMsci"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 63 z notatką o dwudziestej racie z 1726 r. Po prawej kapitan Drowijk kwituje w Golubiu 6 marca 1727 r. odbiór od Chojnic 3900 złotych polskich dwudziestej pierwszej półrocznej raty na regiment dragonów królewicza Augusta.",
+ "osoby": [
+  [
+   "Leduchows„\nkiego",
+   "Ledóchowski",
+   "podkomorzy krzemieniecki, marszałek sejmowy",
+   ""
+  ],
+  [
+   "Krolewicza JMsci Augusta",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "J:C: Drowijk",
+   "J. C. Drowijk",
+   "kapitan w regimencie dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Golub-Dobrzyń",
+  "Krzemieniec"
+ ],
+ "daty": [
+  "1726",
+  "1727-03",
+  "1727-03-06"
+ ],
+ "uwagi": "Karta 130 to odwrocie karty 129, notatka biegnie bokiem. Karta 131 jest złożona: na górnej, odwróconej połowie notatka kancelaryjna do góry nogami (pierwszy blok), niżej sam kwit. Początki dwóch pierwszych wierszy kwitu częściowo zakrywa sąsiednia kartka. Piszący nie używa kreski w „ł”. Ten sam kapitan to „Drewing” na skanach 60-61 i „Dröwik” na skanie 62. Skreślone starsze numery karty 131: 123 i 121; obok mały znak ołówkiem."
+}

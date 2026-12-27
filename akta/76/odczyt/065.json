@@ -1,0 +1,48 @@
+{
+ "skan": 65,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "133",
+   "tekst": [
+    "Tunkelshagel[?] hatt auff daß hoch Löblige Cronprensche[?] Regiment",
+    "Draguner daß Condirgenst[?] der landirten[?] Kopgelder Laut Assignacion",
+    "d: 21ten Raht mit 4 fl: 15 gr: sage Vier gülden Viemptzehn[?] grosche[...]",
+    "Richtig an mir abgetrage worüber quitire Conitz d: 21ten Maij[?]",
+    "1727",
+    "Ludwig Marund[?]",
+    "Fahnjunker[?]",
+    "dico 4 fl: 15 gr:"
+   ]
+  }
+ ],
+ "streszczenie": "Podchorąży Ludwig Marund kwituje w Chojnicach 21 dnia miesiąca (zapewne maja) 1727 r. odbiór 4 złotych 15 groszy pogłównego z Tunkla. Jest to dwudziesta pierwsza rata na regiment dragonów królewicza.",
+ "osoby": [
+  [
+   "Cronprensche",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Ludwig Marund",
+   "Ludwig Marund",
+   "podchorąży (Fahnjunker), wystawca kwitu, nazwisko niepewne",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1727"
+ ],
+ "uwagi": "Lewa strona pusta: karta 132 to odwrocie karty 131, prześwituje pismo. Nazwa miesiąca wciśnięta przy krawędzi, najpewniej „Maij”, dlatego w datach tylko rok. „Tunkelshagel” oznacza zapewne Tunkel, młyn należący do Chojnic (skan 21). Podpis jest tej samej ręki co na skanie 59, gdzie „Marund” widać wyraźniej: łuk końcowego „d” biegnie tu nad nazwiskiem i łączy się z kreską pod rokiem; koniec słowa „Fahnjunker” ściśnięty przy krawędzi, pod nim zakrętas. „Condirgenst” to Contingent, „landirten” zapewne „laudirten” (uchwalone), „Cronprensche” to kronprinzische, „Viemptzehn” to fünfzehn (zgodnie z liczbą 15). Skreślone starsze numery: 125 i 113."
+}

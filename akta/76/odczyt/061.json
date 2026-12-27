@@ -1,0 +1,71 @@
+{
+ "skan": 61,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "122",
+   "tekst": [
+    "sollen, Dienet also zur Nachricht",
+    "daß obgleich daß geld an Ihro Excel„",
+    "lentz pfleget außgezahlet zu werden,",
+    "so ist selbiges Regiement niehmals",
+    "Jemandt anders als Ihro Hochwohl„",
+    "gebohrnen dem H(errn) Obristen SchactMann[?]",
+    "zugehörig gewesen. Also werden",
+    "Ewer WohlEdlen hinführo laut re„",
+    "partition die gelder alle mahl",
+    "an des H(errn) Captein Drewings Com„",
+    "pagnie bezahlen ohn eintziges"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "123",
+   "tekst": [
+    "bedencken. hiemit schlüße",
+    "und Verharre",
+    "Ewer WohlEdlen M(eines) H(och)zu",
+    "Ehrenden Herren",
+    "[...]hwetz[?] d(en) 12. Apr:",
+    "1726.",
+    "gantz ergebener",
+    "Diener",
+    "JP[?] Goll",
+    "Major"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie listu ze skanu 60: major Goll wyjaśnia 12 kwietnia 1726 r., że choć pieniądze wypłacano wojewodzie, regiment zawsze należał do pułkownika Schackmanna. Miasto ma więc odtąd, według rozdziału, płacić bez wahania na kompanię kapitana Drewinga.",
+ "osoby": [
+  [
+   "SchactMann",
+   "Schackmann",
+   "pułkownik, dowódca regimentu dragonów królewicza",
+   ""
+  ],
+  [
+   "Drewings",
+   "J. C. Drowijk",
+   "kapitan w regimencie dragonów królewicza, dowódca kompanii",
+   ""
+  ],
+  [
+   "Goll",
+   "Goll",
+   "major, autor listu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1726-04-12"
+ ],
+ "uwagi": "Początek listu na skanie 60 (karta 121). „Ihro Excellentz” to wojewoda z karty 121. W nazwisku pułkownika między „Schac” a „Mann” litera t albo k; polski kwit na skanie 62 pisze „Shakmana”, stąd forma „Schackmann”. Kapitan „Drewings” (dopełniacz) to ta sama osoba co „Dröwik” na skanie 62 i „J:C: Drowijk” w podpisach na skanach 63-64; formę ujednoliconą przyjęto według podpisu (skan 60 ma „Drewing”). Początek nazwy miejsca ginie w zszyciu; „[...]hwetz” to może Schwetz (Świecie), niepewne. Inicjały przed „Goll” są splecione. Skrót grzecznościowy przed „zu Ehrenden” rozwinięty według sensu. Starsze numery 115 i 99 skreślone."
+}
