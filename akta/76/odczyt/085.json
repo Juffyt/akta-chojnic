@@ -1,0 +1,71 @@
+{
+ "skan": 85,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "178",
+   "tekst": [
+    "Quittance über die 32ste Raht[...]",
+    "wegen der Tunckel Mühl[...]",
+    "d(en) 14. Octobr: Anno 1732"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "179",
+   "tekst": [
+    "Quittance über die 33ste Rathe",
+    "der halbjährigen bezahlung",
+    "d(en) 15. Martÿ Anno 1733.",
+    "Odebrałem z Miasta JKrMci[?] Choynic Punctualną pułroczną Płacę",
+    "przypadaiącą pro die 15ta Martÿ in anno 1733 to iest Rathę",
+    "33cią Regimentowi Dragonskiegmu[?] Naiasnieyszego Królewicza",
+    "Jmci Augusta za Dispozycią WJm Pana Leduchowskiego Ma=",
+    "rszałka na ten czas Seymowego tudziesz za repartycią Skarbu",
+    "Ziem prowincÿ Pruski wydaną y Assygnowaną to iest, Zło=",
+    "tÿch Polskich Trzytysiące dziewięcset, Dico 3900 ktorą",
+    "to Sum̅ę iakom Realnie odebrał. tak Generalnie",
+    "Kwituię: Datum w Golubiu d(ie) 15ta Martÿ Anno 1733",
+    "Stanisłaus Skorżewski",
+    "Capitain mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Kapitan Stanisław Skórzewski kwituje w Golubiu 15 marca 1733 r. odbiór od Chojnic 3900 złotych polskich trzydziestej trzeciej półrocznej raty na regiment dragonów królewicza Augusta, z dyspozycji Ledóchowskiego. Po lewej notatka na odwrocie kwitu z Tunkla ze skanu 84.",
+ "osoby": [
+  [
+   "Królewicza",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "dawny marszałek sejmowy, wystawca asygnacji",
+   ""
+  ],
+  [
+   "Stanisłaus Skorżewski",
+   "Stanisław Skórzewski",
+   "kapitan w regimencie dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Golub"
+ ],
+ "daty": [
+  "1732-10-14",
+  "1733-03-15"
+ ],
+ "uwagi": "Trzy pierwsze wiersze karty 179 to notatka kancelaryjna na górnej połowie arkusza, zapisana do góry nogami; niżej właściwy kwit. Pismo kwitu miejscami bardzo blade; podpis innym, ciemnym atramentem. Słowo „Dragonskiegmu” (Dragońskiemu) i skrót tytułu króla niepewne. Końce wierszy karty 178 giną w oprawie; z ostatniej cyfry roku widać tylko lewą część dwójki. Notatka ma datę 14 października, sam kwit (skan 84) 13 października. Obok podpisu pieczęć lakowa. Karta 178 to odwrocie karty 177. Tunkel to młyn należący do Chojnic (skan 21). Skreślone starsze numery karty 179: 175 i 165 (środkowa cyfra niepewna)."
+}
