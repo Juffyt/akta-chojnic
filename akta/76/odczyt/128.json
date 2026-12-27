@@ -1,0 +1,94 @@
+{
+ "skan": 128,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski (maszynopis)",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "290",
+   "tekst": [
+    "Rathæ Exolutionem Summa Trecentorum Floren(orum) adaucta est,",
+    "vt ad præsens Sum(m)am Trium Millium Nongentorum Floren(orum)",
+    "facultates et vires nostras excedentem qvovis semestri pen=",
+    "dere coacti simus.",
+    "Porro Civitatis Nostræ miseranda facies post ultimariam totalem",
+    "Conflagrationem anni 1742di animum clementissimum Serenissim[...]",
+    "Divæ Memoriæ Augusti Tertii Regis Poloniarum movit, ut Eadem",
+    "S(acr)a R(egi)a M(aies)tas compatiens calamitati nostræ, nobis Libertationem Suam",
+    "ab omnibus Contributionibus et Dationibus tam publicis qvam",
+    "privatis per qvatuor annos impertire dignata sit. Qvomodo",
+    "etiam Ill(ust)re Tribunal Causarum Fisci Radomiense Declara=",
+    "tione sua de actu ejus: Radomiæ feria qvinta ipso Diæ Octava",
+    "Festi Sacratissimi Corporis Christi Domini Anno Ejusdem 1743tio,",
+    "ex pensione Semestri nobis imposita, Sum(m)am Mille",
+    "Ducentorum Qvinqvaginta Novem Floren(orum) Polon(icalium) Tredecem",
+    "Grossorum, Octo Denariorum, in aliqvalem nostram alleviationem",
+    "nobis defalcando, Thesauro Terrarum Prussiæ ex retentis omnium",
+    "trium Palatinatuum ad Decursum Sex annorum ad solvendum",
+    "et Assignatario enumerandum demandavit. Sed adusq(ue) nullum",
+    "ex his binis Declarationibus percepimus fructum, qvæ omni",
+    "prorsus effectu fuerunt destitutæ.",
+    "In majorem tandem nostram oppressionem Infideles Judæi qvo=",
+    "rum numerus in Provincia nostra indies magis et magis crescit",
+    "omnia nobis vitæ sustentandæ media præripiunt, comercia nimi=",
+    "rum et omnium rerum negociationes ad se trahendo, qvomodo",
+    "etiam in præsentibus Crematorium et Fabricam pro aptan=",
+    "dis Corijs in Villa Zarzecze Civitati Conicen(si) confini extruunt.",
+    "Humillime"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "291",
+   "tekst": [
+    "Petycja miasta Chojnice doręczona JW marszałkowi stanu",
+    "rycerskiego konwentu generalnego w Malborku w r.1766.",
+    "Miasto Chojnice jest z posśród wszystkich miast pruskich",
+    "najbiedniejsze i zadłużone w tych ciężkich czasach na kwo-",
+    "tę 70733 florenów pruskich;jest to miasto uciśnione,obcią-",
+    "żone i zubożałe wskutek różnorakkch nieszczęść i całkowity",
+    "ch pożarów naprzemian po sobie następujących.",
+    "Wskutek rozlicznych obciążen i pragnień,wymieniając tyl-",
+    "ko pokrótce następujące,miasto jak najpokorniej uprasza o",
+    "środki zaradcze JWpana marszałka i o poparcie na zjezdzie",
+    "stanu rycerskiego.",
+    "Otóż kontrybucja owa znana pod nazwą pensji półrocznej,",
+    "wyznaczona nam ponad wszelką proporcję w porównaniu z innymi",
+    "miastami na sumę 3600 florenów polskich w ciężkich ratach,",
+    "a ponadto po zapłaceniu pierwszej raty kwota 300 florenów",
+    "doszła jeszcze ,tak że obecnie zmuszeni będziemy płacić kwo",
+    "tę 3900 florenów co semestralnie ponad siły i możliwości",
+    "nasze.",
+    "Z kolei litość budzący wygląd naszego miasta po ostat-",
+    "nim pożarze w r.1742 wzruszył serce najłaskawsze najmiłoś-",
+    "ciwszego śp.Augusta III,króla Polski,do tego stopnia,że"
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy supliki Chojnic do marszałka stanu rycerskiego z 1766 r. Ratę półrocznej płacy podniesiono o 300, do 3900 złotych. Po pożarze miasta w 1742 r. August III zwolnił je z danin na cztery lata, a trybunał skarbowy w Radomiu w 1743 r. przyznał ulgę 1259 złotych polskich 13 groszy 8 denarów, ale obie decyzje nie przyniosły skutku. Miasto skarży się też na Żydów, że przejmują handel i budują we wsi Zarzecze gorzelnię oraz garbarnię. Po prawej współczesny maszynopis archiwum: początek polskiego przekładu supliki.",
+ "osoby": [
+  [
+   "Augusti Tertii Regis Poloniarum",
+   "August III",
+   "król Polski (zmarły)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Radom",
+  "Malbork",
+  "Zarzecze"
+ ],
+ "daty": [
+  "1742",
+  "1743-06-20",
+  "1766"
+ ],
+ "uwagi": "Lewa strona to ciąg dalszy karty 289 (skan 127), dokończenie na skanie 130; „Humillime” to kustosz. Karta 291 to współczesny maszynopis archiwum, nie źródło z epoki, dalej na skanie 129; błędy maszynowe („posśród”, „różnorakkch”) zachowano, a litery przebite na maszynie po „raty” pominięto. Końce niektórych wierszy karty 290 giną w grzbiecie: „est,” „Floren(orum)” i „pen=” widać na skanach 129 i 130, w „Serenissim[...]” brak końcówki (zapewne „Serenissimi”). Data trybunału: czwartek w oktawę Bożego Ciała 1743 r., czyli 20 czerwca (przeliczenie własne). „Diæ” tak w rękopisie. „In” przed „præsentibus” poprawiane. „Pro qvavis Ratha” (za każdą ratę) maszynopis błędnie oddaje „w ciężkich ratach”. „Crematorium” to zapewne gorzelnia (palarnia wódki), maszynopis zostawia „krematorium”. Opinie o Żydach to słowa autorów supliki."
+}
