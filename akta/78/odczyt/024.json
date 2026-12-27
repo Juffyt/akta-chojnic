@@ -1,0 +1,79 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "30",
+   "tekst": [
+    "Ich werde mir übrigens ein Ver=",
+    "gnügen seÿn laßen, Deroselben",
+    "beÿ allen vorfallenheiten ange=",
+    "nehme Dienste zu leisten, alßwozu",
+    "ich mir Gelegenheit zu geben und",
+    "annebst versichert zu seÿn bitte",
+    "daß ich mit aller Achtung seÿ",
+    "Ew Wohl Edl.",
+    "schuldigst ergebener",
+    "Diener",
+    "Essenius",
+    "Dantzig",
+    "den 24. Martÿ",
+    "1757.",
+    "Essenii S(acr)æ R(egi)æ M(ajes)tis Consiliarii a Commissionibus petitum,",
+    "ut pecuniæ ex dono gratuito provenientes pro ulteriori earun-",
+    "dem remissione ad se qvantocius transmittantur. A(nn)o 1757.",
+    "N(umer)o 45."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "Wohl Edle Mannhaffte",
+    "Insonders Hochgeehrte Herrn",
+    "Was Ew. Wohl Edl. in der das von ge=",
+    "samten Erb= Städten der Lande Preus=",
+    "sen, Seiner Königl. Majtl. unsern aller=",
+    "gnädigsten Herrn, zu offerirende",
+    "Donativ betreffenden Angelegenheit",
+    "an {mich} kom(m)en laßen wollen, solches",
+    "habe ich aus Dero von 31. Marty.",
+    "datirten eines mehren ersehen.",
+    "Ob ich nun zwar wohl meine Abreise",
+    "bis auff den 18. hujus auffschieben"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej zakończenie listu Esseniusa do rady Chojnic, datowane w Gdańsku 24 marca 1757 r., z łacińskim streszczeniem kancelaryjnym i numerem 45. Po prawej początek jego następnego listu: potwierdza, że dostał pismo Chojnic z 31 marca w sprawie daru miast Prus dla króla, i pisze, że musi odłożyć wyjazd do 18 dnia bieżącego miesiąca (kwietnia).",
+ "osoby": [
+  [
+   "Essenius",
+   "Essenius",
+   "radca królewski do spraw komisji, autor listu",
+   "Gdańsk"
+  ],
+  [
+   "Essenii",
+   "Essenius",
+   "radca królewski do spraw komisji, autor listu",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Chojnice"
+ ],
+ "daty": [
+  "1757-03-24",
+  "1757-03-31",
+  "1757-04-18"
+ ],
+ "uwagi": "Data i miejsce listu stoją w rękopisie po lewej, obok podpisu. Łacińską notę pod podpisem i numer 45 dopisała inna ręka; skróty tytułu królewskiego zapisano z literami w indeksie górnym. Słowo „gnügen” zapisane tak, że litery „n” i „ü” się zlewają. „Mich” dopisane nad wierszem z kreską wstawienia. Na karcie 31 obok numeru przekreślony starszy numer, zapewne 7 z poprzeczką. Drugi list ma ciąg dalszy na skanie 25; jego rok i miesiąc („hujus”, czyli kwiecień) według zakończenia listu na skanie 27, datowanego 8 kwietnia 1757 r."
+}

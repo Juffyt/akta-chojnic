@@ -1,0 +1,30 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": [
+    "Denen WohlEdlen",
+    "und Mannhafften",
+    "Burger Meister und",
+    "Rath der Königl. Stadt",
+    "Conitz"
+   ]
+  }
+ ],
+ "streszczenie": "Adres na złożonym liście lub kopercie: do szlachetnych i mężnych burmistrza i rady królewskiego miasta Chojnice. Należy do listu Esseniusa z 24 marca 1757 r. (skany 20-24).",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Lewa strona to karta 26, przepisana w całości na skanie 21; tu zasłania ją odwrócona maszynopisowa kartka archiwum (tekst prześwituje lustrzanie), więc jej nie powtórzono. Pierwsza litera nazwy miasta to ozdobny zawijas, może być „C” albo „K”. Końcówka słowa „Burger” zapisana niewyraźnie. Przynależność adresu do listu z 24 marca wynika z kolejności kart; sam adres nie ma daty ani podpisu."
+}

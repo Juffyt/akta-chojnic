@@ -1,0 +1,63 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "26",
+   "tekst": [
+    "Weil die Sr. Königl. Majtl. von Ew.",
+    "Wohl Edl. und von den in Ihrer",
+    "plenipotenz sich befindenden",
+    "Städten zugestandene Quota",
+    "des Don Gratuit beÿ mir noch",
+    "nicht eingeschücket worden.",
+    "Wann ich aber meine Abreise läng=",
+    "stens auff den 3ten April an be=",
+    "raumet, und auch E. Stadt Marien=",
+    "burg mit Abtragung ihres Quan=",
+    "ti beÿ mir bereits den Anfang",
+    "gemachet, so würden Ew Wohl Edl.",
+    "Sich beÿ dieser Gelegenheit ungemein",
+    "recommandiren, wann Sie dieses",
+    "Beÿspiel der dirigirenden Stadt,"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Listowna prośba Esseniusa,radcy JKM do spraw komisji,",
+    "by kwoty pienięźne pochodzące z darowizn przekazywane były",
+    "do niego jak najszybciej.",
+    "Gdansk,dnia 24 marca 1757 r.",
+    "(-)Essenius."
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg listu radcy królewskiego Esseniusa do rady Chojnic z 24 marca 1757 r. (początek na skanie 20, koniec na skanach 23 i 24). Essenius przypomina, że nie dostał jeszcze kwoty daru dobrowolnego („Don Gratuit”) dla króla, przyznanej przez Chojnice i miasta, które reprezentują. Wyjazd wyznaczył najpóźniej na 3 kwietnia, a Malbork, miasto przewodniczące, zaczął już wpłacać swoją część.",
+ "osoby": [
+  [
+   "Esseniusa",
+   "Essenius",
+   "radca królewski do spraw komisji, autor listu",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Malbork",
+  "Chojnice"
+ ],
+ "daty": [
+  "1757-03-24",
+  "1757-04-03"
+ ],
+ "uwagi": "Prawa strona to współczesna maszynopisowa kartka archiwum ze streszczeniem listu; koniec słowa „były” jest zabity na maszynie i ucięty brzegiem kartki. Tekst lewej strony urywa się w pół zdania, dalszy ciąg jest na skanie 23 (karta 29). „Majtl.” i „Edl.” to skróty z zakrętasem (Majestät, Edlen lub Edelgebohrnen). Chojnice jako adresat według koperty na skanie 22. Pisownia „Gdansk” i „pienięźne” jak w maszynopisie. Data listu z maszynopisu, zgodna z rękopisem na skanie 24."
+}

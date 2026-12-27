@@ -1,0 +1,62 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "32",
+   "tekst": [
+    "müßen so habe ich doch um bester",
+    "Ordnung willen, Ew. Wohl",
+    "Edl. zu ersuchen vor nöthig",
+    "gehalten sämtlich beÿ Ihnen",
+    "unter diesen Titul ein lauffen=",
+    "de Gelder ein zu cassiren, und",
+    "so dan die ganze Quote deren zu=",
+    "sammenbrinnung[?] ich Ihren bewusten",
+    "attachement vor Unsern aller=",
+    "gnädigsten Herrn besten recomman=",
+    "dire, an das Directorium zu",
+    "Marienburg ein zu schücken als",
+    "welches die sämtlichen residua",
+    "ein zu cassiren und so dan",
+    "zusam(m)en an mich zu über machen"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "List Esseniusa,radcy JKM do spraw komisji,doradzający",
+    "przekazywanie kwot pienięźnych pochodzących z darowizn",
+    "do dyrektorium w Malborku.",
+    "Gdansk,dnia 8 kwietnia 1757 r.",
+    "(-)Essenius."
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg listu Esseniusa do rady Chojnic z 8 kwietnia 1757 r. (początek na skanie 24). Dla lepszego porządku prosi, by miasto zebrało wszystkie pieniądze wpływające u niego na dar dla króla i całą kwotę odesłało do dyrektorium w Malborku, które ściągnie zaległości i przekaże mu je razem.",
+ "osoby": [
+  [
+   "Esseniusa",
+   "Essenius",
+   "radca królewski do spraw komisji, autor listu",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Malbork",
+  "Chojnice"
+ ],
+ "daty": [
+  "1757-04-08"
+ ],
+ "uwagi": "Prawa strona to współczesna maszynopisowa kartka archiwum ze streszczeniem listu; w skrócie „JKM” pierwsza litera poprawiana na maszynie. Data w maszynopisie zgadza się z rękopisem na skanie 27 (karta 35), gdzie jest zakończenie listu i podpis. Pisownia „Gdansk” i „pienięźnych” jak w maszynopisie. „zusammenbrinnung” to zapewne „Zusammenbringung” (zebranie), środek słowa niewyraźny. Koniec wiersza „recomman=” dochodzi do oprawy, znak przeniesienia ledwo widoczny."
+}
