@@ -1,0 +1,46 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "Anno 1677 Die 28 Mens(is) Junij Na Seymiku Ge-",
+    "neralnym Ziem Pruskich w Grudziądzu Vchwalonych Poborow Dwu-",
+    "dziestu y Czterech. Pierwszą Rathą Poborow piętnascie zapłacie-",
+    "li Jch Mść PP[?] Possessores Tunkla secundum Taryffam Annj 1668.",
+    "od Morgow 11½ Złotych Osm groszy dwadziescia. Quietan(tur)",
+    "w Choynicach Die 14 Mens(is) Septemb(ris) Anno 1678.",
+    "Barthłomiey Kalsztyn Stolinskj",
+    "[...] Człuch(owski) mp."
+   ]
+  }
+ ],
+ "streszczenie": "Bartłomiej Kalsztyn Stoliński kwituje w Chojnicach 14 września 1678 r. posiadaczy Tunkla z pierwszej raty podatku: piętnastu z dwudziestu czterech poborów uchwalonych na sejmiku generalnym w Grudziądzu 28 czerwca 1677 r. Według taryfy z 1668 r. zapłacili od 11½ morga 8 złotych 20 groszy.",
+ "osoby": [
+  [
+   "Barthłomiey Kalsztyn Stolinskj",
+   "Bartłomiej Kalsztyn Stoliński",
+   "zapewne poborca, wystawca kwitu",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Grudziądz",
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1668",
+  "1677-06-28",
+  "1678-09-14"
+ ],
+ "uwagi": "Dolny brzeg kartki zagięty: zasłania początek określenia urzędu przed „Człuch:” (na skanie 7 jest tam „Sąd Ziem: y P”). Skrót po „Jch Mść” zalany atramentem i zlany z następnym słowem, zapewne „PP”. W „Dwudziestu” litera przed końcem wiersza wyblakła. Kwota się zgadza: 15 poborów po 17⅓ grosza daje 260 groszy. Nad pierwszym wierszem mały krzyżyk. Po lewej pusty odwrót (numer 8) kwitu ze strony 7. Druga rata jest na skanie 9. Dzisiejsze położenie Tunkla nieustalone, więc nie ma go w polu miejsc. Blada litera „P” to późniejszy ołówek."
+}

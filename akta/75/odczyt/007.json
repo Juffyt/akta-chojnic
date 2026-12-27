@@ -1,0 +1,61 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "Anno 1672 Die 10 Mens(is) Octobris Na Seymiku Ge-",
+    "neralnym Ziem Pruskich w Grudziądzu Vchwalonych Poborow",
+    "Dziesiąci. Pierwszą Rathę Poborow Szesć zapłacieli Jch Mść",
+    "PP. Possessorowie Tunkla od morgow 11½ Sum(ma) fl. 3. gr 14.",
+    "Quietantur w Choynicach Die 8 Mens(is) Nouem(bris) A(nn)o vt supra.",
+    "Barthłomiey Kalsztyn Stolinskj",
+    "S Z y P Człu(chowski)",
+    "mp."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "Anno 1671 Die 26 Januarij Na Seymiku Ge-",
+    "neralnym Ziem Pruskich w Grudziąndzu Vchwalonych Pobo-",
+    "row Jedenastu Trzecią y ostatnią Rathę Poborow Dwa za-",
+    "płacieli Jch Mść Panowie Possessorowie Tunkla od morgow",
+    "11½ Sum(ma) fl. 1. gr 4 szelągow 2. Quietantur w Choynicach",
+    "Die Vltima Mensis Martij Anno vt supra.",
+    "Barthłomiey Kalsztyn Stolinskj",
+    "Sąd[?] Ziem(ski) y P Człuch(owski) mp."
+   ]
+  }
+ ],
+ "streszczenie": "Dwa kwity z Chojnic, które posiadaczom Tunkla wystawił Bartłomiej Kalsztyn Stoliński za podatek od 11½ morga, uchwalony na sejmikach generalnych w Grudziądzu. Strona 6: 8 listopada 1672 r. pierwsza rata, sześć z dziesięciu poborów uchwalonych 10 października 1672 r., 3 floreny 14 groszy. Strona 7: 31 marca 1671 r. trzecia i ostatnia rata, dwa z jedenastu poborów uchwalonych 26 stycznia 1671 r., 1 floren 4 grosze 2 szelągi.",
+ "osoby": [
+  [
+   "Barthłomiey Kalsztyn Stolinskj",
+   "Bartłomiej Kalsztyn Stoliński",
+   "urzędnik ziemski (zapewne sędzia) i zapewne poborca, wystawca kwitów",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Grudziądz",
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1671-01-26",
+  "1671-03-31",
+  "1672-10-10",
+  "1672-11-08"
+ ],
+ "uwagi": "Skrót urzędu „S Z y P Człu:” (na stronie 7 „Sąd Ziem: y P Człuch:”) to zapewne „sędzia ziemski i poborca człuchowski”; rozwinięcie niepewne. Ostatnią cyfrę roku na stronie 7 czytam 1: pisana jest jak „j” z kropką, nie jak 5. Kwoty zgadzają się ze sobą: jeden pobór od 11½ morga to 17⅓ grosza (52 szelągi). Dalsze raty poborów z 1672 r. są na skanie 6. Znak złotego (florena) oddano jako „fl”, znak grosza jako „gr”. Dzisiejsze położenie Tunkla nieustalone, więc nie ma go w polu miejsc. Blada litera „P” to późniejszy ołówek."
+}

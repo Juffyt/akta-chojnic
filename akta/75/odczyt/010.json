@@ -1,0 +1,51 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "Anno 1681 Die 10 Mens(is) Decembris. Na Seymiku Ge-",
+    "neralnym Ziem Pruskich w Malborku Vchwalonych Poborow Osm",
+    "ktore ze mens Laudi miec chce aby te Poborow Osm secundum Tha-",
+    "ryffam ante bellum Sueticum vsitatam płacone beły adimplendo",
+    "tedy eandem Laudi mentem Jchmść Panowie Choyniczanie iako Hæredes",
+    "Tunkla z ktorych to Dobr antiquitus to iest Anno 1643 simpla curre-",
+    "bat od włok Folwarkonych[?] N(umer)o 12½ et efficiebat fl. 6. gr 7½ sim-",
+    "pla zas terasnieysza quarta parte simplæ antiquæ sumpta efficit",
+    "fl 1. gr 16. denar(iorum) 13½ oddali tedy Jchmść in summa na tę Po-",
+    "borow Osm Złotych Dwanascie groszy Czterynascie. Quie-",
+    "tantur w Choynicach Die 30 Me(n)s(is) Maij A(nn)o 1682.",
+    "Na Jchmsciow PP Posłow fl 1.",
+    "Barthłomiey Kalsztyn Stolinskj P Człu(chowski) mp"
+   ]
+  }
+ ],
+ "streszczenie": "Bartłomiej Kalsztyn Stoliński kwituje w Chojnicach 30 maja 1682 r. chojniczan, dziedziców Tunkla, z ośmiu poborów uchwalonych na sejmiku generalnym w Malborku 10 grudnia 1681 r. Pojedyncza stawka z 1643 r., sprzed wojny szwedzkiej, wynosiła od 12½ włóki folwarcznej 6 florenów 7½ grosza, a obecna to jej czwarta część: 1 floren 16 groszy 13½ denara. Razem zapłacili 12 złotych 14 groszy, a na posłów 1 floren.",
+ "osoby": [
+  [
+   "Barthłomiey Kalsztyn Stolinskj",
+   "Bartłomiej Kalsztyn Stoliński",
+   "zapewne poborca, wystawca kwitu",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1643",
+  "1681-12-10",
+  "1682-05-30"
+ ],
+ "uwagi": "Numer 13 ołówkiem na tekście w prawym górnym rogu. Kwoty: 8 × 1 fl 16 gr 13½ denara daje dokładnie 12 fl 14 gr (licząc 18 denarów na grosz); czwarta część z 6 fl 7½ gr byłaby nieco wyższa (1 fl 16⅞ gr), ale liczby w rękopisie są wyraźne. „Folwarkonych” odczytano tak, jak wygląda zapis (tak samo na skanie 9). W „Choyniczanie” litera po „c” to wydłużony znak, zapewne „z”. Znak przy liczbie włók poprawiany, zapewne „No” (numero). Dopisek o posłach stoi w ostatnim wierszu po lewej, obok podpisu. Nad datą mały krzyżyk. Po lewej pusty odwrót (numer 12) kwitu ze strony 11, pismo przebija. Skrót „P” przed „Człuch:” to zapewne „poborca” (kwituje z poborów), ale możliwe też inne rozwinięcie. Znak złotego (florena) oddano jako „fl”, znak grosza jako „gr”. Dzisiejsze położenie Tunkla nieustalone, więc nie ma go w polu miejsc. Blada litera „P” to późniejszy ołówek."
+}

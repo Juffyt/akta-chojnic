@@ -1,0 +1,64 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "10",
+   "tekst": [
+    "Cisz Jchmść Possessores Tunkla wtorą Rathę de",
+    "Numero 24 Poborow dziewięc zapłacieli od tychze",
+    "11½ Morgow 5 fl. 6 gr. Quietan(tur) w Choyn",
+    "cach Die 14 Mens(is) Septe(m)b(ris). Anno vt sup(ra).",
+    "Jdem qui supra",
+    "mp."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "Anno 1679 Die 14 Mens(is) Julij Na Seymiku Ge-",
+    "neralnym Ziem Pruskich w Malborku vchwalonych Poborow",
+    "Piętnascie zapłacieli Jchmść Panowie Possessorowie Tunkla",
+    "secundum mentem Laudi et Noua Abiurata Feria Quinta ante",
+    "Festum Sanctorum Simonis et Judæ Apostolorum proxima Anno",
+    "currenti 1679 in Castro Skarseuiensi expedita od morgow Folwar-",
+    "konych[?] osmnastu Złotych Szesc groszy 22½. Quietan(tur) w Choy-",
+    "nicach Die 20 Mens(is) Nouemb(ris) Anno vt supra 1679.",
+    "Cisz Jch Mść oddali Dworowego[?] na Jchmsciow",
+    "PP Posłow fl 1.",
+    "Barthłomiey Kalsztyn",
+    "Stolinskj P. Człu(chowski) mp."
+   ]
+  }
+ ],
+ "streszczenie": "Dwa kwity z Chojnic dla posiadaczy Tunkla. Strona 10: 14 września 1678 r. zapłacili drugą ratę, dziewięć z 24 poborów, od 11½ morga 5 florenów 6 groszy. Strona 11: 20 listopada 1679 r. Bartłomiej Kalsztyn Stoliński kwituje ich z piętnastu poborów uchwalonych w Malborku 14 lipca 1679 r.; od osiemnastu morgów folwarcznych, według nowego zaprzysiężonego wykazu złożonego w grodzie skarszewskim, dali 6 złotych 22½ grosza, a do tego 1 floren na posłów.",
+ "osoby": [
+  [
+   "Barthłomiey Kalsztyn\nStolinskj",
+   "Bartłomiej Kalsztyn Stoliński",
+   "zapewne poborca, wystawca kwitów",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Skarszewy",
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1678-09-14",
+  "1679-07-14",
+  "1679-10-26",
+  "1679-11-20"
+ ],
+ "uwagi": "Strona 10 to odwrocie kwitu ze skanu 8 (strona 9), stąd rok „vt supra” = 1678 i ten sam wystawca „qui supra”. Czwartek przed świętem Szymona i Judy (28 października) wypadł w 1679 r. 26 października. Na stronie 10 „Choyn|cach” (na przełomie wierszy) bez „i”, tak w rękopisie. „Folwarkonych” odczytano tak, jak wygląda zapis (tak samo na skanie 10), chodzi o „folwarkowych”. Słowo „Dworowego” (nazwa drobnej opłaty na posłów) niepewne w środku. Dopisek o opłacie na posłów stoi po lewej, obok podpisu. Kwoty się zgadzają: 9 poborów po 17⅓ grosza to 156 groszy. Nad datą na stronie 11 mały krzyżyk; górna połowa tej karty pusta. Skrót „P” przed „Człuch:” to zapewne „poborca” (kwituje z poborów), ale możliwe też inne rozwinięcie. Znak złotego (florena) oddano jako „fl”, znak grosza jako „gr”. Dzisiejsze położenie Tunkla nieustalone, więc nie ma go w polu miejsc. Blada litera „P” to późniejszy ołówek."
+}

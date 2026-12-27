@@ -1,0 +1,45 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "Cisz Jchmść PP Possessorowie Tunkla wtorą Ra-",
+    "thę de numero Decem Poborow Trzy zapłacieli od mor-",
+    "gow 11½ Sum(ma). fl. 1. gr 22. Quietantur w Choy-",
+    "nicach Die 2 Me(n)s(is) Febr(uarii) Anno 1673.",
+    "Jdem qui sup(ra) mp",
+    "Cisz Jchmść PP: Possessorowie Tunkla Trzecią y ostatnią Ra-",
+    "thę Pobor ieden de numero Decem cum nouis Abiuratis zapłacieli Sum(ma)",
+    "od Morgow 3½ gr 5. denar(iorum) 3. Quietan(tur) w Choynicach die 24",
+    "Januarij Anno 1674.",
+    "Jdem q(ui) sup(ra) mp."
+   ]
+  }
+ ],
+ "streszczenie": "Dwa kwity z Chojnic dla posiadaczy Tunkla za podatek (pobór) z dziesięciu uchwalonych poborów. 2 lutego 1673 r. zapłacili drugą ratę, trzy pobory od 11½ morga: 1 floren 22 grosze. 24 stycznia 1674 r. zapłacili trzecią i ostatnią ratę, jeden pobór według nowych zaprzysiężonych wykazów, od 3½ morga: 5 groszy 3 denary.",
+ "osoby": [
+  [
+   "Jdem qui sup(ra)",
+   "Bartłomiej Kalsztyn Stoliński",
+   "zapewne poborca, wystawca kwitów",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1673-02-02",
+  "1674-01-24"
+ ],
+ "uwagi": "Wystawca podpisał się tylko „Jdem qui supra” (ten sam co wyżej); nazwisko wzięto z kwitu na pierwszą ratę tych samych dziesięciu poborów (strona 6, skan 7), pisanego tą samą ręką. Tunkel to dobra miasta (skan 10 nazywa chojniczan ich dziedzicami), zapewne ten sam „Tunkel”, którego młyn jest w jednostce 68 (skan 17); T jest takie samo jak w „Trzy” i „Trzecią”, a F w „Febr” ma poprzeczkę. Stawka 1 fl 22 gr za trzy pobory zgadza się z pierwszą ratą. Po lewej odwrocie kwitu ze skanu 5 (numer 4) bez tekstu, z przebijającym pismem, podklejone skrawkami współczesnego drukowanego formularza archiwum („Uwagi: Pozycje oznaczone gwiazdką wypełnia dyżurny, pozostałe – zamawiający.”) i pieczątką archiwum; druku nie przepisano osobno. Znak złotego (florena) oddano jako „fl”, znak grosza jako „gr”. Dzisiejsze położenie Tunkla nieustalone, więc nie ma go w polu miejsc. Blada litera „P” to późniejszy ołówek."
+}
