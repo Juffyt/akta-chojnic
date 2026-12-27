@@ -1,0 +1,98 @@
+{
+ "skan": 45,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "70",
+   "tekst": [
+    "es wohl nicht füglich entbehren; Der ich nach schön„",
+    "„ster empfehlung, an Ewr WohlEdl(en) allerseits, beÿ",
+    "nochmahliger offerirung meiner jederZeit willi„",
+    "„gen dienste, beharre",
+    "Ewr Wohl. Edl(e)n",
+    "Meiner Insonders EhrenVest, Hochgeehrt",
+    "Großgünstigen Herren",
+    "Dantzieg, d(en) 5t(en) April",
+    "1717.",
+    "Gantz dienstergeb(ener) D(iener)[?]",
+    "DSchüller"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "71",
+   "tekst": [
+    "{[...] 1727}",
+    "Actum Conicii coram Judi-",
+    "cio Scabinali Civili, die deci-",
+    "ma octava mensis Julii, Anno",
+    "Domini Millesimo Septingen-",
+    "tesimo vigesimo Septimo.",
+    "Coram Judicio Scabinali actisq(ue) p(raese)ntibus R(egi)æ Civit(a)tis Conicen(sis)",
+    "comparens p(e)r(sona)l(i)t(e)r G(e)n(er)osa Catharina de Przewoskie",
+    "Zawadzka, G(e)n(er)osi Jacobi Zawadzki consors legitima,",
+    "in personali eiusdem mariti sui et Adm(odum) R(evere)ndi Vla-",
+    "dislai Jacobi bini nominis Przewoski Canonicorum Regu„",
+    "larium Professi, fratris sui germani autoritate et assi-",
+    "stentia, sana (etc.) recedendo (etc.) recognovit. Quia Ipsa",
+    "de Summa Octingentorum floren(orum) polon(icalium) mon(etæ) pruthen(icæ),",
+    "ex Summa originali Duorum Millium floren(orum) polon(icalium)",
+    "eiusdem monetæ pruth(enicæ) Sibi Recognoscenti inscriptio-",
+    "ne manuali, de actu eius Friedlandiæ in crastino",
+    "S. Joannis Baptistæ Anno Domini millesimo",
+    "septingentesimo decimo qvinto inscripta, et ad",
+    "solvendum assecurata, proveniente, sibiq(ue) Recognoscenti",
+    "die hodierna in actu contenta realiter exoluta, Specta„",
+    "bilem Magistratum totamq(ue) Communitatem Civi„",
+    "tatis S(acr)æ R(egi)æ M(aies)t(a)tis Fridlanden(sis) quietat absolvit",
+    "et liberum mittit, nihil amplius iuris, tituli, præten-",
+    "sionis"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej zakończenie listu D. Schüllera z Gdańska z 5 kwietnia 1717 r. do rady Chojnic (początek na skanach 43-44). Po prawej łaciński wpis chojnickiego sądu ławniczego z 18 lipca 1727 r.: Katarzyna z Przewoskich Zawadzka, w asyście męża Jakuba i brata Władysława Jakuba Przewoskiego, kanonika regularnego, kwituje miasto Debrzno z 800 złotych polskich monety pruskiej, części z 2000 złotych zapisanych jej 25 czerwca 1715 r.",
+ "osoby": [
+  [
+   "DSchüller",
+   "David Schüller",
+   "autor listu, pośrednik miasta",
+   "Gdańsk"
+  ],
+  [
+   "Catharina de Przewoskie\nZawadzka",
+   "Katarzyna Zawadzka z domu Przewoska",
+   "szlachcianka, wierzycielka miasta Debrzna, zeznająca",
+   ""
+  ],
+  [
+   "Jacobi Zawadzki",
+   "Jakub Zawadzki",
+   "szlachcic, mąż Katarzyny",
+   ""
+  ],
+  [
+   "Vla-\ndislai Jacobi bini nominis Przewoski",
+   "Władysław Jakub Przewoski",
+   "kanonik regularny, brat Katarzyny Zawadzkiej",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Chojnice",
+  "Debrzno"
+ ],
+ "daty": [
+  "1717-04-05",
+  "1727-07-18",
+  "1715-06-25"
+ ],
+ "uwagi": "Friedland („civitas Sacrae Regiae Maiestatis Fridlandensis”) rozumiem jako Debrzno (Preußisch Friedland). Data 25 czerwca 1715 r. przeliczona ze święta: „in crastino S. Joannis Baptistæ”, nazajutrz po św. Janie. Dwa znaki po „sana” i „recedendo” oddano jako „(etc.)”. Ostatni wyraz „sionis” to dokończenie słowa „prætensionis”; dalszy ciąg aktu na następnym skanie. Nad aktem późniejszy dopisek ołówkiem: nieczytelne słowo (może „April”) i rok 1727; starszy numer karty skreślony (69 albo 67). Zakończenie tytułu nad podpisem Schüllera przechodzi w zakrętas, odczyt „D(iener)” niepewny. Pod numerem 70 cyfra 13 i przebijający lustrzanie numer 15. Imię Davida Schüllera wzięto z jego listu z 1723 r. (skan 23), tu jest tylko „D”."
+}

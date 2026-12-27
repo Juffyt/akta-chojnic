@@ -1,0 +1,75 @@
+{
+ "skan": 42,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "francuski, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "66",
+   "tekst": [
+    "A Monsieur",
+    "Monsieur Le Præsident La",
+    "Ville Royale de Conitz",
+    "a Conitz"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "66a",
+   "tekst": [
+    "List D.Schüllera z Gdańska jako odpowiedź na list magi-",
+    "stratu chojnickiego z dnia 30 ~~[...]~~ {marca} w sprawie zwrotu resz[...]",
+    "ty pożyczki zaciągniętej w Gdańsku.Miasto Chojnice prosiło",
+    "o zmniejszenie kwoty 900 florenow.",
+    "Gdańsk nie zgadza się na to,lecz interweniuje w tej spra-",
+    "wie u wojewody chełmińskiego,u gen.F.Zoll de Ribińskiego,",
+    "by tenże namówił Garbowieckiego do ugody/acomodement/w spra-",
+    "wie całości życzonej kwoty/pro toto desiderato/=1600 flor.",
+    "Garbowiecki obiecał rozmawiać w w/w sprawie z wojewodą,",
+    "by nie powiększać nieszczęścia /umb nicht das übel zu ver-",
+    "grössern/.",
+    "Autor życzy miastu,by te pieniądze były ostatnią ratą/",
+    "dasz dieses Geld das letzte seyn möchte,so von Ihrer gutten",
+    "Stadt erpresset wird/.Pozatem nakłania miasto do dokonania",
+    "pewnej wpłaty,by potem nie musiało płacić więcej.",
+    "Dantzieg/!/,dnia 5 kwietnia 1717 r.",
+    "/-/D.Schüller."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej francuski adres listu do prezydenta królewskiego miasta Chojnice, z lakową pieczęcią. Po prawej współczesne maszynopisowe streszczenie listu D. Schüllera z Gdańska z 5 kwietnia 1717 r. w sprawie pieniędzy żądanych od Chojnic przez Garbowieckiego (oryginał na skanach 43-45).",
+ "osoby": [
+  [
+   "D.Schüller",
+   "David Schüller",
+   "autor listu, pośrednik miasta",
+   "Gdańsk"
+  ],
+  [
+   "Ribińskiego",
+   "Rybiński",
+   "wojewoda chełmiński, generał",
+   ""
+  ],
+  [
+   "Garbowieckiego",
+   "Garbowiecki",
+   "żądał od miasta pieniędzy",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1717-04-05",
+  "1717-03-30"
+ ],
+ "uwagi": "Prawa strona to współczesny maszynopis archiwum, nie rękopis z epoki. Streszczenie nie jest dokładne: w oryginale (skan 43) żądana ugoda to 600, nie 1600 florenów, a „F. Zoll” to źle odczytany skrót „F. ZeM:” (zapewne Feldzeugmeister, generał artylerii), nie nazwisko. Nazwa miesiąca pod słowem „marca” zabita na maszynie, nieczytelna; za liczbą 900 zabity jeden znak; słowo „resz[ty]” ucięte na brzegu kartki. Adres po lewej napisany pionowo, należy zapewne do listu Rosenrolla ze skanu 41 (karty 63-66); numer karty 66 poprawiany. U góry po lewej te same puste odwroty co na skanie 41 (karty 62 i 60b). Imię Davida Schüllera wzięto z jego listu z 1723 r. (skan 23)."
+}

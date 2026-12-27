@@ -1,0 +1,56 @@
+{
+ "skan": 43,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "67",
+   "tekst": [
+    "Wohl Edle, EhrenVeste,",
+    "Insonders Hochgeehrte Großgünstige Herren",
+    "Auf Ewr Wohl Edl(e)n unterm 30t(en) Marti",
+    "aus Konitz, an mich abgelaßenes Geehr(tes)[?]",
+    "Schreiben, habe ich mich wegen Ihrer gutten",
+    "Stadt, dehrer drangsal, und Geld geben",
+    "noch nicht aufhören wil / welches hertzl(ich)",
+    "beklage / beÿ Ihro Excell: dH. Wojewoden",
+    "von Culm, H. Gen: F. ZeM: von Ribinski,",
+    "eifrichst angenom̄en, umb dH. Garbowiec„",
+    "„ki zu einem Güttlichen accomodement",
+    "und auf annehmung pro toto desiderato,",
+    "f. 600: zu persvadiren, Alleine, dieser",
+    "H. Garbowiecki, hat sich keines weges",
+    "zu diesem ausspruche dH Wojewoden Excell:"
+   ]
+  }
+ ],
+ "streszczenie": "Początek listu D. Schüllera z Gdańska z 5 kwietnia 1717 r. do rady Chojnic, w odpowiedzi na jej pismo z 30 marca. Schüller wstawił się za miastem u wojewody chełmińskiego Rybińskiego, by nakłonić Garbowieckiego do ugody i przyjęcia 600 florenów za całe żądanie, lecz Garbowiecki nie chciał się na to zgodzić.",
+ "osoby": [
+  [
+   "Ribinski",
+   "Rybiński",
+   "wojewoda chełmiński, generał",
+   ""
+  ],
+  [
+   "Garbowiecki",
+   "Garbowiecki",
+   "żądał od miasta pieniędzy",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Chełmno"
+ ],
+ "daty": [
+  "1717-03-30"
+ ],
+ "uwagi": "Dalszy ciąg na skanach 44 i 45, tam data (5 kwietnia 1717) i podpis. Skrót „Gen: F. ZeM:” czytam jako „General Feldzeugmeister” (generał artylerii); maszynopis na skanie 42 ma tu „F. Zoll”. Kwota to 600 florenów: maszynopis podaje 1600, biorąc kreskę znaku florena za jedynkę. Skrót „Geehr(tes)” niepewny. Nad pierwszym wierszem cyfra 6, starszy numer karty 13 skreślony. Po lewej tylko odwrót maszynopisu ze skanu 42 (numer 66b), bez tekstu."
+}

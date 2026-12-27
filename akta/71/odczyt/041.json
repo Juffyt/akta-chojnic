@@ -1,0 +1,61 @@
+{
+ "skan": 41,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "63",
+   "tekst": [
+    "HochEdler EhrenVester Herr Præsident",
+    "Insonders HochzuEhrender Herr",
+    "Ich finde mich beehret durch Ew: HochEdlen Vorsorge, mit zwey Zuschrifften",
+    "E.E. Raths Von Conitz, sampt der Eingesandten 16. Rathe der -",
+    "Völlig geweßenen Septembre capitation, so Von dH. Johann",
+    "Krüger sampt einer Küchen provisie richtig erhalten, und da„",
+    "rauf an demselbigen außgeliewert die eingehabte General",
+    "Qvitenz, sampt der außgestellten Membrana Von E.E. Rath",
+    "über gedachtes Capital. Die Interessen seynd gleichfahls mir",
+    "Lauth E.E. Raths Zustechung[?], worden. Doch hatt mir die dilation",
+    "über begehrte frist nicht wenig beunruhiget; Weil aber",
+    "Künfftige abführungen richtiger mir Verheißen werden, Will",
+    "ich dieser Verheißung Succes bey der 17 Ratha mich Versehen.",
+    "Vor daß gesandte Küchen præsent, bekenne mich allen Dancks",
+    "und Wünsche daß mir Viehle gelegenheiten werden Könnte",
+    "E.E. Rath meine begührige consideration zu bezeügen. der ich",
+    "Mit allem Estime Verbleibe",
+    "Ew: WohlEdlen Meines HochzuEhrenden Herrn Præsidenten",
+    "dienstErgebenster diener",
+    "Dantzig d(en) 20 Xbris 1724 Johann Baptista Von Rosenroll"
+   ]
+  }
+ ],
+ "streszczenie": "List Johanna Baptisty von Rosenrolla z Gdańska z 20 grudnia 1724 r. do prezydenta (burmistrza) Chojnic: potwierdza odbiór przez Johanna Krügera szesnastej raty wrześniowego pogłównego wraz z odsetkami i „kuchennym” podarunkiem. Wydał za to pokwitowanie generalne i dokument dłużny rady; narzeka na opóźnienie i liczy na punktualną ratę siedemnastą.",
+ "osoby": [
+  [
+   "Johann\nKrüger",
+   "Johann Krüger",
+   "przekazał pieniądze i odebrał pokwitowanie",
+   ""
+  ],
+  [
+   "Johann Baptista Von Rosenroll",
+   "Johann Baptista von Rosenroll",
+   "wierzyciel miasta, autor listu",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Chojnice"
+ ],
+ "daty": [
+  "1724-12-20"
+ ],
+ "uwagi": "Rok czytam 1724 (ostatnia cyfra ma poprzeczną kreskę jak 4); współczesny maszynopis na skanie 40 podaje 1727. Słowo „Zustechung” niepewne (może „Zustehung”). „Membrana” to pergamin, czyli dokument dłużny. Prezydent nienazwany. Starszy numer karty 75 skreślony. Po lewej tylko puste odwroty: karta 62 (odwrót kwitu ze skanu 40, pismo przebija lustrzanie) i odwroty maszynopisów z numerem 60b; tekstu tam nie ma. Adres tego listu jest na skanie 42 (karta 66)."
+}
