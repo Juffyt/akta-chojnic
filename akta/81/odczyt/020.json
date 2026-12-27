@@ -1,0 +1,108 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "22",
+   "tekst": [
+    "Sp(ecta)b(i)lis Kohls nomine C(ivita)tis",
+    "Conicensis Contra Successores",
+    "Sonnenberg manifesta(tio)",
+    "1730. a(nn)o"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "-z niemieckiego-",
+    "Upoważnienie wydane od wszystkich 3 stanów miasta dele-",
+    "gatom : tytularnemu prazdentowi,Janowi Wolffowi,tytularne-",
+    "mu burmistrzowi,Szymonowi Buchholtzwi,przewodniczącym są-",
+    "du,Izajaszowi Senffowi i Janowi Henrykowi Kühnowi,oraz",
+    "Filipowi Jakubowi Tischerowi i Marcinowi Klattowi.",
+    "Wspomniane upoważnienie daje delegatom moc i władzę wy-",
+    "stępowania na rozprawie surrogatorskiej Swiętosława Rado-",
+    "wickiego w procesie o kwoty Sonnenbergowskie,najpierw",
+    "w kierunku przedłożenia wniosku o wyjątkowość forum.",
+    "W sedno sprawy natomiast delegaci nie powinni się zapu-",
+    "szczać ani też nie powinni niczego zaświadczać w praocesie",
+    "Gdyby natomiast mimo ~~ta~~ wyjątkowość forum w procesie miał",
+    "zapaść wyrok,delegaci powinni złożyć apelację do JKM,na-",
+    "wet gdyby takowa nie była dopuszona,i apelować przeciwko"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej nota na odwrocie manifestacji miasta Chojnic przeciw spadkobiercom Sonnenberga z 1730 r. Po prawej maszynopisowe streszczenie pełnomocnictwa trzech ordynków miasta dla delegatów na sprawę o pieniądze Sonnenbergów przed sędzią surogatorem Radowickim. Mają podnieść zarzut niewłaściwości sądu, nie wdawać się w istotę sprawy, a od wyroku apelować do króla.",
+ "osoby": [
+  [
+   "Kohls",
+   "Christian Friderich Kohlß",
+   "składa manifestację w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Sonnenberg",
+   "Sonnenberg",
+   "spadkobiercy, przeciw którym złożono manifestację",
+   ""
+  ],
+  [
+   "Janowi Wolffowi",
+   "Joann Wolff",
+   "prezydent, delegat miasta",
+   "Chojnice"
+  ],
+  [
+   "Szymonowi Buchholtzwi",
+   "Simon Buchholtz",
+   "burmistrz, delegat miasta",
+   "Chojnice"
+  ],
+  [
+   "Izajaszowi Senffowi",
+   "Esaias Senff",
+   "członek sądu, delegat miasta",
+   "Chojnice"
+  ],
+  [
+   "Janowi Henrykowi Kühnowi",
+   "Johann H. Kühn",
+   "członek sądu, delegat miasta",
+   "Chojnice"
+  ],
+  [
+   "Filipowi Jakubowi Tischerowi",
+   "Philipp Jacob Tischer",
+   "delegat miasta",
+   "Chojnice"
+  ],
+  [
+   "Marcinowi Klattowi",
+   "Martin Klatt",
+   "delegat miasta",
+   "Chojnice"
+  ],
+  [
+   "Swiętosława Rado-\nwickiego",
+   "Świętosław Radowicki",
+   "sędzia surogator starostwa człuchowskiego",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1730-07-13",
+  "1730"
+ ],
+ "uwagi": "Karta 22 to odwrocie manifestacji ze skanów 18-19 (ten sam znak „#” u góry). Po prawej współczesny maszynopis archiwum leżący na karcie 23; ciąg dalszy na skanie 21. Rękopis niemieckiego pełnomocnictwa wystaje spod kartki, a w całości jest na skanie 21, dlatego go tu nie powtórzono; stamtąd pochodzi data 13 lipca. Według rękopisu Senff i Kühn to „Gerichtsverwandte”, czyli członkowie sądu, nie przewodniczący. „Wyjątkowość forum” to zarzut niewłaściwości sądu (exceptio fori). „prazdentowi”, „Buchholtzwi”, „praocesie”, „dopuszona” tak w maszynopisie. Starsza liczba 37 na karcie 23 przekreślona."
+}

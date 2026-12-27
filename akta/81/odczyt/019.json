@@ -1,0 +1,94 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20",
+   "tekst": [
+    "indemnem et Securam tam qvoad ipsam Summam origin[...]",
+    "lem qvam expensas causandas p(ræ)stent, sedulo efflagitavi[...]",
+    "atq(ue) reqvisivit. Verum qvoniam ijdem Successores in Ducat[...]",
+    "Pomeraniæ existentes, dictis prætensionibus Celsissimæ Prin[...]",
+    "cipis in hunc usq(ue) diem non satisfaciunt, arresti relaxationem",
+    "non impetrant, Inscriptionem qvoq(ue) C(ivita)tis retinent, neq(ue)",
+    "ad reqvisitionem ejusdem Sp(ecta)b(i)lis Magistratus directè respo[...]",
+    "dent, verum diffugijs laborantes responsionem differun[...]",
+    "proinde obviando omnibus incommodis damnis et ex-",
+    "pensis, qvæ exinde qvavis ratione via et modo propull[...]",
+    "lare redundare emanare atq(ue) exoriri possunt, ac poterin[...]",
+    "idem qvi Supra manifestans nomine Suorum Princip[...]",
+    "lium Suprascriptorum eorundemq(ue) Successorum in et Co[...]",
+    "tra toties memorati Sonnenberg Successores in forma juris",
+    "plenissima Solennissime manifestatus est manifestaturq(ue)",
+    "præsentibus. Cujus qvidem Manifestationis augen(di) am[...]",
+    "plean(di) Corrigen(di) melioran(di) cassan(di) aliamq(ue) in ejus locu[...]",
+    "Substituen(di) ple[...]n sibi in toto reservat facultatem et po[...]",
+    "testatem. In [...] fidem Sigillum C(ivita)tis S(acr)æ R(egi)æ M(ajesta)tis",
+    "Tucholien(sis) [...]pressum est.",
+    "Ex Protocollo Actorum",
+    "Judicij C(ivita)tis Tucholien(sis) extra[...]",
+    "didit",
+    "VZdowski mpp[?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "Wyciąg z protokolarza sądu cywilnego adwokackiego w Tu-",
+    "choli z dnia 10 lipca 1730 r.",
+    "Księżna Radziwiłłowa,kanclerzyna litewska i starościna ~~z~~",
+    "człuchowska miała od dawna pewne pretensje pieniężne wzglę-",
+    "dem b.administratora starostwa człuchowskiego,Chrystiana",
+    "Sonnenberga.Kwota ta została zdeponowana w ratuszu chojnic",
+    "kim i zabezpieczona do wypłaty przez woźnego koronnego i 2",
+    "ze szlachty.W roku 1727 dnia 15 kwietnia księżna kazała",
+    "sobie zdeponowaną kwotę wydać i wypłacić.O fakcie tym ma-",
+    "strat zawiadomił sukcesorów Sonnenberga dwukrotnie i osta-",
+    "tecznie dnia 28 czerwca b.r.",
+    "Ponieważ jednak sukcesorzy ci,zamieszkali na terenie",
+    "na terenie księstwa pomorskiego,nie zadośćuczynili księż-",
+    "nej z tytułu jej pretensji i nie prosili o zwolnienie spod"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie manifestacji miasta Chojnic przeciw spadkobiercom Sonnenberga, mieszkającym w Księstwie Pomorskim. Nie zaspokoili oni roszczeń księżnej, nie uzyskali zdjęcia aresztu, zatrzymują miejski zapis dłużny i zwlekają z odpowiedzią. Wyciąg z akt sądu w Tucholi poświadczono pieczęcią miasta; obok leży jego polskie streszczenie maszynowe.",
+ "osoby": [
+  [
+   "VZdowski",
+   "",
+   "podpisał wyciąg z akt sądu",
+   "Tuchola"
+  ],
+  [
+   "Radziwiłłowa",
+   "Anna Radziwiłł",
+   "księżna, kanclerzyna litewska, starościna człuchowska",
+   ""
+  ],
+  [
+   "Chrystiana\nSonnenberga",
+   "Christian Sonnenberg",
+   "dawny administrator starostwa człuchowskiego, zmarły",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Tuchola",
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1730-07-10",
+  "1727-04-15",
+  "1730-06-28"
+ ],
+ "uwagi": "Początek rękopisu na skanie 18. Prawy brzeg karty 20 ginie w oprawie, stąd brak końcówek wierszy; część tekstu u dołu zasłania papierowa nakładka pieczęci miasta Tucholi. Podpis „VZdowski” niepewny (może Uzdowski), dlatego bez formy ujednoliconej. Po prawej współczesny maszynopis archiwum leżący na karcie 21; tekst urywa się w pół zdania. Maszynopis odbiega od rękopisu: „judicium advocatiale” to sąd wójtowski, nie „adwokacki”, a 15 kwietnia 1727 r. pieniądze obłożono aresztem, wypłaty zaś księżna zażądała później. „mastrat” i powtórzone „na terenie” tak w maszynopisie."
+}

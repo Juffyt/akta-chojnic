@@ -1,0 +1,78 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "19",
+   "tekst": [
+    "Actum Tucholiæ Coram Judicio Civili",
+    "Advocatiali Tucholiensi Die Decima",
+    "Mensis Julij Anno Domini Millesi",
+    "mo Septingentesimo Trigesimo.",
+    "Ad Judicium Actaq(ue) præsentia Civilia Advocatialia Tu-",
+    "choliensia personaliter veniens Sp(ecta)b(i)lis Christianus Fride",
+    "ricus Kohls Consul Civitatis S(acr)æ R(egi)æ M(ajesta)tis Conicensis nomi",
+    "ne et Speciali ex Commisso Sp(ecta)b(i)lis Magistratus Honorati",
+    "Judicij Scabinalis tum tertij Ordinis, atq(ue) totius Commu-",
+    "nitatis ejusdem C(ivita)tis qvam primum innotuit de infra",
+    "scriptis, illico Solennem præcavendo omnimodæ Secu-",
+    "ritati infert manifestationem idq(ue) in eo. Qvia Celcissima",
+    "Princeps Anna Radziwiłłowa Suprema Cancellaria Magni",
+    "Ducatus Litthvaniæ Capitanea Człuchovien(sis) habens certas-",
+    "qvasdam prætensiones, ad olim Sp(ecta)b(i)lis Christiani Sonenberg",
+    "Administratoris qvondam Cap(itanea)tus Człuchoviensis Successores-",
+    "Summam qvandam, eosdem Successores Concernentem in",
+    "Prætorium dictæ C(ivita)tis locatam et inscriptione manuali ori",
+    "ginali ad solvendum assecuratam, per Ministerialem R(eg)ni",
+    "ac duos Nobiles Anno Millesimo Septingentesimo Vige-",
+    "simo Septimo die decima qvinta Aprilis arresto innoda-",
+    "vit et Subsecuto tempore eandem Summam unacum-",
+    "provisionibus Sibi extradi et exolvi jussit; qvæ omnia",
+    "p(ræ)fatus Sp(ecta)b(i)lis Magistratus ad notitiam Successorum p(ræ)-",
+    "memorati Sonnenberg tempestive duabus vicibus et ulti",
+    "mario, die vigesima Octava Mensis Junij anno Currente",
+    "deduxit atq(ue) ut ipsi Civitatem Conicensem ex ratione",
+    "qvod Inscriptionem C(ivita)tis super istam Summam possideant"
+   ]
+  }
+ ],
+ "streszczenie": "Początek manifestacji złożonej 10 lipca 1730 r. przed sądem wójtowskim w Tucholi przez Christiana Friedricha Kohlsa w imieniu magistratu, ławy, trzeciego ordynku i całej gminy Chojnic. Anna Radziwiłłowa, mając roszczenia do spadkobierców Christiana Sonnenberga, dawnego administratora starostwa człuchowskiego, 15 kwietnia 1727 r. obłożyła aresztem ich pieniądze złożone w chojnickim ratuszu, a później kazała je sobie wypłacić. Magistrat zawiadamiał o tym spadkobierców, ostatnio 28 czerwca 1730 r.",
+ "osoby": [
+  [
+   "Christianus Fride\nricus Kohls",
+   "Christian Friderich Kohlß",
+   "burmistrz lub rajca (Consul), składa manifestację w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Anna Radziwiłłowa",
+   "Anna Radziwiłł",
+   "księżna, kanclerzyna wielka litewska, starościna człuchowska",
+   ""
+  ],
+  [
+   "Christiani Sonenberg",
+   "Christian Sonnenberg",
+   "dawny administrator starostwa człuchowskiego, zmarły",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Tuchola",
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1730-07-10",
+  "1727-04-15",
+  "1730-06-28"
+ ],
+ "uwagi": "Ciąg dalszy na skanie 19. „Celcissima” i pisownia „Sonenberg” obok „Sonnenberg” tak w rękopisie. Po lewej pusta karta 18 (odwrocie karty 17). U góry karty 19 znak „#” i starsza liczba przekreślona ołówkiem, u dołu ołówkiem archiwalna data 10.7.1730."
+}
