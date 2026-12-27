@@ -1,0 +1,47 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "Ja nizey podpisany laię[?] tę Kwit Miasteczku J. K. Mści Chonic na",
+    "zlotich polskich sto, ktore pro Mense Martio wedle ordinacyiey",
+    "Ich M P P. Commissarzow J K Mści w Thoruniu d. 25 Februarij na prowi=",
+    "zią Guarnizunow Pruskich nalezaly, poniewaß są zaplacone. Na co",
+    "dla pewnosci[?] przy piecięci moiey się podpisuię. Dan we Tczewie",
+    "dnia 15 Miesiąca Marca 1661 Roku.",
+    "Jan Ignacy Bąkowski Podk(omorz)y",
+    "Chełmiń(ski) J K Mci Commis(sarz)",
+    "A(nn)o. 1661. d(en) 15 Martij [...]",
+    "gegeben [...] fl[?] –"
+   ]
+  }
+ ],
+ "streszczenie": "Jan Ignacy Bąkowski, podkomorzy chełmiński i komisarz królewski, kwituje w Tczewie 15 marca 1661 r. miasteczko Chojnice z zapłaty 100 złotych polskich za marzec na zaopatrzenie garnizonów pruskich, według postanowienia komisarzy królewskich w Toruniu z 25 lutego. Pod spodem niemiecki dopisek o zapłacie z tą samą datą.",
+ "osoby": [
+  [
+   "Jan Ignacy Bąkowski",
+   "Jan Ignacy Bąkowski",
+   "podkomorzy chełmiński, komisarz królewski, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Tczew",
+  "Toruń",
+  "Chojnice"
+ ],
+ "daty": [
+  "1661-02-25",
+  "1661-03-15"
+ ],
+ "uwagi": "Tekst kwitu pisała inna ręka niż podpis, z błędami: „laię” (zamiast „daię”), „tę Kwit”, „Chonic”, „piecięci”. W słowie „pewnosci” jedna litera poprawiana lub skreślona. Jedynka na końcu roku pisana jak „j”. Początki obu wierszy podpisu częściowo giną w oprawie. W niemieckim dopisku (trzecia ręka) nie odczytałem ostatniego słowa pierwszego wiersza (przy brzegu karty, wygląda jak „Peinlgi” lub „Quitgi”) ani znaku przed „fl” (jedna zalana litera z kreską u góry, możliwe, że liczba 100). Na dole numer 8 w kółku. Na lewej stronie tylko przebija podpis ze skanu 22 (karta 14, pusty odwrót)."
+}

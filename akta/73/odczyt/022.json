@@ -1,0 +1,42 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "Ja nizey podpisany Daię ten Kwit Miastu J K Mci Choynicom na złotych",
+    "Polskich sto ktore z woli J K Mci wedle assignacyiey moiey na prowizią",
+    "guarnizanow Pruskich pro Mense Februario nalezały poniewasz są zapła:",
+    "cone. Na co dla pewnosci przy pieczęci moiey się podpisuię. Dan",
+    "w Elbiągu dnia 13[?] M(iesią)ca Luteg(o) [...] roku.",
+    "Jan Ignacy Bąkowski Podk(omorz)y",
+    "Chelmiń(ski) J K Mci Commis(sarz)"
+   ]
+  }
+ ],
+ "streszczenie": "Jan Ignacy Bąkowski, podkomorzy chełmiński i komisarz królewski, kwituje w Elblągu w lutym 1661 r. miasto Chojnice z zapłaty 100 złotych polskich, należnych za luty na zaopatrzenie garnizonów pruskich.",
+ "osoby": [
+  [
+   "Jan Ignacy Bąkowski",
+   "Jan Ignacy Bąkowski",
+   "podkomorzy chełmiński, komisarz królewski, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Elbląg",
+  "Chojnice"
+ ],
+ "daty": [
+  "1661-02"
+ ],
+ "uwagi": "Rok zakrywa papierowa osłona pieczęci, widać tylko górne końce ostatnich cyfr; 1661 podano według maszynopisu na skanie 19 i sąsiednich kwitów. Dzień czytam 13, ale pierwsza kreska łączy się z trójką, więc możliwe też samo 3. Początki obu wierszy podpisu („Ja”, „Ch”) częściowo giną w oprawie. „Commis(sarz)” przechodzi w zakrętas. Na dole numer 7 w kółku. Strona lewa bez tekstu."
+}

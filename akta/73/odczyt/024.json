@@ -1,0 +1,26 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "Kwit Choynicom na f[?] 100."
+   ]
+  }
+ ],
+ "streszczenie": "Odwrót kwitu Jana Ignacego Bąkowskiego ze skanu 23 (karta 15) z dopiskiem: kwit Chojnicom na 100 złotych.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Znak przed liczbą, podobny do „R”, to zapewne skrót złotych; kwotę potwierdza kwit na skanie 23 („sto”). Zera pisane otwarto, jak „v” i „o”. Na dole przebija lustrzanie niemiecki dopisek ze skanu 23, pośrodku ślad pieczęci. Na prawym brzegu widać skrawek kwitu ze skanu 25 (numer 9 w kółku), przepisanego tam."
+}
