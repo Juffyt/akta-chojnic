@@ -1,0 +1,54 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "{62 23/8}",
+    "{Ab[...]}",
+    "Ją nizey podpisaney Zęznawąm tym Scryptem moim",
+    "zę mi się doszycz stało od Miasta Jk M: Choy:",
+    "nicz względęm terazniejszego wybierania Chleba",
+    "ktorey iest postanowiony w kolę Generalnym od",
+    "prawuiączym się die 3tia skonczonym 6to July",
+    "w Jedrzeiowie iż wziąłęm od tegosz Miasta",
+    "w Zwysz mianowanego złotych Polskich. Ty-",
+    "sziącz Na czo się rekąm swąm podpiszuie.",
+    "Działo się 23",
+    "Augusty 1662",
+    "Piotr Skąpski",
+    "Deputat Choręgwi",
+    "Wielmoznego[?] Jmci Pana",
+    "Podkomorzego Pomorskiego",
+    "z Woyska Jk Mci"
+   ]
+  }
+ ],
+ "streszczenie": "Piotr Skąpski, deputat chorągwi podkomorzego pomorskiego w wojsku królewskim, kwituje 23 sierpnia 1662 r. odbiór od miasta Chojnice tysiąca złotych polskich. Pieniądze należały się za wybieranie „chleba” (utrzymania dla wojska), postanowione w kole generalnym w Jędrzejowie, które zaczęło się 3 i skończyło 6 lipca.",
+ "osoby": [
+  [
+   "Piotr Skąpski",
+   "Piotr Skąpski",
+   "deputat chorągwi podkomorzego pomorskiego, wystawca pokwitowania",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Jędrzejów"
+ ],
+ "daty": [
+  "1662-07-03",
+  "1662-07-06",
+  "1662-08-23"
+ ],
+ "uwagi": "Dwa pierwsze wiersze to późniejsze dopiski: ołówkowa data (62, 23/8, czyli 23 sierpnia 1662) i nieodczytane, blade słowo zaczynające się od „Ab”. Pisarz stawia „cz” w miejsce „c” („doszycz”, „czo”, „Tysziącz”) i zbędne ogonki; litery ę i ą trudno odróżnić, dlatego nazwisko „Skąpski” dałoby się czytać także „Skępski” (maszynopis na skanie 30 i dopisek na skanie 32 mają ą). W słowie „Wielmoznego” po „l” jest dodatkowa wysoka laska, może „Wielkmoznego”. Końcówka „to” przy dacie „6to” poprawiana. Maszynopis na skanie 30 nazywa podkomorzego „Józefem Lasem”, ale rękopis nie podaje jego nazwiska: jest tu tylko „Jmci Pana”. Na dole numer 14 w kółku i ołówkowa litera H. Po lewej odwrocie maszynopisu ze skanu 30, bez nowego tekstu."
+}

@@ -1,0 +1,50 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": [
+    "/29/",
+    "Eliasz Łącki,o.6 L.I.K.M.,kwituje odbiór w dniu 22 listo-",
+    "pada 1662 r.od miasta Chojnice kwoty 1200 zł pol.",
+    "/-/Eliasz Łącki",
+    "/7/",
+    "Eliasz Łącki,jako dowódca pułku konnicy,stacjonującego",
+    "w Chojnicach,kwituje miastu w dniu 24 listopada 1662 r.całko-",
+    "wite wywiązanie się z obowiązku spłaty hiberny,prosząc zara-",
+    "zem następców na swym stanowisku o nieturbowanie miasta żąda-",
+    "niem opłat,gdyż miasto jest rzetelnym płatnikiem na cele wojs",
+    "kowe.",
+    "Chojnice,dnia 24 listopada 1662 r.",
+    "/-/Eliasz Łącki",
+    "pułkownik JKM",
+    "/oieczęć herbowa/"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenia dwóch pokwitowań Eliasza Łąckiego dla Chojnic: z 22 listopada 1662 r. na 1200 złotych polskich i z 24 listopada 1662 r., w którym jako dowódca pułku konnicy potwierdza całkowitą spłatę hiberny.",
+ "osoby": [
+  [
+   "Eliasz Łącki",
+   "Eliasz Łącki",
+   "dowódca pułku konnego, wystawca pokwitowań",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1662-11-22",
+  "1662-11-24"
+ ],
+ "uwagi": "Współczesny maszynopis archiwum, nie rękopis z epoki; w „listo-” łącznik nabity na literę p, literówkę „oieczęć” zachowano. Rękopis drugiego pokwitowania (/7/) jest na skanie 35. Zapis „o.6 L.I.K.M.” to najpewniej źle odczytane „ob L J K M” z podpisu (litera b wzięta za cyfrę 6). Prośby do następców rękopis na skanie 35 nie zawiera: Łącki sam zobowiązuje się tam nie niepokoić miasta. Obok streszczeń ołówkowe numery 15 i 16 w kółkach. Po lewej odwrocie wcześniejszych kart bez tekstu."
+}

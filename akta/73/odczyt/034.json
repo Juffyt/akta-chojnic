@@ -1,0 +1,41 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "28",
+   "tekst": [
+    "/61/ Pokwitowanie wystawione miastu Chojnicom przez E.Łąc-",
+    "kiego w dniu 8 kwietnia 1663 r.stwierdzające całkowite wywią-",
+    "zanie się miasta z obowiązkowej hiberny.",
+    "Chojnice,dnia 8 kwietnia 1663 r.",
+    "/-/Eliasz Łącki",
+    "ob/erszter/6 L.JKM",
+    "/pieczęć herbowa/"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie pokwitowania Eliasza Łąckiego z 8 kwietnia 1663 r., które stwierdza, że miasto Chojnice całkowicie wywiązało się z obowiązkowej hiberny.",
+ "osoby": [
+  [
+   "Eliasz Łącki",
+   "Eliasz Łącki",
+   "dowódca pułku konnego, wystawca pokwitowań",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1663-04-08"
+ ],
+ "uwagi": "Współczesny maszynopis archiwum na odwrocie kartki ze skanu 33 (jej tekst przebija lustrzanie), nie rękopis z epoki. W „ob/erszter/6 L.JKM” cyfra 6 to najpewniej źle odczytana litera b z podpisu „ob L J K M” (zob. skan 35). Obok ołówkowy numer 17 w kółku. Po prawej brzeg karty z numerem 16, czyli rękopisu ze skanu 35."
+}

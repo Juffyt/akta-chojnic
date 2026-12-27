@@ -1,0 +1,35 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "26",
+   "tekst": [
+    "{Quittung[?] Peter",
+    "Skąmpski's über",
+    "Lieferung[?] d. St[?] Konitz}"
+   ]
+  }
+ ],
+ "streszczenie": "Odwrocie pokwitowania Piotra Skąpskiego ze skanu 31, puste poza późniejszym niemieckim dopiskiem ołówkiem: pokwitowanie Petera Skąmpskiego, zapewne za dostawę miasta Chojnice.",
+ "osoby": [
+  [
+   "Peter\nSkąmpski's",
+   "Piotr Skąpski",
+   "deputat wojskowy, wystawca pokwitowania",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Cały tekst to późniejszy dopisek ołówkiem, pisany pospiesznie; słowa „Quittung”, „Lieferung” i skrót „St” (Stadt) niepewne. Pismo ze skanu 31 lekko przebija. Po prawej wystaje brzeg maszynopisu, który w całości jest na skanie 33, więc go tu nie przepisano."
+}
