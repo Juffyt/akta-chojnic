@@ -1,0 +1,47 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "# 7",
+    "Na Dwor Xiązęcia Jmości Biskupa Warminskiego",
+    "wyszło owsa korcy. 12. Siana za złotych czte",
+    "ry groszy dziewięc, słomy pod konie za zło:",
+    "tych trzy, za ryby złoty ieden groszy osmi:",
+    "nascie za piwo złotych dwa groszy dwadzie",
+    "scia siedm. za wszystko nalezy in",
+    "Summa. f. 11. gl. 23. d(ie) 19. Junij",
+    "1745. Anno. Koniuszy. mppa"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek z 19 czerwca 1745 r. za to, co wydano na dwór księcia biskupa warmińskiego: 12 korców owsa, siano za 4 złote 9 groszy, słoma za 3 złote, ryby za 1 złoty 18 groszy i piwo za 2 złote 27 groszy, razem 11 złotych 23 grosze. Podpisał koniuszy.",
+ "osoby": [
+  [
+   "Biskupa Warminskiego",
+   "",
+   "książę biskup warmiński",
+   ""
+  ],
+  [
+   "Koniuszy",
+   "",
+   "koniuszy, podpisał rachunek",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1745-06-19"
+ ],
+ "uwagi": "Lewa strona to karta 42 ze skanu 32, zasłonięta odwróconą kartką maszynopisu (tekst maszynopisu na skanie 32); nic nowego. Wymienione kwoty dają razem 11 złotych 24 grosze, a w rękopisie wyraźnie jest suma 23 (tak też maszynopis); przy owsie nie podano ceny. Biskup nie jest nazwany z imienia; w 1745 r. był nim Adam Stanisław Grabowski. „Koniuszy” to raczej urząd niż nazwisko podpisującego, więc bez formy ujednoliconej. Rękopis nie podaje miejsca, Chojnice wpisał maszynopis. Podkreślenia pod „Biskupa Warminskiego” i rokiem są późniejsze. Znak przed cyfrą 7 u góry oddano jako „#”. Starszy numer karty 9 skreślony, cyfra 3 w numerze 43 ledwo widoczna."
+}

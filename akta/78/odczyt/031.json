@@ -1,0 +1,53 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "41",
+   "tekst": [
+    "A° 1720. d(en) 24t Aug. hat der",
+    "tit.) H(err) Bürger M(ei)st(e)r Poltzin von",
+    "Conitz ad rationem des Contin-",
+    "gents, welches die Stadt Conitz",
+    "in vim Subsidii in causa Religio-",
+    "nis abzuführen schuldig, bahr",
+    "gezahlet Einhundert f. Pr. So",
+    "hiemit bescheinige. Marienburg",
+    "d(en) Tag und Jahr wie oben.",
+    "A[?] Bliwernitz PræCos.",
+    "& Vice Præs. Marieburg",
+    "mppria"
+   ]
+  }
+ ],
+ "streszczenie": "Kwit z Malborka z 24 sierpnia 1720 r.: burmistrz Chojnic Poltzin wpłacił gotówką 100 złotych pruskich na poczet kontyngentu, który miasto Chojnice miało odprowadzić jako subsydium w sprawie religii. Podpisał Bliwernitz, burmistrz i wiceprezydent Malborka.",
+ "osoby": [
+  [
+   "Poltzin",
+   "Simon Andreas Poltzin",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "A[?] Bliwernitz",
+   "A. Bliwernitz",
+   "burmistrz i wiceprezydent, wystawca kwitu",
+   "Malbork"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork"
+ ],
+ "daty": [
+  "1720-08-24"
+ ],
+ "uwagi": "Lewa strona (karta 40: odwrocie reskryptu królewskiego z adresem do magistratu Chojnic i pieczęcią) jest ta sama co na skanie 30, tu częściowo zasłonięta odwróconą kartką maszynopisu; nie przepisano jej drugi raz. Maszynopis archiwum do tego kwitu jest czytelny na skanie 30; podaje kwotę „100 florenów 80 gr”, ale w rękopisie po „f. Pr.” (złotych pruskich) stoi słowo „So” należące do następnego zdania, a nie liczba 80. Maszynopis tłumaczy też „PræCos.” jako „prepozyt”, a to skrót od „Præconsul” (burmistrz). W podpisie inicjał spleciony z pierwszą literą nazwiska: „A” (tak też maszynopis: „A.Bliwernitz”) lub inna litera. „Marieburg” w podpisie bez „n”. Starszy numer karty 233 skreślony. Imiona Poltzina według innych skanów jednostki."
+}
