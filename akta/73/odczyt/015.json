@@ -1,0 +1,46 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "Ja nizeÿ podpisanÿ Daię ten Kwit moÿ Miasteczku Choÿnicom na zło:",
+    "tych Polskich Osmdziesiąt ktore na Prowiant Garnizanom Prus:",
+    "kim pro Mense Septembri wedle Assignacÿieÿ moieÿ wÿdali Na co",
+    "dla wietszeÿ pewnosci y warunku, przÿ Pieczęci moieÿ podpisuię się",
+    "w Elbiągu 26. 7bris 1660. Roku",
+    "Jan Ignacy Bąkowski Podk(omorz)y",
+    "Chełmiń(ski) Je(g)o K(rólewskiej) Mci Comissarz",
+    "Pro prima Octobris drugie pieniądze treba będzie do Gdanska odesłac y tak per consequens",
+    "na inne miesiące pro prima."
+   ]
+  }
+ ],
+ "streszczenie": "Jan Ignacy Bąkowski, podkomorzy chełmiński i komisarz królewski, kwituje w Elblągu 26 września 1660 r. odbiór od Chojnic 80 złotych polskich na wrześniowy prowiant dla garnizonów pruskich. W dopisku poleca następne pieniądze odesłać do Gdańska na 1 października i tak samo w kolejnych miesiącach.",
+ "osoby": [
+  [
+   "Jan Ignacy Bąkowski",
+   "Jan Ignacy Bąkowski",
+   "podkomorzy chełmiński, komisarz królewski, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Elbląg",
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1660-09-26",
+  "1660-10-01"
+ ],
+ "uwagi": "Pierwsza cyfra dnia ma ozdobną pętlę i styka się z ogonkiem litery z wiersza wyżej; czytam „26”, tak samo maszynopis na skanie 14. „7bris” to wrzesień. Pod podpisem zakrętas, po prawej ślad pieczęci odciśniętej pod papierem. Na dole numer 4 w kółku. Strona lewa bez tekstu."
+}

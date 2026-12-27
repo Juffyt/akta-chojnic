@@ -1,0 +1,38 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "Wegen meines cervils[?] Vnd Commendantschafft Von den",
+    "H. Bürger Meistern Vnd Rath der Stadt Conitz empfangen",
+    "Zwölff Reichsthaler die xx. Martij stÿl. veterj Ao. 1656.",
+    "Roger Johnson mp[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Roger Johnson kwituje 20 marca 1656 r. (według starego stylu) odbiór 12 talarów cesarskich od burmistrzów i rady Chojnic. Pieniądze należały mu się za kwaterunek (serwis) i sprawowanie komendantury.",
+ "osoby": [
+  [
+   "Roger Johnson",
+   "Roger Johnson",
+   "komendant, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1656-03-20"
+ ],
+ "uwagi": "Dzień zapisany dwoma jednakowymi znakami, czytam „xx.” (20); maszynopis na skanie 12 podaje 22. Data według kalendarza juliańskiego (stylo veteri), w nowym stylu 30 marca 1656 r. „cervils” to zapewne servis, opłata kwaterunkowa; koniec słowa niepewny. Po nazwisku zakrętas, zapewne „mp”. Miejsca wystawienia rękopis nie podaje. Starszy numer karty 3 skreślony, na dole 3 w kółku. Na lewej stronie przebija lustrzanie maszynopis ze skanu 12."
+}

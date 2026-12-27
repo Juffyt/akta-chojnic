@@ -1,0 +1,46 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "6a",
+   "tekst": [
+    "Pokwitowanie wydane przez Jana Ignacego Bąkowskiego,",
+    "podkomorzego chełmińskiego i komisarza,kwoty 80 zł.otrzymanej",
+    "od miasteczka Chojnice za zaprowiantowanie garnizonu za m-c",
+    "wrzesień w/g asygnacji.",
+    "Elbląg,dnia 26 września 1660 r.",
+    "/-/Jan Ignacy Bąkowski",
+    "podkomorzy chełmiński i komisarz | /-/pieczęć",
+    "Dopisek :przed 1 pazdziernika drugie pieniądze trzeba",
+    "będzie do Gdańska odesłać i tak per consequens na inne mie-",
+    "siące pro prima."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie kwitu ze skanu 15: podkomorzy chełmiński i komisarz Jan Ignacy Bąkowski potwierdza w Elblągu 26 września 1660 r. odbiór 80 złotych od Chojnic na prowiant dla garnizonu.",
+ "osoby": [
+  [
+   "Jan Ignacy Bąkowski",
+   "Jan Ignacy Bąkowski",
+   "podkomorzy chełmiński, komisarz, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Elbląg",
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1660-09-26"
+ ],
+ "uwagi": "W całości współczesny maszynopis archiwum, nie rękopis z epoki; numer karty dopisany ręcznie. W słowach „Pokwitowanie”, „przed 1” i „drugie” litery przebite poprawkami na maszynie. W rękopisie dopisek zaczyna się od „Pro prima Octobris”, czyli na 1 października, a nie „przed”. Numer 4 w kółku na dole przebija lub wystaje z karty 7 (skan 15). Strona lewa to pusty odwrot karty 5."
+}

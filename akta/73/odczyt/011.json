@@ -1,0 +1,51 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "repertam[?] per duos Floren(os) à quolibet Subdito vagabundo",
+    "circa Contribution(em) agrariis[?] [...] ducatus[?] [...] solut[...]",
+    "in Conventu g(e)n(er)ali Graudentinen(si) constitut(am) non persolvistis",
+    "Per quod Pænas eo no(min)e sancitas succubuistis ad quas",
+    "persolvendas sub pæna Bannitionis superq(ue) bonis et personis",
+    "v(est)ris decernen(da) Citamini: sitis iudi(cialite)r responsuri Dat(um) in Rado[m]",
+    "die decima octava Mens(is) Junij Anno D(omi)ni Millesimo Sexcen(tesimo)",
+    "Trigesimo quinto.",
+    "Jo[?] [...]nia[?]",
+    "{Citatio S. R. M(aies)tis ad",
+    "Cittem Conicensem data, ratione contri-",
+    "butionis a vagabundis subditis receptae,",
+    "de A(nn)o 1635.}",
+    "{Num. 59.}",
+    "{Kontribution}"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie królewskiego pozwu przeciw władzom Chojnic (początek na skanie 10), wydanego w Radomiu 18 czerwca 1635 r. Miasto nie wpłaciło kontrybucji uchwalonej na sejmiku generalnym w Grudziądzu, pobranej po dwa floreny od każdego wędrownego poddanego. Ma stawić się przed sądem pod groźbą banicji.",
+ "osoby": [
+  [
+   "Jo[?] [...]nia[?]",
+   "",
+   "podpisał pozew",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Radom",
+  "Grudziądz",
+  "Chojnice"
+ ],
+ "daty": [
+  "1635-06-18"
+ ],
+ "uwagi": "Pismo bardzo skrótowe i niedbałe. Wiersz 2 w dużej części nieodczytany. Pierwsze słowo może też brzmieć „receptam”, tak jak w późniejszym regeście („receptae”). Podpis blady i ozdobny, nazwisko nieodczytane. Końcówki „Radom” i „Sexcen(tesimo)” wchodzą w oprawę; ich ciąg widać na lewym brzegu skanu 12. Pod tekstem dopiski późniejszych rąk (w klamrach): łaciński regest, „Num. 59.”, „Kontribution”; ponadto litera K i numer 2 w kółku. Po prawej wystają brzegi innych kart i maszynopisu, który w całości jest na skanie 12."
+}

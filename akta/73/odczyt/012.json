@@ -1,0 +1,39 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "4a",
+   "tekst": [
+    "Pokwitowanie z tytułu stanowiska komendanta z powodu ode-",
+    "brania od burmistrza i rady miasta Chojnice kwoty 12 talarów",
+    "państwowych.",
+    "/-/Roger Johnson",
+    "Chojnice/?/,dnia 22 marca 1656 r."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie kwitu ze skanu 13: komendant Roger Johnson potwierdza odbiór 12 talarów od burmistrza i rady Chojnic w marcu 1656 r.",
+ "osoby": [
+  [
+   "Roger Johnson",
+   "Roger Johnson",
+   "komendant, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1656-03"
+ ],
+ "uwagi": "W całości współczesny maszynopis archiwum, nie rękopis z epoki; numer karty dopisany ręcznie. Maszynopis podaje datę 22 marca, w rękopisie na skanie 13 czytam „xx.” (20) marca według starego stylu. „Talary państwowe” to talary cesarskie (Reichsthaler). Na lewym brzegu widać tylko końcówki dwóch wierszy karty 4 (skan 11): „[R]adom”, „[Sex]cen(tesimo)”."
+}
