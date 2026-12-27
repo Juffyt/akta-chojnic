@@ -1,0 +1,75 @@
+{
+ "skan": 78,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "164",
+   "tekst": [
+    "Qvitantz über die 27ste rathe der Kopff-Gelder",
+    "von dem Tunkel, von A(nn)o 1730."
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "160",
+   "tekst": [
+    "Qvitantz über die 28ste rathe der Kopff-Gelder",
+    "von dem Tunkel, von A(nn)o 1730."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "161",
+   "tekst": [
+    "Odebrałem z Miasta JEgo Krulewskiey. Msći Choynic. Rathę Dwu",
+    "dziestą dziewiątą Punktualney Pułroczney Płace in marcio w Roku 1731",
+    "przypadaiącey. Złotych Polskich Trzy Tysiące dziewiędset. Dico f 3900.",
+    "a to za Assignacyią Wielmoznego JmPa(na) Leduchowskiego Marszałka na",
+    "ten czas Seymowego, tudziesz za Repartÿcyią z Skarbu Ziem Pro",
+    "wincyi Pruski, Regimentowi Dragonskiemu, Najasnieÿszego",
+    "Krulewicza JEgo mśći Augusta raz nazawszę wÿdany z ktorÿ Sum̅",
+    "my iakom realnie odebrał tak Generalnie kwituię Dat w Go",
+    "lubiu d(ie) 30 Martÿ A(nn)o 1731",
+    "Stani: Skorzewski",
+    "Capitain mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Kapitan Stanisław Skórzewski kwituje w Golubiu 30 marca 1731 r. dwudziestą dziewiątą ratę półrocznej płacy od miasta Chojnic, 3900 złotych polskich, na regiment dragonów królewicza Augusta, z asygnacji marszałka sejmowego Ledóchowskiego. Po lewej notatki na odwrociach kwitów ze skanu 77 o dwudziestej siódmej i dwudziestej ósmej racie pogłównego z młyna Tunkel z 1730 r.",
+ "osoby": [
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "dawny marszałek sejmowy, wystawca asygnacji",
+   ""
+  ],
+  [
+   "Krulewicza JEgo mśći Augusta",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "Stani: Skorzewski",
+   "Stanisław Skórzewski",
+   "kapitan, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Golub-Dobrzyń"
+ ],
+ "daty": [
+  "1730",
+  "1731-03-30"
+ ],
+ "uwagi": "Imię w podpisie skrócone „Stani:”, rozwinięte jako Stanisław. „marcio” i „Martÿ” to marzec. Litery „ar” w „Marszałka” zalane atramentem z wiersza wyżej. Koniec siódmego wiersza (Sum̅/my) ściśnięty przy brzegu. Karta 164 to odwrocie karty 163, karta 160 odwrocie karty 159; między nimi wystaje pusta część karty 158. Pieczęć lakowa pod podpisem. Tunkel to młyn należący do Chojnic (skan 21). Skreślone starsze numery karty 161: 159 i 147 (ostatnie cyfry niepewne)."
+}

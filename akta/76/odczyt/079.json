@@ -1,0 +1,58 @@
+{
+ "skan": 79,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "162",
+   "tekst": [
+    "Quittantz über die 29ste rathe, der Halb=",
+    "jährigen Bezahlung d(en) 30. Martij A(nn)o: 1731"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "165",
+   "tekst": [
+    "Die Conicer Tunkelsche Mülle hat ihr Contingen[...]",
+    "Der Laudirten Kobffgelder auff die 29.te.",
+    "Rahte. Vor Daß hoch löbliche Cronprincische",
+    "Regiment Dragoner an mir. richtig ge",
+    "zahlet, Vier gulden funffzöhn grosch(en):",
+    "Dico 4 f 15 gl. Welches quietire dattum",
+    "Conitz d(en) 15te: aprilij 1731.",
+    "A O: V: Kalkrei[...]",
+    "Leutn[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Oficer von Kalkrei[...] (koniec nazwiska zalany atramentem) kwituje w Chojnicach 15 kwietnia 1731 r., że chojnicki młyn Tunkel zapłacił 4 złote 15 groszy pogłównego dwudziestej dziewiątej raty na regiment dragonów królewicza. Po lewej notatka na odwrocie kwitu Skórzewskiego ze skanu 78 o dwudziestej dziewiątej racie półrocznej płacy z 30 marca 1731 r.",
+ "osoby": [
+  [
+   "Cronprincische",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "A O: V: Kalkrei[...]",
+   "",
+   "oficer (zapewne porucznik) regimentu dragonów królewicza, wystawca kwitu, nazwisko niepewne",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1731-03-30",
+  "1731-04-15"
+ ],
+ "uwagi": "Koniec nazwiska wystawcy zakrywa kleks; po „Kalkrei” mieści się jedna, dwie litery, więc forma „Kalkreit” to przypuszczenie (możliwe też Kalkreuth). Pierwszy inicjał, także zalany, to zapewne A. Stopień pod podpisem bardzo skrócony i niejasny, zapewne „Leutn(ant)”. Ostatnia litera słowa „Contingen[...]” zalana (zapewne t). „Kobffgelder” to Kopfgelder. Karta 162 to odwrocie karty 161. Tunkel to młyn należący do Chojnic (skan 21). Skreślone starsze numery karty 165: 161 i 149. Formy ujednoliconej wystawcy nie podano, bo koniec nazwiska jest pod kleksem (Kalkreit albo Kalkreuth)."
+}

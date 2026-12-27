@@ -1,0 +1,72 @@
+{
+ "skan": 77,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "158",
+   "tekst": [
+    "Qvitantz über die 28ste rathe der halbjährigen",
+    "Bezahlung, von A(nn)o 1730."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "163",
+   "tekst": [
+    "Von Tunkiel habe die laudirten Copgelder",
+    "auf die 27t Rahte vor daß Hochlöbliche",
+    "Cronprintzsche Regiment Dragoner richtich",
+    "gehaben 4 fl 15 gl polnisch Welches",
+    "hermit[?] quitire d(en) 4 Aprill 1730",
+    "F L v: Pirch"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "159",
+   "tekst": [
+    "Auß dem Mühl Tunkel habe ihr Contingent der Laudirten",
+    "Kopffgelder auff die 28 Ratha Vor daß hoch Löbl(iche) Cron Printzische",
+    "Regiment Dragouner richtig empfangen Vier gülden, fünffzehen",
+    "groschen Polnisch Sage 4 f 15 g(roschen) Solcheß quitire",
+    "d(en) 10 8bris A(nn)o C: 1730",
+    "P[?] Rybinski mp[?]",
+    "Lieut[...]"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa kwity z 1730 r. na pogłówne z młyna Tunkel dla regimentu dragonów królewicza, każdy na 4 złote polskie 15 groszy: F. L. von Pirch kwituje 4 kwietnia dwudziestą siódmą ratę, a Rybiński 10 października dwudziestą ósmą. Po lewej notatka kancelaryjna o dwudziestej ósmej racie półrocznej płacy z 1730 r.",
+ "osoby": [
+  [
+   "Cronprintzsche",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "F L v: Pirch",
+   "F. L. von Pirch",
+   "kapitan w regimencie dragonów królewicza, wystawca kwitu",
+   ""
+  ],
+  [
+   "Rybinski",
+   "Rybiński",
+   "zapewne porucznik (Lieutenant) regimentu dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1730-04-04",
+  "1730-10-10"
+ ],
+ "uwagi": "Na prawej dwie kartki: u góry karta 163, niżej karta 159. Karta 158 to odwrocie karty 157, ale notatka mówi o racie 28, a kwit na karcie 157 (skan 76) o racie 27; zapewne należy do innego kwitu złożonego razem albo pisarz się pomylił. Ósemka w „28ste” poprawiana. Inicjał przed „Rybinski” to splecione zakrętasy (P, może R lub A), nad nim drobne litery jak „eu”; stopień pod podpisem skrócony, początek „Li”, dalej niejasno. To raczej inna osoba niż Rybiński dowodzący regimentem w 1724-1725 r. (skany 54 i 57): inny stopień i inny kształt podpisu; imienia nie ma. Stopień Pircha według skanów 67, 69 i 72. „8bris” = października, „A(nn)o C:” zapewne „Anno Christi” lub „Currente”. „hermit” zapewne „hiermit”. Kwity nie podają miejsca. Tunkel to młyn należący do Chojnic (skan 21). Skreślone starsze numery: 153 i 147 na karcie 158, 137 i 155 na karcie 163, 143 i 157 (ostatnia cyfra niepewna) na karcie 159."
+}

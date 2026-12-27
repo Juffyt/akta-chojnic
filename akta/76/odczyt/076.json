@@ -1,0 +1,62 @@
+{
+ "skan": 76,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "156",
+   "tekst": [
+    "Qvitantz über die 26ste rathe der Kopff-Gelder von",
+    "dem Tunkel, von A(nn)o 1729."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "157",
+   "tekst": [
+    "Odebrałem z Miasta JKo[?] Kru: Msći. Choÿnic. Ponktualną Puł",
+    "roczną płacę[?]. 27mą Rathÿ. in Martÿo Przÿpadaiącą Zło",
+    "tych Polskich No 3900. Dico Złotych Trzytysiące Dziewienset[?]",
+    "za Assygnacyią z Skarbu Ziem Prowincyi Pruskiey raz",
+    "nazawszę wÿdaną, a to na Regiment Dragonyi Naja",
+    "snieyszego Krulewicza Jm̅sći Augusta, ktorą Summe",
+    "iakem odebrał tak Generalnie kwituie Dat. na",
+    "lezach w Golubiu d(ie) 28. Martyi A(nn)o 1730",
+    "JC: Drowigk.",
+    "Kapitan J: K: Msći",
+    "mpria[?]",
+    "Kwit do Choynic na f Pol: 3900"
+   ]
+  }
+ ],
+ "streszczenie": "Kapitan Drowijk kwituje na leżach (kwaterach) w Golubiu 28 marca 1730 r. dwudziestą siódmą ratę półrocznej płacy od miasta Chojnic, 3900 złotych polskich, na regiment dragonów królewicza Augusta, z asygnacji skarbu ziem pruskich. Po lewej notatka na odwrocie kwitu ze skanu 75 o dwudziestej szóstej racie pogłównego z młyna Tunkel z 1729 r.",
+ "osoby": [
+  [
+   "Krulewicza Jm̅sći Augusta",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "JC: Drowigk",
+   "J. C. Drowijk",
+   "kapitan w regimencie dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Golub-Dobrzyń"
+ ],
+ "daty": [
+  "1729",
+  "1730-03-28"
+ ],
+ "uwagi": "Skrót tytułu króla w pierwszym wierszu niewyraźny i poprawiany (zapewne „Jego Królewskiej Mości”). Koniec słowa „płacę” zalany atramentem. Środek słowa „Dziewienset” (dziewięćset) niejasny, kwotę potwierdza liczba 3900. W podpisie przedostatnia litera wygląda na „g” (Drowigk), na innych kwitach tej samej osoby czytano „Drowijk” (skany 71, 73, 74); inicjały J i C splecione. Treść kwitu pisała inna ręka niż podpis, podobna do ręki kwitu ze skanu 78. Drobny dopisek pod tytułem to zapewne „mpria” (własną ręką). Ostatni wiersz biegnie ukosem po lewej, między dwiema kreskami. „Martÿo” to marzec. Karta 156 to odwrocie karty 155. Tunkel to młyn należący do Chojnic (skan 21). Skreślone starsze numery karty 157: 151 (niepewny) i 145; pod numerem 157 blady, wytarty numer."
+}
