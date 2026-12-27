@@ -1,0 +1,53 @@
+{
+ "skan": 54,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "48a",
+   "tekst": [
+    "Pokwitowanie na kwotę 2300,-zł odebranej od prezydenta mia-",
+    "sta Chojnice,Jana Worlemana,tytułem hiberny dla chorągwi JWP",
+    "Myśliszewskiego,rotmistrza JKM.",
+    "Chojnice,dnia 22 lutego 1677 r.",
+    "/-/Jan Szymon Myśliszewski",
+    "deputat chor.WM.ImPChorążego",
+    "Ciernichowskiego."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie archiwalne kwitu ze skanu 55: Jan Szymon Myśliszewski kwituje w Chojnicach 22 lutego 1677 r. odbiór od prezydenta miasta Jana Worlemana 2300 złotych hiberny dla chorągwi rotmistrza Myśliszewskiego.",
+ "osoby": [
+  [
+   "Jana Worlemana",
+   "Johannes Worleman",
+   "prezydent miasta (burmistrz)",
+   "Chojnice"
+  ],
+  [
+   "Myśliszewskiego",
+   "Myśliszewski",
+   "chorąży czernihowski, rotmistrz królewski",
+   ""
+  ],
+  [
+   "Jan Szymon Myśliszewski",
+   "Jan Szymon Myśliszewski",
+   "deputat chorągwi, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1677-02-22"
+ ],
+ "uwagi": "Współczesna maszynopisowa kartka archiwum, nie zapis z epoki; oryginał na skanie 55. „Ciernichowskiego” to nie nazwisko, lecz urząd: chorąży czernihowski (na skanie 55 w tekście „Czernichowskiego”). Po „deputat” litera zabita na maszynie, w „Ciernichowskiego” litera „g” przebijana. Na dole numer 24 w kółku. Lewa strona bez tekstu do przepisania."
+}

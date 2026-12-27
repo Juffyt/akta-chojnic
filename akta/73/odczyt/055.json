@@ -1,0 +1,60 @@
+{
+ "skan": 55,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "49",
+   "tekst": [
+    "My nizey Podpisani będąc Deputowani od",
+    "Chorągwi Wielmoznego M. Pana Chorązego Czer-",
+    "nichowskiego JE(g)o MCi Pana Mysliszewskiego",
+    "Rotmistrza J K MCi czyniemy wiadomo, komuby",
+    "wiedziec nalezało, Iz my wedlug nalezytosci",
+    "Assignacyey Hetmanow Wodzow Naszych Woysk",
+    "J K MCi Summę Dwatysiąca trzysta złotych od",
+    "J M Pana Jana Worlemana wtenczas Präzy„",
+    "denta Choynickiego odebrali, y we wszystkiem",
+    "się nąm dosic stało. Co dla lepszey Wiary Rę-",
+    "kami {swemi} podpisuiemy. Działo się w Choynicach",
+    "Die 22. Februarij 1677. Jan Szymon Mysli",
+    "szewski Deputat Chorogwi Wielmoznego",
+    "Jm P Chorozego Ciernichowskiego"
+   ]
+  }
+ ],
+ "streszczenie": "Deputaci chorągwi Myśliszewskiego, chorążego czernihowskiego i rotmistrza królewskiego, kwitują w Chojnicach 22 lutego 1677 r. odbiór 2300 złotych od ówczesnego prezydenta miasta Jana Worlemana, według asygnacji hetmanów. Podpisał Jan Szymon Myśliszewski.",
+ "osoby": [
+  [
+   "Mysliszewskiego",
+   "Myśliszewski",
+   "chorąży czernihowski, rotmistrz królewski",
+   ""
+  ],
+  [
+   "Jana Worlemana",
+   "Johannes Worleman",
+   "prezydent miasta (burmistrz)",
+   "Chojnice"
+  ],
+  [
+   "Jan Szymon Mysli\nszewski",
+   "Jan Szymon Myśliszewski",
+   "deputat chorągwi, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1677-02-22"
+ ],
+ "uwagi": "Tekst mówi o deputatach w liczbie mnogiej, ale podpis jest jeden, inną ręką niż treść kwitu; zaczyna się w wierszu z datą i zajmuje dwa następne. Podpisujący pisze „Chorogwi”, „Chorozego” i „Ciernichowskiego”, pisarz „Czernichowskiego”: to urząd (chorąży czernihowski), nie nazwisko. Zapis „nąm” i „wedlug” jak w rękopisie. W „Präzydenta” nad „a” haczyk, może „Præzydenta”. „swemi” dopisane nad wierszem. Na dole numer 24 w kółku i litera „H” ołówkiem. Na lewym brzegu przebijają lustrzanie maszynopis ze skanu 54 i inne karty."
+}

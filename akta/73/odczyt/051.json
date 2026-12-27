@@ -1,0 +1,45 @@
+{
+ "skan": 51,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "46a",
+   "tekst": [
+    "Pokwitowanie na odbior od miasta Chojnice dla znaku JWP",
+    "Humięnieckiego,cześnika podolskiego,kwoty 1400 zł tytułem",
+    "zaopatrzenia dla wojska i koni.",
+    "Chojnice,dnia 24 stycznia 1677 r.",
+    "/-/Paweł Kawecki."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie archiwalne kwitu ze skanu 52: Paweł Kawecki kwituje w Chojnicach 24 stycznia 1677 r. odbiór od miasta 1400 złotych na wojsko i konie dla znaku (chorągwi) Humięnieckiego, cześnika podolskiego.",
+ "osoby": [
+  [
+   "Humięnieckiego",
+   "Humięniecki",
+   "cześnik podolski, dowódca znaku (chorągwi)",
+   ""
+  ],
+  [
+   "Paweł Kawecki",
+   "Paweł Kawecki",
+   "deputat chorągwi, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1677-01-24"
+ ],
+ "uwagi": "Współczesna maszynopisowa kartka archiwum, nie zapis z epoki; oryginał na skanie 52. Maszynopis podaje jeden podpis, w rękopisie są dwa. Na dole numer 23 w kółku. Lewa strona bez tekstu."
+}
