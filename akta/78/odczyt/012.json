@@ -1,0 +1,35 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "insinuat. d. 6. Febr. a. 1757.",
+    "Brieff von Marienburg wegen eines vor I. K. Maiestät[?]",
+    "zu bestimmenden doni gratuiti.",
+    "{Der Bothe ist des besonders",
+    "tieffen Schnees und der",
+    "schleunigen Bestellung",
+    "wegen Vertragen",
+    "vor f. 3 – 15 gr.}"
+   ]
+  }
+ ],
+ "streszczenie": "Wierzch koperty listu z Malborka z pieczęcią i zapiskami odbiorcy: list w sprawie dobrowolnego daru dla króla doręczono 6 lutego 1757 r. Z posłańcem umówiono się na 3 floreny 15 groszy ze względu na wyjątkowo głęboki śnieg i pośpieszne doręczenie.",
+ "osoby": [],
+ "miejsca": [
+  "Malbork"
+ ],
+ "daty": [
+  "1757-02-06"
+ ],
+ "uwagi": "Koperta (karta 11) leży na pustej stronie; adres z jej drugiej strony jest na skanie 13. Zapiska o posłańcu (w nawiasie klamrowym) napisana jest bokiem na prawym skrzydełku koperty. Koniec słowa „Maiestät” zalany atramentem. W kwocie druga cyfra groszy jest zalana u dołu, najpewniej 5; po „gr” długi zakrętas skrótu. Pośrodku krągły odcisk pieczęci, rysunek nieczytelny. Po lewej odwrocie maszynopisu ze skanu 11 (tekst prześwituje lustrzanie) i wąski skrawek brzegu karty z listem; nie przepisano ich."
+}
