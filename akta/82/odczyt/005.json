@@ -1,0 +1,85 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "im 1742sten Jahre den 15. April, biß",
+    "auf einige wenige kleine Häuser im",
+    "Feuer gantz und gar aufgegangen,",
+    "und in Stein- und Aschen-Hauffen",
+    "geleget worden, das kostbahre Werck",
+    "der Wiederherstellung gedachter",
+    "PfarrKirche über sich zu nehmen kei-",
+    "nes weges im Stande ist: wir also",
+    "in Absicht auf die Beförderung",
+    "der Ehre Gottes, die benöthigte",
+    "Beyhülffe auswärtiger hoher Gönner",
+    "und mitleydiger Hertzen allerdings",
+    "bedürffen, damit dieses ehemahls an-",
+    "sehnliche Hauß Gottes wiederum",
+    "in gehörigen Stand könne gebracht,",
+    "und der Allerhöchste darinn ge-",
+    "lobet werden. Und da wir zur",
+    "Einsam(m)lung derer hierzu beförderlichen",
+    "Mittel"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "Mittel, die Ehrengeachte, Joann Stein-",
+    "hauer, und Joann Christoph Klein,",
+    "beyderseits hiesige Bürgere und glaub-",
+    "haffte Männer, abzuordordnen be-",
+    "stimmet und beschloßen haben:",
+    "So gelanget an alle und iede, so hohe",
+    "als niedrige, so Geist- als Adelich-",
+    "und Bürgerlichen Standes, denen die-",
+    "ses vorgezeiget werden wird, unser",
+    "respective unterthänigst-gehorsamst-",
+    "und dienstfreundliches Ersuchen,",
+    "diese beyde ausgeschickte Personen",
+    "nicht allein einer Huld- und Lieb-",
+    "reichen Aufnahme zu würdigen,",
+    "sondern denenselben auch völligen",
+    "Glauben beyzulegen, und dasienige",
+    "Geschenck und Almosen, so ein ie-",
+    "der nach Maaßgebung seiner in(n)-",
+    "wohnenden Neigung, zur Ausbrei-",
+    "tung"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg listu polecającego rady Chojnic: 15 kwietnia 1742 r. miasto spłonęło ponownie, ocalało tylko kilka małych domów, więc samo nie zdoła odbudować fary i potrzebuje pomocy z zewnątrz. Do zbierania datków rada wysyła dwóch obywateli, Joanna Steinhauera i Joanna Christopha Kleina, i prosi wszystkie stany, by ich życzliwie przyjęły, uwierzyły im i dały jałmużnę według własnej woli.",
+ "osoby": [
+  [
+   "Joann Stein-\nhauer",
+   "Joann Steinhauer",
+   "obywatel, wysłany przez radę do zbierania datków na odbudowę fary",
+   "Chojnice"
+  ],
+  [
+   "Joann Christoph Klein",
+   "Joann Christoph Klein",
+   "obywatel, wysłany przez radę do zbierania datków na odbudowę fary",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1742-04-15"
+ ],
+ "uwagi": "Ciąg dalszy ze skanu 4, tekst biegnie dalej na skanie 6. „Mittel” na dole lewej strony i „tung” na dole prawej to kustosze; pierwszy powtórzono na początku następnej strony. „abzuordordnen” (z podwojonym „ord”) to błąd pisarza. Na dole lewej strony okrągła pieczątka Archiwum Państwowego w Bydgoszczy. Miasto nie jest tu nazwane, Chojnice wynikają ze skanu 4."
+}
