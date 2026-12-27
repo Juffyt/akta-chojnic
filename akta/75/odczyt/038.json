@@ -1,0 +1,50 @@
+{
+ "skan": 38,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "80",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "81",
+   "tekst": [
+    "Zweÿ und Viertzig Gulden, schreibe 42 f.",
+    "hat die Stadt Ham̅erstein ad rationem",
+    "der 1sten rathe von denen zu Dirschau",
+    "gewilligten simplis ans Directorium",
+    "abgegeben: Weßfals qvietire. Ma-",
+    "rienburg d(en): 15. Septembr. 1739",
+    "JFKrokisius. p. t Præses mp[?]",
+    "{Sympla.}",
+    "{~~193~~[?]}"
+   ]
+  }
+ ],
+ "streszczenie": "J. F. Krokisius, ówczesny przewodniczący dyrektorium mniejszych miast, kwituje w Malborku 15 września 1739 r. 42 floreny od miasta Czarne. To wpłata na poczet pierwszej raty „simpli” uchwalonych w Tczewie.",
+ "osoby": [
+  [
+   "JFKrokisius",
+   "Joannes Fridericus Krokisius",
+   "przewodniczący (pro tempore Praeses), wystawca kwitu",
+   "Malbork"
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Czarne",
+  "Tczew"
+ ],
+ "daty": [
+  "1739-09-15"
+ ],
+ "uwagi": "Karta 80 po lewej (odwrocie karty 79) pusta, tekst tylko słabo przebija. „Sympla” to późniejszy dopisek ołówkiem. Dawny numer karty przekreślony, zapewne 193. Pełne imiona Krokisiusa według skanu 20. Hammerstein to Czarne. Pod podpisem kleks. Uchwała tczewska jest z 7 lipca 1738 r. (skan 36). Znak złotego (florena) zapisano jako „f”."
+}

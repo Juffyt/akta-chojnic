@@ -1,0 +1,60 @@
+{
+ "skan": 39,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "82",
+   "tekst": [
+    "Hammerstein qvietiret über die erste rathe.",
+    "Von An. 1738."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "83",
+   "tekst": [
+    "{~~189~~}",
+    "Copia Qvietationis",
+    "Nachdem HH[?] Deputirte der Stadt Friedlandt",
+    "Wieder die Von dem Gremio Dirsaviensi Anno",
+    "1738 gemachte Erhöhung Ihrer Simplarum trifti-",
+    "ge Vorstellung gethan, und Wegen des Nachrestes",
+    "überhaupt 30 f. offeriret auch ans Directorium",
+    "gezahlet, so Ward dieser Überrest der 30 f.",
+    "zwar biß auf ratihabition sämbtl(ich)er Städte",
+    "angenommen und HH[?] Depp darüber qvitiret,",
+    "Künfftig aber Werden die Ehrb. Von Friedlandt",
+    "Ihre Simplam à 13 f 10 g zu zahlen haben.",
+    "Dirschau d(en) 8 Octobr 1744.",
+    "JFKrokisius. Præcons. Marieb."
+   ]
+  }
+ ],
+ "streszczenie": "Odpis kwitu burmistrza Malborka J. F. Krokisiusa, wystawionego w Tczewie 8 października 1744 r. Deputaci Debrzna sprzeciwili się podwyżce „simpli” uchwalonej w 1738 r. i zapłacili za całą zaległość 30 florenów. Przyjęto je do zatwierdzenia przez wszystkie miasta, ale odtąd Debrzno ma płacić po 13 florenów 10 groszy.",
+ "osoby": [
+  [
+   "JFKrokisius",
+   "Joannes Fridericus Krokisius",
+   "burmistrz, wystawca kwitu",
+   "Malbork"
+  ]
+ ],
+ "miejsca": [
+  "Tczew",
+  "Debrzno",
+  "Malbork",
+  "Czarne"
+ ],
+ "daty": [
+  "1738",
+  "1744-10-08"
+ ],
+ "uwagi": "Po lewej karta 80 pusta (ta sama co na skanie 38), pod nią karta 82, odwrocie kwitu z karty 81 (skan 38); dopisek na niej biegnie pionowo przy oprawie, w lewym górnym rogu duży zakrętas. Końce wierszy 3 i 4 na karcie 83 („trifti-”, „Nachrestes”) ściśnięte i zalane atramentem. Skrót przed „Deputirte” i „Depp” (deputaci, zapewne „die Herren”) niepewny. Odpis, więc podpis nie jest własnoręczny. Friedlandt to Debrzno, Hammerstein to Czarne. Dawny numer karty 189 przekreślony. Słaby znak ołówkiem u dołu. Znak złotego (florena) zapisano jako „f”."
+}

@@ -1,0 +1,73 @@
+{
+ "skan": 40,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "84",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "87",
+   "tekst": [
+    "{~~219~~}",
+    "Daß die Stadt Conitz., Baldenburg, und Friedland die",
+    "dritte Simplam vor dHen Agente zusammen mit 53 f. 10 g",
+    "und wegen der Stadt Hammerstein den rest der Zweÿte",
+    "Simpla mit 3 f. 10 g ingl. die 3te Simplam mit 6 f: 20 g",
+    "in Summa 63 f. 10 gl. ad ærarium Civitatum minorum",
+    "abgetragen, wird hiedurch qvietando Bescheiniget",
+    "Marienburg d(en): 12. Martii 1746.",
+    "JFKrokisius. Præcons. p. t. VicePræs[?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "85",
+   "tekst": [
+    "{~~221~~}",
+    "Ao: 1744: d(en): 4. Septembr. von der Stadt Conitz",
+    "folgende Simplas erhalten:",
+    "[...]n Tauchel den rest der Simplen von 1738 | f: 80:",
+    "Baldenburg vor den Agenten 2. simplas | \" 13: 10.",
+    "Friedland ad rationem vor den Agenten | \" 10: –",
+    "Hammerstein ad rationem vor d(en) agenten | \" 10:",
+    "Schlochau vor den Agenten | \" 13: 10.",
+    "von Conitz. 1. Simpla vor den Agenten | \" 33: 10.",
+    "Summa | f: 160: –",
+    "qvietire JFKrokisius. Præcons. Marieb."
+   ]
+  }
+ ],
+ "streszczenie": "Dwa kwity burmistrza Malborka J. F. Krokisiusa za składki na agenta mniejszych miast. 4 września 1744 r. przyjął od Chojnic 160 florenów, w tym wpłaty Tucholi, Białego Boru, Debrzna, Czarnego i Człuchowa. 12 marca 1746 r. potwierdził 63 floreny 10 groszy od Chojnic, Białego Boru, Debrzna i Czarnego.",
+ "osoby": [
+  [
+   "JFKrokisius",
+   "Joannes Fridericus Krokisius",
+   "burmistrz, wiceprzewodniczący, wystawca kwitów",
+   "Malbork"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Biały Bór",
+  "Debrzno",
+  "Czarne",
+  "Tuchola",
+  "Człuchów",
+  "Malbork"
+ ],
+ "daty": [
+  "1738",
+  "1744-09-04",
+  "1746-03-12"
+ ],
+ "uwagi": "Po prawej dwie kartki: karta 87 (1746) u góry i 85 (1744) u dołu. Obie sumy się zgadzają. Po lewej puste: karta 80 (ta sama co na skanach 38 i 39) i karta 84, odwrocie karty 83. Początek wiersza o Tucholi ucięty w oprawie, zapewne „von” albo „in”. Setka w sumie 160 pogrubiona, zapewne poprawiana. Koniec tytułu na karcie 87 ściągnięty w zakrętas (zapewne „Vice-Praeses”). Baldenburg to Biały Bór, Friedland to Debrzno, Hammerstein to Czarne. Dawne numery kart 219 i 221 przekreślone. Słabe znaki ołówkiem. Znak złotego (florena) zapisano jako „f”."
+}

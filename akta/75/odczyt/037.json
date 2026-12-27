@@ -1,0 +1,55 @@
+{
+ "skan": 37,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "78",
+   "tekst": [
+    "Conitz wird qvietiret über die erste ratam",
+    "a. 1738."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "79",
+   "tekst": [
+    "{~~203~~}",
+    "Die unter Plenipotentz derer Erbb von Conitz",
+    "stehende Städte, restiren von denen de Annis",
+    "1738 und 1744 laudirten Simplen, und",
+    "zwar:",
+    "Tauchel die 2te Simpl. vor den Agent | 10: f",
+    "Friedland pro dco[?]: | 13: – 10 g",
+    "{annoch Rest.} item de ao. 1738 | 160: –",
+    "Ham̅erstein noch ½ Simpl pr. den Agent | 3: – 10.",
+    "{annoch Rest} item de Anno. 1738: | 64: – 20.",
+    "Schlochau de Ao. 1738. die 2te. Rathe | 53: – 10.",
+    "Summa | 304: f 20.",
+    "{Ao. 1745: Den 16 Jannÿ[?] Einlage a[?] Marieburg[?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Wykaz zaległości miast reprezentowanych przez Chojnice z „simpli” uchwalonych w 1738 i 1744 r.: Tuchola 10 florenów, Debrzno 13 florenów 10 groszy i 160 florenów, Czarne 3 floreny 10 groszy i 64 floreny 20 groszy, Człuchów 53 floreny 10 groszy, razem 304 floreny 20 groszy. Pod spodem notatka z 16 stycznia (miesiąc niepewny) 1745 r. o załączniku do Malborka.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Tuchola",
+  "Debrzno",
+  "Czarne",
+  "Człuchów",
+  "Malbork"
+ ],
+ "daty": [
+  "1738",
+  "1744",
+  "1745-01-16"
+ ],
+ "uwagi": "Lewa strona to odwrocie kwitu z 3 października 1738 r. (karta 77, skan 36), którego tekst przebija. Suma się zgadza. Dopisek „annoch Rest” wstawiono dwa razy inną ręką przed „item”. Skrót po „pro” to zapewne „dito”. Przed „Friedland” splątany znak (zapewne odsyłacz), nieodczytany; po 160 przekreślony znaczek w miejscu groszy. Ostatni wiersz dopisany inną ręką: miesiąc niepewny (styczeń albo czerwiec, „Junÿ”), nazwa miasta skrócona, zapewne Marienburg. Zaległość Czarnego za 1738 r. (64 fl 20 gr) to 106 fl 20 gr bez 42 fl z kwitu na skanie 38. Friedland to Debrzno, Hammerstein to Czarne. Dawny numer karty 203 przekreślony. Na prawym brzegu wystaje skrawek karty 81 (skan 38). Słabe znaki ołówkiem. Znak złotego (florena) zapisano jako „f”."
+}
