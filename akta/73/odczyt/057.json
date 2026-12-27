@@ -1,0 +1,51 @@
+{
+ "skan": 57,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "50a",
+   "tekst": [
+    "/11/ i /41/  Potwierdzenie klucza rozdziałowego hiberny na ce-",
+    "le wojskowe stwierdzające,że na terenie starostwa człuchow-",
+    "skiego za wojewody malborskiego i starosty,p.Jakuba Weyhera,",
+    "istniał następujący klucz rozdziału na hibernę :",
+    "Chojnice | 1/2 |",
+    "Debrzno | | 0,35",
+    "Człuchow | 1/2 | 0,15",
+    "Chojnice/?/,dnia 3 listopada 1682 r.",
+    "/-/M.F.Pląskowski"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie zaświadczenia M. F. Pląskowskiego z 3 listopada 1682 r. o podziale hiberny między miasta starostwa człuchowskiego za starosty Jakuba Wejhera: połowę płaciły Chojnice, drugą połowę Debrzno i Człuchów.",
+ "osoby": [
+  [
+   "Jakuba Weyhera",
+   "Jakub Wejher",
+   "wojewoda malborski, starosta człuchowski",
+   "Człuchów"
+  ],
+  [
+   "M.F.Pląskowski",
+   "Maciej Franciszek Pląskowski",
+   "administrator starostwa człuchowskiego, wystawca zaświadczenia",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Człuchów"
+ ],
+ "daty": [
+  "1682-11-03"
+ ],
+ "uwagi": "Współczesny maszynopis archiwum, nie rękopis z epoki; oryginały na skanach 58 i 60. Drugie „1/2” stoi między wierszami Debrzna i Człuchowa i dotyczy obu miast razem. Ułamki 0,35 i 0,15 są przybliżeniem archiwisty: rękopis mówi o dwóch częściach i trzeciej części drugiej połowy, czyli 1/3 i 1/6 całości. Miejsce wystawienia „Chojnice/?/” też jest domysłem maszynopisu, rękopis ma inną nazwę (zob. skan 58). Imiona Pląskowskiego według podpisu na skanie 60. Obok numer 25 w kółku. Po lewej brzeg wcześniejszej karty bez tekstu."
+}

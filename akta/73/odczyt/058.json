@@ -1,0 +1,59 @@
+{
+ "skan": 58,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "51",
+   "tekst": [
+    "{[...]682}",
+    "{[...]}",
+    "Nizy podpisany daię tę moię attestatią Sławetnym Panom iako Præsidentom",
+    "tak y Maistratowi Miast J. K. M. Choynickym y Fredlantskym. Iz Za Administraty",
+    "moiey Starostwa Człuchowskiego a od początku wydawania Chleba Zimowego",
+    "taka była distributa y Vstawa S. P. Jasnie Wielmoznego Je(go) MCi Pana Jakuba",
+    "Weyhera Woiewody Malborski(eg)o a Starosty Człuchowskiego, Ze na kazdą Vstawę",
+    "dawali PP. Choyniczanie połowicę a na drugą połowice PP. Frydlandzianie",
+    "dwie Częscÿ a trzecią Częsc PP. Człuchowianie przykładali do tyz [?] połowicy, y",
+    "tak zawsze przes wszytek Czaz za administratiÿ moiey bez zadnych Contro-",
+    "uersiy dawali Na co ręka moią tę attestatią podpisuię Datt w Rowienicÿ [?]",
+    "D(ie) 3. 9br(is) A(nn)o 1682",
+    "MF. Pląskowsky",
+    "S Z. C",
+    "mp [?]",
+    "{Hybernenzahlung 1682}"
+   ]
+  }
+ ],
+ "streszczenie": "M. F. Pląskowski zaświadcza 3 listopada 1682 r. prezydentom i magistratom Chojnic i Debrzna, jak dzielono „chleb zimowy” (hibernę) za jego administracji starostwa człuchowskiego, według ustawy zmarłego starosty Jakuba Wejhera. Połowę płacili chojniczanie, z drugiej połowy dwie części debrznianie, a trzecią człuchowianie, zawsze bez sporów.",
+ "osoby": [
+  [
+   "Jakuba\nWeyhera",
+   "Jakub Wejher",
+   "wojewoda malborski, starosta człuchowski (zmarły)",
+   "Człuchów"
+  ],
+  [
+   "MF. Pląskowsky",
+   "Maciej Franciszek Pląskowski",
+   "dawny administrator starostwa człuchowskiego, wystawca zaświadczenia",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Człuchów",
+  "Malbork"
+ ],
+ "daty": [
+  "1682-11-03"
+ ],
+ "uwagi": "Miejsce wystawienia czytam „Rowienicÿ”, końcówka niepewna, miejscowości nie rozpoznano; maszynopis na skanie 57 podaje „Chojnice/?/”. Miesiąc zapisany cyfrą i skrótem „br” z kreską: pierwszy znak przypomina „q”, czytam 9 (listopad), tak samo maszynopis; siódemki (wrzesień) nie da się całkiem wykluczyć. „S Z. C” pod podpisem to zapewne sędzia ziemski człuchowski; niżej zakrętas, chyba „mp”. „Fredlantskym”, „Frydlandzianie”: Frydląd, czyli Debrzno. „ręka moią” i „Czaz” jak w rękopisie. Ołówkiem, późniejszą ręką: rok u góry na lewym brzegu (pierwsza cyfra ukryta w oprawie) i nieczytelne słowo pod nim oraz niemiecki dopisek „Hybernenzahlung 1682” pod tekstem. Na dole numer 25 w kółku i litera „H.” Podobne zaświadczenie tej samej osoby jest na skanie 60. Po lewej brzeg maszynopisu ze skanu 57."
+}

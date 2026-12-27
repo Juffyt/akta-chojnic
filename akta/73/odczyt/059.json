@@ -1,0 +1,34 @@
+{
+ "skan": 59,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "52",
+   "tekst": [
+    "{des Administratoris zu Schlochau}",
+    "Attestatum wie viel",
+    "theil die Stadt Conitz",
+    "an hÿbernen Zahlen",
+    "muß, {de A(nn)o 1682.}",
+    "Num. 112."
+   ]
+  }
+ ],
+ "streszczenie": "Napis kancelaryjny na odwrocie zaświadczenia ze skanu 58: poświadczenie administratora w Człuchowie, jaką część hiberny ma płacić miasto Chojnice, z 1682 r., numer 112.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Chojnice"
+ ],
+ "daty": [
+  "1682"
+ ],
+ "uwagi": "Odwrocie zaświadczenia ze skanu 58, którego tekst przebija lustrzanie. Słowa „des Administratoris zu Schlochau” (nad wierszem, do wstawienia po „Attestatum”) i „de Ao 1682.” dopisano drobniejszym pismem. Po prawej brzeg karty ze skanu 60 z numerem 26 w kółku."
+}
