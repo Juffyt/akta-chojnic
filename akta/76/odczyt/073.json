@@ -1,0 +1,71 @@
+{
+ "skan": 73,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "148",
+   "tekst": [
+    "Qvit wegen des Tunckels über die",
+    "25ste rathe des Kopff-Geldes, von A(nn)o 1729."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "149",
+   "tekst": [
+    "odebralem z Miasta JKeMsci Choÿnice. Punctualno[?]",
+    "pulroczno Place 25tÿ Ratÿ in Martio prszÿpada",
+    "jąco Zlotÿch Polskich No 3900. Dico trszÿ tÿ",
+    "szące Dziewięcz sett. Za Assÿgnatio W JMsci Pana",
+    "Leduchowskiego Podkom: Krzemen: na ten Czas",
+    "Marszalka seÿmowego. Tudziesz Za Dÿspozÿ",
+    "tią z Skarbu Zem provincieÿ Pruski Wÿdanÿ",
+    "ÿ Assignowanÿ, Ato na Regiment Dragoni",
+    "Najaszn: Krole: JMsci Augusta S Ktorÿ Sumÿ",
+    "Jakom Realie odebral tak Generalnie Quituje",
+    "Datum w Golubiu Die 3tia Aprillis a(n)no 1729",
+    "J:C: Drowijk",
+    "Capitan JKeMscij"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 72 z notatką o dwudziestej piątej racie pogłównego z Tunkla z 1729 r. Po prawej kapitan Drowijk kwituje w Golubiu 3 kwietnia 1729 r. odbiór od Chojnic 3900 złotych polskich dwudziestej piątej półrocznej raty (marcowej) na regiment dragonów królewicza Augusta.",
+ "osoby": [
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "podkomorzy krzemieniecki, dawny marszałek sejmowy",
+   ""
+  ],
+  [
+   "Krole: JMsci Augusta",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "J:C: Drowijk",
+   "J. C. Drowijk",
+   "kapitan w regimencie dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Golub-Dobrzyń",
+  "Krzemieniec"
+ ],
+ "daty": [
+  "1729",
+  "1729-03",
+  "1729-04-03"
+ ],
+ "uwagi": "Prawy górny róg karty 149 zagięty i ciemny, koniec słowa „Punctualno” ledwie widoczny. Atrament miejscami bardzo wyblakły, miejscami zalany. Znak przed 3900 (No) poprawiany i zalany. „Podkom: Krzemen:” to podkomorzy krzemieniecki, „Krole:” to skrót od „Krolewicza”, „Realie” zapewne „realnie”. Piszący nie używa kreski w „ł”. Druga cyfra roku (7) niewyraźna, rok potwierdzają numer raty i sąsiednie kwity. Za tytułem pod podpisem drobny znak przy krawędzi. Tunkel to młyn należący do Chojnic (skan 21). Pieczęć lakowa. Skreślone starsze numery karty 149: 139[?] i 143[?]."
+}

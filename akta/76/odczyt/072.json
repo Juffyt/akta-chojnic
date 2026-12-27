@@ -1,0 +1,54 @@
+{
+ "skan": 72,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "146",
+   "tekst": [
+    "Qvietantz über die 24ste rathe der halb-",
+    "jährigen Bezahlung, von A(nn)o 1728."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "147",
+   "tekst": [
+    "Die Tunkelsche Mühle hat ihr Contingent Der Laudirten",
+    "Copff gelder aufft Die 25 Rahte Vor Daß Hochlöbl:",
+    "Cronprinsche Dragoner Regiment an Mier gezahlet",
+    "Mit Vier fl: 15 gl: Welches Hiermit quitire.",
+    "d(en) 21 Mertz 1729",
+    "F L v: Pirch",
+    "Capitain mpp[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 71 z notatką o dwudziestej czwartej racie z 1728 r. Po prawej kapitan F. L. von Pirch kwituje 21 marca 1729 r. odbiór 4 złotych 15 groszy z młyna Tunkel, dwudziestej piątej raty uchwalonego pogłównego na regiment dragonów następcy tronu.",
+ "osoby": [
+  [
+   "Cronprinsche",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "F L v: Pirch",
+   "F. L. von Pirch",
+   "kapitan w regimencie dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1728",
+  "1729-03-21"
+ ],
+ "uwagi": "Treść kwitu wpisała inna ręka niż podpis. Koniec nazwiska przechodzi w zakreślony zakrętas; znaki po „Capitain” to zapewne „mpp” (własną ręką), odczyt niepewny. Drugi inicjał to raczej L niż Z (por. skany 67-70). Koniec słowa „Laudirten” ściśnięty przy brzegu. Tunkel to młyn należący do Chojnic (skan 21). Skreślone starsze numery karty 147: 133 i zamazany w rogu (może 141)."
+}

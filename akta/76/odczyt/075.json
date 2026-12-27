@@ -1,0 +1,55 @@
+{
+ "skan": 75,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "154",
+   "tekst": [
+    "Qvitantz über die 26ste rathe der halbjäh-",
+    "rigen Bezahlung, von A(nn)o 1729."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "155",
+   "tekst": [
+    "Die Tunckelsche Mühle hatt ihr Con",
+    "tingent der laudirten Copgelder vor",
+    "daß hochlöbliche Cronprintzsche Regiment",
+    "Dragoner an mir gezahlet vier fl",
+    "funffzehen gl polnisch Solches quittire hie",
+    "mit d(en) 27t[?] Septembris 1729",
+    "F L v: Pirch",
+    "Dico 4 fl 15 gl polnisch"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 74 z notatką o dwudziestej szóstej racie z 1729 r. Po prawej F. L. von Pirch kwituje we wrześniu 1729 r. (zapewne 27) odbiór 4 złotych 15 groszy polskich z młyna Tunkel, uchwalonego pogłównego na regiment dragonów następcy tronu.",
+ "osoby": [
+  [
+   "Cronprintzsche",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "F L v: Pirch",
+   "F. L. von Pirch",
+   "kapitan w regimencie dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1729",
+  "1729-09"
+ ],
+ "uwagi": "Druga cyfra dnia niepewna: najpewniej 7, możliwe też 9 lub 2 (29 albo 22 września), dlatego w datach tylko miesiąc; znak po niej to końcówka liczebnika. Numeru raty kwit nie podaje, z daty wynika dwudziesta szósta. Stopień kapitana według skanów 67, 69 i 72, tu go nie podano. Koniec nazwiska przechodzi w zakreślony zakrętas. Kwota „Dico 4 fl 15 gl polnisch” stoi po lewej u dołu między dwiema kreskami. Nad pierwszym wierszem ozdobny przekreślony znak, jak na skanach 67 i 70. Numeracja przeskakuje ze 151 na 154: kart 152 i 153 (zapewne wnętrze tego samego złożonego arkusza) nie ma na zdjęciach 74 i 75. Tunkel to młyn należący do Chojnic (skan 21). Skreślone starsze numery karty 155: 135 i 145."
+}

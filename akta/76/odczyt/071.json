@@ -1,0 +1,71 @@
+{
+ "skan": 71,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "144",
+   "tekst": [
+    "Qvit wegen des Tunckels über die 24ste rathe",
+    "A(nn)o 1728."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "145",
+   "tekst": [
+    "Odebralem Z miasta JKeMsci Choynice Punctualny",
+    "Pulroczną Place 24tÿ Terazmieÿszÿ septembrowÿ",
+    "Rathÿ Za Assÿgnatią W JMsci Pana Leduchowskiego",
+    "Podkomorzego Krzemenieckiego Na ten Czas Marszalka",
+    "Seÿmowego Tudziesz Za Repartitią Skarbu Ziem",
+    "Provincieÿ Pruski wÿdanÿ ÿ Assÿgnowanÿ, Ato na",
+    "Regiment Dragoni Najaszn: Krolewicza JMsci Augusta",
+    "Zlotÿch Polskich 3900 Dico trszÿ Tÿszące",
+    "Dziewięczsett Ktorą to Sum̅e jakom Realnie",
+    "Odebral Tak Generalnie Quittuje Datum",
+    "w Golubiu Die 3 Octobr(is) Anno 1728",
+    "J:C: Drowijk",
+    "Capitan J:K:Msc[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie kwitu ze skanu 70 z notatką o dwudziestej czwartej racie z Tunkla z 1728 r. Po prawej kapitan Drowijk kwituje w Golubiu 3 października 1728 r. odbiór od Chojnic 3900 złotych polskich dwudziestej czwartej półrocznej raty (wrześniowej) na regiment dragonów królewicza Augusta.",
+ "osoby": [
+  [
+   "Leduchowskiego",
+   "Ledóchowski",
+   "podkomorzy krzemieniecki, dawny marszałek sejmowy",
+   ""
+  ],
+  [
+   "Krolewicza JMsci Augusta",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "J:C: Drowijk",
+   "J. C. Drowijk",
+   "kapitan w regimencie dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Golub-Dobrzyń",
+  "Krzemieniec"
+ ],
+ "daty": [
+  "1728",
+  "1728-09",
+  "1728-10-03"
+ ],
+ "uwagi": "Na karcie 144 prześwituje pismo z drugiej strony (karta 143). Atrament kwitu wyblakły. Piszący nie używa kreski w „ł”, a „sz” pisze jednym znakiem. Końcówki „-ą” i „-y” bywają trudne do odróżnienia („Punctualny”). Koniec tytułu pod podpisem przechodzi w zakrętas. Tunkel to młyn należący do Chojnic (skan 21). Pieczęć lakowa. Skreślone starsze numery karty 145: 127 i 139; w prawym dolnym rogu mały znak ołówkiem do góry nogami."
+}

@@ -1,0 +1,53 @@
+{
+ "skan": 74,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "151",
+   "tekst": [
+    "Odebralem z Miasta Jego K. JMci Choynic pun-",
+    "ktualną pulroczną płacą Raty dwudziestey szostey",
+    "in 7bri przypadaiącey Zlotych polskich 3900. dico",
+    "trzy tysiące dziewięc set. Za Assygnatią z Skarbu",
+    "Ziem Prowincyi Pruskiey wydaną, y raz na Zawsze assy-",
+    "gnowaną, a to na Regiment Dragonski N. Krolca[?]",
+    "JMci Augusta, z ktorey wzwyz wyrazoney",
+    "Summy Generalnie kwituię Datum w Gołubiu",
+    "die 29 7bris Anno 1729",
+    "JC Drowijk",
+    "Capitan JKeMsci"
+   ]
+  }
+ ],
+ "streszczenie": "Kapitan Drowijk kwituje w Golubiu 29 września 1729 r. odbiór od Chojnic 3900 złotych polskich dwudziestej szóstej półrocznej raty (wrześniowej) na regiment dragonów królewicza Augusta, z asygnacji skarbu ziem pruskich.",
+ "osoby": [
+  [
+   "Augusta",
+   "Fryderyk August Wettin",
+   "królewicz, szef regimentu dragonów",
+   ""
+  ],
+  [
+   "JC Drowijk",
+   "J. C. Drowijk",
+   "kapitan w regimencie dragonów królewicza, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Golub-Dobrzyń"
+ ],
+ "daty": [
+  "1729-09",
+  "1729-09-29"
+ ],
+ "uwagi": "Lewa strona pusta: karta 150 to odwrocie karty 149. Przy oprawie wystaje brzeg karty 148 z końcem notatki przepisanej na skanie 73. Treść kwitu pisała inna ręka niż podpis. „7bri”, „7bris” to wrzesień. „N. Krolca” to skrót od „Najjaśniejszego Królewica”, litery częściowo nad wierszem i ściśnięte przy brzegu. W podpisie przedostatnia litera jest tu zamknięta i podobna do „g” (możliwe „Drowigk”); przyjęto „Drowijk”, jak na skanach 71 i 73. Inicjały J i C splecione. Skreślone starsze numery karty 151: 141 i 147."
+}
