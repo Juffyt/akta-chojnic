@@ -1,0 +1,51 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "das Jhre N:[?] Erb: H. daniel Buckholtz Bur",
+    "germeister der Königl(ichen) Stadt Conitz",
+    "die auf dem Culmischen Landtage law",
+    "dirte simplam Taxam nemblich 33 fl 10 gl.",
+    "richtig abgetragen, wirdt hiemit besche",
+    "niget auch geburendt qvietirt. Marien",
+    "burgk. den 18 Augusti Ao 1661.",
+    "Johann Grawe[?]",
+    "mppa"
+   ]
+  }
+ ],
+ "streszczenie": "Johann Grawe (nazwisko niepewne) kwituje w Malborku 18 sierpnia 1661 r., że burmistrz Chojnic Daniel Buckholtz zapłacił pojedynczą stawkę podatku (simpla taxa) uchwaloną na sejmiku w Chełmnie: 33 floreny 10 groszy.",
+ "osoby": [
+  [
+   "daniel Buckholtz",
+   "Daniel Bucholtz",
+   "burmistrz, wpłacił podatek",
+   "Chojnice"
+  ],
+  [
+   "Johann Grawe",
+   "Johann Grawe",
+   "wystawca pokwitowania",
+   "Malbork"
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Chojnice",
+  "Chełmno"
+ ],
+ "daty": [
+  "1661-08-18"
+ ],
+ "uwagi": "Lewa strona pusta. Znaki złotego (florena) i grosza oddano jako „fl” i „gl”. Skróty tytułów przed nazwiskiem burmistrza niepewne: pierwsza litera zapewne N („Namhafte”), dalej „Erb:” („Ehrbar”). Nazwisko wystawcy niepewne: pierwsza litera to ozdobne G (możliwe też D lub B), samogłoska a albo o. Numer karty 1 ołówkiem na końcu pierwszego wiersza. Pod podpisem zakrętas; po lewej od niego blady znak podobny do litery S."
+}

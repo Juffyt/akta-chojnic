@@ -1,0 +1,75 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "Jch vnten Verzeichneter bekenne Krafft dieser Schriefft",
+    "das Jch von S. N. Wd. H. Mathia Wielcken Wol Verordnet(en)",
+    "Raths Verwantten d(er) Stadt Conitz auff die Jn d(er) Mewa von",
+    "Semptlich Kleinen Stetten gewielliegte 4. Taxe(n) 1½ dersel(ben)",
+    "empfang(en) â. 33. fl 10 gl. Summat 50 fl. It. wegen d(er)",
+    "Ehrbahren von Ballenbürg â. 10. fl: Summat. vor 1½ geg(eben)[?]",
+    "— 10 fl. It. wegen der Ehrbahren von Schlochaü eben",
+    "So Viel Summat. 10 fl. ~~Empfang(en) habe~~ deswegen Jch gedacht(en)",
+    "H. Quietire gescheh(en)[?] Jn Mewa Ao. 69 d(en) 26. Apr(ilis)",
+    "Daniel Miechel[?]",
+    "P. T. Judex Starog:",
+    "Ao. 69 d(en) 9. Maÿ abermal V: S. N. Wd.",
+    "H. Joan Worleman d(en) Rest Jm Nahmen d(er)",
+    "Ehrbahren von Conitz wegen gewielliegter",
+    "4 taxen Jn Mewa empfang(en) 83 fl 10 gl. It.",
+    "Von Jm[?] offten gedachten H. Jhm nahmen d(er) Ehrbahren",
+    "Von Schlochaü eben d(en) Rest 16 fl 20 gl. empf(angen)",
+    "deswegen Jch Zum Sichersten Quietire",
+    "It. wegen d(er) Ehrbahr(en) von Bal:",
+    "lenbürg[?] ebenmessig Rest",
+    "16 fl 20 gl empf(angen). Quit.",
+    "Daniel Miechel[?]",
+    "P. T. Judex Starog:",
+    "Ao. 69 d(en) 9 Maÿ"
+   ]
+  }
+ ],
+ "streszczenie": "Daniel Miechel (nazwisko niepewne), ówczesny sędzia starogardzki, kwituje w Gniewie wpłaty na 4 stawki podatku uchwalone przez małe miasta. 26 kwietnia 1669 r. od rajcy Mathiasa Wielckena przyjął półtorej stawki: 50 florenów od Chojnic i po 10 florenów od Białego Boru i Człuchowa. 9 maja 1669 r. od Joana Worlemana przyjął resztę: 83 floreny 10 groszy od Chojnic i po 16 florenów 20 groszy od Człuchowa i Białego Boru.",
+ "osoby": [
+  [
+   "Mathia Wielcken",
+   "Mathias Wielcken",
+   "rajca, wpłacił podatek",
+   "Chojnice"
+  ],
+  [
+   "Joan Worleman",
+   "Johannes Worleman",
+   "wpłacił resztę podatku w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Daniel Miechel",
+   "Daniel Miechel",
+   "sędzia, wystawca pokwitowań",
+   "Starogard Gdański"
+  ]
+ ],
+ "miejsca": [
+  "Gniew",
+  "Chojnice",
+  "Biały Bór",
+  "Człuchów",
+  "Starogard Gdański"
+ ],
+ "daty": [
+  "1669-04-26",
+  "1669-05-09"
+ ],
+ "uwagi": "Po lewej odwrocie kwitu ze skanu 4 (numer 2), bez tekstu, tylko pieczątka archiwum. Rok zapisany jako „69”, czyli 1669. Znaki złotego (florena) i grosza oddano jako „fl” i „gl”. Nazwisko wystawcy czytam „Miechel” (litera po „i” wygląda tak samo jak „e” w „Mewa”), możliwe też „Mirchel”. „P. T. Judex Starog:” to zapewne „pro tempore judex Starogardensis”. „Ballenbürg” to zapewne Baldenburg, czyli Biały Bór. Kwoty się zgadzają: 4 stawki po 33 fl 10 gl to 133 fl 10 gl, czyli 50 fl i reszta 83 fl 10 gl; przy Białym Borze i Człuchowie 10 fl to suma za półtorej stawki, a nie jedna stawka (ta wynosiłaby 6 fl 20 gl). Po „gewielliegter” mały znak na końcu wiersza, zapewne kreska łącząca lub przecinek. Skreślone słowa słabo czytelne. Pierwszy kwit zajmuje górę karty, podpis pod nim stoi po prawej, obok drugiego kwitu; dopisek o Białym Borze jest w lewym dolnym rogu, obok drugiego podpisu. Mathias Wielcken to może ta sama osoba co Mathias Welk z jednostki 74, ale nie jest to pewne."
+}
