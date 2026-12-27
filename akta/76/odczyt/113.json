@@ -1,0 +1,78 @@
+{
+ "skan": 113,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "246",
+   "tekst": [
+    "Mertz Rahte qvitans",
+    "1746",
+    "{d.[?] Fähndrich Nielepiec.",
+    "Quittirt über 3900 Gulden Konitzer",
+    "Kopfgelder für das Dragoner-Regiment",
+    "dito über 4 Gulden 15 Gr.",
+    "der Tonkoler Mühle.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "247",
+   "tekst": [
+    "Miasto Choÿnice Jo. K. Mci Zapłaciło Po:",
+    "głowne na Rathę Marcową 67. w Roku Te:",
+    "raznieÿszÿm 1750. Przÿpadaiącą Na Regi",
+    "ment Dragonÿi Nayiasnieyszego Krolewi",
+    "cza Jmci ÿ Rzptey, Złott: Polskich Trzÿ:",
+    "Tÿsiące Dziewięc Set Nro. 3900 fl Polsk:",
+    "Zktorey to odebraneÿ przezemnie Summÿ",
+    "Qvietatur. Datto: W Choÿnicach d. 27.",
+    "Martÿ 1750. Ao.",
+    "A. Mielęcki",
+    "Kapitan ÿ Rmns Qatt:",
+    "mpp",
+    "3900 fl Polsk:",
+    "d. 27. Martÿ 1750. W Choÿnicach Odebrałem",
+    "z Tunckel Młyna Należącego do Miasta",
+    "Choÿnic, Pogłowne na Rathę Marcową Anni",
+    "P(ræ)sentis na Regiment Dragonÿi Nayiasn:",
+    "Krolewicza Jma, ÿ Rzptey Złłott: Polskich",
+    "Cztyry groszy 15, ktory odemnie qvietatur",
+    "Datto: ut Supra.",
+    "A. Mielęcki",
+    "Kapitan y R. Q.",
+    "mpp",
+    "4 fl. 15. gl: Polsk:"
+   ]
+  }
+ ],
+ "streszczenie": "Kapitan i kwatermistrz regimentu A. Mielęcki kwituje w Chojnicach 27 marca 1750 r. sześćdziesiątą siódmą, marcową ratę pogłównego na regiment dragonów królewicza i Rzeczypospolitej: 3900 złotych polskich od miasta i 4 złote 15 groszy z młyna Tunkel. Po lewej notatki na odwrocie kwitu z marca 1746 r., w tym późniejsze niemieckie streszczenie kwitu chorążego Nielepca.",
+ "osoby": [
+  [
+   "Nielepiec",
+   "Nielepiec",
+   "chorąży dragonów, wystawca kwitów z 1746 r.",
+   ""
+  ],
+  [
+   "A. Mielęcki",
+   "Anton Mielęcki",
+   "kapitan i kwatermistrz regimentu dragonów królewicza, wystawca kwitów",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1746",
+  "1750-03-27"
+ ],
+ "uwagi": "Dwa kwity na karcie 247, przy pierwszym pieczęć lakowa. Kwoty „3900 fl” i „4 fl. 15. gl:” dopisane ukośnie na lewym marginesie między liniami. Skrót po „y” w podpisie to Regiments-Quartiermeister (kwatermistrz regimentu); układ liter „Rmns Qatt:” przybliżony, w drugim podpisie litera Q zalana atramentem przy krawędzi. Imię Anton według notatek na skanach 114 i 115. Karta 246: „Mertz Rahte qvitans 1746” napisane do góry nogami, słowo „Rahte” poprawiane, koniec słowa „qvitans” niepewny; niżej późniejsza notatka ołówkiem (w nawiasach klamrowych), bardzo blada, pierwszy znak niepewny. Dotyczy ona kwitów z 25 kwietnia 1746 r., takich jak na skanie 112. Spod karty 246 wystaje karta z uciętym numerem 24[...]. Kart 244 i 245 nie ma na skanach 112 i 113. Ołówkiem „67” (numer raty). Skreślone dawne numery karty 247 przy górnej krawędzi: znak podobny do 7 lub 9 i drugi, zapewne 237. Znaki przy prawej krawędzi należą do dalszych kart. Tunkel to młyn należący do Chojnic (skan 21). Szefa regimentu (królewicza) nie wpisano do osób, bo to tylko nazwa oddziału."
+}
