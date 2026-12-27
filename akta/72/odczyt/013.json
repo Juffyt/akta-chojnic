@@ -1,0 +1,54 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "JMci Panu Wawrzyncow Thesz[?] Rad",
+    "nemu Panu Miasta Chonic JKMci Mci",
+    "Panu y Przyiacielowi naleẏ",
+    "W Chonicach"
+   ]
+  },
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "Bednarz Kane berk",
+    "Schuldschein",
+    "d. Böttchers Kan(n)en[...]",
+    "über 100 Guld[...]",
+    "zum Ankauf ei[...]",
+    "Wohnung in [...]"
+   ]
+  }
+ ],
+ "streszczenie": "Odwrocie zapisu dłużnego ze skanu 12 (pożyczka 100 florenów z 1691 r.). Polski adres do Wawrzyńca Thesza (zapewne Laurentz Teche), rajcy chojnickiego, dopisek „Bednarz Kane berk” oraz późniejsza niemiecka notatka ołówkiem: skrypt dłużny bednarza Kannenberga na 100 guldenów na zakup mieszkania.",
+ "osoby": [
+  [
+   "Wawrzyncow Thesz[?]",
+   "Laurentz Teche",
+   "rajca, adresat",
+   "Chojnice"
+  ],
+  [
+   "Kane berk",
+   "Hans Kannenberg",
+   "bednarz, dłużnik",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Karta 6 to odwrocie dokumentu ze skanu 12; reszta strony pusta. Pierwszy blok (adres) jest napisany w poprzek karty, drugi to dopisek atramentem („Bednarz Kane berk”) i pod nim późniejsza notatka ołówkiem. Końce wierszy notatki wchodzą w oprawę: zapewne „Kannenberg”, „Gulden”, „einer”; ostatnie słowo po „in” ucięte i blade, widać „Kon” albo „Ver” (może Konitz), nierozstrzygnięte. Kwota 100 zgadza się z „florenow sto” na skanie 12. Nazwisko adresata zakończone ozdobnym zawijasem, „Thesz” niepewne; utożsamienie z rajcą Laurentzem Teche (jednostka 71, skan 32) bardzo prawdopodobne, bo zgadza się imię i urząd. Imię Hans bednarza jest ze skanu 12 (podpis „Hanß Kannenberg”). „Wawrzyncow” bez końcowego „i”, „naleẏ” zapewne „należy”. Na karcie pieczątka Archiwum Państwowego w Bydgoszczy z numerem 6; numer karty napisany dwa razy."
+}
