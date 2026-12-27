@@ -1,0 +1,103 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "46b",
+   "tekst": [
+    "/3/Przekazanie następcom p.Holtziga asygnacji na wpłatę kwoty",
+    "192 zł do kasy m.Chojnice z summy,na ktorą opiewa asygnacja od",
+    "od ks Rulbieckiego/225,-zł/.",
+    "/-/Mikołaj Wąglikowski,sup.T.J.",
+    "/11/Rezygnacja z kwoty 225 zł scedowanej przez ks Rulbieckiego",
+    "na rzecz ks.Wąglikowskiego dla miasta Chojnice,z zastrzeżeniem",
+    "zaspokojenia z w/w kwoty dłużnikow rezydencji T.J.",
+    "Chojnice,dnia 11 lipca 1709 r.",
+    "/-/Mikołaj Wąglikowski,sup.T.J.",
+    "/5/Pokwitowanie odbioru od miasta Chojnice kwoty 100 zł.pr.z ty-",
+    "tułu odsetek.",
+    "Chojnice,dnia 17 czerwca 1710 r. /-/ks.Jan Rulbiecki",
+    "/13/Pokwitowanie na odbiór od miasta Chojnice kwoty 91 guldenów",
+    "za b.karczmarza Jakuba,który nie miał z czego zapłacić za pobran[...]",
+    "piwo.",
+    "Chojnice,dnia 19 sierpnia 1712 r.",
+    "/-/Mateusz Symbiński/?/",
+    "sup.rezyd.T.J.w Chojnicach."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "49",
+   "tekst": [
+    "Roku tysiącznego siedmsetnego Dziewiątego",
+    "Dnia dwudziestego piątego Miesiąca Czerwca",
+    "odebrałem należącey mnie Prowizyi złotych sto",
+    "Monety Pruskiey od Miasta Choynic za rok 17osmy",
+    "y teraznieyszy tysiączny siedmsetny dziewiąty zosta",
+    "wuiąc y czekaiąc reszty złotych pięc dziesiąt do przy",
+    "szłego Roku tysiącznego osmsetnego konczący się",
+    "na termin swiętego Jana nacosię ręką własną",
+    "podpisuię",
+    "Xiądz Jan Rulbiecki",
+    "Pleban Lubiewski mp",
+    "{1709}"
+   ]
+  }
+ ],
+ "streszczenie": "Po prawej kwit z 25 czerwca 1709 r.: ksiądz Jan Rulbiecki, pleban lubiewski, odebrał od Chojnic 100 złotych pruskich odsetek za lata 1708 i 1709, a na resztę, 50 złotych, zgadza się czekać do św. Jana następnego roku. Po lewej współczesne maszynopisowe regesty czterech dokumentów z lat 1709-1712, dotyczących jezuitów i księdza Rulbieckiego.",
+ "osoby": [
+  [
+   "p.Holtziga",
+   "Holtzitr",
+   "jego następcom przekazano pieniądze od miasta",
+   ""
+  ],
+  [
+   "Rulbieckiego",
+   "Jan Rulbiecki",
+   "ksiądz, wierzyciel miasta",
+   ""
+  ],
+  [
+   "Mikołaj Wąglikowski",
+   "Mikołaj Wąglikowski",
+   "ksiądz, superior rezydencji jezuitów",
+   "Chojnice"
+  ],
+  [
+   "Jakuba",
+   "Jacob",
+   "były karczmarz, dłużnik za piwo",
+   ""
+  ],
+  [
+   "Mateusz Symbiński",
+   "Matheus Symoński",
+   "superior rezydencji jezuitów, wystawca kwitu",
+   "Chojnice"
+  ],
+  [
+   "Jan Rulbiecki",
+   "Jan Rulbiecki",
+   "ksiądz, pleban lubiewski, wierzyciel miasta, wystawca kwitu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1709-06-25",
+  "1709-07-11",
+  "1710-06-17",
+  "1712-08-19"
+ ],
+ "uwagi": "Karta 46b to współczesny maszynopis archiwum, nie rękopis z epoki; regest /3/ dotyczy asygnacji ze skanu 35, pozostałe dokumentów na dalszych skanach. Rozbieżności maszynopisu z rękopisami: regest /3/ podaje „Holtziga” i 192 zł, a rękopis na skanie 35 „Holtzitra” i dziewiętnaście złotych; regest /7/ na skanie 33 podaje dla kwitu z karty 49 110 i 55 zł, a w rękopisie jest słownie „sto” i „pięc dziesiąt”. Znak „/?/” przy Symbińskim jest w maszynopisie: jego autor sam zaznaczył wątpliwość. „od od” powtórzone w maszynopisie, koniec słowa „pobran...” zakryty. Na karcie 49 rok przyszły zapisany „tysiącznego osmsetnego”, zapewne pomyłka pisarza zamiast 1710; „17osmy” to 1708. „Pleban Lubiewski” to zapewne pleban w Lubiewie, miejscowości nie wpisano jako niepewnej. „1709” to późniejszy dopisek ołówkiem, starszy numer (7) skreślony. Karta 48 to puste odwrocie asygnacji ze skanu 33. Formy ujednolicone dopasowano do rękopisów (skany 31 i 37): „Jakub” → „Jacob”, „Mateusz Symbiński” → „Matheus Symoński”; zapis w tekście bez zmian."
+}

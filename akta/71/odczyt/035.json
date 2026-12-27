@@ -1,0 +1,63 @@
+{
+ "skan": 35,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "50",
+   "tekst": [
+    "wegen d(er) Kühe [?].",
+    "wegen des jahrmarckts,",
+    "d(er) tasch. [?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "51",
+   "tekst": [
+    "Daię Sukcessorom Pana Holtzitra assygnacyią na zapłacenie ~~d~~ dziewiętna",
+    "stu złotych do miasta Przezacnego Choynic aby wyliczyło ztey sumy, nakto",
+    "rą mam assygnacyię od W. Xiędza Rulbieckiego toiest dwuset dwadziescia",
+    "y pięc złotych. Na cosię ręką własną podpisuię",
+    "Mikołay Wąglikowski S. IESV",
+    "Superior",
+    "{1709 d(en) 10 Xbr dieses entrichtet}",
+    "{1709}"
+   ]
+  }
+ ],
+ "streszczenie": "Asygnacja superiora jezuitów Mikołaja Wąglikowskiego: miasto Chojnice ma wypłacić spadkobiercom pana Holtzitra 19 złotych z 225 złotych odstąpionych mu przez księdza Rulbieckiego. Niemiecka notatka mówi, że zapłacono 10 grudnia 1709 r. Po lewej, na odwrocie kwitu Rulbieckiego, krótkie niemieckie zapiski, m.in. o jarmarku.",
+ "osoby": [
+  [
+   "Holtzitra",
+   "Holtzitr",
+   "zmarły, jego spadkobiercom miasto miało wypłacić 19 złotych",
+   ""
+  ],
+  [
+   "Rulbieckiego",
+   "Jan Rulbiecki",
+   "ksiądz, wierzyciel miasta",
+   ""
+  ],
+  [
+   "Mikołay Wąglikowski",
+   "Mikołaj Wąglikowski",
+   "ksiądz, superior rezydencji jezuitów, wystawca asygnacji",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1709-12-10"
+ ],
+ "uwagi": "Asygnacja nie ma własnej daty; 10 grudnia 1709 r. („Xbr”) to data zapłaty z notatki inną ręką. Kwotę czytam „dziewiętna|stu złotych”, czyli 19, słowo podzielone między wiersze; maszynopisowy regest na skanie 34 (/3/) podaje 192 zł i nazwisko „Holtzig”. Nazwisko w dopełniaczu „Holtzitra”: mianownik może brzmieć Holtzitr albo Holtziter, „r” można też czytać jako „v”. Przed „dziewiętna” zamazana litera. Zapiski na karcie 50 bardzo skrótowe, słowa „Kühe” i „tasch.” niepewne; przez papier przebija lustrzanie kwit ze skanu 34. „1709” większymi cyframi to późniejszy dopisek ołówkiem, starszy numer karty 51 (zapewne 3) skreślony."
+}

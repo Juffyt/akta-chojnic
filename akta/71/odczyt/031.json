@@ -1,0 +1,61 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "{[...]}",
+    "Edler;",
+    "Insonders hochgeehrter Herr wehrtester Hr. Schwager,",
+    "Es hatt gegenwertiger Hr. Więckowski mich sehr gebethe(n)",
+    "ihm da Er mit Sr Er.[?] d(em) Herrn Castellanice(n) [?] nach Petrikow [?]",
+    "zu reisen entschloße(n) auff die reiße 80 fl. auff die",
+    "ihm von d(er) Stadt zukom(m)ende provisione(n) ~~in~~ antici-",
+    "pative zu zahle(n). Ob mir nun unserer Cassa beschaffen-",
+    "heitt v. das wir nicht schuldig vor Joan die Inter-",
+    "esse(n) außzuzahle(n) woll bewust So sehe ihm doch ger-",
+    "ne geholffe(n) v. bitte hiedurch dfl. [?] MHHr Schw.",
+    "wolle beliebe(n) wo es ihm rahtsahm zu seyn dün-",
+    "ket, ihm mit d(er) summa {auß d(er) Acciße(n) [?]} zuhelffe(n). Ich bleibe im übrig(en)",
+    "bey dienst(licher) begrüßung d(er) geehrte(n) Fr. liebste(n) v. d(er)",
+    "Jungf. Tochter MHHhn v. wehrteste(n) Herrn",
+    "Schwagers",
+    "willigster diener",
+    "PSalomon.",
+    "Conitz",
+    "d(en) 2. 8br. 1694."
+   ]
+  }
+ ],
+ "streszczenie": "List z Chojnic z 2 października 1694 r.: P. Salomon prosi szwagra, by wypłacił Więckowskiemu z góry 80 florenów na poczet odsetek należnych mu od miasta, bo Więckowski wybiera się do Piotrkowa. Salomon przyznaje, że kasa jest w złym stanie, a przed św. Janem miasto nie musi płacić odsetek, ale chętnie widziałby, że Więckowskiemu pomożono.",
+ "osoby": [
+  [
+   "Więckowski",
+   "Więckowski",
+   "wierzyciel miasta, prosił o zaliczkę na odsetki",
+   ""
+  ],
+  [
+   "PSalomon",
+   "Petrus Salomon",
+   "burmistrz, autor listu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Piotrków Trybunalski"
+ ],
+ "daty": [
+  "1694-10-02"
+ ],
+ "uwagi": "Regest maszynopisowy tego listu jest na skanie 30, a adres na odwrocie na skanie 32 (Laurentz Teche, rajca), stąd wiadomo, kim jest „szwagier”. Podpis czytam „PSalomon”: pierwsza litera to P z pętlą, nie „J.B.”, jak podaje maszynopis; utożsamienie z burmistrzem Petrusem Salomonem ze skanów 14-22 jest prawdopodobne (pisze o „naszej kasie”), ale nie pewne. Niepewne: tytuł „Sr Er.” i słowo „Castellanice(n)” (zapewne syn kasztelana, w tekście bez nazwiska), koniec nazwy „Petrikow” na zaplamionym brzegu, skrót „dfl.” (może „dienstfleißig”) i dopisek nad wierszem „auß d(er) Acciße(n)” (z akcyzy), częściowo zlany z wierszem niżej. „vor Joan” to termin św. Jana (24 czerwca). Przy lewym brzegu, obok „Edler”, blady dopisek późniejszy, nieczytelny („[...]”). Starszy numer 33 skreślony. Po lewej puste odwrocia: karty 42 i maszynopisu ze skanu 30 (42b)."
+}

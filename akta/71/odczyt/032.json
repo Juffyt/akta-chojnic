@@ -1,0 +1,68 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "francuski, polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "44",
+   "tekst": [
+    "A. Monsieur",
+    "Monsieur Laurentz Teche",
+    "le Consul a Conitz"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "45",
+   "tekst": [
+    "Będąc zadłużony Przewielebnemu w Chrystusie Jegomsci",
+    "Xiędzu Mikołajowi Wąglikowskiemu Superiorowi Teraznieysze=",
+    "mu Choynickiemu Residentis [?] Societatis JESV daię tę Assy=",
+    "gnacyą na odebranie sobie ze~~[...]~~ Trzech Lat poprzedza=",
+    "iących Czas Swięto Janski w Roku 1707dmym Dnia",
+    "19 Miesiąca Czerwca alias zatrzy lata Reszty mnie należą",
+    "cey Prowizyi od Krolewskiego Miasta Choynic złotych do=",
+    "brey Pruskiey Monety dwiescie dwadziescia y pięc. Naco się ręką",
+    "własną podpisuię Datum w Choynicach Roku Panskiego tysią",
+    "cznego siedmsetnego siodmego Dnia osmnastego Lipca.",
+    "Xiądz Jan Rulbiecki PK [?] mpp",
+    "{1707}"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej francuski adres na odwrocie listu ze skanu 31: do Laurentza Teche, rajcy w Chojnicach. Po prawej asygnacja z Chojnic z 18 lipca 1707 r.: ksiądz Jan Rulbiecki, dłużnik jezuity Mikołaja Wąglikowskiego, przekazuje mu 225 złotych pruskich zaległych odsetek za trzy lata, które winne mu jest miasto Chojnice.",
+ "osoby": [
+  [
+   "Laurentz Teche",
+   "Laurentz Teche",
+   "rajca (consul), adresat listu",
+   "Chojnice"
+  ],
+  [
+   "Mikołajowi Wąglikowskiemu",
+   "Mikołaj Wąglikowski",
+   "ksiądz, superior rezydencji jezuitów",
+   "Chojnice"
+  ],
+  [
+   "Jan Rulbiecki",
+   "Jan Rulbiecki",
+   "ksiądz, wierzyciel miasta, wystawca asygnacji",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1707-06-19",
+  "1707-07-18"
+ ],
+ "uwagi": "Karta 44 to odwrocie listu Salomona ze skanu 31 (jego tekst przebija lustrzanie), w lewym dolnym rogu ozdobny znak lub zamazany podpis, nieczytelny. Koniec imienia „Laurentz” ozdobny, może być też „Laurenty”; Teche to zapewne ten sam człowiek co „Pan Techy” z kwitu na 1688 r. (jednostka 71, odczytany wcześniej). Regest asygnacji jest na skanie 33 (/9/) i zgadza się co do kwoty i daty. Rękopis podaje dzień 19 czerwca, choć św. Jan przypada 24 czerwca. Pierwsza litera skrótu po podpisie niepewna. W 4. wierszu słowo po „ze” zamazane przez pisarza. „1707” to późniejszy dopisek ołówkiem; starszy numer (zapewne 9) skreślony."
+}

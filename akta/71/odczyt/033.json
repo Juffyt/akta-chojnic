@@ -1,0 +1,105 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "47",
+   "tekst": [
+    "Daię assygnacyią Sławetnemu Panu Snaźie Winiarzowi Choynickiemu na",
+    "złotych pięcdziesiąt y pięc, ktore mu winien był Antecessor moy W. X. Pierzchlin",
+    "ski, do Przesławnego miasta Krolewskiego Choynic, aby zapłaciło z prowizyi na",
+    "[...]ezytey W X Rulbieckiemu od 3 lat, toiest Sumy dwuset dwudziestu y piąciu",
+    "[...]łotych naktorą on dał WX Starzemu Choynickiemu S.J. teraznieyszemu as",
+    "sygnacyą nacosię ręką własną podpisuię. Datu(m) Conecii 1708. 23 Aug.",
+    "Mikołay Wąglikowski Soc. IESV.",
+    "Superior Conecensis Resid: S. J",
+    "bei berechnung",
+    "E E Rahdts berechnet diese",
+    "f 55 P Schnase",
+    "{1708}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "46a",
+   "tekst": [
+    "/9/Zrzeczenie się przez podpisanego należności z tytułu od-",
+    "setek za 3 lata w kwocie 225 zł od kapitału pożyczonego miastu",
+    "Chojnice na rzecz przewielebnego ks.superiora T.J.,Mikołaja",
+    "Wąglikowskiego,wobec którego podpisany jest zadłużony.",
+    "Chojnice,dnia 18 lipca 1707 r.",
+    "/-/ks.Jan Rulbiecki.",
+    "/1/Ks.Mikołaj Wąglikowski,superior T.J.daje p.Snazie,winia-",
+    "rzowi chojnickiemu,asygnację na 55 zł,którą to kwotę dłużny",
+    "był winiarzowi poprzednik ks.Wąglikowskiego,~~wobec którego pod-~~",
+    "~~pisany jest zadłużony~~,ks Pierzchlinski.",
+    "~~Chojnice,dnia~~Asygnacja opiewa na przesławne miasto Chojni-",
+    "ce,które ma wypłacić winiarzowi z odsetek odstąpionych przez",
+    "ks.Rulbieckiego podpisanemu w kwocie 225 zł.",
+    "Chojnice,dnia 23 sierpnia 1708 r.",
+    "/-/Mikołaj Wąglikowski,sup.T.J.",
+    "/7/Pokwitowanie odbioru od m.Chojnice odsetek za lata 1708",
+    "i 1709 w kwocie 110 zł pr.oraz wyrażenie oczekiwania na ostat-",
+    "nią ratę = 55 zł,płatną w następnym roku.",
+    "Chojnice,dnia 25 czerwca 1709 r.",
+    "/-/ks Jan Rulbiecki,pleban lu-",
+    "biewski."
+   ]
+  }
+ ],
+ "streszczenie": "Asygnacja z Chojnic z 23 sierpnia 1708 r.: superior jezuitów Mikołaj Wąglikowski przekazuje chojnickiemu winiarzowi Schnasemu 55 złotych, które był mu winien poprzedni superior Pierzchliński; ma je wypłacić miasto z 225 złotych odsetek odstąpionych przez księdza Rulbieckiego. Pod spodem niemiecka notatka o rozliczeniu tych 55 złotych z radą. Niżej współczesne maszynopisowe regesty trzech dokumentów z lat 1707-1709.",
+ "osoby": [
+  [
+   "Snaźie",
+   "P. Schnase",
+   "winiarz, wierzyciel jezuitów",
+   "Chojnice"
+  ],
+  [
+   "P Schnase",
+   "P. Schnase",
+   "winiarz, podpisany pod notatką o rozliczeniu 55 złotych",
+   "Chojnice"
+  ],
+  [
+   "Pierzchlin\nski",
+   "Pierzchliński",
+   "ksiądz, poprzedni superior jezuitów",
+   "Chojnice"
+  ],
+  [
+   "Rulbieckiemu",
+   "Jan Rulbiecki",
+   "ksiądz, wierzyciel miasta",
+   ""
+  ],
+  [
+   "Mikołay Wąglikowski",
+   "Mikołaj Wąglikowski",
+   "ksiądz, superior rezydencji jezuitów, wystawca asygnacji",
+   "Chojnice"
+  ],
+  [
+   "Jan Rulbiecki",
+   "Jan Rulbiecki",
+   "ksiądz, pleban lubiewski, wierzyciel miasta",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1707-07-18",
+  "1708-08-23",
+  "1709-06-25"
+ ],
+ "uwagi": "Karta 46a to współczesny maszynopis archiwum, nie rękopis z epoki: regesty dokumentów ze skanów 32 (/9/), 33 (/1/) i 34 (/7/). Rozbieżność: regest /7/ podaje 110 zł i ratę 55 zł, a rękopis na skanie 34 ma 100 i 50 złotych. W maszynopisie rok 1707 nabity na innych cyfrach, fragmenty przekreślone iksami oddano jako skreślenia, ich odczyt częściowo z powtórzenia tych samych słów wyżej. Początki wierszy 4 i 5 karty 47 giną w oprawie (zapewne „należytey”, „złotych”). Winiarz jest zapisany po polsku „Snaźie” (celownik; ogonek ostatniej litery zasłania kreska ołówka), a w niemieckiej notatce „Schnase”; formę ujednoliconą wzięto z notatki. „P” przed Schnase może być inicjałem imienia albo skrótem tytułu. Notatka niemiecka inną ręką, bladym atramentem, cyfry 55 zalane. „1708” dopisane później ołówkiem; starszy numer karty 47 (zapewne 1) skreślony. Po lewej pusta karta 46, odwrocie asygnacji ze skanu 32."
+}
