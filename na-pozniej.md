@@ -20,6 +20,33 @@ lepiej pasują do projektu [Otwarte metryki](https://github.com/freezer3/otwarte
 
 Starostwo 1772–1919, klasztor augustianów 1623–1808, cechy młynarzy, murarzy, bednarzy i piekarzy (od 1679), gimnazjum 1818–1936, notariusze.
 
+## Archiwum Państwowe w Gdańsku
+
+Hasło „Konitz” daje w katalogu 1239 pozycji, część przypadkowych. Poniżej wybór.
+
+Listy ze skanami (po 3–4 skany), zespół 10/300 Akta miasta Gdańska:
+
+| Data | O czym | Sygnatura |
+|---|---|---|
+| [2.09.1454](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41360086) | Żołnierz zasłużony przy oblężeniu Chojnic | 300,D/6,48 |
+| [18.09.1454](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41360091) | Ostrzeżenie o odsieczy krzyżackiej dla Chojnic, w dniu bitwy pod Chojnicami | 300,D/6,53 |
+| [1454–1466](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41360318) | Zeznania jeńca z oddziału idącego ku Chojnicom | 300,D/6,272 |
+| [30.06.1489](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41354294) | Król każe miastu przyjąć 200 jeźdźców i 100 pieszych | 300,D/3,409 |
+| [16.08.1491](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41360264) | List starosty człuchowskiego i chojnickiego | 300,D/6,220 |
+| [6.05.1506](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41360373) | Glejt dla Szymona Materny na przyjazd do Chojnic | 300,D/6,322 |
+
+Bez skanów w internecie:
+
+| Temat | Lata | Sygnatura |
+|---|---|---|
+| Akta Gdańska dotyczące Chojnic, 750 stron, zmikrofilmowane | 1528–1790 | 10/300/0/34.6/300,53/331–333 |
+| Budowa ratusza | 1795–1809 | 10/10/0/2/60 |
+| Prawa miejskie, kasa, lasy, straż miejska | 1781–1809 | 10/10/0/13/1422–1425 |
+| Klasztor augustianów i jego likwidacja | 1800–1860 | 10/10/0/24.17/3512–3519 |
+| Rachunki kościoła Świętej Trójcy | 1773–1805 | 10/10/0/27/10059–10072 |
+| Rachunki kościoła i szpitala Świętego Ducha | 1784–1804 | 10/10/0/27/10073–10092 |
+| Nadzór nad polskim ruchem w powiecie | 1875–1903 | 10/10/0/28/10174–10175 |
+
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 
 Katalog: [Archivportal-D, hasło „Konitz”](https://www.archivportal-d.de/objekte?query=Konitz). Prawie nic z tego nie ma skanów w internecie.
