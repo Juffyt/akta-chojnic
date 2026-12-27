@@ -1,0 +1,72 @@
+{
+ "skan": 92,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "150",
+   "tekst": [
+    "in Curia Conecen(si) hæren(te), provenien(tem) se se exoluturum,",
+    "proinde ratione et respectu persolvendarum provisio-",
+    "num â Summâ ejusmodi Fundationis Graboscianæ",
+    "nullam requisitionem apud Suam PræNobilem et",
+    "Spectabilem Dominationem facio. Cæterùm",
+    "quia adhuc distinctam Summam ducentorum florenorum",
+    "Polonicalium monetæ Pruthenicæ in Curia Conecen(si), se-",
+    "orsiva Membranâ inscriptam, per sex à centum nu-",
+    "merando Nostri Reverendi Vicarij Camen(enses) habeant",
+    "videlicet illam, quam Generosus Prądzinski Servus",
+    "Reu(erendissi)mi olim Plater locaverat, vigore cujus loca-",
+    "tionis per unum R. Vicarium Anno præterito susce-",
+    "ptum, quædam Obligationes sunt persolutæ; suppli-",
+    "cibus insto precibus apud Suam PræNobilem"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "151",
+   "tekst": [
+    "PræNobili ac Spectabili D(omi)no Isaaco",
+    "Göedtkie S(acr)æ R(egi)æ M(ajesta)tis Consiliario Auli-",
+    "co; Regiæ Civitatis Conecen(sis) PræCon-",
+    "suli D(omi)no D(omi)no Amico Ob(servandis)s(i)mo",
+    "Conicij"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg listu ks. Jana Kiedrowskiego z 1742 r.: o prowizje od sumy fundacji Grabowskich autor się nie upomina, bo obiecał je zapłacić podkomorzy. Prosi natomiast o odsetki (6 od sta) od osobnej sumy 200 złotych w monecie pruskiej, zapisanej na ratuszu chojnickim dla wikariuszy kamieńskich, którą ulokował Prądzyński, sługa nieżyjącego już księdza Platera. Po prawej koperta z adresem burmistrza Isaaca Goedtkego.",
+ "osoby": [
+  [
+   "Prądzinski",
+   "Prądzyński",
+   "szlachcic, sługa księdza Platera, fundator sumy 200 złotych",
+   ""
+  ],
+  [
+   "Plater",
+   "Plater",
+   "duchowny (Reverendissimus), nieżyjący, dawny pan Prądzyńskiego",
+   ""
+  ],
+  [
+   "Isaaco\nGöedtkie",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, radca dworu królewskiego, adresat listu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1742"
+ ],
+ "uwagi": "Początek listu na skanie 91, koniec z podpisem i datą (8 lipca 1742 r.) na skanie 93. Karta 151 to osobna mała koperta, jej numer napisano bokiem; stary numer przy niej [?]29 lub 219 skreślony. Przy oprawie widać skrawki pisma z innej karty („c.” u góry koperty, „in” przy dole lewej strony), nie przepisano ich. W nazwisku adresata pierwsza samogłoska poprawiana. Rozwinięcia końcówek skrótów „Conecen”, „hæren”, „provenien”, „Camen” pochodzą od czytającego. Nazwę fundacji („Graboscianæ”) dopisek na skanie 93 podaje jako „Grabowsciana”."
+}

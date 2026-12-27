@@ -1,0 +1,65 @@
+{
+ "skan": 95,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "156",
+   "tekst": [
+    "Spectabili ac Famato D(omi)no Mathiæ",
+    "Less PræConsuli S(acr)æ R(egi)æ M(ajesta)tis Civit(a)tis",
+    "Conecen(sis), D(omi)no Amico Observando",
+    "w Choynicach"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "156a",
+   "tekst": [
+    "/115/Prośba opiekuna starej wdowy Fritsch do magistratu",
+    "m.Chojnice o wypłacenie w całości lub części zaległych odse-",
+    "tek od pożyczonego kapitału = 1500 fl.Kwotę tę wypożyczyło",
+    "miasto na 6 %.",
+    "Czaplinek,dnia  20 listopada 1745 r.",
+    "/-/Franciszek Jan Lentz",
+    "proboszcz w Czaplinku pow.Szcze-",
+    "ciniecki"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres listu do burmistrza Chojnic Mathiasa Lessego, z pieczęcią. Po prawej współczesne maszynopisowe streszczenie prośby proboszcza z Czaplinka Franciszka Jana Lentza z 20 listopada 1745 r. o wypłatę zaległych odsetek od 1500 florenów pożyczonych miastu na 6 procent, należnych starej wdowie Fritsch.",
+ "osoby": [
+  [
+   "Mathiæ\nLess",
+   "Joann Matthias Lesse",
+   "burmistrz, adresat listu",
+   "Chojnice"
+  ],
+  [
+   "Fritsch",
+   "Fritsch",
+   "wdowa, wierzycielka miasta",
+   ""
+  ],
+  [
+   "Franciszek Jan Lentz",
+   "Franciszek Jan Lentz",
+   "proboszcz, opiekun wdowy Fritsch",
+   "Czaplinek"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Czaplinek"
+ ],
+ "daty": [
+  "1745-11-20"
+ ],
+ "uwagi": "Adres na karcie 156 napisany bokiem; u brzegu pieczęć lakowa. To odwrót listu, którego przedniej strony (karta 155) nie ma na skanach 94 i 95, więc nadawca i data nieznane; data w polu „daty” dotyczy tylko prawej strony. Rękopis streszczonej prośby zaczyna się na skanie 96 (karta 157), gdzie wdowa nazywa się zapewne „Fritzinschin” [?]. Burmistrza „Mathiæ Less” utożsamiono z Joannem Matthiasem Lessem, który podpisywał skrypty miasta (skany 64 i 65); w tekście jest tylko imię Mathias. Karta 156a to współczesny maszynopis archiwum, nie rękopis z epoki; numer /115/ odsyła do starej numeracji kart."
+}

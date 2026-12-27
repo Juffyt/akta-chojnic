@@ -1,0 +1,57 @@
+{
+ "skan": 93,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "152",
+   "tekst": [
+    "{Epistola A. R. Kiedrowski ratione provisionum de summis",
+    "originalibus tam Grabowsciana qvam Prądzynsciana.",
+    "1742.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "153",
+   "tekst": [
+    "et Spectabilem Dominationem ut eandem provisi-",
+    "onem à ducentis florenis bonæ monetæ provenien(tem)",
+    "persolvere dignetur; parva quidem res est, sed Eid(em)",
+    "pauperi Vicario, pro eâ mercede, in Vineâ Domini",
+    "laboranti multum necessaria, utiq(ue) hæc exolutio non",
+    "erit p(ræ)judiciosa, et Ego illam nullatenus præjudica-",
+    "re volo, contestorq(ue) quòd perseveraturus sim",
+    "Circa Obsequiorum meorum promptitudinem",
+    "Suæ PræNobilis ac Spectabilis Domi-",
+    "nationis",
+    "Addictissimus Servitor.",
+    "[Ca]meni Die 8va Julij | Joannes Kiedrowski C. C.",
+    "1742° | V. Con(sisto)rij Camen(ensis) Actuari(us)",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie listu z Kamienia z 8 lipca 1742 r.: ks. Jan Kiedrowski, aktuariusz konsystorza kamieńskiego, prosi burmistrza Chojnic o wypłacenie prowizji od 200 złotych dla ubogiego wikariusza. Po lewej odwrót koperty z pieczęcią i kancelaryjnym dopiskiem o treści listu (sumy Grabowskich i Prądzyńskiego).",
+ "osoby": [
+  [
+   "Joannes Kiedrowski",
+   "Jan Kiedrowski",
+   "ksiądz, aktuariusz konsystorza kamieńskiego, autor listu",
+   "Kamień Krajeński"
+  ]
+ ],
+ "miejsca": [
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1742-07-08"
+ ],
+ "uwagi": "Początek listu na skanach 91 i 92. Dopisek na karcie 152 jest odwrócony do góry nogami, obok pieczęć lakowa; słowo „originalibus” mniej pewne. Początek nazwy „[Ca]meni” ginie w oprawie. „C. C.” po nazwisku to zapewne Canonicus Camenensis; „V.” przed „Con(sisto)rij” nierozwinięte (Venerabilis albo Vice). Stary numer 217 [?] przy karcie 153 skreślony. Miejscowość to Kamień (dziś Kamień Krajeński), siedziba kapituły i konsystorza."
+}
