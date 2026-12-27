@@ -1,0 +1,263 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "30",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "Regestr Huzarow Spisany",
+    "1 | Laurenty Szele | Kapral",
+    "2 | Jan Stawicki | Kapral",
+    "3 | Steychman | Kapral",
+    "4 | Kleym [?] | Kapral",
+    "5 | Kubacki [?] | Kapral",
+    "6 | Bilski | Kapral",
+    "7 | Tyszkowicz | Kapral",
+    "8 | Zienkiewicz | Kapral",
+    "Trembacz",
+    "Gemeyne",
+    "1 | Jan Marcinski",
+    "2 | Paweł Woyciech",
+    "3 | Karczmarek",
+    "4 | Szultz",
+    "5 | Oberski",
+    "6 | Daniel Schim [?]",
+    "7 | Szymanski",
+    "8 | Kozenski [?]",
+    "9 | Mikołay",
+    "10 | Mikołaiewski",
+    "11 | Smorczynski",
+    "12 | Walęty Karczmarek",
+    "13 | Zielinski",
+    "14 | Jakub Szyba",
+    "15 | Kwiatkowski",
+    "16 | Szubert",
+    "17 | Studzianowski",
+    "18 | Mitkie [?]",
+    "19 | Paul Frank",
+    "20 | Cheymlich",
+    "21 | Dreylich",
+    "22 | Kryger",
+    "23 | Weyzner",
+    "24 | Koch",
+    "25 | Jonas"
+   ]
+  }
+ ],
+ "streszczenie": "Niedatowany spis huzarów chorągwi: ośmiu kaprali, trębacz bez nazwiska i pierwszych 25 szeregowych („Gemeyne”). Dalszy ciąg jest na skanie 20.",
+ "osoby": [
+  [
+   "Laurenty Szele",
+   "Laurenty Szele",
+   "kapral huzarów",
+   ""
+  ],
+  [
+   "Jan Stawicki",
+   "Jan Stawicki",
+   "kapral huzarów",
+   ""
+  ],
+  [
+   "Steychman",
+   "Steychman",
+   "kapral huzarów",
+   ""
+  ],
+  [
+   "Kleym",
+   "",
+   "kapral huzarów",
+   ""
+  ],
+  [
+   "Kubacki",
+   "",
+   "kapral huzarów",
+   ""
+  ],
+  [
+   "Bilski",
+   "Bilski",
+   "kapral huzarów",
+   ""
+  ],
+  [
+   "Tyszkowicz",
+   "Tyszkowicz",
+   "kapral huzarów",
+   ""
+  ],
+  [
+   "Zienkiewicz",
+   "Zienkiewicz",
+   "kapral huzarów",
+   ""
+  ],
+  [
+   "Jan Marcinski",
+   "Jan Marciński",
+   "huzar",
+   ""
+  ],
+  [
+   "Paweł Woyciech",
+   "Paweł Woyciech",
+   "huzar",
+   ""
+  ],
+  [
+   "Karczmarek",
+   "Karczmarek",
+   "huzar",
+   ""
+  ],
+  [
+   "Szultz",
+   "Szultz",
+   "huzar",
+   ""
+  ],
+  [
+   "Oberski",
+   "Oberski",
+   "huzar",
+   ""
+  ],
+  [
+   "Daniel Schim",
+   "",
+   "huzar",
+   ""
+  ],
+  [
+   "Szymanski",
+   "Szymański",
+   "huzar",
+   ""
+  ],
+  [
+   "Kozenski",
+   "",
+   "huzar",
+   ""
+  ],
+  [
+   "Mikołay",
+   "Mikołaj",
+   "huzar",
+   ""
+  ],
+  [
+   "Mikołaiewski",
+   "Mikołajewski",
+   "huzar",
+   ""
+  ],
+  [
+   "Smorczynski",
+   "Smorczyński",
+   "huzar",
+   ""
+  ],
+  [
+   "Walęty Karczmarek",
+   "Walenty Karczmarek",
+   "huzar",
+   ""
+  ],
+  [
+   "Zielinski",
+   "Zieliński",
+   "huzar",
+   ""
+  ],
+  [
+   "Jakub Szyba",
+   "Jakub Szyba",
+   "huzar",
+   ""
+  ],
+  [
+   "Kwiatkowski",
+   "Kwiatkowski",
+   "huzar",
+   ""
+  ],
+  [
+   "Szubert",
+   "Szubert",
+   "huzar",
+   ""
+  ],
+  [
+   "Studzianowski",
+   "Studzianowski",
+   "huzar",
+   ""
+  ],
+  [
+   "Mitkie",
+   "",
+   "huzar",
+   ""
+  ],
+  [
+   "Paul Frank",
+   "Paul Frank",
+   "huzar",
+   ""
+  ],
+  [
+   "Cheymlich",
+   "Cheymlich",
+   "huzar",
+   ""
+  ],
+  [
+   "Dreylich",
+   "Dreylich",
+   "huzar",
+   ""
+  ],
+  [
+   "Kryger",
+   "Kryger",
+   "huzar",
+   ""
+  ],
+  [
+   "Weyzner",
+   "Weyzner",
+   "huzar",
+   ""
+  ],
+  [
+   "Koch",
+   "Koch",
+   "huzar",
+   ""
+  ],
+  [
+   "Jonas",
+   "Jonas",
+   "huzar",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": "Spis bez daty; należy do spisów chorągwi rotmistrza Reszkowskiego ze skanów 16–20. Lewa karta pusta, przebija na niej tekst skanu 18. Na prawej kredką „7”; obok nazwisk kaprali blade cyfry ołówkiem (m.in. 8, 8, 12), znaczenie nieznane. „Gemeyne” to szeregowi. Między numerem a nazwiskiem od numeru 8 są kreski wypełniające, pominięte. Niepewne: 4 pisane na wytartym miejscu, może „Kleyn”, nad nim blade, nieczytelne słowo; 5 ze środkową literą poprawianą, może „Kukacki”; 6 może „Schlm” lub „Schöm”; 8 może „Kozinski” lub „Kezenski”; 18 kończy się zawijasem, który może kryć jeszcze jedną literę."
+}

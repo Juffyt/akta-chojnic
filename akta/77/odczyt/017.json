@@ -1,0 +1,113 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "26",
+   "tekst": [
+    "29 | JMć Pan Krzewicki",
+    "30 | JMć Pan Cinski",
+    "31 | JMć Pan Bąkowski",
+    "32 | JMć Pan Zielinkiewicz",
+    "33 | JMć Pan Czernecki",
+    "34 | JMć Pan Szumecki [?] | NB:",
+    "35 | JMć Pan Rożanski",
+    "36 | JMć Bronikowski | Strażnik",
+    "37 | JMć Pan Nökell",
+    "JMć Pan Łukaszewicz",
+    "W JMć Pan Osten",
+    "W JMć Pan Ostens [?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": []
+  }
+ ],
+ "streszczenie": "Dokończenie spisu towarzystwa chorągwi rotmistrza Reszkowskiego: numery 29–37 i trzy osoby bez numeru, wśród nich strażnik Bronikowski. Druga strona jest pusta.",
+ "osoby": [
+  [
+   "JMć Pan Krzewicki",
+   "Krzewicki",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Cinski",
+   "Ciński",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Bąkowski",
+   "Bąkowski",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Zielinkiewicz",
+   "Zielinkiewicz",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Czernecki",
+   "Czernecki",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Szumecki",
+   "",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Rożanski",
+   "Różański",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Bronikowski",
+   "Bronikowski",
+   "strażnik chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Nökell",
+   "Nökell",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Łukaszewicz",
+   "Łukaszewicz",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "W JMć Pan Osten",
+   "Osten",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "W JMć Pan Ostens",
+   "",
+   "towarzysz chorągwi",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": "Spis bez daty. Na lewej przebija tekst z drugiej strony karty (skan 16); ołówkiem u góry „2”. „Nökell” wpisany bledszym atramentem. Numer 34 może też być „Szumerki”; ostatnie nazwisko może „Osteno”."
+}

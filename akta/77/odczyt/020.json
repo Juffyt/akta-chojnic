@@ -1,0 +1,436 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "32",
+   "tekst": [
+    "26 | Korda",
+    "27 | Jakub",
+    "28 | Jan Zabiłewski",
+    "29 | Wincenty",
+    "30 | Stwolinski",
+    "31 | Stanisław",
+    "32 | Golewski",
+    "33 | Staniewski",
+    "34 | Mordzinski",
+    "35 | Wawrzych",
+    "36 | Dębowiecki",
+    "37 | Marcinkiewicz",
+    "38 | Ostrowski",
+    "39 | Nowacki",
+    "40 | Białecki",
+    "41 | Wisniewski",
+    "42 | Myszka",
+    "43 | Jan Fok [?]",
+    "44 | Lantarty [?]",
+    "45 | Karuscz [?]",
+    "46 | Tomasz",
+    "47 | Jasinski",
+    "48 | Willa [?]",
+    "49 | Krysztow",
+    "50 | Kierzychowski [?]",
+    "51 | Sebestyan",
+    "52 | Jędrzejewski",
+    "53 | Suwalski",
+    "54 | Marunkiewicz",
+    "55 | Piasecki",
+    "56 | Gorzycki",
+    "57 | Olszewski",
+    "58 | Korakowski [?]",
+    "59 | Sawicki",
+    "60 | Rzepinski"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "33",
+   "tekst": [
+    "61 | Poturalski [?]",
+    "62 | Cheynacki",
+    "63 | Ostrowski",
+    "64 | Mrozewski",
+    "65 | Lipiewski",
+    "66 | Albrecht",
+    "67 | Jesielski",
+    "68 | Sierocki [?]",
+    "69 | Jaworski",
+    "70 | Paskicki",
+    "71 | Szymon",
+    "72 | Jozef",
+    "73 | Madyary",
+    "74 | Frydrych",
+    "75 | ~~Modzilewski~~ | Jor",
+    "76 | ~~Modzylewski~~ | Nor.",
+    "Jakub Gniotka",
+    "Paweł Kluszka [?]",
+    "Jozef [?] Ofeltowski [?]",
+    "Jan [?] Bednarski",
+    "Woyciech Zdan",
+    "Krysztow",
+    "Marcin"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie niedatowanego spisu huzarów ze skanu 19: szeregowi z numerami 26–76 i siedmiu dopisanych bez numerów. Dwa ostatnie numery (Modzilewscy, starszy i młodszy) skreślono; dwóch Modzilewskich jest dopisanych w spisie Kozaków na skanie 18.",
+ "osoby": [
+  [
+   "Korda",
+   "Korda",
+   "huzar",
+   ""
+  ],
+  [
+   "Jakub",
+   "Jakub",
+   "huzar",
+   ""
+  ],
+  [
+   "Jan Zabiłewski",
+   "Jan Zabilewski",
+   "huzar",
+   ""
+  ],
+  [
+   "Wincenty",
+   "Wincenty",
+   "huzar",
+   ""
+  ],
+  [
+   "Stwolinski",
+   "Stwoliński",
+   "huzar",
+   ""
+  ],
+  [
+   "Stanisław",
+   "Stanisław",
+   "huzar",
+   ""
+  ],
+  [
+   "Golewski",
+   "Golewski",
+   "huzar",
+   ""
+  ],
+  [
+   "Staniewski",
+   "Staniewski",
+   "huzar",
+   ""
+  ],
+  [
+   "Mordzinski",
+   "Mordziński",
+   "huzar",
+   ""
+  ],
+  [
+   "Wawrzych",
+   "Wawrzych",
+   "huzar",
+   ""
+  ],
+  [
+   "Dębowiecki",
+   "Dębowiecki",
+   "huzar",
+   ""
+  ],
+  [
+   "Marcinkiewicz",
+   "Marcinkiewicz",
+   "huzar",
+   ""
+  ],
+  [
+   "Ostrowski",
+   "Ostrowski",
+   "huzar",
+   ""
+  ],
+  [
+   "Nowacki",
+   "Nowacki",
+   "huzar",
+   ""
+  ],
+  [
+   "Białecki",
+   "Białecki",
+   "huzar",
+   ""
+  ],
+  [
+   "Wisniewski",
+   "Wiśniewski",
+   "huzar",
+   ""
+  ],
+  [
+   "Myszka",
+   "Myszka",
+   "huzar",
+   ""
+  ],
+  [
+   "Jan Fok",
+   "",
+   "huzar",
+   ""
+  ],
+  [
+   "Lantarty",
+   "",
+   "huzar",
+   ""
+  ],
+  [
+   "Karuscz",
+   "",
+   "huzar",
+   ""
+  ],
+  [
+   "Tomasz",
+   "Tomasz",
+   "huzar",
+   ""
+  ],
+  [
+   "Jasinski",
+   "Jasiński",
+   "huzar",
+   ""
+  ],
+  [
+   "Willa",
+   "",
+   "huzar",
+   ""
+  ],
+  [
+   "Krysztow",
+   "Krysztof",
+   "huzar",
+   ""
+  ],
+  [
+   "Kierzychowski",
+   "",
+   "huzar",
+   ""
+  ],
+  [
+   "Sebestyan",
+   "Sebastian",
+   "huzar",
+   ""
+  ],
+  [
+   "Jędrzejewski",
+   "Jędrzejewski",
+   "huzar",
+   ""
+  ],
+  [
+   "Suwalski",
+   "Suwalski",
+   "huzar",
+   ""
+  ],
+  [
+   "Marunkiewicz",
+   "Marunkiewicz",
+   "huzar",
+   ""
+  ],
+  [
+   "Piasecki",
+   "Piasecki",
+   "huzar",
+   ""
+  ],
+  [
+   "Gorzycki",
+   "Gorzycki",
+   "huzar",
+   ""
+  ],
+  [
+   "Olszewski",
+   "Olszewski",
+   "huzar",
+   ""
+  ],
+  [
+   "Korakowski",
+   "",
+   "huzar",
+   ""
+  ],
+  [
+   "Sawicki",
+   "Sawicki",
+   "huzar",
+   ""
+  ],
+  [
+   "Rzepinski",
+   "Rzepiński",
+   "huzar",
+   ""
+  ],
+  [
+   "Poturalski",
+   "",
+   "huzar",
+   ""
+  ],
+  [
+   "Cheynacki",
+   "Cheynacki",
+   "huzar",
+   ""
+  ],
+  [
+   "Ostrowski",
+   "Ostrowski",
+   "huzar",
+   ""
+  ],
+  [
+   "Mrozewski",
+   "Mrozewski",
+   "huzar",
+   ""
+  ],
+  [
+   "Lipiewski",
+   "Lipiewski",
+   "huzar",
+   ""
+  ],
+  [
+   "Albrecht",
+   "Albrecht",
+   "huzar",
+   ""
+  ],
+  [
+   "Jesielski",
+   "Jesielski",
+   "huzar",
+   ""
+  ],
+  [
+   "Sierocki",
+   "",
+   "huzar",
+   ""
+  ],
+  [
+   "Jaworski",
+   "Jaworski",
+   "huzar",
+   ""
+  ],
+  [
+   "Paskicki",
+   "Paskicki",
+   "huzar",
+   ""
+  ],
+  [
+   "Szymon",
+   "Szymon",
+   "huzar",
+   ""
+  ],
+  [
+   "Jozef",
+   "Józef",
+   "huzar",
+   ""
+  ],
+  [
+   "Madyary",
+   "Madyary",
+   "huzar",
+   ""
+  ],
+  [
+   "Frydrych",
+   "Frydrych",
+   "huzar",
+   ""
+  ],
+  [
+   "Modzilewski",
+   "Modzelewski",
+   "huzar (wpis skreślony)",
+   ""
+  ],
+  [
+   "Modzylewski",
+   "Modzelewski",
+   "huzar (wpis skreślony)",
+   ""
+  ],
+  [
+   "Jakub Gniotka",
+   "Jakub Gniotka",
+   "huzar",
+   ""
+  ],
+  [
+   "Paweł Kluszka",
+   "",
+   "huzar",
+   ""
+  ],
+  [
+   "Ofeltowski",
+   "",
+   "huzar",
+   ""
+  ],
+  [
+   "Bednarski",
+   "Bednarski",
+   "huzar",
+   ""
+  ],
+  [
+   "Woyciech Zdan",
+   "Wojciech Zdan",
+   "huzar",
+   ""
+  ],
+  [
+   "Krysztow",
+   "Krysztof",
+   "huzar",
+   ""
+  ],
+  [
+   "Marcin",
+   "Marcin",
+   "huzar",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": "Spis bez daty; należy do spisów chorągwi rotmistrza Reszkowskiego ze skanów 16–20. Na lewej ołówkiem „5”, na prawej kredką „9”. Wielu żołnierzy zapisano samym imieniem. Kreski między numerem a nazwiskiem pominięte. „Jor” i „Nor” to zapewne starszy i młodszy. Osoby bez numerów dopisano grubszym piórem; imiona przy Ofeltowskim i Bednarskim są prawie wytarte. Po drugim „Krysztow” blady, nieczytelny ślad słowa. Niepewne: 44 może „Lantarzy” lub „Landarty”; 43 może „Fek”; 45 może „Karusz” lub „Karusicz”; 48 z zawijasem na końcu; 50 początek poprawiany; 58 może „Krakowski”; 61 może „Poluralski”; 68 może „Sieracki”; „Kluszka” może „Kluczka” lub „Kłuszka”; „Ofeltowski” może „Ofelstowski”."
+}

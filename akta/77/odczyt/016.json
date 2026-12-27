@@ -1,0 +1,293 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łaciński",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "24",
+   "tekst": [
+    "Latus | 2729 = 8½",
+    "A° 1765. Mense Martio Dla Jmc P. Porucznika Zapalskiego.",
+    "na Jego pozywienie | 57–18",
+    "kwitowego | 30–\"",
+    "Dla Zolnierzy na ich zywnosc | 47–10.",
+    "kwitowego | 3–\"",
+    "Mense Sptbri Dla Jmc P. Porucznika Zapalskiego",
+    "na Jego pozywienie | 71–24.",
+    "kwitowego | 30–\"",
+    "Dla Zolnierzy na ich zywnosc | 100–21",
+    "kwitowego | 3–\"",
+    "Efficit pro an: 1765 in Summa | 343 = 13",
+    "A° 1766. Mense Martio. Dla Jmc P. Porucznika Zaleskiego. | ~~3072 = 21~~ [?]",
+    "na Zywnosc Jego | 62–24",
+    "kwitowego | 30–\"",
+    "Dla Zolnierzy na ich pozywienie | 49–28½",
+    "kwitowego | 3–\"",
+    "Uczyni za Rathę marcowę 1766 Anni | 145 = 22½ [?]",
+    "Uczyni in Summa Złotych Pruskich b. m. | = 3218 = 14",
+    "Trzy Tysiące Dwiescie Ozmnascie, groszy czterynascie"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "Regestr Ich Mć Panstwa Towarzystwa pod Chorągwią Wielmozne [?]",
+    "go JMći Pana Reszkowskiego Rotmistrza Spisany",
+    "W JMć Pan Reszkowski Rottmistrz",
+    "W JMć Pan Miaskowski Rottmistrz.",
+    "JMć Pan Morawski Porucznik.",
+    "JMć Pan Gawronski Porucznik",
+    "JMć Pan [puste miejsce] Chorązy",
+    "1 | JMć Pan Brzezinski | Re Towarzysz Pisarz.",
+    "2 | JMć Pan Osłowski [?] | ob",
+    "3 | JMć Pan Zołtowski [?] | ob",
+    "4 | JMć Pan Kulesza | Feltarzy [?]",
+    "5 | JMć Pan Sobolewski | Feltarzy [?]",
+    "6 | JMć Pan Morawski | Re",
+    "7 | JMć Pan Miaskowski | Koniuszy",
+    "8 | JMć Pan Masłowski",
+    "9 | JMć Pan Małecki",
+    "10 | JMć Pan Białęski [?]",
+    "11 | JMć Pan Szomanski | Jor Szyl [?]",
+    "12 | JMć Pan Szomanski | Nor Szyl [?]",
+    "13 | JMć Pan Mrowinski",
+    "14 | JMć Pan Kaminski",
+    "15 | JMć Pan Zaboklicki | Szyl [?]",
+    "16 | JMć Pan Frankowski | Szyl [?]",
+    "17 | JMć Pan Wierzbinski",
+    "18 | JMć Pan Wierzbinski",
+    "19 | JMć Pan Nekracz [?] | Kommendant Kozacki",
+    "20 | JMć Pan Wyganowski",
+    "21 | JMć Pan Lewandowski [?]",
+    "22 | JMć Pan Stanisławski",
+    "23 | JMć Pan Koszkowski [?]",
+    "24 | JMć Pan Barski [?]",
+    "25 | JMć Pan Dembski [?]",
+    "26 | JMć Pan Wodecki",
+    "27 | JMć Pan Zawicki [?]",
+    "28 | JMć Pan Rogowski"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona kończy zestawienie wydatków na wojsko: żywność i kwitowe dla porucznika Zapalskiego (marzec i wrzesień 1765) i porucznika Zaleskiego (marzec 1766) oraz ich żołnierzy, razem 3218 złotych pruskich 14 groszy. Prawa strona zaczyna niedatowany spis towarzystwa chorągwi rotmistrza Reszkowskiego: oficerowie i 28 ponumerowanych towarzyszy.",
+ "osoby": [
+  [
+   "Zapalskiego",
+   "Zapalski",
+   "porucznik wojska stojącego w mieście, 1765",
+   ""
+  ],
+  [
+   "Zaleskiego",
+   "Zaleski",
+   "porucznik wojska stojącego w mieście, 1766",
+   ""
+  ],
+  [
+   "Reszkowskiego",
+   "Reszkowski",
+   "rotmistrz, dowódca chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Miaskowski",
+   "Miaskowski",
+   "rotmistrz",
+   ""
+  ],
+  [
+   "JMć Pan Morawski",
+   "Morawski",
+   "porucznik",
+   ""
+  ],
+  [
+   "Gawronski",
+   "Gawroński",
+   "porucznik",
+   ""
+  ],
+  [
+   "JMć Pan Brzezinski",
+   "Brzeziński",
+   "towarzysz, pisarz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Osłowski",
+   "",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Zołtowski",
+   "",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Kulesza",
+   "Kulesza",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Sobolewski",
+   "Sobolewski",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Morawski",
+   "Morawski",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Miaskowski",
+   "Miaskowski",
+   "koniuszy chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Masłowski",
+   "Masłowski",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Małecki",
+   "Małecki",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Białęski",
+   "",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Szomanski",
+   "Szomański",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Szomanski",
+   "Szomański",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Mrowinski",
+   "Mrowiński",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Kaminski",
+   "Kamiński",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Zaboklicki",
+   "Zaboklicki",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Frankowski",
+   "Frankowski",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Wierzbinski",
+   "Wierzbiński",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Wierzbinski",
+   "Wierzbiński",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Nekracz",
+   "",
+   "komendant kozacki",
+   ""
+  ],
+  [
+   "JMć Pan Wyganowski",
+   "Wyganowski",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Lewandowski",
+   "",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Stanisławski",
+   "Stanisławski",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Koszkowski",
+   "",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Barski",
+   "",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Dembski",
+   "",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Wodecki",
+   "Wodecki",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Zawicki",
+   "",
+   "towarzysz chorągwi",
+   ""
+  ],
+  [
+   "JMć Pan Rogowski",
+   "Rogowski",
+   "towarzysz chorągwi",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1765-03",
+  "1765-09",
+  "1766-03"
+ ],
+ "uwagi": "Rachunek zgadza się co do grosza: 2729–8½ + 343–13 + 145–22½ = 3218–14. Ułamek ½ przy 2729 i przy 145–22 jest częściowo ukryty w oprawie; potwierdza go skan 15 i suma. Pod kwotą 343 = 13 wytarta, blada liczba „3072 = 21”: suma pośrednia po roku 1765 (2729–8½ + 343–13). Cyfra 4 w „62–24” była poprawiana. Znak ″ oznacza brak groszy. Na lewej karcie u góry ołówkiem także „19”; na prawej ołówkiem „1” i kredką „3”. Na prawej przebijają nazwiska z odwrocia (skan 17). Spis chorągwi nie ma daty. Przy chorążym zostawiono puste miejsce na nazwisko. Dopisek przy numerach 4 i 5 to chyba to samo słowo, odczyt „Feltarzy” bardzo niepewny. Znaczenie skrótów „Re”, „ob”, „Szyl” nieznane; „Jor” i „Nor” to zapewne starszy i młodszy. Niepewne: 2 może „Ozłowski”; 3 poprawiane; 10 może „Białoski”; 19 może „Nekrasz”; 21 pokreślone zawijasami; 23 może „Keszkowski”; 24 może „Banski”; 25 może „Dembecki”; 28 zapis wygląda jak „Regowski” (o i e są w tym piśmie podobne)."
+}

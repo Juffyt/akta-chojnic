@@ -1,0 +1,191 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "28",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "29",
+   "tekst": [
+    "Regestr Kozakow Spisany",
+    "1 | Mateusz Borowerykowski [?] | Kapral",
+    "2 | Woyciech Szepkowski [?]",
+    "3 | Eliasz [?] Pepin",
+    "4 | Adam Gałecki",
+    "5 | Paweł Wroblewski",
+    "6 | Jozef Rozianski [?]",
+    "7 | Franciszek Pawłowski",
+    "8 | Piotr Wesołowski",
+    "9 | Tomasz Sypniewski",
+    "10 | Jozef Zydonski [?]",
+    "11 | Szymon Krzyzanowski",
+    "12 | Antoni Rakowski",
+    "13 | Sobolewski",
+    "14 | Jakub Białkowski",
+    "15 | Ignacy Białkowski",
+    "Sieracki",
+    "Toryatowski [?]",
+    "Zodzinski [?]",
+    "Suterys [?]",
+    "Cynkowski",
+    "Modzilewski",
+    "Modzilewski",
+    "Michalski"
+   ]
+  }
+ ],
+ "streszczenie": "Niedatowany spis Kozaków chorągwi: kapral i czternastu ponumerowanych żołnierzy, a pod nimi osiem nazwisk dopisanych bez numerów. Lewa strona jest pusta.",
+ "osoby": [
+  [
+   "Mateusz Borowerykowski",
+   "",
+   "kapral kozaków",
+   ""
+  ],
+  [
+   "Woyciech Szepkowski",
+   "",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Eliasz [?] Pepin",
+   "",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Adam Gałecki",
+   "Adam Gałecki",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Paweł Wroblewski",
+   "Paweł Wróblewski",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Jozef Rozianski",
+   "",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Franciszek Pawłowski",
+   "Franciszek Pawłowski",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Piotr Wesołowski",
+   "Piotr Wesołowski",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Tomasz Sypniewski",
+   "Tomasz Sypniewski",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Jozef Zydonski",
+   "",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Szymon Krzyzanowski",
+   "Szymon Krzyżanowski",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Antoni Rakowski",
+   "Antoni Rakowski",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Sobolewski",
+   "Sobolewski",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Jakub Białkowski",
+   "Jakub Białkowski",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Ignacy Białkowski",
+   "Ignacy Białkowski",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Sieracki",
+   "Sieracki",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Toryatowski",
+   "",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Zodzinski",
+   "",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Suterys",
+   "",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Cynkowski",
+   "Cynkowski",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Modzilewski",
+   "Modzelewski",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Modzilewski",
+   "Modzelewski",
+   "kozak chorągwi",
+   ""
+  ],
+  [
+   "Michalski",
+   "Michalski",
+   "kozak chorągwi",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": "Spis bez daty; należy do spisów chorągwi rotmistrza Reszkowskiego ze skanów 16–20. Na pustej lewej karcie kleksy i ołówkiem „2”; na prawej ołówkiem „3” i kredką „5”. Osiem ostatnich nazwisk dopisano innym piórem, bez numerów; przed Cynkowskim bardzo blade „Jan”, przed oboma Modzilewskimi ślady nieczytelnych imion. Niepewne: 3 imię poprawiane, może „Uliasz”; 10 może „Zydowski”; „Zodzinski” może „Łodzinski”."
+}
