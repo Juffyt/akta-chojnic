@@ -1,0 +1,156 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "~~Czum irsten~~, Der irste artikel, das keyn huwsbecker, noch",
+    "Pliskenbecker boben iij scheff(el) mel vff den frymarkt sal backen,",
+    "vff iclichen donrstag, Ouch boben iij sch(effel) mel In iclich(er) ~~wok~~ wochen",
+    "sal loszen Intragen. by. xxxvj schilling(er),",
+    "Item, das alle pliskenbecker alle donrstage So frymarkt ist, by der Stad",
+    "beckern zu dem ende an alle by enander sullen steen, wer do wid(er)",
+    "thut, vnd em geheisen wirt der bricht xxxvj schilling(er),",
+    "Item, Alle donrstage, mogen die Becker(e), den pliskenbeckern ere bo [?] brot",
+    "merken vnd zeichen, das en obirloyfft, vff das, das sy Is den beckern",
+    "In der wochen zu schaden nicht vorkoyffen,",
+    "[...]em, der huwsbecker sal em, noch eyne(n) andern keyn brot backen zuvorkoyfende",
+    "In der wochen bussen marktag(en), by xxxvj schilling(er), vnd by vorlust [?]",
+    "des brot(is),",
+    "Item, wirt ymand begriffen mit brote, das bussen marktag(en) vorkoyfft ist,",
+    "der Is vorkoyfft hat der brichet xxxvj schilling(er), vnd hat her",
+    "des brot(is) me, man sal Is em nemen,",
+    "[...]em, von allem broche der xxxvj schilling(er), sal das w(er)g haben eyne(n)",
+    "½ firdung, vnd der Rath das obirge, Wurde aber ymand sich wellen",
+    "entsetzen mit syme eyde, das her nicht hirane hatte gebrochen, vnd",
+    "der Rath en wurde nemen, Ader were so arm, das h(er) nicht hatte",
+    "zu geben, so das man en lichte dorumme zuchtigethe, Ader vmme synes",
+    "armut(is) wegen {zu gebe}, wy das nu derkente {d(er) rath}, vnd eren willen do by theten,",
+    "[...]s das sal werg dulden, vnd ouch eres anteils des broches dorane darben [?],",
+    "[...]urde eyn huwsbecker, an dessen vorgescr(ebin) artikeln ~~vor~~ brokfellig",
+    "befunden, der sal alleyne nicht xxxvj schilling(er) geben, Sunder",
+    "[...]er sal ouch, das Bakhuws, von Stadan Rumen etc"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "Item, die Becker(e), So sy w(er)den wartende syn, vff desse broche, sullen sy",
+    "nymande obirlast thun, mit worten noch mit w(er)ken, Sunder thut",
+    "en ymandes etzwes, das sal der Rath richten,",
+    "Item, desse obengescr(ebene) Artikel von der Becker wegen, Syn ouch von vnsirm",
+    "gnedigen herren h(er)n heynrich Rabensteyner kompthur zu Slochaw",
+    "zugeloszen zu halden, des Rath ouch sunderlichen dorane gebruchet ist,",
+    "vnd syne volburt gantz, dorzu gegeben hat",
+    "{pfingest Zeche}",
+    "Item, In der Jarzal vt S(upr)a Am ffrytage Noch P(ur)ificac(i)onis Marie, hat her",
+    "heynrich Rabensteyner kompthur zu Slochaw, desse ding mit den vier",
+    "werken also eygentlich vnd ernstlich ~~zu halden hat~~ beslossen, vnd ouch",
+    "also zu halden, das sy vorJaet haben, Iclich werg mag maltz machen zu",
+    "{[...]} eyme bire, vnd nicht obir maltz zuvorkeyffende, das bir sullen sy anhebe[...]",
+    "zu trinken am pfingestabende, die pfingestheilgentage obir bys zu",
+    "des heilgenlichnamstage, So sullen sy vffhoren mit erem trinken, vnd",
+    "sal eyn ende haben mit erem fryen bire, Nemlichen so sullen sy nicht all[...]",
+    "heilgetage, Sontage, Montage zu sampne trinken von Ostern an als sy",
+    "gewonlich syn gewesen ere tafelbir, Sunder sy sullen das tafelbir",
+    "vorkoyffen so sy bruwen, adir vnder en teylen vnd In eren nutz wenden,",
+    "Wurde etzlich werk hirane wyder thun, das wil die herschafft richten",
+    "ane gnade, ~~It(em) die wergmeister(e) von den wullenwebern syn gewesen, Wyn[...]pfe[...]~~",
+    "~~vnd Pawel Rosenfeld, It(em) {von} den Schomech(er)n, Steuen vnd Matt(is) Wuste, It(em)~~",
+    "~~den fleyschern hans kassube vnd niclos kerstan, It(em) von den Beckern, hen[...]~~",
+    "~~Slawentin vnd Michel Tessemer etc~~",
+    "{Tomas Radicken todschlag ahn peter kur[...]}",
+    "Item In der Jarzal (Christi) vt S(upr)a Am Sontage Judica hat Thomas Rad[...]",
+    "vnd berichtunge gethon vor den Totslag den h(er) begangen hatte an Pe[...]",
+    "bus, dy Sune hat vff genomen das gerichte etc vnd des Toden vorm[...]",
+    "lyneweber, als nu von des toden frunden bynnen Joren vnd tagen, vnd",
+    "ouch boben Jor vnd tag nymandes ist gekomen dy dy Sune hat gesu[...]",
+    "hirumme So hat man sy genomen durch recht, vnd sal geben vor d[...]",
+    "zwu geringe m(a)r(k), eyne vff Sente Michels tag nehestkomende, d[...]",
+    "vff Ostern dornoch, vnd sal sychern mit sechs mannen vnd sechs [...]",
+    "vnd sal dorzu der selen zu hulffe vnd zu troste, vnd {zu} syner [...]",
+    "eyne heylgeblut(is) reyse geen so her irste kan vnd [...]"
+   ]
+  }
+ ],
+ "streszczenie": "Artykuły dla piekarzy z 1436 roku: ile mąki wolno wypiekać na czwartkowy wolny targ, zakaz sprzedaży chleba poza dniami targowymi, kara 36 szylingów. Zatwierdził je Heinrich Rabensteyner, komtur człuchowski, który ustalił też z czterema cechami zasady piwa pitego od wigilii Zielonych Świątek do Bożego Ciała. Ostatni wpis to ugoda za zabójstwo: Thomas Radicken za zabicie Petera Kur[...]busa ma zapłacić dwie grzywny i odbyć pielgrzymkę do Świętej Krwi.",
+ "osoby": [
+  [
+   "heynrich Rabensteyner",
+   "Heinrich Rabensteyner",
+   "komtur człuchowski",
+   "Człuchów"
+  ],
+  [
+   "Pawel Rosenfeld",
+   "Pawel Rosenfeld",
+   "starszy cechu sukienników (tkaczy wełny)",
+   "Chojnice"
+  ],
+  [
+   "Steuen",
+   "Steven",
+   "starszy cechu szewców",
+   "Chojnice"
+  ],
+  [
+   "Matt(is) Wuste",
+   "Matthis Wuste",
+   "starszy cechu szewców",
+   "Chojnice"
+  ],
+  [
+   "hans kassube",
+   "Hans Kassube",
+   "starszy cechu rzeźników",
+   "Chojnice"
+  ],
+  [
+   "niclos kerstan",
+   "Niclos Kerstan",
+   "starszy cechu rzeźników",
+   "Chojnice"
+  ],
+  [
+   "Slawentin",
+   "Slawentin",
+   "starszy cechu piekarzy",
+   "Chojnice"
+  ],
+  [
+   "Michel Tessemer",
+   "Michel Tessemer",
+   "starszy cechu piekarzy",
+   "Chojnice"
+  ],
+  [
+   "Tomas Radicken",
+   "Thomas Radicken",
+   "sprawca zabójstwa",
+   ""
+  ],
+  [
+   "peter kur[...]",
+   "Peter Kur[...]bus",
+   "zabity",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1436-02-03",
+  "1436-03-25"
+ ],
+ "uwagi": "Rok 1436 wynika z odesłania „vt supra”. Piątek po Oczyszczeniu NMP to 3 lutego, niedziela Judica to 25 marca 1436. Prawy brzeg strony 3 jest ciemny i wykruszony, przez co brakuje końców wierszy, także nazwiska pierwszego starszego sukienników i imienia Slawentina (hen[...]). Nazwisko zabitego w nagłówku kończy się przed plamą („kur”), a następny wiersz wpisu zaczyna się od „bus”, stąd przypuszczenie Kur[...]bus. Zdanie o starszych cechów przekreślone falistą linią. „Czum irsten” i „wok” wykropkowane, czyli unieważnione. Nagłówki „pfingest Zeche” i „Tomas Radicken…” dopisała późniejsza ręka. „Heylgeblutis reyse” to zapewne pielgrzymka do Wilsnacku, ale tekst nie podaje miejsca. Skreślona liczba 961 to nowsza notatka."
+}
