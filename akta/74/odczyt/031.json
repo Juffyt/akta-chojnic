@@ -1,0 +1,103 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "34b",
+   "tekst": [
+    "Kopia uchwały w sprawie akcyz.",
+    "I rata nr 20 zacznie się w terminie 1 lipca ~~[...]~~ {do końca roku}",
+    "II \" \" 21 \" \" \" \" 1.07.1714 \"",
+    "III \" \" \" \" \" 1.07.1715 \"",
+    "IV \" \" \" \" \" 1.07.1716 \"",
+    "Dopisek:Powyżej uchwalono tylko 59 akcyz,ale w nich przycho-",
+    "dzą 4 raty 64 akcyz."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "{[...]13}",
+    "{Akzise}",
+    "Copia Assignationis.",
+    "Thomas a Dzialyn Dzialynski Palatinus Culmensis, Thesau-",
+    "rarius Terrarum Prussiæ, Oeconomus Mariæburgensis, Kowa-",
+    "leviensis, Lonconensis[?], Bratianensis etc. Capitaneus.",
+    "Notum testatumq(ue) facio ex Currentia Accisarum in Conventu",
+    "Generali Terrarum Prussiæ Mariæburgi die 22da Maji",
+    "Anni præsentis 1713tij in exsolutionem Stipendiorum Militari-",
+    "um laudatarum provenire legionibus hic repartitionem ha-",
+    "bentibus sub Regimine Illustris et Magnifici Jacobi Sigis-",
+    "mundi Rybinski Venatoris Regni, General Leitnanti S(acr)æ R(egi)æ.",
+    "{f. 700.} Majestatis existentibus, summam septem centorum florenorum",
+    "bonæ Pruthenicæ Monetæ, quam persolvendam ex colligendis",
+    "Accisis in Civitate Conecensi Assigno. Præsens verò Assigna-",
+    "tio prævia quietatione ejusdem Illustris et Magnifici Vena-",
+    "toris vel ejusdem legitimi Exhibitoris pro parata pecunia",
+    "a Thesauro Terrarum Prussiæ acceptabitur. In quorum fidem",
+    "et majus Robur præsentes circa appressionem Sigilli Thesau-",
+    "ri manu propria subscribo. Datum Gedani die 17[?]. Julij. 1713tio.",
+    "Dzialynski.",
+    "L. S.",
+    "Thes. Pruss.",
+    "Copia §phi ex laudo excerpti r(ati)oe Accisarum.",
+    "In vim agrariarum Miasta płacic powinien pięcdziesiąt",
+    "y dziewięc, ktorych tak kurai[?] trzymy[?] distributa secun-",
+    "dum laudum. Prima ratha Accisarum N° 20. a die 1ma",
+    "Julij Anni præsentis currere incipiet atq(ue) per integrum",
+    "Annum colliget(ur). Secunda verò 21. incipiet a prima",
+    "Julij Anni 1714. curret ad integrum annum. Tertia",
+    "ratha 13. incipiet 1ma Julij Anni 1715. curretq(ue)",
+    "per integrum annum. 4ta. Deniq(ue) ratha 13. incipiet",
+    "à 1ma Julij Anni 1716. pariterq(ue) per integrum curret",
+    "annum.",
+    "Oben sind nur 59. Accisen laudirt, in denen 4.",
+    "rathis aber kommen, 67. Accisen.",
+    "{A 1713}",
+    "{Akzise}",
+    "42",
+    "26",
+    "68[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Odpis asygnacji Tomasza Działyńskiego, wojewody chełmińskiego i podskarbiego ziem pruskich: z akcyzy uchwalonej na sejmiku generalnym w Malborku 22 maja 1713 r. przeznacza 700 florenów, do pobrania w Chojnicach, na żołd wojska pod dowództwem Jakuba Zygmunta Rybińskiego. Wydano w Gdańsku w lipcu 1713 r. Pod spodem wyciąg z uchwały: miasta mają zapłacić 59 akcyz w czterech rocznych ratach od 1 lipca 1713 r. do 1716 r. (20, 21, 13 i 13); pisarz zauważa po niemiecku, że raty dają razem 67.",
+ "osoby": [
+  [
+   "Thomas a Dzialyn Dzialynski",
+   "Tomasz Działyński",
+   "wojewoda chełmiński, podskarbi ziem pruskich, wystawca asygnacji",
+   ""
+  ],
+  [
+   "Jacobi Sigis-\nmundi Rybinski",
+   "Jakub Zygmunt Rybiński",
+   "łowczy koronny, generał-lejtnant, dowódca wojska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Gdańsk",
+  "Chojnice",
+  "Kowalewo Pomorskie",
+  "Bratian"
+ ],
+ "daty": [
+  "1713-05-22",
+  "1713-07-17",
+  "1713-07-01",
+  "1714-07-01",
+  "1715-07-01",
+  "1716-07-01"
+ ],
+ "uwagi": "Dzień wystawienia niepewny: druga cyfra ma kształt 7 jak w roku 1713, z dodatkową kreską; maszynopis na skanie 30 podaje 14 lipca. „Lonconensis” (starostwo, w maszynopisie „łąkońskie”) niepewne. W wyciągu słowa „kurai trzymy” niejasne. „§phi” to paragraphi, a „r(ati)oe” to ratione. Liczba 67 zgadza się z sumą rat (20+21+13+13); maszynopis po lewej podaje błędnie 64. W rachunku w prawym dolnym rogu ostatnia cyfra niewyraźna, 42+26=68. „L. S.” i „Thes. Pruss.” wpisano w narysowanym kółku w miejscu pieczęci. Dopiski „Akzise”, „A 1713” i rok u góry (początek ginie w oprawie) są późniejsze. Strona lewa to współczesna kartka maszynopisowa archiwum, dalszy ciąg streszczenia ze skanu 30, którego tekst przebija lustrzanie; zabite słowo w pierwszej racie nieczytelne."
+}

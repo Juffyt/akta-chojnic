@@ -1,0 +1,52 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "38a",
+   "tekst": [
+    "List kanclerza koronnego:Jana Szembeka,do magistratu",
+    "miasta Chojnice w sprawie akcyzy od piekarzy chojnickich.",
+    "Delegaci cechu piekarzy chojnickich skarżyli się pisem-",
+    "nie,że magistrat chojnicki uciska cech bez-prawnie nadzwyczaj[...]",
+    "ną akcyzą wymierzaną w/g uznania.Cech jęczy ciągle pod nie-",
+    "znośnym ciężarem tych i innych płatności tak,że piekarze ze-",
+    "pchnięci zostali na dno nędzy i nie mogą już dłużej znosić",
+    "takiego ucisku i są zmuszeni szukać innych środków utrzymani[...]",
+    "Jeżeli sprawa piekarzy nie przedstawia się inaczej,Szem",
+    "bek uważa,że magistrat chojnicki powinien w imię sprawiedli-",
+    "wości i słuszności wstrzymać się od nadzwyczajnych szykan",
+    "w stosunku do cechu piekarzy i nie dawać powodu do szkodli-",
+    "wych precedensów tak,by cech ten cieszył się swymi przywile-",
+    "jami i uprawnieniami w spokoju.",
+    "Kanclerz poleca to uwadze miasta.",
+    "{Grudziądz, dnia 19 lipca 1718 r.}",
+    "/-/ Szembek,kanclerz."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie listu kanclerza koronnego Jana Szembeka do magistratu Chojnic z 19 lipca 1718 r. (skan 32): w odpowiedzi na skargę cechu piekarzy kanclerz wzywa miasto, by nie obciążało ich nadzwyczajną akcyzą.",
+ "osoby": [
+  [
+   "Jana Szembeka",
+   "Jan Szembek",
+   "kanclerz koronny, autor listu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Grudziądz"
+ ],
+ "daty": [
+  "1718-07-19"
+ ],
+ "uwagi": "Kartka maszynopisowa archiwum, nie rękopis z epoki; miejsce i data dopisane ręcznie ołówkiem. Końce dwóch wierszy obcięte. Maszynopis leży na karcie 39, pustej, przez którą przebija adres listu ze skanu 34. Strona lewa (karta 38, odwrocie listu ze skanu 32) bez własnego tekstu, przebija tylko list."
+}

@@ -1,0 +1,84 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "36",
+   "tekst": [
+    "~~Copia Laudj Marjenburg~~",
+    "~~1713 Mens(e) Junj~~",
+    "Copia Assignationis",
+    "de A° 1713.",
+    "Copia Assignationis percipiendarum",
+    "Accisarum in Civitate Conicensi.",
+    "A° 1713.",
+    "Num. 135."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "37",
+   "tekst": [
+    "{1718}",
+    "{Akzise}",
+    "Spectabiles et Famati D(omi)ni",
+    "Amici Honorandi",
+    "Querulabantur hîc Delegati à Contubernio Pisto-",
+    "rum Civitatis Conicensis, et in Supplici libello",
+    "expresserunt, Se, Suosq(ue) Contubernales per extra-",
+    "ordinariam accisam contra Jura, et Privilegia",
+    "eorum in antecessum arbitrariè à Magistratu",
+    "Conicensi impositam nimiùm pressos, et",
+    "hucusq(ue) sub eodem pondere, alijsq(ue) gravaminibus",
+    "sinè respirio ingemiscentes ad tam miserum",
+    "statum redactos esse, ità ut non solùm suppor-",
+    "tandis ijsdem oneribus sufficere nequeant, verùm",
+    "etiam medijs quærendi victûs destituantur. Quod",
+    "si non aliter esse deberet; Idcircò æquitati consonum",
+    "arbitror, ut Spectabiles, et Famatæ D(omi)n(ati)ones V(est)ræ",
+    "pro debito Justitiæ cultu ab inusitatis prædicti",
+    "Contubernij Pistorum prægravationibus omnino",
+    "abstineant, imò omnia præjudicia amovere,",
+    "et abolere studeant, ita ut idem Contubernium",
+    "suis Libertatibus, et facultatibus pacificè gau-",
+    "dere possit. Quod dum Sp(ecta)b(i)l(i)bus & Famatis",
+    "D(omi)n(ati)o(n)ibus V(est)ris diligenter commendo, maneo.",
+    "Spectabiliuim et Famatarum D(omi)na(tion)um V(est)rarum",
+    "benevolus Amicus.",
+    "JSzembek",
+    "S. R. Cancellarius.",
+    "Graudentiæ 19 July",
+    "1718",
+    "{A - 1718}",
+    "ad magistratum Conicensem"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej opisy na odwrocie odpisu asygnacji z 1713 r. (skan 31). Po prawej list Jana Szembeka, kanclerza wielkiego koronnego, do rady Chojnic, pisany w Grudziądzu 19 lipca 1718 r.: wysłannicy cechu piekarzy poskarżyli się, że magistrat samowolnie i wbrew przywilejom obciążył ich nadzwyczajną akcyzą, przez co popadli w nędzę. Kanclerz wzywa radę, by zaprzestała tych obciążeń i pozwoliła cechowi spokojnie korzystać z jego praw.",
+ "osoby": [
+  [
+   "JSzembek",
+   "Jan Szembek",
+   "kanclerz wielki koronny, autor listu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Grudziądz",
+  "Malbork"
+ ],
+ "daty": [
+  "1713",
+  "1713-06",
+  "1718-07-19"
+ ],
+ "uwagi": "Strona lewa: pierwsze cztery wiersze są zapisane do góry nogami względem pozostałych, dwa z nich skreślone. Imię kanclerza rozwinięto według skanów 33 i 34 (Jan, Joannis); „S. R.” to zapewne Supremus Regni. „Spectabiliuim” tak w rękopisie. Miejsce i data stoją po lewej stronie, na wysokości podpisu. „1718”, „Akzise” u góry i „A - 1718” to późniejsze dopiski ołówkiem. Adresat zapisany w ostatnim wierszu, u dołu karty. Przez papier przebija maszynopis ze skanu 33."
+}
