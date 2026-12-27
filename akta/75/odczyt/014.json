@@ -1,0 +1,81 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "Anno 1685 Die 20 Mens(is) Januarij",
+    "Na Seymiku Generalnym Ziem Pruskich w Malborku",
+    "vchwalonych Poborow Pięc secundum Juramentum",
+    "A(nn)o 1682 expeditum oddali y zapłacieli Jchmść",
+    "Possessores Tunkla od morgow Folwar(kowych) N(umer)o 20.",
+    "Czego simpla facit g(roszy) 7. den(ariorum) 9. in summa tedy oddano",
+    "Złoty Jeden groszy 7. den(ariorum) 9. Quietan(tur). W Szczytnie",
+    "Die 1 Mens(is) Martij A(nn)o 1685. Barthłomiey Kalsztyn Stolinskj",
+    "P. Człuch(owski) mpp."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "Daß S Nw.[?] H. Petrus Salomon Bürgerm: Königl Stadt Konitz",
+    "Wegen derselb(en) 50 fl V. Wegen Friedlandt Schlochaw Ham:",
+    "merstein V. Baldenbürgk Vor jeder 10 fl V. alßo 40 fl.",
+    "in all(em) 90 fl alß die Vorste[?] Jahr[?] in Mewa gewilligte",
+    "Simpel Taxam am heutig(en) dagen[?] Erlegt, solches wird",
+    "hiemitt bescheiniget V. Er also Viel Von Mihr Endesbenandt(en)",
+    "quitiret. Stargardt d(en) 21 Sept: 1683.",
+    "Davidt Ertman",
+    "mp[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Dwie kartki. Górna: kwit ze Szczytna z 1 marca 1685 r. na 1 złoty 7 groszy 9 denarów od posiadaczy Tunkla za pięć poborów uchwalonych w Malborku 20 stycznia 1685 r. Dolna: Davidt Ertman kwituje w Starogardzie 21 września 1683 r. burmistrza Chojnic Petrusa Salomona z 90 florenów podatku uchwalonego w Gniewie: 50 od Chojnic i po 10 od Debrzna, Człuchowa, Czarnego i Białego Boru.",
+ "osoby": [
+  [
+   "Barthłomiey Kalsztyn Stolinskj",
+   "Bartłomiej Kalsztyn Stoliński",
+   "zapewne poborca, wystawca kwitu",
+   "Człuchów"
+  ],
+  [
+   "Petrus Salomon",
+   "Petrus Salomon",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Davidt Ertman",
+   "David Ertman",
+   "wystawca kwitu",
+   "Starogard Gdański"
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Szczytno",
+  "Człuchów",
+  "Chojnice",
+  "Debrzno",
+  "Czarne",
+  "Biały Bór",
+  "Gniew",
+  "Starogard Gdański"
+ ],
+ "daty": [
+  "1682",
+  "1683-09-21",
+  "1685-01-20",
+  "1685-03-01"
+ ],
+ "uwagi": "Lewa strona to puste odwrocie karty 19 z odciskiem pieczęci. Po prawej dwie kartki, numery 25 u góry i 23 u dołu; młodszy kwit leży nad starszym. Szczytno to zapewne wieś pod Człuchowem. Skrót na początku karty 23 (zapewne tytuł grzecznościowy) i słowa przed „in Mewa” niepewne; liczba 40 poprawiana, zgadza się z sumą 90. Dzisiejsze położenie Tunkla nieustalone, więc nie ma go w polu miejsc."
+}

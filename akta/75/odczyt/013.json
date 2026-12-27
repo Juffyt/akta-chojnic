@@ -1,0 +1,92 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "18",
+   "tekst": [
+    "Wtorą Rathę Poborow Jedenascie de N(umer)o 22 oddali y",
+    "zapłacieli cisz Jchmść Panowie Dziedzicy Tunkla secundum",
+    "eadem Anni 1668 abiurata od tychze morgow N(umer)o 11½ in sum-",
+    "ma Złotych Szesc groszy dziewięc denar(iorum) 13½ Quie-",
+    "tantur w Choynicach Die et Anno vt sup(ra). Jdem q(ui) sup(ra). mp",
+    "{Quittungen",
+    "über die gemäß den",
+    "Landtagsbeschlüssen",
+    "gezahlten Steuerquoten",
+    "Konitz}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "19",
+   "tekst": [
+    "Burmistrz y Rada Miasta JKM Swiecia.",
+    "Wiadomo Czyniemy, Komu o tym Wiedziec nalezy, przy",
+    "Zaleceniu powolności y Vsług naszych. izesmy według zezwo",
+    "lenia y Vchwalenia Miast Mnieyszych Ziem Pruskich,",
+    "Vinculo Vnionis ligatarum, na przeszłym Generale w Mal",
+    "borku, przez Jchmosciow PP Posłow, y Plenipotentow swoich",
+    "zgromadzonych, z simplow pozostałych in subsidium",
+    "Charitatiuum miasta naszego, ad Vindicandam Necem",
+    "Crudelissimam olim in Sp(ectabi)li Alberto Elert[?] Consule N(ost)ro et",
+    "Collega perpetratam, et Violatam exinde securitatem pu",
+    "blicam iuraq(ue) Communia; odebrali od Jchmosciow PPanow",
+    "Choyniczanow Summę fl. 33 gl. 10. z ktorey odebrania",
+    "cum P(rae)stita gratitudine, et in felicioribus pari remuneratio",
+    "ne, Kwituiemy: przy przycisnieniu dla większey wiary Miasta",
+    "naszego pieczęci. Dat(um)",
+    "Jacobus Eychler",
+    "Consul Suecen(s)is[?] mppa",
+    "{[...] Frædlanda odebrałem fl - 6.",
+    "gl. 20 od P Słuchawianow[?] fl - 6",
+    "gl 20",
+    "[...]a Mersztynu[?] fl - 6 gl 20",
+    "Bialemburgu fl - 6 gl 20",
+    "[...]ma summarum[?] fl - - 50[?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Z lewej kwit na drugą ratę 11 poborów dla dziedziców Tunkla: 6 złotych 9 groszy 13½ denara (5 stycznia 1684 r.). Z prawej burmistrz i rada Świecia kwitują Chojnice z 33 florenów 10 groszy, danych za zgodą mniejszych miast pruskich jako wsparcie na dochodzenie sprawiedliwości za okrutne zabójstwo Alberta Elerta (nazwisko niepewne), burmistrza lub rajcy świeckiego. Dopisek z boku notuje po 6 florenów 20 groszy z Debrzna, Człuchowa, Czarnego i Białego Boru.",
+ "osoby": [
+  [
+   "Jdem q(ui) sup(ra)",
+   "Bartłomiej Kalsztyn Stoliński",
+   "zapewne poborca, wystawca kwitu",
+   "Człuchów"
+  ],
+  [
+   "Alberto Elert",
+   "Albert Elert",
+   "burmistrz lub rajca, ofiara zabójstwa (zapis niepewny)",
+   "Świecie"
+  ],
+  [
+   "Jacobus Eychler",
+   "Jacobus Eychler",
+   "burmistrz, wystawca kwitu",
+   "Świecie"
+  ]
+ ],
+ "miejsca": [
+  "Świecie",
+  "Malbork",
+  "Chojnice",
+  "Człuchów",
+  "Debrzno",
+  "Czarne",
+  "Biały Bór"
+ ],
+ "daty": [
+  "1668",
+  "1684-01-05"
+ ],
+ "uwagi": "Lewa strona jest dokończeniem ostatniego wpisu ze skanu 12, stąd data. Niemiecki dopisek pod nim to późniejszy ołówek. Kwit Świecia nie ma daty: po „Dat(um)” pusto, obok wyciśnięta pieczęć miejska. Nazwisko zabitego może też brzmieć „Elect”. W dopisku z boku początki wierszy schowane w grzbiecie; pierwsza cyfra sumy wygląda na 5, ale rachunek (33 fl 10 gl i cztery razy 6 fl 20 gl) daje 60. Frædland to Debrzno (Preußisch Friedland), Mersztyn zapewne Czarne (Hammerstein), Bialemburg to Biały Bór (Baldenburg). Blade znaki ołówkiem u góry i u dołu karty 19 są późniejsze. Dzisiejsze położenie Tunkla nieustalone, więc nie ma go w polu miejsc."
+}

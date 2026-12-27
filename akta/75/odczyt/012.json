@@ -1,0 +1,88 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "Cysz Jchmść Wtorą Rathę Poborow Cztery de numero",
+    "decem Die et Anno ijsdem Vchwalonych w Malborku",
+    "od tychze Morgow N(umer)o 11½ oddalj y zapłacieli in summa",
+    "Złotych Dwa groszy dziewięc denar(iorum) 6. Quietant(ur)",
+    "w Choynicach Die et Anno vt supra",
+    "Jdem q(ui) supra mp.",
+    "Na Jchmciow PP Posłow",
+    "oddali fl[?] 1.[?] g. 15."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "{Abgab[...]}",
+    "Anno 1682 Die Vigesima Mens(is) Aprilis Na Sey-",
+    "miku Generalnym Ziem Pruskich w Grudziądzu Vchwalonych",
+    "Poborow Pięc secundum Juramentum sub tempus Judiciorum Terrestri-",
+    "um Słuchouien(sium) Feria secunda post Octauas Sacratissimi Corpo-",
+    "ris Christi proxima Anno 1682 {Conicij} nouiter expeditum oddali y",
+    "zapłacieli Jchmść Dziedzicy Tünkla od morgow Folwarkowych",
+    "N(umer)o 20 in summa Złotych Jeden groszy pułosma Quie-",
+    "tantur w Choynicach Die 5 Mens(is) Januarij A(nn)o 1684.",
+    "Barthłomiey Kalsztyn Stolinskj P Człuch(owski)[?] mp[?]",
+    "Anno 1682 Die 27 Mens(is) Octobris. Na Seymiku Gene-",
+    "ralnym Ziem Pruskich w Malborku Vchwalonych Poborow Pięc",
+    "powtornych secundum idem Juramentum anterius expeditum",
+    "cisz Jchmość oddali od tychze morgow Folwark(owych) N(umer)o 20 Złoty",
+    "ieden groszy pułosma Quietan(tur) tamże Die et Anno vt supra",
+    "Jdem q(ui) supra mpp.",
+    "Anno 1683 Die 16 Mens(is) Julij Na Seymiku General-",
+    "nym Ziem Pruskich w Malborku vchwalonych Poborow N(umer)o 22",
+    "Pierwszą Rathę Poborow N(umer)o Jedenascie oddali y zapłacieli Jch",
+    "Mść Panowie Dziedzicy Tunkla secundum abiurata Annj 1668",
+    "od morgow N(umer)o 11½ in summa Złotych Szesc groszy dziewięc",
+    "denar(iorum) 13½ Quietantur w Choynicach Die 5 Mens(is) Januarij",
+    "A(nn)o 1684.",
+    "Jdem q(ui) sup(ra) mp.",
+    "Anno 1683 Die 16 Mens(is) Julij Na Seymiku Generalnym",
+    "Ziem Pruskich w Malborku vchwalonych Poborow N(umer)o 22"
+   ]
+  }
+ ],
+ "streszczenie": "Dalsze kwity podatkowe dla dziedziców Tunkla. Z lewej druga rata (cztery pobory) z uchwały malborskiej ze skanu 11: 2 złote 9 groszy 6 denarów. Z prawej trzy kwity wystawione w Chojnicach 5 stycznia 1684 r.: dwa po 1 złotym 7½ grosza za pobory uchwalone w Grudziądzu (20 kwietnia 1682) i w Malborku (27 października 1682) oraz 6 złotych 9 groszy 13½ denara za pierwszą ratę 22 poborów uchwalonych w Malborku 16 lipca 1683 r. Ostatni kwit kończy się na skanie 13.",
+ "osoby": [
+  [
+   "Jdem q(ui) supra",
+   "Bartłomiej Kalsztyn Stoliński",
+   "zapewne poborca, wystawca kwitu",
+   "Człuchów"
+  ],
+  [
+   "Barthłomiey Kalsztyn Stolinskj",
+   "Bartłomiej Kalsztyn Stoliński",
+   "zapewne poborca, wystawca kwitu",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Chojnice",
+  "Grudziądz",
+  "Człuchów"
+ ],
+ "daty": [
+  "1668",
+  "1682-04-20",
+  "1682-06-08",
+  "1682-10-27",
+  "1683-07-16",
+  "1684-01-05"
+ ],
+ "uwagi": "Lewa strona to odwrocie kwitu ze skanu 11, stąd „Die et Anno vt supra” znaczy datę tamtego kwitu; na tej kartce jest też ołówkowa liczba „15”. W ostatnim wierszu po lewej znak złotych i cyfra przy nim są zalane atramentem. Na karcie 17 urząd po nazwisku wystawcy zalany i przy brzegu. „{Abgab[...]}” to późniejszy blady ołówek nad pierwszym wpisem (zapewne „Abgaben”), obok krzyżyk. Data 8 czerwca 1682 wyliczona z „Feria secunda post Octauas Sacratissimi Corporis Christi”. Kwoty zgadzają się z rachunkiem (18 denarów na grosz). Dzisiejsze położenie Tunkla nieustalone, więc nie ma go w polu miejsc."
+}

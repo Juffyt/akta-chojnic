@@ -1,0 +1,46 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "Anno 1680 Die 16 Mens(is) Septembris. Na Seymiku Ge-",
+    "neralnym Ziem Pruskich w Malborku Vchwalonych Poborow",
+    "Dziesięciu. Pierwszą Rathę Poborow Szesc oddalj y za-",
+    "płacielj Jchmść Panowie Choyniczanie Obywatele Miasta Je(g)o",
+    "K. M. Choynic z Dobr dziedzicznych sobie należytych Tunkel",
+    "nazwanych od morgow N(umer)o 11½ Złotych Trzy groszy Czterynascie",
+    "Quietantur w Choynicach Die 30 Mens(is) Maij A(nn)o 1682.",
+    "Barthłomiey Kalsztyn Stolinskj",
+    "P. Człuch(owski)[?] mpp."
+   ]
+  }
+ ],
+ "streszczenie": "Bartłomiej Kalsztyn Stoliński kwituje w Chojnicach 30 maja 1682 r. chojniczan z pierwszej raty podatku: sześciu z dziesięciu poborów uchwalonych na sejmiku generalnym w Malborku 16 września 1680 r. Od 11½ morga dóbr dziedzicznych zwanych Tunkel zapłacili 3 złote 14 groszy.",
+ "osoby": [
+  [
+   "Barthłomiey Kalsztyn Stolinskj",
+   "Bartłomiej Kalsztyn Stoliński",
+   "zapewne poborca, wystawca kwitu",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1680-09-16",
+  "1682-05-30"
+ ],
+ "uwagi": "Numer 15 ołówkiem na tekście w prawym górnym rogu. Kwota się zgadza: 6 poborów po 17⅓ grosza (jak na skanach 6-9) to 104 grosze. Końce słów „oddalj” i „zapłacielj” zalane atramentem (litera „l”). „z” w „Choyniczanie”, „dziedzicznych” i „nazwanych” oraz „ż” w „należytych” to ten sam wydłużony znak. Skrót „P.” przed „Człuch:” to zapewne „poborca”, ale możliwe też inne rozwinięcie; koniec skrótu „Człuch” ściągnięty w zawijas. Nad datą mały krzyżyk. Po lewej pusty odwrót (numer 14) kwitu ze strony 13. Dzisiejsze położenie Tunkla nieustalone, więc nie ma go w polu miejsc. Blada litera „P” to późniejszy ołówek."
+}

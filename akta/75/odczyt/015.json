@@ -1,0 +1,63 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-27"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "29",
+   "tekst": [
+    "Anno 1685 Die 20 Mens(is) Augusti. Na Seymiku",
+    "Generalnym Ziem Pruskich w Grudziądzu Vchwalonych Po-",
+    "borow N(umer)o 31 Pierwszą Rathę Poborow Szesnascie C(um) p(rae)uio[?]",
+    "wprzod Juramento iako nihil accessit. oddali y zapłacie-",
+    "li secundum Juramentum A(nn)o 1682 expeditum Jchmść",
+    "Panowie Dziedzicy Tunkla od morgow Folwarkow(ych) N(umer)o",
+    "20. In summa Złotych Cztery. Quietantur",
+    "w Szczytnie. Die 9 Mens(is) Octobris A(nn)o 1685.",
+    "Barthłomiey Kalsztyn Stolinskj P Człuch(owski) mp"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": [
+    "Anno 1685 Die 20 Mens(is) Januarij. Na Sey-",
+    "miku Generalnym Ziem Pruskich w Malborku vchwa-",
+    "lonych Poborow N(umer)o Pięc secundum Juramentum Annj",
+    "1682 oddali y zapłacieli Jchmść Panowie Dzie-",
+    "dzicy Tünkla od morgow Folwarkow(ych) N(umer)o 20. Jn",
+    "summa Złoty Jeden. Groszy Siedm. den(ariorum) 9.",
+    "Quieta(ntur). w Szczytnie Die 9. Mens(is) Octob(ris) A(nn)o 1685",
+    "Barthłomiey Kalsztyn Stolinskj P Człuch(owski) mp"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa kwity dla dziedziców Tunkla, oba ze Szczytna z 9 października 1685 r. Górny: 4 złote za pierwszą ratę (16 z 31 poborów) uchwaloną w Grudziądzu 20 sierpnia 1685 r. Dolny: 1 złoty 7 groszy 9 denarów za pięć poborów uchwalonych w Malborku 20 stycznia 1685 r.",
+ "osoby": [
+  [
+   "Barthłomiey Kalsztyn Stolinskj",
+   "Bartłomiej Kalsztyn Stoliński",
+   "zapewne poborca, wystawca kwitu",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Grudziądz",
+  "Malbork",
+  "Szczytno",
+  "Człuchów"
+ ],
+ "daty": [
+  "1682",
+  "1685-01-20",
+  "1685-08-20",
+  "1685-10-09"
+ ],
+ "uwagi": "Lewa strona to puste odwrocia kart 25 i 23 (numery 26 i 24, pieczątka archiwum), tekst tylko przebija. Po prawej dwie kartki, numery 29 u góry i 27 u dołu. Dolny kwit dotyczy tej samej uchwały i kwoty co karta 25 na skanie 14, ale ma późniejszą datę. Szczytno to zapewne wieś pod Człuchowem. Dzisiejsze położenie Tunkla nieustalone, więc nie ma go w polu miejsc."
+}
