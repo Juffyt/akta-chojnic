@@ -1,0 +1,213 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "19",
+   "tekst": [
+    "[Nro] 17. | Włoki | Dac Powinnÿ f. | gr. | Zÿta | Ows(a) | Maią Bÿdla: Kon | Woł | Krow | Wÿsieli: Zÿta | Jęcz(mienia) | Ows(a)",
+    "Prÿcenwalt. Ma do 3. Szołtÿstw",
+    "7 włok. Do 14. gburstw. 28. włok 1.",
+    "Wÿbranieckiá 3 Karczmÿ. 5 ogrodnikow",
+    "Teras są 3 Szołtÿsÿ. 9 gburow. 1 Karcz-",
+    "má.",
+    "Szołtÿs Michał Smet | 3 |  |  | 2 | 3",
+    "Jan Bettin Łącznego 16 gr. | 2 |  | 16 | 2 | 3",
+    "Borchart Lidder. | 2 |  |  | 2 | 3",
+    "Zdawná 2. Szołtÿsÿ. ÿ Kazdÿ gbur. od Łąki",
+    "po 2 Kor(ce). owsa dawalÿ. Te Łąki zarosłj",
+    "ze ich niezazÿwaią.",
+    "Karczmarz od 3 Karczem rolÿ |  | 3",
+    "Wÿbranieckieÿ włoki czÿnz |  |  | 20",
+    "Gb(urzÿ). Ertman Gohrÿ b(udynki) mr. | 2 | 1 | 10 |  |  | 1 | 1 | 1 | 6 |  | 1",
+    "2. Jerzÿ Gohr. niema domu, innÿ b(udynek) mr. | 2 | 1 | 10 |  |  |  |  | 1 | 5 | 1 | 1",
+    "3. Marcin Redingi b(udynki) dobr(e). ubogi | 2 | 1 | 10 |  |  |  |  | 1 | 5 |  | 1",
+    "4. Marcin Karowi b(udynki) dobrÿ Pustÿ godzien",
+    "Osadÿ | 2",
+    "5. Lorenc Sÿchi bud(ynki) mr. | 2 | 1 | 10 |  | 3 | 1 | 2 | 1 | 4 | 1 | 3",
+    "6. Jakub Smetti dom ÿ Szopá mr. | 2 | 1 | 10 | 2 | 3 | 2 | 2 | 1 | 8 | 1 | 2",
+    "7. Marcin Fauti bud(ynki) dobrÿ | 2 | 1 | 10 | 2 | 3 | 2 | 6 | 4 | 20 | 3 | 6",
+    "8. Greger Stucskiego Radskie(go) b(udynki) dobr(e). | 2 | 1 | 10 | 2 | 3 | 2 | 6 | 2 | 12 | 3 | 6",
+    "9. Michał Fauti bud(ynki) dobrÿ ubogi | 2 | 1 | 10 |  |  |  |  | 2 | 4 |  | 1",
+    "10. Ertman Golniki b(udynki) godz(ien) poprawi",
+    "barzo dobr(e). pustki | 2",
+    "11. Marcin Marunÿ b(udynki) mr. ubogi | 2 |  |  |  |  |  |  | 2",
+    "12. Vrban Stoÿki b(udynki) dobrÿ pustki | 2",
+    "13. Andres Redingi bud(ynki) poprawi godzien | 2 | 1 | 10 |  |  |  | 2 |  | 6 | 1 | 1",
+    "14. Jakub Bahrÿ b(udynki) mr. | 2 | 1 |  |  |  |  | 2 | 1 | 7 |  | 1",
+    "Ogrodnictwá. Adam Bahr zdun",
+    "b(udynki) dobrÿ |  | 2 | 24",
+    "2. Jerzÿ Cegenhagen czÿnzu |  |  | 6",
+    "3. Jan Faut czÿnzu od chalupi |  |  | 6",
+    "4. Jerzÿ Ratslaw od chałi |  |  | 6",
+    "5. Marcin Gohr. Pusti",
+    "6. Borowego chalupká",
+    "7. Arentowa bez bud(ynku).",
+    "8. Greger Flatow wolnÿ ogrodnik |  | 3 | 16",
+    "Za wisznie więc daią cała wies 80 gr.",
+    "Summa | 35 | 24 | 14 | 12 | 21 | 8 | 21 | 16 | 77 | 10 | 23"
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Prycenwalt w 1665 roku: trzech sołtysów, karczmarz, około dziesięciu uboższych gburów i ogrodnicy, wśród nich zdun Adam Bahr. Łąki zarosły i nikt ich nie używa.",
+ "osoby": [
+  [
+   "Michał Smet",
+   "Michał Schmidt (Schmet)",
+   "sołtys",
+   "Prycenwalt"
+  ],
+  [
+   "Jan Bettin",
+   "Jan Bettin",
+   "sołtys",
+   "Prycenwalt"
+  ],
+  [
+   "Borchart Lidder",
+   "Borchart Lidder",
+   "sołtys",
+   "Prycenwalt"
+  ],
+  [
+   "Ertman Gohrÿ",
+   "Ertman Gohr",
+   "gbur",
+   "Prycenwalt"
+  ],
+  [
+   "Jerzÿ Gohr",
+   "Jerzy Gohr",
+   "gbur",
+   "Prycenwalt"
+  ],
+  [
+   "Marcin Redingi",
+   "Marcin Reding",
+   "gbur",
+   "Prycenwalt"
+  ],
+  [
+   "Marcin Karowi",
+   "Marcin Karow",
+   "dawny gbur, pustka",
+   "Prycenwalt"
+  ],
+  [
+   "Lorenc Sÿchi",
+   "Wawrzyniec Sych",
+   "gbur",
+   "Prycenwalt"
+  ],
+  [
+   "Jakub Smetti",
+   "Jakub Schmidt (Schmet)",
+   "gbur",
+   "Prycenwalt"
+  ],
+  [
+   "Marcin Fauti",
+   "Marcin Faut",
+   "gbur",
+   "Prycenwalt"
+  ],
+  [
+   "Greger Stucskiego",
+   "Greger Stucki",
+   "gbur, zapewne radny wsi",
+   "Prycenwalt"
+  ],
+  [
+   "Michał Fauti",
+   "Michał Faut",
+   "gbur",
+   "Prycenwalt"
+  ],
+  [
+   "Ertman Golniki",
+   "Ertman Golnik",
+   "dawny gbur, pustka",
+   "Prycenwalt"
+  ],
+  [
+   "Marcin Marunÿ",
+   "Marcin Marun",
+   "gbur",
+   "Prycenwalt"
+  ],
+  [
+   "Vrban Stoÿki",
+   "Urban Stoyk",
+   "dawny gbur, pustka",
+   "Prycenwalt"
+  ],
+  [
+   "Andres Redingi",
+   "Andrzej Reding",
+   "gbur",
+   "Prycenwalt"
+  ],
+  [
+   "Jakub Bahrÿ",
+   "Jakub Bahr",
+   "gbur",
+   "Prycenwalt"
+  ],
+  [
+   "Adam Bahr",
+   "Adam Bahr",
+   "zdun, ogrodnik",
+   "Prycenwalt"
+  ],
+  [
+   "Jerzÿ Cegenhagen",
+   "Jerzy Cegenhagen",
+   "ogrodnik",
+   "Prycenwalt"
+  ],
+  [
+   "Jan Faut",
+   "Jan Faut",
+   "ogrodnik",
+   "Prycenwalt"
+  ],
+  [
+   "Jerzÿ Ratslaw",
+   "Jerzy Ratzlaff",
+   "ogrodnik",
+   "Prycenwalt"
+  ],
+  [
+   "Marcin Gohr",
+   "Marcin Gohr",
+   "dawny ogrodnik",
+   "Prycenwalt"
+  ],
+  [
+   "Arentowa",
+   "Arentowa",
+   "ogrodniczka",
+   "Prycenwalt"
+  ],
+  [
+   "Greger Flatow",
+   "Greger Flatow",
+   "wolny ogrodnik",
+   "Prycenwalt"
+  ]
+ ],
+ "miejsca": [
+  ""
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Sumy się zgadzają, tylko przy numerze 14 pisarz pominął 10 gr, które są w drugim egzemplarzu (skan 72). Dzisiejsza nazwa wsi do ustalenia (niem. Prützenwalde). „Radskie(go)” – zapewne radny wsi."
+}

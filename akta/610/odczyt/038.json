@@ -1,0 +1,111 @@
+{
+ "skan": 38,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "36",
+   "tekst": [
+    "[nagłówek] | Włoki. | Dac Powinnÿ f. | gr. | Zÿta | Ows(a) | Maią Bÿdla: Kon | Woli | Krow | Wÿsieli: Zÿta | Jęcz(mienia) | Ows(a)",
+    "[B]orowi Młÿn Ma do 2. Szołtÿstw 3 włok(i)",
+    "Do 7. gburstw. 10 2/4 włok. 1 Karczmá",
+    "Szołtÿs Smudá od Łąk 1 f. od roli",
+    "5 f. 2 gr. | 1 2/4 | 6 | 2 | 2 | 2",
+    "Piotr. Kołodzieÿ od Łąki 1 f. | 1 2/4 | 1 |  | 2 | 2",
+    "Karczmarz morgowego 2 f. 25 gr.",
+    "czÿnzu. 1 f. 10 gr. Od Jazu 10 gr",
+    "Łącznego 1 f. 10 gr. |  | 5 | 15",
+    "Z Rÿbitwi od Gwiazdego Wielkiego, ÿ małe(go)",
+    "Jesiorá na Zÿmę |  | 16",
+    "Gburzÿ po 1 f. za Letną wolnosc |  | 7",
+    "Gburzÿ Michał Przechlewski szarwar-",
+    "kowego 12 f. Łącznego 2 f. | 1 2/4 | 14 |  | 2 | 2 | 1 | 2 | 2 | 10 |  | 1",
+    "2. Jakub Rudnik iako mianowanÿ | 1 2/4 | 14 |  | 2 | 2 | 2 | 8 | 5 | 15 | 3 | 3",
+    "Łukasz Skrobacz | 1 2/4 | 14 |  | 2 | 2 | 1 | 4 | 2 | 12 | 2",
+    "4. Stanisław Piklas | 1 2/4 | 14 |  | 2 | 2 | 2 | 8 | 5 | 20 | 3 | 4",
+    "5. Bartosz Ołÿk Łączne(go). 3 f. | 1 2/4 | 15 |  | 2 | 2 | 1 | 4 | 2 | 12 | 2 | 2",
+    "6. Bartosz Keida | 1 2/4 | 14 |  | 2 | 2 | 1 | 2 | 1 | 8 | 2/4",
+    "7. Chrÿstoff Keidá alias. Ołÿk | 1 2/4 | 14 |  | 2 | 2 | 1 | 4 | 1 | 10 | 1 | 1",
+    "Ze nie przędą, daią po 1 f. |  | 7",
+    "Wisznÿ. gęsÿ, Kurow. Jaiec ÿ Lnia-",
+    "nego Siemieniá niedaią.",
+    "Summa | 13 2/4 | 141 | 17 | 18 | 18 | 9 | 32 | 18 | 87 | 11 2/4 | 11",
+    "Borzÿszkowi. Szlachetská",
+    "wies, ieno 3 włoki Szołtÿskie,",
+    "od ktorÿch tam mieszkaiącÿ dac po-",
+    "winien rocznie | | 1 | 6"
+   ]
+  }
+ ],
+ "streszczenie": "Borowy Młyn w 1665 roku: dwóch sołtysów, karczmarz i siedmiu gburów, nazwiska m.in. Rudnik, Przechlewski, Keida, Ołyk, Skrobacz. Płacą też za rybołówstwo na jeziorach Gwiazdy Wielkie i Małe. Niżej szlachecka wieś Borzyszkowy, która płaci tylko od trzech włók sołeckich.",
+ "osoby": [
+  [
+   "Smudá",
+   "Smuda",
+   "sołtys",
+   "Borowy Młyn"
+  ],
+  [
+   "Piotr. Kołodzieÿ",
+   "Piotr Kołodziej",
+   "sołtys",
+   "Borowy Młyn"
+  ],
+  [
+   "Michał Przechlewski",
+   "Michał Przechlewski",
+   "gbur",
+   "Borowy Młyn"
+  ],
+  [
+   "Jakub Rudnik",
+   "Jakub Rudnik",
+   "gbur",
+   "Borowy Młyn"
+  ],
+  [
+   "Łukasz Skrobacz",
+   "Łukasz Skrobacz",
+   "gbur",
+   "Borowy Młyn"
+  ],
+  [
+   "Stanisław Piklas",
+   "Stanisław Piklas",
+   "gbur",
+   "Borowy Młyn"
+  ],
+  [
+   "Bartosz Ołÿk",
+   "Bartosz Ołyk",
+   "gbur",
+   "Borowy Młyn"
+  ],
+  [
+   "Bartosz Keida",
+   "Bartosz Keida",
+   "gbur",
+   "Borowy Młyn"
+  ],
+  [
+   "Chrÿstoff Keidá",
+   "Krzysztof Keida zwany Ołyk",
+   "gbur",
+   "Borowy Młyn"
+  ]
+ ],
+ "miejsca": [
+  "Borowy Młyn",
+  "Borzyszkowy"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Wszystkie sumy się zgadzają. Lewy brzeg wydarty: brak pierwszej litery nazwy wsi i numeru 3."
+}

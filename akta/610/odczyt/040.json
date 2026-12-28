@@ -1,0 +1,70 @@
+{
+ "skan": 40,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "38",
+   "tekst": [
+    "[Nro] 34. | Powinnÿ f. | gr.",
+    "Mielno. na 4 włokach Lemanskÿch załozone, ktore trzÿma Jan Kiedrow-",
+    "ski, ÿ daie od 2 włok 5 f.",
+    "Jerzÿ Meÿer od 2 włok. 5 f.",
+    "Od Łąk koło Mielna, ÿ od tego Jesiorka onÿ ÿ Wies Kiedrowi-",
+    "cé Spolnie daią 30 f. facit 15 f. Summa | 25 |",
+    "Drugie 15 f. v Kiedrowic.",
+    "Ostrowite. Na Pustkowie mieszka Jan Szpot. czÿnzu daie | 10 |",
+    "Morgowego według Specificacieÿ rachuie się | 29 | 10",
+    "Lipienice Morgowego według Specificacieÿ tu daią | 16 | 8",
+    "Kiedrowicé. Lorenc Lipienski płaci od roli, Łąk, morgow,",
+    "ÿ od Jesiorá tamecznego | 50 |",
+    "Chocÿna. Tu mieszka na 1. włoce Karczmarz od teÿ daie czÿn-",
+    "zu 10 f. Od ogrodu Tenze płacÿ 8 f. facit | 18 |"
+   ]
+  }
+ ],
+ "streszczenie": "Małe osady starostwa w 1665 roku: Mielno (Jan Kiedrowski i Jerzy Meyer na włókach lemańskich), Ostrowite, Lipienice, Kiedrowice i karczma w Chocinie, z ich opłatami.",
+ "osoby": [
+  [
+   "Jan Kiedrow-",
+   "Jan Kiedrowski",
+   "trzyma 2 włóki lemańskie",
+   "Mielno"
+  ],
+  [
+   "Jerzÿ Meÿer",
+   "Jerzy Meyer",
+   "trzyma 2 włóki lemańskie",
+   "Mielno"
+  ],
+  [
+   "Jan Szpot",
+   "Jan Szpot",
+   "mieszka na pustkowiu",
+   "Ostrowite"
+  ],
+  [
+   "Lorenc Lipienski",
+   "Wawrzyniec Lipiński",
+   "płaci od roli, łąk i jeziora",
+   "Kiedrowice"
+  ]
+ ],
+ "miejsca": [
+  "Mielno",
+  "Ostrowite",
+  "Lipienice",
+  "Kiedrowice",
+  "Chocina"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Drugi egzemplarz: skan 89. Suma wszystkich pozycji, 148 zł 18 gr, zgadza się z zestawieniem na skanie 92."
+}

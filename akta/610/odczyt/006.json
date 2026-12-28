@@ -1,0 +1,44 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "4",
+   "tekst": [
+    "Miasto Fridlant | Dac Powinno. f. | gr. | Zÿta. | Owsa | Słodu.",
+    "Czÿnzu od 82. włok po 40. gr. | 109 | 10",
+    "Jarmarkowe mutabile Na S. Michał dawano 20 gr.",
+    "Na Boze Narodzenie 1 f. 15 gr. | 1 | 15",
+    "Od 93 Placow po 8. 2/3 gr. | 26 | 26",
+    "Od 8 Bud koło Ratuszá | 2 | 20",
+    "Od Placu Łazebnego |  | 5",
+    "Kur 164. Sztuk pag. 37.",
+    "Łoiu 2. Kam(ienie).",
+    "Od Wÿgonu ÿ Pastwiská daią. |  |  |  | 60",
+    "Z Młÿná macowego na rok Przÿchodzÿ |  |  | 120 |  | 70",
+    "Od 82 włok według Przÿwileiu Krolew-",
+    "skie(go) anni 1354. powinnÿ 246 Kor(cy)",
+    "Zÿtá, 164 korcow. Pszenicÿ. 246.",
+    "Jęczmieniá, 164 Owsá, tego zdawnÿch",
+    "Lat niedali.",
+    "Summa | 140 | 16 | 120 | 60 | 70"
+   ]
+  }
+ ],
+ "streszczenie": "Powinności miasta Debrzna (Fridlantu) wobec zamku: czynsz od 82 włók, opłaty od 93 placów, 8 bud przy ratuszu i łaźni, kury, łój, owies i zboże z młyna. Według przywileju z 1354 roku należy się też zboże, ale miasto od dawna go nie oddaje.",
+ "osoby": [],
+ "miejsca": [
+  "Debrzno"
+ ],
+ "daty": [
+  "1354"
+ ],
+ "uwagi": "Wszystkie sumy się zgadzają. „Fridlant” to Debrzno (niem. Preußisch Friedland). Data 1354 to rok przywołanego przywileju, a strona pochodzi z 1665 roku. Drugi egzemplarz: skan 57."
+}

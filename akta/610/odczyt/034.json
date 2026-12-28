@@ -1,0 +1,218 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "32",
+   "tekst": [
+    "[Nro] 28 | Włoki. | Dac Powinnÿ. f. | gr | Zÿto | Owies | Maią Bÿdla: Konie | Woli | Krowi | Wÿsieli: Zÿto | Jęczm(ień) | Owies",
+    "Equir Ma do 2 Szołtÿstw 6, Na 24",
+    "gburstw 48 włok. Do 3 Karczmÿ",
+    "we wszÿstkim 21 morgow piaszczÿstÿch. Na 3 ogrodn(ictwa)",
+    "po 6 morgow.",
+    "Szołtÿs Jakub Wulsleger | 3 |  |  | 3 | 3",
+    "Balcer Blank. | 3 |  |  | 3 | 3",
+    "Karczmárze. Dauid Stanki bud(ynki) mr. czÿnzu |  |  | 20",
+    "Jerzÿ Megera bud(ynek) lichÿ |  |  | 20",
+    "Jan Nicÿ bud(ynek) mr. |  |  | 20",
+    "Gburzÿ. Marcin Karowi b(udynki) Słabÿ czÿnzu ÿ Szarwar-",
+    "kowego dacbÿ miał 10 f. ubogi | 2 |  |  |  |  |  | 1 |  | 3 | 1/4",
+    "2 Jerzÿ Megera b(udynki) mr. Arrend(e) | 2 | 20",
+    "3 Jakub Wulslegera bud(ynki) mr. | 2 | 10 |  | 3 | 3 |  | 4 | 3 | 14 | 1 2/4 | 3",
+    "4 Marcin Wulslegera bud(ynki) mr. ubogi | 2",
+    "5 Jerzÿ Cierkie dom mr. ubogi bez bÿdła | 2",
+    "6 Jerzÿ Sÿchÿ bud(ynki) mr. Nowo osadzionÿ | 2 |  |  |  |  |  | 2 |  | 5 | 2/4 | 2",
+    "7 Dauid Stanki niemasz bud(ynków) | 2 | 20",
+    "8 Pawel Hauemana bez bud(ynków) ubogi | 2 |  |  |  |  |  | 1",
+    "9. Drews Karowi bud(ynki) słabÿ dachu liche(go) | 2",
+    "10 Jerzÿ Feddera pustki bez bud(ynków) | 2",
+    "11 Michał Wulslegera bud(ynki) liche(go) dachu | 2",
+    "12 Piotr Schultki b(udynki) mr. ubogi | 2 |  |  |  |  |  | 1 |  | 8",
+    "13 Michał Nicÿ pustki bez bud(ynków) | 2",
+    "14 Thoms Sÿchÿ budinek dobrÿ | 2 | 10 |  | 3 | 3 |  | 2 | 2 | 10 | 1 2/4 | 1 2/4",
+    "15 Jakub Mansolphi b(ynki) lichÿ | 2 | 20 |  |  |  |  | 2 |  | 8 | 1 2/4 | 1",
+    "16. Jan Nicÿ bud(ynki) dobrÿ | 2 | 10 |  | 3 | 3 | 2 | 4 | 2 | 12 | 2 | 3",
+    "17 Marcin Schultk Nowo osadzionÿ | 2 |  |  |  |  | 1 | 2 | 1 | 6 | 1 | 1 2/4",
+    "18 Jerzÿ Wulslegera bud(ynki) dobrÿ | 2 | 10 |  | 3 | 3 | 2 | 3 |  | 15 | 2 | 3",
+    "19. Greger Dubermana b(udynki) Słabÿ Vbogi | 2 |  |  |  |  |  | 2 | 1 | 7 | 2/4",
+    "20 Jakub Karowi bud(ynki) dobrÿ | 2 | 10 |  | 3 | 3 |  | 2 | 2 | 15 | 2 | 3",
+    "21 Piotr Hauemani bud(ynki) dobrÿ | 2 | 10 |  | 3 | 3 | 2 | 6 | 2 | 15 | 1 2/4 | 4",
+    "22 Balcer Blanki dom poprawi godz(ien) | 2 | 20",
+    "23 Lorenc Nicÿ bud(ynki) dobrÿ | 2 | 10 |  | 3 | 3 | 2 | 4 | 4 | 15 | 2 | 4",
+    "24 Jakub Wulsleger od Pustek | 2 | 20",
+    "Kowal Węgielnego |  | 6",
+    "Ogrodnicÿ. Strzelec w iedneÿ chalupie mieszka",
+    "2. Rogenbuki Pustki bez bud(ynków).",
+    "3. Mansolphi Pustki bez bud(ynków).",
+    "Summa | 54 | 178 |  | 27 | 27 | 9 | 36 | 17 | 133 | 16 1/4 | 26 2/4"
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Equier (niem. Eickfier) w 1665 roku: dwóch sołtysów, trzech karczmarzy i 24 gburstwa, z których wielu gburów jest ubogich. Częste nazwiska Wulsleger, Nitz, Karow i Haueman. We wsi mieszka strzelec.",
+ "osoby": [
+  [
+   "Jakub Wulsleger",
+   "Jakub Wulsleger",
+   "sołtys",
+   "Equier"
+  ],
+  [
+   "Balcer Blank",
+   "Baltazar Blank",
+   "sołtys",
+   "Equier"
+  ],
+  [
+   "Dauid Stanki",
+   "Dawid Stank",
+   "karczmarz",
+   "Equier"
+  ],
+  [
+   "Jerzÿ Megera",
+   "Jerzy Megera",
+   "karczmarz",
+   "Equier"
+  ],
+  [
+   "Jan Nicÿ",
+   "Jan Nitz",
+   "karczmarz",
+   "Equier"
+  ],
+  [
+   "Marcin Karowi",
+   "Marcin Karow",
+   "gbur",
+   "Equier"
+  ],
+  [
+   "Jakub Wulslegera",
+   "Jakub Wulsleger",
+   "gbur",
+   "Equier"
+  ],
+  [
+   "Marcin Wulslegera",
+   "Marcin Wulsleger",
+   "gbur",
+   "Equier"
+  ],
+  [
+   "Jerzÿ Cierkie",
+   "Jerzy Cierkie",
+   "gbur",
+   "Equier"
+  ],
+  [
+   "Jerzÿ Sÿchÿ",
+   "Jerzy Sych",
+   "gbur nowo osadzony",
+   "Equier"
+  ],
+  [
+   "Pawel Hauemana",
+   "Paweł Haueman",
+   "gbur",
+   "Equier"
+  ],
+  [
+   "Drews Karowi",
+   "Drews Karow",
+   "gbur",
+   "Equier"
+  ],
+  [
+   "Jerzÿ Feddera",
+   "Jerzy Fedder",
+   "dawny gbur, pustka",
+   "Equier"
+  ],
+  [
+   "Michał Wulslegera",
+   "Michał Wulsleger",
+   "gbur",
+   "Equier"
+  ],
+  [
+   "Piotr Schultki",
+   "Piotr Schultke",
+   "gbur",
+   "Equier"
+  ],
+  [
+   "Michał Nicÿ",
+   "Michał Nitz",
+   "dawny gbur, pustka",
+   "Equier"
+  ],
+  [
+   "Thoms Sÿchÿ",
+   "Tomasz Sych",
+   "gbur",
+   "Equier"
+  ],
+  [
+   "Jakub Mansolphi",
+   "Jakub Mansolph",
+   "gbur",
+   "Equier"
+  ],
+  [
+   "Marcin Schultk",
+   "Marcin Schultk",
+   "gbur nowo osadzony",
+   "Equier"
+  ],
+  [
+   "Jerzÿ Wulslegera",
+   "Jerzy Wulsleger",
+   "gbur",
+   "Equier"
+  ],
+  [
+   "Greger Dubermana",
+   "Greger Duberman",
+   "gbur",
+   "Equier"
+  ],
+  [
+   "Jakub Karowi",
+   "Jakub Karow",
+   "gbur",
+   "Equier"
+  ],
+  [
+   "Piotr Hauemani",
+   "Piotr Haueman",
+   "gbur",
+   "Equier"
+  ],
+  [
+   "Balcer Blanki",
+   "Baltazar Blank",
+   "trzyma gburstwo",
+   "Equier"
+  ],
+  [
+   "Lorenc Nicÿ",
+   "Wawrzyniec Nitz",
+   "gbur",
+   "Equier"
+  ]
+ ],
+ "miejsca": [
+  ""
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Drugi egzemplarz: skan 83. Sumy się zgadzają; tylko owsa pisarz policzył 26½, z wierszy 26 (przy numerze 14 drugi egzemplarz ma 2 zamiast 1½). Dzisiejsza nazwa wsi do ustalenia."
+}

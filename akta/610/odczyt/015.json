@@ -1,0 +1,154 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "13",
+   "tekst": [
+    "[Nro uszkodzony] | Włoki | Dac Powinnÿ f. | gr. | Ows(a) | Maią Bÿdla: Kon | Wołi | Krow | Wÿsieli: Zÿto | Jęczm(ień) | Ows(a)",
+    "Firchowo Ma do 2. Szołtÿstw 6",
+    "włok. Do 23 gburstw 46 włok, 1 Wÿbra-",
+    "nieckiá włoká. Teras są 2 Szołtÿsÿ, a 3 gburj",
+    "Szołtÿs Jan Scharmer od włok | 2 |  |  | 3",
+    "Jerzÿ Dumk | 4 |  |  | 6",
+    "Karczmarz czÿnzu od 2 gruntow |  | 1 | 10",
+    "Gburstwá. Chłopom iedno rozdzielono | 2",
+    "Dwa gburstwá trzÿmá według pisa-",
+    "nia Młÿnarz zá | 4 | 32",
+    "Marcin Smetti pustki, ogrod trzÿma Młÿ-",
+    "narz, czÿnzu 2 f. |  | 2",
+    "Jerzÿ Grabowski czÿnzu od | 2 | 1 | 20 | 3 | 1 | 2 | 2 | 7 | 2 | 8",
+    "Freienwolti włoki puste | 2",
+    "Młÿnarz Nadolnÿ ma dwie włocie do Młÿná | 2",
+    "Szołtÿs od Breiki włok. | 2 | 20",
+    "Jerzÿ Arenti puste włoki | 2",
+    "Pawel Freienwolt od pustego | 2 | 20",
+    "Thoms Olwichj bud(ynki) mr. | 2 | 1 | 20 | 3 | 2 | 4 | 2 | 7 | 2 | 4",
+    "Jan Freienwolti bud(ynki) dobrÿ | 2 | 1 | 20 | 3 | 2 | 4 | 3 | 10 | 6 | 12",
+    "Szołtÿs od naięteÿ włoki pustej | 1 | 6 |  | 1 2/4",
+    "Do Buchholcu nalezÿ wÿbranieckiá | 1",
+    "Karsten Kungi włoki puste bez",
+    "bud(ynków). | 2",
+    "Baruckj[?] włoki puste bez bud(ynków). | 2",
+    "Jan Freienwolt od pustÿch włok | 2 | 20",
+    "Stanisław Grabowskie(go) bud(ynki) Starÿ",
+    "ledaco | 2",
+    "Jerzÿ Arenti dom, poł Stodolj",
+    "ÿ chlewi godne poprawi",
+    "Lorenc Koppi mieszkanie mr.",
+    "Stodoła dobr(a).",
+    "Piotr Cegenhogi mieszkanie",
+    "godne poprawi",
+    "Te ÿ inszÿch gburstw role niesianie",
+    "Summa |  | 106 | 10 | 19 2/4 | 5 | 10 | 7 | 24 | 10 | 24"
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Firchowo (niem. Firchau) w 1665 roku: z 23 gburstw obsadzone są tylko trzy, reszta stoi pusta, rozdana sąsiadom, młynarzowi i sołtysom. Pola pustych gospodarstw nieobsiane.",
+ "osoby": [
+  [
+   "Jan Scharmer",
+   "Jan Scharmer",
+   "sołtys",
+   "Firchowo"
+  ],
+  [
+   "Jerzÿ Dumk",
+   "Jerzy Dumk",
+   "sołtys",
+   "Firchowo"
+  ],
+  [
+   "Marcin Smetti",
+   "Marcin Smetti",
+   "dawny gbur, pustka",
+   "Firchowo"
+  ],
+  [
+   "Jerzÿ Grabowski",
+   "Jerzy Grabowski",
+   "gbur",
+   "Firchowo"
+  ],
+  [
+   "Freienwolti",
+   "Freienwolt",
+   "dawny gbur, pustka",
+   "Firchowo"
+  ],
+  [
+   "Breiki",
+   "Breik",
+   "dawny gbur",
+   "Firchowo"
+  ],
+  [
+   "Jerzÿ Arenti",
+   "Jerzy Arent",
+   "dawny gbur, pustka",
+   "Firchowo"
+  ],
+  [
+   "Pawel Freienwolt",
+   "Paweł Freienwolt",
+   "trzyma puste gburstwo",
+   "Firchowo"
+  ],
+  [
+   "Thoms Olwichj",
+   "Tomasz Olwich",
+   "gbur",
+   "Firchowo"
+  ],
+  [
+   "Jan Freienwolti",
+   "Jan Freienwolt",
+   "gbur",
+   "Firchowo"
+  ],
+  [
+   "Karsten Kungi",
+   "Karsten Kungi",
+   "dawny gbur, pustka",
+   "Firchowo"
+  ],
+  [
+   "Baruckj",
+   "Baruckj",
+   "dawny gbur, pustka",
+   "Firchowo"
+  ],
+  [
+   "Stanisław Grabowskie(go)",
+   "Stanisław Grabowski",
+   "dawny gbur",
+   "Firchowo"
+  ],
+  [
+   "Lorenc Koppi",
+   "Wawrzyniec Kopp",
+   "dawny gbur",
+   "Firchowo"
+  ],
+  [
+   "Piotr Cegenhogi",
+   "Piotr Cegenhog",
+   "dawny gbur",
+   "Firchowo"
+  ]
+ ],
+ "miejsca": [
+  ""
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Wszystkie sumy się zgadzają. Nazwisko Barucki niepewne. Dzisiejsza nazwa wsi do ustalenia. U dołu pieczątka archiwum w Warszawie."
+}
