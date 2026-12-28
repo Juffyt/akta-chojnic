@@ -1,0 +1,68 @@
+{
+ "skan": 79,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski (maszynopis archiwum)",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "112",
+   "tekst": [
+    "{26}",
+    "An",
+    "Einen Edlen Magistrat",
+    "Beÿ Tage und beÿ Nacht",
+    "durch Reitende Bothen",
+    "zu befördern.",
+    "Citissime",
+    "Herrschaffts[?] Sachen",
+    "Konitz"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "113",
+   "tekst": [
+    "Pokwitowanie wystawione magistratowi m.Chojnice za wydany",
+    "przez magistrat królewskiemu urzędnikowi z Bytowa 10 kor-",
+    "cy owsa po 24 Mk korzec na asygnatę wystawioną przez po-",
+    "rucznika von Klingräffa.",
+    "Lichtenow,dnia 29 czerwca 1772 r.",
+    "/-/podpis nieczytelny."
+   ]
+  }
+ ],
+ "streszczenie": "Strona adresowa pisma do magistratu Chojnic, które konni posłańcy mieli wieźć dniem i nocą, jak najpilniej. Obok współczesne streszczenie pisma z Lichtenow z 29 czerwca 1772 r. o wydaniu owsa królewskiemu urzędnikowi z Bytowa.",
+ "osoby": [
+  [
+   "rucznika von Klingräffa",
+   "von Klinggräff",
+   "porucznik, wymieniony przy owsie z magazynu",
+   ""
+  ],
+  [
+   "królewskiemu urzędnikowi z Bytowa",
+   "",
+   "urzędnik królewski, odbiorca owsa",
+   "Bytów"
+  ],
+  [
+   "Einen Edlen Magistrat",
+   "",
+   "magistrat, adresat",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Bytów"
+ ],
+ "daty": [
+  "1772-06-29"
+ ],
+ "uwagi": "Lewa: strona adresowa pisma ze skanu 78, pisana w poprzek karty; dwie części tej samej złamanej pieczęci lakowej z okrągłym napisem w otoku, nieczytelnym na zdjęciu. Dopiski o doręczeniu stoją z lewej strony adresu, „Konitz” z prawej u dołu. Pierwsze słowo przed „Sachen” leży na zagięciu i ma kleksa; odczyt niepewny (maszynopis na skanie 77 oddaje je jako „poufne”). Liczba 26 ołówkiem. Prawa: przepisano tylko współczesną kartkę maszynopisu, która zakrywa górę karty 113; rękopis spod niej, razem z widocznym u dołu adresem i skreśloną liczbą 17, przepisano na skanie 80. Maszynopis jest niedokładny: według rękopisu to nie pokwitowanie, lecz polecenie wydania 10 wispli owsa po 24 szefle w wisplu (nie „24 Mk”). Data dotyczy pisma na karcie 113."
+}

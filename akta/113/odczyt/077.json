@@ -1,0 +1,53 @@
+{
+ "skan": 77,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski (maszynopis archiwum), niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "109",
+   "tekst": [
+    "Nakaz poufny do magistratu miasta Chojnice,",
+    "Porucznik von Klinggraff otrzymał polecenie",
+    "wydawania zapasów owsa i jęczmienia z magazynu chojnic-",
+    "kiego okazicielom asygnat wystawianych przez podpisanego.",
+    "Ilość przewidzianego dla tamt.mieszkańców ziarna siew-",
+    "nego wynosi 79 (?) i może być wydana natychmiast.",
+    "Porucznik von Klinggraff ma podpisanemu dostarczyć",
+    "sprawozdania z podpisanych przez magistrat specyfikacji.",
+    "Lichtenow,dnia 20 czerwca 1772 r.",
+    "(-)Kalkhoff (?)",
+    "Na kopercie : szlachetny magistrat Chojnice - przesłać",
+    "gońcem konnym dziennym i nocnym - jak najśpieszniej- po-",
+    "ufne."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie pisma do magistratu Chojnic, datowanego w Lichtenow 20 czerwca 1772 r. Dotyczy zapasów owsa i jęczmienia w chojnickim magazynie, którymi zajmuje się porucznik von Klinggräff, oraz ziarna siewnego dla mieszkańców.",
+ "osoby": [
+  [
+   "Porucznik von Klinggraff",
+   "von Klinggräff",
+   "porucznik, wydaje zapasy z magazynu",
+   "Chojnice"
+  ],
+  [
+   "Kalkhoff (?)",
+   "",
+   "podpisany pod pismem (niepewny odczyt maszynopisu)",
+   "Lichtenow"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1772-06-20"
+ ],
+ "uwagi": "Lewa strona: pusta karta 108. Prawa: przepisano tylko współczesną kartkę maszynopisu, która zakrywa dół rękopisu na karcie 109. Widoczny nad nią tekst pisma i całą kartę 109 przepisano na skanie 78, gdzie jest odsłonięta. Skreślone słowo i przebite litery maszynistki pominięto. Data według maszynopisu; w rękopisie miesiąc jest niewyraźny (zob. skan 78). Streszczenie archiwum jest niedokładne: według rękopisu to magistrat ma przejąć zapasy od porucznika, pokwitować je i przechować, a 79 miar owsa siewnego już rozdano. Nazwisko podpisanego maszynopis podaje ze znakiem zapytania; zob. uwagi do skanu 78. Koperta jest na skanie 79."
+}
