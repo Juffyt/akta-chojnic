@@ -1,0 +1,53 @@
+{
+ "skan": 59,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "107",
+   "tekst": [
+    "{Kopia listu senatu m.Chojnic do senatu m.Gdańska.}",
+    "{Chojnice zawiadamiają Gdańsk o pomyślnym wyniku interwencji swego sekre-}",
+    "{tarza u prymasa.Oficjał kamieński uchylił zakaz wyboru kandydata na wakujące}",
+    "{stanowisko predykanta chojnickiego.}",
+    "{Serdeczne podziękowanie i odwzajemnienie życzeń pomyślności.}"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesna kartka archiwum ze streszczeniem listu rady Chojnic do rady Gdańska z 2 stycznia 1738 r. (tekst na skanie 58): oficjał kamieński uchylił zakaz wyboru nowego kaznodziei.",
+ "osoby": [
+  [
+   "swego sekre-}\n{tarza",
+   "",
+   "sekretarz, który miał interweniować u prymasa (w maszynopisie)",
+   ""
+  ],
+  [
+   "prymasa",
+   "",
+   "prymas (w maszynopisie)",
+   ""
+  ],
+  [
+   "Oficjał kamieński",
+   "Josephus Erasmus de Platern",
+   "oficjał kamieński, uchylił zakaz (w maszynopisie)",
+   "Kamień Krajeński"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1738-01-02"
+ ],
+ "uwagi": "Lewa strona (karta 106, odwrót brudnopisu ze skanu 58) jest pusta. Po prawej na pustej karcie 107 leży współczesny maszynopis archiwum (w klamrach). Daty na nim nie ma, podano ją za listem na skanie 58. Maszynopis przypisuje uchylenie zakazu interwencji sekretarza u prymasa, ale list ze skanu 58 nic o tym nie mówi: według niego oficjał ustąpił dobrowolnie, a o sekretarzu gdańskim pisze dopiero Gdańsk (skany 60 i 61). Obok numeru 107 skreślony ołówkiem starszy numer 41."
+}

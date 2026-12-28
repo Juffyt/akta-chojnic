@@ -1,0 +1,92 @@
+{
+ "skan": 61,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, wtręty łacińskie, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "110",
+   "tekst": [
+    "E. E. N. W. vermittelst Communicirung der von",
+    "dem H(er)rn Officiale Camenensi ausgegebenen In-",
+    "hibition vorgetragen und umb deßen Wande-",
+    "lung gebeten, Ihr. Fürstl. Gnd. ihn nicht allein",
+    "sehr gnädig angehöret; sondern ihm auch Tages",
+    "darauf Monitoriales an den H(er)rn Officialem in",
+    "dieser Angelegenheit überliefert haben. Wir",
+    "übersenden demnach selbige E. E. N. W. hiemit",
+    "in Originali et Copia, und empfehlen übrigens",
+    "Dieselbe nechst Anwünschung eines glückseelig",
+    "Neuen Jahres der Göttl. Obhut zu allem er-",
+    "freulichen Wolergehen. Dantzig d(en) 17. Jan.",
+    "1738.",
+    "E. E. N. W.",
+    "Freundtwillige",
+    "Burgermeistere und Raht",
+    "der Stadt Dantzig."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "111",
+   "tekst": [
+    "{List senatu Gdańska do Chojnic :}",
+    "{1/Gdańsk cieszy się z uchylenia zakazu;}",
+    "{2/przypisuje to interwencji swego sekretarza u prymasa w Skierniewicach;}",
+    "{3/Przesyła w kopii i oryginale pismo prymasowskie do oficjała;}",
+    "{4/odwzajemnia życzenia Chojnic.}",
+    "{Gdańsk,dnia 17 stycznia 1738.}",
+    "{Burmistrz i rada Gdańska.}"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie listu burmistrzów i rady Gdańska do rady Chojnic z 17 stycznia 1738 r. Prymas łaskawie wysłuchał sekretarza gdańskiego i następnego dnia dał mu pismo upominające (Monitoriales) do oficjała kamieńskiego; Gdańsk przesyła je Chojnicom w oryginale i kopii. Po prawej współczesne streszczenie listu.",
+ "osoby": [
+  [
+   "Officiale Camenensi",
+   "Josephus Erasmus de Platern",
+   "oficjał kamieński, wystawca zakazu, adresat pisma prymasa",
+   "Kamień Krajeński"
+  ],
+  [
+   "Ihr. Fürstl. Gnd.",
+   "",
+   "prymas, wystawił pismo upominające do oficjała",
+   "Skierniewice"
+  ],
+  [
+   "sekretarza",
+   "",
+   "sekretarz rady gdańskiej, interweniował u prymasa (w maszynopisie)",
+   ""
+  ],
+  [
+   "prymasa",
+   "",
+   "prymas (w maszynopisie)",
+   "Skierniewice"
+  ],
+  [
+   "oficjała",
+   "Josephus Erasmus de Platern",
+   "oficjał kamieński, adresat pisma prymasa (w maszynopisie)",
+   "Kamień Krajeński"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Kamień Krajeński",
+  "Skierniewice"
+ ],
+ "daty": [
+  "1738-01-02",
+  "1738-01-17"
+ ],
+ "uwagi": "Ciąg dalszy listu ze skanu 60; adres jest na skanie 62. Pismo prymasa wydano „Tages darauf”, czyli dzień po Nowym Roku (audiencja według skanu 60), stąd data 2 stycznia 1738. Na karcie 111 u góry okrągły ślad pieczęci, legendy nie widać; na dolnej części karty leży współczesny maszynopis archiwum (w klamrach), z kilkoma literami poprawianymi na maszynie. Maszynopis twierdzi, że Gdańsk przypisuje uchylenie zakazu interwencji swego sekretarza; list podaje tylko przebieg audiencji i tego nie mówi. W „Freundtwillige” litera przed „w” poprawiana. „Gnd.” (Gnaden) i „E. E. N. W.” (tytuł adresatów) zostawiono jako skróty. Osoby urzędowe nie są nazwane z nazwiska. Obok numeru 111 skreślony ołówkiem starszy numer 45."
+}

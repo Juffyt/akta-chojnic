@@ -1,0 +1,79 @@
+{
+ "skan": 60,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, wtręty łacińskie",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "108",
+   "tekst": [
+    "{N(umer)o 8}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "109",
+   "tekst": [
+    "Ehrbahre, Nahmhaffte und Wolweise Herren,",
+    "Günstige Gute Freunde und Nachbahren.",
+    "Aus E. E. N. W. Schreiben vom 2ten dieses Mo-",
+    "nats und Jahres haben Wir mit vielem Vergnügen",
+    "ersehen, wasmaßen die Ihnen von dem H(er)rn Officiale",
+    "Camenensi in puncto der Prediger-Wahl in den Weg",
+    "gelegte Hinderung bereits glücklich gehoben und die",
+    "gantze Sache in der Sühne abgethan worden. So",
+    "wie Wir nun E. E. N. W. deswegen von Hertzen",
+    "gratuliren; Also wollen Wir auch hoffen, daß Sie,",
+    "Ihres WahlRechts nun und hinkünfftig ungekränckt",
+    "Sich zu bedienen, durch nichts ferner {werd(en)} abgehalten",
+    "werden. Wir können hiebeÿ nicht umbhin, E. E.",
+    "N. W. zu vernehmen zu geben, wie Wir von",
+    "Unserm in Warschau sich aufhaltenden Secre-",
+    "tario mit letzter Post sind berichtet worden,",
+    "daß, nachdem er sich auf Unsere Ordre mit",
+    "dem Ende vorigen Jahres zu des H(er)rn Primatis",
+    "Fürstl. Gnaden nach Sqvierniewic begeben und",
+    "Deroselben am Neuen Jahrs-Tage das Beschwer",
+    "E. E."
+   ]
+  }
+ ],
+ "streszczenie": "Początek listu burmistrzów i rady Gdańska do rady Chojnic z 17 stycznia 1738 r. (data i podpis na skanie 61). Gdańsk gratuluje, że oficjał kamieński wycofał przeszkodę w wyborze kaznodziei, i donosi, że jego sekretarz z Warszawy pojechał pod koniec roku do prymasa do Skierniewic i w Nowy Rok przedstawił mu skargę Chojnic.",
+ "osoby": [
+  [
+   "Officiale\nCamenensi",
+   "Josephus Erasmus de Platern",
+   "oficjał kamieński, wycofał zakaz wyboru kaznodziei",
+   "Kamień Krajeński"
+  ],
+  [
+   "Secre-\ntario",
+   "",
+   "sekretarz rady gdańskiej przebywający w Warszawie, wysłany do prymasa",
+   "Warszawa"
+  ],
+  [
+   "Primatis",
+   "",
+   "prymas, przyjął sekretarza gdańskiego",
+   "Skierniewice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Kamień Krajeński",
+  "Skierniewice",
+  "Warszawa"
+ ],
+ "daty": [
+  "1738-01-01",
+  "1738-01-02"
+ ],
+ "uwagi": "Lewa strona (karta 108) jest pusta poza bladym dopiskiem „No 8” (litery po N ledwo widoczne). List ciągnie się na skanie 61, adres jest na skanie 62; „E. E.” u dołu to kustosz. Rok dat („2ten dieses Monats”, Nowy Rok) wynika z daty na skanie 61; pismo Chojnic z 2 stycznia jest na skanie 58. „werd(en)” dopisano nad wierszem ze znakiem wstawienia, choć „werden” stoi też na początku następnego wiersza. „Sqvierniewic” to Skierniewice (tak też maszynopis na skanie 61). „E. E. N. W.” to skrót tytułu adresatów, zostawiony bez rozwinięcia. Oficjał nie jest nazwany z nazwiska. Na karcie 109 blady, przekreślony ołówkiem starszy numer 43."
+}
