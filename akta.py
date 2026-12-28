@@ -48,6 +48,13 @@ def zajete():
     return dict(w.split("\t") for w in ZAJETE.read_text(encoding="utf-8").splitlines() if w)
 
 
+def nastepne(kto):
+    """Wolne i nieprzeczytane jednostki w kolejności z kolejnosc.txt."""
+    wiersze = (KATALOG / "kolejnosc.txt").read_text(encoding="utf-8").splitlines()
+    numery = [nr for w in wiersze for nr in w.split("#")[0].split()]
+    return [nr for nr in numery if nr not in kto and any(not odczyt(nr, n).exists() for n in range(1, len(skany(nr)) + 1))]
+
+
 def zapisz(plik, tekst):
     plik.parent.mkdir(parents=True, exist_ok=True)
     plik.write_bytes(tekst.encode("utf-8"))
@@ -65,6 +72,7 @@ def stan(_):
         lista = "gotowa do czytania" if skany(nr) else "brak listy skanów"
         print(f"{nr:>5}  {zrobione:>3}/{ile:<3}  {w['lata'][:20]:<20} {kto.get(nr, '-'):<12} {lista:<19} {w['tytul'][:70]}")
     print(f"\nPrzeczytane: {gotowe} z {suma} skanów")
+    print(f"Następne wolne według kolejnosc.txt: {', '.join(nastepne(kto)[:5]) or 'brak'}")
 
 
 def dodaj(o):

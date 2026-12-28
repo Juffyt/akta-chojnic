@@ -7,7 +7,8 @@ Małe i szybkie modele przy starym piśmie zmyślają nazwiska: jeśli jesteś t
 ## Praca
 
 1. `git pull --rebase`, potem `python akta.py stan`.
-2. Wybierz z osobą jednostkę, której nikt nie zajął. `python akta.py zajmij NR IMIĘ`, potem od razu commit
+2. Weź pierwszą wolną jednostkę z [kolejnosc.txt](kolejnosc.txt), nie po numerach: `stan` podpowiada ją w ostatnim wierszu.
+   Najpierw dokończ te, które osoba już zajęła. Inną weź tylko wtedy, gdy osoba o nią poprosi. `python akta.py zajmij NR IMIĘ`, potem od razu commit
    i push pliku `zajete.tsv`. Gdy push się nie uda, `git pull --rebase` i sprawdź, czy druga osoba nie była szybsza.
 3. `python akta.py wez NR --ile 3` pobiera zdjęcia i wypisuje ścieżki.
 4. Przeczytaj [instrukcja.md](instrukcja.md) i odczytaj każdy skan. Zapisz JSON tam, gdzie wskazał program.

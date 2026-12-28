@@ -72,6 +72,7 @@ Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md).
 
 - `akta/NR/skany.txt` – nazwy skanów, `akta/NR/odczyt/004.json` – odczyt skanu 4
 - `zajete.tsv` – kto czyta którą jednostkę
+- `kolejnosc.txt` – w jakiej kolejności czytać, od najciekawszych
 - `paczka/`, `wynik/` – pliki robocze, nie trafiają na GitHuba (zdjęć nie kopiujemy, linkujemy do archiwum)
 
 ## Książki pomocnicze
