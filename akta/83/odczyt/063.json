@@ -1,0 +1,244 @@
+{
+ "skan": 63,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "118",
+   "tekst": [
+    "Anno 1767 den 30 Novembr Sind die Intressen von Weyl",
+    "Hl Thomas Klatten Test: so auf Ehrb: Mstr: Gilschefsken Hauß",
+    "stehendes Capit: fl 150 a 6 p: c: Noch von 50 fl Capital 2½ pro",
+    "cent so auf der Stadt stehet an folgende vertheilet.",
+    "Die Herren Prediger | 4 | –",
+    "Die Herren Schul Collegen | 2 | –",
+    "Hospitalschen | 1 | 15",
+    "Glöckner | – | 18",
+    "Fr: Bieberin | – | 21",
+    "Fr: Mosolffin | – | 21",
+    "Fr: Mundtin et Hartwichin | – | 9",
+    "Fr: Haasckin et Rieman̄in | – | 9",
+    "Kruppatsch | – | 3",
+    "Blocksch und Dreckslersch | – | 6",
+    "Erthmuth und Heedwich | – | 6",
+    "Valentinsch und Zadacks | – | 6",
+    "Goerck und der lahme Man | – | 6",
+    "Ißbarner mit der Frau | – | 9",
+    "Der Bettel Voigt | – | 6",
+    "fl | 11 | 15",
+    "Wegen richtiger Vertheilung der Verfloßene",
+    "Testamenti darüber gebührendt",
+    "Conitz d 3 Maertz",
+    "Ao 1769."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "119",
+   "tekst": [
+    "Anno 1768 den 30sten Novembr Sind die Intressen von Weyl",
+    "Hl Thomas Klatten Test: so auf Ehrb: Mstr: Gilschefsken Hauß",
+    "stehendes Cap: fl 150 a 6 p: c: Noch von 50 fl Capital 2½ p: c: so auf",
+    "der Stadt stehet an folgende ausgetheilet",
+    "Die Hl Prediger | 4 | –",
+    "Die Hl Schul Collegen | 2 |",
+    "Die Hospital Armen | 1 | 15",
+    "Der Glöckner | – | 18",
+    "Frau Mosolffin Fr: Zachertin | – | 24",
+    "Frau Beyerin et Jfr: Tidin | – | 24",
+    "Frau Mundtin et Hartwichin | – | 12",
+    "Frau Haaskin et Rieman̄in | – | 12",
+    "Kruppatsch und Blocksch | – | 9",
+    "Drechslersch und Ertmuth | – | 6",
+    "Heedwig und Valentinsch | – | 6",
+    "Goerck und der lahme Man̄ | – | 6",
+    "Der Bettel Voigt | – | 3",
+    "fl | 11 | 15",
+    "Zinßen werden die Herren Executores",
+    "Qvietiret",
+    "SG Pahnke mppra",
+    "Judicij Pupillar: Præses."
+   ]
+  }
+ ],
+ "streszczenie": "30 listopada 1767 i 1768 r. rozdzielono po 11 fl 15 gl odsetek z legatu Thomasa Klattego między predykantów, nauczycieli, szpital, dzwonnika i ubogich; kościół św. Ducha tym razem nic nie dostał. Oba rozliczenia pokwitował wspólnie 3 marca 1769 r. S. G. Pahnke, przewodniczący sądu opiekuńczego.",
+ "osoby": [
+  [
+   "Thomas Klatten",
+   "Thomas Klatte",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Gilschefsken",
+   "P. S. Gilczewski",
+   "mistrz, na jego domu stoi 150 fl kapitału legatu",
+   ""
+  ],
+  [
+   "SG Pahnke",
+   "Simon Gottfried Pahncke",
+   "przewodniczący sądu opiekuńczego, zatwierdza rozliczenie",
+   ""
+  ],
+  [
+   "Fr: Bieberin",
+   "Bieber",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr: Mosolffin",
+   "Mosolff",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr: Mundtin",
+   "Mundt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr: Haasckin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Rieman̄in",
+   "Riemann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kruppatsch",
+   "Krupatsch",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Blocksch",
+   "Block",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dreckslersch",
+   "",
+   "tokarzowa (określenie od zawodu), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Erthmuth",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Heedwich",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Valentinsch",
+   "Valentin",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zadacks",
+   "Zadack",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Goerck",
+   "Görck",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Ißbarner",
+   "Isberner",
+   "obdarowany z legatu, częściowo razem z żoną",
+   ""
+  ],
+  [
+   "Frau Mosolffin",
+   "Mosolff",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr: Zachertin",
+   "Zachert",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Frau Beyerin",
+   "Beyer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jfr: Tidin",
+   "",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Frau Mundtin",
+   "Mundt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Frau Haaskin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Drechslersch",
+   "",
+   "tokarzowa (określenie od zawodu), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ertmuth",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Heedwig",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1767-11-30",
+  "1768-11-30",
+  "1769-03-03"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), kreski i kropki prowadzące do kwot pominięto. Końcówki „-in” i „-sch(e)” oznaczają żonę lub wdowę. Suma 11 fl 15 gl to 9 fl odsetek od 150 fl na 6% i 2 fl 15 gl od 50 fl złożonych u miasta; pozycje na obu stronach dają tę sumę. Kwit pod listami biegnie wierszami przez obie strony i czyta się go tak: „Wegen richtiger Vertheilung der Verfloßene Zinßen werden die Herren Executores Testamenti darüber gebührendt Qvietiret. Conitz d 3 Maertz Ao 1769. SG Pahnke mppra Judicij Pupillar: Præses.”; w tekście podzielono go według położenia na stronach. Na karcie 119 obok jest starszy numer 139. Na karcie 118 „Kruppatsch” dostaje 3 gl. „Haasckin/Haaskin” to zapewne późniejsza „Haasin”. „Hl” to skrót od „Herrn/Herren”."
+}

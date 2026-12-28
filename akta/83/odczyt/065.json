@@ -1,0 +1,267 @@
+{
+ "skan": 65,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "122",
+   "tekst": [
+    "Ao 1771. d 30 Xbr Sind die Intressen von dem Thomas Klattschen",
+    "Testament von Cap. 150 f @ 6 p Cent so auf. Ehrb. Gilczewski Hauß",
+    "lociret und von Cap. 50 f. @ 2½ f p Cent so auf der Stadt stehen an",
+    "folgende vertheilet machet. 11 f – 15 gl",
+    "| f. | gl",
+    "die Hrn Prediger | 4 |",
+    "die Hrn Schuhl-Colleegen | 2 |",
+    "denen Hospitahl-Armen | 1 | 15",
+    "der Glökner | | 18",
+    "Fr. Zachertin | | 12",
+    "Fr. Bayerin et Jgfr Tiedin | | 18",
+    "Fr Mundtin et Hartwichin | | 18",
+    "Fr. Klattin et Letzerin | | 18",
+    "Fr. Haasin et Rieman̄in | | 18",
+    "Drechslersche und Erdmuth | | 6",
+    "Valentinsche und Bruntzel | | 6",
+    "Goerck und der lahme Radik | | 3",
+    "der Bettel Vogt | | 3",
+    "Sum̄a f | 11 | gl 15"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "123",
+   "tekst": [
+    "An̄o 1772 Sind die Intressen von dem Thomas Klattschen",
+    "Testament von Cap. 150 f. @ 6 p Cent so auf Ehrb. Gilczewski Hauß lociret.",
+    "und von Cap 50 f. @ 2½ p Cent so auf der Stadt stehen an folgende",
+    "vertheilet. machet 11 f – 15 gl.",
+    "| f. | gl",
+    "denen Hrn Predigern | 4 |",
+    "denen Hrn Schuhl-Colleegen | 2 |",
+    "denen Hospitahl-Armen | 1 | 15",
+    "der Glökner | | 18",
+    "Klattsche und Mundtsche | | 12",
+    "Hartwichsche und Riemansche | | 12",
+    "Beyersche und Kohlsen | | 13",
+    "Haasin und Letzerin | | 13",
+    "Jgfr Tiedin | | 9",
+    "Valentinsche und Drechslersche | | 8",
+    "Goerke und Michelsche | | 8",
+    "Dobront[?] und Krüger | | 8",
+    "lahm Raddig und Radschen lahmer Sohn | | 8",
+    "Isbernersch lahmes Mädchen und Mewschen Tochter | | 8",
+    "der Bettel Vogt | | 3",
+    "Sum̄a f | 11 | 15"
+   ]
+  }
+ ],
+ "streszczenie": "Rozliczenia odsetek z legatu Thomasa Klattego z 30 grudnia 1771 r. i z 1772 r.: po 11 fl 15 gl od 150 fl na domu Gilczewskiego i 50 fl u miasta. Obok predykantów, nauczycieli, szpitala i dzwonnika obdarowano ubogie kobiety, a w 1772 r. także kulawe dzieci. Pod listami nie ma kwitów.",
+ "osoby": [
+  [
+   "Thomas Klattschen",
+   "Thomas Klatte",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Gilczewski",
+   "P. S. Gilczewski",
+   "na jego domu stoi 150 fl kapitału legatu",
+   ""
+  ],
+  [
+   "Fr. Zachertin",
+   "Zachert",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Bayerin",
+   "Beyer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jgfr Tiedin",
+   "",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Mundtin",
+   "Mundt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Klattin",
+   "Klatt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Letzerin",
+   "Letzer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Haasin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Rieman̄in",
+   "Riemann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Drechslersche",
+   "",
+   "tokarzowa (określenie od zawodu), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Erdmuth",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bruntzel",
+   "Bruntzel",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Goerck",
+   "Görck",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Radik",
+   "Raddig",
+   "kulawy, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Klattsche",
+   "Klatt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mundtsche",
+   "Mundt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichsche",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Riemansche",
+   "Riemann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Beyersche",
+   "Beyer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kohlsen",
+   "Kohlß",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haasin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Goerke",
+   "Görck",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Michelsche",
+   "Michel",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dobront",
+   "",
+   "osoba obdarowana z legatu, zapis niepewny",
+   ""
+  ],
+  [
+   "Krüger",
+   "Krüger",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Raddig",
+   "Raddig",
+   "kulawy, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Radschen",
+   "",
+   "jej kulawy syn obdarowany z legatu",
+   ""
+  ],
+  [
+   "Isbernersch",
+   "Isberner",
+   "jej kulawa dziewczynka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mewschen",
+   "",
+   "jej córka obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1771-12-30",
+  "1772"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), kreski i kropki prowadzące do kwot pominięto. Końcówki „-in” i „-sch(e)” oznaczają żonę lub wdowę. Suma 11 fl 15 gl to 9 fl odsetek od 150 fl na 6% i 2 fl 15 gl od 50 fl złożonych u miasta; pozycje na obu stronach dają tę sumę. Wiele kwot jest poprawianych: na karcie 122 cztery razy 18 gl (przedtem zapewne więcej) i 3 gl przy Goercku, na karcie 123 kwoty 12, 13 i 8 gl; przyjęte odczyty potwierdza suma. Na karcie 123 kwoty są przesunięte w dół względem nazwisk, przypisano je po kolei; rok podano bez dnia, a obok jest starszy numer 143. „Dobront” jest zamazane i niepewne. „Radik” i „Raddig” to zapewne ten sam kulawy, wcześniej nazywany „der lahme Man”. „Haasin” to zapewne wcześniejsza „Haaskin”."
+}

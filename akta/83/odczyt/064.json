@@ -1,0 +1,205 @@
+{
+ "skan": 64,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "120",
+   "tekst": [
+    "An̄o 1769. die. 2 Januarij Sind die Interessen. von dem {Thomas} Klattschen Testament.",
+    "so auff S. Thomas vertheilet werden. von Cap. 150 f @ 6 p Cent so auf. Ehrb.",
+    "Gilczewski Hauß stehen. und von Cap 50 f. so auf der Stadt @ 2½ f. p Cent stehen.",
+    "an folgende ausgetheilet.",
+    "| f | gl",
+    "die Hrn Prediger | 4 |",
+    "die Hrn Schul-Colleegen | 2 |",
+    "denen Hospital-Armen | 1 | 15",
+    "der Glöckner | | 18",
+    "Fr. Mosolffin et Zachertin | | 24",
+    "Fr. Beyerin et Jgfr. Tiedin | | 24",
+    "Fr. Mundtin et Hartwichin | | 12",
+    "Fr. Haasin et Rieman̄in | | 12",
+    "Drechslersche und Erdmuth | | 6",
+    "Hedwich und Valentinsche | | 6",
+    "Fr. Letzersche | | 9",
+    "Goerck und der lahme Man̄ | | 6",
+    "der Bettel Voigt | | 3",
+    "Sum̄a fl | 11 | 15 gl"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "121",
+   "tekst": [
+    "An̄o 1770 die 15[?] Xbr[?] Sind die Intressen von dem Thomas Klatt",
+    "schen Testament von Cap. 150 f @ 6 p Cent so auf Ehrb. Gilczewski Hause stehen",
+    "@ 6 p Cent und von Cap 50 f. so auf der Stadt @ 2½ f p Cent stehen an folgende",
+    "ausgetheilet.",
+    "| f | gl",
+    "die Hrn Prediger | 4 |",
+    "die Hrn Schuhl-Colleegen | 2 |",
+    "denen Hospitahl-Armen | 1 | 15",
+    "der Glökner | | 18",
+    "Fr. Mosolffin et Zachertin | | 24",
+    "Fr. Bayerin et Jgfr Tiedin | | 24",
+    "Fr Mundtin et Hartwichin | | 12",
+    "Fr. Haasin et Rieman̄in | | 12",
+    "Drechslersche und Erdmuth | | 6",
+    "Hedwig und Valentinsche | | 6",
+    "Fr Letzerin | | 9",
+    "Goerck und der lahme Man̄ | | 6",
+    "der Bettel Voigt | | 3",
+    "Sum̄a. f. | 11 | gl 15"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa kolejne rozliczenia odsetek z legatu Thomasa Klattego, z datami 2 stycznia 1769 i 15 (?) grudnia 1770 r.: po 11 fl 15 gl od 150 fl na domu Gilczewskiego i 50 fl u miasta. Odsetki dostali predykanci, nauczyciele, ubodzy ze szpitala, dzwonnik, ubogie kobiety, Goerck z kulawym mężczyzną i dziad proszalny. Pod listami nie ma kwitów.",
+ "osoby": [
+  [
+   "Klattschen",
+   "Thomas Klatte",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Thomas Klatt\nschen",
+   "Thomas Klatte",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Gilczewski",
+   "P. S. Gilczewski",
+   "na jego domu stoi 150 fl kapitału legatu",
+   ""
+  ],
+  [
+   "Fr. Mosolffin",
+   "Mosolff",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zachertin",
+   "Zachert",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Beyerin",
+   "Beyer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jgfr. Tiedin",
+   "",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Mundtin",
+   "Mundt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Haasin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Rieman̄in",
+   "Riemann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Drechslersche",
+   "",
+   "tokarzowa (określenie od zawodu), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Erdmuth",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Hedwich",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Letzersche",
+   "Letzer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Goerck",
+   "Görck",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Fr. Bayerin",
+   "Beyer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jgfr Tiedin",
+   "",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Mundtin",
+   "Mundt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hedwig",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Fr Letzerin",
+   "Letzer",
+   "obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1769-01-02",
+  "1770-12-15"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), kreski i kropki prowadzące do kwot pominięto. Końcówki „-in” i „-sch(e)” oznaczają żonę lub wdowę. Suma 11 fl 15 gl to 9 fl odsetek od 150 fl na 6% i 2 fl 15 gl od 50 fl złożonych u miasta; pozycje na obu stronach dają tę sumę. Od karty 120 pisze inna ręka. Rok na karcie 120 jest poprawiany (6 i 9); data 2 stycznia 1769 r. nie pasuje do poprzedniej listy z 30 listopada 1768 r., więc możliwe, że chodzi o rozdział za rok 1769 (na św. Tomasza, 21 grudnia) wypłacony w styczniu 1770 r. Dzień i miesiąc na karcie 121 są poprawiane i zamazane, odczyt „15 Xbr” (grudzień) jest niepewny. Na karcie 120 poprawiane są kwoty 9 gl (przedtem zapewne 12) i 3 gl (przedtem 6). Na karcie 121 kwoty są przesunięte o wiersz w dół względem nazwisk, przypisano je po kolei; obok jest starszy numer 141, a „@ 6 p Cent” w nagłówku powtórzono dwa razy. „Haasin” to zapewne wcześniejsza „Haaskin”."
+}

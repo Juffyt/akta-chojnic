@@ -1,0 +1,269 @@
+{
+ "skan": 62,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "116",
+   "tekst": [
+    "Anno 1765 d 30 Novembr",
+    "Sind die Intressen von Weyl Thomas Klatten",
+    "Testament So auff Ehrbahren Mstr Gilscheffscki Hauß",
+    "stehendes Capital 150 fl a 6 p C noch von 50 fl Capita[l]",
+    "2½ p C so auff der Stadt stehet an folgende ver",
+    "theilet",
+    "Beyde Herrn Prediger | 4 |",
+    "H[?] Schul Collegen | 2 |",
+    "Hospitalschen | 1 | 15",
+    "Dem Glöckner | | 18",
+    "Fr Wittwe Pechbrennerin | | 4½",
+    "Fr Mundtin et Haaßmannin | | 9",
+    "Fr Hartwichin et Haßckin | | 9",
+    "Fr Riemannin et Krupatsche | | 9",
+    "Erdtmuth und Heedwig | | 8",
+    "Valentinsche und Zadacks | | 8",
+    "Michel Görck und Lahme Man | | 6",
+    "der bettel Voigt | | 4½",
+    "Blocks und Dreßlerß | | 6",
+    "Ißbanner ~~mit der Frau~~ | | 6",
+    "An die Kirche Zum Heil Geyst | 1 | 2",
+    "fl | 11 | 15 gl",
+    "Obige Rechnung und Vertheilung von dem",
+    "legato Klattiano herrührende Zinsen wird hie",
+    "mit ratihabiret und die Herren Vorsteher",
+    "der Kirche zum Heiligen Geist als perpe=",
+    "tui Distributores prædict. legati",
+    "in optima forma juris darüber qvie",
+    "tiret so geschehen in Conitz d 28 Janua",
+    "ry Ao 1766.",
+    "JAKlewert",
+    "Judicy Pupill Præses mp."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "117",
+   "tekst": [
+    "Anno 1766 d 12 Decembr Sind die Intressen von Weyl Thomas",
+    "Klatten Testament so auff Ehr. Mstr Gilscheffscken Hauß stehen",
+    "des Capital 150 fl a 6 p C noch von 50 fl Capital 2½ p C so",
+    "auff der Stadt stehet an folgende vertheilet",
+    "die Herren Prediger | 4 |",
+    "Hl Schul Collegen | 2 |",
+    "Hoßpitalschen | 1 | 15",
+    "Glockner | | 18",
+    "Fr Mundtin et Hartwichen | | 9",
+    "Fr Haaßckin et Riemannin | | 9",
+    "Fr Niederlag et Krupatsch | | 9",
+    "Blocks und Dreßlersch | | 6",
+    "Ertmuth u Heedwig | | 6",
+    "Valentinsch u Zadacks | | 6",
+    "Göerck u lahme Man | | 6",
+    "Ißbanner mit der Frau | | 9",
+    "der bettel Voigt | | 6",
+    "{an die Kirche zum Heil Geist} | 1 | 6",
+    "| 11 fl | 15",
+    "Über die richtige Vertheilung der",
+    "verfloßenen Zinsen werden",
+    "dHln= Executores Testamenti gebührendt",
+    "Qvietiret. Conitz d 8 Januar Ao: 1767.",
+    "SG Pahnke",
+    "Præses Pupillar=",
+    "mppa."
+   ]
+  }
+ ],
+ "streszczenie": "30 listopada 1765 i 12 grudnia 1766 r. rozdzielono po 11 fl 15 gl odsetek z legatu Thomasa Klattego między predykantów, nauczycieli, szpital, dzwonnika, ubogich i kościół św. Ducha. Rozliczenia zatwierdzili przewodniczący sądu opiekuńczego: J. A. Klewert 28 stycznia 1766 r. i S. G. Pahnke 8 stycznia 1767 r.",
+ "osoby": [
+  [
+   "Thomas Klatten",
+   "Thomas Klatte",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Gilscheffscki",
+   "P. S. Gilczewski",
+   "mistrz, na jego domu stoi 150 fl kapitału legatu",
+   ""
+  ],
+  [
+   "Gilscheffscken",
+   "P. S. Gilczewski",
+   "mistrz, na jego domu stoi 150 fl kapitału legatu",
+   ""
+  ],
+  [
+   "JAKlewert",
+   "Joannes Albertus Klewert",
+   "przewodniczący sądu opiekuńczego, zatwierdza rozliczenie",
+   ""
+  ],
+  [
+   "SG Pahnke",
+   "Simon Gottfried Pahncke",
+   "przewodniczący sądu opiekuńczego, zatwierdza rozliczenie",
+   ""
+  ],
+  [
+   "Fr Wittwe Pechbrennerin",
+   "Pechbrenner",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Mundtin",
+   "Mundt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haaßmannin",
+   "Haasemann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Hartwichin",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haßckin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Riemannin",
+   "Riemann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsche",
+   "Krupatsch",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Erdtmuth",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Heedwig",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zadacks",
+   "Zadack",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michel Görck",
+   "Michel Görck",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Blocks",
+   "Block",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dreßlerß",
+   "",
+   "tokarzowa (określenie od zawodu), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ißbanner",
+   "Isberner",
+   "obdarowany z legatu, częściowo razem z żoną",
+   ""
+  ],
+  [
+   "Hartwichen",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Haaßckin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Riemannin",
+   "Riemann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Niederlag",
+   "Niederlag",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dreßlersch",
+   "",
+   "tokarzowa (określenie od zawodu), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ertmuth",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Valentinsch",
+   "Valentin",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Göerck",
+   "Görck",
+   "ubogi, obdarowany z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1765-11-30",
+  "1766-01-28",
+  "1766-12-12",
+  "1767-01-08"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), kreski i kropki prowadzące do kwot pominięto. Końcówki „-in” i „-sch(e)” oznaczają żonę lub wdowę. Suma 11 fl 15 gl to 9 fl odsetek od 150 fl na 6% i 2 fl 15 gl od 50 fl złożonych u miasta; pozycje na obu stronach dają tę sumę. Na karcie 117 obok jest starszy numer 137. Na karcie 116 początek wiersza o nauczycielach jest zamazany kleksem, kwoty 8 gl są poprawiane, a słowa „mit der Frau” przy Ißbannerze skreślone. Wpis o kościele św. Ducha na karcie 117 jest dopisany. „Haßckin” (możliwe też „Haßlin”) to później zapewne „Haasin”. „Niederlag” zapisano bez końcówki żeńskiej."
+}
