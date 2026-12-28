@@ -1,0 +1,85 @@
+{
+ "skan": 70,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "104",
+   "tekst": [
+    "Bohten Lohn ist bedungen worden 2 fl(oren) 15 gr(oschen)",
+    "Denen WohlEhrenvesten,",
+    "Nahmhafften und Wohlweisen",
+    "Herren Bürgermeistern und Rath",
+    "Königl(iche)r Stadt Conitz, Insonders",
+    "Hochgeehrtesten Herren, und",
+    "Nachbarlich-Geliebten Freunden",
+    "Conitz."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "105",
+   "tekst": [
+    "HochEdler,",
+    "Hochzuehrender Herr Præsident.",
+    "Es hat der Dirschauische Boht das Schreiben EERahts",
+    "Dero wehrten Ortes nebst dem eingeschloßenen Gelde",
+    "bestehend in 140 fl(oren) an colligirten Simplis vor den Agenten,",
+    "und zwar vor Friedland in 26 fl(oren) 20 gl., vor Hammerstein",
+    "in 13 fl(oren) 10 gl. vor Tuchel 20 f, vor Baldenburg 13 fl(oren) 10 gl.",
+    "und vor Conitz in 66 fl(oren) 20 gl. richtig eingeliefert. Weil",
+    "nun eben der Dantziger Freund, der dem H(errn) Agenten diese",
+    "Gelder übermachet, hie war, so habe obige 140 fl(oren) Ihme",
+    "sofort auf seinen Vorschuß umb mehrere Interesse zu",
+    "vermeiden ausgezahlet. Es waren aber 9. leichte Ducaten",
+    "zu welchen noch 1 fl(oren) 24 gl. zulegen müßen, welches",
+    "auch schon mehrmahlen so geschehen und der gemeinen",
+    "Cassa zur Last wird. Doch hievon und was sonsten nöhtig",
+    "seyn wird, wollen wir auf dem bevorstehenden gremio",
+    "Abrede nehmen: Voritzo habe Ew. HochEdl. nur den",
+    "richtigen Empfang obigen Geldes zu berichten nicht"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres listu Malborka do burmistrzów i rady Chojnic z 1 lutego 1747 r. (list na skanach 67–69), z pieczęcią i notą o zapłacie posłańca: 2 floreny 15 groszy. Po prawej początek listu prezydenta Malborka Krokisiusa do prezydenta Chojnic z 8 lutego 1747 r. (podpis i data na skanie 71). Potwierdza odbiór 140 florenów składek na agenta od Debrzna, Czarnego, Tucholi, Białego Boru i Chojnic; pieniądze od razu wypłacił gdańszczaninowi, który przekazuje je agentowi, a do 9 lekkich dukatów musiał dopłacić 1 floren 24 grosze. Resztę spraw odkłada do zbliżającego się zjazdu.",
+ "osoby": [
+  [
+   "Herr Præsident",
+   "",
+   "prezydent, adresat listu, nienazwany",
+   "Chojnice"
+  ],
+  [
+   "H(errn) Agenten",
+   "",
+   "agent miast pruskich, nienazwany",
+   ""
+  ],
+  [
+   "Dantziger Freund",
+   "",
+   "pośrednik przekazujący pieniądze agentowi, nienazwany",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Tczew",
+  "Debrzno",
+  "Czarne",
+  "Tuchola",
+  "Biały Bór",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1747-02-01",
+  "1747-02-08"
+ ],
+ "uwagi": "K. 104 to odwrotna strona arkusza z listem z k. 101–103, stąd data 1 II 1747. Nota o zapłacie posłańca jest napisana do góry nogami względem adresu; nad nią pieczęć pod papierem. List z k. 105 urywa się w środku zdania, koniec na skanie 71 (k. 106), skąd nadawca i data. Suma się zgadza: 26 f. 20 gl. + 13 f. 10 gl. + 20 f. + 13 f. 10 gl. + 66 f. 20 gl. = 140 f. (floren = 30 groszy); maszynopis na skanie 71 podaje błędnie „138,60”. „EERahts” to skrót tytułu rady (zapewne „Eines Erbaren Rahts”), zostawiony bez rozwinięcia. Friedland to Debrzno, Hammerstein – Czarne, Baldenburg – Biały Bór (tak też maszynopis na skanie 71). Między „20 gl.” a „vor Hammerstein” oprócz przecinka jest drobny znak niejasnego znaczenia (nie cyfra należąca do kwoty, bo suma się zgadza), pominięty w tekście. Pierwsze litery kilku ostatnich wierszy są częściowo schowane w oprawie. U dołu k. 105 blady ołówkowy rok „1747” i przebijający maszynopis z następnej karty."
+}
