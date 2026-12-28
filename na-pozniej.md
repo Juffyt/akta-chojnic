@@ -415,7 +415,7 @@ Katalog nie pokazuje treści ani skanu. To jedyne trafienie, pisownie „Conitz�
 | Dania, Łotwa | strony nie odpowiadały, **niesprawdzone**. W Kopenhadze szukać w Tyske Kancelli, Udenrigske Afdeling, dział Polska |
 | Litwa, Archives Portal Europe, Uppsala i Lund (Alvin) | strony nie wpuszczają programów, **niesprawdzone** |
 | Norwegia | wyszukiwarka nie przyjęła hasła, **niesprawdzone** |
-| Watykan, jezuici w Rzymie (ARSI) | brak katalogu do przeszukania po miejscowości, **niesprawdzone** |
+| Watykan, jezuici w Rzymie (ARSI) | kronika jezuitów z Chojnic: Hist. Pol. 58–60, [więcej](do-zdobycia.md#zagranica); Watykanu **nie sprawdzono** |
 
 ## Tropy z literatury
 

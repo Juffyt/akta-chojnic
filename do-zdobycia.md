@@ -30,6 +30,18 @@ Zanim zamówisz skan, zapytaj, czy archiwum nie ma już kopii cyfrowej albo mikr
 Numery 300,D/60 podaje R. Kubicki, „Dwa nieznane źródła…”, Zeszyty Chojnickie 31, 2015, s. 165. Wyszukiwarka archiwów nie pokazuje tego działu,
 więc o spis trzeba zapytać w archiwum. Listy z 1480 i 1500 są w tym artykule wydane drukiem i przetłumaczone, dlatego nie są pilne.
 
+## Gdańsk: Biblioteka Gdańska PAN
+
+Wszystko **nowe**. Numery pochodzą z drukowanych katalogów z lat 1892 i późniejszych. Po wojnie części zbiorów brakuje, więc najpierw zapytać, czy rękopisy są na miejscu.
+
+| Co | Lata | Sygnatura | Pewność |
+|---|---|---|---|
+| Dwa pisma króla Michała w sprawie miasta Chojnice przeciw Hermannowi Hermansonowi; drugie niepełne | 1673 | Ms. Uph. fol. 51, s. 517–518 | L |
+| Pismo sądu z Chojnic i odpowiedź rady Gdańska | 15.12.1681 | Ms. 719, nr 8, k. 304b–307 | L |
+| Opinie prawne sądu gdańskiego dla Frydlandu i Chojnic | 1679, 1681 | Ms. 394, nr 13, k. 320–321 | L |
+
+Katalogi: [z rękopisami Ms.](https://archive.org/details/katalogderhands01gdagoog), [z rękopisami Uph.](https://archive.org/details/katalogderdanzi00gdagoog).
+
 ## Warszawa: Archiwum Główne Akt Dawnych (AGAD)
 
 Starostwo człuchowskie obejmowało okolice Chojnic. Samo miasto podlegało radzie, więc przed czytaniem trzeba sprawdzić, ile jest tam o Chojnicach.
@@ -68,11 +80,14 @@ Wizyta tylko po umówieniu, [strona archiwum](https://biblioteka.diecezja-pelpli
 | Co | Lata | Sygnatura | Pewność |
 |---|---|---|---|
 | **Nowe.** Wizytacja archidiakonatu kamieńskiego, ks. R. M. Lewaldt Jezierski. Sprawdzić strony o Chojnicach | 1695 | K 15 | L |
+| **Nowe.** Wizytacja archidiakonatu kamieńskiego. **Oryginału nie trzeba zamawiać**, bo jest wydana drukiem, a skany są w domenie publicznej: [część 1](https://kpbc.umk.pl/dlibra/publication/2383/edition/3244), [część 2](https://kpbc.umk.pl/dlibra/publication/2384/edition/3246), [część 3](https://kpbc.umk.pl/dlibra/publication/2385/edition/3262) | 1652–1653 | nie dotyczy | K |
 | **Nowe.** „Kamienensia”, 18 tomów akt archidiakonatu, do którego należały Chojnice | ? | zbiór Kamienensia | ? |
 | **Nowe.** Chojnice, chrzty | 1651–1878, dalej do 1920 | zapytać | ? |
 | **Nowe.** Chojnice, śluby | 1651–1686, 1695–1699, 1713–1878 | zapytać | ? |
 | **Nowe.** Chojnice, zgony | 1651–1655, 1713–1719, 1725–1759, 1761–1878 | zapytać | ? |
 | **Nowe.** „Monastica”, księgi po klasztorach: zapytać o augustianów i jezuitów z Chojnic | ? | zbiór Monastica | ? |
+
+Spis zbiorów tego archiwum: A. Nadolny, [„Archiwum Diecezjalne w Pelplinie. Zarys dziejów i informacja o zasobie”](https://kpbc.umk.pl/dlibra/publication/265293/edition/262679), Studia Pelplińskie 21/22, s. 263–316. Skan można czytać tylko na miejscu w UMK w Toruniu.
 
 ## Chojnice, na miejscu
 
@@ -120,6 +135,7 @@ Mapa okolic, arkusz 2371 „Konitz”, 1923–1926, jest w Zbiorach Kartograficz
 | Plan miasta, 138 × 116 cm | 1896 | 6/2263/0/2/9 |
 | Ptaszyński, wodociągi | 1933 | Urząd Wojewódzki Pomorski, 1507 |
 
+- **Nowe**, okupacja, zespoły: [więzienie w Chojnicach 1944–1945](https://portal.ehri-project.eu/units/pl-003053-2441) (2441, 1 jednostka) i [Reichsland, zarząd gospodarstw 1939–1945](https://portal.ehri-project.eu/units/pl-003053-2451) (2451, 634 jednostki).
 - **Nowe**, XX wiek, ten sam Urząd Wojewódzki: pomnik Matki Boskiej 1933–1934 (4984), straże pożarne (5625); Wydział Powiatowy: straże pożarne (1502, 1503).
 
 ## Kraków
@@ -127,7 +143,7 @@ Mapa okolic, arkusz 2371 „Konitz”, 1923–1926, jest w Zbiorach Kartograficz
 - Archiwum Narodowe: inwentarz augustianów z 1757 i list do Augusta II, [sygnatury](bez-skanow.md#archiwum-narodowe-w-krakowie).
 - **Nowe:** [spór starostwa człuchowskiego z dziedzicami wsi Kiedrowie](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41881981), 1715, 29/637/0/1.3/5752, oraz [list Karola Stanisława Radziwiłła do administratora starostwa](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2283134), 20.09.1714, 29/677/0/7/210/16.
 - **Nowe:** Biblioteka Jagiellońska ma rękopisy o Chojnicach. Sygnatury podaje J. Knopek, „Chojnice w rękopisach Biblioteki Jagiellońskiej”, Zeszyty Chojnickie 1(15), 1997, s. 97–98. Artykułu nie ma w sieci.
-- Archiwum jezuitów: zapytać o rezydencję w Chojnicach. Numerów nie znamy.
+- **Nowe:** archiwum jezuitów ma fotokopie kroniki rezydencji w Chojnicach, „Historia Residentiae Conicensis”. Oryginały są w Rzymie, więc zacząć od Krakowa.
 
 ## Zagranica
 
@@ -135,7 +151,10 @@ Mapa okolic, arkusz 2371 „Konitz”, 1923–1926, jest w Zbiorach Kartograficz
   **Nowe:** spis czynszów z okręgu tucholskiego, ok. 1450, XX. HA, OBA nr 28267 (L). Obejmuje wsie koło Chojnic, m.in. Silno, Lichnowy i Ostrowite.
 - **Berlin, Staatsbibliothek**, **nowe:** rękopiśmienna mapa Schroettera 1 : 50 000, 1796–1802, N 9798 (L).
 - **Lubeka, Sztokholm, Tallinn, Drezno, Marburg:** [spis z sygnaturami](na-pozniej.md#niemcy-pozostałe) i dalsze rozdziały tej samej strony.
-- **Gminy żydowskie**, **nowe**, bez potwierdzonych numerów: Central Archives for the History of the Jewish People w Jerozolimie, Centrum Judaicum w Berlinie, Leo Baeck Institute. Zapytać o „Konitz, Westpreußen”.
+- **Rzym, archiwum jezuitów (ARSI)**, **nowe:** kronika rezydencji w Chojnicach, Hist. Pol. 58 (m.in. 1718 i 1719), 59 (1730, 1737) i 60 (1744) (L).
+  Numery podaje P. P. Rogólski w [artykule o kościele jezuitów w Chojnicach](https://ojs.tnkul.pl/index.php/rh/article/view/4742). Według niego kronika obejmuje lata 1620–1773.
+- **Waszyngton, United States Holocaust Memorial Museum**, **nowe:** wspomnienia Hansa Apela „A Life of Rebellion”, 181 stron, m.in. o antysemityzmie w Chojnicach, [irn50056](https://portal.ehri-project.eu/units/us-005578-irn50056) (K).
+- **Gminy żydowskie**, **nowe**, bez potwierdzonych numerów: Central Archives for the History of the Jewish People w Jerozolimie, Centrum Judaicum w Berlinie, Leo Baeck Institute. Zapytać o „Konitz, Westpreußen”. W drukowanym przewodniku jerozolimskim po źródłach do dziejów Żydów polskich, część A–L, Chojnic nie ma.
 
 ## Książki i artykuły do znalezienia w bibliotece
 
@@ -145,12 +164,17 @@ Pomagają trafić do źródeł. Nie wrzucamy ich do repozytorium, bo zwykle chro
 - **Nowe.** Książka adresowa Chojnic i powiatu, Schmolke, 1908, z planem miasta.
 - **Nowe.** P. P. Mynarczyk, „Zarys dziejów klasztoru oo. Augustianów Eremitów w Chojnicach”, 2011, oraz „Procesy sądowe…”, Zeszyty Chojnickie 18, 2003, s. 7–24.
 - Z. Kratochwil, „Inwentarz regestrów – streszczeń akt chojnickich”, Gdańsk 1991.
-- P. Panske, „Documenta capitaneatus Schlochoviensis”, 1935: wydane dokumenty starostwa człuchowskiego z lat 1471–1770. Sprawdzić przed zamawianiem skanów z Warszawy.
+- P. Panske, [„Documenta capitaneatus Slochoviensis”](https://kpbc.umk.pl/dlibra/publication/12214/edition/24281), 1935, skan w domenie publicznej: wydane dokumenty starostwa człuchowskiego z lat 1471–1770. Sprawdzić przed zamawianiem skanów z Warszawy.
 
 ## Czego nie udało się sprawdzić
 
-- Rękopisy Biblioteki Gdańskiej PAN i niemiecki katalog rękopisów Kalliope: brak odpowiedzi lub wygodnego wyszukiwania.
-- Biblioteka Kórnicka, Ossolineum: w wyszukiwarce nic o Chojnicach. To nie znaczy, że nic nie mają.
-- Archiwa kościelne w Gnieźnie i Włocławku: nie przejrzane.
+Sprawdzane ponownie 28 grudnia 2026.
+
+- **Gniezno, Archiwum Archidiecezjalne:** strona nie ma wyszukiwarki akt. Zapytać o wizytacje i akta archidiakonatu kamieńskiego.
+- **Włocławek, Archiwum Diecezjalne:** ma część wizytacji archidiecezji gnieźnieńskiej, sygnatury 1–66 z lat 1602–1766. Czy są tam Chojnice, pokaże S. Librowski, „Repertorium akt wizytacji kanonicznych dawnej archidiecezji gnieźnieńskiej”, Archiwa, Biblioteki i Muzea Kościelne 28 i 29 (1974). Część o Pelplinie i Warszawie: tom 34 (1977), s. 5–150.
+- **Kalliope**, niemiecki katalog rękopisów: strona nie odpowiada.
+- **Leo Baeck Institute i Centrum Judaicum:** szukanie w internecie nic nie dało, a katalog w Nowym Jorku odmówił dostępu.
+- **Biblioteka Gdańska PAN:** sprawdzone są stare katalogi drukowane, późniejszych nabytków nie.
+- **Biblioteka Kórnicka, Ossolineum:** w wyszukiwarce nic o Chojnicach. To nie znaczy, że nic nie mają.
 
 Skąd to wiemy: katalogi archiwów, przypisy w 17 numerach „Zeszytów Chojnickich” (25–41) i Atlas historyczny miast polskich: Chojnice.

@@ -30,6 +30,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 28 grudnia 2026. Liczby bie�
 4. **Archiwa, które nie odpowiadały:** brytyjskie (Kew) i duńskie. Gazety amerykańskie w Library of Congress: test robota przechodzi właściciel.
 5. **Do przepisania na prośbę:** Goedtke 1724 (odłożony) i 1845, Tietz 1766, przywileje augustianów, gazetka z 1656 i list z 1657, warunki poddania z 1656, notatki z gazet holenderskich i szwedzkich, Brillowski, Benwitz, pastorzy 1753.
 6. **AGAD:** cztery jednostki starostwa człuchowskiego ze skanami (362 skany) i rewizja z 1564 czekają na decyzję, czy dodać je do programu. Najpierw sprawdzić, ile mówią o Chojnicach.
+7. **Wizytacja z lat 1652–1653**, druk w domenie publicznej, trzy części: [do-zdobycia.md](do-zdobycia.md#pelplin-archiwum-diecezjalne). Znaleźć strony o Chojnicach i zdecydować, czy je przepisać.
 
 ## Ustalenia
 
