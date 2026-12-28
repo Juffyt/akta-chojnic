@@ -1,0 +1,557 @@
+{
+ "skan": 64,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "116",
+   "tekst": [
+    "Dalsze Barcie",
+    "Nadane. Mor(gi). | Prę(ty). | [bartnik] | Pokowy N(ume)ro | Pieniądze za nie Zł(ote) | Gr(osze)",
+    "80 | | Polenicka | | |",
+    " | | Młynarz Kopernicki | 1. | 18. |",
+    " | | Młynarz Rogoznicki | 1 | 18. |",
+    " | | Z Skoreczewa Jan Zawalich | ½ | 9. |",
+    " | | Kazimierz Zawalich | ½ | 9 |",
+    " | | z Rocola Andrzey Rocol. | 1½ | 27. |",
+    " | | Z Ekfiru Lorenc Bryn | 2 | 36. |",
+    " | | Martyn Wolszlegier | 2 | 36 |",
+    " | | Z Człuchowa Michiel Hass | 1½ | 27. |",
+    " | | Z Rychnowa Adam Renwanc | ¼ | 4 | 15.",
+    " | | Hanc Szplet | ¼ | 4 | 15.",
+    " | | Młynarz z małey Choyniczki | 1. | 18. |",
+    " | | Summa | 11½ | 207. |",
+    "80. | | Sampolska | | |",
+    " | | Z Koczali Krystyan Knop. | ½ | 9. |",
+    " | | Adam Kantak | ½ | 9. |",
+    " | | Michiel. Zemrog | 1. | 18. |",
+    " | | Wieś Cała | 1 | 18. |",
+    " | | Z Papierni Peter Neryng | 1. | 18. |",
+    " | | Z Lankien Michiel. Mylk | ½ | 9. |",
+    " | | Wieś Cała | 2 | 36 |",
+    " | | Z Sztarzna Martyn Szulc | 1. | 18. |",
+    " | | Arędarze Bełzcy | 1. | 18. |",
+    " | | Ertman Der | ½ | 9. |",
+    " | | Młynarz Przechlewski | 1 | 18 |",
+    " | | Adam Koza | ½ | 9. |",
+    " | | Michiel. Koż | ½ | 9. |",
+    " | | Jakub Lorenc Szmet | ½ | 9. |",
+    " | | Z Nowey Wsi Piotr Kleystr | ½ | 9. |",
+    " | | Summa | 12 | 216. |",
+    "80. | | Prądzyńska | | |",
+    " | | Z Borowego Młyna Jakub Rekowski | ½ | 9. |",
+    " | | Andrzey Rudnik | ½ | 9. |",
+    " | | Michał Rudnik | 1. | 18. |",
+    " | | Maciey Ryndwelski | 1 | 18. |",
+    " | | Woieciech Stanisławczyk | ½ | 9. |",
+    " | | Andrzey Szwyda | ½ | 9. |",
+    " | | Franciszek Massoga | ½ | 9. |",
+    " | | Marcin Wirkuss | ½ | 9. |",
+    " | | Woyciech Rudnik | ½ | 9. |",
+    " | | Woyciech Szypryt | ½ | 9. |",
+    " | | Woyciech Szypryt drugi | ½ | 9. |",
+    " | | Woyciech Trzebiatowski | ½ | 9. |",
+    " | | Z Wierzchocina Paweł y Marcin Hapkowie | ½ | 9. |",
+    " | | Z Osowy Krzysztoff Sztolpman | ½ | 9. |",
+    " | | Z Nierosława Marcin Szypryt | ½ | 9. |",
+    " | | Z Chociny Adam Szypryt | ½ | 9. |",
+    " | | Wieś. Woysk | ½ | 9 |",
+    " | | Summa. | 9½. | 171 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "117",
+   "tekst": [
+    "Dalsze Barcie.",
+    "Nadane Mor(gi). | Prę(ty) | [bartnik] | Pokowy. N(ume)ro | Pieniądze. za nie Zł(ote). | Gr(osze)",
+    "80. | | Zychska. | | |",
+    " | | Ze Brdy Jan Słomski | ¼. | 4. | 15.",
+    " | | Wieś Szteynfortt. | 1½ | 27. |",
+    " | | Z Nowey Dąbrowki Jozeff Bieńczyk | ½ | 9 |",
+    " | | Paweł. Gostomczyk | 1/9. | 9. |",
+    " | | Cała Barć Zychcka | 1. | 18. |",
+    " | | Z Nowey Wsi Szepan Woyciechowski | 1¼ | 22. | 15.",
+    " | | Z Przechlewskiego Młyna Jakub Szmytt | 1¼ | 22 | 15.",
+    " | | Z Borowego Młyna Franciszek Massau | ¾ | 13. | 15.",
+    " | | Z Woyska Marcin Wirkuss. | 1. | 18 |",
+    " | | Jakub Wirkuss | ½. | 9. |",
+    " | | Z Luboczyna Jan. Woyciechowski | 1. | 18. |",
+    " | | Summa | 9½ | 171. |",
+    "80 | | Kiedrowska. | | |",
+    " | | Z Woyska Paweł. Wirkuss | ½ | 9. |",
+    " | | Wieś Cała | 1. | 18. |",
+    " | | Z Chociny Michał Jankowski | ½ | 9. |",
+    " | | Z Zobczyna Jan. Wętoch | ⅓. | 6. |",
+    " | | Mikołay Szyc | ⅓. | 6. |",
+    " | | Maciey Rekowski | ⅓. | 6. |",
+    " | | Wawrzyniec Mysska | 1. | 18. |",
+    " | | Kazimierz Meier | ½ | 9. |",
+    " | | Woyciech Tyborczyk | ½ | 9. |",
+    " | | Puskowie Lubonia | ½ | 9 |",
+    " | | Z Mielna Szymon Szypryt | 1. | 18. |",
+    " | | Z Rudnik Kazimierz Dorowa | 1. | 18. |",
+    " | | Summa | 7½ | 135 |",
+    "41. | | Łotynska | | |",
+    " | | Woyciech Pokrzywinski | 1 | 18. |",
+    " | | Młyn Suszek | 1. | 18. |",
+    " | | Z Przyżarcza Łukasz Kasprzyk | 1. | 18. |",
+    " | | Z Konigodki Woyciech Pozorski | 1. | 18. |",
+    " | | Z Mrowinca Woyciech Gierszewski | 1. | 18. |",
+    " | | Karczmarz Tychowski | 1. | 18. |",
+    " | | Karczmarz Nadolny | 1. | 18. |",
+    " | | Z Zutomia Maciey. Pozorski | 1. | 18. |",
+    " | | Z Zychcow Joachimczymczyk | 1. | 18. |",
+    " | | Z. Legbuntu Woyciech Jeszka | ½ | 9 |",
+    " | | Summa | 9½ | 171. |",
+    "41. | | Landecka | | |",
+    " | | Z Landeku Krystyan Mix | ½ | 9. |",
+    " | | Peter Bydler | ½ | 9. |",
+    " | | Młynarz Ekbretski | 1. | 18. |",
+    " | | Z Henrychswaldu Andrys Molcan | 1 | 18. |",
+    " | | Martyn Lok | ½ | 9. |",
+    " | | Wieś Peterswald. | 1½ | 27. |",
+    " | | Wieś Biskupnica | 3. | 54. |",
+    " | | Summa. | 8. | 144 |"
+   ]
+  }
+ ],
+ "streszczenie": "Barcie starostwa człuchowskiego: Polenicka, Sampolska, Prądzyńska, Żychcka, Kiedrowska, Łotyńska i Landecka. Wykaz bartników z Borowego Młyna, Wojska, Koczały, Przechlewa, Ekfiru, Rychnów, Człuchowa i pustkowi, z liczbą pokowów miodu i opłatą (18 zł za pokow). Wśród bartników młynarz z Małych Chojniczek i młyn Suszek.",
+ "osoby": [
+  [
+   "Jan Zawalich",
+   "Jan Zawalich",
+   "bartnik",
+   "Skoroczewo (pustkowie)"
+  ],
+  [
+   "Kazimierz Zawalich",
+   "Kazimierz Zawalich",
+   "bartnik",
+   "Skoroczewo (pustkowie)"
+  ],
+  [
+   "Andrzey Rocol",
+   "Andrzej Rokoll",
+   "bartnik",
+   "Rocoll (pustkowie)"
+  ],
+  [
+   "Lorenc Bryn",
+   "Wawrzyniec Bryn",
+   "bartnik",
+   "Ekfir"
+  ],
+  [
+   "Martyn Wolszlegier",
+   "Marcin Wolszlegier",
+   "bartnik",
+   "Ekfir"
+  ],
+  [
+   "Michiel Hass",
+   "Michał Hass",
+   "bartnik",
+   "Człuchów"
+  ],
+  [
+   "Adam Renwanc",
+   "Adam Renwanc",
+   "bartnik",
+   "Rychnowy"
+  ],
+  [
+   "Hanc Szplet",
+   "Hans Szplet",
+   "bartnik",
+   "Rychnowy"
+  ],
+  [
+   "Krystyan Knop",
+   "Krystian Knop",
+   "bartnik",
+   "Koczała"
+  ],
+  [
+   "Adam Kantak",
+   "Adam Kantak",
+   "bartnik",
+   "Koczała"
+  ],
+  [
+   "Michiel. Zemrog",
+   "Michał Zemrog",
+   "bartnik",
+   "Koczała"
+  ],
+  [
+   "Peter Neryng",
+   "Piotr Neryng",
+   "bartnik",
+   "Papiernia"
+  ],
+  [
+   "Michiel. Mylk",
+   "Michał Mylk",
+   "bartnik",
+   "Łękinia"
+  ],
+  [
+   "Martyn Szulc",
+   "Marcin Szulc",
+   "bartnik",
+   "Starzno"
+  ],
+  [
+   "Ertman Der",
+   "Ertman Der",
+   "bartnik, arendarz",
+   "Bielsko"
+  ],
+  [
+   "Adam Koza",
+   "Adam Koza",
+   "bartnik",
+   "Przechlewo"
+  ],
+  [
+   "Michiel. Koż",
+   "Michał Koż",
+   "bartnik",
+   "Przechlewo"
+  ],
+  [
+   "Jakub Lorenc Szmet",
+   "Jakub Wawrzyniec Szmet",
+   "bartnik",
+   "Przechlewo"
+  ],
+  [
+   "Piotr Kleystr",
+   "Piotr Klejstr",
+   "bartnik",
+   "Nowa Wieś"
+  ],
+  [
+   "Jakub Rekowski",
+   "Jakub Rekowski",
+   "bartnik",
+   "Borowy Młyn"
+  ],
+  [
+   "Andrzey Rudnik",
+   "Andrzej Rudnik",
+   "bartnik",
+   "Borowy Młyn"
+  ],
+  [
+   "Michał Rudnik",
+   "Michał Rudnik",
+   "bartnik",
+   "Borowy Młyn"
+  ],
+  [
+   "Maciey Ryndwelski",
+   "Maciej Ryndwelski",
+   "bartnik",
+   "Borowy Młyn"
+  ],
+  [
+   "Woieciech Stanisławczyk",
+   "Wojciech Stanisławczyk",
+   "bartnik",
+   "Borowy Młyn"
+  ],
+  [
+   "Andrzey Szwyda",
+   "Andrzej Szwyda",
+   "bartnik",
+   "Borowy Młyn"
+  ],
+  [
+   "Franciszek Massoga",
+   "Franciszek Masoga",
+   "bartnik",
+   "Borowy Młyn"
+  ],
+  [
+   "Marcin Wirkuss",
+   "Marcin Wirkus",
+   "bartnik",
+   "Borowy Młyn"
+  ],
+  [
+   "Woyciech Rudnik",
+   "Wojciech Rudnik",
+   "bartnik",
+   "Borowy Młyn"
+  ],
+  [
+   "Woyciech Szypryt",
+   "Wojciech Szypryt",
+   "bartnik",
+   "Borowy Młyn"
+  ],
+  [
+   "Woyciech Szypryt drugi",
+   "Wojciech Szypryt drugi",
+   "bartnik",
+   "Borowy Młyn"
+  ],
+  [
+   "Woyciech Trzebiatowski",
+   "Wojciech Trzebiatowski",
+   "bartnik",
+   "Borowy Młyn"
+  ],
+  [
+   "Paweł y Marcin Hapkowie",
+   "Paweł i Marcin Hapka",
+   "bartnicy",
+   "Wierzchocina"
+  ],
+  [
+   "Krzysztoff Sztolpman",
+   "Krzysztof Sztolpman",
+   "bartnik",
+   "Osowo"
+  ],
+  [
+   "Marcin Szypryt",
+   "Marcin Szypryt",
+   "bartnik",
+   "Nierostaw"
+  ],
+  [
+   "Adam Szypryt",
+   "Adam Szypryt",
+   "bartnik",
+   "Chocina"
+  ],
+  [
+   "Jan Słomski",
+   "Jan Słomski",
+   "bartnik",
+   "Brda"
+  ],
+  [
+   "Jozeff Bieńczyk",
+   "Józef Bieńczyk",
+   "bartnik",
+   "Nowa Dąbrówka"
+  ],
+  [
+   "Paweł. Gostomczyk",
+   "Paweł Gostomczyk",
+   "bartnik",
+   "Nowa Dąbrówka"
+  ],
+  [
+   "Szepan Woyciechowski",
+   "Szczepan Wojciechowski",
+   "bartnik",
+   "Nowa Wieś"
+  ],
+  [
+   "Jakub Szmytt",
+   "Jakub Szmyt",
+   "bartnik",
+   "Przechlewo"
+  ],
+  [
+   "Franciszek Massau",
+   "Franciszek Massau",
+   "bartnik",
+   "Borowy Młyn"
+  ],
+  [
+   "Marcin Wirkuss",
+   "Marcin Wirkus",
+   "bartnik",
+   "Wojsk"
+  ],
+  [
+   "Jakub Wirkuss",
+   "Jakub Wirkus",
+   "bartnik",
+   "Wojsk"
+  ],
+  [
+   "Jan. Woyciechowski",
+   "Jan Wojciechowski",
+   "bartnik",
+   "Luboczyn"
+  ],
+  [
+   "Paweł. Wirkuss",
+   "Paweł Wirkus",
+   "bartnik",
+   "Wojsk"
+  ],
+  [
+   "Michał Jankowski",
+   "Michał Jankowski",
+   "bartnik",
+   "Chocina"
+  ],
+  [
+   "Jan. Wętoch",
+   "Jan Wętoch",
+   "bartnik",
+   "Zobczyn (pustkowie)"
+  ],
+  [
+   "Mikołay Szyc",
+   "Mikołaj Szyc",
+   "bartnik",
+   "Zobczyn (pustkowie)"
+  ],
+  [
+   "Maciey Rekowski",
+   "Maciej Rekowski",
+   "bartnik",
+   "Zobczyn (pustkowie)"
+  ],
+  [
+   "Wawrzyniec Mysska",
+   "Wawrzyniec Myszka",
+   "bartnik",
+   "Zobczyn (pustkowie)"
+  ],
+  [
+   "Kazimierz Meier",
+   "Kazimierz Meier",
+   "bartnik",
+   "Zobczyn (pustkowie)"
+  ],
+  [
+   "Woyciech Tyborczyk",
+   "Wojciech Tyborczyk",
+   "bartnik",
+   "Zobczyn (pustkowie)"
+  ],
+  [
+   "Szymon Szypryt",
+   "Szymon Szypryt",
+   "bartnik",
+   "Mielno"
+  ],
+  [
+   "Kazimierz Dorowa",
+   "Kazimierz Dorowa",
+   "bartnik",
+   "Rudniki (pustkowie Rudnik)"
+  ],
+  [
+   "Woyciech Pokrzywinski",
+   "Wojciech Pokrzywiński",
+   "bartnik",
+   "Barć Łotyńska"
+  ],
+  [
+   "Łukasz Kasprzyk",
+   "Łukasz Kasprzyk",
+   "bartnik",
+   "Przyzarcz (pustkowie)"
+  ],
+  [
+   "Woyciech Pozorski",
+   "Wojciech Pozorski",
+   "bartnik",
+   "Konigotka (pustkowie)"
+  ],
+  [
+   "Woyciech Gierszewski",
+   "Wojciech Gierszewski",
+   "bartnik",
+   "Mrowiniec"
+  ],
+  [
+   "Maciey. Pozorski",
+   "Maciej Pozorski",
+   "bartnik",
+   "Zutomie"
+  ],
+  [
+   "Joachimczymczyk",
+   "Joachimczymczyk",
+   "bartnik",
+   "Żychce"
+  ],
+  [
+   "Woyciech Jeszka",
+   "Wojciech Jeszka",
+   "bartnik",
+   "Legbąd"
+  ],
+  [
+   "Krystyan Mix",
+   "Krystian Mix",
+   "bartnik",
+   "Lędyczek"
+  ],
+  [
+   "Peter Bydler",
+   "Piotr Bydler",
+   "bartnik",
+   "Lędyczek"
+  ],
+  [
+   "Andrys Molcan",
+   "Andrzej Molcan",
+   "bartnik",
+   "Henrychswald"
+  ],
+  [
+   "Martyn Lok",
+   "Marcin Lok",
+   "bartnik",
+   "Henrychswald"
+  ]
+ ],
+ "miejsca": [
+  "Polnica",
+  "Sąpolno",
+  "Prądzona",
+  "Żychce",
+  "Kiedrowice",
+  "Łotyń",
+  "Lędyczek",
+  "Skoroczewo",
+  "Ekfir",
+  "Człuchów",
+  "Rychnowy",
+  "Chojniczki",
+  "Koczała",
+  "Papiernia",
+  "Łękinia",
+  "Starzno",
+  "Przechlewo",
+  "Nowa Wieś",
+  "Borowy Młyn",
+  "Wierzchocina",
+  "Osowo",
+  "Nierostaw",
+  "Chocina",
+  "Wojsk",
+  "Brda",
+  "Luboczyn",
+  "Mielno",
+  "Rudniki",
+  "Suszek",
+  "Mrowiniec",
+  "Legbąd",
+  "Henrychswald",
+  "Biskupnica"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "Przy Pawle Gostomczyku pisarz wpisał „1/9” zamiast ½ (9 zł odpowiada ½; z ½ zgadza się też suma). „Z Rudnik” – pustkowie Rudnik ze skanu 62. „Massau” zapewne ten sam co Franciszek Massoga z Borowego Młyna – do sprawdzenia. „Bełzcy” – zapewne z Bielska. „Zutomia”, „Legbuntu” – nazwy do sprawdzenia (Legbuntu: zapewne Legbąd)."
+}

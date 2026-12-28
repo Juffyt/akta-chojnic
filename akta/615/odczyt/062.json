@@ -1,0 +1,310 @@
+{
+ "skan": 62,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "112",
+   "tekst": [
+    "Dalsze Pustkowia.",
+    "Dymy | Włoki. | Polne. Mor(gi). | Prę(ty) | Łączne. Mor(gi) | Prę(ty) | [nazwisko] | Czynsz Zł(ote). | Gr(osze). | Hyberna z Kwitowym Zł(ote). | Gr(osze). | Pogłowne. Zł(ote). | Gr(osze)",
+    " | | | | | | Rudnik. | | | 6. | 6. | 7. | 26.",
+    "18 | | 15. | | | | Kazimierz Dorowa podług Prawa | 5. | | | | |",
+    " | | 255 | 28. | | | Tenże podług starego Jnwentarza à gr(oszy). 7½. | 63 | 29½ | | | |",
+    " | | | | | | Tenże z Pieca Smolanego z Smołą y węglami | 11. | 12 | | | |",
+    " | | | | | | Tenże za wolne robienie Piwa y wodki | 1. | | | | |",
+    " | | | | | | Summa. | 81. | 11½ | | | |",
+    " | | | | | | Sztolpman | | | 6. | 6. | 8. |",
+    "19 | 2½ | | | | | Michał Sztolpman | 7. | 15. | | | |",
+    " | | 13. | 8. | | | Tenże w Ostrowkach dwuch | 3. | 9½ | | | |",
+    " | | 22. | 15. | | | Tenże w Borze | 5. | 18⅔. | | | |",
+    " | | 5. | | | | Tenże przy roli włoczney à gr(oszy). 4. | | 20 | | | |",
+    " | | 26 | 20. | | | Tenże za Kiełbassami | 6. | 20. | | | |",
+    " | | 21. | 24. | | | Tenże nowych à gr(oszy). 4 | 2 | 27⅓ | | | |",
+    " | | | | 3. | 22 | Tenże nad Rzeką Pcynem | 1. | 26. | | | |",
+    "20. | | 2. | 15. | | | Jakub Skwierawski | | 18⅔ | | | |",
+    " | | 2. | | | | Tenże w Ostrowku | | 15. | | | |",
+    " | | 5 | | | | Tenże podłey roli à gr(oszy) 4. | | 20. | | | |",
+    " | | | | | 20 | Tenże z Dębowym Ostrowki | | 20. | | | |",
+    " | | | | | | Summa. | 31. | ⅙ | | | |",
+    " | | | | | | Zobczyn. | | | 12 | 12 | 35 | 18.",
+    "21 | ⅔ | 58. | 7⅓ | | | Szymon Szyć | 16. | 16⅚ | | | |",
+    "22 | ⅔ | 58. | 7⅓ | | | Kazimierz Meier | 16 | 16⅚ | | | |",
+    "23. | ⅔ | 58. | 7⅓ | | | Paweł Trzebiatowski | 16. | 16⅚ | | | |",
+    "24 | ⅔ | 58. | 7⅓ | | | Jan. Wętoch | 16. | 16⅚ | | | |",
+    "25. | ⅔ | 58. | 7⅓ | | | Woyciech Tyborczyk | 16. | 16⅚ | | | |",
+    "26. | ⅔ | 58. | 7⅓ | | | Stanisław Myszka | 16. | 16⅚ | | | |",
+    " | | 6. | | | | Tenże a parte sam. | 1 | 15. | | | |",
+    " | | | | 3. | | Ciż wszyscy w Borze | | 18 | | | |",
+    " | | 3. | | | | Tenże teraz nadano w nadgrodę zabranych | | | | | |",
+    "morgow przez Kiedrowianow bez Czynszu",
+    " | | 30. | | | | Kiedrowianie zabrali y niedopuszczaią | | | | | |",
+    "Ciż Pustkowianie za wolne robienie Piwa,",
+    " | | | | | | Wodki, y Szynkowania onych | 6. | | | | |",
+    " | | 24 | 5⅓ | | | Adam Rudnik Woyciech y Jgnacy Tyborczykowie | 6. | 1⅓ | | | |",
+    " | | 87. | 23. | | | Co do Bartnikow płacą, tę Kiedrowianie także | | | | | |",
+    "odebrali y po orali",
+    " | | | | | | Summa | 113. | 15⅓ | | | |",
+    " | | | | | | Mielno. wraz z Mielonką | | | 38 | 18. | 52 | 28.",
+    "27. | 1 | 31. | 16. | | | Tomasz Redynski | 10. | 11½ | | | |",
+    "28 | 1 | 31. | 16 | | | Szymon Szypryt | 10 | 11½ | | | |",
+    "29 | 1 | 31. | 16 | | | Jan. Meier | 10 | 11½ | | | |",
+    "30. | 1. | 31. | 16. | | | Paweł. Redynski | 10. | 11½ | | | |",
+    " | 1. | | | | | Ciż pod Kozim Mostem z drugim Ostrowkiem | 4. | | | | |",
+    " | | 142 | 11 | | | Ciż u Xięzey Wody podług Prawa | 13. | | | | |",
+    " | | 231. | 9½ | | | Ciż z podłych Morgow | 20. | 10. | | | |",
+    " | | | | | | Ciż za Łąki podług starego Jnwentarza | 14 | | | | |",
+    " | | | | | | Ciż za łowienie Ryb | 6. | | | | |",
+    " | | 6. | 1. | | | Przy samym Bocianym Ostrowku do Włok należą, | | | | | |",
+    " | | 30. | | | | U Jeziorka Szerszewski, Kiedrowianie podbili sobie. | | | | | |",
+    " | | | | | | Summa | 98 | 26. | | | |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "113",
+   "tekst": [
+    "Dalsze Pustkowia",
+    "Dymy | Włoki | Polne. Mor(gi) | Prę(ty) | Łączne. Mor(gi). | Prę(ty) | [nazwisko] | Czynsz Zł(ote). | Gr(osze) | Hiberna z Kwitowy(m) Zł(ote). | Gr(osze) | Pogłowne. Zł(ote). | Gr(osze)",
+    "Mielonko.",
+    "31. | 1. | 26. | | 10. | | Michał Rudnik | 12. | 15. | | | |",
+    "32 | ½ | 13. | | 5. | | Michał Meier. | 6. | 7½ | | | |",
+    "33. | ½ | 25. | 11. | 5. | | Grzegorz Mielinski | 9. | 10⅙ | | | |",
+    " | | 27. | | | | Ciż do Włok w Przydatku | | | | | |",
+    " | | 21. | 15. | | | Kiedrowianie sobie przywłaszczyli | | | | | |",
+    " | | | | | | Summa | 28. | 2⅔. | | | |",
+    " | | | | | | Modziel. | | | 6 | 6. | 9. | 22½",
+    "34 | 6 | | | | | Maciey Kiedrowski podług Prawa | 12 | | | | |",
+    " | | 4 | | 9 | 15. | Tenże | 5. | 22½ | | | |",
+    " | | | | | | Tenże Jazowego od łowienia Ryb | 2. | | | | |",
+    " | | | | | | Summa. | 19. | 22½ | | | |",
+    " | | | | | | Nierostaw. | | | 7 | 6. | 11. | 12.",
+    "35. | ⅔ | | | | | Marcin Szyprytt. | | 20. | | | |",
+    " | | 60 | 11. | 6. | 12. | Tenże dobrych | 18. | 8⅔ | | | |",
+    " | | 180. | 16. | | | Tenże podłych à gr(osze). 2. | 12 | 1. | | | |",
+    "36. | ⅔ | | | | | Kazimierz Szypryt | | 20. | | | |",
+    " | | 45. | 9. | 3. | 18. | Tenże dobrych | 13 | 3⅔ | | | |",
+    " | | 119 | 4. | | | Tenże Podłych à gr(osze). 2. | 7. | 28. | | | |",
+    "37. | ⅔ | | | | | Jan. Ginter | | 20. | | | |",
+    " | | 51. | 3. | 3. | 18. | Tenże dobrych | 14. | 17⅙ | | | |",
+    " | | 130 | 24 | | | Tenże Podłych à gr(osze). 2. | 8. | 3 | | | |",
+    " | | | | | | Ciż od Pieca Smolanego z Smołą y Węgielny(m) | 11. | 12 | | | |",
+    " | | | | | | Ciż za wolne robienie Piwa y Wodki | 3 | | | | |",
+    " | | 3 | | | | Tymże teraz nadano z płaceniem Czynszu | | 22½ | | | |",
+    " | | 30. | | | | Ciż Morgow Kupionych, Czynsz prima vice in A(nn)o 1755 | | | | | |",
+    "a gr(oszy) 7½ f(lorenow) 7. gr(oszy) 15.",
+    " | | 10. | | | | Ciż Morgow Kupionych teraz wymierzonych Czynsz | | | | | |",
+    "prima vice in A(nn)o 1756. Zł(ote). 2. gr(oszy). 15.",
+    " | | | | | | Summa | 91. | 6. | | | |",
+    " | | | | | | Chocina. | | | 20 | 18. | 15. | 18.",
+    "39 | 1 | 33. | 11. | 7. | | Adam Szyprytt. | 14 | 25⅙ | | | |",
+    " | | 212 | | | | Tegoż wolne | | | | | |",
+    "40 | 1 | 33 | 11 | 7. | | Michał Jankowski | 14. | 25⅙ | | | |",
+    " | | 218. | | | | Tegoż wolne | | | | | |",
+    " | | | | | | Ciż od Pieca Smolanego z Smołą y węgielnym. | 17. | 12 | | | |",
+    " | | | | | | Summa | 47. | 2⅓ | | | |",
+    " | | | | | | Ciż. Arędy Karczemney na 4. Raty. | 40. | | | | |",
+    " | | | | | | Binduga | | | 3 | 3 | 5. |",
+    "41. | | 70. | | | | Jan. Drzewicki | 17. | 15. | | | |",
+    " | | 2 | 20 | | | Tenże za Ogrod Ogułem | 2 | | | | |",
+    "42 | | 30. | 12 | 2 | | Michał Wroblewski | 8. | 18. | | | |",
+    " | | | 13 | | | Tenże na Ogrod Ogułem | | 12 | | | |",
+    " | | | | | | Tenże za Kuznią z Węgielnym y Zamkowym | 1. | | | | |",
+    " | | | | | | Ciż za łowienie Pstrągi aż do Krza | 5. | | | | |",
+    " | | | | | | Ciż za wolne robienie Piwa y Wodki | 1. | | | | |",
+    " | | 4 | | | | Tymże teraz nadano w pomoc bez Czynszu. | | | | | |",
+    " | | | | | | Summa | 35. | 15. | | | |",
+    " | | 40. | 25. | | | Franciszek Litwicz | 10. | 6⅙. | | | |"
+   ]
+  }
+ ],
+ "streszczenie": "Dalsze pustkowia: Rudnik, Sztolpman, Zobczyn, Mielno i Mielonko, Modziel, Nierostaw, Chocina (z karczmą) i Binduga. Gospodarze, grunty, czynsz, hiberna, pogłówne; piece smolne; grunty zabrane przez szlachtę z Kiedrowic („Kiedrowianie”).",
+ "osoby": [
+  [
+   "Jgnacy Tyborczykowie",
+   "Ignacy Tyborczyk",
+   "gospodarz",
+   "Zobczyn (pustkowie)"
+  ],
+  [
+   "Kazimierz Dorowa",
+   "Kazimierz Dorowa",
+   "gospodarz, smolarz",
+   "Rudniki (pustkowie Rudnik)"
+  ],
+  [
+   "Michał Sztolpman",
+   "Michał Sztolpman",
+   "gospodarz",
+   "Sztolpman (pustkowie)"
+  ],
+  [
+   "Jakub Skwierawski",
+   "Jakub Skwierawski",
+   "gospodarz",
+   "Sztolpman (pustkowie)"
+  ],
+  [
+   "Szymon Szyć",
+   "Szymon Szyć",
+   "gospodarz",
+   "Zobczyn (pustkowie)"
+  ],
+  [
+   "Kazimierz Meier",
+   "Kazimierz Meier",
+   "gospodarz",
+   "Zobczyn (pustkowie)"
+  ],
+  [
+   "Paweł Trzebiatowski",
+   "Paweł Trzebiatowski",
+   "gospodarz",
+   "Zobczyn (pustkowie)"
+  ],
+  [
+   "Jan. Wętoch",
+   "Jan Wętoch",
+   "gospodarz",
+   "Zobczyn (pustkowie)"
+  ],
+  [
+   "Woyciech Tyborczyk",
+   "Wojciech Tyborczyk",
+   "gospodarz",
+   "Zobczyn (pustkowie)"
+  ],
+  [
+   "Stanisław Myszka",
+   "Stanisław Myszka",
+   "gospodarz",
+   "Zobczyn (pustkowie)"
+  ],
+  [
+   "Adam Rudnik",
+   "Adam Rudnik",
+   "gospodarz",
+   "Zobczyn (pustkowie)"
+  ],
+  [
+   "Tomasz Redynski",
+   "Tomasz Redyński",
+   "gospodarz",
+   "Mielno"
+  ],
+  [
+   "Szymon Szypryt",
+   "Szymon Szypryt",
+   "gospodarz",
+   "Mielno"
+  ],
+  [
+   "Jan. Meier",
+   "Jan Meier",
+   "gospodarz",
+   "Mielno"
+  ],
+  [
+   "Paweł. Redynski",
+   "Paweł Redyński",
+   "gospodarz",
+   "Mielno"
+  ],
+  [
+   "Michał Rudnik",
+   "Michał Rudnik",
+   "gospodarz",
+   "Mielonko"
+  ],
+  [
+   "Michał Meier.",
+   "Michał Meier",
+   "gospodarz",
+   "Mielonko"
+  ],
+  [
+   "Grzegorz Mielinski",
+   "Grzegorz Mieliński",
+   "gospodarz",
+   "Mielonko"
+  ],
+  [
+   "Maciey Kiedrowski",
+   "Maciej Kiedrowski",
+   "gospodarz",
+   "Modziel"
+  ],
+  [
+   "Marcin Szyprytt.",
+   "Marcin Szypryt",
+   "gospodarz",
+   "Nierostaw"
+  ],
+  [
+   "Kazimierz Szypryt",
+   "Kazimierz Szypryt",
+   "gospodarz",
+   "Nierostaw"
+  ],
+  [
+   "Jan. Ginter",
+   "Jan Ginter",
+   "gospodarz",
+   "Nierostaw"
+  ],
+  [
+   "Adam Szyprytt.",
+   "Adam Szypryt",
+   "gospodarz",
+   "Chocina"
+  ],
+  [
+   "Michał Jankowski",
+   "Michał Jankowski",
+   "gospodarz",
+   "Chocina"
+  ],
+  [
+   "Jan. Drzewicki",
+   "Jan Drzewicki",
+   "gospodarz",
+   "Binduga"
+  ],
+  [
+   "Michał Wroblewski",
+   "Michał Wróblewski",
+   "gospodarz, kowal",
+   "Binduga"
+  ],
+  [
+   "Franciszek Litwicz",
+   "Franciszek Litwicz",
+   "gospodarz",
+   "Binduga"
+  ]
+ ],
+ "miejsca": [
+  "Rudniki",
+  "Zobczyn",
+  "Mielno",
+  "Mielonko",
+  "Modziel",
+  "Nierostaw",
+  "Chocina",
+  "Binduga",
+  "Kiedrowice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1753",
+  "1755",
+  "1756"
+ ],
+ "uwagi": "Pisarz pominął numer dymu 38. Przy polu w Borze (Michał Sztolpman) ułamek „⅔” przy groszach stoi w sąsiedniej kolumnie hiberny. Nazwisko „Litwicz” odczytane niepewnie. Pustkowia Sztolpman i Zobczyn – dzisiejsze nazwy do ustalenia (Zobczyn – zapewne Sobczyn). Na dole s. 113 pieczątka AGAD."
+}
