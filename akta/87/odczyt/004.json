@@ -1,0 +1,55 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "II"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "Anno 1660. d(en) S(an)cti Burchardi ist Gegenwertiges",
+    "Register auffgerichtet, Vndt Zwar Von neüwen",
+    "weil Voriges durch den brandt auf gegangen Vndt",
+    "Verbrandt.",
+    "Burchardt Bucholtzen Testament.",
+    "stehen fl 200 auff H(errn) Peter Vergins wohnhauß",
+    "welche ~~welche~~ a 6 pro Cent iährlich bringen fl - 12.",
+    "It(em) auff der Stadt stehen fl 50. so iährlich tragen - 3."
+   ]
+  }
+ ],
+ "streszczenie": "Karta tytułowa rejestru legatu Burchardta Bucholtza. Rejestr założono od nowa w dzień św. Burcharda 1660 r., bo poprzedni spłonął w pożarze. Późniejszy zapis podaje kapitał: 200 florenów na domu mieszkalnym Petera Vergina na 6 procent (12 florenów rocznie) i 50 florenów na mieście (3 floreny rocznie).",
+ "osoby": [
+  [
+   "Burchardt Bucholtzen",
+   "Burchardt Bucholtz",
+   "fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Peter Vergins",
+   "Peter Vergin",
+   "właściciel domu, na którym stoi 200 florenów legatu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1660-10"
+ ],
+ "uwagi": "Lewa strona pusta poza późniejszym znakiem „II” między dwiema kreskami w lewym górnym rogu. Po prawej co najmniej dwie ręce: zapis z 1660 r. u góry, a niżej, pod nagłówkiem testamentu, późniejsza notatka grubszym piórem bez daty (Peter Vergin jako dłużnik występuje w jednostce 86 od 1696 r.). Końcowe „es” w „Gegenwertiges” ginie na brzegu karty. Drugie „welche” starte. W „a 6 pro Cent” cyfra 6 potwierdzona rachunkiem (12 florenów od 200, 3 od 50). Św. Burcharda to w październiku (11 lub 14, zależnie od kalendarza), dlatego dzień pominięto w dacie. Znak florena oddano jako „fl”. Fundator w odmianie „Bucholtzen”, stąd forma „Bucholtz”. Na prawym brzegu widać skrawek następnej karty; nie przepisano go. Nazwa Chojnic nie pada."
+}

@@ -1,0 +1,179 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "A(nn)o 1766. d(en) 25t(en) Martÿ ist dieses Testament von E. E.",
+    "Raht revidiret und richtig befunden, auch zu Executoribus",
+    "desselben H(err) David Vilhelm Schoening und H. David Engel Vor-",
+    "stehere zum Heil(ige)n Geist bestättiget worden."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "| fl | gl",
+    "Anno 60 termin Burchardj",
+    "weg(en) des testaments die interessen",
+    "ausgetheilet.",
+    "Den H(erren) Predigern | 6 |",
+    "Hospital Armen 3 Personen à 12 | 1 | 6",
+    "Matthias Arentsche | – | 15",
+    "Vogsche | – | 12",
+    "Glaßersche | – | 10",
+    "Ilausche | – | 15",
+    "Prödel | – | 12",
+    "Töpfer | – | 15",
+    "Schmeltersch Gardt | – | 12",
+    "Jacob Bieberausche | – | 15",
+    "Georg Kafsche | – | 12",
+    "Andreas Berentsche | 1 | 15",
+    "Nickelsche | – | 10",
+    "Koiatsche | – | 15",
+    "Hanß Kafsche | – | 10",
+    "Tÿgsche Stadtdieners | – | 9",
+    "Alte Martensche | – | 6",
+    "Alte Wiedermansche | – | 6",
+    "Alte Peter Nelcksche | – | 6",
+    "Vnterschiedlich Armen Austheilet | | ~~14~~[?]",
+    "word(en) 24 gl | | 24",
+    "bleibet pro resto 6 gl"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: zapis z 25 marca 1766 r., że rada sprawdziła testament i zatwierdziła na wykonawców Davida Vilhelma Schoeninga i Davida Engla, przełożonych św. Ducha. Prawa strona: lista rozdziału odsetek w terminie św. Burcharda 1660 r. między kaznodziejów (6 florenów), trzy osoby ze szpitala i ubogich, głównie kobiety; zostało 6 groszy.",
+ "osoby": [
+  [
+   "David Vilhelm Schoening",
+   "David Vilhelm Schoening",
+   "wykonawca legatu od 1766 r., przełożony św. Ducha",
+   "Chojnice"
+  ],
+  [
+   "David Engel",
+   "David Engel",
+   "wykonawca legatu od 1766 r., przełożony św. Ducha",
+   "Chojnice"
+  ],
+  [
+   "Matthias Arentsche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa po Matthiasie",
+   ""
+  ],
+  [
+   "Vogsche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Glaßersche",
+   "",
+   "uboga, obdarowana z legatu, może żona lub wdowa po szklarzu",
+   ""
+  ],
+  [
+   "Ilausche",
+   "Jlow",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Prödel",
+   "Prödel",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Töpfer",
+   "",
+   "obdarowany z legatu (nazwisko albo zawód: garncarz)",
+   ""
+  ],
+  [
+   "Schmeltersch Gardt",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jacob Bieberausche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa po Jacobie",
+   ""
+  ],
+  [
+   "Georg Kafsche",
+   "Kaff",
+   "uboga, obdarowana z legatu, żona lub wdowa po Georgu",
+   ""
+  ],
+  [
+   "Andreas Berentsche",
+   "Behrendt",
+   "uboga, obdarowana z legatu, żona lub wdowa po Andreasie",
+   ""
+  ],
+  [
+   "Nickelsche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Koiatsche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hanß Kafsche",
+   "Kaff",
+   "uboga, obdarowana z legatu, żona lub wdowa po Hansie",
+   ""
+  ],
+  [
+   "Tÿgsche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa po słudze miejskim",
+   ""
+  ],
+  [
+   "Martensche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wiedermansche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Peter Nelcksche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa po Peterze",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1660-10",
+  "1766-03-25"
+ ],
+ "uwagi": "Lewą stronę zapisano w XVIII w. na odwrocie karty 1, dlatego wpis z 1766 r. stoi przed listą z 1660 r. „Anno 60” to 1660 (na skanie 6 następują lata 1661 i 1662). Kwoty w prawej kolumnie stoją nieco niżej niż nazwiska; przypisano je po kolei. Liczba 10 ma u pisarza kształt „w”, 15 i 12 kończą się podobnym zakrętasem. Wypisane kwoty dają 15 florenów 15 groszy, a z resztą 6 groszy 15 florenów 21 groszy; cały dochód roczny wynosił 16 florenów (skan 6), więc 9 groszy brakuje: albo pomyłka pisarza, albo któraś kwota odczytana jest za nisko. Skreślona kwota przy przedostatnim wpisie to zapewne 14, poprawiona niżej na 24. „Gardt” to zapewne imię (na skanie 6 „Garde Schmeltersche”). Nazwiska kobiet na „-sche” bez pewnej formy podstawowej zostawiono bez formy ujednoliconej. „E. E. Raht” to „Ein Ehrbarer Raht”. Znak florena oddano jako „fl”, grosza jako „gl”. Nad prawym brzegiem widać skrawek następnej karty. Na lewej stronie okrągła pieczątka archiwum. Nazwa Chojnic nie pada."
+}
