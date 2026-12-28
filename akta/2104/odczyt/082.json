@@ -1,0 +1,79 @@
+{
+ "skan": 82,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "80",
+   "tekst": [
+    "{AR, dz. V}",
+    "Celsissime Princeps",
+    "Domine Domine Clementissime.",
+    "{Chojnic miasto}",
+    "Afflicta et ferme desolata Vestræ Celsitudinis Civitas",
+    "Conicensis provoluta ad pedes Domini Sui Clemen„",
+    "tissimi, implorat Supplex Clementiam Ejus. Non",
+    "tantam ei continuata per tot annos bellorum mala",
+    "intulerunt calamitatem: Non tantum tulit cladis",
+    "executione totius Legionis Equestris Marschalcianæ",
+    "ex Casu interempti Capitani Suetici sub fædifrago",
+    "Colonello Görtz, reditum Serenissimi Regis Domini",
+    "Clementissimi Sacrilego ausu observantis, pressa et",
+    "ad Solutionem Quadraginta millium florenorum coacta;",
+    "Nec inter tanta numerat mala a Colonello Moscho„",
+    "vitico Szultz aliquot diebus sub præsentiam",
+    "Vestræ Celsitudinis Domini Sui Clementissimi vastata;",
+    "quantam Anno proximè præterito Manus Domini Lue",
+    "pestifera fecit vastitatem. Nummis quidem et omni„",
+    "bus rebus in quacunq(ue) materia et forma existentibus",
+    "est protunc Spoliata, attamen Cives Superstites reman„",
+    "sêre: Ad præsens Homines fere omnes absumpti, Segetes",
+    "in campis, seviente ut plurimum tempore Messis peste,"
+   ]
+  }
+ ],
+ "streszczenie": "Początek listu miasta Chojnic do księcia, swojego pana, bez daty na tym skanie. Miasto pisze, że zaraza z poprzedniego roku zniszczyła je bardziej niż wojny: niż egzekucja całego pułku jazdy pod pułkownikiem Görtzem po zabiciu szwedzkiego kapitana, kiedy wymuszono 40 000 florenów, i niż kilkudniowe plądrowanie przez moskiewskiego pułkownika Szultza. Prawie wszyscy ludzie wymarli, a zboże zostało na polach.",
+ "osoby": [
+  [
+   "Celsissime Princeps",
+   "",
+   "książę, adresat",
+   ""
+  ],
+  [
+   "Capitani Suetici",
+   "",
+   "kapitan szwedzki, zabity (bez nazwiska)",
+   ""
+  ],
+  [
+   "Görtz",
+   "Görtz",
+   "pułkownik, pod nim pułk jazdy ściągnął z miasta 40 000 florenów",
+   ""
+  ],
+  [
+   "Serenissimi Regis",
+   "",
+   "król, którego powrotu wypatrywał Görtz (bez imienia)",
+   ""
+  ],
+  [
+   "Szultz",
+   "Szultz",
+   "pułkownik moskiewski, przez kilka dni plądrował miasto",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Początek listu; ciąg dalszy na skanie 83. Daty na tym skanie nie ma. List leży w jednostce po liście z 1771 r., ale opisuje wojnę ze Szwedami i zarazę, więc jest dużo starszy. „Legio Equestris Marschalciana” to pułk jazdy nazwany zapewne od dowódcy lub urzędu marszałka; z listu nie wynika. Końcowe „m” w kilku wyrazach („Clementiam”, „bellorum”, „Solutionem”, „florenorum”, „plurimum”) napisane nad wierszem. „fædifrago”: pisarz nie odróżnia wyraźnie æ od œ. „Chojnic miasto” to późniejszy dopisek inną ręką. Numer karty 80 ołówkiem."
+}
