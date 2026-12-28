@@ -1,0 +1,77 @@
+{
+ "skan": 41,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "64",
+   "tekst": [
+    "insin(uatum) d(en) 28. Octbr(is). 1742.",
+    "Epistola Magistratus Mariæburgensis, qva idem significat, pro reædificando",
+    "Oratorio Conicensi esse collectam summam 200 floren(orum).",
+    "1742.",
+    "Denen WohlEhrenVesten, Nahmhafft(en)",
+    "und Wohlweisen Herren,",
+    "Bürgermeisteren und Rath",
+    "Königl(iche)r Stadt Conitz Insonders",
+    "HochgeEhrten Herren und Nach-",
+    "barlich Geliebten Freunden",
+    "in",
+    "Conitz."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "65",
+   "tekst": [
+    "WohlEhrenVeste, Nahmhaffte und Wohlweise,",
+    "HochgeEhrteste Herren und Nachbarlich",
+    "Geliebte Freunde!",
+    "Es haben uns neulich die Erbb. von Stargard durch gewiße",
+    "Herren Deputirte alhier gemeldet, welchergestalt",
+    "Sie mit Ihrer Frau Starostin Hochwohlgeb(oren) wegen ver-",
+    "schiedener Ihnen von derselben zugefügten und",
+    "zugleich die Jura Communia Civitatum berührenden",
+    "unerträglichen præjudiciorum vor dem Königl(ichen)",
+    "Assessorial Gerichte, in einen kostbaren Process ver-",
+    "wickelt worden, und dahero verlanget, daß Sämtl(iche)",
+    "Städte Ihnen nicht nur desfals beytreten sondern",
+    "auch mit einem hinlänglichen Subsidio an Gelde",
+    "gratificiren möchten. Wenn nun die",
+    "uns von denselben am 3. m(ensis) et a(nni) curr(entis) einge-",
+    "schickten gravamina, wie E. N. W. aus beykommen-",
+    "dem Anschluß zu ersehen belieben werden, aller-",
+    "dings so beschaffen, daß man wegen der, de-",
+    "nen Juribus Cardinalibus dadurch angethanen",
+    "unverantwortlichen læsion, Ihnen wenigstens"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie listu Malborka do burmistrzów i rady Chojnic z 7 września 1742 r. (treść na skanie 40): adres, pieczęć, nota o doręczeniu 28 października 1742 r. i łacińska nota, że zebrano 200 florenów na odbudowę oratorium w Chojnicach. Po prawej początek następnego listu burmistrzów i rady Malborka do rady Chojnic, z 9 listopada 1743 r. (data i podpis na skanie 47): deputowani Starogardu donieśli, że miasto procesuje się przed królewskim sądem asesorskim ze swoją starościną o krzywdy naruszające wspólne prawa miast, i prosi pozostałe miasta o przystąpienie do sprawy i wsparcie pieniężne. Malbork przesyła w załączniku skargi nadesłane przez Starogard 3 listopada.",
+ "osoby": [
+  [
+   "Frau Starostin",
+   "",
+   "starościna starogardzka, strona w procesie z miastem (na tym skanie nienazwana, według skanu 45 Roza Kczewska)",
+   "Starogard Gdański"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork",
+  "Starogard Gdański"
+ ],
+ "daty": [
+  "1742-10-28",
+  "1742",
+  "1743-11-03",
+  "1743-11-09"
+ ],
+ "uwagi": "List na karcie 65 urywa się w środku zdania; ciąg dalszy na skanie 42 (karta 66), zakończenie z datą i podpisem na skanie 47 (karta 71). „3. m. et a. curr.” to 3 dzień bieżącego miesiąca i roku, czyli według daty listu 3 listopada 1743. Skróty „E. N. W.” i „Erbb.” zostawiono bez rozwinięcia. Nota łacińska jest na odwrocie zapisana do góry nogami. Pierwsze słowo noty o doręczeniu („insin” z zakrętasem) rozwinięto domyślnie. Pieczęć wyciśnięta przez papier, napis w otoku nieczytelny. Na karcie 65 starsze numery 89 i 90 skreślone; przy prawym brzegu widać końcówki wierszy dalszej karty, których nie przepisano."
+}

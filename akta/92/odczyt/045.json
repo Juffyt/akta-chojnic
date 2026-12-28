@@ -1,0 +1,75 @@
+{
+ "skan": 45,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "67",
+   "tekst": [
+    "Gravamina Civitatis Regiæ Starogard(iensis) contra",
+    "M(agnificam) Rozam Kczewska Capitaneam Starogard(iensem)",
+    "{1mo} Qvia ead(em) M(agnifica) Roza Kczewska ausa est et p(ræ)sumpsit 1mo",
+    "Cerevisiam ac alios liqvores in Tabernis propinare.",
+    "{2do} Mercatores ante 2 annos in via publica arrestatos ad",
+    "Tabernam suam deducere, et tandem eos sat diu incar-",
+    "ceratos necessitare, ut cum mercib(us) suis ad Fundum ar-",
+    "censem descenderent, ibidemq(ue) venales exponerent. Similiter",
+    "{3tio} qvoq(ue) IIItio A(nn)o p(ræ)senti 1743. tempore nundinarum d: 2 Julÿ",
+    "in Civitate celebratarum mercatores in strata publica",
+    "detinere, pontes diruere, pensiones pontales ab extranei[...]",
+    "{4to} extorqvere. 4to Contubernia Civitatensia /: qvæ pro redi-",
+    "mendo p(ræ)judicio hominum privilegiis Decretisq(ue) suis no-",
+    "civorum Contractus qvip(pe) cum olim M(a)g(nifi)co Cap(ita)neo inive-",
+    "runt, attamen videntes qvod M(a)g(nifi)ca Kczewska in fundo",
+    "arcensi Benhasas foveat, conventioni satisfacere re-",
+    "nuerunt :/ ad persolvendas sibi sum(m)as cogere. 5to Tam",
+    "{5to} G(e)n(er)oso Oeconomo qvam etiam rusticis suis Scom(m)atica",
+    "et injuriosa verba in Sp(ecta)b(i)lem Magistratum totamq(ue) Com-",
+    "{6to} munitatem evomere M(a)g(nifi)ca Kczewska connivit. 6to Civibus",
+    "Starogardien(sibus) contra detrectatam debiti solutionem incola-",
+    "rum Cap(ita)neatus Starogard(iensis) qverentibus omnem assissenten-",
+    "{7mo} tiam et Justitiam denegare. 7mo Militibus Regiis Staro-",
+    "gardiæ locationem habentibus ex consvetudine antiqva",
+    "in tertio anno pascua æstivalia præripere omneq(ue) onus",
+    "in Civitatem devolvere, hinc Civitas qvoq(ue) in 3tio subse-",
+    "qventi anno prata sua pro eqvis illorum pascendis con-",
+    "{8vo} cedere cogit(ur). 8vo G(e)n(er)oso Deputato pro hyberna tertiam",
+    "partem polonicè Trzydniowka M(agnifica) Capitanea ex obser-",
+    "vata hactenus praxi incumbentem recusare. 9no Taber-",
+    "{9.} nam Trojaczki dictam, qvam M(agnifica) Kczewska sub pignor[...]",
+    "400 Marcarum possidet, licet oblata sum(m)a Capitali in",
+    "dominium Civitatense non retradere, Contributiones",
+    "r(ati)one fundi annuatim non porrigere, jurisdictionem",
+    "Sp(ecta)b(i)li Magistratu exercere M(agnifica) Cap(ita)nea non admittit."
+   ]
+  }
+ ],
+ "streszczenie": "Początek łacińskich skarg królewskiego miasta Starogardu na starościnę starogardzką Rozę Kczewską z 1743 r., załącznik do listu Malborka do Chojnic z 9 listopada 1743 r. Punkty 1-9: starościna szynkuje piwo w karczmach, zmuszała kupców do sprzedaży na gruncie zamkowym, 2 lipca 1743 r. podczas jarmarku zatrzymywała kupców i wymuszała mostowe, żąda opłat od cechów, choć trzyma na zamku partaczy, pozwala lżyć magistrat i odmawia mieszczanom sprawiedliwości. Zabiera też co trzeci rok pastwiska dla wojska, nie płaci trzeciej części hiberny („trzydniówka”) i nie oddaje karczmy „Trojaczki” zastawionej za 400 marek.",
+ "osoby": [
+  [
+   "Rozam Kczewska",
+   "Roza Kczewska",
+   "starościna starogardzka, oskarżona przez miasto",
+   "Starogard Gdański"
+  ],
+  [
+   "olim M(a)g(nifi)co Cap(ita)neo",
+   "",
+   "dawny starosta, nienazwany, zawarł umowy z cechami",
+   "Starogard Gdański"
+  ]
+ ],
+ "miejsca": [
+  "Starogard Gdański"
+ ],
+ "daty": [
+  "1743-07-02"
+ ],
+ "uwagi": "Ciąg dalszy skarg (punkty 10-19) na skanie 46. Numery punktów w nawiasach klamrowych stoją na lewym marginesie. Dzień lipca zapisano drobną cyfrą, czytaną „2” (tak samo maszynopis na skanie 43). „Benhasas” to niemieckie Bönhasen, partacze (rzemieślnicy spoza cechu). „assissententiam” tak w rękopisie (assistentiam). Dwa słowa na prawym brzegu ucięte (zapewne „extraneis”, „pignore”). Strona lewa to karta 66 zakryta współczesnym maszynopisem archiwum: jego stronę 2 przepisano na skanie 43, stronę 3 na skanie 44, a list pod nim na skanie 42. Starszy numer 93 zapisano dwa razy, raz skreślony."
+}
