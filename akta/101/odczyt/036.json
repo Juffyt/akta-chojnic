@@ -1,0 +1,62 @@
+{
+ "skan": 36,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "{List rady miejskiej m.Chojnice do senatu m.Gdańska w sprawie zakazu na ob-}",
+    "{sadzenie wakującego po śmierci długoletniego predykanta,Jana Wilcka,stanowiska}",
+    "{kaznodziei ewangelickiego pod karą 1000 florenów.}",
+    "{Senat Chojnic powołując się na prawo swobody religijnej prosi senat Gdańska}",
+    "{o interwencję u biskupa chełmińskiego,Grabowskiego,a przezeń u prymasa w przed-}",
+    "{miocie uchylenia lub modyfikacji w/w zakazu.}",
+    "{Rada miejska Chojnic prosi o zajęcie stanowiska względem tej sprawy i prze}",
+    "{kazanie odpowiedzi na ręce współrektora,Mariana Daniela Wokeny.}"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesna kartka archiwum ze streszczeniem listu rady Chojnic do rady Gdańska z grudnia 1737 r. (tekst na skanie 35) w sprawie zakazu obsadzenia posady kaznodziei ewangelickiego po zmarłym Joannie Wilcku.",
+ "osoby": [
+  [
+   "Jana Wilcka",
+   "Joann Wilck",
+   "zmarły kaznodzieja ewangelicki (w maszynopisie)",
+   "Chojnice"
+  ],
+  [
+   "Grabowskiego",
+   "Adam Stanisław Grabowski",
+   "biskup chełmiński (w maszynopisie)",
+   ""
+  ],
+  [
+   "prymasa",
+   "",
+   "prymas (w maszynopisie)",
+   ""
+  ],
+  [
+   "Mariana Daniela Wokeny",
+   "Daniel Wokenius",
+   "konrektor, pośrednik w przekazaniu odpowiedzi (w maszynopisie)",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Chełmno"
+ ],
+ "daty": [
+  "1737-12"
+ ],
+ "uwagi": "Lewa strona (karta 56, odwrocie listu ze skanu 35) jest pusta, przebija tylko pismo z drugiej strony. Po prawej na pustej karcie leży współczesny maszynopis archiwum (w klamrach); numeru karty nie widać. Maszynopis nie podaje daty, przyjęto ją z listu na skanie 35. Różnice wobec listu: kara wynosi tam 1000 dukatów (znak #), a nie florenów; „Mariani” to zapewne nie imię, lecz określenie szkoły Mariackiej, stąd forma Daniel Wokenius (tak w jednostce 154). O pośrednictwie biskupa u prymasa list wprost nie mówi. Przy „prze-kazanie” brak łącznika, brzeg kartki."
+}

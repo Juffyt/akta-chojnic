@@ -1,0 +1,86 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "53",
+   "tekst": [
+    "Josephus Erasmus de Platern, Ecclesiæ Metropolitanæ Gnesnensis Canonicus, Archi-",
+    "diaconus et Officialis Camenensis, Tucholiensis Præpositus.",
+    "Admodum Reverendis, Reverendis, Honorandisq(ue) Viris, Parochis, Commendarÿs, Vicarÿs,",
+    "Altaristis, cæterisq(ue) Presbyteris, et qvibusvis Clericis Ecclesiarum qvarumvis Beneficiatis, nec non",
+    "Organarÿs, Scholigeris, Cantoribus, Campanatoribus, alÿsq(ue) Ecclesiarum Ministris, legitimis Executoribus,",
+    "tenore præsentium reqvirendis, salutem in Domino. Mandamus vobis in virtute Sanctæ obedientiæ",
+    "et sub excommunicationis poena, qvatenus ad instantiam Ill(ust)ris et Adm(odum) R(evere)ndi Josephi Trzebiatowski",
+    "Præpositi Conicensis, in assistentia Instigatoris Officÿ Judicÿq(ue) Nostri Actorum insimul Principalium, perso-",
+    "naliter accedendo Spectabilem ac Famatum utrumq(ue) Magistratum tam Consularem qvam Advocatialem",
+    "totamq(ue) Communitatem Regiæ Civitatis Conicensis ipsis autoritate Nostra serio inhibeatis et stricte præcipi-",
+    "atis, qvibus etiam nos serio inhibemus et {stricte} præcipimus, ne ipsi qvovis titulo colore prætextu et ingenio exco-",
+    "gitabili post fata Providi Joannis sive alterius nominis Welk, immediati Prædicantÿ sui, alium qvemvis qvo-",
+    "modolibet vocitatum in locum ejus ad prædicandos et divulgandos peregrinos dogmatum suorum errores ele-",
+    "gere suscipere et admittere frivolo ausu præsumant, idq(ue) sub poena mille aureorum ungaricalium, et in",
+    "subsidium excommunicationis. Citantes qvoq(ue) uno eodemq(ue) præsentium literarum contextu omnes et singulos",
+    "præfatos Inhibitos ad nos Judiciumq(ue) Nostrum Consistoriale Camenense pro die decima sexta mensis anniq(ue)",
+    "currentium, ad videndum et audiendum, nostram hujusmodi Inhibitionem in suo robore conservari, poenasq(ue)",
+    "appositas in eventu contraventionis succubuisse decerni et declarari, cæteraq(ue) uts.[?] Certificantes uts.[?] In",
+    "qvorum fidem uts.[?] Datum Cameni, hac die septima mensis Decembris A(nn)o 1737.",
+    "J: E: de Platern C. G.",
+    "(L. S.)",
+    "Archid. et Offic. Camen(ensis)",
+    "mpp.",
+    "{1737}"
+   ]
+  }
+ ],
+ "streszczenie": "7 grudnia 1737 r. w Kamieniu oficjał Josephus Erasmus de Platern, na wniosek proboszcza chojnickiego Josepha Trzebiatowskiego, zakazuje radzie, ławie i pospólstwu Chojnic przyjmować nowego kaznodzieję ewangelickiego po zmarłym Joannie Wilcku. Grozi karą 1000 złotych węgierskich i ekskomuniką oraz pozywa miasto przed konsystorz na 16 grudnia. Odpis pisma, tu z zakończeniem, datą i podpisem.",
+ "osoby": [
+  [
+   "Josephus Erasmus de Platern",
+   "Josephus Erasmus de Platern",
+   "kanonik gnieźnieński, archidiakon i oficjał kamieński, proboszcz tucholski, wystawca zakazu",
+   "Kamień Krajeński"
+  ],
+  [
+   "Josephi Trzebiatowski",
+   "Josephus Trzebiatowski",
+   "proboszcz, wnioskodawca zakazu",
+   "Chojnice"
+  ],
+  [
+   "Instigatoris",
+   "",
+   "instygator sądu konsystorskiego",
+   "Kamień Krajeński"
+  ],
+  [
+   "Joannis sive alterius nominis Welk",
+   "Joann Wilck",
+   "zmarły kaznodzieja ewangelicki",
+   "Chojnice"
+  ],
+  [
+   "J: E: de Platern",
+   "Josephus Erasmus de Platern",
+   "oficjał kamieński, podpisany",
+   "Kamień Krajeński"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Kamień Krajeński",
+  "Gniezno",
+  "Tuchola"
+ ],
+ "daty": [
+  "1737-12-07",
+  "1737-12-16"
+ ],
+ "uwagi": "To samo pismo co na skanie 33, ale bez współczesnej kartki, która zasłaniała tam zakończenie, datę i podpis; dlatego przepisano je w całości. Lewa strona (karta 52) jest pusta. To odpis: zamiast pieczęci stoi „(L. S.)”, na zdjęciu na prawo od podpisu. „Welk” tak w rękopisie; to Joann Wilck (skan 35), a oficjał sam zaznacza, że nie jest pewien imienia („sive alterius nominis”). „ele-gere” tak w rękopisie (oczekiwane „eligere”). Skrót „uts.” (zapewne „ut supra”) pisany jednym znakiem, odczyt niepewny. „stricte” dopisano nad wierszem. 16 grudnia 1737 to termin rozprawy („decima sexta mensis anniq(ue) currentium”). „C. G.” to zapewne „Canonicus Gnesnensis”. Rok 1737 u dołu dopisano ołówkiem. Obok numeru karty skreślony ołówkiem starszy numer, zapewne 9."
+}

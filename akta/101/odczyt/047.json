@@ -1,0 +1,106 @@
+{
+ "skan": 47,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "78",
+   "tekst": [
+    "{1421:13[?].}",
+    "{Frantz Friederich Schultz.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "79",
+   "tekst": [
+    "In der Marienburgischen Evangelischen Kirche zu St: Georgen",
+    "sind in der Orgel welche mit 3 Manual Claviren und",
+    "Pedal verfertiget, folgende Stim(m)en eingeführet.",
+    "im Haupt Werck.",
+    "Principal | â 8. Fuß.",
+    "Gedackte Bordun | â 16. Fuß.",
+    "Flöt | â 8. Fuß.",
+    "Flöta dus[?] | â 4. Fuß.",
+    "Octavâ | â 4. Fuß.",
+    "Qvint | â 3. Fuß.",
+    "Viol de Gamb | â 8. Fuß.",
+    "Octav | â 2. Fuß.",
+    "Salcional | â 8. Fuß.",
+    "Spiel Flöt | â 4. Fuß.",
+    "Sedecim | Doppelt.",
+    "Mixtur | Sechsfach.",
+    "Trompett | â 8. Fuß.",
+    "2 Cimbel Sterne und Paucke.",
+    "Im Brust Positiv.",
+    "Principal | â 4 Fuß.",
+    "Flöt | â 8 Fuß",
+    "Eine halbe Qvinta dehn | â 4 Fuß.",
+    "vom 1 gestrichnen c̄ biß zu Enden",
+    "Qvinte | â 1 1/2 Fuß.",
+    "Octava | â 2 Fuß.",
+    "Flöt | â 4. Fuß.",
+    "Sedecim | Doppelt.",
+    "Schärffe | 3. fach.",
+    "6. Blase bälge.",
+    "und Tremulant.",
+    "Item zum Haupt Werck und",
+    "Rück Positiv. 2 Sperr Ventile.",
+    "(NB. Weil im Haupt Werck der Viol de-",
+    "Gamben Zug nicht gut gerathen, so",
+    "wäre besser ein Fagott Bass dafür.)",
+    "Im Rück Positiv.",
+    "Principal. | â 8 Fuß.",
+    "Flöt | â 8 Fuß.",
+    "Qvinta dehn | â 8 Fuß.",
+    "Qvinte | â 3 Fuß.",
+    "Octavâ | â 2 Fuß.",
+    "Spiel Pfeiffe | â 1 1/2 Fuß.",
+    "Sexqvialter.",
+    "Salcional | â 4 Fuß.",
+    "Mixtur. | 4 fach.",
+    "Obou | â 8 Fuß.",
+    "Im Pedal.",
+    "Bordun | â 16 Fuß.",
+    "Gedackt | â 16 Fuß.",
+    "Octavâ | â 8 Fuß.",
+    "Qvint | â 6 Fuß.",
+    "Octavâ | â 4 Fuß.",
+    "~~Spiel Pfeiff | â 1 1/2[?] Fuß.~~",
+    "~~Sexqvialter | doppelt.~~",
+    "~~Mixtur | 4 fach.~~",
+    "Sexqvialter | 3 fach",
+    "Cornett | â 4 Fuß.",
+    "Trompett | â 8 Fuß.",
+    "Posaun | â 16 Fuß.",
+    "NB. Wen(n) das Mittelste Clavir",
+    "aus gezogen wird und hernach",
+    "darauff gespielet; so gehen",
+    "alle 3 Manual Clavir: so",
+    "daß es das Brust Positiv herunter",
+    "ziehet und zu gleich das Rück Positiv",
+    "dar drücket."
+   ]
+  }
+ ],
+ "streszczenie": "Po prawej niedatowany spis głosów organów w ewangelickim kościele św. Jerzego w Malborku, o trzech klawiaturach ręcznych i pedale: sekcja główna, pozytyw piersiowy, pozytyw tylny i pedał, z uwagami o miechach, o nieudanym głosie viola da gamba i o łączeniu klawiatur. Po lewej pusta karta z zapiską „Frantz Friederich Schultz”.",
+ "osoby": [
+  [
+   "Frantz Friederich Schultz",
+   "Frantz Friederich Schultz",
+   "nazwisko zapisane na odwrocie karty, bez podania roli",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Malbork"
+ ],
+ "daty": [],
+ "uwagi": "Lewa strona (odwrocie karty 77 z umową o organy ze skanów 45 i 46) jest pusta poza dwiema zapiskami inną ręką: u góry, do góry nogami, „1421:13.” (ostatnia cyfra niepewna, może 9; znaczenie nieznane), a przy lewym brzegu, pionowo, nazwisko. Obok duży kleks. Prawa strona to osobne pismo bez daty i podpisu, w dwóch kolumnach: przepisano najpierw całą lewą, potem całą prawą. Kreska | rozdziela nazwę głosu i jego miarę; kreski wypełniające pominięto. Trzy głosy pedału skreślono grubą kreską, w pierwszym z nich ułamek jest prawie nieczytelny. „Flöta dus” to zapewne flauto dulcis (flet słodki), końcówka niepewna. Kreska nad „c̄” oznacza oktawę jednokreślną. „Obou” (obój) i „dar drücket” tak w rękopisie. Obok numeru 79 skreślony ołówkiem starszy numer, nieczytelny pod tekstem."
+}

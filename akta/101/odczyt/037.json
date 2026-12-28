@@ -1,0 +1,99 @@
+{
+ "skan": 37,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "58",
+   "tekst": [
+    "{Epistola Magistratus Conicensis a[...]}",
+    "{Senatum Gedanensem.}",
+    "{A(nn)o 1737.}",
+    "{N° 2.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "59",
+   "tekst": [
+    "Spectabilis ac Famate Domine",
+    "Domine Amice Observande.",
+    "Hactenus non accepi responsum, â Magnifico Domino",
+    "Ensifero, consequenter, nec certitudinem habeo de termi-",
+    "no ab illo præfigendo, pro Complanatione, inter Ad-",
+    "modum R(evere)ndum Patrem Superiorem, & Suas Spectabili-",
+    "tates effectuandâ. In aliâ autem causâ, ex inhibitio-",
+    "ne Suis Spectabilitatibus institutâ, poterint se desi-",
+    "nere, & non accelerare recursum Suum, ad Celsissi-",
+    "mum Principem Primatem, pretiô enim propensionis",
+    "et benevolentiæ Meæ, erga Suas Spectabilitates, co-",
+    "gitabo de mediô, et omni meliori modô, quô Cau-",
+    "sa hæc sine expensis, ac incommodis Suarum",
+    "Spectabilitatum terminari possit; Ea enim pro-",
+    "ut, propenso animô voveo, ita circa Solitam",
+    "observantiam maneo.",
+    "Suæ Spectabilitatis.",
+    "ad quævis Officia addictissim(us)",
+    "JE: de Platern CG:",
+    "Archid: et Offic: Camens:",
+    "mpp",
+    "[?] Cameni 13 xbris",
+    "1737",
+    "{1737}",
+    "Expectandus est adventus meus",
+    "circa quem omnia pacificari po-",
+    "terint.",
+    "{Nr[?] 3}"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej notatka kancelarii: list magistratu Chojnic do rady Gdańska z 1737 r. (tekst na skanie 35). Po prawej list oficjała kamieńskiego Josepha Erasmusa de Platern z 13 grudnia 1737 r. do nienazwanego członka władz Chojnic. Nie ma jeszcze odpowiedzi miecznika w sprawie terminu ugody między ojcem superiorem a miastem, a w sprawie zakazu radzi nie spieszyć się z odwołaniem do prymasa, bo sam poszuka sposobu zakończenia jej bez kosztów. Zapowiada swój przyjazd.",
+ "osoby": [
+  [
+   "Spectabilis ac Famate Domine",
+   "",
+   "adresat listu, członek władz miejskich",
+   "Chojnice"
+  ],
+  [
+   "Magnifico Domino\nEnsifero",
+   "",
+   "miecznik, ma wyznaczyć termin ugody",
+   ""
+  ],
+  [
+   "Patrem Superiorem",
+   "",
+   "ojciec superior, strona sporu z miastem",
+   ""
+  ],
+  [
+   "Principem Primatem",
+   "",
+   "prymas, do którego miasto chce się odwołać",
+   ""
+  ],
+  [
+   "JE: de Platern",
+   "Josephus Erasmus de Platern",
+   "archidiakon i oficjał kamieński, nadawca listu",
+   "Kamień Krajeński"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Kamień Krajeński",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1737",
+  "1737-12-13"
+ ],
+ "uwagi": "Lewa strona to złożona karta z notatką kancelarii do listu ze skanu 35; koniec pierwszego wiersza („a[d]”) zasłania karta po prawej. Pod nią widać brzeg wcześniejszej karty. W liście po prawej adresata nie nazwano; kartka z adresem na skanie 38 pisana jest tą samą ręką do burmistrza lub rajcy Chojnic i może należeć do tego listu. „alia causa, ex inhibitione” to zakaz wyboru kaznodziei ze skanu 34. Znak przed „Cameni” (zapewne „ex” lub „e”) nieodczytany na pewno. „xbris” to grudzień (Decembris). „C. G.” to zapewne „Canonicus Gnesnensis”. Dopisek „Expectandus est...” stoi w lewym dolnym rogu, tą samą ręką. Rok 1737 i „Nr 3” dopisano ołówkiem. Pieczęci nie widać. Obok numeru karty skreślony ołówkiem starszy numer, zapewne 15."
+}
