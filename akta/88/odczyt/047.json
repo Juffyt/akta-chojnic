@@ -1,0 +1,114 @@
+{
+ "skan": 47,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "130",
+   "tekst": [
+    "Pro 1782 sind 12 f Interessen von Landmessersch(en)",
+    "Legat eingegang(en) u(nd) den 1t[?] 7br 1783 vertheilet",
+    "Die Herrn Prediger | f 6 | –",
+    "H(errn) Schull Collegen | 3 | –",
+    "Hospitalitt(en) | 1 | 15",
+    "Michels | ~~6~~ | 6",
+    "Armen Casse 1 f u(nd) Vogt 9 | 1 | 9",
+    "f 12 | –",
+    "[inną ręką:] Vorstehendes Legat habe ich für H(err)n Insp. Hevelcke",
+    "und für mich empfangen",
+    "d. 1. Septbr. 1783. From",
+    "[inną ręką:] Ebenfals Kleiner",
+    "[inną ręką:] Rostkovius",
+    "~~H(err)n Insp. Hevelcke u. mein Antheil an diesem~~",
+    "~~Legat habe ich richtig empfangen~~",
+    "~~d. 1 Septbr. 1784. From~~"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "131",
+   "tekst": [
+    "Pro 1783. kahmen die Interessen den 1 7br 1784",
+    "ein f 12. sie wurden sogleich vertheilet wie folget.",
+    "Die Herrn Prediger | f 6 | –",
+    "H(errn) Schull Collegen | 3 | –",
+    "Hospitallitten | 1 | 15",
+    "Michaelis | – | 6",
+    "Witwe[?] Paulin | 1 | –",
+    "Bettel Voigt | – | 9",
+    "f 12 | –",
+    "[inną ręką:] Vorstehendes Legat ist mir und Herrn",
+    "Insp. Hevelcke richtig zugetheilt worden",
+    "d. 1. Septbr. 1784.",
+    "From",
+    "[inną ręką:] Kleiner",
+    "[inną ręką:] Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu Landmesser za 1782 i 1783 r., po 12 florenów, wypłaconych we wrześniu 1783 r. i 1 września 1784 r. Kaznodzieje dostali po 6 florenów, nauczyciele po 3, szpital po 1 florenie 15 groszy, dzwonnik Michaelis po 6 groszy, dozorca żebraków po 9 groszy; 1 floren przypadł raz kasie ubogich, a raz kobiecie o nazwisku Paulin. From kwituje za siebie i za inspektora Hevelckego, dalej podpisali się Kleiner i Rostkovius.",
+ "osoby": [
+  [
+   "Landmessersch(en)",
+   "Anna Landmesser",
+   "fundatorka legatu (tu tylko w nazwie legatu)",
+   "Chojnice"
+  ],
+  [
+   "Hevelcke",
+   "J. D. Hevelcke",
+   "pastor, inspektor; odbiorca części odsetek",
+   "Chojnice"
+  ],
+  [
+   "From",
+   "From",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Kleiner",
+   "Ephraim Kleiner",
+   "rektor szkoły, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "nauczyciel (konrektor), kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Michels",
+   "Michaelis",
+   "dzwonnik",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik",
+   "Chojnice"
+  ],
+  [
+   "Paulin",
+   "",
+   "obdarowana, zapewne wdowa; dostała 1 floren",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1782",
+  "1783",
+  "1783-09-01",
+  "1784-09-01"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Kreski, kropki i znaki powtórzenia prowadzące do kwot pominięto. Zapis dotyczy innego legatu niż tytułowy: 200 florenów Anny Landmesser. „7br” to wrzesień. Ostatnia cyfra roku „1782” jest poprawiana. Dzień wypłaty w 1783 r. wygląda jak „1t” lub „14”; za pierwszym przemawia kwit z 1 września. Przekreślony kwit Froma z 1784 r. wpisano omyłkowo na lewej stronie i powtórzono na prawej. Przy kwocie dzwonnika na lewej stronie szóstkę wpisano najpierw w niewłaściwej kolumnie i skreślono. Słowo przed „Paulin” jest nadpisane na innym, „Witwe” to odczyt niepewny; „Paulin” może być żeńską formą nazwiska Paul."
+}

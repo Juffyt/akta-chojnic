@@ -1,0 +1,137 @@
+{
+ "skan": 49,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "134",
+   "tekst": [
+    "Pro 1790 sind 12 f Interessen vom Landmess(er)sch(en)",
+    "Legat eingegang(en) und den 11 Julii 1791 vertheilet",
+    "Die Herrn Prediger | f 6 | –",
+    "H(errn) Schull Colegen | 3 | –",
+    "Hospitalitten | 1 | 15",
+    "Armen Casse | 1 | –",
+    "Michelis Puschman(n)[?] | – | 15",
+    "f 12 | –",
+    "[inną ręką:] Obiges Legat richtig erhalten",
+    "zu haben bescheiniget d. 11t",
+    "Jul. 1791.",
+    "Orthmann.",
+    "[inną ręką:] Richardi.",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius",
+    "[pierwszą ręką:] Pro 1791 vertheilet 12 f",
+    "die H(errn) Prediger | f 6 | –",
+    "H(errn) Schull Collegen | 3 | –",
+    "{den 3 Aprill",
+    "1792.}",
+    "Hospitalitt(en) | 1 | 15",
+    "Michelis | – | 6",
+    "Arm(en) Casse | 1 | 9",
+    "12 | –",
+    "[inną ręką:] Obiges Legat haben richtig er-",
+    "halten d. 3. Apr. 1792.",
+    "Orthmann.",
+    "[inną ręką:] Richardi.",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "135",
+   "tekst": [
+    "Pro 92 die Interessen vom Landtmessersch(en)",
+    "Legat, mit 12 f vertheilet:",
+    "Die Herrn Prediger | f 6 | –",
+    "H(errn) Schull Collegen | 3 | –",
+    "Hospitalitten | 1 | 15",
+    "Michaelis | – | 6",
+    "Armen Casse | 1 | 9",
+    "f 12 | –",
+    "[inną ręką:] Obiges Legat haben richtig erhal-",
+    "ten Conitz den 18ten Merz 1793.",
+    "Orthmann.",
+    "[inną ręką:] Richardi.",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu Landmesser za lata 1790, 1791 i 1792, za każdym razem 12 florenów; odbiór pokwitowano 11 lipca 1791 r., 3 kwietnia 1792 r. i 18 marca 1793 r. Kaznodzieje dostawali 6 florenów, nauczyciele 3, szpital 1 floren 15 groszy, resztę kasa ubogich i dzwonnik Michaelis, a w 1791 r. także Puschmann. Kwitują Orthmann, Richardi, Lorek i Rostkovius.",
+ "osoby": [
+  [
+   "Landmess(er)sch(en)",
+   "Anna Landmesser",
+   "fundatorka legatu (tu tylko w nazwie legatu)",
+   "Chojnice"
+  ],
+  [
+   "Landtmessersch(en)",
+   "Anna Landmesser",
+   "fundatorka legatu (tu tylko w nazwie legatu)",
+   "Chojnice"
+  ],
+  [
+   "Michelis",
+   "Michaelis",
+   "dzwonnik",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik",
+   "Chojnice"
+  ],
+  [
+   "Puschman(n)[?]",
+   "",
+   "obdarowany, urząd niepodany; odczyt niepewny",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Richardi",
+   "Richardi",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "nauczyciel (rektor), kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "nauczyciel (konrektor), kwituje odbiór",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1790",
+  "1791",
+  "1791-07-11",
+  "1792",
+  "1792-04-03",
+  "1793-03-18"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Kreski, kropki i znaki powtórzenia prowadzące do kwot pominięto. Zapis dotyczy innego legatu niż tytułowy: 200 florenów Anny Landmesser. Nazwisko obok „Michelis” w 1791 r. jest wpisane na innym słowie (zapewne „Giehse”); przy tej samej wypłacie w jednostkach 84–86 stoi Puschmann. Data „den 3 Aprill 1792.” stoi na lewym marginesie obok rachunku za 1791 r. „Pro 92” to 1792 r., druga cyfra jest poprawiana. W dacie 18 marca ósemka jest zamazana; ten sam dzień podaje kwit na skanie 24. Numer 134 jest bardzo blady. Przy scalaniu jednostki: niepewne odczyty (Puschman(n)[?]) zostają bez formy ujednoliconej."
+}

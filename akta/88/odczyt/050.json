@@ -1,0 +1,130 @@
+{
+ "skan": 50,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "136",
+   "tekst": [
+    "Pro 93. kahmen 12 f Interessen vom Landmessersch(en)",
+    "Legat ein, und wurden vertheil(et) den 31 Mertz 1794.",
+    "Die Herrn Prediger | f 6 | –",
+    "H(errn) Schull Collegen | 3 | –",
+    "Hospitalitten | 1 | 15",
+    "Michelis | – | 6",
+    "Armen Casse | 1 | 9",
+    "f 12 | –",
+    "[inną ręką:] Obiges Legat richtig erhalten",
+    "zu haben, bescheinigen hiemit.",
+    "Conitz den 15t April 1794.",
+    "Orthmann.",
+    "[inną ręką:] Richardi.",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius",
+    "[pierwszą ręką:] Pro 94 wurden die Interssen vertheilet",
+    "den 14 Ap 1795 die H(errn) Prediger | f 6 | –",
+    "Schull Lehrer | 3 | –",
+    "Hospitallitt(en) | 1 | 15",
+    "Michelis | | 6",
+    "Armen Casse | 1 | 9",
+    "f 12 | –",
+    "[inną ręką:] Richtig erhalten d. 16t April 1795.",
+    "Orthmann",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "137",
+   "tekst": [
+    "Pro 95 sind die Interessen v: Landmesserschen",
+    "Legat eingegangen, und den 19 Febr 1796. vertheilet.",
+    "Die Herrn Prediger | f 6 | –",
+    "H(errn) Schull Lehrer | 3 | –",
+    "Hospitallitten | 1 | 15",
+    "Michelis | – | 6",
+    "Armen Casse | 1 | 9",
+    "f 12 | –",
+    "[inną ręką:] Die Interessen von vorstehenden",
+    "Legat richtig erhalten zu haben be-",
+    "scheinigen hiemit. Conitz d 19t Febr.",
+    "1796.",
+    "Orthmann. Mützell.",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu Landmesser za lata 1793, 1794 i 1795, po 12 florenów, rozdanych 31 marca 1794 r., 14 kwietnia 1795 r. i 19 lutego 1796 r. Za każdym razem kaznodzieje dostali 6 florenów, nauczyciele 3, szpital 1 floren 15 groszy, dzwonnik Michaelis 6 groszy, a kasa ubogich 1 floren 9 groszy. Kwitują Orthmann, Richardi (ostatni raz w 1794 r.), Mützell (w 1796 r.), Lorek i Rostkovius.",
+ "osoby": [
+  [
+   "Landmessersch(en)",
+   "Anna Landmesser",
+   "fundatorka legatu (tu tylko w nazwie legatu)",
+   "Chojnice"
+  ],
+  [
+   "Landmesserschen",
+   "Anna Landmesser",
+   "fundatorka legatu (tu tylko w nazwie legatu)",
+   "Chojnice"
+  ],
+  [
+   "Michelis",
+   "Michaelis",
+   "dzwonnik",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Richardi",
+   "Richardi",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Mützell",
+   "Mützell",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "nauczyciel (rektor), kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "nauczyciel (konrektor), kwituje odbiór",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1793",
+  "1794",
+  "1794-03-31",
+  "1794-04-15",
+  "1795",
+  "1795-04-14",
+  "1795-04-16",
+  "1796-02-19"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Kreski, kropki i znaki powtórzenia prowadzące do kwot pominięto. Zapis dotyczy innego legatu niż tytułowy: 200 florenów Anny Landmesser. „Pro 93”, „94” i „95” to lata 1793–1795. „Mertz” zapisano skrótowo i niewyraźnie; tę samą datę podaje skan 25. „Interssen” to pisownia oryginału. W kwicie z 1795 r. brak podpisu Richardiego."
+}
