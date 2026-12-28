@@ -1,0 +1,111 @@
+{
+ "skan": 28,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "52",
+   "tekst": [
+    "vero et indubitato suo Originali de verbo",
+    "ad verbum concordare; PræConsules et Con[...]",
+    "sules Regiæ Civitatis Mariæburgensis",
+    "facta diligenti ejusdem cum Originali",
+    "collatione sub appressione consveti",
+    "Civitatis Sigilli præsentibus debitè",
+    "attestamur. Signatum Mariæburgi",
+    "in Prætorio die 8va Men(sis). Januarii",
+    "Anno Domini 1[...]49.",
+    "Jacobus Bre[...]",
+    "Secr(etari)us. mppria",
+    "Augusti III. Regis Poloniæ Rescriptum inhibitorium,",
+    "ne propolæ et vagabundæ personæ in detrimentum Civitatum",
+    "Minorum Prussiæ commercia exerceant, de A(nn)o 1748.",
+    "Num. 248."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "53",
+   "tekst": [
+    "Augustus Tertius Dei Gratia Rex Poloniæ, Magnus",
+    "Dux Lithvaniæ, Russiæ, Prussiæ, Masoviæ, Samogitiæ,",
+    "Kijoviæ, Vołhyniæ, Podoliæ, Podlachiæ, Livoniæ Smo=",
+    "lensciæ Severiæ Czerniechoviæq(ue). Nec non Hæredi=",
+    "tarius Dux Saxoniæ et Princeps Elector",
+    "Spectabiles et Famati Fideliter Nobis dilecti. Per Generalia Regni",
+    "Comitia hoc Anno Grodnæ celebranda, intensum habemus",
+    "animum, sollicitumq(ue) omnibus Patriæ necessitatibus pro Bo",
+    "no Publico subveniendi, utq(ue) Provinciæ quævis Gubernio",
+    "Nostro Commissæ Paternæ Nostræ sollicitudinis et amoris",
+    "participes fiant curamus; Proinde Statibus et Ordinibus",
+    "Terrarum Prussiæ Conventum Generalem AnteComitia=",
+    "lem pro Die IV. Mensis Septembris Graudenti ex alter=",
+    "na vice incidentem assignavimus, utquæ Fidelitates",
+    "quoq(ue) Vestræ capto in Conventibus suis particularibus",
+    "de augendâ propria utilitate Consilio ad præfatum Con=",
+    "ventum Generalem Deputatos suos Viros prudentiâ præ",
+    "ditos mittant, Præsentibus Literis Nostris compellamus",
+    "ijsdemq(ue) Fidelitates Vestras bene valere jubemus. Da",
+    "bantur. Vschovæ Die. VI Mensis, Junij",
+    "Anno Domini MDCCLII Regni vero N(ost)ri XIX Anno.",
+    "Ad Mandatum S(acr)æ Regiæ M(aies)t(a)tis",
+    "D(omi)ni N(ost)ri Cl(e)m(entissi)mi Proprium.",
+    "Adalbertus Rakouski S(acr)æ R(egi)æ M(aies)t(a)tis",
+    "Sigilli Majoris Regni Secretarius. mppria",
+    "1752"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej koniec poświadczenia odpisu: burmistrzowie i rajcy Malborka stwierdzają 8 stycznia 1749 r., że odpis zakazu Augusta III z 1748 r. (skany 26 i 27) zgadza się z oryginałem. Po prawej nowe pismo króla Augusta III, dane we Wschowie 6 czerwca 1752 r.: przed sejmem w Grodnie miasto ma wysłać deputatów na zjazd generalny stanów Prus w Grudziądzu 4 września 1752 r.; podpisał z rozkazu króla Adalbertus Rakowski.",
+ "osoby": [
+  [
+   "Augustus Tertius",
+   "Augustus Tertius",
+   "król polski, wystawca",
+   ""
+  ],
+  [
+   "Adalbertus Rakouski",
+   "Adalbertus Rakowski",
+   "sekretarz królewski pieczęci wielkiej koronnej",
+   ""
+  ],
+  [
+   "Jacobus Bre[...]",
+   "",
+   "sekretarz miasta, poświadcza odpis",
+   "Malbork"
+  ],
+  [
+   "PræConsules",
+   "",
+   "burmistrzowie, poświadczają odpis",
+   "Malbork"
+  ],
+  [
+   "Con[...]\nsules",
+   "",
+   "rajcy, poświadczają odpis",
+   "Malbork"
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Grodno",
+  "Grudziądz",
+  "Wschowa"
+ ],
+ "daty": [
+  "1748",
+  "1749-01-08",
+  "1752-06-06",
+  "1752-09-04"
+ ],
+ "uwagi": "Strona lewa zaczyna się w połowie zdania ze skanu 27. Papier pieczęci zasłania drugą cyfrę roku „1[...]49”; rok 1749 wynika z daty odpisywanego pisma. Koniec nazwiska sekretarza Malborka ginie w zszyciu; po „Bre” widać część jeszcze jednej litery. Adres pisma z karty 53 jest na skanie 29. Miejsce, dzień i miesiąc wystawienia wpisano w zostawione puste miejsca. „1752” na dole karty 53 to późniejszy dopisek ołówkiem. „utquæ” (zamiast „utque”) tak w tekście. Na tytule króla przekreślony dawny numer karty, zapewne 55."
+}

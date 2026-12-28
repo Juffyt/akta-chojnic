@@ -1,0 +1,110 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "56",
+   "tekst": [
+    "Augusti III. Regis vocatoriæ pro Conventu G(e)n(er)al[...]",
+    "Graudentin(ensi) ad C(ivi)t(a)t(e)m Conicen(sem) directæ pro An. 1752",
+    "Nro. 257.",
+    "Spectabilibus et Famatis",
+    "PræConsuli Consulibus",
+    "Totiq(ue) Magistratui atq(ue)",
+    "Communitati Civitatis",
+    "Nostræ Choyniciensis",
+    "Fideliter Nobis Dilectis",
+    "na Bidgoską.[?]",
+    "Szosta K.[?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "57",
+   "tekst": [
+    "Augustus Tertius Dei Gratia Rex Poloniæ Magnus",
+    "Dux Lithuaniæ, Russiæ, Prussiæ, Masoviæ, Samogitiæ,",
+    "Kijoviæ, Vołhyniæ, Podoliæ, Podlachiæ, Livoniæ, Smo",
+    "lensciæ, Severiæ, Czerniechoviæq(ue) necnon Hæreditarius",
+    "Dux Saxoniæ et Princeps Elector.",
+    "Spectabiles ac Famati Fidelitèr Nobis dilecti. Constat",
+    "Universis quàm intensos conatus Nostros admoveramus",
+    "studiô deducendi ad effectum præterita Regni Comitia",
+    "Cupientes Regnum hoc Regimini Nostro à Deo subje-",
+    "ctum quàm maximis provisum esse prosperitatibus. Et",
+    "quamvis memoria præteritorum dilapsorum Comitiorum",
+    "Summoperè affligat Paternum Cor Nostrum, attamen",
+    "Comitia Regni Ordinaria Sex Septimanarum Varsaviæ",
+    "celebranda pro tempore in Literis Nostris Universali-",
+    "bus præfixo ad agendum de urgentissimis Reipublicæ",
+    "negotijs, nec=non in Causa Ordinationis Ostrogiensis per",
+    "Recessum Constitutionis Anni 1677 ad decisionem toti-",
+    "us Reipublicæ reservata indiximus. Jam verò Conventui",
+    "Generali AnteComitiali Statibus et Ordinibus Terrarum",
+    "Prussiæ Diem VI. Mensis Septembris Anno MDCCLVI",
+    "Graudentini ex præscripto Alternatæ assignamus.",
+    "Proinde ut Fidelitates V(est)ræ ad præfatum Conventum",
+    "G(e)n(er)alem /: post expleta prius in particularibus Conventi",
+    "bus Officia sua :/ per Deputatos è medio sui Viros pro-",
+    "bos, prudentes, et amorem Patriæ præseferentes sese si=",
+    "stant, ibidemq(ue) bonum Commune Regni omni studio",
+    "et conatu promovere curent Easdem compellamus.",
+    "De cætero Fidelitates V(est)ras benè valere jubemus Daban",
+    "tur Kargovæ Die X. Mensis Junii Annô D(omi)ni MD",
+    "CCLVI Regni vero Nostri XXIII Annô.",
+    "Ad Mandatum S(acr)æ R(egi)æ M(aies)t(a)tis",
+    "D(omi)ni N(ost)ri Cl(e)m(entissi)mi proprium.",
+    "Antonius Sikorski S(acr)æ R(egi)æ M(aies)t(a)tis",
+    "et Sigilli R(eg)ni Secretarius",
+    "1756"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres pisma króla Augusta III do Chojnic i nota kancelaryjna: wezwanie na zjazd generalny w Grudziądzu, 1752 r. (treść na skanie 28). Po prawej nowe pismo Augusta III, dane w Kargowej 10 czerwca 1756 r.: przed sześciotygodniowym sejmem w Warszawie, który ma się zająć także sprawą ordynacji ostrogskiej, Chojnice mają wysłać deputatów na zjazd generalny stanów Prus w Grudziądzu 6 września 1756 r.; podpisał z rozkazu króla Antonius Sikorski.",
+ "osoby": [
+  [
+   "Augustus Tertius",
+   "Augustus Tertius",
+   "król polski, wystawca",
+   ""
+  ],
+  [
+   "Antonius Sikorski",
+   "Antonius Sikorski",
+   "sekretarz królewski i pieczęci koronnej",
+   ""
+  ],
+  [
+   "PræConsuli",
+   "",
+   "burmistrz, adresat",
+   "Chojnice"
+  ],
+  [
+   "Consulibus",
+   "",
+   "rajcy, adresaci",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Grudziądz",
+  "Chojnice",
+  "Warszawa",
+  "Kargowa"
+ ],
+ "daty": [
+  "1677",
+  "1752",
+  "1756-06-10",
+  "1756-09-06"
+ ],
+ "uwagi": "Kart 54 i 55 nie ma na zdjęciach. Numer 257, adres i słowa „na Bidgoską” są napisane do góry nogami względem noty; „Szosta K.” stoi pionowo przy pieczęci i jest niepewne (może „Srzoda K.”). Oba dopiski to może wskazówki dla poczty (przez Bydgoszcz). Na karcie duża pieczęć przez papier i plamy atramentu. W piśmie z karty 57 miejsce, dzień i miesiąc oraz datę zjazdu wpisano później, innym atramentem; „Kargovæ” na poprawianym miejscu. Adres tego pisma jest na skanie 30. „1756” na dole to dopisek ołówkiem. Obok numeru karty 57 przekreślony dawny numer 59."
+}
