@@ -1,0 +1,227 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "14",
+   "tekst": [
+    "[Nro] 12. | Włoki. | Dac Powinnÿ f. | gr. | Ows(a) | Maią Bÿdł(a): Kon(i) | Woł(ów) | Krow | Wÿsieli. Zÿta | Jęcz(mienia) | Owsa",
+    "Buchholc. Ma do 3 Szołtÿstw",
+    "9 włok. Do 18 gburstw 36. wÿbraniecka 1.",
+    "Do 3 Karczem 1/3 włoki. Teras są 2 Szołtÿsÿ.",
+    "1 Karczmá. 8 gburow.",
+    "Szołtÿs Halwich od włok | 4 |  |  | 4",
+    "Jakub Bonin od włok | 2 2/4 |  |  | 2 2/4",
+    "Jan Korzanki do tÿch czas pusto bÿło | 2 2/4 |  |  | 2 2/4",
+    "Z Karczemnÿch gruntow czÿnzu. |  | 3",
+    "Gburstwá. Szołtÿs Bonin od Geszki włok",
+    "ÿ Stodoły mr | 2 | 20",
+    "2. Karczmarz Reppa od Fossÿ stodoły",
+    "dobr(ey). mieszkania godnego poprawi | 2 | 20",
+    "3. Jakub Beza od Krigera pustÿch Włok | 2 | 20",
+    "4 Jakub Bezÿ bud(ynki) dobr(e). Czÿnzu od | 2 | 1 | 10 | 3 | 2 | 4 | 4 | 15 | 6 | 12",
+    "5. Matthis Buchholci bud(ynki) Karczmarz | 2 | 20",
+    "6. Jerzÿ Ladwiká bud(ynki) dobr(e). | 2 | 1 | 10 | 3 | 2 | 4 | 4 | 15 | 6 | 10",
+    "7. Ertman Rosti bud(ynki) lichego dachu | 2 | 1 | 10 | 3 | 1 |  | 2 | 7 | 1 2/4 | 1",
+    "8. Owczarz od Depki włok bez bud(ynków) | 2 | 20",
+    "9. Borkenhagi włoki bez bud(ynków) má Hel-",
+    "wlinkj[?] | 2 | 20",
+    "10. Michal Templiná bud(ynki) mr. | 2 | 1 | 10 | 3 | 2 |  | 3 | 6 | 1 | 1",
+    "11. Stephen Templiná rolia od X(iężny) Jm(ości)",
+    "poddanim do 2 lat nadaná | 2",
+    "12. Marcin Didrichi bud(ynki) mr. | 2 | 1 | 10 | 3 | 1 | 2 |  | 12 | 4 | 8",
+    "13. Jerzÿ Templiná rolia pustá | 2",
+    "14. Jerzÿ Freienwolta rolią X(iężna) Jm(ość)",
+    "gburom ieszcze na rok zazÿc nadała | 2",
+    "15 Pawel Labencÿ bud(ynki) dobrÿ | 2 | 1 | 10 | 3 | 2 |  | 1 | 8 | 3 | 2",
+    "16. Krÿsztof Flemingá pustki | 2",
+    "17. Pawel Ditmeri bud(ynki) mr | 2 | 1 | 10 | 3 |  | 4 | 3 | 18 | 4 | 10",
+    "18 Jakub Rubarti | 2 | 1 | 10 | 3 |  | 2 | 1 | 7 | 1 | 1",
+    "Wÿbranieckiá włoká 1, |  |  | 20",
+    "Krawieckiá chałupká na",
+    "Wsÿ wolná.",
+    "Michał Greler. ma chalupę ná",
+    "Wsÿ Szarwarkuie, Nic czÿnzu dáie.",
+    "Pawel Hedlinger od chałupÿ |  | 10",
+    "Piotr Briszowi wdowá od",
+    "chałupÿ |  | 1 | 15",
+    "Kowal czÿnzu ÿ Węgielnego |  | 4",
+    "Wisznie tego roku wÿdali",
+    "Summa | 45 | 149 | 25 | 33 | 10 | 18 | 18 | 88 | 26 2/4 | 45"
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Buchholc w 1665 roku: trzy sołectwa i ośmiu gburów na 18 gburstw. Księżna pozwoliła poddanym przez rok lub dwa używać pustych ról. We wsi są też krawiec, kowal i owczarz.",
+ "osoby": [
+  [
+   "Halwich",
+   "Halwich",
+   "sołtys",
+   "Buchholc"
+  ],
+  [
+   "Jakub Bonin",
+   "Jakub Bonin",
+   "sołtys",
+   "Buchholc"
+  ],
+  [
+   "Jan Korzanki",
+   "Jan Korzank",
+   "sołtys",
+   "Buchholc"
+  ],
+  [
+   "Geszki",
+   "Geszk",
+   "dawny gbur",
+   "Buchholc"
+  ],
+  [
+   "Reppa",
+   "Repp",
+   "karczmarz",
+   "Buchholc"
+  ],
+  [
+   "Fossÿ",
+   "Foss",
+   "dawny gbur",
+   "Buchholc"
+  ],
+  [
+   "Jakub Beza",
+   "Jakub Bez",
+   "trzyma puste gburstwo",
+   "Buchholc"
+  ],
+  [
+   "Krigera",
+   "Kriger",
+   "dawny gbur",
+   "Buchholc"
+  ],
+  [
+   "Jakub Bezÿ",
+   "Jakub Bez",
+   "gbur",
+   "Buchholc"
+  ],
+  [
+   "Matthis Buchholci",
+   "Maciej Buchholc",
+   "dawny gbur",
+   "Buchholc"
+  ],
+  [
+   "Jerzÿ Ladwiká",
+   "Jerzy Ladwik",
+   "gbur",
+   "Buchholc"
+  ],
+  [
+   "Ertman Rosti",
+   "Ertman Rost",
+   "gbur",
+   "Buchholc"
+  ],
+  [
+   "Depki",
+   "Depk",
+   "dawny gbur",
+   "Buchholc"
+  ],
+  [
+   "Borkenhagi",
+   "Borkenhagen",
+   "dawny gbur",
+   "Buchholc"
+  ],
+  [
+   "Michal Templiná",
+   "Michał Templin",
+   "gbur",
+   "Buchholc"
+  ],
+  [
+   "Stephen Templiná",
+   "Stefan Templin",
+   "dawny gbur",
+   "Buchholc"
+  ],
+  [
+   "Marcin Didrichi",
+   "Marcin Didrich",
+   "gbur",
+   "Buchholc"
+  ],
+  [
+   "Jerzÿ Templiná",
+   "Jerzy Templin",
+   "dawny gbur, pustka",
+   "Buchholc"
+  ],
+  [
+   "Jerzÿ Freienwolta",
+   "Jerzy Freienwolt",
+   "dawny gbur",
+   "Buchholc"
+  ],
+  [
+   "Pawel Labencÿ",
+   "Paweł Labenz",
+   "gbur",
+   "Buchholc"
+  ],
+  [
+   "Krÿsztof Flemingá",
+   "Krzysztof Fleming",
+   "dawny gbur, pustka",
+   "Buchholc"
+  ],
+  [
+   "Pawel Ditmeri",
+   "Paweł Ditmer",
+   "gbur",
+   "Buchholc"
+  ],
+  [
+   "Jakub Rubarti",
+   "Jakub Rubart",
+   "gbur",
+   "Buchholc"
+  ],
+  [
+   "Michał Greler",
+   "Michał Greler",
+   "chałupnik",
+   "Buchholc"
+  ],
+  [
+   "Pawel Hedlinger",
+   "Paweł Hedlinger",
+   "chałupnik",
+   "Buchholc"
+  ],
+  [
+   "Piotr Briszowi",
+   "Piotr Brisz",
+   "zmarły, jego wdowa płaci od chałupy",
+   "Buchholc"
+  ]
+ ],
+ "miejsca": [
+  ""
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Drugi egzemplarz tego samego arkusza: skan 67. Wołów pisarz policzył 18, z wierszy 16; pozostałe sumy się zgadzają. Nr 3 dopisany później ciasno między wierszami. Przy nr 9 nazwisko „Helwlinkj” niepewne, w drugim egzemplarzu poprawione na „Hedkriger”. Dzisiejsza nazwa wsi do potwierdzenia (może Bukowo Człuchowskie)."
+}

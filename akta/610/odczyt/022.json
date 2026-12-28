@@ -1,0 +1,73 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "20",
+   "tekst": [
+    "[Nro] 18. | Powinnÿ f. | gr",
+    "Landek Nie ma włok ani osiadłosci gburskieÿ, locowanÿ",
+    "na nasczÿstim gruncie ex antiquo Szołtÿs 1. 19 Rzemięslni-",
+    "kow ÿ Ogrodnikow. Teras iest Szołtÿs, 10 Rzemieslnikow.",
+    "3. Karczmÿ. 19 Ogrodnÿtwo:",
+    "Szołtÿs Ertman Golnik daie czÿnzu od czła in Summa. | 26",
+    "Karczmarz Ernst. Walk czÿnzu 1 f. 10 gr. od sztuki",
+    "roli 2 f. 20 gr. | 4",
+    "Michal Karow czÿnzu | 1 | 10",
+    "Dauid. Giezé czÿnzu 40 gr. od roli ÿ Łąk. 6 f. 20 gr. | 8",
+    "Z roli Barkrieÿ[?] nazwaneÿ cała Wies zdawna daie. | 20",
+    "Rzemięsnicÿ Num(ero). 10. Kazdÿ Szarwarkowego daie",
+    "6 f. á czÿnzu 1 f. facit | 70",
+    "Ogrodnikow 19 Kazdÿ czÿnzu z domow płacÿ po 2 f. 12 gr.",
+    "Tilko ieden od Łąki 24 gr. facit Summa od tilie",
+    "Ogrodnikow w teÿ tam Wsÿ | 46 | 12",
+    "W starÿch Regestrach znaÿduie się. ze od Rÿbitw",
+    "na Stawie Młÿnarskim kazdÿ 15 gr. Teraznieÿ-",
+    "szÿ Obiwatelie mowią ze po 24 gr. dawano. Tera-",
+    "znieÿszego roku Nie naięte.",
+    "Summa | 175 | 22"
+   ]
+  }
+ ],
+ "streszczenie": "Lędyczek (niem. Landeck) w 1665 roku: osada bez włók i gburów, za to z sołtysem, trzema karczmarzami, dziesięcioma rzemieślnikami i 19 ogrodnikami. Sołtys Ertman Golnik płaci 26 zł z cła. Rybołówstwa na stawie młyńskim w tym roku nikt nie wynajął.",
+ "osoby": [
+  [
+   "Ertman Golnik",
+   "Ertman Golnik",
+   "sołtys",
+   "Lędyczek"
+  ],
+  [
+   "Ernst. Walk",
+   "Ernst Walk",
+   "karczmarz",
+   "Lędyczek"
+  ],
+  [
+   "Michal Karow",
+   "Michał Karow",
+   "karczmarz",
+   "Lędyczek"
+  ],
+  [
+   "Dauid. Giezé",
+   "Dawid Gieze",
+   "karczmarz",
+   "Lędyczek"
+  ]
+ ],
+ "miejsca": [
+  "Lędyczek"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Suma się zgadza. Nazwa roli „Barkrieÿ” odczytana niepewnie. Przy liczbie „2 f. 12 gr.” rachunek (19 osób i 24 gr) daje dokładnie 46 zł 12 gr."
+}
