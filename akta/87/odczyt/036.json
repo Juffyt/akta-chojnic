@@ -1,0 +1,235 @@
+{
+ "skan": 36,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "64",
+   "tekst": [
+    "Anno 1737",
+    "Kornen Hauß",
+    "Term: S Burchardi sind die Intressen Von Ehrb Elias",
+    "stehen des Capital fl 200 Ausgetheilet fl 12 wegen",
+    "Ehrb Joan Michael Eilerten stelle bleibet außgesetzt | fl | gl",
+    "Denn beÿden Hl Predigern | 6 |",
+    "Denn Hl Schul Collegen | 2 |",
+    "~~[...]~~ {[...]} Hospital. Armen. | 1 |",
+    "Fr: Schaasin[?] | — | 12",
+    "Zertnerin | — | 12",
+    "Fr: Pichnerin | — | 6",
+    "Düringsche 6 gl – Ambros Buchholtzsche 6 gl | — | 12",
+    "Die alte bettel Viogtsche 3 gl der jtzige bettel Viogt 3 gl | — | 6",
+    "Die alte Eva 3 gl Thomsche 3 gl | — | 6",
+    "Anna Sichin 6 gl der alte Jochum 6 gl | — | 12",
+    "Maria Schlichtinsche | — | 6",
+    "Susanna Hinsin | — | 6",
+    "Kirbachs Weise Si: Peter | — | 6",
+    "Anna Heydmannin | — | 3",
+    "Denn Dienern Lauff Geld | — | 3",
+    "Sum(m)a | 12 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Ao 1738",
+    "T: S. Burchardi",
+    "Intress f: 3",
+    "Sind die Intressen des Weÿland Seel. Burchard Bucholtzen",
+    "Testament Auf[?] Ehrb: Mstr: Elias Korn Hause stehendes Cap: f 200 „ —",
+    "Nachfolgenden die Intressen f 12 eingetheilet",
+    "Wegen Ehrb: Mstr: Johan Michael Elert stelle bleibet ausgesetzet | frl[?]: | glr:",
+    "Beÿden HHr: Prädigern empfangen | 6 | —",
+    "dHr: Schuel Collegen | 2 | —",
+    "Unseren Evangelisen Lutherischen Hosspithahl | 1 | —",
+    "Frd[?]: Wittibten Kundin | 1 | —",
+    "Fr: Wittibten Schnasin | — | 15",
+    "Fr: Witt: Pichnerin | — | 6",
+    "Fr: Witt: Schlunckin | — | 3",
+    "Fr: Witt: Anna Heÿdmanin | — | 3",
+    "Fr: Wittib. Schlichtingsche | — | 3",
+    "Fr. Wittibte Susanna Hinsin | — | 3",
+    "Fr: Witt: Anna Sichin | — | 3",
+    "der Alten Dorten | — | 3",
+    "dem Alten Jochem | — | 3",
+    "Kierbachs Weÿsen | — | 6",
+    "dem Glockner Vor seine Bemühung | — | 6",
+    "dem bettel Voigt | — | 3",
+    "An gaßen Arm | — | 3",
+    "Sum(m)a frl[?]: | 12 | —"
+   ]
+  }
+ ],
+ "streszczenie": "Listy podziału 12 florenów odsetek z legatu Burchardta Bucholtza za 1737 i 1738 r. Na domu Eliasa Korna stoi kapitał 200 florenów. Drugi dłużnik, Johann Michael Ehlert, w obu latach nie zapłacił. Pieniądze dostali kaznodzieje, nauczyciele, szpital, wdowy, sieroty, słudzy i ubodzy.",
+ "osoby": [
+  [
+   "Elias",
+   "Elias Korn",
+   "dłużnik, na jego domu stoi kapitał 200 florenów (nazwisko „Kornen” na marginesie)",
+   ""
+  ],
+  [
+   "Joan Michael Eilerten",
+   "Johann Michael Ehlert",
+   "dłużnik, który nie zapłacił odsetek",
+   ""
+  ],
+  [
+   "Schaasin[?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zertnerin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pichnerin",
+   "Pichner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Düringsche",
+   "Dirring",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambros Buchholtzsche",
+   "Bucholtz",
+   "żona lub wdowa po Ambrosie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Die alte Eva",
+   "",
+   "stara kobieta znana z imienia, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Thomsche",
+   "Thom",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Sichin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jochum",
+   "",
+   "stary ubogi znany z imienia, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Maria Schlichtinsche",
+   "Maria Schlichting",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Susanna Hinsin",
+   "Susanna Hintz",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kirbachs Weise Si: Peter",
+   "Simon Peter Kirbach",
+   "sierota, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Anna Heydmannin",
+   "Anna Heidmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Burchard Bucholtzen",
+   "Burchardt Bucholtz",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "majster, dłużnik, na jego domu stoi kapitał 200 florenów",
+   ""
+  ],
+  [
+   "Johan Michael Elert",
+   "Johann Michael Ehlert",
+   "majster, dłużnik, który nie zapłacił odsetek",
+   ""
+  ],
+  [
+   "Kundin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schnasin",
+   "Schnase",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlunckin",
+   "Schlunck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Heÿdmanin",
+   "Anna Heidmann",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlichtingsche",
+   "Schlichting",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dorten",
+   "",
+   "stara kobieta znana z imienia (Dorota), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jochem",
+   "",
+   "stary ubogi znany z imienia, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Kierbachs Weÿsen",
+   "Kirbach",
+   "sieroty, obdarowane z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1737",
+  "1738"
+ ],
+ "uwagi": "Dopiski z lewego marginesu są na początku strony. Kreski i kropki prowadzące do kwot pominięto. Na lewej stronie „Kornen Hauß” na marginesie łączy się z końcem pierwszego wiersza („Elias”). Pierwsze słowo w wierszu szpitala jest skreślone i zamazane, a dopisek nad nim nieczytelny. W „Schaasin” nie widać „n”, zapewne „Schnaasin”. Pisownia „Viogt” tak w rękopisie. Na prawej stronie słowo „Auf” poprawione i zamazane, numeru karty nie da się odczytać. Suma listy zgadza się z pozycjami (1 floren = 30 groszy). Przy scalaniu jednostki: przy niepewnym zapisie „Schaasin[?]” forma ujednolicona usunięta (zapewne Schnase)."
+}
