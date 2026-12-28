@@ -1,0 +1,202 @@
+{
+ "skan": 71,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "135",
+   "tekst": [
+    "[W]yr burgermeyster vnnd Roth man der konigkl(iche)n Stad Chonicz",
+    "thundt kundt yderme(n)nigklich kegenwertigen vnnd kunfftigenn",
+    "so dyse schrifft sehen . horenn . oder lesenn . das ym 1 5 3 3",
+    "am sontage ~~S[...]~~ {quinquagesime [?]} erschynne(n) vnnd vor vnns komme(n) seyn",
+    "yn siczendem Rothe . der vorsichtige von eyne(m) . vnnd",
+    "am anderenn habenn dy selbenn bey den teylen",
+    "mit gesunt yres leybes synnen vnnd vornu(n)fft . mit wolbedochtem",
+    "gemutthe . vor vnns offentlichenn vorlantbart vnnd bekannt",
+    "{Brose alde}",
+    "Wyr burgermeyst(er) vnnd Rathma(n) der ko: Stadt",
+    "Conicz thunn kundt vnnd offenbar yderme(n)nig",
+    "lich kegenwertigenn vnnd kunfftigenn so dyse schrifft . sehenn",
+    "horenn ader lesenn das ym iore 1 . 5 . 3 . 3 . am tage palmar(um)",
+    "erschynne(n) vnnd vor vns komme(n) seyndt der vorsichtige Ambro",
+    "se alde vonn eynne(m) teyle . vnnd vom ander(n) der vorsichtige",
+    "{[Ca]spar [sch]midt von wegen}",
+    "Matthias schmidt ~~haben~~ ynn got vorscheydenn {aldo bekant} das ynn etliche(n)",
+    "vorgangenn iorenn der vorsichtige Brose Alde von gedochtem",
+    "Matthias schmidt ey hausz gekoufft hot am rynnge zwys",
+    "chenn lorencz Eymermacher vnnd Brose harder gelegenn",
+    "noch laut vnnd ynhalt yrer auszgeschnittenn zedel wel",
+    "che doruber hattenn vorfassenn lossenn vor 1 5 0 m(a)r(k) gutter",
+    "ganghafftiger preuscher muncze vnnd zal . Solchs haus",
+    "vnnd hoff . mit seynne(n) eyngengenn vnnd ausgengenn",
+    "vnnd aller zugehorunge . obgemelter Caspar Schmidt vo(n)",
+    "wegenn Matthis schmidt Toma Balau vnnd Tomas lyndau",
+    "genugsamlicher bezalunge dem gemeltenn Brose alde",
+    "angericht [?] vnnd genuget gedancket habenn . Vnnd wyr",
+    "zu solchem kauff vnnserenn wyllenn vorgunnet bewerst [?]",
+    "vnd bestetiget habenn vnd auff das obgenanter Caspar schmidt",
+    "ynn namen vnnd von wegen Mathis schmidt vorstorben",
+    "ynn frey gesagt hot vor alle anspruche vnnd nochmanung(e)",
+    "bey seynner treu vnnd ehre Das zu worem vrkundt",
+    "vnd zeugnisz habenn solchem auffrichtigenn kauffhan",
+    "del yn der Stadtbuch vorfassenn vnnd vorzeychenn lossen",
+    "geschenn yn vnser gemeynne(n) Roths vorsamelunge 1533",
+    "am tage wy obenn"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "136",
+   "tekst": [
+    "{Caspar bursze}",
+    "Weyssentlich ist eynem Ersame(n) Rot . ko . Stadt Conicz",
+    "kegenwertigk vnnd kunfftigk das ynn vnser gemeynner Roths",
+    "vorsamlunge erschynne(n) ist der vorsichtige Caspar burse an",
+    "eynem . am andern teyle dy tugentsamme",
+    "1 5 3 3 {Lenhart neudanck}",
+    "{ko: Stadt ko:}",
+    "Jtem Weyssentlich ist es eynne(m) Ersame(n) Roth das ~~der~~",
+    "leonart neudanck genugsam : zalungenn geschenn yst",
+    "vor seyn antheyl noch lauth vnnd ynnhalt der ausz",
+    "geschnittenn zedel Sontags Rogacionum . 1 . 5 . 3 . 3 .",
+    "{Hans Gersz}",
+    "Jtem Weyssentlich ist es eynem ersame(n) Roth . ko : Stadt",
+    "Conicz das der erwyrdige her paul ynn got vorstor",
+    "benn vorkaufft . hot seyn haus . vnnd hoff mit aller",
+    "zugehorunge denn Ersame(n) hans Gerse gelegenn",
+    "zwyschenn michel Selle . vnnd vrban labancz [?]",
+    "vor hundert vnnd xxx m(a)r(k) .. hot ym auch",
+    "gedancket an seynem leczstenn abscheydenn genugsamer",
+    "zalunge . gangkhafftiger preuscher zal vnnd muncze",
+    "ynn kegenwertigkayt des achtbarnn her Andree Terbach [?]",
+    "Jacob drab [?] Cristoff Reynicke stadt kemerer vnnd",
+    "her Gregers . auch ym vorsprochenn bey gutter",
+    "vornunfft vor alle anspruche . vor sich vnnd alle",
+    "seyne nochkomlinge Actum Petri & pauli",
+    "1 5 3 3"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej niedokończony formularz z pustymi miejscami na nazwiska oraz wpis z Niedzieli Palmowej 1533: Brose Alde kupił przed laty od zmarłego Matthiasa Schmidta dom przy rynku między Lorenczem Eymermacherem a Brosem Harderem za 150 grzywien, a Caspar Schmidt w imieniu zmarłego potwierdza zapłatę i zwalnia kupującego z roszczeń. Po prawej urwany początek wpisu Caspara Bursze, potwierdzenie, że Leonart Neudanck dostał swoją część, oraz sprzedaż domu przez zmarłego już księdza (her) Paula Hansowi Gerse za 130 grzywien, przy świadkach z rady.",
+ "osoby": [
+  [
+   "Brose alde",
+   "Ambrosius Alde",
+   "kupujący dom przy rynku",
+   "Chojnice"
+  ],
+  [
+   "Matthias schmidt",
+   "Matthias Schmidt",
+   "zmarły, sprzedał dom przy rynku",
+   "Chojnice"
+  ],
+  [
+   "Caspar Schmidt",
+   "Caspar Schmidt",
+   "występuje w imieniu zmarłego Matthiasa Schmidta",
+   "Chojnice"
+  ],
+  [
+   "lorencz Eymermacher",
+   "Lorencz Eymermacher",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Brose harder",
+   "Brose Harder",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Toma Balau",
+   "Thomas Balaw",
+   "wymieniony przy zapłacie za dom",
+   "Chojnice"
+  ],
+  [
+   "Tomas lyndau",
+   "Thomas Lindow",
+   "wymieniony przy zapłacie za dom",
+   "Chojnice"
+  ],
+  [
+   "Caspar bursze",
+   "Caspar Bursze",
+   "strona urwanego wpisu",
+   "Chojnice"
+  ],
+  [
+   "leonart neudanck",
+   "Lenhart Neudanck",
+   "otrzymał swoją część",
+   "Chojnice"
+  ],
+  [
+   "her paul",
+   "",
+   "zmarły, sprzedał dom Hansowi Gerse; zapewne duchowny",
+   "Chojnice"
+  ],
+  [
+   "hans Gerse",
+   "Hans Gerse",
+   "kupujący dom",
+   "Chojnice"
+  ],
+  [
+   "michel Selle",
+   "Michel Selle",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "vrban labancz [?]",
+   "",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Andree Terbach [?]",
+   "",
+   "świadek",
+   "Chojnice"
+  ],
+  [
+   "Jacob drab [?]",
+   "",
+   "świadek",
+   "Chojnice"
+  ],
+  [
+   "Cristoff Reynicke",
+   "Cristoff Reynicke",
+   "kamlarz miejski, świadek",
+   "Chojnice"
+  ],
+  [
+   "her Gregers",
+   "",
+   "świadek",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1533",
+  "1533-04-06",
+  "1533-05-18",
+  "1533-06-29"
+ ],
+ "uwagi": "Strony mają numery 135 i 136 stemplem, ołówkiem 134 i 135; na prawej jest jeszcze skreślone 137 [?]. Wielkanoc 1533 była 13 kwietnia, stąd Niedziela Palmowa to 6 kwietnia, a niedziela Rogationum to 18 maja; Piotra i Pawła to 29 czerwca. Pierwszy wpis po lewej jest przekreślony pętlami, a w miejscach nazwisk (po „vorsichtige” i na początku następnego wiersza) zostawiono puste miejsca. Nazwa niedzieli dopisana nad skreślonym słowem jest niepewna, gdyby to była Quinquagesima, wypadałaby 23 lutego. Słowa „Caspar schmidt von wegen” stoją na lewym marginesie, ich początek jest ucięty. Wpis Caspara Bursze urywa się po „tugentsamme”. Dopisek „ko: Stadt ko:” stoi pod nagłówkiem Neudancka. „Hans Gersz” i „Gerse” to ta sama osoba. Jacob drab to zapewne „Jacob Draw” ze skanu 69, a Gregers zapewne Greger Reynicke, ale tekst tego nie mówi. „Brose alde” i „Ambrose alde” to ta sama osoba. „Lyndau” ujednolicono do formy Lindow z innych skanów. Niepewne: „labancz”, „Terbach”, „angericht”, „bewerst”."
+}
