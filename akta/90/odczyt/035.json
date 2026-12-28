@@ -1,0 +1,120 @@
+{
+ "skan": 35,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "66",
+   "tekst": [
+    "Confirmatio Electionis Con-",
+    "sularis",
+    "1739",
+    "No 217."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "67",
+   "tekst": [
+    "{1741}",
+    "Generose Domine",
+    "Domine observandissime.",
+    "Divino qvodam fato accidit, ut nonnulla membra Collegij nostri",
+    "Consularis acerba eriperentur nobis morte. Vacantia proinde",
+    "loca supplevimus et invocato Sanctissimo Dei nomine Specta",
+    "biles Davidum Mosanski, Fridericum Wilhelmum",
+    "Hilleij et Joannem Albertum Klevert in Consule[...]",
+    "elegimus. Sunt vero ad præsens in ordine nostro Consulari Sp[...]",
+    "ctabiles et Consultissimi Domini",
+    "Dominus Martinus Kohls Præconsul et Præses",
+    "Dominus Joannes Wolff Præconsul et Vice-Præses",
+    "Dominus Joannes Matthias Lesse Præconsul.",
+    "Locus Camerarij vacat.",
+    "Dominus Joannes Spielman Vice-Camerarius",
+    "Dominus Michael Kuppisch Consul",
+    "Dominus David Mosanski Consul",
+    "Dominus Fridericus Wilhelmus Hilleij Consul",
+    "Dominus Joannes Albertus Klevert Consul",
+    "Dominus Georgius Lesse Judex.",
+    "Præsentem itaq(ue) Electionem rite ac decenter peractam ut G(e)n(er)osa",
+    "Sua Dominatio vigore muneris sui Surrogatialis nomine Cel[...]",
+    "sissimæ Principis Annæ de Sanguszkie Radziwillowa"
+   ]
+  }
+ ],
+ "streszczenie": "Rada Chojnic zawiadamia surogatora człuchowskiego (list z 13 lutego 1741 r., data na skanie 36), że na miejsca zmarłych wybrała rajcami Davida Mosanskiego, Fridericusa Wilhelmusa Hilleya i Joannesa Albertusa Kleverta. Skład rady: burmistrz i prezydent Martinus Kohls, burmistrz i wiceprezydent Joannes Wolff, burmistrz Joannes Matthias Lesse, miejsce kamlarza wolne, wicekamlarz Joannes Spielman, rajcy Kuppisch, Mosanski, Hilley i Klevert, sędzia Georgius Lesse. Na lewej stronie notatka o zatwierdzeniu wyboru z 1739 r.",
+ "osoby": [
+  [
+   "Martinus Kohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, wymieniony w składzie rady",
+   "Chojnice"
+  ],
+  [
+   "Joannes Wolff",
+   "Joann Wolff",
+   "burmistrz i wiceprezydent, wymieniony w składzie rady",
+   "Chojnice"
+  ],
+  [
+   "Joannes Matthias Lesse",
+   "Joann Matthias Lesse",
+   "burmistrz, wymieniony w składzie rady",
+   "Chojnice"
+  ],
+  [
+   "Joannes Spielman",
+   "Johan Spielman",
+   "wicekamlarz, wymieniony w składzie rady",
+   "Chojnice"
+  ],
+  [
+   "Michael Kuppisch",
+   "Michäel Kuppisch",
+   "rajca, wymieniony w składzie rady",
+   "Chojnice"
+  ],
+  [
+   "David Mosanski",
+   "David Mozanski",
+   "rajca, nowo wybrany",
+   "Chojnice"
+  ],
+  [
+   "Fridericus Wilhelmus Hilleij",
+   "Fridericus Wilhelmus Hilley",
+   "rajca, nowo wybrany",
+   "Chojnice"
+  ],
+  [
+   "Joannes Albertus Klevert",
+   "Joannes Albertus Klewert",
+   "rajca, nowo wybrany",
+   "Chojnice"
+  ],
+  [
+   "Georgius Lesse",
+   "George Lesse",
+   "sędzia, wymieniony w składzie rady",
+   "Chojnice"
+  ],
+  [
+   "Annæ de Sanguszkie Radziwillowa",
+   "Anna Radziwiłł",
+   "księżna; w jej imieniu ma być zatwierdzony wybór",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1739",
+  "1741-02-13"
+ ],
+ "uwagi": "Pismo kończy się w środku zdania; ciąg dalszy z datą (13 lutego 1741 r.) i zatwierdzenie są na skanie 36, stamtąd wzięto datę. Notatka na lewej stronie leży na odwrocie zatwierdzenia z 1739 r. (skan 34). Nazwy miasta i starostwa na tej stronie nie padają, dlatego nie ma ich w miejscach. Prawy brzeg karty 67 ucięty na zdjęciu, brakuje pojedynczych liter. Rok 1741 u góry to późniejszy dopisek ołówkiem; obok skreślony starszy numer 73. Forma „David Mozanski” według jednostek 32 i 68; pozostałe formy według księgi obywateli (jednostka 32). W słowie „Vacantia” litera „t” jest poprawiana, możliwe też „Vacanthia”. Fridericus Hilley występuje jako rajca także w jednostce 79."
+}

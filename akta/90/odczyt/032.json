@@ -1,0 +1,66 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "60",
+   "tekst": [
+    "Principis Annæ de Sanguszkie Radziwiłłowa, Supr[...]",
+    "Cancellariæ Magni Ducatus Lithvaniæ, tanqvam Capitane[...]",
+    "Człuchoviensis, Dominæ nostræ gratiosissimæ, confirmare [...]",
+    "probare et ratificare velit, perobservanter rogamus et felicissi[...]",
+    "qvævis animitus apprecamur. Dab(antur) Conicij die 18. mensis Februa[...]",
+    "Anno 1738.",
+    "Generosæ Suæ Dominat[...]",
+    "Domini observandissi[...]",
+    "[...]d officia addictissimi",
+    "Præconsules et Consules",
+    "Regiæ Civitatis Conicensi[...]",
+    "Electionem Spectabilis Mag[...]tratûs prærecensitam et talit[...]",
+    "mihi porrectam, authoritate officii mei Surrogatialis Cap(ita)n[...]",
+    "Człuchoviensis, Nomine Celsissimæ Principissæ de Sanguszk[...]",
+    "Radziwiłłowa, Supremæ Cancellariæ Magni Ducatûs Lith[...]",
+    "niæ, Confirmo, approbo, et Ratifico præsentibus. omnemq(ue)",
+    "Divinam apprecor benedictionem. Datt(u)m in Arce Człucho[...]",
+    "viensi d(ie) 18.[?] Mensis Febr(uarii) Anno D(omi)ni 1738.vo",
+    "Georgius Henricu[...]",
+    "[...] Colbnitz Swiniarsk[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "61",
+   "tekst": []
+  }
+ ],
+ "streszczenie": "Dokończenie listu rady Chojnic ze skanu 31: rada prosi surogatora o zatwierdzenie wyboru w imieniu księżnej Anny z Sanguszków Radziwiłłowej, kanclerzyny wielkiej litewskiej i starościny człuchowskiej (Chojnice, 18 lutego 1738 r.). Pod spodem surogator człuchowski Georgius Henricus de Colbnitz Swiniarski zatwierdza przedstawiony wybór na zamku w Człuchowie, w lutym 1738 r. (dzień zapewne także 18).",
+ "osoby": [
+  [
+   "Annæ de Sanguszkie Radziwiłłowa",
+   "Anna Radziwiłł",
+   "księżna, kanclerzyna wielka litewska, starościna człuchowska; w jej imieniu zatwierdzono wybór",
+   ""
+  ],
+  [
+   "Georgius Henricu[...]\n[...] Colbnitz Swiniarsk[...]",
+   "Georgius Henricus de Colbnitz Swiniarski",
+   "surogator człuchowski, zatwierdził wybór",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1738-02-18"
+ ],
+ "uwagi": "Początek listu i lista wybranych są na skanie 31. Końce wierszy giną w oprawie; w 3. wierszu ginie zapewne „ap-” (approbare). Papier pieczęci miejskiej zasłania koniec słów „Dominationis” i „observandissimi”, początek „ad” oraz środek słowa „Magistratûs”; papier pieczęci surogatora zasłania zapewne „de” przed „Colbnitz”. Końcówki nazwiska i imienia surogatora uzupełnia skan 34. Dzień w dacie zatwierdzenia poprawiany i zalany atramentem, czytany jako 18 zgodnie z datą listu. Pod podpisem parafa. Karta 61 (strona prawa) pusta, z przebiciem pieczęci i skreślonym starszym numerem 67."
+}

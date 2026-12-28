@@ -1,0 +1,58 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "64",
+   "tekst": [
+    "Electionem Spectabilis Magistratûs prærecensita[...]",
+    "et taliter mihi porrectam, authoritate Officij",
+    "mei Surrogatialis, nomine Celsissimæ Principiss[...]",
+    "de Sanguszke Radziwiłłowa Supremæ Cancellari[...]",
+    "Magni Ducatûs Lithvaniæ, Capitaneæ Capitan[...]",
+    "„atûs Człuchoviensis, Confirmo, approbo, et rat[...]",
+    "„fico præsentibus, omnemq(ue) Divinam appreco[...]",
+    "benedictionem. Datt(u)m in Arce Człuchoviens[...]",
+    "d(ie) 16 Mensis Febr(uarii) Anno D(omi)ni 1739no",
+    "Georgius Henricus de Col[...]",
+    "Swiniarski Surrogat[...]",
+    "Judex Capitaneatûs Czł[...]",
+    "Choviensis. mpp"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "65",
+   "tekst": []
+  }
+ ],
+ "streszczenie": "Georgius Henricus de Colbnitz Swiniarski, sędzia surogator starostwa człuchowskiego, zatwierdza na zamku w Człuchowie 16 lutego 1739 r. wybór władz Chojnic (lista na skanie 33). Działa w imieniu księżnej z Sanguszków Radziwiłłowej, kanclerzyny wielkiej litewskiej i starościny człuchowskiej.",
+ "osoby": [
+  [
+   "de Sanguszke Radziwiłłowa",
+   "Anna Radziwiłł",
+   "księżna, kanclerzyna wielka litewska, starościna człuchowska; w jej imieniu zatwierdzono wybór",
+   ""
+  ],
+  [
+   "Georgius Henricus de Col[...]\nSwiniarski",
+   "Georgius Henricus de Colbnitz Swiniarski",
+   "sędzia surogator człuchowski, zatwierdził wybór",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1739-02-16"
+ ],
+ "uwagi": "Zatwierdzenie napisane na odwrocie listu rady ze skanu 33, tam jest lista wybranych. Pismo nie wymienia nazwy Chojnic ani imienia księżnej; imię (Anna) podaje skan 33. Końce wierszy giną w oprawie; „Colbnitz” uzupełniono według skanów 32 i 33. Znaki „ na początku dwóch wierszy to znaki przeniesienia wyrazu. Obok podpisu resztki pokruszonej pieczęci lakowej. Karta 65 (strona prawa) pusta, ze skreślonym starszym numerem 71."
+}

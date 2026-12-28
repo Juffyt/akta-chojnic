@@ -1,0 +1,113 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "58",
+   "tekst": [
+    "Geor(gii) Henr(ici) de Colbnitz Swiniarski Confirmatio",
+    "Electionis Consularis in Ci(vi)t(a)te Conicens(i)",
+    "A(nn)o 1736.",
+    "N(umer)o 201."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "59",
+   "tekst": [
+    "Generose Domine.",
+    "Domine observandissime",
+    "Divino qvodam fato accidit, ut nonnulla membra Collegij nostri Con-",
+    "sularis acerba eriperentur nobis morte. Vacantia proinde loca supple-",
+    "vimus, et invocato Sanctissimo DEI nomine Spectabiles Joannem",
+    "Spielman, Joannem Fridericum Pechbrenner et Jacobum Tietz",
+    "in Consules, Georgium Less in Judicem hujus Civitatis elegimus.",
+    "Sunt vero, ad præsens in Ordine nostro Consulari Spectabiles, et",
+    "Consultissimi Domini.",
+    "D(omi)nus Martinus Kohls, Præconsul et Præses",
+    "D(omi)nus Joannes Wolff {Præconsul} et Vice Præses.",
+    "Tertius locus Præ-Consulis vacat.",
+    "D(omi)nus Joannes Matthias Lesse Camerarius.",
+    "D(omi)nus Isaacus Godofridus Goedtke, Vice-Camerarius.",
+    "D(omi)nus Joannes Spielman Consul.",
+    "D(omi)nus Joannes Fridericus Pechbrenner Consul.",
+    "D(omi)nus Jacobus Tietz Consul.",
+    "D(omi)nus Georgius Less. Judex.",
+    "Præsentem itaq(ue) Electionem rite ac decenter peractam ut G(e)n(er)osa Sua",
+    "Dominatio vigore muneris sui Surrogatialis, nomine Celsissimæ"
+   ]
+  }
+ ],
+ "streszczenie": "Rada Chojnic pisze do surogatora człuchowskiego (list z 18 lutego 1738 r., data na skanie 32): na miejsca zmarłych wybrano rajcami Joannesa Spielmana, Joannesa Fridericusa Pechbrennera i Jacobusa Tietza, a sędzią Georgiusa Lessego. Skład rady: burmistrz i prezydent Martinus Kohls, burmistrz i wiceprezydent Joannes Wolff, trzecie miejsce burmistrza wolne, kamlarz Joannes Matthias Lesse, wicekamlarz Isaac Gottfried Goedtke i trzej nowi rajcy. Na lewej stronie notatka o zatwierdzeniu wyboru z 1736 r. przez Swiniarskiego.",
+ "osoby": [
+  [
+   "Geor(gii) Henr(ici) de Colbnitz Swiniarski",
+   "Georgius Henricus de Colbnitz Swiniarski",
+   "surogator człuchowski, zatwierdził wybór w 1736 r.",
+   ""
+  ],
+  [
+   "Martinus Kohls",
+   "Martin Kohlß",
+   "burmistrz i prezydent, wymieniony w składzie rady",
+   "Chojnice"
+  ],
+  [
+   "Joannes Wolff",
+   "Joann Wolff",
+   "burmistrz i wiceprezydent, wymieniony w składzie rady",
+   "Chojnice"
+  ],
+  [
+   "Joannes Matthias Lesse",
+   "Joann Matthias Lesse",
+   "kamlarz, wymieniony w składzie rady",
+   "Chojnice"
+  ],
+  [
+   "Isaacus Godofridus Goedtke",
+   "Isaac Gottfried Goedtke",
+   "wicekamlarz, wymieniony w składzie rady",
+   "Chojnice"
+  ],
+  [
+   "Joannes Spielman",
+   "Johan Spielman",
+   "rajca, nowo wybrany",
+   "Chojnice"
+  ],
+  [
+   "Joannes Fridericus Pechbrenner",
+   "Joann Friderich Pechbrenner",
+   "rajca, nowo wybrany",
+   "Chojnice"
+  ],
+  [
+   "Jacobus Tietz",
+   "Jacob Tietz",
+   "rajca, nowo wybrany",
+   "Chojnice"
+  ],
+  [
+   "Georgium Less",
+   "George Lesse",
+   "sędzia, nowo wybrany",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1736",
+  "1738-02-18"
+ ],
+ "uwagi": "Pismo kończy się w środku zdania; ciąg dalszy, data (18 lutego 1738 r.) i zatwierdzenie są na skanie 32, stamtąd wzięto datę. Notatka na lewej stronie leży na odwrocie zatwierdzenia z 1736 r. (skan 30); piąta od końca litera nazwiska surogatora przypomina „e”, ale tak samo wygląda w tej notatce „a” w „Consularis”. Słowo „Præconsul” przy Wolffie dopisane nad wierszem. Nazwisko sędziego wygląda na „Less” także na liście, ale koniec jest tam ściśnięty i możliwe jest „Lesse”, jak na skanach 33 i 35. Końcówka „invocato” i środek słowa „Camerarius” przy Goedtkem poprawiane, z kleksami. Formy ujednolicone nazwisk według księgi obywateli (jednostka 32). Na prawej stronie skreślony starszy numer 65."
+}
