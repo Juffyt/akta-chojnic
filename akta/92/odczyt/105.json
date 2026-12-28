@@ -1,0 +1,57 @@
+{
+ "skan": 105,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "156",
+   "tekst": [
+    "A(nn)o 1740: 8br(is) 2.",
+    "Denen Wohl Ehren Vesten Nahm„",
+    "hafften und Wohlweisen Herre(n)",
+    "Bürger Meistern und Raht der",
+    "Königl(ichen): Stadt Conitz",
+    "Unsern Nachbahrlich geliebten Freunden",
+    "Zu beliebender Eröffnung In",
+    "Conitz"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "157",
+   "tekst": [
+    "{1741 Pr. Stargard}",
+    "List burmistrza Starogardu do Chojnic zapowiadający wy-",
+    "syłkę b.~~[...]~~ pilnego pisma przez umyślnie o godz.1 wynaję",
+    "tego posłańca.",
+    "Burmistrz prosi o potwierdzenie odbioru przesyłki.",
+    "Starogard,dnia 17 sieronia 1741 r.",
+    "/-/Jan Adam Jaeger,p.t.prezes."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres listu Starogardu do burmistrzów i rady Chojnic z notą kancelaryjną o dacie 2 października 1740 r. (list na skanie 104), z odciskiem pieczęci. Po prawej współczesne polskie streszczenie listu Johanna Adama Jaegera, urzędującego prezydenta Starogardu, do Chojnic z 17 sierpnia 1741 r. (sam list na skanie 106): przesłanie pilnego pisma przez wynajętego posłańca i prośba o pokwitowanie.",
+ "osoby": [
+  [
+   "Jan Adam Jaeger",
+   "Johann Adam Jaeger",
+   "urzędujący prezydent (p. t. Præses), nadawca listu",
+   "Starogard Gdański"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Starogard Gdański"
+ ],
+ "daty": [
+  "1740-10-02",
+  "1741-08-17"
+ ],
+ "uwagi": "Na k. 157 leży współczesna maszynopisowa kartka archiwum i to ją przepisano („sieronia” i brak łącznika po „wynaję” są w maszynopisie; jedno słowo zabite na maszynie). Pierwszy wiersz to późniejszy dopisek ołówkiem na samej karcie, częściowo zatarty. Dół listu wystaje spod kartki: data „[S]targardt d. 17 Aug. 1741” i podpis „Johann Adam Jæger p: t: Præses mpp”, stąd forma ujednolicona z imieniem niemieckim; cały list jest na skanie 106. Maszynopis mylnie podaje „o godz. 1”: w liście (skan 106) posłańca wynajęto za 1 talara („vor 1 Thlr”). Między k. 153 a 156 brak na zdjęciach kart 154 i 155."
+}

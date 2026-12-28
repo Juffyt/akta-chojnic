@@ -1,0 +1,53 @@
+{
+ "skan": 103,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "152",
+   "tekst": [
+    "A(nn)o 1739: Mart(ii) 2.",
+    "Denen Wohl Ehrenvesten, Nahm-",
+    "hafften und Wohl Weisen Herren",
+    "Bürgermeistern u(nd) Rath Königl(icher)",
+    "Stadt Coniz;",
+    "Sonders hochgeehrten Herren",
+    "und Freunden",
+    "Conitz"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "153",
+   "tekst": [
+    "List m Starogard do magistratu m Chojnice.",
+    "Dyrektorium malborskie przesłało do Satrogardu list z wkła-",
+    "dką dla Chojnic z poleceniem dostarczenia wkładki do adresa-",
+    "ta przez gońca.Starogard przesyła więc pismo z uwagą,że goń-",
+    "cowi przyrzeczono 2 fl.za usługę.",
+    "Starogard uprasza o pokwitowanie odbioru przesyłki i pole-",
+    "ca Chojnice opiece Boskiej.",
+    "Satrogard,dnia 2 października 1740 r.",
+    "Burmistrz i rada m.Starogard."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres listu Starogardu do burmistrzów i rady Chojnic z notą kancelaryjną o dacie 2 marca 1739 r. (list na skanie 102), z odciskiem pieczęci. Po prawej współczesne polskie streszczenie listu Starogardu do Chojnic z 2 października 1740 r. (sam list na skanie 104): przekazanie pisma dyrektorium z Malborka przez posłańca za 2 floreny.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Starogard Gdański",
+  "Malbork"
+ ],
+ "daty": [
+  "1739-03-02",
+  "1740-10-02"
+ ],
+ "uwagi": "Na dole strony lewej odcisk pieczęci z napisem w otoku, czytelnym tylko częściowo (zapewne „SIGIL… CIVITA… STARGA…”), więc nie włączono go do tekstu; wyżej ślad laku. Na k. 153 leży współczesna maszynopisowa kartka archiwum i to ją przepisano (formy „Satrogardu”, „Satrogard” są w maszynopisie, cyfra 4 w roku słabo odbita). Dół listu wystaje spod kartki, ale cały list jest przepisany na skanie 104."
+}
