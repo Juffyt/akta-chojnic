@@ -1,0 +1,95 @@
+{
+ "skan": 35,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "62",
+   "tekst": [
+    "Pro 94. sind 9 fl Interessen",
+    "vertheilet.",
+    "| fl | gl | d",
+    "Die Herren Prediger | 4 | – | –",
+    "„ „ Schullehrer | 2 | – | –",
+    "„ Hospitaliten | 1 | – | –",
+    "Michaelis | – | 9 | –",
+    "„ Armen Casse | 1 | 21 | –",
+    "Sa | 9 | – | –",
+    "[inną ręką:] für mich und den Herren Prediger",
+    "Mützell richtig erhalten d 14t Julij 1795",
+    "Orthmann.",
+    "[inną ręką:] erhalten Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "32",
+   "tekst": [
+    "Pro 1795. den 19t Aug 96. aus der",
+    "hiesigen Cäm̄erey Casse eingegangen.",
+    "| fl | gl | d",
+    "Die Herren Prediger | 4 | – | –",
+    "„ „ Schullehrer | 2 | – | –",
+    "Hospitaliten | 1 | – | –",
+    "Michaelis | – | 9 | –",
+    "Armen Casse | 1 | 18 | –",
+    "Bettelvogt | – | 3 | –",
+    "| 9 | – | –",
+    "[inną ręką:] richtig erhalten d. 21t August 1796",
+    "Orthmann.",
+    "[inną ręką:] Mützell.",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 9 florenów rocznych odsetek z legatu za 1794 rok (pokwitowany 14 lipca 1795) i za 1795 rok (wpływ z kasy miejskiej 19 sierpnia 1796) między kaznodziejów, nauczycieli, szpitalników, dzwonnika Michaelisa i kasę ubogich. W 1796 roku znów dopisano 3 grosze dla żebraczego wójta. Odbiór pokwitowali Orthmann, Mützell, Lorek i Rostkovius.",
+ "osoby": [
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik, odbiorca 9 gl",
+   "Chojnice"
+  ],
+  [
+   "Mützell",
+   "Mützell",
+   "kaznodzieja, odbiorca, podpis",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, odbiorca, podpis",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "nauczyciel, odbiorca, podpis",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "nauczyciel, odbiorca, podpis",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1795-07-14",
+  "1796-08-19",
+  "1796-08-21"
+ ],
+ "uwagi": "Znak florena oddano jako „f” lub „fl”, grosza jako „gl”; kropki i kreski prowadzące oraz znaki powtórzenia w kolumnach pominięto. Na prawej stronie obok karty 32 jest numer strony 63. Sumy zgadzają się (po 9 fl). Na prawej stronie „18” przy kasie ubogich wpisano na wcześniejszym „21”, a wiersz „Bettelvogt” dopisano później. W 1795 r. Orthmann pokwitował także za kaznodzieję Mützella."
+}

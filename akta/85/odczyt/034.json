@@ -1,0 +1,128 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "60",
+   "tekst": [
+    "Pro 91. kahmen die Interess von Georg: Legat mit",
+    "9 f ein, wurden den 21 Ju[ni] 92. vertheilet",
+    "Die Herrn Prediger f | 4 | –",
+    "H Schull Lehrer | 2 | –",
+    "Hospitalitten | 1 | –",
+    "Michelis | – | 9",
+    "Armen Casse | 1 | 21",
+    "f | 9 | –",
+    "[inną ręką:] Obiges Legat richtig erhalten zu haben,",
+    "bescheinigen, Conitz d. 21t Junij 1792.",
+    "Orthmann.",
+    "[inną ręką:] Richardi.",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "Pro 92, sind 9 f Interessen von Georg: Legat",
+    "von der Cäm̄erey eingekom̄en, wurden d 11[?] 7br",
+    "93. vertheilet.",
+    "Die Herrn Prediger f | 4 | –",
+    "H Schull Lehrer | 2 | –",
+    "Hospitalitten | 1 | –",
+    "Michaelis | – | 9",
+    "Armen Casse | 1 | 21",
+    "f | 9 | –",
+    "[inną ręką:] Obiges Legat richtig erhalten",
+    "zu haben bescheinigen. Conitz",
+    "den 3t(en) Septbr. 1793.",
+    "Orthmann.",
+    "[inną ręką:] Richardi.",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius",
+    "1793.",
+    "Pro Interessen vertheilet",
+    "Die Herrn Prediger f | 4 | –",
+    "H Schull Lehrer | 2 | –",
+    "Hospitalitten | 1 | –",
+    "Michels | – | 9",
+    "Armen Casse | 1 | 21",
+    "den 29 Julii 1794. f | 9 | –",
+    "[inną ręką:] Haben richtig er-",
+    "halten",
+    "Orthmann.",
+    "[inną ręką:] Richardi",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy rachunki z podziału 9 florenów rocznych odsetek z legatu Georgisa: za 1791 rok (21 czerwca 1792), za 1792 rok (wrzesień 1793) i za 1793 rok (29 lipca 1794). Pieniądze dostali kaznodzieje, nauczyciele, szpitalnicy, dzwonnik Michaelis i kasa ubogich, która brała teraz 1 floren 21 groszy. Odbiór pokwitowali Orthmann, Richardi, Lorek i Rostkovius.",
+ "osoby": [
+  [
+   "Georg:",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Michelis",
+   "Michaelis",
+   "dzwonnik, odbiorca 9 gl",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, odbiorca, podpis",
+   "Chojnice"
+  ],
+  [
+   "Richardi",
+   "Richardi",
+   "kaznodzieja, odbiorca, podpis",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "nauczyciel, odbiorca, podpis",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "nauczyciel, odbiorca, podpis",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik, odbiorca 9 gl",
+   "Chojnice"
+  ],
+  [
+   "Michels",
+   "Michaelis",
+   "dzwonnik, odbiorca 9 gl",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1792-06-21",
+  "1793-09-03",
+  "1794-07-29"
+ ],
+ "uwagi": "Znak florena oddano jako „f” lub „fl”, grosza jako „gl”; kropki i kreski prowadzące oraz znaki powtórzenia w kolumnach pominięto. Na prawej stronie obok karty 31 jest numer strony 61. Sumy zgadzają się (po 9 fl). Na lewej stronie nazwę miesiąca zalał kleks, uzupełniono ją według daty kwitu; rok 92 poprawiany. Dzień wypłaty we wrześniu 1793 r. poprawiany i niepewny (wygląda na 11), a kwit ma datę 3 września. Pokwitowanie za 1793 r. („Haben richtig erhalten” i podpisy) stoi na lewym marginesie prawej strony, obok drugiego rachunku. Kreska florenów przy „Michels” pogrubiona."
+}

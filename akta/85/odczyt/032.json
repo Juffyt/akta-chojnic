@@ -1,0 +1,123 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "56",
+   "tekst": [
+    "Pro 1787 sind die Interessen von dem Georgi[-]",
+    "Legat folgender maßen vertheilet worden.",
+    "den 21 Maii 1788.",
+    "Die Herrn Prediger f | 4 | –",
+    "H Schull Lehrer | 2 | –",
+    "Hospitalitten | 1 | –",
+    "Michaelis | – | 9",
+    "die Armen | 1 | 18",
+    "Giehse | – | 3",
+    "f | 9 | –",
+    "[inną ręką:] Mein Antheil empfangen",
+    "Orthmann",
+    "[inną ręką:] Richardi",
+    "[inną ręką:] Richtig erhalten d 22ten Maii 1788",
+    "Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "29",
+   "tekst": [
+    "Pro 1788 wurden die Inter: von dem Georgy",
+    "chen Legat, mit 9 f den 26 Maii vertheilet",
+    "p 1788.",
+    "Die Herrn Prediger f | 4 | –",
+    "H Schull Lehrer | 2 | –",
+    "Hospitalitten | 1 | –",
+    "Michelis | – | 9",
+    "die Armen | 1 | 18",
+    "Giehse | – | 3",
+    "f | 9 | –",
+    "[inną ręką:] Mein Antheil habe ich empfangen",
+    "d. 26st Maii 1788",
+    "Orthmann.",
+    "[inną ręką:] Richardi.",
+    "[inną ręką:] Richtig erhalten d 26 Maii 1788",
+    "Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 9 florenów rocznych odsetek z legatu Georgisa za 1787 rok (21 maja 1788) i za 1788 rok (26 maja 1788) między kaznodziejów, nauczycieli, szpitalników, dzwonnika Michaelisa, ubogich i Giehsego. Odbiór pokwitowali kaznodzieje Orthmann i Richardi oraz nauczyciele Lorek i Rostkovius.",
+ "osoby": [
+  [
+   "Georgi[-]",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik, odbiorca 9 gl",
+   "Chojnice"
+  ],
+  [
+   "Giehse",
+   "",
+   "odbiorca 3 gl (kwota wypłacana wcześniej żebraczemu wójtowi)",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, odbiorca, podpis",
+   "Chojnice"
+  ],
+  [
+   "Richardi",
+   "Richardi",
+   "kaznodzieja, odbiorca, podpis",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "nauczyciel, odbiorca, podpis",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "nauczyciel, odbiorca, podpis",
+   "Chojnice"
+  ],
+  [
+   "Georgy",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Michelis",
+   "Michaelis",
+   "dzwonnik, odbiorca 9 gl",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1788-05-21",
+  "1788-05-22",
+  "1788-05-26"
+ ],
+ "uwagi": "Znak florena oddano jako „f” lub „fl”, grosza jako „gl”; kropki i kreski prowadzące oraz znaki powtórzenia w kolumnach pominięto. Na prawej stronie obok karty 29 jest numer strony 57. Sumy zgadzają się (po 9 fl). Nazwę legatu na prawej stronie podzielono na końcu wiersza: „Georgy | chen”."
+}
