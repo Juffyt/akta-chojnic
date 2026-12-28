@@ -1,0 +1,44 @@
+{
+ "skan": 2,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "",
+   "tekst": [
+    "A 1671 Varsaviae 26 V",
+    "Michael rex Poloniae privilegium Pistorum",
+    "i oppido Chojnice confirmat.",
+    "pergamin",
+    "jęz. niemiecki",
+    "Jarocin",
+    "938",
+    "4203"
+   ]
+  }
+ ],
+ "streszczenie": "Koperta archiwalna z opisem: król Michał potwierdza w Warszawie 26 maja 1671 przywilej piekarzy z Chojnic.",
+ "osoby": [
+  [
+   "Michael rex Poloniae",
+   "Michał Korybut Wiśniowiecki",
+   "król Polski",
+   "Warszawa"
+  ]
+ ],
+ "miejsca": [
+  "Warszawa",
+  "Chojnice",
+  "Jarocin"
+ ],
+ "daty": [
+  "1671-05-26"
+ ],
+ "uwagi": "Opis późniejszy, ręką archiwisty. Liczby 938 (zespół) i 4203 (sygnatura) pochodzą z pieczątki."
+}
