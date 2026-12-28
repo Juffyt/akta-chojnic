@@ -1,0 +1,56 @@
+{
+ "skan": 106,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "178",
+   "tekst": [
+    "P. S.",
+    "Es ist das abzulaßende Schreiben, an den Herrn",
+    "Landt- Secretarium Fiedlern, ohnmaßgeblich zu",
+    "addressiren, weiln solcher unser naher Freundt, auch",
+    "solches mit des Hochedl(en) Magist(rats) Insiegel, zu bestär-",
+    "cken, danebenst auch darinne zu erwehnen, wo die Stadt",
+    "Conitz eigentlich gelegen, nembl(ich) in Pohl(nisch) Preußen."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "179",
+   "tekst": [
+    "{Wykaz miejscowości i kwot zebranych w kweście na rzecz}",
+    "{odbudowy spalonego kościoła ewangelickiego w Chojnicach}",
+    "{w powiatach Budziszyn i Zgorzelec w roku 1744.}",
+    "{(Wielka ilość słowiańskich nazw topograficznych pod}",
+    "{cienką powłoką niemiecką).Np pozycje :17 Malczyce,20 Ulist}",
+    "{25 Grodziec,26 Noteć,40 Krostowo,46 Pola,47 Kamieniowo,}",
+    "{itd.,itd.}"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej postscriptum do listu z Budziszyna: pismo z Chojnic najlepiej zaadresować do sekretarza krajowego Fiedlera, bliskiego przyjaciela piszących, opatrzyć je pieczęcią magistratu i dodać, że Chojnice leżą w Prusach Polskich. Po prawej maszynopisowa kartka archiwum opisująca wykaz datków zebranych w 1744 r. w powiatach budziskim i zgorzeleckim na odbudowę spalonego kościoła ewangelickiego w Chojnicach.",
+ "osoby": [
+  [
+   "Fiedlern",
+   "Fiedler",
+   "sekretarz krajowy (Landt-Secretarius) Górnych Łużyc",
+   "Budziszyn"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Budziszyn",
+  "Görlitz"
+ ],
+ "daty": [
+  "1744"
+ ],
+ "uwagi": "Lewa strona: postscriptum bez daty do listu z Budziszyna ze skanów 102–103 (14 stycznia 1743). Nazwisko sekretarza stoi w odmianie („Fiedlern”). Po prawej na dole tej strony dwa ślady ciemnego laku bez czytelnego rysunku, miejscami prześwituje pismo z odwrocia. Prawa strona: maszynopisowa kartka archiwum leży na karcie 179 i zasłania część wykazu; cała karta 179 jest odsłonięta na skanie 107, tam jest jej odczyt. Polskie nazwy na kartce to objaśnienia autora maszynopisu. Przy scalaniu jednostki: w miejscach „Görlitz” jak na skanach 110 i 111 (urząd był w mieście po dzisiejszej niemieckiej stronie)."
+}

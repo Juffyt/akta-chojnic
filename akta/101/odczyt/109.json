@@ -1,0 +1,75 @@
+{
+ "skan": 109,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "182",
+   "tekst": [
+    "No. |  | Thlr | gl | d",
+    "18 | Klitten | 1 | 11 | 10",
+    "19 | Königshaÿn | 1 | 1 | 6",
+    "20. | Kupper | – | 18 | 3",
+    "21. | Leschwiz | – | 14 | 11",
+    "22. | Leube[?] | 1 | – | 1",
+    "23 | Lichtenau | – | 22 | 10",
+    "24 | Melaune cum filial Mäuselwiz |  |  | ",
+    " | unterm Closter Marienthal | – | 16 | –",
+    "25 | Nieden | 1 | – | –",
+    "26 | Reichwalde | – | 23 | –",
+    "27 | Rennersdorf | – | 16 | 1[?]",
+    "28 | Ruppersdorf | 1 | 6 | –",
+    "29 | Stadtlein Schönberg | – | 16 | 4",
+    "30. | Schreibersdorf | – | 19 | 2",
+    "31. | Nieder Seyfersdorf | 1 | 2 | 11",
+    "32 | Sohren | – | 9 | 10",
+    "33. | Tauchritz | – | 17 | –",
+    "34 | Tiefenfurth unter Wehrau | 1 | 4 | –",
+    "35 | Tommendorf | – | – | –",
+    "36. | Tzschirnen | – | 11 | 7",
+    "37. | Waldau | 1 | 15 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "183",
+   "tekst": [
+    "{~~189~~}",
+    "No. |  | Thlr | gl | d",
+    "38. | [...]gsdorf | – | 8[?] | –",
+    "39 | Thoms[?] | – | 11 | –",
+    "40. | Haußdorf[?] | 1 | 8 | –",
+    "41 | [...]ckersdorf[?] | 1 | 2 | 5",
+    "42 | Friedersdorf | – | 20 | –",
+    "43 | Ullersdorf | – | 9[?] | 2",
+    "44 | Radmeritz | 1 | 9 | 9",
+    "45 | Sohland | – | 15[?] | 2",
+    "46 | Ober Seyfersdorf | – | – | –",
+    "47 | Reichenau | 2 | 8 | –",
+    "48. | Seidenberg | 1 | 12[?] | 4",
+    "49 | Ober Oderwiz | 1 | 6 | –",
+    "50 | Arnßdorf | – | 15 | –",
+    "51 | Marckersdorf | 1 | 14 | 7",
+    "52 | Cunersdorf[?] | – | 16 | 6",
+    "53 | in Stadtl(ein) Mußcka, deutsche Gemeinde | 1 | 11 | 10",
+    "54 | \" \" \" \" \" \" Wendische Gemeinde | – | 5 | 10",
+    "55 | Ser[?] | – | 16 | –",
+    "56 | Padrosch | 1 | – | 3",
+    "57 | Gablenz | – | 10 | 11",
+    "58 | Schleiffe | – | 11 | 6",
+    "59 | Tzschelle oder Nochten | – | 5 | 6"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg wykazu datków na kościół i szkołę w Chojnicach, które wpłynęły do urzędu podatkowego (Land Steuer Amt) w Görlitz: pozycje 18–59 z kwotami w talarach, groszach i fenigach, w tym osobno gmina niemiecka i łużycka („Wendische Gemeinde”) w miasteczku Mußcka.",
+ "osoby": [],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": "Środkowa część wykazu: początek na skanie 108 (karta 181), koniec z datą 18 czerwca 1744 na skanie 110. Strony bez sumy, więc kwot nie da się sprawdzić rachunkiem. Początek prawej strony mocno zalany atramentem: nazwy w pozycjach 38–41 niepewne. Niepewne cyfry groszy: pozycja 43 (9 albo 7), 45 (15 albo 16), 48 (12, 14 albo 18). Pozycje 35 i 46 bez kwot. W pozycji 55 możliwe też „See”. W pozycji 22 ostatnia litera to „e” albo „a”. Nazwy miejscowości zostawiono tylko w tekście, bo ich dzisiejszych form nie ustalano."
+}
