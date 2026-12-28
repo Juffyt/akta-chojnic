@@ -1,0 +1,189 @@
+{
+ "skan": 126,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "245",
+   "tekst": [
+    "dato den 13 January des 41 Jor gantz vndt gar",
+    "vorsonet vndt vffgehabenn dyser gestaldt vndt meinu(n)g",
+    "Szo ~~zugemeldte [?]~~ handlung einer dem an=",
+    "dern vffheben wurde szo soll er In der herre(n)",
+    "vo(n) Schluchaw Stroff kome(n) vndt gefalle(n)",
+    "Douor seint wore(n) burge(n) ~~wurden wurde wurd~~",
+    "Georgen woldt burse [?] Hans Reiffschleger",
+    "paul Chirodt etc actu(m) an(n)o et die vt",
+    "supra",
+    "Paul Michele",
+    "Annor(um) 1541 den 1 May ist vor ene(m) Ersamen Rodt",
+    "alhier zur Choniß ~~alh~~ Gestanden paul michel vndt",
+    "hadt bekandt vndt ausgesagt das ehr hans Jeskenn",
+    "den garten ~~zwisshen~~ Nest der Schluchaissen gassenn",
+    "vndt miliken gelegenn {vorkofft hadt vndt} zu guttem danck vorgenugt",
+    "entricht vndt bezaldt ~~hadt~~ Im derhalben gutter",
+    "bezalung gedanckt vndt zugesagt In verner nicht an=",
+    "zusprechen In vndt mit kene(m) recht getreulich vndt vn=",
+    "geferlich actu(m) anno et die vt supra",
+    "Peter Scheburgk Thomas lindau",
+    "Annor(um) 1541 den 16 May Ist vor ene(m) Ersamen",
+    "Rodt gestanden peter Scheburgk vndt hadt bekandt vndt",
+    "ausgesagt das Im thomas lindaw den zugesagten braut=",
+    "schatz {# vo(n) wegen seines",
+    "weibes} gentzlich vndt gar an einigerley vffzug zu guttem",
+    "danck vorgenuget entricht vndt bezaldt / hadt Obgedachten",
+    "thomas lindauen gutter bezalung gedanck vndt zuge=",
+    "sagt In ~~verner nich~~ noch dy seyne(n) nicht anzusprechenn",
+    "In vndt mit keyne(m) Recht geistlich noch wertlich Och"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "246",
+   "tekst": [
+    "mit keyne(m) betrugk szo menshen list erdencken konde getreuli[ch]",
+    "vndt vngeferlich actu(m) Anno et die vt supra",
+    "thomas domes kirsten frome",
+    "Annor(um) 1541 den 29 may vor ene(m) Ersamen Rodt alhier zur",
+    "Choniß gestand(en) ist thomes dames vndt hadt bekandt vndt",
+    "ausgesagt das ehr kirsten fromen den Garthen Nest des",
+    "Rodt(es) acker Im thunckershagen [?] gelegen vorkofft hadt vndt",
+    "zu guttem dancke vorgenuget vndt bezaldt hadt wy eher be=",
+    "kanthe / hadt Im derhalben gutter bezalung gedanckt vndt",
+    "zugesagt Ihn vndt seine(n) verner {vmb solchen garten} nicht anzusprechen In vndt mit",
+    "keyne(m) recht geistlich noch wertlich Och mit keine(m) betrugk noch",
+    "hinderlist So menshen hertz erdencken kan getreulich vndt vn=",
+    "geferlich actu(m) anno et die vt supra",
+    "thomas Newe Jacob Dicaw",
+    "Anno 1541 den 20 July vor ene(m) Ersame(n) Rodt",
+    "gestanden ist Jacob dicaw vndt hadt bekandt",
+    "vndt ausgesagt das ehr thomas Newen ein haus",
+    "In der enthen gassen Neben labenicken [?] gelegen",
+    "{Enten-Gaße}",
+    "vorkoff hadt das ehr Im zu guttem danck vorge=",
+    "nugt entricht vndt bezaldt / hadt Im derhalben",
+    "gutter bezalung gedanck vndt zugesagt In verner",
+    "nycht anzusprechen In vndt mit keyne(m) recht geistlich",
+    "noch wertlich Och mit keyne(m) betruck szo menshen",
+    "lyst erdencken konde Getreulich vndt vngeferlich actu(m)",
+    "Anno et die vt supra",
+    "Hans Giers Hans Matz von kamy(n)",
+    "Anno 1541 den 19 Noue(m)br(is) vor ene(m) Ersame(n) Rodt",
+    "der Stadt Choniß gestanden ist Hans matz von",
+    "kamyn vndt hadt bekandt vndt ausgesagt demnoch"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: dokończenie ugody Thomasa Lindowa z Gregerem Labanicke (ze skanu 125): spór zakończono 13 stycznia 1541, kto go wznowi, podpada karze panów z Człuchowa; wymieniono poręczycieli. Pawel Micheel sprzedaje Hansowi Jesky’emu ogród przy ulicy Człuchowskiej (1 maja 1541). Peter Scheburgk kwituje Thomasa Lindowa z wypłaty obiecanego posagu żony (16 maja 1541; koniec na prawej stronie). Prawa strona: Thomas Damesz sprzedaje Kirstenowi Frome ogród obok roli rady (29 maja 1541); Jacob Dicow sprzedaje Thomasowi Newe dom przy ulicy Kaczej (enthen gasse), 20 lipca 1541; początek przekreślonego wpisu Hansa Matza von Kamyn z 19 listopada 1541 (Hans Giers w nagłówku), dalej na skanie 127.",
+ "osoby": [
+  [
+   "Georgen woldt",
+   "Jorge Walth",
+   "poręczyciel ugody",
+   "Chojnice"
+  ],
+  [
+   "Hans Reiffschleger",
+   "Hans Reiffszleger",
+   "poręczyciel ugody",
+   "Chojnice"
+  ],
+  [
+   "paul Chirodt",
+   "Pawel Zcirotte",
+   "poręczyciel ugody",
+   "Chojnice"
+  ],
+  [
+   "paul michel",
+   "Pawel Micheel",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "hans Jeskenn",
+   "Hans Jesky",
+   "nabywca ogrodu",
+   "Chojnice"
+  ],
+  [
+   "miliken",
+   "",
+   "sąsiad ogrodu, znany tylko z nazwiska",
+   "Chojnice"
+  ],
+  [
+   "peter Scheburgk",
+   "Peter Sheburck",
+   "kwituje odbiór posagu żony",
+   "Chojnice"
+  ],
+  [
+   "thomas lindaw",
+   "Thomas Lindow",
+   "wypłacający posag",
+   "Chojnice"
+  ],
+  [
+   "thomas domes",
+   "Thomas Damesz",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "kirsten frome",
+   "Kirsten Frome",
+   "nabywca ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Jacob dicaw",
+   "Jacob Dicow",
+   "sprzedający dom",
+   "Chojnice"
+  ],
+  [
+   "thomas Newe",
+   "Thomas Newe",
+   "nabywca domu",
+   "Chojnice"
+  ],
+  [
+   "labenicken [?]",
+   "",
+   "sąsiad domu, znany tylko z nazwiska",
+   "Chojnice"
+  ],
+  [
+   "Hans Giers",
+   "Hans Giers",
+   "wymieniony w nagłówku wpisu",
+   ""
+  ],
+  [
+   "Hans Matz von kamy(n)",
+   "Hans Matz von Kamyn",
+   "zeznający przed radą",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1541-01-13",
+  "1541-05-01",
+  "1541-05-16",
+  "1541-05-29",
+  "1541-07-20",
+  "1541-11-19"
+ ],
+ "uwagi": "Karty stemplem 245 i 246; ołówkiem 244 i 245, na prawej także atramentem 61. Pierwszy wpis lewej strony to dalszy ciąg ugody ze skanu 125. Trzeci wiersz zaplamiony, skreślone słowo przed „handlung” niepewne; w „soll er” końcówka poprawiana. „burse” po nazwisku woldt niepewne (możliwe też „kurse”): może nazwisko następnego poręczyciela bez imienia albo zawód; Georgen woldt zapewne ten sam co Jorge Walth (skan 079). Dopisek „von wegen seines weibes” stoi na marginesie ze znakiem #. Thomas Damesz zapisany „domes” i „dames”. „thunckershagen” to nazwa terenu, odczyt niepewny. „Enten-Gaße” na marginesie prawej strony dopisała późniejsza ręka. „labenicken” (niepewne, możliwe „labencken”) zapewne z rodziny Labbancke/Labanicke. „kamyn” może oznaczać Kamień Krajeński, ale tekst tego nie rozstrzyga. Hans Giers może być tożsamy z Hansem Gerszem (skany 080 i 117). Ostatni wpis przekreślony na krzyż, ciąg dalszy na skanie 127. W tej ręce „sch” na początku wyrazu wygląda często jak „sh”."
+}

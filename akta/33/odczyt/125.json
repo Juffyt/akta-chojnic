@@ -1,0 +1,164 @@
+{
+ "skan": 125,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "243",
+   "tekst": [
+    "vndt vngeferlich actu(m) Anno et die vt supra",
+    "Hans Radike George Withen",
+    "Annor(um) 1541 den 6 February Ist vor enem",
+    "Ersamen Rodt alhier zur Choniß gestand(en) Hans",
+    "Radike vndt hadt bekandt vndt ausgesagt das",
+    "ehr Georgen Witthen ene(n) Garthen zwissenn",
+    "Hans Radiken vndt Georgen dibauen vorkofft",
+    "hadt den ehr Im zu guttem danck vorgenuget",
+    "vndt bezaldt / hadt Im derhalben gutter bezalung",
+    "bedanckt vndt zugesagt In verner nicht anzuspreche(n)",
+    "In vndt mit kene(m) recht Getreulich vndt vngeferlich",
+    "Actu(m) Anno et die vt supra",
+    "Barthel Bernt Theues Thyme",
+    "Annor(um) 1541 den 6 February Ist vor ene(m) Er=",
+    "same(n) Rodt gestand(en) Barthel bernt vndt hadt be=",
+    "kandt vndt ausgesagt das ehr theues thymen",
+    "ene(n) garthen zwisshen thomas lindauen vndt",
+    "theues thymen gelegen vorkofft hadt den ehr",
+    "Im zu guttem danck vorgenuget vndt bezaldt",
+    "hadt Im derhalben gutter bezalung gedanckt",
+    "vndt zugesagt In verner nicht anzusprechen In vndt",
+    "mit keyne(m) recht getreulich vndt vngeferlich actu(m)",
+    "Anno et die vt supra",
+    "Wilhelm Gardin Jacob fritsche",
+    "Annor(um) 1541 Am Sontagk post triu(m) regum"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "244",
+   "tekst": [
+    "Hadt wilhelm Gardin In volkommer beweister",
+    "macht vrsula albrecht(in) demnoch ehr Ihr zu=",
+    "stendigk ~~recht entpfhang(en)~~ Jacob friczsse [?] gutter",
+    "schicht vndt telung ~~zugesagt~~ dergleichen gutter",
+    "bezalung gedanckt In beweister macht zugesagt",
+    "In verner nicht anzusprechen {In} vndt mit keyne(m)",
+    "Recht geistlich noch wertlich getreulich vndt",
+    "vndgeferlich actu(m) Anno et die vt supra",
+    "Hans Willm Andr(es) Rodenn",
+    "Anno 1541 den 13 decembr(is) Ist vor enem",
+    "Ersame(n) Rodt gestanden Hans willm vndt hadt",
+    "bekandt vndt ausgesagt das ehr andr(es) Rodenn",
+    "das scholtz ampt zu Grunaw vmb lxxv mergk",
+    "vorkofft hadt welche Summa ehr Im zu guttem",
+    "danck vorgenuget vndt bezaldt hadt Im derhalbe(n)",
+    "gutter bezalung gedanckt vndt mit sampt Mar=",
+    "garethen seiner hausfrauen zugesagt Obgedachten",
+    "Andr(es) Roden vmb solch Scholtz ampt verner",
+    "nicht anzusprechen In vndt mit keyne(m) Recht",
+    "Getreulich vndt vngeferlich actu(m) an(n)o et die",
+    "vt supra",
+    "Thomas Lindaw Greger labanickenn",
+    "Dy Irrigen vndt zenkisshen handlung so zwissen",
+    "thomas Lindauen vndt Greger labanicken",
+    "Sich begeben vndt zugetragen haben seint heut"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: Hans Radicke sprzedaje Jorgemu Witte ogród między sobą a Jorgenem Dibawem; Barthel Bernt sprzedaje Thewesowi Thymemu ogród obok Thomasa Lindowa (oba 6 lutego 1541). Od dołu lewej na prawą: Wilhelm Gardin w imieniu Ursuli Albrecht dziękuje Jacobowi Fritze za dobry podział i zapłatę (niedziela po Trzech Królach 1541). Prawa strona: Hans Wyllem z żoną Margarethą sprzedaje Andresowi Rode urząd sołtysa w Grunaw za 75 grzywien; początek ugody w sporze Thomasa Lindowa z Gregerem Labanicke (dalej na skanie 126).",
+ "osoby": [
+  [
+   "Hans Radike",
+   "Hans Radicke",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "George Withen",
+   "Jorge Witte",
+   "nabywca ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Georgen dibauen",
+   "Jorgen Dibaw",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Barthel Bernt",
+   "Bartholomeus Bernt",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "Theues Thyme",
+   "Thewes Thyme",
+   "nabywca ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Thomas Lindaw",
+   "Thomas Lindow",
+   "sąsiad ogrodu, strona sporu",
+   "Chojnice"
+  ],
+  [
+   "Wilhelm Gardin",
+   "Wilhelm Gardin",
+   "pełnomocnik Ursuli Albrecht",
+   ""
+  ],
+  [
+   "Jacob fritsche",
+   "Jacob Fritze",
+   "strona rozliczenia spadku",
+   "Chojnice"
+  ],
+  [
+   "vrsula albrecht(in)",
+   "Ursula Albrecht",
+   "spadkobierczyni",
+   "Gdańsk"
+  ],
+  [
+   "Hans Willm",
+   "Hans Wyllem",
+   "sprzedający urząd sołtysa",
+   "Grunaw"
+  ],
+  [
+   "Andr(es) Rodenn",
+   "Andres Rode",
+   "nabywca urzędu sołtysa",
+   "Grunaw"
+  ],
+  [
+   "garethen",
+   "",
+   "Margaretha, żona Hansa Wyllema (początek imienia w poprzednim wierszu)",
+   "Grunaw"
+  ],
+  [
+   "Greger labanickenn",
+   "Greger Labanicke",
+   "strona sporu z Thomasem Lindowem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1541-02-06",
+  "1541-01-09",
+  "1541-12-13"
+ ],
+ "uwagi": "Karty stemplem 243 i 244; ołówkiem 242 i 243 (na prawej obok skreślone 245). Pierwszy wiersz kończy wpis Wilhelma Gardina ze skanu 124. Niedziela po Trzech Królach 1541 = 9 stycznia. Wpis Hansa Willma ma datę 13 grudnia 1541, choć stoi między wpisami ze stycznia 1541 (następny: 13 stycznia 1541); możliwa pomyłka pisarza (Decembris zamiast Januarii). „Grunaw” to wieś, zapewne Gronowo, ale której nie rozstrzygnięto, dlatego nie ma jej w miejscach. Skreślone słowa po „zustendigk” zamazane, odczyt przybliżony. Nazwisko Jacoba Fritze w nagłówku „fritsche”, w treści „friczsse” (niepewne). „vndgeferlich” tak w rękopisie. U góry prawej strony ślad uciętego pisma lub numeru atramentem."
+}

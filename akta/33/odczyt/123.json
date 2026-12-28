@@ -1,0 +1,171 @@
+{
+ "skan": 123,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "239",
+   "tekst": [
+    "gerechent dyser gestaldt vndt meinung Eyn Erbar Rodt",
+    "wehn sy befinden werden genucksame fleissige Studirung",
+    "vndt bemu(n)g [?] abgedacht(es) knabens Szo sollen Im zwen flor(en)",
+    "vorgeschanckt vndt zu ener vor eru(n)g gegeben sein dy ander",
+    "iiij flor(en) Szal ehr ene(m) Erbaren Rodt noch dato drey [...]",
+    "widerumb bezalen vndt abelegen getreulich vndt v=",
+    "geferhlich actu(m) den 7 Decembr(is) Im Jor 1540",
+    "{Valten Zaleske(n) #",
+    "Aber # vij [?] thaler",
+    "geligen domit ehr",
+    "sein gerede [?] szo Im",
+    "~~danczke~~ vorpfegk[?] kegen",
+    "danczk geschickt gelost",
+    "actu(m) den 19 marcy",
+    "des 42 Jor(es)}",
+    "paul czirodt Marc(us) Eiseborner",
+    "Anno 1540 den 6 decembr(is) Ist vor ene(m) Ersamen Rodt",
+    "alhir zur Choniß Gestanden paul Czirodt vndt hadt be=",
+    "kandt vndt ausgesagt das ehr Marc(us) Eysebornern enen",
+    "Garthen zwisshen Greger Reniken vndt Jacob thonneman",
+    "gelegen vorkofft hadt den ehr Im zu guttem danck",
+    "vndt voller genuge entricht vndt bezaldt hadt wy ehr",
+    "selber bekantte Im derhalben gutter bezalung gedanckt",
+    "vndt zugesagt In verner nicht anzusprechen In vndt mit",
+    "kene(m) Recht getreulich vndt vngeferlich actu(m) Anno",
+    "et die vt supra",
+    "Marc(us) Eiseborner Paul Nomoy",
+    "Annor(um) 1540 den 6 decembr(is) Ist vor ene(m)",
+    "Ersamen Rodt alhier zur Choniß gestanden Marc(us)",
+    "Eiseborner vndt bekandt vndt ausgesagt das ehr paulen",
+    "Nomoy ene(n) Garthen zwisshen Marc(us) Gerß vnndt",
+    "Chonithel [?] ~~gelegen~~ vorkafft hadt / den ehr Im zu"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "240",
+   "tekst": [
+    "gutten danck vnd voller genuge entricht vndt bezaldt had[t]",
+    "Im derhalben gutter bezalung bedanckt vndt zugesagt",
+    "In verner nicht anzusprechen In vndt mit keyne(m) Recht getreu=",
+    "lich vndt vngeferlich actu(m) Anno et die vt supra",
+    "Theuues thyme Martin(us) eckart",
+    "Annor(um) 1540 den 6 decembr(is) Ist vor ene(m) Ersame(n)",
+    "Rodt alhier zur Choniß Gestanden theues thyme vndt",
+    "hadt bekandt vndt ausgesagt das ehr Martino eckart",
+    "Eyn haus In der Schluchawisshen gassen zwissenn",
+    "paul kalaw vndt Mathes thechen {gelegen} vorkofft hadt",
+    "das ehr Im zu guttem danck vndt voller genuge",
+    "entricht vndt bezaldt hadt wy ehr selber oben bekante",
+    "Im derhalben gutter bezalung gedanckt vndt zugesagt",
+    "In verner nicht anzusprechen In vndt mit keyne(m) Recht",
+    "Geistlich noch wertlich Auch mit keyner argenlist Szo",
+    "menshen hertz erdencken konde Getreulich vndt vngefer=",
+    "lich Actu(m) anno et die vt supra",
+    "Lucas Buse Martin(us) eckart",
+    "Annor(um) 1540 den 6 decembr(is) Ist vor ene(m) Ersame(n)",
+    "Rodt alhier zur Choniß Gestand(en) ~~Lucas~~ {Martin(us)} eckart vndt",
+    "hadt bekandt vndt ausgesagt das ehr Lucas busen ene(n) gar=",
+    "then Nest Mat(es) thechen am eck In der Schluchawiss(en)",
+    "gassen vorkofft hadt den ehr Im zu guttem danck",
+    "vorgenuget vndt bezaldt hadt Im derhalben gutter"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: dokończenie przekreślonego wpisu o pożyczce Georga Zaleskiego (początek na skanie 122): jeśli rada stwierdzi, że chłopiec pilnie się uczy, 2 floreny zostaną podarowane, a 4 trzeba zwrócić (7 grudnia 1540); na marginesie przekreślona notatka o kolejnych talarach pożyczonych Valtenowi Zaleskiemu na wykup zastawionej rzeczy w związku z Gdańskiem (19 marca 1542). Dalej wpisy z 6 grudnia 1540: Pawel Zcirotte sprzedaje ogród Marxowi Isbarnerowi; Marx Isbarner sprzedaje ogród Paulowi Nomoyowi (koniec na prawej stronie). Prawa strona: Thewes Thyme sprzedaje Martinusowi Eckartowi dom przy ulicy Człuchowskiej; Martinus Eckart sprzedaje Lucasowi Busze ogród na rogu tej ulicy (koniec na skanie 124).",
+ "osoby": [
+  [
+   "Valten Zaleske(n)",
+   "Valentinus Saleszkie",
+   "pożyczający talary od rady, notatka przekreślona",
+   ""
+  ],
+  [
+   "paul czirodt",
+   "Pawel Zcirotte",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "Marc(us) Eiseborner",
+   "Marx Isbarner",
+   "nabywca ogrodu, sprzedający drugi ogród",
+   "Chojnice"
+  ],
+  [
+   "Greger Reniken",
+   "Greger Reynicke",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Jacob thonneman",
+   "Jacob Tonneman",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Paul Nomoy",
+   "Paul Nomoy",
+   "nabywca ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Marc(us) Gerß",
+   "Marx Gerszen",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Chonithel [?]",
+   "",
+   "sąsiad ogrodu (nazwisko niepewne)",
+   "Chojnice"
+  ],
+  [
+   "theues thyme",
+   "Thewes Thyme",
+   "sprzedający dom",
+   "Chojnice"
+  ],
+  [
+   "Martin(us) eckart",
+   "Martinus Eckart",
+   "nabywca domu, sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "paul kalaw",
+   "Paul Kalau",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Mathes thechen",
+   "Mathes Theche",
+   "sąsiad domu i ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Lucas Buse",
+   "Lucas Busze",
+   "nabywca ogrodu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1540-12-07",
+  "1540-12-06",
+  "1542-03-19"
+ ],
+ "uwagi": "Karty stemplem 239 i 240; ołówkiem 238 i 239 (na prawej obok skreślone 241). Pierwszy wpis lewej strony jest ciągiem dalszym wpisu „Georgen Zalesky” ze skanu 122; razem z notatką na marginesie (Valten Zaleske, 1542) przekreślony na krzyż. „bemu(n)g” zapewne Bemühung (starania), kreska nad słowem. Po „noch dato drey” słowo ginie w zszyciu, termin zwrotu nieznany. W notatce na marginesie niepewne: liczba talarów (vij albo viij), „gerede” i „vorpfegk”; dopisek zawiera dwa znaki #. Nazwisko Isbarnera zapisane „Eiseborner” i „Eysebornern”, w jednostce wcześniej „yßberner”. „eckart”: druga litera ma w nagłówkach kształt „c” z imion Lucas i Marcus, w tekście wygląda też na „r” (erkart). Marcus Gerß zapewne ten sam co Marx Gerszen (skan 076). „theche(n)”: podobne nazwisko „teche” na skanie 119. Słowo „gelegen” przy Chonithelu częściowo skreślone. Pierwsze litery w „Theuues” i „verner” poprawiane przez pisarza. „Schluchawisshe gasse” = ulica Człuchowska."
+}

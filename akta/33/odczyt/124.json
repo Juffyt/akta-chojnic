@@ -1,0 +1,173 @@
+{
+ "skan": 124,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "241",
+   "tekst": [
+    "bezalung gedanckt vndt zugesagt In verner nicht",
+    "anzusprechen In vndt mit keyne(m) Recht getreulich vndt",
+    "vngeferlich actu(m) Anno et die vt supra",
+    "Marc(us) Iseborner Martin(us) eckart",
+    "Annor(um) 1540 den 6 decembr(is) Ist vor enem",
+    "Rodt alhier zur Choniß Gestanden Marc(us) Iseburner",
+    "vndt hadt bekandt vndt ausgesagt das ehr martino",
+    "eckart ene(n) garten zwissen Jacob thonnema(n) vnd[t]",
+    "Mat(es) muderauen {# vf den Hoen [?] hoffen} gelegen vorkofft hadt den ehr",
+    "Im zu guttem danck vorgenuget vndt bezaldt had[t]",
+    "Im derhalben gutter bezalung gedanckt vndt zugesa[gt]",
+    "In verner nicht anzusprechen mit vndt In kene(m) Recht",
+    "Geistlich noch wertlich Getreulich vndt vngeferlich",
+    "actu(m) Anno et die vt supra",
+    "Ein Erbar Rodt alhier zur Choniß hadt",
+    "marc(us) Iseborner vorkofft ein hoffe",
+    "Stedt etc",
+    "Annor(um) 1540 den 6 december hadt ein Erbar Rod[t]",
+    "alhier zur Choniß offentlich bekandt vndt ausgesag[t]",
+    "das sy Marc(us) Iseburner dy hoffestedt zwissen paul",
+    "braniken vndt hans buchen gelegen gantz frey vber=",
+    "geben vndt zuhanden gesteldt habe(n) {# dancken Im gutter",
+    "beczalung} Getreulich vndt",
+    "vngeferlich actu(m) die et anno vt supra",
+    "Peter Schlungk Benedict",
+    "Scheffeler Hans tengel Burck=",
+    "hart Fremark"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "242",
+   "tekst": [
+    "Annor(um) 1540 den 6 december Ist vor enem",
+    "Ersame(n) Rodt gestanden peter Schlunck vndt hadt",
+    "bekandt vndt ausgesagt das ehr benedict Scheffelern",
+    "Hans tengeln vndt Burckhart fremarken ~~vorkofft~~",
+    "~~hadt~~ den garthen bey der kuebrucken gelegen vor=",
+    "kofft hadt den sy Im zu guttem danck vndt voller ge=",
+    "nuge entricht vndt bezaldt hadt vndt In Samptlich",
+    "gutter bezalung gedanck vndt zugesagt sy verner nicht",
+    "anzuspreche(n) mit kene(m) recht Getreulich vndt vngefer=",
+    "lich Actu(m) Anno et die vt supra",
+    "Wilhelm Gardin",
+    "Annor(um) 1541 den andernn Januar(ii) Ist vor ene(m)",
+    "Erbarn Rodt alhier zur Choniß Gestanden Wilhelm",
+    "Gardin In Genucksamer beweister macht vrsula albrechti(n)",
+    "Demnach Obgedachte vrsula albrechtin Noch tode der",
+    "Jacob friczschin [?] Als Irer freundin wy obgedachter",
+    "wilhelm Gardin In genucksamer macht vnder der",
+    "hern von danczke bryff vndt Sigel Irer schepschafft [?]",
+    "beweiste ene Summa geldes ist zugefallenn",
+    "Als xv mergk dy Im ein Erbar Rodt vff ein mohel",
+    "gantz bar hadt vffgezaldt vndt entricht der denne",
+    "In beweister macht hadt zugesagt das ein Erbar",
+    "Rodt solche xv mergk vff Jacob friczen haus Jerlich",
+    "{gelich [?]} vecke [?] weise heben sollen Getreulich vndt vngeferlich",
+    "Och hadt wilhelm In obgedachter macht zugesagt",
+    "vff gemeldt Jacob friczen gut {verner} nicht zu sprechen getreulich"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: dokończenie wpisu Martinusa Eckarta i Lucasa Busze ze skanu 123; Marx Isbarner sprzedaje Martinusowi Eckartowi ogród między Jacobem Tonnemanem a Mathesem Moderawem; rada przekazuje Marxowi Isbarnerowi siedlisko (hoffestedt) między Paulem Braniken a Hansem Buchem (6 grudnia 1540). Prawa strona: Peter Slunck sprzedaje Benedictowi Schepelerowi, Hansowi Tengelowi i Burckhartowi Fremarkowi ogród przy moście „kuebrucken” (6 grudnia 1540); Wilhelm Gardin, pełnomocnik Ursuli Albrecht, wykazuje listem rady gdańskiej jej prawa do spadku po żonie Jacoba Fritze i odbiera 15 grzywien, które rada ma odtąd pobierać z domu Jacoba Fritze (2 stycznia 1541; koniec na skanie 125).",
+ "osoby": [
+  [
+   "Marc(us) Iseborner",
+   "Marx Isbarner",
+   "sprzedający ogród, otrzymuje siedlisko od rady",
+   "Chojnice"
+  ],
+  [
+   "Martin(us) eckart",
+   "Martinus Eckart",
+   "nabywca ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Jacob thonnema(n)",
+   "Jacob Tonneman",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Mat(es) muderauen",
+   "Mathes Moderaw",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "hans buchen",
+   "Hans Buch",
+   "sąsiad siedliska",
+   "Chojnice"
+  ],
+  [
+   "paul",
+   "Paul Branike",
+   "sąsiad siedliska (nazwisko w następnym wierszu)",
+   "Chojnice"
+  ],
+  [
+   "Peter Schlungk",
+   "Peter Slunck",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "benedict Scheffelern",
+   "Benedict Schepeler",
+   "współnabywca ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Hans tengel",
+   "Hans Tengel",
+   "współnabywca ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Burckhart fremarken",
+   "Burckhart Fremark",
+   "współnabywca ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Wilhelm Gardin",
+   "Wilhelm Gardin",
+   "pełnomocnik Ursuli Albrecht",
+   ""
+  ],
+  [
+   "vrsula albrechtin",
+   "Ursula Albrecht",
+   "spadkobierczyni",
+   "Gdańsk"
+  ],
+  [
+   "Jacob friczschin [?]",
+   "",
+   "zmarła żona Jacoba Fritze, krewna Ursuli Albrecht",
+   "Chojnice"
+  ],
+  [
+   "Jacob friczen",
+   "Jacob Fritze",
+   "właściciel domu obciążonego 15 grzywnami",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1540-12-06",
+  "1541-01-02"
+ ],
+ "uwagi": "Karty stemplem 241 i 242; ołówkiem 240 i 241 (na prawej obok skreślone 243), na prawej także atramentem 59. „den andernn Januar(ii)” = 2 stycznia 1541. Dopiski z marginesu, oznaczone znakiem #, wstawiono w miejsca, do których się odnoszą. „vf den Hoen hoffen” niepewne (na skanie 121 podobna nazwa „auff den hochen hönen”). „muderauen” zapewne z rodziny Moderaw. „braniken” może być też czytane „kraniken”. Związek Ursuli Albrecht z Gdańskiem wynika tylko z listu gdańskiej rady. „schepschafft” zapewne Sippschaft (pokrewieństwo). Niepewny zapis „gelich vecke weise” o sposobie corocznego pobierania pieniędzy. Nazwisko Jacoba Fritze w tym wpisie „friczen”, na skanie 125 „fritsche” i „friczsse”. W tej ręce „sch” na początku wyrazu wygląda często jak „sh”."
+}
