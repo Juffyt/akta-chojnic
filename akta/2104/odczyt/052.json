@@ -1,0 +1,72 @@
+{
+ "skan": 52,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "50",
+   "tekst": [
+    "{AR, dz. V}",
+    "Celsissime Princeps et Domine,",
+    "Domine gratiosissime.",
+    "Celebratissimam Celsitudinis Suæ gratiam",
+    "perquam humiliter implorantes, largissimasq(ue) Prin-",
+    "cipis manus exosculati, nimis audacter agere vide-",
+    "remur, nisi necessitati, durissimo certe telo, danda",
+    "esset quædam venia. Nullum omnino superest",
+    "infortunii et calamitatis genus, quo cum nobis non",
+    "sit luctandum: omnis fere substantia nostra in-",
+    "cendio illo maxime fatali nupero tempore perii[...]",
+    "fides com(m)unis apud exteros atq(ue) vicinos nimis vacillat;",
+    "permultæ & satis magnæ sunt pecuniarum eroga-",
+    "tiones nostræ ordinariæ; loculi prorsus exhausti; neq(ue)",
+    "ullum suppetit nobis consilium, quo nostris adver-",
+    "sitatibus mederi aliquantum valeamus. Afflicti-",
+    "onibus hisce nostris iure addimus hybernam pecuni-",
+    "am, in qua equidem exigenda, stante adhuc vita glo-",
+    "riosæ piæq(ue) memoriæ Principis Celsissimæ, Guberna-",
+    "tor Capitaneatus Człuchoviensis Magnificus Kulesza",
+    "non præbuit sese lenem aut facilem, imo magis fuit",
+    "nobis molestus, imperata videlicet adhibito milite",
+    "arcensi impigre executurus. At enim obstitit desiderio",
+    "gravissima Civium pauperrimorum miseria, commu",
+    "nis"
+   ]
+  }
+ ],
+ "streszczenie": "Burmistrzowie i rada Chojnic skarżą się księciu na biedę miasta po niedawnym pożarze: majątek spłonął, kredyt się chwieje, kasa jest pusta. Do tego dochodzi hiberna (pieniądze zimowe), którą jeszcze za życia zmarłej księżnej ostro ściągał gubernator starostwa człuchowskiego Kulesza przy pomocy żołnierzy zamkowych.",
+ "osoby": [
+  [
+   "Celsissime Princeps et Domine",
+   "",
+   "książę, adresat",
+   ""
+  ],
+  [
+   "Principis Celsissimæ",
+   "",
+   "zmarła księżna, za której życia ściągano hibernę",
+   ""
+  ],
+  [
+   "Kulesza",
+   "Kulesza",
+   "gubernator starostwa człuchowskiego, ściągał hibernę",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1747-03-28"
+ ],
+ "uwagi": "Początek listu z 28 marca 1747 r.; dalszy ciąg, data i podpis na skanie 53, strona adresowa na skanie 54. Na końcu wiersza „perii[...]” brzeg oddarty, brakuje zapewne końcowego „t”. Prawy brzeg uszkodzony i ciemny, końcowe litery kilku wierszy słabo widoczne; ostatnia litera nazwiska Kulesza jest na samym brzegu, pełny zapis na skanie 53. Dolna część wiersza „Domine gratiosissime” ukryta w zagięciu karty. „nis” na dole to kustosz, powtórzony na początku skanu 53. Pismo z drugiej strony karty przebija. Numer karty 50 ołówkiem."
+}
