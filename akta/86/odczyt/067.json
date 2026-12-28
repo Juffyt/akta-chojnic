@@ -1,0 +1,297 @@
+{
+ "skan": 67,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "232",
+   "tekst": [
+    "Pro 1747.",
+    "et 1748",
+    "Am Tage Simon Judæ Sind die Interessen",
+    "Vom Cap: Testaments Geldt. fl. 200. Von Weyl",
+    "H. Simon Peters, beÿ H. Elias Korn. stehende",
+    "aus getheilet worden Interessen 2. jährige",
+    "fl. 24. d(en) 3. 9bris 1749.",
+    "Die beÿden Herrn Prediger Empfingen fl | 8 | –",
+    "die Herrn Schul=Collegen empfingen | 4 | –",
+    "Unser Hospital | 1 | 15",
+    "Frau Wittibe Schnaasin | – | 18",
+    "Frau Goerkin. et Krafftin | – | 24",
+    "Frau Wittibe Schlunckin. et Wigantin | – | 24",
+    "Frau Wittibe Schuman̄in. et Kliwerin | – | 24",
+    "Frau Hogin. et Domakowskin | – | 24",
+    "Jungfr. Bromin. et Simonin | – | 24",
+    "Frau Wittibe Müllerin. et Schultzin | – | 24",
+    "Ehrb. Jacob Mahlken Krancke Ehefrau | – | 12",
+    "Ehrb. Isaac Marxen Krancke Ehefrau | – | 12",
+    "dem Glöckner | – | 18",
+    "Alte Kehlersche. und alte Hacksche | – | 12",
+    "Michael Krupatz | – | 12",
+    "Alte Radsche. und alte Arendsche | – | 12",
+    "der Bettel. Voigt | – | 12",
+    "Catharina Schnitterin. und Lahme Junge | – | 12",
+    "der Kirchen=Cassa ist eingesendet | 1 | 21",
+    "Summa fl | 24 | –",
+    "Daß d(ie) H(er)r(en): Curatores, Von Weÿland Seel.",
+    "Hr. Simon Peters Testament, die 2 Jährigen",
+    "gefallenden Zinsen von f: 24, Richtig einge=",
+    "theilet, und darüber gebührend qvietiret Werden",
+    "Conitz d(en) 4 Novembr: 1749 MKohls Præses des Waÿsen Ger[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "233",
+   "tekst": [
+    "Pro 1749.",
+    "Am Tage Simon Judi, ist des Weyl: Herrn Simon",
+    "Peters Test: Geldt 400. fl. So auff der Stadt Conitz",
+    "stehende, die Interessen Von einem Jahr fl. 24.",
+    "aus getheilet worden. d(en) 24. Februarÿ. Ao: 1750.",
+    "die Beÿden Herrn Prediger empfingen fl. | 8 | –",
+    "die H. Schul Collegen empfingen | 4 | –",
+    "Unsere Hospital Armen | 2 | –",
+    "Frau Wittibe Schnaasin | – | 22 1/2",
+    "Frau Goerkin et Krafftin | – | 24",
+    "Frau Wittibe Schlunckin et Wigantin | – | 24",
+    "Frau Wittibe Schumannin. et Klivern | – | 24",
+    "Frau Hogin. et Domakowskin | – | 24",
+    "Jungfr. Brom̄in. et Simonin | – | 24",
+    "Fr: Wittibe Müllerin. et Schultzin | – | 24",
+    "Ehrb. Jacob Mahlcken Krancke Ehefrau | – | 15",
+    "Ehrb. Isaac Marxen[?] Krancke Ehefrau | – | 15",
+    "dem Glöckner | – | 18",
+    "alte Kehlersche. und alte Hacksche | – | 12",
+    "alte Radsche. und alte Arendsche | – | 12",
+    "Michael Krupatz. und der Lahme Junge | – | 12",
+    "Catharina Schnitterin | – | 12",
+    "der Bettel Voigt | – | 18",
+    "alte Rücksche | – | 4 1/2",
+    "Fuhrmans Hedwig | – | 3",
+    "der Kirchen=Cassa ist eingesendet | – | 12",
+    "Sum̄a fl | 24 | –",
+    "Wegen Richtiger eintheilung",
+    "obigen Testament, werden d(ie) H(erren). Curatores",
+    "als H. David Wilhelm Schönink undt",
+    "H. Peter Zachert, darüber gebührend qvietiret",
+    "Conitz d(en) 26. Febr. 1750 MKohls",
+    "mpp[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera: po lewej 24 floreny za 1747 i 1748 r. od 200 fl u Eliasa Korna (3 listopada 1749), po prawej 24 floreny za 1749 r. od 400 fl ulokowanych u miasta Chojnic (24 lutego 1750). Kohls z sądu sierocego kwituje kuratorów legatu, Davida Wilhelma Schöninka i Petera Zacherta.",
+ "osoby": [
+  [
+   "Simon Peters",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "dłużnik legatu (kapitał 200 fl)",
+   ""
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "przewodniczący sądu sierocego (Waisengericht), kwituje podział; podpis z samym inicjałem imienia",
+   "Chojnice"
+  ],
+  [
+   "David Wilhelm Schönink",
+   "David Vilhelm Schoening",
+   "kurator legatu",
+   ""
+  ],
+  [
+   "Peter Zachert",
+   "Peter Zachert",
+   "kurator legatu",
+   ""
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Goerkin",
+   "Görck",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krafftin",
+   "Krafft",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlunckin",
+   "Schlunck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wigantin",
+   "Wiegandt",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schuman̄in",
+   "Schuman",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schumannin",
+   "Schuman",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwerin",
+   "Kliewert",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klivern",
+   "Kliewert",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hogin",
+   "Hoog",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domakowskin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Müllerin",
+   "Miller",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schultzin",
+   "Schultz",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bromin",
+   "Bromm",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Brom̄in",
+   "Bromm",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Simonin",
+   "Siemon",
+   "obdarowana z legatu, wymieniona razem z panną Bromm",
+   ""
+  ],
+  [
+   "Jacob Mahlken",
+   "Jacob Malke",
+   "jego chora żona obdarowana z legatu (imienia nie podano)",
+   ""
+  ],
+  [
+   "Jacob Mahlcken",
+   "Jacob Malke",
+   "jego chora żona obdarowana z legatu (imienia nie podano)",
+   ""
+  ],
+  [
+   "Isaac Marxen",
+   "",
+   "jego chora żona obdarowana z legatu (imienia nie podano)",
+   ""
+  ],
+  [
+   "Michael Krupatz",
+   "Michael Krupatsch",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Catharina Schnitterin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kehlersche",
+   "",
+   "starsza kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hacksche",
+   "",
+   "starsza kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Radsche",
+   "",
+   "starsza kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Arendsche",
+   "",
+   "starsza kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Rücksche",
+   "",
+   "starsza kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fuhrmans Hedwig",
+   "",
+   "Hedwig, córka lub służąca woźnicy (Fuhrmann) albo o takim nazwisku; obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1747-10-28",
+  "1748-10-28",
+  "1749-10-28",
+  "1749-11-03",
+  "1749-11-04",
+  "1750-02-24",
+  "1750-02-26"
+ ],
+ "uwagi": "Obie sumy się zgadzają (24 i 24 fl). Dzień św. Szymona i Judy to 28 października. Kolumny: komu, floreny, grosze (1 fl = 30 gr); znak florena oddano jako „fl”, „–” to brak kwoty; kreski prowadzące do kwot pominięto. Kwoty przy dwóch osobach są łączne. Końcówka „-in” lub „-sche” oznacza żonę lub wdowę. Lata stoją na marginesach. Numer karty 233 poprawiono z 235, ołówkiem stary numer 55. „9bris” to listopad. Kwity pisała inna ręka; koniec ostatniego wiersza po lewej ginie w grzbiecie (zapewne „Gerichts”). „Marxen” po prawej ma niewyraźną literę x (wygląda jak v). „Klivern” po prawej to Kliwerin z lewej strony. „Krancke Ehefrau” to chora żona. „MKohls” to Kohls z inicjałem M."
+}

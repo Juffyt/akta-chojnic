@@ -1,0 +1,262 @@
+{
+ "skan": 70,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "238",
+   "tekst": [
+    "Ao: 1752",
+    "Am Tage Simon=Judæ. Sind die Interessen",
+    "Vom Capital Testament Geldt fl: 200. Von Weÿl.",
+    "H. Simon Peters, beÿ H. Elias Korn, stehende",
+    "aus getheilet worden 1. jährige Interess. fl: 12.",
+    "d(en) 8. Xbr. Ao: 1752.",
+    "Die beÿden Herrn Prediger Empfingen fl: | 4 | –",
+    "Die beÿden Herrn Schul Collegen Empfingen | 2 | –",
+    "die Hospital Armen Empfingen | 1 | 3",
+    "Frau Wittibe Schnaasin | – | 7 1/2",
+    "Frau Wittibe Schlunckin et Krafftin | – | 9",
+    "Fr: Wittibe Goerkin et Wigantin | – | 9",
+    "Fr. Wittibe Domackowskin et ~~et~~ Schuman̄in | – | 9",
+    "Jgfr. Brom̄in et Simonin | – | 9",
+    "Catharina Schnitterin eine Blinde | – | 6",
+    "Fr. Wittibe Tiedin. | – | 3",
+    "Fr. Wittibe Hoogin et Kliverin | – | 9",
+    "Fr. Wittibe Nordin et Treÿdlerin | – | 9",
+    "Ehr. Ephraim Bornhäuser. | – | 6",
+    "dem Glöckner | – | 9",
+    "dem Bettel Vogt | – | 3",
+    "dem Lahmen Jungen | – | 3",
+    "dem Gewesenen Hospital Vater Reÿmann | – | 6",
+    "der Kirchen=Cassa ist eingesendet | 1 | 19 1/2",
+    "Summa fl: | 12 |",
+    "Die einjährige Zinsen von dem gantzen Capital der 600. f prß. sind",
+    "Petrini richtig eingetheilet, und berechnet worden, worüber dieselben denn"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "239",
+   "tekst": [
+    "Ao: 1752",
+    "Am Tage Simon=Judæ, Sind die Interessen Vom",
+    "Capital Testaments Geldt. fl: 400. des Weÿl.",
+    "H. Simon Peters, So auff der Stadt Conitz stehen",
+    "1. jährige Provision fl: 24. aus getheilet",
+    "d(en) 8. Xmbr. Ao: 1752.",
+    "Die beÿden Herrn Prediger Empfingen fl. | 8 | –",
+    "Beÿde H: Schul Collegen Empfingen | 4 | –",
+    "die Hospital Armen | 2 | 13 1/2",
+    "Fr: Wittibe Schnaasin | – | 22 1/2",
+    "Fr. Wittibe Krafftin et Schlunckin | – | 21",
+    "Fr. Wittibe Goerckin et Wigantin | – | 21",
+    "F. W: Schuman̄in, et Hoogin | – | 21",
+    "Fr. W. Kliewerin et Domakowskin | – | 18",
+    "Jgfr. Brom̄in, et Simonin | – | 21",
+    "Fr. Wittibe Nordin et Treÿdlerin | – | 18",
+    "Fr: Wittibe Tiedin et Bornhäuser. | – | 12[?]",
+    "dem Glöckner | – | 18",
+    "Catharina Schnitterin eine Blinde | – | 12",
+    "Arrendsche und Fuhrmans Hedewigs | – | 12",
+    "Radsche und der Lahme Junge | – | 12",
+    "Krupatz, und Hackertsche | – | 12",
+    "der Bettel Vogt | – | 15",
+    "dem Gewesenen Hospital Vater | – | 9",
+    "der Kirchen=Cassa ist eingesendet | 1 | 13 1/2",
+    "noch der Kirchen=Cassa eingesendet | – | 7 1/2",
+    "Summa fl. | 24 |",
+    "unter die obbeschriebene Personen von denen Herren curatoribus legati",
+    "hiemit officiose qvietiret werden. Conitz, d(en). 12. Decembr. an. 1752.",
+    "JGGoedtke mppa.",
+    "Præses Judicii Pupillaris."
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera za 1752 r.: 12 florenów od 200 fl u Eliasa Korna i 24 floreny od 400 fl ulokowanych u miasta Chojnic, między pastorów, nauczycieli, szpital, wdowy, ubogich i kasę kościelną (8 grudnia 1752). Przewodniczący sądu sierocego Goedtke pokwitował kuratorom podział 12 grudnia 1752 r.",
+ "osoby": [
+  [
+   "Simon Peters",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "dłużnik legatu (kapitał 200 fl)",
+   ""
+  ],
+  [
+   "JGGoedtke",
+   "Isaac Gottfried Goedtke",
+   "przewodniczący sądu sierocego (Præses Judicii Pupillaris), kwituje podział; podpis z inicjałami imion",
+   "Chojnice"
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlunckin",
+   "Schlunck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krafftin",
+   "Krafft",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Goerkin",
+   "Görck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Goerckin",
+   "Görck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wigantin",
+   "Wiegandt",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domackowskin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domakowskin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schuman̄in",
+   "Schuman",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoogin",
+   "Hoog",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliverin",
+   "Kliewert",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliewerin",
+   "Kliewert",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tiedin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Treÿdlerin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Brom̄in",
+   "Bromm",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Simonin",
+   "Siemon",
+   "obdarowana z legatu, wymieniona razem z panną Bromm",
+   ""
+  ],
+  [
+   "Catharina Schnitterin",
+   "",
+   "niewidoma, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ephraim Bornhäuser",
+   "Ephraim Bornheyser",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Reÿmann",
+   "Reimann",
+   "były opiekun szpitala (gewesener Hospital Vater), obdarowany z legatu",
+   ""
+  ],
+  [
+   "Krupatz",
+   "Michael Krupatsch",
+   "obdarowany z legatu; imię z sąsiednich lat",
+   ""
+  ],
+  [
+   "Arrendsche",
+   "",
+   "uboga, obdarowana z legatu; nazwisko z końcówką „-sche”",
+   ""
+  ],
+  [
+   "Radsche",
+   "",
+   "uboga, obdarowana z legatu; nazwisko z końcówką „-sche”",
+   ""
+  ],
+  [
+   "Hackertsche",
+   "",
+   "uboga, obdarowana z legatu; nazwisko z końcówką „-sche”",
+   ""
+  ],
+  [
+   "Fuhrmans Hedewigs",
+   "",
+   "Hedwig, córka lub służąca woźnicy (Fuhrmann) albo o takim nazwisku; obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1752-10-28",
+  "1752-12-08",
+  "1752-12-12"
+ ],
+ "uwagi": "Suma po lewej się zgadza (12 fl). Po prawej odczytane pozycje dają 24 fl 9 gr, a w rękopisie jest 24 fl; kwoty są wyraźne poza jedną: przy Tiedin i Bornhäuser druga cyfra jest poprawiana i zalana (12 albo 18; przy 18 różnica byłaby jeszcze większa). To zapewne pomyłka pisarza. Dzień św. Szymona i Judy to 28 października. Kolumny: komu, floreny, grosze (1 fl = 30 gr); znak florena oddano jako „fl”, „–” to brak kwoty; kreski prowadzące do kwot pominięto. Kwoty przy dwóch osobach są łączne. Końcówka „-in” lub „-sche” oznacza żonę lub wdowę. Rok stoi na marginesie obu stron. Numer karty 239 poprawiono z 241, ołówkiem stary numer 58. Kwit pod tabelami pisał Goedtke w poprzek obu stron; czyta się go wierszami przez obie karty: „…600. f prß. sind | unter die obbeschriebene Personen von denen Herren curatoribus legati || Petrini richtig eingetheilet … worüber dieselben denn | hiemit officiose qvietiret werden”. „Xbr” i „Xmbr” to grudzień. Początek nazwiska „Nordin” po prawej zalany kleksem, pewny z lewej strony. „Hackertsche” to zapewne Hacksche z poprzednich lat. „Kliewerin” po prawej pisane kurrentą, po lewej „Kliverin”."
+}
