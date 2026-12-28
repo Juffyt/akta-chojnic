@@ -1,0 +1,331 @@
+{
+ "skan": 52,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "96",
+   "tekst": [
+    "Anno 1740 Am Tage S Thoma Sindt die Testamentgelder",
+    "Ein getheilet. Fr Nitzin – | 9 |",
+    "Erbar Petter Schmit | 9 |",
+    "Erbar Straus | 3 |",
+    "den beüden Herren Predigern | 7 | –",
+    "H Schul Collegen | 4 |",
+    "ans Hospital | 1 |",
+    "Frau Kuntschen | 1 |",
+    "Frau Schnasin | \" | 21",
+    "Frau Nitzen | \" | 27",
+    "der Glöckner | \" | 15",
+    "die alte Püchnersche | \" | 18",
+    "Wijantsche die Witwe | \" | 18",
+    "Körbachen Sohn | \" | 18",
+    "die Witwe albrechtsche | \" | 18",
+    "Jf bromin | \" | 9",
+    "Fr dalcksche die alte | \" | 12",
+    "Süchsche aus Schlochau | \" | 3",
+    "Hopen Sohn | \" | 6",
+    "die alte Fr Heümansche Tischers | \" | 9",
+    "Nordsche | \" | 6",
+    "Fallentinen lame Tochter | \" | 6",
+    "die arme Hutmachers Poltzins | \" | 3",
+    "die alte betel Fogts | \" | 4½",
+    "Füscher Michels Zeff[?] | \" | 6",
+    "der alte Jochim | \" | 9",
+    "die Diener | \" | 6",
+    "Einem armen Man | \" | 6",
+    "Christoffer Otten seine nachgelasne Witwe | \" | 6",
+    "Fr Pilsche | \" | 6",
+    "anna Heüdmansche | \" | 6",
+    "die alte Stentzelsche | \" | 3",
+    "fl | 21 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "97",
+   "tekst": [
+    "Anno 1741 Am Tage S Thoma Sindt die Gelder Eingetheilt",
+    "Fr Nitzin geschickt | 9 |",
+    "Erbar Petter Schmit | 9 |",
+    "Erbar Straus | 3 |",
+    "| fl – | gl",
+    "den beüden Herren Predigern | 7 |",
+    "H Schul Collegen | 4 |",
+    "ans Hospital | 1 |",
+    "Fr Kuntschen | 1 |",
+    "Fr Schnasin | \" | 24",
+    "Fr Nitzin | 1 |",
+    "gleckner | \" | 18",
+    "Fr Wigantsche | \" | 18",
+    "Fridrich Körbach | \" | 18",
+    "bromen Tochter | | 9",
+    "dalcksche | \" | 12",
+    "albrechtsche | \" | 18",
+    "Tischer[?] Heÿmansche | | 9",
+    "die alte Heidmansche | | 6",
+    "Füscher Michelschen Zeff[?] | | 6",
+    "die alte Fuhrmansche | | 6",
+    "Hopen Sohn | | 6",
+    "Pilsche | | 6",
+    "den Dienern | | 6",
+    "den alten Jochim | | 9",
+    "die alte betel Fogts | | 4½",
+    "Poltzinsche die arme Hutmachers | | 3",
+    "der bettel Fogt | | 6",
+    "Nordsche die Witwe | | 6",
+    "die Süchsche | | 3",
+    "Fallentinen lame Tochter | | 6",
+    "die alte Mari[?] | | 3",
+    "Ein armen Menschen | | 4½",
+    "fl – | 21 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Klattego w dzień św. Tomasza 1740 i 1741 r. W każdym roku wpłynęło 21 fl: od pani Nitz 9 fl, od Petera Schmita 9 fl i od Strausa 3 fl. Pieniądze otrzymali predykanci, nauczyciele, szpital, dzwonnik, wdowy, chorzy i ubodzy.",
+ "osoby": [
+  [
+   "Fr Nitzin",
+   "Nitz",
+   "płaci odsetki 9 fl; w 1741 r. także obdarowana",
+   ""
+  ],
+  [
+   "Frau Nitzen",
+   "Nitz",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Petter Schmit",
+   "Peter Schmitt",
+   "dłużnik legatu, płaci odsetki 9 fl",
+   ""
+  ],
+  [
+   "Straus",
+   "Christian Strauß",
+   "dłużnik legatu, płaci odsetki 3 fl",
+   ""
+  ],
+  [
+   "Frau Kuntschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Kuntschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Frau Schnasin",
+   "Schnase",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Schnasin",
+   "Schnase",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Püchnersche",
+   "Pichner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wijantsche",
+   "Wiegandt",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Wigantsche",
+   "Wiegandt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Körbachen",
+   "Kirbach",
+   "jego syn obdarowany z legatu",
+   ""
+  ],
+  [
+   "Fridrich Körbach",
+   "Fridrich Kirbach",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "albrechtsche",
+   "Albrecht",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jf bromin",
+   "Bromm",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "bromen",
+   "Bromm",
+   "jego córka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr dalcksche",
+   "Dalcke",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "dalcksche",
+   "Dalcke",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Süchsche aus Schlochau",
+   "",
+   "obdarowana z legatu",
+   "Człuchów"
+  ],
+  [
+   "Süchsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hopen",
+   "",
+   "jego syn obdarowany z legatu",
+   ""
+  ],
+  [
+   "Fr Heümansche",
+   "Heumann",
+   "stolarzowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Heÿmansche",
+   "Heumann",
+   "stolarzowa[?], obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordsche",
+   "Nord",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fallentinen",
+   "",
+   "kulawa córka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Poltzins",
+   "Poltzin",
+   "uboga kapelusznikowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Poltzinsche",
+   "Poltzin",
+   "uboga kapelusznikowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Füscher Michels",
+   "",
+   "rybak Michel, przy wpisie „Zeff[?]”",
+   ""
+  ],
+  [
+   "Füscher Michelschen",
+   "",
+   "rybak Michel lub jego żona, przy wpisie „Zeff[?]”",
+   ""
+  ],
+  [
+   "Jochim",
+   "",
+   "obdarowany z legatu (samo imię lub nazwisko)",
+   ""
+  ],
+  [
+   "Christoffer Otten",
+   "Christoffer Ott",
+   "zmarły, jego wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Pilsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pilsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "anna Heüdmansche",
+   "Anna Heidmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Heidmansche",
+   "Heidmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Stentzelsche",
+   "Stentzel",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fuhrmansche",
+   "",
+   "żona lub wdowa (zawód lub nazwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mari",
+   "",
+   "obdarowana z legatu (samo imię, niepewne)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1740-12-21",
+  "1741-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), znak „\"” w kolumnie złotych oznacza brak złotych. Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę (czasem córkę). Na karcie 97 obok jest starszy numer 117. Sumy zapisane w księdze to 21 fl, ale pozycje z 1740 r. dają 21 fl 1½ gl, a z 1741 r. 20 fl 27 gl. Niepewne: „Zeff” (może imię), „Tischer” przy Heÿmansche (zapis podobny do „Töicher”), „Mari” (poprawiane). „betel Fogts” to żona wójta żebraków. Kwota 3 przy „die alte Mari” była poprawiana, a kreska ułamka w 4½ przy „Ein armen Menschen” jest słabo widoczna. Przy scalaniu jednostki formę ujednoliconą „Körbach” zmieniono na „Kirbach”, jak na skanach 47–50 (zmarły Kirbach i jego sierota); tekst bez zmian."
+}

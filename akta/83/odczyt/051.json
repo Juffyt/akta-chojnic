@@ -1,0 +1,350 @@
+{
+ "skan": 51,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "94",
+   "tekst": [
+    "Anno 1738 Am Tage. S. Thomæ Von dem Legerten Testame[...]",
+    "des Weÿ Land Thomæ Klatten Capitahl fl 350 stehend Auf des Ehr[...]",
+    "Mstrd[?]: Peter Schmiedt, Vnd Seel. Georgen Martin Nitzen. Ehrb: Christian Strauß",
+    "Häusern die Intressen an nachfolgende Eingetheilet Worden",
+    "| fl | gl",
+    "Den beÿden H Predigern | 7 | \"",
+    "Den H Schul Collegen | 4 | \"",
+    "An die Hospital Armen | 1 | \"",
+    "Fr Nitzin | \" | 27",
+    "Fr Schnasin | \" | 21",
+    "Fr Kundesche | 1 | \"",
+    "Der alte Jochim {6 gl} den Hopen Sohn 9 gl | \" | 15",
+    "Der Itzige Glökner | \" | 15",
+    "die alte betel Vogtsche | \" | 4½",
+    "Seeligen Körbachen Sohn | \" | 18",
+    "die alte Pichnersche | \" | 12",
+    "Adam Beckersche | \" | 6",
+    "Wiejantssche[?] die Witwe | \" | 18",
+    "die abgebrande Frau so in neühof gewesen | \" | 15",
+    "Pilsche | \" | 6",
+    "Füscher Michelschen Zeff[?] | \" | 6",
+    "die blinde Frau so beüm Diener | \" | 6",
+    "der bettel Vagt | \" | 6",
+    "anna Heüdmanin | \" | 6",
+    "Einer armen Witwen | \" | 6",
+    "Valentin Weÿsche | \" | 6",
+    "Sovia Schimelfenigsche | \" | 6",
+    "die Dieners | \" | 6",
+    "Petter albrecht der alte Glöckner | \" | 21",
+    "Schlichtinsen[?] Sohn der Lame | \" | 3",
+    "die alte Süchsche[?] | \" | 3",
+    "die alte Heümansche die Tischersche | \" | 9",
+    "Summa fl | 21 – | ½ gl"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "95",
+   "tekst": [
+    "Anno 1739 Am Tage S. Thoma ist das Testament",
+    "gelt Intresen Ein gefodert den Erbaren Petter Schmit – | 9 |",
+    "Erbar Straus – – | 3 |",
+    "~~1740 aber mahl Von Erbar Petter Schmiten~~ {Frau Nitzin} – | 9 |",
+    "1740 Von Christian Strausen – | ~~3[?]~~ |",
+    "dieses oben benante ist Ein getheilet fl ~~3 sind übrig [...]~~",
+    "| fl | gl",
+    "die beÿden Herren Prediger bekomen | 7 | –",
+    "die H Schul Collegen | 4 |",
+    "albrecht der alte gleckner | \" | 21 gl",
+    "Heüdmansche die Mauersche | \" | 6",
+    "der gleckner | \" | 15",
+    "Ins Spital | 1 |",
+    "Nordsche | \" | 6",
+    "Füscher Michels Zeff[?] | \" | 6",
+    "Wigantsche die Witwe | \" | 18",
+    "Pilsche | \" | 6",
+    "Fr Schnasin | \" | 21",
+    "Fr Kundsche | 1 |",
+    "Fr dalcksche die alte | \" | 12",
+    "Hopen Son | \" | 6",
+    "anna Heidmansche | \" | 6",
+    "Frau Heimansche Tischersche | \" | 9",
+    "alte Stentzelsche | \" | 3",
+    "Süchsche aus Schlochau | \" | 3",
+    "der alte Jochim | \" | 9",
+    "Körbachen Sohn | \" | 18",
+    "der Pracher König | \" | 6",
+    "Falentin seine lahme Tochter | \" | 6",
+    "Christoffer oten seine nachgelasn witwe | \" | 6",
+    "die Diener | \" | 6",
+    "die alte Pracher Votsche | \" | 4½",
+    "die alte Pichnersche | \" | 12",
+    "an die haus armen gegeben fl | 1 | 4½ gl",
+    "Summa fl | 21 |"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Thomasa Klatte (kapitał 350 fl na domach Petera Schmiedta, zmarłego Georga Martina Nitza i Christiana Straußa) w dzień św. Tomasza 1738 i 1739 r. W obu latach rozdano po 21 fl: predykantom, nauczycielom, szpitalowi, dzwonnikom, wdowom i ubogim. W 1739 r. odsetki wpłacili Schmit 9 fl, Nitzowa 9 fl i Straus 3 fl.",
+ "osoby": [
+  [
+   "Thomæ Klatten",
+   "Thomas Klatte",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Peter Schmiedt",
+   "Peter Schmitt",
+   "dłużnik legatu, zapis na jego domu",
+   ""
+  ],
+  [
+   "Petter Schmit",
+   "Peter Schmitt",
+   "dłużnik legatu, płaci odsetki 9 fl",
+   ""
+  ],
+  [
+   "Petter Schmiten",
+   "Peter Schmitt",
+   "dłużnik legatu (wpis skreślony)",
+   ""
+  ],
+  [
+   "Georgen Martin Nitzen",
+   "George Martin Nitz",
+   "zmarły, dłużnik legatu, zapis na jego domu",
+   ""
+  ],
+  [
+   "Christian Strauß",
+   "Christian Strauß",
+   "dłużnik legatu, zapis na jego domu",
+   ""
+  ],
+  [
+   "Straus",
+   "Christian Strauß",
+   "dłużnik legatu, płaci odsetki 3 fl",
+   ""
+  ],
+  [
+   "Christian Strausen",
+   "Christian Strauß",
+   "dłużnik legatu",
+   ""
+  ],
+  [
+   "Fr Nitzin",
+   "Nitz",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Frau Nitzin",
+   "Nitz",
+   "płaci odsetki 9 fl",
+   ""
+  ],
+  [
+   "Fr Schnasin",
+   "Schnase",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Kundesche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Kundsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jochim",
+   "",
+   "obdarowany z legatu (samo imię lub nazwisko)",
+   ""
+  ],
+  [
+   "Hopen",
+   "",
+   "jego syn obdarowany z legatu",
+   ""
+  ],
+  [
+   "Körbachen",
+   "Kirbach",
+   "zmarły, jego syn obdarowany z legatu",
+   ""
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Adam Beckersche",
+   "Becker",
+   "żona lub wdowa Adama, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wiejantssche",
+   "Wiegandt",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wigantsche",
+   "Wiegandt",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pilsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Füscher Michelschen",
+   "",
+   "rybak Michel lub jego żona, przy wpisie „Zeff[?]”",
+   ""
+  ],
+  [
+   "Füscher Michels",
+   "",
+   "rybak Michel, przy wpisie „Zeff[?]”",
+   ""
+  ],
+  [
+   "anna Heüdmanin",
+   "Anna Heidmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "anna Heidmansche",
+   "Anna Heidmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Valentin Weÿsche",
+   "",
+   "żona lub wdowa Valentina, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Falentin",
+   "",
+   "jego kulawa córka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sovia Schimelfenigsche",
+   "Sophia Schimmelfennig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Petter albrecht",
+   "Peter Albrecht",
+   "dawny dzwonnik, obdarowany z legatu",
+   ""
+  ],
+  [
+   "albrecht",
+   "Peter Albrecht",
+   "dawny dzwonnik, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Schlichtinsen",
+   "",
+   "jego lub jej kulawy syn obdarowany z legatu",
+   ""
+  ],
+  [
+   "Süchsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Heümansche",
+   "Heumann",
+   "stolarzowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Frau Heimansche",
+   "Heumann",
+   "stolarzowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Heüdmansche",
+   "Heidmann",
+   "murarzowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordsche",
+   "Nord",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr dalcksche",
+   "Dalcke",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Stentzelsche",
+   "Stentzel",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Süchsche aus Schlochau",
+   "",
+   "obdarowana z legatu",
+   "Człuchów"
+  ],
+  [
+   "Christoffer oten",
+   "Christoffer Ott",
+   "zmarły, jego wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pracher König",
+   "",
+   "„król żebraków” (funkcja lub nazwisko), obdarowany z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1738-12-21",
+  "1739-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), znak „\"” w kolumnie złotych oznacza brak złotych. Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę (czasem córkę). Na karcie 95 obok jest starszy numer 115. Brzeg lewej strony ucina końce dwóch pierwszych wierszy. W 1738 r. pozycje dają razem 21 fl 1½ gl, a w sumie zapisano 21 fl ½ gl; w 1739 r. suma się zgadza. Na prawej stronie wiersz z 1740 r. o Schmicie jest skreślony i zastąpiony dopiskiem „Frau Nitzin”, a kwota przy Strausen i koniec następnego wiersza są zamazane. Niepewne: „Mstrd”, „Wiejantssche” (ta sama wdowa co Wigantsche w 1739 r.), „Zeff” (może imię), „Schlichtinsen”, „Süchsche” z 1738 r. (poprawiane). „neühof” to miejscowość lub folwark bez pewnej identyfikacji. „Pracher Votsche” i „betel Vogtsche” to żona wójta żebraków. Nagłówki kolumn to skróty podobne do „frh:” i „glr”, oddane jako „fl | gl”. Kwota 6 przy „anna Heidmansche” na prawej stronie była poprawiana. Przy scalaniu jednostki formę ujednoliconą „Körbach” zmieniono na „Kirbach”, jak na skanach 47–50 (zmarły Kirbach i jego sierota); tekst bez zmian."
+}

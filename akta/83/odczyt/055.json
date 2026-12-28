@@ -1,0 +1,322 @@
+{
+ "skan": 55,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "102",
+   "tekst": [
+    "Anno 1751: hat H Jabriel Schmit",
+    "das auf seinem Hause Sthende Testament",
+    "gelt bezahlt Vor Anno 1750 et Ano 1751",
+    "mit fl 18",
+    "die Herren Prediger | 6 |",
+    "die H Schul Kollegen | 3 | –",
+    "die Spitahlschen | 1 | –",
+    "der gleckner | \" | 18",
+    "Fr Schnasin | \" | 18",
+    "Wigantsche | \" | 9",
+    "Jfer bromin | \" | 12",
+    "born heisser | \" | 12",
+    "blinde Lisbet | \" | 6",
+    "Nordsche die Witwe | \" | 9",
+    "Kliwertschen Sohn | \" | 6",
+    "Fr Witwe Tidin[?] | \" | 12",
+    "Krupatzsch | \" | 6",
+    "Tredlersche | \" | 6",
+    "die alte Fr Heimansche | \" | 6",
+    "bilt hauersche die alte | \" | 6",
+    "Samuel Schluncksche | \" | 6",
+    "der blinden armen Frauen | \" | 3",
+    "Schuster Hogsche | \" | 12",
+    "die alte Hans gergesche | \" | 6",
+    "Fr Gercksche | \" | 9",
+    "meister Sigmundts Tochter | \" | 6",
+    "der alte Spitahl Vatter gewesener | \" | 12",
+    "dem Pracher Fogt | \" | 6",
+    "dem Lahmen Jungen auf Steltzen | \" | 3",
+    "der alte Radsche | \" | 6",
+    "der Lahmen Magt | \" | 3",
+    "dem geschwollenen Menschen so In der Maur ligt | | 9 gl",
+    "Suma fl | 16 | 27",
+    "Sende bahr zurück | 1 | 3"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "103",
+   "tekst": [
+    "Anno. 1752[?] Mens: Decembris, hat Ehrb:",
+    "Gabriel Schmidt das auf seinem Hause stehen,",
+    "de Testament, bezahlt. mit fl 9.",
+    "| fl | gl",
+    "Die beÿden Herren Prediger | 3 |",
+    "die beÿden Herren Schuhl-Collegen | 1 | 15",
+    "denen Hospital-Armen | \" | 21",
+    "dem Glöckner | \" | 9",
+    "Jgfr Brom(m)in | \" | 4½",
+    "Hoogin | \" | 4½",
+    "Nordin | \" | 3",
+    "Krupatsch | \" | 3",
+    "Görkin | \" | 4½",
+    "Bornheyser | \" | 4½",
+    "blinde Elisabeth | \" | 4½",
+    "Tredlerin | \" | 3[?]",
+    "Wiegandtin | \" | 4½",
+    "Hans Georgschen | \" | 3",
+    "der alten Radin | \" | 3",
+    "dem lahmen Jungen so auf Steltz(en) | \" | 1[½]",
+    "Haksche | \" | 1½",
+    "Schnaasin | \" | [...]",
+    "Kliewertin mit ihre(m) Soh(n) | \" | [...]",
+    "Schlunksche | \" | 3",
+    "Siemonin | \" | 3",
+    "das Mensch so vom Schlag gerührt | \" | 3",
+    "der Bettel-Voigt | \" | 3",
+    "| 7 | 24",
+    "an die Hospital-Kirche kam heute | 1 | 6",
+    "| 9 fl |",
+    "[dopisek w poprzek strony:]",
+    "NB. Beÿ der heutigen Vertheilung wurde den armen",
+    "im Hospital 1 fl 24 gl gereicht | nemlich die auf |",
+    "dieser Seite in die Rechnung gesetzte 21 gl, und",
+    "auch die auf der voriger Seiten benandte u. zurück",
+    "gesandte 33 gl. es waren 9 Person u. bekamen jeder",
+    "a 6 gl. facit 1 fl 24 gl. Joh: Frid: Felsch:"
+   ]
+  }
+ ],
+ "streszczenie": "W 1751 r. Gabriel Schmidt zapłacił 18 fl odsetek z legatu Klattego za lata 1750 i 1751; rozdano 16 fl 27 gl, a 1 fl 3 gl odesłano. W grudniu następnej wpłaty (zapewne 1752) dał 9 fl, z których 7 fl 24 gl otrzymali predykanci, nauczyciele i ubodzy, a 1 fl 6 gl kościół szpitalny. Dopisek Joh. Frid. Felscha wyjaśnia, że dziewięcioro ubogich w szpitalu dostało po 6 gl, razem 1 fl 24 gl.",
+ "osoby": [
+  [
+   "Jabriel Schmit",
+   "Gabriel Schmitt",
+   "dłużnik legatu, płaci odsetki 18 fl",
+   ""
+  ],
+  [
+   "Gabriel Schmidt",
+   "Gabriel Schmitt",
+   "dłużnik legatu, płaci odsetki 9 fl",
+   ""
+  ],
+  [
+   "Joh: Frid: Felsch",
+   "Joann Friderich Felsch",
+   "podpisany pod dopiskiem o podziale w szpitalu",
+   ""
+  ],
+  [
+   "Fr Schnasin",
+   "Schnase",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wigantsche",
+   "Wiegandt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wiegandtin",
+   "Wiegandt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jfer bromin",
+   "Bromm",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jgfr Brom(m)in",
+   "Bromm",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "born heisser",
+   "Bornheyser",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bornheyser",
+   "Bornheyser",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lisbet",
+   "",
+   "niewidoma, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Elisabeth",
+   "",
+   "niewidoma, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Nordsche",
+   "Nord",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwertschen",
+   "Kliewert",
+   "jej syn obdarowany z legatu",
+   ""
+  ],
+  [
+   "Kliewertin",
+   "Kliewert",
+   "obdarowana z legatu razem z synem",
+   ""
+  ],
+  [
+   "Fr Witwe Tidin",
+   "",
+   "wdowa, obdarowana z legatu, zapis niepewny",
+   ""
+  ],
+  [
+   "Krupatzsch",
+   "Krupatsch",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tredlersche",
+   "",
+   "żona lub wdowa (zawód lub nazwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tredlerin",
+   "",
+   "żona lub wdowa (zawód lub nazwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Heimansche",
+   "Heumann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Samuel Schluncksche",
+   "Schlunck",
+   "żona lub wdowa Samuela, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlunksche",
+   "Schlunck",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schuster Hogsche",
+   "Hoog",
+   "szewcowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoogin",
+   "Hoog",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans gergesche",
+   "",
+   "żona lub wdowa Hansa Georga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Georgschen",
+   "",
+   "żona lub wdowa Hansa Georga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Gercksche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Görkin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "meister Sigmundts",
+   "",
+   "mistrz (imię lub nazwisko), jego córka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Radsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Radin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haksche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Siemonin",
+   "Siemon",
+   "obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1751",
+  "1752-12"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), znak „\"” w kolumnie złotych oznacza brak złotych. Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę (czasem córkę). Na karcie 103 obok jest starszy numer 123. Prawą stronę pisała inna, staranniejsza ręka. Ostatnia cyfra roku na prawej stronie jest poprawiana; „1752” wynika z kolejności wpisów (możliwe też 1753). Suma 16 fl 27 gl z 1751 r. zgadza się z pozycjami, a z odesłanymi 1 fl 3 gl daje 18 fl. Na prawej stronie brzeg kartki jest uszkodzony: nieczytelne kwoty przy Schnaasin i Kliewertin powinny według sumy 7 fl 24 gl dać razem 12 gl. Kwoty na prawej stronie są przesunięte względem nazwisk, przypisano je po kolei. Dopisek z podpisem Felscha biegnie prostopadle do tekstu, tu podano go na końcu. „bilt hauersche” to rzeźbiarzowa, „Spitahl Vatter” to dawny opiekun szpitala. „Gercksche” i „Görkin” to zapewne ta sama osoba. Nazwisko „Tidin” jest niepewne."
+}

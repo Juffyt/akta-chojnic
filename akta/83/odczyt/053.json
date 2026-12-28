@@ -1,0 +1,262 @@
+{
+ "skan": 53,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "98",
+   "tekst": [
+    "Anno 1748 d(en) 15 Januarÿ hat H Petter Schmit",
+    "Das auf seinem Hause stehende Testamentgelt",
+    "bar gezahlt Vor 2. Jahr nemlich Vor Anno: 1742 et 43",
+    "mit fl 18 welche Sonsten S: Thoma misen[?] gezahlt 18",
+    "H georg martin nitz Rest item Straus Rest",
+    "Die beÿden Hr Prediger | 6 |",
+    "Die H Schul Kollegen | 4 |",
+    "die Hospitahlschen | 1 | 6",
+    "Fr Schnasin | \" | 18",
+    "der Glöckner | \" | 15",
+    "Wigantsche witwe | \" | 9",
+    "die Hutmachersche Poltzinsche | \" | 6",
+    "Jfr bromin | \" | 12",
+    "Fr Nordsche Witwe | \" | 6",
+    "Fr Pilsche | \" | 9",
+    "Fr bancksche | | 12",
+    "Fr Schultzin | \" | 15",
+    "Fr Marcksche | \" | 15",
+    "Fr benwitsche | \" | 9",
+    "die blinde Lisbet | \" | 6",
+    "der alte Jochim | \" | 6",
+    "der Pracher König | \" | 9",
+    "die Diener | \" | 12",
+    "die alte Hans gergesche | \" | 6",
+    "die alte Krafftsche | \" | 9",
+    "di alte Schuster Hogsche | \" | 12",
+    "dem Pracher Königschen Sohn | \" | 3",
+    "dem Lamen Jungen auf Kricken | \" | 3",
+    "die alte Meltzersche | \" | 3",
+    "Samuel Schluncksche | | 6",
+    "[...] arm Man | | 3",
+    "Suma fl | 18 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "99",
+   "tekst": [
+    "{Welches Jerlich Trifft[?] S: Thomma zu zahlen}",
+    "dito",
+    "Anno 1748. d(en) 30[?] decembr. hat H Petter Schmit {fl}",
+    "aber mahl das auf seinem hause Sthehende",
+    "Testamentgelt bahr gezahlt Vor 2 Jahr nemlich",
+    "Vor Anno: 44. et 45 mit fl 18",
+    "H nitzen Sel et Straus Rest gebliben",
+    "der fl 18 sindt aus zu theillen Wie nach zu sehn",
+    "Die beüden Hr Prediger | 6 |",
+    "Die Herren Schul Kollegen | 4 |",
+    "die Hospitalschen | 1 | 6",
+    "Fr Schnasin | \" | 18",
+    "der glöckner | \" | 15",
+    "Wigantsche Witwe | | 9",
+    "Jfer Bromin | \" | 12",
+    "Fr Nordsche Witwe | \" | 6",
+    "Fr Pilsche Witwe | \" | 9",
+    "Fr bancksche | \" | 12",
+    "Fr Schultzin | \" | 15",
+    "Fr Marksche | | 12",
+    "Fr Millersche | \" | 12",
+    "Fr benwitsche | \" | 9",
+    "die blinde Lisbet | \" | 6",
+    "der Pracher König | \" | 6",
+    "die Di Diner Lauf gelt | \" | 18",
+    "die alte Hans gergesche | \" | 6",
+    "die alte Krafftsche | \" | 9",
+    "die alte Schuster Hogsche | | 12",
+    "dem Pracher Königschen Sohn | | 3",
+    "dem Lamen Jungen auff der Krick | \" | 3",
+    "Samuel Schlunckschen | \" | 6",
+    "Meitzil[?] Kor[?] Sohn | \" | 6",
+    "Summa fl | 18 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa rozdziały zaległych odsetek z legatu Klattego w 1748 r. W styczniu Peter Schmit zapłacił 18 fl za lata 1742 i 1743, a w grudniu 18 fl za lata 1744 i 1745; Nitz (w grudniu zapisany jako zmarły) i Straus zalegali. Za każdym razem rozdano całe 18 fl predykantom, nauczycielom, szpitalowi, dzwonnikowi, wdowom i ubogim.",
+ "osoby": [
+  [
+   "Petter Schmit",
+   "Peter Schmitt",
+   "dłużnik legatu, płaci zaległe odsetki po 18 fl",
+   ""
+  ],
+  [
+   "georg martin nitz",
+   "George Martin Nitz",
+   "dłużnik legatu, zalega z odsetkami",
+   ""
+  ],
+  [
+   "H nitzen",
+   "George Martin Nitz",
+   "zmarły, dłużnik legatu, zaległość w odsetkach",
+   ""
+  ],
+  [
+   "Straus",
+   "Christian Strauß",
+   "dłużnik legatu, zalega z odsetkami",
+   ""
+  ],
+  [
+   "Fr Schnasin",
+   "Schnase",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wigantsche",
+   "Wiegandt",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Poltzinsche",
+   "Poltzin",
+   "kapelusznikowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jfr bromin",
+   "Bromm",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jfer Bromin",
+   "Bromm",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Nordsche",
+   "Nord",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Pilsche",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr bancksche",
+   "Banck",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Schultzin",
+   "Schultz",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Marcksche",
+   "Marck",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Marksche",
+   "Marck",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Millersche",
+   "Miller",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr benwitsche",
+   "Bendwitz",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lisbet",
+   "",
+   "niewidoma, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Jochim",
+   "",
+   "obdarowany z legatu (samo imię lub nazwisko)",
+   ""
+  ],
+  [
+   "Pracher König",
+   "",
+   "„król żebraków” (funkcja lub nazwisko), obdarowany z legatu",
+   ""
+  ],
+  [
+   "Hans gergesche",
+   "",
+   "żona lub wdowa Hansa Georga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krafftsche",
+   "Krafft",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schuster Hogsche",
+   "Hoog",
+   "szewcowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Meltzersche",
+   "",
+   "żona lub wdowa (zawód lub nazwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Samuel Schluncksche",
+   "Schlunck",
+   "żona lub wdowa Samuela, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Samuel Schlunckschen",
+   "Schlunck",
+   "żona lub wdowa Samuela, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Meitzil",
+   "",
+   "syn obdarowany z legatu, zapis niepewny",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1748-01-15",
+  "1748-12-30"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), znak „\"” w kolumnie złotych oznacza brak złotych. Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę (czasem córkę). Numer karty 99 wynika z kolejności (na stronie go nie widać), widoczny jest starszy, wyblakły numer 119. Obie sumy 18 fl zgadzają się z pozycjami. Dzień grudniowej wpłaty był poprawiany, odczyt „30” jest prawdopodobny. Wiersz u góry prawej strony dopisano później. Niepewne: „misen” (zapewne „müssen”), „Trifft”, „Meitzil Kor Sohn”; początek wiersza „arm Man” jest zamazany."
+}

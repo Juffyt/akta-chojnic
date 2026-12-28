@@ -1,0 +1,271 @@
+{
+ "skan": 54,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "100",
+   "tekst": [
+    "Anno 1749 ~~d(en) 15 Januari~~ {S: Thoma} hatt H Petter Schmit",
+    "das auf seinem Haus stehende Testament gelt",
+    "bahr gezahlt Vor 2 Jahr Restirent Vor An: 1746",
+    "et Anno 1747 mit fl 18",
+    "die Herren Prediger | 6 |",
+    "die Herren Schul Kolegen | 4 | –",
+    "Fr Malckin | | 18",
+    "Fr Millerin | \" | 12",
+    "der glöckner | \" | 18",
+    "Fre Schultzin | \" | 15",
+    "Fr Schnasin | \" | 18",
+    "die Spitahlschen | 1 | –",
+    "Fr. Marcksche | | 12",
+    "Krafftsche die alte | \" | 6",
+    "Schuster Hogsche | \" | 12",
+    "Fr Schumansche | \" | 6",
+    "item benwitzsche | \" | 9",
+    "Jfer bromin | \" | 12",
+    "die diener | \" | 12",
+    "Witwe Wigantsche | \" | 9",
+    "Samuel Schluncksche | \" | 6",
+    "die blinde Lisbet | \" | 6",
+    "born heissern | \" | 9",
+    "Kliwertsche Witwe ihrem Lamen Kind | \" | 6",
+    "dem Lahmen Jungen auf der Krick | \" | 3",
+    "dem armen Lahmen Medichen | \" | 3",
+    "~~[...]~~ | \" | ~~[...]~~",
+    "dem Pracher König 6 gl | \" | ~~[...]~~",
+    "meister Sigmunts Tochter | \" | 6",
+    "di alte Hans gergensche | | 6",
+    "Suma fl | 18 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "101",
+   "tekst": [
+    "Anno 1750: S Thoma haben Seeligen",
+    "H Petter Schmits Erben das Testamentgelt",
+    "bahr gezahlt Vor 2 Jahr: Anno 1748 et 1749.",
+    "mit fl 18 welches aus getheilet",
+    "die Herren Prediger | 6 |",
+    "die Herren Schul Kollegen | 4 |",
+    "das Hospitahl | 1 | –",
+    "Fr Millerin | \" | 12",
+    "Fr Malckin | \" | 18",
+    "der Glöckner | \" | 18",
+    "Fr Schultzin Witib | \" | 15",
+    "Fr Schnasin | \" | 18",
+    "Schuster Nordsche Witib | \" | 6",
+    "Fr Krafftsche Witib | \" | 6",
+    "die diener bekommen | \" | 12",
+    "Schuster Hogsche | \" | 12",
+    "Samuel Schluncksche | \" | 6",
+    "Fr benwitsche | \" | 9",
+    "Jf bromin | \" | 12",
+    "blinde Lisbet | \" | 6",
+    "bornheisser | \" | 9",
+    "Witwe Wigantsche | \" | 9",
+    "Witwe Kliwertin Lahm Kindt | \" | 6",
+    "dem Lahmen Jungen auf der Krick | \" | 3",
+    "meister Sigmunts Thochter | \" | 6",
+    "Pracher König | \" | 3",
+    "die alte Hans gergesche | \" | 6",
+    "Einer armen geschwollenen frauen 9 gl | – | 9",
+    "der alten Ratschen | \" | 6",
+    "der Lahmen Magd | \" | 3",
+    "Summa fl | 18 |"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział zaległych odsetek z legatu Klattego w dzień św. Tomasza 1749 i 1750 r. W 1749 r. Peter Schmit zapłacił 18 fl za lata 1746 i 1747, a w 1750 r. spadkobiercy zmarłego już Schmita 18 fl za lata 1748 i 1749. Za każdym razem rozdano całe 18 fl predykantom, nauczycielom, szpitalowi, dzwonnikowi, wdowom, chorym i ubogim.",
+ "osoby": [
+  [
+   "Petter Schmit",
+   "Peter Schmitt",
+   "dłużnik legatu, płaci zaległe odsetki 18 fl",
+   ""
+  ],
+  [
+   "Petter Schmits",
+   "Peter Schmitt",
+   "zmarły, jego spadkobiercy płacą odsetki 18 fl",
+   ""
+  ],
+  [
+   "Fr Malckin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Millerin",
+   "Miller",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fre Schultzin",
+   "Schultz",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Schultzin",
+   "Schultz",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Schnasin",
+   "Schnase",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Marcksche",
+   "Marck",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krafftsche",
+   "Krafft",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Krafftsche",
+   "Krafft",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schuster Hogsche",
+   "Hoog",
+   "szewcowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Schumansche",
+   "Schuman",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "benwitzsche",
+   "Bendwitz",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr benwitsche",
+   "Bendwitz",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jfer bromin",
+   "Bromm",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jf bromin",
+   "Bromm",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wigantsche",
+   "Wiegandt",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Samuel Schluncksche",
+   "Schlunck",
+   "żona lub wdowa Samuela, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lisbet",
+   "",
+   "niewidoma, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "born heissern",
+   "Bornheyser",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "bornheisser",
+   "Bornheyser",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwertsche",
+   "Kliewert",
+   "wdowa, jej kulawe dziecko obdarowane z legatu",
+   ""
+  ],
+  [
+   "Kliwertin",
+   "Kliewert",
+   "wdowa, jej kulawe dziecko obdarowane z legatu",
+   ""
+  ],
+  [
+   "Pracher König",
+   "",
+   "„król żebraków” (funkcja lub nazwisko), obdarowany z legatu",
+   ""
+  ],
+  [
+   "meister Sigmunts",
+   "",
+   "mistrz (imię lub nazwisko), jego córka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans gergensche",
+   "",
+   "żona lub wdowa Hansa Georga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans gergesche",
+   "",
+   "żona lub wdowa Hansa Georga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schuster Nordsche",
+   "Nord",
+   "wdowa po szewcu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ratschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1749-12-21",
+  "1750-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), znak „\"” w kolumnie złotych oznacza brak złotych. Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę (czasem córkę). Na karcie 101 obok jest starszy numer 121. Obie sumy 18 fl zgadzają się z pozycjami. W 1749 r. skreślono datę 15 stycznia i nadpisano „S: Thoma”; jeden wiersz z kwotą zamazano, a kwotę 6 gl dla „Pracher König” zapisano przed kolumną, bo w kolumnie jest kleks. Kwota przy „Jf bromin” w 1750 r. była poprawiana. „Ratschen” to zapewne ta sama kobieta co „Radsche” i „Radin” na następnym skanie; „Malckin” może należeć do rodziny Mahlcke, ale to niepewne."
+}
