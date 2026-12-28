@@ -1,0 +1,152 @@
+{
+ "skan": 108,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "R. | Pag.",
+    "Rahthauß wird verändert und eingeweÿhet | 163",
+    "Rahts-Kühr wird gehalten | 16",
+    "Raht-Stuhl in der H. Dreÿfaltigkeits-Kirche zu erbauen | 86",
+    "Raht-Stuhl nebst adelichem Stande wird bestellet | 94",
+    "Raht-Stuhl nebst adelichem Gestühl wird fertig gelieffert | 152",
+    "Register der Pfarr-Kirche verlanget der Raht | 186",
+    "Religions-Zwang eines Vorstädters Tochter {113. 118. 121.} | 48",
+    "Riemer werden mit denen Sattlern entschieden | 103",
+    "Riemer wieder die Sattler | 121",
+    "S.",
+    "Salarium von der Orgel bekommt der Conrector | 33",
+    "Sattler auß Friedland muß am Jahrmarckt nicht außstehen | 42",
+    "Sattler auß Friedland soll Beweiß von seinem Meister-Recht bringen | 47",
+    "Sattler werden mit denen Riemern entschieden | 103",
+    "{Schwägerschafft im vierten Gliede hindert im heÿraten. Siehe computatio graduum.}",
+    "Schwedische alte Stadt-obligation zu bezahlen | 131",
+    "Schwedische alte Stadt-obligation wird angefochten | 138",
+    "Schwedische alte Stadt-obligation wird berechnet | 191",
+    "{Stadt-Hoff wird zu befestigen von der Residentz versichert | 199}",
+    "Stadt-Grund wird vom Commendario gebraucht | 42",
+    "Stargard leidet Brandt-Schaden | 50",
+    "Stargard soll eine collecte halten | 51",
+    "Stargard hat eine Königliche Commission | 155",
+    "Stipendium vor Studirende in Leipzig äußert sich | 174",
+    "Surrogator Stolinski kommt zum ersten mahl an | 161",
+    "Surrogator bittet um die Kosten zur Mahlzeit vors Land-Gericht | 170",
+    "T.",
+    "Tauffe außwertiger Kinder wird angefochten | 76",
+    "Tauffstein wird in die H. Dreÿfaltigkeits-Kirche bestellet | 47",
+    "Tauffstein wird in der Kirche fertig aufgestellet | 116",
+    "Thornische Historie wird in Conitz zu spielen gedrohet | 87",
+    "Thurm"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "| Pag.",
+    "Thurmblasen auf der H. Dreÿfaltigkeits-Kirche wird angefangen | 32",
+    "Thurm der Kirche wird mit Kupffer beschlagen | 37",
+    "Toback zu rauchen in Gast-Ställen wird untersaget | 38",
+    "Todten-Gebeine werden außgegraben | 90",
+    "Trifft nach der Freÿheit soll vom Propst nicht besäet werden | 109",
+    "V.",
+    "Versetzung des Præsidii wie sie geschehen solle? | 188",
+    "Versetzung der Ämmter und Übergebung des Præsidii | 194",
+    "Versetzung der Ämmter. Siehe Ämmter beÿm Raht.",
+    "Uhrwerck mit zweÿ Glocken wird der Kirche geschencket | 28",
+    "Viehe-Seüche außzubreiten wird gehindert | 189",
+    "Viertel-Meister werden gesetzet | 23",
+    "{Vieweg, der Prediger, schencket der Stadt des Lengnich Preüssische Geschichte | 161}",
+    "Vorsteher-Stuhl in der Kirche soll nicht Pfolster haben | 193",
+    "Vota beÿ der Prediger-Wahl | 64",
+    "W.",
+    "Wahl catholischer Bürger zu Ehren-Ämmtern wird verlanget | 83",
+    "Wahl catholischer Bürger zu Ämmtern wird verlanget | 124",
+    "Wald-Knecht wird versorget ohne Lohn | 46",
+    "Wegelagerung bürgerlicher Personen | 179",
+    "Weÿde beÿ der Stadt usurpiret der Commendarius | 123",
+    "Z.",
+    "Zachert Rechnung von seiner Stadt-Schuld | 182",
+    "Ende."
+   ]
+  }
+ ],
+ "streszczenie": "Koniec rejestru rzeczowego do pierwszej części księgi, hasła od R (Rahthauß) do Z (Zachert), z numerami stron. Hasła dotyczą między innymi ławki rady w kościele św. Trójcy, sporu rymarzy z siodlarzami, starego szwedzkiego zapisu dłużnego miasta, pożaru Starogardu i sędziego surogatora Stolinskiego.",
+ "osoby": [
+  [
+   "eines Vorstädters Tochter",
+   "Anna Barbara Buse",
+   "córka przedmieszczanina Martina Buse, spór o jej wyznanie",
+   "Chojnice"
+  ],
+  [
+   "Conrector",
+   "Peter Ferschner",
+   "konrektor szkoły, dostaje płacę za organy",
+   "Chojnice"
+  ],
+  [
+   "Commendario",
+   "",
+   "komendariusz, zajął grunt miejski",
+   "Chojnice"
+  ],
+  [
+   "Surrogator Stolinski",
+   "Melchior a Kalcksteyn Stolinski",
+   "sędzia surogator człuchowski",
+   "Człuchów"
+  ],
+  [
+   "Propst",
+   "Jacobus Rołbiecki",
+   "proboszcz, nie może obsiewać wygonu",
+   "Chojnice"
+  ],
+  [
+   "Vieweg",
+   "Joann Valentin Vieweg",
+   "emerytowany pastor, podarował miastu dzieło Lengnicha",
+   "Chojnice"
+  ],
+  [
+   "Lengnich",
+   "Gottfried Lengnich",
+   "historyk, autor „Preussische Geschichte”",
+   "Gdańsk"
+  ],
+  [
+   "Commendarius",
+   "Simon Mielinski",
+   "komendariusz, korzysta z miejskiego pastwiska",
+   "Chojnice"
+  ],
+  [
+   "Zachert",
+   "Peter Zachert",
+   "rozliczenie długu miejskiego",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Starogard Gdański",
+  "Lipsk",
+  "Toruń"
+ ],
+ "daty": [
+  "1749",
+  "1750",
+  "1751"
+ ],
+ "uwagi": "Dalszy ciąg rejestru rzeczowego do pierwszej części księgi (1749-1751); liczby to atramentowe numery stron tej części. Strony rejestru nie mają dawnych numerów, więc pole karta jest puste. Ołówkowy numer karty: 105 (prawa strona). Wiersze w klamrach autor dopisał później, drobniej, między gotowymi hasłami. Znaki wypełniające między hasłem a liczbą pominięto. Imiona i nazwiska uzupełniono według wskazanych stron i innych skanów tej księgi. Na skanie nie ma żadnej daty; lata wynikają z zakresu części, do której należy rejestr. Liczby „113. 118. 121.” dopisano przy haśle o córce przedmieszczanina. W haśle „Stadt-Hoff” drugi człon jest zalany atramentem; odczyt potwierdza dopisek na stronie 199 (skan 104). „Pfolster” (poduszki) tak samo na stronie 193 (skan 101). Hasła o pokrewieństwie i „Versetzung der Ämmter. Siehe…” nie mają numeru strony. „Friedland” to Debrzno, „Stargard” to Starogard Gdański. Ostatni wiersz lewej strony to kustosz."
+}
