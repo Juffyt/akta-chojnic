@@ -1,0 +1,91 @@
+{
+ "skan": 40,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "58",
+   "tekst": [
+    "Rothlieb nennen wird, Voraus aber einen gewiß[...]",
+    "Bucholtz, wellcher sich gegen Sr: Excell: Passpo[...]",
+    "undt sonst auff andere weise, unverantwortlich",
+    "undt leichtfertig erwiesen, in Gefängnüß zu",
+    "ziehen, biß die Sache ausgeführet werde. So[...]",
+    "aber einige leute, von denen so oben gedacht",
+    "worden, bereits sich salviret haben, oder noch du[...]",
+    "zugehen gedencken; So werden nicht allein, Bürg[...]",
+    "meister undt Rath Nebst der gantzen Bürgerschafft",
+    "dieselbe wiederzustellen, schulldig seÿn, Sonder[...]",
+    "insgesamt davor hafften müßen. Wientzburg",
+    "d(en) 21/31 Decemb 1705",
+    "Gustaff Zülich"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "{Decretum M(a)g(nifi)ci Radowicki, Surrog. Człuchovien(sis)}",
+    "{de non gerendo gladio in Prætorio, et de Ordinibus}",
+    "{separatim ibidem congregandis, in A(nn)o[?] [...]}",
+    "{Num. 157.}",
+    "{22 X 1721}"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie pisma Gustaffa Zülicha z Więcborka z 31 grudnia 1705 r. Miasto ma uwięzić Bucholtza do rozstrzygnięcia sprawy, a jeśli podejrzani uciekną, burmistrz, rada i całe mieszczaństwo odpowiedzą za nich wspólnie. Po prawej notatka kancelarii o dekrecie Radowickiego, surogatora człuchowskiego, zakazującym noszenia miecza w ratuszu i nakazującym osobne obrady ordynków (22 października 1721).",
+ "osoby": [
+  [
+   "Rothlieb",
+   "Rothlieb",
+   "kapitan szwedzki, ma wskazać sprawców",
+   ""
+  ],
+  [
+   "Bucholtz",
+   "Bucholtz",
+   "oskarżony o lekceważenie paszportu generała, ma być uwięziony",
+   ""
+  ],
+  [
+   "Sr: Excell:",
+   "Rehnschild",
+   "generał szwedzki, wystawca paszportu",
+   ""
+  ],
+  [
+   "Bürg[...]\nmeister",
+   "",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Gustaff Zülich",
+   "Gustaff Zülich",
+   "autor pisma, w służbie króla szwedzkiego",
+   ""
+  ],
+  [
+   "Radowicki",
+   "Radowicki",
+   "surogator człuchowski, wydał dekret",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Więcbork",
+  "Człuchów"
+ ],
+ "daty": [
+  "1705-12-31",
+  "1721-10-22"
+ ],
+ "uwagi": "Lewa strona: ciąg dalszy pisma ze skanu 39; końce wierszy wchodzą w oprawę. Data podwójna: 21 grudnia starego stylu, 31 grudnia nowego stylu (w rękopisie ułamek). Obok podpisu ciemna pieczęć lakowa z owalnym polem, rysunek nieczytelny. W nazwisku Bucholtz środek („o”) poprawiony przez pisarza. „Wientzburg” to Więcbork (tak też maszynopis na skanie 39). Generałem („Sr: Excell:”) jest Rehnschild według skanu 39. Prawa strona: odwrocie dekretu ze skanu 41, tekst pisany bokiem (obrócony o 90 stopni), reszta karty pusta. Końcówka trzeciego wiersza (po „in”) poprawiana i nieczytelna, może rok. Data 22 X 1721 dopisana ołówkiem."
+}

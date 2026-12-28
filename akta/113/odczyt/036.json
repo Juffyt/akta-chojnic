@@ -1,0 +1,111 @@
+{
+ "skan": 36,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "54",
+   "tekst": [
+    "{[...]}",
+    "eand(em) Infamiæ et Colli pæna(m) addidit et deputauit causamq(ue) presente(m) Suo cu(m) [...]",
+    "effectu ac[?] Partibus ipsis ad Palatinum loci Officiumq(ue) illius competens [...]",
+    "aliud quoduis tam Ciuile q(ua)m et villanu(m) ijdem Statuendi in personis præu[...]",
+    "niri poterint pro ulteriori et finali causæ istius de brachio Regali debito [...]",
+    "ris ordine facienda et determinanda Execu(tio)ne remisit, Præsentibusq(ue) remittit [...]",
+    "n(on)[?] eund(em) Famosu(m) libellu(m) ad Rogu(m) destinat ut per Carnificem in foro publico [...]",
+    "uitatis Conicen(sis) Seu Tucholien(sis) Seu Svecen(sis) comburat(ur). Decreti p(rae)sentis Vigor[...]",
+    "Ex Actis Judicioru(m) Pal[...]",
+    "C(ast)ren(sium) Skarsze(viensium) extradi[...]",
+    "Kleis[...]",
+    "{Spectabilis Magistratus}",
+    "{ac Cives Conicen(ses) ab Ill(ust)ri}",
+    "{et M(a)g(nifi)co Czapski Castella}",
+    "{no Elbingen(si) et G(e)n(er)oso Barcz}",
+    "{Vice Colonello S: R: M(ajes)t(a)tis in}",
+    "{Lucro.}",
+    "{1700}",
+    "{In C(ast)ro Skarszeuien(si).}",
+    "{Bannitio.}",
+    "{Num. 128.}",
+    "{Num.[?] 3.[?]}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Pismo Augusta II do miasta Chojnice,wyjaśniający sytuac-",
+    "ję wojenno polityczną kraju i konieczność przemarszu wojsk",
+    "przez miasto.",
+    "W tym celu przybędzie do miasta komisarz wojenny,Bliwer-",
+    "nitz,któremu miasto nie odmówi zależnie od pory roku żyw-",
+    "ności,podwód i koni.Wszelkie z tego tytułu wynikające ewtl",
+    "uciążliwości załatwi w/w komisarz.",
+    "Wszelkie sprawy związane z przemarszem wojska,z rekwizy-",
+    "cją,pogróżkami i t.p. załatwi miasto z feldmarszałkiem",
+    "królewskim,który zgodnie z poleceniem królewskim udzieli",
+    "miastu pomocy.",
+    "Król życzy miastu dobrego zdrowia.",
+    "Warszawa,dnia 26 kwietnia 1700 r.",
+    "(-)August król"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie dekretu sądu w Skarszewach przeciw magistratowi i mieszczanom Chojnic, z karą infamii i gardła dla winnych oraz nakazem spalenia paszkwilu przez kata na rynku. Notatka na odwrocie wymienia jako stronę przeciwną, zapewne wygraną, kasztelana elbląskiego Czapskiego i podpułkownika Barcza (1700). Po prawej współczesne streszczenie listu Augusta II do Chojnic z 26 kwietnia 1700 r. o przemarszu wojsk.",
+ "osoby": [
+  [
+   "Kleis[...]",
+   "Kleist",
+   "podpisany pod wypisem z akt sądowych",
+   ""
+  ],
+  [
+   "Czapski",
+   "Joannes Czapski",
+   "kasztelan elbląski, strona powodowa",
+   ""
+  ],
+  [
+   "Barcz",
+   "Barcz",
+   "podpułkownik wojsk królewskich, strona powodowa",
+   ""
+  ],
+  [
+   "Augusta II",
+   "Augustus II",
+   "król polski, autor listu",
+   ""
+  ],
+  [
+   "Bliwer-\nnitz",
+   "Bliwernitz",
+   "królewski komisarz wojenny",
+   ""
+  ],
+  [
+   "feldmarszałkiem",
+   "",
+   "feldmarszałek królewski, ma utrzymać dyscyplinę wojska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Tuchola",
+  "Świecie",
+  "Skarszewy",
+  "Warszawa"
+ ],
+ "daty": [
+  "1700",
+  "1700-04-26"
+ ],
+ "uwagi": "Lewa strona: ciąg dalszy i koniec dekretu ze skanu 35; końce wierszy wchodzą w oprawę i są ucięte. Podpis ucięty po „Kleis”; pełne nazwisko „Kleist” podaje maszynopis na skanie 35. Imię kasztelana (Joannes) według skanu 34. Pod tekstem pieczęć pod papierową nakładką, legenda nieczytelna. W wierszu 2 „ac” wygląda jak poprawione z „ad”. Niżej notatka kancelarii na odwrocie złożonego pisma; „in Lucro” znaczy zapewne, że wyrok zapadł na korzyść powodów. Ostatni dopisek („Num. 3.”) blady i niepewny, a znak ołówkiem u góry nieczytelny. Prawa strona: przepisano współczesną maszynopisową kartkę archiwum (przebite litery pominięto, „ewtl” jak na kartce). Leży ona na liście Augusta II (karta 55), którego dolna część jest widoczna; cały list przepisano ze skanu 37."
+}

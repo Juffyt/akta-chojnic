@@ -1,0 +1,120 @@
+{
+ "skan": 39,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "ale także rada oraz całe społeczeństwo uznane zostani[...]",
+    "za współwinnych.",
+    "Więcbork,dnia 21-31 grudnia 1705 r.",
+    "(-)Gustaw Zülich"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "57",
+   "tekst": [
+    "Nachdem Ich so woll durch einige benachbahrte Edelleüte,",
+    "alß auch durch des H(er)rn: Capitain Rothliebs Schreiben,",
+    "in erfahrung gekommen, wellcher gestallt einige Bürger",
+    "der Stadt Konitz sich vor ettlichen Tagen unter„",
+    "standen, einige Königl: Schwedische officier undt",
+    "leüte, nicht allein feindlich zu hanthieren, undt unter",
+    "dem prætext daß Sie nicht gewust was Es vor leüte",
+    "wären, gar einen zu ermorden, hernachmahls aber",
+    "Vier andere, unter wellchem d(er) H(er)r: Capitain Rothlieb,",
+    "von Ihr: Königl: Maÿtt LeÿbRegiment Dragoner,",
+    "mit höchster beschimpff= und hindansetzung Sr:",
+    "Excell: des H(er)rn: General Rehnschilds gegebenen",
+    "Passports, malhonnet zu hanthieren, ja gar",
+    "in arest zu nehmen, undt in schlimme gefangnüß",
+    "anfangs zu sperren[?]; hernachmahls den begehrt(en)",
+    "arrest, auff die Mörder, und andere Verbrecher",
+    "nur vor Kurtzweil anzunehmen undt zu eludiren;",
+    "Alß habe Ich so woll aus allerunterthänigster",
+    "Schulldigkeit, mich des hohen interesses Ihrer Königl:",
+    "Maÿtt meines allergnädigsten Königes undt Herren",
+    "indem Ich in der Nähe binn, anzunehmen, alß",
+    "auch en regard meines freundes des H(er)rn: Oberstl:",
+    "Frisky, deßen Schwester Sohn ermordet worden,",
+    "mich, biß zur ferneren Disposition Sr: Excell:",
+    "hochgedachten Herrn General Rehnschilds,",
+    "so weit diese Sache angelegen seÿn laßen; daß",
+    "Ich hiermit, So woll Bürger Meister undt Rath,",
+    "alß der gantzen Bürgerschafft in Konitz andeüte",
+    "undt Warne, daß imfall Sie ingesamt nicht",
+    "alß die allerschwereste Delinquenten wollen ange„",
+    "sehen werden; Sie allsofort, Nicht allein diejenige",
+    "wellche den Seel: Gräfwen[?] ermordet, Sondern",
+    "auch alle andere, wellche der Herr Capitain"
+   ]
+  }
+ ],
+ "streszczenie": "Gustaff Zülich pisze, że mieszczanie Chojnic napadli na szwedzkich oficerów i żołnierzy, jednego zabili, a czterech, wśród nich kapitana Rothlieba, znieważyli i uwięzili mimo paszportu generała Rehnschilda. Do czasu dalszych rozporządzeń generała sam zajmuje się sprawą, także ze względu na przyjaciela Frisky'ego, którego siostrzeniec zginął. Ostrzega burmistrza, radę i mieszczan i żąda sprawców.",
+ "osoby": [
+  [
+   "Gustaw Zülich",
+   "Gustaff Zülich",
+   "autor pisma, w służbie króla szwedzkiego",
+   ""
+  ],
+  [
+   "Capitain Rothliebs",
+   "Rothlieb",
+   "kapitan szwedzki w pułku przybocznym dragonów, uwięziony w Chojnicach",
+   ""
+  ],
+  [
+   "General Rehnschilds",
+   "Rehnschild",
+   "generał szwedzki, wystawca paszportu",
+   ""
+  ],
+  [
+   "Frisky",
+   "Frisky",
+   "oficer szwedzki (Oberstl.), przyjaciel autora, wuj zamordowanego",
+   ""
+  ],
+  [
+   "Schwester Sohn",
+   "",
+   "siostrzeniec Frisky'ego, zamordowany w Chojnicach",
+   ""
+  ],
+  [
+   "Gräfwen[?]",
+   "",
+   "zamordowany; nazwisko lub tytuł niepewne",
+   ""
+  ],
+  [
+   "Königl:\nMaÿtt",
+   "",
+   "król szwedzki, zwierzchnik autora",
+   ""
+  ],
+  [
+   "Bürger Meister",
+   "",
+   "burmistrz, adresat ostrzeżenia",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Więcbork"
+ ],
+ "daty": [
+  "1705-12-31"
+ ],
+ "uwagi": "Lewa strona: dokończenie współczesnego maszynopisu ze skanu 38, leży na pustym odwrocie listu Augusta II (karta 56). Prawa strona: początek pisma, dokończenie, data i podpis na skanie 40. Data podwójna 21/31 grudnia 1705 (stary i nowy styl) pochodzi z maszynopisu i ze skanu 40. Dwa wiersze częściowo pod ciemną plamą, zapewne odbiciem pieczęci („nehmen”, „sperren”). „Alß habe” ma na początku dodatkową kreskę, chyba poprawka pisarza. „Gräfwen” niepewne: może to być nazwisko zabitego; maszynopis oddaje je jako „hrabiego”. „Oberstl:” to zapewne Oberstleutnant (maszynopis: porucznik). Łuczek nad literą u pominięto."
+}
