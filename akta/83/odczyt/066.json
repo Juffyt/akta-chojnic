@@ -1,0 +1,254 @@
+{
+ "skan": 66,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "124",
+   "tekst": [
+    "Ao 1773[?] Sind die Intressen von dem Thomas Klattschen Testament",
+    "von[?] Cap. 150 f @ 6 p Cent. so auf. Ehrb. Gilczewski. Hauß lociret. und",
+    "von Cap. 50 f @ 2½ p Cent so auf der Stadt stehen machet 11 f 15 gl vertheilet",
+    "| f. | gl.",
+    "die Herrn Prediger | 4. |",
+    "die Schuhl: Colleegen | 2 |",
+    "die Hospitahl-Armen | 1 | 15",
+    "der Klökner | | 18",
+    "Letzersche und. Mundsche | | 15",
+    "Haasin und. Thiedin | | 15",
+    "Hartwichsche und Bayersche | | 15",
+    "Riemansche und Teichman̄ | | 15",
+    "Valentinsche und Bruntzel. | | 11",
+    "Krüger und Raddig | | 11",
+    "Goerg und Antrin und Michelsch. | | 17.",
+    "der Bettel. Vogt | | 3.",
+    "Sum̄a. f. | 11 | 15 gl",
+    "1774. ~~1775~~ bezahlt J. D. Hevelcke.",
+    "J. E. From"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "125",
+   "tekst": [
+    "Ao 1774 Sind die Intressen von dem Thomas Klattschen Testament.",
+    "von Cap 150 f @ 6 p Cent. so auf Ehrb. Gilczewski Hauß lociret. und von",
+    "Cap 50 f @ 2½ p Cent so auf der Stadt stehet. machet 11 f 15 gl vertheilet.",
+    "| f. | gl.",
+    "die beÿden Prediger | 4. | –",
+    "Die beÿden Schul: Collegen | 2 | –",
+    "Ephraim Kleiner Rector.",
+    "G. George Klebe Con-Rector",
+    "Oloff Dahlstrom als Klockner | | 18 gl.",
+    "die Hospitahl-Armen | 1 | 15.",
+    "Bayerin und Thiedin | | 13",
+    "Mundtin und Hartwichin | | 13",
+    "Letzerin und Haasin | | 13",
+    "Rieman̄in und Teichman̄in | | 13",
+    "Valentinsche und Bruntzel | | ~~[...]~~ 11.",
+    "Krüger und Raddig | | 11",
+    "Goerg und Aregschen[?] Sohn | | 11.",
+    "An̄trin | | 5",
+    "der Bettel. Vogt | | 3",
+    "Sum̄a f. | 11 | 15."
+   ]
+  }
+ ],
+ "streszczenie": "Rozliczenia odsetek z legatu Thomasa Klattego za rok zapewne 1773 i za 1774: po 11 fl 15 gl od 150 fl na domu Gilczewskiego i 50 fl u miasta. Pod pierwszym kwitują pastorzy Hevelcke i From, w drugim podpisali się rektor Kleiner, konrektor Klebe i dzwonnik Dahlstrom. Resztę dostali ubodzy ze szpitala, ubogie kobiety i dozorca żebraków.",
+ "osoby": [
+  [
+   "Thomas Klattschen",
+   "Thomas Klatte",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Gilczewski",
+   "P. S. Gilczewski",
+   "na jego domu stoi 150 fl kapitału legatu",
+   ""
+  ],
+  [
+   "Letzersche",
+   "Letzer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mundsche",
+   "Mundt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haasin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Thiedin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichsche",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bayersche",
+   "Beyer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Riemansche",
+   "Riemann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Teichman̄",
+   "Teichmann",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bruntzel",
+   "Bruntzel",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krüger",
+   "Krüger",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Raddig",
+   "Raddig",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Goerg",
+   "Görck",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Antrin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michelsch.",
+   "Michel",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "J. D. Hevelcke",
+   "J. D. Hevelcke",
+   "pastor, kwituje odbiór",
+   ""
+  ],
+  [
+   "J. E. From",
+   "From",
+   "kaznodzieja, kwituje odbiór",
+   ""
+  ],
+  [
+   "Ephraim Kleiner",
+   "Ephraim Kleiner",
+   "rektor szkoły, obdarowany z legatu",
+   "Chojnice"
+  ],
+  [
+   "G. George Klebe",
+   "G. George Klebe",
+   "konrektor szkoły, obdarowany z legatu",
+   "Chojnice"
+  ],
+  [
+   "Oloff Dahlstrom",
+   "Olof Dahlstrom",
+   "dzwonnik, obdarowany z legatu",
+   "Chojnice"
+  ],
+  [
+   "Bayerin",
+   "Beyer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mundtin",
+   "Mundt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Letzerin",
+   "Letzer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Rieman̄in",
+   "Riemann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Teichman̄in",
+   "Teichmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aregschen",
+   "",
+   "ich lub jej syn obdarowany z legatu, zapis niepewny",
+   ""
+  ],
+  [
+   "An̄trin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1773",
+  "1774"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl” lub „f”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych, groszy (1 fl = 30 gl) i ewentualnie fenigów, kreski i kropki prowadzące do kwot pominięto. Końcówki „-in”, „-en” i „-sch(e)” oznaczają żonę lub wdowę. Na karcie 124 ostatnia cyfra roku jest zlana i wygląda raczej na „7”; rok 1773 przyjęto, bo karta 123 dotyczy 1772, a karta 125 roku 1774. Cztery kwoty po 15 gl są tam poprawiane, suma 11 fl 15 gl się zgadza. „Klökner” poprawiono z „Glökner”. Na karcie 125 obok wiersza „Valentinsche” jest kwota zamazana (może 9–11 gl), a pod nią jeszcze pięć kwot na pięć wierszy; uznano ją za skreśloną, bo dozorca żebraków zawsze dostaje 3 gl. Tak odczytane pozycje dają 11 fl 6 gl, o 9 gl mniej niż zapisana suma. „Aregschen” jest niepewne, na karcie 123 w podobnym miejscu jest „Radschen lahmer Sohn”. Kleiner, Klebe i Dahlstrom wpisali się własną ręką. Na karcie 125 obok jest starszy numer 145. Przy scalaniu jednostki forma ujednolicona pastora to „J. D. Hevelcke”, bo tekst podaje tylko inicjały."
+}

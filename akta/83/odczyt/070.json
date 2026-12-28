@@ -1,0 +1,175 @@
+{
+ "skan": 70,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "132",
+   "tekst": [
+    "| fl | gl | d",
+    "Von p Gilschefwsky[?], soll 1794 und",
+    "1795 einkommen | 18. | – |",
+    "von der p Cäm̄ereÿ 1795 ~~soll einkommen~~ | 2 | 15 | –",
+    "NB 94 ist bezahlt und kom̄t in Rechg | 2 | 15 | –",
+    "und müste selbige der p Seiffert[?] folgl[?]",
+    "bezahlen Sa | 23 | – | –",
+    "Davon erhalten",
+    "die Herrn Prediger – 8 fl",
+    "„ „ Schul Collegen 4 – –",
+    "„ Hospitaliten – 3 – –",
+    "H Michaelis – 1 6 –",
+    "Armen Casse – 6 – 24 –",
+    "23 fl – –",
+    "obige 18 f: sind den 30 Novbr: 96.",
+    "von Mstr. Mathes jun. eingegangen",
+    "Heÿoff[?]",
+    "Unser Antheil richtig erhalten zu",
+    "haben, bescheinigen wir hiemit.",
+    "Conitz den 2t December 1796.",
+    "Orthmann. Mützell.",
+    "Unsern Antheil pro annis 1794 & 95 richtig em̄=",
+    "pfangen zu haben bescheinigen hiemit, Conitz",
+    "d 2ten Dec. 1796",
+    "Rostkovius",
+    "Lorek."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "133",
+   "tekst": [
+    "Von dem Thomas Klattschen Legat haben",
+    "die Herrn Prediger und Schul Lehrer vom 150. fl",
+    "Capital die Zinßen noch zu fordern bis incl.",
+    "1795. und zwar",
+    "1, Herr Inspector Orthmann für",
+    "11. Jahre a 2. fl. | 22. fl.",
+    "2, Herr Prediger Mützel für 1. Jahr | 2. „",
+    "3, Herr Rector Lorieck[?] für 9 Jahr a. 1. f. | 9. „",
+    "4. „ Con Rector Rostkowius für 13 Jahr | 13. „",
+    "thut. 46. fl.",
+    "welche baar ausgezahlt. wurden.",
+    "Richtig erhalten den 23t Januar 1797.",
+    "Orthmann.",
+    "Mützell.",
+    "Lorek.",
+    "Rostkovius",
+    "Pro. 1796.",
+    "Wurden von dem gantzen Klattschen Legat",
+    "von 350. fl. die Zinßen mit 20. fl. 15. gl. der",
+    "bestim̄ung nach folgendermaßen ausgegeben",
+    "als",
+    "an die Herrn Prediger | 8. fl.",
+    "„ „ „ Schul Lehrer | 4. „",
+    "„ „ Hospital Armen | 4. „",
+    "„ „ Armen Casse | 4. „",
+    "„ den Glöckner Michaelis | „ 15. gl",
+    "thut. 20. fl. 15. gl.",
+    "Richtig erhalten d. 23t Jan. 1797.",
+    "Orthmann.",
+    "Mützell.",
+    "Lorek.",
+    "Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Rozliczenie odsetek z legatu Thomasa Klattego za 1794 i 1795 r. (23 fl), pokwitowane 2 grudnia 1796 r. Dalej wypłata 46 fl zaległych odsetek od osobnych 150 fl dla pastorów i nauczycieli oraz podział 20 fl 15 gl za 1796 r. od całego kapitału 350 fl, pokwitowane 23 stycznia 1797 r. 18 fl za dom Gilczewskiego wpłacił mistrz Mathes młodszy.",
+ "osoby": [
+  [
+   "Gilschefwsky",
+   "P. S. Gilczewski",
+   "płatnik odsetek od 150 fl kapitału legatu, zapis niepewny",
+   ""
+  ],
+  [
+   "Seiffert",
+   "",
+   "miał zapłacić odsetki kamlarii za 1794 r., zapis niepewny",
+   ""
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik, odbiorca części legatu",
+   "Chojnice"
+  ],
+  [
+   "Mstr. Mathes jun.",
+   "Mathes",
+   "mistrz, młodszy, wpłacił 18 fl odsetek",
+   ""
+  ],
+  [
+   "Heÿoff",
+   "Heyoff",
+   "podpis pod adnotacją o wpłacie, odczyt niepewny",
+   ""
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "inspektor, pastor, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Mützell",
+   "Mützell",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "konrektor, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "rektor, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Thomas Klattschen",
+   "Thomas Klatte",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Mützel",
+   "Mützell",
+   "kaznodzieja, zaległe odsetki za 1 rok",
+   "Chojnice"
+  ],
+  [
+   "Lorieck",
+   "Lorek",
+   "rektor, zaległe odsetki za 9 lat",
+   "Chojnice"
+  ],
+  [
+   "Rostkowius",
+   "Rostkovius",
+   "konrektor, zaległe odsetki za 13 lat",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1794",
+  "1795",
+  "1796-11-30",
+  "1796-12-02",
+  "1796",
+  "1797-01-23"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl” lub „f”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych, groszy (1 fl = 30 gl) i ewentualnie fenigów, kreski i kropki prowadzące do kwot pominięto. Mały znak podobny do „p” przed nazwiskami i przed „Cäm̄ereÿ” to skrót grzecznościowy (perge). Sumy 23 fl, 46 fl i 20 fl 15 gl się zgadzają. Pierwsza cyfra „350” przypomina też „2”, ale 20 fl 15 gl wychodzi tylko od 350 fl: 300 fl na 6% i 50 fl na 5%. Słowo „Seiffert” jest podkreślone i niepewne, tak samo „folgl” (zapewne „folglich”). Podpis „Heÿoff” wygląda tak samo jak na karcie 129 i jest odczytany z podobieństwa. „Lorieck” pisze urzędnik, sam rektor podpisuje się „Lorek”. Na karcie 133 suma „thut. 20. fl. 15. gl.” stoi po prawej obok kwitu. Obok jest starszy numer 153."
+}

@@ -1,0 +1,161 @@
+{
+ "skan": 69,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "130",
+   "tekst": [
+    "Pro 87. 88. 89. für 3 Jahre sind die Interessen",
+    "eingekom̄en, und an folgende vertheilet",
+    "Die Herren Prediger f | 12 | – | –",
+    "H. Schull Collegen | 6 | – | –",
+    "Michelis | – | 18 | –",
+    "Giehse[?] | | 9 | –",
+    "Armen Casse f | 15 | 18 |",
+    "f | 34 | 15 |",
+    "Obiges Legat haben wir richtig erhal=",
+    "ten den 8t April 1790.",
+    "Orthmann.",
+    "Richardi.",
+    "Lorek",
+    "Rostkovius",
+    "Pro 1790[?]. 1791. von 2 Jahren, kahmen",
+    "die Interessen ein, und wurden den 20 Mertz",
+    "1792. vertheilet.",
+    "Die Herrn Prediger f | 8 | – | –",
+    "H. Schull Collegen | 4 | – | –",
+    "Micheles | – | 18 | –",
+    "Armen Casse | 7 | 12 |",
+    "Hospitalitten | 3 | – | –",
+    "f | 23 | – | –",
+    "Obiges Legat richtig erhalten zu",
+    "haben bescheinigen hiemit Conitz d. 20[?]ten",
+    "Maertz 1792.",
+    "Orthmann.",
+    "Richardi.",
+    "Lorek",
+    "Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "131",
+   "tekst": [
+    "Pro 92. kahmen die Interessen von der Cämereÿ und",
+    "Meister Gilschewski ein betragen 11 f 15 g, wurden den 11[?] 7br 93[?]",
+    "vertheilet",
+    "Die Herrn Prediger f | 4 | – | –",
+    "H. Schull Collegen | 2 | – | –",
+    "Hospitalitten | 1 | 15 | –",
+    "Micheles | – | 18 | –",
+    "Armenn Casse | 3 | 12 |",
+    "f | 11 | 15 | –",
+    "Obiges Legat richtig erhalten zu",
+    "haben bescheinigen. Conitz d. 3t Septbr 1793.",
+    "Orthmann.",
+    "Richardi.",
+    "Lorek",
+    "Rostkovius",
+    "Pro 93 sind die Interessen von der",
+    "Cäm̄ereÿ und Meister Gilschewski",
+    "eingegangen und vertheilet",
+    "Die Herrn Prediger f | 4 | – | –",
+    "H Schull Collegen | 2 | – | –",
+    "Hospitalitten | 1 | 15 | –",
+    "Michælis | – | 18 |",
+    "Armen Casse | 3 | 12 | –",
+    "f | 11 | 15 | –",
+    "{NB Cäm̄erey[?] p 94 bezahlt",
+    "aber nicht[?] distribuirt}",
+    "Ueber den richtigen Empfang obigen",
+    "Legats quittiren ergebenst Conitz",
+    "d. 15t Septbr. 1794.",
+    "Orthmann.",
+    "Richardi.",
+    "Lorek",
+    "Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Rozliczenia odsetek z legatu (Klattego) za lata 1787–1789 (34 fl 15 gl), 1790–1791 (23 fl), 1792 i 1793 (po 11 fl 15 gl). Pieniądze dostali predykanci, nauczyciele, dzwonnik Michaelis, szpital i kasa ubogich. Każdy podział pokwitowali Orthmann, Richardi, Lorek i Rostkovius; na marginesie dopisano, że wpłatę kamlarii za 1794 r. przyjęto, ale zapewne nie rozdzielono.",
+ "osoby": [
+  [
+   "Michelis",
+   "Michaelis",
+   "dzwonnik, odbiorca części legatu",
+   ""
+  ],
+  [
+   "Giehse",
+   "",
+   "osoba obdarowana z legatu, zapis niepewny",
+   ""
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "pastor, kwituje odbiór",
+   ""
+  ],
+  [
+   "Richardi",
+   "Richardi",
+   "kaznodzieja, kwituje odbiór",
+   ""
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "nauczyciel (rektor), kwituje odbiór",
+   ""
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "nauczyciel (konrektor), kwituje odbiór",
+   ""
+  ],
+  [
+   "Micheles",
+   "Michaelis",
+   "dzwonnik, odbiorca części legatu",
+   ""
+  ],
+  [
+   "Gilschewski",
+   "P. S. Gilczewski",
+   "mistrz, płaci odsetki od kapitału legatu",
+   ""
+  ],
+  [
+   "Michælis",
+   "Michaelis",
+   "dzwonnik, odbiorca części legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1787",
+  "1788",
+  "1789",
+  "1790-04-08",
+  "1790",
+  "1791",
+  "1792-03-20",
+  "1792",
+  "1793-09-03",
+  "1793",
+  "1794-09-15"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl” lub „f”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych, groszy (1 fl = 30 gl) i ewentualnie fenigów, kreski i kropki prowadzące do kwot pominięto. Strona nie wymienia Klattego z nazwiska, ale to dalszy ciąg jego legatu. Wszystkie cztery sumy się zgadzają; na karcie 130 „7” przy kasie ubogich poprawiono z „3”, poprawiana jest też suma 23 fl. Funkcje Michaelisa, Lorka i Rostkoviusa podaje dopiero skan 70. „Giehse” nie ma kropki nad „i”, więc może też brzmieć „Grehse”. W „1790” ostatnia cyfra jest wytarta, wynika z „von 2 Jahren”. Dzień marca 1792 w kwicie jest poprawiany (20 lub 21). Podział za 1792 r. ma datę wyglądającą na 11 września, a kwit jest z 3 września 1793 r.; tej różnicy nie da się wyjaśnić ze skanu. Dopisek „NB” stoi na lewym marginesie obok rachunku za 1793 r., jest zamazany i przecięty ukośnymi kreskami, może skreślony. Na karcie 131 obok jest starszy numer 151."
+}
