@@ -1,0 +1,80 @@
+{
+ "skan": 2,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "1",
+   "tekst": [
+    "Jnuentarz Starostwa Człuchow-",
+    "skiego po Smiercÿ Swiętey Pamięci Jasnie",
+    "Oswieconeÿ Xięzneÿ J(ej)m(oś)ci Joanni Katharzÿni z",
+    "Radzÿwiłow Lesczynskeÿ PodCanczlerzÿni Ko-",
+    "ronneÿ etc. Na rozkazanie Jasnie Oswieconego Xią-",
+    "zęcia J(ego)m(oś)ci. Michała Kazÿmierza Radzÿwiła Xią-",
+    "zęcia na Olÿce ÿ Nieswiezu, Hrabie na Szÿdłow-",
+    "cu. Mirze ÿ Krozach, Kasztellana Wilenskiego Prz[e-]",
+    "mÿslskiego Wisztineckiego Tendziagolskiego Ost[r-]",
+    "skiego etc. Starosti, Jn Augusto Anno 1665 W prae-",
+    "sentieÿ J(ego)m(oś)c(i) P(ana). Balcera Dorengowskiego Sędziego Człu-",
+    "chowskiego Ziemskiego ÿ J(ego)m(oś)c(i) P(ana). Melchiora Kalsteina",
+    "Stolinskiego, takze J(ego)m(oś)c(i) P(ana). Macieia Pląskowskiego Ju-",
+    "dicii eiusdem Terrestris Assessorow Spisanÿ.",
+    "{N(ume)ro Duo[?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Karta tytułowa inwentarza starostwa człuchowskiego, spisanego w sierpniu 1665 roku po śmierci Joanny Katarzyny z Radziwiłłów Leszczyńskiej, podkanclerzyny koronnej, na rozkaz księcia Michała Kazimierza Radziwiłła. Spis robili sędzia ziemski człuchowski Balcer Doręgowski oraz asesorzy Melchior Kalstein Stoliński i Maciej Pląskowski.",
+ "osoby": [
+  [
+   "Joanni Katharzÿni z",
+   "Joanna Katarzyna z Radziwiłłów Leszczyńska",
+   "podkanclerzyna koronna, zmarła starościna człuchowska",
+   ""
+  ],
+  [
+   "Michała Kazÿmierza Radzÿwiła",
+   "Michał Kazimierz Radziwiłł",
+   "kasztelan wileński, starosta przemyski",
+   ""
+  ],
+  [
+   "Balcera Dorengowskiego",
+   "Balcer Doręgowski",
+   "sędzia ziemski człuchowski",
+   ""
+  ],
+  [
+   "Melchiora Kalsteina",
+   "Melchior Kalstein Stoliński",
+   "asesor sądu ziemskiego człuchowskiego",
+   ""
+  ],
+  [
+   "Macieia Pląskowskiego",
+   "Maciej Pląskowski",
+   "asesor sądu ziemskiego człuchowskiego",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Ołyka",
+  "Nieśwież",
+  "Szydłowiec",
+  "Mir",
+  "Kroże",
+  "Wilno",
+  "Przemyśl"
+ ],
+ "daty": [
+  "1665-08"
+ ],
+ "uwagi": "Prawy brzeg karty uszkodzony, brakujące litery w nawiasach kwadratowych. Dopisek pod tekstem („N(ume)ro Duo”) odczytany niepewnie. Ołówkiem późniejsze numery 53a (przekreślony) i 1."
+}

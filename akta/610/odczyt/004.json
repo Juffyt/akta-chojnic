@@ -1,0 +1,49 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "2",
+   "tekst": [
+    "Miasto Człuchow. | Dac Powinno.",
+    "[tytuł] | f. | gr. | Zÿta Kor(ca) | Jęczm(ienia) Kor(ca) | Owsu Kor(ca) | Sło[du] Kor(ca)",
+    "Czÿnzu od Ogrodow wielkych ÿ małÿch | 6 | | | | |",
+    "Z Jatek zdawna bÿwało 1 f. Teraz | | 20 | | | |",
+    "Jarmarkowe na S. Witk ÿ na S. Michał.",
+    "mutabile annis proxime praeteritis dawano. | 1 | | | | |",
+    "Gaiowego od kazdego gozpodarza po 3 f",
+    "rachuiąc od Trzÿdziestu | 90 | | | | |",
+    "Łącznego dawaią | 11 | 8 | | | |",
+    "Od 38 2/4 włoki po 1. f. 6 gr dac powinno",
+    "miedzÿ ktoremi pustÿch włok 10 znayduie",
+    "się, od ktorÿch Mieszczanie dac zbraniaią się",
+    "czÿni Summa 28 2/4. włok | 34 | 6 | | | |",
+    "Od 16 2/4 włoki po 3. Kor(ce) Zÿta, tilie Jęcz-",
+    "mienia ÿ Owsa dac powinno, ale czasu",
+    "Terazneÿzszego włoki trzÿmaiącÿ, się oskar-",
+    "zaią, ze ich zupełnie zazÿc niemogą moze-",
+    "bydz tego rokku | | | 36 | 36 | 36 |",
+    "Od Wÿgonu Mieszczanie | | | | | 60 |",
+    "Z Młina Słodowego Damnickiego od",
+    "słodu macowego moze bÿdz | | | | | | 60",
+    "Summa | 143 | 4 | 36 | 36 | 96 | 60."
+   ]
+  }
+ ],
+ "streszczenie": "Dochody zamku z miasta Człuchowa w 1665 roku: czynsz z ogrodów, jatek, jarmarków, gajowe od trzydziestu gospodarzy, łąkowe i czynsz z włók, z których 10 stoi pustych. Razem 143 zł 4 gr oraz żyto, jęczmień, owies i słód z młyna damnickiego.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Suma się zgadza. Ułamki 2/4 tak w oryginale (połowa włoki). Ostatnia kolumna ucięta brzegiem karty: „Sło[du]”."
+}
