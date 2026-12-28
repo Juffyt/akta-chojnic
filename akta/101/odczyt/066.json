@@ -1,0 +1,75 @@
+{
+ "skan": 66,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, wtręty łacińskie",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "116",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "117",
+   "tekst": [
+    "Specification der Außgab(en) beÿ der Ordination",
+    "H(errn) Johann Daniel Hewelcke, wiefolget. | fl | gl",
+    "Dem H(errn) Doct: vors Examen u. Ordination | 16 | –",
+    "Vor E. Hoch-Ehrw. Ministerium | 20 | –",
+    "Vor die Kirchen Agenda u. Formulam Ordinationis. | 2 | –",
+    "Dem Præcentori | 1 | 6",
+    "Dem Glöckner vor seine Mühe | 3 | –",
+    "Denen 3 Todten-Gräbern vor ihre Auffwartung",
+    "die Leute beÿ dem Altar abzuhalten | 1 | 6",
+    "Vor die Dielen beÿ dem Altar hinzulegen | – | 18",
+    "Summa Floren | 44 | –",
+    "Dantzig.",
+    "A(nn)o 1738 d(en) 26 Mart:",
+    "Johann Mich: Thilo",
+    "Glöckner an der",
+    "St. Mar: Kirche.",
+    "Sage 44 fl: –",
+    "richtig empfangen."
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek wydatków przy ordynacji Johanna Daniela Hewelckego, wystawiony w Gdańsku 26 marca 1738 r. przez Johanna Michaela Thilo, dzwonnika kościoła Mariackiego. Opłaty dla doktora za egzamin i ordynację, dla duchowieństwa, za agendę i formularz, dla kantora, dzwonnika i trzech grabarzy oraz za ułożenie desek przy ołtarzu wynoszą razem 44 floreny. Thilo kwituje odbiór tej sumy.",
+ "osoby": [
+  [
+   "Johann Daniel Hewelcke",
+   "Joann Daniel Hewelcke",
+   "ordynowany duchowny",
+   ""
+  ],
+  [
+   "H(errn) Doct:",
+   "",
+   "doktor, egzaminował i ordynował",
+   "Gdańsk"
+  ],
+  [
+   "Præcentori",
+   "",
+   "kantor",
+   "Gdańsk"
+  ],
+  [
+   "Johann Mich: Thilo",
+   "Johann Michael Thilo",
+   "dzwonnik kościoła Mariackiego, wystawca rachunku i pokwitowania",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk"
+ ],
+ "daty": [
+  "1738-03-26"
+ ],
+ "uwagi": "Ta sama karta 117 jest też na skanie 65, tam jej dolną część zasłania współczesny maszynopis; tu widać całość. Karta 116 po lewej jest pusta (przebija pismo z drugiej strony), a jej dół zakrywa odwrócona kartka z maszynopisem. W wierszu o deskach stoi 18 groszy: ósemka ma ten sam kształt co w dacie 1738, a przy 30 groszach w florenie suma daje równo 44; maszynopis na skanie 65 miał mylnie 10, co już tam poprawiono odręcznie. Nazwisko wystawcy kończy się na „o” z pętlą, takim samym jak zero w liczbie 20, stąd „Thilo”; maszynopis podaje „Thile”. Imię „Johann” przy Hewelckem; w innych jednostkach zespołu zapisywany „Joann Daniel Hewelcke”, stąd forma ujednolicona. „E.” przed „Hoch-Ehrw.” zostawiono jako skrót. Pod pokwitowaniem ozdobny zakrętas. Obok numeru 117 skreślony ołówkiem starszy numer 47."
+}

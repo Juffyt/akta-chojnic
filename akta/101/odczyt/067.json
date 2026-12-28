@@ -1,0 +1,39 @@
+{
+ "skan": 67,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "118",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "119",
+   "tekst": [
+    "{Program muzyczny z okazji ordynacji/Hewelkego/}",
+    "{Teksty do muzyki}"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesna kartka archiwum z tytułem pisma, na którym leży: program muzyczny (teksty do muzyki) na ordynację Hewelckego w 1738 r. Tekst rękopisu jest na skanie 68.",
+ "osoby": [
+  [
+   "Hewelkego",
+   "Joann Daniel Hewelcke",
+   "ordynowany duchowny (w maszynopisie)",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1738"
+ ],
+ "uwagi": "Kartka z maszynopisem zasłania górną część karty 119. Ta sama karta bez zasłony jest na skanie 68, więc widocznych spod kartki fragmentów rękopisu nie przepisano drugi raz. Rok 1738 dopisano na rękopisie ołówkiem. Karta 118 po lewej jest pusta. Nazwisko Hewelckego podaje tylko maszynopis, rękopis na skanach 68 i 69 go nie wymienia."
+}
