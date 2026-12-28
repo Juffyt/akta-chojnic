@@ -1,0 +1,160 @@
+{
+ "skan": 118,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "229",
+   "tekst": [
+    "them herren Seine G : G : Sulchen kauff genompt(is)",
+    "haußes yn ahn Spruch vnde Czwetracht Czwischen den beyden",
+    "ubben vormelthen / Benedicto Schepeler vnde bartolomeo alexij",
+    "vor handelth / hoth der halben Seine G : G : yn bedacht",
+    "gegangen vnde Sulche Czwe tracht vnde ahn Spruche",
+    "yn frydßamheit hyn Czu leggen Czum besthen gedocht /",
+    "hoth Seine G : G : dy Sache ernsthlich auff gutthe",
+    "vnde bericht(is) leuthe beuolenn auff daß dy Sache nicht",
+    "vorder Czum Schaden vnde vnglücke gedeyen möchte :",
+    "Szein der halben von beyden parten Sulche Czwetracht",
+    "Czu vor meydenn vor wylligeth yn aller vulmacht",
+    "aller fruntschafft Szo dan eher gedochter bartolome(us)",
+    "alexius hoth erweleth vor berichtes leuthe der Sachen",
+    "dy erbarn vnde vorßichtigen Jacob newhoff Bartosch",
+    "von paulo vnde ambrosius ~~[...]~~ alde von eynem :",
+    "vnde adam niczkowßkij vnde Cristoff Renicke",
+    "von andern theyl / Wy den dy yczthgemelthen",
+    "Erbarn vnde erßame(n) Addel leuthe vnde herrenn",
+    "Szulchen handel Czum besthen vortrage Sich angeno(m)",
+    "me(n) vnde ym hochsthen dor ynne handeln / wy",
+    "geschen / Alßo daß gemelter benedict(us) Schepeler dem",
+    "offtgedochtem bartolomeo alexio (yn vulmacht Seiner",
+    "fruntschafft alßo Hans hecht Czu danczigk wonhaff",
+    "tyck vnde merten ganthe [?] elßen der fruntschafft ange",
+    "warth elicher man : durch dy vortracht vnde berichtu(n)[...]",
+    "ubben benompter bericht(is) leuthe vor handelth :) Szal",
+    "den kauff von genomptem hauße dy erbe gelde",
+    "noch dyßßem dato alßo : x : m(a)rck preusch Czu vuller",
+    "genüge vor endenn noch lauthe der kauff bryffe"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "230",
+   "tekst": [
+    "vorder Szal genompter Benedict(us) Schepeler offtvormeltem",
+    "bartolomeo alexij adder aller Seiner fruntSchafft nichcz Schuldig",
+    "Sein : Wy dan gemelther Bartolomeus alexius yn vulmacht",
+    "aller fruntschafft auch vor vnß yn Sziczczendem Rothe Sulche",
+    "vortracht vnde vorhandelunge der bericht(is) leuthe / wy vor :",
+    "melth / genczlich vnde ewick halden wyl her vnde",
+    "alle dy Seine hoth auch benedicto Schepeler vor vnß",
+    "yn Siczczendem Rothe guth geßageth deß haußes halbe(n)",
+    "ubben vormelth vorth meher keine ahn Spruche Czu",
+    "haben von yhm adder aller Seiner fruntschafft geborn",
+    "adder vngebornn / alßo daß alle kosth vnde Czerunge",
+    "alle Czwe tracht aller anspruch ahn gmelten benedictu(m)",
+    "Schepeler adder alle dy Seine(n) Czum toden ende entSchede(n)",
+    "Szal Sein alleine Sich Slechts noch den kauff bryffen",
+    "Czu richten / Actu(m) deß montag(is) noch lucie",
+    "Anno 1538 etc",
+    "Valentinus Saleßkie . {ist todt}",
+    "{De stipendio Lipsiensi.}",
+    "Item ich valentinus Saleßkie bekenne mit dysser",
+    "meynenn eigenenn handtschrifft das ich ge=",
+    "lobet habe vnnd czwgeßaget eynem Erßamenn",
+    "vnnd walweysenn Radt der koniglichenn stadt",
+    "Konitz der gunst halbenn mir vorligenn das stipe(n)=",
+    "dium czw Leypczick wie vor hin etlichenn vorgunt",
+    "widderumb der stadt Konitz czw gefallenn vnd",
+    "willenn seinn. noch meynem vormögenn",
+    "worin ich kann ader magk etc actum des",
+    "Montage noch Valentini anno 1539."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie sprawy o dom przy rynku z poprzedniego skanu: starosta oddał ją rozjemcom, którymi byli Jacob Newhoff, Bartoesch von Pawlow i Ambrosius Alde z jednej strony oraz Adam Nyczkowszky i Cristoff Reynicke z drugiej. Według ugody Benedict Schepeler ma dopłacić 10 grzywien pruskich zgodnie z listami kupna, a Bartolomeus Alexius, także w imieniu krewnych (m.in. Hansa Hechta z Gdańska i męża Else), zrzeka się dalszych roszczeń. Niżej własnoręczne zobowiązanie Valentinusa Saleszkiego z 1539 r.: za stypendium miejskie w Lipsku obiecuje służyć miastu Chojnice według swoich możliwości.",
+ "osoby": [
+  [
+   "Benedicto Schepeler",
+   "Benedict Schepeler",
+   "strona ugody, płaci resztę za dom",
+   "Chojnice"
+  ],
+  [
+   "bartolomeo alexij",
+   "Bartolomeus Alexius",
+   "strona ugody, zrzeka się roszczeń także za krewnych",
+   "Chojnice"
+  ],
+  [
+   "Jacob newhoff",
+   "Jacob Newhoff",
+   "rozjemca",
+   ""
+  ],
+  [
+   "von paulo",
+   "Bartoesch von Pawlow",
+   "rozjemca",
+   ""
+  ],
+  [
+   "alde",
+   "Ambrosius Alde",
+   "rozjemca",
+   "Chojnice"
+  ],
+  [
+   "adam niczkowßkij",
+   "Adam Nyczkowszky",
+   "rozjemca",
+   ""
+  ],
+  [
+   "Cristoff Renicke",
+   "Cristoff Reynicke",
+   "rozjemca",
+   "Chojnice"
+  ],
+  [
+   "Hans hecht",
+   "Hans Hecht",
+   "krewny Alexiusa, którego ten zastępuje",
+   "Gdańsk"
+  ],
+  [
+   "merten ganthe [?]",
+   "",
+   "mąż Else, krewny Alexiusa, nazwisko niepewne",
+   ""
+  ],
+  [
+   "elßen",
+   "",
+   "Else, krewna Alexiusa, żona Mertena",
+   ""
+  ],
+  [
+   "Valentinus Saleßkie",
+   "Valentinus Saleszkie",
+   "stypendysta miasta w Lipsku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Lipsk"
+ ],
+ "daty": [
+  "1538-12-16",
+  "1539-02-17"
+ ],
+ "uwagi": "Karty stemplem 229 i 230; ołówkiem 228 i 229 (obok skreślone 231), na prawej także atramentem 53. Lewa strona jest dalszym ciągiem wpisu z poprzedniego skanu. Poniedziałek po Łucji (13 XII) 1538 = 16 grudnia, poniedziałek po Walentym (14 II) 1539 = 17 lutego. „Seine G : G :” (zapewne „Seine Großmechtige Genade”) to Johannes Coschieletzky, starosta z poprzedniego skanu. Wśród rozjemców nazwiska dzielą się: „Bartosch / von paulo”; między „ambrosius” a „alde” jest zamazany początek słowa. Adam niczkowßkij to zapewne Adam Nyczkowszky ze skanu 88 (na skanie 102 Nyczkoffsky). Nawias po „alexio” otwarty jest w rękopisie i zamknięty po „handelth”. Koniec wiersza po „berichtu(n)” ginie w zszyciu (zapewne „berichtunge”). Kwota „x” to 10 grzywien. Wpis Saleszkiego jest pisany inną ręką (sam mówi, że własną) i przekreślony ukośnie; słowa „ist todt” (nie żyje) i nagłówek „De stipendio Lipsiensi” dopisano później. Na lewym marginesie przy nim krzyżyk. Niepewne: nazwisko ganthe."
+}

@@ -1,0 +1,151 @@
+{
+ "skan": 119,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "231",
+   "tekst": [
+    "Pauel moßlaff : tomas lyndaw merten der Schulcze",
+    "von paulo : vnde pauel francke",
+    "Wyßßentlich vnde Czeugbar ysth Burgermeister vnde Radtma(n)ne",
+    "der ko(niglich)en Stadt konicz wy vor eynem erßame(n) Sziczczenden Rothe",
+    "erschine(n) ysth der vorßichtige pauel francke myth den vormundern",
+    "der tugenthßame(n) Junckfrawen grethen Jorgen keppen noch geloßßene",
+    "tochter : yczunth aber genompt(is) pauel francken elich gemahel",
+    "Wy dan aldo gmelter pauel francke myth den vor mundern",
+    "alßo Jacob dykawe(n) {vnde} Sime(n) teche [?] vnde aldo den erßame(n) vnde",
+    "vorßichtigen hern paulo moßlaff vnde tomas lyndawe(n) myth",
+    "aller frunthschafft myth hande vnde munde gedancket gutther",
+    "beczalung vnde vuller Schycht vnde theilunge der genompten",
+    "Junckfrawe(n) margrete(n) vnde yhrem ma(n)ne pauel francke",
+    "alle yhres antheils vater vnde mutther erbe Alßo daß dy",
+    "vormelthe Junckfraw myth yhrem ma(n)ne adder vor munden",
+    "dy genompten yhre fruntschafften yn keinem anSpruch",
+    "halden gemelther yhrer an Sterplichen gutthern beweglich",
+    "adder vnbeweglich geborn adder vngeborn Szunder vor",
+    "alle noch manu(n)ge guth geßagt adder anspruch Czu den",
+    "ubben vormelten paulo moßlaff vnde tomas lyndawen",
+    "adder aller frunthschafft etc Actu(m) deß Sontag(is) noch",
+    "Conuersionis pauli Anno 1539",
+    "Jacob(us) prybe : Jorgen preußße",
+    "Wyßßentlich vnde Czeugbar ysth burgermeister vnd[...]",
+    "Radtma(n)ne der ko(niglich)en Stadt konicz wy vor eynem",
+    "erßame(n) Rothe erschine(n) ysth ~~deß~~ der vorßichtige Jorgen"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "232",
+   "tekst": [
+    "preußße vnde aldo dem vorßichtigenn Jacob prybenn gutther",
+    "vnde vuller beczalunge gedancket myth hande vnde mu(n)de",
+    "eynes orthes halben eynes gartens gelegen ym dunckerßhag(en)",
+    "nebenn deß rot(is) acker frey vnde frydßam Czu beßiczczenn",
+    "ahne allenn ahn Spruch geborn adder vngeboren myth",
+    "Szulchem beschede wy yhr beyder koff briue mytthe",
+    "brengenn Actu(m) deß tag(is) matie Anno 1539",
+    "Jacob prybe",
+    "Wißßentlich ysth Burgermeister vnde Radtma(n)ne der",
+    "ko(niglich)en Stadt konicz Wy daß eyn Erßamer Roth hoth",
+    "dem vorßichtigen Jacob prybenn yhm vnde alle Seinen",
+    "rechten erben geboren adder vngeboren adder negestenn",
+    "fruntschafften / eyn Stethe Czu bawenn Welche auch gebaweth",
+    "hoth frey : vnde qweyth aller Czinßer Gegunth vnde",
+    "Gegebenn ny(m)mer dor wydder Czu Sprechen Welch hauß",
+    "vnde Stethe gelegen ysth yn der alden Stadt Czwischen Jacob",
+    "dykawen hauße vnde peter Struncken kegen Jorgenn",
+    "fenczken obber etc Actu(m) deß tag(is) matie Anno 1539"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy wpisy z początku 1539 r. Pawel Francke z opiekunami swojej żony Grethe (Margrete), córki zmarłego Jorgena Keppe, kwituje Pawla Moszolffa i Thomasa Lindowa z wypłaty jej części spadku po rodzicach. Jorgen Prussze kwituje Jacoba Pribe z zapłaty za część ogrodu w Dunckerszhagen, obok pola rady. Rada nadaje Jacobowi Pribe wolną od czynszów, już zabudowaną działkę na Starym Mieście, między domem Jacoba Dicowa a Peterem Strucke, naprzeciw Jorgena Fenczky’ego.",
+ "osoby": [
+  [
+   "Pauel moßlaff",
+   "Pawel Moszolff",
+   "kwitowany z rozliczenia spadku",
+   "Chojnice"
+  ],
+  [
+   "tomas lyndaw",
+   "Thomas Lindow",
+   "kwitowany z rozliczenia spadku",
+   "Chojnice"
+  ],
+  [
+   "merten der Schulcze",
+   "",
+   "Merten, sołtys z Pawłowa („von paulo”), wymieniony w nagłówku",
+   "Pawłowo"
+  ],
+  [
+   "pauel francke",
+   "Pawel Francke",
+   "mąż Grethe, kwituje ze spadku",
+   "Chojnice"
+  ],
+  [
+   "grethen",
+   "",
+   "Grethe (Margrete), córka Jorgena Keppe, żona Pawla Francke",
+   "Chojnice"
+  ],
+  [
+   "Jorgen keppen",
+   "Jorgen Keppe",
+   "zmarły, ojciec Grethe",
+   "Chojnice"
+  ],
+  [
+   "Jacob dykawe(n)",
+   "Jacob Dicow",
+   "opiekun Grethe, właściciel domu na Starym Mieście",
+   "Chojnice"
+  ],
+  [
+   "Sime(n) teche [?]",
+   "",
+   "opiekun Grethe, nazwisko niepewne",
+   ""
+  ],
+  [
+   "Jacob(us) prybe",
+   "Jacob Pribe",
+   "kupujący część ogrodu, otrzymuje działkę od rady",
+   "Chojnice"
+  ],
+  [
+   "Jorgen preußße",
+   "Jorgen Prussze",
+   "sprzedający część ogrodu",
+   "Chojnice"
+  ],
+  [
+   "peter Struncken",
+   "",
+   "sąsiad działki",
+   "Chojnice"
+  ],
+  [
+   "fenczken",
+   "Jorgen Fenczky",
+   "mieszka naprzeciw działki",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1539-01-26",
+  "1539-02-24"
+ ],
+ "uwagi": "Karty stemplem 231 i 232; ołówkiem 230 i 231 (obok skreślone 233), na prawej także atramentem 54. Niedziela po Nawróceniu św. Pawła (25 I, sobota) 1539 = 26 stycznia; dzień Macieja = 24 lutego 1539, tak datowane są oba wpisy po prawej. W nagłówku pierwszego wpisu stoi „merten der Schulcze von paulo”, ale w tekście wpisu Mertena nie ma. „vnde” między opiekunami dopisano nad wierszem. Zapis „moßlaff” różni się od form Moszolff (skan 67) i Musolf (skan 66); przyjęto, że to ta sama osoba. Jorgen keppen: na skanach 61, 91 i 99 jest Jorgen Köppe, być może ten sam człowiek, więc zostawiono formę bliską zapisowi. Peter Struncken: ujednolicono do Peter Strucke ze skanu 84, choć tu jest wyraźne n. Nazwisko Jorgena Fenczky’ego przechodzi do następnego wiersza. Na słowie „preußße” na prawej stronie jest plama. „dunckerßhag(en)” to nazwa terenu z ogrodami. Dolna część prawej strony jest pusta, widać tylko przebijające pismo z odwrotu. Niepewne: teche. Przy scalaniu jednostki: forma przy „peter Struncken” zostaje pusta (łączenie z Peterem Strucke albo Peterem Slunck ze skanu 115 jest tylko domysłem); z pola miejsca usunięto Pawłowo, bo utożsamienie „paulo” nie jest pewne."
+}

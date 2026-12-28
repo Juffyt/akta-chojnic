@@ -1,0 +1,157 @@
+{
+ "skan": 117,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "227",
+   "tekst": [
+    "Asmus Szyborch : peter Szyborch Sein Szon",
+    "Wißßentlich vnde Czeugbar ysth Burgermeister",
+    "vnde Radtma(n)ne der ko(niglich)en Stadt konicz wy vor",
+    "eynem Sziczczendem Rothe erschine(n) ysth der vorßichtige",
+    "Asm(us) Szyborch myth wyllen Szeiner elichen hauß",
+    "frawenn vnde aldo Szeinem Szone peter Szyborch",
+    "Szyner elichen frawe(n) vnde rechten erben vnde noch",
+    "komelingen geborn adder vngebornn / eyne hauß",
+    "Stete gelegen Czwischenn peter mewler [?] vnde valen",
+    "tino Schmyth yn der wegener gaßße . gegunth",
+    "gegebenn vnde Czu geßageth hoth myth hande",
+    "vnde munde welche Stethe auch gemelter",
+    "peter Szyborch von Szeinem gelde bebaweth hoth",
+    "dy Szaltige frydßam Czu beßiczczenn ane allen",
+    "ahn Spruch ewiglichen Czu beßiczczen gemelter",
+    "peter Szyborch vnde alle Szeine(n) rechten erben etc",
+    "Actu(m) deß montag(is) noch laurenti Anno 1538",
+    "Hans Gersch ~~[...]~~ {hans} Radicke",
+    "Wyßßentlich vnde Czeugbar ysth Burgermeisther",
+    "vnde Radtma(n)ne der ko(niglich)en Stadt konicz Wy vor",
+    "eyne(m) Sziczczendem Rothe erschine(n) ysth der vorßichtige",
+    "hans Radicke vnde aldo gedancket myth hande",
+    "vnde munde gutther vnde vuller beczalunge dem",
+    "erßame(n) hans Gerße von dem garthen gelegenn"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "228",
+   "tekst": [
+    "Czwischen Greger tymen vnde hans Radicken von",
+    "welchem genompter hans gerß Szulchen hoff hoth",
+    "gekofft den Szaltigenn frydßam Czu gebrauchen",
+    "ahne allen ahn Spruch von hans Radicken",
+    "adder alle den Szeinen geborn adder vngebornn",
+    "Szunder Czu ewigen Czu gebrauchen gmelter",
+    "hans Gerß vnde alle Szeine rechte(n) erben etc",
+    "Actu(m) deß mo(n)tag(is) noch anddree Anno 1538",
+    "Bartolomeus alexius : Benedict(us) Schepeler",
+    "Wißßentlich vnde Czeugbar ysth allen vnde yczlichen",
+    "geisthliches adder wertliches Stand(is) vnde auch eynem",
+    "vul komendem Sziczczendem Rothe der ko(niglich)en Stadt konicz",
+    "wy wißßentlich die erßame(n) vnde vorßichtigen Benedict(us)",
+    "Schepeler vnde bartolomeus alexius Sich vnder eynander myth",
+    "der fruntschafft eynes haußes halben gelegen Czwischen ~~[...]~~",
+    "~~[...]~~ yorgen Gericken vnde marc(us) yßberner am ryng genompter",
+    "Stadt konicz : etlicher moßße yn anSpruch daß Szaltigen haußes",
+    "halben Czu rechte begryffenn recht(is) weyße der mytthe Czu",
+    "handelen / Wy dan eyne Weyl vorhandelth / dennoch",
+    "nicht recht(is) weyße Czum ende gebrocht Szunder von gerichte vor",
+    "eyne(n) erßame(n) roth / von eynem E : R : vor den großmechtigenn",
+    "vnde Genedigenn herren / hern Johannem Coßchyeleczkij her",
+    "auff Slochaw : tauchel etc her vnde hauptman : dy Sache",
+    "vorstreckt myth appellation / Wy recht / : Wy den vom yczt gedoch:"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy wpisy z 1538 r. Asmus Szyborch za zgodą żony daje synowi Peterowi, jego żonie i spadkobiercom działkę domową przy Wegener Gasse, którą syn zabudował za własne pieniądze. Hans Radicke kwituje Hansa Gersza z zapłaty za ogród (zwany też dworem) między Gregerem Thyme a samym Radickem. Trzeci wpis zaczyna sprawę Benedicta Schepelera i Bartolomeusa Alexiusa z krewnymi o dom przy rynku, między Jorgenem Gericke a Marxem Isbarnerem; przez apelację trafiła do Johannesa Coschieletzky’ego, starosty człuchowskiego i tucholskiego. Dalszy ciąg jest na następnym skanie.",
+ "osoby": [
+  [
+   "Asmus Szyborch",
+   "Asmus Szyborch",
+   "ojciec, daje synowi działkę",
+   "Chojnice"
+  ],
+  [
+   "peter Szyborch",
+   "Peter Szyborch",
+   "syn Asmusa, otrzymuje działkę i ją zabudował",
+   "Chojnice"
+  ],
+  [
+   "peter mewler [?]",
+   "",
+   "sąsiad działki, nazwisko niepewne",
+   "Chojnice"
+  ],
+  [
+   "tino Schmyth",
+   "Valentin Schmidt",
+   "sąsiad działki",
+   "Chojnice"
+  ],
+  [
+   "Hans Gersch",
+   "Hans Gersz",
+   "kupujący ogród (dwór)",
+   "Chojnice"
+  ],
+  [
+   "hans Radicke",
+   "Hans Radicke",
+   "sprzedający ogród (dwór), sąsiad",
+   "Chojnice"
+  ],
+  [
+   "Greger tymen",
+   "Greger Thyme",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Bartolomeus alexius",
+   "Bartolomeus Alexius",
+   "strona sporu o dom",
+   "Chojnice"
+  ],
+  [
+   "Benedict(us) Schepeler",
+   "Benedict Schepeler",
+   "strona sporu o dom",
+   "Chojnice"
+  ],
+  [
+   "yorgen Gericken",
+   "Jorgen Gericke",
+   "sąsiad domu przy rynku",
+   "Chojnice"
+  ],
+  [
+   "marc(us) yßberner",
+   "Marx Isbarner",
+   "sąsiad domu przy rynku",
+   "Chojnice"
+  ],
+  [
+   "Johannem Coßchyeleczkij",
+   "Johannes Coschieletzky",
+   "starosta człuchowski i tucholski, rozpatruje apelację",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Tuchola"
+ ],
+ "daty": [
+  "1538-08-12",
+  "1538-12-02"
+ ],
+ "uwagi": "Karty stemplem 227 i 228; ołówkiem 226 i 227 (obok skreślone 229), na prawej także atramentem 52. Poniedziałek po Wawrzyńcu (10 VIII) 1538 = 12 sierpnia, poniedziałek po Andrzeju (30 XI) 1538 = 2 grudnia. Imię „valen=tino” dzieli się na dwa wiersze. W nagłówku drugiego wpisu imię przed Radicke zamazano i nad nim napisano „hans”. Przedmiot tego wpisu raz nazwano ogrodem („garthen”), raz dworem („hoff”). Na skanach 71 i 80 ten kupujący występuje jako Hans Gerse i Hans Gersz. Peter Szyborch może być osobą ze skanu 89 (Peter Sheburck), ale tekst tego nie potwierdza. Marcus yßberner: ujednolicono do Marx Isbarner ze skanu 95. Wyraz skreślony po „Czwischen” przechodzi do następnego wiersza i jest nieczytelny. Skrót „E : R :” to zapewne „Erßamen Rothe”. Niepewne: nazwisko mewler (może mewter)."
+}
