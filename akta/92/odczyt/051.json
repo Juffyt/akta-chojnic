@@ -1,0 +1,83 @@
+{
+ "skan": 51,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "76",
+   "tekst": [
+    "Denen WohlEhrenVesten Nahmhafften",
+    "und Wohlweisen Herren Bürger„",
+    "meisteren und Rath Königl(iche)r",
+    "Stadt Conitz Insonders Hochge",
+    "Ehrtesten Herren und Nachbarlich",
+    "Geliebten Freunden",
+    "in",
+    "Conitz."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "77",
+   "tekst": [
+    "WohlEhrenVeste Nahmhaffte und Wohlweise",
+    "HochgeEhrteste Herren und Nachbarlich Geliebte",
+    "Freunde!",
+    "Ob wir zwar vermuhtet hätten daß die Erbb. Städte",
+    "wegen der auf dem neulichen Gremio zu Dirschau",
+    "beschloßenen dringenden expeditionum sich mit",
+    "den vor den Agenten gewilligten Simplen und den",
+    "de Anno 1738. verseßenen Rückständen, willig u(nd)",
+    "fordersamst abfinden würden so ist doch von jenen",
+    "noch zur Zeit nicht mehr als 400. f(loren) von diesen aber",
+    "außer der durch E. N. W von denen Erbb von Balden„",
+    "burg an 53. f(loren) 10. gr(oschen) erhaltenen 2ten Rathe, nicht das",
+    "allergeringste eingekom(m)en. Wenn nun diese",
+    "400. f(loren) auf die dem Agenten prænumerativè ausge„",
+    "zahlte 2 Quartäle aufgegangen: und wir also,",
+    "nachdem derselbe so wohl denen Erbb. von Stargard",
+    "in dem Process wieder ihre Fr(au) Starostin als auch den",
+    "von denen Erbb. von Strasburg und Golub nach War„",
+    "schau abgeschickten Deputirten bereits nützliche Dien„",
+    "ste gethan mit [?] dem von ihm gemachten guten An„",
+    "fange seiner function vollkom(m)en zufrieden zu seyn,",
+    "und vor deßen fernerweitige richtige Befrie„"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres listu do burmistrzów i rady Chojnic, ze śladem pieczęci. Po prawej początek listu Malborka do Chojnic z 16 stycznia 1745 r. (data na skanie 53): mimo uchwał niedawnego zjazdu w Tczewie na opłacenie agenta miast wpłynęło dotąd tylko 400 florenów, a z zaległości od 1738 r. jedynie rata 53 florenów 10 groszy z Białego Boru, przekazana przez Chojnice. Te 400 florenów wydano na dwa kwartały wypłacone agentowi z góry; agent pomógł już Starogardowi w procesie ze starościną oraz deputowanym Brodnicy i Golubia w Warszawie.",
+ "osoby": [
+  [
+   "Agenten",
+   "",
+   "agent miast pruskich, działał w Warszawie, nienazwany",
+   ""
+  ],
+  [
+   "Fr(au) Starostin",
+   "",
+   "starościna, z którą procesuje się miasto, nienazwana",
+   "Starogard Gdański"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Tczew",
+  "Biały Bór",
+  "Starogard Gdański",
+  "Brodnica",
+  "Golub-Dobrzyń",
+  "Warszawa"
+ ],
+ "daty": [
+  "1738",
+  "1745-01-16"
+ ],
+ "uwagi": "K. 76 to adres na odwrocie k. 75 (skan 50), więc zapewne należy do listu Malborka z 1 czerwca 1745, którego koniec jest na k. 74; daty na samej k. 76 nie ma. Nad adresem pieczęć pod papierem, na zdjęciu odwrócona do góry nogami: trzy wieże, w otoku słabo czytelna legenda. List z k. 77 ciągnie się na k. 78–79 (skany 52 i 53), stamtąd data 16 I 1745. Wyraz po „gethan” jest zatarty, widać tylko jego początek; „mit” wynika ze składni. Znak złotego oddano jako „f(loren)”. „Simplen” to pojedyncze stawki składki. „E. N. W.” to skrót tytułu grzecznościowego rady, a „Erbb.” zapewne „Erbare” (tytuł rad miejskich); oba zostawiono bez rozwinięcia."
+}

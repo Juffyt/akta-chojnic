@@ -1,0 +1,103 @@
+{
+ "skan": 52,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski (maszynopis)",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "78",
+   "tekst": [
+    "digung bey Zeiten zu sorgen Ursach haben; Als",
+    "werden E. N. W. hiemit freundnachbarlich gebethe[...]",
+    "Sich nicht nur mit Ihrer 2ten Simpla vor den Agent[...]",
+    "nunmehro baldigst abzufinden, sondern auch denen",
+    "unter Ihrer Plenipotentz stehenden Städten, die unve[...]",
+    "zügliche Abgabe ihrer laut beygehender Specificatio[...]",
+    "schuldigen Rückstände, nochmahls nachdrücklich ein",
+    "zuscharffen und denselben dabey vorzustellen, daß",
+    "da alle unsre Anschläge nothwendig rückgängig w[...]",
+    "den müsten, wenn sie nicht zu rechter Zeit durch die",
+    "erforderlichen Geld„Mittel unterstützet werden k[...]",
+    "ten, und Ihro Excell(enz) der Herr Cron Gr(oß) Cantzler bey",
+    "Dero nähesten Ankunfft in die Provintz diejenigen Städ[...]",
+    "welche sich der errichteten Reunion zu conformiren",
+    "Anstand nehmen werden, zu sich beruffen wollen, s[...]",
+    "sich unnöhtige Reise„Unkosten verursachen und üb[...]",
+    "deß bey Ihro Königl(icher) May(estä)tt und hochgedachter Excell(enz)",
+    "ohnfehlbar in eine schwere Verantwortung setzen w[...]",
+    "den, wenn durch ihre Saumseeligkeit die Executio[...]",
+    "pro com(m)uni defensione beschloßenen Consiliorum",
+    "unterbrochen und gestöret werden solte: Und we[...]",
+    "im übrigen oberwehntem Concluso zufolge eine jed[...]",
+    "Stadt das porto und Bothen„Lohn die von ihr an da[...]",
+    "Directorium und vice versa abgeschickten Brieffe a[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "79",
+   "tekst": [
+    "ihren eigenen Mitteln zu tragen verbunden, so wol„",
+    "len auch E. N. W. die dem Bothen veraccordirte 3. f(loren)",
+    "zustellen, künfftighin aber dergleichen Expeditiones an",
+    "den H(errn) Post Secretaire Schuhmacher in Dantzig zu beför„",
+    "dern belieben, da wir denn solche von selbigem",
+    "ohne Unkosten richtig erhalten werden. Womit",
+    "wir also E. N. W. Göttlicher Beschirmung hertz„",
+    "lich empfehlende, jederzeit beharren,",
+    "E. N. W.",
+    "Dienstwillige",
+    "[...] Rath",
+    "[...]burg."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Malbork przypomina Chojnicom o konieczności terminowe-",
+    "go spłacenia zaległości podatkowych przez podopieczne miasta",
+    "Chojnic,ponieważ zaległości te wzrastają.",
+    "W liście przypomina się rownież o sankcjach karnych",
+    "względem nietermonowych płatnikow danin.",
+    "Malbork,dnia 16 stycznia 1745 r.",
+    "Burmistrz i rada m.Malborka."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie listu Malborka do Chojnic z 16 stycznia 1745 r. Chojnice mają szybko zapłacić swoją drugą składkę na agenta i ponaglić miasta, których pełnomocnictwo mają, do oddania zaległości według załączonego wykazu. Kanclerz wielki koronny wezwie do siebie miasta ociągające się z przystąpieniem do odnowionego związku, a opieszałe czeka odpowiedzialność przed nim i królem. Chojnice mają też dać posłańcowi umówione 3 floreny, a następne przesyłki kierować do sekretarza poczty Schuhmachera w Gdańsku.",
+ "osoby": [
+  [
+   "Schuhmacher",
+   "Schuhmacher",
+   "sekretarz poczty, ma przekazywać listy do Malborka",
+   "Gdańsk"
+  ],
+  [
+   "Cron Gr(oß) Cantzler",
+   "",
+   "kanclerz wielki koronny, nienazwany",
+   ""
+  ],
+  [
+   "Agent[...]",
+   "",
+   "agent miast pruskich, nienazwany",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Malbork",
+  "Chojnice"
+ ],
+ "daty": [
+  "1745-01-16"
+ ],
+ "uwagi": "Początek listu na skanie 51 (k. 77). Końce wielu wierszy k. 78 giną w oprawie; „[...]” na końcu wiersza oznacza brakujące litery (zapewne gebethen, Agenten, unverzügliche, Specification, werden, könten, Städte, so, überdeß, werden, Execution, weil, jede, das, aus). Dół k. 79 zakrywa współczesna maszynopisowa kartka archiwum, przepisana w osobnym bloku (formy „rownież”, „nietermonowych”, „płatnikow” są w maszynopisie); podpis i data są odsłonięte na skanie 53. Maszynopis mówi o zaległościach podatkowych, list – o składkach miast na agenta i wspólną obronę. Przy prawym brzegu k. 79 widać końcówki liter z kart pod spodem. „E. N. W.” to skrót tytułu grzecznościowego rady, a „Erbb.” zapewne „Erbare” (tytuł rad miejskich); oba zostawiono bez rozwinięcia."
+}
