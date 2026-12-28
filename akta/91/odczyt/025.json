@@ -1,0 +1,103 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "44",
+   "tekst": [
+    "Augusti III. Regis Poloniæ Vocatoriæ pro Conventu",
+    "Generali Graudentinensi, de A(nn)o 1746.",
+    "Num. 246.",
+    "Spectabilibus et Famatis",
+    "Proconsuli Consulibus totiq(ue)",
+    "Magistratui Civitatis N(ost)ræ",
+    "Choynicensis, Fideliter Nobis",
+    "Dilectis"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "45",
+   "tekst": [
+    "Augustus Tertius DEi Gratia Rex Poloniæ, Magnus Dux Lithvaniæ,",
+    "Russiæ, Prussiæ, Masoviæ, Samogitiæ, Kijoviæ, Wołhyniæ, Podo",
+    "-liæ, Podlachiæ, Livoniæ, Smolensciæ, Severiæ, Czerniechoviæq(ue).",
+    "nec non hæreditarius Dux Saxoniæ, Princeps et Elector.",
+    "Spectabiles et Famati Fideliter Nobis Dilecti, Constat Universis quam",
+    "intensos Conatus Nostros admoveramus, studio deducendi ad effectum",
+    "præterita Regni Comitia cupientes Dominia hæc Regimini Nostro à DEo",
+    "subjecta Consilijs Armis bono Ordine Cæterisq(ue) prosperitatibus quam",
+    "maxime provisa esse. Ast intentiones nostras Easd(em), Nonulli istius",
+    "Reipublicæ Cives Bono Publico minus incumbentes, exitioso Patriæ suæ",
+    "Exemplo aliquoties irritas fecerunt. Nos tamen de labore circa Salu",
+    "tem Patriæ nihil demittentes, semper prono erga has inclytas Gen-",
+    "-tes amore non cessamus solliciti esse de omni Universorum inte",
+    "gritate. Quare non parcendo exantlatis mole curarum viribus",
+    "Nostris, Comitia Regni generalia, ex Alterna Provinciarum vice",
+    "Varsaviæ spacio sex septimanarum Celebranda, pro tempore in",
+    "literis Nostris universalibus præfixo indiximus. Jam vero Conven",
+    "tuj G(e)n(er)ali antecomitiali, Statibus et Ordinibus Terrarum Prussiæ.",
+    "Diem XXVI Mensis Augusti Anno Præsenti MDCCXLVIII. Grau=",
+    "dentini ex Præcepto Alternatæ assignavimus. Proinde ut Fide=",
+    "litates V(est)ræ, ad præfatum Convoctum G(e)n(er)alem /: post expleta prius",
+    "in particularibus Conventibus Officia sua :/ per Deputatos è medio",
+    "suj Viros probos, prudentes, et Amorem Patriæ præseferentes Sese",
+    "-sistant ibidemq(ue) Bonum Commune Regni, Tum harum Terrarum",
+    "Prussiæ, omni studio et Conatu promovere Curent Easd(em) Compella",
+    "mus. De Cætero Fidelitates V(est)ras bene valere jubemus. Daban",
+    "tur Varsaviæ Die X Mensis Junij Anno Domini MDCCXLVIII",
+    "Regni vero Nostri XV. Anno.",
+    "Ad Mandatum S(acr)æ R(egi)æ M(aies)t(a)tis",
+    "D(omi)ni N(ost)ri Cl(e)m(entissi)mi proprium",
+    "Joannes Wolski Dapi=",
+    "=fer Distr(ictus) Chencinensis,",
+    "S(acr)æ R(egi)æ M(aies)t(a)tis Secretarius mppria"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres pisma króla Augusta III do Chojnic i nota kancelaryjna: wezwanie na zjazd generalny w Grudziądzu, 1746 r. (treść na skanach 23 i 24). Po prawej nowe pismo Augusta III, dane w Warszawie 10 czerwca 1748 r.: przed sejmem w Warszawie Chojnice mają wysłać deputatów na zjazd generalny stanów Prus w Grudziądzu 26 sierpnia 1748 r.; podpisał z rozkazu króla Joannes Wolski.",
+ "osoby": [
+  [
+   "Augustus Tertius",
+   "Augustus Tertius",
+   "król polski, wystawca",
+   ""
+  ],
+  [
+   "Joannes Wolski",
+   "Joannes Wolski",
+   "stolnik chęciński, sekretarz królewski",
+   ""
+  ],
+  [
+   "Proconsuli",
+   "",
+   "burmistrz, adresat",
+   "Chojnice"
+  ],
+  [
+   "Consulibus",
+   "",
+   "rajcy, adresaci",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Grudziądz",
+  "Chojnice",
+  "Warszawa"
+ ],
+ "daty": [
+  "1746",
+  "1748-06-10",
+  "1748-08-26"
+ ],
+ "uwagi": "Adres na karcie 44 jest napisany do góry nogami względem noty; między nimi odcisk pieczęci. Miejsce, dzień i miesiąc wystawienia pisma z karty 45 wpisano innym, bledszym atramentem. Obok numeru karty 45 przekreślony dawny numer 49. „Convoctum” (zamiast „Conventum”) tak w tekście. Nad adresem i nad tytułem króla stoi mały znak „x”."
+}

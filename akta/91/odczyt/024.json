@@ -1,0 +1,51 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "42",
+   "tekst": [
+    "transmissæ consveto more compareant ac de modis Suc=",
+    "currendi Patriæ consulant, Eosdem obstringimus et compel=",
+    "lamus De cætero Fidelitates Vestras bene valere Cupimu[...]",
+    "Datum Vschovæ Die III mensis Junij – Anno Domini M[...]",
+    "CCXLVI. Regni vero Nostri XIII Anno",
+    "Ad Mandatum S(acr)æ R(egi)æ M(aies)t(a)tis",
+    "Domini N(ost)ri Clementissimi",
+    "proprium",
+    "Casimirus Młocki Dap(ifer) Wyßogrod(iensis) S(acr)æ R(egi)æ Ma(ies)t(a)tis",
+    "Sigilli Majoris Regni Secretarius."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "~~47~~"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie pisma króla Augusta III ze skanu 23: Chojnice mają wysłać posłów na zjazd generalny stanów Prus w Grudziądzu 5 września 1746 r. Dane we Wschowie 3 czerwca 1746 r., podpisał z rozkazu króla Casimirus Młocki. Karta po prawej jest pusta.",
+ "osoby": [
+  [
+   "Casimirus Młocki",
+   "Casimirus Młocki",
+   "stolnik wyszogrodzki, sekretarz pieczęci wielkiej koronnej",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Wschowa"
+ ],
+ "daty": [
+  "1746-06-03"
+ ],
+ "uwagi": "Początek pisma (z datą i miejscem zjazdu) jest na skanie 23 (karta 41), adres na skanie 25 (karta 44). Koniec słowa „Cupimus” i część roku (MDCCXLVI) giną w oprawie; rok potwierdza skan 23. Karta 43 jest pusta: widać tylko przekreślony dawny numer 47, ślad pieczęci i przebijający adres z odwrocia (karta 44)."
+}

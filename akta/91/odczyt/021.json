@@ -1,0 +1,98 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "36",
+   "tekst": [
+    "Augusti III. Regis Poloniæ Vocatoriæ pro Conventu",
+    "Generali Graudentinensi, de A(nn)o 1744.",
+    "Spectabilibus et Famatis",
+    "Præconsuli Consulibus",
+    "Totiq(ue) Magistratui atq(ue)",
+    "Communitati Civitatis",
+    "Nostræ Choynicensis",
+    "Fideliter Nobis Dilectis.",
+    "N(umer)o 234."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "37",
+   "tekst": [
+    "Nobiles et Spectabiles Domini.",
+    "Annus et dimidius est, cum Universis Prussiæ",
+    "Civitatibus minoribus pro singulari planè, qvo in",
+    "eas constanter feror amore, proq(ue) eo, qvod mihi",
+    "incumbit, munere rebus Vestris collapsis",
+    "succurrere, Author Svasorq(ue) exstiterim, ut",
+    "communem vobis ex Vestratibus in Curia",
+    "Regni nominaretis Mandatarium, sive Agentem",
+    "qvo unitis viribus Jura vestra tueri possi{tis}~~[...]~~.",
+    "Pervolupè mihi erat, qvod viderem, non solum",
+    "plurimas Civitatum harum ad Consilium meum",
+    "accedere, meamq(ue) Salutis vestræ Curam, ut decet,",
+    "probatam habere, verum etiam ipsasmet tantum",
+    "cognoscere, maximum Jurium et Privilegiorum",
+    "suorum in Unione animorum positum esse",
+    "Tutamen.",
+    "Gratulabar proindè vobis, idq(ue) præcipuè, qvod",
+    "eundem nominaveritis, de qvo speraveram fore",
+    "talem, qvalem cognitum judicaveram, deq(ue) cujus",
+    "indefesso studio et promptissimo Obseqvio ex",
+    "qvo res vestras hic agere cœperit, vobis satis",
+    "satisq(ue) constare debet.",
+    "Interim Civitatum harum nonnullas inito sa=",
+    "luberrimo Consilio reniti comperio, sed hæ erunt",
+    "ferè minimæ, miserrimæq(ue), Jurium suorum æq(ue) et",
+    "commodorum expertes, atq(ue) ignaræ. Solet enim",
+    "usu evenire, ut qvi Miseriæ sese eripere nolunt,",
+    "nec patiantur aliq{os}~~[...]~~ ad meliorem reduci sor=",
+    "tem, et qvam ipsi suam ignorant Salutem, hanc",
+    "et ab aliis ignorari malè credant.",
+    "Qvanqvam verò aliundè optimè sciam, vos qvidem",
+    "vestramq(ue) Civitatem in promovendo Commodo",
+    "publico præclaram navare operam, non tamen",
+    "possum, qvin vobis præsertim, utpotè reliqva=",
+    "rum Civitatum minorum vestri Palatinatus",
+    "et"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres pisma króla Augusta III do burmistrza, rajców, całego magistratu i pospólstwa Chojnic oraz nota kancelaryjna: wezwanie na zjazd generalny w Grudziądzu, 1744 r. Po prawej początek listu z 1745 r. do magistratu Malborka (według noty na skanie 23 pisał go biskup chełmiński i kanclerz Andrzej Załuski). Przed półtora rokiem doradził mniejszym miastom pruskim wspólnego pełnomocnika (agenta) przy dworze. Cieszy się, że go wybrano, ale gani miasta, które uchylają się od wspólnej sprawy.",
+ "osoby": [
+  [
+   "Augusti III.",
+   "Augustus Tertius",
+   "król polski",
+   ""
+  ],
+  [
+   "Præconsuli",
+   "",
+   "burmistrz, adresat",
+   "Chojnice"
+  ],
+  [
+   "Consulibus",
+   "",
+   "rajcy, adresaci",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Grudziądz",
+  "Chojnice"
+ ],
+ "daty": [
+  "1744"
+ ],
+ "uwagi": "Karta 36 to odwrocie pisma królewskiego z 1744 r., którego treść jest na wcześniejszych skanach; widać odcisk pieczęci. Karta 37 zaczyna odpis listu, który ciągnie się na skanie 22 (karty 38 i 39) i kończy na skanie 23 (karta 40). List nie jest wezwaniem na zjazd. Nadawca i rok są znane dopiero z karty 40. Obok numeru karty 37 przekreślony dawny numer 41. Ostatni wiersz „et” to kustosz. Dwa słowa (possitis, aliqvos) mają końcówki nadpisane nad zamazanymi literami."
+}
