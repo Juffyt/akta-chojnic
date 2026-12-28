@@ -1,0 +1,197 @@
+{
+ "skan": 102,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "197",
+   "tekst": [
+    "{Garten Vor der Mönchpforte an der Brücken.}",
+    "Adam Nyczkoffsky / Bartolomeus alexius",
+    "wissenntlich vnde czeugbar isth Burgermeisther",
+    "vnde Radtma(n)ne der ko(niglich)en Stadt konicz wy daß",
+    "vor eynem Syczczendem Rothe erschinen(n) isth der vor",
+    "Sichtige bartolomeus alexius vnde gedancket dem Erba-",
+    "renn adam niczkoffsky gutther beczalunge deß gar-",
+    "tens halbenn gelegenn vor der munche pforthe nebe(n)",
+    "der brucke welchen garthenn gemelther adam",
+    "von dem yczt gmelthenn bartolomeo gkaufft",
+    "Nu aber den yhm In vulle gnuge beczalt",
+    "vnde bedancketh / wy genompt / gnomithe(n)",
+    "adam niczkoffsky des garthenn halbenn nymer",
+    "an Czu Sprechenn her adder alle dy Szeyne(n)",
+    "geborn adder ~~[...]~~ vngeborn etc ~~[...]~~ Actu(m)",
+    "deß mo(n)tag(is) p(os)t festum matei Anno / 1536",
+    "Jacob Fryczsche peter fryczsche",
+    "wissentlich vnde czeugbar isth. B: vnde :R",
+    "der ko(niglich)en Stadt konicz wy daß vor eynem Siczczen",
+    "dem Rothe erschinenn isth der vorßichtige Jacob",
+    "fryczsche vnde aldo gdancket myth hande vnde myth",
+    "munde Szeynem bruder peter fryczschenn gutther",
+    "beczalunge deß garthens halbenn gelegenn yn der",
+    "munche gasse neben der macz Schulczinne In vulle",
+    "gnuge ggulden vnde beczalth hoth. nymer",
+    "mer dor auff von Jacob fryczschen adder alle",
+    "den Seynenn geborn adder vngeborn dor auff Czu",
+    "Szachenn etc Actu(m) deß montag(is) noch katherine",
+    "Anno / 1536",
+    "Jorgen Schuman vnde kune thöle",
+    "wissentlich vnde czeugbar isth B: vnde R:",
+    "der ko(niglich)en Stadt konicz wy daß vor eynem erßame(n)",
+    "Rothe erschinenn isth der vorßichtige Jorgen Schuma(n)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "198",
+   "tekst": [
+    "vnde aldo gdancket dem erhafftigenn kune thoele gutther",
+    "beczalunge deß gartens halbenn gelegenn Czwischenn nemoy [?]",
+    "vnde lubenaw [?] yhm In vulle(r) gnuge ggulden vnde",
+    "beczalth hoth / Actum deß mo(n)tag(is) noch katherine Anno",
+    "1536",
+    "Jacob polczyn vnde merten louelingk",
+    "wissentlich vnde czeugbar isth Burgermeisther",
+    "vnde Radtma(n)ne der ko(niglich)en Stadt konicz wy daß vor",
+    "eynem Erßamenn Rothe erschinenn ~~[...]~~ isth der vorßichtige",
+    "merthen louelinck vnde aldo gdancket myth han[de]",
+    "vnde munde dem vorßichtigenn Jacob polczyn",
+    "gutther beczalunge der remenn halbenn Czwischenn",
+    "peter moder haken vnde Greger Judas gelegenn",
+    "yhm In vulle gnuge ggulden vnde beczalth",
+    "isth yn an weßen de der erßamenn vnde vor",
+    "Sichtigenn tomas gericke Simo(n) Gericke vnde tewes",
+    "thyme Actu(m) deß mo(n)tag(is) noch katherine Anno /",
+    "1536",
+    "Borcharth fryenack / Andres bernick",
+    "wissentlich vnd(e) czeugbar isth Burgermeisther vnd(e)",
+    "Radtma(n)ne der ko(niglich)en Stadt konicz wy daß vor eynem",
+    "Erßamenn Rothe erschinenn isth der vorßichtige andres ~~[...]~~",
+    "bernicke vnde aldo gedancket ~~[...]~~ dem vorßichtigenn Borchart",
+    "fryenacke gutther beczalunge deß gartens halbenn gelegen(n)",
+    "yn der Slochawschen gasse yhm In vulle gnuge beczalth isth",
+    "Actum in die andree // Anno / 1536."
+   ]
+  }
+ ],
+ "streszczenie": "Pięć pokwitowań złożonych przed radą Chojnic w 1536 r. Lewa strona: Bartolomeus Alexius kwituje Adama Nyczkoffsky’ego z zapłaty za ogród przed Bramą Mnichów obok mostu; Jacob Fritze kwituje brata Petera z zapłaty za ogród przy ulicy Mnichów obok żony Matza Scholtza; zaczyna się wpis Jorgena Schumana i Kunego Thöle. Prawa strona: dokończenie tego wpisu (zapłata za ogród); Merten Lövelinck kwituje Jacoba Polczyna z zapłaty za ramy (remen) między Peterem Moderhacke a Gregerem Judasem; Andres Bernick kwituje Borcharta Fryenacka z zapłaty za ogród przy ulicy Człuchowskiej.",
+ "osoby": [
+  [
+   "Adam Nyczkoffsky",
+   "Adam Nyczkoffsky",
+   "nabywca ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Bartolomeus alexius",
+   "Bartolomeus Alexius",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "Jacob Fryczsche",
+   "Jacob Fritze",
+   "kwitujący z zapłaty za ogród",
+   "Chojnice"
+  ],
+  [
+   "peter fryczsche",
+   "Peter Fritsche",
+   "płacący za ogród, brat Jacoba",
+   "Chojnice"
+  ],
+  [
+   "macz Schulczinne",
+   "",
+   "sąsiadka, nazwana od męża Matza Scholtza",
+   "Chojnice"
+  ],
+  [
+   "Jorgen Schuman",
+   "Jorgen Schuman",
+   "kwitujący z zapłaty za ogród",
+   "Chojnice"
+  ],
+  [
+   "kune thöle",
+   "Kune Thöle",
+   "płacący za ogród",
+   "Chojnice"
+  ],
+  [
+   "nemoy [?]",
+   "",
+   "sąsiad ogrodu (nazwisko niepewne)",
+   ""
+  ],
+  [
+   "lubenaw [?]",
+   "",
+   "sąsiad ogrodu (nazwisko niepewne)",
+   ""
+  ],
+  [
+   "Jacob polczyn",
+   "Jacob Polczyn",
+   "płacący za ramy",
+   "Chojnice"
+  ],
+  [
+   "merten louelingk",
+   "Merten Lövelinck",
+   "kwitujący z zapłaty za ramy",
+   "Chojnice"
+  ],
+  [
+   "peter moder haken",
+   "Peter Moderhacke",
+   "sąsiad",
+   "Chojnice"
+  ],
+  [
+   "Greger Judas",
+   "Greger Judas",
+   "sąsiad",
+   "Chojnice"
+  ],
+  [
+   "tomas gericke",
+   "Thomas Gericke",
+   "świadek",
+   "Chojnice"
+  ],
+  [
+   "Simo(n) Gericke",
+   "Simon Gericke",
+   "świadek",
+   "Chojnice"
+  ],
+  [
+   "Borcharth fryenack",
+   "Borchart Fryenack",
+   "płacący za ogród",
+   "Chojnice"
+  ],
+  [
+   "Andres bernick",
+   "Andres Bernick",
+   "kwitujący z zapłaty za ogród",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1536",
+  "1536-11-27",
+  "1536-11-30"
+ ],
+ "uwagi": "Karty stemplem 197 i 198; ołówkiem 196 oraz 197 (obok skreślone 199); na prawej stronie także atramentem 36. Nagłówek „Garten Vor der Mönchpforte” dopisany późniejszą ręką; pierwszy wpis ujęty klamrami, przy wpisie Fryczsche znak na marginesie. „montag(is) noch katherine” 1536 = 27 listopada 1536; „in die andree” = 30 listopada 1536. „montag p(os)t festum matei” 1536: po św. Mateuszu to 25 września 1536 i tak wskazuje kolejność wpisów, ale „matei” bywa też mylone ze św. Maciejem (luty), dlatego w datach tylko rok. Tewes thyme (nazwisko w następnym wierszu) = Thewes Thyme, trzeci świadek przy wpisie Lövelincka. Fryczsche: na skanach 57 i 59 zapisani jako Peter Fritsche i Jacob Fritze, stąd różne formy, choć to bracia. „remen” to zapewne ramy sukiennicze. „ggulden” = gegulden (zapłacone), nie guldeny. Niepewne: nemoy, lubenaw."
+}

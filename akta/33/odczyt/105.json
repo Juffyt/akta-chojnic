@@ -1,0 +1,156 @@
+{
+ "skan": 105,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "203",
+   "tekst": [
+    "1537",
+    "Mychel myloschky vrban Bönicke vndt",
+    "tewes bönicke",
+    "wyssentlich vnde czeugbar isth Burgermeysther",
+    "vnde Radtma(n)ne der ko(niglich)en Stadt konicz Wy daß dy",
+    "vorßichtigenn vrban bönicke vnde thewes boenicke",
+    "beyde gebruder auch yn vulmacht aller anderenn",
+    "frundelyngenn / vor eynem Erßamenn Rothe",
+    "erschynenn Szein vnde aldo myth hande vnde",
+    "munde dem vorßichtigenn michel myloschkenn",
+    "matyas gryßenn [?] / yn goth vorstorbenn / noch",
+    "geloßsener wythwenn elichem ma(n)ne vorloßynge",
+    "gethann deß haußes halbenn glegenn",
+    "Czwyschenn matias Schmede vnde hans",
+    "reiffßleger yn der Slochawschen Gasse / den",
+    "yczt gmelthenn michel myloschkenn. daß",
+    "Szaltige hauß yn frydßamhyth myth",
+    "Seynem elichen gemal Czu beßiczczenn",
+    "An allen anspruch vnßer obben geno(m)meth",
+    "auch yn vulmacht der anderen fruntlichen x",
+    "Geborn adder vngeborn Nymer dor auff",
+    "An spruch Czu habenn adder dor von",
+    "ethwaß Czu manenn etc Actum deß",
+    "Szontag(is) yn der Fastnacht Anno 1537",
+    "x adder styff kyndernn x"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "204",
+   "tekst": [
+    "Jacob Nynasth hans lullaw",
+    "wyssentlich vnde czeugbar isth Burgermeisther vnde Radt",
+    "ma(n)ne der ko(niglich)en Stadt konicz wy daß vor eynem Erßame(n)",
+    "Rothe gestandenn isth der erßame hans lullaw vnde",
+    "aldo gedancketh dem vorßichtigenn Jacob Nynasth myth",
+    "hande vnde munde gutther vnde vuller beczalunge der",
+    "huben halbenn gelegenn bey bonyn [?] geno(m)mithen",
+    "Jacob Nynasth vmb keyne manu(n)ge meher von",
+    "keynem an Czu Sprechenn Szunder frey vnde",
+    "frydeßam beßiczczenn Sall Actu(m) deß Sontag(is)",
+    "Reminiscere Anno 1537",
+    "Lucas Broße [?] Lenharth Nyckdanck",
+    "wissentlich isth Burgermeisther vnde Radma(n)ne",
+    "der ko(niglich)en Stadt konicz wy daß vor eynem erßame(n)",
+    "Rothe erschinenn isth der vorsichtige lenharth nygdanck",
+    "vnde Gedancketh dem vorsichtigen lucas bußen",
+    "Gutther vnde vuller beczalunge myth hande",
+    "vnde munde deß garthens halben gelege(n)",
+    "Czwischenn tewes dykawen vnde her welans",
+    "garthe daß geno(m)mether lucas buße von gmelte(n)",
+    "Nyckdancke adder alle den Seynen geborn adder",
+    "vngeborn an allen an spruch den Garthen",
+    "frydßam gebrauchen ßal her adder dy Seyne(n)",
+    "Actu(m) deß Sontag(is) reminiscere Anno 1537"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy wpisy z lutego 1537 r. Lewa strona: bracia Vrban i Tewes Bönicke, także w imieniu pozostałych krewnych, zrzekają się na rzecz Michela Myloschky’ego, męża wdowy po zmarłym Matyasie (nazwisko niepewne), roszczeń do domu przy ulicy Człuchowskiej między Matiasem Schmede a Hansem Reiffszlegerem. Prawa strona: Hans Lollaw kwituje Jacoba Nynasta z zapłaty za włóki; Lenhart Neudanck kwituje Lucasa Busze z zapłaty za ogród między Tewesem Dykawem a panem Welanem.",
+ "osoby": [
+  [
+   "Mychel myloschky",
+   "Michel Myloschky",
+   "właściciel domu, mąż wdowy",
+   "Chojnice"
+  ],
+  [
+   "vrban Bönicke",
+   "Vrban Bönicke",
+   "zrzekający się roszczeń do domu",
+   "Chojnice"
+  ],
+  [
+   "tewes bönicke",
+   "Tewes Bönicke",
+   "zrzekający się roszczeń do domu, brat Vrbana",
+   "Chojnice"
+  ],
+  [
+   "matyas gryßenn [?]",
+   "",
+   "zmarły pierwszy mąż żony Michela Myloschky’ego (nazwisko niepewne)",
+   "Chojnice"
+  ],
+  [
+   "matias Schmede",
+   "Matias Schmede",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Jacob Nynasth",
+   "Jacob Nynast",
+   "płacący za włóki",
+   ""
+  ],
+  [
+   "hans lullaw",
+   "Hans Lollaw",
+   "kwitujący z zapłaty za włóki",
+   "Chojnice"
+  ],
+  [
+   "bonyn [?]",
+   "",
+   "sąsiad włók albo nazwa miejsca (odczyt niepewny)",
+   ""
+  ],
+  [
+   "Lucas",
+   "Lucas Busze",
+   "płacący za ogród",
+   "Chojnice"
+  ],
+  [
+   "Lenharth Nyckdanck",
+   "Lenhart Neudanck",
+   "kwitujący z zapłaty za ogród",
+   "Chojnice"
+  ],
+  [
+   "tewes dykawen",
+   "Tewes Dykaw",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "her welans",
+   "Welan",
+   "sąsiad ogrodu, tytułowany „her”",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1537-02-11",
+  "1537-02-25"
+ ],
+ "uwagi": "Karty stemplem 203 i 204; ołówkiem 202 oraz 203 (obok skreślone 205); na prawej stronie także atramentem 39. „Szontag(is) yn der Fastnacht” 1537 = niedziela zapustna, 11 lutego 1537; „Sontag(is) Reminiscere” 1537 = 25 lutego 1537. Znak x w tekście na lewej stronie odsyła do dopisku „adder styff kyndernn” (albo pasierbom) pod wpisem. Hans reiffßleger (nazwisko w następnym wierszu; też nazwa zawodu, powroźnik) to drugi sąsiad domu. Lullaw: na wcześniejszych skanach forma Hans Lollaw. Nyckdanck: na skanie 71 Lenhart Neudanck, uznany za tę samą osobę. Lucas Busze: w nagłówku zapis wygląda na „Broße”, w tekście wyraźnie „bußen”, „buße”. Nynasth: pierwsza litera wygląda na N, ale na skanie 103 jest Thewes Kynasth, więc możliwe Kynasth. Na prawym brzegu widać litery z następnych kart, nie przepisano ich. Niepewne: gryßenn (może glyßenn), bonyn (może Bonin)."
+}

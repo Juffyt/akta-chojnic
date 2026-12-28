@@ -1,0 +1,181 @@
+{
+ "skan": 106,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "205",
+   "tekst": [
+    "Tewes Grabis Hans pelicz",
+    "Wissentlich vnde czeugbar ysth Burgermeisther",
+    "vnde Radtma(n)ne der ko(niglich)en Stadt konicz Wy daß",
+    "vor eynem Erßamenn Rothe erschinenn isth der",
+    "vorsichtige tewes grabß vnde aldo gedancket",
+    "myth hande vnde munde dem vorsichtigenn",
+    "hans pelycz Gutther vnde vuller beczalunge",
+    "deß haußes halbenn welchs von yhm",
+    "gekofft yn bey weßende vnde vulborth",
+    "Seineß Styff Sones tewes genant Wy daß",
+    "Gemelther hanß pelicz an allen anspruch",
+    "von tewes grabß adder Seynem Styff Szone",
+    "daß hauß / Gelegen Czwischen Nicklos Gericke",
+    "vnde Schlyke busch auff der newen Stadt /",
+    "Nymer an Czu Sprechen Sunder yn fryd:",
+    "ßamheith beßiczen her adder dy Seynenn",
+    "Actu(m) deß Sontag(is) oc(u)li Anno 1537",
+    "Pawel bodyis [?] : Jacob Judas",
+    "wissentlich vnde czeugbar isth Burger:",
+    "meisther vnde Radtma(n)ne der ko(niglich)en Stadt",
+    "konicz Wy daß Vor eynem Erßame(n)",
+    "Rothe erschinenn isth der vorsichtige Jacob",
+    "Judas vnde aldo Gedancket myth hande",
+    "vnde munde dem vorsichtigenn pawel",
+    "wasser treger Vuller Gutther beczalunge",
+    "deß haußes halbenn gelegenn hynder dem",
+    "messer Smyde bey dem kyrch houe yhn",
+    "nymmer dor vmb anczu Sprechen von yhm",
+    "adder den Seynen. Actum deß Sontag(is)",
+    "oc(u)li Anno 1537"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "206",
+   "tekst": [
+    "Jorgen fryenackesche / Borchart",
+    "It(em) wyssentlich vnde czeugbar ysth Burgermeisther",
+    "vnde Radtma(n)ne der ko(niglich)en Stadt konicz wy daß dy",
+    "thugentßame fraw Jorgen fryenacken noch geloße[ne]",
+    "wytthwe / vor eynem Erßamenn Rothe erschinen isth",
+    "vnde aldo myth hande vnde munde daß hauß",
+    "yn welchem Szy woneth Gelegenn Czwischen teweß",
+    "thyme vnde labencz [?] / yrem Szone borcharth gena(n)t",
+    "auff gegebenn / yhn daß Szaltige hauß von Seynes",
+    "vathernn frydßam vnde vulmechtig(is) Czu besiczenn",
+    "Czu [?] Ane allen Anspruch Vorder hoth ßich ouch",
+    "dy vor gnomithe Szeine mutther Cristina aller gerech[?]",
+    "tigkeith deß haußes vor Czygenn Szunder dem",
+    "Szone genczlich Czu lassenn {Schryben} x An bey weßende",
+    "vnde willen deß Erßame(n) benedicte Schepelers",
+    "der thochter ma(n) Anna geno(m)meth Actu(m) deß",
+    "Szontag(is) letare Anno 1537",
+    "Tewes nycz vnde tewes boye",
+    "Wyßenth(lich) vnde czeugbar isth B: vnde R: ~~[...]~~ der",
+    "ko(niglich)en Stadt konicz wy daß vor eynem erßame(n) Rothe erschin",
+    "nen Szein dy vorsichtigenn tewes boye vnde tewes niczsche",
+    "Szo dan tewes ~~aldo~~ boye aldo hoth mytth hande vnde",
+    "munde tewes niczschen vor lossunge gethann vnde yhn",
+    "yn keynem wege adder wor ynne beschuldigen wyle her",
+    "adder alle dy Seynen geborn adder vngeborn der ßache",
+    "nymer Czu gedencken deß toth Slag(is) halbenn"
+   ]
+  }
+ ],
+ "streszczenie": "Cztery wpisy z marca 1537 r. Lewa strona: Tewes Grabsz, za zgodą pasierba Tewesa, kwituje Hansa Pelicza z zapłaty za dom na Nowym Mieście między Nicklosem Gericke a Schlykebuschem; Jacob Judas kwituje Pawla Wassertregera z zapłaty za dom za nożownikiem (messer Smyde) przy cmentarzu kościelnym. Prawa strona: Cristina, wdowa po Jorgenie Fryenacku, oddaje synowi Borchartowi dom, w którym mieszka, w obecności i za zgodą Benedicta Schepelera, męża jej córki Anny; Tewes Boye zwalnia Tewesa Nicze z roszczeń z powodu zabójstwa.",
+ "osoby": [
+  [
+   "Tewes Grabis",
+   "Tewes Grabsz",
+   "sprzedający dom",
+   "Chojnice"
+  ],
+  [
+   "Hans pelicz",
+   "Hans Pelicz",
+   "nabywca domu",
+   "Chojnice"
+  ],
+  [
+   "tewes genant",
+   "",
+   "pasierb Tewesa Grabsza",
+   "Chojnice"
+  ],
+  [
+   "Nicklos Gericke",
+   "Nicklos Gericke",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Schlyke busch",
+   "Schlykebusch",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Pawel bodyis [?]",
+   "Pawel Wassertreger",
+   "nabywca domu (w nagłówku drugie nazwisko lub przydomek, niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Jacob Judas",
+   "Jacob Judas",
+   "sprzedający dom",
+   "Chojnice"
+  ],
+  [
+   "Jorgen fryenackesche",
+   "",
+   "wdowa po Jorgenie Fryenacku, oddająca dom synowi",
+   "Chojnice"
+  ],
+  [
+   "Cristina",
+   "",
+   "ta sama wdowa, matka Borcharta",
+   "Chojnice"
+  ],
+  [
+   "Borchart",
+   "Borchart Fryenack",
+   "syn, obejmujący dom",
+   "Chojnice"
+  ],
+  [
+   "labencz [?]",
+   "",
+   "sąsiad domu (nazwisko niepewne)",
+   "Chojnice"
+  ],
+  [
+   "benedicte Schepelers",
+   "Benedict Schepeler",
+   "zięć wdowy, mąż Anny",
+   "Chojnice"
+  ],
+  [
+   "Anna",
+   "",
+   "córka wdowy, żona Benedicta Schepelera",
+   "Chojnice"
+  ],
+  [
+   "tewes boye",
+   "Tewes Boye",
+   "zwalniający z roszczeń o zabójstwo",
+   ""
+  ],
+  [
+   "tewes niczsche",
+   "Tewes Nicze",
+   "zwolniony z roszczeń o zabójstwo",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1537-03-04",
+  "1537-03-11"
+ ],
+ "uwagi": "Karty stemplem 205 i 206; ołówkiem 204 oraz 205 (obok skreślone 207); na prawej stronie także atramentem 40. „Sontag(is) oc(u)li” 1537 = 4 marca 1537; „Szontag(is) letare” 1537 = 11 marca 1537. Teweß thyme (nazwisko w następnym wierszu) = Thewes Thyme, sąsiad domu wdowy. Nabywca drugiego domu na lewej stronie w nagłówku nazywa się bodyis (odczyt niepewny), w tekście wasser treger (też nazwa zawodu, nosiwoda). Jorgen Fryenack: na skanach 49 i 53 występuje Jorgen Frynake, zapewne ta sama rodzina. „der thochter ma(n) Anna” rozumiane jako mąż córki Anny. Wyraz „Schryben” nadpisany nad wierszem między znakami x. Wpis Boye i Nicze nie ma daty na tym skanie. Na prawym brzegu widać litery z następnych kart, zasłaniają końce kilku wierszy; nie przepisano ich. Niepewne: bodyis, labencz (może lakencz), „Czu” przed „Ane”."
+}

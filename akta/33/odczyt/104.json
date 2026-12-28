@@ -1,0 +1,127 @@
+{
+ "skan": 104,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "201",
+   "tekst": [
+    "Lorencz hoppe : Jorgen Gericke",
+    "Wyssentlich vnde czeugbar isth Burger:",
+    "meysther vnde Radtma(n)ne der ko(niglich)en Stadt konicz wy",
+    "vor eynem Erßame(n) Rothe erschinenn Szein dy erßa-",
+    "menn vnde vorßichtigenn Jorgen Gericke vnde",
+    "lorencz hoppe / Wy dan der erßame : Jorgen Ge:",
+    "ricke hoth aldo, wy benompt, dem vorßichtigen",
+    "Gemelthenn lorencz hoppe(n) Gedancketh vuller",
+    "vnde gutther beczalunge / myth hande vnde",
+    "munde, deß huben houes halbenn gelegen",
+    "Czwyschen potyn vnde Szemeraw / yhn",
+    "deß houes halbenn nymer an Czu spreche(n)",
+    "her. adder dy ßeynen geborn Szunder Ge:",
+    "no(m)mither lorencz hoppe ßal den gebrauchen",
+    "frydeßam an allenn an ßpruch her",
+    "adder dy Szeynenn Actum deß Sontag(is)",
+    "p(os)t Conuersion(is) pauli Anno 1537",
+    "Lucas broße [?] lorencz hoppe",
+    "wissentlich vnde czeugbar isth b: vnde",
+    "R: der ko(niglich)en Stadt konicz. Wy daß vor",
+    "eynem erßamenn erschinenn Szein dy vorßich",
+    "tigenn lucas broße [?] vnde lorencz hoppen",
+    "Szo dan lorencz hoth aldo gedancket lucas",
+    "bußen gutther beczalunge deß gartens halb(en)",
+    "gelegenn bey der kw brucke welchenn",
+    "her frey vnde qweydt gekofft hoth",
+    "Actum deß Szontag(is) p(os)t Conuer(sionis)",
+    "pauli Anno 1537"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "202",
+   "tekst": [
+    "Jacob vnde merten Nyßewancze",
+    "wissentlich vnde czeugbar isth ~~Richter vnde sche~~",
+    "Burgermeisther vnde Radtma(n)ne der ko(niglich)en stadt ko:",
+    "nicz wy daß vor eynem Erßame(n) Rothe erschynen",
+    "Szein dy erbarenn Jacob nyssßewancz vnde merten",
+    "Nyssßewancz beyde gebruder vnde aldo von eynem",
+    "Erßamenn Rothe bogerth eyn etlich gelth / nemlich",
+    "x m(ar)ck auff yre lyggende Grunde / welchs yn",
+    "gutthenn radt geno(m)menn vnde den Gemelthenn",
+    "beyden gebruder ßulche x m(ar)ck auff yre lyggende",
+    "grunde yn fruntschafft gelygenn vnde auff ey:",
+    "nenn besty(m)methenn terminn auff martini noch",
+    "dato renthe dor von gebenn adder auff besty(m)meth",
+    "termin geno(m)mithe x m(ar)ck myt der renthe Czu",
+    "vuller gnuge abeleggenn Act(um) deß",
+    "Szontag(is) vor Conuersion(is) pauli An(n)o 1537",
+    "{wissentlich ist Burgermester vndt Radtma(n) der Stadt Chonicz das",
+    "Merten Nisewanczen vff alle seine ligende gutter / vom Radthaus",
+    "Sein gelige(n) worde(n) x m(ar)gk dy ehr hat zugesagt folgendes",
+    "Jares zubetzale(n) wehn nicht zuuerzinse(n) Act(um) t(er)min(o) [?] regu(m) [?] Im",
+    "Jor 15 ~~3[...]~~ 42}"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona, styczeń 1537: Jorgen Gericke kwituje Lorentza Hoppe z zapłaty za dwór z włókami między Potynem a Szemerawem; Lorentz Hoppe kwituje Lucasa Busze z zapłaty za ogród przy moście Krowim (kw brucke). Prawa strona: bracia Jacob i Merten Nyszewancz pożyczają od rady 10 grzywien pod zastaw swoich gruntów, z czynszem lub spłatą na św. Marcina; niżej inną ręką zapis z 1542 r., że Merten dostał z ratusza 10 grzywien na wszystkie swoje dobra i ma je oddać w następnym roku albo płacić odsetki.",
+ "osoby": [
+  [
+   "Lorencz hoppe",
+   "Lorentz Hoppe",
+   "nabywca dworu, kwitujący z zapłaty za ogród",
+   "Chojnice"
+  ],
+  [
+   "Jorgen Gericke",
+   "Jorgen Gericke",
+   "kwitujący z zapłaty za dwór",
+   "Chojnice"
+  ],
+  [
+   "potyn",
+   "Potyn",
+   "sąsiad dworu",
+   ""
+  ],
+  [
+   "Szemeraw",
+   "Szemeraw",
+   "sąsiad dworu",
+   ""
+  ],
+  [
+   "lucas",
+   "Lucas Busze",
+   "płacący za ogród",
+   "Chojnice"
+  ],
+  [
+   "Jacob nyssßewancz",
+   "Jacob Nyszewancz",
+   "dłużnik miasta",
+   ""
+  ],
+  [
+   "Merten Nisewanczen",
+   "Merten Nyszewancz",
+   "dłużnik miasta, brat Jacoba",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1537-01-21",
+  "1537-01-28",
+  "1542"
+ ],
+ "uwagi": "Karty stemplem 201 i 202; ołówkiem 200 oraz 201 (obok skreślone 203); na prawej stronie także atramentem 38. „Sontag(is) p(os)t Conuersion(is) pauli” = 28 stycznia 1537; „Szontag(is) vor Conuersion(is) pauli” = 21 stycznia 1537. Lucas Busze: w nagłówku i raz w tekście zapis wygląda na „broße”, niżej wyraźnie „bußen”; na skanie 67 występuje Lucas Busze, stąd forma. Lorencz hoppe: na skanie 73 forma Lorentz Hoppe. Nyßewancz: na wcześniejszych skanach występuje Matzkie von Nysewantz. W zapisie Nyszewanczów pisarz zaczął od „Richter vnde sche[ppen]” i skreślił. Ostatni zapis na prawej stronie jest inną, późniejszą ręką; rok: po 15 skreślona liczba zaczynająca się od 3 i dopisane 42. „t(er)min(o) regu(m)” niepewne: jeśli dobre, to termin Trzech Króli 1542. „wehn nicht” = jeśli nie."
+}
