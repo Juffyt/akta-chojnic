@@ -1,0 +1,62 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "12",
+   "tekst": [
+    "{AR, dz. V}",
+    "Celsissima et Illustrissima Princeps,",
+    "Domina gratiosissima.",
+    "Benignissimæ Principis reqvisitioni satisfacientes, Sartorem",
+    "Georgium Hasemann propter commissa facinora ad triennium",
+    "usqve e Civitate relegatum, in gratiam iterum recepimus, et facta",
+    "ab illo die hodierna in Prætorio præsente Cel(situdi)nis Suæ Deputato",
+    "publica deprecatione culpam et poenam promeritam condonavimus,",
+    "addita comminatione, si et in qvantum juramento fidelitatis antea",
+    "nobis præstito in posterum contravenerit, eandem poenam se subi-",
+    "turum fore. Videtur autem Rev(erendissi)mo Archidiacono Camenensi",
+    "eadem clausula, utut illa juri consvetudini et qvotidianæ praxi"
+   ]
+  }
+ ],
+ "streszczenie": "Rada Chojnic pisze do księżnej, że na jej prośbę przyjęła z powrotem do łaski krawca Georga Hasemanna, wygnanego z miasta na trzy lata. Hasemann publicznie przeprosił na ratuszu w obecności deputowanego księżnej; zagrożono mu tą samą karą, gdyby znów złamał przysięgę wierności. Archidiakonowi kamieńskiemu ta klauzula się nie podoba (ciąg dalszy na skanie 15).",
+ "osoby": [
+  [
+   "Princeps",
+   "",
+   "księżna, adresatka",
+   ""
+  ],
+  [
+   "Georgium Hasemann",
+   "Georgius Hasemann",
+   "krawiec, wygnany na trzy lata, przyjęty z powrotem do łaski",
+   "Chojnice"
+  ],
+  [
+   "Cel(situdi)nis Suæ Deputato",
+   "",
+   "deputowany księżnej, obecny przy przeprosinach",
+   ""
+  ],
+  [
+   "Archidiacono Camenensi",
+   "",
+   "archidiakon kamieński",
+   "Kamień Krajeński"
+  ]
+ ],
+ "miejsca": [
+  "Kamień Krajeński"
+ ],
+ "daty": [],
+ "uwagi": "Początek listu z 7 sierpnia 1724 r.; ciąg dalszy na skanach 15 i 16 (tam data i podpis). Krawiec to zapewne „George Hasemann” z jednostek 32, 154 i 155; tu imię w formie łacińskiej, jak w liście. Górny brzeg karty naddarty. Końcówki słowa „qvotidianæ” poprawiane przez pisarza."
+}

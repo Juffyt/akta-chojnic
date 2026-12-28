@@ -1,0 +1,62 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "13",
+   "tekst": [
+    "conformis sit, aliqvantisper esse ingrata, mulctam præterea illam",
+    "pecuniariam decem imperialium Sartori Georgio Neibaur adjudicari,",
+    "Civem vero Adamum Ryk ratione prætensæ apostasiæ extradi sibi",
+    "et Officio suo statui, poena qvòq(ue) canonica qvoad excommunicationem",
+    "ut super ipso extendatur efflagitat. Ut autem Sua Celsitudo pro",
+    "summa gratia sua memorati Rev(erendissi)mi Archidiaconi animum",
+    "flectere, M(a)g(nifi)co etiam Surrogatori executionem mulctæ illius decem",
+    "imperialium interdicere, Civitati adeòq(ue) omnimodam pacem et"
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy listu rady Chojnic do księżnej. Archidiakon kamieński żąda, by krawcowi Georgowi Neibaurowi przysądzono 10 talarów („imperialium”) grzywny, a obywatela Adama Ryka wydano mu z powodu rzekomego odstępstwa od wiary i obłożono ekskomuniką. Rada prosi, by księżna zmiękczyła archidiakona i zabroniła surogatorowi egzekucji grzywny.",
+ "osoby": [
+  [
+   "Georgio Neibaur",
+   "Georgius Neibaur",
+   "krawiec, ma mu być przysądzona grzywna 10 talarów",
+   "Chojnice"
+  ],
+  [
+   "Adamum Ryk",
+   "Adamus Ryk",
+   "obywatel, oskarżony o odstępstwo od wiary",
+   "Chojnice"
+  ],
+  [
+   "Sua Celsitudo",
+   "",
+   "księżna, adresatka",
+   ""
+  ],
+  [
+   "Archidiaconi",
+   "",
+   "archidiakon kamieński",
+   "Kamień Krajeński"
+  ],
+  [
+   "Surrogatori",
+   "",
+   "surogator, ma wykonać egzekucję grzywny",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": "Ciąg dalszy listu ze skanu 14, zakończenie (7 sierpnia 1724) na skanie 16. Z prawej widać początki wierszy sąsiedniej strony; całość na skanie 16, tu nie przepisane. „Ryk”: ostatnia litera przypomina też „t”, ale ma kształt „k”; zapewne ten sam, co krawiec „Adam Rick” z jednostki 32 (skan 85: w 1724 r. zmuszony więzieniem do przejścia na katolicyzm) i „Adam Rÿck” z jednostki 154. Zakończenie „-isper” w „aliqvantisper”, „-æ” w „mulctæ” i początek „imperialium” w ostatnim wierszu poprawiane przez pisarza. „Imperialium” to talary (imperiały). Miejscowość archidiakona podana według skanu 14."
+}

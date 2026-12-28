@@ -1,0 +1,55 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "14",
+   "tekst": [
+    "tranqvillitatem restituere benignissime dignetur, obseqviosissime",
+    "rogantes, submississimo venerationis cultu permanentes,",
+    "Celsitudinis Suæ,",
+    "Principis et Dominæ Nostræ gratiosissimæ,",
+    "Conicij, die 7. mensis Augusti,",
+    "Anno D(omi)ni 1724.",
+    "humillimi servi",
+    "PræConsules et Consules",
+    "Regiæ Ci(vi)t(a)tis Conicensis."
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie listu rady Chojnic do księżnej z 7 sierpnia 1724 r.: prośba o przywrócenie miastu pokoju i spokoju, formuła grzecznościowa, data i podpis burmistrzów i rajców.",
+ "osoby": [
+  [
+   "Principis et Dominæ Nostræ",
+   "",
+   "księżna, adresatka",
+   ""
+  ],
+  [
+   "PræConsules",
+   "",
+   "burmistrzowie, podpisani tylko urzędem",
+   "Chojnice"
+  ],
+  [
+   "et Consules",
+   "",
+   "rajcy, podpisani tylko urzędem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1724-08-07"
+ ],
+ "uwagi": "Dokończenie listu ze skanów 14 i 15. Z lewej widać końce wierszy poprzedniej strony; całość na skanie 15, tu nie przepisane. Data stoi po lewej, podpis obok niej po prawej. Dopisek kancelarii na odwrocie: skan 17."
+}
