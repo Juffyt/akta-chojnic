@@ -1,0 +1,68 @@
+{
+ "skan": 53,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "142",
+   "tekst": [
+    "Pro. 1800",
+    "[inną ręką:] 3 fl richtig erhalten zu haben bescheiniget",
+    "d. 21t Aug(ust). 1800 Orthmann.",
+    "[inną ręką:] 3 fl habe ich richtig ausgezahlt erhalten. Mützell",
+    "d. 21 August. 1800.",
+    "[inną ręką:] 1 fl 15 gl richtig empfangen zu haben attestiret",
+    "d 24t(en) xbr 1800 Loreck",
+    "[inną ręką:] 1 fl 15 gl richtig erhalten d 24t(en) xbr 800. Rostkovius",
+    "Pro. 1801.",
+    "[inną ręką:] 1 fl 15 gl richtig erhalten d 27t(en) Jan.[?] 1801. Rostkovius",
+    "[inną ręką:] 1 fl 15 gl d 27t(en) Jan.[?] 1801 richtig erhalten Loreck."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "143",
+   "tekst": []
+  }
+ ],
+ "streszczenie": "Ostatnie kwity odbioru odsetek z legatu Anny Landmesser. Za 1800 r. kaznodzieje Orthmann i Mützell odebrali po 3 floreny 21 sierpnia, a nauczyciele Loreck i Rostkovius po 1 florenie 15 groszy 24 grudnia. Za 1801 r. kwitują tylko obaj nauczyciele, każdy 1 floren 15 groszy.",
+ "osoby": [
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Mützell",
+   "Mützell",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Loreck",
+   "Lorek",
+   "nauczyciel szkolny (rektor), kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "nauczyciel szkolny (konrektor), kwituje odbiór",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1800-08-21",
+  "1800-12-24",
+  "1801"
+ ],
+ "uwagi": "Znak florena oddano jako „fl”, znak grosza jako „gl”. Prawa strona (karta 143) jest pusta, widać na niej tylko plamki atramentu i rysę. Nazwa legatu nie pada na tym skanie; wynika z poprzednich kart. Miesiąc w obu kwitach za 1801 r. wygląda na „Jan.”, ale „Jun.” nie jest wykluczone, dlatego w polu dat jest sam rok. „800” to skrót roku 1800, „xbr” to grudzień; skrót miesiąca w kwicie Rostkoviusa jest poprawiany. Na dole lewej strony pieczątka Archiwum Państwowego w Bydgoszczy z numerem 6."
+}

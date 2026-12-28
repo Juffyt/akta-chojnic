@@ -1,0 +1,128 @@
+{
+ "skan": 52,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "140",
+   "tekst": [
+    "Pro. 1786. und 1787.",
+    "Wurden die rückständigen Zinßen von dHerrn Com„",
+    "mercien Rath Senff d 10. Novbr. 1798. baar",
+    "bezahlt.",
+    "davon competiren.",
+    "1, dHerrn Inspector Orthmann | 6. fl. | –",
+    "2, „ Rector Loreck p(ro) 1787. | 1. „ | 15. gl",
+    "3, „ Conrector Rostkowius | 3. „ | –",
+    "[inną ręką:] Von diesen rükständigen Zinsen",
+    "6 fl richtig erhalten zu haben, bescheinige",
+    "ich hiemit quittirend. d. 13t Novbr 1798",
+    "Orthmann.",
+    "[inną ręką:] Lorek oben gedachte 1 fl 15 gl richtig erhalt(en)",
+    "[inną ręką:] 3 fl richtig erhalten zu hab(en) bescheinige quittirend d 13t(en) Nov.",
+    "98 Rostkovius",
+    "Pro. 1798.",
+    "An die Hospitaliten. | 1. f. | 15 gl",
+    "„ „ Armen Casse. | 1. „ | 9 „",
+    "„ Michaelis | – | 6 „",
+    "d 19. Novbr. 1798 baar bezahlt.",
+    "Rotzoll[?]."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "141",
+   "tekst": [
+    "Pro. 1799.",
+    "[inną ręką:] 1 fl 15 gl aus diesem Legat d 8t(en) Aug. erhalt(en) Rostkovius",
+    "[inną ręką:] 1 fl 15 gl aus diesem Legat ebenfals d 9ten {1799} August erhalt(en) Lorek.",
+    "[inną ręką:] Mein Antheil mit 3 fl. richtig erhalten d. 31t",
+    "Aug(ust). 1799 Orthmann.",
+    "[inną ręką:] Den Empfang von 3 fl bescheiniget d. 31 August 1799",
+    "Mützell",
+    "~~Den Betrag aus diesem Legat habe ich dato mit 1 fl 15 gl~~",
+    "~~richtig erhalten den 21t(en) xbr 1799 Loreck.~~",
+    "~~1 fl 15 gl erhalten zu haben bescheinig ich d 21t(en) Dec: 1799. Rostkovius~~",
+    "[inną ręką:] P. M. diese Legat Zinßen pro 1799. sind bereits",
+    "d 8. Aug(ust) 1799. bezahlt, dahero die letzte",
+    "Quittung cassirt worden. Rotzoll[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Rozliczenia legatu Anny Landmesser. Radca handlowy Senff zapłacił 10 listopada 1798 r. zaległe odsetki za lata 1786 i 1787: inspektorowi Orthmannowi przypadło 6 florenów, rektorowi Loreckowi 1 floren 15 groszy (tylko za 1787 r.), konrektorowi Rostkoviusowi 3 floreny. 19 listopada 1798 r. wypłacono części szpitala, kasy ubogich i dzwonnika za 1798 r. Za 1799 r. kwitowali w sierpniu Rostkovius, Lorek, Orthmann i Mützell; późniejsze, podwójne kwity nauczycieli z 21 grudnia skreślono, co wyjaśnia notatka Rotzolla.",
+ "osoby": [
+  [
+   "Senff",
+   "Senff",
+   "radca handlowy, zapłacił zaległe odsetki",
+   ""
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "inspektor, kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Loreck",
+   "Lorek",
+   "rektor, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkowius",
+   "Rostkovius",
+   "konrektor, należą mu się 3 floreny",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "rektor, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "konrektor, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik, odbiorca części odsetek",
+   "Chojnice"
+  ],
+  [
+   "Mützell",
+   "Mützell",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rotzoll[?]",
+   "",
+   "podpisany pod wypłatą i pod notatką o unieważnieniu kwitów",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1786",
+  "1787",
+  "1798-11-10",
+  "1798-11-13",
+  "1798-11-19",
+  "1799-08-08",
+  "1799-08-09",
+  "1799-08-31",
+  "1799-12-21"
+ ],
+ "uwagi": "Znak florena oddano jako „fl” (raz „f”), znak grosza jako „gl”; 1 floren = 30 groszy, „|” dzieli tekst od kolumn. Kropki i kreski prowadzące do kwot pominięto. Nazwa legatu nie pada na tym skanie; z sąsiednich kart wynika, że to legat Anny Landmesser. Kwoty za 1798 r. z tej karty (3 floreny) z kwitami ze skanu 51 (3 razy po 3 floreny) dają 12 florenów. Nazwisko konrektora pisarz rachunku podał przez „w”, on sam podpisuje się „Rostkovius”. Dwa kwity z 21 grudnia 1799 r. przekreślono ukośnymi kreskami; ostatnia kreska zachodzi na skrót „P. M.” (pro memoria), który nie jest skreślony. Rok „1799” w kwicie Lorka dopisano nad wierszem, ze znakiem wstawienia przed „August”. Słowo „den” w skreślonym kwicie jest poprawiane. „xbr” to grudzień. Podpis „Rotzoll” niepewny, ten sam co na skanie 27."
+}

@@ -1,0 +1,113 @@
+{
+ "skan": 51,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "138",
+   "tekst": [
+    "Pro. 1796.",
+    "Wurden von dem Landmesserschen Legat",
+    "von 200. fl. Capital die Zinßen mit",
+    "12. fl. der Bestim̄ung nach folgenderma„",
+    "ßen ausgegeben. als„",
+    "An die Herrn Prediger | 6. fl. | –",
+    "„ „ „ Schul Lehrer | 3. „ | –",
+    "„ „ Hospital Armen | 1. „ | 15. gl",
+    "„ „ Armen Casse | 1. „ | 9 „",
+    "„ den Glöckner Michaelis | – | 6 „",
+    "Thut. | 12. fl. | –",
+    "[inną ręką:] Richtig erhalten d. 23t Januar 1797.",
+    "Orthmann.",
+    "Mützell.",
+    "Lorek.",
+    "Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "139",
+   "tekst": [
+    "Pro. 1797.",
+    "Wurden von dem Landmesserschen Legat",
+    "von 200. fl. Capital die Zinßen mit 12. fl. nach„",
+    "stehend ausgezahlt, als",
+    "An die Herrn Prediger | 6. fl | –",
+    "„ „ „ Schullehrer | 3. „ | –",
+    "„ „ Hospital Armen | 1 „ | 15. gl",
+    "„ „ Armen Casse | 1 „ | 9 „",
+    "„ den Michaelis | – | 6 „",
+    "Thut. | 12. fl | –",
+    "[inną ręką:] Unser Antheil richtig erhalten zu haben,",
+    "bescheinigen wir quittirend d. 9t Novbr 1797.",
+    "Orthmann.",
+    "Mützell. et Lorek",
+    "[inną ręką:] Dato d 11t(en) Nov: 97[?] 1 fl 15 gl als d(en) angebl.[?] Zinsen Theil erhalt(en) zu hab(en) quittire Rostkovius",
+    "[inną ręką:] pro 1798. mit 3 fl",
+    "Richtig erhalten d 18t(en) Octbr 1798",
+    "Lorek.",
+    "Rostkovius",
+    "[inną ręką:] Pro 1798",
+    "habe ich von obigem Legat für mich richtig",
+    "erhalten 3 fl. worüber quittire d. 19t October 1798",
+    "Orthmann",
+    "[inną ręką:] 3 fl dieser Legat Zinsen hat richtig erhalten d 19t October 1798",
+    "Mützell."
+   ]
+  }
+ ],
+ "streszczenie": "Podziały odsetek z legatu Anny Landmesser (200 florenów, 12 florenów rocznie) za lata 1796 i 1797: kaznodzieje 6 florenów, nauczyciele 3, ubodzy ze szpitala 1 floren 15 groszy, kasa ubogich 1 floren 9 groszy, dzwonnik Michaelis 6 groszy. Odbiór pokwitowali Orthmann, Mützell, Lorek i Rostkovius 23 stycznia oraz 9 i 11 listopada 1797 r. Dalej kwity za 1798 r.: nauczyciele razem 3 floreny (18 października), kaznodzieje po 3 floreny (19 października).",
+ "osoby": [
+  [
+   "Landmesserschen",
+   "Anna Landmesser",
+   "fundatorka legatu, zmarła (tu tylko w nazwie legatu)",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik, odbiorca części odsetek",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Mützell",
+   "Mützell",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "nauczyciel szkolny (rektor), kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "nauczyciel szkolny (konrektor), kwituje odbiór",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1797-01-23",
+  "1797-11-09",
+  "1797-11-11",
+  "1798-10-18",
+  "1798-10-19"
+ ],
+ "uwagi": "Znak florena oddano jako „fl”, znak grosza jako „gl”; 1 floren = 30 groszy, „|” dzieli tekst od kolumn. Kropki i kreski prowadzące do kwot pominięto. Obie sumy po 12 florenów się zgadzają. Zapis dotyczy innego legatu niż tytułowy: 200 florenów Anny Landmesser; imię fundatorki pochodzi z wcześniejszych kart. Kwit Rostkoviusa z 11 listopada wciśnięto drobnym, skróconym pismem między podpisy a nagłówek „pro 1798”: rok ma niejasny kształt z kreską u góry (z kolejności zapisów i kwitów w innych legatach wynika 1797), a „angebl.” to odczyt prawdopodobny. Słowa „mit 3 fl” dopisano bledszym atramentem; to kwota dla obu nauczycieli razem."
+}
