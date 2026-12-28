@@ -1,0 +1,81 @@
+{
+ "skan": 71,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski (maszynopis)",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "106",
+   "tekst": [
+    "ermangeln wollen, der ich übrigens mit alle[...]",
+    "consideration beharre Euer HochEdle[...]",
+    "ergebener Diene[...]",
+    "Marienburg d(en): 8. Febr. 1747",
+    "JFKrokisiu[...]",
+    "p. t. Præse[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "107",
+   "tekst": [
+    "List prezydenta Malborka,Krokisiusa,do prezydenta",
+    "miasta Chojnice./Monsieur Monsieur le President de la ville",
+    "Roiale de Conitz/",
+    "w sprawie potwierdzenia odbioru w liście kwoty 140",
+    "florenów.Przesyłkę doręczył posłaniec tczewski.",
+    "Z kwoty 140 florenów składek za symple przypada na:",
+    "a/Debrzno | 26,20 fl.",
+    "b/Czarne | 13,10 \"",
+    "c/Tucholę | 20,- \"",
+    "d/Biały Bór | 13,10 \"",
+    "e/Chojnice | 66,20 \"",
+    "Razem : | 138,60 fl.",
+    "W w/w kwocie znalazło się 9 lekkich dukatów,do których",
+    "-jak wiadomo-trzeba dołożyć 24 floreny.Różnica bowiem mu-",
+    "siała by obciążyć wspólną kasę miast.",
+    "Malbork,dnia 8 lutego 1747 r.",
+    "Burmistrz i rada m. Malborka."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej zakończenie listu prezydenta Malborka Krokisiusa do prezydenta Chojnic, danego w Malborku 8 lutego 1747 r. (początek na skanie 70). Po prawej współczesne polskie streszczenie maszynowe: potwierdzenie odbioru 140 florenów składek, przywiezionych przez posłańca z Tczewa, z podziałem na Debrzno, Czarne, Tucholę, Biały Bór i Chojnice oraz uwagą o dopłacie do 9 lekkich dukatów.",
+ "osoby": [
+  [
+   "JFKrokisiu[...]",
+   "Joannes Fridericus Krokisius",
+   "prezydent, nadawca listu",
+   "Malbork"
+  ],
+  [
+   "Krokisiusa",
+   "Joannes Fridericus Krokisius",
+   "prezydent, nadawca listu (maszynopis)",
+   "Malbork"
+  ],
+  [
+   "prezydenta\nmiasta Chojnice",
+   "",
+   "prezydent, adresat listu, nienazwany",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Chojnice",
+  "Tczew",
+  "Debrzno",
+  "Czarne",
+  "Tuchola",
+  "Biały Bór"
+ ],
+ "daty": [
+  "1747-02-08"
+ ],
+ "uwagi": "Końce wierszy k. 106 są schowane w oprawie; braki to zapewne „aller”, „Diener”, „Krokisius”, „Præses”. Data stoi po lewej, na wysokości podpisu. Inicjały przed nazwiskiem są splecione (J F, mniej prawdopodobnie J H); imiona w formie ujednoliconej pochodzą z innych jednostek (75 i 78). „p. t.” to pro tempore; litera przed „Præses” zamazana. K. 107 to współczesny maszynopis z błędami względem listu: kwoty są we florenach i groszach (1 floren = 30 groszy), więc 26 fl. 20 gr + 13 fl. 10 gr + 20 fl. + 13 fl. 10 gr + 66 fl. 20 gr = 140 fl., a nie „138,60”; do dukatów dopłacono według listu 1 floren 24 grosze, a nie 24 floreny; list podpisał Krokisius, nie burmistrz i rada. Cyfry przy Chojnicach są przebite na maszynie. „Tczew” tylko w przymiotniku „tczewski”."
+}
