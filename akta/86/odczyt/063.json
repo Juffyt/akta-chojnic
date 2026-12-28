@@ -1,0 +1,213 @@
+{
+ "skan": 63,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "224",
+   "tekst": [
+    "Pro. 1742",
+    "1743.",
+    "et 1744",
+    "Am Tage Sim: Judi. ist des Weÿl: H. Sim:",
+    "Peters Test: Geldt 400. fl. so auff der Stadt",
+    "Conitz stehende, die [...] Interessen von 3. Jahr[...]",
+    "nehmlich 72. fl. ausgetheilet worden",
+    "| fl. | grl",
+    "Denen Herren Predigern | 24 |",
+    "denen Herren Schul Collegii | 12 |",
+    "Unserm Evang: Hospital | 7 |",
+    "Fr: Wittwe Wigandtin | 1 | 15",
+    "Fr. Goerckin | 2 |",
+    "Jungfr: Brom̄in | 1 | 15",
+    "Eliesabeth Schnütterin | 1 |",
+    "Fr: Wittwe Schnaasin | 3 |",
+    "Fr: Wittwe Schlunkin | 1 | 15",
+    "Fr. Wittwe Bankin | 1 | 15",
+    "Fr: Wittwe Schuhman̄in | 1 | 6",
+    "Eliesabeth Simon̄in | 1 | 6",
+    "dem Glöckner | 1 | 6",
+    "alte Jochim | 2 |",
+    "Fr. Wittwe Domakowskin | 1 | 6",
+    "dem Lahmen Jungen vom Lande | „ | 18",
+    "der alten Radschen | „ | 18",
+    "der alten Bettel Voigtin | 1 | 15",
+    "der ietzige Bettel Voigt | 1 | 15",
+    "der alten Fuhrman̄in | „ | 18",
+    "Jacob Kresin | „ | 12",
+    "denen Gassen Armen | „ | 15",
+    "Fr. Wittwe Krügerin | 1 | 15",
+    "der Kirchen Cassa ist eingesendet | 3 |",
+    "Sum̄a fl. | 72 |",
+    "Die Herren Executores legati p. m. Simonis Petri haben die nach unserm Brande eingekom̄ene",
+    "richtig vertheilet, worüber sie qvietiret worden. Conitz, d. 14. Septbr. Ao 1745. J G Goedtke"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "225",
+   "tekst": [
+    "Vor Ao 1742.",
+    "et Ao 1743.",
+    "Am Tage Sim: Judi. sind die {zweÿjährige} Interessen vom Cap:",
+    "Testaments Gelder 200. fl. von Weÿl: H. Sim:",
+    "Peters, beÿ H. Elias Korn stehende, auß gethei[...]",
+    "let worden. Interessen fl. 24.",
+    "denen beÿden Herren Predigern | fl. 8. |",
+    "denen H. Schul Collegen. | 4 |",
+    "unserm Evang: Hospital | 1 | 15",
+    "Frau Wiegandtin | | 9",
+    "Fr. Wittwe Goerckin | | 12",
+    "Jungfr. Brom̄in | | 6",
+    "Cath: Eliesabeth Schnitterin | | 6",
+    "Fr: Wittwe Schlunkin | | 12",
+    "Fr. Wittwe Schnaasin | | 18",
+    "Fr. Wittwe Banckin | | 6",
+    "Fr. Wittwe Schuhman̄in | „ | 15",
+    "Eliesabeth. Simon̄in | „ | 15",
+    "dem Glöckner | | 12",
+    "dem alten Jochim | 1 |",
+    "Fr. Wittwe Domakowskin | „ | 12",
+    "dem Lahmen Jungen vom Lande | „ | 6",
+    "der alten Radschen | | 6",
+    "der alten Bettel Voigtin | „ | 15",
+    "dem Bettel Voigt | „ | 15",
+    "der alten Fuhrmanin | „ | 6",
+    "Jacob Kresin̄ | „ | 3",
+    "Unsern Hospital armen ist gereicht | 1 | 6",
+    "denen Gassen Armen ist ausgetheilet | „ | 3",
+    "der Kirchen= Cassa ist eingesendet | 2 | 12",
+    "Sum̄a fl. | 24 |",
+    "versessene Zinsen, in 96 fl bestehende, wie oben zu sehen,",
+    "Præses Judicii Pupillaris mppa."
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział zaległych odsetek z legatu Simona Petera: 72 floreny za lata 1742-1744 od 400 fl u miasta Chojnice i 24 floreny za lata 1742-1743 od 200 fl u Eliasa Korna. Obdarowani to pastorzy, nauczyciele, szpital, wdowy, ubodzy i kasa kościelna. 14 września 1745 r. przewodniczący sądu sierocego Goedtke pokwitował wykonawcom podział 96 florenów odsetek, które wpłynęły po pożarze miasta.",
+ "osoby": [
+  [
+   "Simonis Petri",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "dłużnik legatu (kapitał 200 fl)",
+   ""
+  ],
+  [
+   "J G Goedtke",
+   "Isaac Gottfried Goedtke",
+   "przewodniczący sądu sierocego (Præses Judicii Pupillaris), kwituje podział",
+   "Chojnice"
+  ],
+  [
+   "Wigandtin",
+   "Wiegandt",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Goerckin",
+   "Görck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Brom̄in",
+   "Bromm",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Cath: Eliesabeth Schnitterin",
+   "",
+   "obdarowana z legatu; po lewej „Eliesabeth Schnütterin”",
+   ""
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlunkin",
+   "Schlunck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bankin",
+   "Banck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schuhman̄in",
+   "Schuman",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Eliesabeth Simon̄in",
+   "Elisabeth Siemon",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jochim",
+   "",
+   "„stary Jochim”, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Domakowskin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Radschen",
+   "",
+   "starsza kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fuhrman̄in",
+   "",
+   "starsza kobieta, obdarowana z legatu; nazwisko albo zawód (żona woźnicy)",
+   ""
+  ],
+  [
+   "Jacob Kresin",
+   "Jacob Kresin",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Krügerin",
+   "Krüger",
+   "wdowa, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1742-10-28",
+  "1743-10-28",
+  "1744-10-28",
+  "1745-09-14"
+ ],
+ "uwagi": "Notatka na dole (inna ręka) biegnie przez obie strony: po pierwszym jej wierszu z lewej czyta się pierwszy z prawej, po „J G Goedtke” – „Præses Judicii Pupillaris”. „p. m.” to piae memoriae. „Brand” to zapewne pożar Chojnic z 1742 r. Sumy się zgadzają (72 fl, 24 fl, razem 96 fl). Znak florena oddano jako „fl”, „–” to kreska zamiast kwoty. Kolumny: komu, floreny, grosze (1 fl = 30 gr); kreski prowadzące do kwot pominięto. Po lewej kwoty stoją niżej niż wiersze, przypisano je po kolei (24 pozycje i 24 kwoty). Między „die” a „Interessen” zamazane słowo. „Pro. 1742 / 1743. / et 1744” stoi na marginesie. Nr karty 225 poprawiono z 227; na marginesie stary numer „f. 51”. Rozdawano w dzień św. Szymona i Judy (28 października); kiedy naprawdę wypłacono odsetki za kolejne lata, tekst nie mówi. „Bettel Voigt” to dozorca żebraków. Przy prawym brzegu zdjęcia widać „397 / 5” z innej, wystającej karty."
+}

@@ -1,0 +1,199 @@
+{
+ "skan": 62,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "222",
+   "tekst": [
+    "Ao 1741. Am Tage Sim: Jud: des Weÿhl: seel:",
+    "Sim: Peters Cap: 400 fl auff der Stadt Conitz",
+    "stehend wovon die Intressen folgenden",
+    "eingetheilet worden. Intress: 24 fl. | fl | gl",
+    "Beÿden Herren Predigern. | 8. |",
+    "den Herren Schuhl Collegen. | 4. |",
+    "Unserm Evangel: Hospitahl. | 2. | 3.",
+    "Fr: Wittw: Kundin. | 2. | –",
+    "Fr: Wittw: Schnaasin. | 1. | –",
+    "Fr: Wiegantin. | 1. | 6.",
+    "Fr: Mich: Dalckin. | – | 12.",
+    "Fr: Heÿdmannin. | – | 9.",
+    "Fr: Schlunckin. | – | 6.",
+    "Jfr: Brommin. | – | 12.",
+    "Fr: Sichin. | – | 9.",
+    "Mstr: Puschmann. | – | 27.",
+    "Eliesabeth Simonin. | – | 9.",
+    "Hoppen Wäÿse. | – | 12.",
+    "Kirbachs Wäÿsen. | – | 12.",
+    "dem Glöckner. | – | 15.",
+    "der Marianna. | – | 6.",
+    "dem alten Jochem. | – | 9.",
+    "dem Bettel Voigt. | – | 3.",
+    "der Fischer Soffia. | – | 6.",
+    "den Dienern. | – | 6.",
+    "den Gassen Armen. | – | 18.",
+    "Sum̄a fl | 24. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "223",
+   "tekst": [
+    "Noch Ao 1741[?] in gegenstehenden Term: seel: Sim:",
+    "Peters Test: Cap: 200 fl beÿ Elias Korn stehend fol„",
+    "genden ausgetheilet. Intress: 12 fl",
+    "Beÿden Herren Predigern. | 4 fl | gl.",
+    "den Herren Schuhl Collegen. | 2. | –",
+    "Unserm Evangel: Hospitahl. | 1. | 3.",
+    "Fr: Kundin. | 1. |",
+    "Fr: Schnaasin. | – | 15.",
+    "Fr: Wiegantin | – | 6.",
+    "Fr: Mich: Dalckin. | – | 9.",
+    "Fr: Heÿdmannin. | – | 6.",
+    "Fr: Schlunckin. | – | 3.",
+    "Jfr: Brom̄in. | – | 6.",
+    "Fr: Sichin. | – | 6.",
+    "Kirrbachs Wäÿsen. | – | 12.",
+    "dem Glöckner. | – | 9.",
+    "dem alten Jochem. | – | 6.",
+    "dem Bettel Voigt. | – | 6.",
+    "der alten Bett: Voigtschen. | – | 12.",
+    "der Läuterschen. | – | 6.",
+    "der Rückschen. | – | 6.",
+    "der Ottschen. | – | 6.",
+    "der Soffia. | – | 3.",
+    "Sum̄a fl | 12. |"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera na św. Szymona i Judy 1741 r.: 24 floreny od 400 fl u miasta Chojnice i 12 florenów od 200 fl u Eliasa Korna. Obdarowani to pastorzy, nauczyciele, szpital ewangelicki, wdowy, sieroty, dzwonnik, dozorca żebraków i ubodzy uliczni.",
+ "osoby": [
+  [
+   "Sim: Peters",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "dłużnik legatu (kapitał 200 fl)",
+   ""
+  ],
+  [
+   "Kundin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wiegantin",
+   "Wiegandt",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mich: Dalckin",
+   "Dalcke",
+   "żona lub wdowa po Michelu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Heÿdmannin",
+   "Heidmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlunckin",
+   "Schlunck",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Brommin",
+   "Bromm",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sichin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Puschmann",
+   "Puschmann",
+   "mistrz, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Eliesabeth Simonin",
+   "Elisabeth Siemon",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoppen",
+   "Hop",
+   "sierota, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kirbachs",
+   "Kirbach",
+   "sieroty, obdarowane z legatu",
+   ""
+  ],
+  [
+   "Marianna",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Jochem",
+   "",
+   "„stary Jochem”, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Fischer Soffia",
+   "",
+   "obdarowana z legatu; „Fischer” to nazwisko albo zawód (rybaczka)",
+   ""
+  ],
+  [
+   "Rückschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ottschen",
+   "Ott",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1741-10-28"
+ ],
+ "uwagi": "Dzień św. Szymona i Judy to 28 października. Sumy obu list się zgadzają (24 fl i 12 fl). Znak florena oddano jako „fl”, „–” to kreska zamiast kwoty. Kolumny: komu, floreny, grosze (1 fl = 30 gr); kreski prowadzące do kwot pominięto. Nr karty 223 poprawiono z 225; na jej lewym brzegu stoi stary numer „50”. Ostatnia cyfra roku po prawej jest zamazana i poprawiana; 1741 wynika z odesłania do listy obok („in gegenstehenden Term”). Kwota przy „Jfr: Brommin” po lewej była poprawiana, 12 gr zgadza się z sumą. „Läutersche” to żona lub wdowa dzwoniącego, „Bettel Voigt” dozorca żebraków. Przy prawym brzegu zdjęcia widać „397 / 5” z innej, wystającej karty."
+}

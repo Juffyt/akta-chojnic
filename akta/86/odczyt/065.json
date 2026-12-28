@@ -1,0 +1,182 @@
+{
+ "skan": 65,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "228",
+   "tekst": [
+    "Pro",
+    "1745.",
+    "Am Tage Sim: Judi. sind die Interess[...]",
+    "vom Cap: Test: Gelder fl. 200. von Weÿl[...]",
+    "H. Simon Peters, beÿ H. Elias Korn",
+    "stehende außgetheilet worden Interessen",
+    "fl. 12.",
+    "die beÿden H. Prediger empfieng. fl. | 4. | –",
+    "die H. Schul Collegen | 2. |",
+    "Unserm Hospital | 1. |",
+    "Frau Wittib Schlunckin | „ | 6",
+    "Fr: Wittib. Wigantin | „ | 6",
+    "Fr. Wittib Schnaasin | „ | 9.",
+    "Fr. Wittibe Bahnkin et Schultzin | „ | 12",
+    "Fr: Krafftin, Fr. Görckin | „ | 12",
+    "Fr. Pichlin Fr. Schuman̄in | „ | 12",
+    "Fr. Wittib. Domakowsken | „ | 6",
+    "Jumfr. Brom̄in. et Simonin | „ | 12",
+    "dem Glöckner | „ | 9.",
+    "dem alten Joachim | | 12",
+    "Catharina Elis. Schnitterin | „ | 3.",
+    "dem lahmen Jungen | „ | 3.",
+    "alte Radsche, et Arendsche. | „ | 6.",
+    "Frau. Wittibe Hogin | „ | 6",
+    "dem Bettel Voigt | | 6.",
+    "der Kirchen= Cassa ist eingesendet | 1 |",
+    "Summa fl. | 12 | –",
+    "Wegen Richtiger eintheillung obiger Interessen",
+    "von fl: 12 vom Legato Weÿland H(er)n Simon Petri",
+    "Werd(en) die H(er)n Executores gebührend Qvitiret",
+    "Conitz d(en) 12. Febr. Ao 1748 Johan Mat. Lesse",
+    "Præses Judicii Pupillar[...]",
+    "mppria"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział 12 florenów odsetek za 1745 r. od 200 fl z legatu Simona Petera, ulokowanych u Eliasa Korna, między pastorów, nauczycieli, szpital, wdowy, ubogich i kasę kościelną. 12 lutego 1748 r. przewodniczący sądu sierocego Johan Mat. Lesse pokwitował wykonawcom podział.",
+ "osoby": [
+  [
+   "Simon Peters",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "dłużnik legatu (kapitał 200 fl)",
+   ""
+  ],
+  [
+   "Johan Mat. Lesse",
+   "Joann Matthias Lesse",
+   "przewodniczący sądu sierocego (Præses Judicii Pupillaris), kwituje podział",
+   "Chojnice"
+  ],
+  [
+   "Schlunckin",
+   "Schlunck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wigantin",
+   "Wiegandt",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bahnkin",
+   "Banck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schultzin",
+   "Schultz",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krafftin",
+   "Krafft",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Görckin",
+   "Görck",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pichlin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schuman̄in",
+   "Schuman",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domakowsken",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Brom̄in",
+   "Bromm",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Simonin",
+   "Siemon",
+   "obdarowana z legatu, wymieniona razem z panną Bromm",
+   ""
+  ],
+  [
+   "Joachim",
+   "",
+   "„stary Joachim”, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Catharina Elis. Schnitterin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Radsche",
+   "",
+   "starsza kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Arendsche",
+   "",
+   "starsza kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hogin",
+   "Hoog",
+   "wdowa, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1745-10-28",
+  "1748-02-12"
+ ],
+ "uwagi": "Prawa strona (karta 229, numer poprawiony z 231) jest pusta poza numerami. Dzień św. Szymona i Judy to 28 października. Suma się zgadza (12 fl). Znak florena oddano jako „fl”, „–” to kreska zamiast kwoty. Kolumny: komu, floreny, grosze (1 fl = 30 gr); kreski prowadzące do kwot pominięto. Kwoty przy dwóch osobach są łączne. „Pro 1745.” stoi na marginesie, tam też stary numer 53, powtórzony na karcie 229. Końce wierszy przy grzbiecie ucięte. Kwit pisała inna ręka. Przy prawym brzegu zdjęcia widać „397 / 5” z innej, wystającej karty. Przy scalaniu jednostki: „Simonin” bez imienia ma formę „Siemon”."
+}
