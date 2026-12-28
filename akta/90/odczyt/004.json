@@ -1,0 +1,65 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "{1625}",
+    "Jan Weyher,wojewoda chełmiński,starosta na Człuchowie,",
+    "Pucku i Sobowicach.",
+    "Pismo do magistratu miasta Chojnice w sprawie stanowiska",
+    "trzeciego burmistrza oraz zatwierdzenia wybranych przez",
+    "radę miejską kandydatów na poszczególne stanowiska.",
+    "Weyher zajmuje do propozycji stworzenia stanowiska trze-",
+    "ciego burmistrza w Chojnicach stanowisko negatywne,wycho",
+    "dząc z założenia,że jest to sprzeczne z tradycją i statu",
+    "tem małych miast pruskich.Zatwierdza natomiast dwóch do-",
+    "żywotnich burmistrzów,z których Bucholz ma być prezyden",
+    "tem,Feldt zaś jego kolegą/kumpan/.Inne stanowiska,zwła-",
+    "szcza sędzi miejskiego,mają pozostać,jak były zapropono",
+    "wane.",
+    "Na zamku w Człuchowie,dnia 6 lutego 1625 r.",
+    "/-/Jan Weyher,wojewoda chełmiński."
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie pisma Jana Weyhera, wojewody chełmińskiego i starosty człuchowskiego, do magistratu Chojnic z 6 lutego 1625 r. Weyher nie zgadza się na trzeciego burmistrza, zatwierdza dwóch dotychczasowych (Bucholz prezydentem, Feldt jego zastępcą) oraz pozostałe wybrane osoby, w tym sędziego miejskiego.",
+ "osoby": [
+  [
+   "Jan Weyher",
+   "Johan Weyher",
+   "wojewoda chełmiński, starosta człuchowski, zatwierdza wybór",
+   "Człuchów"
+  ],
+  [
+   "Bucholz",
+   "Burchardt Bucholtz",
+   "burmistrz, zatwierdzony jako prezydent",
+   "Chojnice"
+  ],
+  [
+   "Feldt",
+   "Georg Feldt",
+   "burmistrz, zatwierdzony jako kompan prezydenta",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Puck",
+  "Sobowidz"
+ ],
+ "daty": [
+  "1625-02-06"
+ ],
+ "uwagi": "Współczesna maszynopisowa kartka archiwum leży na niemieckim oryginale karty 1. Widoczne spod niej końce wierszy, dół pisma, podpis i dopisek ołówkiem przepisano w całości na skanie 5. Lewa strona to wnętrze okładki z nadrukiem wytwórni (Spółdzielnia Inwalidów „Świt”, Prabuty) i numerem 90. Drobne poprawki maszynowe (przebite litery) pominięto; na końcach czterech wierszy brak łącznika albo jest zabity inną literą. „Sobowice” w maszynopisie to Sobowidz (w oryginale „Sobouitz”); maszynopis pomija pierwsze starostwo, „Reden”. Imię Bucholtza (tekst go nie podaje) i formę „Georg Feldt” przyjęto według księgi obywateli (jednostka 32)."
+}

@@ -1,0 +1,85 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "{1625}",
+    "Johan Weÿher Cölmischer Woÿwode, auf Reden",
+    "Schlochaw Pautzigk vnd Sobouitz Hauptman p.",
+    "Fuegen hiemit zu wiß(en), demnach die Ehrnuesten, Namhaften",
+    "vnd Wollweisen, Burgermeister vnd Räth der Königligenn",
+    "Stadt Chonitz, beÿ Vns vmb confirmation ihrer Räths vnd Ge-",
+    "richts election angehalten, insonderheit aber der Burgermeister",
+    "George Feldt sich erklaget, das ihme wegen leibs vnuermögenheit",
+    "solche Ampts molestien ferner[?] zu tragen schwer falle, derhalben sie",
+    "dan die Verordnunge vnter ihnen gemacht, das der dritte burger-",
+    "meister den itzig(en) beiden adjungiret werde, denselben aus habender",
+    "Ampts authoritet zu bestettigen, bitten. Das[?] Wir demnach nicht",
+    "willigen konnen, das in gedachter Stadt Chonitz dreÿ Burgermeister",
+    "sein solten, weil solchs den Priuilegien vnd alten gewonheiten der",
+    "kleinen Stedte dieser lande Preuß(en) zu wieder ist, zu dem auch,",
+    "das Burgermeisterlige Ampt, nach eidtspflicht, ad vitam personæ",
+    "sustinentis bleiben muß, vnd nicht auffgekundigt oder abgetreten",
+    "werden kan. Verordnen derwegen in krafft dieses wol-",
+    "lendt, das die beÿden Burgermeister so itzte sein, in ihren emptern",
+    "bleiben sollen, Vnd soll der Burgermeister Bucholtz dieß Jhar",
+    "præsident sein, vnd George Feldt sein Compan, Die andern er-",
+    "weleten Rathspersonen, wie dieselben benennet, So woll der",
+    "Stadt Richter, werden auch hiemit approbieret vnd bestettigtt,",
+    "Sollen sambt vnd sonders ihrem Ampt also vorsteh(en) das sies fur",
+    "Gott vnd der Hohen Obr[...] [...]erandtworten mögen. Actum aufm",
+    "Königlich(en) Hause Schlo[...] [...]onatz Februarÿ Anni 1625 etc.",
+    "Joannes Weih[...]",
+    "Cull[?]: Woiw[...]",
+    "{Bestätigung der Rathmänner (1625)}"
+   ]
+  }
+ ],
+ "streszczenie": "Johan Weyher, wojewoda chełmiński i starosta człuchowski, odpowiada w lutym 1625 r. na prośbę Chojnic o zatwierdzenie wyboru rady i sądu. Nie zgadza się na trzeciego burmistrza, o którego proszono z powodu słabego zdrowia George’a Feldta, bo urząd burmistrza jest dożywotni, a trzech burmistrzów sprzeciwia się przywilejom i zwyczajom małych miast pruskich. Obaj burmistrzowie zostają: Bucholtz jako prezydent na ten rok, Feldt jako jego kompan; zatwierdzeni są też wybrani rajcy i sędzia miejski (bez nazwisk).",
+ "osoby": [
+  [
+   "Johan Weÿher",
+   "Johan Weyher",
+   "wojewoda chełmiński, starosta człuchowski, zatwierdza wybór",
+   "Człuchów"
+  ],
+  [
+   "George Feldt",
+   "Georg Feldt",
+   "burmistrz, zatwierdzony jako kompan prezydenta",
+   "Chojnice"
+  ],
+  [
+   "Bucholtz",
+   "Burchardt Bucholtz",
+   "burmistrz, zatwierdzony jako prezydent na rok 1625",
+   "Chojnice"
+  ],
+  [
+   "Joannes Weih[...]",
+   "Johan Weyher",
+   "wojewoda chełmiński, podpisał pismo",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Puck",
+  "Radzyń Chełmiński",
+  "Sobowidz"
+ ],
+ "daty": [
+  "1625-02"
+ ],
+ "uwagi": "Papierowa nakładka z odciskiem pieczęci zasłania część trzech ostatnich wierszy i podpisu („[...]”), w tym nazwę Schlochau i dzień miesiąca. Dzień (6 lutego) podaje tylko współczesny maszynopis na skanie 4 i okładka, dlatego w datach jest sam miesiąc. „Reden” to Radzyń Chełmiński (niem. Rehden), „Pautzigk” Puck, „Sobouitz” Sobowidz. Tekst nie podaje imienia Bucholtza; przyjęto Burchardta, bo księga obywateli (jednostka 32) wymienia go jako burmistrza w latach 1614-1642. Forma „Georg Feldt” też według jednostki 32. „ferner” niepewne, może „ferrer”. Słowo „Das” przed „Wir” zamazane. W „Räth” i „Räths” znak nad „a” może nie oznaczać przegłosu. Znak „p.” w nagłówku to skrót „i tak dalej”; podobny znak po roku 1625 oddano jako „etc.”. Rok 1625 u góry, numer karty i ostatni wiersz to późniejsze dopiski ołówkiem. Lewa strona to wnętrze okładki z pustą białą kartką (odwrót maszynopisu ze skanu 4)."
+}

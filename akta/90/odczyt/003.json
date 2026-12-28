@@ -1,0 +1,40 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "90"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Akta m. Chojnic",
+    "Zatwierdzenie wyborów",
+    "rady miejskiej",
+    "1625.6.II. - 10.II.1761",
+    "90"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesna okładka teczki z tytułem jednostki: zatwierdzenie wyborów rady miejskiej, od 6 lutego 1625 do 10 lutego 1761 r.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1625-02-06",
+  "1761-02-10"
+ ],
+ "uwagi": "Współczesna okładka archiwum: pieczątka „Akta m. Chojnic”, wyblakły maszynopis na naklejce i stemplowany numer 90 na obu stronach okładki."
+}
