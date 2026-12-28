@@ -1,0 +1,44 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "8",
+   "tekst": [
+    "Testimonium Civitatis Fridlandens(is) ratione",
+    "deperditorum in deprædatione Moscovitica",
+    "documentorum publicorum Civitatis Conicens(is)",
+    "de A(nn)o 1724.",
+    "Num. 172."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Jednostka [...]",
+    "[...]",
+    "Chojnice [...]",
+    "podp[...]",
+    "Sprawdzono dn[...]"
+   ]
+  }
+ ],
+ "streszczenie": "Nota na odwrocie poświadczenia Debrzna z 1724 r. (skany 6-7) o dokumentach publicznych Chojnic utraconych podczas moskiewskiego rabunku, z numerem 172. Po prawej wnętrze współczesnej teczki z częściowo zakrytymi pieczątkami archiwum.",
+ "osoby": [],
+ "miejsca": [
+  "Debrzno",
+  "Chojnice"
+ ],
+ "daty": [
+  "1724"
+ ],
+ "uwagi": "Początek słowa „Fridlandens(is)” poprawiony grubym atramentem. Na lewej stronie okrągła pieczątka Archiwum Państwowego w Bydgoszczy z numerem 6. Po prawej tylna okładka teczki ze skrzydełkami, częściowo zakryta pustą kartą: widać blady stempel „Jednostka...” z ręcznym wpisem „Chojnice” i początek stempla „Sprawdzono dn...”; reszta zasłonięta lub nieczytelna."
+}

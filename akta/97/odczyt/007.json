@@ -1,0 +1,57 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "ipsiq(ue) veritati conformia, ita eadem qvoq(ue) publice testam[...]",
+    "et in fidem eo meliorem præsens testimonium consveto Civit[...]",
+    "hujus sigillo roborari ac communiri fecimus. Datum Fri[...]",
+    "landiæ, die decima qvar[...] mensis Martij, Anno Millesim[...]",
+    "Septingentesimo Viges[...]",
+    "Christoph Fichtner",
+    "p. t. Præses mppr"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "Zaświadczenie m.Debrzna w sprawie rozgrabienia archiwum",
+    "m.Chojnice w czasie okupacji przez wojsko moskiewskie",
+    "w r.1706.",
+    "(Treść identyczna jak w zaświadczeniu człuchowskim.)",
+    "Debrzno,dnia 14 marca 1724 r.",
+    "(-)Krzysztof Fichtner",
+    "p.t.przewodniczący",
+    "w.pieczęćm.Debrzna"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie poświadczenia burmistrzów i rajców Debrzna (początek na skanie 6): wszystko jest zgodne z prawdą, dlatego pismo opatrzono pieczęcią miasta. Dano w Debrznie 14 marca 1724 r.; podpisał Christoph Fichtner, ówczesny przewodniczący rady. Po prawej współczesne streszczenie pisma po polsku.",
+ "osoby": [
+  [
+   "Christoph Fichtner",
+   "Christoph Fichtner",
+   "ówczesny przewodniczący (p. t. Præses) władz miasta, podpisał poświadczenie",
+   "Debrzno"
+  ]
+ ],
+ "miejsca": [
+  "Debrzno",
+  "Chojnice"
+ ],
+ "daty": [
+  "1706",
+  "1724-03-14"
+ ],
+ "uwagi": "Dokończenie pisma ze skanu 6. Końce wierszy lewej strony giną w oprawie: testamur, Civitatis, Friedlandiæ, Millesimo. Papierowa osłona pieczęci zakrywa koniec słowa „qvarta” i resztę roku po „Viges...”, czyli zapewne „Vigesimo quarto”; datę 14 marca 1724 r. potwierdzają maszynopis obok i teczka (skan 3). „p. t.” to zapewne pro tempore, „mppr” to manu propria. Napis na pieczęci nieczytelny. Po prawej maszynopisowa kartka archiwum przyklejona na pustej stronie; imię podaje spolszczone („Krzysztof”). Numer 7 ołówkiem, obok skreślone 5."
+}
