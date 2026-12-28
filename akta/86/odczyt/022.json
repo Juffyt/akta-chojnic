@@ -1,0 +1,382 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "154",
+   "tekst": [
+    "~~16~~",
+    "| fl | g",
+    "Trage von der Andern seite 30 fl | 30 | 9",
+    "Wruksch 6 g Pels Els 6 g | | 12",
+    "grönings Tochter 6 g Salat Jacob 9 g | | 15",
+    "die Alt Pracher Köningsch 9 g | | 9",
+    "Alt gard 9 g Zabinschen Schwester 9 g | | 18",
+    "pankninsch 12 g der Alte Krüger 9 g | | 21",
+    "Alte Kleinksch 9 g Luci 9 g | | 18",
+    "Sperlingsch 6 g Anna rostin 6 g | | 12",
+    "~~Hospital Magt 6 g~~ | | 6",
+    "Meister Hansch bej böttcher 9 g | | 9",
+    "Martin Lauen Schwester 9 g | | 9",
+    "der Magt so bej Fr Wilkschen gedienet",
+    "itzo nicht recht bei sinnen 12 g | | 12",
+    "2 Alte frauen so mit d(en) Armen umb",
+    "gegangen Jeden 6 g | | 12",
+    "noch 18 g der Elsen von fridland | | 18",
+    "fl | 36 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "155",
+   "tekst": [
+    "Ao 1702 Simon v Judæ haben wir",
+    "vorsteher Seligen Simon Peters",
+    "Testament wie folget ausgeteillet | fl | g",
+    "beiden H Predigern Jeden 6 fl | 12 |",
+    "H Cantores Jeden 1 fl | 2 |",
+    "Fr Danielsch sonst genant Siwertsch | 2 |",
+    "Kuperschmids Orschula | 1 | 6",
+    "Hospital 2 fl | 2 |",
+    "Dalkschen Schwester | 1 |",
+    "Woiwan | 1 |",
+    "Michel Mosolfsch 18 g. Stoksch 18 g | 1 | 6",
+    "Hans Kokowsk 1 fl Hartk 12 g | 1 | 12",
+    "Landmessersch 12 g Alt Krüger 12 g | | 24",
+    "borden Machersch 18 g Lahm Len 9 g | | 27",
+    "Kannen gißersch 12 g pracher König 9 g | | 21 [?]",
+    "Els von Fridland 18 g | | 18",
+    "Gotschalksch 9 g Simon Lubnausch 12 g | | 21 [?]",
+    "Martin bucholzschen Schwester 12 | | 12",
+    "Valentin Burschen Mutter 12 g Wruksch 6 g | | 18",
+    "Anusch die umbitersch 9 g pels Els 6 g | | 15",
+    "Tesen tochter 9 g grönings tochter 6 g | | 15",
+    "Salat Jacob 9 g Alt gard 9 g pankninsch 12 g | 1 | –",
+    "Alt pracher Köningsch 9 g Zabinsken Schwester 9 g | | 18",
+    "Alt Kleinksch 9 g ~~Luci 9 g~~ Sperlingsch 9 g | | 27",
+    "Meister Hanssch bej bödcher 9 g Lauen Schwester 9 | | 18",
+    "3 weiber so mit d(en) Armen umbgegangen a 6 g | | 18",
+    "Alt Bötkers 9 g Eva dalkin 9 g | | 18",
+    "Michel weisch 18 g Alten pomrischen Man 9 g | | 27",
+    "Bartmanschen 9 g die übrigen 20 g habe | | 29",
+    "Zu 2 a 3 g Vnterschietlichen Armen geben | 36 | [...]"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie rozdziału legatu Simona Petera z 1701 roku (razem 36 florenów) i pełna lista z roku 1702. Wśród obdarowanych są między innymi służąca, która „nie jest już przy zdrowych zmysłach”, stary Pomorzanin i kobiety chodzące z ubogimi.",
+ "osoby": [
+  [
+   "Wruksch",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pels Els",
+   "",
+   "uboga (kuśnierka?), obdarowana z legatu",
+   ""
+  ],
+  [
+   "grönings Tochter",
+   "Gröning",
+   "jego córka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Salat Jacob",
+   "",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Pracher Köningsch",
+   "",
+   "„królowa żebraków” (żona lub wdowa „króla żebraków”), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alt gard",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zabinschen Schwester",
+   "",
+   "siostra Zabinskiej lub Zabinskiego, obdarowana z legatu",
+   ""
+  ],
+  [
+   "pankninsch",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alte Krüger",
+   "Krüger",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Alte Kleinksch",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Luci",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sperlingsch",
+   "Sperling",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna rostin",
+   "Anna Rost",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Meister Hansch",
+   "",
+   "obdarowana z legatu, mieszka u bednarza",
+   ""
+  ],
+  [
+   "Martin Lauen Schwester",
+   "Martin Lau",
+   "jego siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Wilkschen",
+   "Wilcke",
+   "u niej służyła uboga chora na umyśle",
+   ""
+  ],
+  [
+   "Elsen von fridland",
+   "",
+   "uboga z „Fridlandu”, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Seligen Simon Peters",
+   "Simon Peter",
+   "nieżyjący fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Fr Danielsch sonst genant Siwertsch",
+   "Siebert",
+   "obdarowana z legatu, zwana też Siwertsch",
+   ""
+  ],
+  [
+   "Kuperschmids Orschula",
+   "",
+   "obdarowana z legatu; nazwana od zawodu kotlarza",
+   ""
+  ],
+  [
+   "Dalkschen Schwester",
+   "Dalcke",
+   "jej siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woiwan",
+   "",
+   "obdarowana z legatu; w innych latach „Woiwansche”",
+   ""
+  ],
+  [
+   "Michel Mosolfsch",
+   "Mosolff",
+   "żona lub wdowa Michela Mosolffa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Stoksch",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Kokowsk",
+   "",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Hartk",
+   "",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Landmessersch",
+   "",
+   "żona lub wdowa geometry, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alt Krüger",
+   "Krüger",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "borden Machersch",
+   "",
+   "żona lub wdowa rzemieślnika wyrabiającego borty, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lahm Len",
+   "",
+   "kulawa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kannen gißersch",
+   "",
+   "żona lub wdowa konwisarza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "pracher König",
+   "",
+   "„król żebraków” (funkcja lub nazwisko), obdarowany z legatu",
+   ""
+  ],
+  [
+   "Els von Fridland",
+   "",
+   "uboga z „Fridlandu”, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gotschalksch",
+   "Gottschalk",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Simon Lubnausch",
+   "Lubnau",
+   "żona lub wdowa Simona Lubnaua, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Martin bucholzschen Schwester",
+   "Bucholtz",
+   "jej lub jego siostra obdarowana z legatu; żona lub wdowa Martina Bucholtza",
+   ""
+  ],
+  [
+   "Valentin Burschen Mutter",
+   "Valentin Borsch",
+   "jego matka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anusch die umbitersch",
+   "",
+   "obdarowana z legatu; Umbitterin, czyli zapraszająca na uroczystości",
+   ""
+  ],
+  [
+   "pels Els",
+   "",
+   "uboga (kuśnierka?), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tesen tochter",
+   "",
+   "córka, obdarowana z legatu",
+   ""
+  ],
+  [
+   "grönings tochter",
+   "Gröning",
+   "jego córka obdarowana z legatu",
+   ""
+  ],
+  [
+   "pracher Köningsch",
+   "",
+   "„królowa żebraków” (żona lub wdowa „króla żebraków”), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zabinsken Schwester",
+   "",
+   "siostra Zabinskiej lub Zabinskiego, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alt Kleinksch",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Meister Hanssch",
+   "",
+   "obdarowana z legatu, mieszka u bednarza",
+   ""
+  ],
+  [
+   "Lauen Schwester",
+   "Lau",
+   "jego siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alt Bötkers",
+   "",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Eva dalkin",
+   "Eva Dalcke",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michel weisch",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bartmanschen",
+   "Bartmann",
+   "uboga, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1701-10-28",
+  "1702-10-28"
+ ],
+ "uwagi": "Znak florena oddano jako „fl”, grosza jako „g”; 1 fl = 30 g. „Fridland” to zapewne dzisiejsze Debrzno, ale tekst tego nie przesądza. Suma 36 fl za 1701 rok wychodzi tylko z 6 g skreślonej służącej szpitalnej. Rok 1702: przy 27 g wliczono skreśloną Luci; kwoty z kolumny dają około 35 fl 20 g, a zapisano 36 fl. Dwie kwoty „21” są zamazane i odczytane z wpisów w wierszu, grosze przy sumie zalane atramentem. Starszy numer 16 na lewej stronie przekreślony."
+}

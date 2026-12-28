@@ -1,0 +1,259 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "160",
+   "tekst": [
+    "Ao 1710. d. 15. Febr. habe Ich wegen d(er) auff unser",
+    "Stadt stehenden v. von Seel. Hrn Simon Peter",
+    "legirten fl 400. von Tit. Hrn Paul Schnasen",
+    "2. Jährige Interessen empfangen fl 48. welche",
+    "unter folgende vertheilet:",
+    "NB. diese fl 48 hätten {schon} sollen außgetheilet",
+    "werden Ao 1709 Fest. Simon Judæ.",
+    "1708",
+    "Hrn Prediger | fl 8. |",
+    "Hrn Schul Collegen | 4. |",
+    "Hospital | 1. | 12",
+    "Alte Ohrbahn | \" | 12",
+    "Starostsche | 1 | 6",
+    "Orgelbauersche | 1 | 18.",
+    "Mosolffsche | \" | 18",
+    "Drechslersche | \" | 12",
+    "Buchbindersche | \" | 15",
+    "Fastbecker | \" | 12.",
+    "Großman~~sche~~ | \" | 6",
+    "Panckeninsche | \" | 12",
+    "Lahme Lau | \" | 12",
+    "Weißgärbersche | \" | 12",
+    "Helfflingsche | \" | 12",
+    "Sperlingsche | \" | 6.",
+    "Palausche | \" | 12",
+    "Lehnen | \" | 12",
+    "Landmeßersche | |",
+    "Alte Krüger | \" | 12",
+    "Bartmansche | \" | 12",
+    "Aschbernersche | \" | 6",
+    "Martin Bucholtz | \" | 12",
+    "Alte Meßerschmidsche | \" | 18",
+    "Lubnau | \" | 12",
+    "| 23 | 21",
+    "[na lewym marginesie, pionowo:]",
+    "An unterschiedene Hauß [?] Armen",
+    "noch vertheilet . . . | fl – | gl. 9.",
+    "| 23 | 21",
+    "Summa | 24. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "161",
+   "tekst": [
+    "Ao 1710. d. 15. Febr. habe von denen auff vorhergehen„",
+    "den Seyten {stehenden} fl 400. die andere helffte der Interessen",
+    "nehmlich fl 24. auff das 1709. Jahr Termino Simon.",
+    "Judæ unter folgende vertheilet.",
+    "1709",
+    "Hrn Prediger | fl 8. | \"",
+    "Hrn Schull Collegen | fl 4. | \"",
+    "Hospital | 1. | 12",
+    "Alte Ohrbahn | \" | 12",
+    "Starostsche | 1 | 6",
+    "Orgelbauersche | 1 | 18.",
+    "Mosolffsche | \" | 18",
+    "Drechslersche | \" | 12",
+    "Buchbindersche | \" | 15",
+    "Fastbecker | \" | 12.",
+    "Großman~~sche~~ | \" | 6",
+    "Panckeninsche | | 12",
+    "Lahme Lau | \" | 12",
+    "Weißgärbersche | \" | 12",
+    "Helfflingsche | \" | 12",
+    "Sperlingsche | \" | 6.",
+    "Palausche | \" | 12",
+    "Lehnen | \" | 12",
+    "Landmeßersche | |",
+    "Alte Krüger | \" | 12",
+    "Bartmansche | | 12",
+    "Aschbernersche | \" | 6",
+    "Martin Bucholtz | \" | 12",
+    "alte Meßerschmidsche | \" | 18",
+    "Lubnau | \" | 12",
+    "| 23. | 21",
+    "[na lewym marginesie, pionowo:]",
+    "An unterschiedene Hauß [?] Armen",
+    "noch vertheilet – | fl – | gl. 9",
+    "| 23 | 21",
+    "Summa. | 24 |"
+   ]
+  }
+ ],
+ "streszczenie": "Simon Andreas Poltzin (nie podpisany) odebrał od Paula Schnasego 48 florenów, czyli odsetki za dwa lata od 400 florenów zapisanych przez Simona Petera i stojących na mieście. 15 lutego 1710 roku rozdał je w dwóch częściach po 24 floreny, zaległych za lata 1708 i 1709.",
+ "osoby": [
+  [
+   "Seel. Hrn Simon Peter",
+   "Simon Peter",
+   "nieżyjący fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Tit. Hrn Paul Schnasen",
+   "Paulus Schnase",
+   "przekazał 48 fl odsetek od 400 fl stojących na mieście",
+   ""
+  ],
+  [
+   "Alte Ohrbahn",
+   "Ohrbahn",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Starostsche",
+   "",
+   "obdarowana z legatu (nazwisko albo żona starosty)",
+   ""
+  ],
+  [
+   "Orgelbauersche",
+   "",
+   "żona lub wdowa organmistrza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mosolffsche",
+   "Mosolff",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Drechslersche",
+   "",
+   "żona lub wdowa tokarza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Buchbindersche",
+   "",
+   "żona lub wdowa introligatora, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fastbecker",
+   "",
+   "obdarowany z legatu; piekarz (Fastbäcker) lub nazwisko",
+   ""
+  ],
+  [
+   "Großman",
+   "Großmann",
+   "obdarowany z legatu (najpierw zapisano „Großmansche”)",
+   ""
+  ],
+  [
+   "Panckeninsche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lahme Lau",
+   "Lau",
+   "kulawy, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Weißgärbersche",
+   "",
+   "żona lub wdowa białoskórnika, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Helfflingsche",
+   "Helffling",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sperlingsche",
+   "Sperling",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Palausche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lehnen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Landmeßersche",
+   "",
+   "żona lub wdowa geometry, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alte Krüger",
+   "Krüger",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Bartmansche",
+   "Bartmann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbernersche",
+   "Aschberner",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Martin Bucholtz",
+   "Martin Bucholtz",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Alte Meßerschmidsche",
+   "",
+   "żona lub wdowa nożownika, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lubnau",
+   "Lubnau",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "alte Meßerschmidsche",
+   "",
+   "żona lub wdowa nożownika, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1710-02-15",
+  "1708-10-28",
+  "1709-10-28"
+ ],
+ "uwagi": "Obie listy są takie same: 23 fl 21 gl, a z 9 gl dopisanymi na marginesie razem 24 fl. Suma zgadza się z kwotami. Przy „Landmeßersche” nie ma kwoty na obu stronach. Ostatnia cyfra roku „1709” w uwadze NB na lewej stronie jest poprawiana; nagłówek listy podaje 1708. Piszącego nie wymieniono, wynika z tej samej ręki co karta 159."
+}

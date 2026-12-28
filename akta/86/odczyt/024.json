@@ -1,0 +1,298 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "158",
+   "tekst": [
+    "18",
+    "Ao. 1708. S. Judæ",
+    "seind diese Intressen von Seel. H. Michael Wilcken [?]",
+    "auß getheilet worden.",
+    "Denn H. Prediger | fl 4. |",
+    "Denn H. Cantores. | fl 2 |",
+    "In d(as) Hospital. | | 21 g",
+    "Die alte Pracher Königsche | | 9. g",
+    "der alten Panckninschen. | | 9. g.",
+    "der alten Mosolfschen. | | 12 g",
+    "der glöcknerschen. | fl 1 |",
+    "Woycken Feden [?] | | 18 g",
+    "der alten Weißgärberschen | | 18",
+    "dem alten Faßbecker [?] | | 12",
+    "der alten Dreßlerschen | | 12",
+    "die Helfftlingsche | | 12",
+    "der alten Palogsche | | 12",
+    "der alten Sperlingschen | | 6",
+    "der alten bartmanschen | | 12",
+    "der lehnen. | | 3.",
+    "| fl 11 | 16 g"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "159",
+   "tekst": [
+    "Ao 1709 Simon Judæ bin Ich Simon Andr. Poltzin",
+    "zu einem Executore Seel. Hrn Simon Peters Testa„",
+    "ments denominiret worauff Ich selbiges Tages",
+    "mit Tit. Hrn Peter Tancken die von Fr. Peter",
+    "Verginin empfangenen fl 12. Interessen unter",
+    "folgende Armen vertheilet.",
+    "die Herren Prediger | fl 4. | \"",
+    "die Hrn Schul Collegen | fl 2. | \"",
+    "das Hospital | \" | gl. 21.",
+    "der alte Ohrbahn | \" | 6.",
+    "Panckeninschen | \" | 9.",
+    "Mosolffschen | \" | 9",
+    "Orgelbauerschen | \" | 24.",
+    "Starostschen | \" | 18.",
+    "Weißgärberschen | \" | 9.",
+    "Drechslerschen | \" | 6.",
+    "Helfflingschen | \" | 9.",
+    "Palauschen | \" | 6.",
+    "Sperlingschen | \" | 6.",
+    "Bartmanschen | \" | 6.",
+    "Landmeßerschen | \" | 9.",
+    "Lehnen | \" | 6.",
+    "Großmanschen | \" | 6.",
+    "dem Lahmen Lauen | \" | 6",
+    "dem alten Krüger | \" | 6.",
+    "der buchbinderschen | \" | 12.",
+    "dem Fastbecker | \" | 6",
+    "Summa. | fl 12 | – \""
+   ]
+  }
+ ],
+ "streszczenie": "Dwa rozdziały odsetek na świętego Szymona i Judę. W 1708 roku rozdano odsetki po zmarłym, którego nazwisko brzmi chyba Michael Wilcken, a w 1709 roku nowy wykonawca testamentu Simona Petera, Simon Andreas Poltzin, rozdał z Peterem Tanckiem 12 florenów otrzymanych od Verginowej.",
+ "osoby": [
+  [
+   "Seel. H. Michael Wilcken [?]",
+   "",
+   "zmarły, od jego kapitału rozdano odsetki",
+   ""
+  ],
+  [
+   "Pracher Königsche",
+   "",
+   "„królowa żebraków” (żona lub wdowa „króla żebraków”), obdarowana z legatu",
+   ""
+  ],
+  [
+   "alten Panckninschen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "alten Mosolfschen",
+   "Mosolff",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "glöcknerschen",
+   "",
+   "żona lub wdowa dzwonnika, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woycken Feden [?]",
+   "",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "alten Weißgärberschen",
+   "",
+   "żona lub wdowa białoskórnika, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Faßbecker [?]",
+   "",
+   "obdarowany z legatu; piekarz (Fastbäcker) lub nazwisko",
+   ""
+  ],
+  [
+   "alten Dreßlerschen",
+   "",
+   "żona lub wdowa tokarza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Helfftlingsche",
+   "Helffling",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "alten Palogsche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "alten Sperlingschen",
+   "Sperling",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "alten bartmanschen",
+   "Bartmann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "lehnen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Simon Andr. Poltzin",
+   "Simon Andreas Poltzin",
+   "wykonawca testamentu Simona Petera, piszący",
+   "Chojnice"
+  ],
+  [
+   "Seel. Hrn Simon Peters",
+   "Simon Peter",
+   "nieżyjący fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Tit. Hrn Peter Tancken",
+   "Peter Tanck",
+   "współwykonawca rozdziału",
+   "Chojnice"
+  ],
+  [
+   "Fr. Peter\nVerginin",
+   "Vergin",
+   "wdowa lub żona Petera Vergina, wypłaciła 12 fl odsetek",
+   ""
+  ],
+  [
+   "alte Ohrbahn",
+   "Ohrbahn",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Panckeninschen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mosolffschen",
+   "Mosolff",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Orgelbauerschen",
+   "",
+   "żona lub wdowa organmistrza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Starostschen",
+   "",
+   "obdarowana z legatu (nazwisko albo żona starosty)",
+   ""
+  ],
+  [
+   "Weißgärberschen",
+   "",
+   "żona lub wdowa białoskórnika, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Drechslerschen",
+   "",
+   "żona lub wdowa tokarza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Helfflingschen",
+   "Helffling",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Palauschen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sperlingschen",
+   "Sperling",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bartmanschen",
+   "Bartmann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Landmeßerschen",
+   "",
+   "żona lub wdowa geometry, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lehnen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Großmanschen",
+   "Großmann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lahmen Lauen",
+   "Lau",
+   "kulawy, obdarowany z legatu",
+   ""
+  ],
+  [
+   "alten Krüger",
+   "Krüger",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "buchbinderschen",
+   "",
+   "żona lub wdowa introligatora, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fastbecker",
+   "",
+   "obdarowany z legatu; piekarz (Fastbäcker) lub nazwisko",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1708-10-28",
+  "1709-10-28"
+ ],
+ "uwagi": "Lewą stronę pisała inna ręka. Rok 1708: zapisano sumę 11 fl 16 g, a kwoty dają 12 fl 6 g. Rok 1709: suma 12 fl zgadza się. 1 fl = 30 gl. Obok karty 158 starszy numer 18. Rok 1708 opisano jako odsetki po Wilckenie, nie po Simonie Peterze."
+}

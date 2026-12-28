@@ -1,0 +1,384 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "152",
+   "tekst": [
+    "Ao 1700 Simon Jude haben wir Vor",
+    "münder alß H Peter Tank v Simon Polzin",
+    "waß [?] Testament so von Seligen Simon",
+    "Peter herührend ausgeteilet wie folget",
+    "den H Predigern Jeden 6 fl | 12 |",
+    "H Cantores Jedem 1 fl – – | 2 |",
+    "Fr Danielschen 2 fl Fr Woikschen 2 fl | 4 |",
+    "Kuperschmids Orschul 1 fl 6 g Dalkschen Schwester 1 fl | 2 | 6",
+    "Hospital 2 fl Woiwan 1 fl Mosolfsch 18 g | 3 | 18",
+    "Stoksch 18 g. Kokowsk 1 fl Hartk 12 g | 2 |",
+    "Landmesserschen 12 g Lahm Lehn 9 g – | | 21",
+    "pracher Königsch 9 g Kannengissersch 9 g – | | 18",
+    "Els von Fridland 6 g flintsch 18 g Kassendiener [?] 9 g | 1 | 3 [?]",
+    "Martin Bucholzschen Schwester 12 g gotschalksch 9 g – | | 21",
+    "Simon Lubnausch 9 g Valentin Burschen Mutter 12 g – | | 21",
+    "Anusch die Umbitersch 9 g Teßen Tochter 9 g | | 18",
+    "~~grönings Tochter 6 g~~ Wruksch 6 g | | 6",
+    "pelz Els 6 g grönings tochter 6 g | | 12",
+    "Salat Jacob 9 g pracher Köning 6 g | | 15",
+    "Alt gard 9 g Zabinsken Schwester 9 g | | 18",
+    "Kleinkschen 9 g dem Alten Krüger 9 g | | 18",
+    "pankninsch 12 g Luci 9 g Anna Rost 6 | | 27",
+    "der Hospital Magt 6 g Alt Sperlingsch 6 g | | 12",
+    "einer Alten Fr: in Dalksche [?] Haus [?] 9 g | | 9",
+    "Vnterschiedlichen Armen zu 2 g 3 g | 1 | 18",
+    "worunter Martin Lauen Schwester 9 g"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "153",
+   "tekst": [
+    "15.",
+    "Ao 1701 Simon v Jude haben wir Vor",
+    "Münder H Peter Tank v Simon Polzin",
+    "das Testament von Seligen Simon Peter",
+    "herührend ausgetheilet wie folget | fl | g",
+    "den H Predigern Jedwem [?] 6 fl | 12 |",
+    "H Cantores Jeden 1 fl | 2 |",
+    "Fr Danielschen 2 fl | 2 |",
+    "Fr Woiksch 2 fl | 2 |",
+    "Kupperschmidsch Orschul | 1 | 6",
+    "Hospital | 2 |",
+    "Dalkschen schwester | 1 |",
+    "Woiwan 1 fl | 1 |",
+    "Michel Mosolffsch 18 g | | 18",
+    "Stoksch 18 g | | 18",
+    "Hans Kokowsk 1 fl | 1 |",
+    "Hartk 12 g Landmessersch 12 g | | 24",
+    "Lahm Lehn 9 g pracher Köning 9 g | | 18",
+    "Kannengießersch 9 g flintsch 18 | | 27",
+    "Els von Fridland 18 g gotschalksch 9 g | | 27",
+    "Martin Bucholzschen Schwester 12 g | | 12",
+    "Simon Lubnausch 9 Teßen tochter 9 g | | 18",
+    "Valentin Burschen Mutter 12 g | | 12",
+    "Annusch die umb büttersch 9 g | | 9",
+    "fl – | 30 | 9"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa coroczne rozdziały legatu Simona Petera na świętego Szymona i Judę: w 1700 i 1701 roku. Opiekunowie Peter Tanck i Simon Poltzin wypłacili pieniądze kaznodziejom, kantorom, szpitalowi i kilkudziesięciu ubogim, głównie kobietom. Rozdział z 1701 roku ciągnie się na następnym skanie.",
+ "osoby": [
+  [
+   "H Peter Tank",
+   "Peter Tanck",
+   "opiekun (Vormünder) legatu",
+   "Chojnice"
+  ],
+  [
+   "Simon Polzin",
+   "Simon Poltzin",
+   "opiekun (Vormünder) legatu",
+   "Chojnice"
+  ],
+  [
+   "Seligen Simon\nPeter",
+   "Simon Peter",
+   "nieżyjący fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Fr Danielschen",
+   "Siebert",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Woikschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kuperschmids Orschul",
+   "",
+   "obdarowana z legatu; nazwana od zawodu kotlarza",
+   ""
+  ],
+  [
+   "Dalkschen Schwester",
+   "Dalcke",
+   "jej siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woiwan",
+   "",
+   "obdarowana z legatu; w innych latach „Woiwansche”",
+   ""
+  ],
+  [
+   "Mosolfsch",
+   "Mosolff",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Stoksch",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kokowsk",
+   "",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Hartk",
+   "",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Landmesserschen",
+   "",
+   "żona lub wdowa geometry, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lahm Lehn",
+   "",
+   "kulawa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "pracher Königsch",
+   "",
+   "„królowa żebraków” (żona lub wdowa „króla żebraków”), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kannengissersch",
+   "",
+   "żona lub wdowa konwisarza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Els von Fridland",
+   "",
+   "uboga z „Fridlandu”, obdarowana z legatu",
+   ""
+  ],
+  [
+   "flintsch",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Martin Bucholzschen Schwester",
+   "Bucholtz",
+   "jej lub jego siostra obdarowana z legatu; żona lub wdowa Martina Bucholtza",
+   ""
+  ],
+  [
+   "gotschalksch",
+   "Gottschalk",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Simon Lubnausch",
+   "Lubnau",
+   "żona lub wdowa Simona Lubnaua, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Valentin Burschen Mutter",
+   "Valentin Borsch",
+   "jego matka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anusch die Umbitersch",
+   "",
+   "obdarowana z legatu; Umbitterin, czyli zapraszająca na uroczystości",
+   ""
+  ],
+  [
+   "Teßen Tochter",
+   "",
+   "córka, obdarowana z legatu",
+   ""
+  ],
+  [
+   "grönings Tochter",
+   "Gröning",
+   "jego córka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wruksch",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "pelz Els",
+   "",
+   "uboga (kuśnierka?), obdarowana z legatu",
+   ""
+  ],
+  [
+   "grönings tochter",
+   "Gröning",
+   "jego córka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Salat Jacob",
+   "",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "pracher Köning",
+   "",
+   "„król żebraków” (funkcja lub nazwisko), obdarowany z legatu",
+   ""
+  ],
+  [
+   "Alt gard",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zabinsken Schwester",
+   "",
+   "siostra Zabinskiej lub Zabinskiego, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kleinkschen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alten Krüger",
+   "Krüger",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "pankninsch",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Luci",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Rost",
+   "Anna Rost",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alt Sperlingsch",
+   "Sperling",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dalksche [?]",
+   "Dalcke",
+   "od tego nazwiska nazwany dom, w którym mieszka uboga",
+   ""
+  ],
+  [
+   "Martin Lauen Schwester",
+   "Martin Lau",
+   "jego siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Seligen Simon Peter",
+   "Simon Peter",
+   "nieżyjący fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Fr Woiksch",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kupperschmidsch Orschul",
+   "",
+   "obdarowana z legatu; nazwana od zawodu kotlarza",
+   ""
+  ],
+  [
+   "Dalkschen schwester",
+   "Dalcke",
+   "jej siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michel Mosolffsch",
+   "Mosolff",
+   "żona lub wdowa Michela Mosolffa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Kokowsk",
+   "",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Landmessersch",
+   "",
+   "żona lub wdowa geometry, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kannengießersch",
+   "",
+   "żona lub wdowa konwisarza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Teßen tochter",
+   "",
+   "córka, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Annusch die umb büttersch",
+   "",
+   "obdarowana z legatu; Umbitterin, czyli zapraszająca na uroczystości",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1700-10-28",
+  "1701-10-28"
+ ],
+ "uwagi": "Znak florena oddano jako „fl”, grosza jako „g”; 1 fl = 30 g. „Fridland” to zapewne dzisiejsze Debrzno, ale tekst tego nie przesądza. Na prawej stronie u góry starszy numer 15. Rok 1701: suma 30 fl 9 g zgadza się z kwotami. Rok 1700 nie ma sumy: kwoty z kolumny dają 35 fl 21 g, a z 9 g dla siostry Martina Lauena równo 36 fl. Kwoty przy Els z Fridlandu i w przedostatnim wierszu są poprawiane. Przy Els cyfra groszy wygląda na 6 nadpisane, przyjęto 3, bo tyle dają wpisy w wierszu i cała suma. „Kassendiener” to wyblakłe, niepewne słowo. Pisarz poprawiał też słowo przed „Testament” (może „daß”). Przy scalaniu jednostki: „flintsch” ma pustą formę, jak na skanach 18–20 (nazwisko niepewne)."
+}

@@ -1,0 +1,447 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "156",
+   "tekst": [
+    "Ao 1703 Simon v Juda haben wir vorsteher daß",
+    "Testament von Selig H Simon Peter folgender gestalt ausge",
+    "teillet",
+    "Beiden H Predigern Jeden 6 fl | 12 |",
+    "H Cantores Jeden 1 fl | 2 |",
+    "Hospitalschen 2 fl Dalkschen Schwester 2 fl 6 g | 4 | 6",
+    "Woiwanschen 1 fl Michel Mosolfschen 18 g Stokschen 18 g | 2 | 6",
+    "Hans Kokowsk 1 fl Hartk 12 g Paul Landmessersch 12 g | 1 | 24",
+    "Borden Machers 24 g Alten Krüger 12 g Lahm Lehn 9 g | 1 | 15",
+    "Pracher König 9 g flintschen 18 g Kannen giesersch 12 g | 1 | 9",
+    "Michel weissch 18 g Els von fridland 12 g pankninsch ~~12~~ {18 g} | 1 | 18",
+    "Alten pomrischen Man so mit der Axt umbgehet 9 g | | 9",
+    "Gotschalksch 12 g Simon Lubnausch 12 g Wruksch 6 g | 1 |",
+    "Valentin Burschen Mutter 12 g Anusch die Vmbbitersch 9 g | | 21",
+    "Teßen Tochter von fridland 12 g Alt Kleinksch 9 g | | 21",
+    "Pracher Königsch 9 g Zabinsken Schwester 9 g | | 18",
+    "Sperlingsch 9 g Alt gard 9 g Pels Els 6 g | | 24",
+    "Meister Hansch bej Christof bödcher 9 g Lauen Schwester 12 g | | 21",
+    "Bartmansch 18 g, Eva dalksch 9 g gröning tochter 9 g | 1 | 6",
+    "bleßings Magt so daß bejn zerbrochen 9 g | | 9",
+    "3 weibern so mit den Armen umbgehen a 6 | | 18",
+    "Palausch von fridland 6 g Andres Jacobsch 9 g | | 15",
+    "Allexandersch die Kleinschmidsch 9 g röker Peter 9 | | 18",
+    "einer Alten Magt so bej Fr Jacob Wilkschen",
+    "gedienet itzo aber im Kopf verkommen 9 g | | 9",
+    "noch andern Leiten alß Armen 21 g | | 21",
+    "noch d(en) rest 12 g | | 12",
+    "fl | 36 | 0"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "157",
+   "tekst": [
+    "Ao 1704 Simon v Juda haben wir vorsteher",
+    "das Testament von Selig Simon Peter ausgeteillet",
+    "Beiden H Prediger Jeden 6 fl | 12 |",
+    "H Cantores Jedem 1 fl | 2 |",
+    "Hospital 2 fl 3 g [?] Dalkschen Schwester 2 fl 6 g | 4 | 6",
+    "Woiwanschen 1 fl Michel Mosolfsch 18 g Stoksch 18 g | 2 | 6",
+    "Kokowsk 1 fl Haartk 12 g Paul Landmessersch 12 g | 1 | 24",
+    "Borden Machersch 24 g Alt Krüger 12 g Lahm Lehn 9 g | 1 | 15",
+    "Neipracher König 9 g dem Alten 9 g | | 18",
+    "flintschen 18 g Kannen giesersch 12 g Gotschalksch 12 g | 1 | 12",
+    "Michel weisch 18 g pankninsch 18 g Simon Lubnausch 12 g | 1 | 12",
+    "einem Alten pomrischen Man so mit der Axt",
+    "gehet | | 9",
+    "anusch die umbittersch 9 g Alt Kleinksch 9 g | | 18",
+    "pracher Königsch 9 g Zabinsken Schwester 9 g | | 18",
+    "Sperlingsch 9 g Alte gard 9 g Bartmansch 18 g | 1 | 6",
+    "Meister Hansch bej Bötcher 9 g Eva Dalkin 9 g | | 18",
+    "grönings tochter 12 g Palausch von fridland 6 g | | 18",
+    "bleßings Magt so das bein Entzwej gebrochen | | 9",
+    "Andres Jacobsch 9 g Allexandersch die Kleinschmids 9 g | | 18",
+    "3 weibern so bej den Armen gehen Jeden 6 g | | 18",
+    "die so genante Kloptisch [?] 12 g | | 12",
+    "gröningsch 9 g röker Peter 9 g | | 18",
+    "Lonsch von Schlochau 12 g Perchmaj [?] 12 g"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdziały legatu Simona Petera z 1703 i 1704 roku. Obok stałych ubogich pojawiają się Pomorzanin „chodzący z siekierą”, służąca ze złamaną nogą, była służąca chora na umyśle oraz ubogie z Człuchowa i „Fridlandu”.",
+ "osoby": [
+  [
+   "Selig H Simon Peter",
+   "Simon Peter",
+   "nieżyjący fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Dalkschen Schwester",
+   "Dalcke",
+   "jej siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woiwanschen",
+   "",
+   "obdarowana z legatu; w innych latach „Woiwansche”",
+   ""
+  ],
+  [
+   "Michel Mosolfschen",
+   "Mosolff",
+   "żona lub wdowa Michela Mosolffa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Stokschen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Kokowsk",
+   "",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Hartk",
+   "",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Paul Landmessersch",
+   "",
+   "żona lub wdowa geometry Paula, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Borden Machers",
+   "",
+   "żona lub wdowa rzemieślnika wyrabiającego borty, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alten Krüger",
+   "Krüger",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Lahm Lehn",
+   "",
+   "kulawa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pracher König",
+   "",
+   "„król żebraków” (funkcja lub nazwisko), obdarowany z legatu",
+   ""
+  ],
+  [
+   "flintschen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kannen giesersch",
+   "",
+   "żona lub wdowa konwisarza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michel weissch",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Els von fridland",
+   "",
+   "uboga z „Fridlandu”, obdarowana z legatu",
+   ""
+  ],
+  [
+   "pankninsch",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gotschalksch",
+   "Gottschalk",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Simon Lubnausch",
+   "Lubnau",
+   "żona lub wdowa Simona Lubnaua, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wruksch",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Valentin Burschen Mutter",
+   "Valentin Borsch",
+   "jego matka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anusch die Vmbbitersch",
+   "",
+   "obdarowana z legatu; Umbitterin, czyli zapraszająca na uroczystości",
+   ""
+  ],
+  [
+   "Teßen Tochter von fridland",
+   "",
+   "córka, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alt Kleinksch",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pracher Königsch",
+   "",
+   "„królowa żebraków” (żona lub wdowa „króla żebraków”), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zabinsken Schwester",
+   "",
+   "siostra Zabinskiej lub Zabinskiego, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sperlingsch",
+   "Sperling",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alt gard",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pels Els",
+   "",
+   "uboga (kuśnierka?), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Meister Hansch",
+   "",
+   "obdarowana z legatu, mieszka u bednarza",
+   ""
+  ],
+  [
+   "Christof bödcher",
+   "",
+   "bednarz albo nazwisko; mieszka u niego obdarowana",
+   ""
+  ],
+  [
+   "Lauen Schwester",
+   "Lau",
+   "jego siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bartmansch",
+   "Bartmann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Eva dalksch",
+   "Eva Dalcke",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "gröning tochter",
+   "Gröning",
+   "jego córka obdarowana z legatu",
+   ""
+  ],
+  [
+   "bleßings Magt",
+   "Blessing",
+   "jego służąca ze złamaną nogą obdarowana z legatu",
+   ""
+  ],
+  [
+   "Palausch von fridland",
+   "",
+   "uboga z „Fridlandu”, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Andres Jacobsch",
+   "",
+   "żona lub wdowa Andresa Jacoba, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Allexandersch die Kleinschmidsch",
+   "",
+   "żona lub wdowa ślusarza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "röker Peter",
+   "",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Fr Jacob Wilkschen",
+   "Wilcke",
+   "żona lub wdowa Jacoba, u niej służyła uboga chora na umyśle",
+   ""
+  ],
+  [
+   "Selig Simon Peter",
+   "Simon Peter",
+   "nieżyjący fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Michel Mosolfsch",
+   "Mosolff",
+   "żona lub wdowa Michela Mosolffa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Stoksch",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kokowsk",
+   "",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Haartk",
+   "",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Borden Machersch",
+   "",
+   "żona lub wdowa rzemieślnika wyrabiającego borty, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alt Krüger",
+   "Krüger",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Neipracher König",
+   "",
+   "nowy „król żebraków” (funkcja lub nazwisko), wymieniony obok starego",
+   ""
+  ],
+  [
+   "Michel weisch",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "anusch die umbittersch",
+   "",
+   "obdarowana z legatu; Umbitterin, czyli zapraszająca na uroczystości",
+   ""
+  ],
+  [
+   "pracher Königsch",
+   "",
+   "„królowa żebraków” (żona lub wdowa „króla żebraków”), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alte gard",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Eva Dalkin",
+   "Eva Dalcke",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "grönings tochter",
+   "Gröning",
+   "jego córka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Allexandersch die Kleinschmids",
+   "",
+   "żona lub wdowa ślusarza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kloptisch [?]",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "gröningsch",
+   "Gröning",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lonsch von Schlochau",
+   "",
+   "uboga z Człuchowa, obdarowana z legatu",
+   "Człuchów"
+  ],
+  [
+   "Perchmaj [?]",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1703-10-28",
+  "1704-10-28"
+ ],
+ "uwagi": "Znak florena oddano jako „fl”, grosza jako „g”; 1 fl = 30 g. „Fridland” to zapewne dzisiejsze Debrzno, ale tekst tego nie przesądza. Rok 1703: suma 36 fl zgadza się z kwotami. Rok 1704: brak sumy, a ostatni wiersz nie ma kwoty w kolumnie; w wierszu Michela Weischa wpisy dają 1 fl 18 g, a w kolumnie stoi 1 fl 12 g; podobnie „3 g” przy szpitalu nie ma w kolumnie. „Nei” to zapewne „neu”: nowy król żebraków obok starego. Na prawej stronie u góry ledwo widoczny starszy numer, chyba 17. Przy scalaniu jednostki: „flintsch” ma pustą formę, jak na skanach 18–20 (nazwisko niepewne)."
+}
