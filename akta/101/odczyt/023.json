@@ -1,0 +1,76 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "32",
+   "tekst": [
+    "{Aufsatz des Gewichts und Zubehöres}",
+    "{Zu der neüen Glocke in Conitz.}",
+    "{A(nn)o 1726.}",
+    "{Num. 58.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "33",
+   "tekst": [
+    "Specification",
+    "{~~77~~}",
+    "Wegen die Neüe Glocke so nach der Conitz",
+    "gemacht ist worden, benebenst dem beschlag",
+    "Klotz Knepel und Riemen, wie folget.",
+    "Die neü Glocke wieget | 18 C. 20 ℔",
+    "Die Neuen Lager wiegen — | 37½",
+    "Die Alte Glocke mit den Lager",
+    "wieget — — | 16 - 51",
+    "Arbeihts Lohn vor die Glocke und Lager",
+    "per ℔ 9 gl macht — — | 591 fl - 9 gl",
+    "Daß Neue Mettal dar Zu gethan 246½ ℔",
+    "daß ℔ a 1 fl macht — — — | 246 — 15 gl",
+    "Sum̅a | 837 fl — 24 gl",
+    "vor dem beschlag — — | 55 fl",
+    "vor den Knepel — — | 28 — 24 gl",
+    "vor den Klotz und arbeiths lohn | - 15 —",
+    "vor den Riemen — — — | 2 —",
+    "vor den Klotz hin und her führen | 1 —",
+    "Sum̅a | 101 fl 24 gl",
+    "Vor die Alte Glocke und",
+    "hebe Zeug herunter Zu führen",
+    "vor 7 Schiff[?] — — — — | 28 fl -",
+    "ferner 7 stück Leuchter",
+    "jedes à 3 fl macht — — | 21 fl -",
+    "darauff bekom̅en 5 ℔ Mettal",
+    "das ℔ a 18 gl macht — — | 3 fl",
+    "Restirt mir noch — — | 18 fl",
+    "Empfangen auff die",
+    "gute Groschen Lasch[?]",
+    "6 fl",
+    "Benjamin Wittwerck"
+   ]
+  }
+ ],
+ "streszczenie": "Specyfikacja Benjamina Wittwercka za nowy dzwon wykonany dla Chojnic (1726): waga nowego i starego dzwonu, robocizna i nowy metal (837 fl 24 gl), okucie, serce, kloc i rzemień (101 fl 24 gl), zwiezienie starego dzwonu (28 fl) i siedem świeczników (21 fl). Po odliczeniu 5 funtów metalu z rachunku za świeczniki zostaje mu 18 fl; obok kwituje odbiór 6 fl.",
+ "osoby": [
+  [
+   "Benjamin Wittwerck",
+   "Benjamin Wittwerck",
+   "wystawca rachunku za dzwon i świeczniki",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1726"
+ ],
+ "uwagi": "Lewa strona to puste odwrocie z notatką kancelarii (Num. 58), odnoszącą się zapewne do rachunku ze skanu 22 (karta 31); notatka do prawej strony (Num. 59) jest na skanie 24. Rok 1726 pochodzi z notatek kancelarii. Na prawej stronie ołówkiem skreślony dawny numer 77. Wyraz po „vor 7” skrócony i niewyraźny, zapewne skrót od Schiffpfund (jednostka wagi). „Lasch[?]”: słowo niepewne, chodzi o dopłatę do „dobrych groszy”. Pokwitowanie i podpis stoją w prawym dolnym rogu, obok ostatnich pozycji. Znak ℔ oznacza funt, C. cetnar, fl floreny, gl grosze. Pieczęci nie widać."
+}

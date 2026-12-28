@@ -1,0 +1,170 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "36",
+   "tekst": [
+    "{2}",
+    "A(nn)o. 1670. d(en). 6. Julÿ",
+    "Jochem Haßens, des buschMüllers Töchterlein. Anna.",
+    "Eodem A(nn)o. d(en). 21. November.",
+    "Hanß Radcken des vordersten buschMühlers Söhnlein. Peter.",
+    "A(nn)o. 1673 d(en). 6. Januarÿ.",
+    "Jochem Haßen des buschMüllers Töchterlein. Dorothea.",
+    "A(nn)o. 1675. d(en). 8. Jan:",
+    "Hanß Radcken des DickMühlers Söhnlein, Hanß.",
+    "A(nn)o 1686. d(en). 30. Jan:",
+    "Adrian Gülckens, des buschMühlers Söhnlein Matthes.",
+    "A(nn)o. 1695. d(en). 16. Jan:",
+    "Gergen Semeröen von der buschMühlen Söhnlein Mathes.",
+    "A(nn)o 1701. d(en). 18. Febr:",
+    "Jürgen Semeröen, des vordersten WalckMühlers",
+    "Töchterlein. Anna Maria.",
+    "A(nn)o. 1709. d(en). 21. Febr:",
+    "Gergen Hallwergs[?], des vordersten buschMühlers Söhnl. Michäel.",
+    "A(nn)o 1711. d(en). 22. Febr:",
+    "Johann Ullatzen[?], des buschMühlers Töchterlein",
+    "Maria."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "37",
+   "tekst": [
+    "{~~5~~}",
+    "A(nn)o. 1713. d(en). 22. October.",
+    "Johann Hollatzen des hintersten buschMühlers",
+    "Söhnlein. Martin.",
+    "A(nn)o. 1714. d(en). 9. November",
+    "Johann Hollatzen des hintersten buschMühlers",
+    "Söhnlein. Johann Georg.",
+    "A(nn)o. 1717. d(en). 19. December.",
+    "Christian Treßanders des hintersten busch:",
+    "Mühlers Söhnlein. Andreas",
+    "A(nn)o. 1719. d(en). 10. October",
+    "Peter Semeröen, Opilionis von der hintersten",
+    "PuschMühlen Töchterlein. Anna Maria",
+    "A(nn)o. 1730. d(en). 2. Julij",
+    "Christian Roßanders des Borowen von der",
+    "buschMühlen Töchterlein, Maria Magdalena",
+    "A(nn)o. 1734. d(en). 12. Augusti",
+    "Michel brunschwigs mit [...] in UnZucht",
+    "geZeugter Sohn, Michael, auß der buschMühlen",
+    "A(nn)o. 1735. d(en). 24. April.",
+    "Hanß Hollatzen des hintersten buschMühlers",
+    "Töchterlein. Euphrosina."
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy spisu dzieci z młynów miejskich (Busch-, Dick- i Walckmühle) ochrzczonych w kościele ewangelickim w Chojnicach, od 6 lipca 1670 do 24 kwietnia 1735. Przy każdym wpisie podany jest ojciec, zwykle młynarz, i imię dziecka.",
+ "osoby": [
+  [
+   "Jochem Haßens",
+   "Jochem Haße",
+   "młynarz (Buschmühle), ojciec Anny (1670) i Dorothei (1673)",
+   "Chojnice"
+  ],
+  [
+   "Hanß Radcken",
+   "Hanß Radcke",
+   "młynarz przedniego Buschmühle, potem Dickmühle, ojciec Petera (1670) i Hanßa (1675)",
+   "Chojnice"
+  ],
+  [
+   "Adrian Gülckens",
+   "Adrian Gülcke",
+   "młynarz (Buschmühle), ojciec Matthesa (1686)",
+   "Chojnice"
+  ],
+  [
+   "Gergen Semeröen",
+   "",
+   "z młyna Buschmühle, ojciec Mathesa (1695)",
+   "Chojnice"
+  ],
+  [
+   "Jürgen Semeröen",
+   "",
+   "młynarz przedniego Walckmühle, ojciec Anny Marii (1701)",
+   "Chojnice"
+  ],
+  [
+   "Gergen Hallwergs[?]",
+   "",
+   "młynarz przedniego Buschmühle, ojciec Michäela (1709)",
+   "Chojnice"
+  ],
+  [
+   "Johann Ullatzen[?]",
+   "",
+   "młynarz (Buschmühle), ojciec Marii (1711)",
+   "Chojnice"
+  ],
+  [
+   "Johann Hollatzen",
+   "Johann Hollatz",
+   "młynarz tylnego Buschmühle, ojciec Martina (1713) i Johanna Georga (1714)",
+   "Chojnice"
+  ],
+  [
+   "Christian Treßanders",
+   "Christian Treßander",
+   "młynarz tylnego Buschmühle, ojciec Andreasa (1717)",
+   "Chojnice"
+  ],
+  [
+   "Peter Semeröen",
+   "",
+   "owczarz (opilio) z tylnego Buschmühle, ojciec Anny Marii (1719)",
+   "Chojnice"
+  ],
+  [
+   "Christian Roßanders",
+   "Christian Roßander",
+   "„Borowe” z młyna Buschmühle, ojciec Marii Magdaleny (1730)",
+   "Chojnice"
+  ],
+  [
+   "Michel brunschwigs",
+   "Michel Brunschwig",
+   "ojciec nieślubnego syna Michaela (1734), Buschmühle",
+   "Chojnice"
+  ],
+  [
+   "Hanß Hollatzen",
+   "Hanß Hollatz",
+   "młynarz tylnego Buschmühle, ojciec Euphrosiny (1735)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1670-07-06",
+  "1670-11-21",
+  "1673-01-06",
+  "1675-01-08",
+  "1686-01-30",
+  "1695-01-16",
+  "1701-02-18",
+  "1709-02-21",
+  "1711-02-22",
+  "1713-10-22",
+  "1714-11-09",
+  "1717-12-19",
+  "1719-10-10",
+  "1730-07-02",
+  "1734-08-12",
+  "1735-04-24"
+ ],
+ "uwagi": "Ciąg dalszy spisu ze skanu 24; na skanie 26 następuje spis ślubów („Copulati”). Ołówkiem dawne numery 2 i skreślone 5. Nazwiska ojców stoją w dopełniaczu; mianowniki „Radcke” i „Gülcke” potwierdza skan 26. „Semeröen”: litery czytelne, mianownik nieustalony, więc forma pusta; Gergen (1695) i Jürgen (1701) to być może ta sama osoba (na skanie 26 „Jürgen oder Georg”). „Hallwergs[?]”: możliwe też „Hallwegs” lub „Hallnergs”. „Ullatzen[?]”: początek nazwiska niewyraźny, być może ten sam młynarz co Johann Hollatzen z lat 1713–1714. „Treßanders” (1717) i „Roßanders” (1730) zapisano wyraźnie różnie; czy to ta sama osoba, nie wiadomo. „Borowen”: zapewne zajęcie (borowy, strażnik leśny). We wpisie z 1734 r. [...] oznacza puste miejsce zostawione przez pisarza na imię matki, a nie tekst nieczytelny."
+}

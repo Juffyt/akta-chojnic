@@ -1,0 +1,92 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "34",
+   "tekst": [
+    "{Aufsatz des Gewichtes und Zubehöres}",
+    "{zu der neüen Glocke in Conitz.}",
+    "{A(nn)o 1726.}",
+    "{Num. 59.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "{~~1~~[?]}",
+    "Seriem ex Annalibus in Templo evangelico",
+    "baptizatorum Infantum et copulatorum",
+    "Conjugum, â Molis ad Regiam Civi=",
+    "tatem Conicensem pertinentibus et",
+    "Vulgò sic dictis Busch=Dick=und",
+    "WalckMühlen, ab A(nn)o. 1665 usq(ue)",
+    "Ad moderna Tempora, Præ=Nobilissimo",
+    "Magistratui ad Conspectum præbent",
+    "V. D. M. Conicenses.",
+    "J. W. et J. V. V.",
+    "Baptizati.",
+    "A(nn)o 1665. Mense Septembr:",
+    "Jochem Haßen, des buschMühlers Töchterl.",
+    "A(nn)o 1667. Mense Aprili.",
+    "Hanß Radcken von der vordersten buschMühlein",
+    "Söhnlein. Peter.",
+    "A(nn)o 1670. d. 20. April.",
+    "Martin Krämern von der buschMühlen Söhnlein.",
+    "Georg:",
+    "{1731}"
+   ]
+  }
+ ],
+ "streszczenie": "Kaznodzieje ewangeliccy w Chojnicach przedstawiają radzie miasta wyciąg z ksiąg kościelnych od 1665 r.: dzieci ochrzczone i pary zaślubione w kościele ewangelickim z młynów miejskich zwanych Busch-, Dick- i Walckmühlen. Zaczyna się spis chrztów z lat 1665–1670. Na lewej stronie notatka kancelarii do rachunku za dzwon z 1726 r.",
+ "osoby": [
+  [
+   "J. W.",
+   "",
+   "kaznodzieja ewangelicki, podpisany inicjałami",
+   "Chojnice"
+  ],
+  [
+   "J. V. V.",
+   "",
+   "kaznodzieja ewangelicki, podpisany inicjałami",
+   "Chojnice"
+  ],
+  [
+   "Jochem Haßen",
+   "Jochem Haße",
+   "młynarz (Buschmühle), ojciec córki ochrzczonej w 1665 r.",
+   "Chojnice"
+  ],
+  [
+   "Hanß Radcken",
+   "Hanß Radcke",
+   "z przedniego młyna Buschmühle, ojciec Petera ochrzczonego w 1667 r.",
+   "Chojnice"
+  ],
+  [
+   "Martin Krämern",
+   "Martin Krämer",
+   "z młyna Buschmühle, ojciec Georga ochrzczonego w 1670 r.",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1665-09",
+  "1667-04",
+  "1670-04-20",
+  "1726"
+ ],
+ "uwagi": "Lewa strona to puste odwrocie rachunku ze skanu 23 (tekst przebija) z notatką kancelarii Num. 59. Na prawej stronie zaczyna się inne pismo; ciąg dalszy spisu chrztów na skanie 25, spis ślubów na skanie 26. Na dole ołówkiem rok 1731 (trzecia cyfra zamazana), choć spis sięga 1735 r. (skan 25), więc rok ten nie może być datą całego pisma. Skreślony ołówkiem numer u góry niewyraźny. V. D. M. to zwykły skrót od Verbi Divini Ministri (kaznodzieje); inicjałów nie rozwinięto. „Præ=Nobilissimo” pisane z łącznikiem w środku. Nazwiska ojców stoją w dopełniaczu; mianownik „Radcke” potwierdza skan 26. Córki Jochema Haße nie nazwano."
+}

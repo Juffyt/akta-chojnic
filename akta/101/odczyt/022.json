@@ -1,0 +1,68 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "30",
+   "tekst": [
+    "{Rechnung wegen der neüen Glocke.}",
+    "{A(nn)o 1726.}",
+    "{Num. 57.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "Specification",
+    "{~~75~~}",
+    "Wie viel die Neüe Glocke gewogen",
+    "beneliebest[?] denen Lager, wie folget",
+    "Die Glocke wieget an sich — — | Cent: 18 ℔ 20",
+    "Die Lager wiegen — — — — — | 37½",
+    "Sum̅a | Cent: 18 ℔ 57½",
+    "Ferner wegen deß beschlag Knepel und",
+    "Klotz. und Unkosten hin und her Zu führen",
+    "wie folget:",
+    "Vor dem beschlag bedungen — | fl 55 —",
+    "Vor dem Knepel bedungen daß ℔ -",
+    "à 12 gl wieget 72 ℔ macht — — | 28 fl - 24 gl[?]",
+    "ferner dem Klotz und Arbeiths Lohn | — 15 fl —",
+    "Vor dem Riemen Zu der Glocke | — 2 fl —",
+    "Unkosten dem Klotz hin und her Zu führen | 1",
+    "Summa | — 101 fl 24 gl",
+    "Zur schuldigen danck Benjamin Wittwerck",
+    "Erzahlte[?] Wittwe und Sohn",
+    "{vor di gesell(en) Zur[?] Discretion | f. 8 —}",
+    "{f. 109. 24 g}"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek (specyfikacja) za nowy dzwon dla kościoła ewangelickiego w Chojnicach z 1726 r., podpisany przez Benjamina Wittwercka. Dzwon z łożyskami waży 18 cetnarów 57½ funta; okucie, serce, kloc, rzemień i przewóz kosztują 101 fl 24 gl, a z napiwkiem dla czeladników 109 fl 24 gl.",
+ "osoby": [
+  [
+   "Benjamin Wittwerck",
+   "Benjamin Wittwerck",
+   "wystawca rachunku za dzwon",
+   ""
+  ],
+  [
+   "Wittwe und Sohn",
+   "",
+   "wdowa i syn wymienieni pod podpisem, bez nazwiska",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1726"
+ ],
+ "uwagi": "Lewa strona to puste odwrocie z notatką kancelarii (Num. 57), odnoszącą się zapewne do pisma ze skanu 21. Notatka do prawej strony (Num. 58) jest na skanie 23. Rok 1726 pochodzi z notatek kancelarii. Na prawej stronie ołówkiem skreślony dawny numer 75. „beneliebest”: tak wygląda zapis, sens „benebenst” (tak na skanie 23). Suma wagi wpisana jest na wysokości wiersza „Ferner wegen”. Oznaczenie groszy przy 24 obcięte brzegiem karty; kwota zgadza się z rachunkiem (72 × 12 gl) i ze skanem 23. Pierwszy wyraz wiersza „Erzahlte[?] Wittwe und Sohn” niepewny, być może „Bezahlte”, nie można też wykluczyć nazwiska. Dwa ostatnie wiersze dopisała inna ręka; słowo przed „Discretion” niewyraźne. Znak ℔ oznacza funt, fl i f. floreny, gl i g grosze. Pieczęci nie widać."
+}
