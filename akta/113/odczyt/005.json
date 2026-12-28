@@ -1,0 +1,75 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "{1558}",
+    "ACHatiuß Czema Pomerellischer Woÿwode,",
+    "Erbherr zu Cristburgk, vnd vf Mewa heupt=",
+    "man, Fuege euch Edlen vnd alle andern",
+    "Burgerschafften, vnd einwhonern zur Cunitz",
+    "nach erbiettunge meinß freundtlichen",
+    "grusses, zuwissen, Das vf beuhelich",
+    "Konig(liche)r: Ma(jes)t(ät): zu Pollen, V. A. g. h. vnder",
+    "den hern Prelath(en), Woÿwoden vnd Castella=",
+    "nen (etc.) dieses Koniglichen Orts Landes",
+    "Preussen vf gemeiner Tagefardt Hede=",
+    "wigiß vorschienen, vorordenten Rethen,",
+    "zu Marienburgk, beradtschlaget worden,",
+    "auch eintlichen beschlossen, Das die In",
+    "Kleinen Stedten, so woll als in grossen,",
+    "vom Adel so heuser haben, vnd Burgerliche",
+    "freiheit brauch(en). Burger vnd handtwer=",
+    "ckeß leute, so eigene heuser haben,",
+    "Daß dieselben zu allen vorfallenden",
+    "krieges geleufften, ein itzlicher ~~wirt~~",
+    "wirt, in seinem hause, seinen leib har=",
+    "nisch, wie sichs geburet, bej einer Pehen",
+    "als nemlich xx gulden Vngerisch, zwisch(en)",
+    "hier vnd Pfingsten, haben, vnd sich dar=",
+    "mit gefast, machen sollen, Gebiete",
+    "euch demenach hiemit Im namen",
+    "Konig(liche)r: Ma(jes)t(ät): (etc.) vnd wegen meinß",
+    "Ampts, ernstlichen, bej der oben beschlos=",
+    "sener Pehen, Das ein itzlicher so in Stedten",
+    "heußlichen gesessen, so woll auch ein itzlich",
+    "hauß, so ~~be~~ gebauet[?], vnd bewonet, seinen",
+    "Tuchtigen"
+   ]
+  }
+ ],
+ "streszczenie": "Achatius Czema, wojewoda pomorski, ogłasza szlachcie, mieszczanom i mieszkańcom Chojnic uchwałę rad pruskich podjętą z rozkazu króla polskiego na zjeździe w Malborku na św. Jadwigę. Każdy gospodarz mający dom w małym lub dużym mieście ma do Zielonych Świątek zaopatrzyć się w zbroję na wypadek wojny, pod karą 20 guldenów węgierskich. W imieniu króla i z urzędu nakazuje to wykonać.",
+ "osoby": [
+  [
+   "ACHatiuß Czema",
+   "Achatius Czema",
+   "wojewoda pomorski, dziedzic Dzierzgonia, starosta gniewski, wystawca pisma",
+   ""
+  ],
+  [
+   "Konig(liche)r: Ma(jes)t(ät): zu Pollen",
+   "",
+   "król polski, z którego rozkazu podjęto uchwałę",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Dzierzgoń",
+  "Gniew",
+  "Malbork"
+ ],
+ "daty": [
+  "1558"
+ ],
+ "uwagi": "Lewa strona pusta; leży na niej odwrócona kartka maszynopisu ze skanu 4. Pismo ma ciąg dalszy na skanie 6 (tam zakończenie, miejsce, data i pieczęć); „Tuchtigen” to kustosz albo ostatnie słowo strony. Numer karty 1 kredką lub ołówkiem w prawym górnym rogu. Rok 1558 dopisany ołówkiem na lewym marginesie. Na dole okrągła pieczątka Archiwum Państwowego w Bydgoszczy. Górne części liter pierwszego wiersza zakryte paskiem papieru. Skrót króla ma nad wierszem literę podobną do r lub n, rozwinięto według sensu; „V. A. g. h.” zostawiono bez rozwinięcia (zapewne „vnser allergnedigster herr” w odmianie). Kara w rękopisie to „xx” (20) guldenów węgierskich; kartka archiwum na skanie 4 podaje 22."
+}
