@@ -1,0 +1,166 @@
+{
+ "skan": 81,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "260",
+   "tekst": [
+    "Anno 1763 Ist die Provision Von Weÿl Simon Peters",
+    "d(en) 30 Novemb Testament Capital 200 fl a 6 pC so auf",
+    "Herrn Elias Korns Hause stehet Folgends Vertheilet",
+    "die Herren Prediger | 4 |",
+    "Schul Collegen | 2 |",
+    "Hospitalschen | 1 | 15",
+    "der Glöckner | | 24",
+    "Fr Hartwichin et Dalckin | | 15",
+    "Fr Haßckin et Riemannin | | 15",
+    "Fr Haßmannin et Krupatsch | | 15",
+    "Ertmuth u Hedewig | | 9",
+    "Valentinsch u Zadacks | | 9",
+    "Michel Görck u der Lahme Man | | 9",
+    "der bettel Voigt weil er Kranck | | 9",
+    "An die Kirche Zum Heil Geist | 1 |",
+    "fl | 12 |",
+    "Obstehende Berechnung und Vertheilung derer von",
+    "werden hiedurch genehmiget, und die H(er)rn Vorsteher",
+    "darüber gebührendt quitiret Datum Conitz",
+    "d(en) 6 Xbris A(nn)o 1763."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "261",
+   "tekst": [
+    "Anno 1763 Ist die Provision Von Weÿl Simon Peters Capital",
+    "d(en) 30 Novemb 400 fl a 6 pC so auf der Stadt stehet an",
+    "Folgende Vertheilet | fl | gl",
+    "die Herren Prediger | 8 |",
+    "Schul Collegen | 4 |",
+    "Hospitalschen | 2 | 18",
+    "der Glöckner | 1 |",
+    "Fr Hartwichin et Dalckin | | 24",
+    "Fr Haßckin et Riemannin | | 24",
+    "Fr Haßmannin et Krupatsch | | 24",
+    "Ertmuth und Hedewich | | 12",
+    "Valentinsch u Zadacks | | 12",
+    "Michel Görck u der Lahme Man | | 12",
+    "dem bettel Voigt weil er Kranck | | 24",
+    "Noch 2 Armen a 3 gl | | 6",
+    "An die Kirche Zum Heil Geist | 3 | 24",
+    "fl | 24 |",
+    "dem Legato Petersino herrührende Zinsen",
+    "der Kirchen zum heiligen Geist als perpetui executores",
+    "SGPahnke mppa",
+    "Præses Judicii Pupillar:"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek za 1763 r. z legatu Simona Petera: 12 fl od 200 fl na domu Eliasa Korna i 24 fl od 400 fl u miasta. Pieniądze dostali kaznodzieje, nauczyciele, szpital, dzwonnik, ubodzy i kościół św. Ducha. 6 grudnia 1763 r. podział zatwierdził Pahnke.",
+ "osoby": [
+  [
+   "Simon Peters",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korns",
+   "Elias Korn",
+   "właściciel domu, na którym stoi kapitał legatu (200 fl)",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dalckin",
+   "Dalcke",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haßckin",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Riemannin",
+   "Riemann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haßmannin",
+   "Haasemann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ertmuth",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Hedewig",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Valentinsch",
+   "Valentin",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zadacks",
+   "Zaddak",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michel Görck",
+   "Michel Görck",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Hedewich",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "SGPahnke",
+   "Simon Gottfried Pahncke",
+   "przewodniczący sądu sierocego (Præses Judicii Pupillaris), kwituje podział",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1763-11-30",
+  "1763-12-06"
+ ],
+ "uwagi": "Kwit (inną ręką) biegnie wierszami przez obie strony i czyta się go tak: „Obstehende Berechnung und Vertheilung derer von dem Legato Petersino herrührende Zinsen werden hiedurch genehmiget, und die H(er)rn Vorsteher der Kirchen zum heiligen Geist als perpetui executores darüber gebührendt quitiret Datum Conitz d(en) 6 Xbris A(nn)o 1763. SGPahnke mppa Præses Judicii Pupillar:”; w tekście podzielono go według położenia na stronach. Na karcie 261 skreślony starszy numer 263 i ołówkiem „69”. Suma się zgadza na obu stronach (12 fl od 200 fl i 24 fl od 400 fl). Znak florena oddano jako „fl”. Kolumny: komu, floreny, grosze (1 fl = 30 gr); kreski prowadzące do kwot pominięto. Kwoty przy dwóch osobach są łączne. „Haßckin” ma niepewną formę podstawową (w jednostce 83 później „Haasin”). „Lahme Man” (chromy) i „bettel Voigt” (dozorca żebraków) nie mają nazwisk. Przy prawym brzegu zdjęcia widać „397 / 5” z innej, wystającej karty. Przy scalaniu jednostki: forma ujednolicona „Zadack” → „Zaddak” (jak „Martin Zaddak” na wcześniejszych skanach; czy to ta sama rodzina, nie wiadomo)."
+}

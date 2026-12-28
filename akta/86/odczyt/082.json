@@ -1,0 +1,192 @@
+{
+ "skan": 82,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "262",
+   "tekst": [
+    "Anno 1764 Sind die Intressen Von Weÿl Simon Pe[...]",
+    "d(en) 30 Novemb Testament Capital {200 fl} a 6 pC so auff Herrn Eli[...]",
+    "Korns Hauß stehet an folgende Vertheil[...]",
+    "die Herren Prediger | 4 |",
+    "Schul Collegen | 2 |",
+    "Hospitalschen | 1 | 15",
+    "der Glöckner | | 24",
+    "Fr Wittwe Pechbrennerin | | 18",
+    "Fr Mundtin et Haaßmannin | | 18",
+    "Fr Hartwichin et Dalckin | | 18",
+    "Fr Haßckin et Riemannin | | 18",
+    "Fr Krupatz | | 6",
+    "Ertmuth und Heedewig | | 9",
+    "Valentinsch u Zadacks | | 9",
+    "Michel Görck u[?] der Lahme Man | | 9",
+    "der bettel Voigt | | 6",
+    "fl | 12 |",
+    "Wegen Richtiger Vertheilung der Verfloßenen Zinß[...]",
+    "Von dem Capital f 600 alß f 36 pro A(nn)o 1764",
+    "Qvitiret Conitz d(en) 4 Xbr A(nn)o 1764"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "263",
+   "tekst": [
+    "Anno 1764 Sind die Intressen Von Weÿl Simon Peters",
+    "d(en) 30 Novemb Capital 400 fl a 6 pC so auff der Stadt",
+    "stehet an Folgende Vertheilet",
+    "die Herren Prediger | 8 |",
+    "Schul Collegen | 4 |",
+    "Hospitalschen | 2 | 18",
+    "der Glöckner | 1 |",
+    "Fr Wittwe Pechbrennerin | 1 |",
+    "Fr Mundtin et Haßmannin | | 24",
+    "Fr Hartwichin et Dalckin | | 24",
+    "Fr Haßckin et Riemannin | | 24",
+    "Fr Krupatz | | 12",
+    "Ermuth u Hedewich | | 12",
+    "Valentinsch u Zadacks | | 12",
+    "Michel Görck u der Lahme",
+    "Man | | 12",
+    "der bettel Voigt | | 18",
+    "noch 2 Armen | | 6",
+    "An die Kirche zum Heil Geist | 2 | 18",
+    "fl | 24 |",
+    "Werd(en) d(ie) H(er)rn Executores Testamenti Gebührendt",
+    "John Matthias Lesse",
+    "Præses Pupillar mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek za 1764 r. z legatu Simona Petera: 12 fl od 200 fl na domu Korna i 24 fl od 400 fl u miasta. Obok kaznodziejów, nauczycieli, szpitala i ubogich dostała je wdowa Pechbrenner. 4 grudnia 1764 r. pokwitował Lesse (razem 36 fl od 600 fl).",
+ "osoby": [
+  [
+   "Pechbrennerin",
+   "Pechbrenner",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Korns",
+   "Elias Korn",
+   "właściciel domu, na którym stoi kapitał legatu (200 fl)",
+   ""
+  ],
+  [
+   "Mundtin",
+   "Mundt",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haaßmannin",
+   "Haasemann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dalckin",
+   "Dalcke",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haßckin",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Riemannin",
+   "Riemann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatz",
+   "Krupatsch",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ertmuth",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Heedewig",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Valentinsch",
+   "Valentin",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zadacks",
+   "Zaddak",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michel Görck",
+   "Michel Görck",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Simon Peters",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Haßmannin",
+   "Haasemann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ermuth",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Hedewich",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "John Matthias Lesse",
+   "Joann Matthias Lesse",
+   "przewodniczący sądu sierocego (Præses Judicii Pupillaris), kwituje podział",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1764-11-30",
+  "1764-12-04"
+ ],
+ "uwagi": "Końce wierszy nagłówka i kwitu przy grzbiecie są ucięte: „Pe[ters]”, „Eli[as]”, „Vertheil[et]”, „Zinß[en]”. „200 fl” dopisano nad wierszem. Kwit (inną ręką) biegnie przez obie strony i czyta się go tak: „Wegen Richtiger Vertheilung der Verfloßenen Zinß[en] Von dem Capital f 600 alß f 36 pro A(nn)o 1764 Werd(en) d(ie) H(er)rn Executores Testamenti Gebührendt Qvitiret Conitz d(en) 4 Xbr A(nn)o 1764 John Matthias Lesse Præses Pupillar mpp”. Na karcie 263 2 fl przy szpitalu poprawiono z 1, a „Ermuth” zapisano bez „t”. Na karcie 263 skreślony starszy numer 265 i ołówkiem „70”. Suma się zgadza na obu stronach (12 fl od 200 fl i 24 fl od 400 fl). Znak florena oddano jako „fl”. Kolumny: komu, floreny, grosze (1 fl = 30 gr); kreski prowadzące do kwot pominięto. Kwoty przy dwóch osobach są łączne. „Haßckin” ma niepewną formę podstawową (w jednostce 83 później „Haasin”). „Lahme Man” (chromy) i „bettel Voigt” (dozorca żebraków) nie mają nazwisk. Przy prawym brzegu zdjęcia widać „397 / 5” z innej, wystającej karty. Przy scalaniu jednostki: forma ujednolicona „Zadack” → „Zaddak” (jak „Martin Zaddak” na wcześniejszych skanach; czy to ta sama rodzina, nie wiadomo)."
+}

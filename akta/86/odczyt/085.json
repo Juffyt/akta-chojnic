@@ -1,0 +1,180 @@
+{
+ "skan": 85,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "268",
+   "tekst": [
+    "Anno 1767 den 30 Novembr Sind die Intress: von Weÿl",
+    "Simon Petersch Test: so auff Tit H(errn) Elias Korns Hauß",
+    "stehendes Cap: 200 fl a 6 procent vertheilet.",
+    "Die Herren Prediger | 4 | –",
+    "die Herren Schul Collegen | 2 | –",
+    "Hospitalschen | 1 | 18",
+    "Gloeckner | – | 24",
+    "Fr: Mundtin et Hartwichin | – | 18",
+    "Fr: Haaßckin et Riemān̄in | – | 18",
+    "Kruppatsch | – | 9",
+    "Blocksch und Dreckslersch | – | 12",
+    "Erthmuth und Heedwich | – | 9",
+    "Valentinsch und Zadacksch | – | 9",
+    "Goerck und der Lahme Man | – | 9",
+    "Ißbarner mit der Frau | – | 9",
+    "der Bettel Voigt | – | 6",
+    "vor ein Buch auszubeßern | – | 9",
+    "fl | 12 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "269",
+   "tekst": [
+    "Anno 1767 den 30 Novembr Sind die Intressen von",
+    "Weÿl Simon Petersch cap: 400 fl a 6 p:c: so auf der",
+    "Stadt stehet an folgende vertheilet.",
+    "Die Herren Prediger | 8 | –",
+    "Die Herren Schul Collegen | 4 | –",
+    "Hospitalschen | 2 | 18",
+    "Gloeckner | 1 | 6",
+    "Fr: Bieberin | 1 | 9",
+    "Fr: Mosolffin | 1 | 9",
+    "Fr: Mundtin et Hartwichin | – | 24",
+    "Fr: Haaßckin et Riemān̄in | – | 24",
+    "Fr: Kruppatsch | – | 12",
+    "Blocksch und Dreckslersch | – | 18",
+    "Erthmuth und Heedwich | – | 12",
+    "Valentinsch und Zadacksch | – | 12",
+    "Goerck und der Lahme Mān̄ | – | 12",
+    "Ißbarner mit der Frau | – | 18",
+    "dem Herren Kohls[?] | – | 27",
+    "der Bettel Voigt | – | 9",
+    "fl | 24 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek za 1767 r. z legatu Simona Petera: 12 fl od 200 fl na domu Eliasa Korna i 24 fl od 400 fl u miasta, między kaznodziejów, nauczycieli, szpital, dzwonnika i ubogich. 9 groszy poszło na naprawę książki. Kwitu brak.",
+ "osoby": [
+  [
+   "Simon Petersch",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korns",
+   "Elias Korn",
+   "właściciel domu, na którym stoi kapitał legatu (200 fl)",
+   ""
+  ],
+  [
+   "Mundtin",
+   "Mundt",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haaßckin",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Riemān̄in",
+   "Riemann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kruppatsch",
+   "Krupatsch",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Blocksch",
+   "Block",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dreckslersch",
+   "",
+   "tokarzowa (określenie od zawodu), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Erthmuth",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Heedwich",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Valentinsch",
+   "Valentin",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zadacksch",
+   "Zaddak",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Goerck",
+   "Görck",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Ißbarner",
+   "Isberner",
+   "ubogi, obdarowany z legatu razem z żoną",
+   ""
+  ],
+  [
+   "Bieberin",
+   "Bieber",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mosolffin",
+   "Mosolff",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kohls[?]",
+   "",
+   "pan, otrzymał 27 groszy z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1767-11-30"
+ ],
+ "uwagi": "Na obu stronach nie ma kwitu. Na karcie 269 „Bieberin” i „Herren Kohls[?]” nadpisano na wcześniejszym tekście (pod drugim zapewne „Bettel Voigt”); nazwisko „Kohls” jest niepewne, a cyfrę 7 w kwocie 27 poprawiono, potwierdza ją suma. „Dreckslersch” to raczej określenie od zawodu (tokarz) niż nazwisko. Pierwsza litera w „Riemān̄in” ma kształt jak „V” w „Voigt”; „R” przyjęto według poprzednich lat (karty 260-267). Kreska nad literami w „Riemān̄in” i „Mān̄” oznacza podwojone „n”. Na karcie 269 skreślony starszy numer 271. Suma się zgadza na obu stronach (12 fl od 200 fl i 24 fl od 400 fl). Znak florena oddano jako „fl”. Kolumny: komu, floreny, grosze (1 fl = 30 gr); kreski prowadzące do kwot pominięto. Kwoty przy dwóch osobach są łączne. „Haßckin” ma niepewną formę podstawową (w jednostce 83 później „Haasin”). „Lahme Man” (chromy) i „bettel Voigt” (dozorca żebraków) nie mają nazwisk. Przy prawym brzegu zdjęcia widać „397 / 5” z innej, wystającej karty. Przy scalaniu jednostki: forma ujednolicona „Zadack” → „Zaddak” (jak „Martin Zaddak” na wcześniejszych skanach; czy to ta sama rodzina, nie wiadomo)."
+}

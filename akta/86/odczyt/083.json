@@ -1,0 +1,199 @@
+{
+ "skan": 83,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "264",
+   "tekst": [
+    "Anno 1765 Sind die Intressen Von Weÿl Simon",
+    "d(en) 30 Novemb Peters Testament Capital 200 fl a 6 p[...]",
+    "So auff Titl Herrn Elias Korns Hauß",
+    "stehet an Folgende Vertheilet | fl |",
+    "die Herren Prediger | 4 |",
+    "H(erren) Schul Collegen | 2 |",
+    "Hoßpitalschen | 1 | 15",
+    "der Glöckner | | 24",
+    "Fr Wittwe Pechbrennerin | | 18",
+    "Fr Mundtin et Haßmannin | | 18",
+    "Fr Hartwichin et Haßckin | | 18",
+    "Fr Riemannin et Krupatsch | | 18",
+    "blocks und dreßlers | | 6",
+    "Erdtmuth und Heedwig | | 9",
+    "Valentinsch u Zadacks | | 9",
+    "Michel Görck u Lahme Man | | 9",
+    "der bettel Voigt | | 6",
+    "fl | 12 |",
+    "Die Herren Executores des Testament.",
+    "von dem capital derer 600 fl wegen derer",
+    "verflossenen Zinsen über die richtige Austhe[?]",
+    "quietiret Conitz d(en) 28 Januarÿ A(nn)o 1766"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "265",
+   "tekst": [
+    "Anno 1765 Sind die Intressen Von Weÿl Simon Peters",
+    "d(en) 30 Nov: Testament Capital 400 fl So auff der Stadt",
+    "stehet a 6 pC an Folgende Vertheilet | fl |",
+    "die Herren Prediger | 8 |",
+    "Herren Schul Collegen | 4 |",
+    "Hoßpitalschen | 2 | 18",
+    "der Glöckner | 1 |",
+    "Fr Wittwe Pechbrennerin | 1 |",
+    "Fr Mundtin et Haßmannin | | 24",
+    "Fr Hartwichin et Haßckin | | 24",
+    "Fr Riemannin et Krupatz | | 24",
+    "blocks und dreßlers | | 18",
+    "Ißbanner mit der Frau | | 18",
+    "Ertmuth und Heedwig | | 9",
+    "Valentinsch u Zadacks | | 9",
+    "Michel Görck u Lahme Man | | 9",
+    "der bettel Voigt | | 12",
+    "An die Kirche Zum Heil Geist | 2 | 15",
+    "| 24 fl |",
+    "Simonian[?]",
+    "lung desselben bestermassen hierüber",
+    "JAKlevert Preses Judicÿ Pupill: mppria"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek za 1765 r. z legatu Simona Petera: 12 fl od 200 fl na domu Eliasa Korna i 24 fl od 400 fl u miasta, między kaznodziejów, nauczycieli, szpital, dzwonnika, ubogich i kościół św. Ducha. 28 stycznia 1766 r. pokwitował Klewert.",
+ "osoby": [
+  [
+   "Elias Korns",
+   "Elias Korn",
+   "właściciel domu, na którym stoi kapitał legatu (200 fl)",
+   ""
+  ],
+  [
+   "Pechbrennerin",
+   "Pechbrenner",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mundtin",
+   "Mundt",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haßmannin",
+   "Haasemann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haßckin",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Riemannin",
+   "Riemann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "blocks",
+   "Block",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "dreßlers",
+   "",
+   "tokarzowa (określenie od zawodu), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Erdtmuth",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Heedwig",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Valentinsch",
+   "Valentin",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zadacks",
+   "Zaddak",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michel Görck",
+   "Michel Görck",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Simon Peters",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Krupatz",
+   "Krupatsch",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ißbanner",
+   "Isberner",
+   "ubogi, obdarowany z legatu razem z żoną",
+   ""
+  ],
+  [
+   "Ertmuth",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "JAKlevert",
+   "Joannes Albertus Klewert",
+   "przewodniczący sądu sierocego (Præses Judicii Pupillaris), kwituje podział",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1765-11-30",
+  "1766-01-28"
+ ],
+ "uwagi": "Kwit (inną, bladą ręką) biegnie przez obie strony i czyta się go tak: „Die Herren Executores des Testament. Simonian[?] von dem capital derer 600 fl wegen derer verflossenen Zinsen über die richtige Austhe[i]lung desselben bestermassen hierüber quietiret Conitz d(en) 28 Januarÿ A(nn)o 1766 JAKlevert Preses Judicÿ Pupill: mppria”; końcówki słów „Testament.” i „Simonian” są niewyraźne. „Dreßlers” to raczej określenie od zawodu (tokarz) niż nazwisko. Na karcie 265 skreślony starszy numer 267 i ołówkiem „71”. Suma się zgadza na obu stronach (12 fl od 200 fl i 24 fl od 400 fl). Znak florena oddano jako „fl”. Kolumny: komu, floreny, grosze (1 fl = 30 gr); kreski prowadzące do kwot pominięto. Kwoty przy dwóch osobach są łączne. „Haßckin” ma niepewną formę podstawową (w jednostce 83 później „Haasin”). „Lahme Man” (chromy) i „bettel Voigt” (dozorca żebraków) nie mają nazwisk. Przy prawym brzegu zdjęcia widać „397 / 5” z innej, wystającej karty. Przy scalaniu jednostki: forma ujednolicona „Zadack” → „Zaddak” (jak „Martin Zaddak” na wcześniejszych skanach; czy to ta sama rodzina, nie wiadomo)."
+}
