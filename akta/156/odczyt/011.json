@@ -1,0 +1,67 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "11",
+   "tekst": [
+    "Transport der vorigten Seite | 180 f 18 gl",
+    "Die Stadt Dantzig auß der Cämmereÿ A(nn)o 1734 d(en) 10. Decembr(is) | 500 f",
+    "Die Stadt Dirschau A(nn)o 1735. d(en) 8. Martÿ | 50",
+    "Die Stadt Stargard A(nn)o 1735. d(en) 8. Junÿ | 14 \" 15 gl",
+    "Die Stadt Marienburg A(nn)o 1735 d(en) 2 Septemb(ris). | 73 –",
+    "Summa | 818 f \" 3 gl"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "12",
+   "tekst": [
+    "Außgabe dieser colligirten Gelder von | 818 f \" 3 gl",
+    "Die beÿden collecteurs haben wegen der aufgewandten",
+    "Reise-Kosten und ihrer gehabten Bemühung berechnet | 112 f \" 1½ gl",
+    "Zum Bau der Häuser ist verschiedenen Bürgern gezahlet | 319 \" 9",
+    "Noch ist darzu gegeben worden | 113 \" 15",
+    "Dabeÿ ist gewesen falsch Geld | 2 \" 21",
+    "Zu der Reise nach Fraustadt ist an(no) 1742. gezahlet | 270 \" 16½",
+    "Summa | 818 f \" 3 gl.",
+    "Gegenwärtige Rechnung habe ich um künfftiger Nachricht willen, und unseren Nach-",
+    "kömlingen zum besten, wohlbedächtig abgefasset d(en) 20. Decembr(is) an(no) 1749.",
+    "Isaac Gottfried Goedtke mppa",
+    "Præsident der Stadt Conitz."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie wykazu datków po pożarze Chojnic z 1733 r.: Gdańsk 500 f, Tczew 50 f, Stargard 14 f 15 gl, Malbork 73 f, razem 818 f 3 gl. Obok rozliczenie wydatków: koszty dwóch kolektorów, wypłaty dla mieszczan na budowę domów, fałszywe pieniądze i podróż do Wschowy w 1742 r. Rachunek spisał 20 grudnia 1749 r. prezydent Isaac Gottfried Goedtke.",
+ "osoby": [
+  [
+   "Isaac Gottfried Goedtke",
+   "Isaac Gottfried Goedtke",
+   "prezydent miasta, spisał rachunek",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Tczew",
+  "Malbork",
+  "Wschowa",
+  "Chojnice"
+ ],
+ "daty": [
+  "1734-12-10",
+  "1735-03-08",
+  "1735-06-08",
+  "1735-09-02",
+  "1742",
+  "1749-12-20"
+ ],
+ "uwagi": "Obie sumy (818 f 3 gl) zgadzają się, licząc 30 groszy na złoty. Znak złotego (florena) oddano jako „f”, znak grosza jako „gl”. Kreski między opisem a kwotą pominięto. „Dirschau” to Tczew, „Fraustadt” Wschowa; „Stargard” to zapewne Starogard Gdański, tekst tego nie rozstrzyga, więc nie wpisano go do miejsc. Dwaj kolektorzy to Pechbrenner i Zachert ze skanu 9. Ten sam rachunek jest też w jednostce 154 (skan 31), kwoty i daty zgodne. Na lewej stronie przebija pismo z odwrotu. Numery stron 11 i 12 ołówkiem."
+}

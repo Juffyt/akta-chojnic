@@ -1,0 +1,61 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "ein Gast-Hoff, und ein Schaaff-Stall, in einen Stein- und Aschen-Hauffen darnie-",
+    "der geleget worden. Ja, wenn der erzürnete Gott nicht seiner Barmhertzigkeit einge-",
+    "denck gewesen, und das ängstliche Seüfftzen, wehmütige Klagen, und das mit vielen tausend",
+    "Thränen begleitete Gebeth frommer Christen nicht erhöret; so hätte das annoch übrige",
+    "Theil der Stadt nothwendig im Feüer aufgehen müssen, sintemahlen nicht nur in derselben",
+    "Schröckens-vollen Nacht die Flamme das Gegitter am Thurm der Evangelischen",
+    "Stadt-Kirche entzündet, und zweÿ neben an belegene kleine Häuser albereit ergrieffen,",
+    "sondern auch am andern Abend des folgenden Tages auß einem beschütteten Keller /: wo-",
+    "selbst vielerleÿ zu einer Apothecke zwar dienliche, gleichwohl aber Feüerfassende schädli-",
+    "che materialia vorhanden und befallen gewesen :/ ein so entsetzliches, nie erhörtes, mit un-",
+    "zählich-tausend Funcken, und einem stinckenden dicken finstern Dampff vermengetes",
+    "Feüer abermahls aufgegangen, daß alle Rettung und Hülffe gäntzlich verlohren und",
+    "vergebens zu seÿn geschienen, und fast jedermann, auß Furcht von dem starcken ungewöhn-",
+    "lichen"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "lichen Rauche ersticket zu werden, die Flucht ergreiffen, und das übrige der wütenden",
+    "Flamme überlassen wollen, biß endlich der allgütige Gott durch inbrünstiges eÿfri-",
+    "ges flehen und beten sich bewegen lassen, dem üm sich her fressenden Feüer kräfftigen",
+    "Einhalt zu thun, und ihm seine Grentzen zu setzen. Mit was unglaublichem",
+    "und unersetzlichem Schaden diese grosse Feüers-Brunst verknüpffet gewesen, wie",
+    "viele hundert Lasten Korn, Gerst, Maltz, Weitzen und ander Getreÿde: ja, wie",
+    "viel Honig, Brandtewein, Wachß, Hopffen, Hampff und Flachß, nebst anderen Kauff-",
+    "manns-Waaren, auch einigen Baarschafften, dabeÿ verlohren gegangen: wie viele schö-",
+    "ne und theils kostbare mobilia so zerbrochen alß eingeäschert: wie vieler Haußrath",
+    "von denen außwerts darzu gekommenen Land-Leüten freventlich entwendet worden:",
+    "und wie viele Leüte nur ihre mehrentheils entkleidete liebe Kinder allein, sonsten aber",
+    "gar nichts, auß dem überhandnehmenden Feüer geriessen, und selbst ihr Leben zur Beüte",
+    "davon getragen, kan nicht so wohl mit der Feder satsam außgedrücket, oder mit Worten",
+    "erzehlet,"
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy pisma burmistrzów i rady Chojnic o pożarze miasta z 20 października 1733 r.: ogień zajął kraty na wieży ewangelickiego kościoła miejskiego i dwa sąsiednie domki, a następnego wieczoru wybuchł ponownie z zasypanej piwnicy z materiałami aptecznymi. Spłonęły setki łasztów zboża, miód, gorzałka, wosk, chmiel, konopie, len, towary, gotówka i sprzęty, a część dobytku rozkradli przybyli ludzie ze wsi.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1733"
+ ],
+ "uwagi": "Skan zaczyna się w środku zdania (początek pisma na skanie 7, tam data pożaru 20 października 1733 r.) i kończy w środku zdania (ciąg dalszy na skanie 9). Ostatni krótki wiersz każdej strony to kustosz (początek następnej strony). Znaki „/: :/” to nawias pisarza. Numery stron 6 i 7 dopisane ołówkiem. Na prawym brzegu widać pojedyncze litery z kart leżących głębiej; pominięto je. Miejscowość nie jest nazwana na tym skanie, wynika z początku pisma."
+}

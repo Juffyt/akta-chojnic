@@ -1,0 +1,37 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "10",
+   "tekst": [
+    "Ex ærario R(everendi) Ministerii Gedan(ensis) d(ie) 14 Decemb(ris) 1733 | 66 f 18 gl",
+    "Die Stadt Elbing d. 21. Decembr(is) 1733 | 70. f –",
+    "Die Elbingsche Mältzenbrauer Zunfft alter Stadt d(en) 23 Decemb(ris) 1733. | 24 f –",
+    "Die Elbingsche Krahmer Zunfft d(en) 24. Xbr(is) | 20 f",
+    "180 f 18 gl",
+    "Transport"
+   ]
+  }
+ ],
+ "streszczenie": "Wykaz datków dla Chojnic po pożarze z 1733 r., wpisywany różnymi rękami: kasa duchowieństwa (ministerium) w Gdańsku 66 f 18 gl, miasto Elbląg 70 f, elbląski cech browarników-słodowników Starego Miasta 24 f i cech kramarzy 20 f. Razem 180 f 18 gl do przeniesienia na następną stronę.",
+ "osoby": [],
+ "miejsca": [
+  "Gdańsk",
+  "Elbląg"
+ ],
+ "daty": [
+  "1733-12-14",
+  "1733-12-21",
+  "1733-12-23",
+  "1733-12-24"
+ ],
+ "uwagi": "Suma zgadza się. Znak złotego (florena) oddano jako „f”, znak grosza jako „gl”. Lewa strona pusta, przebija na niej pieczęć ze strony 9. Nazwa „Elbing” w drugim wierszu poprawiana i zamazana, potwierdzają ją wiersze niżej oraz odpis rachunku w jednostce 154 (skan 31). Rok w drugim wierszu pisany niedbale, a przy ostatnim wpisie nie ma roku (z kolejności 1733); jednostka 154 podaje te same daty. „Xbr.” to grudzień. Między drugim a trzecim wpisem duża pusta przestrzeń. Numer strony 10 ołówkiem."
+}
