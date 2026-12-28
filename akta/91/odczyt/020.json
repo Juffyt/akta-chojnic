@@ -1,0 +1,110 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "32",
+   "tekst": [
+    "Spectabilibus et Fama-",
+    "tis PræConsuli Consulibus",
+    "totiq(ue) Magistratui Civi-",
+    "tatis Nostræ Choynicen-",
+    "sis Fideliter Nobis Di-",
+    "lectis.",
+    "Augusti III. Regis Poloniæ Vocatoriæ pro Conventu",
+    "Generali Graudentinensi, de A(nn)o. 1740.",
+    "No 222"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "33",
+   "tekst": [
+    "[...]ugustus Tertius DEI Gratia Rex Poloniæ, Magnus Dux",
+    "Lithvaniæ, Russiæ, Prussiæ, Masoviæ, Samogitiæ, Kijowiæ,",
+    "Vołhyniæ, Podoliæ, Podlachiæ, Livoniæ, Smolensciæ, Severiæ,",
+    "Czerniechoviæq(ue); Nec non Hæreditarius Dux Saxoniæ et",
+    "Princeps Elector etc",
+    "[...]ectabiles et Famati Fideliter Nobis Dilecti. Cum non solum exigentibus",
+    "necessitatibus Publicis pro stabiliendis Inclyti hujus Regni rationibus,",
+    "prô reducenda, ad quàm optimum Statum interna Ordinatione; ac",
+    "providenda externa securitate, sed etiam Lege disponente per Constitu",
+    "tionem Anni 1717mi Comitia Regni Generalia Grodnæ, ex Alterna",
+    "ta inter Provincias Celebranda, et per sex Hebdomadum spatium",
+    "duratura indixerimus, ac in Eum finem Literas Nostras Universales",
+    "expedivimus, jam vero Conventum Generalem Antecomitialem stati:",
+    "bus et Ordinibus Prussiæ Graudenti ex alterna vice incidentem pro",
+    "Die XXXI. Mensis Augusti assignaverimus. Proinde ut Fidelitates",
+    "Vestræ ad præfatum Conventum Generalem, post Expleta prius in",
+    "Particularibus Conventibus Officia sua, per Deputatos è medio sui, Vi:",
+    "ros probos, prudentiâ, ac rerum experientiâ præditos, et Amorem Pa:",
+    "triæ præseferentes, se sistant, ac ibidem Bonum Publicum, et Utili:",
+    "tates Regni harumq(ue) Terrarum Prussiæ Omni studiô et Conatu pro:",
+    "movere curent, Eosdem Compellamus et hortamur. De cætero Fideli:",
+    "tates Vestras bene valere jubemus. Dabantur Varsaviæ Die XIII Men",
+    "sis Julij Anno Domini MDCCXLIV Regni vero Nostri XI Anno.",
+    "Ad Mandatum S(acr)æ R(egi)æ M(aies)t(a)tis",
+    "D(omi)ni N(ost)ri Clementissimi proprium.",
+    "Hyacinthus Ogrodzki",
+    "Regens Majoris Cancellariæ R(eg)ni",
+    "mppa",
+    "Einladung zum Stände-",
+    "Tage nach Graudenz 1744",
+    "Ad Civitatem Choyniciensem"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres i nota do pisma króla Augusta III z 1740 r. (wezwanie na zjazd generalny w Grudziądzu, skan 19). Po prawej pismo króla do Chojnic dane w Warszawie 13 lipca 1744 r.: zwołał do Grodna sejm sześcioniedzielny, a przedsejmowy zjazd generalny stanów pruskich wyznaczył na 31 sierpnia 1744 r. w Grudziądzu. Wzywa miasto, by po sejmikach partykularnych wysłało tam prawych i doświadczonych posłów. Podpisał Hyacinthus Ogrodzki, regent kancelarii większej koronnej.",
+ "osoby": [
+  [
+   "PræConsuli",
+   "",
+   "burmistrz, adresat pisma",
+   "Chojnice"
+  ],
+  [
+   "Consulibus",
+   "",
+   "rajcy, adresaci pisma",
+   "Chojnice"
+  ],
+  [
+   "Augusti III.",
+   "Augustus Tertius",
+   "król polski, wystawca pisma z 1740 r.",
+   ""
+  ],
+  [
+   "[...]ugustus Tertius",
+   "Augustus Tertius",
+   "król polski, elektor saski, wystawca pisma",
+   ""
+  ],
+  [
+   "Hyacinthus Ogrodzki",
+   "Hyacinthus Ogrodzki",
+   "regent kancelarii większej koronnej",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Grudziądz",
+  "Grodno",
+  "Warszawa"
+ ],
+ "daty": [
+  "1717",
+  "1740",
+  "1744-07-13",
+  "1744-08-31"
+ ],
+ "uwagi": "Karta 32 to odwrocie pisma ze skanu 19 (karta 29); adres zapisany do góry nogami względem reszty karty, obok odcisk pieczęci pod papierem, legenda nieczytelna. Karta 33 zawiera całe pismo z 1744 r.; jego adres i nota są na skanie 21 (karta 36). Początki dwóch wierszy chowają się w oprawie (brakuje „A” w „Augustus” i „Sp” w „Spectabiles”). Pod podpisem parafa. „Einladung zum Stände-Tage nach Graudenz 1744” to późniejszy dopisek ołówkiem, u góry dawny numer 37, przekreślony. Dnia rozpoczęcia sejmu w Grodnie pismo nie podaje. Kart 34 i 35 nie ma na zdjęciach."
+}

@@ -1,0 +1,46 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "26",
+   "tekst": [
+    "Publici amantes e medio sui Deputatos, qvi ad Mentem Instruc[...]",
+    ":onis Nostræ pro Conventu Generali Terrarum Prussiæ transmiss[...]",
+    "Bonum publicum promovere conentur compareant, eosdem com",
+    "pellamus. De Cætero Fidelitates Vestras bene valere jubemus",
+    "Datum Vschovæ Die XXX Mensis Maji Anno Domini —",
+    "MDCCXXXVIII Regni vero Nostri V Anno.",
+    "Ad Mandatum S(acr)æ Regiæ",
+    "M(aies)t(a)tis D(omi)ni N(ost)ri Cl(ementissi)mi proprium",
+    "Joannes Wolski Subdapifer",
+    "et Notari(us) C: Distr(ictus) Chencinen(sis)",
+    "S(acr)æ R(egi)æ M(aies)t(a)tis Secretari(us)."
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie pisma króla Augusta III (początek na skanie 17), danego we Wschowie 30 maja 1738 r. Król wzywa władze Chojnic, by na zjazd generalny ziem pruskich w Grudziądzu (1 września 1738 r.) wysłały spośród siebie posłów dbałych o dobro publiczne, działających w myśl przesłanej instrukcji królewskiej. Z rozkazu króla podpisał sekretarz Joannes Wolski, podstoli i pisarz chęciński.",
+ "osoby": [
+  [
+   "Joannes Wolski",
+   "Joannes Wolski",
+   "podstoli i pisarz powiatu chęcińskiego, sekretarz królewski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Wschowa",
+  "Chęciny"
+ ],
+ "daty": [
+  "1738-05-30"
+ ],
+ "uwagi": "Tekst zaczyna się w środku zdania, początek na skanie 17 (karta 25). Końce wierszy giną w oprawie: brakuje zapewne „Instructi-” i „transmissæ”. Miejsce, dzień i miesiąc wpisano później jaśniejszym atramentem w zostawione puste miejsca. Skrótu „C:” w tytule Wolskiego nie rozwinięto (zapewne „Castrensis”, czyli pisarz grodzki). Strona prawa (karta 27) bez tekstu: odcisk pieczęci, przebijające słabo pismo z drugiej strony i dawny numer 31, przekreślony. Adres i nota do tego pisma są na skanie 19 (karta 28)."
+}

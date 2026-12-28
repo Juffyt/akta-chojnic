@@ -1,0 +1,91 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "24",
+   "tekst": [
+    "Famatis & Spectabilibus",
+    "ProConsuli Consulibus, totiq(ue)",
+    "Magistratui Civitatis Nostræ",
+    "Choynicensis, Fideliter",
+    "Nobis Dilectis.",
+    "1736 d. 5 Junij Conitz insinuat(um).",
+    "Augusti III. Regis Poloniæ Vocatoriæ pro Conventu",
+    "Generali Graudentinensi, de A(nn)o. 1736.",
+    "No 205."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "Augustus Tertius DEi Gratiâ Rex Poloniæ Magnus Dux",
+    "Lithvaniæ Russiæ Prussiæ Masoviæ, Samogitiæ Kijoviæ Vołhy:",
+    ":niæ Podoliæ Podlachiæ Livoniæ Smolensciæ Severiæ Czerniechoviæq(ue)",
+    "Nec non Hæreditarius Dux Saxoniæ et Princeps Elector.",
+    "Spectabiles et Famati Fideliter Nobis dilecti. Cum pro",
+    "Paterna Sollicitudine Nostra succurrendo Publicis Negotijs",
+    "per Senatus Consilium Anno præterito 1737 Vschovæ",
+    "conclusum, Comitia Ordinaria Generalia Sex Septima:",
+    ":narum spatio duratura, pro die Lege Anni 1717 assignata",
+    "Varsaviæ indixerimus, Universalibus vero Literis Nostris",
+    "Conventum Generalem ante Comitialem Statibus et Ordinib(us)",
+    "Terrarum Prussiæ ex alterna Vice Gravdentini pro Die 1ma",
+    "Mensis Septembris Anni Currentis assignaverimus.",
+    "Qvapropter ut Fidelitates Vestræ pro Termino Ejusdem",
+    "Generalis Conventus (: perfunctæ prius Officijs suis in Parti:",
+    ":cularibus Conventibus :) per Viros probos, Prudentes Boniq(ue)",
+    "1738"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres i noty do pisma króla Augusta III z 1736 r. (wezwanie na zjazd generalny w Grudziądzu, skan 16), oddanego w Chojnicach 5 czerwca 1736 r. Po prawej początek następnego pisma króla, z 1738 r.: po radzie senatu odbytej w 1737 r. we Wschowie zwołał do Warszawy zwyczajny sejm sześcioniedzielny, a przedsejmowy zjazd generalny stanów ziem pruskich wyznaczył na 1 września 1738 r. w Grudziądzu. Data, wezwanie do wysłania posłów i podpis są na skanie 18.",
+ "osoby": [
+  [
+   "ProConsuli",
+   "",
+   "burmistrz, adresat pisma",
+   "Chojnice"
+  ],
+  [
+   "Consulibus",
+   "",
+   "rajcy, adresaci pisma",
+   "Chojnice"
+  ],
+  [
+   "Augusti III.",
+   "Augustus Tertius",
+   "król polski, wystawca pisma z 1736 r.",
+   ""
+  ],
+  [
+   "Augustus Tertius",
+   "Augustus Tertius",
+   "król polski, elektor saski, wystawca pisma",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Grudziądz",
+  "Wschowa",
+  "Warszawa"
+ ],
+ "daty": [
+  "1717",
+  "1736",
+  "1736-06-05",
+  "1737",
+  "1738-09-01"
+ ],
+ "uwagi": "Karta 24 to odwrocie pisma ze skanu 16 (karta 21). Adres i nota o doręczeniu są zapisane do góry nogami względem reszty karty; nota drobna i częściowo rozlana, a jej data (5 czerwca) jest późniejsza niż dzień zjazdu w Grudziądzu (28 maja 1736 r.). Obok odcisk pieczęci pod papierem, legenda nieczytelna; niżej współczesna okrągła pieczątka Archiwum Państwowego w Bydgoszczy z cyfrą 6. Pismo na karcie 25 urywa się w środku zdania, dalszy ciąg na skanie 18 (karta 26), skąd wzięto rok 1738. „1738” na dole to późniejszy dopisek ołówkiem, u góry dawny numer 29, przekreślony. Koniec wiersza z „Czerniechoviæq(ue)” ściśnięty na brzegu."
+}

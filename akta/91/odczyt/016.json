@@ -1,0 +1,118 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20",
+   "tekst": [
+    "Spectabilibus & Famatis",
+    "Præconsuli Consulibus to=",
+    "tiqué Magistratui Civita=",
+    "tis Nostræ Regiæ Choy=",
+    "nicensis Fideliter No=",
+    "bis Dilectis",
+    "1735 d. 19 August",
+    "insinuat(um).",
+    "Augusti III. Regis Poloniæ Vocatoriæ pro Conventu",
+    "Generali Mariæburgensi, de A(nn)o. 1735.",
+    "Num. 241."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "Augustus Tertius Dei Gratia Rex Poloniæ",
+    "Magnus Dux Lithvaniæ Russiæ Prussiæ",
+    "Masoviæ Samogitiæ Kijoviæ Vołhyniæ Po",
+    "doliæ Podlachiæ Livoniæ Smolensciæ Seve:",
+    "riæ Czerniechoviæq(ue) nec non Hæreditarius",
+    "Dux Saxoniæ & Princeps Elector.",
+    "Famati fideliter Nobis Dilecti Cum Summo",
+    "dolore & cum æviterna utinam in hac Patria",
+    "nunquam reiteranda memoria quilibet fateri",
+    "debet. Factum esse in terris quidquid discordia",
+    "jussit. Imminet nunc tempus in quo velut ex Le:",
+    "targo excitati, possimus super nostrum reflectere",
+    "statum offerrimus itaq(ue) & determinamus alte:",
+    "ra iam vice Comitia pacificationis ad procuran:",
+    "dam solidam huic Patriæ tranquillitatem præ",
+    "fixa Eisdem Die XXV. Mensis Junij Anni p(ræ)s(e)ntis.",
+    "Inter quorum quidem Comitiorum Solennitates",
+    "Siquidem Conventus Prussiæ præcedere debet Eun:",
+    "dem pro Die XXVIII Mensis Maij iuxta Suum alte:",
+    "rum recursum Graudenti incidentem Statibus &",
+    "Ordinibus Terrarum Prussiæ assignavimus & pro:",
+    "mulgavimus. Cui ut Fidelitates V(est)ræ pro more &",
+    "antiqua Consvetudine per suos Delegatos Viros",
+    "prudentes & in Commune Bonum propensos ple:",
+    "naria instructos facultate, functæ prius particu:",
+    "laribus de more Conventibus adesse non intermit",
+    "tant, pro recepto usu intimamus Easdemq(ue) bene",
+    "valere jubemus. Daban(tu)r: Varsaviæ Die XV Mens(is) April(is)",
+    "A(nn)o D(omi)ni MDCCXXXVI Regni vero N(ost)ri Anno III.",
+    "Ad mandatum S(acr)æ R(egi)æ Ma(ies)t(a)tis",
+    "D(omi)ni N(ost)ri Cl(ementissi)mi proprium",
+    "Casimirus Młocki Dapifer",
+    "Wyßogrod(ensis) S(acr)æ R(egi)æ Ma(ies)t(a)tis Si=",
+    "gilli Maior(is) R(eg)ni Secretarius.",
+    "1736"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres i noty do pisma króla Augusta III z 1735 r. (wezwanie na zjazd generalny w Malborku, skan 15), oddanego 19 sierpnia 1735 r. Po prawej pismo króla dane w Warszawie 15 kwietnia 1736 r.: wyznaczył powtórnie sejm pacyfikacyjny na 25 czerwca 1736 r., a poprzedzający go zjazd generalny stanów ziem pruskich na 28 maja w Grudziądzu. Wzywa władze Chojnic, by po sejmikach partykularnych wysłały tam roztropnych posłów z pełnym umocowaniem.",
+ "osoby": [
+  [
+   "Præconsuli",
+   "",
+   "burmistrz, adresat pisma",
+   "Chojnice"
+  ],
+  [
+   "Consulibus",
+   "",
+   "rajcy, adresaci pisma",
+   "Chojnice"
+  ],
+  [
+   "Augusti III.",
+   "Augustus Tertius",
+   "król polski, wystawca pisma z 1735 r.",
+   ""
+  ],
+  [
+   "Augustus Tertius",
+   "Augustus Tertius",
+   "król polski, elektor saski, wystawca pisma",
+   ""
+  ],
+  [
+   "Casimirus Młocki",
+   "Casimirus Młocki",
+   "stolnik wyszogrodzki, sekretarz królewski pieczęci wielkiej koronnej",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork",
+  "Grudziądz",
+  "Warszawa",
+  "Wyszogród"
+ ],
+ "daty": [
+  "1735",
+  "1735-08-19",
+  "1736-04-15",
+  "1736-05-28",
+  "1736-06-25"
+ ],
+ "uwagi": "Dwa różne pisma: karta 20 to odwrocie pisma ze skanu 15 (karta 17), karta 21 zawiera całe pismo z 1736 r., którego adres i noty są na skanie 17 (karta 24). Nota o doręczeniu 19 sierpnia 1735 r. jest późniejsza niż dzień zjazdu w Malborku podany na skanach 14-15 (prawdopodobnie 13 sierpnia). Po prawej na karcie 20 odcisk pieczęci pod papierem, legenda nieczytelna. Dzień zjazdu, 28 maja, wpisany ciasno grubszym piórem (XXVIII). „1736” na dole karty 21 to późniejszy dopisek ołówkiem. Pisownia „Letargo”, „offerrimus” jak w oryginale; nad „Elector” ozdobny zawijas. Kart 22 i 23 nie ma na zdjęciach."
+}
