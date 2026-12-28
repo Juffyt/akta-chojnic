@@ -1,0 +1,46 @@
+{
+ "skan": 113,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "191",
+   "tekst": [
+    "{191}",
+    "{~~265~~}",
+    "Von der Stadt Marienburg | 1 versiegelter Bäuttel mit | 130",
+    "Von der Stadt Mewe | 1 ditto | 80",
+    "Von der Stadt Conitz | 1 ditto | 223",
+    "Von der Stadt graudentz | 1 ditto ungezehlt | ",
+    "Conitz d 25 Mart:",
+    "1766.",
+    "SGPahncke"
+   ]
+  }
+ ],
+ "streszczenie": "Spis zapieczętowanych woreczków z pieniędzmi, sporządzony w Chojnicach 25 marca 1766 r. i podpisany przez S. G. Pahnckego: z Malborka 130, z Gniewu 80, z Chojnic 223, a woreczka z Grudziądza nie przeliczono. Chodzi zapewne o składki na spalony kościół w Białym Borze (skany 111 i 112).",
+ "osoby": [
+  [
+   "SGPahncke",
+   "S. G. Pahnke",
+   "podpisany pod spisem woreczków z pieniędzmi",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Gniew",
+  "Chojnice",
+  "Grudziądz"
+ ],
+ "daty": [
+  "1766-03-25"
+ ],
+ "uwagi": "Po lewej pusta karta 190, odwrocie listu ze skanu 112. Spis na małej kartce po prawej. Waluty nie podano; znaki „ przy kwotach (puste miejsca) i kreski zamiast powtórzeń pominięto. Związek ze składkami dla Białego Boru wynika z tych samych czterech miast i daty o dzień późniejszej. Podpis z ozdobnie splecionymi inicjałami; środkowe litery nazwiska („hnck”) pisane skrótowo, odczyt potwierdza ten sam podpis „S. G. Pahncke” w innych jednostkach akt. Maszynopis archiwum na skanie 95 podaje podpis pod kwitem z tego dnia jako „H.G.Pahnke”, a sumę jako 433 talary; tyle dają razem trzy kwoty z tej karty. Dawny numer karty 265 skreślony ołówkiem. Przy scalaniu jednostki: forma „S. G. Pahnke” jak na skanie 95 i w innych jednostkach; podpis ma „Pahncke”."
+}

@@ -1,0 +1,87 @@
+{
+ "skan": 110,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, wtręty łacińskie",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "184",
+   "tekst": [
+    "{184}",
+    " |  | Thlr | gl | d",
+    "60. | Niederoderwiz | 1 | 16[?] | 2[?]",
+    "61. | Krische | – | 14 | 8[?]",
+    "62. | Gutta | 1 | 8 | –",
+    "63. | Haynewalde | 1 | 10. | –",
+    "64 | Wendisch Oßig | 1 | 1. | 4.",
+    "65. | Gebelzig | – | 13. | 9.",
+    "66. | Linda | – | 20 | 10.",
+    "67. | Kemniz | 1. | – | –",
+    "68 | Ebersbach | 1 | 5. | –",
+    "69 | Rohtenburg | 1. | 21 | 2.",
+    "70. | Schöndorf | – | 13 | –",
+    "71. | Daubiz | 1 | 5. | 4.",
+    "72 | Reichenbach | 1 | 16. | –",
+    "73 | Saniz | 1 | – | 6",
+    "74. | Spiz Cunnersdorf | – | 12 | 3.",
+    "75. | Peters Hayn | – | 6 | –",
+    " | Culm | – | 12 | –",
+    "76. | Rengersdorf | – | 12. | –",
+    "77 | Groß Radisch | – | – | –",
+    "78. | Ober Wiesa | – | 13 | 6.",
+    "Görlitz den 18. Junii",
+    "1744.",
+    "Land Steuer Amt",
+    "allda"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "185",
+   "tekst": [
+    "{~~191~~ 185}",
+    "No: |  | Thlr | gl | d",
+    "56. | Lindenau | – | 14. | 3.",
+    "57. | Kroppen | – | 14 | 3.",
+    "58. | Hohenbocka | 1 | 10 | 10.",
+    "59 | Oßling | – | 16 | 3",
+    "60. | Särichen | 1 | 19 | 1.",
+    "61. | Lohsa | 3 | 19 | 10",
+    "62 | Königswartha | 3 | 22 | 6.",
+    "63 | Neschwiz | 2 | 3 | –",
+    "64 | Hohkirch | 4 | 20 | –",
+    "65 | Kosel | – | 6 | 3",
+    "66 | Hoyerswerda nebst Dörffern | 5 | 8 | 1.",
+    "67 | Weißenberg | 2 | 11 | 2",
+    "68 | Taubenheim | 1 | 2 | 2.",
+    "69 | Dietrichsbach | – | 14 | –",
+    "70 | Bieschem | – | 16 | –",
+    " |  | 30 | 5 | 8.",
+    "Vorher Specificirte Collecten Gelder sind aus der",
+    "Land Steuer Einnahme zu Budißin, an Uns richtig",
+    "übermachet worden; Gestalt denn in Krafft dieses",
+    "über den würckl(ichen) Empfang cum renunciati-",
+    "one exceptionis, non numeratæ vel non acceptæ",
+    "pecuniæ rechtsbeständigst quittiret wird. So ge-",
+    "schehen Conitz in Pohln(isch) Preußen den 28 August 1744."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej koniec wykazu składek z miejscowości okręgu Görlitz (nr 60–78), wystawiony przez tamtejszy urząd podatkowy (Land Steuer Amt) 18 czerwca 1744 r. Po prawej koniec wykazu z okręgu budziszyńskiego (nr 56–70) z sumą 30 talarów 5 groszy 8 fenigów i pokwitowanie z Chojnic z 28 sierpnia 1744 r., że pieniądze nadeszły z kasy podatkowej w Budziszynie. Według notatki na skanie 111 zbierano je na odbudowę spalonego kościoła ewangelickiego w Chojnicach.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Budziszyn",
+  "Görlitz"
+ ],
+ "daty": [
+  "1744-06-18",
+  "1744-08-28"
+ ],
+ "uwagi": "Lewa strona to ciąg dalszy wykazu ze skanu 109 (nr 18–59). Prawa strona należy do innego wykazu, z okręgu budziszyńskiego, z osobną numeracją; notatka kancelarii o obu jest na skanie 111. Kolumny: talary, grosze, fenigi; „gl” i „d” oddają znaki grosza i feniga; kropki i kreski prowadzące do kwot pominięto. Kwoty stoją w rękopisie nieco niżej niż nazwy, przypisano je po kolei. Na lewej stronie przebija atrament z odwrotu: niepewne grosze i fenigi przy nr 60 i fenigi przy nr 61. Przy Groß Radisch wpisano same kreski, a Culm nie ma numeru; lewa strona nie ma sumy. Po prawej zamazane kwoty przy Hohkirch (4) i Hoyerswerda (8 gl 1 d) oraz grosze przy Weißenberg (11, podobne do 17) potwierdza suma: pozycje z tej strony dają dokładnie 30 Thlr 5 gl 8 d (1 Thlr = 24 gl, 1 gl = 12 d). Pierwsze cyfry numerów 56–59 po prawej są częściowo schowane w zszyciu. „Bieschem”: zapisane wyraźnie, miejscowości nie rozpoznano na pewno. Dzień „28” w dacie pokwitowania dopisany cieńszym piórem w zostawionym miejscu. Pokwitowanie jest bez podpisu i pieczęci. Dawny numer karty 191 skreślony ołówkiem."
+}

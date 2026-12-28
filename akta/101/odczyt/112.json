@@ -1,0 +1,63 @@
+{
+ "skan": 112,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "189",
+   "tekst": [
+    "{189}",
+    "{~~264~~}",
+    "HochEdelgebohrner Herr",
+    "Insonders HochzuEhrender Herr Præsident!",
+    "Ew. HochEdelgeb(ohren) bitte ergebenst durch Ueberbringern die-",
+    "ses die für unsere Kirche aus denen Städten Marienburg",
+    "Graudentz, Meve u. Conitz gesam(m)lete Collecten-Gel-",
+    "der gütigst zu übermachen. Es erfolget zugleich die",
+    "Qvittung darüber. Uebrigens Ew. HochEdelgeb(ohren)",
+    "der göttl(ichen) Obhut empfehlend beharre mit aller Hoch-",
+    "achtung",
+    "Ew. HochEdelgebohrnen",
+    "Meines insonders HochzuEhrenden Herrn Præsidenten",
+    "{1766 odb.[?] koś.[?] ew.}",
+    "Baldenburg",
+    "d: 24. Mart:",
+    "1766.",
+    "ganz ergebenster Dien(er)",
+    "GGSorgatz"
+   ]
+  }
+ ],
+ "streszczenie": "24 marca 1766 r. G. G. Sorgatz z Białego Boru prosi prezydenta miasta (Chojnic), by przez oddawcę listu przekazał pieniądze zebrane na tamtejszy kościół w Malborku, Grudziądzu, Gniewie i Chojnicach. Razem z listem przesyła pokwitowanie (skan 111).",
+ "osoby": [
+  [
+   "Herr Præsident",
+   "",
+   "prezydent miasta, adresat listu",
+   "Chojnice"
+  ],
+  [
+   "GGSorgatz",
+   "G. G. Sorgatz",
+   "burmistrz kierujący (Consul Dirigens, według skanu 111), nadawca listu",
+   "Biały Bór"
+  ]
+ ],
+ "miejsca": [
+  "Biały Bór",
+  "Malbork",
+  "Grudziądz",
+  "Gniew",
+  "Chojnice"
+ ],
+ "daty": [
+  "1766-03-24"
+ ],
+ "uwagi": "Po lewej pusta karta 188, odwrocie pokwitowania ze skanu 111, z odciskiem pieczęci od drugiej strony. List na małej kartce po prawej. Adresat bez nazwiska; że chodzi o prezydenta Chojnic, wynika z pokwitowania na skanie 111 (pieniądze przekazała rada Chojnic). Nad „o” w podpisie zawijas, na skanie 111 go nie ma, dlatego przyjęto „Sorgatz”, nie „Sörgatz”. Dopisek „1766 odb. koś. ew.” ołówkiem, późniejszy i blady, odczytany niepewnie (może „odbudowa kościoła ewangelickiego”). Dawny numer karty 264 skreślony ołówkiem."
+}

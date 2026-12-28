@@ -1,0 +1,73 @@
+{
+ "skan": 111,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "186",
+   "tekst": [
+    "{186}",
+    "{Specification derer in denen beÿden Creisen Budissin und Görlitz}",
+    "{in Lausitz vor den Bau der abgebrandten Evangelischen Kirche zu}",
+    "{Conitz eingesammleten Gelder, de A(nn)o 1744.}",
+    "{No 90.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "187",
+   "tekst": [
+    "{187}",
+    "{~~263~~}",
+    "[D]aß E. HochEdler Rath der Stadt Conitz die von denen",
+    "Hochlöbl(ichen) Städten Marienburg",
+    "Graudentz",
+    "Meve und",
+    "Conitz zum Besten für unser armes ab-",
+    "gebranntes Gotteshaus colligirte Gelder an EE. Rath der Stadt",
+    "Baldenburg richtig eingehändiget, wird hiemit Quittirend bezeuget.",
+    "Baldenburg d: 24. Mart: 1766.",
+    "BurgerMeistere und Rath allhie",
+    "[S]orgatz Consul Dirigens mpp[?]",
+    "scripsit subscripsit",
+    "CGFechner",
+    "h. t. Notari(us) Baldenburg(ensis) mpp[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej notatka kancelarii do wykazów ze skanu 110: pieniądze zebrane w 1744 r. w okręgach Budziszyn i Görlitz na Łużycach na budowę spalonego kościoła ewangelickiego w Chojnicach. Po prawej burmistrzowie i rada Białego Boru kwitują 24 marca 1766 r., że rada Chojnic przekazała im pieniądze zebrane w Malborku, Grudziądzu, Gniewie i Chojnicach na ich spalony kościół.",
+ "osoby": [
+  [
+   "[S]orgatz",
+   "G. G. Sorgatz",
+   "burmistrz kierujący (Consul Dirigens), podpisany",
+   "Biały Bór"
+  ],
+  [
+   "CGFechner",
+   "C. G. Fechner",
+   "notariusz miejski, pisarz pokwitowania, podpisany",
+   "Biały Bór"
+  ]
+ ],
+ "miejsca": [
+  "Budziszyn",
+  "Görlitz",
+  "Chojnice",
+  "Malbork",
+  "Grudziądz",
+  "Gniew",
+  "Biały Bór"
+ ],
+ "daty": [
+  "1744",
+  "1766-03-24"
+ ],
+ "uwagi": "Lewa strona to odwrocie karty 185 (skan 110); jej tekst przebija w odbiciu lustrzanym i nie jest tu przepisany. „No 90.” to numer kancelarii. Po prawej lewy brzeg karty schowany w zszyciu: ucięty początek pierwszego słowa i podpisu burmistrza. Początek nazwiska „[S]orgatz” i inicjały uzupełniono w formie według podpisu „GGSorgatz” pod listem z tego samego dnia (skan 112); inicjałów pismo nie rozwija. Końcówki obu podpisów to zawijasy, zapewne „manu propria”. Pod tekstem okrągła pieczęć pod papierową nakładką, w środku postać lub herb, napis w otoku nieczytelny. „E.”, „EE.” to skróty grzecznościowe przed słowem Rath. Dawny numer karty 263 skreślony ołówkiem."
+}
