@@ -1,0 +1,121 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, wtręty łacińskie",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "40",
+   "tekst": [
+    "{8}",
+    "A(nn)o 1719. d(en) 10. Januarÿ",
+    "Peter Semerau, Ein Schäfferknecht auff der",
+    "hintersten BuschMühlen, mit Jungfer Elisabeth",
+    "Rosenanin, seeligen Michel Rosenanen, nachge-",
+    "laßenen Tochter.",
+    "A(nn)o 1720. d(en) 23. April.",
+    "{Walcker auff der}",
+    "Andreas Semro, der ~~Borrow, oder~~",
+    "{BuschMühlen}",
+    "~~Waldknecht~~, mit Frau Anna",
+    "Maria Wrögelin, Seeligen Georg",
+    "Pohls, hinterlaßen(en) Wittw(en)."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "41",
+   "tekst": [
+    "{9}",
+    "Vertzeichnis der Getaufften Kinder",
+    "Von den also genandten Busch- Dick- und",
+    "Walck-Mühlen, der Königlichen Stadt",
+    "Conitz gehörig, von A(nn)o 1665.",
+    "biß auff unsere itzige Zeiten.",
+    "A(nn)o 1665. Im September",
+    "Jochim Haßen des BuschMühlers Töchterlein.",
+    "A(nn)o 1667. Im April.",
+    "Hanß Radecken von der vordersten",
+    "BuschMühlen Söhnlein, Peter genandt."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej koniec brudnopisu wykazu ślubów: Peter Semerau z Elisabeth Rosenan (1719) i folusznik Andreas Semerau z Anną Marią Wrögel, wdową po Georgu Pohlu (1720). Po prawej początek czystopisu wykazu dzieci ochrzczonych od 1665 r. w młynach Buschmühle, Dickmühle i Walckmühle należących do Chojnic, z wpisami o dzieciach Jochima Haße (1665) i Hanßa Radecke (1667).",
+ "osoby": [
+  [
+   "Peter Semerau",
+   "Peter Semerau",
+   "parobek owczarski w tylnej Buschmühle, pan młody (1719)",
+   "Chojnice"
+  ],
+  [
+   "Elisabeth\nRosenanin",
+   "Elisabeth Rosenan",
+   "panna młoda (1719), córka zmarłego Michela",
+   ""
+  ],
+  [
+   "Michel Rosenanen",
+   "Michel Rosenan",
+   "zmarły, ojciec Elisabeth",
+   ""
+  ],
+  [
+   "Andreas Semro",
+   "Andreas Semerau",
+   "folusznik w Buschmühle, pan młody (1720)",
+   "Chojnice"
+  ],
+  [
+   "Anna\nMaria Wrögelin",
+   "Anna Maria Wrögel",
+   "wdowa po Georgu Pohlu, panna młoda (1720)",
+   ""
+  ],
+  [
+   "Georg\nPohls",
+   "Georg Pohl",
+   "zmarły, pierwszy mąż Anny Marii Wrögel",
+   ""
+  ],
+  [
+   "Jochim Haßen",
+   "Jochem Haße",
+   "młynarz w Buschmühle, ojciec córki ochrzczonej w 1665 r.",
+   "Chojnice"
+  ],
+  [
+   "Töchterlein",
+   "",
+   "córka Jochima Haße, imienia nie podano, ochrzczona w 1665 r.",
+   "Chojnice"
+  ],
+  [
+   "Hanß Radecken",
+   "Hanß Radecke",
+   "z przedniej Buschmühle, ojciec Petera ochrzczonego w 1667 r.",
+   "Chojnice"
+  ],
+  [
+   "Peter genandt",
+   "",
+   "syn Hanßa Radecke, ochrzczony w 1667 r.",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1719-01-10",
+  "1720-04-23",
+  "1665-09",
+  "1667-04"
+ ],
+ "uwagi": "Dwie części różnych pism: lewa strona to ciąg dalszy ślubów ze skanu 26, prawa zaczyna czystopis wykazu chrztów (ciąg dalszy na skanie 28; brudnopis na skanie 25). Liczby 8 i 9 ołówkiem to starsza numeracja. W roku 1719 trzecia cyfra jest poprawiana; czystopis na skanie 30 ma wyraźnie 1719. We wpisie z 1720 r. „Borrow, oder Waldknecht” skreślono, a nad wierszem dopisano „Walcker auff der BuschMühlen”; czystopis na skanie 30 podaje jednak „DickMühlen” i nazwisko „Semerau”, stąd forma ujednolicona. „Rosenanin/Rosenanen” odczytane tak samo na skanie 30; możliwa też postać Rosenann. „Haßen” potraktowano jako dopełniacz od Haße. Na prawej stronie u dołu plama. Przy scalaniu jednostki: formy osób uzgodnione między brudnopisem (skany 24-27) a czystopisem wykazu (skany 27-30); nazwiska według czystopisu, imię „Jochem” jak w tekście."
+}

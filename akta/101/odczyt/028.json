@@ -1,0 +1,220 @@
+{
+ "skan": 28,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, wtręty łacińskie",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "42",
+   "tekst": [
+    "{10}",
+    "A(nn)o 1670. d(en) 20. April.",
+    "Martin Krämern, von der BuschMühlen",
+    "Söhnlein, Gergen genandt.",
+    "Eodem A(nn)o: d(en) 6. Julÿ.",
+    "Jochem Haßens, des BuschMühlers Töchterlein Anna.",
+    "Dito: d(en) 21. November.",
+    "Hanß Radecken des vordersten BuschMüh-",
+    "lers Söhnlein, Peter genandt.",
+    "A(nn)o 1673 d(en) 6. Januarÿ",
+    "Jochem Haßen, des BuschMühlers Töchterlein",
+    "Dorothea genandt.",
+    "A(nn)o 1675. d(en) 8. Januarÿ",
+    "Hanß Radecken des DickMühlers Söhnlein",
+    "Hanß genandt.",
+    "A(nn)o 1686. d(en) 30. Januarÿ",
+    "Adrian Gülcken, des BuschMühlers Söhnlein",
+    "Matthes genandt."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "{11}",
+    "A(nn)o 1695. d(en) 18. Januarÿ",
+    "Gergen Semerauen von der BuschMühlen",
+    "Söhnlein, Matthes genandt.",
+    "A(nn)o 1701. d(en) 18. Februarÿ",
+    "Jürgen Semerauen, des vordersten Walck-",
+    "Mühlers Töchterlein. Anna Maria genandt.",
+    "A(nn)o 1709. d(en) 21. Februarÿ.",
+    "Gergen Hallwegs, des vordersten BuschMühlers",
+    "Söhnlein, Michäel genandt.",
+    "A(nn)o 1711. d(en) 22. Februarÿ",
+    "Johann Ullatzen, des BuschMühlers Töchterlein",
+    "Maria genandt.",
+    "A(nn)o 1713. d(en) 22. October.",
+    "Johann Hollatzen, des hintersten Busch-",
+    "Mühlers Söhnlein, Martin genandt.",
+    "A(nn)o 1714. d(en) 9. November.",
+    "Johann Hollatzen des hintersten BuschMühlers",
+    "Söhnlein, Johann Georg genandt."
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy czystopisu wykazu dzieci z chojnickich młynów Buschmühle, Dickmühle i Walckmühle ochrzczonych w kościele ewangelickim, wpisy z lat 1670–1714. Podano datę chrztu, ojca (Krämer, Haße, Radecke, Gülcke, Semerau, Hallweg, Ullatz, Hollatz) i imię dziecka.",
+ "osoby": [
+  [
+   "Martin Krämern",
+   "Martin Krämer",
+   "z Buschmühle, ojciec Gergena (1670)",
+   "Chojnice"
+  ],
+  [
+   "Gergen genandt",
+   "",
+   "syn Martina Krämera, ochrzczony w 1670 r.",
+   "Chojnice"
+  ],
+  [
+   "Jochem Haßens",
+   "Jochem Haße",
+   "młynarz w Buschmühle, ojciec Anny (1670)",
+   "Chojnice"
+  ],
+  [
+   "Töchterlein Anna",
+   "",
+   "córka Jochima Haße, ochrzczona w 1670 r.",
+   "Chojnice"
+  ],
+  [
+   "Hanß Radecken des vordersten",
+   "Hanß Radecke",
+   "młynarz w przedniej Buschmühle, ojciec Petera (1670)",
+   "Chojnice"
+  ],
+  [
+   "Peter genandt",
+   "",
+   "syn Hanßa Radecke, ochrzczony w 1670 r.",
+   "Chojnice"
+  ],
+  [
+   "Jochem Haßen",
+   "Jochem Haße",
+   "młynarz w Buschmühle, ojciec Dorothei (1673)",
+   "Chojnice"
+  ],
+  [
+   "Dorothea genandt",
+   "",
+   "córka Jochima Haße, ochrzczona w 1673 r.",
+   "Chojnice"
+  ],
+  [
+   "Hanß Radecken des DickMühlers",
+   "Hanß Radecke",
+   "młynarz w Dickmühle, ojciec Hanßa (1675)",
+   "Chojnice"
+  ],
+  [
+   "Hanß genandt",
+   "",
+   "syn Hanßa Radecke, ochrzczony w 1675 r.",
+   "Chojnice"
+  ],
+  [
+   "Adrian Gülcken",
+   "Adrian Gülcke",
+   "młynarz w Buschmühle, ojciec Matthesa (1686)",
+   "Chojnice"
+  ],
+  [
+   "Matthes genandt",
+   "",
+   "syn Adriana Gülcke, ochrzczony w 1686 r.",
+   "Chojnice"
+  ],
+  [
+   "Gergen Semerauen",
+   "Jürgen Semerau",
+   "z Buschmühle, ojciec Matthesa (1695)",
+   "Chojnice"
+  ],
+  [
+   "Söhnlein, Matthes genandt",
+   "",
+   "syn Jürgena Semeraua, ochrzczony w 1695 r.",
+   "Chojnice"
+  ],
+  [
+   "Jürgen Semerauen",
+   "Jürgen Semerau",
+   "młynarz w przednim foluszu, ojciec Anny Marii (1701)",
+   "Chojnice"
+  ],
+  [
+   "Anna Maria genandt",
+   "",
+   "córka Jürgena Semeraua, ochrzczona w 1701 r.",
+   "Chojnice"
+  ],
+  [
+   "Gergen Hallwegs",
+   "Gergen Hallweg",
+   "młynarz w przedniej Buschmühle, ojciec Michäela (1709)",
+   "Chojnice"
+  ],
+  [
+   "Michäel genandt",
+   "",
+   "syn Gergena Hallwega, ochrzczony w 1709 r.",
+   "Chojnice"
+  ],
+  [
+   "Johann Ullatzen",
+   "Johann Ullatz",
+   "młynarz w Buschmühle, ojciec Marii (1711)",
+   "Chojnice"
+  ],
+  [
+   "Maria genandt",
+   "",
+   "córka Johanna Ullatza, ochrzczona w 1711 r.",
+   "Chojnice"
+  ],
+  [
+   "Johann Hollatzen",
+   "Johann Hollatz",
+   "młynarz w tylnej Buschmühle, ojciec Martina (1713) i Johanna Georga (1714)",
+   "Chojnice"
+  ],
+  [
+   "Martin genandt",
+   "",
+   "syn Johanna Hollatza, ochrzczony w 1713 r.",
+   "Chojnice"
+  ],
+  [
+   "Johann Georg genandt",
+   "",
+   "syn Johanna Hollatza, ochrzczony w 1714 r.",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1670-04-20",
+  "1670-07-06",
+  "1670-11-21",
+  "1673-01-06",
+  "1675-01-08",
+  "1686-01-30",
+  "1695-01-18",
+  "1701-02-18",
+  "1709-02-21",
+  "1711-02-22",
+  "1713-10-22",
+  "1714-11-09"
+ ],
+ "uwagi": "Ciąg dalszy wykazu ze skanu 27 (prawa strona), dalej na skanie 29. Liczby 10 i 11 ołówkiem to starsza numeracja. Brudnopis tych wpisów jest na skanie 25; różnica: chrzest Matthesa Semeraua ma tu wyraźnie 18 stycznia 1695, w brudnopisie 16 stycznia. „Ullatzen” (1711) tak samo w brudnopisie; możliwe, że to ten sam młynarz co Johann Hollatz z lat 1713–1714, form nie połączono. „Haßen”, „Radecken”, „Gülcken” to dopełniacze. Nie wiadomo, czy Hanß Radecke z Buschmühle (1670) i z Dickmühle (1675) to jedna osoba. U dołu obu stron plamy. Przy scalaniu jednostki: formy osób uzgodnione między brudnopisem (skany 24-27) a czystopisem wykazu (skany 27-30); nazwiska według czystopisu, imię „Jochem” jak w tekście."
+}

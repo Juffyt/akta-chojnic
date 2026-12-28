@@ -1,0 +1,200 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, wtręty łacińskie",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "44",
+   "tekst": [
+    "{12}",
+    "A(nn)o 1717. d(en) 19. December",
+    "Christian Treßanders, des hintersten Busch-",
+    "Mühlers Söhnlein, Andreas. genandt",
+    "A(nn)o 1719. d(en) 10. October",
+    "Peter Semerauen, Opilionis von der",
+    "hintersten BuschMühlen Töchterlein",
+    "Anna Maria genandt.",
+    "A(nn)o 1730. d(en) 2. Julÿ",
+    "Christian Roßanders des Borowen von der",
+    "BuschMühlen Töchterlein, Maria Magdalena.",
+    "genandt.",
+    "A(nn)o 1734. d(en) 12. Augusti",
+    "Elisabeth mit Michel Brunsschwieg auff",
+    "der BuschMühlen in Unzucht gezeugter",
+    "Sohn, Michäel genandt.",
+    "A(nn)o 1735. d(en) 24. April.",
+    "Hanß Hollatzen des hintersten Busch-",
+    "Mühlers Töchterlein, Euphrosina",
+    "genandt."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "45",
+   "tekst": [
+    "{13}",
+    "Vertzeichnis der Copulirten.",
+    "A(nn)o 1670. d(en) 9. Februarÿ",
+    "Hanß Steschen, Mühler auff der Schor-",
+    "schowschen Mühlen, mit Maria",
+    "Dettbernerin, des Alten gewesenen",
+    "MaltzMühlers beÿ dieser Stadt ehleib-",
+    "lichen Tochter.",
+    "NB. Dießes Paar ist copuliret auff",
+    "der Busch-Mühlen",
+    "A(nn)o 1679. d(en) 22. October.",
+    "Hanß Radecke, der DickMühler",
+    "mit Barbara, Seeligen Hanß Hoppen",
+    "von Pritzenwalde, nachgelaßenen Tochter.",
+    "A(nn)o 1685. d(en) 7. Januarÿ",
+    "Adrian Gülcke, der hinterste Busch-",
+    "Mühler, mit Frau Barbara Hoppin,",
+    "Seeligen Hanß Radecken, des Dick-",
+    "Mühlers nachgelaßene Wittwe."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej koniec wykazu dzieci z chojnickich młynów ochrzczonych w kościele ewangelickim (1717–1735), w tym nieślubny syn Elisabeth i Michela Brunsschwiega. Po prawej początek czystopisu wykazu ślubów: Hanß Steschen z Marią Dettberner (1670), Hanß Radecke z Barbarą Hoppe (1679) i Adrian Gülcke z wdową po Radeckem (1685).",
+ "osoby": [
+  [
+   "Christian Treßanders",
+   "Christian Treßander",
+   "młynarz w tylnej Buschmühle, ojciec Andreasa (1717)",
+   "Chojnice"
+  ],
+  [
+   "Andreas. genandt",
+   "",
+   "syn Christiana Treßandera, ochrzczony w 1717 r.",
+   "Chojnice"
+  ],
+  [
+   "Peter Semerauen",
+   "Peter Semerau",
+   "owczarz w tylnej Buschmühle, ojciec Anny Marii (1719)",
+   "Chojnice"
+  ],
+  [
+   "Anna Maria genandt",
+   "",
+   "córka Petera Semeraua, ochrzczona w 1719 r.",
+   "Chojnice"
+  ],
+  [
+   "Christian Roßanders",
+   "Christian Roßander",
+   "borowy z Buschmühle, ojciec Marii Magdaleny (1730)",
+   "Chojnice"
+  ],
+  [
+   "Maria Magdalena",
+   "",
+   "córka Christiana Roßandera, ochrzczona w 1730 r.",
+   "Chojnice"
+  ],
+  [
+   "Elisabeth mit",
+   "",
+   "matka nieślubnego Michäela (1734), nazwiska nie podano",
+   "Chojnice"
+  ],
+  [
+   "Michel Brunsschwieg",
+   "Michel Brunsschwieg",
+   "z Buschmühle, ojciec nieślubnego Michäela (1734)",
+   "Chojnice"
+  ],
+  [
+   "Michäel genandt",
+   "",
+   "nieślubny syn Elisabeth i Michela Brunsschwiega, ochrzczony w 1734 r.",
+   "Chojnice"
+  ],
+  [
+   "Hanß Hollatzen",
+   "Hanß Hollatz",
+   "młynarz w tylnej Buschmühle, ojciec Euphrosiny (1735)",
+   "Chojnice"
+  ],
+  [
+   "Euphrosina",
+   "",
+   "córka Hanßa Hollatza, ochrzczona w 1735 r.",
+   "Chojnice"
+  ],
+  [
+   "Hanß Steschen",
+   "Hanß Steschen",
+   "młynarz w młynie „Schorschowschen”, pan młody (1670)",
+   ""
+  ],
+  [
+   "Maria\nDettbernerin",
+   "Maria Dettberner",
+   "panna młoda (1670), córka dawnego młynarza słodowego",
+   "Chojnice"
+  ],
+  [
+   "Alten gewesenen\nMaltzMühlers",
+   "",
+   "dawny młynarz słodowy, ojciec Marii Dettberner",
+   "Chojnice"
+  ],
+  [
+   "Hanß Radecke",
+   "Hanß Radecke",
+   "młynarz w Dickmühle, pan młody (1679)",
+   "Chojnice"
+  ],
+  [
+   "Barbara, Seeligen Hanß Hoppen",
+   "Barbara Hoppe",
+   "panna młoda (1679), córka zmarłego Hanßa Hoppe",
+   ""
+  ],
+  [
+   "Hanß Hoppen",
+   "Hanß Hoppe",
+   "zmarły, ojciec Barbary, z „Pritzenwalde”",
+   ""
+  ],
+  [
+   "Adrian Gülcke",
+   "Adrian Gülcke",
+   "młynarz w tylnej Buschmühle, pan młody (1685)",
+   "Chojnice"
+  ],
+  [
+   "Barbara Hoppin",
+   "Barbara Hoppe",
+   "wdowa po Hanßu Radeckem, panna młoda (1685)",
+   "Chojnice"
+  ],
+  [
+   "Hanß Radecken",
+   "Hanß Radecke",
+   "zmarły młynarz w Dickmühle, pierwszy mąż Barbary Hoppe",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1717-12-19",
+  "1719-10-10",
+  "1730-07-02",
+  "1734-08-12",
+  "1735-04-24",
+  "1670-02-09",
+  "1679-10-22",
+  "1685-01-07"
+ ],
+ "uwagi": "Lewa strona to ciąg dalszy wykazu chrztów ze skanu 28 (brudnopis na skanie 25), prawa zaczyna czystopis ślubów (brudnopis na skanie 26, dalszy ciąg i data 1736 na skanie 30). Liczby 12 i 13 ołówkiem to starsza numeracja. „Treßanders” (1717) i „Roßanders” (1730) są wyraźnie różne w obu wersjach; możliwe, że to jedna osoba, form nie połączono. „des Borowen”: po polsku borowy. W dacie „24. April” 1735 cyfra 4 jest otwarta, podobna do „a”; tak samo na skanie 25. W brudnopisie na skanie 25 zamiast imienia matki Michäela jest puste miejsce, a ojciec jest zapisany „Brunschwigs”. Środek słowa „Schor-schowschen” zalany atramentem, odczytany według skanu 26. U dołu obu stron plamy."
+}
