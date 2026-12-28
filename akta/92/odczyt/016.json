@@ -1,0 +1,60 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20",
+   "tekst": [
+    "hat auch mit der gestrigen Post ihren Bericht",
+    "noch nicht eingeschicket. Damit nun die acti-",
+    "vitæt dieser Commission sistiret werden",
+    "möge, so giebt wohlerwehnter Notarius De-",
+    "cretorum den Rath: aldieweilen weder d(er)",
+    "H(err) Goetke noch die Stadt Culm aus beywoh-",
+    "nenden Ursachen sich in paritate Magistratu(um)",
+    "Civitatum Minor(um) befindet, mithin sothane",
+    "ad instantiam Citatorum ausgebrachte",
+    "Commission wieder den ausdrücklichen Inhalt",
+    "des Decreti Commissorialis läuffet und",
+    "über dieses noch sub lite versiret, daß dem",
+    "nach das Directorium Nomine Minor(um) Civi-",
+    "tatum T(errarum) P(russiæ) wie auch derer Actorum eine",
+    "Protestation verschreiben und solche denen",
+    "Herren Commissarien in termino debitè",
+    "insinuiren lassen soll. Die insinuation",
+    "muß aber geschehen ehe Sie ihre Jurisdiction",
+    "werden fundiret haben. Woraus denn weiter",
+    "folget, daß Actores nicht nöthig haben werden",
+    "vor derselben zu compariren."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": []
+  }
+ ],
+ "streszczenie": "Dokończenie wyciągu z listu z Warszawy z 24 listopada 1740 w sprawie komisji królewskiej dla Tucholi. Ani Goetke, ani miasto Chełmno nie należą do magistratów mniejszych miast, więc komisja jest sprzeczna z dekretem. Notariusz dekretów radzi, by dyrektorium mniejszych miast Prus wraz z powodami wręczyło komisarzom protestację, zanim ustanowią swoją jurysdykcję; wtedy powodowie nie będą musieli stawać przed komisją.",
+ "osoby": [
+  [
+   "Goetke",
+   "Isaac Gottfried Goedtke",
+   "proponowany komisarz królewski w sprawie Tucholi",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chełmno"
+ ],
+ "daty": [
+  "1740-11-24"
+ ],
+ "uwagi": "Tekst zaczyna się w środku zdania: początek wyciągu, autor i data listu są na skanie 15 (k. 19). Notariusz dekretów („Notarius Decretorum”) to zapewne Rybczynski wymieniony na skanie 15. Prawa strona (k. 21) jest pusta. Końce niektórych wierszy giną w oprawie i są uzupełnione w nawiasach. „Citatorum” – pozwani, „Actores” – powodowie."
+}

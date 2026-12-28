@@ -1,0 +1,127 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "28",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "29",
+   "tekst": [
+    "et contra mentem Decreti Regii factos præsen-",
+    "tibus protestantur, præfatis Civitatibus Mino-",
+    "ribus, prouti parti principali et adhærenti, jura",
+    "sua salva et speciatim salvam prærogativam",
+    "Commissariorum ex gremio Civitatum Minorum",
+    "denominandorum, nec non salvam actionem",
+    "contra qvem vel qvos reservans, petens; qvatenus",
+    "tu Ministerialis R(eg)ni G(e)n(er)alis unum Protesta-",
+    "tionis hujus exemplar N(o)b(i)libus et Sp(ecta)b(i)libus supra",
+    "denominatis Isaaco Godofredo Goetke Con-",
+    "siliario aulico, Andreæ ~~Chystnicki[?]~~ {Przutnicki[?]} ac Jo-",
+    "anni Gwozdziewski PræConsulibus Cul-",
+    "mensibus ante fundationem Jurisdictionis",
+    "Suæ Commissarialis insinues, cum altero autem",
+    "coram Actis authenticis relationem facias: salvâ",
+    "hujus Protestationis augendæ, minuendæ, aliam",
+    "substituendæ ac cassandæ facultate, ac aliis",
+    "qvibuscunq(ue) Juris remediis salvis.",
+    "{~~Casimir.~~ Laurentius Rekiertan[?] Consul}",
+    "{Jacobus Repinski Scabinus, Martinus}",
+    "{Gyrozynski[?] Senior Braxator(um) Civi-}",
+    "{tatis Regiæ Tuchol(iensis) Nomine et ex speciali Commisso[?]}",
+    "~~Mlodey[...] mpp Casimirus Prey[...]wicz[?], PræConsules~~",
+    "~~Laurentius Rekiertan[?], Andreas [...] Consules~~",
+    "~~Antonius Gierszewski[?] Consul et Advocatus Judex~~",
+    "~~Lucas Ossowicki[?] Blasius Bubelski, Jacobus Repinski~~",
+    "~~Scabini;~~ Civitatis Regiæ Tucholiensis."
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie projektu protestacji mniejszych miast Prus przeciw komisji w sprawie Tucholi (1740). Miasta zastrzegają sobie prawo do komisarzy z własnego grona i żądają, by woźny generalny wręczył jeden egzemplarz Goetkemu i burmistrzom Chełmna przed ustanowieniem jurysdykcji, a z drugim złożył relację do akt. Pod spodem nazwiska przedstawicieli Tucholi: dłuższa lista burmistrzów, rajców, sędziego i ławników została skreślona, zostali rajca, ławnik i starszy cechu piwowarów.",
+ "osoby": [
+  [
+   "Isaaco Godofredo Goetke",
+   "Isaac Gottfried Goedtke",
+   "radca dworu królewskiego, komisarz",
+   ""
+  ],
+  [
+   "Przutnicki",
+   "",
+   "burmistrz Chełmna, komisarz, imię Andreas (nazwisko niepewne)",
+   "Chełmno"
+  ],
+  [
+   "Jo-\nanni Gwozdziewski",
+   "Joannes Gwozdziewski",
+   "burmistrz, komisarz",
+   "Chełmno"
+  ],
+  [
+   "Laurentius Rekiertan",
+   "",
+   "rajca (nazwisko niepewne)",
+   "Tuchola"
+  ],
+  [
+   "Jacobus Repinski",
+   "Jacobus Repinski",
+   "ławnik",
+   "Tuchola"
+  ],
+  [
+   "Martinus\nGyrozynski",
+   "",
+   "starszy cechu piwowarów (nazwisko niepewne)",
+   "Tuchola"
+  ],
+  [
+   "Mlodey",
+   "",
+   "burmistrz (skreślony, nazwisko niepełne)",
+   "Tuchola"
+  ],
+  [
+   "Casimirus Prey",
+   "",
+   "burmistrz (skreślony, nazwisko niepełne)",
+   "Tuchola"
+  ],
+  [
+   "Antonius Gierszewski",
+   "",
+   "rajca, wójt i sędzia (skreślony, nazwisko niepewne)",
+   "Tuchola"
+  ],
+  [
+   "Lucas Ossowicki",
+   "",
+   "ławnik (skreślony, nazwisko niepewne)",
+   "Tuchola"
+  ],
+  [
+   "Blasius Bubelski",
+   "Blasius Bubelski",
+   "ławnik (skreślony)",
+   "Tuchola"
+  ]
+ ],
+ "miejsca": [
+  "Chełmno",
+  "Tuchola"
+ ],
+ "daty": [
+  "1740"
+ ],
+ "uwagi": "Lewa strona (k. 28) jest przepisana na skanie 19; na dole leży odwrócony maszynopis z tamtego skanu. Tekst na k. 29 zaczyna się w środku zdania, jest dokończeniem projektu ze skanów 18 i 19. Sam projekt nie ma daty; rok 1740 wynika z listu na skanie 18, do którego był załączony. Lista nazwisk jest pisana drugą ręką, ciasno i w dużej części przekreślona, dlatego większość nazwisk jest niepewna. Rajca może się nazywać Rekiertan albo Rehiertan, starszy piwowarów Gyrozynski albo Cyrozynski. Drugi skreślony rajca miał na imię Andreas, nazwiska nie udało się odczytać. „Przutnicki” to zapewne ten sam burmistrz Chełmna, którego nazwisko na skanie 12 odczytano jako „Prątnicki”."
+}

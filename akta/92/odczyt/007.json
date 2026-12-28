@@ -1,0 +1,36 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "Miasto Malbork w odpowiedzi na list Chojnicx ubolewa nad kło",
+    "potami,jakie Chojnice przeżywają w związku z rozrabiacką",
+    "działalnością mężczyzn o złym nastawieniu.",
+    "Co do spraw tucholskich,to Malbork uprasza o podanie bliż-",
+    "szych okoliczności,ktore by umożliwiły odpowiednie zaszerego-",
+    "wanie sprawy i ustosunkowanie się do niej.",
+    "Malbork,dnia 3 grudnia 1739 r.",
+    "Burmistrz i rada m.Malborka"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne streszczenie archiwum po polsku do listu Malborka do Chojnic z 3 grudnia 1739 r. (list na skanie 6).",
+ "osoby": [],
+ "miejsca": [
+  "Malbork",
+  "Chojnice"
+ ],
+ "daty": [
+  "1739-12-03"
+ ],
+ "uwagi": "Cały tekst to współczesna maszynopisowa kartka archiwum naklejona na pustą kartę 7; przepisana z błędami maszynistki (w „Chojnicx” ostatnia litera przebita). Lewa strona (karta 6) jest pusta, przebija przez nią pismo ze skanu 6. Streszczenie jest nieścisłe: w liście kłopoty z niespokojnymi ludźmi ma Tuchola, nie Chojnice."
+}

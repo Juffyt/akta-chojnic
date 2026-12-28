@@ -1,0 +1,127 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "26",
+   "tekst": [
+    "kommen lassen, und nebst dem parte prin-",
+    "cipali demselben gedachte Protestation,",
+    "Worinnen E. E. N. W. nach Gutbefinden",
+    "das nöthige ändern, oder eines und das an-",
+    "dre zusetzen können, übergeben, mit dem",
+    "Bedeuten, daß er solche sofort nach derer",
+    "Herren Commissariorum Ankunfft in",
+    "Tauchel ante fundationem Jurisdictionis",
+    "insinuiren und de insinuata coram",
+    "actis authenticis Protestatione seine re-",
+    "lation abstatten möge. Wir zweiffeln",
+    "nicht, es werden E. E. N. W. nebst Herrn",
+    "B(ür)g(er)m(ei)str Koenig invigiliren, daß hierinnen",
+    "nichts verabsäumet werde, und erwarten",
+    "zu dem Ende von dem gantzen Verlauff",
+    "der Sache umbständliche Nachricht auch",
+    "Copiam authenticam Protestationis;",
+    "die Wir übrigens mit hertzlicher Empfehlung",
+    "zu Göttlicher Obhut verharren",
+    "E. E. N. W.",
+    "Marienburg",
+    "den 6ten Decembr(is)",
+    "1740.",
+    "Dienstwilligste",
+    "BürgerMeistere und Rath",
+    "Königl(icher) Stadt Marienburg"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": [
+    "Coram Te, Ministerialis Regni, officioq(ue) tuo",
+    "personaliter comparens N(o)b(i)lis et Sp(ectabi)lis Ma-",
+    "gistratus Regiæ Civitatis Conicensis suo",
+    "reliqvarumq(ue) Civitatum Minorum Terrarum",
+    "Prussiæ nomine, nec non {Sp(ectabi)lium ProConsulum et Con-}",
+    "{sulum Judicis, Scabinorum, ac ~~[...]~~ Contubernij Braxa-}",
+    "(inserantur Nomina Partis Principalis)",
+    "{tor(um) Civitatis Regiæ Tucholiensis}",
+    "animo et intentione qvam solennissime pro-",
+    "testandi in et contra N(o)b(i)les et Sp(ectabi)les",
+    "Isaacum Godofredum Goetke Consilia-",
+    "rium aulicum Regium, Andream ~~Chyst[?]-~~",
+    "{Przutnicki[?]} ~~nicki~~ ac Joannem Gwozdziewski Præ-",
+    "Consules Civitatis Culmensis, idq(ue) in eo",
+    "qvia iidem contra mentem et intentionem",
+    "Decreti Regii Commissarios in causa Ci-",
+    "vitatis Tucholiensis ex Civitatibus ad",
+    "specialem Instantiam Civitatum Minorum",
+    "assignantis ad malam partis unius infor-",
+    "mationem Commissarii denominati cum tamen",
+    "N(o)b(i)lis et Sp(ectabi)lis Goetke extra Civitates earumq(ue)",
+    "Magistratus constitutus sit, N(o)b(i)les et Sp(ectabi)les",
+    "autem PræConsules Culmenses ad corpus",
+    "Civitatum Regiarum non pertineant, non præ-",
+    "habitâ cum N(o)b(i)libus et Sp(ectabi)libus Joanne",
+    "Matthesio, {Joachimo Ernesto} Sande PræConsule",
+    "ac Consule Civitatis {Regiæ} Graudentinensis"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie listu rady Malborka do Chojnic z 6 grudnia 1740: woźny ma wręczyć protestację komisarzom zaraz po ich przybyciu do Tucholi, przed ustanowieniem jurysdykcji; Malbork prosi o relację i uwierzytelniony odpis. Obok początek łacińskiego projektu protestacji magistratu Chojnic i innych mniejszych miast Prus przeciw mianowaniu komisarzami radcy dworu Goetkego oraz dwóch burmistrzów Chełmna. Według protestacji nie należą oni do grona miast królewskich i mianowano ich bez porozumienia z Matthesiusem i Sandem z Grudziądza.",
+ "osoby": [
+  [
+   "Koenig",
+   "König",
+   "burmistrz; według skanów 10 i 14 Tucholi, Chojnice podaje tylko maszynopis archiwum na skanie 19",
+   ""
+  ],
+  [
+   "Isaacum Godofredum Goetke",
+   "Isaac Gottfried Goedtke",
+   "radca dworu królewskiego, komisarz",
+   ""
+  ],
+  [
+   "Przutnicki",
+   "",
+   "burmistrz Chełmna, komisarz, imię Andreas (nazwisko niepewne)",
+   "Chełmno"
+  ],
+  [
+   "Joannem Gwozdziewski",
+   "Joannes Gwozdziewski",
+   "burmistrz, komisarz",
+   "Chełmno"
+  ],
+  [
+   "Joanne\nMatthesio",
+   "Joannes Matthesius",
+   "burmistrz",
+   "Grudziądz"
+  ],
+  [
+   "Joachimo Ernesto} Sande",
+   "Joachimus Ernestus Sande",
+   "rajca",
+   "Grudziądz"
+  ]
+ ],
+ "miejsca": [
+  "Tuchola",
+  "Malbork",
+  "Chojnice",
+  "Chełmno",
+  "Grudziądz"
+ ],
+ "daty": [
+  "1740-12-06"
+ ],
+ "uwagi": "Początek listu (k. 25) jest na skanie 17. Projekt protestacji z k. 27 ciągnie się na skanach 19 i 20. W projekcie są poprawki drugą ręką: dopisano stronę główną (burmistrzów, rajców, sędziego, ławników i cech piwowarów Tucholi), a w puste miejsce imiona Sandego. Nazwisko drugiego burmistrza Chełmna (Andreas) skreślono i poprawiono; oba zapisy są niepewne, poprawione wygląda na „Przutnicki” lub podobnie. To zapewne ten sam burmistrz Chełmna, którego nazwisko na skanie 12 odczytano jako „Prątnicki”. „E. E. N. W.” to skrót tytułu grzecznościowego rady. Przy scalaniu jednostki: formy ujednolicone (König) jak na pozostałych skanach sprawy tucholskiej z 1740 r.; zapis w tekście bez zmian."
+}

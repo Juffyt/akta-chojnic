@@ -1,0 +1,82 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "8",
+   "tekst": [
+    "A(nn)o 1739 : 3 Xb(ris)",
+    "Denen WohlEhrenVesten",
+    "Nahmhafften und Wohlweisen Herren",
+    "Herren Bürgermeisteren [?]",
+    "und Rath Königl: Stadt",
+    "Conitz insonders geehrten",
+    "Herren und nachbahrlich geliebten",
+    "Freunden",
+    "Conitz"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "{1740 Marienb(ur)g}",
+    "Wohl Ehrenveste Nahmhaffte und Wohl=",
+    "weise",
+    "Hochgeehrteste Herren und Nachbahrlich ge=",
+    "liebte Freunde.",
+    "Nachdem wir E. E. N. W. bereits vor",
+    "einiger Zeit benachrichtiget, wasmaaßen die",
+    "anderen Plenipotentirten Städte ein Gremi=",
+    "um verlangen, so haben sich neulich die",
+    "Erbb. von Mewe bey Uns gemeldet, welcher=",
+    "gestalt Sie ex consilio Sr. Excell. des Herrn",
+    "Cron-Groß-Cantzlers entschlossen wären",
+    "Ihren Herrn Capitaneum in assistentz S. [?]",
+    "Städte fördersamst auszuladen. Wenn Wir",
+    "nun die verlangte congregation auf den",
+    "13. Octobr. nach Dirschau auszuschreiben",
+    "vor gutt befunden, E. E. N. W aber inzwischen",
+    "nebst uns leicht erachten können, wie we=",
+    "nig man sine ulteriori rerum gerendarum",
+    "nervo, zumahlen da von der ersten ratha",
+    "nicht über Einhundert f. mehr in",
+    "Cassa"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres listu Malborka do burmistrzów i rady Chojnic z 3 grudnia 1739 r. (list na skanie 6). Po prawej początek następnego listu Malborka do Chojnic, z 28 września 1740 r.: inne miasta pełnomocne żądają zjazdu, a Gniew za radą kanclerza wielkiego koronnego zamierza pozwać swojego starostę. Malbork zwołuje zjazd na 13 października do Tczewa i zauważa, że z pierwszej raty składki zostało w kasie nie więcej niż sto florenów.",
+ "osoby": [
+  [
+   "Herrn",
+   "",
+   "kanclerz wielki koronny, doradził Gniewowi pozew",
+   ""
+  ],
+  [
+   "Herrn Capitaneum",
+   "",
+   "starosta, przeciw któremu występuje Gniew",
+   "Gniew"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork",
+  "Gniew",
+  "Tczew"
+ ],
+ "daty": [
+  "1739-12-03",
+  "1740-09-28",
+  "1740-10-13"
+ ],
+ "uwagi": "Prawa strona kończy się w środku zdania; ciąg dalszy na skanie 9 (karta 10), a zakończenie z datą 28 września 1740 r. na skanie 12 (karta 15), skąd wzięto datę. Ostatni wiersz „Cassa” to kustosz powtórzony na początku następnej strony. Na lewej stronie ślady laku i odciśnięta pieczęć miejska z częściowo czytelnym napisem „[...] CIVITATIS MAR[...]” (Malbork). Pierwszy wiersz prawej strony w klamrach to późniejszy dopisek ołówkiem. Końcówka „Bürgermeisteren” i litera „S.” przed „Städte” niepewne. Słowo „Einhundert” sprawdzone w powiększeniu (nie „Fünfhundert”). Urząd kanclerza zapisano w dwóch wierszach: „des Herrn / Cron-Groß-Cantzlers”. Skrótów grzecznościowych „E. E. N. W.” i „Erbb.” nie rozwinięto."
+}

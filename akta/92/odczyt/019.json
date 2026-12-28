@@ -1,0 +1,96 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski (maszynopis)",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "28",
+   "tekst": [
+    "et [puste miejsce] Boÿ, PræConsule Civitatis",
+    "Derschaviensis tanqvam {Con-}Commissariis de",
+    "tempore, conferentiâ, nec expectata decisio-",
+    "ne Ill(ust)r(issi)mi, Excell(entissi)mi et R(e)v(ere)nd(issi)mi Supremi",
+    "Regni Cancellarii negotium hoc usq(ue) ad",
+    "felicem in Poloniam reditum in suspenso",
+    "manere jubentis, ad extraditionem Innote-",
+    "scentialium et expeditionem Commissionis",
+    "Suæ processerunt. Cùm vero præfatarum",
+    "Civitatum Minorum plurimum intersit, ut",
+    "beneficii ex Clementiâ Regia per demanda-",
+    "tam Commissionem Civilem Sibi præstiti",
+    "integritatem ita conservent, qvo partes hujus",
+    "Officii per personas ex Magistratibus Civi-",
+    "tatensibus ad custodiam Jurium Commu-",
+    "nium, Consvetudinum et Statutorum Civitaten(sium)",
+    "specialis juramenti nexu adstrictas ex",
+    "Intentione Clementissimâ Superiorum admi-",
+    "nistrentur, proinde nomine qvo supra contra",
+    "fundationem Jurisdictionis et totam Com-",
+    "missionem à personis supra scriptis tanqvam",
+    "extra Civitatum Minorum gremium existen-",
+    "tibus expediendam ac alios omnes eorum",
+    "actus, acsi in contumaciam partis for-",
+    "mandos, de jure tamen invalidos, incompetentes"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "29",
+   "tekst": [
+    "List magistratu m.Malbork do m.Chojnice.",
+    "Ponieważ w sprawie protestacji przeciwko komisji ani bur-",
+    "mistrz Chojnic,König,ani p.Rybczynski nie nadesłali swoich",
+    "projektów,Malbork uprasza o pośpieszne załatwienie niniejsze-",
+    "pisma w ten sposób,by wezwać ~~woźnegkoronnego~~ woźnego koronne-",
+    "go i wręczyć mu załączony projekt malborski z ewtl poprawkami",
+    "skreśleniami względnie dodatkami pod warunkiem,by tenże złożył",
+    "projekt w sądzie tucholskim jeszcze przed przybyciem panów",
+    "komisarzy i przed ustaleniem jurysdykcji z podkreśleniem cha-",
+    "rakteru pisma jako protestacji.",
+    "Malbork prosi burmistrza Königa o roztoczenie czujności,",
+    "by w w/w sprawie nie zaniedbano niczego oraz o niezwłoczną",
+    "informację o zakończeniu sprawy tudzież o nadesłanie autentyc{z}-",
+    "nej kopii protestacji.",
+    "Malbork,dnia 6 października 1740 r.",
+    "Burmistrz i rada m.Malborka."
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg łacińskiego projektu protestacji mniejszych miast Prus z 1740: komisarze wydali zawiadomienia i podjęli komisję bez narady z Boyem, burmistrzem Tczewa, i nie czekając na decyzję kanclerza wielkiego koronnego, który kazał wstrzymać sprawę do powrotu do Polski. Miasta chcą, by urząd komisarzy sprawowali zaprzysiężeni członkowie magistratów, i protestują przeciw całej komisji. Obok współczesne polskie streszczenie listu Malborka do Chojnic ze skanów 17-18.",
+ "osoby": [
+  [
+   "Boÿ",
+   "Boy",
+   "burmistrz",
+   "Tczew"
+  ],
+  [
+   "König",
+   "König",
+   "burmistrz; według skanów 10 i 14 Tucholi, Chojnice podaje tylko maszynopis archiwum na skanie 19",
+   ""
+  ],
+  [
+   "Rybczynski",
+   "Rybczynski",
+   "doradca w sprawie protestacji",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Tczew",
+  "Malbork",
+  "Chojnice",
+  "Tuchola"
+ ],
+ "daty": [
+  "1740-12-06"
+ ],
+ "uwagi": "Tekst łaciński zaczyna się i kończy w środku zdania: początek jest na skanie 18 (k. 27), dalszy ciąg na skanie 20 (k. 29). Przed nazwiskiem Boÿ zostawiono puste miejsce na imię. Prawą stronę (k. 29) zasłania współczesny maszynopis archiwum, przepisany tutaj; rękopis spod niego jest na skanie 20. Maszynopis podaje błędną datę 6 października 1740: w oryginale na skanie 18 jest 6 grudnia („6ten Decembr.”). Streszcza też nieściśle: w oryginale protestację trzeba wręczyć po przybyciu komisarzy, przed ustanowieniem jurysdykcji. Przy scalaniu jednostki: formy ujednolicone (König) jak na pozostałych skanach sprawy tucholskiej z 1740 r.; zapis w tekście bez zmian."
+}

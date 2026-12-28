@@ -1,0 +1,110 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "Spectabiles et Consultissimi Domini",
+    "D(omi)ni observandissimi",
+    "Agitowała się Sprawa między J(eg)o M(ością) Panem Kieynig,",
+    "Grekowicz Proconsules et Hank [?] Kossobucki, Kowałski et",
+    "alios Cives Tucholien(ses) w Sądzie J(eg)o K(rólewskiej) M(oś)ci Roku teraznieyszego",
+    "in Januario, w ktorey Sprawie zaszedł był Dekret, Sądu J(eg)o K(rólewskiej) M(ości)",
+    "Commissionis, y Commissarze ex Personis Civitatensibus Minorum",
+    "Civitatum naznaczeni bydz mieli. A że potym ultra Mentem",
+    "Decreti Regij, non Civis, J(eg)o M(oś)c Pan Goedtke pro Commissario",
+    "także J(eg)o M(oś)c Pan Prątnicki, y J(eg)o M(oś)c Pan Gwozdziewski",
+    "ProConsules Culmen(ses) są położeni, ktorym Minores Civitates",
+    "iako to Małbork, Grudziądz Tczew są contrarij, dla tego",
+    "że ante alios Commissarios Minorum Civitatum zechcą so-",
+    "bie locum prætendere /:o co tu te Miasta pisały:/ gdym Li-",
+    "stu kommunikował od Miasta Malborka pisanego do mn[...]",
+    "J(aśnie) W(ielmożnemu) J(ego) M(oś)ci Xiędzu Kanclerzowi W(ielkiemu) K(oronnemu) zdało się",
+    "J(eg)o M(oś)ci Dobrodzieiowi, abym tego Listu Malborskiego",
+    "wprzod kommunikował Sp(ecta)b(i)li Magistratui Culmen(si)",
+    "iakoz dzisieyszą Pocztą kommunikuię, życzę zas",
+    "W. M. Państwu ad interim zatrzymac się, y tey Com-",
+    "missyi nie sprowadzac, poki deklaracyia super præmissis",
+    "nie zaydzie J(aśnie) W(ielmożnego) J(ego) M(ości) X(iędza) Kanclerza W(ielkiego) K(oronnego) alias",
+    "ta Commissyia obstante hac Conditione Minorum Civi-"
+   ]
+  }
+ ],
+ "streszczenie": "Początek odpisu listu z Warszawy z końca 1740 r. do magistratu Tucholi. W styczniu 1740 r. sąd królewski w sporze między burmistrzami Kieynigiem i Grekowiczem a Kossobuckim, Kowałskim i innymi mieszczanami Tucholi zarządził komisję z osób z mniejszych miast. Wbrew dekretowi wyznaczono Goedtkego oraz burmistrzów Chełmna Prątnickiego i Gwozdziewskiego, czemu sprzeciwiają się Malbork, Grudziądz i Tczew. Nadawca radzi nie sprowadzać komisji, dopóki nie wypowie się kanclerz wielki koronny.",
+ "osoby": [
+  [
+   "Kieynig",
+   "König",
+   "burmistrz, strona w sporze przed sądem królewskim",
+   "Tuchola"
+  ],
+  [
+   "Grekowicz",
+   "Grekowicz",
+   "burmistrz, strona w sporze przed sądem królewskim",
+   "Tuchola"
+  ],
+  [
+   "Hank [?]",
+   "",
+   "strona w sporze, zapewne mieszczanin",
+   "Tuchola"
+  ],
+  [
+   "Kossobucki",
+   "Kossobucki",
+   "mieszczanin, strona w sporze",
+   "Tuchola"
+  ],
+  [
+   "Kowałski",
+   "Kowałski",
+   "mieszczanin, strona w sporze",
+   "Tuchola"
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "komisarz wyznaczony do sprawy tucholskiej, nie mieszczanin",
+   ""
+  ],
+  [
+   "Prątnicki",
+   "Prątnicki",
+   "burmistrz, wyznaczony komisarz",
+   "Chełmno"
+  ],
+  [
+   "Gwozdziewski",
+   "Joannes Gwozdziewski",
+   "burmistrz, wyznaczony komisarz",
+   "Chełmno"
+  ],
+  [
+   "Xiędzu Kanclerzowi",
+   "",
+   "kanclerz wielki koronny, duchowny",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Tuchola",
+  "Chełmno",
+  "Malbork",
+  "Grudziądz",
+  "Tczew"
+ ],
+ "daty": [
+  "1740-01",
+  "1740"
+ ],
+ "uwagi": "Lewa strona (karta 10) jest ta sama co na skanie 9 i tam przepisana; tu jej nie powtórzono. Prawa kończy się w środku słowa („Civi-tatum”), dalszy ciąg na skanie 11 (karta 12), bez nazwiska nadawcy. Adresata (magistrat Tucholi) podaje maszynopis archiwum na skanie 9. Data na skanie 11 to „8 [?] 10bris 1740” (dosłownie grudzień), a maszynopis podaje październik; dlatego w polu dat jest tylko rok. Styczeń 1740 to data rozprawy w sądzie królewskim. Słowo „Hank” niepewne: może to być osobne nazwisko albo imię Kossobuckiego. Podział stron sporu nie jest w tekście całkiem jasny. „Kieynig” to zapewne ten sam burmistrz, którego skan 14 nazywa „König”. Imienia Goedtkego tekst nie podaje; może to być Isaac Gottfried Goedtke z Chojnic (skan 11 nazywa go konsyliarzem królewskim). W nazwisku „Kowałski” i w „Małbork” ł jest wyraźnie przekreślone. Kanclerz wielki koronny nie jest nazwany z nazwiska (w 1740 r. był nim biskup Andrzej Stanisław Załuski). Koniec wiersza „do mn[...]” ginie na brzegu karty. Skrót „W. M.” (zwrot do adresatów) zostawiono bez rozwinięcia. Przy scalaniu jednostki: formy ujednolicone (Isaac Gottfried Goedtke, Joannes Gwozdziewski, König) jak na pozostałych skanach sprawy tucholskiej z 1740 r.; zapis w tekście bez zmian."
+}
