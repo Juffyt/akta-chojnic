@@ -1,0 +1,79 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "14",
+   "tekst": [
+    "A(nn)o. 1683. Termino Simonis Judæ habe ich Johan",
+    "Worleman ~~vor~~ die Interes abgegeben 24. fl:",
+    "Termino Simonis Judæ hatt Paul Ertman",
+    "die Interes entrichtet 12 ~~[...]~~ fl. welche ist fol",
+    "gendes tages vnter die H(errn). predieger v. H(errn). Cantores",
+    "v. vnter die Hauß armen auß getheilet. vor",
+    "möge ~~ein~~ beÿ gelegtem Register.",
+    "A(nn)o. 1684. Termino. Simonis Judæ habe ich Johan",
+    "Worleman die Interes ab gegeben. 24. fl.",
+    "Eodem die hatt Paul Ertman die Interes abge„",
+    "ben. 12. fl. Welches ist vnter die H(errn). predieger",
+    "alß {auch} H(errn). Cantores auß getheilet Vor möge beÿ ge„",
+    "legtem Register.",
+    "A(nn)o. 1685. Termino Simonis Judæ habe ich Johan",
+    "Worleman Senior. die Interes abgegeben. 24. fl."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "Selbiegen tages hatt Paul Ertman die Interes ab gegeben",
+    "12. fl. welche Interessen seind vnter die H(errn). prediegerß",
+    "H(errn). Cantores, wie auch vnter die armen auß getheilet. Vor",
+    "möge beÿ gelegtem Register.",
+    "A(nn)o. 1686 Termino Simonis Judæ. habe ich Johan Worleman",
+    "die Interes abgegeben „ „ 24. fl.",
+    "Eodem die hatt Paul Ertman die Interes ab gege",
+    "ben. 12. fl. welche Interessen seind den H(errn). Predie„",
+    "gern v. H(errn). Cantores. v. den armen auß getheilet vor",
+    "möge beÿ gelegtem Register.",
+    "A(nn)o. 1687. Termino Simonis Judæ habe ich Johan Worle„",
+    "man Senior die Interes. ab gegeben „ 24. fl.",
+    "Eodem die hatt Paul Ertman die Interes ab",
+    "gegeben 12. fl. Welche Interessen seind den H(errn).",
+    "Prediegern v. H(errn). Cantores, v. den armen auß getheilet",
+    "Vor möge beÿ gelegtem Register."
+   ]
+  }
+ ],
+ "streszczenie": "Coroczne zapisy odsetek z legatu Simona Petera za lata 1683–1687. Na św. Szymona i Judy Johan Worleman (Senior) wpłaca 24 floreny, a Paul Ertman 12 florenów. Pieniądze rozdzielono między kaznodziejów, kantorów i ubogich według dołączonego rejestru.",
+ "osoby": [
+  [
+   "Johan Worleman",
+   "Johannes Worleman",
+   "prowadzi zapisy legatu, płaci 24 fl odsetek rocznie",
+   "Chojnice"
+  ],
+  [
+   "Paul Ertman",
+   "Paul Ertman",
+   "płaci 12 fl odsetek rocznie",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1683-10-28",
+  "1684-10-28",
+  "1685-10-28",
+  "1686-10-28",
+  "1687-10-28"
+ ],
+ "uwagi": "Termin Simonis Judæ to 28 października; stąd daty dzienne. W zapisie z 1683 r. po liczbie 12 zamazane słowo. Pod zapisem z 1685 r. okrągła pieczątka archiwum, nieczytelna. Znak florena oddano jako „fl”."
+}

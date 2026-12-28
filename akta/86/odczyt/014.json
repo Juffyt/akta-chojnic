@@ -1,0 +1,102 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20",
+   "tekst": [
+    "A(nn)o 1698 Simon Jud ist die Interes Von",
+    "d(en) 600 fl Richtig Vnter H(errn) Prediger Can„",
+    "tores V(nd) Hauß Armen ausgeteilet",
+    "wie forwerts zu sehen",
+    "A(nn)o 99 Simon Jud ist die Interes Von",
+    "d(en) 600 fl richtig Vnter die Haus",
+    "Armen Prediger V(nd) Cantores ausgeteile",
+    "A(nn)o 1700 d(en) Simon Jud ist die Interes[?]",
+    "Von den 600 fl richtig ausgeteilet",
+    "A(nn)o 1701 Simon Jud ist die Interes richtig",
+    "wie Vorwerts zu sehen ausgeteilet",
+    "A(nn)o 702 Simon V(nd) Judæ ist die Interes",
+    "wie Vorwerts zu sehen ausgetheillet",
+    "A(nn)o 703 Simon Jud ist die Interes wie",
+    "Vorwert zu sehen außgeteillet 36 fl",
+    "A(nn)o 1704 ist die Interes wie Vor„",
+    "werts zu sehen Richtig auß geteilet",
+    "36 fl"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "A(nn)o 1705 auff Simon Jud sind die Intrssen",
+    "wegen Seeligen H(errn) Simon Peters Testaments",
+    "richtig auß getheilet fl 36",
+    "A(nn)o 1706 auff Simon Judæ sind die",
+    "Intressen von Seeligen H(errn) Simon Peter Testa„",
+    "ment richtig auß getheilet fl 36",
+    "A(nn)o 1707 auff Simon Judæ sind die Intres„",
+    "sen von Seeligen H(errn) Simon Peter Testa„",
+    "ment richtig auß getheilet",
+    "A(nn)o 1708 auff Simon Judæ sind die Intressen",
+    "Von Seeligen H(errn) Simon Peter Testament",
+    "richtig auß getheilet",
+    "Biß A(nn)o 1709. Termino Simon Jud. {inclusive} sind die",
+    "Interessen von fl 600 welche Seel. H(err).",
+    "Simon Peter ad Pias Causas legiret",
+    "unter die Nothdürfftigen richtig Vertheilet.",
+    "biß A(nn)o 1713. ~~Fest S Jud~~[?]. sind die interessen biß",
+    "Sim. Judæ {1712} richtig vertheilet",
+    "A(nn)o 1714. 15. 16. 17. v. 18. sind die interessen so wol",
+    "wegen der fl 400 so auf d(er) Stadt, als auch wegen",
+    "der fr. Verginin fl 200 Capital richtig außgethei„",
+    "let worden."
+   ]
+  }
+ ],
+ "streszczenie": "Krótkie zapisy z lat 1698–1718, że odsetki od 600 florenów legatu Simona Petera rozdano co roku na św. Szymona i Judy, w latach 1703–1706 podano kwotę 36 florenów. Dostawali je kaznodzieje, kantorzy i ubodzy. Za lata 1714–1718 odsetki szły od 400 florenów zabezpieczonych na mieście i 200 florenów u pani Vergin.",
+ "osoby": [
+  [
+   "Simon Peter",
+   "Simon Peter",
+   "fundator legatu 600 fl na cele dobroczynne, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "fr. Verginin",
+   "Vergin",
+   "pani, dłużniczka 200 fl kapitału legatu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1698-10-28",
+  "1699-10-28",
+  "1700-10-28",
+  "1701-10-28",
+  "1702-10-28",
+  "1703-10-28",
+  "1704",
+  "1705-10-28",
+  "1706-10-28",
+  "1707-10-28",
+  "1708-10-28",
+  "1709-10-28",
+  "1712-10-28",
+  "1713",
+  "1714",
+  "1715",
+  "1716",
+  "1717",
+  "1718"
+ ],
+ "uwagi": "Termin Simonis Judæ to 28 października; stąd daty dzienne. Kilka rąk; zapisy z lat 1701 i 1702 wyblakłe. Lata 99, 702 i 703 pisane skrótem. Przed „Simon” w zapisie z 1699 r. zbędna kreska pióra. W zapisie z 1700 r. końcówka słowa „Interes” niepewna (może „Interen”), a po dacie stoi „d(en)” bez liczby dnia. W zapisie z 1703 r. litera J w „Jud” częściowo wytarta. „Fr. Verginin” to zapewne żona lub wdowa po Peterze Vorginie ze skanu 13. W ciągu lat 1714–1718 liczba 18 jest poprawiana."
+}
