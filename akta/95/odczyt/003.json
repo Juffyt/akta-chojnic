@@ -1,0 +1,41 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "95",
+    "B. Z. P. P. T.",
+    "Cena detaliczna zł 1,50"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Akta m. Chojnic",
+    "Orzeczenie Komisji Królewskiej w sprawie wójtostwa wzgl. sołectwa w Chojnicach",
+    "1600.30.VI — 24.VI.1603",
+    "95"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesna teczka archiwalna jednostki 95: orzeczenie komisji królewskiej w sprawie wójtostwa względnie sołectwa w Chojnicach, 30 czerwca 1600 – 24 czerwca 1603.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1600-06-30",
+  "1603-06-24"
+ ],
+ "uwagi": "Rozłożona teczka: lewa strona to tył okładki, prawa to przód. „Akta m. Chojnic” to pieczątka, tytuł i daty wpisano ręcznie. W prawym dolnym rogu przodu bardzo słabe ślady ołówka, być może liczba, nieczytelne."
+}

@@ -1,0 +1,76 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "95."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "Sigismundus III Dei gratia Rex Poloniæ, Magnus Dux Lithuaniæ,",
+    "Russiæ, Prussiæ, Mazoviæ, Samogitiæ, Livoniæq(ue) etc. nec non Suecor(um), Gottor(um),",
+    "Vandalorumq(ue) hæreditarius R E X.",
+    "Famatis Proconsuli, Consulibus, Advocato et Scabinis, totiq(ue) com(m)unitati Civitatis[?] n(ost)ræ",
+    "Choÿnica ad Capit(anea)tum Sluchowien(sem) spectan(tis), Advocatiæ seu scultetiæ in eadem Civita-",
+    "te ex(iste)ntis possessoribus, seu occupatoribus, alijsq(ue) omnibus, ius et interesse aliquod ad",
+    "eandem se habere prætenden(tibus) quorum nomina et cognomina hic pro expressis habere",
+    "volumus Fidel(ibus) nobis dilectis gr(ati)am n(ost)ram Regiam. Famati Fidel(es) nobis dilecti",
+    "Concessimus ac permisimus Nobili Alberto Jezewski Stipatori n(ost)ro Advocatiam",
+    "seu Scultetiam in Civitate n(ost)ra Choÿnica Capit(anea)tus Sluchowien(sis), de manibus Fidel(itatum)",
+    "V(est)r(arum) eximere, volentesq(ue) ut hoc exemptionis negocium eo celerius suu(m) effectum",
+    "sortiat(ur), illud Com(m)issarijs certis n(ost)ris conficiendum iniunximus. Mandamus i-",
+    "taq(ue) Fidel(itatibus) V(estris) ut cum per eosdem Com(m)issarios n(ost)ros l(itte)ris Innotescen(tiæ) suæ",
+    "vocatæ[?] fuerint, coram eis compareant, ibidemq(ue) de privilegijs ac iuribus suis",
+    "experiantur; illudq(ue) quod ijdem Com(m)issarij n(ost)ri in p(ræ)missis decreverint, observent,",
+    "et teneant. Pro gratia n(ost)ra, al(ite)r no(n) facturi. Dat(um) Warssaviæ die ultima [...]",
+    "Mensis Junij. Anno D(omi)ni. M. D. C(entesimo) Regnor(um) n(ost)rorum Poloniæ XIII°",
+    "Suetiæ vero anno VII°.",
+    "Ad mandatu(m) Sac(ræ) Regiæ",
+    "M(aies)t(a)tis proprium",
+    "Caspar Michalowsky"
+   ]
+  }
+ ],
+ "streszczenie": "Mandat króla Zygmunta III z Warszawy, z ostatniego dnia czerwca 1600 r., do burmistrza, rajców, wójta, ławników i całej gminy Chojnic oraz do posiadaczy tamtejszego wójtostwa. Król pozwolił szlachetnemu Albertowi Jezewskiemu, swemu przybocznemu, przejąć z ich rąk wójtostwo, czyli sołectwo, i zlecił tę sprawę komisarzom. Wezwani mają stawić się przed komisarzami, wykazać swoje przywileje i prawa oraz zastosować się do ich postanowienia.",
+ "osoby": [
+  [
+   "Sigismundus III",
+   "Sigismundus Tertius",
+   "król polski, wystawca mandatu",
+   ""
+  ],
+  [
+   "Alberto Jezewski",
+   "Albertus Jezewski",
+   "szlachcic, przyboczny (stipator) króla, ma przejąć wójtostwo w Chojnicach",
+   ""
+  ],
+  [
+   "Caspar Michalowsky",
+   "Caspar Michalowsky",
+   "podpisał mandat z polecenia króla",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Warszawa"
+ ],
+ "daty": [
+  "1600-06-30"
+ ],
+ "uwagi": "Pismo całe na jednej stronie, z podpisem i śladem okrągłej pieczęci. Dzień zapisany słowami „die ultima Mensis Junij”, czyli 30 czerwca; po „ultima” na zagięciu papieru zatarty ślad, być może tylko kreska wypełniająca wiersz. Koniec pierwszego i drugiego wiersza adresu jest zaplamiony i podklejony; „Civitatis” odczytane głównie z sensu. „vocatæ” ma ozdobny początek, możliwe też „evocatæ”. Końcówki skrótów (np. „Innotescen.”, „spectan.”, „Fidel.”) rozwinięto według składni. W nazwisku Jezewski nad „z” nie widać kropki; maszynopis na skanie 4 podaje „Jeżewski”. Podpis splątany z zakrętasami, litera „w” nadpisana nad wierszem; maszynopis na skanie 4 czyta „Kasper Michałowski”. Na stronie lewej leży odwrócona pusta kartka (maszynopis ze skanu 4)."
+}

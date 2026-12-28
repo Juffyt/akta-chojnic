@@ -1,0 +1,35 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "18",
+   "tekst": [
+    "Commissio S(acrae) R(egiae) M(aies)t(at)is",
+    "ratione quorundam e Senatu",
+    "Conicensi motorum, de A(nn)o 1554.",
+    "Num. 14.",
+    "Testimonium Artificum [?] Comu [?]",
+    "nitatis Chonicen(sis) [?] [...] Anno",
+    "1554. die Febru(arii) 12.",
+    "16[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Odwrot dokumentu z dwiema notami kancelaryjnymi: „Komisja królewska w sprawie niektórych usuniętych z rady Chojnic, z roku 1554, nr 14” oraz starszą, wyblakłą notą o świadectwie (zapewne cechów i pospólstwa) z 12 lutego 1554 r.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1554-02-12"
+ ],
+ "uwagi": "Pierwsze cztery wiersze to późniejszy napis pośrodku karty. Nota „Testimonium...” jest napisana w poprzek przy prawej krawędzi, bardzo wyblakła; pewne są tylko słowo „Testimonium” i data, a „Artificum” i „Comunitatis Chonicen(sis)” to odczyt prawdopodobny. „16[?]” to osobny znak w poprzek karty: po „16” stoi mały znak podobny do „c” lub „o”. Pieczątka Archiwum Państwowego w Bydgoszczy (nr 6). Strona prawa to wewnętrzna strona współczesnej okładki: pieczątka „Jednostka inwentarzowa zawiera 18 [stron], Chojnice 5.04.1974 r.” i formularz „Sprawdzono dnia 27.X.03 r.”; nazwiska i podpisy pracowników archiwum pominięto."
+}
