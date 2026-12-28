@@ -1,0 +1,74 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "Denen WohlEhrenvesten Nahmhafften",
+    "und Wohlweisen Herren",
+    "BürgerMeisteren und Rathe",
+    "Königlicher Stadt Conitz.",
+    "Hochgeehrtesten Herren und Nach-",
+    "bahrlich geliebten Freunden",
+    "in Conitz"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "1740 Marienb(ur)g",
+    "Wohlehrenveste, Nahmhafte und Wohlweise,",
+    "Insonders Hochgeehrte Herren,",
+    "Aus beygeschloßnem Extract der",
+    "mit voriger und heutiger Post von unserm",
+    "in Warschau befindlichen Secretario ein„",
+    "gelaufenen Nachricht werden E. E. N. W.",
+    "zu ersehen belieben, wie es mit der Tauchel„",
+    "schen Commission, nachdem Herr Hoff-Rath",
+    "Goetke und die Herren Culmenses,",
+    "dazu contra mentem Decreti {erwählet} worden,",
+    "auch terminum Commissionis bereits",
+    "angesetzet, gehalten werden solle. So",
+    "wie wir nun nicht unterlassen können,",
+    "E. E. N. W. als der plenipotentirten",
+    "Stadt von Tauchel davon durch gegen„",
+    "wärtigen Expressen zeitige Nachricht zu geben;"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres listu Malborka do burmistrzów i rady Chojnic z 28 września 1740 r. (skan 12), ze śladem pieczęci. Po prawej początek następnego listu Malborka do Chojnic, z 29 listopada 1740 r. (data na skanie 14): Malbork przesyła wyciąg z doniesień swojego sekretarza z Warszawy o komisji tucholskiej, do której wbrew dekretowi wybrano radcę dworu Goetkego i przedstawicieli Chełmna, i zawiadamia o tym Chojnice jako pełnomocnika Tucholi.",
+ "osoby": [
+  [
+   "Goetke",
+   "Isaac Gottfried Goedtke",
+   "radca dworu, wybrany na komisarza w sprawie tucholskiej",
+   "Chojnice"
+  ],
+  [
+   "Secretario",
+   "",
+   "sekretarz Malborka przebywający w Warszawie (według skanu 15 Johann Gottlieb Ringeltauben)",
+   "Malbork"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork",
+  "Warszawa",
+  "Tuchola",
+  "Chełmno"
+ ],
+ "daty": [
+  "1740"
+ ],
+ "uwagi": "Prawa strona to początek listu, dalszy ciąg i data na skanie 14. „1740 Marienbg” u góry to późniejszy dopisek inną ręką. Słowo „erwählet” dopisano nad wierszem ze znakiem wstawienia. Na lewej stronie ślad okrągłej pieczęci, bez czytelnego napisu. Skrótu „E. E. N. W.” nie rozwinięto. Tekst nie podaje imienia Goetkego; utożsamiono go po tytule radcy dworu."
+}

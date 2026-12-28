@@ -1,0 +1,71 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "19",
+   "tekst": [
+    "Extract eines Schreibens H(er)rn Sec(reta)rii Johann",
+    "Gottlieb Ringeltauben sub dato Warschau",
+    "d. 17. Novembr. 1740.",
+    "Die Stadt Culm ist mit der von ihr",
+    "verlangten Information noch nicht beygekom(m)en.",
+    "Der H(er)r Rybczÿnski hat mich also beÿ dem",
+    "attachement, so Er vor die Jura Civitatum",
+    "minor(um) bezeuget, versichert, daß Er in hac",
+    "materia alles præjudicirliche verhüten und",
+    "ab Ill(ustrissi)mo S. R. Cancellario vor dessen Ab„",
+    "reise eine Finale resolution auszubringen",
+    "sich bemühen wolle. Weil ich nun diesen Herrn",
+    "per sponsionem ulterioris gratitudinis",
+    "zu dieser Erklärung disponiret habe, so wird",
+    "derselbe noch wohl mit ein Vier # regaliret",
+    "werden müssen.",
+    "Extract eines mit heutiger Post von ge-",
+    "dachtem H(er)rn Seretario erhaltenen Schreibens",
+    "de data die 24. Novembris. 1740.",
+    "Der Tauchelschen Commissions-Affaire",
+    "wegen habe gleich ietzo mit dem H(er)rn Rÿb„",
+    "czÿnski wieder gesprochen. Die Stadt Culm"
+   ]
+  }
+ ],
+ "streszczenie": "Wyciągi z dwóch listów sekretarza Malborka Johanna Gottlieba Ringeltaubena z Warszawy, załączone do listu Malborka z 29 listopada 1740 r. (skany 13 i 14). List z 17 listopada: Chełmno nie przysłało jeszcze żądanej informacji. Rybczynski obiecał bronić praw mniejszych miast i uzyskać od kanclerza ostateczne rozstrzygnięcie przed jego wyjazdem, za co trzeba będzie dać mu około czterech dukatów. List z 24 listopada: początek relacji o ponownej rozmowie z Rybczynskim w sprawie komisji tucholskiej.",
+ "osoby": [
+  [
+   "Johann\nGottlieb Ringeltauben",
+   "Joannes Gottlieb Ringeltauben",
+   "sekretarz miasta, autor listów z Warszawy",
+   "Malbork"
+  ],
+  [
+   "Rybczÿnski",
+   "Rybczynski",
+   "rozmówca Ringeltaubena w sprawie komisji tucholskiej, ma dostęp do kanclerza",
+   "Warszawa"
+  ],
+  [
+   "Cancellario",
+   "",
+   "kanclerz, nienazwany",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Warszawa",
+  "Chełmno",
+  "Tuchola"
+ ],
+ "daty": [
+  "1740-11-17",
+  "1740-11-24"
+ ],
+ "uwagi": "Lewa strona (karta 18) to ta sama strona co na skanie 14, tu częściowo zasłonięta odwróconą kartką maszynopisową, której pismo przebija; nie przepisano jej ponownie. Drugi wyciąg urywa się w środku zdania, dalszy ciąg na skanie 16 (karta 20). Znak „#” po słowie „Vier” to oznaczenie dukatów. „Seretario”: tak w rękopisie, zamiast „Secretario”. W 1726 r. w Warszawie występuje Sebastian Rybczynski (jednostka 74, skan 37), ale nie ma pewności, że to ta sama osoba."
+}

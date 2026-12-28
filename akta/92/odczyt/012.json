@@ -1,0 +1,86 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "14",
+   "tekst": [
+    "Goedtke, iako y J. Panom Prątnickiemu, y Gwozdziewsk[...]",
+    "mu ProConsulibus Culmensibus, nie zycze Innotescenc[...]",
+    "podpisywac, poki rezolucya J W J M. X Kanclerz[...]",
+    "W. Kor. nie zaydzie. Co przy oddaniu winney Obs[...]",
+    "wancyi wyrazywszy, zostaię.",
+    "d 8 10bris 1740.",
+    "z Warszawy.",
+    "W M. Panow zyczliwym",
+    "niskim Sługą."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "37",
+    "von Ihnen einsenden lassen, und auf",
+    "den letzteren Fall /welches wir vor gar",
+    "billig halten/ solche zu einem Beÿtrage",
+    "zu den erforderlichen Reise[?]-Kosten di„",
+    "sponiren wollen. Die wir im übrigen",
+    "in Erwartung baldiger Antwort unter",
+    "hertzlicher Empfehlung zu Göttlicher Obhutt",
+    "beharren",
+    "E. E. N. W.",
+    "Marienburg.",
+    "d. 28. Septembr.",
+    "1740.",
+    "Dienstwilligste",
+    "BürgerMeistere und Rath",
+    "Königlicher Stadt Marienburg."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej zakończenie odpisu listu z Warszawy z końca 1740 r. do magistratu Chełmna (początek na skanie 11): Goedtke oraz burmistrzowie Chełmna Prątnicki i Gwozdziewski nie powinni podpisywać obwieszczenia komisji, dopóki nie rozstrzygnie kanclerz wielki koronny. Po prawej zakończenie listu burmistrzów i rady Malborka do rady Chojnic z 28 września 1740 r. w sprawie zgromadzenia mniejszych miast: pełnomocnictwa i składka na koszty wysłania posłów.",
+ "osoby": [
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "radca królewski, wyznaczony na komisarza w sprawie tucholskiej",
+   "Chojnice"
+  ],
+  [
+   "Prątnickiemu",
+   "Prątnicki",
+   "burmistrz, komisarz w sprawie tucholskiej",
+   "Chełmno"
+  ],
+  [
+   "Gwozdziewsk[...]",
+   "Gwozdziewski",
+   "burmistrz, komisarz w sprawie tucholskiej",
+   "Chełmno"
+  ],
+  [
+   "Kanclerz[...]",
+   "",
+   "kanclerz wielki koronny (duchowny), nienazwany",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chełmno",
+  "Warszawa",
+  "Malbork"
+ ],
+ "daty": [
+  "1740",
+  "1740-09-28"
+ ],
+ "uwagi": "Obie strony zawierają tylko zakończenia: lewa jest dalszym ciągiem skanu 11, prawa kończy list ze skanu 9 (karta 10, na dole kustosz „von I...”). Brzeg lewej strony wchodzi w oprawę, końcówki wierszy są niewidoczne; nazwisko Gwozdziewski uzupełniono według skanu 10. Data „8 10bris 1740” dosłownie znaczy 8 grudnia, ale cyfra dnia jest niewyraźna, a współczesna kartka archiwum (skan 9) podaje październik; za wcześniejszą datą przemawia też to, że już 17 listopada 1740 r. wspomniano o informacji żądanej od Chełmna (skan 15). Dlatego w polu dat jest tylko rok. Data listu z Malborka to wyraźnie 28 września (kartka archiwum na skanie 9 podaje 20 września). W słowie „Reise” pierwsza litera jest nietypowa. „37” to starszy numer ołówkiem. Na prawej stronie przebija adres z odwrotu, przepisany na skanie 13. Kanclerz wielki koronny nie jest nazwany z nazwiska (w 1740 r. był nim Andrzej Stanisław Załuski). Skrótu „E. E. N. W.” nie rozwinięto (grzecznościowy zwrot do rady)."
+}

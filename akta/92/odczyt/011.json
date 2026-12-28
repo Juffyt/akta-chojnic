@@ -1,0 +1,80 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "12",
+   "tekst": [
+    "tatum effectuari nie będzie mogła. Ile Słyszę ze Min[...]",
+    "Civitates contra eosdem Commissarios protestari miały[...]",
+    "przy oddaniu winney Obserwancyi wyraziwszy zostaię",
+    "d 8[?] 10bris 1740",
+    "z Warszawy",
+    "W. M. Panow zyczliwym",
+    "niskim Sługą"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "Spectabiles et Consultissimi Domini",
+    "Domini Observandissimi",
+    "Gdy się tu Sprawa inter Concives Miasta J(eg)o K(rólewskiej) Mci Tuchol[...]",
+    "agitowała mense Januario Roku teraznieyszego y stanął",
+    "Dekret Commissionis, aby pro Commissarijs ex Civitatensibus",
+    "Personis Minorum Civitatum byli podani a potym non Civi-",
+    "tatensis Persona J(ego) Mc. P(an) Goedtke Consyliarz J(eg)o K(rólewskiej) Mci, et",
+    "Consules e Gremio Sp(ecta)b(i)lis Mag(istra)tus Culmens(is) W. M. Panow,",
+    "w tym Dekrecie są położeni, tedy dowiedziawszy się o tym",
+    "Minores Civitates Terrarum Prussiæ, nayprzod Malborg,",
+    "pisały do mnie List, ktorego kopią posyłam W. M. Panom,",
+    "y gdy on czytałem J. W. J(ego) Mci X. Kanclerzowi W. K",
+    "zdało się J(eg)o Mci Dobrodzieiowi, abym ten List kom-",
+    "munikował W. M. Panstwu, y mogł miec informacyą",
+    "od W. M. Państwa, iezeli to tak iest, iako Miasto",
+    "Malborg pisze, ktorą informacyą raczcie WC. Panowie",
+    "albo mnie, albo J W. J(ego) Mci X. Kanclerzowi W Kor.",
+    "raczcie dać, Pisali takze do mnie, y Miasto Grudziądz",
+    "y Miasto Tczew, Wszem[?] ze J W J M. X Kanclerz",
+    "W. K tak Juribus Miasta Chełmna iako et Juribus",
+    "Minorum Civitatum nie będzie chciał præjudicare, et",
+    "Decretum latum manutenere. Interim tak J Panu"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej zakończenie odpisu listu z Warszawy z końca 1740 r. do magistratu Tucholi (początek na skanie 10): mniejsze miasta mają protestować przeciw komisarzom wyznaczonym w sprawie tucholskiej. Po prawej początek podobnego listu do magistratu Chełmna: w styczniu 1740 r. zapadł dekret o komisji w sporze mieszczan Tucholi. Na komisarzy, zamiast osób z mniejszych miast, wyznaczono radcę królewskiego Goedtkego i burmistrzów Chełmna, na co skarżą się Malbork, Grudziądz i Tczew, a kanclerz prosi Chełmno o wyjaśnienie.",
+ "osoby": [
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "radca królewski, wyznaczony na komisarza w sprawie tucholskiej",
+   "Chojnice"
+  ],
+  [
+   "Kanclerzowi",
+   "",
+   "kanclerz wielki koronny (duchowny), nienazwany",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Warszawa",
+  "Tuchola",
+  "Chełmno",
+  "Malbork",
+  "Grudziądz",
+  "Tczew"
+ ],
+ "daty": [
+  "1740"
+ ],
+ "uwagi": "Lewa strona to koniec listu ze skanu 10, prawa urywa się w środku zdania, dalszy ciąg na skanie 12. Brzeg lewej strony wchodzi w oprawę, końcówki wierszy 1 i 2 są niewidoczne. Data „8 10bris 1740” dosłownie znaczy 8 grudnia, ale cyfra dnia jest niewyraźna, a współczesna kartka archiwum (skan 9) podaje październik; za wcześniejszą datą przemawia też to, że już 17 listopada 1740 r. wspomniano o informacji żądanej od Chełmna (skan 15). Dlatego w polu dat jest tylko rok. Odpisy nie mają podpisu; nadawca działa przy kanclerzu w Warszawie (być może Rybczynski ze skanu 15, tekst tego nie potwierdza). Adresatów ustalono z treści i z kartki archiwum na skanie 9. „WC. Panowie”: tak w rękopisie, w innych miejscach „W. M.”. „Wszem” niepewne, z sensu może „wiem”. Kanclerz wielki koronny nie jest nazwany z nazwiska (w 1740 r. był nim Andrzej Stanisław Załuski). Tekst nie podaje imienia Goedtkego; utożsamiono go po tytule radcy królewskiego."
+}
