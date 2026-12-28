@@ -1,0 +1,187 @@
+{
+ "skan": 133,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "259",
+   "tekst": [
+    "gestand(en) ist Merten terzloff vndt hat vffentlich",
+    "bekant vndt außgesagt wy ehr paul braniken",
+    "ein gerbe haus zwissen buliken [?] vndt hans",
+    "Schultzen gelegen vorkofft hat welchs ehr Im",
+    "zu gutten danck vndt voller genuge betzaldt",
+    "hat danckt Im dorhalben mit hant vndt mu(n)dt",
+    "gutter betzalung vndt sagt hirmit zu gemeldten",
+    "paul braniken vmb solch gerbe haus nich",
+    "anzusprechen In vndt mit keine(m) recht Geistlich",
+    "noch wertlich Och mit keine(m) betrugk szo Men",
+    "schen list erdencken kunde Getreulich vndt",
+    "vngeferlich Actum anno et die vt supra",
+    "{Hans Koiat Vrban luder}",
+    "Anno 1542 den x decembr(is) vor eine(m) Ersame(n)",
+    "Rodt der Stadt Chonitz gestand(en) ist vrban luder",
+    "vndt hat bekant vndt ausgesagt wy das ehr",
+    "Hans Koiat eine(n) garten zwissen vrban ludern",
+    "vndt Mathias scholtzen vffem ta(m)me gelegen vor",
+    "kofft hat den ehr Im zu gutten dancke vndt",
+    "voller genuge entricht vndt betzaldt hat danckt",
+    "Im dorhalben gutter betzalung vndt sagt hirmit",
+    "mit hant vndt Munt zu gedochten Koiat vmb",
+    "Solchen garten nicht anzusprechen In vndt mit",
+    "keine(m) recht gestlich noch wertlich Och mit kein[...]",
+    "betrugk szo menschen list erdencken konde getre[...]",
+    "lich vndt vngeferl(ich) Actu(m) anno et die vt sup(ra)",
+    "{paul egge}",
+    "paul egge ist gestand(en) vor eine(m) Erbaren Rodt",
+    "vndt sein Recht szo ehr vff hans koppen"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "260",
+   "tekst": [
+    "zuhaben vormeint von wegen ausstendiges erbe",
+    "geldes vndt hat dasselbe gantz frei queit los",
+    "vndt Ledig gegebenn(n) dieser gestaldt szo es",
+    "seine stiffkynder nochmals mane(n) wolden sal In",
+    "dasselbe seinet halben vngehindert sein etc [?]",
+    "Actu(m) Sontag quasimo(do)geniti des xliij Jor(es)",
+    "dy Su(m)ma des anspruchs ist xix mrgk",
+    "{Casper Sabin Hans koppe}",
+    "Anno 1543 Am Sontag palmaru(m) vor eine(m) Ersa",
+    "me(n) Rodt der Stadt Chonitz gestand(en) ist Hans koppe",
+    "vndt hat vffentlich bekant vndt außgesagt das ehr Casp(er)",
+    "Sabinen das haus zwisschen Hans Schentken [?] vndt",
+    "{Mühlgaß[...]}",
+    "paul Ludewiges heusern (In der Moelgassen) gelegen",
+    "vorkofft hat welchs haus Im gena(n)ter Sabin zu gutte[...]",
+    "danck vndt voller genuge entricht vndt betzaldt hat danckt",
+    "Im dorhalben gutter betzalung vndt hat ~~[...]~~ mit",
+    "hant vndt Mundt zugesagt gena(n)ten Sabin Noch",
+    "dy seine(n) vmb solch haus nicht {verner} anzusprechen In",
+    "vndt mit keine(m) recht Geistlich noch wertlich Och",
+    "mit keine(m) betrugk szo menschen list erdencken konde",
+    "Getreulich vndt vngeferlich Actu(m) anno et die vt sup[...]",
+    "{Merten Therzloff peter Lubenau}",
+    "Anno 1543 am Sontag misericordias d(omi)ni vor eine(m)",
+    "Ersame(n) Rodt der Stadt Chonitz gestand(en) ist Merten",
+    "Therzlaff vndt hat vffentlich bekandt vndt aussge",
+    "sagt das ehr peter Lubenawen eine(n) garten Nest",
+    "der Luderschen vndt Lenken [?] gelegen vorkofft",
+    "hat den ehr Im zu gutten danck vndi voller",
+    "genge entricht vndt bekant hatt danckt Im"
+   ]
+  }
+ ],
+ "streszczenie": "Pięć wpisów z lat 1542–1543. Merten Therzlaff sprzedał Paulowi Branike garbarnię, a Vrban Luder Hansowi Köyathowi ogród na grobli. Paul Egge zrzeka się roszczenia do Hansa Koppego o 19 grzywien zaległych pieniędzy spadkowych. Hans Koppe sprzedał Casparowi Sabynnowi dom przy ulicy Młyńskiej, a Therzlaff Peterowi Lubenawowi ogród.",
+ "osoby": [
+  [
+   "Merten terzloff",
+   "Merten Therzlaff",
+   "sprzedający garbarnię i ogród",
+   "Chojnice"
+  ],
+  [
+   "paul braniken",
+   "Paul Branike",
+   "kupujący garbarnię",
+   "Chojnice"
+  ],
+  [
+   "buliken [?]",
+   "",
+   "sąsiad garbarni",
+   "Chojnice"
+  ],
+  [
+   "vndt hans",
+   "Hans Scholtze",
+   "sąsiad garbarni (nazwisko „Schultzen” w następnym wierszu)",
+   "Chojnice"
+  ],
+  [
+   "vrban luder",
+   "Vrban Luder",
+   "sprzedający ogród na grobli",
+   "Chojnice"
+  ],
+  [
+   "Hans Koiat",
+   "Hans Köyath",
+   "kupujący ogród na grobli",
+   "Chojnice"
+  ],
+  [
+   "Mathias scholtzen",
+   "Mathias Schultz",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "paul egge",
+   "Paul Egge",
+   "zrzeka się roszczenia spadkowego",
+   "Chojnice"
+  ],
+  [
+   "Hans koppe",
+   "Hans Koppe",
+   "sprzedający dom, wcześniej dłużnik Paula Egge",
+   "Chojnice"
+  ],
+  [
+   "Casper Sabin",
+   "Caspar Sabynn",
+   "kupujący dom przy ulicy Młyńskiej",
+   "Chojnice"
+  ],
+  [
+   "Hans Schentken [?]",
+   "",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "paul Ludewiges",
+   "Pawel Ludwich",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "peter Lubenau",
+   "Peter Lubenaw",
+   "kupujący ogród",
+   "Chojnice"
+  ],
+  [
+   "Luderschen",
+   "",
+   "sąsiadka ogrodu, żona lub wdowa Ludera",
+   "Chojnice"
+  ],
+  [
+   "Lenken [?]",
+   "",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1542-11-30",
+  "1542-12-10",
+  "1543-04-01",
+  "1543-03-18",
+  "1543-04-08"
+ ],
+ "uwagi": "Na kartach są też starsze numery: ołówkiem 258 i 259, skreślone 261, atramentem 68. Daty z niedziel przeliczono według Wielkanocy 25 marca 1543: palmarum 18 marca, quasimodogeniti 1 kwietnia, misericordias domini 8 kwietnia; pisarz wpisał je nie po kolei. Dopisek „Mühlgaß…” na marginesie jest późniejszą ręką. W ostatnim wierszu pisarz napisał „genge” i „bekant”, zapewne zamiast „genuge” i „betzaldt”. Niepewne: buliken, Schentken, Lenken. Ostatni wpis przechodzi na skan 134."
+}

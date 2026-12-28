@@ -1,0 +1,185 @@
+{
+ "skan": 132,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "257",
+   "tekst": [
+    "{Tzomas [?] vndt valten thyme}",
+    "Anno 15 xlij den 29 octobr(is) vor eine(m) Ersame(n) Rodt",
+    "der Stadt Chonitz gestanden sein Thomas vndt",
+    "valten thyme vor sich vnd In elicher vormu(n)dtschafft",
+    "valpurg(is) Irer Schwester vndt haben bekant vndt",
+    "außgesagt dassy eine(m) Erbaren Rodt der Stadt Chonitz",
+    "haben ein haus Hinder Gerger Reniken am eck",
+    "belegenn(n) vorkofft ~~haben~~ dassy Im vff ein mohel",
+    "vorgenugt bezaldt vndt entricht haben wy sy be-",
+    "kanthen vndt verner zugesagt eine(m) erbaren Rodt . ~~[...]~~",
+    "~~[...]~~ Nicht anzusprechen In vndt mit keine(m) Recht",
+    "Gestlich noch wertlich Och mit keine(m) betrugk szo",
+    "menschen list erdencken konde getreulich vndt vnge-",
+    "ferlich Actu(m) anno et die vt supra",
+    "{walpurg(is) geldt}",
+    "{hat Greger Judas}",
+    "{als jx mrgk entffa [?]}",
+    "{hangenn(n)}",
+    "{Mathes theche Hans}",
+    "{Scheppeler}",
+    "Anno 1542 den 2[...] Nouembr(is) vor eine(m)",
+    "Ersame(n) Rodt der Stadt Chonitz kome(n) vndt",
+    "erschyne(n) ist Hans Scheppeler In ehelicher vormu(n)dt",
+    "schafft Elizabet seines ehelichen weibes vndt hat",
+    "bekant vndt vffentlich außgesagt demnoch Im Ma-",
+    "thes theche Eelizabeten seine(m) eheweibe xxv m(a)rgk gem[...]",
+    "ner preusscher muntze xx gr(oschen) vor eine mrgk gerec",
+    "hent Ires veterlichen Rechtens schuldigk hat",
+    "~~ehr [...]~~ gena(n)ter her Mathes theche gena(n)ter Eliza",
+    "bet seiner stifftochter gutten willen vndt fleis",
+    "angesehen vndt hat Ihr zu den eben gemeldtenn(n)",
+    "xxv mrgken xv mrgk geschenck vndt zugegebenn(n)",
+    "alzo das ehr Im xl mrgk zu guttem Danck vor",
+    "{mit sampt dem}",
+    "{garten vor der}",
+    "{Monche ffphorte}",
+    "{gelegen}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "258",
+   "tekst": [
+    "genuget vndt bezaldt hat wy ehr eben bekanthe",
+    "danckt Im dorhalben gutter betzalung mit hant",
+    "vndt mu(n)dt vndt sagt hirmit zu gena(n)ten her Mathes",
+    "thechen vmb genant(es) seins {weibes} veterlich recht nicht anzu",
+    "sprechen In vndt mit keine(m) recht Geistlich noch",
+    "wertlich Och mit keine(m) betrugk so menschen list",
+    "erdencken konde getreulich vndt vngeferlich Actu(m)",
+    "Anno et die vt supra",
+    "{Simon thengel merten}",
+    "{Schutthe}",
+    "Anno 1542 den 27 Nouembr(is) vor eine(m) Ersame(n)",
+    "Rodt der Stadt Chonitz gestand(en) ist der erbthsame [?]",
+    "Merten Schutze vndt hat bekant vndt außgesagt",
+    "wy das ehr Simon thengeln eine(n) garten Nest",
+    "Lenar [?] dem Stadtknecht vndt dem gessen [?] Szo man",
+    "vff {dy} Zelle [?] gehet am ecke gelegenn(n) {vorkofft hat} ~~[...]~~ welchen gartenn(n)",
+    "ehr Im zu guttem danck vnde genuge betzaldt vndt",
+    "entricht hat danckt Im dorhalben gutter betzalung",
+    "{gedengk [?]} vndt hat mit hant vndt mu(n)dt zugesagt genanten",
+    "Simo(n) thengel vmb Solchen garthen nicht anzusprechen",
+    "In vndt mit keine(m) recht geistlich noch wertlich Och",
+    "mit keine(m) betrugk ~~Geistlich~~ szo menschen list erden-",
+    "ken konde Getreulich vndt vngeferlich",
+    "{Pawel Branike}",
+    "{Merten therzlaff}",
+    "Anno 1542 am tage andreis des heiligen zwel",
+    "ffbothen vor eine(m) Ersame(n) Rodt der Stadt Choni[...]"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy wpisy z jesieni 1542 r. i początek czwartego. Thomas i Valentin Thyme, także w imieniu siostry Walpurgi, sprzedali Radzie dom na rogu za Gregerem Reynicke. Hans Schepeler w imieniu żony Elizabet kwituje jej ojczyma Mathesa Theche z 40 grzywien: 25 należnych po ojcu i 15 podarowanych. Merten Schutze sprzedał Simonowi Tengelowi ogród na rogu.",
+ "osoby": [
+  [
+   "Tzomas",
+   "",
+   "sprzedający dom Radzie (Thomas Thyme, zapis w nagłówku)",
+   "Chojnice"
+  ],
+  [
+   "Thomas",
+   "Thomas Thyme",
+   "sprzedający dom Radzie",
+   "Chojnice"
+  ],
+  [
+   "valten thyme",
+   "Valentin Thyme",
+   "sprzedający dom Radzie",
+   "Chojnice"
+  ],
+  [
+   "valpurg(is)",
+   "",
+   "siostra braci Thyme",
+   "Chojnice"
+  ],
+  [
+   "Gerger Reniken",
+   "Greger Reynicke",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Greger Judas",
+   "Greger Judas",
+   "odebrał pieniądze Walpurgi",
+   "Chojnice"
+  ],
+  [
+   "Hans Scheppeler",
+   "Hans Schepeler",
+   "kwituje w imieniu żony",
+   "Chojnice"
+  ],
+  [
+   "Elizabet",
+   "",
+   "żona Hansa Schepelera, pasierbica Mathesa Theche",
+   "Chojnice"
+  ],
+  [
+   "Mathes theche",
+   "Mathes Theche",
+   "ojczym Elizabet, wypłaca jej część po ojcu",
+   "Chojnice"
+  ],
+  [
+   "Merten Schutze",
+   "Merten Schutze",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "Simon thengel",
+   "Simon Tengel",
+   "kupujący ogród",
+   "Chojnice"
+  ],
+  [
+   "Lenar [?] dem Stadtknecht",
+   "",
+   "pachołek miejski, sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Pawel Branike",
+   "Paul Branike",
+   "strona wpisu (nagłówek)",
+   "Chojnice"
+  ],
+  [
+   "Merten therzlaff",
+   "Merten Therzlaff",
+   "strona wpisu (nagłówek)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1542-10-29",
+  "1542-11",
+  "1542-11-27",
+  "1542-11-30"
+ ],
+ "uwagi": "Na kartach są też starsze numery: ołówkiem 256 i 257, skreślone 259, atramentem 67. Dopisek „walpurg(is) geldt…” stoi na marginesie pierwszego wpisu, a „mit sampt dem garten…” na marginesie drugiego, ze znakiem wstawienia. Dzień listopada w drugim wpisie jest zamazany. Niepewne: Lenar, gessen (zapewne uliczka), Zelle, gedengk, entffa. Ostatni wpis przechodzi na skan 133."
+}

@@ -1,0 +1,226 @@
+{
+ "skan": 134,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "261",
+   "tekst": [
+    "dorwegen zutter betzalung vnde hat hirmit handt",
+    "vnde mu(n)de zugesagt vmb gemeldten peter Lubena[...]",
+    "noch dy seine(n) verner nicht anzusprechen In vndt",
+    "mit keine(m) {recht} Gestlich noch wertlich Och mit kein[...]",
+    "betrug szo menschen List erdencken kondt Getre[...]",
+    "lich vndt vngeferlich Actu(m) anno et die vt",
+    "Supra",
+    "{Nickel fentzke Jacob thonn[...]}",
+    "It(em) Anno 1543 am Sontag Jubilate Nickel",
+    "fentzke vndt hat vffentlich bekant das ehr",
+    "des ~~das~~ vorsichtigen Jacob thonnemans Schadlo[...]",
+    "borge ist von wegen seines Sones Georgen",
+    "fentzke des koffes halben szo sein son zu",
+    "dantzke gethan dy szal ist Im xliij Jor x",
+    "vndt vffs xliiij v. vndt vff xlv Jor v[...] [?]",
+    "alzo bas dy xx g(ulden) [?] gegeuld(en) [?] vndt betzaldt",
+    "werd(en) getreulich vndt vngeferlich",
+    "{Lorentz becker Merten}",
+    "{Schumacher}",
+    "Anno M vᶜ xliij am Sontag Jubilate",
+    "vor eine(m) Ersame(n) Rodt der Stadt Chonitz gestand(en)",
+    "ist Merten Schumacher vndt hat vffentlich be",
+    "kant vndt außgesagt das ehr Lorentz becker",
+    "eine(n) gartenn In der Monche gasse zwissen",
+    "Lobelings vndt der ald(en) martinischin gelegen",
+    "vorkofft den ehr Im zu gutten danck vnd[...]",
+    "voller genuge entricht betzaldt hat danck Im",
+    "dorhalben gutter betzalung vndt hat mit hant",
+    "vndt mu(n)dt zugesagt genanten Lorentz becker",
+    "~~noch~~ dy seine(n) noch sein erben verner nicht"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "262",
+   "tekst": [
+    "anzusprechen In vndt mit keine(m) recht gestlich noch",
+    "wertlich och mit keine(m) betrug szo menschen List erden",
+    "ken konde Getreulich vndt vngeferlich",
+    "{Greger Judas hat xxxxvij [?] mrc}",
+    "{entpfhang(en) belangent Anna(m) Georgen}",
+    "{Grischen thochter van Margarethe(n)}",
+    "{Luderschen}",
+    "Anno 1543 Am Sontag Cantate vor Einen",
+    "Ersamen Rodt der Stadt Chonitz kome(n) vndt",
+    "erschyne(n) ist der Ersame wolweise Greger Judas",
+    "burgermester do dy Ersame(n) vndt vorsichtigen Cristoff",
+    "renike sein kompan ~~vndt~~ paul mosolff Jungk",
+    "ster burgermester peter Loseman ~~kemerer~~ vndt",
+    "Georgen witte kemerer Thomas Gerker Mat(es)",
+    "theche vndt benedict Schepler Rodtleute wore(n) vndt",
+    "demenoch vff deme haus szo Mathes Schultz der",
+    "Thogensame(n) frau Luderschen George Luders den",
+    "got selige Nochgelossene(n) wittfraue(n) ~~ein Haus~~ zwissen",
+    "gena(n)ten frau Luderschin vndt Matzken rochen [?] gelegen",
+    "dy Thogentsame Junckfraw Anna Georgen",
+    "Grisschen den got Selige Nochgelossene thochter",
+    "xlvj mrgk zuheben hat welche xlvj mrgk",
+    "gena(n)ter her Greger Judas burgermester als",
+    "ein frunt vndt vormunder zu seine(n) handen ent",
+    "pfhangen hat hat der halben gena(n)ter frau",
+    "Luderschen In Name(n) vndt macht gena(n)ter Junckfrau",
+    "Anne vor Solche xlvj m(a)r(c) vor alle anzspruche zu"
+   ]
+  }
+ ],
+ "streszczenie": "Wpisy z kwietnia 1543 r. Nickel Fenczke ręczy Jacobowi Tonnemanowi za syna Jorgena, który kupił towar w Gdańsku; dług 20 jest rozłożony na trzy lata. Merten Schumacher sprzedał Lorentzowi Beckerowi ogród przy ulicy Mnichów (Monche gasse). Burmistrz Greger Judas jako opiekun Anny, córki zmarłego Jorgena Grisse, odebrał dla niej 46 grzywien zapisanych na domu wdowy Luderowej.",
+ "osoby": [
+  [
+   "peter Lubena",
+   "Peter Lubenaw",
+   "kupujący ogród",
+   "Chojnice"
+  ],
+  [
+   "Nickel fentzke",
+   "Nickel Fenczke",
+   "poręczyciel za syna",
+   "Chojnice"
+  ],
+  [
+   "Jacob thonnemans",
+   "Jacob Tonneman",
+   "wierzyciel, któremu dano porękę",
+   "Chojnice"
+  ],
+  [
+   "Sones Georgen",
+   "Jorgen Fenczky",
+   "syn Nickela, dłużnik (nazwisko „fentzke” w następnym wierszu)",
+   "Chojnice"
+  ],
+  [
+   "Merten Schumacher",
+   "Merten Schumacher",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "Lorentz becker",
+   "Lorentz Becker",
+   "kupujący ogród",
+   "Chojnice"
+  ],
+  [
+   "Lobelings",
+   "",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "ald(en) martinischin",
+   "",
+   "sąsiadka ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Greger Judas",
+   "Greger Judas",
+   "burmistrz, opiekun Anny Grisse",
+   "Chojnice"
+  ],
+  [
+   "dy Ersame(n) vndt vorsichtigen Cristoff",
+   "Cristoff Reynicke",
+   "burmistrz, kompan (nazwisko „renike” w następnym wierszu)",
+   "Chojnice"
+  ],
+  [
+   "paul mosolff",
+   "Pawel Musolf",
+   "najmłodszy burmistrz",
+   "Chojnice"
+  ],
+  [
+   "peter Loseman",
+   "Peter Loseman",
+   "obecny w Radzie (słowo „kemerer” skreślone)",
+   "Chojnice"
+  ],
+  [
+   "Georgen witte",
+   "Jorge Witte",
+   "podkomorzy (kemerer)",
+   "Chojnice"
+  ],
+  [
+   "Thomas Gerker",
+   "Thomas Gericke",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Mat(es)",
+   "Mathes Theche",
+   "rajca (nazwisko „theche” w następnym wierszu)",
+   "Chojnice"
+  ],
+  [
+   "benedict Schepler",
+   "Benedict Schepeler",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Mathes Schultz",
+   "Mathes Scholtz",
+   "wymieniony przy domu Luderowej",
+   "Chojnice"
+  ],
+  [
+   "Margarethe(n)",
+   "",
+   "wdowa po Jorge Luderze, płaci należność Anny",
+   "Chojnice"
+  ],
+  [
+   "George Luders",
+   "Jorge Luder",
+   "zmarły mąż Margarethy",
+   "Chojnice"
+  ],
+  [
+   "Matzken rochen [?]",
+   "",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Junckfraw Anna",
+   "",
+   "córka zmarłego Jorgena Grisse",
+   "Chojnice"
+  ],
+  [
+   "Anna(m) Georgen",
+   "Jorgen Grisse",
+   "zmarły ojciec Anny (nazwisko „Grischen” w następnym wierszu)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1543-04-08",
+  "1543-04-15",
+  "1543-04-22"
+ ],
+ "uwagi": "Na kartach są też starsze numery: ołówkiem 260 i 261, skreślone 263, atramentem 69. Daty z niedziel przeliczono: Jubilate 15 kwietnia, Cantate 22 kwietnia 1543. W nagłówku kwota wygląda na xxxxvij, a w tekście trzy razy stoi wyraźnie xlvj (46). Ostatnia rata Fenczkego jest wyblakła; 10, 5 i 5 daje 20, więc zapewne też 5. Znak waluty przy xx niepewny. „zutter” to zapewne pomyłka pisarza zamiast „gutter”. Niepewne też nazwisko rochen. Ostatni wpis przechodzi na skan 135."
+}

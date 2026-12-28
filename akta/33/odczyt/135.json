@@ -1,0 +1,197 @@
+{
+ "skan": 135,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "263",
+   "tekst": [
+    "gut gesagt danck beneben gena(n)ter Luderschin",
+    "gutter betzalung In Name(n) gena(n)te(r) Junckfraue(n)",
+    "das ehr vor sich Noch gena(n)te Junckfrau Noch dy",
+    "dy Iren gemeldte frau Luderschen noch",
+    "Ire erben verner Nicht ansprechen wollen Noch",
+    "Sollen Nu vndt zu ewigen getzeiten Noch",
+    "mit keine(m) Recht gestlich noch wertlich och",
+    "mit keyne(m) betrug Szo menschen List erdencken",
+    "konde Getreulich vndt vngeferlich actu(m) Anno",
+    "et die vt supra",
+    "{Hans Nachtegal Hans Roischildt}",
+    "{Thomas Stormer George witte}",
+    "Anno M vᶜ xliij Am Sontag voce(m) Jocunditat(is)",
+    "vor eine(m) Ersamen Rodt der Stadt Chonitz gestanden",
+    "sein Hans Nachtigal hans Roischeldt vndt",
+    "Thomas stormer vndt haben vffentlich bekant vndt",
+    "außgesagt das In der Ersame weise George witt[...]",
+    "das haus zwissen Casp(er) burszen vndt Simo(n) Herm[...] [?]",
+    "gelegen vndt von der alden Radisschen Irer weibe[...]",
+    "mutter gekofft zu guttem danck vndt voller ge",
+    "nuge entricht vndt betzaldt hat dancken dorhalbe(n)",
+    "gena(n)tem Georgen witte voller vndt genugsamer",
+    "betzalung haben hirmit mit hant vndt mundt",
+    "zugesagt {vndt gelobt} bemeldten Georgen witten Noch sein[...]",
+    "erben vmb solch haus verner nicht anzusprechen",
+    "In vndt mit keine(m) recht Gestlich noch wertlich",
+    "Och mit keinen betrug Szo menschen List"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "264",
+   "tekst": [
+    "erdencken konde Getreulich vndt vngeferlich Actum",
+    "Anno et die vt supra",
+    "{paul Mosolff Thomas Lindau}",
+    "{Greger Renicke}",
+    "Anno M vᶜ xliij am Sontag Jocunditat(is) seint",
+    "vor eine(m) Ersame(n) Rodt der Stadt Chonitz gestanden sein",
+    "der Ersame paul Mosolff vndt Thomas Lindau",
+    "als vormunder der Nochgelossenen kynder peter koppels [?]",
+    "Vndt haben vffentlich bekant vndt ausgesagt das der",
+    "vorsichtige Greger renicke das haus Nest ~~[...]~~ {peter}",
+    "{klettenn(n)} ~~wolffsbergk~~ am eck belegen szo seins weibes vater",
+    "peter mantaw von Georgen keppen gekofft Ihn",
+    "In genanter vormundtschafft zu guttem danck vndt",
+    "voller genuge entricht vndt betzaldt hat danckenn",
+    "Im dorhalben In genanter vormu(n)dtschafft voller",
+    "vndt genugsamer betzalung haben hirmit mit hant",
+    "vndt ~~vndt~~ Mundt zugesagt genanten Greger reniken",
+    "noch seine erben verner vmb solch haus nicht anzuspreche(n)",
+    "Nu vndt zu ewigen getzeiten In vndt mit keinem",
+    "recht Geistlich noch wertlich Och mit keine(m) betrug",
+    "Szo menschen list erdencken konde Getreulich vndt",
+    "vngeferlich Actu(m) anno et die vt supra",
+    "{Baltzer vite dominick denemarck}",
+    "Anno M vᶜ xliij am tage philippi vnde Jacobj",
+    "vor eine(m) Ersamen Rodt der Stadt Chonitz der vor",
+    "sichtige dominick denemarck gestand(en) ist vndt"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie pokwitowania dla wdowy Luderowej i dwa wpisy z 29 kwietnia 1543 r. Trzej zięciowie starej Radischowej kwitują Jorge Wittego z zapłaty za dom kupiony od niej. Opiekunowie dzieci Petera Koppela kwitują Gregera Reynicke z zapłaty za narożny dom, który teść Reynickego, Peter Mantey, kupił od Jorgena Keppe. Na końcu zaczyna się wpis Dominicka Denemarcka i Baltzera Vitzego.",
+ "osoby": [
+  [
+   "Luderschin",
+   "",
+   "wdowa po Jorge Luderze, płacąca",
+   "Chojnice"
+  ],
+  [
+   "Hans Nachtegal",
+   "Hans Nachtegal",
+   "zięć Radischowej, kwituje z zapłaty za dom",
+   "Chojnice"
+  ],
+  [
+   "Hans Roischildt",
+   "Hans Roischildt",
+   "zięć Radischowej, kwituje z zapłaty za dom",
+   "Chojnice"
+  ],
+  [
+   "Thomas Stormer",
+   "Thomas Stormer",
+   "zięć Radischowej, kwituje z zapłaty za dom",
+   "Chojnice"
+  ],
+  [
+   "Georgen witte",
+   "Jorge Witte",
+   "kupujący dom",
+   "Chojnice"
+  ],
+  [
+   "Casp(er) burszen",
+   "Caspar Bursze",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Simo(n) Herm[...] [?]",
+   "",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "alden Radisschen",
+   "",
+   "sprzedająca dom, teściowa trzech kwitujących",
+   "Chojnice"
+  ],
+  [
+   "paul Mosolff",
+   "Pawel Musolf",
+   "opiekun dzieci Petera Koppela",
+   "Chojnice"
+  ],
+  [
+   "Thomas Lindau",
+   "Thomas Lindow",
+   "opiekun dzieci Petera Koppela",
+   "Chojnice"
+  ],
+  [
+   "peter koppels [?]",
+   "",
+   "zmarły ojciec dzieci pod opieką",
+   "Chojnice"
+  ],
+  [
+   "Greger renicke",
+   "Greger Reynicke",
+   "płacący za narożny dom",
+   "Chojnice"
+  ],
+  [
+   "{peter}",
+   "Peter Klatte",
+   "sąsiad domu (nazwisko „klettenn” w następnym wierszu)",
+   "Chojnice"
+  ],
+  [
+   "wolffsbergk",
+   "Adam Wolffsbergk",
+   "skreślony jako sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "peter mantaw",
+   "Peter Mantey",
+   "teść Gregera Reynicke, kupił dom",
+   "Chojnice"
+  ],
+  [
+   "Georgen keppen",
+   "Jorgen Keppe",
+   "dawny sprzedawca domu",
+   "Chojnice"
+  ],
+  [
+   "Baltzer vite",
+   "Baltzer Vitze",
+   "strona wpisu (nagłówek)",
+   "Chojnice"
+  ],
+  [
+   "dominick denemarck",
+   "Dominick Denemarck",
+   "staje przed Radą",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1543-04-22",
+  "1543-04-29",
+  "1543-05-01"
+ ],
+ "uwagi": "Na kartach są też starsze numery: ołówkiem 262 i 263, skreślone 265, atramentem 70. Niedziela Vocem Jocunditatis to 29 kwietnia, a dzień Filipa i Jakuba 1 maja 1543. Skreślone imię przed „wolffsbergk” wygląda na „adam”. Niepewne: koppels, Simon Herm… (ucięte brzegiem). Ostatni wpis przechodzi na skan 136."
+}
