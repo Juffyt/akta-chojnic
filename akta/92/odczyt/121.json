@@ -1,0 +1,107 @@
+{
+ "skan": 121,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "175",
+   "tekst": [
+    "Knuthowi Honorarium Jego, y Szulca, qva Scabino et Notario Spor„",
+    "tulas zaplacą. Plura Coram Interea Solita Veneratione Zostaie WWM[...]",
+    "Panu Zyczliwym y Kochanÿm Bratem. Piotr Kczewski S. S. mppria",
+    "Starogardie Die Nona Septembris Anno Millesimo Septingentesimo-",
+    "Qvadragesimo Septimo. Reproductum Coram Nobis Commissarijs in Com[?]",
+    "missoriali Anno Millesimo Septingentesimo Qvadragesimo Octavo",
+    "Die Vigesima Tertia Mensis Septembris. Melchior Stolinski Chorą(ży):",
+    "Chełmin(ski): Commissarius JKMosci mppria, Kazimerz Bystram",
+    "Sądowÿ Tczewski Komisarz JKMC. mppria, Jacob Wyczechowski",
+    "Sądowy Tczewski Komisarz JKMCi mppria, Jerzy Kalkstein",
+    "Pisarz Ziemski Malborski Komisarz JKMCi mppra. Originalia",
+    "vero Suprafatarum Literarum Isidem qvi Supra Offerens post",
+    "Ingrossationem in Acta præsentia ad se recepit et de receptis qvi",
+    "tavit p. p. [?]. Qvod testantur Judex et Scabini S(ac)ræ R(eg)iæ M(ajesta)tis Civit(a)tis",
+    "Skarszevien(sis): In majorem rei fidem Judicij p(ræ)sentis Sigillum præ„",
+    "sentibus est Subappressum. Actum ut Supra",
+    "P. C. Haasemann",
+    "p. t. Judex mppria.",
+    "(L S)",
+    "Ex Actis Civil(ibus): Scabinal(ibus):",
+    "Skarszevien(sibus) extradidit",
+    "Joannes Christ: John N(ota)ri(us) Jurat(us)",
+    "mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie odpisu dwóch listów starosty starogardzkiego Piotra Kczewskiego (początek na skanie 119): starosta każe zapłacić honorarium Knuthowi i należność Szulcowi, ławnikowi i notariuszowi; list dany w Starogardzie 9 września 1747 r. Dalej poświadczenie, że list okazano 23 września 1748 r. komisarzom królewskim (Stolinski, Bystram, Wyczechowski, Kalkstein). Na końcu poświadczenie sądu i ławy miasta Skarszewy o wpisaniu listów do akt i zwrocie oryginałów, z podpisami sędziego Haasemanna i notariusza Johna.",
+ "osoby": [
+  [
+   "Knuthowi",
+   "Joannes Knuth",
+   "rajca i notariusz miasta, odbiorca honorarium",
+   "Starogard Gdański"
+  ],
+  [
+   "Szulca",
+   "Szulc",
+   "ławnik i notariusz",
+   "Starogard Gdański"
+  ],
+  [
+   "Piotr Kczewski",
+   "Petrus Kczewski",
+   "starosta starogardzki, nadawca listu",
+   "Starogard Gdański"
+  ],
+  [
+   "Melchior Stolinski",
+   "Melchior Stolinski",
+   "chorąży chełmiński, komisarz królewski",
+   ""
+  ],
+  [
+   "Kazimerz Bystram",
+   "Kazimierz Bystram",
+   "sądowy ziemski tczewski, komisarz królewski",
+   ""
+  ],
+  [
+   "Jacob Wyczechowski",
+   "Jacobus Wyczechowski",
+   "sądowy ziemski tczewski, komisarz królewski",
+   ""
+  ],
+  [
+   "Jerzy Kalkstein",
+   "Georgius Kalkstein",
+   "pisarz ziemski malborski, komisarz królewski",
+   ""
+  ],
+  [
+   "P. C. Haasemann",
+   "P. C. Haasemann",
+   "urzędujący sędzia",
+   "Skarszewy"
+  ],
+  [
+   "Joannes Christ: John",
+   "Joannes Christ. John",
+   "notariusz przysięgły",
+   "Skarszewy"
+  ]
+ ],
+ "miejsca": [
+  "Starogard Gdański",
+  "Skarszewy"
+ ],
+ "daty": [
+  "1747-09-09",
+  "1748-09-23"
+ ],
+ "uwagi": "Lewa strona to k. 174, ta sama co na skanie 120, gdzie widać ją w całości; tu jej środek zasłania odwrócona maszynopisowa kartka archiwum (tekst prześwituje w odbiciu; ta sama kartka leży na skanie 120 na k. 175), więc strony nie przepisano. Tekst k. 175 zaczyna się w środku zdania, początek na skanach 119 i 120. „Actum ut supra” odnosi się do daty z k. 173 (skan 119): 27 września 1748 r. Końce niektórych wierszy przycięte: po „WWM” brak liter (zapewne „WWMCi”), w „Com[missoriali]” ostatnia litera ucięta. Dwa jednakowe znaki skrótu po „qvitavit” odczytano jako „p. p.” niepewnie. „S. S.” to zapewne starosta starogardzki. Nad „z” w „Kczewski” i innych słowach pisarz stawia kropkę bez różnicy znaczenia. Imię Knutha i formy łacińskie według k. 169, 173 i 174 (skany 115, 119, 120). Szulc może być tożsamy z rajcą Christophorusem Szulcem ze skanu 115, ale tekst imienia nie podaje. Jacob to na k. 174 „Jacobus”, Jerzy to „Georgius”, Kazimerz to „Kazimierz”. (L S) oznacza miejsce pieczęci. Podpis notariusza przechodzi w zakrętas."
+}
