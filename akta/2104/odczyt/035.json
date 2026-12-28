@@ -1,0 +1,60 @@
+{
+ "skan": 35,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "33",
+   "tekst": [
+    "ille pepercit fatalis, numerosa Civium hocce incendium perpessorum, et qvos ipsi alent do-",
+    "mesticorum suorum multitudine prorsus sunt repletæ, ut nullus jamjam locus detur vacuus.",
+    "Habetur etiam Constitutio qvædam Regni de A(nn)o 1658, cujus copiam exhibemus, mediante qva",
+    "totus et integer Capitaneatus ab omnibus stationibus hospitijs & transitibus est exemptus.",
+    "Nos autem DEUM Optimum Maximum suppliciter veneramur, ut Celsitudini",
+    "Suæ prosperrima & pacata tempora in diebus suis concedat: gratiæ, qvod superest, peren-",
+    "ni atq(ue) constanti Suæ Celsitudinis submissione profundissima nos commendamus.",
+    "Dab(antur) Conicij, die 28. Novembris, Anno 1733.",
+    "Celsitudinis Suæ,",
+    "Principis, Capitaneæ et Dominæ gratiosissimæ,",
+    "humillimi servi,",
+    "PræConsules et Consules",
+    "Regiæ Civitatis Conicensis."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie listu burmistrzów i rady Chojnic do księżnej starościny z 28 listopada 1733 r. Ocalałe domy są pełne pogorzelców i ich domowników, więc na kwatery dla wojska nie ma miejsca. Rada powołuje się na konstytucję z 1658 r., która zwalnia całe starostwo od stacji, kwater i przemarszów, i przesyła jej odpis.",
+ "osoby": [
+  [
+   "Principis, Capitaneæ et Dominæ gratiosissimæ",
+   "",
+   "adresatka, księżna, starościna",
+   ""
+  ],
+  [
+   "PræConsules",
+   "",
+   "burmistrzowie, nadawcy listu (bez nazwisk)",
+   "Chojnice"
+  ],
+  [
+   "et Consules",
+   "",
+   "rajcy, nadawcy listu (bez nazwisk)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1658",
+  "1733-11-28"
+ ],
+ "uwagi": "Ciąg dalszy i zakończenie listu ze skanu 34; strona adresowa na skanie 36. Wspomnianego odpisu konstytucji z 1658 r. na tym skanie nie ma. Podpis zbiorowy, bez nazwisk. Końcówka „domesticorum” poprawiana. Zaciek u góry. Z prawej widać pusty brzeg sąsiedniej karty."
+}

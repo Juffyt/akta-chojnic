@@ -1,0 +1,63 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "32",
+   "tekst": [
+    "{AR, dz. V}",
+    "Celsissima Princeps et Domina,",
+    "Domina et Capitanea gratiosissima.",
+    "Humillimas Celsitudini Suæ persolvimus gratias pro beni-",
+    "gnissima Deputatorum nostrorum admissione nupera, lignorumqve",
+    "reædificationi domuum servientium appromissione. Mandato",
+    "autem Suæ Celsitudinis hac in parte satisfacientes, recensionem",
+    "tam ipsarum domuum qvam arearum sepibus circumdatarum, qvæ igne",
+    "sunt combustæ, transmittimus, obseqventissime insimul rogantes, dignetur",
+    "Celsitudo Sua eam lignorum repartitionem instituere, ut qvilibet Civium",
+    "juxta proportionem suarum ædium de ijs participare qveat.",
+    "Qvoniam de cætero constat nobis ex rumore non adeo incerto, de appropin-",
+    "qvante qvodam exercitu, hospitia sua militaria in Capitaneatu Człuchovi-",
+    "ensi qværente, Celsitudinem Suam proinde humillime rogamus, velit",
+    "pro avertendo milite a dicto Capitaneatu et hac Civitate omnem et principalem",
+    "curam adhibere, siqvidem domus atq(ue) mansiones in eadem Civitate, qvibus ignis"
+   ]
+  }
+ ],
+ "streszczenie": "Burmistrzowie i rada Chojnic dziękują księżnej starościnie za przyjęcie delegatów miasta i obietnicę drewna na odbudowę (list z 28 listopada 1733 r.). Przesyłają żądany spis spalonych domów i ogrodzonych placów i proszą o podział drewna stosownie do wielkości domów. Słysząc o wojsku szukającym kwater w starostwie człuchowskim, proszą o odwrócenie go od starostwa i miasta.",
+ "osoby": [
+  [
+   "Celsissima Princeps",
+   "",
+   "adresatka, księżna",
+   ""
+  ],
+  [
+   "Capitanea gratiosissima",
+   "",
+   "adresatka, starościna człuchowska",
+   ""
+  ],
+  [
+   "Deputatorum nostrorum",
+   "",
+   "delegaci miasta, przyjęci niedawno przez księżną (bez nazwisk)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1733-11-28"
+ ],
+ "uwagi": "Początek listu; dokończenie z datą i podpisem na skanie 35, strona adresowa na skanie 36 (tam nazwisko adresatki: Anna Radziwiłłowa). Data ze skanu 35. „Celsissima Princeps” i „Capitanea” to ta sama osoba. Wspomnianego spisu spalonych domów na tym skanie nie ma. Pożar opisuje list na skanach 31–32. Cyfra działu na pieczątce archiwum słabo odbita. Zacieki u góry i u dołu, plama na słowie „hac”."
+}

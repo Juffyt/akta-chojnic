@@ -1,0 +1,56 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "30",
+   "tekst": [
+    "Beneficia illa tam insignia non solum Suæ Celsitudini, sed illustribus qvoqve posteris",
+    "Excelsæ Domus DEUM O(ptimum) M(aximum) certo certius magno cumulo remuneraturum confi-",
+    "dimus et spondemus. De cætero prosperam integerrimamq(ue) fortunam Celsitudini Suæ",
+    "devotissime apprecati, profundissimam subjectionem nostram testamur. Dab(antur) Conicij,",
+    "die 5. Novembris, Anno 1733.",
+    "Celsitudinis Suæ,",
+    "Principis ac Dominæ nostræ gratiosissimæ,",
+    "humillimi servi,",
+    "PræConsules et Consules",
+    "Regiæ Civitatis Conicensis."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie listu burmistrzów i rady Chojnic do księżnej starościny z 5 listopada 1733 r. w sprawie pożaru miasta. Rada zapewnia, że Bóg wynagrodzi dobrodziejstwa księżnej i jej potomkom, i kończy życzeniami pomyślności.",
+ "osoby": [
+  [
+   "Principis ac Dominæ nostræ gratiosissimæ",
+   "",
+   "adresatka, księżna",
+   ""
+  ],
+  [
+   "PræConsules",
+   "",
+   "burmistrzowie, nadawcy listu (bez nazwisk)",
+   "Chojnice"
+  ],
+  [
+   "et Consules",
+   "",
+   "rajcy, nadawcy listu (bez nazwisk)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1733-11-05"
+ ],
+ "uwagi": "Ciąg dalszy i zakończenie listu ze skanu 31; strona adresowa na skanie 33. Podpis zbiorowy, bez nazwisk. Okrągła ciemna plama z dwoma nacięciami w dolnej połowie karty to zapewne ślad po pieczęci, bez widocznego rysunku i legendy. Po słowie „Consules” gruba kreska. Z prawej widać pusty brzeg sąsiedniej karty."
+}
