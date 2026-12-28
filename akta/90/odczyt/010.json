@@ -1,0 +1,57 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "12",
+   "tekst": [
+    "Adryan Kitnowski",
+    "Surrogator Człuchowski",
+    "Wiadomo czynię Jz tę Elekcią iako y PP",
+    "Electow w niey specifikowanych według",
+    "Prawa Chełminskie(g)o y dawnych zwyczaiow",
+    "te(g)o mieysca obranych, imieniem JO Xc[...]",
+    "Msci Pana Woiewody Wilinskie(g)o tute-",
+    "czne(g)o (et)c(etera) (et)c(etera) [?] Starosty Pana Nasze(g)o, à",
+    "władza Vrzędu me(g)o approbuię rati-",
+    "fikuię confirmuię, y aby ich za obra-",
+    "nych legittime znano, szanowano słu-",
+    "chano miec chcę y imieniem Xcia Jm[...]",
+    "nakazuię pod Winami przeciwko Nie-",
+    "posłusznym w Prawie opisanymi",
+    "W Człuchowie d(ie) 22 Marty A(nn)o 1668",
+    "AKitno{ws}ki",
+    "mp(ria)"
+   ]
+  }
+ ],
+ "streszczenie": "Adryan Kitnowski, surogator człuchowski, w imieniu starosty człuchowskiego, wojewody wileńskiego, zatwierdza wybór władz Chojnic z 1668 r. (lista na skanie 9) i każe uznawać wybranych. Dano w Człuchowie 22 marca 1668 r., z podpisem i pieczęcią.",
+ "osoby": [
+  [
+   "Adryan Kitnowski",
+   "Adryan Kitnowski",
+   "surogator człuchowski, zatwierdził wybór",
+   "Człuchów"
+  ],
+  [
+   "Woiewody Wilinskie(g)o",
+   "",
+   "książę, wojewoda wileński, starosta człuchowski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1668-03-22"
+ ],
+ "uwagi": "Zatwierdzenie napisane na odwrocie listy wybranych ze skanu 9. Końce wierszy giną w oprawie; po „JO” zapewne „Xcia”, po „Xcia” zapewne „Jmci”. Dwa jednakowe znaki przed „Starosty” odczytano jako skrót „etc. etc.”, niepewnie. Starosta nie jest wymieniony z nazwiska. W podpisie litery „ws” dopisane nad wierszem. Pod podpisem czarna pieczęć lakowa. Skrót „-o” z kółkiem rozwinięto jako „-(g)o”. Strona prawa (karta 13) pusta."
+}

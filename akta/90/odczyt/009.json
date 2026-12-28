@@ -1,0 +1,120 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "10",
+   "tekst": [
+    "Confirmatio Electionis Senatus Coni-",
+    "censis facta a Celsi(ssi)ma Pr(inci)pe Radzi-",
+    "wiłłowna, pro A(nn)o 1664.",
+    "Num. 87."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "{1668}",
+    "Im Nahmen der Heiligen Unzertrenten",
+    "Drei-Einigkeit, ist dieses Jahr, alß Anno",
+    "1668 die Kühr gehalten, vermöge unser",
+    "Gerechtigkeit. Dominica Esto mihi. Undt",
+    "Zum Regierenden Herren BurgerMeister",
+    "erwehlet worden.",
+    "Hr. Andreas Klatte.",
+    "zu seinen H(errn) Collegen.",
+    "H(err) Daniel Bucholtz.",
+    "zu Stadt Cämerern",
+    "H(err) Georg Bursch.",
+    "H(err) Daniel Feldt.",
+    "zu Rahtß Herren",
+    "H(err) M. Christoph. Hopp.",
+    "H(err) Joh[...] Worleman.",
+    "H(err) Martin Kolß.",
+    "H(err) Matthis Wilcke.",
+    "Zum Richterlichem Ambte",
+    "aber.",
+    "Herr. Lorentz Worleman."
+   ]
+  }
+ ],
+ "streszczenie": "Strona lewa: notatka na odwrocie zatwierdzenia z 1664 r. przez księżnę Radziwiłłównę. Strona prawa: wybory w Chojnicach w niedzielę Esto mihi 1668 r.: burmistrz urzędujący Andreas Klatte, jego kolega Daniel Bucholtz, kamlarze Georg Bursch i Daniel Feldt, rajcy Christoph Hoppius, Johannes Worleman, Martin Kolß i Matthis Wilcken, sędzia Lorentz Worleman. Zatwierdzenie jest na skanie 10.",
+ "osoby": [
+  [
+   "Radzi-\nwiłłowna",
+   "Johanna Katarzyna Radziwiłowna Leszczinska",
+   "księżna, starościna człuchowska, zatwierdziła wybór w 1664 r.",
+   ""
+  ],
+  [
+   "Andreas Klatte",
+   "Andreas Klatte",
+   "burmistrz urzędujący, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Daniel Bucholtz",
+   "Daniel Bucholtz",
+   "burmistrz, kolega urzędującego, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Georg Bursch",
+   "Georg Bursch",
+   "kamlarz miejski, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Daniel Feldt",
+   "Daniel Feldt",
+   "kamlarz miejski, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Christoph. Hopp",
+   "Christoph Hoppius",
+   "rajca, magister, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Joh[...] Worleman",
+   "Johannes Worleman",
+   "rajca, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Martin Kolß",
+   "Martin Kolß",
+   "rajca, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Matthis Wilcke",
+   "Matthis Wilcken",
+   "rajca, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Worleman",
+   "Lorentz Worleman",
+   "sędzia, wybrany",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1664",
+  "1668-02-12"
+ ],
+ "uwagi": "Strona lewa to odwrocie pisma ze skanów 7 i 8. Data dzienna obliczona: niedziela Esto mihi w 1668 r. przypadała 12 lutego (Wielkanoc 1 kwietnia, kalendarz gregoriański); w tekście jest tylko nazwa niedzieli. Czarna plama (przebija pieczęć lakowa ze skanu 10) zasłania część imienia „Christoph” i koniec imienia „Joh[ann]”; oba uzupełnia lista z 1664 r. (skan 7). Skrót tytułu przed nazwiskami oddano jako „H(err)”. W „Pr(inci)pe” rozwinięcie skrótu domyślne. W „seinen” możliwe też „seinem”. Formy Hoppius, Johannes Worleman i Wilcken według skanów 11 i 13. Rok 1668 u góry to dopisek ołówkiem."
+}

@@ -1,0 +1,128 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "Confirma(ti)o Electionis",
+    "Magistratus Choniczen(sis)",
+    "A(nn)o 1629.",
+    "ubi tertius PræConsul electus et confirmatus.",
+    "Num. 54."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "{1664}",
+    "Im Nahmen der Hochgelobten Heiligen",
+    "undt Vnzertrenneten Dreyfaltigkeit.",
+    "Hatt im Jahr nach Christi unsers Heylandes",
+    "Geburth 1664 den 20 Monatstagk February,",
+    "Ein Ehrenfester Raht Königlicher Stadt Conitz,",
+    "nach alter gewohnheit, Inhalt ihrer undt der Klei-",
+    "nen Städte deß Landeß Preüßen, habenden Privi-",
+    "legien undt Freyheiten, Die Election gehalten, undt",
+    "nach Einhelliger ümb votirung, auff Künfftige zeit,",
+    "zum Præsidirenden H(er)rn Burgermeister Eligiret,",
+    "undt erwehlet.",
+    "{suk.} Herren Andreas Klatten",
+    "{suk} Herren Daniel Bucholtz zu deßen Collegen",
+    "Zum Stadt Cämmerern",
+    "{suk.} Herren Georg Burschen",
+    "{kramarz [?]} H(er)rn Daniel Feldt",
+    "Zum Rathß Herren",
+    "{profes} Herren Christoff Hoppen Ph. M:",
+    "{suk} Herren Johann Worleman {38}",
+    "{H(er)r Merten Kolß}",
+    "Herren Mathiam Wilcken {39}",
+    "Zum Richterlichen Ampte aber",
+    "{suk.} Herren Johann Bucholtz.",
+    "Demühtigst bittende, Ihre Fürstliche Gnaden, die Fraw",
+    "unter Cantzlerin, alß dieseß Orteß Häuptmanin wol-",
+    "le gnädigst geruhen, undt diese ihre haltende Election",
+    "mit dero eigenen Handt zu Confirmiren undt zubestätigen"
+   ]
+  }
+ ],
+ "streszczenie": "Strona lewa: notatka na odwrocie zatwierdzenia z 1629 r. (wybrano wtedy i zatwierdzono trzeciego burmistrza). Strona prawa: rada Chojnic odbyła 20 lutego 1664 r. wybory: burmistrz prezydujący Andreas Klatte i jego kolega Daniel Bucholtz, kamlarze Georg Bursch i Daniel Feldt, rajcy Christoph Hoppius, Johannes Worleman, Martin Kolß i Matthis Wilcken, sędzia Johann Bucholtz. Rada prosi o zatwierdzenie podkanclerzynę, starościnę człuchowską; jej zatwierdzenie jest na skanie 8.",
+ "osoby": [
+  [
+   "Andreas Klatten",
+   "Andreas Klatte",
+   "burmistrz prezydujący, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Daniel Bucholtz",
+   "Daniel Bucholtz",
+   "burmistrz, kolega prezydującego, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Georg Burschen",
+   "Georg Bursch",
+   "kamlarz miejski, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Daniel Feldt",
+   "Daniel Feldt",
+   "kamlarz miejski, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Christoff Hoppen",
+   "Christoph Hoppius",
+   "rajca, magister filozofii, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Johann Worleman",
+   "Johannes Worleman",
+   "rajca, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Merten Kolß",
+   "Martin Kolß",
+   "rajca, wybrany (dopisany nad wierszem)",
+   "Chojnice"
+  ],
+  [
+   "Mathiam Wilcken",
+   "Matthis Wilcken",
+   "rajca, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Johann Bucholtz",
+   "Johann Bucholtz",
+   "sędzia, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Fraw\nunter Cantzlerin",
+   "",
+   "podkanclerzyna, starościna człuchowska, proszona o zatwierdzenie",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1629",
+  "1664-02-20"
+ ],
+ "uwagi": "Strona lewa to odwrocie pisma z 1629 r. (skan 6); kart 4 i 5 na skanach nie widać. Wiersz „ubi tertius…” i numer dopisane inną ręką. Pismo z 1664 r. kończy się bez kropki i podpisu, ciąg dalszy (zatwierdzenie) na odwrocie, skan 8. Rok 1664, wyrazy na lewym marginesie („suk.”, „kramarz”, „profes”, zapewne zawody: sukiennik, kramarz, profesor) i liczby 38, 39 to późniejsze dopiski ołówkiem. „H(er)r Merten Kolß” wpisany drobno między wierszami i zachodzi na sąsiednie słowa; nazwisko potwierdza lista z 1668 r. (skan 9). Końcówka słowa „Præsidirenden” poprawiana i zamazana. Formy Klatte i Bursch według mianownika na skanie 9; Hoppius, Johannes Worleman i Wilcken według form przyjętych na skanach 11 i 13."
+}
