@@ -1,0 +1,200 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "der gottseeligen Stiffterin dieses legati ad pias causas, die von dem ober-",
+    "wehnten Capital fallende Zinsen fernerhin möchten von dem Schuldener",
+    "ordentlich beÿgetrieben, und richtig vertheilet, wie auch in dieses Buch ein-",
+    "getragen und verzeichnet werden.",
+    "Das Capital von 100 f stehet a 6 f per cento auf des E. Joann",
+    "Friederich Felsch Wohnhause am Marckte verschrieben. Vid.",
+    "Acta Consularia, so sich von a. 1716. anheben, pag. 144.",
+    "Curatores) HHr: Johann George Everbek.",
+    "HHr: Splitgarb.",
+    "A(nn)o 1766. d(en) 25t(en) Martÿ ist dieses Testament von E. E. Raht re:",
+    "vidiret, richtig befunden und die H(erren) H(erren) Curatores H(err) Joh. George Ewer:",
+    "beck und H(err) Chr(isto)ph Splittgarbe bestättiget worden.",
+    "A(nn)o 1770 d(en) 13ten Martÿ sind zu Executorib(us) dieses Legati Tit:",
+    "Herr Johann Laurentius Goede RahtsV(er)W(an)dter und Herr Johann",
+    "George Lesse GerichtsV(er)W(an)dter von E W Edlen Raht constitu:",
+    "iret worden."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "A(nn)o 1747. d. 17. Jan:",
+    "Sind die Zinsen gegenüberstehenden Capitals für A(nn)o. 1742. 43.",
+    "44. 45. 46 also für 5. Jahr nach beliebter Einrichtung",
+    "folgender maaßen vertheilet worden.",
+    "Denen HHr. Predigern | f. 15 | –",
+    "Denen H(erren) Rector: & Conrect: | 7 | 15",
+    "Der Fr Wilckin | 2 | –",
+    "Der Fr. Schnaasin | \" | 27",
+    "– Wygandtin | \" | 15",
+    "Krafftin | \" | 9",
+    "Schlunckin | \" | 9",
+    "Schuman̄in | \" | 9",
+    "Görkin | \" | 9",
+    "Schultzin | \" | 9",
+    "Banckin | \" | 9",
+    "Jgfr. Brum̄in | \" | 6",
+    "Den Hospitals Leüten 8. Mensch. à 6 gl | 1 | 18",
+    "Mstr. Teichman̄. | \" | 12",
+    "Dem Kirchen Knecht | \" | 3",
+    "f | 30 | –",
+    "JGEwerbeck.",
+    "C: Splitgarbe."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej koniec wstępu: 100 florenów stoi na 6 procent na domu Joanna Friedericha Felscha przy rynku, a opiekunami legatu są Ewerbeck i Splitgarbe; 25 marca 1766 r. rada ich zatwierdziła, 13 marca 1770 r. wyznaczyła Goedego i Johanna George’a Lessego. Po prawej podział 30 florenów odsetek za pięć lat (1742-1746), dokonany 17 stycznia 1747 r.: kaznodzieje 15 florenów, rektor i konrektor 7 florenów 15 groszy, reszta dla kobiet, ośmiu osób ze szpitala, majstra Teichmanna i sługi kościelnego.",
+ "osoby": [
+  [
+   "Joann\nFriederich Felsch",
+   "Joann Friderich Felsch",
+   "dłużnik, właściciel domu przy rynku, na którym stoi 100 florenów legatu",
+   "Chojnice"
+  ],
+  [
+   "Johann George Everbek",
+   "Joann George Ewerbeck",
+   "opiekun legatu",
+   "Chojnice"
+  ],
+  [
+   "Joh. George Ewer:\nbeck",
+   "Joann George Ewerbeck",
+   "opiekun legatu",
+   "Chojnice"
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "opiekun legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Splitgarb",
+   "Christoph Splitgarbe",
+   "opiekun legatu",
+   "Chojnice"
+  ],
+  [
+   "Chr(isto)ph Splittgarbe",
+   "Christoph Splitgarbe",
+   "opiekun legatu",
+   "Chojnice"
+  ],
+  [
+   "C: Splitgarbe",
+   "Christoph Splitgarbe",
+   "opiekun legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Johann Laurentius Goede",
+   "Joann Laurentius Goede",
+   "rajca, wykonawca legatu od 1770 r.",
+   "Chojnice"
+  ],
+  [
+   "Johann\nGeorge Lesse",
+   "Joann George Lesse",
+   "członek sądu ławniczego, wykonawca legatu od 1770 r.",
+   "Chojnice"
+  ],
+  [
+   "Wilckin",
+   "",
+   "kobieta obdarowana z legatu, 2 floreny",
+   ""
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "kobieta obdarowana z legatu, 27 groszy",
+   ""
+  ],
+  [
+   "Wygandtin",
+   "Wiegandt",
+   "kobieta obdarowana z legatu, 15 groszy",
+   ""
+  ],
+  [
+   "Krafftin",
+   "Krafft",
+   "kobieta obdarowana z legatu, 9 groszy",
+   ""
+  ],
+  [
+   "Schlunckin",
+   "Schlunck",
+   "kobieta obdarowana z legatu, 9 groszy",
+   ""
+  ],
+  [
+   "Schuman̄in",
+   "Schuman",
+   "kobieta obdarowana z legatu, 9 groszy",
+   ""
+  ],
+  [
+   "Görkin",
+   "Görck",
+   "kobieta obdarowana z legatu, 9 groszy",
+   ""
+  ],
+  [
+   "Schultzin",
+   "Schultz",
+   "kobieta obdarowana z legatu, 9 groszy",
+   ""
+  ],
+  [
+   "Banckin",
+   "Banck",
+   "kobieta obdarowana z legatu, 9 groszy",
+   ""
+  ],
+  [
+   "Brum̄in",
+   "Bromm",
+   "panna obdarowana z legatu, 6 groszy",
+   ""
+  ],
+  [
+   "Teichman̄",
+   "Teichmann",
+   "majster obdarowany z legatu, 12 groszy",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1716",
+  "1742",
+  "1743",
+  "1744",
+  "1745",
+  "1746",
+  "1747-01-17",
+  "1766-03-25",
+  "1770-03-13"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje dają dokładnie 30 florenów, czyli pięć rat po 6. Znak „\"” oznacza brak florenów, kreski prowadzące do kwot pominięto. Lewa strona zaczyna się w środku zdania ze skanu 4. Przed nazwiskiem Splitgarba na liście opiekunów zostawiono puste miejsce na imię; imię podaje wpis z 1766 r. (skrót „Chrph” lub „Chtph”). „Krafftin” poprawiane i zalane atramentem, odczyt potwierdza powtarzanie się tej osoby na listach innych legatów. „Wilckin”: nie wiadomo, czy nazwisko podstawowe to Wilck, czy Wilcke, dlatego forma pusta. „Brum̄in” to zapewne ta sama panna, którą inne legaty zapisują „Brom̄in”. Kreska lub haczyk nad „n” i „m” oznacza podwojenie. „E W Edlen Raht” to „Ein Wohl Edler Raht”. Na lewej stronie okrągła pieczątka archiwum. Nazwa Chojnic nie pada."
+}

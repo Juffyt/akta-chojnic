@@ -1,0 +1,53 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "Alß dasjenige Buch, worinn die distribution derer jährlichen",
+    "Zinsen, so da fallen von dem Capital der einhundert Gulden",
+    "preüßisch, welche die in Gott ruhende Tugendbegabte Frau",
+    "Catharina gebohrne Rosenauin, verehelichte Schmidtin,",
+    "zu einem immerwährenden Vermächtniß Anno 1663. wohl-",
+    "meinend gestifftet, und daß so wohl die Evangelischen Herren",
+    "Prediger und Schulbediente, alß auch die Hospital-Leüte",
+    "und andere Hauß-Armen Augspurgischer Confession zu-",
+    "gethan, solche Zinsen am Tage S. Catharinæ genüßen",
+    "sollen, wohlbedächtig verordnet, von denen gesetzten Execu-",
+    "toribus testamenti von Jahr zu Jahr eingetragen gewesen,",
+    "in der großen und fast allgemeinen Feüersbrunst, womit",
+    "der gerechte Gott diese gebeügte Stadt Conitz d(en) 15. April",
+    "anno 1742. in der Nacht gegen den Sonntag Jubilate heim-",
+    "gesuchet, unter vielen anderen Büchern und Schrifften von",
+    "Handen gekommen: hat Ein Edler Wohlweiser Raht",
+    "dahin gesehen, daß zur Erfüllung des letzten Willens",
+    "der"
+   ]
+  }
+ ],
+ "streszczenie": "Wstęp do nowej księgi legatu. Catharina Schmidt z domu Rosenau zapisała w 1663 r. 100 guldenów pruskich; odsetki mieli dostawać w dzień św. Katarzyny ewangeliccy kaznodzieje i nauczyciele, ludzie ze szpitala i ubodzy wyznania augsburskiego. Poprzednia księga przepadła w wielkim pożarze Chojnic w nocy na 15 kwietnia 1742 r., więc rada zadbała o dalsze wykonywanie ostatniej woli.",
+ "osoby": [
+  [
+   "Catharina gebohrne Rosenauin, verehelichte Schmidtin",
+   "Catharina Schmidt",
+   "fundatorka legatu, z domu Rosenau, zmarła",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1663",
+  "1742-04-15"
+ ],
+ "uwagi": "Lewa strona pusta. Ostatni wiersz „der” to kustosz: tekst biegnie dalej na skanie 5. Nazwisko panieńskie zapisane w formie żeńskiej „Rosenauin”; formę „Rosenau” podano w roli. Dzień św. Katarzyny to 25 listopada; tekst podaje tylko nazwę święta. Prawy górny i dolny róg karty zagięte, bez szkody dla tekstu."
+}
