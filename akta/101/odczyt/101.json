@@ -1,0 +1,50 @@
+{
+ "skan": 101,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "170",
+   "tekst": [
+    "auch hier jemanden die Vollmacht ertheilen möchten, wel-",
+    "cher besagte Summe der f. 7693: 21 gl. gegen gehö-",
+    "rige quitung in Empfang nehmen möge. Ubrigens",
+    "wünschen wir von Hertzen, daß Gott diesen Dero",
+    "guten Stadt zugefloßenen Seegen ferner durch Er-",
+    "weckung mildthätiger Hertzen anderweitig reichlich",
+    "vermehren wolle, damit die eingeäscherte Kirchen und",
+    "Gebäude nach und nach wieder erbauet und der vorige",
+    "Wolstand Dero Wehrten Stadt wieder hergestellet",
+    "werden möge; Die Wir E. E. N. W. dem gnädi-",
+    "gen Obschirm Gottes zu allem Wolergehen und",
+    "geseegnetem Fortgange Dero Unternehmungen",
+    "empfehlen. Dantzig d. 22. Jun: 1742.",
+    "E. E. N. W.",
+    "Freundwillige",
+    "BurgerMeistere und Raht",
+    "der Stadt Dantzig."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "171",
+   "tekst": []
+  }
+ ],
+ "streszczenie": "Dokończenie listu burmistrzów i rady Gdańska do rady Chojnic z 22 czerwca 1742 r.: Chojnice mogą też upoważnić kogoś w Gdańsku do odbioru 7693 florenów 21 groszy za pokwitowaniem. Rada życzy dalszych ofiar, by spalone kościoły i budynki zostały odbudowane.",
+ "osoby": [],
+ "miejsca": [
+  "Gdańsk",
+  "Chojnice"
+ ],
+ "daty": [
+  "1742-06-22"
+ ],
+ "uwagi": "Ciąg dalszy listu ze skanu 100. Podpis zbiorowy, bez nazwisk. „gl.” to skrót od groszy (na skanie 100 słownie „ein und zwantzig grl.”), zostawiony jak stoi. Prawa strona (karta 171) jest pusta: przebija na nią lustrzanie adres z drugiej strony karty (tekst na skanie 102), u góry ślad pieczęci z papierową zakładką i dwa ciemne ślady laku lub atramentu. Starszy numer ołówkiem na prawej karcie: 293, skreślony."
+}
