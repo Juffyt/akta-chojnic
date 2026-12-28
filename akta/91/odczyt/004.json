@@ -1,0 +1,79 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "{1564}",
+    "Sigismundus Augustus Dei gratia Rex Poloniæ. Ma:",
+    "gnus Dux Lithwaniæ. Russiæ Prusiæ Masouiæ, Sa:",
+    "mogitiæq(ue) et(cete)r(a) d(omi)n(u)s et hæres.",
+    "Famatis, Procunsuli et Consulibus ciuitatis n(ost)ræ Chonicen(sis)",
+    "fidelibus dilectis gr(ati)am n(ost)ram Regiam Famati, fideles dile:",
+    "cti, detulerunt nobis Nuntii, minorum ciuitatum, terrarum",
+    "Prusiæ, qui ma(n)dato n(ost)ro euocati et com(mun)i vicinorum suffra:",
+    "gio huc missi, Reipublicæ onus sustinent, se præter spem",
+    "suam longius à nobis detineri, neque ob defectum sumptu:",
+    "um, quos facere quottidie coguntur, propterea quod no(n)",
+    "o(mn)es ciuitates minores pensionem publicè in eosdem nuntios",
+    "decretam contribuerunt, diutius hic immorari posse, sup:",
+    "plicasseque humillimè, vt dimissos illos domum redire vicissi(m)",
+    "pa(te)remur, Cum aut(em) is sit hoc tempore in Regno n(ost)ro stat(us)",
+    "rerum, vt o(mn)es ordines terraru(m) Prusiæ hic adesse necesse sit,",
+    "supplicationibus eiusmo(d)i hac in parte, neq(ue) annuere, neq(ue) ve:",
+    "niam discedendi præfatis Nuntiis concedere potuimus.",
+    "Ne aut(em) interea, dum hic moram ex iussu n(ost)ro trahunt, re:",
+    "bus necessariis penitus destituantur, iniquissimu(m) eni(m) foret vos",
+    "domi quiescentes, hos vero arduis curis atque laboribus",
+    "v(est)ri ca(us)a, intentos, etiam debitis sumptibus, quos v(est)ri ca(us)a faci:",
+    "unt, priuari, F. v(est)ris sub mulcta ducentorum florenoru(m)",
+    "Polonicalis numeri atque monetæ, fisco n(ost)ro, applicandoru(m)",
+    "Serio mandamus, vt visis his l(itte)ris n(ost)ris omnem illam pensio:",
+    "nem, quæ durantibus his Reipublicæ negotiis uobis com(mun)i",
+    "suffragio vicinorum uestrorum imposita e(st), absque omni ter:",
+    "giuersatione, subterfugiis, vel dilationibus, certo die, qui vobis",
+    "à Consulatu Mariæburgen(si) præfigetur, eò deferatis.",
+    "Id si facere neglexeritis, Mandamus vobis de o(mn)ibus bo:",
+    "nis v(est)ris vbicunque locorum, a vobis in t(er)ris n(ost)ris Prusiæ,",
+    "{Unterhalt der städtischen Abgesandten der kleinen[?] Städte[?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Król Zygmunt August upomina burmistrza i radę Chojnic: posłowie mniejszych miast pruskich, wezwani przez niego na sejm i zatrzymani tam dłużej, nie mają z czego żyć, bo nie wszystkie miasta zapłaciły uchwaloną na nich składkę. Pod karą 200 florenów polskich nakazuje wpłacić całą składkę w dniu i miejscu, które wyznaczy rada Malborka. Pismo z 1 lutego 1564 r. (data i zakończenie z Warszawy na skanie 5); nie jest to samo wezwanie na zjazd, lecz nakaz opłacenia posłów.",
+ "osoby": [
+  [
+   "Sigismundus Augustus",
+   "Sigismundus Augustus",
+   "król Polski, wystawca pisma",
+   ""
+  ],
+  [
+   "Procunsuli",
+   "",
+   "burmistrz, adresat pisma",
+   "Chojnice"
+  ],
+  [
+   "Consulibus",
+   "",
+   "rajcy, adresaci pisma",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Początek pisma, ciąg dalszy na skanie 5 (tekst urywa się w środku zdania). Lewa strona to pusta wewnętrzna strona współczesnej okładki z ołówkowym numerem 91. Rok 1564 w lewym górnym rogu i dolny wiersz po niemiecku to późniejsze dopiski ołówkiem; koniec dolnego dopisku blady i niepewny. Pierwsza litera słowa „Famatis” to duży ozdobny inicjał na marginesie. „Procunsuli” tak w rękopisie. Pisarz stawia łuk nad „u”, by odróżnić je od „n” (stąd „uobis”, „uestrorum”). Skrót „F. v(est)ris” (zapewne „Fidelitatibus vestris”) zostawiono bez rozwinięcia."
+}

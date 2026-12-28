@@ -1,0 +1,61 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "habit(is) et possessis, vt ad instantiam Nuntioru(m) u(est)rorum",
+    "qui hoc tempore Reipublicæ v(est)ræ personam representa(n)t,",
+    "quorum no(m)i(n)a et cognomina volumus habere pro exp(re)ssis:",
+    "dein(de) quoque ad instantia(m) Instigatoris n(ost)ri sexta Martii",
+    "die huius currentis anni, hîc Varssouiæ, vel vbicunque",
+    "locorum tunc temporis cum curia n(ost)ra versabimur, Co:",
+    "ram nobis et Tribunali n(ost)ro compareatis, qui vos citta(n)t",
+    "et adcittant peremptoriè vno edicto pro tribus, vt di:",
+    "catis ca(us)am, cur in numeranda pensione v(est)ra offi(ci)o v(est)ro,",
+    "vltro no(n) satisfeceritis, vel etiam huic ma(n)dato n(ost)ro",
+    "penali minus parend(um) esse existimaueritis, vt videatis",
+    "uos ad iustissima postulata Nuntiorum in ip(s)am v(est)ræ",
+    "pensionis summam, nobis vero ad Instigatoris offi(ci)i",
+    "instantiam, in commissam mulctam legittimè condemna:",
+    "ri, Certificantes vos simul si Mandato n(ost)ro non pa:",
+    "rueritis, nos siue comparueritis, siue non, contuma:",
+    "tia v(est)ra non obstante, nihilominus in termino vobis",
+    "præfixo, id quod ius æquitasq(ue) dictauerit, con(tra) vos",
+    "pronunciaturos. Datum Varssouiæ in Conuentione",
+    "generali Regni, prima Februarii. Anno d(omi)ni",
+    "Millesimo quingente[...]gesimo quarto Re:",
+    "{1564}",
+    "gni vero nostri [...]",
+    "Ad mandatum Sac(ræ)",
+    "M(aies)t(at)is Regiæ p(ro)priu(m)",
+    "{Abgaben}"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie pisma króla Zygmunta Augusta do Chojnic (początek na skanie 4). Jeśli miasto nie zapłaci składki na posłów mniejszych miast, ma stanąć 6 marca przed sądem królewskim w Warszawie lub tam, gdzie będzie dwór, z pozwu posłów i instygatora; wyrok zapadnie także zaocznie. Dano w Warszawie na sejmie walnym 1 lutego 1564 r., na polecenie króla.",
+ "osoby": [
+  [
+   "Instigatoris",
+   "",
+   "instygator królewski (oskarżyciel)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Warszawa"
+ ],
+ "daty": [
+  "1564-02-01",
+  "1564-03-06"
+ ],
+ "uwagi": "Tekst zaczyna się w środku zdania, początek na skanie 4. Papierowa osłona pieczęci zasłania część dwóch ostatnich wierszy: w dacie widać „quingente[...]gesimo quarto”, brakuje więc dziesiątek, a rok panowania zasłonięty prawie cały (na końcu widać tylko kilka kresek, „iii” lub „m”). Rok 1564 podają dopisek ołówkiem na marginesie i dawne noty na odwrocie (skan 6). Okładka teczki (skan 3) podaje 1 czerwca 1554, zapewne błędnie. „Abgaben” i „1564” to późniejsze dopiski ołówkiem. Pod tekstem pieczątki: „Archiwum Państwowe w Bydgoszczy” i druga, nieczytelna. Prawa strona (karta 3, w górze także „-3-”) bez tekstu: tylko plamy i słaby okrągły ślad po pieczęci. W tym piśmie wezwani posłowie nie są wymienieni z nazwiska."
+}
