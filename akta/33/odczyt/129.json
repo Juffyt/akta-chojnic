@@ -1,0 +1,140 @@
+{
+ "skan": 129,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "251",
+   "tekst": [
+    "Noch wertlich Och mit keine(n) betrugk ßo menschen",
+    "list erdencken kan Getreulich vndt vngeferlich",
+    "Act(um) Anno et die vt supra",
+    "{Claus Witfeldt Domes mosolff}",
+    "Vor eine(n) Ersame(n) Rodt der Stadt Chonitz",
+    "den zehenden {Decembris} ~~Rode~~ dis einundtvierzigisten",
+    "Jores gestand(en) ist Domes mosolff von ha-",
+    "merschtein In berumpter [?] mach seiner ehelichen",
+    "haussfrauen vndt seiner erben vnndt hat bekant",
+    "vndt ausgesagt das Im der erber vndt vhest Claus",
+    "witfeldt vff her biet [?] In seine(n) grossen Nothen vndt",
+    "anligen vff ~~her biet~~ alle seine ligende grunde",
+    "es sein heden [?] häuser farendt vndt vnfarendt",
+    "habe wy ein Itzlichs mit Sonderlichen Namen",
+    "Mocht genent werden geligen hat dreissick",
+    "mergk gemeiner preussischer montze zwentzigk gl",
+    "vor eine mergk [?] gerechent Dy ehr Jerlich vff Mar-",
+    "tinj mit dritteghalber [?] mergk gemeldter szal vor-",
+    "zinsen sol vndt whe(n) gedochter her Claus wit-",
+    "feldt ein Solch geldt vom domes Mosolff habe(n)",
+    "will Szo sol ehr Im aber seine(n) erben ein solchs",
+    "ein halb Jar zuuorn Ansagen domit sy sych",
+    "zu solchem geldt legen Mogen schicken Es",
+    "sol och domes Mosolff aber seine erben Dy",
+    "eben erszeldten ~~stucke~~ ligend(en) grunde vndt farende",
+    "habe ferner Nymandt vorfphend(en) noch In dy hende",
+    "setzen es sey denne Claus witfeldt der xxx",
+    "mergk entricht vndt vorgenuget Es haben"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "252",
+   "tekst": [
+    "Och gelobet vndt seint wore Burge wurden Jorgen",
+    "Mosolff peter Semerau vndt Jorgen grasse [?] whe(n)",
+    "gedochter domes mosolff an der beszalung seumigk",
+    "whurde (do got vor sey) vndt her Claus witfeldt",
+    "was dorumb Reisen adder vorseum(ni)s [?] adder eingerlei",
+    "schad(en) derhalben In der nicht beszalung leiden wurde",
+    "dassy Im den selben schad(en) In name(n) vilgedochtes",
+    "domes Mosolff an eingerley widerrede fortel vndt",
+    "eintragk entrichten vndt beszalen sollen whe(n) och",
+    "Irkein Burge toddes halbe abginge hadt domes",
+    "mosolff gelobet her Claus wittfelde eine(n) andern",
+    "also mogende [?] In des vorstorbene(n) stelle zu schaen [?]",
+    "vndt ordene(n) Getreulich vndt vngeferlich act(um)",
+    "Anno et die vt supra",
+    "{Adam wulffsbergk Vrba(n) witte}",
+    "Anno 1542 den 16 January vor eine(n) Ersame(n)",
+    "rodt der Stadt Chonitz gestanden ist der Ersame",
+    "weise ~~Adam wulffsbergk~~ {vrban witte} vndt hat bekandt vndt",
+    "Ausgesagt das ehr ~~vrban witte~~ {Adam wulffsbergk} eine(n) garthen zwis",
+    "schen Martino eckart ~~vorkofft hat~~ den ehr Im",
+    "zu gutten dancke zu voller genuge beszaldt",
+    "vndt entricht/ hat Im derhalben gutter beszalu(n)g",
+    "gedanck vndt zugesagt mit handt vndt mundt In",
+    "vmb solchen garthen verner nicht anzusprechen In",
+    "vndt mit keine(n) recht geistlich noch wertlich Och",
+    "mit keiner arge(n) list Szo mensche(n) hertz erdencken",
+    "kan getreulich vndt vngeferlich act(um) Anno et",
+    "die vt supra"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie wpisu z poprzedniego skanu. 10 grudnia 1541 roku Domes Musolf z Czarnego zeznaje, że Claus Witfeldt pożyczył mu 30 grzywien pruskich pod zastaw całego majątku, z czynszem płatnym na św. Marcina i półrocznym wypowiedzeniem; ręczą trzej poręczyciele. 16 stycznia 1542 roku Orban Witte kwituje Adama Wolffsbergka z zapłaty za ogród obok Martina Eckarta.",
+ "osoby": [
+  [
+   "Claus Witfeldt",
+   "Claus Witfeldt",
+   "wierzyciel, pożycza 30 grzywien",
+   ""
+  ],
+  [
+   "Domes mosolff",
+   "Domes Musolf",
+   "dłużnik, zastawia majątek",
+   "Czarne"
+  ],
+  [
+   "Jorgen",
+   "Jorgen Musolf",
+   "poręczyciel; nazwisko w następnym wierszu",
+   ""
+  ],
+  [
+   "peter Semerau",
+   "Peter Szemeraw",
+   "poręczyciel",
+   ""
+  ],
+  [
+   "Jorgen grasse [?]",
+   "",
+   "poręczyciel, nazwisko niepewne",
+   ""
+  ],
+  [
+   "Adam wulffsbergk",
+   "Adam Wolffsbergk",
+   "kupujący ogród",
+   "Chojnice"
+  ],
+  [
+   "Vrba(n) witte",
+   "Orban Witte",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "Martino eckart",
+   "Martinus Eggert",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Czarne"
+ ],
+ "daty": [
+  "1541-12-10",
+  "1542-01-16"
+ ],
+ "uwagi": "„Hamerschtein” to Hammerstein, dziś Czarne. Plamy atramentu zakrywają słowa przy przeliczniku (20 groszy za grzywnę) i przy czynszu: „dritteghalber” (2½ grzywny rocznie) odczytane częściowo z zarysu liter. „vorfphend(en)” to verpfänden (zastawić). W ostatnim wpisie pisarz zamienił strony: skreślił i nadpisał nazwiska, więc sprzedającym jest Witte, a kupującym Wolffsbergk; słowa „vorkofft hat” też skreślono, a drugiego sąsiada ogrodu nie podano. „mosolff” ujednolicono do Musolf, „Semerau” do Szemeraw, „eckart” do Eggert, „Vrban” do Orban, jak na innych skanach. „grasse” może być tą samą osobą co Jorgen Grisse ze skanu 66, ale to niepewne. U góry prawej strony stara liczba 64, ołówkiem inne numery kart."
+}

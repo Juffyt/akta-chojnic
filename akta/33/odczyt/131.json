@@ -1,0 +1,155 @@
+{
+ "skan": 131,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "255",
+   "tekst": [
+    "vndt hat bekant vndt ausgesagt das ehr dem",
+    "erbsamen Hansen Roschilden [?] ein haus Nest der",
+    "Luderschen Meltzhaus vff der Newstadt gelegen",
+    "vorkofft hat welches ehr Im zu guttem ~~genuge~~",
+    "genuge entricht vndt beczaldt/ hat Im der der",
+    "halben ~~gutter~~ Mit handt vndt mundt gutter be",
+    "zalung gedanck vndt Im derwegen zugesagt In",
+    "verner nicht ansprechen In vndt mit keine(n) Recht",
+    "geistlich noch wertlich Och mit keine(n) betrugk ~~Geist[...]~~",
+    "~~noch wertlich~~ Szo menschen hertz erdencken konde",
+    "Getreulich vndt vngeferlich Es seint Och vj mergk",
+    "heuptstuel vff dem heuslen vorbliben ~~sein~~ welch",
+    "zins Nympt der prister der kirchen zu Sant Johanis",
+    "Alhier zur Chonitz act(um) Anno et die vt supra",
+    "{Michel Ninast}",
+    "Anno 1542 den 29 Junij vor eine(n) Ersame(n)",
+    "Rodt der Stadt Chonitz gestanden ist Michel",
+    "Ninast vndt hat vermeldet wy ehr von Inen",
+    "Als eine(m) Rodt gekofft hat ein haus zwissen",
+    "Thomas gircken vndt Hans Radicken gelegen",
+    "~~gekofft hat~~ vmb Hundert vndt zwentzigk",
+    "mr Dy ehr gentzlich vorgenuget vndt beszaldt",
+    "hat welchs Im ein Erbar Rodt ist zugestend(en)",
+    "(dy weil ehr ein solchs mit seine(m) koff brif",
+    "genucksam beweist hat) derhalben hat",
+    "In ein Ersamer Rodt Solcher genucksamen",
+    "vndt gutter beszalung gedanck vndt vndt zu-",
+    "gesagt mit handt vndt mundt vmb Solch haus",
+    "{Hans Ges[...]}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "256",
+   "tekst": [
+    "obgedochten Michel Ninast Nicht anzusprechen",
+    "In vndt mit keine(n) Recht geistlich noch wertlich",
+    "Och mit keine(n) betrugk ßo menschen list erdencken",
+    "konde Getreulich vndt vngeferlich act(um) Anno et",
+    "die vt supra",
+    "{Hans Geske}",
+    "Anno 1542 den 16 July hat ein Ersamer Rodt",
+    "der Stadt Chonitz bekandt vndt ausgesagt dassy",
+    "Hans Gesken eine(n) flecken zu eine(m) stalle kegen der We-",
+    "gener gasse gelegen vmb vj mergk vorkofft haben",
+    "dy ehr In zu gutten dancke vff ein mohel vorgenuget",
+    "vndt beszaldt hat vndt haben zugesagt In {noch dy seinen} verner vmb",
+    "solches nicht anzuspreche(n) nu vndt zu ewigen geczeiten",
+    "Getreulich vndt vngeferlich act(um) Anno et die vt supra",
+    "{Simo(n) Gerke}",
+    "Anno 1542 den 29 Octobris vor eine(n) Ersame(n) Rodt",
+    "der Stadt Chonitz gestanden sin Thomas thyeme(n)",
+    "vndt valthen thyme vor sich vndt In elicher",
+    "vormu(n)schafft walpulges irer Swester vndt haben",
+    "bekant vndt ausgesagt das sy dem Ersame(n) Simon",
+    "Gerken eine(n) garthen vff thunckerschagen [?] zwissen beiden [?]",
+    "wisen beys fpharners garthe(n) gelege(n) vorkofft hatten",
+    "den ehr In gar vff ein mohel entricht vndt beszaldt",
+    "hat wy sy bekanthen vndt haben verner vor sich vndt",
+    "irer Swester Name(n) zugesagt genanthe(n) Simon Gerken",
+    "vmb solche garten nicht anzuspreche(n) In vndt mit ke[...]",
+    "recht geistlich noch wertlich Och mit keine(n) betruck",
+    "So menschen list erdencken konde Getreulich vndt vnge",
+    "ferlich Act(um) Anno et die vt supra"
+   ]
+  }
+ ],
+ "streszczenie": "Wpisy z 1542 roku. Dokończenie wpisu z 21 maja: proboszcz Greger Hoppe kwituje Hansa Roschildta z zapłaty za dom na Nowym Mieście obok słodowni Luderowej; na domu zostaje 6 grzywien kapitału, z których czynsz bierze ksiądz kościoła św. Jana. 29 czerwca rada kwituje Michela Nynasta z zapłaty 120 grzywien za dom. 16 lipca rada sprzedaje Hansowi Geschkemu plac na stajnię za 6 grzywien. 29 października Thomas i Valentin Thyme, także za siostrę Walpurgę, kwitują Simona Gerickego z zapłaty za ogród.",
+ "osoby": [
+  [
+   "Hansen Roschilden [?]",
+   "",
+   "kupujący dom na Nowym Mieście, nazwisko niepewne",
+   "Chojnice"
+  ],
+  [
+   "Luderschen",
+   "",
+   "Luderowa, właścicielka słodowni na Nowym Mieście",
+   "Chojnice"
+  ],
+  [
+   "Michel Ninast",
+   "Michel Nynast",
+   "kupujący od rady dom za 120 grzywien",
+   "Chojnice"
+  ],
+  [
+   "Thomas gircken",
+   "Thomas Gericke",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Hans Radicken",
+   "Hans Radicke",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Hans Geske",
+   "Hans Geschke",
+   "kupujący od rady plac na stajnię",
+   "Chojnice"
+  ],
+  [
+   "Simo(n) Gerke",
+   "Simon Gericke",
+   "kupujący ogród",
+   "Chojnice"
+  ],
+  [
+   "Thomas thyeme(n)",
+   "Thomas Thyme",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "valthen thyme",
+   "Valentin Thyme",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "walpulges",
+   "",
+   "siostra Thomasa i Valentina Thyme, współsprzedająca",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1542-05-21",
+  "1542-06-29",
+  "1542-07-16",
+  "1542-10-29"
+ ],
+ "uwagi": "Pierwszy wpis zaczyna się na poprzednim skanie (21 maja 1542). Nazwisko „Roschilden” niepewne: możliwe też „Rosshilden”. Na dole lewej strony zaczęty i urwany nagłówek „Hans Ges”, powtórzony w całości na prawej. „thunckerschagen” to zapewne nazwa miejsca pod miastem, środek słowa wyblakły. „fpharners” to Pfarrers (proboszcza). „noch dy seinen” dopisane na marginesie z odsyłaczem. „Ninast” ujednolicono do Nynast (por. skan 105), „Geske” do Geschke (skany 108, 109), „Gerke” i „gircken” do Gericke, „valthen thyme” do Valentin Thyme. Plamy atramentu na obu stronach nie zakrywają ważnych słów. U góry prawej strony stara liczba 66, ołówkiem inne numery kart."
+}

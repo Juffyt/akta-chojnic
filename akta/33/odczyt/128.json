@@ -1,0 +1,173 @@
+{
+ "skan": 128,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "249",
+   "tekst": [
+    "{Hans kruger Thomas kasschuebe}",
+    "Anno 1541 den 28 Noue(m)bris ist vor eine(n) Ersame(n)",
+    "Rodt kome(n) vndt erschynen Hans kruger vndt bekandt",
+    "vndt ausgesagt das ehr Thomas kasschueben eine(n)",
+    "garten am mohelen flisse Nest Thomas lindawen",
+    "vorkofft hadt den ehr Im zu gutten dancke vndt",
+    "voller genuge wy ehr bekanthe beczaldt hadt vndt",
+    "zugesagt mit handt vndt mundt In verner vmb",
+    "solchen garten nicht anzusprechen mit keine(n) recht",
+    "Geistlich noch wertlich Och mit keine(n) betrugk",
+    "ßo menschen list erdencken kan getreulich vndt",
+    "vngeferlich act(um) Anno et die vt supra",
+    "{Hans Jeske paul michel}",
+    "Anno 1541 den 30 Noue(m)bris ist vor eine(n)",
+    "Ersame(n) Rodt kome(n) vndt erschynen paul",
+    "micheel vndt hadt bekandt vndt ausgesagt",
+    "das ehr Hans Jesken seine(n) stieff sone hadt",
+    "eine(n) garten Nest miliken am ecke vorm Schlu-",
+    "hauissen thor gelegen vorkoufft ~~hadt~~ den",
+    "ehr Im zu guttem danck vndt voller genuge",
+    "entricht vndt beszaldt hadt wy ehr bekandte",
+    "vndt hat mit handt vndt mundt gelobet vndt",
+    "zugesagt vielgedochten Hans Jesken vmb solchen",
+    "garten verner nicht anzusprechen mit keyne(n)",
+    "recht geistlich noch wertlich Och mit keine(n) be",
+    "trugk so menschen list erdencken kan getreulich",
+    "vndt vngeferlich act(um) Anno et die vt supra"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "250",
+   "tekst": [
+    "{Hans Jeske Georgen luedicke}",
+    "{Theues lemcke}",
+    "Anno 1541 den 30 Noue(m)bris Ist vor eine(n) Ersame(n)",
+    "Rodt kome(n) vndt erschynen Theues lemcke vndt hadt",
+    "bekandt vndt ausgesagt das ehr Hans Jesken vndt",
+    "Georgen Luedicken eine(n) garten Nest Jorgen fentz",
+    "ken vndt Michel hardtknochen gelegen vorkofft",
+    "hadt den sy Im zu voller genuge entricht vndt",
+    "beszaldt haben wy ehr bekante. hadt In derhal-",
+    "ben gutter beszalung gedanckt vndt mit handt",
+    "mundt zugesagt Sy verner vmb solchen garten",
+    "nicht anzusprechen mit keine(n) recht geistlich noch",
+    "wertlich ~~[...]~~och mit keine(n) betrugk Szo men-",
+    "schen list erdencken kan getreulich vndt vnge-",
+    "ferlich act(um) Anno et die vt supra",
+    "{~~Valten Schmidt~~}",
+    "{Mathes Scholtz Luederssche}",
+    "Anno 1541 den 8 Decembris vor eine(n) Ersame(n)",
+    "Rodt komen vndt erschynen ist Mathes Scholtz vndt",
+    "hadt bekandt vndt ausgesagt das ehr Margarethen",
+    "luderschin eine(n) ~~ga[...]~~ haus Nest obgedochter frau luderschy",
+    "vndt Matzken Kochen gelegen vorkofft das sy",
+    "Im zu voller genuge entricht vndt beszaldt wy ehr",
+    "bekanthe Hat Ihr derhalben gutter beszalung geda(n)gt",
+    "vndt mit handt vndt mundt zugesagt Sy verner {noch dy Iren [?]} vmb",
+    "solch haus nicht anzusprechen In vndt mit keine(n) Recht {nu vndt zu ewigen czeiten} Geistlich"
+   ]
+  }
+ ],
+ "streszczenie": "Cztery kwity ze sprzedaży z 1541 roku. Hans Kruger kwituje Thomasa Kasschuebego z zapłaty za ogród nad strugą młyńską (28 listopada). Paul Michel kwituje pasierba Hansa Jeskego z zapłaty za ogród przed Bramą Człuchowską (30 listopada). Thewes Lemke kwituje Hansa Jeskego i Jorgena Ludickego z zapłaty za ogród (30 listopada). Mathes Scholtz kwituje Margarethę Luderową z zapłaty za dom obok jej własnego (8 grudnia); ten wpis kończy się na następnym skanie.",
+ "osoby": [
+  [
+   "Hans kruger",
+   "Hans Kruger",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "Thomas kasschuebe",
+   "Thomas Kasschuebe",
+   "kupujący ogród nad strugą młyńską",
+   "Chojnice"
+  ],
+  [
+   "Thomas lindawen",
+   "Thomas Lindow",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "paul michel",
+   "Paul Michel",
+   "sprzedający ogród, ojczym Hansa Jeskego",
+   "Chojnice"
+  ],
+  [
+   "Hans Jeske",
+   "Hans Jeske",
+   "kupujący ogrody, pasierb Paula Michela",
+   "Chojnice"
+  ],
+  [
+   "miliken",
+   "Mylycke",
+   "sąsiad ogrodu, zapisany bez imienia",
+   "Chojnice"
+  ],
+  [
+   "Georgen luedicke",
+   "Jorge Ludicke",
+   "współkupujący ogród",
+   "Chojnice"
+  ],
+  [
+   "Theues lemcke",
+   "Thewes Lemke",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "Jorgen fentz",
+   "Jorgen Fentzky",
+   "sąsiad ogrodu; koniec nazwiska w następnym wierszu",
+   "Chojnice"
+  ],
+  [
+   "Michel hardtknochen",
+   "Michel Hardtknoch",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Valten Schmidt",
+   "Valentin Schmidt",
+   "osoba ze skreślonego nagłówka",
+   "Chojnice"
+  ],
+  [
+   "Mathes Scholtz",
+   "Mathes Scholtz",
+   "sprzedający dom",
+   "Chojnice"
+  ],
+  [
+   "Luederssche",
+   "",
+   "Margaretha Luderowa, kupująca dom, właścicielka domu obok",
+   "Chojnice"
+  ],
+  [
+   "Matzken Kochen",
+   "Matzke Koch",
+   "sąsiad domu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1541-11-28",
+  "1541-11-30",
+  "1541-12-08"
+ ],
+ "uwagi": "Nagłówek „Valten Schmidt” jest skreślony, pod nim właściwy nagłówek następnego wpisu. „Schluhauissen thor” to Brama Człuchowska. „miliken” ujednolicono do Mylycke (por. skan 103), „Theues” do Thewes, „Georgen luedicke” do Jorge Ludicke, „lindawen” do Lindow. Cyfra 8 w „den 8 Decembris” jest podobna do 6; za 8 przemawia porównanie z cyfrą 6 u tego pisarza. W dacie 28 listopada ósemka była poprawiana. Słowo „haus” napisane na zaczętym słowie „ga[rten]”. „noch dy Iren” (ani jej bliskich) dopisane nad wierszem drobnym pismem, „nu vndt zu ewigen czeiten” to też dopisek. U góry prawej strony stara liczba 63, ołówkiem inne numery kart."
+}

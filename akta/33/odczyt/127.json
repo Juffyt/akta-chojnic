@@ -1,0 +1,162 @@
+{
+ "skan": 127,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "247",
+   "tekst": [
+    "{Casp(er) Geschke}",
+    "{De stipendio Lipsiensi}",
+    "It(em) Ich Casper geschke bekenne hye myt",
+    "Meyner Eygenenn hantschryft (dennoch wye",
+    "Eynn Erbar Rath dyser stadt Chonitz das",
+    "Stipendiu(m) Zu leypczygk auf drey Jor vorlyge(n)",
+    "vnd gegebenn) das Ich gemeyner stadth noch dersel-",
+    "bygenn czyt wenn sye meynn begere(n) wurdenn",
+    "vorandernn als meyne(m) vatterlandt ~~zu~~ dynenn wyl",
+    "getrewlych vnd vngeferlych Actum denn 8 Septembr[...]",
+    "dis 41 Jor",
+    "{Caspar Geschke}",
+    "{Starb als Abt des Klosters Olivau}",
+    "{Siehe Hennebergers Landtafel v(on) 1595 [?]}",
+    "{Pg. [?] 339 u(nd) Curike Chr. v(on) Danzig 244 b [?]}",
+    "{u(nd) Lengnich S. 449. 50.}",
+    "{Hans Giers Hans matz von kamy(n) [?]}",
+    "Anno 1541 den 19 noue(m)bris vor eine(n) Ersamen Rot",
+    "komen vndt erschynen ist {Hans matz} vndt hat bekandt vndt",
+    "ausgesagt (Dennoch ehr Hans giers eine(n) schmi-",
+    "de czeugk vorkoufft hat) das Im vilgemeldter",
+    "hans giers ~~Hans Matzen~~ solchen schmide czeugk",
+    "zu guttem danck vndt voller genuge entricht",
+    "vndt beczaldt hat {vndt Im gutter beczalung gedanckt} vndt mit hant vndt mundt zu-",
+    "gesagt In verner vmb solchen schmide czeugk",
+    "~~verner~~ nicht anzusprechen Och mit keyne(n) recht",
+    "Geistlich noch wertlich Getreulich vndt vngeferlich",
+    "Act(um) Anno et die vt supra",
+    "{Martinus eckart Michel hanicke}",
+    "Anno 1541 den 22 noue(m)bris vor eine(n) Ersame(n) rodt"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "248",
+   "tekst": [
+    "kome(n) vndt erschynen seint Michel hanicke vndt",
+    "hat bekant vndt ausgesagt dennoch ehr Martino eckart",
+    "(eine(n) {halben} hoppe garten so zwissen hanicken vndt Ada(m)",
+    "wulffsbergk gelegen) vorkofft hat den ehr Im zu",
+    "guttem danck vndt voller genuge entricht vndt",
+    "beszaldt/ hat Im Im derhalben gutter beszalung",
+    "gedanck vndt mit handt vndt mundt zugesagt In",
+    "verner vmb solchen {halben} garten nicht anzusprechen mit",
+    "keine(n) Recht Geistlich vndt wertlich Och mit kein(en)",
+    "bethtrug [?] so menschen list erdencke(n) kan Getreu-",
+    "lich vndt vngeferl(ich) etc. act(um) Anno et die vt supr(a)",
+    "{kirchenueter}",
+    "{Dicaw Thomas lindaw Simo(n)}",
+    "{Gircke Nicklaus labentzky}",
+    "Anno 1541 den 28 Nouembris Seint vor eine(n) Ersa-",
+    "me(n) Rodt kome(n) vndt erschyne(n) dy kirchen veter vn-",
+    "ser Stadt vndt haben bekandt vndt ausgesagt",
+    "dassy Nicklaus labentzke(n) eine(n) garten ßo klaus",
+    "dem mohelknecht zugehorig gewest vorkoufft habe(n)",
+    "de(n) ehr Im zu guttem danck vorgenuget vndt",
+    "beczaldt hat wy sy bekanthen vndt ~~hat~~ habenn",
+    "Im gutter beczalung/ ~~beczalung~~ gedanck vndt mit",
+    "handt vndt mundt zugesagt In verner vmb solchen",
+    "garthen nicht anzusprechen mit keine(n) recht geist-",
+    "lich noch wertlich Och mit keine(n) betrug ßo me(n)-",
+    "schen list erdencken kan getreulich vndt vngeferlich",
+    "act(um) Anno et die vt supra"
+   ]
+  }
+ ],
+ "streszczenie": "Cztery wpisy z 1541 roku. Caspar Geschke własnoręcznie zobowiązuje się 8 września, że po trzech latach stypendium w Lipsku, które dała mu rada Chojnic, będzie na jej żądanie służył miastu. 19 listopada Hans Matz kwituje Hansa Gierse z zapłaty za narzędzia kowalskie. 22 listopada Michel Hanicke kwituje Martina Eckarta z zapłaty za połowę ogrodu chmielowego. 28 listopada witrycy kościelni kwitują Nicklausa Labentzkiego z zapłaty za ogród, który należał do Clausa, pachołka młyńskiego.",
+ "osoby": [
+  [
+   "Casp(er) Geschke",
+   "Caspar Geschke",
+   "stypendysta miasta w Lipsku; według późnej notatki opat oliwski",
+   "Chojnice"
+  ],
+  [
+   "Hans Giers",
+   "Hans Gerse",
+   "kupujący narzędzia kowalskie",
+   ""
+  ],
+  [
+   "Hans matz",
+   "Hans Matz",
+   "sprzedający narzędzia kowalskie",
+   "kamy(n) [?]"
+  ],
+  [
+   "Martinus eckart",
+   "Martinus Eggert",
+   "kupujący połowę ogrodu chmielowego",
+   "Chojnice"
+  ],
+  [
+   "Michel hanicke",
+   "Michel Hanicke",
+   "sprzedający połowę ogrodu chmielowego",
+   "Chojnice"
+  ],
+  [
+   "wulffsbergk",
+   "Adam Wolffsbergk",
+   "sąsiad ogrodu; imię w poprzednim wierszu",
+   "Chojnice"
+  ],
+  [
+   "Dicaw",
+   "Jacob Dicow",
+   "witryk kościelny, zapisany bez imienia",
+   "Chojnice"
+  ],
+  [
+   "Thomas lindaw",
+   "Thomas Lindow",
+   "witryk kościelny",
+   "Chojnice"
+  ],
+  [
+   "Gircke",
+   "Simon Gericke",
+   "witryk kościelny; imię w poprzednim wierszu",
+   "Chojnice"
+  ],
+  [
+   "Nicklaus labentzky",
+   "Nicklaus Labentzky",
+   "kupujący ogród",
+   "Chojnice"
+  ],
+  [
+   "klaus",
+   "",
+   "pachołek młyński (mohelknecht), dawny właściciel ogrodu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Lipsk",
+  "Oliwa"
+ ],
+ "daty": [
+  "1541-09-08",
+  "1541-11-19",
+  "1541-11-22",
+  "1541-11-28"
+ ],
+ "uwagi": "Pierwszy wpis inną ręką niż reszta, według treści własnoręczny; nagłówek ucięty u góry. Notatka o opacie oliwskim na marginesie jest późna (XVIII–XIX w.), cyfry w niej niepewne. Nagłówek „Giers” jest poprawiany; ujednolicono do Hans Gerse jak w innych skanach. „Eckart” ujednolicono do Eggert, „Gircke” do Gericke, „Dicaw” do Jacob Dicow (witryk kościelny także na skanach 98, 113, 120, 121); pierwsza litera nazwiska jest ozdobna, a c i t wyglądają podobnie. „kamy(n)” może oznaczać Kamień Krajeński, ale to niepewne. W dacie 28 listopada cyfra 8 jest podobna do 6; za 8 przemawia porównanie z cyfrą 6 u tego pisarza. Słowo „bethtrug” zapisane niezwykle, sens: betrug (oszustwo). „Kirchenueter” to dopisek na marginesie z odsyłaczem do nagłówka. U góry prawej strony stara liczba 62, ołówkiem inne numery kart."
+}
