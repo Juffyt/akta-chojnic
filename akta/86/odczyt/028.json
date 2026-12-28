@@ -1,0 +1,197 @@
+{
+ "skan": 28,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "166",
+   "tekst": [
+    "A(nn)o 1713. Fest. Simonis Judæ sind die interessen von de„",
+    "nen auff unser Stadt stehenden fl 400 unter",
+    "folgende vertheilet worden.",
+    "Jeder d(er) H(erren) Prediger hat empfangen fl 4 | fl 8 | –",
+    "Jeder d(er) H(erren) Schuhl Collegen 2 fl | 4 | –",
+    "das Hospital | 1 | 12",
+    "die alte Meßerschmiedsche | – | 24",
+    "die alte Weißgärbersche | – | 18",
+    "Bartman̄sche | – | 18",
+    "Panckeninsche | – | 18",
+    "d(er) Bettel Vogdt | – | 6",
+    "Aschbernersche | – | 18",
+    "Zim̄erman̄sche | – | 18",
+    "Zahrtsche | – | 6",
+    "Bucholtzsche | – | 18",
+    "Walentin Borsche | – | 18",
+    "Haber Hansche | – | 6",
+    "Bildthauersche | – | 18",
+    "Cordeln | – | 6",
+    "+ einem 100 Jährigen Man̄ | – | 18",
+    "einer alten Frauen | – | 18",
+    "d(er) alten An̄en | – | 6",
+    "Wegnerschen | – | 18",
+    "d(en) Dienern | – | 18",
+    "Michelsche | – | 15",
+    "Kundschen | – | 18",
+    "Sperlingschen | – | 9",
+    "noch einem Menschen | – | 6",
+    "Sum̄a | fl 24 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "167",
+   "tekst": [
+    "A(nn)o 1713. Fest. Simonis Judæ sind die interessen von denen",
+    "fl 200. so bey Fr. Peter Verginin stehen unter fol„",
+    "gende vertheilet worden.",
+    "Jeder der H(erren) Prediger hat empfangen fl 2 | fl 4 | –",
+    "Jeder d(er) H(erren) Schuhl Collegen fl 1 | 2 | –",
+    "das Hospital | 1 | –",
+    "die alte Meßerschmiedsche | – | 12",
+    "die alte Weißgärbersche | – | 9",
+    "Bartmansche | – | 9",
+    "Panckeninsche | – | 9",
+    "d(er) Bettel Vogdt | – | 3",
+    "Aschbernersche | – | 9",
+    "Zim̄erman̄sche | – | 9",
+    "Zahrtsche | – | 6",
+    "Bucholtzsche | – | 9",
+    "Walentin Borsche | – | 9",
+    "Haber Hansche | – | 3",
+    "Bildhauersche | – | 9",
+    "Cordeln | – | 3",
+    "einem 100 Jährigen Man̄ | – | 9",
+    "einer alten Frauen | – | 9",
+    "d(er) alten An̄en | – | 6",
+    "Wegnerschen | – | 3",
+    "d(en) Dienern | – | 9",
+    "Michelschen | – | 3",
+    "Kundschen | – | 9",
+    "einer Frauen | – | 3",
+    "Sum̄a | fl 12 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek na św. Szymona i Judy 1713 r.: po lewej 24 floreny od 400 florenów u miasta, po prawej 12 florenów od 200 florenów u pani Peter Verginin. Dostali je kaznodzieje, nauczyciele, szpital i ubodzy, wśród nich stuletni mężczyzna.",
+ "osoby": [
+  [
+   "Fr. Peter Verginin",
+   "Vergin",
+   "pani, żona lub wdowa po Peterze Verginie, dłużniczka 200 florenów kapitału legatu",
+   ""
+  ],
+  [
+   "alte Meßerschmiedsche",
+   "",
+   "stara żona lub wdowa po nożowniku, obdarowana z legatu",
+   ""
+  ],
+  [
+   "alte Weißgärbersche",
+   "",
+   "stara żona lub wdowa po białoskórniku, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bartman̄sche",
+   "Bartmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckeninsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbernersche",
+   "Aschberner",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zim̄erman̄sche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zahrtsche",
+   "Zart",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bucholtzsche",
+   "Bucholtz",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Walentin Borsche",
+   "Borsch",
+   "żona lub wdowa po Valentinie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hansche",
+   "",
+   "żona lub wdowa po Hansie zwanym Haber (nazwisko albo przezwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bildthauersche",
+   "",
+   "żona lub wdowa po rzeźbiarzu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Cordeln",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "alten An̄en",
+   "",
+   "stara Anna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wegnerschen",
+   "Wegner",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michelsche",
+   "Michel",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sperlingschen",
+   "Sperling",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1713-10-28"
+ ],
+ "uwagi": "Kolumny: treść | floreny | grosze (1 fl = 30 gr); znak florena oddano jako „fl”, a znak braku kwoty („) jako „–”. Końcówka „-sche(n)” oznacza żonę lub wdowę. Sumy obu list się zgadzają (24 i 12 fl). Przed „einem 100 Jährigen” po lewej znak krzyżyka. Litera D w „Dienern” zaczyna się pętlą podobną do „a”. Kwoty poprawiane: po lewej przy Cordeln i Michelsche, po prawej przy Zahrtsche i Kundschen. „Cordeln” to zapewne imię (Cordula)."
+}

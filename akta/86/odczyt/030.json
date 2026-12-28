@@ -1,0 +1,220 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "170",
+   "tekst": [
+    "A(nn)o 1715. Fest. Sim. Judæ sind die interessen von fl 400",
+    "Capital so auff der Stadt stehen unter folgen„",
+    "de vertheilet worden:",
+    "Einem jeden Prediger fl 4. | fl 8 | –",
+    "Jedem Schuhl Collegen 2. | 4 | –",
+    "dem Hospital | 1 | –",
+    "Woyitken[?] Heede[?] | 1 | 12",
+    "Fr. Kundsche | – | 18",
+    "Georg Bucholtz | 1 | –",
+    "Bartmansche | – | 18",
+    "Aschbernersche | – | 15",
+    "Valentin Borsche | – | 12",
+    "einer alten Frauen | – | 15",
+    "Panckeninschen | – | 18",
+    "Sperlingschen | – | 12",
+    "Cordeln | – | 6",
+    "Zahrtsche | – | 9",
+    "Bucholtzsche | – | 12",
+    "Haber Hansche | – | 6",
+    "Pagelsche | – | 3",
+    "Josephsche v. Regin | – | 9",
+    "Wellingschen An̄a | – | 9",
+    "Bettel„ Vogdt | – | 6",
+    "Jochemsche | – | 9",
+    "Georg Boninsche | – | 6",
+    "Bartel Feilsche[?] | – | 15",
+    "allerhand breßhafften Personen v. {in} unsern gottes",
+    "Kasten habe gegeben | 2. | –",
+    "Sum̄a | fl 24 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "171",
+   "tekst": [
+    "A(nn)o 1715. Fest. S. Judæ sind die interessen von fl 200",
+    "welche bey Fr. Verginin stehen folgender",
+    "maßen vertheilet.",
+    "Einem jeden Prediger fl 2. | fl 4 | –",
+    "Jedem Schuhl Collegen fl 1. | 2 | –",
+    "dem Hospital | 1 | –",
+    "Woyitken[?] Heede[?] | – | 18",
+    "Kundsche | – | 6",
+    "Gerg Bucholtz | – | 18",
+    "Meßerschmidsche | – | 12",
+    "Bartmansche | – | 9",
+    "Panckeninsche | – | 9",
+    "Aschbernersche | – | 6",
+    "Val. Borsche | – | 6",
+    "Einer alten Frauen | – | 6",
+    "Sperlingschen | – | 3",
+    "Cordeln | – | 3",
+    "Zahrtschen | – | 3",
+    "Bucholtzsche | – | 3",
+    "Haber Hansche | – | 3",
+    "Pagelsche | – | 3",
+    "Josephsche. v. Regin | – | 6",
+    "Wellingschen Anna | – | 3",
+    "Mart. Benwitzsche | – | 6",
+    "Pracher Vogt | – | 6",
+    "allerhand gebrechlichen | – | 21",
+    "Summa | fl 12. | –"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek na św. Szymona i Judy 1715 r.: po lewej 24 floreny od 400 florenów u miasta, po prawej 12 florenów od 200 florenów u pani Verginin. Część pieniędzy dostali różni ułomni, a część włożono do kasy dla ubogich („gottes Kasten”).",
+ "osoby": [
+  [
+   "Fr. Verginin",
+   "Vergin",
+   "pani, dłużniczka 200 florenów kapitału legatu",
+   ""
+  ],
+  [
+   "Woyitken[?] Heede[?]",
+   "",
+   "osoba obdarowana z legatu, zapis niepewny",
+   ""
+  ],
+  [
+   "Fr. Kundsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Georg Bucholtz",
+   "George Bucholtz",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Bartmansche",
+   "Bartmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbernersche",
+   "Aschberner",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Valentin Borsche",
+   "Borsch",
+   "żona lub wdowa po Valentinie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckeninschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sperlingschen",
+   "Sperling",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Cordeln",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Zahrtsche",
+   "Zart",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bucholtzsche",
+   "Bucholtz",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hansche",
+   "",
+   "żona lub wdowa po Hansie zwanym Haber (nazwisko albo przezwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pagelsche",
+   "Pagel",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Josephsche",
+   "",
+   "żona lub wdowa po Josephie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Regin",
+   "",
+   "obdarowana razem z Josephsche; zapewne imię Regina",
+   ""
+  ],
+  [
+   "Wellingschen An̄a",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jochemsche",
+   "Jochem",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Georg Boninsche",
+   "Bonin",
+   "żona lub wdowa po Georgu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bartel Feilsche[?]",
+   "",
+   "żona lub wdowa po Bartelu, obdarowana z legatu; nazwisko niepewne",
+   ""
+  ],
+  [
+   "Meßerschmidsche",
+   "",
+   "żona lub wdowa po nożowniku, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mart. Benwitzsche",
+   "Bendwitz",
+   "żona lub wdowa po Martinie, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1715-10-28"
+ ],
+ "uwagi": "Kolumny: treść | floreny | grosze (1 fl = 30 gr); znak florena oddano jako „fl”, a znak braku kwoty („) jako „–”. Końcówka „-sche(n)” oznacza żonę lub wdowę. Sumy obu list się zgadzają (24 i 12 fl). „v.” znaczy „und”; „in” przed „unsern” dopisane drobno nad wierszem. „Feilsche” można czytać też „Heilsche” lub „Pfeilsche”; „Heede” też „Hende”. Kwoty poprawiane: po lewej przy Sperlingschen i Zahrtsche (z drobnymi znaczkami nad liczbą), po prawej przy Josephsche. „Cordeln” to zapewne imię (Cordula)."
+}

@@ -1,0 +1,160 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "164",
+   "tekst": [
+    "A(nn)o 1712. Fest. Sim. Judæ haben wir abermahls",
+    "von Capital fl 200 so bey Fr. P. Verginin stehen",
+    "die interessen vertheilet.",
+    "1712. | | gl",
+    "d(en) Herren Predigern | fl 4 | –",
+    "H(erren) Schuhl Collegen | fl 2 | –",
+    "Hospital | 1 | –",
+    "Stadt„ Diener weil ihnen das Holtz wegen der Sol„",
+    "daten jetzo abgehet | – | 7 1/2",
+    "Bettel Vogdt vor sein umbtragen | – | 7 1/2",
+    "Fr. Buchbündersche | – | 24",
+    "Fr. Orgelbauersche | – | 15",
+    "Fr. Websche | – | 6",
+    "die alte Meßerschmiedschen | – | 9",
+    "einer gewißen alten Frauen | – | 6",
+    "Fr. Barthmansche | – | 6",
+    "Fr. Paul Aschbernersche | – | 6",
+    "Fr Pankeninsche | – | 12",
+    "Fr Großmansche | – | 6",
+    "Fr. Zim̄erman̄sche | – | 6",
+    "Fr. Zahrtsche | – | 6",
+    "Fr. Bucholtzsche | – | 6",
+    "Walentin Borsche | – | 3",
+    "Haber Hansche | – | 3",
+    "alte Ohrban | – | 12",
+    "einer alten Frauen | – | 9",
+    "Sum̄a | fl 12 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "165",
+   "tekst": [
+    "A(nn)o 1713. sind die interessen von d(en) fl 400 so auff d(er) Stadt",
+    "stehen vor 3. Jahr {nehml(ich)} biß A(nn)o 1712. Fest. Sim. Judæ unter",
+    "folgende vertheilet worden.",
+    "d(en) Herren Predigern | fl 24 | –",
+    "den Herren Schuhl Collegen | 12 | –",
+    "Das übrige ist wegen der Pest„Zeit",
+    "da die meisten armen verstorben",
+    "d(er) Stadt zum besten angewandt",
+    "worden.",
+    "~~das übrige ist noch o[?] vertheilet~~"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej rozdział 12 florenów odsetek od 200 florenów u pani Verginin z 1712 r. Po prawej zapis z 1713 r. o odsetkach za trzy lata od 400 florenów u miasta: kaznodzieje dostali 24, a nauczyciele szkolni 12 florenów. Resztę zużyto na potrzeby miasta, bo w czasie zarazy zmarła większość ubogich.",
+ "osoby": [
+  [
+   "Fr. P. Verginin",
+   "Vergin",
+   "pani, żona lub wdowa po Peterze Verginie, dłużniczka 200 florenów kapitału legatu",
+   ""
+  ],
+  [
+   "Fr. Orgelbauersche",
+   "",
+   "żona lub wdowa po organmistrzu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Buchbündersche",
+   "",
+   "żona lub wdowa po introligatorze, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Websche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "alte Meßerschmiedschen",
+   "",
+   "stara żona lub wdowa po nożowniku, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Barthmansche",
+   "Bartmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Paul Aschbernersche",
+   "Aschberner",
+   "żona lub wdowa po Paulu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Pankeninsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Großmansche",
+   "Großmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Zim̄erman̄sche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Zahrtsche",
+   "Zart",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Bucholtzsche",
+   "Bucholtz",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Walentin Borsche",
+   "Borsch",
+   "żona lub wdowa po Valentinie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hansche",
+   "",
+   "żona lub wdowa po Hansie zwanym Haber (nazwisko albo przezwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "alte Ohrban",
+   "",
+   "stary, obdarowany z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1712-10-28",
+  "1713"
+ ],
+ "uwagi": "Kolumny: treść | floreny | grosze (1 fl = 30 gr); znak florena oddano jako „fl”, a znak braku kwoty („) jako „–”. Końcówka „-sche(n)” oznacza żonę lub wdowę. Suma lewej listy się zgadza (12 fl); kwota przy Orgelbauersche poprawiana. Prawa: „nehml(ich)” dopisane nad wierszem; ostatni wiersz przy dolnym brzegu skreślony, znak „o” to zapewne skrót słowa „nicht” („reszta jeszcze nie rozdzielona”). Kwoty 24 i 12 fl to trzy lata po 8 i 4 fl."
+}

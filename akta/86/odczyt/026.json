@@ -1,0 +1,264 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "162",
+   "tekst": [
+    "A(nn)o 1710 Fest. Simon Judæ sind die interessen",
+    "von fl 200. welche bey Fr. Peter Verginin",
+    "stehen unter folgende vertheilet.",
+    "1710",
+    "d(en) Herren Predigern | fl 4 | –",
+    "Herren Schul Collegen | 2 | –",
+    "Hospital | – | 21",
+    "Fr. Orgelbauersche | 1 | –",
+    "Fr. Buchbündersche | – | 9",
+    "Fr. Helfflingschen | – | 9",
+    "Fr. Mosolffsche | – | 9",
+    "Fr. Pankeninsche | – | 9",
+    "Fr. Landmeßersche | – | 9",
+    "Fr. Großmansche | – | 9",
+    "Fr. Bartman̄sche | – | 6",
+    "Lahme Lehn[?] | – | 9",
+    "Drechslersche | – | 6",
+    "Paulausche[?] | – | 6",
+    "Sperlingsche | – | 6",
+    "Paul Aschbernersche | – | 6",
+    "der alten Pracher Königschen | – | 3",
+    "der lahmen Meydt | – | 3",
+    "Fastbecker | – | 6",
+    "Ohrban | – | 6",
+    "Haber Hanß | – | 3",
+    "dem Kerl ohne füßen | – | 3",
+    "Lahme Lau[?] | – | 6",
+    "alte Krüger | – | 6",
+    "fl 12 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "163",
+   "tekst": [
+    "A(nn)o 1711. Fest. Simonis Judæ habe mit H(errn) Dan.",
+    "Mosolff die interessen ~~welche b~~ wovon das Ca„",
+    "pital von fl 200 bey Fr. Peter Verginin stehen",
+    "unter folgende vertheilet.",
+    "1711",
+    "d(en) Herren Predigern | fl 4 | –",
+    "Herren Schul Collegen | 2 | –",
+    "Hospital | 1 | –",
+    "Stadt Diener weil ihnen wegen der Soldaten je„",
+    "tzo das Holtz im Thor abgehet | – | 7 1/2",
+    "Bettel Vogdt vor sein umbtragen | – | 7 1/2",
+    "Fr. Buchbündersche | – | 24",
+    "Fr. Orgelbauersche | – | 15",
+    "Fr. Websche | – | 6",
+    "die alte Meßerschmiedschen | – | 9",
+    "einer gewißen alten Frauen | – | 6",
+    "Fr. Bartmansche | – | 6",
+    "Fr. Paul Aschbernersche | – | 6",
+    "Fr. Panckeninsche | – | 12",
+    "Fr. Großmanschen | – | 6",
+    "Fr. Zim̄erman̄schen | – | 6",
+    "Fr. Zahrtschen | – | 6",
+    "Fr. Bucholtzschen | – | 6",
+    "~~Fecker[?] Peterschen~~ NB. Vallentin Borsche | – | 3",
+    "Haber Hanschen | – | 3",
+    "alte Ohrban | – | 12",
+    "einer alten ~~andern~~ Frauen | – | 9",
+    "Sum̄a | fl 12 |"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział 12 florenów odsetek od 200 florenów, które stoją u pani Peter Verginin, na św. Szymona i Judy w latach 1710 i 1711. Pieniądze dostają kaznodzieje, nauczyciele szkolni, szpital i ubodzy. W 1711 r. dzielono je razem z Danielem Mosolffem, a słudzy miejscy dostali 7 1/2 grosza, bo z powodu żołnierzy przestali otrzymywać drewno przy bramie.",
+ "osoby": [
+  [
+   "Fr. Peter Verginin",
+   "Vergin",
+   "pani, żona lub wdowa po Peterze Verginie, dłużniczka 200 florenów kapitału legatu",
+   ""
+  ],
+  [
+   "Fr. Orgelbauersche",
+   "",
+   "żona lub wdowa po organmistrzu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Buchbündersche",
+   "",
+   "żona lub wdowa po introligatorze, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Helfflingschen",
+   "Helffling",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Mosolffsche",
+   "Mosolff",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Pankeninsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Landmeßersche",
+   "",
+   "żona lub wdowa po mierniczym, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Großmansche",
+   "Großmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Bartman̄sche",
+   "Bartmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lahme Lehn[?]",
+   "",
+   "osoba chroma, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Drechslersche",
+   "",
+   "żona lub wdowa po tokarzu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Paulausche[?]",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sperlingsche",
+   "Sperling",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Paul Aschbernersche",
+   "Aschberner",
+   "żona lub wdowa po Paulu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pracher Königschen",
+   "König",
+   "stara żebraczka, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fastbecker",
+   "",
+   "obdarowany z legatu (nazwisko albo zawód)",
+   ""
+  ],
+  [
+   "Ohrban",
+   "",
+   "obdarowany z legatu, w 1711 nazwany starym",
+   ""
+  ],
+  [
+   "Haber Hanß",
+   "",
+   "obdarowany z legatu; Haber: nazwisko albo przezwisko",
+   ""
+  ],
+  [
+   "Lahme Lau[?]",
+   "",
+   "osoba chroma, obdarowana z legatu",
+   ""
+  ],
+  [
+   "alte Krüger",
+   "Krüger",
+   "stary, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Mosolff",
+   "Daniel Mosolff",
+   "współrozdający odsetki w 1711 (imię „Dan.” na końcu poprzedniego wiersza)",
+   ""
+  ],
+  [
+   "Fr. Websche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "alte Meßerschmiedschen",
+   "",
+   "stara żona lub wdowa po nożowniku, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Zim̄erman̄schen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Zahrtschen",
+   "Zart",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Bucholtzschen",
+   "Bucholtz",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fecker[?] Peterschen",
+   "",
+   "wpis skreślony",
+   ""
+  ],
+  [
+   "Vallentin Borsche",
+   "Borsch",
+   "żona lub wdowa po Valentinie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hanschen",
+   "",
+   "żona lub wdowa po Hansie zwanym Haber (nazwisko albo przezwisko), obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1710-10-28",
+  "1711-10-28"
+ ],
+ "uwagi": "Kolumny: treść | floreny | grosze (1 fl = 30 gr); znak florena oddano jako „fl”, a znak braku kwoty („) jako „–”. Końcówka „-sche(n)” oznacza żonę lub wdowę. Sumy obu list się zgadzają (po 12 fl). Lewa: litery „Fr.” przed „Orgelbauersche” zalane atramentem; „Lehn” i „Lau” mogą być imionami albo nazwiskami; w „Paulausche” środek zalany. Prawa: 15 i 6 gr przy Orgelbauersche i Websche poprawiane; skreślone słowo przed „Peterschen” może też brzmieć „Becker”."
+}
