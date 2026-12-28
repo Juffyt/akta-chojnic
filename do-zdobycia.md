@@ -11,10 +11,25 @@ Zanim zamówisz skan, zapytaj, czy archiwum nie ma już kopii cyfrowej albo mikr
 
 1. **Gdańsk:** listy Chojnic z Gdańskiem od XIV wieku do 1520, 300,D/60 nr 18–135. Najcenniejsze z nowych znalezisk.
 2. **Bydgoszcz:** księgi rady 34–45 i pergaminy, własne zdjęcia za darmo.
-3. **Pelplin:** wizytacja z 1695 i najstarsze metryki Chojnic od 1651.
-4. **Chojnice na miejscu:** muzeum, parafia, urząd miejski. Bez dojazdu.
+3. **Pelplin:** wizytacja z 1695, inwentarz fary z 1737 i konwersje (Chojnice K2 i K3), wizytacje biskupie (Brusy K10). Same metryki są już [zindeksowane](#metryki-i-akta-stanu-cywilnego-już-spisane).
+4. **Chojnice na miejscu:** muzeum, parafia, urząd miejski. Bez dojazdu. Potem [parafie w okolicy](#parafie-w-okolicy).
 5. **Wejherowo:** kronika i egzemplarz „Historii Chojnic” burmistrza Goedtkego.
 6. **Warszawa (AGAD):** inwentarze starostwa człuchowskiego. Najpierw przeczytać te, które mają już skany.
+
+## Metryki i akta stanu cywilnego: już spisane
+
+Nie przepisujemy ich. Indeksy zrobiło Pomorskie Towarzystwo Genealogiczne (PTG): [lista parafii i USC](https://www.ptg.gda.pl/language/pl/lista-parafii-i-usc/), [wyszukiwarka](https://www.ptg.gda.pl/language/pl/pomgenbaza/przeszukiwanie-rejestrow-metrykalnych/).
+Lata według listy PTG z 28 grudnia 2026:
+
+| Chojnice | Urodzenia, chrzty | Śluby | Zgony |
+|---|---|---|---|
+| USC | 1874–1914, 1917–1920 | 1874–1915, 1922–1935 | 1874–1915, 1921–1934 |
+| Parafia katolicka | 1651–1925 | 1651–1945, z przerwami do 1713 | 1651–1945, z przerwami, m.in. 1905–1929 |
+
+- Skany: [USC Chojnice](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/146331), 6/1620/0, 33 020 skanów. Zespół obejmuje urodzenia 1874–1924 oraz małżeństwa i zgony 1874–1935.
+- Poza indeksem zostają urodzenia 1915–1916 i 1921–1924, małżeństwa 1916–1921, zgony 1916–1920 i 1935. Nie sprawdzono, czy z tych lat są skany. Najpierw zapytać PTG, czy ktoś już nad nimi pracuje.
+- PTG ma też m.in. USC w Angowicach, Chojniczkach, Czersku i Człuchowie. Część okolicy, np. Brusy, Konarzyny, Rytel i Leśno, ma [Geneteka](https://geneteka.genealodzy.pl/rejestry.php?lang=pol&w=02kp).
+- **Bazy PTG nie kopiować.** [Regulamin](https://www.ptg.gda.pl/language/pl/regulamin-pomgenbazy/) od 1 stycznia 2027 zakazuje masowego pobierania i wymaga zgody na włączanie danych do innych baz. Można linkować i podawać pojedyncze wpisy ze źródłem.
 
 ## Gdańsk: Archiwum Państwowe
 
@@ -82,10 +97,16 @@ Wizyta tylko po umówieniu, [strona archiwum](https://biblioteka.diecezja-pelpli
 | **Nowe.** Wizytacja archidiakonatu kamieńskiego, ks. R. M. Lewaldt Jezierski. Sprawdzić strony o Chojnicach | 1695 | K 15 | L |
 | **Nowe.** Wizytacja archidiakonatu kamieńskiego. **Oryginału nie trzeba zamawiać**, bo jest wydana drukiem, a skany są w domenie publicznej: [część 1](https://kpbc.umk.pl/dlibra/publication/2383/edition/3244), [część 2](https://kpbc.umk.pl/dlibra/publication/2384/edition/3246), [część 3](https://kpbc.umk.pl/dlibra/publication/2385/edition/3262) | 1652–1653 | nie dotyczy | K |
 | **Nowe.** „Kamienensia”, 18 tomów akt archidiakonatu, do którego należały Chojnice | ? | zbiór Kamienensia | ? |
-| **Nowe.** Chojnice, chrzty | 1651–1878, dalej do 1920 | zapytać | ? |
-| **Nowe.** Chojnice, śluby | 1651–1686, 1695–1699, 1713–1878 | zapytać | ? |
-| **Nowe.** Chojnice, zgony | 1651–1655, 1713–1719, 1725–1759, 1761–1878 | zapytać | ? |
+| **Nowe.** Chojnice: inwentarz 1737, konwersje 1729–1758, bierzmowanie 1741, w jednym tomie z metrykami | 1726–1794 | Chojnice K2 | L |
+| **Nowe.** Chojnice: konwersje, w jednym tomie z metrykami | 1761–1794 | Chojnice K3 | L |
+| **Nowe.** Brusy: meszne, czyli danina na kościół | 1720–1884 | Brusy K8, K9 | L |
+| **Nowe.** Brusy: wizytacje biskupie, księga bractwa 1854–1857, opłaty z pogrzebów 1798–1799 | 1583–1931 | Brusy K10 | L |
+| **Nowe.** Borzyszkowy: księga bractwa różańcowego i księga mesznego | 1727–1963 | Borzyszkowy Br, Ms | L |
+| Metryki Chojnic, już [zindeksowane](#metryki-i-akta-stanu-cywilnego-już-spisane), więc niepilne | 1651–1878, dalej w księgach P | Chojnice K1–K7 | L |
 | **Nowe.** „Monastica”, księgi po klasztorach: zapytać o augustianów i jezuitów z Chojnic | ? | zbiór Monastica | ? |
+
+Oznaczenia K, P, Br i Ms pochodzą ze [spisu płyt z księgami diecezji](https://polandtomn.pgsmn.org/wp-content/uploads/2022/03/Pelplin-Diocese-CDs-from-Stanley.pdf), krążącego wśród genealogów w USA. Skoro był na płytach, kopie cyfrowe najpewniej istnieją: **prosić o gotowe skany**.
+Przed zamówieniem potwierdzić oznaczenia w archiwum. Nowszych ksiąg (seria P sięga drugiej połowy XX wieku) nie wrzucamy do repozytorium ze względu na osoby żyjące.
 
 Spis zbiorów tego archiwum: A. Nadolny, [„Archiwum Diecezjalne w Pelplinie. Zarys dziejów i informacja o zasobie”](https://kpbc.umk.pl/dlibra/publication/265293/edition/262679), Studia Pelplińskie 21/22, s. 263–316. Skan można czytać tylko na miejscu w UMK w Toruniu.
 
@@ -97,11 +118,39 @@ Spis zbiorów tego archiwum: A. Nadolny, [„Archiwum Diecezjalne w Pelplinie. Z
 - **nowe:** list króla Augusta II na pergaminie z pieczęcią, nr H-921; treści nie znamy,
 - **nowe:** dokumenty Bractwa Strzeleckiego, 1935–1939,
 - **nowe:** ks. Domański, „Proboszczowie chojniccy”, rękopis,
-- „Liber Memorialium” jezuitów: zapytać tu i w parafii.
+- „Liber Memorialium” jezuitów: zapytać tu i w parafii,
+- **nowe:** [kolekcja Albina Makowskiego](https://chojnicemuzeum.pl/kolekcja-historyczno-regionalna-albina-makowskiego2), ul. Drzymały 5: archiwalia i dokument księcia Barnima z 1557. Poprosić o spis archiwaliów,
+- **nowe:** gazety „Conitzer Mitteilungen” i „Lud Pomorski”: zapytać o roczniki i skany,
+- spis rękopisów, map i fotografii.
+
+Muzeum ma też własną stronę z [digitalizacją](https://chojnicemuzeum.pl/digitalizacja-zbiorow): „Dziennik Chojnicki”, „Gryf”, „Zabory”, „Dziennik Pomorski”, „Niwa Pomorska”, „Anioł Stróż”, „Rolnik”. Zakresu numerów nie sprawdzono.
 
 **Parafia Ścięcia św. Jana Chrzciciela:** „Liber Memorialium”, a także **nowa** pozycja: kronika parafii. Lat nie znamy.
+**Nowe:** akta szpitala i sióstr zmartwychwstanek oraz budowy kościoła, organów, plebanii i cmentarza. Odnotowano je przy spisywaniu archiwów parafialnych pod koniec lat 60. ([J. Borzyszkowski, 2005](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2005-tom-7/acta_cassubiana-r2005-t7-s215-220.pdf), przypis 12). Czy nadal tam są, nie wiadomo.
 
 **Urząd Miejski i Starostwo**, wszystko **nowe**: studium konserwatorskie „Chronologia zabudowy” i mapy katastralne z ok. 1916.
+
+**Do zapytania, bez śladu w katalogach:** liceum (dawne gimnazjum), biblioteka miejska, szpital, straż pożarna, Bractwo Kurkowe, parafia ewangelicka.
+
+## Parafie w okolicy
+
+Wszystko **nowe**: Brusy, Borzyszkowy, Konarzyny, Leśno, Łąg. Pytać o wszystko poza metrykami: kroniki, rachunki, inwentarze, akta szkolne.
+
+- W Brusach w 1979 stertę akt znaleziono na strychu plebanii, choć miało nic nie być. Część trafiła potem do Pelplina ([J. Borzyszkowski, „O losach archiwaliów parafialnych na Kaszubach”, Acta Cassubiana 7, 2005](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2005-tom-7/acta_cassubiana-r2005-t7-s215-220.pdf)). Pytać więc także o strychy.
+- Inwentarz archiwum w Borzyszkowach jest wydany: „Borzyszkowy i Borzyszkowscy”, Gdańsk 2004, s. 406–413.
+- Co było w parafiach powiatu, opisał ks. W. Szulist, „Archiwa parafialne powiatu chojnickiego”, Gdańskie Zeszyty Humanistyczne 24, 1978, s. 129–134. Przeczytać przed pisaniem do parafii.
+
+## XX wiek: wojna i okupacja
+
+Wszystko **nowe**, sygnatur nie znamy.
+
+- **IPN, Gdańsk i Bydgoszcz:** akta śledztw o zbrodni w Dolinie Śmierci w Chojnicach i o Selbstschutzu.
+- **Fundacja Generał Elżbiety Zawackiej, Toruń:** teczki żołnierzy AK z inspektoratu Chojnice. Część teczek pomorskich jest w Kujawsko-Pomorskiej Bibliotece Cyfrowej.
+- **Instytut Polski i Muzeum im. gen. Sikorskiego, Londyn:** [relacje oddziałów broniących Chojnic w 1939](https://pism.org.uk/document/oper-group-czersk-special-group-chojnice-hq-1st-rifle-battalion-national-defence-battalion-18th-lancers-regiment-i-battery-9th-light-artillery-regiment/).
+
+## Koszalin: Archiwum Państwowe
+
+**Nowe:** akta miasta Człuchowa, 1775–1925, 440 jednostek według starszego spisu. Sprawdzić sygnaturę i czy nie leżą w oddziale w Szczecinku.
 
 ## Wejherowo: Muzeum Piśmiennictwa i Muzyki Kaszubsko-Pomorskiej
 
@@ -172,6 +221,8 @@ Sprawdzane ponownie 28 grudnia 2026.
 
 - **Gniezno, Archiwum Archidiecezjalne:** strona nie ma wyszukiwarki akt. Zapytać o wizytacje i akta archidiakonatu kamieńskiego.
 - **Włocławek, Archiwum Diecezjalne:** ma część wizytacji archidiecezji gnieźnieńskiej, sygnatury 1–66 z lat 1602–1766. Czy są tam Chojnice, pokaże S. Librowski, „Repertorium akt wizytacji kanonicznych dawnej archidiecezji gnieźnieńskiej”, Archiwa, Biblioteki i Muzea Kościelne 28 i 29 (1974). Część o Pelplinie i Warszawie: tom 34 (1977), s. 5–150.
+- **Tuchola, Czersk, Sępólno:** akt miejskich i muzeów nie sprawdzono dokładniej.
+- **Arolsen Archives, Wojskowe Biuro Historyczne, katalog FamilySearch:** nie sprawdzono.
 - **Kalliope**, niemiecki katalog rękopisów: strona nie odpowiada.
 - **Leo Baeck Institute i Centrum Judaicum:** szukanie w internecie nic nie dało, a katalog w Nowym Jorku odmówił dostępu.
 - **Biblioteka Gdańska PAN:** sprawdzone są stare katalogi drukowane, późniejszych nabytków nie.
