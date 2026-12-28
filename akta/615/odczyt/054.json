@@ -1,0 +1,227 @@
+{
+ "skan": 54,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "98",
+   "tekst": [
+    "Rozdział Gruntow",
+    "4: Włok. Sołtyskie,",
+    "1: Włok. Kupna,",
+    "10½ Włok. Gburskich.",
+    "W tey Wśi.",
+    "3: Synow. | Poddanych",
+    "4: Corki. | Poddanych",
+    "7: Dymow Skarbowych.",
+    "14: Dymow ich własnych.",
+    "Prowent roczny z Borowego Młyna | Zł(ote). | Gr(osze)",
+    "Czynszu podług Linij przed kożdym zosobna wyrażonego. | 459 | 20.",
+    "Hyberny z Kwitowym | 103. |",
+    "Pogłownego na 2. Raty | 119 |",
+    "Arędy Karczemney na 4 Raty | 85. |",
+    "Za Zyto Macowe Korcy 18. à Zł(ote) 2. gr(oszy). 6. | 39 | 18.",
+    "Za Owies Osepny Kor(cy). 18. à Zł(oty) 1. | 18. |",
+    "Summa Efficitt. | 824 | 16.",
+    "Powinność Gburow. Czynszu z Gburstwa w ktorym po Włok. 1½. wraz y za Szarwark po",
+    "Zł(otych). 12. płacicić powinni przytym za Talek 6. Zł(oty) 1. Efficitt. Zł(otych). 13. Szarwarkow iuż żadnych",
+    "nigdzie nieodbywaią, ile zato płacą. y Grunta bardzo słabę. Do Niewodu Kuchennego",
+    "iednak chodzić powinni; Także do Gdańska Zyta Łasztow 2. przedtym",
+    "wywozić musieli; a ponieważ w tey Wsi wielka się dzieie, Swywola że Grun-",
+    "ta zastawiaią y arędują Szlachcie Ziemskiey przez co zawody się czynią, y Granicę często",
+    "przeorywaią, Dlaczego maią wydany Dekret przeszłey Komissyi Sołtysi Borowego Młyna y",
+    "y Woyska ażeby nieważyli się więcey tego czynić, w ktorym Dekrecie iest wyrażono Sztroffu",
+    "za Kazdym razem f(loren) 10. Talerow. do Skarbu y Karę. Sołtysom toż samo iezeliby niedonosili.",
+    "Wieś Woysk",
+    "Włok N(ume)ro 18.",
+    "Dymy. Jch własne | Skarbow(e) | Włoki wolne. | Sołtyskie | Kupne. | Gburskie | Polne. Mor(gi) | Prę(ty) | Łączne. Mor(gi) | Prę(ty) | [nazwisko] | [stan] | Osep. Zyta. Kor(ce) | Owies. Kor(ce). | Syny | Corki | Skarbow(e) Konie. | Woły. | Krowy | Czynsz. Zł(ote) | Gr(osze)",
+    "1. | | | 3. | | | | | | | Szymon Ryndwelski | Sołtys | 2 | 6 | | | | | | |",
+    " | | | | | | 2 | 8¼ | | | Tenże u Ziemskiey Drogi à gr(oszy). 7½ | | | | | | | | | | 17.",
+    " | | | | | | 11 | 3. | | | Tenże Koło Pieca Smolanego à gr(oszy). 6. | | | | | | | | | 2 | 6⅔",
+    " | | | | | | 30. | 20¼ | | | Tenże od Luboni à gr(oszy). 7½. | | | | | | | | | 7. | 20.",
+    " | | | | | | 22 | ¼ | | | Tenże przy Glinszczyznie. à gr(oszy). 7½ | | | | | | | | | 5. | 15.",
+    " | | | | | | | | 3 | 7 1/12 | Tenże u Xiężey Wody à gr(oszy). 30. | | | | | | | | | 3 | 7.",
+    " | | | | | | | | 18 | 29½ | Tenże w Sątocznym. à gr(oszy). 10. | | | | | | | | | 6 | 9⅔",
+    " | | | | | | | | 6 | 11. | Tenże Pod Nierostawem à gr(oszy). 15. | | | | | | | | | 3. | 5½",
+    "2 | | | 3 | | | | | | | Woyciech Rekowski | Sołtys | 2 | 6. | | | | | | |",
+    " | | | | | | 2 | 8¼ | | | Tenże u Ziemskiey Drogi | | | | | | | | | | 17.",
+    " | | | | | | 22. | 6½ | | | Tenże Koło Pieca smolanego | | | | | | | | | 4 | 13.",
+    " | | | | | | 30. | 20¼ | | | Tenże pod Lubonią | | | | | | | | | 7. | 20.",
+    " | | | | | | 22 | ¼ | | | Tenże pod Glisnem | | | | | | | | | 5. | 15.",
+    " | | | | | | | | 3 | 7½ | Tenże u X(iężey). Wody | | | | | | | | | 3 | 7.",
+    " | | | | | | | | 19 | 29½ | Tenże w Sątocznym | | | | | | | | | 6. | 19⅔",
+    " | | | | | | | | 6. | 11. | Tenże pod Nierostawem | | | | | | | | | 3. | 5½",
+    " | 1 | | | | 2 | | | | | Marcin Rudnik | | 1⅓ | 4 | | 5 | | | | 17. | 4⅔",
+    " | | | | | | 2 | 8¼ | | | Tenże u Ziemskiey Drogi | | | | | | | | | | 17.",
+    " | | | | | | 30 | 20¼ | | | Tenże pod Lubonią | | | | | | | | | 7. | 20.",
+    " | | | | | | 22 | ¼ | | | Tenże pod Glisnem | | | | | | | | | 5. | 15.",
+    " | | | | | | | | 3 | 7½ | Tenże u X(iężey). Wody | | | | | | | | | 3. | 7.",
+    " | | | | | | | | 4 | | Tenże w Sątocznym | | | | | | | | | 1 | 10",
+    " | | | | | | | | 4 | 16. | Tenże pod Nierostawem | | | | | | | | | 2 | 8.",
+    " | 2 | | | | 2 | | | | | Paweł Wierkus | | 1⅓ | 4 | | | | | | 17. | 4⅔",
+    " | | | | | | 2 | 8¼ | | | Tenże u Zemskiey Drogi | | | | | | | | | | 17.",
+    " | | | | | | 30 | 20¼ | | | Tenże pod Lubonią | | | | | | | | | 7. | 20.",
+    " | | | | | | 22 | ¼ | | | Tenze pod Glisnem | | | | | | | | | 5. | 15.",
+    " | | | | | | | | 3 | 7 1/12 | Tenże u Xiężey Wody | | | | | | | | | 3 | 7.",
+    " | | | | | | | | 4. | | Tenże w Sątocznym. | | | | | | | | | 1 | 10.",
+    " | | | | | | | | 2 | 20 | Tenże pod Nierostawem | | | | | | | | | 1. | 10."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "99",
+   "tekst": [
+    "Dalszy Woysk",
+    "Dymy Jch własne | Skarbow(e) | Włoki. wolne. | Sołtyskie | Kupne. | Gburskie | Polne. Mor(gi) | Prę(ty) | Łączne, Mor(gi). | Prę(ty) | [nazwisko] | [stan] | Osep. Zyto. Korce. | Owies. Korce. | Syny. | Corki. | Skarbow(e) Konie. | Woły | Krowy | Czynsz Zł(ote) | Gr(osze)",
+    "3 | | | | 2 | | | | | | Woyciech Gowiński | | 1⅓ | 4 | | | | | | 17. | 4⅔",
+    " | | | | | | 2 | 8¼ | | | Tenże u Ziemskiey Drogi | | | | | | | | | | 17.",
+    " | | | | | | 30. | 20¼ | | | Tenże pod Lubonią | | | | | | | | | 7. | 20.",
+    " | | | | | | 22. | ¼ | | | Tenże pod Glisnem | | | | | | | | | 5. | 15.",
+    " | | | | | | | | 3 | 7½ | Tenże u X(iężey). Wody | | | | | | | | | 3 | 7.",
+    " | | | | | | | | 4 | | Tenże pod Sątocznym | | | | | | | | | 1 | 10.",
+    " | | | | | | | | 2 | 25. | Tenże pod Nierostawem | | | | | | | | | 2 | 27½",
+    "4 | | | | 2 | | | | | | Woyciech Wentoch Rekowski | | 1⅓ | 4 | | | | | | 17. | 4⅔",
+    " | | | | | | 2 | 8¼ | | | Tenże u Zemskiey Drogi | | | | | | | | | | 17.",
+    " | | | | | | 30 | 20¼ | | | Tenże pod Lubonią | | | | | | | | | 7. | 20.",
+    " | | | | | | 22 | ¼ | | | Tenże pod Glisnem | | | | | | | | | 5 | 15.",
+    " | | | | | | | | 4. | | Tenże w Sątocznym | | | | | | | | | 1. | 10.",
+    " | | | | | | | | 5 | 29 | Tenże pod Nierostawem | | | | | | | | | 2 | 29½",
+    "5. | | 2 | | | | | | | | Paweł Trzebiatowski | Karczmarz | 1⅓ | 2 | | | | | | |",
+    " | | | | | | 10 | 5½ | | | Tenże Koło Pieca Smolanego | | | | | | | | | 2 | 1.",
+    " | | | | | | 2 | 8¼ | | | Tenże u Zemskiey Drogi | | | | | | | | | | 17.",
+    " | | | | | | 30 | 20¼ | | | Tenże pod Lubonią | | | | | | | | | 7. | 20.",
+    " | | | | | | | | 6. | 7½ | Tenże pod Nierostawem | | | | | | | | | 3. | 3⅔",
+    "6. | | | | 2 | | | | | | Woyciech Rudnik | | 1⅓ | 2 | | | | | | 12 |",
+    " | | | | | | 2 | 8¼ | | | Tenże u Ziemskiey Drogi | | | | | | | | | | 17.",
+    " | | | | | | 30 | 20¼ | | | Tenże pod Lubonią | | | | | | | | | 7. | 20.",
+    " | | | | | | 22 | ¼ | | | Tenże pod Glisnem | | | | | | | | | 5. | 15.",
+    " | | | | | | 9 | | | | Woyciech Ulik pod Lubonią | | | | | | | | | 2 | 7½",
+    "7. | | | | | | 30 | 26 | | | Maciey Modrzejowski Koło Pieca Smolanego à gr(oszy) 7½ | | | | | | | | | 7. | 21½",
+    " | | | | | | | | | | Mor(gi). 4. Prę(tow): 9. Tegoż do Pieca wolno nadanych | | | | | | | | | |",
+    " | | | | | | | | | | Tenże od Pieca Smolanego za Smołę y węgle, | | | | | | | | | 13. | 12.",
+    "8. | | | | | | | | | | Woyciech Rekowski od Placu | | | | | | | | | | 15.",
+    "9. | | | | | | | | | | Szymon Dorowa z Placu | | | | | | | | | | 15.",
+    " | | | | | | 37. | 28½ | | | Tenże u Zemskiey Drogi Ex quo podłe | | | | | | | | | 3. | 7½",
+    "Mor(gow). 41. Prę(tow): 12. Cała Wieś wolno uzywa dla Ro-",
+    "wow od Luboni",
+    " | | | | | | 5. | 24½ | | | Taż Wieś pod Lubonią, co przyczyniła nad | | | | | | | | | |",
+    " | | | | | | | | | | wolne morgi | | | | | | | | | 1 | 13½",
+    "Mor(gow). 30. tey Wsi teraz wymierzono za Wymiar",
+    "niesprawiedliwy przez Biegańskiego, ktory",
+    "się teraz przy lustracyi pokazał, z ktorych",
+    "teraz żadnego niemaią płacić Czynszu",
+    "Mor(gow). 10. Sołtysom, tey Wsi teraz także wymierzono",
+    "za Łąki w Sątocznym ktore w Przywileju maią à",
+    "w Jnwentarz J(ego)m(oś)ć Pana Eysymątta weszły z kto-",
+    "rych morgow także Czynszu płacić niepowinni.",
+    " | | | | | | 4 | | | | Szymon Dorowa za Ogrodkową Gorą, teraz | | | | | | | | | |",
+    " | | | | | | | | | | wymierzonych | | | | | | | | | |",
+    "10. | | | | | | | | | | Lissowego z miotłowym | Pastuch | | | | | | | | 1. | 21.",
+    "10 | 2 | 2 | 6 | 6 | 4 | 543 | 9½ | 109 | 3 11/12 | | | 12 | 32 | | 5 | | | | |",
+    "| | | | | | 85 | 21. | | | Wolnych.",
+    "Rozdział Gruntow",
+    "2: Włok. wolnych.",
+    "6: Włok. Sołtyskich.",
+    "6: Włok. Kupnych.",
+    "4: Włok. Gburskich.",
+    "W tey Wsi",
+    "5: Corek Poddanych.",
+    "2: Dymy Skarbowe.",
+    "10: Dymow Jch własnych."
+   ]
+  }
+ ],
+ "streszczenie": "Dochód Borowego Młyna 824 zł 16 gr; ziemie bardzo słabe, zakaz zastawiania i dzierżawienia gruntów szlachcie pod karą 10 talarów (dekret poprzedniej komisji dla sołtysów Borowego Młyna i Wojska). Dalej wieś Woysk (Wojsk, 18 włók, 12 dymów): sołtysi Szymon Ryndwelski i Wojciech Rekowski, karczmarz Paweł Trzebiatowski, smolarz Maciej Modrzejewski; grunty pod Lubonią, Glisnem i Nierostawem.",
+ "osoby": [
+  [
+   "Szymon Ryndwelski",
+   "Szymon Ryndwelski",
+   "sołtys",
+   "Wojsk"
+  ],
+  [
+   "Woyciech Rekowski",
+   "Wojciech Rekowski",
+   "sołtys",
+   "Wojsk"
+  ],
+  [
+   "Marcin Rudnik",
+   "Marcin Rudnik",
+   "gospodarz, gbur",
+   "Wojsk"
+  ],
+  [
+   "Paweł Wierkus",
+   "Paweł Wierkus",
+   "gospodarz, gbur",
+   "Wojsk"
+  ],
+  [
+   "Woyciech Gowiński",
+   "Wojciech Gowiński",
+   "gospodarz",
+   "Wojsk"
+  ],
+  [
+   "Woyciech Wentoch Rekowski",
+   "Wojciech Wentoch Rekowski",
+   "gospodarz",
+   "Wojsk"
+  ],
+  [
+   "Paweł Trzebiatowski",
+   "Paweł Trzebiatowski",
+   "karczmarz",
+   "Wojsk"
+  ],
+  [
+   "Woyciech Rudnik",
+   "Wojciech Rudnik",
+   "gospodarz",
+   "Wojsk"
+  ],
+  [
+   "Woyciech Ulik",
+   "Wojciech Ulik",
+   "gospodarz",
+   "Wojsk"
+  ],
+  [
+   "Maciey Modrzejowski",
+   "Maciej Modrzejewski",
+   "gospodarz, smolarz",
+   "Wojsk"
+  ],
+  [
+   "Woyciech Rekowski",
+   "Wojciech Rekowski",
+   "mieszkaniec",
+   "Wojsk"
+  ],
+  [
+   "Szymon Dorowa",
+   "Szymon Dorowa",
+   "gospodarz",
+   "Wojsk"
+  ]
+ ],
+ "miejsca": [
+  "Borowy Młyn",
+  "Wojsk",
+  "Luboń",
+  "Glisno",
+  "Nierostaw",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "Przy łące Wojciecha Wentocha Rekowskiego pod Nierostawem stoi „5” morgów i 29 prętów. Kara zapisana jest jako „f. 10. Talerow”. Czynszu na s. 99 pisarz nie podsumował w tabeli. Według dochodu na skanie 55 czynsz wynosił 278 zł 27⅓ gr, z wierszy wychodzi 277 zł 27⅓ gr."
+}

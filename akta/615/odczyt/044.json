@@ -1,0 +1,317 @@
+{
+ "skan": 44,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "78",
+   "tekst": [
+    "Rozdźiał Gruntow",
+    "24: Włok. Wolnych;",
+    "1: Włok. Wybraniecka,",
+    "7: Włok. Sołtyskich.",
+    "9: Włok. Małych,",
+    "8: Włok. Przyiemnych,",
+    "9: Włok. Kupnych.",
+    "16: Włok. Gburskich.",
+    "40: Mor(gow). Prę(tow): 8. Sianozętnych,",
+    "62: Mor(gow). Prę(ta): ½ Polnych,",
+    "8 Mor(gow). Polnych wolne.",
+    "W tey Wsi.",
+    "5: Synow. | Poddanych.",
+    "8: Corek. | Poddanych.",
+    "16: Koni. | Skarbowych",
+    "32: Wołow. | Skarbowych",
+    "8: Krow. | Skarbowych",
+    "9: Dymow | Skarbowych",
+    "7: Dymow Jch własnych.",
+    "Prowent roczny z Krystfeldu | Złote | Grosze.",
+    "Czynszu podług Linij przed Kożdym zosobna wyrażonego. | 259 | 26⅓",
+    "Hyberny z Kwitowym | 103 |",
+    "Pogłownego na 2. Raty | 110 | 24.",
+    "Arędy Karczemney na 4. Raty | 50. |",
+    "Reyzowego od Sołtysow | 9 |",
+    "Za Zyto Macowe Kor(cy). 36. a Zł(ote) 2 gr(oszy) 6. | 79 | 6.",
+    "Za Owies Osepny Kor(cy). 43. a Zł(oty) 1. | 43. |",
+    "Summa Efficitt. | 654. | 26⅓",
+    "Powinność Gburow Czynszu małego z Gburstwa w ktorym Włok 2. Zł(oty) 1. gr(oszy). 10. za Gęś",
+    "gr(oszy) 15. Za Kapłuna gr(oszy). 15. Za Kur 3. gr(oszy). 18. Za Jaiec 20: gr(oszy). 6⅔ Za Talek 6. Zł(oty) 1. Effi(cit): Zł(ote).",
+    "4. gr(oszy). 4⅔ Do tego Szarwarkować powinni do Folwarku Krystfeldskiego we dwoynasob od niedzieli do",
+    "Niedzieli z uprzężą y Pieszą, Do Niewodu przedtym chodzili, teraz dla ich szczupłości y słabych Grun-",
+    "tow. są wolnemi, a bardziey dla ich cięzkich Szarwarkow. Do Gdańska po iedney Furze Zyta",
+    "Zawieść powinni y Jnne Podwody pobliskie za Szarwark pełnić.",
+    "Wieś Biskupnica",
+    "Włok N(ume)ro 77",
+    "Dymy. Jch własne | Skarbowe | Włoki. wolne. | wybraniec(kie) | Sołtyskie | Przyiemne | Kontrakto(we) | Kupne. | Gburskie | w Lodzyniu Łączne. a Zł(oty). 1.: Mor(gi) | Prę(ty) | a gr(oszy) 7½: Mor(gi) | Prę(ty). | [nazwisko] | [stan] | Owies Korce. | Syny | Corki | Skarbowe Konie. | Woły | Krowy | Gburskie Konie. | Woły | Krowy | Czynsz. Złote. | Grosze.",
+    " | 1 | | | | | | | 2 | | | | | Krystyan. Cander. | | 1 | 3 | 3 | 2 | 4 | 1. | | 2 | | 5 | 10⅔",
+    " | | | | | | | | | 1 | 4 | 1 | 7½ | Tenże Cander | | | | | | | | | | | 1 | 13⅓",
+    " | 2 | | | | | | | 2 | | | | | Krystyan Natman | | 1 | 1 | 2 | 2 | 4 | 1 | | 2 | | 5. | 10⅔",
+    " | | | | | | | | | | | 1 | 7½ | Tenże Natman | | | | | | | | | | | | 9½",
+    "1 | | | | | | | 2 | | | | | | Jakub Haffman y Ertman Kanthak z Szarwark(iem) | | 2 | | | | | | | | | 35. | 10⅔",
+    " | | | | | | | | | 1 | 5. | 1 | 7½ | Ciż Obay | | | | | | | | | | | 1. | 14½",
+    " | 3 | | | | | | | 2 | | | | | Martyn Rok | | 1 | | | 2 | 4. | 1 | | 2 | | 5. | 10⅔",
+    " | | | | | | | | | | | 1 | 7½ | Tenże Rok | | | | | | | | | | | | 9½",
+    "2. | | | | | | | 2 | | | | | | Jergie Haffman | | 2 | | | | | | | | | 30 |",
+    " | | | | | | | | | | | 1 | 7½ | Tenże Haffman. | | | | | | | | | | | | 9½",
+    "3. | | | | | | | 1 | | | | | | Jakub Haffman. po Jerzym Canderze. | | 1. | | | | | | | | | 20. |",
+    " | | | | | | | | | | | | 18¾ | Tenże Haffman | | | | | | | | | | | | 4¾",
+    "4. | | | | | | | 1 | | | | | | Jakub Haffman | | 1. | | | | | | | | | 20. |",
+    " | | | | | | | | | | | | 18¾ | Tenże Haffman | | | | | | | | | | | | 4¾",
+    " | | | | | | | | | | | | | Jtem tenże Placowego | | | | | | | | | | | 2. |",
+    " | 4 | | | | | | | 2 | | | | | Lorenc Zemrog | | 1 | 2 | 3 | 2 | 4 | 1. | | 2 | | 5. | 10⅔",
+    " | | | | | | | | | | | 1 | 7½ | Tenże Zemrog | | | | | | | | | | | | 9½",
+    "5 | | | ½ | 2 | | | | | | | 1 | 7½ | Ertman Kanthak Soł(tys): | Sołtys. | 2 | | | | | | | | | | 9½",
+    "6 | | | ½ | 2 | | | | | 2 | 5. | 1. | 7½ | Michiel. Haffman | Sołtys. | 2 | | | | | | | | | 2. | 14½",
+    "7. | | | | | | | 2 | | | | | | Peter Bonin | | 2 | | | | | | | | | 40 |",
+    " | | | | | | | | | | | 1 | 7½ | Tenże Bonin | | | | | | | | | | | | 9½",
+    "8. | | | | | | | 1. | | | | | | Michiel. Bartkie | | 1. | | | | | | | | | 20. |",
+    " | | | | | | | | | | | | 18¾ | Tenże Bartkie | | | | | | | | | | | | 4¾",
+    "9. | | | | | 1 | | 2 | | | | | | Paul. Cander | | 3 | | | | | | | | | 70. |",
+    " | | | | | | | | | 1 | 6. | 1 | 26¼ | Tenże Cander | | | | | | | | | | | 1 | 20¼"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "79",
+   "tekst": [
+    "Dalsza Biskupnica.",
+    "Dymy Jch własne | Skarbowe | Włoki. Wolne. | wybranie(ckie). | Sołtyskie | Przyiem(ne): | Kontrakto(we) | Kupne. | Gburskie | w Lodzyniu Łączne a Zł(oty) 1.: Mor(gi) | Prę(ty) | a gr(oszy) 7½: Mor(gi) | Prę(ty) | [nazwisko] | [stan] | Owies. Korce. | Syny. | Corski | Skarbowe Konie | Woły | Krowy. | Gburskie Konie. | Woły. | Krowy. | Czynsz Zł(ote) | Gr(osze)",
+    "10 | | | | | | | 2 | | | | | | Michiel. Kuss. | | 2. | | | | | | | | | 20. |",
+    " | | | | | | | | | | | 1 | 7½ | Tenże Kuss | | | | | | | | | | | | 9½",
+    "11. | | | | | | | 2 | | | | | | Andrys Rynk | | 2. | | | | | | | | | 40 |",
+    " | | | | | | | | | | | 1 | 7½ | Tenże Rynk | | | | | | | | | | | | 9½",
+    " | | | | | | | 2 | | | | | | Michiel. Rynk y Jergie Szplet | | 2 | | | | | | | | | 35. | 10⅔",
+    " | | | | | | | | | | 19 | 1 | 7½ | Ciż Obay | | | | | | | | | | | | 28½",
+    " | | 4 | | | | | | | | | | | Do J(ego)m(oś)ci X(iędza). Plebana | | | | | | | | | | | |",
+    "12 | | | | | | | 2 | | | | | | Frydrych Miller | | 2. | | | | | | | | | 40 |",
+    " | | | | | | | | | | | 1. | 7½ | Tenże Miller | | | | | | | | | | | | 9½",
+    "Na Stratwie.",
+    "13. | | | | | 2 | | | | | | | | Andrys. Haffman | Karczmarz | 2 | | | | | | | | | 25. | 10⅔",
+    " | | | | | | | | | | | | | Tenże Placowego | | | | | | | | | | | | 20.",
+    " | | | | | | | | | 3 | 10 | 1 | 7½ | Jtem Tenże | | | | | | | | | | | 3. | 19½",
+    "14. | | | | | 3 | | | | | | | | Martyn Krepkie | Karczmarz | 3. | | | | | | | | | 45. | 10⅔",
+    " | | | | | | | | | | | | | Tenże Placowego | | | | | | | | | | | | 20.",
+    " | | | | | | | | | | | 1 | 26¼ | Jtem Tenże | | | | | | | | | | | | 14⅙",
+    "15. | | | | | 2 | | | | | | | | Peter Radesk | Karczmarz | 2 | | | | | | | | | 25 | 10⅔",
+    " | | | | | | | | | | | | | Tenże Placowego | | | | | | | | | | | | 20.",
+    " | | | | | | | | | | | 1 | 7½ | Jtem Tenze | | | | | | | | | | | | 9½",
+    "16. | | | | | | | 1 | | | | | | Jergie Haffman | | 1. | | | | | | | | | 20 |",
+    " | | | | | | | | | | | | | Tenze Placowego | | | | | | | | | | | 6. |",
+    " | | | | | | | | | 1 | 11 | | 18⅔ | Jtem Tenże | | | | | | | | | | | 1 | 15¾",
+    "17. | | | | | 1. | | | | | | | | Peter. Krepkie | | 1. | | | | | | | | | 20 |",
+    " | | | | | | | | | | | | | Tenże Placowego | | | | | | | | | | | 1 | 15.",
+    " | | | | | | | | | | 4 | | 18¾ | Jtem Tenże | | | | | | | | | | | | 8¾",
+    "18. | | | | | 2 | | | | | | | | Michiel. Haffman. ex quo włoki podłe | | 2 | | | | | | | | | 20. |",
+    " | | | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | 1 | 15.",
+    " | | | | | | | | | | | 1 | 7½ | Jtem Tenże | | | | | | | | | | | | 9½",
+    "19. | | | | | 1. | | | | | | | | Jakub Szarmer | | 1 | | | | | | | | | 20 |",
+    " | | | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | 1. | 15.",
+    " | | | | | | | | | | | | 18¾ | Jtem tenże | | | | | | | | | | | | 4¾",
+    "20. | | | | | | | 1 | | | | | | Michiel. Ebel. | | 1. | | | | | | | | | 20 |",
+    " | | | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | 1. | 15.",
+    " | | | | | | | | | | | | 18¾ | Jtem tenże | | | | | | | | | | | | 4¾",
+    "21. | | | | | | | | | | | | | Hanc Kuss. z Placu | | | | | | | | | | | 2 |",
+    "22 | | | | | 1. | | | | | | | 18¾ | Hanc Myller | | 1. | | | | | | | | | 20. | 4¾",
+    " | | | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | 1. | 15.",
+    "23. | | | | | | | 2 | | | | | | Peter Manteyfel. | | 2 | | | | | | | | | 40 |",
+    " | | | | | | | | | | 26 | 1 | 7½ | Tenże Manteyfel. | | | | | | | | | | | 1 | 5½",
+    " | | | | | 24 | | | | | | | | Teraz przemierzonych cała Wieś płacić ma | | | | | | | | | | | 72 |",
+    "24. | | | | | | | | | | | | | Węgieln(e)go z Zamkowym | Kowal. | | | | | | | | | | 3. |",
+    "25. | | | | | | | | | | | | | Lissowego z miotłowym | Pastuch | | | | | | | | | | 1. | 21.",
+    " | | | | | | | | | | | | | Krawieckiego | Krawiec | | | | | | | | | | 1 |",
+    " | | | | | | | | | | | | | Od Stratwy, Cała Wieś | | | | | | | | | | | 3 |",
+    " | | | | | | | | | | | | | Wiszniowego Zł(ote) 2. gr(oszy). 20. Niciowego Zł(oty) 1. gr(oszy) 24. f. | | | | | | | | | | | 4. | 14.",
+    " | | | | | | | | | | | | | Za Siemie Lnianę Korzec ieden. | | | | | | | | | | | 3. |",
+    "25 | 4 | 4 | 1. | 4 | 13 + 24 | | 23 | 8 | 12 | | 30 | | | | 44. | 6 | 8 | 8. | 16 | 4. | | 8. | | 775. | 13¾",
+    "Rozdział Gruntow",
+    "4: Włok: J. X. Plebana",
+    "1: Włok Wybraniecka",
+    "4: Włok. Sołtyskie,",
+    "13: Włok. Przyiemnych.",
+    "24: Włok. Rozebranych małych, Mor(gow). 364.",
+    "23: Włok Kupnych.",
+    "8: Włok. Gburskich.",
+    "12: Mor(gow). | Sianozętnych.",
+    "30: Mor(gow). | Sianozętnych.",
+    "W tey Wsi",
+    "6: Synow. | Poddanych",
+    "8: Corek. | Poddanych",
+    "8: Koni. | Dymy ett. Skarbowe.",
+    "16: Wołow. | Dymy ett. Skarbowe.",
+    "4: Krowy. | Dymy ett. Skarbowe.",
+    "4: Dymy. | Dymy ett. Skarbowe.",
+    "25: Dymow. | Jch własne.",
+    "8: Wołow. | Jch własne."
+   ]
+  }
+ ],
+ "streszczenie": "Dochód Krystfeldu (Chrząstowa) 654 zł 26⅓ gr i powinności gburów – z powodu słabych gruntów zwolnieni z chodzenia do niewodu. Dalej wieś Biskupnica (77 włók, 29 dymów): sołtysi Ertman Kanthak i Michał Haffman, trzej karczmarze (Andrzej Haffman, Marcin Krepke, Piotr Radesk) i pozostali gospodarze; czynsz 775 zł 13¾ gr.",
+ "osoby": [
+  [
+   "Ertman Kanthak",
+   "Ertman Kanthak",
+   "gospodarz, sołtys",
+   "Biskupnica"
+  ],
+  [
+   "Jergie Szplet",
+   "Jerzy Szplet",
+   "gospodarz",
+   "Biskupnica"
+  ],
+  [
+   "Krystyan. Cander",
+   "Krystian Cander",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Krystyan Natman",
+   "Krystian Natman",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Jakub Haffman",
+   "Jakub Haffman",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Martyn Rok",
+   "Marcin Rok",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Jergie Haffman",
+   "Jerzy Haffman",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Lorenc Zemrog",
+   "Wawrzyniec Zemrog",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Michiel. Haffman",
+   "Michał Haffman",
+   "sołtys",
+   "Biskupnica"
+  ],
+  [
+   "Peter Bonin",
+   "Piotr Bonin",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Michiel. Bartkie",
+   "Michał Bartke",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Paul. Cander",
+   "Paweł Cander",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Michiel. Kuss",
+   "Michał Kuss",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Andrys Rynk",
+   "Andrzej Rynk",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Michiel. Rynk",
+   "Michał Rynk",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Frydrych Miller",
+   "Fryderyk Miller",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Andrys. Haffman",
+   "Andrzej Haffman",
+   "karczmarz",
+   "Biskupnica"
+  ],
+  [
+   "Martyn Krepkie",
+   "Marcin Krepke",
+   "karczmarz",
+   "Biskupnica"
+  ],
+  [
+   "Peter Radesk",
+   "Piotr Radesk",
+   "karczmarz",
+   "Biskupnica"
+  ],
+  [
+   "Peter. Krepkie",
+   "Piotr Krepke",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Jakub Szarmer",
+   "Jakub Szarmer",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Michiel. Ebel",
+   "Michał Ebel",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Hanc Kuss",
+   "Hans Kuss",
+   "mieszkaniec",
+   "Biskupnica"
+  ],
+  [
+   "Hanc Myller",
+   "Hans Myller",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Peter Manteyfel",
+   "Piotr Manteyfel",
+   "gospodarz, gbur",
+   "Biskupnica"
+  ]
+ ],
+ "miejsca": [
+  "Chrząstowo",
+  "Biskupnica",
+  "Łodzyń",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "Sumę włók przyjemnych pisarz zapisał w dwóch rzędach: „13 / 24”, tu połączonych znakiem „+”. Kilku ludzi ma w spisie to samo nazwisko i imię (Jakub i Michał Haffman), nie wiadomo, czy to te same osoby."
+}

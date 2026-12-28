@@ -1,0 +1,315 @@
+{
+ "skan": 45,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "80",
+   "tekst": [
+    "Prowent roczny z Biskupnicy. | Złote | Grosz(e)",
+    "Czynszu podług linij przed Kożdym z osobna wyrażonego. | 775. | 13⅔",
+    "Hyberny z Kwitowym. | 103. |",
+    "Pogłownego na 2. Raty | 172 | 26.",
+    "Arędy Karczeney na 4. Raty | 150. |",
+    "Reyzowego od Sołtysow. | 9. |",
+    "Za, Owies. Osepny Kor(cy). 44. à Zł(oty). 1. | 44 |",
+    "Summa Efficitt. | 1254 | 9⅔.",
+    "Powinnośc Gburow. Z kożdego Gburstwa w ktore wchodzi Włok 2. Czynszu małego po",
+    "Zł(ote). 2. gr(oszy). 10. za gęś gr(oszy) 15. za Kapłuna gr(oszy) 15. za Kur 4. gr(oszy). 24. Jaiec 20. gr(oszy). 6⅔. Talek 6. albo Zł(oty). 1. co",
+    "wynosi Zł(otych) 5. gr(oszy) 10⅔. Do tego Szarwarkować powinni. Do Folwarku Kałdowskiego Kożdy po Dni",
+    "6. we dwoy nasob ieden z przęzaiem, Drudzy do ręczney roboty. Także do Niewodow cho-",
+    "dzić powinni, y do Gdańska Zyta po Furze iedney wywieść Jnsze zaś Podwody pobliskie",
+    "za Szarwark odprawowac maią. z Gburstw Pustych 10. przedtym płacili Ktokolwiek",
+    "tę Gburstwa zażywał z kozdego po Zł(otych) 60. teraz ab A(nn)o. 1717. Jchm(o)ść Panowie Komissarze",
+    "uczynili Defalkę ustanowi{w}szy tylko po Zł(otych). 40: nazawsze.",
+    "Wieś Kramsk.",
+    "Włok 64",
+    "Dymy. Jch własne | Skarbowe | Włoki. wolne. | wybranie(ckie) | Sołtyskie | Przyiem(ne). | Kontrakt(owe) | Kupne. | Gburskie | Łączne w Lodzyniu Mor(gi). à gr(oszy) 20. | Prę(ty) | [nazwisko] | [stan] | Owies. | Syny | Corski | Skarb(owe). Konie | Woły | Krowy | Gburskie Konie | Woły | Krowy | Czynsz Zł(ote) | Gr(osze)",
+    " | 1 | 1 | | | 2 | | | | | | Michiel. Domka Borowy | | | | | | | | | | | 20 |",
+    " | | | | | | | | | 1. | 24 | Tenze Domka | | | | | | | | | | | 1 | 6.",
+    "1. | | | | 3½ | | | 2 | | | | Hanc Korzankie | Sołtys. | | | | | | | | | | 20. |",
+    " | | | | | | | | | | | Mor(gi). 7½ Polnych alias Puł zagrody Tenże à gr(oszy) 6. | | | | | | | | | | | 1. | 15.",
+    " | | | | | | | | | 4 | 27 | Jtem Tenże, Korzankie podług Prawa | | | | | | | | | | | 2. | 18.",
+    "2. | | | | 3½ | 4 | | | | | | Natanael. Konycer | Sołtys. | | | | | | | | | | 40. |",
+    " | | | | | | | | | | | Mor(gi). 7½. Poln(ych): alias puł Zagrody Tenże à gr(oszy). 6. | | | | | | | | | | | 1 | 15.",
+    " | | | | | | | | | 2. | | Tenże Konycer | | | | | | | | | | | 1. | 10.",
+    " | | | | | | | | | | | Mor(ga). ½. Tegoż, Wolne respektem usługi w Lodzy(niu): łączney | | | | | | | | | | | |",
+    " | 2 | | | | 1. | | | | | | Peter Kryzel. | | | | | | | | | | | 10 |",
+    " | 3 | | | | 1. | | | | | | Peter Barc | | | | | | | | | | | 10. |",
+    "3. | | | | | 2 | | | | | | Daniel. Kryzel. | | | | | | | | | | | 20. |",
+    "4. | | | | | 1. | | | | | | Hanc Haffman | | | | | | | | | | | 10. |",
+    " | 4 | | | | | | | 2⅔ | | | Martyn Sztremlog | | | 4 | 3 | 2 | 4 | 1. | | | | 5. | 16⅙",
+    "5 | | | | | 1. | | | | | | Lorenc Szytt | | | | | | | | | | | 10. |",
+    " | | | | | 1. | | | | | | Adam Szytt. | | | | | | | | | | | 10. |",
+    " | 5 | | | | | | | 2⅔ | | | Michiel. Meier | | | | | 2 | 4. | 1. | | | | 5 | 16⅙",
+    " | 6. | | | | | | | 2⅔ | | | Ertman Sztolpman | | | 2 | 1 | 3 | 4 | 1 | | | | 5 | 16⅙",
+    " | 7. | | | | 1. | | | | | | Krzysztoff Zemrog młody | | | | | | | | | | | 10. |",
+    " | | 4 | | | | | | | | | Włoki Koscielne | | | | | | | | | | | |",
+    "Na Stratwie",
+    "6. | | | | | | 2 | 2 | | | | Jan-Dydrych z Szarwarkowym | Karczmarz | | | | | | | | | | 44 | 4⅔.",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | 2 |",
+    " | | | | | | | | | 4. | 15 | Jtem Tenże | | | | | | | | | | | 3. |",
+    "7. | | | | | | | 4 | | | | Martyn Zemrog | | | | | | | | | | | 40 |",
+    " | | | | | | | 4. | | | | Tenże Zemrog za Prawem subreptive wyrobio- | | | | | | | | | | | |",
+    "nym, gdzie wyraża że iakoby tylko Kawłe być",
+    "maią. Ale z Pomiaru teraznieyszego po-",
+    "kazało się, Włok. 3. ½[?]. powinien tedy",
+    " | | | | | | | | | | | płacić. | | | | | | | | | | | 35. |",
+    " | | | | | | | | | | | Jtem tenże z Placu Zemrog | | | | | | | | | | | 1. | 15.",
+    "8. | | | | | 1 | 1. | | | | | Michiel. Wolszlegier. | | | | | | | | | | | 20 |",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | 1. | 15.",
+    "9. | | | | | | 1. | | | | | Hanc Barg | | | | | | | | | | | 10. |",
+    " | | | | | | | | | | | Tenze z Placu | | | | | | | | | | | 1 | 15.",
+    "10. | | | | | | 1 | | | | | Michiel. Rozenkranc | | | | | | | | | | | 10. |",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | 1. | 15."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "81",
+   "tekst": [
+    "Dalszy Kramsk.",
+    "Dymy Jch własne | Skarbowe | Włoki. wolne. | wybranie(ckie) | Sołtyskie | Przyiemne | Kontrakt(owe). | Kupne. | Gburskie | Łączne w Lodzyniu Mor(gi) | Prę(ty) | [nazwisko] | [stan] | Owies. Korce. | Syny | Corski | Skarbowe Konie. | Woły | Krowy | Gburskie Konie | Woły | Krowy | Czynsz Zł(ote). | Gr(osze)",
+    "11. | | | | | | 1. | | | | | Krystyan Zemrog | | | | | | | | | | | 10 |",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | 2 |",
+    "12 | | | | | | | | | | | Anna Kunycerowa z Placu | | | | | | | | | | | 2 |",
+    "13. | | | | | | 2. | | | | | Krzysztoff Zemrog stary | | | | | | | | | | | 20. |",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | 3. |",
+    "14 | | | | | | | | | | | Jan. Haffman. z Placu | | | | | | | | | | | 1. | 15.",
+    " | | 1 | | | | | | | | | Jan Jergie Domko Podług Prawa | Młynarz. | | | | | | | | | | |",
+    " | | | | | | | 1 | | | | Tenże podług tegoż Prawa Czynsz przy Młynie | | | | | | | | | | | |",
+    " | | | | | | 1 | | | | | Peter. Affelt | | | | | | | | | | | 10. |",
+    " | | | | | | 1. | | | | | Jergie Bernt | | | | | | | | | | | 10 |",
+    "15. | | | | | | 1 | | | | | Michiel. Kalun. | | | | | | | | | | | 10. |",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | 1 | 15.",
+    "16. | | | 1 | | | 1. | | | | | Paul. Rozenkranc | | | | | | | | | | | 10 |",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | | 15.",
+    " | | | | | 1 | | | | | | Natanael. Konycer y Jan Dydrych z Włoki. | | | | | | | | | | | 3. |",
+    " | | | | | 1. | | | | | | Cała Wieś Ogułem z Włoczki | | | | | | | | | | | 3. |",
+    "17. | | | | | | | | | | | Węgielnego z Zamkowym | Kowal. | | | | | | | | | | 9. |",
+    "18. | | | | | | | | | | | Lissowego z miotłowym Pastuch | | | | | | | | | | | 1. | 21.",
+    " | | | | | | | | | | | Wiszniowego | | | | | | | | | | | 2 | 20.",
+    " | | | | | | | | | | | Niciowego | | | | | | | | | | | 3 | 24.",
+    " | | | | | | | | | | | Za Siemie Lnianę Korzec ieden. | | | | | | | | | | | 3 |",
+    "18 | 7. | 6 | 1 | 7. | 15 + 2 | 12 | 13 | 8. | 13 | 6. | | | | 6 | 4 | 7 | 12 | 3 | | | | 461. | 17⅙.",
+    "Rozdźiał Gruntow",
+    "4: Włok. Koscielne.",
+    "1: Włok. Borowego.",
+    "2: Włok. Młynarskich,",
+    "1: Włok. Wybraniecka,",
+    "7: Włok. Sołtyskich.",
+    "15: Włok. Przyiemnych.",
+    "2: Włok. Małe,",
+    "12: Włok. Kontraktowych,",
+    "12: Włok. Kupnych,",
+    "8: Włok Gburskich,",
+    "13: Mor(gow). 6: Prę(tow): Sianozętnych,",
+    "15: Prę(tow): Sianozętnych woln(ych):",
+    "15: Mor(gow). Polnych.",
+    "W tey Wsi.",
+    "6: Synow. | Poddanych.",
+    "4: Corki. | Poddanych.",
+    "12: Wołow. | Skarbowych.",
+    "7: Koni. | Skarbowych.",
+    "3: Krowy. | Skarbowych.",
+    "7: Dymow. | Skarbowych.",
+    "18: Dymow Jch własnych.",
+    "Prowent roczny z Kramska | Zł(ote). | Gr(osze).",
+    "Czynszu podług Linij przed Kożdym zosobna wyrażonego | 461 | 17⅙",
+    "Hyberny z Kwitowym | 143 |",
+    "Pogłownego na 2. Raty | 150. | 28.",
+    "Arędy Karczemney na 4. Raty | 100 |",
+    "Reyzowego od Sołtysow | 9 |",
+    "Za Owies. Osepny Kor(cy). 35. à Zł(oty). 1. | 35. |",
+    "Summa Efficitt. | 899 | 15⅙.",
+    "Powinność Gburow Czynszu małego z kożdego Gburstwa w ktorym Włok. 2 po-",
+    "Zł(otemu). 1. gr(oszy). 10. za Gęś gr(oszy). 15. Za Kapłuna gr(oszy). 15. Kur 3. gr(oszy). 18. Jaiec 20. gr(oszy). 6⅔. Talek 6. albo",
+    "Zł(oty). 1. Co wszytko porachowawszy wyżey w linij przed Kożdym położono Szarwark do Folwarku Kał-",
+    "dowskiego odprawować powinni, y Jnne wszelkie powinności zgodnie pełnić ze Wsią",
+    "Biskupnicą dawnym Zwyczaiem powinni."
+   ]
+  }
+ ],
+ "streszczenie": "Dochód Biskupnicy 1254 zł 9⅔ gr i powinności gburów; od 1717 r. komisarze obniżyli opłatę z 10 pustych gburstw z 60 do 40 zł. Dalej wieś Kramsk (Krępsk, 64 włóki, 25 dymów): sołtysi Hans Korzanke i Natanael Konycer, karczmarz Jan Dydrych, młynarz Jan Jerzy Domka, borowy Michał Domka; Marcin Zemrog trzyma 4 włóki na prawie „podstępnie wyrobionym”; dochód 899 zł 15⅙ gr.",
+ "osoby": [
+  [
+   "Michiel. Domka",
+   "Michał Domka",
+   "borowy",
+   "Krępsk"
+  ],
+  [
+   "Hanc Korzankie",
+   "Hans Korzanke",
+   "sołtys",
+   "Krępsk"
+  ],
+  [
+   "Natanael. Konycer",
+   "Natanael Konycer",
+   "sołtys",
+   "Krępsk"
+  ],
+  [
+   "Peter Kryzel",
+   "Piotr Kryzel",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Peter Barc",
+   "Piotr Barc",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Daniel. Kryzel",
+   "Daniel Kryzel",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Hanc Haffman",
+   "Hans Haffman",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Martyn Sztremlog",
+   "Marcin Sztremlog",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Lorenc Szytt",
+   "Wawrzyniec Szytt",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Adam Szytt",
+   "Adam Szytt",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Michiel. Meier",
+   "Michał Meier",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Ertman Sztolpman",
+   "Ertman Sztolpman",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Krzysztoff Zemrog młody",
+   "Krzysztof Zemrog młody",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Jan-Dydrych",
+   "Jan Dydrych",
+   "karczmarz",
+   "Krępsk"
+  ],
+  [
+   "Martyn Zemrog",
+   "Marcin Zemrog",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Michiel. Wolszlegier",
+   "Michał Wolszlegier",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Hanc Barg",
+   "Hans Barg",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Michiel. Rozenkranc",
+   "Michał Rozenkranc",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Krystyan Zemrog",
+   "Krystian Zemrog",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Anna Kunycerowa",
+   "Anna Konycerowa",
+   "mieszkanka",
+   "Krępsk"
+  ],
+  [
+   "Krzysztoff Zemrog stary",
+   "Krzysztof Zemrog stary",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Jan. Haffman",
+   "Jan Haffman",
+   "mieszkaniec",
+   "Krępsk"
+  ],
+  [
+   "Jan Jergie Domko",
+   "Jan Jerzy Domka",
+   "młynarz",
+   "Krępsk"
+  ],
+  [
+   "Peter. Affelt",
+   "Piotr Affelt",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Jergie Bernt",
+   "Jerzy Bernt",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Michiel. Kalun",
+   "Michał Kalun",
+   "gospodarz, gbur",
+   "Krępsk"
+  ],
+  [
+   "Paul. Rozenkranc",
+   "Paweł Rozenkranc",
+   "gospodarz, gbur",
+   "Krępsk"
+  ]
+ ],
+ "miejsca": [
+  "Biskupnica",
+  "Krępsk",
+  "Kałdowo",
+  "Łodzyń",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "Kramsk to prawdopodobnie dzisiejszy Krępsk koło Człuchowa; do sprawdzenia. Kolumna owsa w spisie jest pusta, choć w dochodzie policzono 35 korców. Ułamek przy włókach Marcina Zemroga wygląda jak „⅕”, ale opłata 35 zł wskazuje na 3½. Sumę włók przyjemnych pisarz zapisał w dwóch rzędach: „15 / 2”, tu połączonych znakiem „+”."
+}

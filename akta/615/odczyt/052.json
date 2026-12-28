@@ -1,0 +1,224 @@
+{
+ "skan": 52,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "94",
+   "tekst": [
+    "Dalsze Sztarzno.",
+    "Dymy własn(e) | Skarb(owe). | Polne. à gr(oszy) 7½ Mor(gi). | Prę(ty) | Łączne. à gr(oszy) 15. Mor(gi) | Prę(ty) | [treść] | [stan] | Czynsz Zł(ote). | Gr(osze)",
+    "Na Stratwie",
+    "3 | | | | | | Jergie Buman z Placu | Karczmarz | 2 |",
+    " | | 9. | 6¾ | | | Tenże Buman | | 2. | 9⅙.",
+    " | | | | | | Mor(gow). 39. Tenże wolnych do Karczmy | | |",
+    "4 | | | | | | Węgielnego z Zamkowym | Kowal. | 3 |",
+    "5. | | | | | | Lissowego z Miotłowym | Pastuch | 1. | 21.",
+    " | | 3. | 2⅓ | | | Radcy dway | | | 23.",
+    " | | 8 | 23. | 1. | 15. | Paweł Nigbur | | 2 | 28⅙",
+    " | | 182 | 24 | | | Cała wieś Za Gościncem Gdanskim pod Borem | | 45. | 21.",
+    "Mor(gow). 14. Tey Wsi nadano in recompensam Pomiaru Biegańskiego",
+    "y aby Jntrata nieupadała z ktorych morgow zadnego Czynszu",
+    "płacic niemaią",
+    "Mor(gi). 4. Sołtysowi nadano także bez Czynszu za to że mu Bie-",
+    "ganski pomierzył Łąki ktore w Przywileiu ma",
+    "5 | 7. | 373 | 8⅙ | 18. | | | | 344 | 29⅙",
+    "| | 70. | | | | Wolnych.",
+    "Rozdział Gruntow",
+    "8. Włok. Lemanskich.",
+    "4: Włok. Sołtyskich,",
+    "14: Włok. małych rozebranych",
+    "14: Włok. Gburskich.",
+    "W tey Wsi.",
+    "14: Synow. | Poddanych",
+    "13: Corek | Poddanych",
+    "7: Dymow Skarbowych.",
+    "5: Dymow ich własnych.",
+    "Prowent roczny z Sztarzna | Zł(ote). | Gr(osze)",
+    "Czynszu podług Linij przed Kożdym zosobna wyrażonego | 344 | 29⅙",
+    "Hyberny z Kwitowym | 113. |",
+    "Pogłownego na 2 Raty | 65. | 14",
+    "Arędy Karczemney na 4. Raty | 60. |",
+    "Osepu y Reyzowego",
+    "nienależy z tey Wsi.",
+    "Summa Efficitt | 583. | 13⅙.",
+    "Powinność Gburow Czynszu z Gburstwa w ktorym Włok 2. Ogułnie tak za Szarwark",
+    "iako y inne Akcydensa w pierwszych Wsiach opisywane po Zł(otych) 34. 8 gr(oszy) ½. Dla czego iuż",
+    "Szarwarkow żadnych nigdzie nieodprawuią, y innych żadnych Powinnośći niemaią, Do",
+    "Gdańska tylko Kożdy Gbur przedtym wywiesć musiał Zboża Kor(cy). 15.",
+    "Wieś Szteynfort.",
+    "Włok N(ume)ro 30.",
+    "Dymy Jch własne | Skarbow(e) | Włoki Sołtys(kie): | Gburskie | Polne. à gr(oszy) 7½ Mor(gi). | Prę(ty). | Łączne. a gr(oszy) 7½ Mor(gi) | Prę(ty). | [nazwisko] | [stan] | Owies. Korce. | Syny. | Corki. | Skarbowe Konie | Woły | Krowy. | Czynsz Zł(ote). | Gr(osze)",
+    "1. | | 3 | | | | | | Jakub Meier Kurc Reyzowego | Sołtys. | 3 | | | | | | 10. |",
+    " | | | | 43. | 6¾ | | | Tenże Sołtys | | | | | | | | 10. | 24⅙",
+    "2 | | 3 | | | | | | Michiel. Zemrog Kurc Reyzowego | Sołtys | 3 | | | | | | 10. |",
+    " | | | | 43 | 6¾ | | | Tenże Sołtys | | | | | | | | 10. | 24⅙",
+    " | 1 | | 3 | | | | | Ertman Myssnik | | 3 | 1. | 2 | | | | 37. | 18⅔",
+    " | | | | 11. | 11⅝ | | | Tenże Myssnik | | | | | | | | 2. | 25⅓",
+    " | 2 | | 3 | | | | | Martyn Lic | | 3 | 2 | 1. | | | | 37. | 18⅔",
+    " | | | | 11. | 11⅝ | | | Tenże Lic | | | | | | | | 2. | 25⅓",
+    " | 3 | | 3. | | | | | Jergie Rudnik | | 3. | 2 | 3 | | | | 37. | 18⅔",
+    " | | | | 11 | 11⅝ | | | Tenże Rudnik | | | | | | | | 2 | 25⅓",
+    " | 4 | | 3 | | | | | Paul. Lic | | 3 | | 2 | | | | 37. | 18⅔",
+    " | | | | 11 | 11⅝ | | | Tenże Lic | | | | | | | | 2 | 25⅓",
+    " | 5. | | 3. | | | | | Martyn Mejer | | 3 | 3 | 2 | | | | 37. | 18⅔",
+    " | | | | 11. | 11⅝ | | | Tenże Mejer | | | | | | | | 2. | 25⅓"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "95",
+   "tekst": [
+    "Dalszy Szteynfort.",
+    "Dymy Jch własne | Skarbowe | Włoki. Sołtyskie | Gburskie | Polne. a gr(oszy). 7½ Mor(gi) | Prę(ty) | Łączne. a gr(oszy). 15. Mor(gi) | Prę(ty) | [nazwisko] | [stan] | Owies. Korce. | Syny. | Corki | Skarbowe Konie. | Woły | Krowy. | Czynsz Zł(ote). | Gr(osze)",
+    " | 6. | | 3 | | | | | Jakub Rudnik | | 3 | 2 | 1. | | | | 37. | 18⅔",
+    " | | | | 11 | 11⅝ | | | Tenże Rudnik | | | | | | | | 2 | 25⅓",
+    " | 7. | | 3 | | | | | Krystyan Myssnik | | 3 | 4 | 1. | | | | 37. | 18⅔",
+    " | | | | 11. | 11⅝ | | | Tenże Myssnik | | | | | | | | 2. | 25⅓",
+    " | 8. | | 3. | | | | | Sztoffer Rudnik | | 3 | 1. | 3 | | | | 37. | 18⅔",
+    " | | | | 11. | 11⅝ | | | Tenże Rudnik | | | | | | | | 2 | 25⅓",
+    "Na Stratwie",
+    "3 | | | | | | | | Adam Rudnik z Placu | Karczmarz | | | | | | | 2. |",
+    " | | | | 24 | 21. | 2. | | Tenże Karczmarz | | | | | | | | 7. | 5⅙.",
+    " | | | | | | | | Mor(gow). 15. Tenże do Karczmy wolne | | | | | | | | |",
+    "4. | | | | | | | | Węgielnego z Zamkowym | Kowal | | | | | | | 3. |",
+    " | | | | | | | | Mor(gi). 3. Temuż w pomoc do Kuźni wolne | | | | | | | | |",
+    "5. | | | | | | | | Lissowego z Miotłowym Pastuch | Pastuch | | | | | | | 1. | 21.",
+    " | | | | 89 | | 20 | 19 | Cała Wieś podług Wymiaru Biegańskiego | | | | | | | | 32 | 17.",
+    "Mor(gi). 22. Teyże Wsi bez płacenia Czynszu wolno nadano",
+    "in recompensam nieużytecznych Łąk, ktore Biegański na",
+    "Czynsz pomierzył",
+    "Mor(gow). 20. Jtem tey Wśi nadano bez Czynszu w nadgrodę Dwudzie-",
+    "stu morgow, ktore im przy Komissyi J(ego)m(oś)ć Pana",
+    "Eysymątta odebrano a Stomskiemu przedano.",
+    "z ktorych iednak Czynsz przy wyżey w Linij wyra-",
+    "żonych morgach dotąd płacić musieli",
+    "5. | 8 | 6. | 24 | 291. | 7½ | 22 | 19 | | | 30. | 15 | 15 | | | | 411 | 23½",
+    "| | | | 60 | | | | wolnych.",
+    "Rozdźiał Gruntow",
+    "6: Włok. Sołtyskich.",
+    "24: Włok. Gburskich.",
+    "W tey Wsi.",
+    "15: Synow. | Poddanych.",
+    "15: Corek. | Poddanych.",
+    "8: Dymow Skarbowych",
+    "5: Dymow Jch własnych.",
+    "Prowent roczny z Szteynfortu. | Zł(ote). | Gr(osze)",
+    "Czynszu podług Linij przed Kozdym zosobna wyrażonego | 411. | 23½",
+    "Hiberny z Kwitowym | 123. |",
+    "Pogłownego na 2. Raty | 61. | 26.",
+    "Arędy Karczemney na 4 Raty | 85. |",
+    "Za Owies osepny Korcy 30. à Zł(oty). 1. | 30 |",
+    "Summa Effi(citt) | 711. | 19½",
+    "Powinność Gburow z Kozdego Gburstwa w ktorym po Włok. 3. Czynszu płacić powinni",
+    "po Zł(otych). 36. Do tego za Gęś Kapłuna etc(etera). Co wyniesie Zł(oty) 1. Gr(oszy). 18⅔. a razem Zł(otych) 37.",
+    "Gr(oszy) 18⅔. ut supra przed niemi w Linij wyrażono. Szarwarkow żadnych nigdzie",
+    "nieodprawuią, Ponieważ zawszytko Ogułnie płacą, Excepto do Niewodu Kuchennego",
+    "przez całą Zimę po iednemu chodzić powinni. Oraz do Gdańska Zyta Kor(cy). 15. Kożdy",
+    "wywieść powinność była."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie wsi Sztarzno (Starzno): karczmarz Jerzy Buman, dochód 583 zł 13⅙ gr; gburzy nie odrabiają szarwarku, bo płacą po 34 zł 8½ gr. Dalej wieś Szteynfort (30 włók, 13 dymów): sołtysi Jakub Meier Kurc i Michał Zemrog Kurc, ośmiu gburów (Mysnik, Lic, Rudnik, Meier), karczmarz Adam Rudnik; ziemie dodane po pomiarze Biegańskiego i komisji Eysymonta; dochód 711 zł 19½ gr.",
+ "osoby": [
+  [
+   "Eysymątta",
+   "Eysymont",
+   "komisarz",
+   "starostwo człuchowskie"
+  ],
+  [
+   "Stomskiemu",
+   "Stomski",
+   "nabywca 20 morgów",
+   "Szteynfort"
+  ],
+  [
+   "Jergie Buman",
+   "Jerzy Buman",
+   "karczmarz",
+   "Starzno"
+  ],
+  [
+   "Jakub Meier Kurc",
+   "Jakub Meier Kurc",
+   "sołtys",
+   "Szteynfort"
+  ],
+  [
+   "Michiel. Zemrog Kurc",
+   "Michał Zemrog Kurc",
+   "sołtys",
+   "Szteynfort"
+  ],
+  [
+   "Ertman Myssnik",
+   "Ertman Mysnik",
+   "gospodarz, gbur",
+   "Szteynfort"
+  ],
+  [
+   "Martyn Lic",
+   "Marcin Lic",
+   "gospodarz, gbur",
+   "Szteynfort"
+  ],
+  [
+   "Jergie Rudnik",
+   "Jerzy Rudnik",
+   "gospodarz, gbur",
+   "Szteynfort"
+  ],
+  [
+   "Paul. Lic",
+   "Paweł Lic",
+   "gospodarz, gbur",
+   "Szteynfort"
+  ],
+  [
+   "Martyn Mejer",
+   "Marcin Meier",
+   "gospodarz, gbur",
+   "Szteynfort"
+  ],
+  [
+   "Jakub Rudnik",
+   "Jakub Rudnik",
+   "gospodarz, gbur",
+   "Szteynfort"
+  ],
+  [
+   "Krystyan Myssnik",
+   "Krystian Mysnik",
+   "gospodarz, gbur",
+   "Szteynfort"
+  ],
+  [
+   "Sztoffer Rudnik",
+   "Krzysztof Rudnik",
+   "gospodarz, gbur",
+   "Szteynfort"
+  ],
+  [
+   "Adam Rudnik",
+   "Adam Rudnik",
+   "karczmarz",
+   "Szteynfort"
+  ]
+ ],
+ "miejsca": [
+  "Starzno",
+  "Szteynfort",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "Szteynfort (niem. Steinforth) – dzisiejsza nazwa do ustalenia. Czytanie „Kurc” przy sołtysach (przydomek czy słowo przed „Reyzowego”) niepewne. Nazwisko „Stomski” można też czytać „Słomski”. Łąki w nagłówku na s. 94 mają stawkę 7½ gr, a na s. 95 – 15 gr."
+}

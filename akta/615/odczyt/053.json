@@ -1,0 +1,354 @@
+{
+ "skan": 53,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "96",
+   "tekst": [
+    "Wieś Borowy Młyn",
+    "Włok N(ume)ro 15½.",
+    "Dymy. własne. | Skarbowe | Włoki. Sołtyskie | Kupne. | Gburskie | Polne. a gr(oszy). 7½ Mor(gi). | Prę(ty) | Łoczne à gr(oszy) 15. ett. à gr(oszy) 10. Mor(gi). | Prę(ty) | [nazwisko] | [stan] | Osep. Zyto. Korce. | Owies Korce. | Syny. | Corki. | Skarbo(we). Konie. | Woły. | Krowy. | Czynsz Zł(ote). | Gr(osze)",
+    "1 | | 2 | ½ | | | | | | Jakub Rekowski | Sołtys | 2 | 2. | | | | | | 2 | 15.",
+    " | | | | | 1. | 1. | 2. | | Tenże Rekowski | | | | | | | | | 1. | 7⅔",
+    " | | | | | | | | | Morgow 3. Prę(tow): 12. Tenże wolne | | | | | | | | | |",
+    "2 | | 2 | | | | | 6. | | Jgnacy Tyborski | Sołtys | 2 | 2 | | | | | | 3 |",
+    " | | | | | 19. | 20. | | | Tenże pod Chociną y Glinicą | | | | | | | | | 4 | 27½",
+    " | | | | | | | 9 | | Pod Nierostawem | | | | | | | | | 4 | 15.",
+    " | | | | | 1. | 22½ | | | Tenże w Końcu Włok | | | | | | | | | | 13.",
+    " | 1 | | | 1½ | | | | | Szymon Gura | | 2 | 2 | | | | | | 13. |",
+    " | | | | | 1 | 5¼ | | | Tenże w Końcu Włok | | | | | | | | | | 9⅔",
+    " | | | | | 5. | 20½ | | | Tenze Starych Bartnickich | | | | | | | | | 1. | 12½",
+    " | | | | | 15. | ½ | | | Tenże Podchocinią y Glinicą | | | | | | | | | 3. | 22½",
+    " | | | | | | | 10 | 3. | Tenże u Wieciwna | | | | | | | | | 5. | 1½.",
+    " | 2 | | | 1½ | | | | | Andrzey Rudnik Radzki | | 2 | 2 | 2 | 4 | | | | 13 |",
+    " | | | | | 7. | | | | Tenże pod Chociną y Glinicą | | | | | | | | | 1. | 22½",
+    " | | | | | 2 | 20¼ | | | Tenże w Końcu Włok | | | | | | | | | | 20.",
+    " | | | | | 4 | 12⅓ | 12 | 21 | Tenże Łąki u Wieciwna | | | | | | | | | 7. | 13½",
+    " | 3 | | | 1½ | | | | | Mateusz Tyborski | | 2 | 2 | | | | | | 13. |",
+    " | | | | | 4 | 12⅓ | 11 | | Tenże Łąki u Wieciwna | | | | | | | | | 6 | 18.",
+    " | | | | | 7. | | | | Tenze pod Chociną y Glinicą | | | | | | | | | 1. | 22½",
+    " | | | | | 1 | 27¼ | | | Tenże w Końcu Włok | | | | | | | | | | 14⅓",
+    " | 4 | | | 1½ | | | | | Maciey Ulik | | 2 | 2 | 1 | | | | | 13 |",
+    " | | | | | | 7. | | | Tenże w Końcu Włok | | | | | | | | | | 1⅔",
+    " | | | | | 20 | 21⅓ | | | Tenże pod Chociną y Glinicą | | | | | | | | | 5. | 5⅓",
+    " | | | | | | | 8 | | Tenże u Wieciwna | | | | | | | | | 3 | 10.",
+    " | 5. | | | 1½ | | | | | Michał Rudnik | | 2 | 2. | | | | | | 13. |",
+    " | | | | | 4. | 12⅓ | 12 | 15 | Tenże Łąki u Wieciwna | | | | | | | | | 7. | 10½",
+    " | | | | | 5. | 22. | | | Tenże w Końcu Włok | | | | | | | | | 1. | 13.",
+    " | | | | | 3 | 29 | | | Tenże starych Bartnickich | | | | | | | | | | 29⅔",
+    " | | | | | 8. | 26⅓ | | | Tenże za starym młynem | | | | | | | | | 2 | 6½",
+    " | | | | | 4 | | | | Tenże pod Chociną y Glinicą | | | | | | | | | 1. |",
+    " | 6 | | | 1½ | | | | | Tomasz Kapysska | | 2 | 2 | | | | | | 13 |",
+    " | | | | | 9 | 18. | | | Tenże pod Chociną y Glinicą | | | | | | | | | 2 | 12.",
+    " | | | | | | | 10 | | Tenże u Wieciwna | | | | | | | | | 3 | 10.",
+    " | 7. | | | 1½ | | | | | Maciey Dorowa | | 2 | 2 | | | | | | 13 |",
+    " | | | | | 10. | 20½ | | | Tenże Za Starym Młynem | | | | | | | | | 2 | 20.",
+    " | | | | | 2 | 5⅓ | | | Tenże pod Chociną y Glinicą | | | | | | | | | | 16⅓",
+    " | | | | | | | 9. | 7¼ | Tenże u Wieciwna | | | | | | | | | 4 | 18½",
+    " | | | | | | | | | Tenże Bednarskiego | | | | | | | | | 3 |",
+    "Na Stratwie",
+    "3 | | | | | | | | | Krzysstof Kapysska z Placu y Jazem | Karczmarz | | | | | | | | 2. | 20.",
+    " | | | | | | | | | Mor(gow). 90. Prę(tow) 26: Do Karczmy wolne. | | | | | | | | | |",
+    " | | | | | | | | | Mor(gow) 14. Łącznych do Karczmy wolne | | | | | | | | | |",
+    "4 | | | | | | | | | Maciey Ryndwelski z Placu | | | | | | | | | 1. | 15.",
+    " | | | | | 33 | 7½ | | | Tenże pod Chociną y Glinicą | | | | | | | | | 8 | 9⅓",
+    " | | | | | | 17. | | | Tenże na Ogrodzie | | | | | | | | | | 4⅔",
+    " | | | | | | | 2 | 15. | Tenże | | | | | | | | | | 25.",
+    "5. | | | | | | | | | Marcin Buxa z Ogrodu | | | | | | | | | 2 |",
+    " | | | | | 57. | 12 | | | Tenze za Starym młynem | | | | | | | | | 14 | 10½",
+    " | | | | | | | 5. | | Tenże | | | | | | | | | 2 | 15.",
+    " | 8 | | | | | | 8 | 15. | Marcin Szram | Borowy | | | | | | | | 4. | 7½",
+    " | | | | | | | | | Mor(gow): 35. Prę(tow): 15½ Tegoż wolne | | | | | | | | | |",
+    " | | | | | | | | | Mor(gi): 4. Temuż Teraz wymierzono, wolne | | | | | | | | | |",
+    "6. | | | | | 3 | ⅔ | 4. | | Jan Hammernik pod Chociną | | | | | | | | | 2 | 22½",
+    "7. | | | | | 3 | 25. | | | Paweł Gowinski Za starym młynem | | | | | | | | | | 28⅔",
+    "8 | | | ½ | | | | | | Tomasz Stanisławczyk | | | | | | | | | 2 | 15.",
+    " | | | | | 12 | 22 | | | Tenże starych Bartnickich y Pod Chociną | | | | | | | | | 3. | 5⅓",
+    " | | | | | | | 1. | 20 | Tenże Łącznego | | | | | | | | | 1. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "97",
+   "tekst": [
+    "Dalszy Borowy Młyn",
+    "Dymy Jch własne | Skarbowe. | Włoki. Sołtyskie | Kupne. | Gburskie | Polne a gr(oszy) 7½ à gr(oszy) 6. ett. 5. Mor(gi). | Prę(ty) | Łączne a gr(oszy). 15. ett 10. gr(oszy) Mor(gi). | Prę(ty) | [nazwisko] | [stan] | Osep. Zyto Korce. | Owies. Korce. | Syny | Corki | Skarbowe Konie. | Woły. | Krowy | Czynsz Zł(ote). | Gr(osze)",
+    "9. | | | | | | | | | Woyciech Wirkuss z Placu | | | | | | | | | 1. | 15.",
+    " | | | | | 9 | ½ | | | Tenze Pod Babim | | | | | | | | | 2 | 7½",
+    " | | | | | 3 | 25. | | | Tenże Za starym Młynem | | | | | | | | | | 28⅔",
+    " | | | | | 4 | 3¾ | | | Andrzey Szwyda Starych Bartnickich | | | | | | | | | 1. | 1.",
+    " | | | | | 2 | 21½ | | | Tenże Za starym Młynem | | | | | | | | | | 20⅓",
+    " | | | | | 8 | 3¼ | | | Tenze Pod Chociną y Glinicą | | | | | | | | | 2 | ⅔",
+    " | | | | | | | | | Franciszek Massoga z Placu | | | | | | | | | 1. |",
+    " | | | | | 4. | | | | Tenże Starych Bartnickich | | | | | | | | | 1. |",
+    " | | | | | 6. | 7¼ | | | Tenże Za Starym Młynem | | | | | | | | | 1. | 16⅔",
+    " | | | | | 12. | | | | Tenże pod Chociną y Glinicą | | | | | | | | | 2 | 11⅔",
+    " | | | | | | | 2 | | Tenże Podłych | | | | | | | | | | 20.",
+    " | | | | | 3. | | | | Maciey Rysska Za Starym Młynem | | | | | | | | | | 22½",
+    " | | | | | 14. | 1½ | | | Benedykt Wnuczek y Krzysztoff Kruza, starych Bartnickich | | | | | | | | | 3 | 15⅓",
+    " | | | | | 4 | 7. | | | Ciż Za starym Młynem | | | | | | | | | 1. | 1⅔",
+    " | | | | | 6 | 6. | | | Ciż nad Babim | | | | | | | | | 1. | 16½",
+    " | | | | | 8. | ½ | | | Stanisław Trzecinski pod Chocinią y Glinicą | | | | | | | | | 2 |",
+    " | | | | | 15. | 1½ | | | Marcin Wirkus Starych Bartnickich | | | | | | | | | 3. | 22⅓",
+    " | | | | | 10. | 26½ | | | Woyciech Rudnik pod Chociną y Glinicą | | | | | | | | | 2 | 21½",
+    " | | | | | 6. | 6 | | | Szymon Koza nad Babim | | | | | | | | | 1. | 16½",
+    " | | | | | 9. | ½ | | | Marcin Grot nad Babim | | | | | | | | | 2 | 7½",
+    "10. | | | | | 53. | 23. | | | Woyciech Szypryt nad Piecem Smolanym | | | | | | | | | 13. | 13⅙",
+    " | | | | | 58. | 19. | | | Tenże pod Nierostawem podłych | | | | | | | | | 9 | 23.",
+    " | | | | | 10. | 16 | | | Tenże pod Chociną y Glinicą | | | | | | | | | 2. | 19.",
+    " | | | | | | | 1. | 15. | Tenże od Łąki podłey | | | | | | | | | | 15.",
+    " | | | | | | | | | Mor(gi) 3. Polnych wolnych nad Babim | | | | | | | | | |",
+    "11. | | | | | 57 | 28 | | | Woyciech Szypryt drugi nad Piecem Smolanym | | | | | | | | | 14 | 14½",
+    " | | | | | | | 1. | 5. | Tenże Od Łąki | | | | | | | | | | 15.",
+    " | | | | | 5. | 13½ | | | Ciż Dway Szyprytowie y Jakub Rudnik z Upiłki | | | | | | | | | 1. | 2⅓",
+    " | | | | | | 13. | | | Jtem Woyciech Szypryt na Ogrod Ogułem | | | | | | | | | | 15.",
+    "12 | | | | | 7. | 13 | | | Jan. Skrobacz z Placu y Ogrodu Zł(ote) 2.f y mor(gi). pod Chocinią | | | | | | | | | 3 | 18⅙",
+    "13. | | | | | 1. | | | | Paweł Koza z Placu, Ogrodu y morga | | | | | | | | | 2 |",
+    "14 | | | | | 11. | 20½ | | | Paweł. Dorowa z Placu Ogrodu f(loreny). 2: y Mor(gi). za starym młynem | | | | | | | | | 4 | 20.",
+    " | | | | | 1. | | | | Woyciech Wierkuss y Od Ogrodu | | | | | | | | | | 15",
+    " | | | | | 1. | | | | Franciszek Massoga | | | | | | | | | | 7½",
+    " | | | | | 1. | | | | Marcin Buxa | | | | | | | | | | 7½",
+    " | | | | | 1. | | | | Maciey Ryndwelski | | | | | | | | | | 7½",
+    " | | | | | | | 1. | | Tomasz Stanisławczyk | | | | | | | | | | 15.",
+    " | | | | | 170. | 21⅓ | | | Cała Wieś za Starym Młynem | | | | | | | | | 42. | 20⅓",
+    " | | | | | 72 | 22 | | | Cała Wieś, Pustkowie Babie | | | | | | | | | 18. | 5½",
+    " | | | | | | | | | Cała Wieś za niewożenie Drew | | | | | | | | | 40. |",
+    " | | | | | | | | | Cała Wieś za wolne łowienie Pstrągow | | | | | | | | | 14 |",
+    "Mor(gow). 60. Polnych. Tey Wsi nadano bez Czynszu in recom-",
+    "pensam Złego Gruntu y niesprawiedliwego Po-",
+    "miaru przez Biegańskiego.",
+    "Mor(gi). 3. Poln(e): Sołtysowi Tyborczykowi bez Czynszu nadano",
+    "Za to że Biegański Łąki, co w Przywileju ma",
+    "na Czynsz pomierzył.",
+    " | | | | | | | | | Węgielnego z Zamkowym | Kowal. | | | | | | | | 3. |",
+    " | | | | | | | | | Krawieckiego | Krawiec | | | | | | | | 1. |",
+    "Smolarze",
+    " | | | | | | | | | Jakub Rekowski za Smołę y Węgle. | | | | | | | | | 13. | 12.",
+    " | | | | | | | | | Woyciech Szypryt za Smołę y węgle | | | | | | | | | 16 | 12.",
+    "14 | 7. | 4 | 1 | 10½ | 384 | 1 5/12 | 122 | 11½ | | | 18 | 18 | 3 | 4 | | | | 459 | 20.",
+    "| | | | | 207 | 19½ | 14 | | Wolnych"
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Borowy Młyn (15½ włóki, 22 dymy): sołtysi Jakub Rekowski i Ignacy Tyborski, siedmiu gburów (Góra, Rudnik, Tyborski, Ulik, Kapyska, Dorowa), karczmarz Krzysztof Kapyska, borowy Marcin Szram, smolarze Jakub Rekowski i Wojciech Szypryt; grunty pod Chociną i Glinicą, za Starym Młynem, nad Babim, pod Nierostawem; opłata za wolne łowienie pstrągów; 60 morgów dodanych za „niesprawiedliwy pomiar” Biegańskiego.",
+ "osoby": [
+  [
+   "Krzysztoff Kruza",
+   "Krzysztof Kruza",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Jakub Rekowski",
+   "Jakub Rekowski",
+   "sołtys, smolarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Jgnacy Tyborski",
+   "Ignacy Tyborski",
+   "sołtys",
+   "Borowy Młyn"
+  ],
+  [
+   "Szymon Gura",
+   "Szymon Góra",
+   "gospodarz, gbur",
+   "Borowy Młyn"
+  ],
+  [
+   "Andrzey Rudnik Radzki",
+   "Andrzej Rudnik",
+   "gospodarz, gbur, radny (radzki)",
+   "Borowy Młyn"
+  ],
+  [
+   "Mateusz Tyborski",
+   "Mateusz Tyborski",
+   "gospodarz, gbur",
+   "Borowy Młyn"
+  ],
+  [
+   "Maciey Ulik",
+   "Maciej Ulik",
+   "gospodarz, gbur",
+   "Borowy Młyn"
+  ],
+  [
+   "Michał Rudnik",
+   "Michał Rudnik",
+   "gospodarz, gbur",
+   "Borowy Młyn"
+  ],
+  [
+   "Tomasz Kapysska",
+   "Tomasz Kapyska",
+   "gospodarz, gbur",
+   "Borowy Młyn"
+  ],
+  [
+   "Maciey Dorowa",
+   "Maciej Dorowa",
+   "gospodarz, gbur, bednarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Krzysstof Kapysska",
+   "Krzysztof Kapyska",
+   "karczmarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Maciey Ryndwelski",
+   "Maciej Ryndwelski",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Marcin Buxa",
+   "Marcin Buksa",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Marcin Szram",
+   "Marcin Szram",
+   "borowy",
+   "Borowy Młyn"
+  ],
+  [
+   "Jan Hammernik",
+   "Jan Hamernik",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Paweł Gowinski",
+   "Paweł Gowiński",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Tomasz Stanisławczyk",
+   "Tomasz Stanisławczyk",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Woyciech Wirkuss",
+   "Wojciech Wirkus",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Andrzey Szwyda",
+   "Andrzej Szwyda",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Franciszek Massoga",
+   "Franciszek Masoga",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Maciey Rysska",
+   "Maciej Ryska",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Benedykt Wnuczek",
+   "Benedykt Wnuczek",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Stanisław Trzecinski",
+   "Stanisław Trzeciński",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Marcin Wirkus",
+   "Marcin Wirkus",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Woyciech Rudnik",
+   "Wojciech Rudnik",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Szymon Koza",
+   "Szymon Koza",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Marcin Grot",
+   "Marcin Grot",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Woyciech Szypryt",
+   "Wojciech Szypryt",
+   "gospodarz, smolarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Woyciech Szypryt drugi",
+   "Wojciech Szypryt drugi",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Jakub Rudnik",
+   "Jakub Rudnik",
+   "gospodarz",
+   "Upiłka"
+  ],
+  [
+   "Jan. Skrobacz",
+   "Jan Skrobacz",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Paweł Koza",
+   "Paweł Koza",
+   "gospodarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Paweł. Dorowa",
+   "Paweł Dorowa",
+   "gospodarz",
+   "Borowy Młyn"
+  ]
+ ],
+ "miejsca": [
+  "Borowy Młyn",
+  "Chocina",
+  "Glinica",
+  "Nierostaw",
+  "Babie",
+  "Upiłka",
+  "Człuchów"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "„Radzki” przy Andrzeju Rudniku uznano za funkcję (radny wsi), nie za nazwisko. Pisarz policzył 7 dymów skarbowych, choć borowy ma numer 8. Glinica i Nierostaw podane w brzmieniu z tekstu; dzisiejsze nazwy do ustalenia. Pod sumą mórg polnych stoi „384”, a z wierszy wychodzi 834 – pisarz przestawił cyfry."
+}

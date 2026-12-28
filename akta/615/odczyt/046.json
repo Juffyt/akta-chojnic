@@ -1,0 +1,385 @@
+{
+ "skan": 46,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "82",
+   "tekst": [
+    "Wieś Ferstnow",
+    "Włok N(ume)ro 71.",
+    "Dymy. Jch własne. | Skarbowe | Włoki wolne. | Sołtyskie | Przyiemne | Kontrak(towe). | Gburskie | Polne a Gr(oszy) 7½ Mor(gi) | Prę(ty). | Błotne. a Gr(oszy). 15. Mor(gi) | Prę(ty) | [nazwisko] | [stan] | Osep. Zyto. Kor(ce). | Owies. Kor(ce). | Syny. | Corski | Skarbowe Konie. | Woły | Krowy | Gburskie Konie | Woły | Krowy | Czynsz. Zł(ote). | Gr(osze)",
+    " | | 4. | | | | | | | | | Do Kościoła tey Wsi. | | | | | | | | | | | | |",
+    " | 1 | 1. | | | | | | | | | Martyn Fleming | Borowy | | | | | | | | | | | |",
+    " | | | | | | | | | 3. | | Tenże Borowy | | | | | | | | | | | | 1 | 15.",
+    " | 2 | | | | | 2 | | | | | Jakub Dorog | | 2 | 2 | 3 | 2 | 2 | 4 | 1 | | | 1. | 16. | 4⅔",
+    " | 3 | | | | | 2 | | | | | Hanc Mejer | | 2 | 2 | | | 2 | 3 | 1. | | | | 16. | 4⅔",
+    " | 4 | | | | | 2 | | | | | Jergie Ladwich | | 2 | 2 | 1. | 3 | 2 | 4 | 1. | | | | 16. | 4⅔",
+    " | 5 | | | | | 2 | | | | | Jergie Flatog | | 2 | 2 | 3 | 1. | 2 | 4 | 1. | 1. | | | 16. | 4⅔",
+    " | | | | | | | | | 1. | 10. | Tenże Flatog | | | | | | | | | | | | | 20.",
+    "1. | | | 3½ | | | | 20 | | | | Adam Klemp. | Sołtys. | 2 | 3. | | | | | | | | | 5. |",
+    " | | | | | | | | | | | Mor(gi). 3½. Tenze w Ostrowku Polnych a gr(oszy) 15. | | | | | | | | | | | | 1. | 22½",
+    "2 | | | 3½ | | | | 20. | | | | Michiel. Knut | Sołtys. | 2 | 3. | | | | | | | | | 5. |",
+    " | 6 | | | | | 2. | | | | | Adam Bryn | | 2 | 2 | | | 2 | 4 | 1. | 1 | | 1. | 16. | 4⅔",
+    " | 7. | | | | | 2. | | | | | Adam Rewinkiel | | 2 | 2 | 1. | 2 | 2 | 4 | 1. | | | | 16 | 4⅔",
+    " | 8 | | | | | 2 | | | | | Jergie Fedek | | 2 | 2 | 1. | 2 | 2 | 4 | 1. | 1 | | | 16. | 4⅔",
+    " | 9 | | | | | 2 | | | | | Michiel. Rok | | 2 | 2 | 3 | 2 | 2 | 4 | 1. | | | | 16 | 4⅔",
+    " | 10. | | | | | 2 | | | | | Hanc Ladwich płaci za Szarwark y wolen od niego | | 2 | 2 | 2 | 1 | 2 | 4 | 1 | 1 | | | 36. | 4⅔",
+    "Na Stratwie.",
+    "3. | | | | 2 | 1. | | | | | | Jakub Flatog. | Karczm(arz). | 2 | 3. | | | | | | | | | 30. |",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | | 1. | 10.",
+    " | | | | | | | 10 | 20½ | 2 | | Jtem tenże | | | | | | | | | | | | 3 | 20.",
+    "4 | | | | | 2 | | | | | | Jan Flatog Karczmarz | | 2 | 2 | | | | | | | | | 20. |",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | | 1. | 10.",
+    " | | | | | | | 10 | 20½ | 2 | | Jtem tenże | | | | | | | | | | | | 3. | 20.",
+    "5. | | | | 3 | | | | | | | Krystyan Kazyszkie | Karczmarz | 2. | 3 | | | | | | | | | 30. |",
+    " | | | | | | | | | | | Tenże z Placu niepłaci na Sołtysk(im): Gruncie | | | | | | | | | | | | |",
+    "6. | | | | 2 | | | | | | | Hanc Orban. | | | 2 | | | | | | | | | 20. |",
+    " | | | | | | | | | | | Tenże z Placu y Ogrodu | | | | | | | | | | | | 3. |",
+    "7. | | | | | | | | | | | Marcin Zych z Placu | | | | | | | | | | | | 2. |",
+    "8. | | | | | | | | | | | Chałupa Pastucha Całą Wieś płaci | | | | | | | | | | | | 1. | 15.",
+    "9. | | | | 2. | | | | | | | Michiel. Bryn | | | 2 | | | | | | | | | 20. |",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | | 2 |",
+    "10. | | | | 2 | | | | | | | Peter Tym | | | 2 | | | | | | | | | 20. |",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | | 2. |",
+    "11. | | | | | | | | | | | Krzysztoff Freytag z Placu | | | | | | | | | | | | 2. | 6",
+    "12 | | | | 2 | | | | | | | Sztoffer Bryn | | | 2 | | | | | | | | | 20. |",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | | 2 |",
+    "13. | | | | 2 | | | | | | | Lorenc Flatog | | | 2 | | | | | | | | | 20. |",
+    " | | | | | | | | | | | Tenże z Placu, | | | | | | | | | | | | 2 |",
+    "14 | | | | | | | | | | | Hancowa, Warnerowa z Placu. | | | | | | | | | | | | 2 |",
+    "15. | | | | 2 | | | | | | | Hanc Gaudyan | | | 2 | | | | | | | | | 20 |",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | | 2 |",
+    "16. | | | | 1. | | | | | | | Hanc Tak | Kowal. | | 1. | | | | | | | | | 10. |",
+    " | | | | | | | | | | | Tenże Węgielnego z Zamkowym | | | | | | | | | | | | 7. |",
+    "17. | | | | | | | | | | | Lissowego z miotłowym | Pastuch | | | | | | | | | | | 1. | 21.",
+    " | | | | 20 | | | | | 2 | | Między Gburstwami rozdzielone. | | | | | | | | | | | | 41. |",
+    " | | | | | | | 19 | 7. | | | Cała Wieś Ogułem zawyrobione w Borze | | | | | | | | | | | | 10. |",
+    " | | | | | | | | | | | Krawieckiego | Krawiec | | | | | | | | | | | |",
+    " | | | | | | | | | | | Od Stratwy Cała Wieś | | | | | | | | | | | | 3. |",
+    " | | | | | | | | | | | Niciowego | | | | | | | | | | | | 3. | 27.",
+    " | | | | | | | | | | | Wiszniowego Zł(ote) 2⅔ Za Siemie Zł(ote). 3. f. | | | | | | | | | | | | 5. | 20.",
+    " | | | | | | | | | | | Od Palenia Wapna Ogułem | | | | | | | | | | | | 40. |",
+    "Od Rybitwy płacą Hanc Ladwich, Hanc",
+    "Tak, Jakub Dorog, Hanc Gaudyan.",
+    "Sztoffer Bryn, Jergie Flatog. z Synem",
+    "Jergie Ladwich, Rok y Peter Tym Kożdy",
+    " | | | | | | | | | | | po fl(oren) 1. gr(oszy) 10. f. | | | | | | | | | | | | 10. | 20.",
+    "17. | 10. | 5 | 7. | 18 + 20. | 3. | 18 | 80. | 18. | 10 | 10. | | | 28 | 45. | 12 + 2 | 12 + 1. | 18 | 35. | 9. | 4 | | 2 | 542 | 28½"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "83",
+   "tekst": [
+    "Rozdział Gruntow.",
+    "4: Włok. Koscielne",
+    "1: Włok. Borowego.",
+    "7: Włok. Sołtyskich.",
+    "18: Włok Przyiemnych",
+    "20: Włok małych rozebranych.",
+    "3: Włok. Kontraktowych.",
+    "18: Włok. Gburskich.",
+    "84: Mor(gi). 3. Prę(ty). Polnych.",
+    "10: Mor(gow). 10 Prę(tow) Błotnych.",
+    "W tey Wsi.",
+    "14: Synow. | Poddanych.",
+    "13: Corek. | Poddanych.",
+    "18: Koni. | Skarbowych.",
+    "35: Wołow. | Skarbowych.",
+    "9: Krow. | Skarbowych.",
+    "10: Dymow. | Skarbowych.",
+    "17: Dymow | Jch własne.",
+    "4: Konie. | Jch własne.",
+    "2: Krowy | Jch własne.",
+    "Prowent roczny z Ferstnowa | Zł(ote). | Grosz(e)",
+    "Czynszu podług linij przed kożdym zosobna wyrażonego | 542 | 28½",
+    "Hyberny z Kwitowym. | 103. |",
+    "Pogłownego na 2. Raty | 153. | 6.",
+    "Arędy Karczemney na 4. raty | 160 |",
+    "Reyzowego od Sołtysow | 9. |",
+    "Za Zyto Macowe Korcy 28. à Zł(ote) 2. gr(oszy). 6. | 61. | 18.",
+    "Za Owies Osepny Korcy 45. à Zł(oty) 1. | 45. |",
+    "Summa Efficitt. | 1074 | 22½",
+    "Powinnoś Gburow z kożdego Gburstwa w ktorym Włok. 2. Czynszu małego Zł(oty). 1. gr(oszy). 10.",
+    "za Gęś gr(oszy). 15. Kapłun gr(oszy). 15. Kur 3. gr(oszy). 18. Jaiec 20. gr(oszy): 6⅔. Talek 6. v(el). Zł(oty) 1. przytym za Szarwark",
+    "płacą po Zł(otych). 12. Efficitt Zł(otych) 16. gr(oszy). 4⅔. Do tego Szarwarkować powinni do Folwarku Przechlewsk(ie)go",
+    "to iest Kożdy na Zyto po Mor(gow). 4. a na Owies po mor(gow). 2. zorać. zabronować, zebrać; y do Gumna",
+    "zwieść: Łąki po mor(gow). 2 zprzętnąć y zwieść; nasienia Kożdy po 10. Kor(cy). Zyta wymłocic po-",
+    "winien. Gnoy z Owczarni wywieść, do Gdańska po Korcy 10. Zboża Zawieść y z Zamku",
+    "po tyloż przedtym wozili. Od Rybitwy Wolnicy Ktorzy płacą wolno im mieć swoie",
+    "Czołna, y przez Całę Lato Siatkami małemi pożytku sobie szukać. Szarwarkowi",
+    "zaś sine Censu maią wolny wstęp, zato iednak maią tego postrzegać aby z Wolnych",
+    "nikt, Ktory Od Rybitwy niepłaci, nieważył się, potymże Jeziorze Kramskim",
+    "łowić Ryb, pod Sztroffem 10. Talerow.",
+    "Wieś Sztegry.",
+    "Włok N(ume)ro. 84.",
+    "Dymy Jch własne | Skarbowe | Włoki. Wolne. | wybranie(ckie) | Sołtyskie | Przyiemn(e) | Kontrak(towe) | Kupne. | Gburskie | Polne roznie Morg(i). | Pręt(y). | Łączne w rożnych mieyscach à gr(oszy) 15. Mor(gi). | Pręt(y). | à gr(oszy) 10. Mor(gi) | Prę(ty) | [nazwisko] | [stan] | Osep. Zyto. Korce. | Owies. Korce. | Syny. | Corski | Skarbo(we) Konie | Woły | Krowy | Gburskie Konie | Woły | Krowy | Czynsz Zł(ote). | Gr(osze)",
+    "1 | | | ½ | 4 | | | | | 3. | 28 | 1 | 5. | 5. | 15 | Lorenc Dorog Mor(gi). Poln(e): a gr(oszy). 7½ | Sołtys. | 2 | 6. | | | | | | | | | 8. | 9½",
+    "2. | | | ¼ | 2 | | | 2 | | | | | | | | Peter Wolszlagier z Ogrodem | Sołtys. | 2 | 5. | | | | | | | | | 20. | 15.",
+    " | | | | | | | | | 30 | 5 | 10 | | 17. | | Tenże Wolszlegier Mor(gi). Poln(e): a gr(oszy). 7½. | | | | | | | | | | | | 18. | 6¼",
+    "3 | | | ¼ | 2 | | | 2 | | | | | | | | Matys Jekiel. | Sołtys. | 2 | 5. | | | | | | | | | 12. |",
+    " | | | | | | | | | 12 | 15½ | 19. | 20. | 14 | 22½ | Tenże Jekiel. Pol(ne): à gr(oszy). 6. | | | | | | | | | | | | 17. | 7⅓.",
+    "4 | | | | | | | 2 | | | | | | | | Michiel. Cander. | | | 2 | | | | | | | | | 20. |",
+    " | | | | | | | | | | | 4 | 15 | 5. | | Tenże Cander | | | | | | | | | | | | 3 | 27½",
+    " | 1. | | | | | | | 2 | | | | | | | Jakub Ladwich | | 2 | 2 1/16 | 4 | 2 | 2 | 4 | 1. | | | | 19. | 4⅔",
+    " | | | | | | | | | | | 1. | | 4. | 10. | Tenże Ladwich | | | | | | | | | | | | 1. | 28⅓",
+    " | 2 | | | | | | | 2 | | | | | | | Hanc Mozolff | | 2 | 2 1/16 | 3 | 1. | | | | | | | 19. | 4⅔",
+    " | | | | | | | | | | | 4 | 15 | 3 | 15. | Tenże Mozolff | | | | | | | | | | | | 3. | 12½",
+    " | 3 | | | | | | | 2 | | | | | | | Ertman Mozolff | | 2 | 2 1/16 | 2 | 2 | 2 | 2 | 1 | | | | 19 | 4⅔",
+    " | | | | | | | | | | | 1. | | 4 | 2½ | Tenże Mozolff | | | | | | | | | | | | 1 | 25⅔",
+    " | 4 | | | | | | | 2 | | | | | | | Hanc Warner | | 2 | 2 1/16 | | | 2 | | | | | | 19. | 4⅔",
+    " | | | | | | | | | | | 4 | 20 | 3. | 20 | Tenze Warner | | | | | | | | | | | | 3. | 16⅔",
+    "5. | | | | | | | 2 | | | | | | | | Krystyan Szulc | | 2 | 2 1/16 | | | | | | | | | 20. |",
+    " | 5 | | | | | | | 2 | | | | | | | Adam Meier | | 2 | 2 1/16 | 4 | 2 | 1 | 2 | | | | | 19 | 4⅔",
+    " | | | | | | | | | | | 4 | | 4 | | Tenże Meier | | | | | | | | | | | | 3. | 10.",
+    " | 6 | | | | | | | 2 | | | | | | | Ertman Mozolff drugi | | 2 | 2 1/16 | 2 | 2 | | | | | | | 19. | 4⅔",
+    " | | | | | | | | | | | 4. | | 10 | 15. | Tenże Mozolff | | | | | | | | | | | | 5. | 15.",
+    " | 7. | | | | | | | 2 | | | | | | | Jergie Cander | | 2. | 2 1/16 | 1 | 2 | 2 | 4 | 1. | | | | 19. | 4⅔",
+    " | | | | | | | | | | | 4 | | 4. | | Tenze Cander | | | | | | | | | | | | 3. | 10."
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Ferstnow (Gwieździn, 71 włók, 27 dymów): sołtysi Adam Klemp i Michał Knut, trzej karczmarze, borowy Marcin Fleming, kowal Hans Tak; opłata za wypalanie wapna i od rybołówstwa na jeziorze Kramskim (kara 10 talarów za połów bez opłaty); dochód 1074 zł 22½ gr. Dalej początek wsi Sztegry (Rzeczenica, 84 włóki): sołtysi Wawrzyniec Dorog, Piotr Wolszlegier i Maciej Jekel.",
+ "osoby": [
+  [
+   "Martyn Fleming",
+   "Marcin Fleming",
+   "borowy",
+   "Gwieździn"
+  ],
+  [
+   "Jakub Dorog",
+   "Jakub Dorog",
+   "gospodarz, gbur",
+   "Gwieździn"
+  ],
+  [
+   "Hanc Mejer",
+   "Hans Mejer",
+   "gospodarz, gbur",
+   "Gwieździn"
+  ],
+  [
+   "Jergie Ladwich",
+   "Jerzy Ladwich",
+   "gospodarz, gbur",
+   "Gwieździn"
+  ],
+  [
+   "Jergie Flatog",
+   "Jerzy Flatog",
+   "gospodarz, gbur",
+   "Gwieździn"
+  ],
+  [
+   "Adam Klemp",
+   "Adam Klemp",
+   "sołtys",
+   "Gwieździn"
+  ],
+  [
+   "Michiel. Knut",
+   "Michał Knut",
+   "sołtys",
+   "Gwieździn"
+  ],
+  [
+   "Adam Bryn",
+   "Adam Bryn",
+   "gospodarz, gbur",
+   "Gwieździn"
+  ],
+  [
+   "Adam Rewinkiel",
+   "Adam Rewinkel",
+   "gospodarz, gbur",
+   "Gwieździn"
+  ],
+  [
+   "Jergie Fedek",
+   "Jerzy Fedek",
+   "gospodarz, gbur",
+   "Gwieździn"
+  ],
+  [
+   "Michiel. Rok",
+   "Michał Rok",
+   "gospodarz, gbur",
+   "Gwieździn"
+  ],
+  [
+   "Hanc Ladwich",
+   "Hans Ladwich",
+   "gospodarz, gbur",
+   "Gwieździn"
+  ],
+  [
+   "Jakub Flatog",
+   "Jakub Flatog",
+   "karczmarz",
+   "Gwieździn"
+  ],
+  [
+   "Jan Flatog",
+   "Jan Flatog",
+   "karczmarz",
+   "Gwieździn"
+  ],
+  [
+   "Krystyan Kazyszkie",
+   "Krystian Kazyske",
+   "karczmarz",
+   "Gwieździn"
+  ],
+  [
+   "Hanc Orban",
+   "Hans Orban",
+   "gospodarz, gbur",
+   "Gwieździn"
+  ],
+  [
+   "Marcin Zych",
+   "Marcin Zych",
+   "mieszkaniec",
+   "Gwieździn"
+  ],
+  [
+   "Michiel. Bryn",
+   "Michał Bryn",
+   "gospodarz, gbur",
+   "Gwieździn"
+  ],
+  [
+   "Peter Tym",
+   "Piotr Tym",
+   "gospodarz, gbur",
+   "Gwieździn"
+  ],
+  [
+   "Krzysztoff Freytag",
+   "Krzysztof Freytag",
+   "mieszkaniec",
+   "Gwieździn"
+  ],
+  [
+   "Sztoffer Bryn",
+   "Krzysztof Bryn",
+   "gospodarz, gbur",
+   "Gwieździn"
+  ],
+  [
+   "Lorenc Flatog",
+   "Wawrzyniec Flatog",
+   "gospodarz, gbur",
+   "Gwieździn"
+  ],
+  [
+   "Hancowa, Warnerowa",
+   "Hansowa Warnerowa",
+   "mieszkanka",
+   "Gwieździn"
+  ],
+  [
+   "Hanc Gaudyan",
+   "Hans Gaudyan",
+   "gospodarz, gbur",
+   "Gwieździn"
+  ],
+  [
+   "Hanc Tak",
+   "Hans Tak",
+   "kowal",
+   "Gwieździn"
+  ],
+  [
+   "Lorenc Dorog",
+   "Wawrzyniec Dorog",
+   "sołtys",
+   "Rzeczenica"
+  ],
+  [
+   "Peter Wolszlagier",
+   "Piotr Wolszlegier",
+   "sołtys",
+   "Rzeczenica"
+  ],
+  [
+   "Matys Jekiel",
+   "Maciej Jekel",
+   "sołtys",
+   "Rzeczenica"
+  ],
+  [
+   "Michiel. Cander",
+   "Michał Cander",
+   "gospodarz, gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Jakub Ladwich",
+   "Jakub Ladwich",
+   "gospodarz, gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Hanc Mozolff",
+   "Hans Mozolf",
+   "gospodarz, gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Ertman Mozolff",
+   "Ertman Mozolf",
+   "gospodarz, gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Hanc Warner",
+   "Hans Warner",
+   "gospodarz, gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Krystyan Szulc",
+   "Krystian Szulc",
+   "gospodarz, gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Adam Meier",
+   "Adam Meier",
+   "gospodarz, gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Ertman Mozolff drugi",
+   "Ertman Mozolf drugi",
+   "gospodarz, gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Jergie Cander",
+   "Jerzy Cander",
+   "gospodarz, gbur",
+   "Rzeczenica"
+  ]
+ ],
+ "miejsca": [
+  "Gwieździn",
+  "Rzeczenica",
+  "Przechlewo",
+  "Jezioro Krępsko",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "Ferstnow (niem. Förstenau) to prawdopodobnie dzisiejszy Gwieździn, a Sztegry (niem. Stegers) – Rzeczenica; do sprawdzenia. Mórg polnych pisarz w spisie podał 80 i 18 prętów, a w rozdziale gruntów 84 i 3 pręty (doliczone zapewne 3½ morgi w Ostrówku)."
+}

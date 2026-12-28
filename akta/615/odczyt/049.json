@@ -1,0 +1,325 @@
+{
+ "skan": 49,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "88",
+   "tekst": [
+    "Wieś Penkul",
+    "Włok N(umer)o. 59.",
+    "Dymy Jch własne | Skarbowe | Włoki. Sołtyskie | Przyiemne | Kupne | Gburskie | Polne. à gr(oszy). 7½ Mor(gi) | Prę(ty). | Łączne. à gr(oszy). 15. Mor(gi) | Prę(ty). | [nazwisko] | [stan] | Osep. Zyto. Korce. | Owies. Korce. | Syny. | Corki. | Skarbo(we): Konie. | Woły. | Krowy | Gburskie Konie. | Woły. | Krowy | Czynsz Zł(ote). | Gr(osze).",
+    "1. | | 3. | | | | | | 2 | 15 | Jakub Flatog | Sołtys. | 3 | 3¾ | | | | | | | | | 1. | 7½",
+    "2 | | 3 | | | | 25 | 54 | 6 | 7½ | Matys. Jerk | Sołtys. | 3 | 3¾ | | | | | | | | | 9 | 17⅙",
+    " | 1 | | | | 2 | | | | | Matys Arnt | | 3 | 2½ | 2 | 1 | 2 | 2 | 1. | | 2 | | 26 | 24⅔",
+    " | 2. | | | | 2 | | | | | Hanc Zenkpyl. | | 3 | 2½ | 3 | 1. | 2 | 2 | | | | | 26 | 24⅔",
+    " | 3. | | | | 2 | | | | | Jan. Szmud | | 3 | 2½ | | | 2 | 4 | 1. | | | | 26. | 24⅔",
+    " | | | | | | 12 | 9 | | | Tenże Szmud | | | | | | | | | | | | 3 | 2",
+    " | 4. | | | | 2 | 12 | 8. | | | Adam Mozolff. | | 3 | 2½ | 4 | 3. | 2 | 4 | | | | 1 | 26. | 24⅔",
+    " | | | | | | | | | | Tenże Mozolff. | | | | | | | | | | | | 3 | 2.",
+    " | 5. | | | | 2 | | | | | Jakub Szylkie | | 3 | 2½ | 3 | 4 | 2 | 4 | | | | | 26. | 24⅔",
+    " | | | | | | | | | | Tenże Szylkie | | | | | | | | | | | | |",
+    " | 6. | | | | 2 | | | | | Adam Wolszlegier | | 3. | 2½ | 2 | 3. | 2 | 4 | 1. | | | | 26. | 24⅔",
+    " | 7. | | | | 2 | | | | | Adam Rogenbuk | | 3. | 2½ | 2 | 1 | 2 | 4 | 1. | | | | 26. | 24⅔",
+    " | 8. | | | | 2 | | | | | Michiel. Sztolpman | | 3. | 2½ | 1 | 1. | 2 | 4 | 1. | | | | 26. | 24⅔",
+    " | 9. | | | | 2. | | | | | Jakub Zenkpyl. | | 3. | 2½ | 2 | | 2 | 4 | 1. | | | | 26. | 24⅔",
+    " | 10. | | | | 2 | | | | | Martyn Kanthak | | 3. | 2½ | 1. | 4 | 2 | 4 | 1. | | | | 26. | 24⅔",
+    " | 11. | | | | 2. | | | | | Michiel. Kanthag. | | 3. | 2½ | 1 | 2 | 2 | 4 | 1 | | | | 26. | 24⅔",
+    " | 12 | | | | 2 | | | | | Jergie Greynk | | 3. | 2½ | 1 | 4 | 2 | 4 | 1. | | | | 26 | 24⅔",
+    " | 13. | | | | 2 | | | | | Krystyan Haffman | | 3. | 2½ | 2 | 3. | 2 | | 1. | | | | 26. | 24⅔",
+    " | 14 | | | | 2 | | | | | Jergie Ladwich | | 3. | 2½ | 2 | 1. | 2 | 3 | 1. | | | | 26. | 24⅔",
+    " | | | 19 | | | | | | | Pomierzono na morgi Efficitt 596. Wieś | | | 1. | | | | | | | | | 92 | 21⅓.",
+    "Na Stratwie",
+    "3. | | | 1. | | | | | | | Stanisław Frye | Karczmarz | | 1¼ | | | | | | | | | 10. |",
+    " | | | | | | | | | | Tenże z Placu | | | | | | | | | | | | | 20.",
+    " | | | | | | 9 | 4. | | | Jtem tenże | | | | | | | | | | | | 2 | 8½",
+    "4 | | | 1 | | | | | | | Hanc Arntt. | Karczmarz | | 1¼ | | | | | | | | | 10. |",
+    " | | | | | | | | | | Tenże z Placu y Ogrodka | | | | | | | | | | | | 1 | 5.",
+    " | | | | | | 79 | 29 | 4 | 15 | Jtem tenże | | | | | | | | | | | | 22 | 7.",
+    "5. | | | 1. | | | | | | | Joachym Tom f. | Karczmarz | | 1¼ | | | | | | | | | 10. |",
+    " | | | | | | | | | | Tenże z Placu y Ogrodka | | | | | | | | | | | | 1. | 2",
+    "6. | | | | | | | | | | Andrys Tak z Placu. | | | | | | | | | | | | 2. |",
+    " | | | | | | 12 | 8 | | | Tenże Tak. | | | | | | | | | | | | 3 | 2.",
+    "7. | | | | | | | | | | Martyn Karog. z Placu y Ogrodka | | | | | | | | | | | | 2 | 10.",
+    "8. | | | | | | | | | | Michiel. Szpletszteter z Placu | | | | | | | | | | | | 2 |",
+    " | | | | | | 10 | 18 | 1 | 22½ | Tenże Szpletszteter. | | | | | | | | | | | | 3. | 15⅔",
+    " | | | | | | 23 | 18 | 4 | | Martyn Karog | | | | | | | | | | | | 7 | 27.",
+    "9. | | | | 1. | | | | | | Martyn. Jerkie | | 1½ | 1¼. | | | | | | | | | 10. |",
+    " | | | | | | | | | | Tenże za Szarwark płaci y z Placu | | | | | | | | | | | | 15. | 12⅓",
+    " | | | | | | 33 | 25 | 2 | 15. | Jtem tenże | | | | | | | | | | | | 9 | 21.",
+    "10. | | | | 1. | | | | | | Martyn Jerkie drugi | | 1½ | 1¼ | | | | | | | | | 10. |",
+    " | | | | | | | | | | Tenże za Szarwark y z Ogrodu | | | | | | | | | | | | 18. | 12⅓",
+    " | | | | | | | | 1. | 6 | Jtem tenże | | | | | | | | | | | | | 18.",
+    " | 15. | | | | | | | | | Matys Dorog od Chałupy należy f(loren). 4 niepłaci Borowy | | | | | | | | | | | | |",
+    " | | | | | | 2 | | 3 | 10 | Tenze Borowy | | | | | | | | | | | | |",
+    "11. | | | | | | | | | | Michiel. Holcnagiel. z Ogrodu | | | | | | | | | | | | 7. |",
+    " | | | | | | 5 | 6. | 3 | 15. | Tenże Holcnagiel. | | | | | | | | | | | | 3 | 1½",
+    "12. | | | | 1. | | | | | | Paul. Jerka | | | 1¼ | | | | | | | | | 10. |",
+    " | | | | | | | | | | Tenże za Szarwark y z Ogrodu | | | | | | | | | | | | 10. | 12⅓",
+    " | | | | | | | | 1. | | Paul. Arnt | | | | | | | | | | | | | 15.",
+    "13. | | | | | | | | | | Węgielnego z Zamkowym | Kowal. | | | | | | | | | | | 5. |",
+    "14. | | | | | | | | | | Lissowego z Miotłowym | Pastuch | | | | | | | | | | | 1. | 21.",
+    " | | | | | | | | | | Wieś za Drwa co niewożą do Folwar(ku) Ham(erskie)go | | | | | | | | | | | | 22 | 15.",
+    " | | | | | | 32 | | | | Taz Wieś podług Przywileiu | | | | | | | | | | | | 8. |",
+    " | | | | | | | | | | Hanc Arnt z Drugiemi wespoł | | | | | | | | | | | | |",
+    " | | | | | | | | | | Krawieckiego Krawiec | Krawiec | | | | | | | | | | | 1. |",
+    " | | | | | | | | | | Włok Kościelnych niemasz ale pewne Kępy są | | | | | | | | | | | | |",
+    "14 | 15. | 6. | 3 + 19. | 3. | 28. | | | | | | | 51. | 51. | 26 | 28 | 28 | 47 | 11 | | 2 | 1. | |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "89",
+   "tekst": [
+    "Dalsza Penkul.",
+    "Polne. Mor(gi). | Prę(ty) | Łączne à gr(oszy) 15. Mor(gi). | Prę(ty). | [treść] | [stan] | Czynsz Zł(ote). | Gr(osze)",
+    "Smolarze",
+    " | | | | Hanc Nyć | | 8 | 12",
+    " | | | | Adam Mozolff | | 8 | 12.",
+    " | | | | Jergie Greynkie | | 8 | 12.",
+    " | | | | Paul. Jerkie | | 8. | 12.",
+    " | | 1 | 10. | Hanc Tak z Łąki | | | 20.",
+    " | | | | Tenze Tak z Ogrodu ¼ morg(i) prima vice in A(nn)o. 1754 15. gr(oszy) | | |",
+    " | | | | Mor(gow). 14. Polln(ych): Gburom teyże Wsi bez Czynszu nadano w pomoc. | | |",
+    " | | | | Mor(gow). 10. Pol(nych): Wolnym teyżè Wsi bez Czynszu nadano | | |",
+    " | | | | Tymże wolnym z płaceniem Czynszu nadano | | 2. | 22½",
+    "284 | 3 | 31. | 26. | Z wolnemi Borowego. | | 729. | 7½.",
+    "24 | | | | wolnych.",
+    "Rozdział Gruntow",
+    "6: Włok. Sołtyskich",
+    "3: Włok. Przyiemne.",
+    "19: Włok. na morgi pomierzonych",
+    "3: Włok. Kupnych.",
+    "28: Włok. Gburskich.",
+    "[puste] Mor(gow). [puste] Prę(tow) Polnych",
+    "[puste] Mor(gow). [puste] Prę(tow) Łącznych.",
+    "W tey Wsi",
+    "26. Synow. | Poddanych",
+    "28: Corek | Poddanych",
+    "28: Koni | Skarbowych",
+    "47. Wołow. | Skarbowych",
+    "11. Krow. | Skarbowych",
+    "15. Dymow. | Skarbowych",
+    "14. Dymow | Jch własnych.",
+    "2. Koni | Jch własnych.",
+    "1. Woł. | Jch własnych.",
+    "Prowent roczny z Penkuli. | Zł(ote). | Gr(osze).",
+    "Czynszu podług Linij przed Kożdym zosobna wyrażonego | 729. | 7½",
+    "Hiberny z Kwitowym | 163. |",
+    "Pogłownego na 2. Raty | 144 | 2.",
+    "Arędy Karczemney na 4. Raty | 170. |",
+    "Za Zyto macowe Korcy 51. à Zł(ote) 2. gr(oszy). 6. | 112. | 6.",
+    "Za Owies Osepny Korcy 51. à Zł(oty) 1. | 51. |",
+    "Summa Efficitt. | 1369. | 15½",
+    "Powinność Gburow Czynsz z Gburstwa takowym sposobem płacą iak w Po-",
+    "winności Ekfirskiey opisano. Szarwark zaś Odprawić do Folwarku Hammer-",
+    "skiego powinni to iest po iednemu morgowi na Zyto a po iednemu morgowi",
+    "na Jarzynę zorać. zebrać y do Gumna zwieść Kozdy. Łąkę Hammerską skosić",
+    "zprzątnąc y zwieść powinni. Osobliwie do Folwarku Przechlewskiego posłać powinni",
+    "z Sześciu z Kosami, a Sześciu z grabiami na tydzień raz tylko w Rok zyta z Zam-",
+    "ku Łasztow 4 do Gdańska wywieść powinność była, do Jnszych Zadnych Powin-",
+    "ności należeć niemaią. Popioły Ktoby palił po Zł(otych) 6. płacić ma."
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Penkul (Pieniężnica, 59 włók, 29 dymów): sołtysi Jakub Flatog i Maciej Jerke, karczmarze Stanisław Frye, Hans Arnt i Joachim Tom, borowy Maciej Dorog, smolarze Hans Nyc, Adam Mozolf, Jerzy Greynke i Paweł Jerke; dochód 1369 zł 15½ gr. Powinności na folwarkach hammerskim i przechlewskim, wywóz 4 łasztów żyta do Gdańska, opłata 6 zł za palenie popiołu.",
+ "osoby": [
+  [
+   "Jakub Flatog",
+   "Jakub Flatog",
+   "sołtys",
+   "Pieniężnica"
+  ],
+  [
+   "Matys. Jerk",
+   "Maciej Jerke",
+   "sołtys",
+   "Pieniężnica"
+  ],
+  [
+   "Matys Arnt",
+   "Maciej Arnt",
+   "gospodarz, gbur",
+   "Pieniężnica"
+  ],
+  [
+   "Hanc Zenkpyl",
+   "Hans Zenkpyl",
+   "gospodarz, gbur",
+   "Pieniężnica"
+  ],
+  [
+   "Jan. Szmud",
+   "Jan Szmud",
+   "gospodarz, gbur",
+   "Pieniężnica"
+  ],
+  [
+   "Adam Mozolff",
+   "Adam Mozolf",
+   "gospodarz, gbur, smolarz",
+   "Pieniężnica"
+  ],
+  [
+   "Jakub Szylkie",
+   "Jakub Szylke",
+   "gospodarz, gbur",
+   "Pieniężnica"
+  ],
+  [
+   "Adam Wolszlegier",
+   "Adam Wolszlegier",
+   "gospodarz, gbur",
+   "Pieniężnica"
+  ],
+  [
+   "Adam Rogenbuk",
+   "Adam Rogenbuk",
+   "gospodarz, gbur",
+   "Pieniężnica"
+  ],
+  [
+   "Michiel. Sztolpman",
+   "Michał Sztolpman",
+   "gospodarz, gbur",
+   "Pieniężnica"
+  ],
+  [
+   "Jakub Zenkpyl",
+   "Jakub Zenkpyl",
+   "gospodarz, gbur",
+   "Pieniężnica"
+  ],
+  [
+   "Martyn Kanthak",
+   "Marcin Kanthak",
+   "gospodarz, gbur",
+   "Pieniężnica"
+  ],
+  [
+   "Michiel. Kanthag",
+   "Michał Kanthak",
+   "gospodarz, gbur",
+   "Pieniężnica"
+  ],
+  [
+   "Jergie Greynk",
+   "Jerzy Greynke",
+   "gospodarz, gbur, smolarz",
+   "Pieniężnica"
+  ],
+  [
+   "Krystyan Haffman",
+   "Krystian Haffman",
+   "gospodarz, gbur",
+   "Pieniężnica"
+  ],
+  [
+   "Jergie Ladwich",
+   "Jerzy Ladwich",
+   "gospodarz, gbur",
+   "Pieniężnica"
+  ],
+  [
+   "Stanisław Frye",
+   "Stanisław Frye",
+   "karczmarz",
+   "Pieniężnica"
+  ],
+  [
+   "Hanc Arntt",
+   "Hans Arnt",
+   "karczmarz",
+   "Pieniężnica"
+  ],
+  [
+   "Joachym Tom",
+   "Joachim Tom",
+   "karczmarz",
+   "Pieniężnica"
+  ],
+  [
+   "Andrys Tak",
+   "Andrzej Tak",
+   "mieszkaniec",
+   "Pieniężnica"
+  ],
+  [
+   "Martyn Karog",
+   "Marcin Karog",
+   "mieszkaniec",
+   "Pieniężnica"
+  ],
+  [
+   "Michiel. Szpletszteter",
+   "Michał Szpletszteter",
+   "mieszkaniec",
+   "Pieniężnica"
+  ],
+  [
+   "Martyn. Jerkie",
+   "Marcin Jerke",
+   "gospodarz, gbur",
+   "Pieniężnica"
+  ],
+  [
+   "Martyn Jerkie drugi",
+   "Marcin Jerke drugi",
+   "gospodarz, gbur",
+   "Pieniężnica"
+  ],
+  [
+   "Matys Dorog",
+   "Maciej Dorog",
+   "borowy",
+   "Pieniężnica"
+  ],
+  [
+   "Michiel. Holcnagiel",
+   "Michał Holcnagel",
+   "mieszkaniec",
+   "Pieniężnica"
+  ],
+  [
+   "Paul. Jerka",
+   "Paweł Jerke",
+   "gospodarz, smolarz",
+   "Pieniężnica"
+  ],
+  [
+   "Paul. Arnt",
+   "Paweł Arnt",
+   "mieszkaniec",
+   "Pieniężnica"
+  ],
+  [
+   "Hanc Nyć",
+   "Hans Nyc",
+   "smolarz",
+   "Pieniężnica"
+  ],
+  [
+   "Hanc Tak",
+   "Hans Tak",
+   "mieszkaniec",
+   "Pieniężnica"
+  ]
+ ],
+ "miejsca": [
+  "Pieniężnica",
+  "Hammer",
+  "Przechlewo",
+  "Ekfir",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "Penkul (niem. Penkuhl) to prawdopodobnie dzisiejsza Pieniężnica; do sprawdzenia. Przy Macieju Jerkem w kolumnie prętów stoi „54”, ale z opłaty wychodzi 24. W spisie własnych zwierząt są 2 woły i 1 krowa, a w podsumowaniu wsi „2 koni, 1 woł” (pomyłka pisarza). Pisarz zostawił puste miejsca na morgi w „Rozdziale gruntów”. Suma czynszu z wierszy wychodzi o 4 zł 14 gr większa niż u pisarza (733 zł 21½ gr)."
+}

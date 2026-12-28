@@ -1,0 +1,314 @@
+{
+ "skan": 57,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "102",
+   "tekst": [
+    "Wieś Polenica",
+    "Włok N(ume)ro 56.",
+    "Dymy. Jch własne | Skarbowe | Włoki. wolne. | Sołtyskie | Przyiemne | Kontrakt(owe) | Kupne. | Gburskie | Polne. à gr(oszy) 7½ Morgi | Prę(ty) | Łączne. à gr(oszy). 15. Morgi | Prę(ty) | [nazwisko] | [stan] | Osep. Zyto Korce. | Owies. Korce. | Syny. | Corki | Skarbowe Konie | Woły | Krowy | Czynsz Złote | Grosze",
+    " | | 9 | | | | | | | | | | Franciszek Unass | Leman | | | | | | | | |",
+    "1. | | | 3. | | | | | | | | | Mikołay Zawalich Kurc Reyzowego | Sołtyss. | 3 | 3 | | | | | | 20. |",
+    "2 | | | 3 | | | | | | | | | Woyciech Prochowski Kurc Reyzowego | Sołtys. | 3 | 3. | | | | | | 20 |",
+    " | | | | | | 1. | | | | | | Tenże podług Pprawa | | ¾ | 1. | | | | | | 6 |",
+    " | | | | | | | | 8. | 19. | | | Tenże w Koncu Włok | | | | | | | | | 2 | 4⅔",
+    " | | | | | | | | 5. | 12¾ | | | Tenże z Hanem Karczmarzem | | | | | | | | | 1. | 10⅔",
+    " | | | | | | | | | | 3 | 15½ | Tenże z Sołtysem drugim Zawalichem wespoł | | | | | | | | | 1 | 22⅔",
+    " | | | | | | | | | | 2 | 12½ | Tenże z Krzysztoffem Lencą | | | | | | | | | 1. | 6⅙",
+    "3 | | | | | | 2 | | | | | | Filip Kin | | 1½ | 2. | | | | | | 22 | 6.",
+    " | | | | | | | | | | 2 | 3/5 | Tenże Łącznego | | | | | | | | | 1 | ⅙",
+    " | | | | | | | | 12 | | | | Tenże Czynsz prima vice w R(oku). 1754. Zł(ote). 3. | | | | | | | | | |",
+    "4 | | | | | | 6 | | | | | 24⅙ | Michiel. Remus podług Prawa | | | 6 | | | | | | 18. | 15.",
+    " | | | | | | | | 11 | | 6 | 3/10 | Tenże Remus | | | | | | | | | 5. | 22½",
+    " | 1 | | | | | | 2 | | | | | Maciey Pitroch | | 1½ | 2 | 3 | 1 | | | | 15. |",
+    " | | | | | | | | | | 1. | 22½ | Tenże Łącznego | | | | | | | | | | 26⅙",
+    " | 2 | | | 2 | | | | | | | | Wawrzyniec Zytka | | 1½ | 2 | | | | | | 22 | 6.",
+    " | | | | | | | | | | 1 | 7 1/5 | Tenże Łącznego | | | | | | | | | | 18½",
+    " | 3. | | | | | | 2 | | | | | Jan Ciszewski | | 1½ | 2 | 3 | 1. | | | | 15. |",
+    " | | | | | | | | 12 | | 11 | 1. | Tenże Ciszewski | | | | | | | | | 3 | 15½",
+    " | 4 | | | | | | 2 | | | | | Piotr Roman | | 1½ | 2 | | | | | | 15. |",
+    " | 5 | | | | | | 2 | | | | | Marcin Kuss | | 1½ | 2 | 2 | 1. | | | | 15 |",
+    " | | | | | | | | | | 1. | 13 7/10 | Tenże Łącznego | | | | | | | | | | 21⅔",
+    "5. | | | | | | 1 | | | | | | Krzysztoff Lenc | | ¾ | 1 | | | | | | 6. |",
+    " | | | | | | | | | | | 4 1/5 | Tenże Łącznego | | | | | | | | | | 2.",
+    "6 | | | | | | 2 | | | | | | Matys Zawadzki | | 1½ | 2 | | | | | | 22 | 6.",
+    " | | | | | | | | 17. | 14⅔ | | | Tenże | | | | | | | | | 4 | 11.",
+    " | | | | | | | | | | 2 | 15 9/10 | Tenże Łąznego | | | | | | | | | 1. | 7⅚",
+    "7. | | | | | | 2 | | | | | | Adam Neyman | | 1½ | 2 | | | | | | 22 | 6.",
+    "8. | | | | | | 2 | | | | | | Daniel. Jank | | 1½ | 2. | | | | | | 22 | 6.",
+    " | | | | | | | | 22 | 10 | 2 | 15 1/5 | Tenże z Tomaszem Zawalichem iednę Łąkę u Kopernicy | | | | | | | | | 6 | 25.",
+    "9 | | | | | | 2 | | | | | | Tomasz Zawalich | | 1½ | 2 | | | | | | 22 | 6.",
+    " | | | | | | | | | | 1. | 10½ | Tenże Łącznego | | | | | | | | | | 20⅙",
+    "10 | | | | | | 2 | | | | | | Matys Myler | | 1½ | 2 | | | | | | 22 | 6.",
+    " | | | | | | | | | | 1. | 26½ | Tenże Łącznego | | | | | | | | | | 28⅙",
+    "11. | | | | | | 1. | | | | | | Jan Zawadzki podług Prawa | | ¾ | 1 | | | | | | 6. |",
+    " | | | | | | | | | | 1 | 22 | Tenże Łącznego | | | | | | | | | | 26",
+    " | 6 | | | | | | 2 | | | | | Jan Zytka | | 1½ | 2 | 1 | 1 | | | | 15. |",
+    " | | | | | | | | | | 2 | 11. | Tenże wespoł z Sztoltmanem. | | | | | | | | | 1. | 5½",
+    " | 7. | | | | | | 2 | | | | | Jakub Sztolpman | | 1½ | 2 | 1. | 2 | | | | 15. |",
+    " | | | | | | | | | | 1 | 4 | Tenże Łącznego | | | | | | | | | | 17.",
+    " | 8. | | | | | | 2 | | | | | Adam Dupik | | 1½ | 2 | 4 | 2 | | | | 15. |",
+    " | | | | | | | | | | 3 | 16 | Tenże Łącznego | | | | | | | | | 1. | 23.",
+    " | | | | 2 | | | | | | | | Cała Wieś z Małych Włoczek | | | | | | | | | 4. |",
+    "Na Stratwie.",
+    "12 | | | | | | 2 | | | | | | Michiel Han | Karzmarz | 1½ | 2 | | | | | | 12 |",
+    " | | | | | | | | | | | | Tenże z Placu | | | | | | | | | 6. |",
+    " | | | | | | | | 21. | 11. | 2 | 8 1/5 | Tenże Han | | | | | | | | | 6. | 14⅚",
+    " | | | | | | | | 20. | | | | Tenże | | | | | | | | | 5. |",
+    "13. | | | | | | | | | | | | Jank Szynk z Placu | | | | | | | | | 6. |",
+    "14 | | | | | | | | | | | | Gotfryd Balk po Janku. | | | | | | | | | 6. |",
+    " | 9 | | | | | | | | | | | Mor(gow). 31. Prę(tow): 9⅔ Piotr Zawalich ex quo Borowy liber. | | | | | | | | | |",
+    " | | | | | | | | | | 1. | 22½ | Szymon Nigman | | | | | | | | | | 26⅙",
+    " | | | | | | | | 16. | 7. | | | Tenże | | | | | | | | | 4 | 1½",
+    " | | | | | | | | | | 2 | 17 7/10 | Piotr Zytka | | | | | | | | | 1. | 8⅔",
+    "15. | | | | | | | | | | | | Węgielnego z Zamkowym | Kowal. | | | | | | | | 4. |",
+    "16. | | | | | | | | | | | | Lissowego z miotłowym Pastuch | Pastuch | | | | | | | | 1. | 21.",
+    " | | | | | | | | | | | | Krawieckiego | Krawiec | | | | | | | | 1. |",
+    " | | | | | | | | | | | | Wiszniowego Zł(ote) 2⅔: Niciowego Zł(ote). 3: 24 gr(osze) Effi(citt).. | | | | | | | | | 6. | 14.",
+    " | | | | | | | | | | | | Za Siemie Korzec 1. | | | | | | | | | 3. |",
+    " | | | | | | | | | | | | Od Rybitwy | | | | | | | | | 6. |",
+    " | | | | | | | | | | | | Za Kapłuny | | | | | | | | | 12 |",
+    "16. | 9 | 9. | 6 | 4 | | 23 | 14 | 158. | 14 5/12 | 43. | 7. | | | 30¾ | 45 | 14 | 8. | 10 | 25 | 4 | 460. | 6⅚"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "103",
+   "tekst": [
+    "Rozdział Gruntow",
+    "9: Włok. Lemańskich",
+    "6: Włok. Sołtyskich",
+    "2: Włok. Przyiemne.",
+    "2: Włok. Małe rozebrane",
+    "23. Włok. Kupnych.",
+    "14: Włok. Gburskich.",
+    "W tey Wsi.",
+    "14: Synow | Poddanych",
+    "8: Corek. | Poddanych",
+    "9: Dymow Skarbowych",
+    "16: Dymow Jch własnych.",
+    "Prowent roczny z Polenicy | Zł(ote). | Gr(osze)",
+    "Czynszu podług Linij przed Kozdym zosobna wyrazonego. | 460. | 6⅚",
+    "Hiberny z Kwitowym | 97. | 15.",
+    "Pogłownego na 2. Raty | 101. | 15.",
+    "Arędy Karczemney na 4. Raty | 75. |",
+    "Za Zyto Macowe Kor(cy). 40¾ à Zł(ote) 2 gr(oszy). 6. | 67. | 19½",
+    "Za Owies Osepny Kor(cy). 45. a Zł(oty) 1. | 45. |",
+    "Przybędzie w R(ok)u 1754. Zł(ote). 3:–",
+    "Summa Efficitt. | 846. | 26⅓.",
+    "Powinność Gburow Szarwarkowych Czynszu z ca-",
+    "łego Gburstwa w ktore wchodzi po Włok. 2. płacić powinni po Zł(otych) 15.",
+    "do tego Kozdy do Folwarku Przechlewskiego po morgow Trzy na",
+    "Oziminę, a po morgow dwa na Jarzynę, tyle razy ile Grunt",
+    "Tameczny requirit; zorać, zabronować, zeźniwić, y do Gumna",
+    "zwieść powinni. Zyta do Zasiewu po Korcy dziesięć wymłocić, Koz-",
+    "dy powinien. Do koszenia Siana dni trzy, poyść powinni: potym",
+    "zgrabić y zwieść do Folwarku, takoż do wożenia gnoiu po dni trzy",
+    "z Wozami poyść, powinni, do Gdańska po Korcy dwadziescia Zyta",
+    "zawieść. Niewodową służbę zarowno z drugiemi Wsiami Odprawo-",
+    "wać powinni. Folwark we Wsi Polenicy alias Lemaństwo ieże-",
+    "liby był do Zamku przykupiony y przyłączony w przyszłe czasy",
+    "tedy Szarwark do niego nie uroczny; ale tygodniowy rowny z",
+    "Gburami gdzie we Wsi Folwarki leżą odprawować będą, Przy tymże",
+    "Czynszu iak teraz wyrażony.",
+    "Wolnicy z Karczmarzem na Gburstwach za Prawami y Kontraktami",
+    "siedzące, zarowno z Jnnemi po Wsiach Starościnskich wolnikami. Drzewa",
+    "do reparacyi Folwarkow y w Zamku dodawać, Także podług repartycyi",
+    "Zamkowey Koleją na robotę Tygodniową chodzić powinni.",
+    "Sołtysi do Mostu pod Zamkiem Pale y Dyle gdy tego potrzeba Jn-",
+    "nym Sołtysom po Wsiach dopomagać wywozić, y też wszytką służbę",
+    "Sołtyską w porządku doskonałym zarowno zewszytkiemi pełnić będą",
+    "a Jnszych powinności zadnych niemaią y pociągani być nie-",
+    "powinni",
+    "| Zł(ote). | Gr(osze)",
+    "Od Pieca Smolanego Polenickiego z Smołą y Węgielnym |  |",
+    "Michał Remus y Piotr Zych płacą | 19 | 12."
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Polenica (Polnica, 56 włók, 25 dymów): leman Franciszek Unas, sołtysi Mikołaj Zawalich i Wojciech Prochowski, karczmarz Michał Han, borowy Piotr Zawalich, gburzy i wolnicy na prawach i kontraktach; dochód 846 zł 26⅓ gr; powinności na folwark w Przechlewie, transport żyta do Gdańska, służba przy niewodzie; osobno 19 zł 12 gr z pieca smolnego (Michał Remus, Piotr Zych).",
+ "osoby": [
+  [
+   "Piotr Zych",
+   "Piotr Zych",
+   "smolarz",
+   "Polnica"
+  ],
+  [
+   "Franciszek Unass",
+   "Franciszek Unas",
+   "leman",
+   "Polnica"
+  ],
+  [
+   "Mikołay Zawalich",
+   "Mikołaj Zawalich",
+   "sołtys",
+   "Polnica"
+  ],
+  [
+   "Woyciech Prochowski",
+   "Wojciech Prochowski",
+   "sołtys",
+   "Polnica"
+  ],
+  [
+   "Filip Kin",
+   "Filip Kin",
+   "gospodarz",
+   "Polnica"
+  ],
+  [
+   "Michiel. Remus",
+   "Michał Remus",
+   "gospodarz, smolarz",
+   "Polnica"
+  ],
+  [
+   "Maciey Pitroch",
+   "Maciej Pitroch",
+   "gospodarz, gbur",
+   "Polnica"
+  ],
+  [
+   "Wawrzyniec Zytka",
+   "Wawrzyniec Zytka",
+   "gospodarz",
+   "Polnica"
+  ],
+  [
+   "Jan Ciszewski",
+   "Jan Ciszewski",
+   "gospodarz, gbur",
+   "Polnica"
+  ],
+  [
+   "Piotr Roman",
+   "Piotr Roman",
+   "gospodarz, gbur",
+   "Polnica"
+  ],
+  [
+   "Marcin Kuss",
+   "Marcin Kus",
+   "gospodarz, gbur",
+   "Polnica"
+  ],
+  [
+   "Krzysztoff Lenc",
+   "Krzysztof Lenc",
+   "gospodarz",
+   "Polnica"
+  ],
+  [
+   "Matys Zawadzki",
+   "Maciej Zawadzki",
+   "gospodarz",
+   "Polnica"
+  ],
+  [
+   "Adam Neyman",
+   "Adam Neyman",
+   "gospodarz",
+   "Polnica"
+  ],
+  [
+   "Daniel. Jank",
+   "Daniel Jank",
+   "gospodarz",
+   "Polnica"
+  ],
+  [
+   "Tomasz Zawalich",
+   "Tomasz Zawalich",
+   "gospodarz",
+   "Polnica"
+  ],
+  [
+   "Matys Myler",
+   "Maciej Myler",
+   "gospodarz",
+   "Polnica"
+  ],
+  [
+   "Jan Zawadzki",
+   "Jan Zawadzki",
+   "gospodarz",
+   "Polnica"
+  ],
+  [
+   "Jan Zytka",
+   "Jan Zytka",
+   "gospodarz, gbur",
+   "Polnica"
+  ],
+  [
+   "Jakub Sztolpman",
+   "Jakub Sztolpman",
+   "gospodarz, gbur",
+   "Polnica"
+  ],
+  [
+   "Adam Dupik",
+   "Adam Dupik",
+   "gospodarz, gbur",
+   "Polnica"
+  ],
+  [
+   "Michiel Han",
+   "Michał Han",
+   "karczmarz",
+   "Polnica"
+  ],
+  [
+   "Jank Szynk",
+   "Janek Szynk",
+   "mieszkaniec",
+   "Polnica"
+  ],
+  [
+   "Gotfryd Balk",
+   "Gotfryd Balk",
+   "mieszkaniec",
+   "Polnica"
+  ],
+  [
+   "Piotr Zawalich",
+   "Piotr Zawalich",
+   "borowy",
+   "Polnica"
+  ],
+  [
+   "Szymon Nigman",
+   "Szymon Nigman",
+   "gospodarz",
+   "Polnica"
+  ],
+  [
+   "Piotr Zytka",
+   "Piotr Zytka",
+   "gospodarz",
+   "Polnica"
+  ]
+ ],
+ "miejsca": [
+  "Polnica",
+  "Przechlewo",
+  "Kopernica",
+  "Gdańsk",
+  "Człuchów"
+ ],
+ "daty": [
+  "1753",
+  "1754"
+ ],
+ "uwagi": "„Kurc Reyzowego” przy sołtysach to opłata (Kurz-/Reisegeld), nie nazwisko – znaczenie do sprawdzenia. W dochodzie zapisano 40¾ korca żyta, w tabeli 30¾; kwota 67 zł 19½ gr odpowiada 30¾. Inwentarza żywego (10 koni, 25 wołów, 4 krowy) nie rozpisano na gospodarzy, jest tylko w sumie. Tomasz Zawalich i „Hanem Karczmarzem” to te same osoby co w osobnych wierszach. Przy łące Jana Ciszewskiego stoi „11 1.” (11 morgów 1 pręt), ale kwota 3 zł 15½ gr odpowiada 1 morgowi 1 prętowi – zapewne pomyłka pisarza. Suma pogłównego i czynszów: różnica ⅔ gr z zaokrągleń."
+}

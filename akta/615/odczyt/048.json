@@ -1,0 +1,357 @@
+{
+ "skan": 48,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "86",
+   "tekst": [
+    "Wieś Ekfir",
+    "Włok N(ume)ro 60.",
+    "Dymy Jch własne | Skarbo(we): | Włoki. wolne: | Sołtyskie | Przyiem(ne): | Kupne. | Gburskie | Polne. à gr(oszy) 7½ Mor(gi). | Prę(ty): | Łączne. à gr(oszy) 15. Mor(gi). | Prę(ty) | [nazwisko] | [stan] | Osep. Zyto Korce. | Owies Korce. | Syny | Corski | Skarbow(e) Konie. | Woły | Krowy | Gburskie Konie. | Woły | Krowy | Czynsz Zł(ote). | Gr(osze)",
+    " | 1. | | | | | 2 | | | | | Jergie Wolszlegier | | 3 | 2 | | | 2 | 4 | 1. | | | 1. | 26. | 24⅔",
+    " | | | | | | | | | | 15 | Tenże Wolszlegier | | | | | | | | | | | | | 7½",
+    " | 2. | | | | | 2 | | | | | Jakub Wolszlegier młody | | 3 | 2 | | | 2 | 4 | 1. | | | | 26 | 24⅔",
+    " | 3 | | | | | 2 | | | | | Peter Szylk | | 3 | 2 | | | 2 | 4 | 1. | | | | 26. | 24⅔",
+    " | 4 | | | | | 2 | | | | | Michiel. Mozolff | | 3 | 2 | 2 | 1. | 2 | 3 | 1. | | | | 26. | 24⅔",
+    " | 5. | | | | | 2 | | | | | Hanc Mozolff | | 3 | 2 | | | | 4 | | | | | 26. | 24⅔",
+    " | 6. | | | | | 2 | | | | | Peter Mozolff | | 3. | 2 | 1 | 1. | | | | | | | 26. | 24⅔",
+    " | 7. | | | | | 2 | | | | | Lorenc Mix | | 3 | 2 | 1 | 3. | | | | | | | 26. | 24⅔",
+    " | 8 | | | | | 2 | | | | | Jakub Mozozolff | | 3 | 2 | 2 | | 2 | 2 | 1. | | | | 26 | 24⅔",
+    " | 9. | | | | | 2 | | | | | Jergie Zenkpyl. | | 3 | 2 | 1 | 1. | 2 | 2 | | | | | 26. | 24⅔",
+    " | 10. | | | | | 2 | | | | | Martyn Mozolff | | 3 | 2 | | 3 | 2 | 4. | | | | | 26. | 24⅔",
+    " | 11. | | | | | 2 | | | | | Jakub Wolszlegier | | 3 | 2 | 1. | 1 | 1 | 2 | | | | | 26 | 24⅔",
+    "1. | | | 3. | | | | 17 | 22 | | | Balcer Blank | Sołtys. | 3 | 3 | | | | | | | | | 4. | 13.",
+    "2 | | | 3 | | | | | | | | Ertman Mozolff | Sołtys. | 3 | 3. | | | | | | | | | |",
+    " | 12 | | | | | 2 | | | | | Peter Wolszlegier | | 3 | 2 | 3. | | 2 | | | 2 | 2 | 1. | 26. | 24⅔",
+    " | 13 | | | | | 2 | | | | | Michiel. Ladwich | | 3 | 2 | 1. | | | 3 | | 2 | 1. | | 26. | 24⅔",
+    " | 14 | | | | | 2 | | | | | Michiel. Zenkpyl. | | 3 | 2 | | | 1. | 2 | | | | | 26. | 24⅔",
+    " | 15. | | | | | 2 | | | | | Michiel. Fedek | | 3. | 2 | | 1. | 2 | 2 | 1. | | | | 26. | 24⅔",
+    "3. | | | | | 2 | | | | | | Lorenc Bryn | | 3 | 2 | | | | | | | | | 26. | 24⅔",
+    " | | | | | | | 24 | 16. | | | Tenże Bryn | | | | | | | | | | | | 6. | 4.",
+    " | 16. | | | | | 2 | | | | | Krystyan Mix | | 3 | 2 | 3 | 4 | | 1 | 2 | | | | 26. | 24⅔",
+    " | | | | 6 | | | | | | | Z Włoczek małych Wieś | | | 3 | | | | | | | | | 6. |",
+    "Na Stratwie",
+    "4 | | | | | | | | | | | Maryanna Hyncowna z Placu | | | | | | | | | | | | 1 | 15.",
+    " | 17. | | | | | | | | | | Michiel. Zywert z Ogrodu | Borowy | | | | | | | | | | | 2 |",
+    "5. | | | | | 1. | | | | | | Adam Sprawkie | | | 1. | | | | | | | | | 10. |",
+    " | | | | | | | | | | | Tenże z Placu y Ogrodu | | | | | | | | | | | | 2 | 6.",
+    " | | | | | | | 13 | 28. | | | Jtem tenże | | | | | | | | | | | | 3 | 14½",
+    "6. | | | | 2 | | | | | | | Hanc Meier | | | 2 | | | | | | | | | 20 |",
+    " | | | | | | | | | | | Tenże z Ogrodu | | | | | | | | | | | | 1. |",
+    " | | | | | | | 19 | 10½ | | | Jtem tenże | | | | | | | | | | | | 4 | 25.",
+    "7. | | | | | | | | | | | Martyn Arnt z Ogrodu | | | | | | | | | | | | 2. |",
+    " | | | | | | | 31. | 2½ | 2 | 10. | Tenże Arnt | | | | | | | | | | | | 8 | 28.",
+    "8. | | | | | 1. | | | | | | Michiel. Wener | | | 1. | | | | | | | | | 10 |",
+    " | | | | | | | | | | | Tenze z Ogrodu | | | | | | | | | | | | 2 |",
+    "9. | | | | | | | | | | | Jakub Nyc Z Ogrodu | | | | | | | | | | | | 2 |",
+    " | | | | | | | 39 | 24 | 2 | 15. | Tenże Nyc | | | | | | | | | | | | 11. | 6.",
+    "10. | | | | 2 | | | | | | | Jakub Guz | Karczmarz | | 2 | | | | | | | | | 20 |",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | | | 20.",
+    " | | | | | | | | | 1. | 5 | Jtem tenże | | | | | | | | | | | | | 17½",
+    "11. | | | | 2 | | | | | | | Paul Arnt. | Karczmarz | | 2 | | | | | | | | | 20. |",
+    " | | | | | | | | | | | Tenze z Placu | | | | | | | | | | | | | 20.",
+    "12 | | | | 2 | | | | | | | Jakub Nyc Karczmarz | Karczmarz | | 2 | | | | | | | | | 20. |",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | | | 20.",
+    " | | | | | | | 9 | 11. | 3 | 20 | Jtem tenże | | | | | | | | | | | | 4 | 5⅓",
+    "13. | | | | | 2 | | | | | | Martyn Wolszlegier | | | 2 | | | | | | | | | 26 | 24⅔",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | | 2. |",
+    " | | | | | | | 33 | 14½ | 1 | 5. | Jtem tenże | | | | | | | | | | | | 8. | 28½",
+    "14 | | | | | 1. | | | | | | Matys Arntt | | | 1. | | | | | | | | | 10. |",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | | 1. |",
+    "15. | | | | | | | | | 3 | | Hanc Rudnik | Kowal. | | | | | | | | | | | 1. | 15.",
+    " | | | | | | | | | | | Tenże Węgielnego z Zamkowym | | | | | | | | | | | | 7. |",
+    "16. | | | | | | | | | | | Lissowego z Miotłowym | Pastuch | | | | | | | | | | | 1. | 21.",
+    " | | | | | 1 | | | | | | Hanc Zych | | | 1. | | | | | | | | | 10. |",
+    " | | | | | | | 12. | 10½ | 1. | 15. | Tenże Zych | | | | | | | | | | | | 3 | 25.",
+    "16 | 17. | | 6. | 8 + 6 | 8 | 32 | | | | | | | 57. | 57. | 15 | 15 | 20 | 37. | 8. | 4 | 3. | 2. | |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "87",
+   "tekst": [
+    "Dalszy Ekfir",
+    "Polne Mor(gi). | Prę(ty): | Łączne. Mor(gi) | Prę(ty) | [treść] | [stan] | Czynsz Zł(ote). | Gr(osze)",
+    " | | | | Krawieckiego | Krawiec | 1. |",
+    "16 | 4 | | | Martyn Wolszlegier, Ortszmett pod Xiędzem. | | 4 | 1.",
+    "6. | | | | Martyn Sztreg pod Szpytborkiem | | 1. | 15.",
+    "43. | 1¾ | | | Gburzy wszyscy Ogułem | | 10. | 23.",
+    " | | | | Peter Wolszlegier y Jergie Wolszlegier za palenie | | |",
+    " | | | | Popiołu płacą | | 12 |",
+    " | | | | Za Drwa Graniczne co do Hamru niewożą | | 18 |",
+    " | | | | Do Kościoła Włok niemasz, ale pewne Kępy Xiądz uzywa | | |",
+    "Smolarze",
+    " | | | | Jakub Wolszlegier. Za Smołę y Węgle. | Gburzy | 6. |",
+    " | | | | Jakub Mozolff Za Smołę y Węgle. | Gburzy | 6 |",
+    " | | | | Jakub Guz. Za Smołę y Węgle. | Wolni. | 7. |",
+    " | | | | Jakub Nyc. Za Smołę y Węgle. | Wolni. | 7. |",
+    "266 | 24 2/4 | 15. | 25. | | | 766. | 24⅓.",
+    "Rozdział Gruntow",
+    "6: Włok. Sołtyskich.",
+    "8: Włok. Przyiemnych.",
+    "6: Włok. Małych rozebranych,",
+    "8: Włok. Kupnych",
+    "32: Włok. Gburskich",
+    "266: Mor(gow). 24¾ Prę(ta) Polnych.",
+    "15: Mor(gow). 25. Prę(tow): Sianozętnych.",
+    "W tey Wsi.",
+    "15: Synow. | Poddanych.",
+    "15: Corek, | Poddanych.",
+    "20: Koni | Skarbowych.",
+    "37: Wołow. | Skarbowych.",
+    "8: Krow. | Skarbowych.",
+    "17: Dymow. | Skarbowych.",
+    "16: Dymow. | Jch własne.",
+    "4: Konie, | Jch własne.",
+    "3: Woły. | Jch własne.",
+    "2: Krowy. | Jch własne.",
+    "Prowent roczny.",
+    "z Ekfiru | Zł(ote). | Gr(osze)",
+    "Czynszu podług linij przed Każdym z osobna wyrażonego | 766. | 24⅓",
+    "Hyberny z Kwitowym | 153. |",
+    "Pogłownego na 2. Raty | 144 | 26.",
+    "Arędy Karczemney na 4. Raty | 170. |",
+    "Za Zyto macowe Kor(cy). 57. à Zł(ote) 2. gr(oszy) 6. | 125. | 12.",
+    "Za Owies Osepny Kor(cy). 57. a Zł(oty) 1. f. | 57. |",
+    "Summa Efficitt. | 1417. | 2⅓.",
+    "Powinność Gburow Czynszu z całego Gburstwa w ktorym Włok. 2. z Szarwar-",
+    "kiem po Zł(otych) 24. Do tego za Gęś Gr(oszy) 15. Za Kapłuna Gr(oszy) 15. za Kur 3. gr(oszy). 18. za",
+    "Jaiec 20. gr(oszy). 6⅔. Za Talek 6. Zł(oty). 1. Co uczyni Zł(otych) 26. gr(oszy). 24⅔. Co wszytko w Linij",
+    "przy Kozdego posadzie wyrażono. Z tychże Gburow odłączono Czterech do Folwarku",
+    "Pulwermłynskiego. z ktorych kożdy powini tam po dniu iednemu alias po",
+    "morgu Jednemu na Zyto, a po iednemu na Jarzynę, zorać ze wlec, z Ząc y zwieść",
+    "do Gumna, Reszta zaś tych Gburow, w Folwarku Hammerskim Ogułnie powinni",
+    "morgow 20. na Zyto à 20. na Jarzynę zarobić zprzętnąć y zwieść do Gumna.",
+    "Łąkę pewną skosić, zgrabić y zwieść do Tegoż Folwarku. Także do Zamkowego",
+    "Folwarku 12. przez Cały tydzień raz tylko w lecie do sprzętnienia Siana",
+    "poyść powinni. Do Gdanska Ogułnie wszyscy Zyta Łasztow 4. wywieść powin-",
+    "ni, à Ogrodnicy do Zadnego Szarwarku nienalezą."
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Ekfir (60 włók, 33 dymy): sołtysi Balcer Blank i Ertman Mozolf, karczmarze Jakub Guz, Paweł Arnt i Jakub Nyc, borowy Michał Zywert, kowal Hans Rudnik, liczne rodziny Wolszlegierów i Mozolfów; opłaty za palenie popiołu, smołę i węgiel; kościół nie ma włók. Dochód 1417 zł 2⅓ gr; powinności na folwarkach pulwermłyńskim, hammerskim i zamkowym.",
+ "osoby": [
+  [
+   "Jergie Wolszlegier",
+   "Jerzy Wolszlegier",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Jakub Wolszlegier młody",
+   "Jakub Wolszlegier młody",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Peter Szylk",
+   "Piotr Szylk",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Michiel. Mozolff",
+   "Michał Mozolf",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Hanc Mozolff",
+   "Hans Mozolf",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Peter Mozolff",
+   "Piotr Mozolf",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Lorenc Mix",
+   "Wawrzyniec Mix",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Jakub Mozozolff",
+   "Jakub Mozolf",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Jergie Zenkpyl",
+   "Jerzy Zenkpyl",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Martyn Mozolff",
+   "Marcin Mozolf",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Jakub Wolszlegier",
+   "Jakub Wolszlegier",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Balcer Blank",
+   "Balcer Blank",
+   "sołtys",
+   "Ekfir"
+  ],
+  [
+   "Ertman Mozolff",
+   "Ertman Mozolf",
+   "sołtys",
+   "Ekfir"
+  ],
+  [
+   "Peter Wolszlegier",
+   "Piotr Wolszlegier",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Michiel. Ladwich",
+   "Michał Ladwich",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Michiel. Zenkpyl",
+   "Michał Zenkpyl",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Michiel. Fedek",
+   "Michał Fedek",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Lorenc Bryn",
+   "Wawrzyniec Bryn",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Krystyan Mix",
+   "Krystian Mix",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Maryanna Hyncowna",
+   "Marianna Hyncówna",
+   "mieszkanka",
+   "Ekfir"
+  ],
+  [
+   "Michiel. Zywert",
+   "Michał Zywert",
+   "borowy",
+   "Ekfir"
+  ],
+  [
+   "Adam Sprawkie",
+   "Adam Sprawke",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Hanc Meier",
+   "Hans Meier",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Martyn Arnt",
+   "Marcin Arnt",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Michiel. Wener",
+   "Michał Wener",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Jakub Nyc",
+   "Jakub Nyc",
+   "mieszkaniec, smolarz",
+   "Ekfir"
+  ],
+  [
+   "Jakub Guz",
+   "Jakub Guz",
+   "karczmarz, smolarz",
+   "Ekfir"
+  ],
+  [
+   "Paul Arnt",
+   "Paweł Arnt",
+   "karczmarz",
+   "Ekfir"
+  ],
+  [
+   "Jakub Nyc Karczmarz",
+   "Jakub Nyc",
+   "karczmarz",
+   "Ekfir"
+  ],
+  [
+   "Martyn Wolszlegier",
+   "Marcin Wolszlegier",
+   "gospodarz, ortsmet",
+   "Ekfir"
+  ],
+  [
+   "Matys Arntt",
+   "Maciej Arnt",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Hanc Rudnik",
+   "Hans Rudnik",
+   "kowal",
+   "Ekfir"
+  ],
+  [
+   "Hanc Zych",
+   "Hans Zych",
+   "gospodarz, gbur",
+   "Ekfir"
+  ],
+  [
+   "Martyn Sztreg",
+   "Marcin Sztreg",
+   "gospodarz, gbur",
+   "Ekfir"
+  ]
+ ],
+ "miejsca": [
+  "Ekfir",
+  "Hammer",
+  "Pulwermłyn",
+  "Gdańsk",
+  "Człuchów"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "Ekfir (niem. Eickfier) to prawdopodobnie dzisiejsze Brzezie koło Rzeczenicy; do sprawdzenia. Nazwisko „Mozozolff” zapisano tak w oryginale (pomyłka pisarza, dalej „Mozolff”). Czy karczmarz Jakub Nyc i Jakub Nyc z ogrodu to jedna osoba, nie wiadomo."
+}

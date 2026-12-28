@@ -1,0 +1,386 @@
+{
+ "skan": 50,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "90",
+   "tekst": [
+    "Wieś Lankien",
+    "Włok N(ume)ro. 32",
+    "Dymy Jch własne. | Skarbowe | Włoki. Przyiemne | Sołtyskie. | Przyiemne | Gburskie | Polne. à gr(oszy). 7½ Mor(gi). | Prę(ty) | Łączne à gr(oszy) 15 Mor(gi). | Prę(ty) | à gr(oszy). 7½ Mor(gi). | Prę(ty). | [nazwisko] | [stan] | Osep. Zyto Korce | Owies Korce. | Syny. | Corki. | Skarbowe Konie | Woły | Krowy | Gburski(e) Konie. | Woły | Krowy | Czynsz. Zł(ote). | Gr(osze)",
+    "1 | | | 3. | | | | | | | 5. | | Martyn Kanthak | Sołtys. | | | | | | | | | | | 1. | 7½",
+    "2 | | | 3. | | | 22 | 8. | 4 | 5. | 1. | 7. | Martyn Ladwich | Sołtys. | 3 | 3. | | | | | | | | | 7. | 28⅔",
+    " | 1. | | | ½ | 2 | | | | | | | Ertman. Rudnik | | | | | | 2 | 4 | | | | 1. | 22. | 9⅔",
+    " | | | | | | | | 3. | 25 | | 20. | Tenże Rudnik | | | | | | | | | | | | 2 | 2½",
+    " | 2 | | | ½ | 2 | | | | | | | Ertman Mix | | | | | | 2 | 4 | | | | | 22 | 9⅔",
+    " | 3. | | | ½ | 2 | | | | | | | Jergie Mix | | | | | | 2 | 4 | | | | | 22 | 9⅔",
+    " | | | | | | | | 5 | 27. | 1 | 10. | Tenże Mix | | | | | | | | | | | 1 | 3. | 8⅙",
+    " | 4 | | | ½ | 2 | | | | | | | Michiel. Barkienhagien | | | | | | 2 | 2 | | | | | 22. | 9⅔",
+    " | | | | | | | | 1 | 10. | | 20. | Tenże Barkienhagien | | | | | | | | | | | | | 25.",
+    " | 5. | | | ½ | 2 | | | | | | | Jergie Mejer. | | | | | | 2 | 4 | | | | | 22. | 9⅔",
+    " | | | | | | | | | 25. | 1 | | Tenże Meier. | | | | | | | | | | | | | 20.",
+    " | 6. | | | ½ | 2 | | | | | | | Hanc Mozolff | | | | | | 2 | 4 | | | | | 22. | 9⅔",
+    " | | | | | | | | | 10. | | 25. | Tenże Mozolff | | | | | | | | | | | | | 10⅚",
+    " | 7. | | | ½ | 2 | | | 3 | 25. | 1 | 10. | Martyn Zych | | | | | | 2 | 4 | | | | | 22 | 9⅔",
+    " | | | | | | | | | | | | Tenże Zych | | | | | | | | | | | | 2 | 7½",
+    " | 8. | | | ½ | 2 | | | | | | | Jakub. Kanthag | | | | | | 2 | 4 | | | | | 22 | 9⅔",
+    " | | | | | | | | 1. | 7. | | 18. | Tenże Kanthag | | | | | | | | | | | | | 23.",
+    " | | 2 | | | | | | | | | | Do Plebanij Koczalskiey | | | | | | | | | | | | |",
+    "3. | | | | 2 | | | | | | | | Paul. Hync | Karczmarz | | | | | | | | | | | 18. |",
+    " | | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | | | 20.",
+    " | | | | | | | | | 15 + 5 | 1 | 20 | Jtem tenże | | | | | | | | | | | | | 22½",
+    "4. | | | | 1 | | | | | | | | Michiel. Kanthag Karczmarz | | | | | | | | | | | | 9 |",
+    " | | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | | | 20.",
+    " | | | | | | | | 6. | 25 | | 12 | Jtem tenżè | | | | | | | | | | | | 3. | 15½",
+    "5. | | | | 1 | | | | | | | | Mychiel. Mylk. | Karczmarz | | | | | | | | | | | 9. |",
+    " | | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | | | 20",
+    " | | | | | | | | | | | | Jtem tenże | | | | | | | | | | | | 3. | 14.",
+    " | | | | | | 128. | | | | | | Cała wieś uzywa płacąc | | | | | | | | | | | | 32 |",
+    "Mor(gow). 574. Prę(tow) 22. Polowych podłych",
+    " | | | | | | | | | | | | Teyże wsi Pokowe wolno | | | | | | | | | | | | |",
+    " | | | | | | | | | | | | Taż wieś za Drwa co niewożą | | | | | | | | | | | | |",
+    " | | | | | | | | | | | | do Folwarku Hammerskiego | | | | | | | | | | | | 40. |",
+    "6. | | | | | | | | | | | | Lissowego z miotłowym | | | | | | | | | | | | 1 | 21.",
+    "6. | 8. | 2 | 6 | 8. | 16. | 150. | | 35. | 21. | 15 | 4. | | | 6. | 6. | | | 16. | 30. | | | | 2 | 317. | 13⅚.",
+    "Rozdźiał Gruntow",
+    "2: Włok. wolne,",
+    "6: Włok. Sołtyskich,",
+    "8: Włok. Przyiemnych,",
+    "16: Włok. Gburskich,",
+    "150: Mor(gow). Pol(nych): płatnych,",
+    "574: Mor(gow). Prę(tow): 22. Polnych na Pokowe",
+    "50: Mor(gow). Prę(tow): 25. Łącznych płatnych,",
+    "W tey Wsi.",
+    "16: Koni. | Skarbowych.",
+    "30: Wołow. | Skarbowych.",
+    "8: Dymow. | Skarbowych.",
+    "6: Dymow. | Jch własnych.",
+    "2: Krowy | Jch własnych.",
+    "Prowent roczny z Lankien. | Zł(ote). | Gr(osze)",
+    "Czynszu podług Linij przed kożdym zosobna wyrażonego | 517. | 13⅚",
+    "Hyberny z Kwitowym | 53. |",
+    "Pogłownego na 2. Raty | 76. | 10.",
+    "Arędy Karczemney na 4. Raty | 105. |",
+    "Za Zyto Macowe Kor(cy). 6. à Zł(ote). 2 gr(oszy) 6. | 13. | 6.",
+    "Za Owies osepny Kor(cy) 6. à Zł(oty) 1. gr(oszy). | 6. |",
+    "Summa. Efficitt. | 570. | 29⅚"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "91",
+   "tekst": [
+    "Powinność Gburow. Czynszu Szarwarkowego kożdy gbur dawać powinien po Zł(otych). 15.",
+    "do tego za Gęś Kapłuna ettc(etera): ut supra. w drugich Wsiach. Ciż Gburowie Szarwark do Folwarku.",
+    "Hammerskiego odprawić powinni to iest Kożdy morg ieden na Zyto, à dwa morgi na Jarzyne",
+    "za orać, zawlec zezniwić, y do Gumna zwieść, Łąki dwie pewne skosić zgrabić,",
+    "y Zwieźć do tegoż Folwarku. Do Gdańska z Zytem po iedney Furże odprawić oraz",
+    "do Niewodu po ledzie chodzić podług dawnych Zwyczaiow. à więcey Zadnych Powinności",
+    "niemaią. Z Włok Przyiemnych Czynszu po Zł(otych). 9. nalezy.",
+    "Wieś Koczala",
+    "Włok. N(ume)ro 65.",
+    "Dymy Jch własne | Skarbowe. | Włoki. wolne. | wybranie(ckie). | Sołtyskie | Przyiemne | Kontraktow(e) | Gburskie. | Polne à gr(oszy). 7½ Morgi. | Prę(ty). | Łączne. à gr(oszy). 15. Mor(gi). | Prę(ty) | [nazwisko] | [stan] | Owies. Korce. | Syny. | Corski | Skarbowe Konie. | Woły. | Krowy. | Gburskie Konie. | Woły. | Krowy. | Czynsz Zł(ote). | Grosze.",
+    "1. | | | ½ | 3 | 1 | | | | | | | Lorenc Dorog | Sołtys. | 4¾ | | | | | | | | | 10. |",
+    " | | | | | | | | 28 | 17. | 8. | 12½ | Tenże Dorog | | | | | | | | | | | 11. | 10⅓",
+    " | | | | | | | | | | | | Tenze po Hancu Pilackie | | | | | | | | | | | 3 |",
+    "2 | | | ½ | 3 | | | | | | 9. | | Jan. Hync | Sołtys. | 4 | | | | | | | | | 4. | 15.",
+    " | 1. | | | | | | | 3 | 4. | 5. | 15. | Hanc Mozolff | | | | | | | | | | | 3. | 16.",
+    " | | | | | | | 2 | | | | | Tenże Mozolff. | | 2 | 1. | 1. | 2 | 4. | | | 2 | 1. | 17. | 24⅔",
+    " | 2. | | | | | | 2 | | | | | Michiel. Trojan. | | 2. | | | 2 | 4 | | | 2 | 1. | 17. | 24⅔",
+    " | | | | | | | | | | 2 | 13. | Tenże Troian. | | | | | | | | | | | 1 | 6½",
+    "3 | | | | | | | 2 | | | | | Matys Hync okupił to Gburstwo | | 2. | | | | | | | | | 20. |",
+    " | | | | | | | | | | 4. | | Tenże Hync | | | | | | | | | | | 2. |",
+    " | 3. | | | | | | 2. | | | | | Krystyan Troian. | | 2. | | | 2 | 3 | 1. | | | | 17. | 24⅔",
+    " | | | | | | | | | | 4 | | Tenżè Troian | | | | | | | | | | | 2. |",
+    " | 4 | | | | | | 2. | | | | | Martyn. Arntt. | | 2 | 1. | 1. | 2 | 4. | | | | | 17. | 24⅔",
+    " | | | | | | | | | | 4. | | Tenże Arntt. | | | | | | | | | | | | 2.",
+    " | 5. | | | | | | 2. | | | | | Paul. Lic | | 2 | 2 | 1. | 2 | 4 | | | | 1 | 17. | 24⅔",
+    " | | | | | | | | 3 | 4 | 5. | 15. | Tenże Lic | | | | | | | | | | | 3. | 16.",
+    " | 6. | | | | | | 2. | | | | | Krystyan Rogenbuk | | 2 | 4. | 2 | 2 | 4. | | | 2 | 1. | 17. | 24⅔",
+    " | | | | | | | | | | 5. | 15. | Tenże Rogenbug | | | | | | | | | | | 2 | 22½",
+    " | 7. | 1. | | | | | | | | | 25. | Krystyan Knop. wolno ex quo Borowy | | | | | | | | | | | |",
+    " | 8. | | | | | | 2 | | | | | Jergie Troian | | 2 | | | 2 | 4 | | | 2 | 1. | 17. | 24⅔",
+    " | | | | | | | | | | 4 | 1½ | Tenże Trojan | | | | | | | | | | | 2. | ⅔",
+    " | 9. | | | | | | 2 | | | | | Martyn Rogenbuk | | 2 | 1. | 2 | 2 | 4 | | | 2 | | 17. | 24⅔",
+    " | | 4 | | | | | | | | | | Do J(ego)mści Xiędza Plebana | | | | | | | | | | | |",
+    " | 10. | | | | | | 2. | | | | | Hanc Mejer. | | 2. | 1. | 4 | 2 | 4 | | | 2 | 1. | 17. | 24⅔",
+    " | | | | | | | | | | 5. | | Tenże Mejer | | | | | | | | | | | 2. | 15.",
+    " | 11. | | | | | | 2. | | | | | Ertman. Mejer | | 2 | 3. | | 2 | 4. | | | | | 17. | 24⅔",
+    " | | | | | | | | | | 5. | 15. | Tenże Meier | | | | | | | | | | | 2 | 22½",
+    " | 12 | | | | | | 2 | | | | | Martyn Trojan. | | 2 | 1 | 1. | 2 | 4 | | | | | 17. | 24⅔",
+    " | | | | | | | | | | | | Tenże Troian | | | | | | | | | | | 1. | 15.",
+    "13 | Na Stratwie",
+    " | 13. | | | | | | | | | | | Peter Szoltman Szarwarkuie do Hamru. | | | | | | | | | | | |",
+    "4 | | | | | | | | | | | | Michiel. Zemrog f. | Młynarz | | | | | | | | | | 1. | 10.",
+    " | 14 | | | | | | | | | | | Peter Filberk Szarwarkuie do Hamru | | | | | | | | | | | |",
+    "5. | | | | | 1. | | | | | | | Martyn Proch | | ¾ | | | | | | | | | 10. |",
+    " | | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | 3. |",
+    " | | | | | | | | 20 | 13½ | 2 | 15. | Jtem Tenze | | | | | | | | | | | 6. | 11⅔",
+    "6. | | | | | | | | | | | | Ertman Klemp z Placu | | | | | | | | | | | 2. |",
+    "7. | | | | | 2 | | | | | | | Jergie Jerkie | | 1½ | | | | | | | | | 20. |",
+    " | | | | | | | | | | | | Tenze z Placu y oGrodu Prę(tow): 12. | | | | | | | | | | | 2 | 6.",
+    " | | | | | | | | | | 2 | 15. | Jtem Tenże | | | | | | | | | | | 1. | 7½",
+    "8. | | | | | 2 | | | | | | | Hanc Klemp. | | 1½ | | | | | | | | | 20. |",
+    " | | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | 2. | 15.",
+    "9. | | | | | 1. | | | | | | | Krzysztoff Sztorff | | ¾ | | | | | | | | | 10. |",
+    " | | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | 2. |",
+    " | | | | | | | | | | 2 | 7½ | Jtem tenże | | | | | | | | | | | 1. | 3⅔",
+    "10. | | | | | 1. | | | | | | | Krzysztoff Pilackie | | ¾ | | | | | | | | | 10. |",
+    " | | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | 1. |",
+    "11. | | | | | 1 | | | | | | | Krystyan Krygier | | ¾ | | | | | | | | | 10. |",
+    " | | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | 1. | 15.",
+    " | | | | | | | | | | 2 | 15. | Jtem tenże | | | | | | | | | | | 1. | 7½",
+    " | | | | | | | | | | 6. | | Krystyan Rogenbuk. | | | | | | | | | | | 3. |",
+    " | | | | | | | | | | | | | | | 14 | 12 | 22 | 43. | 1. | | 12 | 6. | |"
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Lankien (Łękinia, 32 włóki, 14 dymów): sołtysi Marcin Kanthak i Marcin Ladwich, karczmarze Paweł Hync, Michał Kanthak i Michał Mylk; 2 włóki należą do plebanii koczalskiej; dochód 570 zł 29⅚ gr i powinności gburów. Początek wsi Koczala (Koczała, 65 włók): sołtysi Wawrzyniec Dorog i Jan Hync, młynarz Michał Zemrog, borowy Krystian Knop, 4 włóki plebana.",
+ "osoby": [
+  [
+   "Martyn Kanthak",
+   "Marcin Kanthak",
+   "sołtys",
+   "Łękinia"
+  ],
+  [
+   "Martyn Ladwich",
+   "Marcin Ladwich",
+   "sołtys",
+   "Łękinia"
+  ],
+  [
+   "Ertman. Rudnik",
+   "Ertman Rudnik",
+   "gospodarz, gbur",
+   "Łękinia"
+  ],
+  [
+   "Ertman Mix",
+   "Ertman Mix",
+   "gospodarz, gbur",
+   "Łękinia"
+  ],
+  [
+   "Jergie Mix",
+   "Jerzy Mix",
+   "gospodarz, gbur",
+   "Łękinia"
+  ],
+  [
+   "Michiel. Barkienhagien",
+   "Michał Barkenhagen",
+   "gospodarz, gbur",
+   "Łękinia"
+  ],
+  [
+   "Jergie Mejer",
+   "Jerzy Meier",
+   "gospodarz, gbur",
+   "Łękinia"
+  ],
+  [
+   "Hanc Mozolff",
+   "Hans Mozolf",
+   "gospodarz, gbur",
+   "Łękinia"
+  ],
+  [
+   "Martyn Zych",
+   "Marcin Zych",
+   "gospodarz, gbur",
+   "Łękinia"
+  ],
+  [
+   "Jakub. Kanthag",
+   "Jakub Kanthak",
+   "gospodarz, gbur",
+   "Łękinia"
+  ],
+  [
+   "Paul. Hync",
+   "Paweł Hync",
+   "karczmarz",
+   "Łękinia"
+  ],
+  [
+   "Michiel. Kanthag",
+   "Michał Kanthak",
+   "karczmarz",
+   "Łękinia"
+  ],
+  [
+   "Mychiel. Mylk",
+   "Michał Mylk",
+   "karczmarz",
+   "Łękinia"
+  ],
+  [
+   "Lorenc Dorog",
+   "Wawrzyniec Dorog",
+   "sołtys",
+   "Koczała"
+  ],
+  [
+   "Jan. Hync",
+   "Jan Hync",
+   "sołtys",
+   "Koczała"
+  ],
+  [
+   "Hanc Mozolff",
+   "Hans Mozolf",
+   "gospodarz, gbur",
+   "Koczała"
+  ],
+  [
+   "Michiel. Trojan",
+   "Michał Trojan",
+   "gospodarz, gbur",
+   "Koczała"
+  ],
+  [
+   "Matys Hync",
+   "Maciej Hync",
+   "gospodarz, gbur",
+   "Koczała"
+  ],
+  [
+   "Krystyan Troian",
+   "Krystian Trojan",
+   "gospodarz, gbur",
+   "Koczała"
+  ],
+  [
+   "Martyn. Arntt",
+   "Marcin Arnt",
+   "gospodarz, gbur",
+   "Koczała"
+  ],
+  [
+   "Paul. Lic",
+   "Paweł Lic",
+   "gospodarz, gbur",
+   "Koczała"
+  ],
+  [
+   "Krystyan Rogenbuk",
+   "Krystian Rogenbuk",
+   "gospodarz, gbur",
+   "Koczała"
+  ],
+  [
+   "Krystyan Knop",
+   "Krystian Knop",
+   "borowy",
+   "Koczała"
+  ],
+  [
+   "Jergie Troian",
+   "Jerzy Trojan",
+   "gospodarz, gbur",
+   "Koczała"
+  ],
+  [
+   "Martyn Rogenbuk",
+   "Marcin Rogenbuk",
+   "gospodarz, gbur",
+   "Koczała"
+  ],
+  [
+   "Hanc Mejer",
+   "Hans Meier",
+   "gospodarz, gbur",
+   "Koczała"
+  ],
+  [
+   "Ertman. Mejer",
+   "Ertman Meier",
+   "gospodarz, gbur",
+   "Koczała"
+  ],
+  [
+   "Martyn Trojan",
+   "Marcin Trojan",
+   "gospodarz, gbur",
+   "Koczała"
+  ],
+  [
+   "Peter Szoltman",
+   "Piotr Szoltman",
+   "mieszkaniec",
+   "Koczała"
+  ],
+  [
+   "Michiel. Zemrog",
+   "Michał Zemrog",
+   "młynarz",
+   "Koczała"
+  ],
+  [
+   "Peter Filberk",
+   "Piotr Filberk",
+   "mieszkaniec",
+   "Koczała"
+  ],
+  [
+   "Martyn Proch",
+   "Marcin Proch",
+   "gospodarz, gbur",
+   "Koczała"
+  ],
+  [
+   "Ertman Klemp",
+   "Ertman Klemp",
+   "mieszkaniec",
+   "Koczała"
+  ],
+  [
+   "Jergie Jerkie",
+   "Jerzy Jerke",
+   "gospodarz, gbur",
+   "Koczała"
+  ],
+  [
+   "Hanc Klemp",
+   "Hans Klemp",
+   "gospodarz, gbur",
+   "Koczała"
+  ],
+  [
+   "Krzysztoff Sztorff",
+   "Krzysztof Sztorf",
+   "gospodarz, gbur",
+   "Koczała"
+  ],
+  [
+   "Krzysztoff Pilackie",
+   "Krzysztof Pilacki",
+   "gospodarz, gbur",
+   "Koczała"
+  ],
+  [
+   "Krystyan Krygier",
+   "Krystian Krygier",
+   "gospodarz, gbur",
+   "Koczała"
+  ]
+ ],
+ "miejsca": [
+  "Łękinia",
+  "Koczała",
+  "Hammer",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "Lankien to prawdopodobnie dzisiejsza Łękinia koło Koczały; do sprawdzenia. Sumę czynszu pisarz podał raz jako 317 zł 13⅚ gr, a w dochodzie jako 517 zł 13⅚ gr; suma końcowa 570 zł 29⅚ gr zgadza się z kwotą 317. W nagłówku pierwsza kolumna włók ma napis „Przyiemne” zamiast „wolne”. Przy Marcinie Arncie dopłata „2” stoi w kolumnie groszy, z wyliczenia wychodzą 2 złote. Pod sumą policzono 6 korców żyta i 6 owsa, a w wierszach zapis ma tylko jeden sołtys (3 i 3)."
+}
