@@ -1,0 +1,81 @@
+{
+ "skan": 48,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "72",
+   "tekst": [
+    "Denen WohlEhrenVesten Nahmhafften",
+    "und Wohlweisen Herren",
+    "Bürgermeisteren und Rath",
+    "Königl(iche)r Stadt Conitz Hochgeehr-",
+    "ten Herren und Nachbarlich Gelieb-",
+    "ten Freunden",
+    "in",
+    "Conitz."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "73",
+   "tekst": [
+    "WohlEhrenVeste, Nahmhaffte und Wohlweise",
+    "Insonders HochgeEhrteste Herren, und",
+    "Nachbarlich Geliebte Freunde.",
+    "E: N: W: haben Wir zur schuldigen Nachricht hiemit",
+    "Vermelden wollen, Welcher gestalt Wir Dero Letzte-",
+    "res Schreiben nebst denen Vor Sie, die Erbb: Von Fried-",
+    "Land, und Tauchel zum Salario des Agenten in vim",
+    "der 2ten Simpla eingeschickten 60: f. richtig erhalten.",
+    "Die Erb: Von Friedland, sollten nach der neuen Taxa",
+    "zahlen in vim der ersten Dirschauischen Rathe",
+    "8. Simplen à 16: f. 20: gl. | f. 133: 10: grl.",
+    "haben nur gezahlet | 106: 20: grl.",
+    "Rest | f. 26: 20: gl.",
+    "Sollen noch die 2te Rathe zahlen mit | 133: 10: grl.",
+    "Verbleiben also | f. 160: \": -",
+    "Weil Sie aber sonsten nur 6: f. 20: gl. pro Simpla ge-",
+    "zahlet, folglich auf 160: erhöhet worden; so haben",
+    "Sie inständigst gebethen wegen dieser Zulage über-",
+    "haupt 30: f. anzunehmen, so dann auch biß auf",
+    "Ratihabition Sämbtlicher Städte geschehen, doch",
+    "sub reservatâ Conditione künfftig hin, so wie",
+    "sie solches bereits Vor den Agenten gethan, -",
+    "13. f. 10: grl: pro Simpla unweigerlich zu zahlen, daß",
+    "Sie also in so weit auch pro Anno 1738. nichts mehr",
+    "schuldig, seyn dörfften. Anbey werden E: N: W:",
+    "aus beygehendem Anschluß zu ersehen belieben, daß",
+    "J: K: Maÿtt: Unser Allergnädigster Herr, die",
+    "Von sämtlichen Städten erneuerte Union, sub data"
+   ]
+  }
+ ],
+ "streszczenie": "Z lewej adres listu Malborka z 9 listopada 1743 r. do burmistrzów i rady Chojnic. Z prawej początek następnego listu burmistrzów i rady Malborka do rady Chojnic, z 1 czerwca 1745 r. (data na skanie 49). Malbork potwierdza odbiór 60 złotych od Chojnic, Debrzna i Tucholi na pensję agenta i rozlicza zaległość Debrzna: z 160 złotych przyjęto na jego prośbę ryczałtem 30, do zatwierdzenia przez wszystkie miasta. Zapowiada też załącznik: król potwierdził odnowioną unię miast.",
+ "osoby": [
+  [
+   "J: K: Maÿtt:",
+   "",
+   "król polski, zatwierdził odnowioną unię miast",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Tuchola",
+  "Tczew"
+ ],
+ "daty": [
+  "1738",
+  "1743-11-09",
+  "1745-06-01"
+ ],
+ "uwagi": "List na karcie 73 urywa się w środku zdania; ciąg dalszy, data i podpis na skanie 49. Karta 72 to odwrocie listu ze skanów 43 i 47. Rachunek w środku listu zgadza się: 8 razy 16 złotych 20 groszy to 133 złote 10 groszy, po odjęciu 106 złotych 20 groszy zostaje 26 złotych 20 groszy, z drugą ratą 160 złotych (złoty po 30 groszy). Znak złotego (florena) oddano jako „f”, grosza jako „gl” i „grl”, jak w rękopisie; ciągi kropek między tekstem a kwotą zastąpiono kreską „|”. Liczba 160 w zdaniu pod rachunkiem ma poprawianą pierwszą cyfrę. „Simplum” to jednostkowa stawka składki miast. „Friedland” to Debrzno (Pruski Frydląd), jak w maszynopisie na skanie 49. „Dirschauische Rathe” to rata uchwalona w Tczewie. Skrótów „E: N: W:”, „Erbb:” (raz „Erb:”) i „J: K: Maÿtt:” (Ihro Königliche Majestät) nie rozwinięto. Król bez imienia. U góry adresu późniejszy numer ołówkiem „92 a”."
+}

@@ -1,0 +1,43 @@
+{
+ "skan": 50,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "74",
+   "tekst": [
+    "~~List m.Malborka donoszący o przeprowadzeniu kolekty~~",
+    "~~w Malborku na rzecz odbudowy/spalonego ?/oratorium ewangel[...]~~",
+    "~~ckiego w Chojnicach.Kolekta ta dała w wyniku 200 florenów.~~",
+    "~~Kwota ta przekazana została przez delegata chojnickiego,p.~~",
+    "~~Pawła Schnaase,do Gdańska.~~",
+    "~~Malbork,dnia 7 grudnia 1742 r.~~"
+   ]
+  }
+ ],
+ "streszczenie": "Ta sama karta 74 co na skanie 49 (list Malborka do Chojnic z 1 czerwca 1745 r.), w górnej połowie zasłonięta współczesną maszynopisową kartką archiwum, przekreśloną ołówkiem. Kartka streszcza inny list Malborka do Chojnic, z 1742 r. (rękopis na skanach 39 i 40): o zebraniu 200 złotych dla Chojnic i przekazaniu ich do Gdańska przez Paula Schnaase.",
+ "osoby": [
+  [
+   "Pawła Schnaase",
+   "Paul Schnaase",
+   "według notatki delegat Chojnic, w liście ze skanów 39 i 40 odbiorca pieniędzy",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1742-09-07",
+  "1742-12-07"
+ ],
+ "uwagi": "Rękopis na karcie 74 jest ten sam co na skanie 49, więc go nie przepisano; tutaj podano tylko maszynopis, odwrotną stronę kartki ze skanu 49. To odrzucony brudnopis notatki ze skanu 40; dlatego przekreślono ją ołówkiem na krzyż. Data „7 grudnia” to pomyłka: list na skanie 40 ma datę 7 września 1742 r. (Septemb.) i tak podaje poprawiona notatka. List nie mówi o oratorium ewangelickim, a Schnaase jest w nim odbiorcą pieniędzy, nie delegatem. W słowie „Kolekta” litera przebita. Koniec słowa „ewangeli-” ginie przy oprawie. Strona prawa (karta 75) bez pisma: widać odcisk okrągłej pieczęci i przebijający adres z drugiej strony (skan 51)."
+}
