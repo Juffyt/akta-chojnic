@@ -1,0 +1,45 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "{List Burmistrza i rady miejskiej m.Chojnic do studenta teologii luterań-}",
+    "{David Spilenberg}",
+    "{skiej,p.Daniela Wielenberga w sprawie obsadzenia wakującej posady predykan-}",
+    "{ta ewangelicko-augsburskiego.}",
+    "{Wybór na w/w stanowisko zastrzega sobie gmina luterańska w Chojnicach,}",
+    "{warunkując go komunikatywnością kazań przyszłego kaznodziei i czystością}",
+    "{głoszonej przezeń nauki w duchu ewangelickim.}"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesna kartka archiwum ze streszczeniem listu burmistrza i rady Chojnic do studenta teologii Davida Spielenberga w sprawie obsadzenia wolnej posady kaznodziei ewangelickiego (list z 26 maja 1668 r. jest na skanie 8).",
+ "osoby": [
+  [
+   "David Spilenberg",
+   "David Spielenberg",
+   "student teologii, adresat listu z 1668 r.",
+   "Chojnice"
+  ],
+  [
+   "Daniela Wielenberga",
+   "David Spielenberg",
+   "student teologii, adresat listu z 1668 r. (nazwisko błędnie odczytane w maszynopisie)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Lewa strona (karta 8) to pusty odwrót listu ze skanu 8; widać tylko przebijające pismo. Na prawej, poza numerem pustej karcie leży współczesna kartka archiwum z maszynopisem. Nad „Daniela Wielenberga” ręczna poprawka „David Spilenberg”; pod tekstem odręczny inicjał pracownika archiwum (pominięty) i data „6 IX 88”. Forma ujednolicona według adresu listu na skanie 10, gdzie czytam „David Spielenberg”."
+}

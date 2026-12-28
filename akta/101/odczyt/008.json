@@ -1,0 +1,89 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "{Epistola Praesidis Dantiscani, Adriani de Linda,}",
+    "{ad Cittm[?] Conicen[?], ra(ti)o(n)e fenestrae templo Luther. a se}",
+    "{dono dandae, de A(nn)o 1666.}",
+    "{Num. 19.}",
+    "Denen Ehrenvesten, Namhaff„",
+    "ten undt Wollweisen Herren",
+    "Burgermeistern und Rahtt.",
+    "der Königl: Stadt Conitz,",
+    "geehrten werthen freunden"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "Ehrenvester Vorachtbahrer undt Wolgelahter",
+    "Herr undt Freündt.",
+    "Wir geben ihm hiemitt wollmeinende zuwissen,",
+    "daß beÿ dieser Stadt allhier annoch eine Pre„",
+    "diger Stelle an Unser Evangelischen Kirchen Vaciret.",
+    "Wan dan nun nicht allein die gewohnheit dieseß",
+    "Orteß, sonderen auch die Nohtwendigkeit selbsten",
+    "erheischet, daß dieselbe Wiederumb müsse er„",
+    "gantzet werden. Dannenhero Wir {auch} tragender",
+    "Obrigkeitlicher fürsorge halber auff eine qvalificir„",
+    "te Person bedacht gewesen, undt nun Er sich beÿ",
+    "unß ein undt deß andermahl hören lassen,",
+    "also daß so woll die gemeine, alß Wir selbsten",
+    "mitt seiner Person vergnüget gewesen. Alß",
+    "seindt Wir durch Unseren Gemeinen Rahtschluß",
+    "resolviret, Seine Person zu vociren, massen Wir",
+    "Ihn dan hiemitt, undt Krafft dieseß würcklichen",
+    "beruffen, allhier beÿ Unß zu lehren, undt die",
+    "Heiligen Sacramenta zu administriren, nach inhalt",
+    "der Ungeenderten Auschpurgischer[?] Confession;",
+    "damitt also der Gotteßdienst beÿ unß wiede„",
+    "rumb wie vorhin völlig möge bestellet werden.",
+    "So wie Wir ihn nun hiemitt beruffen haben,",
+    "alß wolle Er auch in Gotteß Nahmen diese Unse„",
+    "re Vocation annehmen, undt nach erhaltener Ordendt„",
+    "licher Ordination den Kirchendienst beÿ unß antre„",
+    "ten, v. sich wiederumb ungeseumbt[?] anhero gestellen,",
+    "womitt Wir ihn Gotteß bewahrung embfhelen.",
+    "Datum Conitz den 26 Monahtß tag Maÿ Anno 1668.",
+    "BurgerMeister undt Raht",
+    "der Stadt Conitz.",
+    "{1668}"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres listu Adriana von der Linde do burmistrzów i rady Chojnic z 1666 r. oraz łacińska notatka kancelarii: list w sprawie okna darowanego kościołowi luterańskiemu. Po prawej burmistrz i rada Chojnic 26 maja 1668 r. powołują na wolne miejsce kaznodziei kościoła ewangelickiego kandydata, który głosił już u nich kazania. Ma przyjąć powołanie, uzyskać ordynację i niezwłocznie objąć służbę.",
+ "osoby": [
+  [
+   "Adriani de Linda",
+   "Adrian von der Linde",
+   "burmistrz prezydujący, nadawca listu z 1666 r., ofiarodawca okna",
+   "Gdańsk"
+  ],
+  [
+   "Herr undt Freündt",
+   "David Spielenberg",
+   "adresat, student teologii powołany na kaznodzieję ewangelickiego",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Chojnice"
+ ],
+ "daty": [
+  "1666",
+  "1668-05-26"
+ ],
+ "uwagi": "Lewa strona (karta 6) to odwrót listu ze skanów 5 i 6; notatka łacińska inną ręką, „Cittm Conicen” to zapewne skrót od „Civitatem Conicensem”. Skan 7 pokazuje te same karty z zagiętym brzegiem karty 7. List powołujący nie wymienia adresata z nazwiska: stoi ono w adresie na odwrocie, na skanie 10 („Herren David Spielenberg S.S. Theolog. Studioso”). Numer 7 na prawej karcie napisany dwa razy, obok przekreślony starszy numer, nieczytelny. Słowo „auch” dopisane nad wierszem ręką pisarza. „Wolgelahter” bez „r” przed „t”, tak w rękopisie. Rok 1668 pod tekstem dopisany ołówkiem. Znaku pieczęci na tych stronach nie widać."
+}

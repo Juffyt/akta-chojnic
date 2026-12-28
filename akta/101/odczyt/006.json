@@ -1,0 +1,83 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "sein möchte, ob sie dieselbe in ihren rechten",
+    "coleuren, oder in grawer farbe haben",
+    "wolten, damit sie desto beßer mit",
+    "denen anderen fenstern selbiger Kir„",
+    "chen correspondiren theten. Im übrigen",
+    "erbiete ich mich zu allen freundtwilligen",
+    "bezeugungen gantz willig undt[?] bereit,",
+    "mit empfehlung Deroselben in den Schutz",
+    "des Allerhöchsten Gottes.",
+    "Dantzigk den",
+    "13. Septemb:",
+    "Anno 1666.",
+    "E. N. W.",
+    "Freundtwilliger",
+    "Adrian Von der Linde",
+    "Staroste auf Mirrichau",
+    "Vnde P(rae)sidirender Bür",
+    "germeister der Stadt",
+    "Dantzig"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "{~~33~~ 5}",
+    "{List Adriana von der Linde,starosty mirachowskiego i burmistrza m.Gdańska}",
+    "{wyrażający w pełnych ugrzecznionej gotowości słowach chęć fundowania dla}",
+    "{zboru ewangelickiego w Chojnicach 2 witraży na prośbę czcigodnego fararza}",
+    "{ewangelickiego,J.Wiłhelma Siverta/na marginesie poprawka:er heiszt Daniel}",
+    "{Sibertus.\"/.Fundator zapytuje,czy witraże mają być kolorowe czy szare,tak}",
+    "{by korespondowały z resztą witraży okiennych kościoła.}",
+    "{Dan w Gdańsku,dnia 13.09.1666 r.i adresowany:\"do godnych szacunku,sławetn}",
+    "{nych i oświeconych panów burmistrzów i radnych królewskiego miasta Chojnice,}",
+    "{szanownych i drogich przyjaciół\". -}"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie listu Adriana von der Linde, starosty mirachowskiego i prezydującego burmistrza Gdańska, do rady Chojnic z 13 września 1666 r. Pyta, czy okna z jego herbem do kościoła ewangelickiego mają być kolorowe, czy szare, żeby pasowały do pozostałych okien. Po prawej współczesne streszczenie listu.",
+ "osoby": [
+  [
+   "Adrian Von der Linde",
+   "Adrian von der Linde",
+   "starosta mirachowski, prezydujący burmistrz, nadawca listu, fundator okien",
+   "Gdańsk"
+  ],
+  [
+   "J.Wiłhelma Siverta",
+   "Daniel Sibertus",
+   "pastor ewangelicki, prosił o ufundowanie okna",
+   "Chojnice"
+  ],
+  [
+   "Daniel}\n{Sibertus",
+   "Daniel Sibertus",
+   "pastor ewangelicki (poprawione imię i nazwisko)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Mirachowo",
+  "Chojnice"
+ ],
+ "daty": [
+  "1666-09-13"
+ ],
+ "uwagi": "Ciąg dalszy listu ze skanu 5 (tam początek i wzmianka o herbie); adres na odwrocie jest na skanie 8. Data i miejsce stoją na lewym marginesie, obok „E. N. W.” (skrótu nie rozwinięto w tekście; na skanie 5 podobny zwrot do rady). Podpis z tytułami własnoręczny, innym pismem niż list. „Mirrichau” to Mirachowo, co potwierdza maszynopis. Na prawej karcie, poza numerem pustej, leży współczesna kartka archiwum z maszynopisem (przepisana w klamrach). Karta 5 miała wcześniej numer 33, skreślony. Maszynopis nazywa pastora „J.Wiłhelma Siverta”; list na skanie 5 ma „Wilhelmo Siverto”, a dopisek na marginesie poprawia to na Daniel Sibertus, stąd wspólna forma ujednolicona. Maszynopis mówi o 2 witrażach, list na skanie 5 o jednym oknie i herbie wykonanym 2 razy."
+}
