@@ -1,0 +1,125 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "42",
+   "tekst": [
+    "Pro 1787 sind die Interessen von dem Isbersch(en)",
+    "Legat folgender maß den 21 Mai 1788.",
+    "vertheilet worden",
+    "Die Herrn Prediger f | 6 | –",
+    "H Schull= Lehrer | 3 | –",
+    "Hospitalitten | 3 | 6",
+    "Michälis | – | 15",
+    "Armen | 5 | –",
+    "Giehse | – | 9",
+    "f | 18 | –",
+    "[inną ręką:] Dieses Legat habe ich erhalten",
+    "Orthmann",
+    "[inną ręką:] Richardi.",
+    "[inną ręką:] Richtig empfangen d 22ten Maii",
+    "1788",
+    "Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "Pro 1788 sind von dem Isbernischen",
+    "Legat. die 18 fl gefälliger Interessen den",
+    "26 Maii, pro 88. vertheilet",
+    "Die Herrn Prediger f | 6 | –",
+    "H Schull= Lehrer | 3 | –",
+    "Hospitalitten | 3 | 6",
+    "Michelis | – | 15",
+    "Armen | 5 | –",
+    "Giehse | – | 9",
+    "f | 18 | –",
+    "[inną ręką:] Mein Antheil richtig erhalten",
+    "d. 26st Maii 1788",
+    "Orthmann",
+    "[inną ręką:] Richardi.",
+    "[inną ręką:] Richtig erhalten d 26te Maii 1788",
+    "Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 zł odsetek z legatu Adama Isebernera za lata 1787 i 1788, w obu przypadkach wypłaconych w maju 1788 r. Odbiór potwierdzają kaznodzieje Orthmann i Richardi oraz nauczyciele Lorek i Rostkovius.",
+ "osoby": [
+  [
+   "Isbersch(en)",
+   "Adam Iseberner",
+   "fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Isbernischen",
+   "Adam Iseberner",
+   "fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Richardi",
+   "Richardi",
+   "kaznodzieja; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "rektor, nauczyciel; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "konrektor, nauczyciel; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Michälis",
+   "Michaelis",
+   "dzwonnik; odbiorca 15 gr",
+   "Chojnice"
+  ],
+  [
+   "Michelis",
+   "Michaelis",
+   "dzwonnik; odbiorca 15 gr",
+   "Chojnice"
+  ],
+  [
+   "Giehse",
+   "",
+   "odbiorca 9 gr (zapewne sługa kościelny)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1787",
+  "1788-05-21",
+  "1788-05-22",
+  "1788-05-26"
+ ],
+ "uwagi": "Na karcie 43 skreślony starszy numer 41. Kreski prowadzące i znaki powtórzenia między kolumnami pominięto. Sumy zgadzają się (18 zł w obu latach). „Isbersch(en)” zapisane skrótem z zawijasem na końcu. Rachunek za 1787 r. rozliczono 21 maja 1788, a za 1788 r. już 26 maja 1788. Giehse bez podanego urzędu, zapewne sługa kościelny."
+}

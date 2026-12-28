@@ -1,0 +1,121 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "36",
+   "tekst": [
+    "Pro 1780 sind von dem Adam̄ Isbernerschen Legat",
+    "die Interessen von f 300. Cap: wie folget vertheilet.",
+    "Die Herren Prediger bekahmen f | 6 | – | –",
+    "„ Schull= Collegen | 3 | – | –",
+    "Hospitalitten | 3 | 6 | –",
+    "Glökner | – | 15 | –",
+    "Armen | 5 | – | –",
+    "Giehse | – | 9 | –",
+    "f | 18 | – | –",
+    "[inną ręką:] Von diesem Legat haben wir 6 fl als",
+    "unser Antheil bis 1780 richtig empfangen",
+    "Conitz d. 4 Maii 1781.",
+    "From.",
+    "[inną ręką:] Die beiden Schullehrer ihr Antheil ebenfals Kleiner",
+    "[inną ręką:] Masuch",
+    "Pro 1781. ist obiges wie folget vertheilet",
+    "Die Herrn Prediger f | 6 | – | –",
+    "— Schull Collegen | 3 | – | –",
+    "Hospitalitten | 3 | 6 | –",
+    "Glökner | ~~15~~ | 15 | –",
+    "Armen | 5 | – | –",
+    "Giehse | – | 9 | –",
+    "f | 18 | – | –",
+    "[inną ręką:] Habe mein Antheil hievon bekom̄en d. 10 Julÿ",
+    "1781. Hevelcke",
+    "[inną ręką:] Eben dasselbe ist auch mir zugetheilet",
+    "1781, d. 10. Julii. From",
+    "[inną ręką:] Die beiden Schullehrer ihr Antheil ebenfals Kleiner."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "37",
+   "tekst": [
+    "Pro 1782. von der Cäm̄ereÿ die Int: vom Isber=",
+    "nerschen Legat eingekom̄en, und den 28[?] Julii auf",
+    "nachstehende Art vertheilet.",
+    "Die Herrn Prediger f | 6 | – | –",
+    "Schull Collegen | 3 | – | –",
+    "Hospitalitten | 3 | 6 | –",
+    "Michaelis | – | 15 | –",
+    "Hauß Armen | 5 | – | –",
+    "Giehse | – | 9 | –",
+    "f | 18 | – | –",
+    "[inną ręką:] Habe das meine hievon bekom̄en Hevelcke.",
+    "[inną ręką:] Dasselbe habe richtig erhalten From",
+    "[inną ręką:] Kleiner",
+    "[inną ręką:] Masuch."
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 zł odsetek z legatu Adama Isebernera za lata 1780, 1781 i 1782, za 1782 r. wpłaconych przez kasę miejską (Kämmerei). Udziały dostali kaznodzieje, nauczyciele, ubodzy ze szpitala, dzwonnik Michaelis, ubodzy domowi i Giehse. Odbiór potwierdzają Hevelcke, From, Kleiner i Masuch.",
+ "osoby": [
+  [
+   "Isbernerschen",
+   "Adam Iseberner",
+   "fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Hevelcke",
+   "J. D. Hevelcke",
+   "pastor, inspektor; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "From",
+   "From",
+   "kaznodzieja; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Kleiner",
+   "Ephraim Kleiner",
+   "rektor, nauczyciel; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Masuch",
+   "J. F. Masuch",
+   "nauczyciel; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik; odbiorca 15 gr",
+   "Chojnice"
+  ],
+  [
+   "Giehse",
+   "",
+   "odbiorca 9 gr (zapewne sługa kościelny)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1780",
+  "1781-05-04",
+  "1781-07-10",
+  "1782-07-28"
+ ],
+ "uwagi": "Na karcie 37 skreślony starszy numer 35. Kreski prowadzące i znaki powtórzenia między kolumnami pominięto. Sumy zgadzają się (18 zł w każdym roku). W dacie „1780” dwie ostatnie cyfry grubo poprawione. Dzień lipca 1782 poprawiany, odczyt 28 niepewny. Kwota 15 przy dzwonniku w 1781 r. była najpierw wpisana w kolumnie złotych i skreślona. Nazwisko Giehse bez podanego urzędu: w latach 1777-1778 te same 9 gr mieściło się w pozycji „Hauß Armen u Kirchen Knecht”, więc zapewne to sługa kościelny."
+}

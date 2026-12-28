@@ -1,0 +1,142 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "40",
+   "tekst": [
+    "Pro 1785. zahlte die Cäm̄ereÿ die Interessen",
+    "von dem Isbernerschen Legat, und wurden",
+    "wie folget vertheilet.",
+    "Die Herrn Prediger f | 6 | –",
+    "H Schull Collegen | 3 | –",
+    "Hospitalitten | 3 | 6",
+    "den Hauß. Armen | 5 | –",
+    "Michelis | – | 15",
+    "Giehse | – | 9",
+    "f | 18 | –",
+    "[inną ręką:] Daß ich dieses Legat empfangen habe, bescheinige",
+    "d. 2. Februar. 1785. From",
+    "[inną ręką:] Orthmann.",
+    "[inną ręką:] Kleiner",
+    "[inną ręką:] Rostkovius",
+    "[inną ręką:] Pro 1786. wurde gegenwärtiges Isbernersches Legat",
+    "von 6 rth in folgender Art vertheilet.",
+    "denen Herren Predigern | 6 | –",
+    "dem einen Herrn SchulCollegen | 1 | 15",
+    "denen Hospitaliten | 3 | 6",
+    "— Haus Armen | 5 | –",
+    "— Michaelis | – | 15",
+    "— Giese | – | 9",
+    "Summa | 16 | 15"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "41",
+   "tekst": [
+    "die an der Vertheilung annoch fehlende",
+    "1 fl 15 gl werden, da die zweite",
+    "SchulLehrer Stelle vacant, und sonst",
+    "füglich Niemanden zu Theil werden",
+    "kann, zur Tilgung der annoch rückstän=",
+    "digen Bezahlung für Verfertigung des",
+    "Todten Ganges Verwandt.",
+    "Conitz den 10t Novbr 1786.",
+    "Bürgermstr und Rath",
+    "Heÿoff[?] [...]",
+    "[inną ręką:] Unser Antheil empfangen d. 13t Nobr.",
+    "1786.",
+    "From u. Orthmann.",
+    "[inną ręką:] Meinen Antheil empfangen",
+    "d 18[?]t(en) 9br 1786. Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu Adama Isebernera za lata 1785 i 1786. W 1786 r. rozdano tylko 16 zł 15 gr z 18 zł, bo druga posada nauczyciela była nieobsadzona. Burmistrz i rada przeznaczyli brakujące 1 zł 15 gr na spłatę zaległości za wykonanie „Todten Gang” (dosłownie „przejście zmarłych”).",
+ "osoby": [
+  [
+   "Isbernerschen",
+   "Adam Iseberner",
+   "fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Isbernersches",
+   "Adam Iseberner",
+   "fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "From",
+   "From",
+   "kaznodzieja; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Kleiner",
+   "Ephraim Kleiner",
+   "rektor, nauczyciel; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "konrektor, nauczyciel; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Michelis",
+   "Michaelis",
+   "dzwonnik; odbiorca 15 gr",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik; odbiorca 15 gr",
+   "Chojnice"
+  ],
+  [
+   "Giehse",
+   "",
+   "odbiorca 9 gr (zapewne sługa kościelny)",
+   "Chojnice"
+  ],
+  [
+   "Giese",
+   "",
+   "odbiorca 9 gr (zapewne sługa kościelny)",
+   "Chojnice"
+  ],
+  [
+   "Heÿoff[?]",
+   "Heyoff",
+   "burmistrz; podpisał postanowienie rady",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1785-02-02",
+  "1786-11-10",
+  "1786-11-13",
+  "1786-11"
+ ],
+ "uwagi": "Na karcie 41 skreślony starszy numer 39. Kreski prowadzące i znaki powtórzenia między kolumnami pominięto. Suma 1785: 18 zł, zgadza się. Suma 1786: 16 zł 15 gr, zgadza się, a z brakującym 1 zł 15 gr daje 18 zł, czyli 6 talarów. Podpis Heÿoff odczytany niepewnie, z pomocą innych kart; drugi podpis pod postanowieniem rady nieczytelny. Dzień przy podpisie Rostkoviusa niepewny (18 lub 13), dlatego w datach podano tylko miesiąc. Słowo „Herrn” przy nauczycielu poprawiane. Takie samo postanowienie z listopada 1786 r. jest w jednostce 83 na skanie 68."
+}

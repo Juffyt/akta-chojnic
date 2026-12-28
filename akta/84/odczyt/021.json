@@ -1,0 +1,104 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "34",
+   "tekst": [
+    "Pro. 1777. ist von[?] deß Adam Insbernerschen Testament im Janua[...]",
+    "die Interesen von Capit 300 f a 6 p. C mit 18 f Eingekom̄en,",
+    "und d. 12. Maÿ an Nachstehende Vertheilet worden,",
+    "| fl. | gl",
+    "den H. Predigern | 6 | –",
+    "– H. Schull Collegen | 3 | –",
+    "– Hosspitahls Armen | 3 | 6",
+    "Glökner | – | 15",
+    "den Hauß Armen u Kirchen Knecht | 5 | 9",
+    "f | 18 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "1778. Mens Mart ist von deß Adam Isbernschen Testam[...]",
+    "die Interessen von Cap: 300 f a 6 p C. mit 18 f Eingekom̄en,",
+    "und d. 22. Aprill an Nachstehende Vertheilet worden",
+    "| f | gl",
+    "den Herrn Predigern | 6 | –",
+    "– Schull Collegen | 3 | –",
+    "Hosspit. Armen | 3 | 6",
+    "dem Glökner | – | 15",
+    "den Hauß Armen u. Kirchen Knecht | 5 | 9",
+    "f | 18 | –",
+    "[inną ręką:] Das meine hievon richtig empfangen d. 14. April. 1779. Hevelcke",
+    "[inną ręką:] From.",
+    "[inną ręką:] Die beiden SchulCollegen ebenfals d 14 Apr: 1779 Kleiner",
+    "[inną ręką:] Masuch",
+    "[rachunek za 1779:] f | 6 | –",
+    "| 3 | –",
+    "Hospitaliten | 3 | 6",
+    "Glöckner | – | 15",
+    "Hauß= Armen | 5 | 9",
+    "Ao 1779. d 14 Aprill eingekom̄en, und vertheilet. f | 18 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu Adama Isebernera (300 zł na 6%, czyli 18 zł) za lata 1777, 1778 i 1779. Pieniądze dostają kaznodzieje, nauczyciele, ubodzy ze szpitala, dzwonnik oraz ubodzy domowi ze sługą kościelnym. Odbiór w 1779 r. potwierdzają Hevelcke, From, Kleiner i Masuch.",
+ "osoby": [
+  [
+   "Insbernerschen",
+   "Adam Iseberner",
+   "fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Isbernschen",
+   "Adam Iseberner",
+   "fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Hevelcke",
+   "J. D. Hevelcke",
+   "pastor, inspektor; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "From",
+   "From",
+   "kaznodzieja; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Kleiner",
+   "Ephraim Kleiner",
+   "rektor, nauczyciel; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Masuch",
+   "J. F. Masuch",
+   "nauczyciel; odbiorca",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1777-01",
+  "1777-05-12",
+  "1778-03",
+  "1778-04-22",
+  "1779-04-14"
+ ],
+ "uwagi": "Na karcie 35 skreślony starszy numer 33. Kreski prowadzące i znaki powtórzenia między kolumnami pominięto. Sumy zgadzają się (18 zł w każdym roku). W „Insbernerschen” litera przed „schen” była poprawiana. Między „ist” a „deß” wciśnięte i zlane słówko, odczyt „von” niepewny. Końce pierwszych wierszy ucięte przy brzegu („Janua[r]”, „Testam[ent]”). Pokwitowania z 14 IV 1779 wpisano obok rachunku za 1779 r., dlatego przy dwóch pierwszych kwotach (6 i 3 zł) nie ma nazw odbiorców; z porównania z innymi latami to kaznodzieje i nauczyciele."
+}

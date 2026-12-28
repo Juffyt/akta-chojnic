@@ -1,0 +1,119 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "38",
+   "tekst": [
+    "P 1783. d 8 Julii sind von der Cäm̄ereÿ die Interessen",
+    "von Adam̄ Isbernschen Legat mit f 18 eingekom̄en, und",
+    "wie folget vertheilet worden.",
+    "Die H Prediger f | 6 | –",
+    "S[?] Collegen | 3 | –",
+    "Hospitalliten | 3 | 6",
+    "Michelis | – | 15",
+    "Armen | 5 | –",
+    "Giehse | – | 9",
+    "f | 18 | –",
+    "[inną ręką:] Daß ich von diesem Legat des Herrn",
+    "Inspectoris Hevelcke u. meinen Antheil em=",
+    "pfangen bescheinige From",
+    "d. 8. Julii 1783.",
+    "[inną ręką:] So ebenfals Kleiner",
+    "[inną ręką:] So ebenfals Rostkovius [...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "39",
+   "tekst": [
+    "Pro 1784 hat die Cäm̄ereÿ die Interessen von",
+    "dem Isbernerschen Legat eingeschikt[?] und sie",
+    "sind folgends vertheilet. Den 20 Janu[...]",
+    "Die Herrn Prediger f | 6 | –",
+    "H Schull= Collegen | 3 | –",
+    "Hospitalitten | 3 | 6",
+    "Michaelis | – | 15",
+    "denen Armen | 5 | –",
+    "dem Giehse | – | 9",
+    "f | 18 | –",
+    "[inną ręką:] Dieses Legat habe ich für den Herrn Inspector",
+    "Hevelcke und für mich richtig erhalten",
+    "Conitz. d. 20. Januar. 1784. From",
+    "[inną ręką:] Die beiden Schullehrer ebenfals Kleiner et Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 zł odsetek z legatu Adama Isebernera, wpłaconych przez kasę miejską (Kämmerei) za lata 1783 i 1784. From kwituje odbiór za siebie i za inspektora Hevelckego, a za nauczycieli podpisują się Kleiner i Rostkovius.",
+ "osoby": [
+  [
+   "Isbernschen",
+   "Adam Iseberner",
+   "fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Isbernerschen",
+   "Adam Iseberner",
+   "fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Hevelcke",
+   "J. D. Hevelcke",
+   "pastor, inspektor; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "From",
+   "From",
+   "kaznodzieja; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Kleiner",
+   "Ephraim Kleiner",
+   "rektor, nauczyciel; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "konrektor, nauczyciel; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Michelis",
+   "Michaelis",
+   "dzwonnik; odbiorca 15 gr",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik; odbiorca 15 gr",
+   "Chojnice"
+  ],
+  [
+   "Giehse",
+   "",
+   "odbiorca 9 gr (zapewne sługa kościelny)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1783-07-08",
+  "1784-01-20"
+ ],
+ "uwagi": "Na karcie 39 skreślony starszy numer 37; atrament miejscami bardzo wyblakły. Kreski prowadzące i znaki powtórzenia między kolumnami pominięto. Sumy zgadzają się (18 zł w obu latach). Zawijasty znak przed „Collegen” w 1783 r. niepewny (skrót „S” lub „H”). Słowo „eingeschikt” wyblakłe, odczyt niepewny. Po podpisie Rostkoviusa w 1783 r. nieodczytany zawijas lub skrót. Giehse bez podanego urzędu, zapewne sługa kościelny."
+}
