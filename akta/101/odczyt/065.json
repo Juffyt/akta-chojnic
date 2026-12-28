@@ -1,0 +1,104 @@
+{
+ "skan": 65,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, wtręty łacińskie, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "116",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "117",
+   "tekst": [
+    "{~~47[?]~~}",
+    "Specification der Außgaben bey der Ordination",
+    "H(er)rn Johann Daniel Hewelcke, wiefolget. | f | gl",
+    "Dem H(errn) Doct: vors Examen u. Ordination | 16 | —",
+    "Vor E. Hoch-Ehrw. Ministerium | 20 | —",
+    "Vor die Kirchen Agenda u. Formulam Ordinationis | 2 | —",
+    "Dem Præcentori | 1 | 6",
+    "Dem Glöckner vor seine Mühe | 3 | —",
+    "Denen 3 Todten-Gräbern vor ihre Auffwartung",
+    "die Leute bey dem Altar abzuhalten | 1 | 6",
+    "Vor die Dielen bey dem Altar hinzulegen | — | 18",
+    "Summa Floren | 44 | —",
+    "Dantzig.",
+    "A(nn)o 1738 d(en) 26 Mart:",
+    "{Specyfikacja wydatków przy ordynacji p.Jana Daniela Hewelkego :}",
+    "{p.doktorowi za egzamin i ordynację | 16 flor. | - gr.}",
+    "{ichmościom ministrom | 20 \" | - \"}",
+    "{za agendy kościelne i formularz ordynacji | 2 \" | - \"}",
+    "{kantorowi | 1 \" | 6 \"}",
+    "{dzwonnikowi za trud | 3 \" | - \"}",
+    "{grabarzom za przyjmowanie ludzi przy ołtarzu | 1 \" | 6 \"}",
+    "{za ułożenie desek przy ołtarzu | - \" | 10 \" /18}",
+    "{Florenów 44 | - gr}",
+    "{Gdańsk,dnia 26 marca 1738 r.}",
+    "{/-/Jan Mich.Thile}",
+    "{dzwonnik przy kościele mariackim}",
+    "{Pokwitowanie:}",
+    "{44 floreny prawie otrzymałem}",
+    "{/-/}"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek wydatków przy ordynacji Johanna Daniela Hewelckego, Gdańsk, 26 marca 1738 r.: opłaty dla egzaminującego doktora, ministerium, kantora, dzwonnika i grabarzy oraz za agendę i deski przy ołtarzu, razem 44 floreny. Niżej współczesne polskie tłumaczenie.",
+ "osoby": [
+  [
+   "Johann Daniel Hewelcke",
+   "Joann Daniel Hewelcke",
+   "ordynowany",
+   ""
+  ],
+  [
+   "H(errn) Doct:",
+   "",
+   "doktor, egzaminował i ordynował",
+   "Gdańsk"
+  ],
+  [
+   "Præcentori",
+   "",
+   "kantor",
+   "Gdańsk"
+  ],
+  [
+   "Glöckner",
+   "",
+   "dzwonnik",
+   "Gdańsk"
+  ],
+  [
+   "3 Todten-Gräbern",
+   "",
+   "trzej grabarze, pilnowali porządku przy ołtarzu",
+   "Gdańsk"
+  ],
+  [
+   "Jana Daniela Hewelkego",
+   "Joann Daniel Hewelcke",
+   "ordynowany (w maszynopisie)",
+   ""
+  ],
+  [
+   "Jan Mich.Thile",
+   "Johann Michael Thilo",
+   "dzwonnik kościoła Mariackiego, wystawca rachunku i pokwitowania (w maszynopisie)",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk"
+ ],
+ "daty": [
+  "1738-03-26"
+ ],
+ "uwagi": "Karta 116 pusta, przebija pismo z drugiej strony. Pisarz nie stawia kropek nad „y” w „bey”. Dolną część karty 117 z podpisem i pokwitowaniem zasłania współczesny maszynopis archiwum (w klamrach), przy brzegu wystaje tylko końcówka podpisu „lo”; tę samą kartę bez maszynopisu pokazuje skan 66 i stamtąd pochodzi forma nazwiska dzwonnika, Thilo. Suma się zgadza: 43 floreny i 30 groszy (6 + 6 + 18) dają 44 floreny, więc w pozycji za deski jest 18 groszy, nie 10 jak w maszynopisie; współczesna ręka dopisała tam „/18” z parafką i datą 5 IX 88. Maszynopis ma też „Thile” zamiast Thilo, „prawie” zamiast „prawidłowo” (richtig) i „przyjmowanie ludzi” zamiast ich powstrzymywania (abzuhalten). Starszy numer karty skreślony ołówkiem, odczyt niepewny. Przy scalaniu jednostki: formy „Joann Daniel Hewelcke” i „Johann Michael Thilo” ujednolicone ze skanem 66 i z innymi jednostkami."
+}

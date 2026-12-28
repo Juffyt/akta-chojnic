@@ -1,0 +1,61 @@
+{
+ "skan": 64,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, wtręty łacińskie, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "114",
+   "tekst": [
+    "{Marii Magdaleny,Wawrzyńca,,Wniebowzięcia NMP,Narodzin NMP,Wszystkich}",
+    "{Swiętych,Poczęcia P.Jezusa wygłoszone być ma o godz.8 jedno kazanie.}",
+    "{8/Swięto Jana Chrzciciela,Macieja,Szymona i Judy można uczcić od ołtarza}",
+    "{o godz.8 egzortą,a to z powodu jarmarku w owe dni.}",
+    "{9/Katechizacja dzieci powinna rozpoczynać się w pierwszą niedzielę po}",
+    "{Wielkanocy i trwać co niedzielę do pierwszej niedzieli po św.Michale.}",
+    "{Katechizację ma wzorem niemieckim wyprzedzać odśpiewanie stosownej}",
+    "{pieśni.Katechizacja sama ma być zwięzła,bez przedmów i dłużyzn.}",
+    "{10/Nabożeństwa nieszporne szczególnie wiosną i latem należy dla podtrzy-}",
+    "{mania dawnej tradycji odprawiać w kościele szpitalnym św.Ducha.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "115",
+   "tekst": [
+    "{~~97~~}",
+    "(8.) Die Festtage S. Joannis des Täuffers, Matthæi, wie auch Simonis und Judæ derer",
+    "Apostel, können wegen des auf diese Zeiten von Alters her gesetzten offentlichen",
+    "Jahrmarckts, nicht anders alß mit einem sermon vor dem Altar um 8. Uhr",
+    "des morgens gefeÿert werden.",
+    "(9.) Die höchstnützliche und erbauliche Kinder-Lehre oder catechisation soll von",
+    "dem ersten Sonntage nach Ostern angefangen, und sonntäglich fortgesetzet,",
+    "endlich am ersten Sonntage nach S. Michäelis geendiget werden; doch also und",
+    "dergestalt, daß eine kurtze Vesper-Predigt, nach der in Deütschland und vielen",
+    "andern Orthen eingeführeten löblichen Kirchen-Verfassung, vorher gehe, und",
+    "nach einem abgesungenen Kirchen-Liede so gleich die catechetische Unterweisung",
+    "der lieben Jugend, ohne alle Vorrede und Weitläufftigkeit ihren Anfang nehme.",
+    "(10.) Übrigens und da unsere gottseelige Vorfahren in älteren Zeiten alle Sonn-",
+    "tage durch das gantze Jahr des Gottesdienstes in der Hospital-Kirche zum Heiligen",
+    "Geist abgewartet, beÿ unserer Väter Leben aber, ob gleich nicht so beständig,",
+    "jedennoch zum offtern die Andacht daselbst ist gehalten worden: so sollen nunmehro",
+    "die Vesper-Predigten, insonderheit im Frühling und Sommer, |: ohne die kleinen",
+    "so genannten Feÿertage dabeÿ mit zu rechnen :| wenn es nur die Beqvemlich-",
+    "keit des Gewitters zulassen will, alda nicht verabsäumet, sondern vielmehr",
+    "gar offte gehalten und verrichtet werden."
+   ]
+  }
+ ],
+ "streszczenie": "Koniec zarządzenia rady Chojnic z 1738 r. o nabożeństwach ewangelickich, punkty 8–10: święta przypadające w czasie jarmarków, niedzielna nauka katechizmu dla dzieci od Wielkanocy do św. Michała oraz nieszpory w kościele szpitalnym Świętego Ducha. Po lewej dokończenie współczesnego polskiego streszczenia.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Ciąg dalszy i koniec zarządzenia ze skanów 62–63 (rok 1738 w nagłówku na skanie 62); podpisu ani pieczęci pod tekstem nie ma. Lewa strona to ta sama karta 114 co na skanie 63 i tam jest przepisana; tutaj zasłania ją druga kartka współczesnego maszynopisu archiwum (w klamrach), ciąg dalszy maszynopisu ze skanu 63. Maszynopis nie jest dokładny: Matthæi (Mateusza) oddaje jako Macieja, „Mariæ Empfängniß” jako „Poczęcia P.Jezusa” i pomija krótkie kazanie nieszporne przed nauką katechizmu."
+}
