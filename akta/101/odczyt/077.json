@@ -1,0 +1,110 @@
+{
+ "skan": 77,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski (maszynopis)",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "134",
+   "tekst": [
+    "P. S. Auch würde der Herr Pastor doch nur pro hac vice und",
+    "nach gegenwärtigen Umständen mit vieler Selbst Verläugnung",
+    "der lieben Gemeine fügen könn(en), der Göttl(ichen) Vorsehung aber",
+    "vors zukünfftige keine Schranken setzen müssen, und dieses",
+    "auch jetzo wohl bedächtig sich ausreden oder bedingen."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "135",
+   "tekst": [
+    "Ew.",
+    "Hoch und WohlEdle Hoch und wohlweise Hoch und Wohlgelahrte Herren",
+    "Præsident, vice Præsident, und übrige Herren des Edlen raths",
+    "Daß ich mit dieser meiner geringen und schlechten bittschrifft Sie Hoch {und} wohl",
+    "Edle H(er)rn und Obrigkeit und väter dieser lieben Stadt beschwerlich falle, geschiehet",
+    "aus höchster noth meines betrübten und elenden lebens ~~aus höchst~~. Es wird Ihnen",
+    "allen noch in frischen andencken seyn, wie mich gott anno 1746 Dom. Pallmarum",
+    "vor den Altar hart angegriffen, daß ich bey administrirung des H. Sacraments des",
+    "Abendmahls und zwar bey ausspendung des Heiligsten leibes Jesu Christi dar-",
+    "nieder gesuncken, und für todt aus der Kirchen müsten getragen werden. und von[?]",
+    "derselben Zeit an meinem ambte {ich} so ~~[...]~~ {mir} Gott bey dieser werthen Ev. gemeinde auff-",
+    "getragen, nicht nach wunsch und vermögen nach derselben Zeit habe verrichten können.",
+    "[...] solches theils zu erst durch die Ehrwürdige priesterschafft unsers Convents",
+    "[...] nachmahls",
+    "[...] anderen",
+    "[...]viel",
+    "[...]richtete,",
+    "[...]ohlEhrw.",
+    "[...] pro",
+    "[...]r",
+    "[...]rnt",
+    "[...]cto dergl.",
+    "[...]storben",
+    "[...] wieder",
+    "[...]chen Gnade",
+    "[...]m an",
+    "[...]d ich meiner",
+    "[...]lich bey.",
+    "[...]bet mich",
+    "[...]nn Daniel",
+    "[...]ncken",
+    "[...]n zu ver-",
+    "[...] ist nicht",
+    "[...]ist und",
+    "{List chorego obłożnie predykanta,Jana Walentyna Vieweg`a do radcy dworu}",
+    "{i miasta,Wolffa.Jest to skarga człowieka przykutego do łóżka,który na skutek}",
+    "{popadnięcia w stan nieprzytomności przy ołtarzu,zmuszony został do wycofania}",
+    "{się aktywnego życia pasterskiego,na które się powołuje z żałem.}",
+    "{Chojnice,dnia 22 maja 1749 r.}",
+    "{/list pisany w łóżku,bardzo nieczytelny/}"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej dopisek (P. S.) do listu Gereta: pastor mógłby zgodzić się tylko na ten raz i z zastrzeżeniem na przyszłość. Po prawej początek prośby kaznodziei Viewega do prezydenta i rady Chojnic: od 1746 r., gdy zasłabł przy ołtarzu podczas udzielania komunii, nie może w pełni sprawować urzędu; dalszą część zasłania współczesny maszynopis ze streszczeniem.",
+ "osoby": [
+  [
+   "Herr Pastor",
+   "",
+   "pastor, o którego powołanie chodzi",
+   ""
+  ],
+  [
+   "Præsident",
+   "",
+   "prezydent rady miejskiej, adresat",
+   "Chojnice"
+  ],
+  [
+   "vice Præsident",
+   "",
+   "wiceprezydent rady miejskiej, adresat",
+   "Chojnice"
+  ],
+  [
+   "Jana Walentyna Vieweg`a",
+   "Joann Valentin Vieweg",
+   "chory kaznodzieja ewangelicki, nadawca prośby",
+   "Chojnice"
+  ],
+  [
+   "Wolffa",
+   "Wolff",
+   "radca dworu, według maszynopisu adresat prośby",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1746",
+  "1749-05-22"
+ ],
+ "uwagi": "Lewa strona: dopisek najpewniej do listu Gereta z 16 marca 1744 (skan 76), ta sama treść jest na skanie 78. Prawa strona: inna ręka i inne pismo. Dolną część karty 135 zasłania współczesna kartka archiwum z maszynopisem (w klamrach); widać tylko prawe końcówki wierszy, a wiersz „[...] solches theils” jest częściowo ucięty. Cała strona odsłonięta jest na skanie 78 i tam jest właściwe miejsce na pełny odczyt. Nazwisko nadawcy, adresat i data 22 maja 1749 pochodzą z maszynopisu, na samej karcie ich tu nie widać. „[...]nn Daniel” to imiona osoby, której nazwisko stoi na skanie 78; dlatego nie ma jej tu w spisie. Nazwa niedzieli odczytana jako „Pallmarum”, czyli Niedziela Palmowa. „ich” i „mir” dopisane nad wierszem, słowo przed „mir” zamazane. „wycofania się aktywnego” i „żałem” tak w maszynopisie. Obok numeru 135 skreślony ołówkiem starszy numer 55. Przy scalaniu jednostki: podpis i data listu Viewega na skanie 79 to 22 maja 1748, list jest do rady; maszynopis podaje mylnie 1749 i Wolffa."
+}
