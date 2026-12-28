@@ -1,0 +1,81 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "1",
+   "tekst": [
+    "Wir Prelaten, Woywoden, Castellanen, Vnterkemmerer Lande vnd Stedte ko:",
+    "niglicher Ma(ies)t(at) zu polen (et)c[?] vnsers allergnedigesten herren der Lande Preussenn",
+    "Redte auff gemeiner tagefart Michaelis zu Graudencz vorsamlet. Thuen kundt",
+    "vnd offenbar ydermenniglichen denen es zuwissen vonnott(en), das nach deme",
+    "die sache zwisschen dem Erbaren radt der stadt Conicz an einem, vnd denn",
+    "ersamen Symon gerckenn vnd seligen Greger Judas, wie auch Thomas Lyn:",
+    "daw anderen teyles, vormoge ko(niglich)er Ma(ies)t(at) remission an vnß vorwysen, vnd",
+    "die gemelt(en) parten solch Jr remissoriale in nungest gehaltener tagefart Stanislai",
+    "zu Marienburg, koniglichen Redten disser Landen Preussen insinuiret vnd vber:",
+    "gebenn, besonder die parten in die yczige tagefart zuerscheinen vnd Jre sache",
+    "zuprosequiren vorabescheidet wordenn Demenach beyder seittes, die obernantt(en)",
+    "teyle vor vns in icziger tagefart sich stellig gemachet, dor dan Symon gercke",
+    "vnd Thomas Lyndaw, die abewesenheit vnd hinderung Jres procuratoris,",
+    "welcher yhre acta, documenta schein vnd boweis zu disser sachen behorig bey sich",
+    "hette, vnd auff disse tagefart nicht ankommen wurde, vorgewant habenn, mit",
+    "angehaffter bitte, das diese action aus ermelt(en) vorgefallenen vrsachenn, in den",
+    "schirkunfftigen Landtag vorschoben vnd limitiret wurde, Czu entgegen die ge:",
+    "santtenn eines Erbaren radts von der Conicz dissem boger yres widerparts aus",
+    "gutwilligkeit nachgegebenn, Derohalben haben wir vormytels vnd aus beyder part(en)",
+    "einhelliger bolybung, disse sache volkomlichen biß auff den schir instendigen Landt:",
+    "tagk, wen vnd wo derselbte[?] wirt celebriret werden, vorlegen vnd gefristet[?], wie",
+    "auch hymitte vnd in krafft dises vorlegen vnd frist(en), aldor ane fernere",
+    "auszuge, personlichen oder durch yhre volmechtige anwaldere gestehenn",
+    "sollenn, vnd Jres rechtes außwart(en). Des zu mehrer vrkundt haben wir deß",
+    "Landes Sigell hyrunden wissentlichen lossen andruck(en). Datum in gemeiner ta:",
+    "gefart Michaelis zu Graudencz den anderen Septembris Anno domini Tau:",
+    "sent funffhundert [...]"
+   ]
+  }
+ ],
+ "streszczenie": "Prałaci, wojewodowie, kasztelanowie, podkomorzowie, ziemie i miasta Prus Królewskich, zebrani na sejmiku św. Michała w Grudziądzu w 1554 r., odraczają do następnego sejmiku sprawę odesłaną im przez króla: spór rady Chojnic z Symonem Gercke, nieżyjącym już Gregerem Judasem i Thomasem Lyndawem. O odroczenie prosili Gercke i Lyndaw, bo nie przyjechał ich pełnomocnik, który miał przy sobie akta i dowody, a wysłannicy rady się zgodzili. Strony mają się stawić osobiście lub przez pełnomocników, bez dalszych wymówek; pismo opatrzono pieczęcią ziemską.",
+ "osoby": [
+  [
+   "Symon gercke",
+   "Simon Gerke",
+   "strona sporu z radą miasta",
+   "Chojnice"
+  ],
+  [
+   "Greger Judas",
+   "Greger Judas",
+   "strona sporu z radą miasta, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Thomas Lyndaw",
+   "Thomas Lindow",
+   "strona sporu z radą miasta",
+   "Chojnice"
+  ],
+  [
+   "ko(niglich)er Ma(ies)t(at)",
+   "",
+   "król polski, odesłał sprawę do stanów pruskich",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Grudziądz",
+  "Chojnice",
+  "Malbork"
+ ],
+ "daty": [
+  "1554"
+ ],
+ "uwagi": "Całe pismo na jednej stronie, sfotografowane w poprzek; odwrocie z notami na skanie 5. Koniec daty rocznej zasłania papierowa nakładka z odciśniętą pieczęcią ziemską (tarcza z orłem, napis w otoku nieczytelny); rok 1554 podają nota na odwrocie i kartka archiwum (skany 4 i 5). Data dzienna jest niejasna: czytam wyraźnie „den anderen Septembris” (2 września), a sejmik zwołano na św. Michała (29 września); może to pomyłka pisarza, okładka teczki podaje 29.IX.1554, dlatego wpisano sam rok. Sejmik „Stanislai” w Malborku to sejmik na św. Stanisława. Wiersz „tagk, wen vnd wo...” przecina ciemna krawędź szyby lub zagięcia, stąd niepewne „derselbte” i „gefristet”. Znak po „polen” to zapewne skrót „etc.”. Pisarz słabo odróżnia „a” od „o” („nach”/„noch”, „dor”, „aldor”, „lossen”, „boweis”). „Mat” z kropkami pod literami rozwinięto jako „Ma(ies)t(at)”, „koer” jako „ko(niglich)er”. Numer 1 ołówkiem w lewym górnym rogu. Przy scalaniu: formy „Simon Gerke” i „Thomas Lindow” przyjęte jak w jednostce 32 (skan 5), gdzie występują ci sami rajcy; zapis w tekście bez zmian."
+}

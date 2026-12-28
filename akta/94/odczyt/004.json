@@ -1,0 +1,57 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "94."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "Dekret stanów pruskich z dnia św.Michała r.P.1554 w Grudziądzu w sprawie",
+    "między miastem Chojnice a Szymonem Gercke,mądrym/!/obywatelem Judaszem",
+    "i Tomaszem Żyndą"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesna maszynopisowa kartka archiwum z opisem pisma ze skanów 5 i 6: dekret stanów pruskich, wydany w Grudziądzu na św. Michała 1554 r., w sprawie między Chojnicami a Szymonem Gercke, Judaszem i Tomaszem „Żyndą”.",
+ "osoby": [
+  [
+   "Szymonem Gercke",
+   "Simon Gerke",
+   "strona sporu z radą miasta",
+   "Chojnice"
+  ],
+  [
+   "Judaszem",
+   "Greger Judas",
+   "strona sporu z radą miasta",
+   "Chojnice"
+  ],
+  [
+   "Tomaszem Żyndą",
+   "Thomas Lindow",
+   "strona sporu z radą miasta",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Grudziądz",
+  "Chojnice"
+ ],
+ "daty": [
+  "1554"
+ ],
+ "uwagi": "Lewa strona to wnętrze okładki z numerem 94 ołówkiem. Po prawej współczesna maszynopisowa kartka zasłania dolną część odwrocia pisma. Widoczne nad nią noty (łacińska i niemiecka) są w całości na skanie 5 i tu ich nie przepisano. Opis na kartce jest błędny: w dokumencie (skan 6) stoi „seligen Greger Judas”, czyli „nieżyjący już Greger Judas”, a nie „mądry obywatel Judasz”, oraz „Thomas Lyndaw”, a nie „Żynda”; stąd formy ujednolicone. W słowie „sprawie” litery są przebite na maszynie. W prawym górnym rogu widać numer 2 na karcie leżącej pod spodem. Przy scalaniu: formy „Simon Gerke” i „Thomas Lindow” przyjęte jak w jednostce 32 (skan 5), gdzie występują ci sami rajcy; zapis w tekście bez zmian."
+}
