@@ -1,0 +1,51 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "Gedenck=Buch,",
+    "worinnen",
+    "die merckwürdigsten Begebenheiten,",
+    "so sich beÿ der Stadt Conitz",
+    "zugetragen haben,",
+    "enthalten sind,",
+    "von",
+    "Isaac Gottfried Goedtke",
+    "verfaßet.",
+    "Anno 1749.",
+    "biß anno 1750.",
+    "{1751. Febr.}",
+    "Wobeÿ ein Register derer merckwürdigen",
+    "Sachen zu finden.",
+    "Num. 2."
+   ]
+  }
+ ],
+ "streszczenie": "Karta tytułowa księgi pamiątkowej, w której Isaac Gottfried Goedtke opisał najważniejsze wydarzenia w Chojnicach od 1749 r. do 1750 r., z dopisanym przedłużeniem do lutego 1751 r. Zapowiada też rejestr ważniejszych spraw; księga ma numer 2.",
+ "osoby": [
+  [
+   "Isaac Gottfried Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, autor księgi",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1749",
+  "1750",
+  "1751-02"
+ ],
+ "uwagi": "Strona lewa (wewnętrzna strona okładki) pusta, z odbitym śladem pieczęci. U góry karty dwie cyfry: „1” i podkreślone „2”; numer karty 1 przyjęto, bo następna karta (skan 5) ma numer 2. Ostatnia cyfra roku „1750” jest zalana atramentem lub przerobiona; „1751. Febr.” to dopisek pod nią. Okrągła pieczęć ze słowem „CONITZ” w środku ma napis w otoku nie do odczytania; niżej pieczęć Archiwum Państwowego w Bydgoszczy. Urząd autora (burmistrz) według innych jednostek, karta go nie podaje."
+}
