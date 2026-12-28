@@ -1,0 +1,58 @@
+{
+ "skan": 60,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "89",
+   "tekst": [
+    "WohlEhrenveste, Nahmhaffte und Wohlweise",
+    "HochgeEhrteste Herren und Nachbarlich",
+    "Geliebte Freunde!",
+    "Was Ihro Excell(enz): der Herr Crohn-Cantzler",
+    "denen Erbb: Städten einer jeden Plenipotenz",
+    "wegen fernerweitigen richtigen Besoldung des",
+    "Agenten einzuschärffen Verlangen, Werden",
+    "E: N: W: aus Beygehendem Copeylichen Anschluß",
+    "der Von Hochgedachter Excell(enz): an Uns und die an-",
+    "dern Erbb: Plenipotentirte Städte desfals ein-",
+    "gelauffenen Monitorialium mit mehrerem",
+    "Inhalt ersehen. Wenn nun die Erbb:",
+    "Städte Sich mit den hiezu laudirten Simplen",
+    "so säumseelig erzeigen, daß demselben",
+    "Wegen gäntzlich erschöpfften Ærarii Com(m)unis",
+    "die pro Mens(e): Januarii instehenden 1746.ten",
+    "Jahres gefällige Rathe nicht prænumeriret",
+    "Werden kann, und gleichwohl dieser Agente",
+    "Sämbtlichen Erbb: Städten Bey derselben",
+    "überhandnehmenden Drangsalen, so wie sel-",
+    "bige das zeithero Von ihm eingeschickte Diarium",
+    "commune auf zukünfftigem Gremio hievon",
+    "sattsam überzeigen wird, gantz unentbehrlich",
+    "ist; Alß ersuchen wir E: N: W: hiemit",
+    "freundnachbarlich denen Erbb: Städten"
+   ]
+  }
+ ],
+ "streszczenie": "Początek listu Malborka do Chojnic z 14 grudnia 1745 r. (nadawca i data na skanie 61): Malbork przesyła odpis monitu kanclerza koronnego o regularne opłacanie agenta miast. Miasta zwlekają ze składkami (simplami), wspólna kasa jest pusta i nie można wypłacić agentowi z góry raty na styczeń 1746 r., choć jest on miastom niezbędny, co pokaże jego diariusz na najbliższym zjeździe.",
+ "osoby": [
+  [
+   "Herr Crohn-Cantzler",
+   "",
+   "kanclerz koronny",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1745-12-14",
+  "1746-01"
+ ],
+ "uwagi": "K. 88 po lewej jest pusta. List kończy się na skanie 61 (k. 90), skąd nadawca i data. „E. N. W.” to skrót tytułu grzecznościowego rady, a „Erbb.” zapewne „Erbare” (tytuł rad miejskich); oba zostawiono bez rozwinięcia."
+}

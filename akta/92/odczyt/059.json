@@ -1,0 +1,94 @@
+{
+ "skan": 59,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski (maszynopis)",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "87b",
+   "tekst": [
+    "do odbudowy fary i widdemy w formie rocznej daniny 150 f[...]",
+    "renow.",
+    "Następca proboszcza Kreffta całkowicie zaniechał od[...]",
+    "wy,ale świadczoną przez miasto daninę przeznaczał na inne[...]",
+    "le,na odbudowę zaś zapreliminował kwotę 1000 florenow.",
+    "Malbork przypomina o uchwale tczewskiej deputowanyc[...]",
+    "o przedpłacaniu uposażenia dla agenta naprzod za kwartał[...]",
+    "w ilości 200 florenów,oraz ~~d~~o spłacaniu zaległości za sy[...]",
+    "To ostatnie przypomnienie odnosi się szczególnie do m.C[...]",
+    "ne.",
+    "Mia sta pełnomocne winny miastom podopiecznym o ty[...]",
+    "agitująco przypominać,ażeby agent mógł dokonać zbiorówk[...]",
+    "oraz by miasta uniknęły postępowania egzekucyjnego.",
+    "Malbork,dnia 27 sierpnia 1745 r.",
+    "Burmistrz i rada m.Malnorka."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "87",
+   "tekst": [
+    "1738. verseßenen Restanten biß dato wenig oder",
+    "gar nichts eingekommen, auch die vor denselben",
+    "auf sie repartirten Simplen des ersteren Jahres",
+    "nicht einmahl richtig abgetragen haben, inmaßen",
+    "die Erb. von Ham(m)erstein auch noch 3 f. 10. gr(oschen) schuldig",
+    "sind, daß also das ærarium Commune nunmehro",
+    "gäntzlich erschöpffet ist und das Vinculum Unionis",
+    "sich auf solche Art nothwendig von selbsten dissolvi-",
+    "ren muß, wenn die Erbb. Städte mit dem erforder-",
+    "lichen Nervo so saumseelig beykommen oder gar",
+    "zurücke stehen wollen; als ersuchen wir E. N. W.",
+    "hiemit freundnachbarlich, den unter Ihrer Pleni-",
+    "potentz befindlichen Städten dieses alles nachdrück-",
+    "lich vorzustellen, und hiernechst denenselben zu in-",
+    "timiren, die vor den Agenten jetzo abermahls zu",
+    "colligirende Simplen, in den laut oberwehntem",
+    "Concluso bestim(m)ten Terminis et ratis unverzüglich",
+    "einzusenden, die verseßenen Rück-Stände überhaupt",
+    "aber fordersamst und bey fertiger Execution welche",
+    "man mit Ihro Excell(enz). dem Herrn CronGroßCantzler,",
+    "oberwehntermaßen verabreden und so dann contrà",
+    "renitentes ohnfehlbar extendiren wird, entrichten",
+    "mögen. Womit wir alß E. N. W. alles gedeyhliche",
+    "Wohlergehen hertzlich anwünschende jederzeit beharren,",
+    "E. N. W.",
+    "Marienburg den 27. Aug(usti)",
+    "1745.",
+    "Dienstwilligste",
+    "Bürgermeistere u(nd) Rath",
+    "Königl(iche)r Stadt Marienburg"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie listu burmistrzów i rady Malborka do Chojnic, danego w Malborku 27 sierpnia 1745 r.: zaległości od 1738 r. prawie nie wpływają, miasta nie zapłaciły też w całości składek (simpli) na agenta za pierwszy rok (Czarne winno jeszcze 3 floreny 10 groszy), wspólna kasa jest pusta i związek miast może się rozpaść. Chojnice mają wezwać podległe im miasta do terminowej wpłaty składek i zaległości pod groźbą egzekucji uzgodnionej z kanclerzem. Po lewej druga strona współczesnego streszczenia archiwum po polsku.",
+ "osoby": [
+  [
+   "Kreffta",
+   "Krefft",
+   "dawny proboszcz (prepozyt)",
+   "Malbork"
+  ],
+  [
+   "Herrn CronGroßCantzler",
+   "",
+   "kanclerz wielki koronny",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Czarne",
+  "Tczew"
+ ],
+ "daty": [
+  "1738",
+  "1745-08-27"
+ ],
+ "uwagi": "List zaczyna się na skanie 56 (k. 85) i biegnie przez skan 57 (k. 86). Tekst po lewej to druga strona współczesnej maszynopisowej kartki archiwum (początek na skanie 58), leżąca na odwrociu k. 87a; prawy brzeg kartki ginie w oprawie. „[...]” oznacza brakujące litery („m.C[...]ne” to zapewne Czarne, w rękopisie Hammerstein). Pisownia jak w maszynopisie („Mia sta”, „Malnorka”); końcówki „przedpłacaniu” i „spłacaniu” oraz „o” przed „spłacaniu” poprawiono przez przebicie liter na maszynie. Widoczny pod nią rękopis k. 86 przepisano na skanie 57. Maszynopis przypisuje 1000 florenów następcy Kreffta, a według listu była to budowa podjęta przez miasto za obecnego proboszcza. „E. N. W.” to skrót tytułu grzecznościowego rady, a „Erbb.” zapewne „Erbare” (tytuł rad miejskich); oba zostawiono bez rozwinięcia."
+}
