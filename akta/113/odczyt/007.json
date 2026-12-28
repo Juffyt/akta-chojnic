@@ -1,0 +1,83 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "{Mandatum Ill(ust)r(issi)mi Palatini Pomerell(iæ),}",
+    "{ut Cives et incolae Minorum & Majorum Civi-}",
+    "{tatum Prussiae instructi sint armis, de A(nn)o 1558.}",
+    "{ad Civitatem Conicen(sem) datum.}",
+    "{Num. 19.}",
+    "{Ein Jder soll sein harnisch habenn,}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Władysław IV wydaje Janowi Wiesiołowskiemu,kasztelanowi elbląskiemu i Ja-",
+    "nowi z Radwanowicz Ludwińskiemu,komisarzom,polecenie,by - zgodnie ze skargą",
+    "ludności chojnickiej na przysyłanie przez starostwo człuchowskie wojska na le-",
+    "że zimowe do Chojnic,by oni wpłynęli na starostę,,by on umieszczał wojsko",
+    "kwaterach zimowych tam,gdzie kwatery takie są zgóry przewidziane/w Człuchowie",
+    "i Miastku/,by w ten sposób nie przyczyniać społeczeństwu miasta znajdującego",
+    "się w w trudnym położeniu gospodarczym nowych trudności i przykrości.",
+    "Warszawa,dnia 21 kwietnia 1635 r.",
+    "/-/Władysław król",
+    "m.p.   /-/Andrzej Kowalkowski."
+   ]
+  }
+ ],
+ "streszczenie": "Lewa: odwrocie mandatu wojewody pomorskiego z notatką kancelarii, że mieszkańcy małych i dużych miast pruskich mają mieć broń (1558, pismo do miasta Chojnic). Prawa: współczesne archiwalne streszczenie pisma Władysława IV z 21 kwietnia 1635 r. do dwóch komisarzy w sprawie skargi Chojnic na kwaterowanie wojska przez starostę człuchowskiego.",
+ "osoby": [
+  [
+   "Palatini Pomerell(iæ)",
+   "",
+   "wojewoda pomorski, wystawca mandatu",
+   ""
+  ],
+  [
+   "Władysław IV",
+   "Wladislaw IV",
+   "król polski, wystawca polecenia",
+   ""
+  ],
+  [
+   "Janowi Wiesiołowskiemu",
+   "Jan Wiesiolowski",
+   "kasztelan elbląski, komisarz królewski",
+   ""
+  ],
+  [
+   "Ja-\nnowi z Radwanowicz Ludwińskiemu",
+   "Jan Radwan Lodzinski",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "Andrzej Kowalkowski",
+   "",
+   "podpisany pod pismem króla",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Warszawa"
+ ],
+ "daty": [
+  "1558",
+  "1635-04-21"
+ ],
+ "uwagi": "Lewa: odwrocie karty ze skanu 6; wiersz „Ein Jder soll…” napisany pionowo wzdłuż zgięcia, inną, starszą ręką. Prawa: tekst to współczesny maszynopis archiwum (z błędami jak w oryginale), leżący na rękopisie. Widoczna spod kartki część rękopisu i numer karty (tu zasłonięty) są w całości na skanie 8 i tam przepisane. Różnice maszynopisu wobec rękopisu: „Ludwińskiemu” to w rękopisie „Ladzinskiemu”, a w podpisie na skanie 12 „Lodzinskj” (stąd forma ujednolicona); „Kowalkowski” to w rękopisie raczej „Kowalinsky”, dlatego forma pusta. „Miastko” jest domysłem maszynopisu, rękopis ma ogólnie „w Miasteczku”, więc nie wpisano go do miejsc."
+}

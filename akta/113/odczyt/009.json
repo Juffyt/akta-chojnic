@@ -1,0 +1,81 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "8",
+   "tekst": [
+    "Vidimus Mandati Sa(cræ) R(egi)æ",
+    "M(aies)t(a)tis ad DD: Commissar(ios)",
+    "d(ie) 21 Mensis Aprilis",
+    "a(nn)o 1635 dat(i)[?]",
+    "{ra(ti)o(n)e militum in hospitijs Conicensis}",
+    "{Civitatis existentium.}",
+    "{Num. 60.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "Sprawa sporna w Chojnicach z dnia 28 kwietnia 1635 r.",
+    "między wojewodą chełmińskim,starostą człuchowskim z powodu",
+    "wydawania zleceń na zaprowiantowanie wojska w Chojnicach",
+    "a miasteczkami Chojnice,Debrzno i Człuchów,przynaleźnymi",
+    "administracyjnie do starostwa człuchowskiego.Zlecenie to",
+    "wyznaczało 2/3 źywności na zaprowiantowanie stacjonującego",
+    "wojska,1/3 natomiast na potrzeby miasteczek.",
+    "Uniwersał(okólnik ?)JKM z dnia 9 lutego b.r.odwołuje",
+    "treść poprzedniego okólnika do w/w miasteczek w punkcie",
+    "klauzul szkodliwych(dla nich)i wprowadza wytyczne dawniej",
+    "stosowane,a mianowicie obowiązek miast do dawania kwater",
+    "(„aby tak jako przetim biwało statyą wydawały\").",
+    "Wojewoda pokazał list sekretarza JKM z daty 25 lutego",
+    "b.r.pisany z Warszawy do komisarza elbląskiego, w liście",
+    "zapodano ostatnią decyzję JKM,źeby w/w miasteczka „wydawa-",
+    "wały duas partes,a tertiam partem włość y wsi do starostwa"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa: odwrocie odpisu ze skanu 8 z notatką kancelarii: odpis mandatu królewskiego do komisarzy z 21 kwietnia 1635 r. w sprawie żołnierzy stojących w Chojnicach. Prawa: współczesne archiwalne streszczenie sporu z 28 kwietnia 1635 r. między wojewodą chełmińskim, starostą człuchowskim, a Chojnicami, Debrznem i Człuchowem o wyżywienie wojska.",
+ "osoby": [
+  [
+   "wojewodą chełmińskim",
+   "",
+   "wojewoda chełmiński, starosta człuchowski, strona sporu",
+   ""
+  ],
+  [
+   "sekretarza JKM",
+   "",
+   "sekretarz królewski, autor listu z 25 lutego 1635",
+   ""
+  ],
+  [
+   "komisarza elbląskiego",
+   "",
+   "komisarz królewski, adresat listu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Debrzno",
+  "Warszawa"
+ ],
+ "daty": [
+  "1635-04-21",
+  "1635-04-28",
+  "1635-02-09",
+  "1635-02-25"
+ ],
+ "uwagi": "Prawa: przepisano tylko współczesny maszynopis archiwum, który leży na rękopisie i urywa się w pół zdania (inna kartka maszynopisu, z zakończeniem, jest na skanie 10). Rękopis pod spodem, karta 9, widoczny tu w górnej części, jest w całości na skanie 10 i tam przepisany. Obok numeru karty 9 przekreślony starszy numer. Na lewej wiersze 5–7 inną, późniejszą ręką; kleks przy brzegu nie jest tekstem."
+}
