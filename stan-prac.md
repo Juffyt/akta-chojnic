@@ -6,9 +6,19 @@ Notatka dla Claude Code na innym komputerze. Stan z 28 grudnia 2026. Liczby bie�
 
 - **Kuba (`blayer`)** czyta akta z Bydgoszczy (jednostki 32–157) i idzie według [kolejnosc.txt](kolejnosc.txt). Tych jednostek nie zajmujemy ani nie czytamy.
 - **Właściciel repozytorium (`Juffyt`)** szuka nowych źródeł i opracowuje rzeczy spoza Bydgoszczy.
-- Nowości z Warszawy, Poznania i Szczecina są w programie jako 2104, 354-206, 4203 i 9-188. Są w kolejce dla Kuby po etapie 1.
+- Z nowości spoza Bydgoszczy zostały do czytania 2104 (Warszawa) i 9-188 (Szczecin). Są w kolejce dla Kuby po etapie 1. 354-206 i 4203 są gotowe.
 
-## Zrobione
+## Ostatnio zrobione (28 grudnia 2026)
+
+- Przeczytane w całości dwie krótkie jednostki, razem 9 skanów. Człowiek jeszcze nie porównał ich ze skanami:
+  - **354-206**, gazetka z października 1705: rozruch w Chojnicach po żądaniu 90 tysięcy talarów i testament kardynała zmarłego w Gdańsku. Niepewne są dwa nazwiska z testamentu.
+  - **4203**, statut piekarzy z 1662 w potwierdzeniu króla Michała z 1671: 25 artykułów, król skreślił osiemnasty. Zagięty brzeg pergaminu zakrywa koniec dokumentu, a jeden wiersz w środku jest częściowo nieczytelny. Ten odczyt sprawdzić najpierw.
+- Dodane trzy teksty z gazet: 1759, styczeń 1769 i 1774.
+- Oceniony atlas miast UMK, ułożona kolejność według wagi: do czytania i do zdobycia.
+- Postęp całości: 2109 z 12 272 skanów. Kuba skończył jednostkę 32 i jest w 33 (36 ze 150).
+- Następny krok: kolejne krótkie jednostki spoza zakresu Kuby, jeśli właściciel zechce.
+
+## Zrobione wcześniej i łącznie
 
 - Jednostka 32a, listy z Gdańska i prośba z Gorzowa.
 - [Uppenkamp, historia Chojnic, 1873](ksiazki/uppenkamp-1873/README.md): przepisana, bez tłumaczenia (taka była decyzja).
