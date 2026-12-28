@@ -1,0 +1,112 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "68",
+   "tekst": [
+    "Spectabilibus ac Famatis",
+    "PræConsuli, Consulibus,",
+    "Totiq(ue) Magistratui Civi=",
+    "tatis Nostræ Choyni=",
+    "censis, Fideliter Nobis",
+    "Dilectis",
+    "a. 1760. d. 2. Aug. insinuat(um).",
+    "Augusti III Regis Poloniæ literæ voca[...]",
+    "riæ ad Conventum Generalem Terrarum Pru[...]",
+    "Graudenti celebrandum A(nn)o 1760.",
+    "No 268."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "69",
+   "tekst": [
+    "[...]tius Dei Gratia Rex Poloniæ, Magnus Dux Lith[...]",
+    "[...]æ, Prussiæ, Masoviæ, Samogitiæ, Kijoviæ, Vołhyn[...]",
+    "Podoliæ, Podlachiæ, Livoniæ, Smolensciæ, Severiæ, Czernie",
+    "choviæque. Nec non Hæreditarius Dux Saxoniæ Princeps & Elector.",
+    "Spectabiles et Famati fideliter Nobis Dilecti. Cum præcipuæ nobis",
+    "Curæ sit, æquè ut Universi Regni hujus Subditi Nostri jucun-",
+    "da pace gaudeant, quam ut reliquis necessitatibus non care-",
+    "ant, non possumus indifferenti corde pati, quod per adul-",
+    "terinam in Regno dispersam Monetam ad damna variaq(ue)",
+    "incommoda, ac postmodum ad extremam paupertatem prope",
+    "est ut redigantur. Quare in animum induximus Comitia",
+    "Generalia Extraordinaria duarum Septimanarum /: quibus",
+    "unicum de re argentarea tractanda proponimus obje-",
+    "ctum pro diè 27 Mensis Aprilis, Anni Currentis 1761.",
+    "convocare. Ut ergo Fidelitates Vestræ pro Conventu Gene-",
+    "rali Prussiæ /: cui diem XXXI – mensis Martij Literis",
+    "Universalibus ad Palatinatus Prussiæ directis designa-",
+    "vimus :/ è medio sui Viros æquè gnaros, quàm Boni",
+    "Publici amantes pro dicto Generali Prussiæ Conventu",
+    "expediant, Ipsis insinuandum censemus. In reliquo",
+    "Fidelitates Vestras bene valere jubemus. Datt Varsa",
+    "viæ diè XXXI – Mensis Januarij Annô Domini",
+    "MDCCLXI.",
+    "Ad Mandatum S(acr)æ R(egi)æ M(aies)t(a)tis",
+    "D(omi)ni N(ost)ri Cl(ementissi)mi proprium",
+    "Ladung zum Ständetage wegen Münzverschlechterung [?]",
+    "(1761)",
+    "Antonius Wyszyński Varsavien(sis) Sendomiri",
+    "en(sis) Canonicus S(acr)æ R(egi)æ M(aies)t(a)tis Secretarius",
+    "mp(ria)"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres i noty do pisma króla Augusta III z 1760 r. (wezwanie na zjazd generalny w Grudziądzu, skan 31), oddanego 2 sierpnia 1760 r. Po prawej pismo króla dane w Warszawie 31 stycznia 1761 r.: z powodu fałszywej monety szerzącej się w kraju zwołuje na 27 kwietnia 1761 r. dwutygodniowy sejm nadzwyczajny, poświęcony tylko sprawie pieniądza. Zjazd generalny pruski wyznaczył na 31 marca 1761 r. (miejsca nie podano) i wzywa władze Chojnic, by wysłały tam znających się na rzeczy posłów.",
+ "osoby": [
+  [
+   "PræConsuli",
+   "",
+   "burmistrz, adresat pisma",
+   "Chojnice"
+  ],
+  [
+   "Consulibus",
+   "",
+   "rajcy, adresaci pisma",
+   "Chojnice"
+  ],
+  [
+   "Augusti III",
+   "Augustus Tertius",
+   "król polski, wystawca pisma z 1760 r.",
+   ""
+  ],
+  [
+   "[...]tius",
+   "Augustus Tertius",
+   "król polski, elektor saski, wystawca pisma",
+   ""
+  ],
+  [
+   "Antonius Wyszyński",
+   "Antonius Wyszyński",
+   "kanonik warszawski i sandomierski, sekretarz królewski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Grudziądz",
+  "Warszawa",
+  "Sandomierz"
+ ],
+ "daty": [
+  "1760",
+  "1760-08-02",
+  "1761-01-31",
+  "1761-03-31",
+  "1761-04-27"
+ ],
+ "uwagi": "Dwa różne pisma: karta 68 to odwrocie pisma z 1760 r. ze skanu 31 (karta 65), karta 69 zawiera całe pismo z 1761 r., którego adres i noty są na skanie 33 (karta 72). Adres na karcie 68 zapisany do góry nogami względem not; obok odcisk pieczęci pod papierem; końce wierszy noty giną w oprawie. Karta 69 ma wydarty lewy górny róg (brak imienia króla, zostało „[...]tius”; król pewny z tytulatury i z noty na skanie 33) oraz ciemną górę i prawy brzeg. Dni i miesiące (XXXI, Martij, Januarij) wpisano w zostawione wolne miejsca. Na karcie 69 przekreślony dawny numer 71. Niemiecki dopisek ołówkiem („Ladung... (1761)”) jest późniejszy; końcówka „Münzverschlechterung” ginie w cieniu brzegu. Kart 70 i 71 nie ma na zdjęciach."
+}

@@ -1,0 +1,109 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "64",
+   "tekst": [
+    "Sp(ecta)b(i)libus ac Famatis",
+    "ProConsuli Consulibus",
+    "Totique Magistratui",
+    "Civitatis Nostræ Choyni:",
+    "ciensis, Fideliter Nobis",
+    "Dilectis",
+    "d. 21. Aug. a. 1758. insinuat(um)",
+    "Augusti III. Regis Poloniæ litteræ vocatoriæ",
+    "ad Conventum Generalem Terrarum Prussiæ Grau-",
+    "denti celebrandum. A(nn)o. 1758.",
+    "N(umer)o. 266."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "65",
+   "tekst": [
+    "Augustus Tertius Dei Gratia Rex Poloniæ",
+    "Magnus Dux Lithvaniæ, Russiæ, Prussiæ Ma„",
+    "soviæ, Samogitiæ, Kijoviæ, Vołhyniæ, Podo„",
+    "liæ, Podlachiæ, Livoniæ, Smolensciæ, Severiæ",
+    "Czerniechoviæq(ue) nec non Hæreditarius",
+    "Dux Saxoniæ et Princeps Elector.",
+    "Spectabiles ac Famati fideliter Nobis Dilecti. Inciden„",
+    "tem ex Præscripto Legum futurorum Commitiorum Regni",
+    "Generalium Terminum, in Diem Sextam Mensis Octobris",
+    "Anni præsentis indiximus Statibus Regni, æque ac Or„",
+    "dinibus Terrarum Prussiæ Conventum Generalem Grau„",
+    "denti ex alterna Vice Die Nonâ Septembris Anno",
+    "eodem celebrandum designavimus, ut quoq(ue) et Fidelita„",
+    "tes Vestræ pro eodem Conventu Generali, perfunctæ priùs",
+    "Officijs suis in Particularibus Conventibus, per Viros Pro„",
+    "bos, Prudentes è medio sui Deputatos Compareant, et ad",
+    "mentem Instructionis nostræ Salutem Publicam et",
+    "Commoda Provinciæ promovere conentur, Easdem præsen„",
+    "tibus compellamus, et bene Valere jubemus. Dabantur",
+    "Varsaviæ die XII. Mensis Julij. Anno D(omi)ni MDCCLX.",
+    "Regni verò Nostri XXVII. Anno.",
+    "Ad Mandatum S(acr)æ R(egi)æ Majestatis",
+    "Domini Nostri Clementissimi proprium.",
+    "1760",
+    "Adalbertus Rakowski Pocillator Ter(rae) Viznensis",
+    "Sigilli Majoris Regni Secretarius",
+    "mp(ria)"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres i noty do pisma króla Augusta III z 1758 r. (wezwanie na zjazd generalny w Grudziądzu, skan 30), oddanego 21 sierpnia 1758 r. Po prawej pismo króla dane w Warszawie 12 lipca 1760 r.: sejm wyznaczono na 6 października 1760 r., a zjazd generalny stanów ziem pruskich na 9 września w Grudziądzu. Wzywa władze Chojnic, by po sejmikach partykularnych wysłały tam uczciwych i roztropnych posłów.",
+ "osoby": [
+  [
+   "ProConsuli",
+   "",
+   "burmistrz, adresat pisma",
+   "Chojnice"
+  ],
+  [
+   "Consulibus",
+   "",
+   "rajcy, adresaci pisma",
+   "Chojnice"
+  ],
+  [
+   "Augusti III.",
+   "Augustus Tertius",
+   "król polski, wystawca pisma z 1758 r.",
+   ""
+  ],
+  [
+   "Augustus Tertius",
+   "Augustus Tertius",
+   "król polski, elektor saski, wystawca pisma",
+   ""
+  ],
+  [
+   "Adalbertus Rakowski",
+   "Adalbertus Rakowski",
+   "podczaszy lub cześnik (pocillator) ziemi wiskiej, sekretarz pieczęci wielkiej koronnej",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Grudziądz",
+  "Warszawa",
+  "Wizna"
+ ],
+ "daty": [
+  "1758",
+  "1758-08-21",
+  "1760-07-12",
+  "1760-09-09",
+  "1760-10-06"
+ ],
+ "uwagi": "Dwa różne pisma: karta 64 to odwrocie pisma z 1758 r. ze skanu 30 (karta 61), karta 65 zawiera całe pismo z 1760 r., którego adres i noty są na skanie 32 (karta 68). Adres na karcie 64 zapisany do góry nogami względem not; obok odcisk pieczęci pod papierem. Na karcie 65 u góry przekreślony dawny numer 67 ołówkiem; „1760” na dole to późniejszy dopisek ołówkiem. Skrót „Ter” z zakrętasem w podpisie rozwinięto jako Ter(rae). Pisownia „Commitiorum” jak w oryginale. Kart 66 i 67 nie ma na zdjęciach."
+}
