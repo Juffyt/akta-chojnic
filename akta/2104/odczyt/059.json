@@ -1,0 +1,45 @@
+{
+ "skan": 59,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "57",
+   "tekst": [
+    "Celsissimo Principi et Domino,",
+    "Domino Michaeli Radziwiłł,",
+    "Sacri Romani Imperii Principi, Du-",
+    "ci in Olick Nieswiez Słucko Kopył[?]",
+    "Palatino Vilnensi, Supremo Exercituum",
+    "Magni Ducatus Lithvaniæ Præfecto, Ca-",
+    "pitaneo Człuchovien(si) [?] Domino",
+    "gratiosissimo."
+   ]
+  }
+ ],
+ "streszczenie": "Strona adresowa listu burmistrzów i rajców Chojnic z 9 czerwca 1748 r. Adresatem jest książę Michał Radziwiłł, wojewoda wileński, hetman wielki litewski i starosta człuchowski.",
+ "osoby": [
+  [
+   "Michaeli Radziwiłł",
+   "Michael Radziwiłł",
+   "książę, wojewoda wileński, hetman wielki litewski, starosta człuchowski, adresat",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Wilno",
+  "Nieśwież",
+  "Słuck",
+  "Człuchów"
+ ],
+ "daty": [
+  "1748-06-09"
+ ],
+ "uwagi": "Strona adresowa listu ze skanów 57–58; data ze skanu 58. W tytule książęcym „Olick” to zapewne Ołyka, a „Kopył[?]” zapewne Kopyl: ostatnia litera niepewna, za nią zawijas skrótu lub „etc.”. Koniec słowa „Exercituum” zlany atramentem i przecięty zawijasem z wyższego wiersza. Po „Człuchovien” zawijas skrótu i nieodczytany znak, oznaczony [?]. Pod adresem ozdobny zakrętas. U góry i u dołu karty okrągły ślad pieczęci z dwoma mniejszymi śladami laku po bokach; rysunek i legenda nieczytelne. Numer karty 57 ołówkiem."
+}
