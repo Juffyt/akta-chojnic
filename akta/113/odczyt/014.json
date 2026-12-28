@@ -1,0 +1,69 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "{Transactio inter Ill(ust)r(issi)mum Palatinum}",
+    "{Weiher et Civitatem Conicensem ratione}",
+    "{militis regÿ, scribendi et sustentandi,}",
+    "{de Anno 1651.}",
+    "{Num. 68.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "{Kopia listu karola Gustawa z kwatery głównej w Wolnym}",
+    "{Mieście(Gdańsku) z dnia 2 października 1655 r,}",
+    "{List jest odpowiedzią na prośbę delegacji chojnickiej}",
+    "{o ograniczenie w mieście kwaterunku wojska,bardzo dla}",
+    "{miasta uciążliwego.}",
+    "{Król przypomina,że miasto za czasów polskich również}",
+    "{musiało ponosić ciężar utrzymania soldateski.}",
+    "{Ponieważ tymczasem dopływ wojska z kwater ubocznych}",
+    "{jest odcięty przez wroga z zamku człuchowskiego,dlatego}",
+    "{trzeba urządzić w mieście punkt zbiorczy dla nowozaciężnych}",
+    "{dragonów i dać im oraz ich oficerom kwatery i utrzymanie.}",
+    "{Król obiecuje,że gdy kwatery obecnie zajęte opróżnią}",
+    "{się z biegiem czasu,nie zajmie ich odrazu,ażeby właści-}",
+    "{ciele kwater mieli pewien wypoczynek(respiration).W tej}",
+    "{sprawie wyjdzie specjalny rozkaz(resolution).Do czasu}",
+    "{zaś,aż potrzebny będzie nowy zaciąg,król obiecuje zcieś-}"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: odwrót pisma Weyhera z 1651 r. z łacińskim streszczeniem kancelarii: ugoda wojewody Weihera z miastem Chojnice w sprawie zaciągu i utrzymania żołnierza królewskiego. Prawa strona: pierwsza część współczesnej kartki archiwum ze streszczeniem listu króla szwedzkiego Karola Gustawa z 1655 r. w odpowiedzi na prośbę delegacji Chojnic o ulgę w kwaterunku; sam list jest na skanach 15 i 16.",
+ "osoby": [
+  [
+   "Weiher",
+   "Jacob Weÿher",
+   "wojewoda malborski, strona ugody z miastem",
+   ""
+  ],
+  [
+   "karola Gustawa",
+   "Carl Gustaff",
+   "król szwedzki, autor listu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1651",
+  "1655"
+ ],
+ "uwagi": "Lewa strona to odwrót pisma ze skanu 13; w dole przebija pieczęć i plamy laku, legendy nie widać. Prawa strona: maszynopisowa kartka archiwum (w klamrach) zakrywa dolną część listu; widoczny spod niej tekst to samo co na skanie 15, gdzie list przepisano w całości. Dalszy ciąg kartki na skanie 15. Kartka podaje datę 2 października 1655 i Gdańsk, ale list na skanie 16 ma „zur Frey|stadt den 2. Xbr.”, czyli 2 grudnia, a „Freystadt” nie musi oznaczać Gdańska; dlatego w datach jest tylko rok, a Gdańska nie wpisano do miejsc. Numer karty 17: druga cyfra zamazana, pasuje do kolejności 16, 17, 18. U góry ołówkiem przekreślona liczba 9."
+}

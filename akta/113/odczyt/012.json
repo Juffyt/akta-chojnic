@@ -1,0 +1,88 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "12",
+   "tekst": [
+    "{D(e)c(re)tum remissionis DD: Com:}",
+    "{missarior(um) S R M(a)t(is) inter Ill(ust)rem[?]}",
+    "{ac Mag(nifi)cum D(omi)num Pal(ati)num}",
+    "{Culmen(sem), et Choniczen[?] [...] pro,}",
+    "{lat(um).}",
+    "{Com(m)issoriale Decretum Remissionis ad S. R. M(aies)t(at)em}",
+    "{hospitia militaria in Capitaneatu Czluchovien(si)}",
+    "{et Civitate Conicen(si) Concernens.}",
+    "{A(nn)o 1635.}",
+    "{Num. 61.}",
+    "Jan Waplewskj [?] | Jan Radwan. Lodzinskj",
+    "Castel Elbinsk[?] | Commissarz K. JE Mci[?]",
+    "Comissarz[?] [...]",
+    "[...]",
+    "mpp"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "{Pismo odręczne Jakuba Weyhera,wojewody malborskiego,}",
+    "{hrabiego św,cesarstwa rzymskiego,najwyższego starosty wo-}",
+    "{jennego ziem pruskich,starosty sztumskiego,człuchowskiego}",
+    "{i bytowskiego,pana na Wilczysach i Rzucewie.}",
+    "{W imieniu ~~Karola Gustawa,króla~~ Polski i Szwecji,Weyher}",
+    "{wyznacza Chojnicom przymusowy kwaterunek 10 żołnierzy oraz}",
+    "{daninę w wysokości pewnej kwoty pieniędzy.Kwatery mają być}",
+    "{z obsługą,lecz bez wyżywienia.}",
+    "{Niniejsze pismo bierze Chojnice w obronę przed dalszym}",
+    "{jakimkolwiek kwaterunkiem jakichkolwiek wojsk.}",
+    "{Człuchów,dnia 19 lutego 1651 r.}",
+    "{(-)Weyher}",
+    "{(piękny odcisk dużej pieczęci Weyhera)}"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: zakończenie dekretu komisarzy królewskich z 1635 r., którym sprawę kwaterunku w starostwie człuchowskim i w Chojnicach (spór wojewody chełmińskiego z Chojnicami) odesłano do króla: podpisy i pieczęcie dwóch komisarzy oraz łacińskie streszczenia kancelarii. Prawa strona: współczesna kartka archiwum ze streszczeniem pisma Jakuba Weyhera z 19 lutego 1651 r. o kwaterunku w Chojnicach; samo pismo jest na skanie 13.",
+ "osoby": [
+  [
+   "Jan Waplewskj [?]",
+   "",
+   "komisarz królewski, kasztelan elbląski, podpisany",
+   ""
+  ],
+  [
+   "Jan Radwan. Lodzinskj",
+   "Jan Radwan Lodzinski",
+   "komisarz królewski, podpisany",
+   ""
+  ],
+  [
+   "Pal(ati)num}\n{Culmen(sem)",
+   "",
+   "wojewoda chełmiński, strona sporu",
+   ""
+  ],
+  [
+   "Jakuba Weyhera",
+   "Jacob Weÿher",
+   "wojewoda malborski, starosta człuchowski, autor pisma z 1651 r.",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1635",
+  "1651-02-19"
+ ],
+ "uwagi": "Lewa strona należy do pisma ze skanów 10 i 11. Pierwsza notatka (pięć wierszy u góry) jest zapisana do góry nogami; po „Choniczen” kilka nieczytelnych liter. Dwa podpisy stoją obok siebie, rozdzielono je znakiem |; przy każdym słaby odcisk pieczęci przez papier, legendy nie widać. Nazwisko pierwszego komisarza częściowo zakrywa plama atramentu; współczesna kartka na skanie 10 podaje „Jan Waplewski” i „Jan Radwan Łodziński”. W drugim nazwisku pierwsza litera ma poprzeczną kreskę u góry (Ł). Końcowe wiersze pierwszego podpisu (tytuł komisarza) nieczytelne. Prawa strona: maszynopisowa kartka archiwum (w klamrach) leży na piśmie Weyhera; widoczne spod niej fragmenty i dolna część z pieczęcią i podpisem to samo co na skanie 13, więc ich nie przepisano. Słowa „Karola Gustawa,króla” na kartce przekreślono (król szwedzki nie jest wymieniony w piśmie z 1651 r.). Kartka mówi o starostwie sztumskim i „Wilczysach”, a pismo ma „Christburg” i „Wildschütz”."
+}

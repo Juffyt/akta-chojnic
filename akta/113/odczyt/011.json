@@ -1,0 +1,93 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, dopisek niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "10",
+   "tekst": [
+    "{2}",
+    "a sto tilko na Miasteczku CHoinicach, poniewasz tez przytim niz[...]",
+    "mianowane Miasteczka seruitią zolnierzow podÿmuią.",
+    "{NB}",
+    "Podaly przytim Copią listu drugie(go) K JE Ms do JE Ms P. woiewody pisa[...]",
+    "de data 16 Januarÿ gdzie K. JE M. napomina JE Ms P. woiewode ÿ osna[?][...]",
+    "to ze JE K. Ms raczyl wydacz takÿ Vniuerzal na obroni CHoinic Fridland[...]",
+    "ÿ Czluchowa abÿ zaden zolnierz staty nie wybieral, a gdy wciągnie[...]",
+    "zeby tilko noc przenocowawszy dalÿ poszedl. A zolnierz ten ktorÿ bÿ",
+    "v nich quartir mial naznacony, abÿ tilko trzÿ dni sumptem Miastec[...]",
+    "zyl, a napotim zebÿ wlosc Czluchowskie(go) Starostwa onim Prouiantu dod[...]",
+    "wala na przÿsle casÿ. J vpomina w timze liscie Krol JE Ms. JE Ms.",
+    "P. woiewodi aby ich przy ordinatÿ zachowal.",
+    "Przytim producowalÿ Mandat K. JE Ms. de data Feria tertia post D[...]",
+    "Inuocauit ktorim poziwaią Miasteczka nizy mianowane JE Ms P. woiewod[...]",
+    "isz ich JE Ms przÿmusza do staty nieswicainich zkladania.",
+    "Pro Conclusione oddaly nam {vniuersal} swiezy od JE K Ms de data 21 Miesiąca",
+    "Kwietnia do nas Commissarow pisani w ktorim inhibet JE K. Ms Panom",
+    "Commissarzom aby autoritate Commisoriali w to potrafialy zeby te",
+    "Miasteczka nizy mianowane do zadnich nie zwicainich statÿ nie bel[...]",
+    "przes JE Ms P. woiewode przÿmuszone ale inquisitią vcziniwsy de nu[...]",
+    "{NB}",
+    "wlok ~~[...]~~ tak we wloscy iako ÿ z Miasteczek zebizmÿ tego [...]",
+    "decisią vczÿnylÿ",
+    "Mÿ tedy Commissarze JE K. Ms bacząc tantam perplexitatem w produc[...]",
+    "z obudwu stron vniuerzalow y Listow ktore z Kancellary pro vtraq(ue) p[...]",
+    "wÿdawane bely zadnei stronie[?] ~~[...]~~ præiudicium nie czÿniąc[?], ale in tot[...]",
+    "sprawe ad decidendum do JE K. Ms Pana nasze(go) Mlwo[?] odkladamy y ods[...]",
+    "Terminum peremptorium præfigendo in quatuor septimanis tam gdzie",
+    "Kolwiek JE K. Ms szczesliwie z Dworem swoiem residowac bend[...]",
+    "et hoc a data præsenti[?]. A interim wydząc ~~[...]~~ tantam necessitat[...]",
+    "arduam aby sie ten zolnierz w tim Starostwie polozonÿ commodi[...]",
+    "wichowac mogl schęncy swÿ Miasteczka nizy mianowane po[...]",
+    "pÿlÿ na wszitek czas {# pokÿ zolnierz będzie[?]} summe pewna pieniędzy slotich polskich [...]",
+    "aby sie przecie wlosci vfolgowac moglo. A to nullius partis {iure} læs[...]",
+    "{Einquartirung 1635}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "{7}"
+   ]
+  }
+ ],
+ "streszczenie": "Druga strona protokołu komisarzy królewskich z Chojnic z 1635 r. w sporze wojewody (starosty człuchowskiego) z miasteczkami Chojnice, Debrzno (Fridland) i Człuchów o utrzymanie żołnierzy. Miasteczka przedstawiły listy, mandat i uniwersał króla, które brały je w obronę przed niezwyczajnymi stacjami. Wobec sprzecznych uniwersałów wydanych obu stronom komisarze odsyłają sprawę do króla z terminem czterech tygodni, a tymczasem miasteczka z własnej chęci dają na żołnierza pewną sumę w złotych polskich.",
+ "osoby": [
+  [
+   "K JE Ms",
+   "",
+   "król, autor listów, mandatu i uniwersału",
+   ""
+  ],
+  [
+   "JE Ms P. woiewody",
+   "",
+   "wojewoda, strona sporu, adresat listów króla",
+   ""
+  ],
+  [
+   "Commissarze JE K. Ms",
+   "",
+   "komisarze królewscy, autorzy pisma",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Człuchów"
+ ],
+ "daty": [
+  "1635-01-16",
+  "1635-02-27",
+  "1635-04-21"
+ ],
+ "uwagi": "Ciąg dalszy pisma ze skanu 10 (karta 9); podpisy i pieczęcie komisarzy są na skanie 12 (karta 12). Końce wierszy lewej strony giną w grzbiecie, stąd wiele [...]. Kwoty przy „summe pewna pieniędzy slotich polskich” nie widać: jeśli była, zasłania ją grzbiet (na krawędzi ślad znaku). Pisarz używa jednego znaku dla „rz” i kilku kształtów „z”; oddano je jako rz i z. Znaki nad „JE” i przy „Ms” (Jego, Jej, Mość) pominięto, skrótów nie rozwinięto. Dopisek z lewego marginesu włączono w miejscu odsyłacza #. Rok 1635 wynika ze skanu 10 i z dopisku „Einquartirung 1635” inną ręką. Wtorek po niedzieli Invocavit przeliczono na 27 lutego 1635 (kalendarz gregoriański); samo „Do[minicam]” jest ucięte. Król i wojewoda są tu bez nazwisk; skan 10 nazywa wojewodę chełmińskim i starostą człuchowskim. „Fridland” to Debrzno, bo pismo zalicza je do starostwa człuchowskiego. Cyfra „2” u góry to dopisek ołówkiem. Prawa strona jest pusta: ołówkiem przekreślona liczba 7 i numer karty, na dole ślady papierowych nakładek pieczęci i przebijające podpisy z odwrotu."
+}
