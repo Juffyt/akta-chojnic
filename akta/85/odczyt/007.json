@@ -1,0 +1,203 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "A(nn)o 1731 Term: S. Jacobi sind die Interessen, Von Seel.",
+    "Jacob Georgischen Testament an genandte Persohnen",
+    "außgetheilet | f | gl",
+    "Denen beÿden H(er)rn Predigern | 4 | –",
+    "beÿd(en) H(er)rn Schul Collegen | 2 | –",
+    "Hospital Armen | 1 | –",
+    "Fr. Anna Sichin | – | 6",
+    "den Dienern | – | 6",
+    "Prielschen | – | 6",
+    "Euphrosina Bromin | – | 3",
+    "Pichnersche | – | 3",
+    "Dieringsche | – | 3",
+    "Nauwerckin | – | 3",
+    "bettel Voigt | – | 3",
+    "Maria Golnickin | – | 1½",
+    "der Dorten so beÿ H(er)rn Goedken | – | 1½",
+    "Fr. Verginin [?] | – | 24",
+    "Summa f | 9 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "4",
+   "tekst": [
+    "A(nn)o 1732 Term: S. Jacobi sind die Interessen, Von Seel.",
+    "Jacob Georgischen Testament an benante Persohnen auß",
+    "getheilet | f. | gl",
+    "Denen beÿden H(er)rn Predigern | 4 | –",
+    "beÿden H(er)rn Schul Collegen | 2 | –",
+    "Hospital Armen | 1 | –",
+    "den Dienern | – | 6",
+    "Ambros Buchholtzin | – | 3",
+    "Pichnersche | – | 3",
+    "Holtzmanschen [?] | – | 3",
+    "Brommin | – | 3",
+    "Dierinsche | – | 3",
+    "Nauwerckin | – | 3",
+    "Groß Manschen | – | 3",
+    "Sichin | – | 6",
+    "bettel Voigt | – | 3",
+    "der Dorten beÿ H(er)rn Goedken | – | 3",
+    "Mstr. Hopn [?] | – | 3",
+    "Alte Kuhirtin | – | 3",
+    "Engel Bartz | – | 3",
+    "Maria Golnickin | – | 3",
+    "Hinauin [?] | – | 3",
+    "An Waÿsen Kinder(n) | – | 6",
+    "Sum̄a f. | 9 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa rachunki z podziału 9 florenów odsetek legatu Jacoba Georgisa w dzień św. Jakuba: po lewej za rok 1731, po prawej za rok 1732. Stałe kwoty dostają kaznodzieje, nauczyciele i szpital, a 2 floreny rozdzielono drobnymi sumami między sługi, ubogie kobiety i sieroty.",
+ "osoby": [
+  [
+   "Jacob Georgischen",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Anna Sichin",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Prielschen",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Euphrosina Bromin",
+   "Euphrosina Bromm",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Dieringsche",
+   "Dirring",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Nauwerckin",
+   "Nowerck",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Maria Golnickin",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "der Dorten",
+   "",
+   "Dorota, obdarowana z legatu, mieszka u pana Goedtkego",
+   "Chojnice"
+  ],
+  [
+   "Goedken",
+   "Goedtke",
+   "u niego mieszka obdarowana Dorota",
+   "Chojnice"
+  ],
+  [
+   "Fr. Verginin [?]",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Ambros Buchholtzin",
+   "Bucholtz",
+   "żona lub wdowa Ambrosa, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Holtzmanschen [?]",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Brommin",
+   "Bromm",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Dierinsche",
+   "Dirring",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Groß Manschen",
+   "Großmann",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Sichin",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Mstr. Hopn [?]",
+   "",
+   "mistrz rzemieślniczy, obdarowany z legatu",
+   "Chojnice"
+  ],
+  [
+   "Alte Kuhirtin",
+   "",
+   "stara pastuszka krów, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Engel Bartz",
+   "Engel Bartz",
+   "osoba obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Hinauin [?]",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1731-07-25",
+  "1732-07-25"
+ ],
+ "uwagi": "Obie sumy się zgadzają (po 9 florenów). „Bettel Voigt” to żebraczy wójt (funkcja). Zapis „Holtzmanschen” jest zamazany. U góry późniejsza numeracja stron: 6 po lewej, 7 po prawej."
+}

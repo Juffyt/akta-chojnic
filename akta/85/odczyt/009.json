@@ -1,0 +1,225 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "A(nn)o 1735. S. Jacobi sind die Interessen Von Seel:",
+    "Jacob Georgis Testament an genandte Persohnen",
+    "ausgetheilet. | f. | gl",
+    "Denen beÿd(en) Herrn Predigern | 4 | –",
+    "beÿd(en) Schul Collegen | 2 | –",
+    "Hospital Armen | 1 | –",
+    "den Dienern Lauff geld | – | 6.",
+    "Kundschen | – | 9",
+    "Ambosch Buchholtzsche | – | 3",
+    "Maria Kranin | – | 3",
+    "Pichnersche | – | 6.",
+    "Hasche | – | 3",
+    "der Dorten beÿ H(er)rn Gödchen | – | 3",
+    "Martin Schlungsche | – | 3",
+    "Tomschen | – | 3",
+    "Maria Golnickin | – | 3",
+    "Anna Sichin | – | 3",
+    "Simon Peter Verlaßene Waiß | – | 3",
+    "bettel Viogt | – | 3",
+    "Jochen Schultz | – | 3",
+    "An die Gaßen Armen | | 6",
+    "Sum̄a | 9 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "6",
+   "tekst": [
+    "Anno 1736 S: Jacobi sind die Jetressen von Seeligen",
+    "Jacob Georgius testament an genant Persohnen ausge",
+    "theilet. | fl | gl",
+    "Denn beÿden H(e)r(rn) Predigern | 4 |",
+    "Denn H(errn) Schul Collegen | 2 |",
+    "Hospital Armen | 1 |",
+    "Kundsche | – | 9",
+    "Ambros Buchholtsche | – | 3",
+    "Pichnersche | – | 3",
+    "Fr Schnaasin | – | 3",
+    "Fr Zertnersche | – | 3.",
+    "Meister Puschman | – | 6",
+    "Orbansche 3 gl Maria Kranin 3 gl | | 6",
+    "Maria Schlunckin 3 gl Dorth: Brinsk [?] 3 gl | | 6",
+    "Denn Dienern lauffgeld ~~3 gl~~ | – | 3",
+    "Maria Gollnikin 3 gl Haasche 3 gl Bettel Vogts [?] 3 gl | – | 9",
+    "An die Gaßen Armen | – | 9",
+    "Sum̄a | 9 |"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa rachunki z podziału 9 florenów odsetek legatu Jacoba Georgisa w dzień św. Jakuba: po lewej za rok 1735, po prawej za rok 1736. Poza stałymi kwotami dla kaznodziejów, nauczycieli i szpitala wymieniono z nazwiska ubogich, którzy dostali od 3 do 9 groszy.",
+ "osoby": [
+  [
+   "Jacob Georgis",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Jacob Georgius",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Kundschen",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Ambosch Buchholtzsche",
+   "Bucholtz",
+   "żona lub wdowa Ambrosa, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Maria Kranin",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Hasche",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "der Dorten",
+   "",
+   "Dorota, obdarowana z legatu, mieszka u pana Goedtkego",
+   "Chojnice"
+  ],
+  [
+   "Gödchen",
+   "Goedtke",
+   "u niego mieszka obdarowana Dorota",
+   "Chojnice"
+  ],
+  [
+   "Martin Schlungsche",
+   "Schlunck",
+   "żona lub wdowa Martina, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Tomschen",
+   "Thom",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Maria Golnickin",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Anna Sichin",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Simon Peter",
+   "Simon Peter Kirbach",
+   "sierota, obdarowany z legatu",
+   "Chojnice"
+  ],
+  [
+   "Jochen Schultz",
+   "Jochen Schultz",
+   "obdarowany z legatu",
+   "Chojnice"
+  ],
+  [
+   "Kundsche",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Ambros Buchholtsche",
+   "Bucholtz",
+   "żona lub wdowa Ambrosa, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Fr Schnaasin",
+   "Schnase",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Fr Zertnersche",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Meister Puschman",
+   "Puschmann",
+   "mistrz rzemieślniczy, obdarowany z legatu",
+   "Chojnice"
+  ],
+  [
+   "Orbansche",
+   "",
+   "żona lub wdowa Orbana, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Maria Schlunckin",
+   "Maria Schlunck",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Dorth: Brinsk [?]",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Maria Gollnikin",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Haasche",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1735-07-25",
+  "1736-07-25"
+ ],
+ "uwagi": "Obie sumy się zgadzają (po 9 florenów). Zapisy „Ambosch”, „Viogt” i „Jetressen” są w rękopisie (zamiast Ambrosch, Voigt, Interessen). Po „Tomschen” jest kleks. U góry późniejsza numeracja stron: 10 po lewej, 11 po prawej."
+}

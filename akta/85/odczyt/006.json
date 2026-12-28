@@ -1,0 +1,182 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "auf 150 f reducirten legato fallende Zinsen vermöge der disposition des",
+    "testatoris folgender gestalt an die Kirche, Schule und Armuth durch die officiose",
+    "gesetzte Herren Executores alle Jahre am Tage S. Jacobi distribuiret und ver-",
+    "theilet werden. Es bekommen nemlich davon die beÿden Evangelische",
+    "Herren Prediger 4 f, die beÿden Herren Collegæ der Evangelischen Stadt-",
+    "Schule 2 f, das Evangelische Hospital zum Heiligen Geist 1 f, und die",
+    "allemahl vorhandene Hauß-Armen die übrigen 2 f. Beÿ welcher Ver-",
+    "ordnung es denn zu ewigen Zeiten sein bewenden haben soll, worüber",
+    "die Executores, alß H(err) Christian Henrich Poltzin und H(err) Stephan Seelig,",
+    "zusamt ihren künfftigen Nachfolgern, steiff und feste zu halten ver-",
+    "bunden werden.",
+    "d(er) H(err) Pastor Joann Valentin Vieweg, alß Usufructuarius des Gartens giebet die provision 9 f.",
+    "Nachgehends A(nn)o 1737 d(en) 9 Maÿ Auf des Ehrb: Vestes [?] Johann Christoff Kleinen",
+    "seiner bude Unter der Kürchen gelegen, zinset Jährlich f: 9",
+    "A(nn)o 1746 T. S. Georgi, dieses Capitahl auf Unsere Stadt Lociret worden",
+    "A(nn)o 1766. d(en) 25ten Martÿ ist dieses Testament von E. E. Raht revi=",
+    "diret richtig befunden und zu Executoribus desselben H(err)",
+    "David Vlhelm Schoening und E. David Engel Provisores der Kirche",
+    "zum heil(ige)n Geist bestättiget worden."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "Distribution des Legati von dem weÿland Ehrengeachteten Jacob Georgis,",
+    "auf Ann. 1730. die S. Jacobi Apostoli.",
+    "An benandte Persone(n) Ausgetheilet. Interesse(n) | f | gl",
+    "Denen beÿden H(er)rn Predigern | 4 | –",
+    "beÿden H(er)rn Schul Collegen | 2 | –",
+    "Hospital | 1 | –",
+    "Anna Weliensche [?] die sehr Kranck am Krapß [?] Liegt | – | 18",
+    "Hopsche | – | 6",
+    "Ullerichsche | – | 3",
+    "die Lame Altflickersche | – | 6",
+    "Euphrosina Brom̄in | – | 3",
+    "Pichnersche | – | 3",
+    "Dieringsche | – | 3",
+    "den Dienern Lauffgeld | – | 6",
+    "Nauwerckin | – | 3",
+    "Waschatin [?] | – | 6",
+    "Böngsche [?] | – | 3",
+    "Sum̄a f | 9 | –",
+    "Wegen geführter Rechnung und richtiger Distribution",
+    "des weÿland Ehrengeachten Jacob Georgis Testament, wer-",
+    "den beÿderseits Titl. Herren Executores, Von E. E. W. Gericht",
+    "auf das verfloßene Ao. 1730. Jahr gebührend quittiret",
+    "Das Waisen Gericht in Conitz."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej koniec zapisu o legacie Jacoba Georgisa: z odsetek od 150 florenów (9 florenów rocznie) w dzień św. Jakuba dostają 4 floreny kaznodzieje, 2 nauczyciele, 1 szpital Św. Ducha i 2 ubodzy domowi; niżej dopiski z lat 1737, 1746 i 1766 o lokacie kapitału i nowych wykonawcach. Po prawej rachunek z podziału 9 florenów za rok 1730 z pokwitowaniem sądu sierocego w Chojnicach.",
+ "osoby": [
+  [
+   "Christian Henrich Poltzin",
+   "Christian Henrich Poltzin",
+   "wykonawca legatu",
+   "Chojnice"
+  ],
+  [
+   "Stephan Seelig",
+   "Stephan Seelig",
+   "wykonawca legatu",
+   "Chojnice"
+  ],
+  [
+   "Joann Valentin Vieweg",
+   "Valentin Viveg",
+   "pastor, użytkownik ogrodu, płaci 9 florenów odsetek",
+   "Chojnice"
+  ],
+  [
+   "Johann Christoff Kleinen",
+   "Joann Christoph Klein",
+   "od 9 V 1737 dłużnik legatu, kapitał zabezpieczony na jego budzie pod kościołem",
+   "Chojnice"
+  ],
+  [
+   "David Vlhelm Schoening",
+   "David Vilhelm Schoening",
+   "prowizor kościoła Św. Ducha, wykonawca legatu od 1766 r.",
+   "Chojnice"
+  ],
+  [
+   "David Engel",
+   "David Engel",
+   "prowizor kościoła Św. Ducha, wykonawca legatu od 1766 r.",
+   "Chojnice"
+  ],
+  [
+   "Jacob Georgis",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Anna Weliensche [?]",
+   "",
+   "obdarowana z legatu, ciężko chora; zapewne Anna Welling",
+   "Chojnice"
+  ],
+  [
+   "Hopsche",
+   "Hop",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Ullerichsche",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "die Lame Altflickersche",
+   "",
+   "obdarowana z legatu, kulawa, żona lub wdowa łatacza butów",
+   "Chojnice"
+  ],
+  [
+   "Euphrosina Brom̄in",
+   "Euphrosina Bromm",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Dieringsche",
+   "Dirring",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Nauwerckin",
+   "Nowerck",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Waschatin [?]",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Böngsche [?]",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1730",
+  "1730-07-25",
+  "1737-05-09",
+  "1746",
+  "1766-03-25"
+ ],
+ "uwagi": "Początek zapisu z lewej strony jest na skanie 5. Suma listy 1730 r. się zgadza (9 florenów). Nazwisko Anny jest przeprawione. U góry późniejsza numeracja stron: 4 po lewej, 5 po prawej."
+}

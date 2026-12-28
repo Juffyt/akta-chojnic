@@ -1,0 +1,182 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "ANNO 1737",
+    "Wegen des großen Sturm Windes ist der",
+    "Zaun umbgeworffen und derselbe Garte",
+    "wüste gelegen und hat keine Zinse getragen",
+    "Anno 1737 im Monath Maÿ ist selbi-",
+    "ger Garten Von Seel: Jacob Georgis Testa-",
+    "ment verkauffet worden an Tit. Herren",
+    "Gödtken vor die Sum̄a 150 fl",
+    "welches Capital dero 150 fl auff des Ehrbahren",
+    "Johann Cristoff Klenen seiner Bude an",
+    "gewiesen ist welches Jährlich mit 6 procento",
+    "verInteressiret wird thut Sum̄a Jährlich",
+    "9 fl",
+    "Nota: das Capital von 150 f habe ich der Stadt baar bezahlet, welche",
+    "es denn dem obgedachten E. [?] Joann Christoph Klein auff Zinsen gegeben,",
+    "wie solches die Acta Consularia von A(nn)o 1737. besagen.",
+    "JGGoedtke mppa."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "Anno 1738 d(en) 9 Maÿ von Ehb: Johan̄ Christoff",
+    "Klenen – sind die Jetressen von 150 fl Capital",
+    "richtig eingekom̄en herürend v: Seel Jacob Georgis testament",
+    "{Unter der Kürche Häcker [?] Bude gelegen}",
+    "an genante Persohnen richtig ausgetheilet worden | | gl.",
+    "Denn beÿden H(errn) Predigern | 4 |",
+    "Denn H(errn) Schul Collegen | 2 |",
+    "Hospital Armen | 1 |",
+    "Kundsche | – | 6",
+    "Ambros Buchholtsche | – | 3",
+    "Pichnersche | – | 4½",
+    "Fr: Schnasin | – | 4½",
+    "Fr: Zertnerin | – | 4½",
+    "Meister Puschmann | – | 4½",
+    "Fr Marrutzkin [?] | – | 4½",
+    "Orbansche 3 gl Maria Schlunckin 3 gl | – | 6",
+    "Dorathe: Brzinckin [?] 3 gl Maria Gollnikin 3 gl | – | 6",
+    "Bettel Voigdsche 3 gl Der jetzige Bettel Voigt 3 gl | – | 6",
+    "Dem Glöckner lauffgeld | – | 6",
+    "An die gaßen armen | – | 4½",
+    "Sum̄a | 9 |"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej zapis z 1737 r.: wichura przewróciła płot, ogród leżał odłogiem i nie dał czynszu, więc w maju sprzedano go Goedtkemu za 150 florenów, a kapitał ulokowano na 6% na budzie Joanna Christopha Kleina; Goedtke dopisał własnoręczną notę, że zapłacił miastu gotówką. Po prawej rachunek z podziału 9 florenów odsetek wpłaconych przez Kleina 9 maja 1738 r.",
+ "osoby": [
+  [
+   "Jacob Georgis",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Gödtken",
+   "Isaac Gottfried Goedtke",
+   "kupił ogród legatu za 150 florenów",
+   "Chojnice"
+  ],
+  [
+   "Johann Cristoff Klenen",
+   "Joann Christoph Klein",
+   "dłużnik legatu, kapitał 150 florenów na jego budzie",
+   "Chojnice"
+  ],
+  [
+   "Joann Christoph Klein",
+   "Joann Christoph Klein",
+   "dłużnik legatu",
+   "Chojnice"
+  ],
+  [
+   "JGGoedtke",
+   "Isaac Gottfried Goedtke",
+   "podpis pod notą o zapłacie 150 florenów",
+   "Chojnice"
+  ],
+  [
+   "Johan̄ Christoff",
+   "Joann Christoph Klein",
+   "wpłacił odsetki 9 V 1738",
+   "Chojnice"
+  ],
+  [
+   "Kundsche",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Ambros Buchholtsche",
+   "Bucholtz",
+   "żona lub wdowa Ambrosa, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Fr: Schnasin",
+   "Schnase",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Fr: Zertnerin",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Meister Puschmann",
+   "Puschmann",
+   "mistrz rzemieślniczy, obdarowany z legatu",
+   "Chojnice"
+  ],
+  [
+   "Fr Marrutzkin [?]",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Orbansche",
+   "",
+   "żona lub wdowa Orbana, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Maria Schlunckin",
+   "Maria Schlunck",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Dorathe: Brzinckin [?]",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Maria Gollnikin",
+   "",
+   "obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Bettel Voigdsche",
+   "",
+   "żona lub wdowa po żebraczym wójcie, obdarowana z legatu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1737",
+  "1737-05",
+  "1738-05-09"
+ ],
+ "uwagi": "Suma listy 1738 r. się zgadza (9 florenów). Dopisek w nawiasach klamrowych stoi w prawym górnym rogu i odnosi się do budy Kleina. Na lewym marginesie po prawej stronie dopisano „fl 9”, na marginesie lewej strony są blade, nieczytelne ślady pisma. Późniejsza numeracja stron: 12 po lewej, 13 po prawej (wpisana w kolumnę florenów)."
+}
