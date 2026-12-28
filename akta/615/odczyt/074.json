@@ -1,0 +1,72 @@
+{
+ "skan": 74,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "136",
+   "tekst": [
+    "REGESTR.",
+    "Tego Jnwentarza quo Folio iest opisany",
+    "[co] | Folio.",
+    "B.",
+    "Folwark. Bucholcki | 18:–",
+    "Folwark Bełzki | 28:–",
+    "Wieś Brzezno | 58:–",
+    "Wieś Bucholc | 62:–",
+    "Wieś Barkienfeld | 75:–",
+    "Wieś Biskupnica | 78:–",
+    "Wieś Borowy Młyn | 96:–",
+    "Barcie St(arost)wa Człuchowskiego | 115:– et. 116. ett.",
+    "C.",
+    "Miasto Człuchow | 33:–",
+    "Miasto Choynice | 37:–",
+    "Wieś Charzykow | 35:–",
+    "D.",
+    "Wieś Damnica | 50:–",
+    "Taxa Drzewa | 126:–",
+    "Tamże y Jura Cancellariæ.",
+    "E.",
+    "Wieś Ekfir | 86:–",
+    "F.",
+    "Miasto Frydlandt | 45:–",
+    "Wieś Firchow | 60:–",
+    "Wieś Ferstnow | 82:–",
+    "H.",
+    "Folwark Hammerski | 26:–",
+    "Wieś Henrychswald | 74:–",
+    "J.",
+    "Jeziora w Starostwie Człuchowskim | 10:–",
+    "Folwark Jzerhamerski | 29:–",
+    "Summariusz Jntraty z Folwarkow | 31:–",
+    "Wieś Janczonki | 59:–",
+    "Przybysz do Jntraty w Przyszłe Lata | 121:–",
+    "K.",
+    "Opisanie Karczem Skarbowych w Mieście Człt(uchowie): | 7:–",
+    "Folwark Kałdowski | 13:–",
+    "Folwark Krystfeldski | 22:–",
+    "verte."
+   ]
+  }
+ ],
+ "streszczenie": "Początek alfabetycznego spisu treści księgi, litery B–K, z czerwonymi inicjałami. Miasto Chojnice zaczyna się na stronie 37. Lewa strona pusta.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Debrzno",
+  "Charzykowy",
+  "Brzeźno",
+  "Biskupnica",
+  "Borowy Młyn",
+  "Ekfir"
+ ],
+ "daty": [],
+ "uwagi": "Numer 136 dopisany później ołówkiem. Przy Charzykowie wygląda na „35”, ale wieś opisano na stronie 55. W tej księdze strona 2n leży na skanie n+5, a od strony 102 na skanie o jeden dalej."
+}

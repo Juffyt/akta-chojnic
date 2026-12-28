@@ -7,7 +7,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 28 grudnia 2026. Liczby bie�
 - **Kuba (`blayer`)** czyta akta z Bydgoszczy (jednostki 32–157) i idzie według [kolejnosc.txt](kolejnosc.txt). Tych jednostek nie zajmujemy ani nie czytamy.
 - **Właściciel repozytorium (`Juffyt`)** szuka nowych źródeł i opracowuje rzeczy spoza Bydgoszczy.
 - Z nowości spoza Bydgoszczy zostały do czytania 2104 (Warszawa) i 9-188 (Szczecin). Są w kolejce dla Kuby po etapie 1. 354-206 i 4203 są gotowe.
-- Starostwo człuchowskie z Warszawy to jednostki 7-264, 7-28, 610, 615 i 39a. Są w kolejce po etapie 4, bo dotyczą głównie okolic miasta. Jednostka 39a jest przeczytana w całości (37 skanów, bez sprawdzenia przez człowieka): kwity na żołd dragonii w Człuchowie, 1764–1768, o samych Chojnicach nic.
+- Starostwo człuchowskie z Warszawy to jednostki 7-264, 7-28, 610, 615 i 39a. Są w kolejce po etapie 4, bo dotyczą głównie okolic miasta. Jednostka 39a jest przeczytana w całości (37 skanów, bez sprawdzenia przez człowieka): kwity na żołd dragonii w Człuchowie, 1764–1768, o samych Chojnicach nic. Jednostka 615, inwentarz z 25 lipca 1753, też jest przeczytana w całości (77 skanów, bez sprawdzenia przez człowieka). Najważniejsze o Chojnicach: spis domów i mieszczan (skany 23–27), rysunek miasta i ustawa miasta (27), spisy mieszkańców Charzyków, Chojniczek i Nowej Cerkwi (32–33), podsumowanie starostwa (67–68). Rozbieżności w rachunkach pisarza są w uwagach.
 
 ## Ostatnio zrobione (28 grudnia 2026)
 

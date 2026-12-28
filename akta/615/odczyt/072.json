@@ -1,0 +1,311 @@
+{
+ "skan": 72,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "132",
+   "tekst": [
+    "Remanenta z Przeszłych Lat za Dyspozycyi",
+    "Gubernatorskiey J(ego)m(oś)ć Pana Kuleszy, podane do odebrania teraznieysze-",
+    "mu J(ego)m(oś)ć Panu Gubernatorowi, tak Pieniężne iako y Zbożowe.",
+    "Ktore starać się będzie iak można od Ludzi odebrać.",
+    "Pieniężne",
+    "Dawnieysze | Złote | Grosze.",
+    "z Człuchowa Krystyan Kreg za pięć Choi zielonych co uciął Sztroffu | 20. |",
+    "z Rychnow Gbur Xięży z morgow Skarbowych Czynszu p(ro) A(nn)o. 174. | 2 | 26⅓",
+    "z Charzykowa Ertman Pryba Czynszu reszty p(ro). A(nn)o 174. | 5. |",
+    "Młynarz Węgrowski za wolne Drwa na Opał p(ro) A(nn)o. 174 | 6. |",
+    "z Krystfeldu Karczmarz Mozolff Arędy Karczemney p(ro) - - - - | 85. | 15.",
+    "z Biskupnicy Andrys Haffman Łącznego y Czynszu reszty y za Mandat",
+    "zta | 10. | 10.",
+    "z tamtąd Ertman Haffman Xięży Gbur za Mandat | 1 | 15.",
+    "z Techowey Karczmy Karczmarz Arędy Karczemney | 80. |",
+    "Borowy Szonwarderski za Zwierzynę | 1. | 4½",
+    "Sołtys Boryszkowski Pogłownego y Kwitow od Hyberny | 3. | 24.",
+    "z Sądow Ziemskich na J(ego)m(oś)ć P(anu). Lipinskim Zł(ote). 21. gr(oszy) 18. | |",
+    "na J(ego)m(oś)ć Panu Ostrowskim Zł(ote). 33. gr(oszy) 18. | |",
+    "na J(ego)m(oś)ć Panu Ostrowskim 2drugi(m) Zł(ote). 11. gr(oszy) 6. | |",
+    "z Osusznicy J(ego)m(oś)ć Pan Głowczewski będąc zazywany w Sprawach",
+    "Starościńskich podczas Sądow Ziemskich y kiedy",
+    "tego tego potrzeba, tedy ieżeli się pilnym",
+    "y posłusznym pokaże w Jnteressach Spraw Sta-",
+    "rościńskich ten Remanent co na nim się został",
+    "mu mu ma bydz nadgrodą; za pracę, ieżeliby",
+    "zaś niedołożył pilne staranie, do Skarbu Remanent",
+    "oddać ma Zł(ote). 106 g(roszy) 21½ | |",
+    "Za wykupionego Gbura Poddanego od Brandenburczykow",
+    "Ktorzy go zabrali starostwo składać y oddać ma | 120 |",
+    "Toż Starostwo ma wrocić do Skarbu przez J(ego)m(oś)ć Pana Eysymątta",
+    "z Kassy pożyczone Miesięczne Zł(ote) 80: 15. | |",
+    "z Ktorych Miesięcznych Tenże P(an) Eysymątt pozwolił",
+    "Pisarzowi przeszłemu Zychlinskiemu brać za-",
+    "służoney Puł roczney Pensyi Zł(ote). 30.",
+    "Za Rok 1750.",
+    "z Człuchowa Kapral Szmet za 4 Korce Owsa | 2. | 12.",
+    "z tamtąd Mieszczanin Domko za 6. Kor(cy) Jęczmienia | 6. |",
+    "z Kramska Borowy Domko Łącznego | | 12.",
+    "z Charzykowa Ertman Pryba Czynszu | 5. |",
+    "Młynarz Limcowski za Drwa lezące na Opał | 4. |",
+    "z Pulwermylu Zagrodnik Szytk [?] morgowego | | 27."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "133",
+   "tekst": [
+    "Dalsze Remanenta Pieniężne za Rok 1750. | Zł(ote). | Gr(osze)",
+    "z Luboni Michał Kiełbasa reszty Czynszu | 10. | 12.",
+    "ze Brdy Jan Słomski y Zbrowski y Zbrowski za Mandat | 3. |",
+    "Tenże Słomski y Neryng za Mandat | 3. |",
+    "z Smołdziny Woyciech Ryndwelski za Dwa Mandaty | 4. | 15.",
+    "J(ego)m(oś)ć X(iąd)z. Proboszcz Człt(uchowski). z Morg(ow): Skarbowych co w Rychnowach używa | 4. | 24.",
+    "z Prycenwałdu Arędarz Zapłacić powinien co sobie z arędy wytrącił | 15. | 25⅓",
+    "Sołtys Boryszkowski Czynszu y Pogłownego | 15. | 6.",
+    "Wieś Borowy Młyn reszty Czynszu | 25. | 23½",
+    "z Koczali Anna Szwircowna reszty za Okup z Poddaństwa | 12 |",
+    "Za Rok 1751.",
+    "z Człuchowa Sztregowa Łącznego | | 13.",
+    "z Karczmy Zamkowey Arędarz przeszły Domko Arędy | 27. | 15.",
+    "z Kramska Domko Łącznego | | 12.",
+    "J(ego)m(oś)ć X(iądz). Proboszcz Człt(uchowski). z Morgow w Rychnowach | 4. | 24.",
+    "z Małey Choyniczki Ertman Pryba reszty Czynszu | 5. |",
+    "Wieś Borowy Młyn Groszowe od Pogłownego | 1. | 29⅔",
+    "Pustkowie Lubonia Pokowego | 9. |",
+    "Tamże Michał Kiełbasa reszty Czynszu | 11. | 12¼",
+    "Mirosław Kiełbasa Czynsz | 20. | 21¼",
+    "Sołtys Borzyszkowski Hiberny Czynsz y Pogłowne | 25. | 15.",
+    "Karczma Zychska reszty Hiberny | 7. |",
+    "z Prycenwałdu Arędarz co sobie z Arędy był wytrącił | 15. | 25⅓",
+    "z Landeka Judasz Abraam Szucgieltu | 6. |",
+    "Wieś Borowy Młyn reszty Czynszu | 25. | 23½",
+    "z Kramska Hanc Korzanka Łącznego | 1. | 6⅔",
+    "Za Rok 1752. po S(więty) Jan.",
+    "Pustkowie Lubonia Pogłownego Raty Marcowey | 14 | 17.",
+    "z Lustingshofu Trabantowie Pogłownego Raty Marcowey | 2. | 15.",
+    "Sołtys Borzyszkowski Pogłownego Raty Marcowey | 3 | 15.",
+    "Karczma Zychska Pogłownego Raty Marcowey | 2. | 5.",
+    "Pustkowie Klon Pogłownego Raty Marcowey | 2. |",
+    "z Strzeczony Karczmarz Szenrok Arędy Karczemney 2. Raty | 75. |",
+    "z Smołdziny Woyciech Ryndwelski za Mandatt | 1. | 15.",
+    "z Nierostawia Pustkowia Marcin Szypryt za Mandat | 3. |",
+    "z Landeka Judasz Abraham Szucgieltu | 6. |",
+    "z Człuchowa Domko Karczmarz Arędy | 36. |",
+    "Summa | 768. | 18⅓",
+    "Zasiew w Folwarku Rychnowskim Ktory rozdany całey wsi",
+    "powinna Wieś zapłacić in A(nn)o 1754. Jako to Zyta Kor(cy) 109 à f(lorenow) 2 g(roszy) 6. | 239 | 24",
+    "Jęczmienia Kor(cy) 12 à f(loren) 1 g(roszy) 6. | 14 | 12",
+    "Owsa Kor(cy). 40. à f(loren) 1 | 40. |",
+    "Grochu Kor(cy). 8. à f(lorenow) 2. g(roszy) 6. | 17. | 18.",
+    "Summa Efficitt | 1080. | 12⅓",
+    "Jn parata Pecunia z Remanentowych Pieniędzy zostawił w Kassie",
+    "J(ego)m(oś)ć Pan Kulesza, z Czego J(ego)m(oś)ć Pan Gubernator ma dać Calculum | 2539 | 12½",
+    "Summa Summar(um). | 3619 | 24⅚"
+   ]
+  }
+ ],
+ "streszczenie": "Zaległości z lat przed 1753 rokiem, z czasów gubernatora Kuleszy, przekazane do ściągnięcia nowemu gubernatorowi. Imienny spis dłużników z całego starostwa, wśród nich Ertman Pryba z Charzyków. Jest też 120 zł za gbura wykupionego od Brandenburczyków, którzy go porwali. W kasie zostało 2539 zł, razem z długami 3619 zł 24⅚ gr.",
+ "osoby": [
+  [
+   "Kuleszy",
+   "Kulesza, pan",
+   "poprzedni gubernator starostwa",
+   "Człuchów"
+  ],
+  [
+   "Krystyan Kreg",
+   "Krystian Kreg",
+   "ukarany za wycięcie pięciu sosen",
+   "Człuchów"
+  ],
+  [
+   "Ertman Pryba",
+   "Ertman Pryba",
+   "dłużnik czynszu",
+   "Charzykowy"
+  ],
+  [
+   "Karczmarz Mozolff",
+   "Mozolff",
+   "karczmarz",
+   "Krystfeld"
+  ],
+  [
+   "Andrys Haffman",
+   "Andrzej Haffman",
+   "gospodarz",
+   "Biskupnica"
+  ],
+  [
+   "Ertman Haffman",
+   "Ertman Haffman",
+   "gbur księży",
+   "Biskupnica"
+  ],
+  [
+   "Lipinskim",
+   "Lipiński, pan",
+   "dłużnik z sądów ziemskich",
+   ""
+  ],
+  [
+   "Ostrowskim",
+   "Ostrowski, pan",
+   "dłużnik z sądów ziemskich",
+   ""
+  ],
+  [
+   "Głowczewski",
+   "Główczewski, pan",
+   "używany w sprawach sądowych starostwa",
+   "Osusznica"
+  ],
+  [
+   "Eysymątt",
+   "Eysymont, pan",
+   "komisarz",
+   "Człuchów"
+  ],
+  [
+   "Zychlinskiemu",
+   "Żychliński",
+   "poprzedni pisarz",
+   "Człuchów"
+  ],
+  [
+   "Kapral Szmet",
+   "Szmet",
+   "kapral",
+   "Człuchów"
+  ],
+  [
+   "Mieszczanin Domko",
+   "Domko",
+   "mieszczanin, karczmarz",
+   "Człuchów"
+  ],
+  [
+   "Borowy Domko",
+   "Domko",
+   "borowy",
+   "Kramsk"
+  ],
+  [
+   "Zagrodnik Szytk",
+   "Szytk",
+   "zagrodnik",
+   "Pulwermyl"
+  ],
+  [
+   "Michał Kiełbasa",
+   "Michał Kiełbasa",
+   "gospodarz",
+   "Luboń"
+  ],
+  [
+   "Mirosław Kiełbasa",
+   "Mirosław Kiełbasa",
+   "gospodarz",
+   "Luboń"
+  ],
+  [
+   "Jan Słomski",
+   "Jan Słomski",
+   "gospodarz",
+   "Brda"
+  ],
+  [
+   "Zbrowski",
+   "Zbrowski",
+   "gospodarz",
+   "Brda"
+  ],
+  [
+   "Neryng",
+   "Neryng",
+   "gospodarz",
+   "Brda"
+  ],
+  [
+   "Woyciech Ryndwelski",
+   "Wojciech Ryndwelski",
+   "gospodarz",
+   "Smołdzin"
+  ],
+  [
+   "Anna Szwircowna",
+   "Anna Szwirc",
+   "wykupiona z poddaństwa",
+   "Koczała"
+  ],
+  [
+   "Sztregowa",
+   "Sztreg, wdowa",
+   "mieszczanka",
+   "Człuchów"
+  ],
+  [
+   "Judasz Abraam",
+   "Juda Abraham",
+   "Żyd, płatnik szucgieltu",
+   "Lędyczek"
+  ],
+  [
+   "Hanc Korzanka",
+   "Hans Korzank",
+   "gospodarz",
+   "Kramsk"
+  ],
+  [
+   "Trabantowie",
+   "Hans i Krystian Trabant",
+   "gospodarze",
+   "Lustingshof"
+  ],
+  [
+   "Karczmarz Szenrok",
+   "Szenrok",
+   "karczmarz",
+   "Strzeczona"
+  ],
+  [
+   "Marcin Szypryt",
+   "Marcin Szypryt",
+   "gospodarz",
+   "Nierostaw"
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Rychnowy",
+  "Charzykowy",
+  "Chojniczki",
+  "Krystfeld",
+  "Biskupnica",
+  "Borzyszkowy",
+  "Osusznica",
+  "Luboń",
+  "Brda",
+  "Smołdzin",
+  "Borowy Młyn",
+  "Koczała",
+  "Żychce",
+  "Lędyczek",
+  "Kłoń",
+  "Strzeczona",
+  "Nierostaw"
+ ],
+ "daty": [
+  "1750",
+  "1751",
+  "1752",
+  "1754"
+ ],
+ "uwagi": "Przy trzech najstarszych długach pisarz nie dokończył daty rocznej („A° 174.”). Z wierszy wychodzi 758 zł 6⅓ gr, pisarz podał 768 zł 18⅓ gr – o 10 zł 12 gr więcej; tyle właśnie wynosi dług Michała Kiełbasy z 1750 r., może policzony dwa razy. Następne sumy są zgodne. Na s. 133 słowa „Domko Arędy” i „reszty Czynszu” przy Ertmanie Prybie (1751) przecina kreska – nie wiadomo, czy to skreślenie. Osobne zapiski w środku strony (21 zł 18 gr, 33 zł 18 gr, 11 zł 6 gr, 106 zł 21½ gr, 80 zł 15 gr) nie wchodzą do sumy."
+}
