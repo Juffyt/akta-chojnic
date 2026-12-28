@@ -1,0 +1,55 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "94",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "95",
+   "tekst": [
+    "Nachdem in der erschröcklichen Feüersbrunst, welche der erzörnete",
+    "Gott anno 1742. d(en). 15. April in der Nacht gegen den Sonntag Jubilate",
+    "über diese sündige Stadt Conitz verhänget, das ordentliche Buch, wo-",
+    "rinn der weÿland Tugendbelobten Frau, Anna Landmesserin gott-",
+    "seeliges Gestiffte von zweÿhundert Gulden preüssisch zur Unter-",
+    "haltung so wohl derer Evangelischen Herren Prediger und Schul-",
+    "collegen, alß auch Hospital- und anderer Hauß-Armen Aug-",
+    "spurgischer Confession zugethan, verzeichnet gewesen, leÿder! –",
+    "verlohren gegangen: alß hat Ein Edler Wohlweiser Raht zu",
+    "fernerer Beobachtung der letzten Willens-Meinung der in",
+    "Gott ruhenden Stiffterin, gegenwärtiges Buch verfertigen laßen,",
+    "damit die Zinsen zu gewöhnlicher Zeit von dem Schuldener durch",
+    "die Executores legati eingefordert, am Tage S. Annæ unter be-",
+    "meldete Personen vertheilet, und richtig angeschrieben wer-",
+    "den möchten.",
+    "Das"
+   ]
+  }
+ ],
+ "streszczenie": "Wstęp do księgi legatu Anny Landmesser. Dawna księga tej fundacji zaginęła w pożarze Chojnic w nocy 15 kwietnia 1742 r. Fundatorka zapisała 200 guldenów pruskich na ewangelickich kaznodziejów i nauczycieli szkolnych oraz na ubogich szpitalnych i domowych wyznania augsburskiego. Rada miasta kazała założyć nową księgę, żeby wykonawcy ściągali odsetki od dłużnika, rozdzielali je w dniu św. Anny i zapisywali.",
+ "osoby": [
+  [
+   "Anna Landmesserin",
+   "Anna Landmesser",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1742-04-15"
+ ],
+ "uwagi": "Tu zaczyna się osobny legat, inny niż legat Schmidt z poprzednich skanów. Lewa strona (karta 94) jest pusta, a między skanami 28 i 29 numeracja kart przeskakuje z 49 na 94. „Landmesserin” może być nazwiskiem albo określeniem żony mierniczego (Landmesser); przyjęto nazwisko. Dzień św. Anny to 26 lipca. „Das” na dole strony to kustosz, czyli pierwsze słowo następnej strony."
+}

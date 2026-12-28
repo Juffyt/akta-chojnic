@@ -1,0 +1,116 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "44",
+   "tekst": [
+    "Pro. 1796.",
+    "Wurden von dem Schmidtschen Legat",
+    "von 100. fl. Capital die Zinßen mit 6. fl.",
+    "der Bestim̄ung gemäs folgendermaßen",
+    "ausgegeben, als,",
+    "An die Herrn Prediger. | 3. fl | –",
+    "„ „ „ Schul Lehrer | 1. „ | 15.",
+    "„ „ Hospital Armen | – | 15.",
+    "„ „ Armen Casse | – | 24.",
+    "„ den Glöckner Michaelis | – | 6",
+    "Thut. | 6. fl | –",
+    "Richtig erhalten d. 23t Januar 1797.",
+    "Orthmann.",
+    "Mützell.",
+    "Lorek.",
+    "Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "45",
+   "tekst": [
+    "Pro. 1797.",
+    "Wurden von dem Schmidtschen Legat von",
+    "100. fl. Capital die Zinßen mit 6. fl. nach„",
+    "stehend ausgezahlt, als„",
+    "An die Herrn Prediger | 3. fl. |",
+    "„ „ Schullehrer | 1 „ | 15. gl",
+    "„ „ Hospital Armen | – | 15.",
+    "„ „ Armen Casse | – | 24",
+    "„ den Michaelis | – | 6",
+    "Thut. | 6. fl. | –",
+    "Unser Antheil richtig erhalten zu haben,",
+    "bescheinigen wir quittirend. d. 9t Novbr 1797.",
+    "Orthmann",
+    "Mützell.",
+    "Lorek",
+    "6 ggl aus obig(en) Legat ad rat: erhalten zu hab(en) quittire d 11t(en) Nov. 97 Rostkovius",
+    "Pro 1798, mit 1 fl 15 gl",
+    "Richtig erhalten d 18t(en) Octbr 1798",
+    "Lorek.",
+    "Rostkovius",
+    "Pro 1798",
+    "Habe ich von den Zinsen obigen Legats",
+    "für mich erhalten 1 fl 15 gl. worüber quittire",
+    "d. 19t October 1798 Orthmann.",
+    "1 fl 15 gl richtig erhalten d 19 October. 1798. Mützell"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu Schmidt za lata 1796 i 1797, po 6 florenów od kapitału 100 florenów. Za każdy rok kaznodzieje dostali razem 3 floreny, nauczyciele szkolni 1 floren 15 groszy, ubodzy szpitalni 15 groszy, kasa ubogich 24 grosze, a dzwonnik Michaelis 6 groszy. Odbiór pokwitowali Orthmann, Mützell, Lorek i Rostkovius 23 stycznia 1797 r. oraz 9 i 11 listopada 1797 r. Na dole prawej strony są ich pokwitowania za rok 1798, z 18 i 19 października.",
+ "osoby": [
+  [
+   "Schmidtschen",
+   "Catharina Schmidt",
+   "fundatorka legatu",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Mützell",
+   "Mützell",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "nauczyciel szkolny (rektor), kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "nauczyciel szkolny (konrektor), kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik, odbiorca części odsetek",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1796",
+  "1797-01-23",
+  "1797",
+  "1797-11-09",
+  "1797-11-11",
+  "1798",
+  "1798-10-18",
+  "1798-10-19"
+ ],
+ "uwagi": "Sumy obu tabel się zgadzają (6 florenów). Pierwsza cyfra kwoty „100” na prawej stronie jest poprawiana. Wiersz z pokwitowaniem Rostkoviusa z 11 listopada 1797 r. jest dopisany blado między podpisami, a koniec nazwiska wchodzi w brzeg karty. Kropki prowadzące do kwot pominięto. „ggl” to dobre grosze (Gutegroschen): 6 ggl = 22½ zwykłego grosza, czyli połowa sumy 1 fl 15 gl należnej obu nauczycielom razem."
+}

@@ -1,0 +1,166 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "96",
+   "tekst": [
+    "Das Capital von 200 f stehet a 6 f per cento auf des E. Joann",
+    "Friederich Felsch Wohnhause am Marckte verschrieben. Vid.",
+    "Acta Consularia, so sich von a. 1716. anheben, pag. 144.",
+    "Curatores) HEr: Johann George Everbek",
+    "H: Splittgarb",
+    "A(nn)o 1766 d(en) 25t(en) Martÿ ist dieses Testament von E. E. Raht",
+    "revidiret und richtig befunden auch die Executores desselben",
+    "S. T. H(err) Johann George Ewerbeck Consul und H(err) Christoph Splittgarbe",
+    "Scabinus bestättiget worden.",
+    "A(nn)o 1770 d(en) 13. Martÿ sind zu Executoribus dieses Testamenti",
+    "Tit: Herr Johann Laurentius Goede RahtsV(er)W(an)dter und Herr",
+    "Johann George Lesse GerichtsV(er)W(an)dter von E. WE. Raht",
+    "gesetzet worden."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "97",
+   "tekst": [
+    "A(nn)o 1747. d. 29. Jul.",
+    "Sind die Zinsen gegenüberstehenden Capitals f 200.",
+    "für a(nn)o 1742. 43. 44. also für 3. Jahr folgender",
+    "maaßen vertheilet worden",
+    "Denen H(erren) Predigern | f 18 | –",
+    "H(erren) Rector & Conrect. | 9 | –",
+    "Fr. Wilckin | 3 | –",
+    "Schnaasin | 1 | 15",
+    "Den Hospittals Leüt(en) | 1 | 18",
+    "Fr. Görckin | \" | 15",
+    "Schuman̄in | \" | 15",
+    "Banckin | \" | 15",
+    "Wygandtin | \" | 15",
+    "Jgfr Brum̄in | \" | 15",
+    "Kirch(en) Knecht | \" | 6",
+    "Dem Man̄ in Thor | \" | 6",
+    "f. 36.",
+    "JGEwerbeck",
+    "C: Splittgarbe."
+   ]
+  }
+ ],
+ "streszczenie": "Zapis o kapitale 200 florenów z legatu Anny Landmesser, zabezpieczonym na 6% na domu Joanna Friedericha Felscha przy rynku. Kuratorami byli Johann George Ewerbeck i Splittgarb. Rada potwierdziła wykonawców testamentu 25 marca 1766 r., a 13 marca 1770 r. wyznaczyła nowych: Johanna Laurentiusa Goede i Johanna George'a Lesse. Prawa strona to podział 36 florenów odsetek za lata 1742–1744, dokonany 29 lipca 1747 r. między kaznodziejów, rektora i konrektora, ludzi ze szpitala, kilka kobiet, sługę kościelnego i człowieka przy bramie.",
+ "osoby": [
+  [
+   "Joann\nFriederich Felsch",
+   "Joann Friderich Felsch",
+   "właściciel domu przy rynku, na którym zabezpieczono kapitał",
+   "Chojnice"
+  ],
+  [
+   "Johann George Everbek",
+   "Joann George Ewerbeck",
+   "kurator legatu",
+   "Chojnice"
+  ],
+  [
+   "Splittgarb",
+   "Christoph Splitgarbe",
+   "kurator legatu",
+   "Chojnice"
+  ],
+  [
+   "Johann George Ewerbeck",
+   "Joann George Ewerbeck",
+   "burmistrz (consul), wykonawca testamentu",
+   "Chojnice"
+  ],
+  [
+   "Christoph Splittgarbe",
+   "Christoph Splitgarbe",
+   "ławnik (scabinus), wykonawca testamentu",
+   "Chojnice"
+  ],
+  [
+   "Johann Laurentius Goede",
+   "Joann Laurentius Goede",
+   "rajca, wykonawca testamentu od 1770 r.",
+   "Chojnice"
+  ],
+  [
+   "Johann George Lesse",
+   "Joann George Lesse",
+   "ławnik sądowy, wykonawca testamentu od 1770 r.",
+   "Chojnice"
+  ],
+  [
+   "Wilckin",
+   "",
+   "obdarowana z odsetek legatu",
+   ""
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "obdarowana z odsetek legatu",
+   ""
+  ],
+  [
+   "Görckin",
+   "Görck",
+   "obdarowana z odsetek legatu",
+   ""
+  ],
+  [
+   "Schuman̄in",
+   "Schuman",
+   "obdarowana z odsetek legatu",
+   ""
+  ],
+  [
+   "Banckin",
+   "Banck",
+   "obdarowana z odsetek legatu",
+   ""
+  ],
+  [
+   "Wygandtin",
+   "Wiegandt",
+   "obdarowana z odsetek legatu",
+   ""
+  ],
+  [
+   "Brum̄in",
+   "Bromm",
+   "panna, obdarowana z odsetek legatu",
+   ""
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "podpisany pod podziałem odsetek",
+   "Chojnice"
+  ],
+  [
+   "C: Splittgarbe",
+   "Christoph Splitgarbe",
+   "podpisany pod podziałem odsetek",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1716",
+  "1742",
+  "1743",
+  "1744",
+  "1747-07-29",
+  "1766-03-25",
+  "1770-03-13"
+ ],
+ "uwagi": "Suma się zgadza: pozycje dają dokładnie 36 florenów, czyli 3 lata po 12 florenów. Nazwa legatu nie pada na tym skanie; wynika ze skanu 29. Przed nazwiskiem Splittgarb zostawiono puste miejsce na imię. Cyfra „3” w „3. Jahr” i „18” groszy dla szpitala są poprawiane. Data 1716 to rok, od którego zaczyna się cytowana księga burmistrzowska (Acta Consularia). Nazwiska kobiet mają końcówkę żeńską -in; ich formy ujednolicone są przypuszczalne, najmniej pewna jest Brum̄in. Kreski prowadzące do kwot pominięto."
+}

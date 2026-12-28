@@ -1,0 +1,71 @@
+{
+ "skan": 28,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "48",
+   "tekst": [
+    "Pro. 1800.",
+    "1 fl 15 gl. richtig erhalten zu haben bescheiniget",
+    "quittirend d. 21t Aug(ust). 1800",
+    "Orthmann.",
+    "1 fl 15 gl habe ich richtig erhalten Mützell. d 21 Aug. 1800",
+    "6 ggl habe ich richtig erhalt(en) d 24t(en) xbr 1800",
+    "Loreck",
+    "6 ggl habe erhalten d 24t(en) xbr 800. Rostkovius",
+    "~~6[?] [...]~~",
+    "6 ggl erhalten d 23t(en) xbr 1801. Rostkovius } Pro.",
+    "6 ggl richtig empfang(en) d 24 xbr 1801. Loreck. } 1801."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "49",
+   "tekst": []
+  }
+ ],
+ "streszczenie": "Pokwitowania odbioru odsetek z legatu Schmidt za lata 1800 i 1801. Kaznodzieje Orthmann i Mützell odebrali 21 sierpnia 1800 r. po 1 florenie 15 groszy. Nauczyciele Lorek i Rostkovius odebrali po 6 dobrych groszy 24 grudnia 1800 r., a za rok 1801 ponownie 23 i 24 grudnia. Prawa strona jest pusta.",
+ "osoby": [
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Mützell",
+   "Mützell",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Loreck",
+   "Lorek",
+   "nauczyciel szkolny (rektor), kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "nauczyciel szkolny (konrektor), kwituje odbiór",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1800",
+  "1800-08-21",
+  "1800-12-24",
+  "1801",
+  "1801-12-23",
+  "1801-12-24"
+ ],
+ "uwagi": "Prawa strona (karta 49) jest pusta. Nazwa legatu nie pada na tym skanie; wynika z poprzednich stron. Przed kwitem z 23 grudnia 1801 r. jest starty i rozmazany początek wiersza, zapewne „6 ggl erhalten”. Klamra z dopiskiem „Pro. 1801.” obejmuje dwa ostatnie kwity. W dacie Mützella litera „d” i dzień są poprawiane. „800” to skrót roku 1800, „xbr” to grudzień. „ggl” to dobre grosze (Gutegroschen): 6 ggl = 22½ zwykłego grosza, czyli połowa sumy 1 fl 15 gl należnej obu nauczycielom razem."
+}
