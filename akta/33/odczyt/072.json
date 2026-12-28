@@ -1,0 +1,168 @@
+{
+ "skan": 72,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "137",
+   "tekst": [
+    "{Peter Zyrotte}",
+    "Item Weyssentlich ist es eynnen Weyssen Rot der Stadt",
+    "konicz . das erschine(n) seynn der frome peter zyrotte",
+    "lorencz schluckennpusch [?] {lorencz bernert} von eynnem teyl , von dem",
+    "anderenn Paul zirotte , aldo der obgenante peter zirotte",
+    "gedanncket hot {mit sampt den andern obgemelten} Paulo seynne(m) sonn , mit handt vnnd",
+    "munde gedancket gutter bezalunge von wegen des gartens",
+    "von ym gekaufft gelegenn zwyschen den hochen hoffen [?]",
+    "vnd eynnes gelegenn zu dunckers [?] hagenn . glaubende [?]",
+    "weyter vor sich vnnd alle seynne nochkomlichenn vor",
+    "allen anspruch vnnd weyter manunge Actum",
+    "1 5 3 3",
+    "{Paul Spilma(n) . Hans lallo}",
+    "Item Weyssentlich ist Eynne(m) Ersame(n) Rothe kegenwer",
+    "tigk vnnd kunfftigk ko(nigliche)r Stadt Conicz das der Er",
+    "same hans lallo von paul Spilma(n) gekaufft hot",
+    "eynne hube mit sampt eynner scheune vnnd",
+    "hoffe vor xij m(a)rc ierlich zu gebenn vj m(a)rc {auf Joannis}",
+    "hot ~~[...]~~ weyter aus gutten wyllenn zu gelossenn",
+    "vnnd vorgunnet paul spilman , dem Ersame(n)",
+    "hans lallo zu gebrauchenn denn flegk so fer",
+    "~~[...]~~ dy scheune begriffenn hot so lannge dy",
+    "scheune wereth vnnd stehet Actum 153[?]",
+    "am ij Sontage noch pasce"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "138",
+   "tekst": [
+    "Item Weyssentlich ist es eynne(m) Ersame(n) Weyssenn",
+    "Roth ko(nigliche)r Stadt Conicz das der frome Caspar",
+    "Sabynn gekaufft hot ey(n) haus mit aller zubehornu(n)ge",
+    "zu der zeyt nagelfeste gefundenn , von hans kop .",
+    "gelegenn zwysschenn Andres zygeler vnnd michel",
+    "hasse vor hundert m(a)rc ym auch genugsam",
+    "zalunge gethonn alzo das ym gemelter hans",
+    "kop : gedanckt . hot vnnd vor alle anspruche",
+    "vorsprochenn vnnd vorsichert hot vor eynnem",
+    "ersame(n) Roth ko(nigliche)r Stadt Conicz geschenn am",
+    "tage Petri vnnd Pauli . 1 . 5 . 3 . 3 .",
+    "{Caspar Sabynn Hans kopp}",
+    "Item Weyssenntlich ist es eynnem Ersame(n) Roth ko(nigliche)r Stadt",
+    "Conicz das der Ersame Tomas Gerke vnnd Greger",
+    "nicze von dem Ersame(n) Hans {lallo} gekaufft vnnd genug",
+    "sam gezalet habenn eynnen gartenn gelegenn , zwysch(en)",
+    "dem aldenn Judas vnnd Adam , alzo das der Ersame",
+    "Hans lallo gedanckt hot gemeltenn Tomas Gerke",
+    "vnnd Greger Nicze gutter genugsamer bezalunge",
+    "sy auch queit vnnd frey gesagt hot aller zynnse",
+    "auch vorsprochenn vor alle anspruche vnnd noch",
+    "manunge Actum Sontages visitacionis 1 5 3 3",
+    "{Tomas Girke Hans lallo Greger Nicze}"
+   ]
+  }
+ ],
+ "streszczenie": "Cztery wpisy o kupnie i zapłacie z 1533 r. Peter Zyrotte dziękuje swojemu synowi Paulowi za zapłatę za ogród; Hans Lallo kupuje od Paula Spilmana hubę ze stodołą i podwórzem za 12 marek; Caspar Sabynn kupuje od Hansa Koppa dom za 100 marek; Tomas Gerke i Greger Nicze kupują od Hansa Lallo ogród.",
+ "osoby": [
+  [
+   "peter zyrotte",
+   "Peter Zcirotte",
+   "sprzedający ogród, ojciec Paula",
+   ""
+  ],
+  [
+   "lorencz schluckennpusch [?]",
+   "",
+   "występuje przed radą po stronie Petera Zyrotte",
+   ""
+  ],
+  [
+   "lorencz bernert",
+   "Lorentz Bernert",
+   "występuje przed radą po stronie Petera Zyrotte (dopisany nad wierszem)",
+   ""
+  ],
+  [
+   "Paul zirotte",
+   "Pawel Zcirotte",
+   "kupujący ogród, syn Petera",
+   ""
+  ],
+  [
+   "hans lallo",
+   "Hans Lallo",
+   "kupujący hubę ze stodołą; potem sprzedający ogród",
+   ""
+  ],
+  [
+   "paul spilman",
+   "Pawel Spilman",
+   "sprzedający hubę",
+   ""
+  ],
+  [
+   "Caspar Sabynn",
+   "Caspar Sabynn",
+   "kupujący dom",
+   ""
+  ],
+  [
+   "Hans kopp",
+   "Hans Kopp",
+   "sprzedający dom",
+   ""
+  ],
+  [
+   "Andres zygeler",
+   "Andres Zygeler",
+   "sąsiad domu",
+   ""
+  ],
+  [
+   "michel",
+   "Michel Hasse",
+   "sąsiad domu (nazwisko w następnym wierszu)",
+   ""
+  ],
+  [
+   "Tomas Gerke",
+   "Thomas Gerke",
+   "kupujący ogród",
+   ""
+  ],
+  [
+   "Greger Nicze",
+   "Greger Nicze",
+   "kupujący ogród",
+   ""
+  ],
+  [
+   "aldenn Judas",
+   "Judas",
+   "sąsiad ogrodu („stary Judas”)",
+   ""
+  ],
+  [
+   "Adam",
+   "",
+   "sąsiad ogrodu (znany tylko z jednego imienia lub nazwiska)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1533",
+  "1533-04-27",
+  "1533-06-29",
+  "1533"
+ ],
+ "uwagi": "Karta 137 ma ołówkiem numer 136, karta 138 numer 137. Nagłówki z nazwiskami stoją nad wpisem albo (Caspar Sabynn, Tomas Girke) pod wpisem. Ostatnia cyfra roku drugiego wpisu przy krawędzi karty jest ledwie widoczna; z sąsiednich wpisów wynika 1533, wtedy druga niedziela po Wielkanocy (13 IV) to 27 IV 1533, data jest więc prawdopodobna, nie pewna. Świętych Piotra i Pawła = 29 VI 1533. „Sontages visitacionis” jest niejasne: Nawiedzenie (2 VII) wypadło w 1533 r. w środę, dlatego podano tylko rok. To samo nazwisko pisarz zapisał raz Gerke, raz Girke, a także zyrotte, zirotte i Zyrotte; formę Zcirotte przyjęto za wcześniejszymi skanami. „hochen hoffen” i „dunckers” to niepewne odczyty miejsc przy ogrodzie. Dwa krótkie skreślenia we wpisie o hubie są nieczytelne."
+}

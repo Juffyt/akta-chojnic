@@ -1,0 +1,109 @@
+{
+ "skan": 75,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "143",
+   "tekst": [
+    "Item es ist Weyssenntlich Eynne(m) Ersame(n) Rothe das peter klatte",
+    "~~vo~~ auff seyn haus genomen hot xxiiij m(a)rc ierlich zu vor",
+    "zynnsenn mit ij m(a)rc dt 1 . 5 . 3 . 4 .",
+    "{Mac(z) Hubener}",
+    "It(em) macz hubener hoth iiij m(a)rc auff Sein hausz",
+    "genom(m)en zu vor zynszen jor jerlich myth viij sc(ot)",
+    "auff martini termin . welch hausz gelegen ysth auff",
+    "der neyen Stadt hinder Jorgen [?] mytthenn [?] neben tewes",
+    "hubener Actu(m) desz Sontage(s) post natiuitate(m) marie",
+    "Anno 1537 d(edi)t viij sc(ot) ip(s)o anno"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "144",
+   "tekst": [
+    "{# Cristof reynkes}",
+    "{des raths Scheune .}",
+    "Item Weyssenntlich ist es eynne(m) Weyssenn Roth das # dy",
+    "scheune mit dem hoffe gelegenn vor der vorstadt zwysschen",
+    "mertenn donner vnnd Mathias schonfelt vorkaufft hot",
+    "der Stadt {vor : 26 : m(a)rc} auch entphange(n) genugsamer vnnd volle",
+    "beczalunge am yrstenn Sontage noch Osternn",
+    "ym ior 1 5 3 : 3 . doruber auch eynem ersame(n)",
+    "rodt gedanckt hot redlicher beczalunge",
+    "{~~Bartholomeus Jusze [?]~~}",
+    "Item ey(n) Erszamer Roth hot gekaufft von Barthel Juse xiiij m(a)rc",
+    "vor Dy szal ierlich gebenn ~~[...]~~ vij m(a)rc auff den grossenn",
+    "dornnstagk 1 5 3 3",
+    "Anno 1534 dt vij m(a)rc Dedit vij m(a)rc Anno",
+    "1535"
+   ]
+  }
+ ],
+ "streszczenie": "Pożyczki na domy: Peter Klatte 24 marki (1534) i Macz Hubener 4 marki na dom na Nowym Mieście (1537). Na prawej karcie Cristof Reynke sprzedaje miastu za 26 marek stodołę z podwórzem przed przedmieściem (1533), a niżej jest wpis o rozliczeniu 14 marek z Barthelem Juse w dwóch ratach po 7 marek, z 1534 i 1535 r.",
+ "osoby": [
+  [
+   "peter klatte",
+   "Peter Klatte",
+   "dłużnik, czynsz z domu",
+   ""
+  ],
+  [
+   "macz hubener",
+   "Matz Hubener",
+   "dłużnik, czynsz z domu na Nowym Mieście",
+   ""
+  ],
+  [
+   "Jorgen [?] mytthenn [?]",
+   "",
+   "sąsiad domu, jeśli to nazwisko",
+   ""
+  ],
+  [
+   "tewes",
+   "Tewes Hubener",
+   "sąsiad domu (nazwisko w następnym wierszu)",
+   ""
+  ],
+  [
+   "Cristof reynkes",
+   "Cristoff Reynicke",
+   "sprzedający stodołę miastu",
+   ""
+  ],
+  [
+   "mertenn donner",
+   "Merten Donner",
+   "sąsiad stodoły",
+   ""
+  ],
+  [
+   "Mathias schonfelt",
+   "Mathias Schonfelt",
+   "sąsiad stodoły",
+   ""
+  ],
+  [
+   "Barthel Juse",
+   "Bartholomeus Juse",
+   "strona rozliczenia 14 marek z radą",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1534",
+  "1537-09-09",
+  "1533-04-20",
+  "1533",
+  "1535"
+ ],
+ "uwagi": "Karta 143 ma ołówkiem numer 142; karta 144 ma u góry atramentem 6, ołówkiem 143 i skreślone 145. Oba wpisy na lewej karcie i wpis o Barthelu Juse są w całości przekreślone, zapewne po spłacie. Znak # w pierwszym wierszu prawej karty odsyła do dopisku „Cristof reynkes”, czyli nazwiska sprzedającego. Niedziela po Narodzeniu NMP (8 IX, sobota) = 9 IX 1537; pierwsza niedziela po Wielkanocy (13 IV) = 20 IV 1533. Zdanie o Barthelu Juse jest skrótowe i nie mówi jasno, co kupiono; 14 marek zgadza się z dwiema wpłatami po 7. Końcowa litera w „reynkes” jest przy krawędzi. Nagłówek nad wpisem o Barthelu jest zamazany."
+}
