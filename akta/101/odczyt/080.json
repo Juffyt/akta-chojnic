@@ -1,0 +1,75 @@
+{
+ "skan": 80,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "138",
+   "tekst": [
+    "An",
+    "Einen Edlen Hoh und wohlweisen rath der königl. Stadt",
+    "Conitz."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "139",
+   "tekst": [
+    "Hoch= und Wohledle, Hoch= und Wohlweise",
+    "Hoch= und Wohlgelahrte Herren,",
+    "Meine Hochgeehrteste Herren und Gönner,",
+    "Vor dero gütige Vorsorge in bestellung einer provisionellen Wohnung",
+    "vor mich, und vor dero geneigtes Versprechen eine eigene Behausung und",
+    "ordentliche Prediger=Wohnung künftig, so bald es seyn kan, zu besorgen,",
+    "sage denenselben, als vor einen Beweiß einer besondern Prediger=Liebe,",
+    "den verpflichtesten Danck. Meine bisherige liebe Gemeine soll",
+    "künftig zu ihrem Lehrer haben den H(er)rn Candid. Schultz, welcher",
+    "wenigstens heute durch plurima vota dazu erwehlet worden;",
+    "ich soll ihn, nach dem er die vocation wird empfangen, angenom=",
+    "men haben und ordinirt seyn, introduciren. Weil durch dieses",
+    "Zumuthen sich ein gutes Vertrauen offenbaret, so habe es nicht",
+    "schlechterdings abschlagen können. Dahero bin ietzo nur begie=",
+    "rig zu vernehmen, ob sichs thun lasse, und es E. E. Magistrat",
+    "gefällig wäre, daß ich hier Dom. Sexages. valedicirte,",
+    "Dom. Estomihi in Conitz introduciret würde, Dom. Invocavit",
+    "daselbst mein Amt antrete, und H(er)rn Schultzen Dom. Remini=",
+    "scere hieselbst introducire. Von einigen andern Umständen,",
+    "welche des H(er)rn Past. Hevelcke Wohlehrwürden ietzo habe wissen",
+    "{1749}"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: adres prośby Viewega (skany 78–79) do rady królewskiego miasta Chojnice. Prawa: Andreas Hanisch, kaznodzieja w Debrznie (podpis na skanie 81), dziękuje magistratowi Chojnic za tymczasowe mieszkanie i obietnicę stałego. Na jego następcę wybrano tego dnia kandydata Schultza. Proponuje terminy: pożegnanie w Debrznie w niedzielę Sexagesima, wprowadzenie w Chojnicach w Estomihi, objęcie urzędu w Invocavit i wprowadzenie Schultza w Debrznie w Reminiscere.",
+ "osoby": [
+  [
+   "Schultz",
+   "Schultz",
+   "kandydat na kaznodzieję, wybrany następcą piszącego",
+   "Debrzno"
+  ],
+  [
+   "Hevelcke",
+   "Joann Daniel Hewelcke",
+   "pastor",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno"
+ ],
+ "daty": [
+  "1749-01-30",
+  "1749-02-09",
+  "1749-02-16",
+  "1749-02-23",
+  "1749-03-02"
+ ],
+ "uwagi": "Adres na karcie 138 napisany jest w poprzek strony; reszta karty pusta. List na karcie 139 kończy się na skanie 81, stamtąd autor, miejsce (Friedland, czyli Debrzno; w tekście tylko „hier”, „hieselbst”) i data 30 stycznia 1749; adres tego listu jest na skanie 82. Niedziele przeliczono na rok 1749: Sexagesima 9 lutego, Estomihi 16 lutego, Invocavit 23 lutego, Reminiscere 2 marca. Rok „1749” na dole i skreślony starszy numer karty dopisano ołówkiem. Przy grzbiecie ciemna pieczęć, u dołu karty ślad pieczęci, bez czytelnej legendy. Przy scalaniu jednostki: forma „Joann Daniel Hewelcke” przyjęta jak na sąsiednich skanach (ten sam pastor), list imion nie podaje."
+}

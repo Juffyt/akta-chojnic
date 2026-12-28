@@ -1,0 +1,64 @@
+{
+ "skan": 73,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "128",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "{List odręczny pastora/?/z Torunia,Krysthenryka/?/Andrz.Gereta}",
+    "{do radcy dworu i burmistrza m. Chojnic,Goedke`go,w sprawie powołania na}",
+    "{stanowisko predykanta w Chojnicach,P.Hewelkego,jako odpowiedź na list}",
+    "{Jeremiasza Lossa w 11 punktach.}",
+    "{Geret wyraża swe przywiązanie do osoby powołanego.}",
+    "{Toruń,dnia 16 marca 1744 r.}"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrotna strona koperty z ciemną pieczęcią lakową, bez tekstu. Po prawej współczesna kartka archiwum ze streszczeniem listu Gereta z Torunia do Goedtkego, burmistrza Chojnic, z 16 marca 1744 r. w sprawie powołania pastora Hevelkego.",
+ "osoby": [
+  [
+   "Krysthenryka/?/Andrz.Gereta",
+   "Christoph Henrich Andreas Geret",
+   "pastor, nadawca listu (w maszynopisie)",
+   "Toruń"
+  ],
+  [
+   "Goedke`go",
+   "Goedtke",
+   "radca dworu i burmistrz, adresat listu (w maszynopisie)",
+   "Chojnice"
+  ],
+  [
+   "P.Hewelkego",
+   "Joann Daniel Hewelcke",
+   "pastor, przedmiot sprawy o powołanie (w maszynopisie)",
+   "Chojnice"
+  ],
+  [
+   "Jeremiasza Lossa",
+   "Jeremias Lesse",
+   "według maszynopisu autor listu w 11 punktach",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Toruń"
+ ],
+ "daty": [
+  "1744-03-16"
+ ],
+ "uwagi": "Maszynopis streszcza list z kart 123, 124, 133 i 134 (skany 70, 71, 76, 77). Różni się od rękopisu: na skanie 70 stoi „Leß”, nie „Loss”, i Leß tylko doręczał wcześniejszą odpowiedź Gereta, a jedenaście punktów miało zatrzymać Hevelkego. Hevelke był już pastorem w Chojnicach, więc list nie mówi o powołaniu go do Chojnic, lecz raczej o odejściu, zapewne do Torunia. Znaki zapytania „/?/” są w maszynopisie. W „odpowiedź” pierwsze litery poprawiane na maszynie. Imiona Gereta ujednolicono jak w jednostkach 154 i 155; podpis na skanie 76 jest skrócony. Karta 128 to tył koperty ze skanu 72; na pieczęci owalne pole, legendy nie da się odczytać. Obok numeru 128 skreślony ołówkiem starszy numer 67. Kartka z maszynopisem nie ma numeru karty."
+}

@@ -1,0 +1,60 @@
+{
+ "skan": 81,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "140",
+   "tekst": [
+    "lassen, und daran zum Theil E. E. Magistrat etwas gelegen seyn",
+    "möchte, werden dieselben nicht ermangeln, auf Verlangen, Nachricht",
+    "zu ertheilen. Hiemit überlasse mich dero fernern Gewogenheit",
+    "und Liebe, und habe die Ehre mit aller Hochachtung zu",
+    "seyn",
+    "Hoch= und Wohledle, Hoch= und Wohlweise",
+    "Hoch= und Wohlgelahrte Herren,",
+    "Meine Hochgeehrtesten Herren und Gönner,",
+    "Dero Allerseits",
+    "Friedland d(en) 30 Januarii",
+    "1749.",
+    "zu Diensten und Fürbitte",
+    "verbundenster",
+    "Andreas Hanisch"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "{List Andrzeja Hahnischa,predykanta,do magistratu m.Chojnic w sprawie:}",
+    "{1/introdukcji swej w Chojnicach;}",
+    "{2/zabezpieczenia dla siebie wolnego mieszkania należącego się z tytułu}",
+    "{stanowiska predykanta.}",
+    "{Frydląd,dnia 30 stycznia 1749 r.}"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie listu Andreasa Hanischa z Debrzna do magistratu Chojnic z 30 stycznia 1749 r.: o innych okolicznościach może opowiedzieć pastor Hevelcke, a piszący poleca się życzliwości rady. Po prawej współczesny maszynopis archiwum ze streszczeniem listu.",
+ "osoby": [
+  [
+   "Andreas Hanisch",
+   "Andreas Hanisch",
+   "kaznodzieja, autor listu",
+   "Debrzno"
+  ]
+ ],
+ "miejsca": [
+  "Debrzno",
+  "Chojnice"
+ ],
+ "daty": [
+  "1749-01-30"
+ ],
+ "uwagi": "Koniec listu ze skanu 80; adres na skanie 82. Friedland to Debrzno: według jednostki 154 (skany 9–10) Hanisch przeszedł stamtąd do Chojnic w lutym 1749 r. Prawa strona to biała karta archiwum z maszynopisem, bez numeru; „Hahnischa” i „Frydląd” jak w maszynopisie. Pod kartą 140 wystaje brzeg innej karty, na nim znak do góry nogami lub ukośny, nie przepisano go. Przebija pismo z drugiej strony karty."
+}
