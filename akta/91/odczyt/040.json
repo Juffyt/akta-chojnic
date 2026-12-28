@@ -1,0 +1,54 @@
+{
+ "skan": 40,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "96",
+   "tekst": [
+    "Spectabilibus ac Famatis",
+    "PræConsuli Consulibus",
+    "totiquè Magistratui",
+    "Civitatis Nostræ",
+    "Choynicensis fideliter",
+    "Nobis dilectis"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Sprawdzono dnia 27. X. 2003 r.",
+    "nie/stwierdzono brak(u) stron nr 0"
+   ]
+  }
+ ],
+ "streszczenie": "Adres pisma króla Stanisława Augusta z 6 kwietnia 1768 r. (skan 39) do burmistrza, rajców i całego magistratu Chojnic. Po prawej wewnętrzna strona tylnej okładki teczki ze współczesną pieczątką kontroli archiwalnej.",
+ "osoby": [
+  [
+   "PræConsuli",
+   "",
+   "burmistrz, adresat pisma",
+   "Chojnice"
+  ],
+  [
+   "Consulibus",
+   "",
+   "rajcy, adresaci pisma",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1768"
+ ],
+ "uwagi": "Karta 96 to odwrocie pisma ze skanu 39 (karta 93), adres napisany do góry nogami; obok odcisk pieczęci pod papierem, na dole okrągła pieczątka archiwum. Noty kancelaryjnej ani numeru tu nie ma. Rok pochodzi ze skanu 39. Nad adresem mała zamazana plamka lub wyraz. Tekst po prawej to współczesna pieczątka na okładce, data i „0” wpisane ręcznie; nazwisko pracownika archiwum pominięto."
+}

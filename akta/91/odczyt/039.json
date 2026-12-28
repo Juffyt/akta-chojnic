@@ -1,0 +1,112 @@
+{
+ "skan": 39,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "92",
+   "tekst": [
+    "Spectabilibus ac Famatis",
+    "PræConsuli Consulibus",
+    "totiq(ue) Magistratui Civitatis",
+    "Nostræ Choynicensis",
+    "fideliter Nobis dilectis.",
+    "Stanislai Augusti Königes von Pohlen Einladungs= Schreiben",
+    "an den Raht in Conitz den General= Landtag in Marien„",
+    "burg zu beschicken.",
+    "N(ume)ro 314."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "93",
+   "tekst": [
+    "Stanislaus Augustus Dei Gratia Rex Poloniæ,",
+    "Magnus Dux Lithvaniæ, Russiæ, Prussiæ, Masoviæ,",
+    "Samogitiæ, Kijoviæ, Vothyniæ, Podoliæ, Podlachiæ,",
+    "Livoniæ, Smolensciæ, Severiæ, Czerniechoviæque.",
+    "Spectabiles ac Famati fideliter Nobis dilecti. Cum",
+    "satisfaciendo Constitutioni Comitiorum immediate",
+    "elapsorum, exigentiæque Reip(ubli)cæ, pro Contributione",
+    "solidaria et ducillari recto ordine disponenda, et",
+    "Pede Monetæ uniformi in toto Regno ordinando; Lit„",
+    "teris Nostris Universalibus Conventum Generalem",
+    "Terrarum Prussiæ die IX Maij anni currentis Ma„",
+    "riæburgi instituendum indiximus: Desideramus",
+    "proinde à Fidelitatibus Vestris ut per Suos pro",
+    "More deputatos in eodem Conventu Generali com„",
+    "parentes: quidquid Generosus Nuntius Noster",
+    "ad supra scriptum Conventum destinatus, in In„",
+    "structione Sibi ex Cancellaria Regni Nostri da„",
+    "ta, habet contentum, pro debita in Patriam Pietate,",
+    "Summo Conatu, et quam saluberrimo Consilio ad",
+    "optatum finem deducere satagant. In reliquo Fi„",
+    "delitates V(est)ras benevalere cupimus. Dabantur",
+    "Varsaviæ Die VI Mensis Aprilis Anno Domini",
+    "MDCCLXVIII. Regni vero Nostri IV Anno.",
+    "Ad Mandatum S(acr)æ R(egi)æ M(aies)t(a)tis",
+    "D(omi)ni N(ost)ri Cl(ementissi)mi proprium.",
+    "Antonius Sikorski S(acr)æ R(egi)æ M(aies)t(a)tis",
+    "et Sigilli Majoris R(eg)ni Secretarius",
+    "mpp(ria)[?]",
+    "1768"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres i niemiecka nota do pisma króla Stanisława Augusta z 1766 r. (skan 38): wezwanie rady Chojnic na zjazd generalny w Malborku. Po prawej pismo króla dane w Warszawie 6 kwietnia 1768 r.: zgodnie z uchwałą ostatniego sejmu zwołał uniwersałem na 9 maja 1768 r. do Malborka zjazd generalny ziem pruskich w sprawie podatku szelężnego i czopowego oraz jednolitej stopy menniczej w całym królestwie. Wzywa Chojnice, by przez deputowanych poparły to, co zawiera instrukcja posła królewskiego.",
+ "osoby": [
+  [
+   "PræConsuli",
+   "",
+   "burmistrz, adresat pisma",
+   "Chojnice"
+  ],
+  [
+   "Consulibus",
+   "",
+   "rajcy, adresaci pisma",
+   "Chojnice"
+  ],
+  [
+   "Stanislai Augusti",
+   "Stanislaus Augustus",
+   "król polski, wystawca pisma z 1766 r.",
+   ""
+  ],
+  [
+   "Stanislaus Augustus",
+   "Stanislaus Augustus",
+   "król polski, wystawca pisma",
+   ""
+  ],
+  [
+   "Generosus Nuntius Noster",
+   "",
+   "poseł królewski na zjazd generalny",
+   ""
+  ],
+  [
+   "Antonius Sikorski",
+   "Antonius Sikorski",
+   "sekretarz królewski i pieczęci wielkiej koronnej",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork",
+  "Warszawa"
+ ],
+ "daty": [
+  "1766",
+  "1768-04-06",
+  "1768-05-09"
+ ],
+ "uwagi": "Dwa różne pisma: karta 92 to odwrocie pisma z 1766 r. ze skanu 38 (karta 89), karta 93 zawiera całe pismo z 1768 r., którego adres jest na skanie 40 (karta 96). Nota i numer na karcie 92 są do góry nogami względem adresu; obok odcisk pieczęci. Na karcie 93 przekreślony dawny numer 95. „Vothyniæ” tak w piśmie (l z poprzeczką jak t), zamiast Volhyniæ. Dzień pisma („VI”) wpisany innym, jaśniejszym atramentem w wolne miejsce, dzień zjazdu („IX”) także wygląda na wpisany później. Słowa „Conventum Generalem” i „indiximus” podkreślone. Zakrętas pod podpisem Sikorskiego odczytano jako „mpp(ria)”, niepewnie. „1768” na dole to późniejszy dopisek ołówkiem. „Contributio solidaria et ducillaris” oddano w streszczeniu jako szelężne i czopowe. Kart 94 i 95 nie ma na zdjęciach (według metryczki na skanie 41 puste)."
+}

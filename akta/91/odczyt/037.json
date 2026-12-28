@@ -1,0 +1,81 @@
+{
+ "skan": 37,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "86",
+   "tekst": [
+    "daß er sich d(en) 17ten Junij curren(tis) in unsere Sta[...]",
+    "Marienburg verfüge und daselbsten an dem",
+    "gewöhnlichen Ort, auch mit denjenigen Gebräuc[...]",
+    "und Solemnitæten, welche bey solcher Handlu[...]",
+    "nach der Vorschrifft der Rechte und alter Gew[...]",
+    "heit pflegen beobachtet zu werden, den U[...]",
+    "und der Republique schuldigen Eid der Tre[...]",
+    "in Unserm Königl(ichen) Nahmen von euch empfa[...]",
+    "Denen wir solches zu wissen thun und befeh[...]",
+    "daß ihr euch durch eure Abgeschickte des",
+    "vorbemeldten Tages in Marienburg, zur",
+    "Leistung desselben Huldigungs Eides, ein",
+    "stellet, und daselbsten alles das, was Ih[...]",
+    "in dieser Handlung uns zu thun schuldig",
+    "seyd, vor gedachtem unserem Abgeordnet[...]",
+    "thuet und erfüllet. Unter Unsrer Königl(ichen)",
+    "Gnade und gemäß eurer schuldigen Pflicht.",
+    "Gegeben Warschau d(en) 7ten Maij A(nn)o D(omi)ni 1765 Unsres Reg[...]",
+    "im ersten Jahr.",
+    "Auf Ihro Königl(ichen) Majest[...]",
+    "unseres allergnädigsten H[...]",
+    "eignen Befehl.",
+    "Antonius Sikorski Ihr[...]",
+    "Königl(ichen) Majestæt und des Kr[...]",
+    "Siegels[?] Secretarius mpp(ria)",
+    "ab Extra",
+    "(L. S. R. M.)",
+    "Denen Ehrenfesten Namhafften",
+    "Bürgerm(ei)ster Rahtsherren gantzem",
+    "Magistrat, und Gemeiner[?] Unserer",
+    "Stadt Choynic. Unsern Lieben",
+    "getreuen."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie niemieckiego przekładu pisma króla Stanisława Augusta danego w Warszawie 7 maja 1765 r. (początek na skanie 36, łaciński oryginał na skanie 35). Delegat królewski ma 17 czerwca 1765 r. w Malborku odebrać przysięgę wierności królowi i Rzeczypospolitej; władze Chojnic mają się tam stawić przez wysłanników. Na dole podpis sekretarza Antoniusa Sikorskiego i przekład adresu z zewnętrznej strony pisma.",
+ "osoby": [
+  [
+   "Antonius Sikorski",
+   "Antonius Sikorski",
+   "sekretarz królewski i pieczęci koronnej",
+   ""
+  ],
+  [
+   "Bürgerm(ei)ster",
+   "",
+   "burmistrz, adresat pisma",
+   "Chojnice"
+  ],
+  [
+   "Rahtsherren",
+   "",
+   "rajcy, adresaci pisma",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Warszawa",
+  "Chojnice"
+ ],
+ "daty": [
+  "1765-05-07",
+  "1765-06-17"
+ ],
+ "uwagi": "Tekst zaczyna się w środku zdania, początek na skanie 36 (karta 85). Końce wierszy giną w oprawie, „[...]” oznacza brakujące litery. Formuła „Auf Ihro...” z podpisem stoi po prawej, a dopisek „ab Extra (L. S. R. M.)” (na zewnątrz; miejsce pieczęci królewskiej) z adresem po lewej, na tej samej wysokości. Początek słowa „Siegels” zalany kleksem. „Gemeiner” niepewne (może „Gemeine”), „Bürgermeister” zapisane skrótowo lub niedbale. Strona prawa pusta, z numerem 87 ołówkiem."
+}

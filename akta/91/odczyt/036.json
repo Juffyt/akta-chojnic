@@ -1,0 +1,94 @@
+{
+ "skan": 36,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "84",
+   "tekst": [
+    "Spectabilibus ac Famatis",
+    "PræConsuli, Consulibus totiq(ue)",
+    "Magistratui ac Communitati",
+    "Civitatis Nostræ Choynicensis",
+    "fideliter Nobis dilectis.",
+    "Literæ Vocatoriæ Ser(enissi)mi Stanislai Augusti Regis ad præstandum Homagiu(m)",
+    "Mariæburgi p(er) deputatos coram Delegato Regio ad Civ(ita)tem Conicen(sem) directæ.",
+    "N(ume)ro 308."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "85",
+   "tekst": [
+    "Stanislaus Augustus von Gottes Gnade König von Pohlen",
+    "GroßHerzog von Lithauen, Reußen, Preußen, Masuren Sa-",
+    "mogitien, Kiow, Volhynien, Podolien, Podlachien Liefland,",
+    "Smolensko, Severien und Czernichov.",
+    "Ehrenfeste und Namhaffte Unsere Liebe Getreue. So wie Wir",
+    "nach Unserer, durch Gottes gnädige Vorsorge glücklich",
+    "vollbrachten Krönung unser Regiment nicht anders",
+    "als durch die ~~Ausüben~~[?] Erfüllung der Gesetze",
+    "anzufangen und dadurch ~~solches~~ der freyen, Uns an„",
+    "vertrauten Nation # {# diese Unsere Regierung als eine #} gerechte angenehme und sanffte",
+    "zu beweisen wünschen: so wollen wir auch,",
+    "von demjenigen, was Unserer Königl(ichen) Majestæt,",
+    "in Ansehung der alten Preußischen Rechte gebüh„",
+    "ret, nicht das geringste unterlaßen. Dahero",
+    "Wir denn den Hochwohlgeb(or)nen ~~Carl~~ Frantz von",
+    "Schmidt, Unsern Geheimen Raht, und würkl(ichen) Asses„",
+    "sor Unserer Königl(ichen) SchatzCom(m)ission /: dessen",
+    "Fleiß, Klugheit und Treue in Verwaltung der",
+    "Geschäffte uns vollkom(m)en bekannt ist :/ delegiren",
+    "und absenden, auch ihme auftragen",
+    "daß"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres i łacińska nota do pisma króla Stanisława Augusta z 7 maja 1765 r. (skan 35), wzywającego Chojnice do złożenia hołdu w Malborku przez deputatów przed delegatem królewskim. Po prawej początek niemieckiego przekładu tego samego pisma: po koronacji król chce zacząć rządy od wypełnienia praw i wysyła tajnego radcę Frantza von Schmidt, asesora królewskiej komisji skarbu. Dalszy ciąg (termin 17 czerwca 1765 r. w Malborku) jest na skanie 37.",
+ "osoby": [
+  [
+   "PræConsuli",
+   "",
+   "burmistrz, adresat pisma",
+   "Chojnice"
+  ],
+  [
+   "Consulibus",
+   "",
+   "rajcy, adresaci pisma",
+   "Chojnice"
+  ],
+  [
+   "Stanislai Augusti",
+   "Stanislaus Augustus",
+   "król polski, wystawca pisma (w nocie)",
+   ""
+  ],
+  [
+   "Stanislaus Augustus",
+   "Stanislaus Augustus",
+   "król polski, wystawca pisma",
+   ""
+  ],
+  [
+   "Frantz von\nSchmidt",
+   "Carolus Franciscus de Schmidt",
+   "tajny radca królewski, asesor komisji skarbu, delegat królewski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork"
+ ],
+ "daty": [
+  "1765"
+ ],
+ "uwagi": "Karta 84 to odwrocie pisma ze skanu 35 (karta 81); obok adresu odcisk pieczęci pod papierem. Karta 85 jest mniejsza, to niemiecki przekład brudnopisowy ze skreśleniami i poprawkami; urywa się w środku zdania („daß” to kustosz), ciąg dalszy na skanie 37 (karta 86). Numer 85 napisany ołówkiem w wierszu tytulatury, słabo widoczny i częściowo zakryty tekstem. Wstawka między znakami # dopisana nad wierszem; „als” poprawiane, wyraz „eine” zlewa się ze znakiem #. Imię „Carl” zamazane grubą kreską; łaciński oryginał na skanie 35 podaje „Carolum Franciscum de Schmidt”, stąd forma ujednolicona. Rok pisma pochodzi ze skanów 35 i 37. U dołu karty 85 przebija tekst z drugiej strony."
+}
