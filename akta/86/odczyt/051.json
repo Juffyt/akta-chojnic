@@ -1,0 +1,317 @@
+{
+ "skan": 51,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "200",
+   "tekst": [
+    "A(nn)o 1730 S. Judæ sind die Interessen Vom Capital",
+    "f 400 Welche auff der Stadt stehen, an benandte Persohn(en)",
+    "Vertheilet. | f | gl",
+    "Denen beÿd(en) H(er)rn Predigern | 8 | –",
+    "Schull Collegen | 4 | –",
+    "Hospital Armen | 2 | –",
+    "den Diener(n) Lauffgeld[?] | – | 3",
+    "Kundschen | – | 21",
+    "Gretckschen[?] | – | 15",
+    "Pichnersche 6 gl Zim̄erMans Barben 12 gl und Gergen Feldt 12 gl | 1 | –",
+    "Anna Nitzin 3 gl Even 6 gl und Dierinschen 6 gl | – | 15",
+    "Anna Janckschen 6 gl. Anna Stermansche 3 gl Tomsche 3 gl | – | 12",
+    "Schwansche 6 gl Anna Sichsche 6 gl und Marien 9 gl | – | 21",
+    "der Dorten beÿ H(er)rn Goedken | – | 3",
+    "Mertzschen[?] | – | 15",
+    "die Lame Altflückersche | – | 9",
+    "Nauwerckin | – | 12",
+    "Fr. Waschetin[?] | 1 | 15",
+    "Ginauschen | – | 12",
+    "Euphrosina Bromin | – | 6",
+    "Anna Welinsche | – | 18",
+    "Hopschen | – | 9",
+    "Prillschen | – | 9",
+    "bettel Voigt | – | 6",
+    "Geschcksche | – | 9",
+    "Kirchschen[?] | – | 6",
+    "Anna Litzosche | – | 6",
+    "Großmansche | – | 9",
+    "Ottschen 6 gl. eine blinde Frau 3 gl | – | 9",
+    "Sum̄a f. | 24 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "201",
+   "tekst": [
+    "A(nn)o 1730 S. Judæ. sind des Ehrb. Martin Zadacken",
+    "Interessen Vertheilet 12 f. | f | gl",
+    "Denen beÿd(en) H(er)rn Predigern | 4 | –",
+    "Schull Collegen | 2 | –",
+    "Hospital Armen | 1 | –",
+    "den Dienern Lauffgeld[?] | – | 3",
+    "Kundschen | – | 9",
+    "Gretckschen[?] | – | 9",
+    "Pichnersche 6 gl Zim̄erMans Barben 6 gl und Gergen Feldt 6 gl | – | 18",
+    "Anna Nitzin 3 gl. Even 3 gl und Dierinschen 6 gl | – | 12",
+    "Anna Janckschen 6 gl. Kirchsche[?] 9 gl die alte Kuhhirtin 6 gl | – | 21",
+    "Schwansche 3 Anna Sichsche 3 und Marien 3 gl | – | 9",
+    "die Lame Altflückersche | – | 6",
+    "Trin Ullerichsche | – | 3",
+    "Fr. Waschetin[?] | – | 12",
+    "Zim̄ermansche | – | 12",
+    "Euphrosina Bromin | – | 3",
+    "Anna Welingsche | – | 6",
+    "Hopschen | – | 6",
+    "Priellschen | – | 6",
+    "bettel Viogt | – | 3",
+    "Rückschen | – | 3",
+    "Geschcksche | – | 3",
+    "Anna Litzosche | – | 3",
+    "Großmansche | – | 3",
+    "Sum̄a f | 12 | –",
+    "[inną ręką:]",
+    "Die Titl. Herren Executores werden beÿderseits,",
+    "wegen richtiger Rechnung und Distribution des weÿland",
+    "Seel. Simon Peters Testament, gebührend quittirt. Von",
+    "E. E. W. Wäisen Gericht in Conitz."
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera na św. Szymona i Judy 1730 r.: po lewej 24 floreny od 400 florenów u miasta, po prawej 12 florenów od Martina Zadacka. Dostają pastorzy, nauczyciele, szpital, słudzy i ubogie kobiety. Na końcu sąd sierocy w Chojnicach kwituje wykonawców.",
+ "osoby": [
+  [
+   "Simon Peters",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   "Chojnice"
+  ],
+  [
+   "Martin Zadacken",
+   "Martin Zaddak",
+   "dłużnik, od którego idzie 12 florenów odsetek",
+   ""
+  ],
+  [
+   "Goedken",
+   "Goedtke",
+   "pan, u którego przebywa obdarowana Dorten",
+   ""
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zim̄erMans Barben",
+   "",
+   "obdarowana z legatu (Barbara, córka lub służąca Zimmermanna albo cieśli)",
+   ""
+  ],
+  [
+   "Gergen Feldt",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Anna Nitzin",
+   "Nitz",
+   "żona lub wdowa, obdarowana z legatu (Anna)",
+   ""
+  ],
+  [
+   "Even",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Dierinschen",
+   "Dirring",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Janckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Stermansche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tomsche",
+   "Thom",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schwansche",
+   "Schwan",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Sichsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Marien",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Dorten",
+   "",
+   "obdarowana z legatu, znana tylko z imienia (Dorota), przebywa u pana Goedtke",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gretckschen[?]",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mertzschen[?]",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nauwerckin",
+   "Nowerck",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Waschetin[?]",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ginauschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Euphrosina Bromin",
+   "Euphrosina Bromm",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Welinsche",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Welingsche",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hopschen",
+   "Hop",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Prillschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Priellschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Geschcksche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kirchschen[?]",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kirchsche[?]",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Litzosche",
+   "Litzo",
+   "żona lub wdowa, obdarowana z legatu (Anna)",
+   ""
+  ],
+  [
+   "Großmansche",
+   "Großmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ottschen",
+   "Ott",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Trin Ullerichsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu (Trin = Katarzyna)",
+   ""
+  ],
+  [
+   "Zim̄ermansche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Rückschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1730-10-28"
+ ],
+ "uwagi": "Kwoty w kolumnach: floreny (f) | grosze (gl), 1 floren = 30 groszy; kreska „–” stoi w rękopisie, puste pole groszy przy pełnych florenach oddano też jako „–”. Końcówki „-sche(n)” i „-in” oznaczają żonę, wdowę lub kobietę o danym nazwisku. „Bettel Voigt/Viogt” to urząd (wójt żebraków), nie nazwisko. Podkreślone cienką kreską (nie skreślone, bo wchodzą do sumy): Anna Janckschen, Mertzschen, Altflückersche, Waschetin, Anna Welin(g)sche i Kirchschen; nad Pichnersche stoi krzyżyk. Mogą to być znaki późniejsze, np. przy zmarłych. Suma lewej (24 fl) i prawej (12 fl) listy się zgadza. Zapis „Viogt” za rękopisem. Drugi człon „Lauffgeld” jest zamazany. „Gretckschen” na dalszych skanach pisane „Grecktschen” i „Grätzsche”; „Mertzschen” można czytać też „Merckschen”, „Kirchschen” też „Kirschschen” lub „Kiehlschen”. „Altflückersche” to określenie od zawodu (łatacz butów). Na marginesie prawej strony „39.”. Data: 28 października (św. Szymona i Judy)."
+}

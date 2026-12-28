@@ -1,0 +1,328 @@
+{
+ "skan": 49,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "196",
+   "tekst": [
+    "Ao. 1728 Fest S. Judæ sind die intressen",
+    "von der Stadt ausgetheilet | fl | gl",
+    "Den Beyden Herrn Predigern | 8 | –",
+    "Schull Collegen | 4 | –",
+    "Hospital | 2 | –",
+    "Kundschen | – | 15",
+    "Ziemermans Barben | – | 12",
+    "Gürgen und Nathanael Feldt | – | 24",
+    "Gretckschen und Hartckschen | – | 24",
+    "Prillschen | – | 12",
+    "Bettel Vogt | – | 6",
+    "Ottschen.. Ambros Bucholtzschen | – | 24",
+    "Anna Wellingsche 12. Schwansche. 6.. Even 6 gl. Marie 6 | 1 | –",
+    "Jan̄cksche Alte Kuhhirt(in) Deütschen Dorffsche | – | 9",
+    "die Lahme Altflickersche | – | 12",
+    "Michelsche | – | 3",
+    "Sebastian | – | 6",
+    "Anna Stermansche | – | 6",
+    "die Ziemermansche 12 gl. die Düringsche | – | 18",
+    "Pichnersche und Anna Marageth Rittersche | – | 12",
+    "Anna Sichsche und Tihlsche | – | 12",
+    "Euphrosina Bromin | – | 6",
+    "Geschcksche | – | 9",
+    "die Capitainsche so den Fuß zerbroch(en) | – | 9",
+    "Anna Litzosche des Kuh Hirt(en) Mutter | – | 6",
+    "der Mewschen 12 gl. | – | 12",
+    "Ginausche(n) | – | 12",
+    "Marie Kransche in H. Seeligs Hauß | – | 3",
+    "An Gassen Arme ausgetheilt | – | 18"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "197",
+   "tekst": [
+    "Anno 1728 Fest S. Judæ sindt die intressen",
+    "von Frau Peter Verginin ausgetheilet. | fl | gl.",
+    "Den Beyden H. Predigern | 4 | –",
+    "Schull Collegen | 2 | –",
+    "Hospital Armen | 1 | –",
+    "Kundschen | – | 9",
+    "Ziemermans Barben | – | 6",
+    "Gürg(en) und Nathanael Feldt | – | 12",
+    "Gretckschen und Hartckschen | – | 12",
+    "Prillschen | – | 6",
+    "Bettel Vogt | – | 3",
+    "Ottsche(n). Ambros Bucholtzschen | – | 12",
+    "Anna Wellingsche. Schwansche.. Eve.. und Marie | – | 15",
+    "Jancksche. Alte Kuh Hirtin. Deütsch(en) Dorffsche | – | 9",
+    "die Lahme Altflickersche | – | 6",
+    "Michelsche | – | 3",
+    "Sebastian | – | 3",
+    "Anna Stermansche | – | 3",
+    "die Ziemermansche. und Düringsche | – | 12",
+    "Pichnersche und Anna Margareth Richtersche | – | 12",
+    "Anna Sichsche. und Tilsche | – | 6",
+    "Euphrosina Bromin | – | 3",
+    "Geschcksche | – | 3",
+    "die Cap: so den Fuß zerbroch(en) | – | 9",
+    "Anna Litzosche mit ihrer Tochter Hanß Paulsche | – | 6",
+    "~~der Mewschen~~ | | ~~[...]~~",
+    "Suma fl | 12 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera na św. Szymona i Judy 1728 r.: po lewej odsetki od miasta, po prawej 12 florenów od pani Peter Verginin. Wśród obdarowanych jest kapitanowa ze złamaną nogą, matka pasterza krów i Marie Kransche z domu pana Seeliga.",
+ "osoby": [
+  [
+   "Kundschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ziemermans Barben",
+   "",
+   "Barbara, z rodziny Zimmermanna albo cieśli, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gürgen",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Nathanael Feldt",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Gretckschen",
+   "",
+   "obdarowana z legatu; matka „Hartckschen”",
+   ""
+  ],
+  [
+   "Hartckschen",
+   "",
+   "córka „Gretschen”, żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Prillschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ottschen",
+   "Ott",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambros Bucholtzschen",
+   "Bucholtz",
+   "żona lub wdowa po Ambrosie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Wellingsche",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schwansche",
+   "Schwan",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Even",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Marie",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Jan̄cksche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kuhhirt(in)",
+   "",
+   "pasterka krów albo żona pasterza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Deütschen Dorffsche",
+   "",
+   "obdarowana z legatu (przydomek od wsi, zapewne Deutschendorf)",
+   ""
+  ],
+  [
+   "Altflickersche",
+   "",
+   "kulawa, żona lub wdowa po łataczu (Altflicker), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michelsche",
+   "Michel",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sebastian",
+   "",
+   "obdarowany z legatu, znany tylko z imienia",
+   ""
+  ],
+  [
+   "Anna Stermansche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ziemermansche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Düringsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Marageth Rittersche",
+   "Anna Margaretha Richter",
+   "żona lub wdowa, obdarowana z legatu (zapisana tu „Rittersche”)",
+   ""
+  ],
+  [
+   "Anna Sichsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tihlsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Euphrosina Bromin",
+   "Euphrosina Bromm",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Geschcksche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Capitainsche",
+   "",
+   "kobieta ze złamaną nogą, żona lub wdowa po kapitanie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Litzosche",
+   "Litzo",
+   "żona lub wdowa, obdarowana z legatu, imię Anna",
+   ""
+  ],
+  [
+   "Mewschen",
+   "Mews",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ginausche(n)",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Marie Kransche",
+   "Kran",
+   "żona lub wdowa, obdarowana z legatu, imię Marie",
+   ""
+  ],
+  [
+   "H. Seelig",
+   "Seelig",
+   "właściciel domu, w którym mieszka Marie Kransche",
+   ""
+  ],
+  [
+   "Peter Verginin",
+   "Vergin",
+   "pani, żona lub wdowa po Peterze Verginie, płaci odsetki od 200 florenów kapitału legatu",
+   ""
+  ],
+  [
+   "Eve",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Jancksche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Margareth Richtersche",
+   "Anna Margaretha Richter",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tilsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hanß Paulsche",
+   "Paul",
+   "córka Anny Litzosche, żona lub wdowa po Hansie, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1728-10-28"
+ ],
+ "uwagi": "„|” dzieli tekst od kolumn złotych (florenów) i groszy, „–” to kreska w rękopisie albo puste pole; znak florena oddano jako „fl”, grosza jako „gl”. 1 fl to 30 gr. Końcówka „-sche(n)” oznacza żonę lub wdowę. Kwoty stoją nieco wyżej niż nazwiska, przypisano je po kolei. Kropki, krzyżyki kontrolne i linie prowadzące pominięto. „Bettel Vogt” to urząd (wójt żebraków), „Gassen Armen” to ubodzy z ulicy. Po lewej brak sumy pisarza; pozycje dają 24 fl. Po prawej suma 12 fl się zgadza, bez skreślonego wiersza „der Mewschen”, którego kwota jest zamazana. Kwoty dla Mewschen (po lewej) i Anny Litzosche (po prawej) są poprawiane. „Marageth Rittersche” po lewej to pomyłka pisarza: po prawej ta sama osoba to „Margareth Richtersche”."
+}

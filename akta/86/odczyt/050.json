@@ -1,0 +1,357 @@
+{
+ "skan": 50,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "198",
+   "tekst": [
+    "{Ao 1729 Simon Judæ Fest.}",
+    "Ao 1729 d 21 9br. bin ich Christian Heinr: Poltzin",
+    "u(nd) Herr Steffen Seelig nach absterben Seel. Daniel Mosolff",
+    "zum Executore Seel. Simon Peters Testaments Vom",
+    "hiesigen[?] Ambte constituiret word(en), davon die 400 fl",
+    "Capital so auff der Stadt Interesse(n) fl 24 imgleichen",
+    "200 fl. Capital so auff Erb. Mstr. Martin Zadacken Hauß",
+    "Int: 12 fl. getragen, Welche an benante Persohnen",
+    "ausgetheilet sind. | fl. | Gl.",
+    "Denen beÿd(en) Herrn Predigern | 8 | –",
+    "Schull Collegen | 4 | –",
+    "Hospital Armen | 1 | 12",
+    "den Dienern Lauffgeld | – | 3",
+    "Kunschen | – | 15",
+    "Pichnersche 6 gl u(nd) Zimmermans Barben 12 gl. Jergen u(nd) Nath: Feldt 24 | 1 | 12",
+    "Gretckschen u(nd) Harckschen | – | 24",
+    "Prillschen 12 gl Bettel Viogt 6 gl. Ottschen 6 gl. | – | 24",
+    "Ambros Buchholtzen | – | 12",
+    "Anna Welingsche 12 gl. Schwansche 6 gl Marie 6 gl | – | 24",
+    "die Lame Altflickersche 12 gl | – | 12",
+    "die Alte Kuhhirtin 3 gl Anna Stermensche 3 gl. die Döringsche 6 gl. | – | 12",
+    "Marie Kransche 3 gl Even 6 gl Anna Sichsche 6 gl Deutschen Dorffsche 3 gl. | – | 18",
+    "Euphrosina Bromin | – | 6",
+    "Thielsche[?] 6 gl. Geschcksche 9 gl Anna Litzosche 6 gl. | – | 21",
+    "Hanß Pagelsche 3 gl | – | 3",
+    "der Mewschen 15 gl. der Ginauschen 12 gl. | – | 27",
+    "Janckschen 3 gl | – | 3",
+    "die Zim̄ermansche 12 gl | – | 12",
+    "Fr. Waschetin | 1 | 15",
+    "Gergen Peglau 9 gl Zielcken[?] 6 gl | – | 15",
+    "fl | 24 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "199",
+   "tekst": [
+    "Daß Capital 200 fl. so auff Erb. Mstr. Martin Zadacken Hauß Int. 12 fl.",
+    "sind an benante Persohnen ausgetheilet. | fl |",
+    "Denen beÿd(en) Herrn Predigern | 4 | –",
+    "Schull Collegen | 2 | –",
+    "Hospital Armen | – | 24",
+    "den Diener Lauffgeld | – | 3",
+    "Kunschen | – | 9",
+    "Pichnersche 6 gl. Zim̄ermans Barben 6 gl. Gergen, u(nd) Nath: Feldt. 12 gl | – | 24",
+    "Gretckschen u(nd) Harckschen | – | 12",
+    "Prillschen 6 gl. Bettel Viogt 3 gl Ottschen 3 gl. | – | 12",
+    "Ambros Buchholtzen | – | 6",
+    "Anna Welingsche 6 gl Schwansche 3 gl Marie 3 gl. | – | 12",
+    "die Lame Altflickersche 6 gl. | – | 6",
+    "die Alte Kuhhirtin 3 gl. Anna Stermensche 3 gl die Döringsche 6 gl. | – | 12",
+    "Even 3 gl. Anna Sichsche 3 gl. Deutschendorffsche 3 | – | 9",
+    "Euphrosina Bromin | – | 3",
+    "Tiehlsche 3 gl. Geschcksche. 3 gl. Anna Litzosche 3 gl. | – | 9",
+    "der Dorten beÿ Herrn Hoedcken[?] | – | 3",
+    "Janckschen 3 gl | – | 3",
+    "die Zim̄ermansche 6 gl | – | 6",
+    "Fr. Waschetin | – | 12",
+    "Gergen Peglau | – | 3",
+    "Fr. Nauwerckin | – | 12",
+    "| 12 | –",
+    "1729 T. Simon Judæ haben d(ie) H(erren) Curatores dieses Simon",
+    "Peters Testamen von E W W. Pupillen Ampt Vorgewies(en)",
+    "und da Es Richtig befund(en) worden sie darüber quittiret.",
+    "Joh: Wolff",
+    "Præs. des W. Gerichts[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Christian Heinrich Poltzin zapisuje, że 21 listopada 1729 r. został ze Steffenem Seeligiem wykonawcą testamentu Simona Petera po śmierci Daniela Mosolffa. Dalej rozdział odsetek: 24 floreny od miasta i 12 florenów z kapitału na domu majstra Martina Zadackena. Na końcu pokwitowanie rachunku podpisane przez Joh. Wolffa.",
+ "osoby": [
+  [
+   "Christian Heinr: Poltzin",
+   "Christian Henrich Poltzin",
+   "nowy wykonawca testamentu Simona Petera, autor wpisu",
+   ""
+  ],
+  [
+   "Steffen Seelig",
+   "Stephan Seelig",
+   "pan, nowy wykonawca testamentu Simona Petera",
+   ""
+  ],
+  [
+   "Daniel Mosolff",
+   "Daniel Mosolff",
+   "zmarły, poprzedni wykonawca testamentu Simona Petera",
+   ""
+  ],
+  [
+   "Simon Peters",
+   "Simon Peter",
+   "zmarły fundator legatu",
+   ""
+  ],
+  [
+   "Martin Zadacken",
+   "Martin Zaddak",
+   "majster, na jego domu stoi 200 florenów kapitału legatu",
+   ""
+  ],
+  [
+   "Kunschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zimmermans Barben",
+   "",
+   "Barbara, z rodziny Zimmermanna albo cieśli, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jergen",
+   "George Feldt",
+   "obdarowany z legatu razem z Nathanaelem",
+   ""
+  ],
+  [
+   "Nath: Feldt",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Gretckschen",
+   "",
+   "obdarowana z legatu; matka „Hartckschen”",
+   ""
+  ],
+  [
+   "Harckschen",
+   "",
+   "córka „Gretschen”, żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Prillschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ottschen",
+   "Ott",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambros Buchholtzen",
+   "Bucholtz",
+   "żona lub wdowa po Ambrosie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Welingsche",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schwansche",
+   "Schwan",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Marie",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Altflickersche",
+   "",
+   "kulawa, żona lub wdowa po łataczu (Altflicker), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kuhhirtin",
+   "",
+   "pasterka krów albo żona pasterza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Stermensche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Döringsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Marie Kransche",
+   "Kran",
+   "żona lub wdowa, obdarowana z legatu, imię Marie",
+   ""
+  ],
+  [
+   "Even",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Anna Sichsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Deutschen Dorffsche",
+   "",
+   "obdarowana z legatu (przydomek od wsi, zapewne Deutschendorf)",
+   ""
+  ],
+  [
+   "Euphrosina Bromin",
+   "Euphrosina Bromm",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Thielsche[?]",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Geschcksche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Litzosche",
+   "Litzo",
+   "żona lub wdowa, obdarowana z legatu, imię Anna",
+   ""
+  ],
+  [
+   "Hanß Pagelsche",
+   "Pagel",
+   "żona lub wdowa po Hansie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mewschen",
+   "Mews",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ginauschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Janckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zim̄ermansche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Waschetin",
+   "",
+   "pani, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gergen Peglau",
+   "Peglau",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Zielcken[?]",
+   "",
+   "obdarowany lub obdarowana z legatu, zapis niepewny",
+   ""
+  ],
+  [
+   "Deutschendorffsche",
+   "",
+   "obdarowana z legatu (przydomek od wsi, zapewne Deutschendorf)",
+   ""
+  ],
+  [
+   "Tiehlsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dorten",
+   "",
+   "obdarowana z legatu (zapewne imię Dorothea), mieszka u pana Hoedckena[?]",
+   ""
+  ],
+  [
+   "Hoedcken[?]",
+   "",
+   "pan, u którego mieszka „Dorten”",
+   ""
+  ],
+  [
+   "Nauwerckin",
+   "Nowerck",
+   "pani, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Joh: Wolff",
+   "Joann Wolff",
+   "pokwitował rachunek, prezydujący sądu [?]",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1729-10-28",
+  "1729-11-21"
+ ],
+ "uwagi": "„|” dzieli tekst od kolumn złotych (florenów) i groszy, „–” to kreska w rękopisie albo puste pole; znak florena oddano jako „fl”, grosza jako „gl”. 1 fl to 30 gr. Końcówka „-sche(n)” oznacza żonę lub wdowę. Kwoty stoją nieco wyżej niż nazwiska, przypisano je po kolei. Kropki, krzyżyki kontrolne i linie prowadzące pominięto. „Bettel Vogt” to urząd (wójt żebraków), „Gassen Armen” to ubodzy z ulicy. Inna ręka niż na wcześniejszych kartach; pokwitowanie na dole zapewne jeszcze inną ręką. Starszy numer karty 198: 38. Pierwszy wiersz dopisano u góry. „9br.” to listopad. Obie sumy (24 i 12 fl) zgadzają się z pozycjami; w ostatniej kwocie po lewej jedynka w „15” jest słaba. Podkreślone są: „u Nath:”, „u Harckschen” i „Ambros Buchholtzen”. „Hoedcken” można czytać też „Goedcken”. „Testamen” bez „t” tak w rękopisie, „T.” przed „Simon Judæ” to zapewne „Termino”. Podpis: „Præs. des W. Gerichts” odczytano niepewnie."
+}

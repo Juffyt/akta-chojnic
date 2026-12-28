@@ -1,0 +1,326 @@
+{
+ "skan": 48,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "194",
+   "tekst": [
+    "Anno 1727. Fest. S. Judæ sind die intressen",
+    "von der Stadt ausgetheilet word(en).",
+    "Denen Beÿden Herrn Predigern | 8 | –",
+    "Schule Collegen | 4 | –",
+    "Hospithal Armen | 2 | –",
+    "Kundschen | – | 15",
+    "Ziemermans Barben | – | 12",
+    "Gürgen und Nathanael Feldt | – | 24",
+    "Gretschen | – | 12",
+    "Hartckschen | – | 12",
+    "Prillschen | – | 12",
+    "Bettel Vogt | – | 6",
+    "Ottschen 12. Haber Hanschen 6 Ambros Bucholsche 12 | 1 | –",
+    "Anna Wellingsche 12 Schwanschen 6 Even 6 Marie 6 gl | 1 | –",
+    "den Dienern | – | 3",
+    "Janckschen 3 gl Hans Dalcken 3 gl. Deutsch(en) Dorffsche 3 | – | 9",
+    "die Lahme Altflickersche | – | 12",
+    "die Alte Kuh Hirtsche | – | 3",
+    "Michelsche | – | 3",
+    "Sebastian | – | 6",
+    "Anna Stermansche | – | 6",
+    "die Ziemermansche 12 gl die Duriengsche 6 gl. | – | 18",
+    "Pichnersche | – | 6",
+    "Richtersche Anna Margareth | – | 6",
+    "Catharin | – | 3",
+    "der Alte Michel | – | 3",
+    "Anna Sichsche | – | 6",
+    "Euphrosina Bromin | – | 6",
+    "Tilsche | – | 6",
+    "Gescksche 9 gl. An Gassen Arme 1 fl 12 | 1 | 21",
+    "| 24 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "195",
+   "tekst": [
+    "Anno 1727. Fest. S. Simon. Judæ Von der Fr",
+    "Peter Verginin die intressen empfang(en) und ausgetheilt",
+    "Denen Beÿden Herrn Predigern | 4 | –",
+    "Schull Collegen | 2 | –",
+    "Hospitahl Armen | 1 | –",
+    "Kundschen | – | 9",
+    "Ziemermans Barben | – | 6",
+    "Gürgen und Nathanael Feldt | – | 12",
+    "Gretschen | – | 6",
+    "Hartschen | – | 6",
+    "Prillschen | – | 6",
+    "Bettel Vogt | – | 3",
+    "Ottschen. Haber Hanschen Ambros Bucholtzsche | – | 15",
+    "Anna Welliengsche. Schwansche(n) Even Marie | – | 15",
+    "den Dienern | – | 3",
+    "Janckschen. Hans Dalcke Deutsch(en) Dorffsche | – | 9",
+    "die Lahme Altflickersche | – | 6",
+    "die Alte Kuh Hirtsche | – | 3",
+    "Michelsche | – | 3",
+    "Sebastian | – | 3",
+    "die Ziemermansche, Duriengsche | – | 12",
+    "Pichnersche., Anna Margareth Richtersch(e) | – | 12",
+    "die Alte Trin | – | 3",
+    "der Alte Michel | – | 3",
+    "Anna Sichsche | – | 3",
+    "Euphrosina Bromin | – | 6",
+    "Tilsche | – | 3",
+    "Gescksche | – | 3",
+    "| 12 fl | –"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera na św. Szymona i Judy 1727 r.: po lewej 24 floreny od miasta, po prawej 12 florenów od pani Peter Verginin. Lista kaznodziejów, nauczycieli, szpitala, sług i ubogich, głównie kobiet.",
+ "osoby": [
+  [
+   "Kundschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ziemermans Barben",
+   "",
+   "Barbara, z rodziny Zimmermanna albo cieśli, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gürgen",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Nathanael Feldt",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Gretschen",
+   "",
+   "kobieta, obdarowana z legatu razem z córką",
+   ""
+  ],
+  [
+   "Hartckschen",
+   "",
+   "córka „Gretschen”, żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Prillschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ottschen",
+   "Ott",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hanschen",
+   "",
+   "żona lub wdowa po Hansie zwanym Haber (nazwisko albo przezwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambros Bucholsche",
+   "Bucholtz",
+   "żona lub wdowa po Ambrosie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Wellingsche",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schwanschen",
+   "Schwan",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Even",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Marie",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Janckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Dalcken",
+   "Hans Dalcke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Deutsch(en) Dorffsche",
+   "",
+   "obdarowana z legatu (przydomek od wsi, zapewne Deutschendorf)",
+   ""
+  ],
+  [
+   "Altflickersche",
+   "",
+   "kulawa, żona lub wdowa po łataczu (Altflicker), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kuh Hirtsche",
+   "",
+   "pasterka krów albo żona pasterza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michelsche",
+   "Michel",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sebastian",
+   "",
+   "obdarowany z legatu, znany tylko z imienia",
+   ""
+  ],
+  [
+   "Anna Stermansche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ziemermansche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Duriengsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Richtersche Anna Margareth",
+   "Anna Margaretha Richter",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Catharin",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Michel",
+   "",
+   "stary Michel, obdarowany z legatu, znany tylko z imienia",
+   ""
+  ],
+  [
+   "Anna Sichsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Euphrosina Bromin",
+   "Euphrosina Bromm",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tilsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gescksche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Peter Verginin",
+   "Vergin",
+   "pani, żona lub wdowa po Peterze Verginie, płaci odsetki od 200 florenów kapitału legatu",
+   ""
+  ],
+  [
+   "Hartschen",
+   "",
+   "córka „Gretschen”, żona lub wdowa, obdarowana z legatu; gdzie indziej „Hartckschen”",
+   ""
+  ],
+  [
+   "Ambros Bucholtzsche",
+   "Bucholtz",
+   "żona lub wdowa po Ambrosie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Welliengsche",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Dalcke",
+   "Hans Dalcke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Anna Margareth Richtersch(e)",
+   "Anna Margaretha Richter",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Trin",
+   "",
+   "stara Trin (Catharina), obdarowana z legatu, znana tylko z imienia",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1727-10-28"
+ ],
+ "uwagi": "„|” dzieli tekst od kolumn złotych (florenów) i groszy, „–” to kreska w rękopisie albo puste pole; znak florena oddano jako „fl”, grosza jako „gl”. 1 fl to 30 gr. Końcówka „-sche(n)” oznacza żonę lub wdowę. Kwoty stoją nieco wyżej niż nazwiska, przypisano je po kolei. Kropki, krzyżyki kontrolne i linie prowadzące pominięto. „Bettel Vogt” to urząd (wójt żebraków), „Gassen Armen” to ubodzy z ulicy. Starszy numer karty 194: 36. Obie sumy (24 i 12 fl) zgadzają się z pozycjami. Kwota 18 przy Ziemermansche i Duriengsche (po lewej) oraz 3 przy Gescksche (po prawej) są poprawiane. „Catharin” po lewej to zapewne ta sama osoba co „Alte Trin” po prawej, a „Hartschen” po prawej to „Hartckschen” z lewej strony. „Gescksche” to zapewne „Geschcksche” z innych skanów."
+}

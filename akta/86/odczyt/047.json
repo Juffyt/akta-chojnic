@@ -1,0 +1,283 @@
+{
+ "skan": 47,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "192",
+   "tekst": [
+    "Anno 1726 Fest Simon Judæ habe die intressen",
+    "von der Stadt empfangen und ausgetheilt.",
+    "Den Herren Predigern ieden 4 fl | 8 | –",
+    "Schull Collegen ied(en) 2 fl | 4 | –",
+    "Hospithal Armen | 2 | –",
+    "Zartschen | – | 12",
+    "Kundschen | – | 9",
+    "Ziemermans Barben | – | 12",
+    "Gürgen und Nathanael Feldt | – | 27",
+    "Prillschen | – | 12",
+    "Morgensternsche(n) | – | 12",
+    "Bettel Vogt | – | 9",
+    "Ottschen | – | 12",
+    "Haber Hanschen | – | 6",
+    "Ambros Bucholtzsche | – | 12",
+    "Anna Welliengsche | – | 9",
+    "Schwansche | – | 6",
+    "Even | – | 3",
+    "Marie | – | 6",
+    "Gretsche und ihre Tochter Hartcksche | – | 18",
+    "Kochsche | 1 | 3",
+    "Janckschen | – | 3",
+    "Hanß Dalcke | – | 3",
+    "Deutschen Dorffsche | – | 3",
+    "der Lahmen Altflickersche(n) | – | 12",
+    "Kuh Hirtsche(n) | – | 6",
+    "Anna Sichsche | – | 6",
+    "Ann Stormansche so die Glocke pflegt z(u) zieh(en) | – | 6",
+    "den Dienern | – | 6",
+    "Alten Bastian | – | 12",
+    "die Knitlersche[?] Anna Chatrina Zieglerin in H.[?] [...]artin[?] | – | 6",
+    "die Ziemansche 15 gl. und sonsten miserable Gassen Arm(en) | 1 | 15",
+    "Summa | 24 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "193",
+   "tekst": [
+    "Anno 1726. Fest Simon Judæ sind die intressen",
+    "Von der Frau Peter Verginin ausgetheilt",
+    "Den Herrn Predigern | 4 | –",
+    "Schul Collegen | 2 | –",
+    "Hospithal Armen | 1 | –",
+    "Zartschen | – | 6",
+    "Kundschen | – | 4½",
+    "Ziemermans Barb(en) | – | 6",
+    "Gürgen un(d) Nathanael Feldt | – | 12",
+    "Prillschen | – | 6",
+    "Morgensternsche(n) | – | 6",
+    "Bettel Vogt | – | 3",
+    "Ottschen | – | 6",
+    "Haber Hanschen | – | 3",
+    "Ambros Bucholtzschen | – | 6",
+    "Anna Welliengsche | – | 4½",
+    "Schwanschen | – | 3",
+    "Even | – | 3",
+    "Marie | – | 3",
+    "Gretsche und ihre Tochter Hartcksche | – | 12",
+    "Kochsche | – | 18",
+    "Janckschen | – | 3",
+    "Deutschen Dorffsche | – | 3",
+    "der Lahmen Altflickerschen | – | 6",
+    "Kühe Hirtin | – | 3",
+    "Anna Sichsche | – | 3",
+    "Ann | – | 3",
+    "den Dienern | – | 6",
+    "Alten Bastian | – | 6",
+    "Anna Cathrina Zieglerin die Knitlersche[?] | – | 6",
+    "Die Ziem̄ermansche {3 gl} und Gassen Armen | – | 9",
+    "Summa 12 fl | 12 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera na św. Szymona i Judy 1726 r.: po lewej 24 floreny otrzymane od miasta, po prawej 12 florenów od pani Peter Verginin. Wśród obdarowanych jest kobieta, która dzwoni dzwonem, kulawa żona łatacza i stary Bastian.",
+ "osoby": [
+  [
+   "Zartschen",
+   "Zart",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ziemermans Barben",
+   "",
+   "Barbara, z rodziny Zimmermanna albo cieśli, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gürgen",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Nathanael Feldt",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Prillschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Morgensternsche(n)",
+   "Morgenstern",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ottschen",
+   "Ott",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hanschen",
+   "",
+   "żona lub wdowa po Hansie zwanym Haber (nazwisko albo przezwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambros Bucholtzsche",
+   "Bucholtz",
+   "żona lub wdowa po Ambrosie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Welliengsche",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schwansche",
+   "Schwan",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Even",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Marie",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Gretsche",
+   "",
+   "kobieta, obdarowana z legatu razem z córką",
+   ""
+  ],
+  [
+   "Hartcksche",
+   "",
+   "córka „Gretschen”, żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kochsche",
+   "Koch",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Janckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hanß Dalcke",
+   "Hans Dalcke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Deutschen Dorffsche",
+   "",
+   "obdarowana z legatu (przydomek od wsi, zapewne Deutschendorf)",
+   ""
+  ],
+  [
+   "Altflickersche(n)",
+   "",
+   "kulawa, żona lub wdowa po łataczu (Altflicker), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kuh Hirtsche(n)",
+   "",
+   "pasterka krów albo żona pasterza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Sichsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ann Stormansche",
+   "",
+   "kobieta, która dzwoni dzwonem, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bastian",
+   "",
+   "stary Bastian, obdarowany z legatu, znany tylko z imienia",
+   ""
+  ],
+  [
+   "Anna Chatrina Zieglerin",
+   "Anna Catharina Ziegler",
+   "obdarowana z legatu, zwana też Knitlersche[?]",
+   ""
+  ],
+  [
+   "Ziemansche",
+   "",
+   "żona lub wdowa, obdarowana z legatu; zapewne ta sama co Ziemermansche",
+   ""
+  ],
+  [
+   "Peter Verginin",
+   "Vergin",
+   "pani, żona lub wdowa po Peterze Verginie, płaci odsetki od 200 florenów kapitału legatu",
+   ""
+  ],
+  [
+   "Kühe Hirtin",
+   "",
+   "pasterka krów albo żona pasterza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Cathrina Zieglerin",
+   "Anna Catharina Ziegler",
+   "obdarowana z legatu, zwana też Knitlersche[?]",
+   ""
+  ],
+  [
+   "Ziem̄ermansche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1726-10-28"
+ ],
+ "uwagi": "„|” dzieli tekst od kolumn złotych (florenów) i groszy, „–” to kreska w rękopisie albo puste pole; znak florena oddano jako „fl”, grosza jako „gl”. 1 fl to 30 gr. Końcówka „-sche(n)” oznacza żonę lub wdowę. Kwoty stoją nieco wyżej niż nazwiska, przypisano je po kolei. Kropki, krzyżyki kontrolne i linie prowadzące pominięto. „Bettel Vogt” to urząd (wójt żebraków), „Gassen Armen” to ubodzy z ulicy. Po prawej suma (12 fl) się zgadza; po lewej pozycje dają 24 fl 6 gr, o 6 gr więcej niż suma pisarza. Kwota Ziemermans Barben (po lewej) i ostatnia po prawej są poprawiane. Przezwisko Anny Cathariny Zieglerin jest po lewej zalane kleksem na początku, a po prawej niewyraźne; „Knitlersche” to odczyt niepewny. Kleks zasłania początek ostatniego słowa w tym wierszu (może „Martin”). „Ann” po prawej to zapewne Ann Stormansche. Przy scalaniu jednostki: forma ujednolicona „Anna Chatrina Zieglerin” → „Anna Catharina Ziegler”, „Anna Cathrina Zieglerin” → „Anna Catharina Ziegler” (jak na sąsiednich skanach)."
+}

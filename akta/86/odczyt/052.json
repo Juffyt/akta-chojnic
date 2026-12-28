@@ -1,0 +1,280 @@
+{
+ "skan": 52,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "202",
+   "tekst": [
+    "A(nn)o 1731",
+    "S. Judæ sind die Interessen Vom Capital 400 f.",
+    "welche auff der Stadt stehen, an benandte",
+    "Persohnen außgetheilet. f 24. | f | gl",
+    "beÿd(en) Predigern | 8 | –",
+    "Schul Collegen | 4 | –",
+    "Hospital Armen | 1 | 15",
+    "Fr. Verginin | 1 | 18",
+    "Kundschen | 1 | 18",
+    "den Dienern | – | 3",
+    "Grecktschen | – | 21",
+    "Zim̄erMans Barben | – | 12",
+    "Pichnersche | – | 12[?]",
+    "Georgen Feld | – | 12",
+    "Ottschen et Dieringschen | – | 12",
+    "Ambros Buchholtzsche | – | 12",
+    "Anna Litzosche 3 gl. Even 3 gl. Prielschen 6 gl. | – | 12",
+    "der Dorten beÿ H(er)rn Goedken | – | 3",
+    "Anna Heidmannin 3 gl. et Sichschen 9 gl | – | 12",
+    "Mstr Hop 15[?] gl Schwanschen 6 gl. et Ephrosina Brommin 6 gl | – | 21[?]",
+    "Die Alte Kuhhirtin 3 gl. Ginauschen 6 gl. et GroßMansch. 6 gl | – | 15",
+    "Geschcksche 6 gl. Nauwerckin 6 gl. et Ruckschen 3 gl | – | 15",
+    "bettel Viogt 3 gl et Maria Golnickin 3 gl | – | 6",
+    "Deutschen Dorffsche 3 gl. et Trin Ullerichsche 3 gl | – | 6",
+    "Eine blinde Frau | – | 6",
+    "An Hauß Armen | 1 | 9",
+    "Sum̄a f | 24 | –",
+    "[inną ręką, wiersze biegną przez obie strony:]",
+    "Anno 1731. haben die Herren Curatores, in Austheilung der",
+    "Genüge than, ihre Rechnung producirt, und"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "203",
+   "tekst": [
+    "A(nn)o 1731",
+    "S. Judæ sind die Interessen Vom Capital",
+    "200 f. Welche auff Ehrb. Martin Zadacken Hauß stehen",
+    "an benandte Persohnen außgetheilet f 12 | f | gl",
+    "beÿd(en) Predigern | 4 | –",
+    "Schul Collegen | 2 | –",
+    "Hospital Armen | 1 | –",
+    "Fr. Verginin | – | 15",
+    "Kundschen | – | 18",
+    "den Dienern | – | 3",
+    "Grecktschen | – | 9",
+    "Zim̄erMans Barben | – | 6",
+    "Pichnersche | – | 6",
+    "Georgen Feld | – | 12",
+    "Ottschen et Dieringschen | – | 6",
+    "Ambros Buchholtzsche | – | 6",
+    "Anna Litzosche 3 gl Even 3 gl. Prielschen 3 gl. | – | 9",
+    "Anna Heidmannin 3 gl. et Sichschen 6 gl | – | 9",
+    "Mstr. Hop. 6 gl. Schwanschen 3 gl. et Ephrosina Brom̄in 3 gl. | – | 12",
+    "Ginausche 3 gl. et GroßMansche 3 gl. | – | 6",
+    "Geschcksche 3 gl bettel Viogt 3 gl. et Maria Golnickin 3 gl | – | 9",
+    "Martin Schlichting 3 gl et Engel Barsch 3 gl. | – | 6",
+    "Einem Mann der der Schlag Gerieret hatt | – | 6",
+    "Eine blinde Magd | – | 6",
+    "An Hauß Armen außgetheilet | – | 6",
+    "Summa f | 12 | –",
+    "[ciąg dalszy wierszy ze strony lewej:]",
+    "Provision, des Wohlseel. Herrn Testatoris Herr Simon Peters, eine",
+    "und gebührend darüber quittiret worden, Von E. W. Wäisen",
+    "Gericht in Conitz"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera na św. Szymona i Judy 1731 r.: po lewej 24 floreny od 400 florenów u miasta, po prawej 12 florenów od 200 florenów na domu Martina Zadacka. Dostają pastorzy, nauczyciele, szpital i ubodzy. Pod listami pokwitowanie sądu sierocego w Chojnicach dla kuratorów.",
+ "osoby": [
+  [
+   "Simon Peters",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   "Chojnice"
+  ],
+  [
+   "Martin Zadacken",
+   "Martin Zaddak",
+   "właściciel domu, na którym stoi 200 florenów legatu",
+   ""
+  ],
+  [
+   "Goedken",
+   "Goedtke",
+   "pan, u którego przebywa obdarowana Dorten",
+   ""
+  ],
+  [
+   "Fr. Verginin",
+   "Vergin",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Grecktschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zim̄erMans Barben",
+   "",
+   "obdarowana z legatu (Barbara, córka lub służąca Zimmermanna albo cieśli)",
+   ""
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Georgen Feld",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Ottschen",
+   "Ott",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dieringschen",
+   "Dirring",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambros Buchholtzsche",
+   "Bucholtz",
+   "żona lub wdowa po Ambrosie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Litzosche",
+   "Litzo",
+   "żona lub wdowa, obdarowana z legatu (Anna)",
+   ""
+  ],
+  [
+   "Even",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Prielschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dorten",
+   "",
+   "obdarowana z legatu, znana tylko z imienia (Dorota), przebywa u pana Goedtke",
+   ""
+  ],
+  [
+   "Anna Heidmannin",
+   "Anna Heidmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sichschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mstr Hop",
+   "Hop",
+   "majster, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Schwanschen",
+   "Schwan",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ephrosina Brommin",
+   "Euphrosina Bromm",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ginauschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "GroßMansche",
+   "Großmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Geschcksche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nauwerckin",
+   "Nowerck",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ruckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria Golnickin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Deutschen Dorffsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Trin Ullerichsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu (Trin = Katarzyna)",
+   ""
+  ],
+  [
+   "Martin Schlichting",
+   "Martin Schlichting",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Engel Barsch",
+   "Engel Bartz",
+   "obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1731-10-28"
+ ],
+ "uwagi": "Kwoty w kolumnach: floreny (f) | grosze (gl), 1 floren = 30 groszy; kreska „–” stoi w rękopisie, puste pole groszy przy pełnych florenach oddano też jako „–”. Końcówki „-sche(n)” i „-in” oznaczają żonę, wdowę lub kobietę o danym nazwisku. „Bettel Voigt/Viogt” to urząd (wójt żebraków), nie nazwisko. „A(nn)o 1731” stoi na marginesie obu stron. „Golnickin” na lewej stronie wygląda też na „Polnickin” (w jednostce 85 jest „Maria Polnick”). „et” to łacińskie „i”. Pokwitowanie czyta się przez obie strony: „...in Austheilung der / Provision...”, „...eine / Genüge than...”, „...producirt, und / und gebührend...” (podwójne „und” w rękopisie). Podkreślone, ale wliczone do sumy: Anna Litzosche, Prielschen, Dorten. Na lewej stronie poprawiano liczby: przy Pichnersche (wygląda też na 18) oraz w wierszu mistrza Hopa, gdzie 15 + 6 + 6 daje 27, a w kolumnie jest 21 (z sumy wypadałoby 9 gl dla Hopa). Z kwotami 12 i 21 cała lista daje dokładnie 24 fl. Prawa lista daje 12 fl."
+}
