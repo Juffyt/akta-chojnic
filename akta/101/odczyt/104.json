@@ -1,0 +1,53 @@
+{
+ "skan": 104,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "francuski, niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "175",
+   "tekst": [
+    "{~~4.1~~}",
+    "{[...]}",
+    "A Monsieur",
+    "Monsieur Göttke, Conseiller",
+    "de la Cour et de la Justice,",
+    "de Sa Maj. le Roj de Pol. et Elect:",
+    "de Saxe et Præsident de la",
+    "Ville de et",
+    "à",
+    "Conitz",
+    "Franco Baruth,",
+    "in Pohl(nisch) Preußen",
+    "{64 a}"
+   ]
+  }
+ ],
+ "streszczenie": "Koperta listu z Budziszyna z 14 stycznia 1743 r., zaadresowana po francusku do Göttkego, radcy dworu i sprawiedliwości króla polskiego i elektora saskiego, prezydenta miasta Chojnic w Prusach Polskich.",
+ "osoby": [
+  [
+   "Göttke",
+   "Goedtke",
+   "radca dworu i sprawiedliwości, prezydent miasta, adresat listu",
+   "Chojnice"
+  ],
+  [
+   "Roj de Pol. et Elect:",
+   "",
+   "król polski i elektor saski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1743"
+ ],
+ "uwagi": "Po prawej mała koperta listu ze skanów 102–103, jej odwrocie z pieczęciami jest na skanie 105. Po lewej tylko pusty odwrót współczesnej kartki archiwum ze skanu 103, bez numeru karty. Rok przyjęto z listu, na kopercie daty nie ma. Forma „Goedtke” jak na innych skanach jednostki. „Franco Baruth” to uwaga o opłacie pocztowej do miejscowości Baruth, której dziś dokładnie nie wskazano. Pod skreślonym „4.1” nieczytelny dopisek atramentem (dwa znaki). „64 a” to starszy numer ołówkiem. Przy grzbiecie widać skrawek innej karty z resztkami grubych znaków."
+}
