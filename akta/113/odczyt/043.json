@@ -1,0 +1,88 @@
+{
+ "skan": 43,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "61",
+   "tekst": [
+    "Augustus Secundus Dei Gratia Rex Pol[...]",
+    "niæ, magnus Dux Lithvaniæ, Russiæ, Prussiæ. Masov[...]",
+    "æ, Samogitiæ, Kyoviæ, Volhyniæ, Podoliæ, Podlachiæ, Liv[...]",
+    "niæ, Smolensciæ, Severiæ, Czerniechoviæquè, necnon",
+    "Hæreditarius Dux Saxoniæ, et Princeps Elector.",
+    "Vobis Spectabilibus, ac Famatis, Simoni Bucholtz, alijsquè",
+    "facti infrascripti Complicibus, adpræsens de Nominibus, et Cogno",
+    "minibus ignotis, /: quorum tamen Nomina hìc pro expressis ha",
+    "bere volumus:/ Mandamus, ut coram Nobis Judicijsquè Nostris",
+    "Assessorialibus Varsaviæ, aut, ubi tùnc cùm Curia Nostra",
+    "Constituti fuerimus, rectè in quatuor Septimanis, â data",
+    "et positione præsentis Citationis Nostræ, Seu tùm, dùm",
+    "et quandò Causa præsens ex Regestro vocandarum Causa-",
+    "rum publico ad judicandum, acclamata inciderit, perso-",
+    "naliter, legitimè, ac peremptoriè Compareatis, Ad Instan",
+    "tiam Genorosi Instigatoris Regni, Ejusquè Delatoris Ge-",
+    "norosi Friderici Vilchelmi de Letau {antea} Capitanei {ad præsens autem Majori[?].} Gvardiæ Exer",
+    "citûs Nostri, quoquè Laurentij Kleÿst Feltfebry Guardiæ Sa-",
+    "[...]",
+    "{Pozew Augusta II,króla....,do Szymona Bucholtza i towa-}",
+    "{rzyszy nieznanych z nazwisk.}",
+    "{W/wymienieni stawią się w Warszawie na rozprawę w sądzie}",
+    "{asesorialnym w ciągu 4 tygodni z powództwa Fryderyka Wilhel-}",
+    "{ma de Letau,kapitana gwardii królewskiej oraz Wawrzyńca}",
+    "{Kleyst,sierżanta gwardii królewskiej.}",
+    "{Skarga przedstawia się następująco : podczas zaciągu}",
+    "{rekruta do wojska,Bucholtz dopuścił do tłumnego napadu na}",
+    "{sierżanta oraz 9 żołnierzy.żołnierzy tych tłum usiłował od-}",
+    "{bić,sierżanta zaś,który starał się przywołać więcej wojska}",
+    "{pobito,zelżono,znieważono i poraniono.}",
+    "{Dlatego Bucholtz wraz z kompanami,którzy dopuścili się}",
+    "{w/w wykroczeń,muszą ponieść karę.}",
+    "{Z kancelarii królewskiej,dnia 2 najbliższego świętym}",
+    "{Witowi i Modestowi r.p.1731.}",
+    "{(-)ASPSRae Mttis S.}"
+   ]
+  }
+ ],
+ "streszczenie": "Początek pozwu króla Augusta II do Simona Buchholtza z Chojnic i nieznanych z nazwiska wspólników. Mają się stawić przed sądem asesorskim w Warszawie w ciągu czterech tygodni ze skargi Friedricha Wilhelma de Letau i feldfebla Kleysta. Dół karty zakrywa maszynopis archiwalny ze streszczeniem całego pozwu z 1731 r.",
+ "osoby": [
+  [
+   "Augustus Secundus",
+   "Augustus Secundus",
+   "król Polski, elektor saski, wystawca pozwu",
+   ""
+  ],
+  [
+   "Simoni Bucholtz",
+   "Simon Buchholtz",
+   "pozwany o napad na werbowników, urzędnik miejski",
+   "Chojnice"
+  ],
+  [
+   "Friderici Vilchelmi de Letau",
+   "Fridericus Vilchelmus de Letau",
+   "kapitan gwardii królewskiej, później zapewne major, powód",
+   ""
+  ],
+  [
+   "Laurentij Kleÿst",
+   "Laurentius Kleyst",
+   "feldfebel gwardii królewskiej, powód",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Warszawa",
+  "Chojnice"
+ ],
+ "daty": [
+  "1731"
+ ],
+ "uwagi": "Lewa strona pusta, w rogu numer 59 ołówkiem. Prawa: karta 61; dolną część tekstu zakrywa maszynopis (w nawiasach klamrowych), przy brzegu widać tylko końce wierszy. Cały tekst tej strony jest na skanie 44, dalszy ciąg na skanie 45. Dopiski nad wierszem przy nazwisku Letaua zrobiono ciemniejszym atramentem. Maszynopis nie jest dokładny: mówi o 9 żołnierzach, a w rękopisie jest „aliquot milites” (kilku żołnierzy). Chojnice wynikają z dalszego ciągu pozwu."
+}

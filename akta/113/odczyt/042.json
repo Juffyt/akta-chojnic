@@ -1,0 +1,62 @@
+{
+ "skan": 42,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "60",
+   "tekst": [
+    "Actum Conici Coram Magnifico Sventoslao a Radowiska Radowicki Vexillifero Pala",
+    "tinatus Pomeraniæ a Celsissima Anna In BiałyKowel de Lubartÿ Principisa[?] Sanguszkowna",
+    "Radziwiłowa Suprema M D L Cancellaria Człuchowiensi Krÿiczowiensi Kamieneccensi etc: Capitanea",
+    "Judice delegato et surrogato die vigesima secunda Men: Octobris Anno Millesimo Septinientesimo Vigesimo",
+    "primo",
+    "Inter Spectabilem Magistratum ac Spectabiles et famatos Ordines binos hoc est juditialem et Communitatis omnesq(ue) Cives Civitatis Sac",
+    "Regiæ Magestatis Conicensis Omnes personaliter Comparentes, Quoniam Multæ Collisiones et læsiones ac inhonorationes vicissim inter Spectabi",
+    "lem Magestratum et concives eorum interveniunt ac exinde tumultus Collisiones Convulnerationes fiunt ideo constituitur Cum Consensu",
+    "Omnium trium ordinum autoritate præsenti ut nemo audeat cum Gladio alias zeszpadą albo szablą sub pœna incarcerationis sup(er)[?]",
+    "renitentem irroganda intrare instubam tam Spectabilis Magistratus ibidem præsentis, quam juditialem et Communitatis tertij ordinis, imo",
+    "quisq(ue) Suum debet habere venerationem et honorem tam Spectabilis Magestratus reverentiam quam aspectabili Magistratu Concives observatio",
+    "nem et propter tumultus et [...] Si aliquid erit propositum Ordinibus nondebent tumultuarie Ordines in stubam eorum intrare",
+    "Sed ex suis ordinibus ad s[...]missarios delegare qui omnia aspectabili Magistratu referre Ordi",
+    "nibus tenebuntur ac diversa[...]s induti juxta antiquam Consvetudinem ad ortoforium[?] ambu",
+    "labunt",
+    "Sventoslaus Radowick[...]",
+    "Pallatinatus Pomer[...]",
+    "Surogatus Capitanea[...]",
+    "Ex protocollo Actorum Capita-",
+    "neatus. Człuchovien Surogatialis[?]",
+    "extraditum"
+   ]
+  }
+ ],
+ "streszczenie": "Ten sam dekret Świętosława Radowickiego z 22 października 1721 r. co na skanie 41, z odsłoniętym prawym dołem karty. Widać tu zakończenie: członkowie ordynków mają chodzić na obrady ubrani według dawnego zwyczaju. Jest też poświadczenie, że odpis wydano z protokołu akt surogatora starostwa człuchowskiego.",
+ "osoby": [
+  [
+   "Sventoslao a Radowiska Radowicki",
+   "Świętosław Radowicki",
+   "chorąży województwa pomorskiego, sędzia delegowany i surogator starostwa człuchowskiego, wydał dekret",
+   "Człuchów"
+  ],
+  [
+   "Anna In BiałyKowel de Lubartÿ Principisa[?] Sanguszkowna\nRadziwiłowa",
+   "Anna Radziwiłł",
+   "księżna, kanclerzyna wielka litewska, starościna człuchowska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1721-10-22"
+ ],
+ "uwagi": "Ta sama karta 60 co na skanie 41. Złożony maszynopis zakrywa tu środek dolnych wierszy i podpisu, a odsłania prawy dół; brakujące środki wierszy i pełny podpis są na skanie 41. „Ortoforium” odczytane tak, jak wyglądają litery; z sensu może chodzić o „prætorium” (ratusz), o którym mówi notatka na skanie 40."
+}

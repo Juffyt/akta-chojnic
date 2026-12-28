@@ -1,0 +1,71 @@
+{
+ "skan": 41,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "60",
+   "tekst": [
+    "Actum Conici Coram Magnifico Sventoslao a Radowiska Radowicki Vexillifero Pala",
+    "tinatus Pomeraniæ a Celsissima Anna In BiałyKowel de Lubartÿ Principisa[?] Sanguszkowna",
+    "Radziwiłowa Suprema M D L Cancellaria Człuchowiensi Krÿiczowiensi Kamieneccensi etc: Capitanea",
+    "Judice delegato et surrogato die vigesima secunda Men: Octobris Anno Millesimo Septinientesimo Vigesimo",
+    "primo",
+    "Inter Spectabilem Magistratum ac Spectabiles et famatos Ordines binos hoc est juditialem et Communitatis omnesq(ue) Cives Civitatis Sac",
+    "Regiæ Magestatis Conicensis Omnes personaliter Comparentes, Quoniam Multæ Collisiones et læsiones ac inhonorationes vicissim inter Spectabi",
+    "lem Magestratum et concives eorum interveniunt ac exinde tumultus Collisiones Convulnerationes fiunt ideo constituitur Cum Consensu",
+    "Omnium trium ordinum autoritate præsenti ut nemo audeat cum Gladio alias zeszpadą albo szablą sub pœna incarcerationis sup(er)[?]",
+    "renitentem irroganda intrare instubam tam Spectabilis Magistratus ibidem præsentis, quam juditialem et Communitatis tertij ordinis, imo",
+    "quisq(ue) Suum debet habere venerationem et honorem tam Spectabilis Magestratus reverentiam quam aspectabili Magistratu Concives observatio",
+    "nem et propter tumultus et Collisiones Si aliquid erit propositum Ordinibus nondebent tumultuarie Ordines in stubam eorum intrare",
+    "Sed ex suis ordinibus ad Stubam Spectabilis Magistratus ex quolibet ordine d[...]missarios delegare qui omnia aspectabili Magistratu referre Ordi",
+    "nibus tenebuntur ac diversa loca quilibet ordo ad consulendum hab[...]bitur et [...]",
+    "labunt",
+    "Sventoslaus Radowicki Vexillifer.",
+    "Pallatinatus Pomeraniæ Judex.",
+    "Surogatus Capitaneatus Człuchovien",
+    "mp",
+    "{Dekret wydany w Chojnicach w obecności Swiętosława Rado-}",
+    "{wickiego,chorążego woj.pomorskiego przez Annę z Sangusz-}",
+    "{ków ks.Radziwiłłową et c.dnia 22 października 1721 r.}",
+    "{Dekret zwraca się przeciwko osobom wymierzającym sobie}",
+    "{samowolnie sprawiedliwość przy pomocy broni,szczególnie}",
+    "{zaś zabrania wchodzenia do magistratu przy broni,gdyż}",
+    "{uwłacza to powadze urzędowej magistratu i przyczynia się}",
+    "{do zamieszek w mieście.}",
+    "{/-/Swiętosław Radowicki,chorąży}",
+    "{woj.pomorskiego,sędzia surrogator}",
+    "{pow.Człuchów.}"
+   ]
+  }
+ ],
+ "streszczenie": "Dekret Świętosława Radowickiego, surogatora człuchowskiego, wydany w Chojnicach 22 października 1721 r. z powodu bójek i zniewag między magistratem a mieszczanami. Za zgodą wszystkich trzech ordynków zakazuje pod karą więzienia wchodzić ze szpadą lub szablą do izby magistratu, sądu i pospólstwa. Ordynki mają obradować osobno i porozumiewać się z magistratem przez delegatów.",
+ "osoby": [
+  [
+   "Sventoslao a Radowiska Radowicki",
+   "Świętosław Radowicki",
+   "chorąży województwa pomorskiego, sędzia delegowany i surogator starostwa człuchowskiego, wydał dekret",
+   "Człuchów"
+  ],
+  [
+   "Anna In BiałyKowel de Lubartÿ Principisa[?] Sanguszkowna\nRadziwiłowa",
+   "Anna Radziwiłł",
+   "księżna, kanclerzyna wielka litewska, starościna człuchowska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1721-10-22"
+ ],
+ "uwagi": "Szeroka karta na całą rozkładówkę, numer 60 ołówkiem. Prawy dół zakrywa maszynopis archiwalny (tu w nawiasach klamrowych), dlatego trzy ostatnie wiersze dekretu są niepełne; ich prawą część widać na skanie 42. Zakryte słowo przed „delegare” to zapewne „duos commissarios”. Wyraz „Principisa” napisany niewyraźnie; „sup(er)” na końcu wiersza to skrót. Na „Suum”, „ordinum” i końcu „Capitanea” kleksy. „Zeszpadą albo szablą” to polska wstawka. Pod tekstem pieczęć papierowa z nieczytelnym odciskiem. Dekret datowano słownie: dzień 22 października, rok 1721. Notatka kancelarii do tego dekretu (Num. 157) jest na skanie 40. U góry wystaje obrócony brzeg pisma ze skanu 40, tylko końce wierszy."
+}

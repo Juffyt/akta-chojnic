@@ -1,0 +1,91 @@
+{
+ "skan": 44,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "61",
+   "tekst": [
+    "Augustus Secundus Dei Gratia Rex Pol[...]",
+    "niæ, magnus Dux Lithvaniæ, Russiæ, Prussiæ. Masov[...]",
+    "æ, Samogitiæ, Kyoviæ, Volhyniæ, Podoliæ, Podlachiæ, Liv[...]",
+    "niæ, Smolensciæ, Severiæ, Czerniechoviæquè, necnon",
+    "Hæreditarius Dux Saxoniæ, et Princeps Elector.",
+    "Vobis Spectabilibus, ac Famatis, Simoni Bucholtz, alijsquè",
+    "facti infrascripti Complicibus, adpræsens de Nominibus, et Cogno",
+    "minibus ignotis, /: quorum tamen Nomina hìc pro expressis ha",
+    "bere volumus:/ Mandamus, ut coram Nobis Judicijsquè Nostris",
+    "Assessorialibus Varsaviæ, aut, ubi tùnc cùm Curia Nostra",
+    "Constituti fuerimus, rectè in quatuor Septimanis, â data",
+    "et positione præsentis Citationis Nostræ, Seu tùm, dùm",
+    "et quandò Causa præsens ex Regestro vocandarum Causa-",
+    "rum publico ad judicandum, acclamata inciderit, perso-",
+    "naliter, legitimè, ac peremptoriè Compareatis, Ad Instan",
+    "tiam Genorosi Instigatoris Regni, Ejusquè Delatoris Ge-",
+    "norosi Friderici Vilchelmi de Letau {antea} Capitanei {ad præsens autem Majori[?].} Gvardiæ Exer",
+    "citûs Nostri, quoquè Laurentij Kleÿst Feltfebry Guardiæ Sa-",
+    "cræ Regiæ Mttis et Reipublicæ Actorum, Qui Vos inhærendo Pro-",
+    "testationi officiosè factæ Citant, idquè Secundò post obtentam",
+    "Primæ Contumaciæ pœnam, meliorando anteriorem Propositionem",
+    "per Acta Civilia Człuchoviensia in Relatione Authentica, Sat viti=",
+    "atam, charactere, ac Verbis jam prout Mandatum Sonat No=",
+    "strum variatam, immutatam, idq(ue) Super eò; Quia Vos Non atten",
+    "tis Legibus Regni, quibus omnimoda Pax, Securitasquè publica",
+    "præcauta, et præcustodita est, nec veriti pœnas Contra Superag-",
+    "gressores, tumultuarios, Constitutionibus Vallatas Feria Tertia",
+    "ante Festum Sancti Lucæ Evangelistæ proxima, Anno proximè",
+    "elapso Millesimo Septingentesimo Vigesimo Nono Sibi Protestanti",
+    "bus pro adimpleto defectu Militum Cohortis, tributam per Speci",
+    "ale Diploma de Super habentibus potestatem Milites Novos intra",
+    "Limites Regni Poloniæ augendi, de qua facultate Sibi Commis",
+    "sa, Vobis, et præcipuè Spectabili Bucholtz ante omnia Notifi",
+    "catum Sit, ut Sine omni præpeditione opus prædictum perfi",
+    "cere in Virtute præsentati Diplomatis possit, Quô Visô, et reve",
+    "renter per Vos acceptatô, Conductionem Militum in Circumfe",
+    "rentia Civitatis Choynicensis permisistis. Cum verò Suprascriptus"
+   ]
+  }
+ ],
+ "streszczenie": "Pozew króla Augusta II do Simona Buchholtza i jego wspólników przed sąd asesorski w Warszawie, ze skargi Friedricha Wilhelma de Letau i feldfebla Laurentiusa Kleysta z gwardii. Powodowie mieli królewski dyplom na werbunek nowych żołnierzy. Buchholtz go widział i zezwolił na zaciąg w okolicy Chojnic w październiku 1729 r.",
+ "osoby": [
+  [
+   "Augustus Secundus",
+   "Augustus Secundus",
+   "król Polski, elektor saski, wystawca pozwu",
+   ""
+  ],
+  [
+   "Simoni Bucholtz",
+   "Simon Buchholtz",
+   "pozwany o napad na werbowników, urzędnik miejski",
+   "Chojnice"
+  ],
+  [
+   "Friderici Vilchelmi de Letau",
+   "Fridericus Vilchelmus de Letau",
+   "kapitan gwardii królewskiej, później zapewne major, powód",
+   ""
+  ],
+  [
+   "Laurentij Kleÿst",
+   "Laurentius Kleyst",
+   "feldfebel gwardii królewskiej, powód",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Warszawa",
+  "Człuchów",
+  "Chojnice"
+ ],
+ "daty": [
+  "1729-10-11"
+ ],
+ "uwagi": "Lewa strona to pusty odwrot maszynopisu ze skanu 43, z przebijającym drukiem i numerem 59 ołówkiem. Prawa: karta 61, ta sama co na skanie 43, tu odsłonięta w całości; ciąg dalszy na skanie 45, tam też data pozwu (1731). Pismo nazywa rok 1729 „proximè elapso”, choć pozew jest z 1731 r., bo pewnie powtarza słowa pierwszego pozwu. Data 1729-10-11 wyliczona: wtorek przed św. Łukaszem (18 października 1729 to sam wtorek). Pozew jest wtóry, po karze za pierwsze niestawiennictwo. Dopiski nad wierszem ciemniejszym atramentem: Letau był „antea” kapitanem, a teraz jest zapewne majorem („Majori” napisane niewyraźnie). Pisarz pisze „Genorosus” zamiast „Generosus”."
+}
