@@ -1,0 +1,84 @@
+{
+ "skan": 95,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "288",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "289",
+   "tekst": [
+    "An̄o 1778. im Mart. Sind die Interessen von S:",
+    "Peterschen Testam Eingekom̄en von Capit",
+    "400 f a 6 p C, so auf der Stadt schtehet, und ist",
+    "d. 22. Aprill an Nachstehende Vertheilet worden",
+    "| f | gl",
+    "Den Herrn Predigern | 8 | –",
+    "– Herrn Schule Colleg. | 4 | –",
+    "dem Hosspit | 3 | –",
+    "– Glökner | – | 24",
+    "den Hauß Armen | 8 | –",
+    "dem Bettl Vogt | – | 6",
+    "f | 24 | –",
+    "[inną ręką:] das meine hievon bekom̄en. d. 14. April. 1779. Hevelcke",
+    "[inną ręką:] From | 8 |",
+    "[inną ręką:] Meinen Antheil gleichfalls erhalten d 14. Apr: 1779 Ephr Kleiner",
+    "[inną ręką:] wie auch meinen Masuch | 4 |",
+    "Den Hospitaliten | 3 |",
+    "Glökner | – | 24",
+    "Hauß= Armen | 8 |",
+    "dem bettel Vogt | | 6",
+    "Ao 1779. d 14 Aprill eingekom̄en u vertheilet. f | 24 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Odsetki z legatu Petera, po 24 floreny od 400 fl ulokowanych u miasta. Kwotę z marca 1778 r. podzielono 22 kwietnia, a następną 14 kwietnia 1779 r. Przy drugim podziale odbiór własnoręcznie pokwitowali pastorzy Hevelcke i From oraz nauczyciele Ephraim Kleiner i Masuch.",
+ "osoby": [
+  [
+   "Peterschen",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Hevelcke",
+   "J. D. Hevelcke",
+   "pastor, kwituje odbiór",
+   ""
+  ],
+  [
+   "From",
+   "From",
+   "kaznodzieja, kwituje odbiór",
+   ""
+  ],
+  [
+   "Ephr Kleiner",
+   "Ephraim Kleiner",
+   "rektor szkoły, kwituje odbiór",
+   ""
+  ],
+  [
+   "Masuch",
+   "J. F. Masuch",
+   "nauczyciel, kwituje odbiór",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1778-03",
+  "1778-04-22",
+  "1779-04-14"
+ ],
+ "uwagi": "Znak florena oddano jako „f” lub „fl”. Kolumny: komu, floreny, grosze (1 fl = 30 gr); kreski i kropki prowadzące do kwot pominięto. „Bettel Vogt” to dozorca żebraków. Karta 288 jest pusta (plamy). Obie sumy po 24 fl się zgadzają. W rachunku z 1779 r. kwota 8 fl jest wspólna dla Hevelckego i Froma, a 4 fl dla Kleinera i Masucha; funkcji podpisanych tekst nie podaje, wynikają z układu listy i sąsiednich akt. „S:” przed nazwiskiem fundatora może znaczyć „Simon” albo „Selig”. Na karcie 289 skreślony poprzedni numer 291, na marginesie stary numer 83. Przy prawym brzegu zdjęcia widać „397 / 55” z innej, wystającej karty."
+}

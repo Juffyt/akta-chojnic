@@ -1,0 +1,184 @@
+{
+ "skan": 91,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "280",
+   "tekst": [
+    "An̄o 1773 Sind die Intressen von Weyl Simon Petersch.",
+    "testament so auf Hr Elias Korn Hauß lociret 200 f.",
+    "@ 6 p Cent machet 12 f: an folgende Vertheilet.",
+    "| f | gl",
+    "denen Hrn Predigern. | 4. |",
+    "denen Hrn Schuhl- Colleegen. | 2 |",
+    "den Hospitahl- Armen. | 1 | 18",
+    "der Klökner | | 18",
+    "Letzersche und Mundtsche | | 18",
+    "Haasin und Thiedin. | | 18",
+    "Hartwichsche und Bayersche | | 18",
+    "Riemansche und Teichman̄ | | 18",
+    "Valentinsche und Bruntzel | | 10",
+    "Krüger und Raddig | | 10",
+    "Goerk und An̄trin. | | 10",
+    "Kl. Michelsche. | | 6",
+    "bettel. Vogt. | | 6",
+    "Sum̄a f. | 12. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "281",
+   "tekst": [
+    "Ao 1773 Sind die Intressen von Weyl Simon",
+    "Petersch. testament von Cap f 400 @ 6 p Cent so",
+    "auf der Stadt stehet an folgende vertheilet machet 24 f.",
+    "| f. | gl",
+    "denen Hrn Predigern | 8 |",
+    "denen Hrn Schuhl- Colleegen | 4 |",
+    "denen Hospitahl- Armen | 3 |",
+    "dem Glökner. | 1 | 12.",
+    "Letzersche und Mundtsche | 1 |",
+    "Haasin und Thiedin | 1 |",
+    "Hartwichin und Bayerin | 1. |",
+    "Rieman̄sche und Benj Teichman̄ | 1. |",
+    "Valentinsche und Bruntzel. | | 15",
+    "Krüger und Raddig | | 15",
+    "Goerk und Antrin. | | 15",
+    "Michelsche | | 7½",
+    "Kohlsen | | 15",
+    "der bettel- Vogt | | 12",
+    "der ~~Hospitahl~~ Simpsonin[?] | | 28½",
+    "Sum̄a f | 24. |"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa rozdziały odsetek z legatu Simona Petera za 1773 r.: 12 florenów od 200 fl na domu Eliasa Korna i 24 floreny od 400 fl ulokowanych u miasta. Pieniądze dostali pastorzy, nauczyciele, ubodzy ze szpitala, dzwonnik, dozorca żebraków oraz wymienieni z nazwiska ubodzy, głównie kobiety.",
+ "osoby": [
+  [
+   "Simon Petersch",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "dłużnik legatu (200 fl na jego domu)",
+   ""
+  ],
+  [
+   "Letzersche",
+   "Letzer",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mundtsche",
+   "Mundt",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haasin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Thiedin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichsche",
+   "Hartwig",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bayersche",
+   "Beyer",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Riemansche",
+   "Riemann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Benj Teichman̄",
+   "Teichmann",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bruntzel",
+   "Bruntzel",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krüger",
+   "Krüger",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Raddig",
+   "Raddig",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Goerk",
+   "Görck",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "An̄trin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michelsche",
+   "Michel",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kohlsen",
+   "Kohlß",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Simpsonin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1773"
+ ],
+ "uwagi": "Znak florena oddano jako „f” lub „fl”. Kolumny: komu, floreny, grosze (1 fl = 30 gr); kreski i kropki prowadzące do kwot pominięto. „Bettel Vogt” to dozorca żebraków. Obie sumy (12 i 24 fl) zgadzają się z kwotami cząstkowymi. Kwoty przy dwóch osobach są łączne. „Simpsonin” napisano na zamazanym słowie „Hospitahl”, środek nazwiska jest zlany (możliwe też „Simsonin”). „400” w nagłówku karty 281 poprawiane. „Kl.” przed „Michelsche” to zapewne „Kleine”. Na karcie 281 skreślony poprzedni numer 283, na marginesie stary numer 79. Przy prawym brzegu zdjęcia widać „397 / 55” z innej, wystającej karty. Przy scalaniu jednostki: forma ujednolicona „Simpson” usunięta, bo odczyt nazwiska jest niepewny."
+}

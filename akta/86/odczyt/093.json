@@ -1,0 +1,51 @@
+{
+ "skan": 93,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "284",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "285",
+   "tekst": [
+    "1776. im Apr. Sind die Interessen auß dem S:",
+    "Peterschen Testament so auf der Stadt stehet,",
+    "von 1775 Eingekom̄en von 400 f Cap: a 6 p. C: 24 f",
+    "und den 20ten Maij 1776 Vertheilet worden",
+    "| f | gl",
+    "Den Herrn Predigern | 8 | –",
+    "– Herrn Schul Colleg. | 4 | –",
+    "dem Hosspit | 3 | –",
+    "– Glökner | – | 24",
+    "An die Hauß Armen | 8 | –",
+    "– den Bettl Vogt | – | 6.",
+    "| 24 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Odsetki z legatu Petera za 1775 r., 24 floreny od 400 fl ulokowanych u miasta, wpłynęły w kwietniu 1776 r. i zostały podzielone 20 maja 1776 r. między pastorów, nauczycieli, szpital, dzwonnika, ubogich domowych i dozorcę żebraków.",
+ "osoby": [
+  [
+   "Peterschen",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1775",
+  "1776-04",
+  "1776-05-20"
+ ],
+ "uwagi": "Znak florena oddano jako „f” lub „fl”. Kolumny: komu, floreny, grosze (1 fl = 30 gr); kreski i kropki prowadzące do kwot pominięto. „Bettel Vogt” to dozorca żebraków. Karta 284 jest pusta. Suma 24 fl się zgadza. „S:” przed nazwiskiem fundatora może znaczyć „Simon” albo „Selig” (zmarły). „Hauß Armen” to ubodzy mieszkający poza szpitalem, bez nazwisk. Na karcie 285 skreślony poprzedni numer 287, na marginesie stary numer 81. Przy prawym brzegu zdjęcia widać „397 / 55” z innej, wystającej karty."
+}

@@ -1,0 +1,169 @@
+{
+ "skan": 92,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "282",
+   "tekst": [
+    "An̄o 1774 Sind die Intressen von Weyl Simon Petersch",
+    "testament so auf Hr Elias Korn Hauß lociret von",
+    "200 f Capitahl @ 6 p Cent machet 12 f an folgende vertheilet",
+    "| fl | gl"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "283",
+   "tekst": [
+    "An̄o 1774. Sind die Intressen von Weyl. Simon Petersch.",
+    "testament von Cap. 400 f. so auf der Stadt stehen",
+    "@ 6 p Cent an folgende Vertheilet machet 24 f.",
+    "| fl | gl",
+    "[inną ręką:] Den beÿden Evangelischen Predigern | 8 | –",
+    "[inną ręką:] Den beÿden Evangeli: Schullehrern | 4 | –",
+    "die Hospitahl Armen | 3. |",
+    "[inną ręką:] oluff Dahlstrohm | 1 | 12",
+    "Bayerin und Thiedin | 1 | 9.",
+    "Mundtin und Hartwichin | 1 | 7",
+    "Letzerin und Haasin | 1 | 7.",
+    "Rieman̄in und Teichman̄in | 1 | 5½",
+    "Kohls. | | 15",
+    "Valentinsche und Bruntzel | | 15",
+    "Krüger und Raddig | | 15",
+    "Goerk und Areggschen[?] Sohn | | 15",
+    "An̄trin[?]. | | 7½",
+    "der bettel Vogt | | 12.",
+    "Sum̄a fl. | 24. |"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera za 1774 r. Przy 12 florenach od 200 fl na domu Eliasa Korna wpisano tylko nagłówek, tabela została pusta. Podzielono 24 floreny od 400 fl ulokowanych u miasta: dla ewangelickich pastorów i nauczycieli, szpitala, Olofa Dahlstroma, ubogich i dozorcy żebraków.",
+ "osoby": [
+  [
+   "Simon Petersch",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "dłużnik legatu (200 fl na jego domu)",
+   ""
+  ],
+  [
+   "oluff Dahlstrohm",
+   "Olof Dahlstrom",
+   "dzwonnik (wpisany w miejscu dzwonnika), odbiorca",
+   ""
+  ],
+  [
+   "Bayerin",
+   "Beyer",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Thiedin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mundtin",
+   "Mundt",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Letzerin",
+   "Letzer",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haasin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Rieman̄in",
+   "Riemann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Teichman̄in",
+   "Teichmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kohls",
+   "Kohlß",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bruntzel",
+   "Bruntzel",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krüger",
+   "Krüger",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Raddig",
+   "Raddig",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Goerk",
+   "Görck",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Areggschen",
+   "",
+   "syn tej osoby obdarowany z legatu",
+   ""
+  ],
+  [
+   "An̄trin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1774"
+ ],
+ "uwagi": "Znak florena oddano jako „f” lub „fl”. Kolumny: komu, floreny, grosze (1 fl = 30 gr); kreski i kropki prowadzące do kwot pominięto. „Bettel Vogt” to dozorca żebraków. Suma 24 fl zgadza się z kwotami cząstkowymi; potwierdza ona 9 gr przy Bayerin, gdzie cyfra przypomina 4. Kwoty przy dwóch osobach są łączne. Tabela na karcie 282 ma tylko nagłówek i linie. Litera „t” w „An̄trin” (wygląda jak „d”) i początek „Kohls” są poprawiane. Na karcie 283 skreślony poprzedni numer 285, na marginesie stary numer 80. Przy prawym brzegu zdjęcia widać „397 / 55” z innej, wystającej karty."
+}

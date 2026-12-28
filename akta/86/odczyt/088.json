@@ -1,0 +1,180 @@
+{
+ "skan": 88,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "274",
+   "tekst": [
+    "Ao 1770 d 15 Xbr[?] Sind die Intressen von Weyl. Simon Petersch. Testament. so",
+    "auf Titl. Hr El. Korn Hauß stehet 200 f Capit @ 6 p Cent an folgende v(er)theilet",
+    "machet 12 f.",
+    "| f | gl",
+    "die Hrn Prediger | 4 |",
+    "die Hrn Schuhl-Colleegen | 2 |",
+    "die Hospitahl-Armen | 1 | 18",
+    "der Glöckner | | 24",
+    "Fr. Mosolffin | | 12",
+    "Fr. Zachertin | | 9",
+    "Fr. Mundtin et Hartwichin | | 15",
+    "Fr. Haasin et Riemañin | | 15",
+    "Jgfr. Holtzin et Letzersche | | 18",
+    "Hedwig und Erdmuth | | 6",
+    "Valentinsche und Goerke | | 6",
+    "Radsche ihr lahmer Sohn und der lahme Mañ. | | 9",
+    "der Bettel Voigt | | 6",
+    "Hr Kohlsen bedacht als einen Haus-Armen | | 12",
+    "Sum̄a f. | 12. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "275",
+   "tekst": [
+    "Año 1770. d 15 Xbr[?]. Sind die Intressen von Weyl. Simon Petersch.",
+    "Cap von f 400 so auf der Stadt stehet. @ 6 p Cent. an folgende v(er)theilet",
+    "sind 24 f.",
+    "| f | gl.",
+    "die Hrn Prediger | 8 |",
+    "die Hrn Schuhl-Colleegen | 4 |",
+    "die Hospitahl-Armen | 3 |",
+    "der Glöckner | 1 | 12",
+    "Hr Kohlsen | | 24",
+    "Fr Mosolffin | | 24",
+    "Fr. Zachertin | | 24",
+    "Fr. Mundtin et Hartwichin | | 24",
+    "Fr. Haasin et Riemañin | | 24",
+    "Jgfr. Holtzin et Letzerin | | 24",
+    "Jgfr Tiedin et Bayerin | | 24",
+    "Hedwig und Erdmuth | | 12",
+    "Valentinsche und Goerke | | 12",
+    "der lahme Mañ und Drechslersche | | 12",
+    "Radschen lahmes Kind | | 12",
+    "der Bettel Vogt | | 12",
+    "Sum̄a f. | 24. |"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera z 1770 roku: 12 florenów od 200 florenów na domu Eliasa Korna i 24 floreny od 400 florenów u miasta. Dostali je kaznodzieje, nauczyciele, szpital, dzwonnik i ubodzy, wśród nich chromy syn Radsche. Brak pokwitowania.",
+ "osoby": [
+  [
+   "Simon Petersch",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "El. Korn",
+   "Elias Korn",
+   "na jego domu zabezpieczono 200 florenów legatu",
+   ""
+  ],
+  [
+   "Mosolffin",
+   "Mosolff",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Zachertin",
+   "Zachert",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Mundtin",
+   "Mundt",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Haasin",
+   "",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Riemañin",
+   "Riemann",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Holtzin",
+   "Holtz",
+   "panna, uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Letzersche",
+   "Letzer",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Hedwig",
+   "",
+   "uboga, otrzymuje jałmużnę z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Erdmuth",
+   "",
+   "uboga, otrzymuje jałmużnę z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Goerke",
+   "Görck",
+   "ubogi, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Radsche",
+   "",
+   "jej chromy syn otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Kohlsen",
+   "Kohlß",
+   "ubogi, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Tiedin",
+   "",
+   "panna, uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Bayerin",
+   "Beyer",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1770-12-15"
+ ],
+ "uwagi": "Dwie strony rachunku legatu Simona Petera. Kolumny: komu | floreny | grosze (1 fl = 30 gr). Znak florena oddano jako „f”; puste pola to puste rubryki. Obie sumy zgadzają się z pozycjami. Skrót miesiąca w obu nagłówkach jest poprawiany i zamazany: najpewniej „Xbr” (grudzień), dlatego data 15 grudnia jest niepewna. Końcówki „-in”, „-sche” przy nazwiskach oznaczają żonę lub wdowę. „Drechslersche” to raczej określenie od zawodu (tokarz) niż nazwisko, a „Hedwig” i „Erdmuth” to same imiona. Na prawej karcie jest też skreślony numer 277, a na jej lewym marginesie stary numer 76. Przy prawym brzegu zdjęcia widać „397 / 5” z innej, wystającej karty."
+}

@@ -1,0 +1,49 @@
+{
+ "skan": 94,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "286",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "287",
+   "tekst": [
+    "An̄o 1777. im Maij Sind die Interess. von dem S. Petersn[?]",
+    "Testament, Eingekom̄en von Cap 400 f a 6 p C.",
+    "so auf der Stadt schtehet und den 9. Jun:",
+    "Vertheilet worden S: 24 f.",
+    "Den H. Predigern | 8 | –",
+    "H. Schull Collegen | 4 | –",
+    "dem Hosspithal | 3 | –",
+    "– Glökner | – | 24.",
+    "den Hauß Armen | 8 | –",
+    "Bettl Vogt | – | 6",
+    "| 24 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Odsetki z legatu Petera, 24 floreny od 400 fl ulokowanych u miasta, wpłynęły w maju 1777 r. i zostały podzielone 9 czerwca między pastorów, nauczycieli, szpital, dzwonnika, ubogich domowych i dozorcę żebraków.",
+ "osoby": [
+  [
+   "Petersn",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1777-05",
+  "1777-06-09"
+ ],
+ "uwagi": "Znak florena oddano jako „f” lub „fl”. Kolumny: komu, floreny, grosze (1 fl = 30 gr); kreski i kropki prowadzące do kwot pominięto. „Bettel Vogt” to dozorca żebraków. Karta 286 jest pusta (plama u dołu). Suma 24 fl się zgadza i potwierdza zalaną cyfrę 6 przy dozorcy żebraków. Koniec nazwiska „Petersn” ściśnięty przy brzegu, zapewne skrót od „Peterschen”. „S.” przed nim może znaczyć „Simon” albo „Selig”. Na karcie 287 skreślony poprzedni numer 289, na marginesie stary numer 82. Przy prawym brzegu zdjęcia widać „397 / 55” z innej, wystającej karty."
+}

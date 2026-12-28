@@ -1,0 +1,191 @@
+{
+ "skan": 90,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "278",
+   "tekst": [
+    "Año 1772 Sind die Intressen von Weyl. Simon Petersch",
+    "Testament so auf Titl Hr Elias Korn Hauß lociret 200 f Cap",
+    "@ 6 p Cent machet 12 f an folgende vertheilet.",
+    "| f | gl",
+    "denen Hrn Predigern | 4 |",
+    "denen Hrn Schuhl-Colleegen | 2 |",
+    "den Hospitahl-Armen | 1 | 18",
+    "dem Glöckner | | 18",
+    "Klattsche und Mundtsche | | 15",
+    "Hartwichsche und Riemansche | | 15",
+    "Beyersche und Kohlsen | | 15",
+    "Haasin und Letzersche | | 15",
+    "Jgfr. Tiedin | | 9",
+    "Valentinsche und Drechslersche | | 8",
+    "Goerke und Michelsche | | 8",
+    "Dobront und Kruger | | 8",
+    "lahm Raddig und Radschen ihr lahmer Sohn. | | 8",
+    "Isbernerschen lahmes Mädch(en). und Mewschen Tochter | | 7",
+    "der Bettel Vogt | | 6[?]",
+    "Sum̄a f. | 12. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "279",
+   "tekst": [
+    "Año 1772 Sind die Intressen von Weyl. Simon Petersch",
+    "Testament von Cap f 400 @ 6 p Cent so auf der Stadt stehet.",
+    "an folgende vertheilet machet 24 f.",
+    "denen Hrn Predigern | 8 |",
+    "denen Hrn Schuhl-Colleegen | 4 |",
+    "den Hospitahl Armen | 3 |",
+    "dem Glöckner | 1 | 12",
+    "Klattsche und Mundtsche | 1 |",
+    "Hartwichsche und Riemansche | 1 |",
+    "Beyersche und Kohlsen | 1 |",
+    "Haasin und Letzersche | 1 |",
+    "Jgfr. Tiedin | | 21",
+    "Valentinsche und Drechslersche | | 15",
+    "Goerke und Michelsche | | 15",
+    "Dobront und Krüger | | 15",
+    "lahm Raddig und Radschen lahmer Sohn. | | 15",
+    "Isbernerschen lahmes Mädchen und Mewschen Tochter. | | 15",
+    "der Bettel-Vogt | | 12",
+    "Sum̄a f | 24. |"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera za 1772 rok: 12 florenów od 200 florenów na domu Eliasa Korna i 24 floreny od 400 florenów u miasta. Dostali je kaznodzieje, nauczyciele, szpital, dzwonnik i ubodzy, wśród nich chroma dziewczyna z rodziny Isbernerów. Brak pokwitowania.",
+ "osoby": [
+  [
+   "Simon Petersch",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "na jego domu zabezpieczono 200 florenów legatu",
+   ""
+  ],
+  [
+   "Klattsche",
+   "Klatt",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Mundtsche",
+   "Mundt",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Hartwichsche",
+   "Hartwig",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Riemansche",
+   "Riemann",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Beyersche",
+   "Beyer",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Kohlsen",
+   "Kohlß",
+   "ubogi, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Haasin",
+   "",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Letzersche",
+   "Letzer",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Tiedin",
+   "",
+   "panna, uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Goerke",
+   "Görck",
+   "ubogi, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Michelsche",
+   "Michel",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Dobront",
+   "",
+   "osoba uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Krüger",
+   "Krüger",
+   "ubogi, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Raddig",
+   "Raddig",
+   "chromy, ubogi, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Radschen",
+   "",
+   "jej chromy syn otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Isbernerschen",
+   "Isberner",
+   "jej chroma dziewczyna (córka lub podopieczna) otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Mewschen",
+   "",
+   "jej córka otrzymuje jałmużnę z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1772"
+ ],
+ "uwagi": "Dwie strony rachunku legatu Simona Petera. Kolumny: komu | floreny | grosze (1 fl = 30 gr). Znak florena oddano jako „f”; puste pola to puste rubryki. Rachunek podaje tylko rok, bez dnia. Kolumna groszy po lewej wchodzi w oprawę: z kwoty dla „Bettel Vogt” widać tylko początek cyfry, a 6 wynika z sumy 12 fl. Suma po prawej (24 fl) zgadza się. Kwoty 15 i 21 poprawiano; potwierdzają je sumy. Końcówki „-in”, „-sche” przy nazwiskach oznaczają żonę lub wdowę. „Drechslersche” to raczej określenie od zawodu (tokarz) niż nazwisko. „Kruger” po lewej i „Krüger” po prawej to ta sama osoba. Na prawej karcie jest też skreślony numer 281, a na jej lewym marginesie stary numer 78. Przy prawym brzegu zdjęcia widać „397 / 5” z innej, wystającej karty."
+}

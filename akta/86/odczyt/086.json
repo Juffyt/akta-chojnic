@@ -1,0 +1,194 @@
+{
+ "skan": 86,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "270",
+   "tekst": [
+    "Anno 1768 den 30 Novembr Sind die Intressen von Weyhl:",
+    "Simon Petersch Test: so auf Tit: H. Elias Korns Hauß",
+    "stehendes capital 200 fl a 6 p: c: an folgende vertheilet",
+    "Die HH. Prediger | 4 | –",
+    "Die HH. Schul Collegen | 2 | –",
+    "Die Hospital Armen | 1 | 18",
+    "Der Glöckner | – | 24",
+    "Frau Mosolffin | – | 9",
+    "Frau Mundtin et Hartwichin | – | 18",
+    "Frau Haßckin et Riemannin | – | 18",
+    "Kruppatsch | – | 9",
+    "Blocksch et Drechslersch | – | 12",
+    "Ertmuth et Hedwich | – | 9",
+    "Frau Zachertin | – | 9",
+    "Valentinsch und Goerck | – | 9",
+    "Der Lahme Man | – | 4 1/2",
+    "der Bettel Voigt | – | 6",
+    "Radsch vor ihr Kranckes Kind | – | 4 1/2",
+    "fl | 12 | –",
+    "[inną ręką, kwit przez obie strony:] Wegen richtiger Vertheilung Der Ver",
+    "DHlrn[?] Executores Testamenti darüber",
+    "Conitz d 3 Maertz",
+    "Ao 1769."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "271",
+   "tekst": [
+    "Anno 1768 den 30sten Novembr Sind die Intressen",
+    "von Weyl: Simon Petersch cap: 400 fl a 6 p: c: so auf der",
+    "Stadt stehet an folgende vertheilet",
+    "Die HH. Prediger | 8 | –",
+    "Die HH. Schul Collegen | 4 | –",
+    "Die Hospital Armen | 3 | –",
+    "Der Glöckner | 1 | 6",
+    "H. Kohls im[?] Hospital zulag | – | 18",
+    "Frau Mosolffin et Zachertin | 1 | 18",
+    "Fr: Beyerin et Jfr: Tidin | 1 | 18",
+    "Fr: Hartwichin et Haßckin | – | 24",
+    "Fr: Riemannin et Kruppatsch | – | 24",
+    "Blocksch et Dreckslersch | – | 18",
+    "Ertmuth et Hedwich | – | 15",
+    "Valentinsch et Radsch | – | 15",
+    "Goerck und der Lahme Man | – | 12",
+    "der Bettel Voigt | – | 12",
+    "fl | 24 | –",
+    "[inną ręką, dalszy ciąg kwitu z lewej strony:] floßenen Zinßen werden",
+    "gebührendt Qvietiret.",
+    "SG Pahnke mppra",
+    "Judic: Pupillar: Præses."
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera za 1768 rok: 12 florenów od 200 florenów na domu Eliasa Korna i 24 floreny od 400 florenów u miasta. Dostali je kaznodzieje, nauczyciele, szpital, dzwonnik i ubodzy. Rozdział pokwitował 3 marca 1769 roku przewodniczący sądu sierocego Pahnke.",
+ "osoby": [
+  [
+   "Simon Petersch",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korns",
+   "Elias Korn",
+   "na jego domu zabezpieczono 200 florenów legatu",
+   ""
+  ],
+  [
+   "SG Pahnke",
+   "Simon Gottfried Pahncke",
+   "przewodniczący sądu sierocego, kwituje rozdział",
+   "Chojnice"
+  ],
+  [
+   "Mosolffin",
+   "Mosolff",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Mundtin",
+   "Mundt",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Haßckin",
+   "",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Riemannin",
+   "Riemann",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Kruppatsch",
+   "Krupatsch",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Blocksch",
+   "Block",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Ertmuth",
+   "",
+   "uboga, otrzymuje jałmużnę z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Hedwich",
+   "",
+   "uboga, otrzymuje jałmużnę z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Zachertin",
+   "Zachert",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Valentinsch",
+   "Valentin",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Goerck",
+   "Görck",
+   "ubogi, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Radsch",
+   "",
+   "uboga, otrzymuje jałmużnę z legatu na chore dziecko",
+   ""
+  ],
+  [
+   "Kohls",
+   "Kohlß",
+   "ubogi w szpitalu, otrzymuje dodatek z legatu",
+   ""
+  ],
+  [
+   "Beyerin",
+   "Beyer",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Tidin",
+   "",
+   "panna, uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1768-11-30",
+  "1769-03-03"
+ ],
+ "uwagi": "Dwie strony rachunku legatu Simona Petera. Kolumny: komu | floreny | grosze (1 fl = 30 gr). Obie sumy (12 i 24 fl) zgadzają się z pozycjami. Końcówki „-in”, „-sche” przy nazwiskach oznaczają żonę lub wdowę. „Drechslersch” to raczej określenie od zawodu (tokarz) niż nazwisko, a „Ertmuth” i „Hedwich” to same imiona. Kwit jest napisany inną ręką w jednym ciągu przez obie strony: „… Der Ver | floßenen Zinßen werden DHlrn Executores Testamenti darüber | gebührendt Qvietiret”. Skrót „DHlrn” (zapewne „die Herren”) niepewny. W wierszu „Kohls” na słowie „im” jest kleks. Na prawej stronie poprawiano kwoty 24 (dwa razy) i 15; potwierdza je suma. Na prawej karcie jest też skreślony numer 273. Przy prawym brzegu zdjęcia widać „397 / 5” z innej, wystającej karty."
+}

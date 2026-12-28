@@ -1,0 +1,187 @@
+{
+ "skan": 89,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "276",
+   "tekst": [
+    "Aō 1771. d 30 Xbr. Sind die Intressen von Weyl: Simon",
+    "Petersch - Testament. so auf. Titl. Hr. El. Korn Hauß",
+    "lociret 200 f Cap @ 6 p Cent. an folgende vertheilet f. 12.",
+    "| f | gl",
+    "die Hrn Prediger | 4 |",
+    "die Hrn Schuhl-Colleegen | 2 |",
+    "die Hospitahl-Armen | 1 | 18",
+    "der Glöckner | | 18",
+    "Fr. Zachertin | | 9",
+    "Fr. Mundtin und Hartwichin | | 18",
+    "Fr. Haasin und Riemanin | | 18",
+    "Fr. Klattin und Letzerin | | 15",
+    "Jgfr. Tiedin | | 9",
+    "Hr Kohlsen in Hospitahl | | 9",
+    "Erdmuth mit ihrer lahmen Tochter. | | 12",
+    "Radschen ihrem lahmen Sohn und der lahme Radig[?] | | 9",
+    "Fr. Bayerin | | 6",
+    "der Bettel Vogt | | 6",
+    "Bruntzel und Goerken | | 12",
+    "Sum̄a f | 12. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "277",
+   "tekst": [
+    "Aō 1771 d 30 Xbr Sind die Intressen von Weyl. Simon Petersch.",
+    "Testament von Cap. f 400 so auf der Stadt @ 6 p Cent stehen an",
+    "folgende ausgetheilet sind 24 f.",
+    "| f. | gl",
+    "die Hrn Prediger | 8 |",
+    "die Hrn Schul. Colleegen | 4 |",
+    "die Hospitahl-Armen | 3 |",
+    "der Glöckner | 1 | 12",
+    "Hr Kohlsen | | 24",
+    "Fr. Zachertin | | 24",
+    "Fr Mundtin und Hartwichin | | 27",
+    "Fr Haasin und Riemañin | | 27",
+    "Fr. Klattin und Letzerin | | 27",
+    "Jgfr Tiedin und Bayerin | | 27",
+    "Fr Kleinin | | 12",
+    "Erdmuth und Bruntzel | | 12",
+    "Valentinsche und Goerke | | 12",
+    "Drechslersche und der lahme Radik | | 12",
+    "Radschen ihrem lahmen Sohn | | 12",
+    "der Bettel Vogt | | 12",
+    "Sum̄a f | 24. |"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera z 30 grudnia 1771 roku: 12 florenów od 200 florenów na domu Eliasa Korna i 24 floreny od 400 florenów u miasta. Dostali je kaznodzieje, nauczyciele, szpital, dzwonnik i ubodzy, wśród nich Erdmuth z chromą córką i chromy Radik. Brak pokwitowania.",
+ "osoby": [
+  [
+   "Simon Petersch",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "El. Korn",
+   "Elias Korn",
+   "na jego domu zabezpieczono 200 florenów legatu",
+   ""
+  ],
+  [
+   "Zachertin",
+   "Zachert",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Mundtin",
+   "Mundt",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Haasin",
+   "",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Riemanin",
+   "Riemann",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Klattin",
+   "Klatt",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Letzerin",
+   "Letzer",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Tiedin",
+   "",
+   "panna, uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Kohlsen",
+   "Kohlß",
+   "ubogi w szpitalu, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Erdmuth",
+   "",
+   "uboga z chromą córką, otrzymuje jałmużnę z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Radschen",
+   "",
+   "jej chromy syn otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Radik",
+   "Raddig",
+   "chromy, ubogi, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Bayerin",
+   "Beyer",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Bruntzel",
+   "Bruntzel",
+   "osoba uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Goerken",
+   "Görck",
+   "ubogi, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Kleinin",
+   "Klein",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "uboga, otrzymuje jałmużnę z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1771-12-30"
+ ],
+ "uwagi": "Dwie strony rachunku legatu Simona Petera. Kolumny: komu | floreny | grosze (1 fl = 30 gr). Znak florena oddano jako „f”; puste pola to puste rubryki. Suma po prawej (24 fl) zgadza się. Po lewej pozycje dają 12 fl 9 gr, czyli o 9 gr więcej niż zapisane 12 fl: kwotę 12 przy Erdmuth przerobiono grubszym piórem, zapewne z 9, a 12 przy ostatniej pozycji też pisano ciemniejszym atramentem, więc pisarz mógł nie poprawić sumy. Końcówki „-in”, „-sche” przy nazwiskach oznaczają żonę lub wdowę. „Drechslersche” to raczej określenie od zawodu (tokarz) niż nazwisko, a „Erdmuth” to samo imię. Koniec nazwiska chromego po lewej wchodzi na linię tabeli (Radig albo Radik), po prawej wyraźnie „Radik”; w 1772 r. pisany „Raddig”. Na prawej karcie jest też skreślony numer 279, a na jej lewym marginesie stary numer 77. Przy prawym brzegu zdjęcia widać „397 / 5” z innej, wystającej karty."
+}
