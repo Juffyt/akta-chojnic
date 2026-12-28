@@ -1,0 +1,39 @@
+{
+ "skan": 85,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "145, 145a",
+   "tekst": [
+    "Denen Hoch= und Wohledlen, Hoch=",
+    "und Wohlweisen, Hoch= und Wohlgelahr=",
+    "ten Herren Præsidenten, Burgermei=",
+    "steren und des Raths der löblichen",
+    "Stadt Conitz, Meinen Hochgeehrtesten",
+    "Herren und Gönnern werde dieses",
+    "grgl",
+    "in",
+    "Conitz"
+   ]
+  }
+ ],
+ "streszczenie": "Koperta z adresem do prezydenta, burmistrzów i rady miasta Chojnice. Należy zapewne do listu kaznodziei Andreasa Hanischa z Debrzna z 27 stycznia 1749 r. (skany 83–84).",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Nadawcy i daty na kopercie nie ma; związek z listem ze skanów 83–84 wynika z kolejności kart i podobnego pisma. Koperta (karta 145a) leży na pustej karcie 145. Po lewej odwrót białej karty archiwum ze skanu 84, przebija z niej lustrzanie maszynopis. „grgl” to skrót grzecznościowy z końcowym zawijasem, nierozwinięty; zdanie „werde dieses …” nie ma czasownika. „Conitz” w ostatnim wierszu podkreślone. Starsze numery ołówkiem: 75 skreślony (na karcie 145) i 73 (na kopercie)."
+}
