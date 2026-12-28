@@ -1,0 +1,248 @@
+{
+ "skan": 45,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "188",
+   "tekst": [
+    "A(nn)o 1724. Fest. Sim. Judæ",
+    "Nach Absterben Seel. H(errn) Bürg Meister Simon Andres",
+    "Poltzinen ist mir Daniel Mosolff H(err) Johann George",
+    "Schlunck als Provisor Seel. H(errn) Simon Petri Tes",
+    "tament von E. E. Raht adjungiret word(en) und von de(n)",
+    "400 fl Capital ~~die~~ {sind[?]} interessen von der Stadt an",
+    "folgende ausgetheilet word(en).",
+    "Jdem H(errn) Prediger 4 fl | 8 | –",
+    "d(en) H(errn) Schull Collegen | 4 | –",
+    "denen Hospithal Armen | 2 | –",
+    "Bettel Vogt | – | 12",
+    "Felschen | – | 24",
+    "Sperlingsche | – | 12",
+    "Cordlen | – | 18",
+    "Zahrtschen. Ambros Bucholtzschen jed(er) 12 gl | – | 24",
+    "Haber Hanschen | – | 6",
+    "Wellingschen Annen | – | 9",
+    "Prillschen[?] | – | 12",
+    "Lubnauschen | – | 15",
+    "Ottschen {15 gl} Morgensternschen 12 gl. | – | 27",
+    "Zum begräbnüß der Fischer Michelschen | – | 9",
+    "Hoffmanschen | – | 15",
+    "Dort Frantzschen | – | 6",
+    "Marien | – | 9",
+    "Barb Ziemermansche | – | 18",
+    "Eva Grünwaldschen | – | 3",
+    "Elisabeth Hartsche | – | 9",
+    "Michael Kochsche | 1 | 3",
+    "Nathanael Feldten[?] | – | 3",
+    "Seel. Bromen Tochter | – | 15",
+    "den dienern 9 gl und Gassen Armen. | – | 21",
+    "Summa. | 24 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "189",
+   "tekst": [
+    "A(nn)o 1724. Fest. Sim. Judæ. sindt die intressen von 200 fl Capital",
+    "Beÿ Fr: Peter Virginin stehendt vertheilet word(en).",
+    "den H(errn) Predigern | 4 | –",
+    "d(en) H(errn) Schul Collegen | 2 | –",
+    "den Hospithal Armen | 1 | –",
+    "Bettel Vogt | – | 6",
+    "Felschen | – | 12",
+    "Sperlingschen | – | 6",
+    "Cordlen | – | 9",
+    "Zahrtschen und Ambros Bucholtzschen jed(er) 6 gl | – | 12",
+    "Haber Hanschen | – | 3",
+    "Wellingschen Annen | – | 4 1/2",
+    "Prillschen[?] | – | 6",
+    "Lubnauschen | – | 7 1/2",
+    "Ottschen | – | 7 1/2",
+    "Morgensternschen | – | 6",
+    "Fischer Michelschen Zum begrabniß | – | 4 1/2",
+    "Hoffmanschen | – | 7 1/2",
+    "Dort Frantzschen | – | 3",
+    "Marien | – | 4 1/2",
+    "Barb Ziemermanschen | – | 9",
+    "Eva Grünwaldschen | – | 1 1/2",
+    "Elisabeht Hartickschen | – | 4 1/2",
+    "Nathanael Feldt | – | 1 1/2",
+    "Michael Kochschen | – | 16 1/2",
+    "Seel. Bromen Dochter | – | 7 1/2",
+    "An Gassen Arme. | – | 19 1/2",
+    "Summa. | 12 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Po śmierci burmistrza Simona Andreasa Poltzina rada miasta przydzieliła Danielowi Mosolffowi Johanna George’a Schluncka jako prowizora testamentu Simona Petri. Dalej rozdział odsetek na św. Szymona i Judy 1724 r.: 24 floreny od miasta i 12 florenów od pani Peter Virginin, między innymi na pogrzeb Fischer Michelschen.",
+ "osoby": [
+  [
+   "Felschen",
+   "Feldt",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sperlingsche",
+   "Sperling",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Cordlen",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Zahrtschen",
+   "Zart",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambros Bucholtzschen",
+   "Bucholtz",
+   "żona lub wdowa po Ambrosie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hanschen",
+   "",
+   "żona lub wdowa po Hansie zwanym Haber (nazwisko albo przezwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wellingschen Annen",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Prillschen[?]",
+   "",
+   "żona lub wdowa, obdarowana z legatu; nazwisko niepewne",
+   ""
+  ],
+  [
+   "Lubnauschen",
+   "Lubnau",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ottschen",
+   "Ott",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Morgensternschen",
+   "Morgenstern",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fischer Michelschen",
+   "",
+   "żona lub wdowa po Michelu, rybaku (albo o nazwisku Fischer), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffmanschen",
+   "Hoffmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dort Frantzschen",
+   "",
+   "Dorothea, obdarowana z legatu; nazwisko lub imię męża (Frantz) niepewne",
+   ""
+  ],
+  [
+   "Marien",
+   "",
+   "obdarowana z legatu, znana tylko z imienia (Maria)",
+   ""
+  ],
+  [
+   "Barb Ziemermansche",
+   "Barbara Zimmermann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Eva Grünwaldschen",
+   "Eva Grünwald",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Elisabeth Hartsche",
+   "Elisabeth Hartick",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michael Kochsche",
+   "Koch",
+   "żona lub wdowa po Michaelu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nathanael Feldten[?]",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Bromen Tochter",
+   "Bromm",
+   "córka zmarłego Bromma (imienia nie podano), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Simon Andres\nPoltzinen",
+   "Simon Andreas Poltzin",
+   "burmistrz, zmarły przed 28 X 1724",
+   ""
+  ],
+  [
+   "Daniel Mosolff",
+   "Daniel Mosolff",
+   "piszący, zarządza legatem Simona Petri",
+   ""
+  ],
+  [
+   "Johann George\nSchlunck",
+   "Johann George Schlunck",
+   "nowy prowizor testamentu Simona Petri",
+   ""
+  ],
+  [
+   "Simon Petri",
+   "Simon Peter",
+   "fundator testamentu (legatu), nieżyjący",
+   ""
+  ],
+  [
+   "Fr: Peter Virginin",
+   "Vergin",
+   "pani, płaci odsetki od 200 florenów kapitału legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1724-10-28"
+ ],
+ "uwagi": "Kolumny: treść | floreny | grosze (1 fl = 30 gr); znak florena oddano jako „fl”, a znak braku kwoty („) jako „–”; „gl” to grosze. Końcówka „-sche(n)” oznacza żonę lub wdowę. Kropki kontrolne przed wierszami pominięto. „Cordeln” to zapewne imię (Cordula), „Bettel Vogt” to urząd (wójt żebraków). „Prilsche” można czytać też „Peilsche”. Od słów „Nach Absterben” pisze nowa ręka, zapewne sam Daniel Mosolff; nagłówki z rokiem wpisała poprzednia. Suma po lewej się zgadza (24 fl). Po prawej pozycje dają 12 fl 9 gr, a w rękopisie jest 12 fl; ostatnia kwota to wyraźnie 19 1/2, a z sumy wynikałoby 10 1/2, więc to zapewne pomyłka pisarza. „Felschen” to Feldsche z poprzednich lat, „Hartsche” po lewej to Hartickschen, „Virginin” to Verginin. Słowo „sind” dopisano nad skreślonym „die”. „Feldten” po lewej ma niewyraźną końcówkę. „Bromen” po obu stronach częściowo zalane. Na marginesie karty 189 ołówkiem „3 3.”."
+}
