@@ -1,0 +1,81 @@
+{
+ "skan": 56,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "82",
+   "tekst": [
+    "{Patent des}",
+    "{Peter Anton Sokolnicki Oberst des}",
+    "{Husaren Regiments ~~Thronfolger~~ Kronprinz}",
+    "{an die Bürger[?] aller Städte u Dörfer}",
+    "{über den Verkauf v Getreide u andern}",
+    "{Lebensmitteln zu Gunsten d Soldaten}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "83",
+   "tekst": [
+    "Wyjaśnienie rzeczywistych radców tajnych Wodewilsa i",
+    "Mordfelda z dnia 4 listopada 1747 r.dla magistratu m.",
+    "Chojnice: w sprawie zaciągu do wojska pruskiego obywate-",
+    "la chojnickiego,Macieja Riewolda,przez porucznika pruskie[...]",
+    "go von Fredersdorffa przeprowadzającego werbunek w Ratze-",
+    "burg/?/.Riewold dobrowolnie zaciągnął się do wojska prus-",
+    "kiego i dlatego nie może być mowy o wydaniu go Chojnicom.",
+    "Berlin,dnia 4 listopada 1747 r.",
+    "/-/Wodewils",
+    "/-/Mordfeld"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: niemiecka notatka ołówkiem na odwrocie pisma pułkownika Sokolnickiego (skan 55) o handlu zbożem i żywnością. Prawa strona: współczesne streszczenie archiwalne pisma pruskich tajnych radców z Berlina z 4 listopada 1747 r. do magistratu Chojnic. Matthias Riewold z Chojnic zaciągnął się do wojska pruskiego dobrowolnie, więc nie zostanie miastu wydany.",
+ "osoby": [
+  [
+   "Peter Anton Sokolnicki",
+   "Piotr Antoni Sokolnicki",
+   "pułkownik husarii, wystawca pisma o handlu zbożem",
+   ""
+  ],
+  [
+   "Wodewilsa",
+   "H. von Podewils",
+   "pruski rzeczywisty tajny radca, podpisany",
+   "Berlin"
+  ],
+  [
+   "Mordfelda",
+   "A. von Mardefeld",
+   "pruski rzeczywisty tajny radca, podpisany",
+   "Berlin"
+  ],
+  [
+   "Macieja Riewolda",
+   "Matthias Riewold",
+   "mieszkaniec Chojnic zwerbowany do wojska pruskiego",
+   "Chojnice"
+  ],
+  [
+   "von Fredersdorffa",
+   "von Fredersdorff",
+   "porucznik pruski, prowadził werbunek",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Berlin"
+ ],
+ "daty": [
+  "1747-11-04"
+ ],
+ "uwagi": "Lewa strona to odwrocie uniwersału ze skanu 55; notatka późniejszą ręką, bladym ołówkiem, a słowo „Bürger” niepewne. Forma „Piotr Antoni Sokolnicki” według nagłówka uniwersału na skanie 55. Numer karty 82 jest przy lewym górnym rogu, nadpisany i mało wyraźny. Na prawej stronie leży współczesna maszynopisowa kartka archiwum, która zakrywa większość listu z 1747 r.; widać tylko końce wierszy, podpisy i adres. Pełny tekst listu jest na skanie 57, więc nie przepisano go tutaj. Maszynopis podaje „Wodewils” i „Mordfeld”, a podpisy w rękopisie czytam jako Podewils i Mardefeld. Koniec słowa „pruskie-” zachodzi na rękopis. Znak „/?/” przy Ratzeburgu pochodzi z maszynopisu."
+}

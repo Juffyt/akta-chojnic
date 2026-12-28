@@ -1,0 +1,66 @@
+{
+ "skan": 53,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, francuski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "75",
+   "tekst": [
+    "{Raczynski 17[?]8}",
+    "Monsieur le Capiteinne",
+    "Szczesliwy[?] podrozy zycze spodziewam",
+    "się ze wmsmP Szczesliwie przybedziesz",
+    "tu teoz[?] nic nieslychac o tych nowinach",
+    "Z ktoremi P Kraszewski przysłał JmsP[?]",
+    "Kasztelanowi Mśc[?], Panu Klaniam",
+    "cos my w Konfidencyi mowili to wmP",
+    "według przyobiecania przy sobie zatrzy,",
+    "masz teraz iestem[?]",
+    "Monsieur le Capita[...]",
+    "Votr tres obeiseent",
+    "Serviteur [...] Raczyn[...]",
+    "mpp",
+    "Z Skarsiew[?]",
+    "d(nia) 13. Je[...][?] 1738"
+   ]
+  }
+ ],
+ "streszczenie": "List Raczyńskiego do kapitana (według adresu na skanie 54 – Gorzeńskiego) z 1738 r. Raczyński życzy szczęśliwej podróży i donosi, że nic nie słychać o nowinach, z którymi pan Kraszewski przysłał do kasztelana. Prosi, by to, o czym mówili w zaufaniu, kapitan zachował przy sobie.",
+ "osoby": [
+  [
+   "Monsieur le Capiteinne",
+   "",
+   "kapitan, adresat listu; według adresu na skanie 54 nazywał się Gorzeński",
+   ""
+  ],
+  [
+   "Kraszewski",
+   "Kraszewski",
+   "przysłał z nowinami do kasztelana",
+   ""
+  ],
+  [
+   "Kasztelanowi",
+   "",
+   "kasztelan, nazwiska nie podano",
+   ""
+  ],
+  [
+   "Raczyn[...]",
+   "Raczyński",
+   "nadawca listu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1738"
+ ],
+ "uwagi": "Lewa strona, karta 74: bez własnego tekstu, leży na niej odwrócona kartka z maszynopisem archiwalnym, który przebija lustrzanie i jest prawie nieczytelny (streszczenie tego listu; miejsce i data chyba „Skarszewy”, 13 stycznia). Koniec podpisu ucięty, nazwisko uzupełnione według dopisku ołówkiem; przed nim splecione inicjały jak na skanie 51. Niepewne: miejsce wystawienia („Skarsiew”, może Skarszewy) i miesiąc, dlatego w datach tylko rok. Trzecia cyfra roku w dopisku ołówkiem nieczytelna. Obok numeru karty przekreślona ołówkiem liczba 15."
+}

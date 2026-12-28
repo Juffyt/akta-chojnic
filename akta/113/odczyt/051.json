@@ -1,0 +1,79 @@
+{
+ "skan": 51,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki, francuski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "70",
+   "tekst": [
+    "{1730}",
+    "{A. 1730. d. 29. Martÿ per M(i)n(ister)ialem et Nob(i)les præsens Man-}",
+    "{datum in ædibus Sp(ecta)b(i)lis Joannis Wolff Præsidis Conicens(is) positum,}",
+    "{ex p(ar)te G(e)n(e)rosi Friderici Wilhelmi de Lettau c(ontr)a Sp(ecta)b(i)lem Magistratum Conic(ensem)}",
+    "{Num. 188.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "71",
+   "tekst": [
+    "Monsieur.",
+    "Es wirdt derselbe hierdurch Ersuchet",
+    "daß woferne dHEr Capitain Faber von",
+    "Elbingen Vorbeÿ aber auf Cunitz zu",
+    "kommen. solte, demselben zu hinter Bringen",
+    "daß er sich ja möchte nach der Gräntze zu",
+    "Begeben, damit er nicht unglegenheit haben",
+    "möchte(n), ich Verbleibe",
+    "Monsieur. Votr tres",
+    "Obeisent Serviteur",
+    "d(en) 5 Martÿ",
+    "1735",
+    "[...] Raczynski",
+    "Obrister undt Comenda[...]"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej notatka kancelarii: 29 marca 1730 r. woźny ze szlachtą złożył w domu prezydenta Chojnic Joannesa Wolffa pozew Letaua przeciw magistratowi. Po prawej list z 5 marca 1735 r.: pułkownik i komendant Raczyński prosi, by kapitanowi Faberowi, gdyby jadąc od Elbląga trafił do Chojnic, przekazać, żeby udał się ku granicy i uniknął kłopotów.",
+ "osoby": [
+  [
+   "Joannis Wolff",
+   "Joannes Wolff",
+   "prezydent miasta, w jego domu złożono pozew",
+   "Chojnice"
+  ],
+  [
+   "Friderici Wilhelmi de Lettau",
+   "Fridericus Vilchelmus de Letau",
+   "powód przeciw magistratowi Chojnic",
+   ""
+  ],
+  [
+   "Faber",
+   "Faber",
+   "kapitan, któremu należało przekazać ostrzeżenie",
+   ""
+  ],
+  [
+   "Raczynski",
+   "Raczyński",
+   "pułkownik i komendant, nadawca listu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Elbląg"
+ ],
+ "daty": [
+  "1730-03-29",
+  "1735-03-05"
+ ],
+ "uwagi": "Lewa strona: odwrot pozwu ze skanu 50, poza notatką kancelarii pusty; duża okrągła pieczęć, napis w otoku nieczytelny. Prawa strona: przed nazwiskiem Raczyńskiego splecione inicjały, nieodczytane; koniec słowa „Comendant” ucięty na brzegu. Adresat listu nie jest nazwany. Joannes Wolff to zapewne burmistrz Wolff ze skanów 45 i 46. Obok numeru karty 71 przekreślona ołówkiem stara liczba 13."
+}

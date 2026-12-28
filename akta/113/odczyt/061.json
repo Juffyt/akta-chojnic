@@ -1,0 +1,50 @@
+{
+ "skan": 61,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "91",
+   "tekst": [
+    "List ze Stargardu z dnia 28 października 1755 r.adreso-",
+    "wany do magistratu m.Chojnice przez księcia Maurycego",
+    "z Anhalt-Dessau.",
+    "Autor listu uprasza magistrat o ujawnienie wszystkich",
+    "wykroczeń bez ogródek,jakich dopuścił się w Chojnicach",
+    "sierżant Mielcke,a to celem wymierzenia mu odpowiedniej",
+    "kary po jego ściągnięciu do pułku.",
+    "Stargard,dnia 28.października 1755 r.",
+    "/-/Moritz Anhalt Dessau"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesne maszynopisowe streszczenie listu Moritza von Anhalt-Dessau ze Stargardu z 28 października 1755 r. do magistratu Chojnic. Autor prosi o podanie wszystkich wykroczeń sierżanta Mielckego w Chojnicach, aby ukarać go po ściągnięciu do pułku.",
+ "osoby": [
+  [
+   "Moritz Anhalt Dessau",
+   "Moritz von Anhalt-Dessau",
+   "książę, dowódca pułku, autor listu",
+   ""
+  ],
+  [
+   "Mielcke",
+   "Mielcke",
+   "sierżant oskarżony o wykroczenia w Chojnicach",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Stargard"
+ ],
+ "daty": [
+  "1755-10-28"
+ ],
+ "uwagi": "Lewa strona: pusty odwrót karty 90 (numer ołówkiem). Prawa strona: przepisano tylko współczesną kartkę maszynopisu, która zakrywa dolną część rękopisu na karcie 91. Widoczny nad kartką nagłówek listu i całą kartę 91 przepisano na skanie 62, gdzie jest odsłonięta. Poprawki maszynistki (przebite litery) pominięto. Data listu tylko według maszynopisu."
+}

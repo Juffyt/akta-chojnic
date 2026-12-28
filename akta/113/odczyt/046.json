@@ -1,0 +1,56 @@
+{
+ "skan": 46,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "63",
+   "tekst": [
+    "Wohl gebohrner Herr",
+    "Hoch Zu Ehrender Herr Haubtman",
+    "Ich habe order Von dem Herren Obrist[?]",
+    "de Ratczinski Nebst beÿ mich haben:",
+    "den Com(m)ando sich mit Ewer Wohl:",
+    "gebohrnen Zu Contungiren Wes",
+    "wegen dieses schreÿben an den",
+    "H: Bürgermeÿster Wolff adressiert",
+    "das Ewer Wohlgebohrnen Möchten",
+    "Von Mir nachrücht haben wo ich seÿ"
+   ]
+  }
+ ],
+ "streszczenie": "Początek listu do kapitana Fabera w Chojnicach z 10 marca 1735 r. Piszący ma rozkaz pułkownika Ratczinskiego, by ze swoim oddziałem połączyć się z kapitanem. Pismo kieruje przez burmistrza Wolffa, żeby kapitan wiedział, gdzie go szukać.",
+ "osoby": [
+  [
+   "Herr Haubtman",
+   "",
+   "kapitan, adresat listu; według adresu na skanie 48 nazywał się Faber",
+   "Chojnice"
+  ],
+  [
+   "Ratczinski",
+   "Raczyński",
+   "pułkownik, wydał rozkaz połączenia oddziałów",
+   ""
+  ],
+  [
+   "Wolff",
+   "Wolff",
+   "burmistrz, pośredniczył w przekazaniu listu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1735-03-10"
+ ],
+ "uwagi": "Lewa strona: pusty odwrot maszynopisowej kartki archiwum ze skanu 45. Prawa: ciąg dalszy, podpis i data na skanie 47, adres na skanie 48. Końcówka „Obrist” ściśnięta przy brzegu, może „Obristen”. „Contungiren” to zapewne „conjungiren” (połączyć się). Nazwisko „Ratczinski” w rękopisie wyraźne; kartka archiwum na skanie 45 pisze „Raczyński”."
+}

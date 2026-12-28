@@ -1,0 +1,68 @@
+{
+ "skan": 54,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "francuski, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "78",
+   "tekst": [
+    "A Monsieur",
+    "Monsieur de Gorzenski",
+    "Capitaine de sa Magste",
+    "Le Roy de Pologne",
+    "A"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "{Komunikat Piotra Antoniego Sokolnickiego,chorąźego kalis-}",
+    "{skiego,pułkownika chorągwi husarskiej JKM królewicza pols-}",
+    "{skiego,regimentarza części wojska polskiego koronnego wo-}",
+    "{jewództwa wielkopolskiego i prowincji pruskiej.}",
+    "{Treść:wstęp obrazuje niepewność stosunków społeczno-poli-}",
+    "{tycznych w warunkach powojennych,sprzyjających wszelkiej}",
+    "{formie cwaniactwa,lichwy,paserstwa,śrubowania cen przez prze}",
+    "{chwytywanie,skup i wycofywanie źywności z rynku,by ją na-}",
+    "{stępnie sprzedawać pokątnie po paskarskich cenach.Tego ro-}",
+    "{dzaju szkodnictwo gospodarcze przyczynia się do licznych wyp}",
+    "{padków śmierci głodowej po miastach i powoduje głęboki roz-}",
+    "{stój gospodarczy kraju. -}",
+    "{Autor komunikatu zaznacza swe uprawnienia do wglądu w we-}",
+    "{wnętrzne stosunki miast i wzywa burmistrza do zabronienia}",
+    "{wszelkiego handlu zboźem i ziemiopłodami przekupniom,hand-}"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres listu ze skanu 53: do pana Gorzeńskiego, kapitana króla polskiego. Po prawej maszynopis archiwalny ze streszczeniem uniwersału Piotra Antoniego Sokolnickiego, regimentarza, przeciw skupowaniu zboża przez przekupniów.",
+ "osoby": [
+  [
+   "Gorzenski",
+   "Gorzeński",
+   "kapitan króla polskiego, adresat listu",
+   ""
+  ],
+  [
+   "Le Roy de Pologne",
+   "",
+   "król polski",
+   ""
+  ],
+  [
+   "Piotra Antoniego Sokolnickiego",
+   "Piotr Antoni Sokolnicki",
+   "chorąży kaliski, pułkownik chorągwi husarskiej, regimentarz, autor uniwersału",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": "Lewa strona: adres pisany w poprzek karty, po „A” miejscowości nie wpisano; przy brzegach dwie części czarnej pieczęci lakowej. Gorzeński to może F. Gorzeński ze skanów 45 i 47. Prawa strona: maszynopis leży na rękopisie uniwersału i zasłania jego górę z numerem karty; cały rękopis i koniec maszynopisu są na skanie 55. Maszynopis pisze „ź” zamiast „ż”."
+}

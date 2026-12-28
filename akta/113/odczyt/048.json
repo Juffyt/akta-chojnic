@@ -1,0 +1,107 @@
+{
+ "skan": 48,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "francuski, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "66",
+   "tekst": [
+    "A Monsieur",
+    "Monsieur Faber Capitai:",
+    "ne de Infanterie de Sa Maje:",
+    "ste Le Roÿ de Pologne et Ele:",
+    "cteur de Sax.",
+    "a Cynitz"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "{Brulion sprawozdania przygotowywanego przez Goedtkego}",
+    "{jako replika na skargę kptLettowa w sprawie pobicia sierżan}",
+    "{ta i odbicia żołnierzy.}",
+    "{Goedtke przedstawia sprawę następująco:pobór do wojska}",
+    "{odbywał się w pobliżu karczmy za murami miasta.Ponieważ}",
+    "{zarówno kapitan,jak i sierżant wstępowali do karczmy i nad}",
+    "{używali alkoholu,przeto doszło do zaczepek z biesiadującym}",
+    "{tam obywatelami chojnickimi,Dawidem Liebenau,Jerzym Hase-}",
+    "{mann,Adamem Seelig i i.Na zaczepki Kleysta Liebenau próbo-}",
+    "{wałxx reagować łagodząco.Zelżony przez Kleysta odwołał}",
+    "{się do Bucholtza.Podobnie i Eberhard Hast.Bucholtz wraz}",
+    "{z magistratem został obelżywie wyzwany przez Kleysta i Let}",
+    "{towa.Tak zaczęła się - nie z winy chojniczan - rozróbka}",
+    "{zakończona bijatyką.Goedtke domaga się sprawiedliwości}",
+    "{dla pozwanych i kary dla prowokatorów.}"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres listu z 1735 r. do Fabera, kapitana piechoty króla polskiego, w Chojnicach. Po prawej współczesna kartka archiwum ze streszczeniem brulionu ze skanu 49: miasto odpowiada na skargę kapitana Lettowa o pobicie podoficera Kleysta i odbicie żołnierzy, a winą za bójkę obciąża werbowników.",
+ "osoby": [
+  [
+   "Faber",
+   "Faber",
+   "kapitan piechoty królewskiej, adresat listu",
+   "Chojnice"
+  ],
+  [
+   "Goedtkego",
+   "Goedtke",
+   "według kartki archiwum autor brulionu",
+   "Chojnice"
+  ],
+  [
+   "kptLettowa",
+   "Fridericus Vilchelmus de Letau",
+   "kapitan, autor skargi",
+   ""
+  ],
+  [
+   "Dawidem Liebenau",
+   "David Liebenau",
+   "obywatel, zaczepiony przez Kleysta",
+   "Chojnice"
+  ],
+  [
+   "Jerzym Hase-\nmann",
+   "Georgius Hasemann",
+   "obywatel",
+   "Chojnice"
+  ],
+  [
+   "Adamem Seelig",
+   "Adamus Seelig",
+   "obywatel",
+   "Chojnice"
+  ],
+  [
+   "Kleysta",
+   "Laurentius Kleyst",
+   "sierżant, uczestnik bójki",
+   ""
+  ],
+  [
+   "Bucholtza",
+   "Simon Buchholtz",
+   "stał na czele magistratu, znieważony",
+   "Chojnice"
+  ],
+  [
+   "Eberhard Hast",
+   "Eberardus Hast",
+   "obywatel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Lewa: karta 66, odwrot karty 65, adres listu ze skanów 46-47 pisany w poprzek (obrócony o 90 stopni). Pieczęć lakowa rozdarta przy otwarciu, kawałki przy obu brzegach, z odciskiem herbowym; napisu nie widać. W nazwie miasta druga litera wygląda jak y („Cynitz”), może „Cünitz”; chodzi o Chojnice. Prawa: tylko maszynopis archiwum bez numeru karty, sam brulion jest na skanie 49. Literówki maszynopisu zachowane. W rękopisie na skanie 49 nie ma nazwiska Goedtkego, a Hast nie odwołuje się do Bucholtza, lecz zabiera Kleista na noc do swego domu. Formy nazwisk według innych skanów jednostki i skanu 49."
+}
