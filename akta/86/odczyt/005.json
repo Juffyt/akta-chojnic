@@ -1,0 +1,102 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "Verzeichniß derer Executores",
+    "H: Jacob Tietz",
+    "E: Jacob Mahlcke",
+    "H: David Wilhelm Schönig",
+    "Hr. Peter Zachert.",
+    "A(nn)o 1766. d(en) 25t(en) Martÿ ist dieses Testament von",
+    "E. E. Raht revidiret, richtig befunden, und zu Execu-",
+    "toribus desselben H(err) David Vilhelm Schoening und H. David",
+    "Engel Vorstehere zum Heil(ige)n Geist bestättiget",
+    "worden"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "A(nn)o. 1660, auf Simonis Judæ, Ist Paul",
+    "Ertman auf Interesse getahn 200. f. von hun-",
+    "dert 8. f. zu intressiren.",
+    "A(nn)o. 1661. Termino Simonis Judæ, hatt",
+    "Paul Ertman Interes abgegeben 16 f.",
+    "Eodem die, ist die Interes vnter die H(erren)",
+    "Predieger, wie auch vnter die Hauß armen",
+    "auß getheilet worden. 16. f."
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: spis wykonawców legatu (Tietz, Mahlcke, Schöning, Zachert) i zapis z 25 marca 1766 r., że rada sprawdziła testament i zatwierdziła na wykonawców Davida Vilhelma Schoeninga i Davida Engla, przełożonych (szpitala lub kościoła) św. Ducha. Prawa strona: w 1660 r. na św. Szymona i Judy pożyczono Paulowi Ertmanowi 200 florenów na 8 procent. W 1661 r. oddał 16 florenów odsetek, które tego samego dnia rozdzielono między kaznodziejów i ubogich domowych.",
+ "osoby": [
+  [
+   "Jacob Tietz",
+   "Jacob Tietz",
+   "wykonawca legatu",
+   "Chojnice"
+  ],
+  [
+   "Jacob Mahlcke",
+   "Jacob Malke",
+   "wykonawca legatu",
+   "Chojnice"
+  ],
+  [
+   "David Wilhelm Schönig",
+   "David Vilhelm Schoening",
+   "wykonawca legatu",
+   "Chojnice"
+  ],
+  [
+   "Peter Zachert",
+   "Peter Zachert",
+   "wykonawca legatu",
+   "Chojnice"
+  ],
+  [
+   "David Vilhelm Schoening",
+   "David Vilhelm Schoening",
+   "wykonawca legatu od 1766 r., przełożony św. Ducha",
+   "Chojnice"
+  ],
+  [
+   "David\nEngel",
+   "David Engel",
+   "wykonawca legatu od 1766 r., przełożony św. Ducha",
+   "Chojnice"
+  ],
+  [
+   "Paul\nErtman",
+   "Paul Ertman",
+   "dłużnik, pożyczył 200 florenów z legatu",
+   "Chojnice"
+  ],
+  [
+   "Paul Ertman",
+   "Paul Ertman",
+   "dłużnik, zapłacił 16 florenów odsetek",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1660-10-28",
+  "1661-10-28",
+  "1766-03-25"
+ ],
+ "uwagi": "Znak florena oddano jako „f”, haczyk nad u pominięto. Lewą stronę zapisano w XVIII w. co najmniej dwiema rękami na odwrocie karty tytułowej, dlatego wpis z 1766 r. stoi przed zapisami z XVII w. Po prawej ostatnie cyfry obu lat są poprawiane: w pierwszej dacie 0 napisano na innej cyfrze (kształtem przypomina też 8), w drugiej 1 stoi na zamazanym miejscu; rok 1660 potwierdza tytuł jednostki, 1661 dalszy ciąg od 1662 r. na skanie 6, a odsetki 16 florenów to dokładnie jeden rok od 200 florenów po 8 procent. Dzień św. Szymona i Judy to 28 października. „E:” przy Mahlckem to skrót od „Ehrbar”, „E. E. Raht” to „Ein Ehrbarer Raht”. Pod dolnym brzegiem prawej karty widać skrawek tekstu następnej karty; nie przepisano go. Na lewej stronie okrągła pieczątka archiwum. Nazwa Chojnic nie pada."
+}

@@ -1,0 +1,39 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Legat na kwotę 600 florenów",
+    "Szymowa Peter z 1660 roku",
+    "1660. - 24.X.1801",
+    "86"
+   ]
+  }
+ ],
+ "streszczenie": "Oprawa księgi legatu Simona Petera: obie okładziny i grzbiet. Na przedniej okładzinie współczesna kartka archiwum z tytułem: legat 600 florenów z 1660 r., akta od 1660 do 24 października 1801.",
+ "osoby": [
+  [
+   "Szymowa Peter",
+   "Simon Peter",
+   "fundator legatu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1660",
+  "1801-10-24"
+ ],
+ "uwagi": "Cały tekst pochodzi ze współczesnej kartki archiwum: maszynopis i ołówkowa sygnatura „86” w kółku. „Szymowa” to błąd maszynopisu (zamiast „Szymona”). Imię fundatora archiwum spolszczyło; w rękopisie (skan 4) jest „Simon Peter”. Lewy górny róg kartki oddarty. Oprawa poplamiona, z rzemykami do wiązania; poza kartką napisów nie widać."
+}
