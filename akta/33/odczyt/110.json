@@ -1,0 +1,152 @@
+{
+ "skan": 110,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "213",
+   "tekst": [
+    "1536 / Michel miloschky",
+    "Wissentlich vnde czeugbar isth B: vnde: R: der",
+    "ko(niglich)en Stadt wy daß michel miloschky hoth burger",
+    "recht gewonnenn wy recht isth Actum deß Sontag(is)",
+    "Reminiscere Anno 1536",
+    "Marcus yßberner",
+    "Wissentlich vnde czeugbar isth B: vnnde: R:",
+    "der ko(niglich)en Stadt konicz wy daß marcus yßberner",
+    "hoth burger recht gewonnenn wy recht isth actu(m)",
+    "deß Sontag(is) Reminiscere Annor(um) 1536",
+    "Peter möller",
+    "Wissentlich vnde czeugbar ysth B: vnde: R",
+    "der ko(niglich)en Stadt konicz wy daß peter möller",
+    "hoth burger recht gewonnen wy recht isth",
+    "Actu(m) deß Szontag(is) Reminiscere Anno 1536",
+    "Dynyes marczynicke",
+    "Wissentlich isth B: vnde R: der ko(niglich)en stath",
+    "konicz wy daß dynnies marczynicke hoth bur=",
+    "ger recht gewonnen wy recht isth Actu(m) deß",
+    "Sontag(is) Reminiscere Anno 1536",
+    "Bernhardus lyndaw",
+    "Wissentlich vnde czeugbar isth B: vnde:",
+    "R der ko(niglich)en Stadt konicz wy daß Bern",
+    "hardus lyndaw hoth burger recht gewonnenn",
+    "wy recht isth Actu(m) deß Sontag(is) Reminiscere",
+    "Anno 1536"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "214",
+   "tekst": [
+    "1536",
+    "Valentin Bernnth",
+    "Wissentlich isth Burgermeisther vnde Radtma(n)ne der",
+    "ko(niglich)en Stadt konicz wy daß der vorsichtige valentin bernth",
+    "Hoth burger recht gewonnenn wy recht isth Actum deß",
+    "Sontag(is) trinitatis Anno 1536",
+    "Peter Szyborgk",
+    "Wissentlich isth Burgermeisther vnde Radtma(n)ne",
+    "der ko(niglich)en Stadt konicz wy daß der vorsichtige peter",
+    "Syborgk hoth burger recht gewonnenn wy recht isth",
+    "Actum deß Sontag(is) trinitatis Anno 1536",
+    "Adam Nyczkoffsky",
+    "Wissentlich isth Burgermeisther vnde Radtma(n)ne",
+    "der ko(niglich)en Stadt konicz wy daß der vorsichtige",
+    "adam niczkoffsky hoth burger recht gewonnenn",
+    "wy gehorth Actu(m) des Sontag(is) noch marie mag=",
+    "dalene Anno 1536",
+    "Michel Smydt",
+    "Wissentlich isth Burgermeisther vnde Radtma(n)ne",
+    "der ko(niglich)en Stadt konicz wy daß der vorsichtige",
+    "michel Schmydt hoth burger recht gewonnenn wy",
+    "czu gehorth Actu(m) deß montag(is) noch matei",
+    "ap(osto)li Anno 1536",
+    "Hans Radycke",
+    "Wissentlych vnde czeugbar isth Burgermeysther vnde",
+    "Radtma(n)ne der ko(niglich)en Stadt konicz wy daß der vorsichtige",
+    "hans Radycke hoth burger recht gewonnen wy recht isth",
+    "Actu(m) in vigilia natiuitatis Ch(rist)i Anno 1536"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg spisu przyjęć do prawa miejskiego w Chojnicach z 1536 r. Lewa strona, wszyscy 12 marca: Michel Myloschky, Marcus Yszberner, Peter Moller, Dynnies Marczynicke i Bernhard Lyndaw. Prawa strona: Valentin Bernt i Peter Syborgk (11 czerwca), Adam Nyczkoffsky (23 lipca), Michel Smydt (poniedziałek po św. Mateuszu) oraz Hans Radicke (24 grudnia).",
+ "osoby": [
+  [
+   "Michel miloschky",
+   "Michel Myloschky",
+   "przyjęty do prawa miejskiego",
+   "Chojnice"
+  ],
+  [
+   "Marcus yßberner",
+   "Marcus Yszberner",
+   "przyjęty do prawa miejskiego",
+   "Chojnice"
+  ],
+  [
+   "Peter möller",
+   "Peter Moller",
+   "przyjęty do prawa miejskiego",
+   "Chojnice"
+  ],
+  [
+   "Dynyes marczynicke",
+   "Dynnies Marczynicke",
+   "przyjęty do prawa miejskiego",
+   "Chojnice"
+  ],
+  [
+   "Bernhardus lyndaw",
+   "Bernhard Lyndaw",
+   "przyjęty do prawa miejskiego",
+   "Chojnice"
+  ],
+  [
+   "Valentin Bernnth",
+   "Valentin Bernt",
+   "przyjęty do prawa miejskiego",
+   "Chojnice"
+  ],
+  [
+   "Peter Szyborgk",
+   "Peter Syborgk",
+   "przyjęty do prawa miejskiego",
+   "Chojnice"
+  ],
+  [
+   "Adam Nyczkoffsky",
+   "Adam Nyczkoffsky",
+   "przyjęty do prawa miejskiego",
+   "Chojnice"
+  ],
+  [
+   "Michel Smydt",
+   "Michel Smydt",
+   "przyjęty do prawa miejskiego",
+   "Chojnice"
+  ],
+  [
+   "Hans Radycke",
+   "Hans Radicke",
+   "przyjęty do prawa miejskiego",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1536-03-12",
+  "1536-06-11",
+  "1536-07-23",
+  "1536-12-24",
+  "1536"
+ ],
+ "uwagi": "Karty stemplem 213 i 214; ołówkiem 212 oraz 213 (obok skreślone 215, poprawiane); na prawej stronie także atramentem 44. Niedziela Reminiscere 1536 = 12 marca 1536; niedziela Trójcy Świętej 1536 = 11 czerwca 1536; niedziela po św. Marii Magdalenie 1536 = 23 lipca 1536; wigilia Bożego Narodzenia 1536 = 24 grudnia 1536. „montag noch matei apostoli” 1536: po św. Mateuszu to 25 września 1536 i tak wskazuje kolejność wpisów, ale „matei” bywa mylone ze św. Maciejem (luty), dlatego w datach tylko rok (tak jak na skanie 102). B: vnde R: = Burgermeisther vnde Radtmanne. We wpisie Miloschkiego po „Stadt” brak wyrazu konicz. Miloschky = Michel Myloschky ze skanu 105. Nagłówki i tekst różnią się pisownią: Dynyes i dynnies, Szyborgk i Syborgk, Smydt i Schmydt. Adam Nyczkoffsky: na skanie 88 zapisany jako Nyczkowszky."
+}

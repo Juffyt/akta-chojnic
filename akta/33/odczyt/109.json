@@ -1,0 +1,201 @@
+{
+ "skan": 109,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "211",
+   "tekst": [
+    "erschinenn ysth vnde aldo gedancket myth hande",
+    "vnde munde dem vorsichtigen Jorgenn koppenn deß",
+    "haueß halbenn gelegenn auff der mylle [?] czwyschen",
+    "radewann vnde hans dem moller / yhm den",
+    "garthenn czu vuller Genuge beczalth hoth",
+    "auff welchen garthen gemelter lucas buße keyn",
+    "ansprugh wyl habenn / her adder alle dy",
+    "Seynen gebornn adder vngebornn etc Actum",
+    "deß Sontag(is) noch visitacionis marie Anno",
+    "1537 michel Geschke",
+    "Jorgen Gericke vnde tewes tyme kyrchenfether",
+    "czu dem heylgenn geisthe",
+    "Wissentlich vnde czeugbar ysth Burgermeisther vnde",
+    "Radma(n)ne der ko(niglich)en Stadt konicz wy daß dy erßame(n)",
+    "kyrchen fetther von wegenn deß heylgen Geisthes Spittal",
+    "erschinenn Sein vnde aldo dem vorsychtigen miche[l]",
+    "Geschken Gedancket gutther gutther vnde vuller becza",
+    "lunge myth hande vnde munde deß haußes halb[...]",
+    "Gelegenn yn der kyrche Gasße nebenn Josth pranicz",
+    "hauße nymer meher dor von ethwaß czu mane[...]",
+    "Actu(m) deß Sontag(is) post o(mn)ium Sanctor(um) Anno 1537",
+    "Pawel micheel : wolgemuth",
+    "Wissentlich yst Burgermeister vnde Ratma(n)ne",
+    "der ko(niglich)en Stadt konicz wy Hans geschke yn",
+    "vormuntschafft der tugentßamen frawe(n) walpur[...]",
+    "tomas wolgemutth noch geloßsene wythwe",
+    "vnde aldo Gedancket myth hande vnde mund[e]",
+    "dem vorsichtigen pawel micheel deß gartens",
+    "halben gelegen neben der Slochauschen gasße",
+    "auff der vor Stadt vuller beczalung vnde",
+    "Genuge etc Actu(m) deß Sontag(is) post puri=",
+    "ficationis marie Anno 1538"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "212",
+   "tekst": [
+    "Anno 1535 / Burger recht",
+    "Wissentlich vnde czeugbar ysth B: vnde R: der ko(niglich)en",
+    "Stath konicz daß der erßame caspar Sabin hoth wy",
+    "czw gehorth burger rechth gewonnenn Actum deß",
+    "dritthenn szontag(is) posth trinitatis Anno 1535 etc",
+    "Jacob wilhelm",
+    "Wissentlich vnde czeugbar ysth B vnde R",
+    "der ko(niglich)en Stadt konicz daß der erßame Jacob wyllem",
+    "hoth wy czw gehorth burger recht gewonnenn Actum",
+    "deß x szontag(is) posth trinit(atis) Annor(um) 1535 etc",
+    "Tomas mye",
+    "Wissentlich vnde czeugbar ysth B: vnde R:",
+    "der ko(niglich)en Stadt konicz wy daß {der} erßame tomas mye",
+    "hoth wy czw gehorth burger recht gewonnenn, Actu(m)",
+    "deß sontag(is) noch michaelis Annor(um) 1535 etc",
+    "Borchardus freynagk",
+    "Wissentlich vnde czeugbar ysth Burgermeysther",
+    "vnde Radthma(n)ne der ko(niglich)en # {stadt konicz} wy daß der erßame vnde",
+    "vorsichtige borharth freynagk hoth burger recht gewonnen",
+    "wy eynem burger czu gehorth Actum deß Sontag(is)",
+    "noch lucie Annor(um) 1535 etc",
+    "Lorencz thoeße",
+    "Wissentlich vnde czeugbar ysth B: vnde: R: der ko(niglich)en",
+    "Stadt konicz wy daß lorencz töße hoth burger recht",
+    "gewonnenn wy recht ysth Actu(m) deß szontag(is) reminiscere",
+    "Anno 1536"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: dokończenie wpisu ze skanu 108, Lucas Busze kwituje Jorgena Köppe z zapłaty za dom i ogród (8 lipca 1537 r.). Zarządcy szpitala Świętego Ducha, Jorgen Gericke i Tewes Thyme, kwitują Michela Geschkego z zapłaty za dom przy ulicy Kościelnej obok Jostha Pranicza (4 listopada 1537 r.). Hans Geschke w imieniu wdowy po Tomasu Wolgemucie kwituje Pawela Micheela z zapłaty za ogród na przedmieściu przy ulicy Człuchowskiej (3 lutego 1538 r.). Prawa strona otwiera spis przyjęć do prawa miejskiego: w 1535 r. Caspar Sabynn, Jacob Wilhelm, Tomas Mye i Borchart Fryenack, w 1536 r. Lorentz Thoesze.",
+ "osoby": [
+  [
+   "Jorgenn koppenn",
+   "Jorgen Köppe",
+   "nabywca domu i ogrodu",
+   "Chojnice"
+  ],
+  [
+   "radewann",
+   "Andres Radewan",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "hans dem moller",
+   "",
+   "sąsiad domu, młynarz albo Hans Moller",
+   "Chojnice"
+  ],
+  [
+   "lucas buße",
+   "Lucas Busze",
+   "sprzedający dom i ogród",
+   "Chojnice"
+  ],
+  [
+   "michel Geschke",
+   "Michel Geschke",
+   "nabywca domu",
+   "Chojnice"
+  ],
+  [
+   "Jorgen Gericke",
+   "Jorgen Gericke",
+   "zarządca szpitala Świętego Ducha",
+   "Chojnice"
+  ],
+  [
+   "tewes tyme",
+   "Thewes Thyme",
+   "zarządca szpitala Świętego Ducha",
+   "Chojnice"
+  ],
+  [
+   "Josth pranicz",
+   "Josth Pranicz",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Pawel micheel",
+   "Pawel Micheel",
+   "nabywca ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Hans geschke",
+   "Hans Geschke",
+   "opiekun wdowy, kwitujący z zapłaty",
+   "Chojnice"
+  ],
+  [
+   "walpur[...]",
+   "",
+   "wdowa po Tomasu Wolgemucie",
+   "Chojnice"
+  ],
+  [
+   "tomas wolgemutth",
+   "Tomas Wolgemuth",
+   "zmarły mąż wdowy",
+   "Chojnice"
+  ],
+  [
+   "caspar Sabin",
+   "Caspar Sabynn",
+   "przyjęty do prawa miejskiego",
+   "Chojnice"
+  ],
+  [
+   "Jacob wilhelm",
+   "Jacob Wilhelm",
+   "przyjęty do prawa miejskiego",
+   "Chojnice"
+  ],
+  [
+   "Tomas mye",
+   "Tomas Mye",
+   "przyjęty do prawa miejskiego",
+   "Chojnice"
+  ],
+  [
+   "Borchardus freynagk",
+   "Borchart Fryenack",
+   "przyjęty do prawa miejskiego",
+   "Chojnice"
+  ],
+  [
+   "Lorencz thoeße",
+   "Lorentz Thoesze",
+   "przyjęty do prawa miejskiego",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1537-07-08",
+  "1537-11-04",
+  "1538-02-03",
+  "1535-06-13",
+  "1535-08-01",
+  "1535-10-03",
+  "1535-12-19",
+  "1536-03-12"
+ ],
+ "uwagi": "Karty stemplem 211 i 212; ołówkiem 210 oraz 211 (obok skreślone 213); na prawej stronie także atramentem 43. Ostatnia cyfra roku w zapisie „153Λ” to dawna siódemka (Λ), nie jedynka: rok 1537. Niedziela po Nawiedzeniu NMP 1537 = 8 lipca 1537; po Wszystkich Świętych 1537 = 4 listopada 1537; po Oczyszczeniu NMP 1538 = 3 lutego 1538; trzecia niedziela po Trójcy 1535 = 13 czerwca 1535 i dziesiąta = 1 sierpnia 1535; po św. Michale 1535 = 3 października 1535; po św. Łucji 1535 = 19 grudnia 1535; Reminiscere 1536 = 12 marca 1536. B: vnde R: = Burgermeisther vnde Radtmanne. Znak x na marginesie przy wpisie Michela Geschkego. Wyraz „gutther” napisany dwa razy. Znak # odsyła do dopisku nad wierszem. Wpis Buszego mówi raz o domu, raz o ogrodzie, tak jest w rękopisie. radewann (samo nazwisko) to zapewne Andres Radewan. Freynagk = zapewne Borchart Fryenack ze skanów 102 i 106. Sabin = Caspar Sabynn z wcześniejszych skanów. Jacob wilhelm w tekście „wyllem”, Lorencz thoeße w tekście „töße”. Końce kilku wierszy lewej strony niewidoczne przy brzegu. Niepewne: mylle (może młyn)."
+}
