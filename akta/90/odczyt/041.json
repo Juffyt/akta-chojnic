@@ -1,0 +1,110 @@
+{
+ "skan": 41,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "78",
+   "tekst": [
+    "Confirmatio",
+    "Electionis Consularis",
+    "de A(nn)o 1749.",
+    "Num: 249."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "79",
+   "tekst": [
+    "{1757}",
+    "Illustris & Magnifice Domine,",
+    "Domine benignissime.",
+    "Divino qvodam fato accidit, ut nonnulla mem[...]",
+    "bra Collegii nostri Consularis acerba eripe-",
+    "rentur nobis morte. Vacantia proinde loca",
+    "supplevimus, et invocato Sanctissimo DEI",
+    "nomine Spectabiles Simonem Godefridum",
+    "Pahncke, ac Esaiam Senff, in Consules",
+    "elegimus. Sunt vero ad præsens in ordine",
+    "nostro Consulari Spectabiles & Consultissi",
+    "mi Domini:",
+    "Dominus Joannes Matthias Lesse,",
+    "PræConsul & Præses.",
+    "Dominus Isaacus Godefridus Goedtcke",
+    "PræConsul & Vice-Præses.",
+    "Tertii PræConsulis locus vacat,",
+    "Dominus Michael Kuppisch Consul.",
+    "Dominus Joannes Albertus Klevert Consul",
+    "Dominus Georgius Lesse Consul,",
+    "Dominus Simon Godefridus Pahncke Consul",
+    "Dominus Esaias Senff Consul",
+    "Dominus Joannes Georgius Ewerbeck",
+    "Judex.",
+    "Præsen[...]"
+   ]
+  }
+ ],
+ "streszczenie": "Strona lewa: notatka na odwrocie zatwierdzenia wyboru rady z 1749 r. (skan 40). Strona prawa: początek pisma rady Chojnic do surogatora człuchowskiego z 21 lutego 1757 r. (data na skanie 42): po śmierci kilku członków rady wybrano na rajców Simona Godefrida Pahnckego i Esaiasa Senffa; dalej lista burmistrzów, rajców i sędziego, miejsce trzeciego burmistrza jest wolne.",
+ "osoby": [
+  [
+   "Simonem Godefridum\nPahncke",
+   "Simon Gottfried Pahncke",
+   "rajca, nowo wybrany",
+   "Chojnice"
+  ],
+  [
+   "Esaiam Senff",
+   "Esaias Senff",
+   "rajca, nowo wybrany",
+   "Chojnice"
+  ],
+  [
+   "Joannes Matthias Lesse",
+   "Joann Matthias Lesse",
+   "burmistrz i prezydent",
+   "Chojnice"
+  ],
+  [
+   "Isaacus Godefridus Goedtcke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz i wiceprezydent",
+   "Chojnice"
+  ],
+  [
+   "Michael Kuppisch",
+   "Michäel Kuppisch",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Joannes Albertus Klevert",
+   "Joannes Albertus Klewert",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Georgius Lesse",
+   "George Lesse",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Joannes Georgius Ewerbeck",
+   "Joann George Ewerbeck",
+   "sędzia",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1749",
+  "1757"
+ ],
+ "uwagi": "Pismo ze strony prawej kończy się po liście, prośba o zatwierdzenie, data i zatwierdzenie są na skanie 42. Ostatni wiersz to kustosz, czytany „Præsen”, choć następna strona zaczyna się od „Præinsertam”. Rok u góry strony to późniejszy dopisek ołówkiem. Prawy brzeg karty zabrudzony, końcówki wierszy słabo widoczne („mem”, „DEI”, „Goedtcke”, „Ewerbeck”, „Consul”). Starszy numer karty 85 ołówkiem."
+}

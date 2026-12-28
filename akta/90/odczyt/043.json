@@ -1,0 +1,130 @@
+{
+ "skan": 43,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "82",
+   "tekst": [
+    "Melchioris de Kalkszteyn Stolinski",
+    "Confirmatio electionis consularis - 1757.",
+    "N. 264."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "83",
+   "tekst": [
+    "{1759}",
+    "Illustris Magnifice Domine,",
+    "Domine benignissime.",
+    "Loca in Collegio nostro Consulari ob decessum qvorundam eiusdem membrorum hactenus vacantia",
+    "de lege ac consvetudine in civitatibus Terrarum Prussiæ minoribus recepta tempore statuto",
+    "redintegranda atq(ue) supplenda esse censentes, instituta in Dei nomine legitima electione, Sp(ecta)b(i)les",
+    "D(omi)nos Joannem Albertum Klevert Vice-Camerarium et Collegam nostratem elegimus Præconsulem",
+    "et modernum Præsidem, nec non Joannem Georgium Ewerbek hactenus Judicem existentem constitui-",
+    "mus Consulem, tum Eliam Korn Scabinum ordinavimus Judicem huius civitatis. Cum igitur seqventes",
+    "personæ totum et integrum Magistratum conficiant, videlicet Spectabiles et Consultissimi Viri,",
+    "D(omi)n(us) Joannes Albertus Klevert, Præconsul et Præses,",
+    "D(omi)n(us) Isaacus Gotfridus Goedtke, Præconsul et Vice-Præses,",
+    "D(omi)n(us) Joannes Matthias Lesse, Præconsul senior,",
+    "D(omi)n(us) Michäel Kuppisch, Camerarius et Consul,",
+    "D(omi)n(us) Georgius Lesse, Vice-Camerarius et Consul,",
+    "D(omi)n(us) Simon Gotfridus Pahnke, Consul,",
+    "D(omi)n(us) Esaias Senff, Consul,",
+    "D(omi)n(us) Joannes Georgius Ewerbek, Consul.",
+    "D(omi)n(us) Elias Korn, Judex.",
+    "proinde Illustrem Magnificum Dominum perobservanter rogamus, dignetur præfatam electi-",
+    "onem, ut et personas præmemoratas taliter rite ac noviter electas, nomine & auctoritate Celsis-",
+    "simi Ducis ac Domini, Domini Michäelis Casimiri Radziwiłł, Palatini Vilnensis, Supremi",
+    "exercituum Magni Ducatus Lithvaniæ Ducis, tanqvam Capitanei Schlochoviensis, vigore officii",
+    "sui Surrogatorialis sibi præcommissi approbare ratificare et confirmare.",
+    "Ut"
+   ]
+  }
+ ],
+ "streszczenie": "Strona lewa: notatka na odwrocie zatwierdzenia wyboru rady z 1757 r. przez Melchiora Kalksteyna Stolinskiego (skan 42). Strona prawa: początek pisma rady Chojnic do surogatora człuchowskiego z 1 marca 1759 r. (data na skanie 44): na burmistrza i prezydenta wybrano Joannesa Albertusa Kleverta, na rajcę Joannesa Georgiusa Ewerbeka, a na sędziego ławnika Eliasa Korna; dalej pełna lista magistratu z prośbą o zatwierdzenie w imieniu starosty, księcia Michała Kazimierza Radziwiłła.",
+ "osoby": [
+  [
+   "Melchioris de Kalkszteyn Stolinski",
+   "Melchior Kalksteyn Stolinski",
+   "surogator człuchowski, zatwierdził wybór w 1757 r.",
+   ""
+  ],
+  [
+   "Joannes Albertus Klevert",
+   "Joannes Albertus Klewert",
+   "burmistrz i prezydent, nowo wybrany, wcześniej wicekamlarz",
+   "Chojnice"
+  ],
+  [
+   "Isaacus Gotfridus Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz i wiceprezydent",
+   "Chojnice"
+  ],
+  [
+   "Joannes Matthias Lesse",
+   "Joann Matthias Lesse",
+   "burmistrz senior",
+   "Chojnice"
+  ],
+  [
+   "Michäel Kuppisch",
+   "Michäel Kuppisch",
+   "kamlarz i rajca",
+   "Chojnice"
+  ],
+  [
+   "Georgius Lesse",
+   "George Lesse",
+   "wicekamlarz i rajca",
+   "Chojnice"
+  ],
+  [
+   "Simon Gotfridus Pahnke",
+   "Simon Gottfried Pahncke",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Esaias Senff",
+   "Esaias Senff",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Joannes Georgius Ewerbek",
+   "Joann George Ewerbeck",
+   "rajca, nowo wybrany, wcześniej sędzia",
+   "Chojnice"
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "sędzia, nowo wybrany, wcześniej ławnik",
+   "Chojnice"
+  ],
+  [
+   "Michäelis Casimiri Radziwiłł",
+   "Michael Radziwiłł",
+   "książę, wojewoda wileński, hetman wielki litewski, starosta człuchowski, w jego imieniu proszono o zatwierdzenie",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Wilno",
+  "Człuchów"
+ ],
+ "daty": [
+  "1757",
+  "1759"
+ ],
+ "uwagi": "Pismo ze strony prawej ciągnie się na skanie 44, tam data i zatwierdzenie; ostatni wiersz („Ut”) to kustosz. Rok u góry strony to późniejszy dopisek ołówkiem. Pisarz pisze „v” i „r” podobnie, stąd „ordinavimus” wygląda jak „ordinarimus”. Skrót „Dn.” rozwinięto jako „D(omi)n(us)”. Starosta ma tu drugie imię (Casimirus), w formie ujednoliconej zostawiono „Michael Radziwiłł”, jak na skanie 40. Pod dolnym brzegiem karty 83 wystaje następna karta ze słowem „rogamus” (karta 87, skan 45). Starszy numer karty 89 skreślony."
+}

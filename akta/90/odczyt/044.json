@@ -1,0 +1,71 @@
+{
+ "skan": 44,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "84",
+   "tekst": [
+    "Ut vero Illustris Magnificus Dominus vita longæva, prosperrima valetudine, ac omnibus bonæ fortunæ",
+    "beneficiis qvam diutissime perfruatur feliciter [...]remum Numen precibus nostris fatigabimus perpetuo.",
+    "Dab. Conicii, diè 1. mensis Martii anno Domi[...]9.",
+    "Illustris Magnifici",
+    "Domini [...]simi,",
+    "obseqventissimi servi,",
+    "Præconsules et Consul[...]",
+    "regiæ civitatis Conicensis."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "85",
+   "tekst": [
+    "Electionem præinsertam uti ritè et legitimè factam Nomine Regio",
+    "Authoritateq(ue) Capiteneali Celsissimi Principis Micháèlis Radziwill",
+    "Palatini Vilnensis Supremi Exercituum Magni Ducatus Lithva",
+    "niæ Ducis tanqvam Capitanei Sluchoviensis mihi præcomissa",
+    "uti constitutus Judex Surrogatus Sigillô apposito præsentibus Con-",
+    "firmo et ratifico. Datt: Vałdoviæ in Rezidentia mea Die 10",
+    "Mensis Marcij Annô D(omi)ni 1759",
+    "Melchior kalchsteyn [?] Stolinski Vexillifer Palatinatus Culmen(sis)",
+    "Assessor Judiciorum Postcurialium S: Regiæ Maiest(at)is. Privilegiatus",
+    "Judex Surrogatus Capita[...]eatu[...] Schlo[...]hovien(sis) m(anu) p(ro)p(ria)",
+    "{Bestätigung der",
+    "Rathsherrenwah[...]",
+    "den [?] Judex [...]",
+    "i. J. 1759}"
+   ]
+  }
+ ],
+ "streszczenie": "Strona lewa: dokończenie prośby burmistrzów i rajców Chojnic z 1 marca 1759 r. o zatwierdzenie wyboru rady (lista na skanie 43). Strona prawa: Melchior Kalksteyn Stolinski, chorąży chełmiński i sędzia surogator starostwa człuchowskiego, zatwierdza ten wybór w imieniu króla i starosty, księcia Michała Radziwiłła, 10 marca 1759 r. w swojej rezydencji Vałdowo.",
+ "osoby": [
+  [
+   "Micháèlis Radziwill",
+   "Michael Radziwiłł",
+   "książę, wojewoda wileński, hetman wielki litewski, starosta człuchowski, w jego imieniu zatwierdzono wybór",
+   ""
+  ],
+  [
+   "Melchior kalchsteyn [?] Stolinski",
+   "Melchior Kalksteyn Stolinski",
+   "chorąży województwa chełmińskiego, asesor sądów zadwornych, sędzia surogator starostwa człuchowskiego, zatwierdził wybór",
+   "Vałdowo"
+  ]
+ ],
+ "miejsca": [
+  "Wilno",
+  "Człuchów",
+  "Chojnice"
+ ],
+ "daty": [
+  "1759-03-01",
+  "1759-03-10"
+ ],
+ "uwagi": "Prośba zaczyna się na skanie 43 (karta 83) i tam jest lista wybranych. Papierowe nakładki pieczęci zasłaniają części wierszy na obu stronach; z roku prośby widać tylko koniec, przyjęto 1759 z zatwierdzenia. Dzień zatwierdzenia wygląda jak „to”, ale jedynka ma ten sam kształt co w roku „1759”, czytam 10. Koniec słowa „kalchsteyn” rozmazany. Pisownia „Capiteneali”, „præcomissa”, „Sluchoviensis” jak w rękopisie. Nie ustalono, które to Vałdowo, dlatego nie wpisano go do miejsc. Końcówka „Consul...” ginie w oprawie. Cztery ostatnie wiersze to późniejszy dopisek ołówkiem, częściowo zasłonięty nakładką; ostatnie słowo trzeciego wiersza dopisku nieczytelne, a na prawo od niego nieczytelny znak. Plamy na lewej stronie to odbicie tekstu z prawej. Na lewej stronie pieczęć miasta, na prawej ślad dużej pieczęci pod wycinanym papierem. Starszy numer karty 91 skreślony."
+}

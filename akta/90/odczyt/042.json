@@ -1,0 +1,86 @@
+{
+ "skan": 42,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "80",
+   "tekst": [
+    "Præinsertam itaq(ue) Electionem rite ac dece[...]",
+    "peractam, ut Illustris & Magnificus [...]",
+    "minus, vigore muneris Sui Surrogatoria[...]",
+    "nomine Regio, auctoritateq(ue) Capitane[...]",
+    "Celsissimi Principis Michaelis Radzi[...]",
+    "Palatini Vilnensis Supremi Exercituu[...]",
+    "Magni Ducatus Lithvaniæ Ducis, tanq[...]",
+    "Capitanei Człuchoviensis Domini nos[...]",
+    "gratiosissimi, confirmare approbare et r[...]",
+    "ficare velit, humiliter rogamus, & felic[...]",
+    "ma qvævis apprecamur. Dat. Coni[...]",
+    "die 21. Mensis Februarii, Anno D(omi)ni 17[...]",
+    "Illustri[...] & Magnifici Domini,",
+    "Domi[...] [...]enignissimi,",
+    "humillimi Ser[...]",
+    "PræConsules & Con[...]",
+    "les Regiæ Civitatis [...]",
+    "nicensis.",
+    "Electionem Consularem præinse[...] rité et legitimé factam Nomine [...]",
+    "gio Authoritateq(ue) Capitaneali [...]lsissimi Principis Michaelis R[...]",
+    "dziwill, Palatini Vilnensis Supremi Exercituum Mag[...]",
+    "Ducatus Lithvaniæ Ducis tanquam Cap(ita)nei Schluchov[...]",
+    "sis mihi concessa et præcommissa Authoritate mea Sur[...]",
+    "tori[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "81",
+   "tekst": [
+    "toriali Sigillo Illustrissimi Ducis apposito præsenti",
+    "„ bus confirmo, approbo, et Subscriptione manus meæ ra[...]",
+    "tifico Datt(um) in Bonis meis [...]æreditarijs Vałdowo Die",
+    "Vigesima Secunda mensis F[...]uarij Anno D(omi)ni 1757.",
+    "Melchior kalchsteyn Stoliński [...] Culmen(sis) Judex Surrogatu[...]",
+    "Capitaneatus Schlochoviens(is) m[...]",
+    "{Bestätigung der Rathm[...] [...]757}"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie prośby burmistrzów i rajców Chojnic z 21 lutego 1757 r. o zatwierdzenie wyboru rady (lista na skanie 41) w imieniu króla i starosty człuchowskiego, księcia Michała Radziwiłła, wojewody wileńskiego. Pod nią i na prawej stronie Melchior Kalksteyn Stolinski, sędzia surogator starostwa człuchowskiego, zatwierdza ten wybór 22 lutego 1757 r. w swoich dobrach dziedzicznych Vałdowo.",
+ "osoby": [
+  [
+   "Michaelis Radzi[...]",
+   "Michael Radziwiłł",
+   "książę, wojewoda wileński, hetman wielki litewski, starosta człuchowski, w jego imieniu zatwierdzono wybór",
+   ""
+  ],
+  [
+   "Michaelis R[...]\ndziwill",
+   "Michael Radziwiłł",
+   "książę, wojewoda wileński, hetman wielki litewski, starosta człuchowski, w jego imieniu zatwierdzono wybór",
+   ""
+  ],
+  [
+   "Melchior kalchsteyn Stoliński",
+   "Melchior Kalksteyn Stolinski",
+   "sędzia surogator starostwa człuchowskiego, zatwierdził wybór",
+   "Vałdowo"
+  ]
+ ],
+ "miejsca": [
+  "Wilno",
+  "Człuchów",
+  "Chojnice"
+ ],
+ "daty": [
+  "1757-02-21",
+  "1757-02-22"
+ ],
+ "uwagi": "Prośba zaczyna się na skanie 41 (karta 79) i tam jest lista wybranych. Końce wierszy lewej strony giną w oprawie („[...]”), a papierowe nakładki pieczęci zasłaniają części wierszy na obu stronach, m.in. środek nazwy miesiąca („F...uarij”, luty wynika z prośby) i urząd ziemski lub wojewódzki po nazwisku Stoliński (widać tylko górne końce liter; na skanie 44 podpisuje się jako „Vexillifer Palatinatus Culmensis”). Rok prośby widać tylko w części, przyjęto 1757 z zatwierdzenia. Zatwierdzenie zaczyna się na dole strony lewej (od „Electionem Consularem”) i przechodzi na prawą; „tori...” to kustosz. Nie ustalono, które to Vałdowo, dlatego nie wpisano go do miejsc. Nazwisko zapisane małą literą „kalchsteyn”; nad „n” w „Stoliński” kreska lub kropka. Ostatni wiersz to późniejszy dopisek ołówkiem, przerwany pieczęcią; pierwsza cyfra roku jest pod nakładką. Na lewej stronie pieczęć miasta z głową zwierzęcą, na prawej ślad dużej pieczęci pod papierem. Starszy numer karty 87 skreślony."
+}

@@ -1,0 +1,144 @@
+{
+ "skan": 45,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "86",
+   "tekst": [
+    "Melchior de Kalkszteyn",
+    "Stolinski Confirmatio",
+    "electionis consularis",
+    "A(nn)o 1759.",
+    "No 269."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "87",
+   "tekst": [
+    "{1761}",
+    "Illustris et Magnifice Domine",
+    "Domine benignissime.",
+    "Quandoquidem ex instituto maiorum nostrorum vetustissimo",
+    "et more hactenus recepto N(o)b(i)lis et Sp(ecta)b(i)lis Isaacus Gotfridus Goedtke",
+    "S(a)cræ R(egi)æ M(aies)t(at)is Consiliarius Aulicus, tanquam modernus civitatis huius",
+    "Vice-Præses, muneri publico Præsidis eiusdem Civitatis admovendus, ob",
+    "grandævam senectutem suam, turbulentis hisce temporibus administrationem",
+    "illius officii suscipere neutiquam valet: tum quoque Sp(ecta)b(i)lis Johannes",
+    "Matthias Lesse PræConsul, propter numerosam itidem ætatem, rebus ci-",
+    "vitatis eiusdem publicis præesse non potest: Sp(ecta)b(i)lis vero Johannes Albertus",
+    "Klevert officio Præsidis biennali perfuncto, vires ferme omnes suas exhausit, et",
+    "quam maxime animo ac corpore debilitatum se animadwertit. Consulendo proinde bono",
+    "publico Sp(ecta)b(i)lis Magistratus ab antiquissima illa et ad præsentia tempora inconcusse",
+    "continuata consuetudine recedendum modo sibi esse sentiens, ipsamet summa necessi-",
+    "tate urgente, unanimi consensu conclusit, ut alius Præconsul, qui vegeta ætate ac vi-",
+    "ribus sufficientibus floreret, rebus in hac civitate utiliter gerendis, pro hac unica",
+    "saltem et sola vice præficiatur, temporibus attamen futuris pacatioribus nullate-",
+    "nus præiudicando, vel laudabili bonoq(ue) ordini in civitatem introducto, et {ad} hanc",
+    "usq(ue) ætatem constanter observato nunquam derogando, imo eundem potius, obstaculo",
+    "hoc, minime præviso et casu prorsus extraordinario cæssante, irremissibiliter postliminio",
+    "iterum restituendo, atq(ue) ad usitatam observantiam, temporibus perpetuis et in ævum",
+    "duraturis perducendo. Annuente igitur supremo Numine idem Sp(ecta)b(i)lis Magistratus",
+    "elegit communi Suffragio Sp(ecta)b(i)lem hactenus Consulem Simonem Gottfridum Pahnke",
+    "modernum Præsidem et Præconsulem, nec minus publicis rebus iuvandis peridoneum, Doc-",
+    "torem Medicinæ Experimentalem Sp(ecta)b(i)lem Christophorum Henningium Næbershausen modernum Consulem",
+    "spe certissima fretus, præfatos hosce duumviros legitime electos, officiis illis sibi taliter",
+    "præcommissis ex voto et desiderio suo plenarie atq(ue) exacte satisfacturos. Cum itaq(ue) in mune-",
+    "ribus publicis huius Civitatis ad præsens sint constituti Spectabiles et Consultissimi Domini,",
+    "D(omi)nus Simon Gotfridus Pahnke, Præconsul et Præses",
+    "D(omi)nus Isaacus Gotfridus Goedtke, Præconsul et Vice-Præses",
+    "D(omi)nus Johannes Matthias Lesse, Præconsul.",
+    "D(omi)nus Johannes Albertus Klevert, Præconsul.",
+    "D(omi)nus Michael Kuppisch, Camerarius",
+    "D(omi)nus Georgius Lesse, Vice Camerarius.",
+    "D(omi)nus Esaias Senff, Consul.",
+    "D(omi)nus Johannes Georgius Ewerbek, Consul.",
+    "D(omi)nus Christophorus Henningius Næbershausen, Consul. {dok. med.}",
+    "D(omi)nus Elias Korn, Judex. {[...]}",
+    "rogamus"
+   ]
+  }
+ ],
+ "streszczenie": "Strona lewa: notatka na odwrocie zatwierdzenia wyboru rady z 1759 r. przez Melchiora Kalksteyna Stolinskiego (skan 44). Strona prawa: początek pisma rady Chojnic do surogatora człuchowskiego z 9 lutego 1761 r. (data na skanie 46): ponieważ burmistrzowie Goedtke, Lesse i Klevert nie mogą z powodu wieku i słabości objąć prezydentury w niespokojnych czasach, rada wyjątkowo wybrała na burmistrza i prezydenta rajcę Simona Gottfrida Pahnkego, a na rajcę doktora medycyny Christophora Henningiusa Næbershausena. Dalej pełna lista magistratu.",
+ "osoby": [
+  [
+   "Melchior de Kalkszteyn\nStolinski",
+   "Melchior Kalksteyn Stolinski",
+   "surogator człuchowski, zatwierdził wybór w 1759 r.",
+   ""
+  ],
+  [
+   "Simon Gotfridus Pahnke",
+   "Simon Gottfried Pahncke",
+   "burmistrz i prezydent, nowo wybrany, wcześniej rajca",
+   "Chojnice"
+  ],
+  [
+   "Isaacus Gotfridus Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz i wiceprezydent, nadworny radca królewski",
+   "Chojnice"
+  ],
+  [
+   "Johannes Matthias Lesse",
+   "Joann Matthias Lesse",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Johannes Albertus Klevert",
+   "Joannes Albertus Klewert",
+   "burmistrz, wcześniej dwa lata prezydent",
+   "Chojnice"
+  ],
+  [
+   "Michael Kuppisch",
+   "Michäel Kuppisch",
+   "kamlarz",
+   "Chojnice"
+  ],
+  [
+   "Georgius Lesse",
+   "George Lesse",
+   "wicekamlarz",
+   "Chojnice"
+  ],
+  [
+   "Esaias Senff",
+   "Esaias Senff",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Johannes Georgius Ewerbek",
+   "Joann George Ewerbeck",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Christophorus Henningius Næbershausen",
+   "Christophorus Henningius Næbershausen",
+   "rajca, nowo wybrany, doktor medycyny",
+   "Chojnice"
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "sędzia",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1759",
+  "1761"
+ ],
+ "uwagi": "Pismo ze strony prawej ciągnie się na skanie 46, tam prośba, data i zatwierdzenie; ostatni wiersz („rogamus”) to kustosz. Rok u góry strony, dopiski przy Næbershausenie i Kornie oraz nieczytelne, prawie starte znaki na lewym marginesie przy liście nazwisk to późniejszy ołówek; dopisek przy Kornie zaczyna się chyba od „Stab” lub „Scab” (może „Scabinus”). Skrót przy Goedtkem „Scræ Ræ Mttis” rozwinięto domyślnie. Pisownia „animadwertit”, „cæssante” jak w rękopisie. Starszy numer karty 93 skreślony, numer 87 poprawiany."
+}
