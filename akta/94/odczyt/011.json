@@ -1,0 +1,253 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "10",
+   "tekst": [
+    "stadt vnd stelle wie obbemelt kom(m)en heissen, So",
+    "dan yns erste erschiene(n) vnd komme(n), die geschworne(n)",
+    "der Stadt Conicz, nemlich, der Vogth vnde die",
+    "Scheppen, Welcherer Nahme(n) vnd zunahme(n) hie ein-",
+    "geschrieben, wie folget ..",
+    "Burchardt Frynaw Vogth",
+    "Asmus Schuma(n) Scheppemeister",
+    "Paul Cyrath Scheppmeisters Comp[...]",
+    "Greger Nicze",
+    "Peter Remraw[?]",
+    "Georgen Kvÿath",
+    "Georgen Koppen",
+    "Augsten Nicze",
+    "Hans Sabyn",
+    "It(em) die Elsten der vier löblichen gülden werck",
+    "zu vor ahn die Tuchmacher",
+    "Burcharth Frynaw",
+    "Georgen Koppen",
+    "Dye Elsten der Schumacher",
+    "Simon Worlema(n)",
+    "Michel Vithkaw",
+    "It(em) die elsten der Fleischer",
+    "Lorencz Lindener",
+    "Georgen Gleßer",
+    "Dÿe elsten der Becker"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "Lorencz Jeuner[?]",
+    "Andres Karthlo",
+    "It(em) auß den Nochfolgenden czechen vnde gemeyne",
+    "hiebeschriebene Elsten, Ins erste die Schmide",
+    "Michel Gyrsch",
+    "Paul Lubonaw",
+    "Dye Elsten der Schneider",
+    "Hans Kruger",
+    "Nickles Czigenhagen",
+    "It(em) die elsten der Leynweber",
+    "Theus Buße",
+    "Hans Adam",
+    "Dye elsten der kremer",
+    "Brosien Olle",
+    "Greger Bulke",
+    "It(em) die vier erkorne Elsten auß der gemeyne",
+    "alße Brosien Olle",
+    "Hans Jeschke",
+    "Jacob Scholcz",
+    "Jacob Pulcze",
+    "Disse beschriebene nahme(n) vnd persone(n) der Elsten",
+    "werck vnd czechen auff iczt folgende artickel",
+    "der geczeugnuße, vnd wie sie noch einander vor-",
+    "schrieben, yn sonderheiten zu Gothe vnd seine(m) heili",
+    "gen worthe geschworen, mit enthblößten heuptern,",
+    "außgestrackten arme(n), erhabene(n) fingern. Beckandt"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg protokołu: spis zaprzysiężonych świadków, którzy stawili się przed komisarzami. To wójt i ławnicy Chojnic, starsi czterech „złotych cechów” (sukiennicy, szewcy, rzeźnicy, piekarze), starsi kowali, krawców, tkaczy lnu i kramarzy oraz czterej starsi gminy. Wszyscy przysięgli z odkrytymi głowami i podniesionymi palcami.",
+ "osoby": [
+  [
+   "Burchardt Frynaw",
+   "Burchardt Frynaw",
+   "wójt",
+   "Chojnice"
+  ],
+  [
+   "Asmus Schuma(n)",
+   "Asmus Schuman",
+   "starszy ławy (Scheppemeister)",
+   "Chojnice"
+  ],
+  [
+   "Paul Cyrath",
+   "Paul Cyrath",
+   "ławnik, kompan starszego ławy",
+   "Chojnice"
+  ],
+  [
+   "Greger Nicze",
+   "Greger Nicze",
+   "ławnik",
+   "Chojnice"
+  ],
+  [
+   "Peter Remraw[?]",
+   "",
+   "ławnik",
+   "Chojnice"
+  ],
+  [
+   "Georgen Kvÿath",
+   "Georg Kvÿath",
+   "ławnik",
+   "Chojnice"
+  ],
+  [
+   "Georgen Koppen",
+   "Georg Koppen",
+   "ławnik",
+   "Chojnice"
+  ],
+  [
+   "Augsten Nicze",
+   "Augsten Nicze",
+   "ławnik",
+   "Chojnice"
+  ],
+  [
+   "Hans Sabyn",
+   "Hans Sabyn",
+   "ławnik",
+   "Chojnice"
+  ],
+  [
+   "Burcharth Frynaw",
+   "Burchardt Frynaw",
+   "starszy cechu sukienników",
+   "Chojnice"
+  ],
+  [
+   "Georgen Koppen",
+   "Georg Koppen",
+   "starszy cechu sukienników",
+   "Chojnice"
+  ],
+  [
+   "Simon Worlema(n)",
+   "Simon Worleman",
+   "starszy cechu szewców",
+   "Chojnice"
+  ],
+  [
+   "Michel Vithkaw",
+   "Michel Vithkaw",
+   "starszy cechu szewców",
+   "Chojnice"
+  ],
+  [
+   "Lorencz Lindener",
+   "Lorencz Lindener",
+   "starszy cechu rzeźników",
+   "Chojnice"
+  ],
+  [
+   "Georgen Gleßer",
+   "Georg Gleßer",
+   "starszy cechu rzeźników",
+   "Chojnice"
+  ],
+  [
+   "Lorencz Jeuner[?]",
+   "",
+   "starszy cechu piekarzy",
+   "Chojnice"
+  ],
+  [
+   "Andres Karthlo",
+   "Andres Karthlo",
+   "starszy cechu piekarzy",
+   "Chojnice"
+  ],
+  [
+   "Michel Gyrsch",
+   "Michel Gyrsch",
+   "starszy cechu kowali",
+   "Chojnice"
+  ],
+  [
+   "Paul Lubonaw",
+   "Paul Lubonaw",
+   "starszy cechu kowali",
+   "Chojnice"
+  ],
+  [
+   "Hans Kruger",
+   "Hans Kruger",
+   "starszy cechu krawców",
+   "Chojnice"
+  ],
+  [
+   "Nickles Czigenhagen",
+   "Nickles Czigenhagen",
+   "starszy cechu krawców",
+   "Chojnice"
+  ],
+  [
+   "Theus Buße",
+   "Theus Buße",
+   "starszy cechu tkaczy lnu",
+   "Chojnice"
+  ],
+  [
+   "Hans Adam",
+   "Hans Adam",
+   "starszy cechu tkaczy lnu",
+   "Chojnice"
+  ],
+  [
+   "Brosien Olle",
+   "Brosien Olle",
+   "starszy cechu kramarzy, starszy gminy",
+   "Chojnice"
+  ],
+  [
+   "Greger Bulke",
+   "Greger Bulke",
+   "starszy cechu kramarzy",
+   "Chojnice"
+  ],
+  [
+   "Hans Jeschke",
+   "Hans Jeschke",
+   "starszy gminy",
+   "Chojnice"
+  ],
+  [
+   "Jacob Scholcz",
+   "Jacob Scholcz",
+   "starszy gminy",
+   "Chojnice"
+  ],
+  [
+   "Jacob Pulcze",
+   "Jacob Pulcze",
+   "starszy gminy",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1554-02-12"
+ ],
+ "uwagi": "Skan zaczyna się i kończy w środku zdania (początek na skanie 10, dalszy ciąg na skanie 12). Data według skanu 8. Nazwiska stoją w dwóch kolumnach (imię, nazwisko), przepisano je bez znaku kolumny. Niepewne: „Remraw” (pierwsza litera niejasna, możliwe „Semraw”; takie nazwisko jest w jednostce 32) i „Jeuner” (możliwe „Jenner” lub „Teuner”; „Jost Jenner” jest w jednostce 32, skan 5). „Gleßer” to może „Gleser”. „Comp[...]” ucięte przy oprawie (zapewne „Compe” jak na skanie 10). Hans Sabyn to może późniejszy rajca „Joanne Sabienn” z 1564 r. (jednostka 32, skan 4), a Augsten Nicze „Augstin Nitze”, nowy obywatel z 1550 r. (skan 5 tamże); nie scalono. Strzępek pisma przy prawym brzegu karty 11 należy do innej karty. Starszy numer karty 11 (9) skreślony. Łuczki i kreski nad „u” pominięto."
+}

@@ -1,0 +1,181 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "12",
+   "tekst": [
+    "vnd offenthlich geczeuget haben, Das yns erste yn",
+    "wissenthlich, das Greger Judas seliger mit reiffem",
+    "Rathe, auß befehlich des großmechtigen Edlen",
+    "vnd Wolgebornen Herren Heuptmans auff Schlo",
+    "chaw Herren Janusÿ von Latalecz, Graff zu",
+    "Labischin, vnd Poßnawischen Woyewoden (et)c(etera)",
+    "der Ine(n) offenthlich In der kyrchen in yrer kegen",
+    "wertigkeit, vnd aller gemeyne, als eine(n) der solches",
+    "hohen Ko(niglich)en amptes vnwirdigk proclamiren oder",
+    "ableßen lassen, enthseczet worden, vnd nicht auff",
+    "bekanthnuß vnd außsage Merten Schumachers.",
+    "Dan gemelter seliger Greger Judas wer vor",
+    "gefencklicher eynczihuge Merten Schumachrs",
+    "redlichen enthseczet worden, vnd auch vnmuglich",
+    "das es vmb der bekantnus willen gescheen",
+    "Czum andern beckandt vnd geczeuget in sonder-",
+    "heiten so viel eyne(m) idern yn der wahrheit wissenth-",
+    "lich was antreffende ist Simo(n) Gercken, Thomas",
+    "Lindaw, vnd Jost Herczenbergk, das sie alle",
+    "offenthlich vor Rathherren abegeleßen vnd be-",
+    "stetiget worden Daczu mahl sonderlich da sie",
+    "mit yrem Rathe Greger Judas enthseczen",
+    "helffen",
+    "Ferner yne(n) wissenthlich ÿst, das sich Simon",
+    "Gercke, Tomas Lindaw, Jost Herczenbergk",
+    "noch abelesunge ordenthlicher vnd Confirmirter",
+    "election des Rathstules ohn rechtmessige vrsa"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "chen geewssert vnd enthalten haben. Da dan",
+    "ein Erbarer Radt, sie wie der brauch durch die",
+    "geschworne diener das gancze Jar vber stetes for-",
+    "dern lassen, weyl sie aber freuentlich außblieben,",
+    "Hat ein Erbarer Rath ein gancz gerichte, der ge-",
+    "meyne Elsten vnd Wercken geschworne(n), solches",
+    "vorgetrage(n), vnd daryn beradtfrageth, wie sie",
+    "sich widder yhren muttwillen halten solten,",
+    "Da selbest sie eynem Erbaren Rathe beanthwor-",
+    "tet, das ma(n) ethliche auß yrem mittel an sie",
+    "schicken, vnd sie czum vberfluß yres aydes",
+    "erynnern, vnd zum ampte fordern lassen, vnd",
+    "Ihr achte außgeschlossen worden, derer Nahme",
+    "vnd zunahme wie folget lauthen",
+    "Asmus Schuma(n)",
+    "Georg Gercken",
+    "Greger Nicze",
+    "Georg Walt",
+    "Hans Geske",
+    "Brosien Olle",
+    "Hans Kruger",
+    "Balczer Vicze",
+    "Welche auff beschwer eynes Erbaren Rathes",
+    "sie daheym besuchet, vnd wie vorbemelt freinth-",
+    "lichen erynnerth, vnd trewlich gerathen vnd gebe-",
+    "then, das sie yrem ayde nochseczten, vnd wie vorhin",
+    "neben andern herren ynn Rathe gemeiner Burger"
+   ]
+  }
+ ],
+ "streszczenie": "Zeznania świadków przed komisarzami. Po pierwsze: Greger Judas został usunięty z urzędu na rozkaz starosty Janusza Latalskiego, który kazał ogłosić go w kościele niegodnym urzędu, a nie na podstawie zeznań Mertena Schumachera. Po drugie: Simon Gerke, Thomas Lindow i Jost Herczenberg byli ogłoszeni i zatwierdzeni jako rajcy i sami pomogli usunąć Judasa, ale potem bez słusznej przyczyny nie przychodzili do rady. Rada wysłała do nich ośmiu mężów, wymienionych z nazwiska, żeby przypomnieli im o przysiędze.",
+ "osoby": [
+  [
+   "Greger Judas",
+   "Greger Judas",
+   "rajca usunięty z urzędu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Janusÿ von Latalecz",
+   "Ianussius a Liatalicze",
+   "starosta człuchowski, wojewoda poznański",
+   "Człuchów"
+  ],
+  [
+   "Merten Schumachers",
+   "Merten Schumacher",
+   "uwięziony, złożył zeznania",
+   ""
+  ],
+  [
+   "Merten Schumachrs",
+   "Merten Schumacher",
+   "uwięziony, złożył zeznania",
+   ""
+  ],
+  [
+   "Simo(n) Gercken",
+   "Simon Gerke",
+   "rajca, strona sporu z radą",
+   "Chojnice"
+  ],
+  [
+   "Thomas\nLindaw",
+   "Thomas Lindow",
+   "rajca, strona sporu z radą",
+   "Chojnice"
+  ],
+  [
+   "Jost Herczenbergk",
+   "Jodocus Herczenberg",
+   "rajca, strona sporu z radą",
+   "Chojnice"
+  ],
+  [
+   "Asmus Schuma(n)",
+   "Asmus Schuman",
+   "wysłannik rady do nieobecnych rajców",
+   "Chojnice"
+  ],
+  [
+   "Georg Gercken",
+   "Georg Gercken",
+   "wysłannik rady do nieobecnych rajców",
+   "Chojnice"
+  ],
+  [
+   "Greger Nicze",
+   "Greger Nicze",
+   "wysłannik rady do nieobecnych rajców",
+   "Chojnice"
+  ],
+  [
+   "Georg Walt",
+   "Georg Walt",
+   "wysłannik rady do nieobecnych rajców",
+   "Chojnice"
+  ],
+  [
+   "Hans Geske",
+   "Hans Geske",
+   "wysłannik rady do nieobecnych rajców",
+   "Chojnice"
+  ],
+  [
+   "Brosien Olle",
+   "Brosien Olle",
+   "wysłannik rady do nieobecnych rajców",
+   "Chojnice"
+  ],
+  [
+   "Hans Kruger",
+   "Hans Kruger",
+   "wysłannik rady do nieobecnych rajców",
+   "Chojnice"
+  ],
+  [
+   "Balczer Vicze",
+   "Balczer Vicze",
+   "wysłannik rady do nieobecnych rajców",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Łabiszyn",
+  "Poznań"
+ ],
+ "daty": [
+  "1554-02-12"
+ ],
+ "uwagi": "Skan zaczyna się i kończy w środku zdania (początek na skanie 11, dalszy ciąg „Burger-schafft” na skanie 13). Data według skanu 8; „Conicz” na tym skanie nie pada, miasto wynika z całości pisma. „Schumacher” przy Mertenie może być nazwiskiem albo zawodem (szewc). Hans Geske to może ta sama osoba co Hans Jeschke ze skanu 11; nie scalono. „eynczihuge” i „Schumachrs” tak w rękopisie. Ośmiu wysłanników zapisano w dwóch kolumnach (imię, nazwisko). Starszy numer karty 13 (11) skreślony. Łuczki i kreski nad „u” pominięto."
+}
