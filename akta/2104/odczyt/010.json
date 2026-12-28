@@ -1,0 +1,68 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "8",
+   "tekst": [
+    "{AR, dz. V}",
+    "Serenissime ac Celsissime Princeps,",
+    "Domine Clementissime.",
+    "Dura belli calamitas, qvae Nos graviter tetigit hactenus,",
+    "ad supremum fastigium pervenisse jam videtur. Contributiones etenim ni-",
+    "mium augentur, supra modum nos premunt hospitia militaria, et qvae supersunt",
+    "onera alia fere infinita, nobis prae caeteris imponuntur. Experimur illud mo-",
+    "derno praesertim tempore, qvo Moscus sibi de novo apud nos designavit hospitium.",
+    "Qvi enim ante sesqviennium adhuc Russico militi, qvi prope Gedanum castra metatus",
+    "erat, commeatum pro 30 viris et totidem eqvis adveximus, modo 110 viris alimenta",
+    "praebere, ijsdemq(ue) de victu prospicere tenemur, qvorum sustentatio alias ad alios, qvi pro",
+    "redimendo hoc onere certum pretium solverunt, de jure pertinebat. Accedit, qvod Civi-",
+    "tates hujus Capitaneatus, maxime vero Nostra, ab hoc ipso prorsus divellantur, et in",
+    "Regestris, vulgo Tariffy, separatim ponantur, ita ut onus illud, qvod universus Capitaneatus,",
+    "inclusis Civitatibus, ordinarie ferre deberet, imponatur modo specialiter Capitaneatui, itidemq(ue)",
+    "Civitatibus specialiter. Huic proinde extremo malo ut Serenitas Vestra",
+    "medicam manum adhibere, et tanqvam Dominus Noster clementissimus",
+    "gratiosissime succurrere Nobis plane deficientibus dignetur, humillime rogamus,",
+    "qvo pensionem Principi Nostro benignissimo debitam eo promtius solvere",
+    "qveamus. Freti hac indubitata spe, supplices veneramur Princi-",
+    "pem Nostrum gratiosissimum,",
+    "[...]nissimi ac Celsi[...]mi Principis,",
+    "[...] 27. mens. Septbr.",
+    "[...] 1718.",
+    "humillimi Servi,",
+    "PraeConsules et Consules",
+    "Regiae Civitatis Conicensis."
+   ]
+  }
+ ],
+ "streszczenie": "Burmistrzowie i rada Chojnic piszą 27 września 1718 r. do księcia o ciężarach wojennych. Półtora roku wcześniej dostarczali wojsku rosyjskiemu pod Gdańskiem żywność dla 30 ludzi i tyluż koni, a teraz muszą żywić 110 ludzi. Skarżą się też, że miasta starostwa, zwłaszcza Chojnice, wpisuje się w taryfach osobno i obciąża osobno. Proszą o pomoc, by mogli sprawniej płacić księciu należną pensję.",
+ "osoby": [
+  [
+   "Celsissime Princeps",
+   "",
+   "adresat, książę",
+   ""
+  ],
+  [
+   "PraeConsules",
+   "",
+   "burmistrzowie, nadawcy listu (bez nazwisk)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1718-09-27"
+ ],
+ "uwagi": "Cały list na jednej stronie. Lewy dolny róg karty oddarty: brak początku wiersza „[...]nissimi” (z nagłówka wynika „Serenissimi”) oraz miejsca wystawienia przed datą. Pierwsza cyfra dnia „27” jest nadcięta przez oddarcie, ale jej kształt odpowiada 2. W „pem” brak dołu pierwszej litery. Środek słowa „Celsi[...]mi” („Celsissimi”) zakrywa pieczęć. Pieczęć okrągła, odciśnięta przez papierową nakładkę wyciętą w kształt rozety; rysunku ani legendy nie da się odczytać. Po „supplices” starte miejsce. Prawy dolny róg uszkodzony, zacieki. Adresat nazwany tylko tytułem. Skrót „mens. Septbr.” zostawiono."
+}

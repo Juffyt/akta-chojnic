@@ -1,0 +1,58 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "9",
+   "tekst": [
+    "{AR, dz. V}",
+    "Celsissima et Illustrissima Princeps,",
+    "Domina gratiosissima",
+    "Necdum memoria nostra excidit illud beneficij genus a Celsitu-",
+    "dine Sua nobis collatum, qvo de alio Judice Surrogato benigne nobis",
+    "fuit prospectum: verum ut fateamur ingenue, præter intentionem Suæ",
+    "Celsitudinis et nostram spem, qvam de M(a)g(nifi)co Radowicki concepera-",
+    "mus initio. Non enim solum sportulas judiciales justo majores a Civibus",
+    "nostris hactenus exegit, tum qvoq(ue) contra mentem Juris Culmensis imo ipsa-",
+    "rum Constitutionum et Privilegiorum Terrarum Prussiæ varias causas et",
+    "actiones judiciarias, in Judicijs nostris Consularibus et Scabinalibus",
+    "ventilatas et judicatas, nulla autem interposita appellatione ad eundem",
+    "minime devolutas, vel etiam a V(e)n(er)a(bi)li Consistorio Camenensi indebite ad",
+    "se remissas inqvisivit, Decreta nostra sub examen revocavit, eademq(ue) vel",
+    "immutavit, vel plane sustulit, vel ad idem Consistorium denuo remisit,",
+    "qvin aliorum qvoq(ue) negotiorum ad Judicia nostra nondum delatorum, omisso com-",
+    "petente ac ordinario primæ instantiæ foro, cognitionem sibi tribuit et de facto sumsit;"
+   ]
+  }
+ ],
+ "streszczenie": "Burmistrzowie i rada Chojnic skarżą się księżnej (list z 5 maja 1724 r.) na sędziego surogata Radowickiego. Pobiera on od mieszczan zbyt wysokie opłaty sądowe i wbrew prawu chełmińskiemu oraz przywilejom Prus rozpatruje sprawy osądzone już w sądzie radzieckim i ławniczym, bez apelacji. Zmienia lub uchyla wyroki miasta, odsyła je do konsystorza w Kamieniu i sądzi sprawy z pominięciem pierwszej instancji.",
+ "osoby": [
+  [
+   "Illustrissima Princeps",
+   "",
+   "adresatka, księżna",
+   ""
+  ],
+  [
+   "Radowicki",
+   "Radowicki",
+   "sędzia surogat, na którego skarży się miasto",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1724-05-05"
+ ],
+ "uwagi": "Początek listu; dokończenie z datą i podpisem na skanie 12, strona adresowa na skanie 13: list adresowano do Anny z Sanguszków Radziwiłłowej, starościny m.in. człuchowskiej. Data ze skanu 12. Imienia Radowickiego list nie podaje."
+}
