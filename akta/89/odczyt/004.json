@@ -1,0 +1,62 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "{1466}",
+    "Kazimirus von Got(es)gnad(en) konigk zcu Polen Grosfursthe",
+    "yn Lithawen in Reußen Preußen herre vn(d) erblingk etc. beken",
+    "ne(n) vn(d) thun kunt vffenbar vor allen den dye dißen vnßeren",
+    "vffene(n) briff horen adder ßhen lesen Das wir der Stadt Cho",
+    "nitcz vn(d) allen eywoneren der ßeltig(en) gena(n)ten stadt vn(d) deß",
+    "landß dorzcu gehorunghe geistlich vnde wertlich persone(n) wellen",
+    "lossen bey allen Iren rechten gnaden vnde Priuilegien di sye",
+    "haben von dem herren homeister vn(d) seynen ordem vnd das ehn",
+    "dye vnuorbrochlich ßollen gehalden werden van vnß vn(d) allen",
+    "vnßerm ampsleuthen [?] vn(d) allen den vnßernn / vn(d) ap sich key",
+    "nerleye sachen von en In vorgangenn czeiten vorloffen hetten",
+    "wye di gescheen weren . dye widder vnß adder di vnßeren",
+    "gewest weren dye wellen wir en yfort [?] ny(m)mer zcu argk",
+    "gedencken am leib noch an gut noch nymandt va(n) vnßerm",
+    "wegen / vnde wellen sye halden yn vnßer gnaden vnde",
+    "beschirmu(n)ghe gleich anderem vnßern Steten noch yrem alde(n)",
+    "herko(m)mend(en) vnde gewonheit Zcu sicherheit habe wir vnser",
+    "Ingesigel an dissen briff lossen anhenghen Der g(eben) zcu Thorn",
+    "den Dinstagk nehest noch s(an)cti Mathei ap(osto)li vn(d) ewa(n)geliste",
+    "Im Iore Noch chr(ist)i gebort tause(n)t ~~vunffhundert~~ vierhundert vn(d) yn",
+    "dem Sechsten vn(d) sechtzigest(en) Iore :",
+    "Dominus",
+    "Rex per Se",
+    "{Stadtprivileg bestätigt 1466",
+    "Dienstag nehest nach Sti",
+    "Mathei Ewangelista}"
+   ]
+  }
+ ],
+ "streszczenie": "Odpis przywileju króla Kazimierza Jagiellończyka, danego w Toruniu we wtorek po św. Mateuszu (23 września) 1466 r. Król potwierdza miastu Chojnice i jego mieszkańcom, duchownym i świeckim, prawa i przywileje otrzymane od wielkiego mistrza i zakonu. Obiecuje też nie pamiętać im dawnych wystąpień przeciw sobie i otoczyć ich taką opieką jak inne swoje miasta.",
+ "osoby": [
+  [
+   "Kazimirus",
+   "Kazimirus",
+   "król polski, wystawca",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Toruń"
+ ],
+ "daty": [
+  "1466-09-23"
+ ],
+ "uwagi": "Dokument w całości na tym skanie; lewa strona to pusta karta ochronna. Data: „Dinstagk nehest noch sancti Mathei” – dzień św. Mateusza (21 września) wypadł w 1466 r. w niedzielę, więc wtorek po nim to 23 września. Kopista napisał najpierw „vunffhundert” i skreślił. Daty sporządzenia odpisu nie podano. Rok „1466” u góry i trzy ostatnie wiersze to późniejsze dopiski ołówkiem, bardzo blade („Stadtprivileg” prawdopodobne). „ampsleuthen” – zapewne „amptleuthen” (urzędnicy); „yfort” – pierwsza litera może być „p”, sens: odtąd. Końcówki -m i -nn (vnßerm, vnßernn, ordem, anderem) trudno w tym piśmie odróżnić. Numer strony „1” słabo czytelny. Wielkiego mistrza (homeister) tekst nie wymienia z imienia."
+}

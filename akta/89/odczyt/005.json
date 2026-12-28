@@ -1,0 +1,75 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "Copia Confirmationis privi",
+    "legiorum et Jurium Civitati Conicensi",
+    "a Crucigeris concessorum, de A(nn)o 1466.",
+    "Num. 8."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "Sigismundus dei gracia Rex Polonie Magnus dux",
+    "Littuanie Russie Prussieq(ue) etc. dominus et heres. Sig",
+    "nificamus tenore p(rese)ntium vniuersis Quia nos",
+    "considerantes Ciuitatem nostram Chonicen(sem) in finibus",
+    "Regni nostri sitam, Cum maxime propter bella",
+    "Prutenica, tam etiam pleraq(ue) alia incommoda, in suis",
+    "publicis, & priuatis facultatib(us) plurimum decreuisse",
+    "& reparatione indigere, volentesq(ue) consules & Ciues",
+    "eiusdem Ciuitatis Chonicensis, in ipsa eius reparatione",
+    "commodius facienda, gratia & auctoritate nostra",
+    "regia releuare, ac prouentus ipsius augeri cupientes,",
+    "Stattuendum & ordinandum duximus, & harum",
+    "serie litterarum statuimus, & ordinimus [?] q(uod) o(mn)es",
+    "& singuli Ciues & suburbani prędicte Ciuitatis",
+    "Conicensis agros in eius suburbio habentes, de",
+    "quibus ad castrum nostrum Schluchouien(se) censum",
+    "annuum pendunt, laborare eide(m) Ciuitati, ad",
+    "co(m)mune(m) eius vtilitate(m) tribus duntaxat",
+    "diebus, quolibet anno de predictis agris teneantur.",
+    "Quod vobis Ciuibus & Suburbanis Chonicen(sibus) agros",
+    "illis [?] in suburbio habentibus notificamus p(rese)ntibus",
+    "mandantes vt huiusmodi constitucionem &",
+    "decretum nostrum obseruetis & cum per proconsulem",
+    "& consules eiusdem Ciuitatis Chonicen(sis) fueritis",
+    "requisiti, labores ~~[...]~~ {ad} communem eius profectum",
+    "vel reparacione(m) de ipsis agris suburbanis tribus",
+    "diebus per singulos annos ut premissum est.",
+    "{[Scharwerksdienste der Vorstädter 4. XII. 1523]",
+    "Gerechtsame der Vorstädter}"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej zapis na odwrocie poprzedniej kopii (skan 4): odpis potwierdzenia z 1466 r. praw nadanych Chojnicom przez Krzyżaków, numer 8. Po prawej początek odpisu przywileju króla Zygmunta Starego z 4 grudnia 1523 r.: ponieważ miasto podupadło przez wojny pruskie, mieszczanie i przedmieszczanie mający na przedmieściu role, z których płacą czynsz zamkowi w Człuchowie, mają pracować dla miasta trzy dni w roku na wezwanie burmistrza i rajców.",
+ "osoby": [
+  [
+   "Sigismundus",
+   "Sigismundus",
+   "król polski, wystawca",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1466",
+  "1523-12-04"
+ ],
+ "uwagi": "Dokument Sigismundusa urywa się w środku zdania; koniec i data są na skanie 6: „die sancte Barbare Virginis” 1523, czyli 4 grudnia, na sejmie w Piotrkowie, w 17. roku panowania. Zgodny z tym jest późniejszy dopisek ołówkiem pod tekstem (dwa ostatnie wiersze po niemiecku; „4. XII.” wpisano nad rokiem, druga cyfra roku kształtem przypomina 9). Daty sporządzenia odpisu nie podano. „ordinimus” – tak wygląda zapis, przez środek słowa biegnie kreska, sens wymaga „ordinamus”; „illis” wyblakłe, możliwe też „istis”. W „prędicte” i „vtilitatem” końcówki poprawione i zalane atramentem. Słowo przed „ad” zamazane, „ad” dopisano nad wierszem. Lewa strona: pierwszy wiersz wytarty na zgięciu, koniec słowa „privi” ledwo widoczny."
+}
