@@ -7,6 +7,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 28 grudnia 2026. Liczby bie�
 - **Kuba (`blayer`)** czyta akta z Bydgoszczy (jednostki 32–157) i idzie według [kolejnosc.txt](kolejnosc.txt). Tych jednostek nie zajmujemy ani nie czytamy.
 - **Właściciel repozytorium (`Juffyt`)** szuka nowych źródeł i opracowuje rzeczy spoza Bydgoszczy.
 - Z nowości spoza Bydgoszczy zostały do czytania 2104 (Warszawa) i 9-188 (Szczecin). Są w kolejce dla Kuby po etapie 1. 354-206 i 4203 są gotowe.
+- Starostwo człuchowskie z Warszawy to jednostki 7-264, 7-28, 610, 615 i 39a. Są w kolejce po etapie 4, bo dotyczą głównie okolic miasta.
 
 ## Ostatnio zrobione (28 grudnia 2026)
 
@@ -34,7 +35,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 28 grudnia 2026. Liczby bie�
 3. **Muzeum w Wejherowie:** zapytać o egzemplarz „Historii Chojnic” Goedtkego i jego kronikę 1742–1748. Mail odłożony, wysyła go właściciel.
 4. **Archiwa, które nie odpowiadały:** brytyjskie (Kew) i duńskie. Gazety amerykańskie w Library of Congress: test robota przechodzi właściciel.
 5. **Do przepisania na prośbę:** Goedtke 1724 (odłożony) i 1845, Tietz 1766, przywileje augustianów, gazetka z 1656 i list z 1657, warunki poddania z 1656, notatki z gazet holenderskich i szwedzkich, Brillowski, Benwitz, pastorzy 1753.
-6. **AGAD:** cztery jednostki starostwa człuchowskiego ze skanami (362 skany) i rewizja z 1564 czekają na decyzję, czy dodać je do programu. Najpierw sprawdzić, ile mówią o Chojnicach.
+6. **Starostwo człuchowskie z Warszawy:** pięć jednostek (674 skany) jest w programie, etap 4a w [kolejnosc.txt](kolejnosc.txt). Przeczytać na próbę kilka stron i sprawdzić, ile jest tam o Chojnicach.
 7. **Wizytacja z lat 1652–1653**, druk w domenie publicznej, trzy części: [do-zdobycia.md](do-zdobycia.md#pelplin-archiwum-diecezjalne). Znaleźć strony o Chojnicach i zdecydować, czy je przepisać.
 8. **Źródła miejscowe:** zapytać muzeum, farę i parafie w okolicy, potem Pelplin o gotowe skany. Lista: [do-zdobycia.md](do-zdobycia.md#chojnice-na-miejscu). Maile wysyła właściciel.
 

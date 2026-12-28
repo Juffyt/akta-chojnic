@@ -115,17 +115,17 @@ Bez skanów:
 | Lustracja starostwa tucholskiego | 1749 | 4660, zespołu nie podano | L |
 | Dokument przywołany przy nagrodach po zdobyciu Chojnic w 1466, treści nie znamy | ? | dok. perg. nr 725 | L |
 
-Mają już skany w internecie, nie trzeba ich zdobywać. Przy opisie nie widać zastrzeżenia praw:
+Mają już skany w internecie, nie trzeba ich zdobywać. Przy opisie nie widać zastrzeżenia praw. Pięć pierwszych jest już w programie do czytania:
 
-| Co | Lata | Sygnatura | Skanów |
-|---|---|---|---|
-| [Inwentarz starostwa człuchowskiego](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17712237) | 1530–1771 | 1/7/0/11/264 | 145 |
-| [Rewizja z 1564, starostwo człuchowskie na s. 111–296, tucholskie na s. 1–98](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17711881) | 1564 | 1/7/0/9/28 | 312 |
-| [Inwentarz starostwa człuchowskiego](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17904939) | 1665 | 1/354/0/25/610 | 103 |
-| [Dochody starostwa człuchowskiego](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17904946) | 1753 | 1/354/0/25/615 | 77 |
-| [Kwity na żołd dragonii z dochodów starostwa](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17894887) | 1764–1767 | 1/354/0/7/39a | 37 |
-| [Inwentarz starostwa tucholskiego](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17712264) | 1545–1767 | 1/7/0/11/289 | 252 |
-| Lustracje Prus Królewskich: [1624](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17711885), [1664](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17711887) | 1624, 1664 | 1/7/0/9/33, 1/7/0/9/35 | 345 i 595 |
+| Co | Lata | Sygnatura | Skanów | W programie |
+|---|---|---|---|---|
+| [Inwentarz starostwa człuchowskiego](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17712237) | 1530–1771 | 1/7/0/11/264 | 145 | 7-264 |
+| [Rewizja z 1564, starostwo człuchowskie na s. 111–296, tucholskie na s. 1–98](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17711881) | 1564 | 1/7/0/9/28 | 312 | 7-28, Człuchów na skanach 55–148 |
+| [Inwentarz starostwa człuchowskiego](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17904939) | 1665 | 1/354/0/25/610 | 103 | 610 |
+| [Dochody starostwa człuchowskiego](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17904946) | 1753 | 1/354/0/25/615 | 77 | 615 |
+| [Kwity na żołd dragonii z dochodów starostwa](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17894887) | 1764–1767 | 1/354/0/7/39a | 37 | 39a |
+| [Inwentarz starostwa tucholskiego](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17712264) | 1545–1767 | 1/7/0/11/289 | 252 | nie |
+| Lustracje Prus Królewskich: [1624](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17711885), [1664](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17711887) | 1624, 1664 | 1/7/0/9/33, 1/7/0/9/35 | 345 i 595 | nie |
 
 ## Pelplin: Archiwum Diecezjalne
 

@@ -37,7 +37,7 @@ Plany miasta: 1822 (6/2255, nr 249), 1896 (6/2263/0/2/9), z lat 1920–1939 (6/4
 - Hasło „Chojnice” ma w polskim katalogu ponad 5 tysięcy trafień. Pozycje ze skanami przejrzano, te bez skanów tylko częściowo. Pod nazwą „Konitz” nie sprawdzono osobno
   archiwów w Poznaniu, Szczecinie, Koszalinie, Słupsku i Szczecinku.
 - Kielce, PAN w Warszawie i „Chojnica” w Poznaniu dotyczą innych miejscowości.
-- **AGAD w Warszawie**: inwentarze starostwa człuchowskiego 1530–1771, część ze skanami: [do-zdobycia.md](do-zdobycia.md#warszawa-archiwum-główne-akt-dawnych-agad).
+- **AGAD w Warszawie**: inwentarze starostwa człuchowskiego 1530–1771, część ze skanami, już w programie: [do-zdobycia.md](do-zdobycia.md#warszawa-archiwum-główne-akt-dawnych-agad).
 
 ## Na miejscu: Muzeum Historyczno-Etnograficzne w Chojnicach
 
