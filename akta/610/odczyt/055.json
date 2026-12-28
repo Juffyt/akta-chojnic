@@ -1,0 +1,50 @@
+{
+ "skan": 55,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "54",
+   "tekst": [
+    "Miasteczko Człuchow. | Dac Powinno.",
+    "[tytuł] | f. | gr. | Zÿta Kor(cy) | Pszenicÿ Kor(cy) | Jęczm(ienia) Kor(cy) | Owsa Kor(cy) | Słodú Kor(cy).",
+    "Czÿnzu od ogrodow wielkÿch ÿ małÿch | 6",
+    "z Jatek zdawna bÿwało 1 f. Teraz |  | 20",
+    "Jarmarkowe ná S. Witk ÿ na S. Michał",
+    "mutabilé annis proximé praeteritis",
+    "dawano. | 1",
+    "Gaiowego od kazdego Gospodarzá",
+    "po 3 f. rachuiąc od Trzÿdziestú | 90",
+    "Łącznego dawaią | 11 | 8",
+    "Od 38 2/4 Włoki po 1 f. 6 gr. dac powin-",
+    "no. miedzÿ ktoremi pustÿch włok 10.",
+    "znaÿduie się od ktorÿch Mieszczanie dac",
+    "zbraniaią się, czÿni Summa. 28 2/4 włok | 34 | 6",
+    "Od 16 2/4 włoki po 3 kor(ce) Zÿta, tilię Jęcz-",
+    "mienia ÿ Owsa dac powinno. ale czasu",
+    "Teraznieÿzszego włoki trzÿmaiącÿ się",
+    "vskarzaią, ze ich zupełnie zazÿc",
+    "niemogą. moze bÿdz tego roku. |  |  | 36 |  | 36 | 36",
+    "Od Wÿgonu Mieszczanie |  |  |  |  |  | 60",
+    "Z Młÿnka słodowego Damnickiego",
+    "od Słodu macowego moze bÿdz |  |  |  |  |  |  | 60",
+    "Summa | 143 | 4 | 36 |  | 36 | 96 | 60"
+   ]
+  }
+ ],
+ "streszczenie": "Drugi egzemplarz dochodów zamku z miasta Człuchowa w 1665 roku, jak skan 4: czynsz z ogrodów, jatek i jarmarków, gajowe od trzydziestu gospodarzy, łąkowe i czynsz z włók, z których 10 stoi pustych. Mieszkańcy skarżą się, że nie mogą w pełni używać ziemi.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Ten arkusz otwiera drugi egzemplarz tego samego spisu z 1665 roku (pierwszy egzemplarz: skan 4). Wszystkie sumy się zgadzają. Ułamki 2/4 tak w oryginale (połowa włoki)."
+}

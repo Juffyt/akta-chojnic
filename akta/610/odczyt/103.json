@@ -1,0 +1,78 @@
+{
+ "skan": 103,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "102",
+   "tekst": [
+    "Starostwa całego dawna ÿ teraznieÿsza Osiada.",
+    "[wieś] | Zdawna bÿlo: Szołtÿsow. | Młÿnarzow. | Karczmarzow. | Gburow. | Ogrodnikow | Teraz mieszka: Szołtÿsow. | Młÿnarzow. | Karczmarzow. | Gburow [2] zaprzę(gi) | Gburow 1. Zaprz(ęg) | Gburow bez Zaprz(ęgu) | Ogrodnikow",
+    "W Choÿnicach ÿ we",
+    "Fridladzie Mlÿnarzow |  | 2 |  |  |  |  | 2",
+    "W Christfeldzie | 2 | 1 | 3 | 23 |  | 2 | 1 | 2 | 7 | 2",
+    "Charzÿkowi | 1 | 1 | 1 |  | 16 | 1 | 1 | 1 |  |  |  | 8",
+    "Choÿniczki | 2 |  | 3 | 17 |  | 2 |  | 2 |  | 3",
+    "Nowa cierkiew | 2 | 1 | 2 | 13 |  | 2 | 1 |  | 3",
+    "Brzezno | 2 |  | 2 | 18 |  | 2 |  | 1 | 4 | 1",
+    "Richnowi | 2 |  | 2 | 18 |  | 1 |  | 1 | 2 | 2",
+    "Lichtenhagen | 3 |  | 2 | 17 |  | 3 |  | 1 | 7 | 4",
+    "Damnica | 2 | 1 | 3 | 20 |  | 2 | 1 | 1 | 7 | 1 | 1",
+    "Gencnik | 2 | 1 | 3 | 27 |  | 2 | 1 | 1 | 2",
+    "Firchowo | 2 | 2 | 3 | 23 |  | 2 | 2 | 1 | 2 | 1",
+    "Buchholc | 3 | 1 | 3 | 18 |  | 2 | 1 | 1 | 3 | 4 | 1",
+    "Moszÿn | 3 |  | 2 | 30 |  | 3 |  | 2 | 12 | 1",
+    "Steinborn | 1 |  | 2 | 19 |  | 1 |  | 2 | 12 | 4 | 1",
+    "Strzeczÿn | 2 | 1 | 3 | 23 | 9 | 2 | 1 | 2 | 8 | 5 |  | 6",
+    "Rosenfelt | 3 | 1 | 3 | 20 |  | 3 | 1 | 2 | 5 | 8 | 2",
+    "Prÿcenwalt | 3 |  | 3 | 14 | 5 | 3 |  | 2 | 3 | 3 | 1 | 3",
+    "Landek ÿ Młÿn Egbert | 1 | 2 | 3 |  | 19 | 1 | 2 | 3 |  |  |  | 19",
+    "Peterswalt | 3 | 1 | 2 | 20 | 3 | 3 | 1 | 1 | 15 | 2 |  | 2",
+    "Hinrichswalt | 3 |  | 3 | 35 |  | 3 |  | 1 | 9 | 8 | 1",
+    "Barkenfelt | 2 | 1 | 3 | 30 | 8 | 2 | 1 | 1 | 6 | 7",
+    "Biskubnicá | 2 |  | 3 | 22 |  | 2 |  | 1 | 8 | 2",
+    "Krambsk | 2 | 1 | 3 | 22 |  | 2 | 1 | 1 | 11 | 2",
+    "Przechlewo | 2 | 1 | 3 | 20 |  | 2 | 1 | 1 | 4 | 1",
+    "Ferstnowo | 2 |  | 2 | 20 | 2 | 2 |  | 1 | 5 | 6",
+    "Stegrÿ | 3 | 1 | 3 | 27 | 1 | 3 | 1 | 2 | 3 | 7 | 3 | 1",
+    "Penkul | 2 |  | 3 | 17 | 3 | 2 |  | 3 | 4 | 6 | 1 | 3",
+    "Equir ÿ Puluermil | 2 | 1 | 3 | 24 |  | 2 | 1 | 3 | 5 | 6 | 3",
+    "Lanken | 2 |  | 3 | 12 |  | 1 |  | 2 | 3 | 2 | 1",
+    "Hamer |  | 1 | 1 |  |  |  | 1 | 1 |  |  |  | 2",
+    "Kocziala | 2 | 1 | 3 | 26 |  | 2 | 1 | 3 | 10 | 1",
+    "Starzno | 1 |  | 1 | 7 |  | 1 |  | 1 | 3 | 4",
+    "Steinfort | 2 |  |  | 8 |  | 2 |  |  | 3 | 3 | 1",
+    "Dbra |  | 1 |  |  |  |  | 1",
+    "Borowÿ Mlÿn | 2 | 1 | 1 | 7 |  | 2 | 1 | 1 | 5 | 2",
+    "Woÿsko | 2 |  | 1 | 4 |  | 2 |  | 1 | 4",
+    "Ostrowite |  |  | 1 |  |  |  |  | 1",
+    "Oszusznica |  | 1 |  |  |  |  | 1",
+    "Mielno ÿ Lubon 4.",
+    "Lemanÿ.",
+    "Chocÿna ÿ Zÿch-",
+    "ce |  |  | 2 |  |  |  |  | 2",
+    "Summa | 70 | 25 | 84 | 601 | 66 | 67 | 25 | 52 | 175 | 98 | 16 | 44"
+   ]
+  }
+ ],
+ "streszczenie": "Drugi egzemplarz porównania, ilu ludzi mieszkało w starostwie dawniej, a ilu w 1665 roku, po wojnie ze Szwedami, jak skan 54. Z 601 gburów zostało 289, z tego 16 bez zaprzęgu. Są też wsie spod Chojnic: Charzykowy, Chojniczki, Nowa Cerkiew.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Charzykowy",
+  "Chojniczki",
+  "Nowa Cerkiew",
+  "Człuchów"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Ten arkusz należy do drugiego egzemplarza tego samego spisu z 1665 roku (pierwszy egzemplarz: skan 54). Tu brak podpisów. Wszystkie sumy się zgadzają. „Fridland” to Debrzno. Wieś „Penkul” w pierwszym egzemplarzu nazywa się „Pienięznicá”."
+}

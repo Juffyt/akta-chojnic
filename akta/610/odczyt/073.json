@@ -1,0 +1,71 @@
+{
+ "skan": 73,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "72",
+   "tekst": [
+    "[Nro] 18. | Powinnÿ. f. | gr.",
+    "Landek. nie ma włok, ani osiadłosci gburskieÿ lokowanÿ na piasczÿ-",
+    "stÿm grúnce. ex antiquo Szołtÿs 1. Rzemięslnikow 19 ÿ Ogro-",
+    "dnikow. Teraz iest Szołtÿs, dziesięc Rzemięslnikow. 3 Karczmÿ",
+    "19 Ogrodnikow.",
+    "Szołtÿs Ertman Golnik daie czÿnzu ÿ Cła in Summa 26 f. | 26",
+    "Karczmarz Ernst Valk czÿnzu 1 f. 10 gr. od sztuki roli 2 f 20 gr. | 4",
+    "Michał Karow czÿnzu | 1 | 10",
+    "Dauid Geze czÿnzu 40 gr. od roli ÿ Łąk. 6 f. 20 gr. | 8",
+    "Z roli Barkrieÿ nazwaneÿ Cała Wies zdawna daie | 20",
+    "Rzemięsnicÿ Num(ero). 10 Kazdÿ Szarwarkowe(go) daie 6 f.",
+    "A czÿnzu 1 f. facit | 70",
+    "Ogrodnikow 19 Kazdÿ czÿnzu z domow płaci po 2 f. 12 gr.",
+    "Tÿlko 1 od Łąki 24 gr. facit Summa od tilie ogrodnikow w teÿ tam Wsÿ. | 46 | 12",
+    "W starÿch Regestrach znaÿduie się ze od Rÿbitwÿ na Stawie",
+    "Młinarskim Kazdÿ po 15 gr. dawał Mieszkaiącÿ",
+    "Teraznieÿzszÿ Obiwatelie mowią ze 24 gr dawano.",
+    "Tego Roku nienaięti.",
+    "Summa | 175 | 22"
+   ]
+  }
+ ],
+ "streszczenie": "Drugi egzemplarz opisu Lędyczka (niem. Landeck) z 1665 roku, jak skan 22: osada na piaszczystym gruncie, bez włók i gburów, za to z sołtysem, trzema karczmarzami, dziesięcioma rzemieślnikami i 19 ogrodnikami. Sołtys płaci 26 zł czynszu i cła.",
+ "osoby": [
+  [
+   "Ertman Golnik",
+   "Ertman Golnik",
+   "sołtys",
+   "Lędyczek"
+  ],
+  [
+   "Ernst Valk",
+   "Ernst Walk",
+   "karczmarz",
+   "Lędyczek"
+  ],
+  [
+   "Michał Karow",
+   "Michał Karow",
+   "karczmarz",
+   "Lędyczek"
+  ],
+  [
+   "Dauid Geze",
+   "Dawid Gieze",
+   "karczmarz",
+   "Lędyczek"
+  ]
+ ],
+ "miejsca": [
+  "Lędyczek"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Ten arkusz należy do drugiego egzemplarza tego samego spisu z 1665 roku (pierwszy egzemplarz: skan 22). Suma się zgadza. „Barkrieÿ” to nazwa roli."
+}

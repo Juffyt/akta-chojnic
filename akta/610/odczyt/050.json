@@ -1,0 +1,59 @@
+{
+ "skan": 50,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "48",
+   "tekst": [
+    "[Nro] 45. Deputat Nizeÿ mianowanÿch.",
+    "[komu] | f. | gr. | Zÿta Kor(cy). | Pszenicÿ Korcy | Jęczm(ienia) Na kaszę | Słodu Na Piwo | Owsa Komonnÿ[?] do Karmÿ | Grochu Kor(cy).",
+    "Surrogatorowi.",
+    "Oeconomowi.",
+    "Podstarosciemu Solar(ium) | 300 |  | 52 | 4 | 6 | 80 | 126 | 3",
+    "Na Korzenie ÿ Mięso | 70",
+    "Pisarzowi Prowentowemu Solar(ium) | 200 |  | 24 | 2 | 3 | 40 | 93 | 1 2/4",
+    "Na Mięso ÿ Korzenie | 36",
+    "Pisarzowi Obrocznemú Solar(ium) | 80 |  | 16 | 1 | 2 | 30 | 92 | 1",
+    "Na Korzenie ÿ Mięso | 18",
+    "Na Gospodinią ÿ Dziewki | 60 |  | 30 |  | 4 | 30 | 4 | 3",
+    "Mielcarzowi | 40 |  | 10 |  | 2 | 12 |  | 1",
+    "Piekarzowi | 24 |  | 8 |  | 1 | 12 | 1 2/4 | 1",
+    "Wrotnemu | 12 |  | 8 |  | 1 | 12 |  | 1",
+    "Grockiemú | 12 |  | 8 |  | 1 | 12 | 1 2/4 | 1",
+    "Ogrodnemú | 24 |  | 8 |  | 1 | 12 | 1 2/4 | 1",
+    "Stodolnemú | 12 |  | 8 |  | 1 | 12 | 1 2/4 | 1",
+    "Ciesli | 20 |  | 10 |  | 2 | 15 |  | 2",
+    "Bartnikowi |  |  | 2 |  | 2/4 | 2 |  | 2/4",
+    "Kalkarzowi | 32 |  | 5 |  | 1 2/4 |  | 1 | 1",
+    "Dwornikowi iednemú | 35 |  | 30 |  | 2 | 16 | 30 | 1",
+    "Na 7. Dwornik(ow) innÿch | 245 |  | 210 |  | 14 | 112 | 210 | 7",
+    "Owczarzowi iednemú |  |  | 41 |  | 4 | 2/4 | 9 | 1",
+    "Na 7. Owczar(zow) innÿch |  |  | 287 |  | 28 | 3 2/4 | 63 | 7",
+    "Rataiowi iednemú | 12 |  | 16 |  | 2 |  |  | 1",
+    "Na 10. innÿch | 120 |  | 160 |  | 20 |  |  | 10",
+    "Drabiom dwiemá | 24 |  | 14 |  | 2 | 16 |  | 2",
+    "Zdawna Reÿtarow Zamkowÿch",
+    "to iest Grodzianow 12 bÿwało",
+    "teraz na 10 rachuie się po 14 f.",
+    "18 gr. ÿ 30 Korcow Owsá | 146 |  |  |  |  |  | 300",
+    "Summa | 1522 |  | 947 | 7 | 98 | 417 | 934 | 47"
+   ]
+  }
+ ],
+ "streszczenie": "Roczny deputat, czyli wynagrodzenie służby zamkowej w 1665 roku, w pieniądzach i zbożu: od podstarościego (300 zł) i pisarzy po piekarza, cieślę, owczarzy i drabów. Dawniej zamek miał 12 rajtarów, zwanych grodzianami, teraz liczy się 10.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Drugi egzemplarz tego samego arkusza: skan 99, z dopisanym pisarzem miejskim. Sumy się zgadzają; owies z dokładnością do 1 korca. Nagłówek kolumny owsa odczytany niepewnie („komonny” – konny, czyli owies dla koni). Przy surogatorze i ekonomie nie wpisano nic."
+}

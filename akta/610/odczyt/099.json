@@ -1,0 +1,61 @@
+{
+ "skan": 99,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "98",
+   "tekst": [
+    "[Nro] 45. Deputat nÿzeÿ mianowanÿch.",
+    "[komu] | f. | gr | Zÿta | Pszenicÿ | Jęczmienia Na Kaszę | Slodu. Korcow Na piwo | Owsa | Grochu.",
+    "Surrogatorowi",
+    "Oeconomowi",
+    "Podstarosciemu Solarium | 300 |  | 52 | 4 | 6 | 80 | 126 | 3",
+    "Na Korzenie ÿ Mięso | 70",
+    "Pisarzowi Prowentowemu Solarium | 200 |  | 24 | 2 | 3 | 40 | 93 | 1 2/4",
+    "Na Mięso ÿ Korzenie | 36",
+    "Pisarzowi Obrocznemu Solarium | 80 |  | 16 | 1 | 2 | 30 | 92 | 1",
+    "Na Korzenie ÿ Mięso | 18",
+    "Na Gospodinią ÿ Dziewki | 60 |  | 30 |  | 4 | 30 | 4 | 3",
+    "Mielcarzowi | 40 |  | 10 |  | 2 | 12 |  | 1",
+    "Piekarzowi | 24 |  | 8 |  | 1 | 12 | 1 2/4 | 1",
+    "Wrotnemu | 12 |  | 8 |  | 1 | 12 |  | 1",
+    "Grockiemu | 12 |  | 8 |  | 1 | 12 | 1 2/4 | 1",
+    "Ogrodnemu | 24 |  | 8 |  | 1 | 12 | 1 2/4 | 1",
+    "Stodolnemu | 12 |  | 8 |  | 1 | 12 | 1 2/4 | 1",
+    "Ciesli | 20 |  | 10 |  | 2 | 15 |  | 2",
+    "Bartnikowi |  |  | 2 |  | 2/4 | 2 |  | 2/4",
+    "Kalkarzowi | 32 |  | 5 |  | 1 2/4 |  | 1 | 1",
+    "Dwornikowi iednemu | 35 |  | 30 |  | 2 | 16 | 30 | 1",
+    "Na 7. Dwornikow innÿch | 245 |  | 210 |  | 14 | 112 | 210 | 7",
+    "Owczarzowi iednemu |  |  | 41 |  | 4 | 2/4 | 9 | 1",
+    "Na 7 Owczarzow innÿch |  |  | 287 |  | 28 | 3 2/4 | 63 | 7",
+    "Rataiowi iednemu | 12 |  | 16 |  | 2 |  |  | 1",
+    "Na 10 innÿch | 120 |  | 160 |  | 20 |  |  | 10",
+    "Drabiom dwiema | 24 |  | 14 |  | 2 | 16 |  | 2",
+    "Zdawna Reÿtarow Zamkowÿch",
+    "To iest Grodzianow 12 bÿwało",
+    "Teraz na 10 rachuie się po",
+    "14 f. 18 gr. ÿ 30 Korcow Owsa | 146 |  |  |  |  |  | 300",
+    "Pisarzowi Mieÿskiemu 6.",
+    "Kor(cy) Zÿtá.",
+    "Summa | 1522 |  | 947 | 7 | 98 | 417 | 934 | 47"
+   ]
+  }
+ ],
+ "streszczenie": "Drugi egzemplarz rocznego deputatu, czyli wynagrodzenia służby zamkowej w 1665 roku, jak skan 50. Na końcu dopisano pisarza miejskiego, który ma dostawać 6 korców żyta.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Ten arkusz należy do drugiego egzemplarza tego samego spisu z 1665 roku (pierwszy egzemplarz: skan 50). Sumy się zgadzają; owies z dokładnością do 1 korca. Żyta dla pisarza miejskiego nie wliczono do sumy. Nie podano, o które miasto chodzi. Przy surogatorze i ekonomie nie wpisano nic."
+}

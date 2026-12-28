@@ -1,0 +1,140 @@
+{
+ "skan": 91,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "90",
+   "tekst": [
+    "[Nro] 36.",
+    "[lewa kolumna] | Debet f. | gr.",
+    "Z Łąk odleglich.",
+    "Z Nierzostowa Grzegorz Oręzá | 12 |",
+    "Zÿchce P. Paweł Roszk | 7 |",
+    "Borowi Młÿn Jakub Rudnik | 3 |",
+    "Sztegrÿ. Pan Michał Bekier | 1 |",
+    "Lipienice Matth(is). Pazątká | 4 |",
+    "Lustingart Smolnik | 2 |",
+    "Z Zÿchc chrÿstof Kolodzieÿ od",
+    "Łąki na Chocinie rzecię | 3 |",
+    "Jmci P. Kleist Z Krumzÿ od",
+    "Wilkoweÿ Łąki nazwaneÿ | 4 |",
+    "Z woÿská Jan Smolnik od Łąki",
+    "przÿ Jesierze Bieznim | 1 | 15",
+    "Młÿnarz Peterswaltski od Łąki | 4 |",
+    "Karczmarzé, ze tego",
+    "Roku piwa nieszÿnkuią, posta-",
+    "nowiono, ÿz płacic maią na Tÿdzien",
+    "po 2 f. po 1 f. ÿ mnieÿ według",
+    "osadÿ ludzÿ, co iezeli wszÿstko",
+    "zupełnie wÿdadzią. czÿni | 2369 |",
+    "Karczmá Zamkowá piwo",
+    "bierzé, Ktora plus vel minus",
+    "rachowac się moze, ze na rok",
+    "pozÿtku czÿni. czasu Teraznieÿ-",
+    "szego | 150 |",
+    "[prawa kolumna] | Debet f. | gr.",
+    "Młÿnárzé Starostwá",
+    "tego czÿnzú, Szarwarkowe(go), ÿ Łącz-",
+    "nego daią według Specificacieÿ",
+    "Wieprzow Karmic powinnÿ",
+    "Wszÿsci 36 sztuk, abo od",
+    "kazdego płacic po 8 f. vczÿniłobÿ | 288 |",
+    "Jako Nizeÿ Namieniono",
+    "[młyn: f. | gr. | wieprzów]",
+    "Młÿn Charzÿkowski | 16 f. | 20 gr. | 2 Wiepr(zow).",
+    "Nowá Cierkiew. | 24 | | 1",
+    "Gencznik dawał. 20 f. | 7 | 6 | 1",
+    "Firchowo | 21 | | 4",
+    "Damnicá | 16 | 15 | 1",
+    "Buchholc | 6 | | 1",
+    "Fridland | 14 | | 1",
+    "Strzeczÿn | 6 | | 2",
+    "Rozenfelt | 14 | 10 | 1",
+    "Landek | 19 | 18 | 2",
+    "Brakrige | 34 | | 1",
+    "Peterswald | 26 | 25 | 2",
+    "Barkenfeld | 26 | | 2",
+    "Chrÿstfeld | 18 | 15 | 2",
+    "Krambsk. | 27 | | 1",
+    "Przechlewo | 36 | | 1",
+    "Sztegrÿ, ÿ Dbrá | 72 | 28 | 3",
+    "Kollas | 96 | 20 |",
+    "Plastermÿl | 33 | | 1",
+    "Hamer. | 36 | | 2",
+    "Koczalá | 28 | 20 | 2",
+    "Borowi Mlÿn | 28 | | 1",
+    "Osusznicá | 32 | | 2",
+    "[przy klamrze] | 640 | 27.",
+    "Summa – 640 f. 27 gr. 36 Wieprzow."
+   ]
+  }
+ ],
+ "streszczenie": "Drugi egzemplarz dochodów z łąk, karczem i młynów starostwa w 1665 roku, jak skan 42. Karczmarze nie szynkują w tym roku piwa, więc płacą zamkowi razem 2369 zł. 23 młyny, w tym charzykowski i w Nowej Cerkwi, płacą 640 zł 27 gr i mają utuczyć 36 wieprzy.",
+ "osoby": [
+  [
+   "Grzegorz Oręzá",
+   "Grzegorz Oręża",
+   "płaci za łąkę",
+   "Nierzostowo"
+  ],
+  [
+   "Paweł Roszk",
+   "Paweł Roszk",
+   "pan, płaci za łąkę",
+   "Zychce"
+  ],
+  [
+   "Jakub Rudnik",
+   "Jakub Rudnik",
+   "płaci za łąkę",
+   "Borowy Młyn"
+  ],
+  [
+   "Michał Bekier",
+   "Michał Bekier",
+   "pan, płaci za łąkę",
+   "Rzeczenica"
+  ],
+  [
+   "Matth(is). Pazątká",
+   "Maciej Pazątka",
+   "płaci za łąkę",
+   "Lipienice"
+  ],
+  [
+   "chrÿstof Kolodzieÿ",
+   "Krzysztof Kołodziej",
+   "płaci za łąkę",
+   "Zychce"
+  ],
+  [
+   "Kleist",
+   "Kleist",
+   "pan, płaci za Wilkową Łąkę",
+   "Krumzy"
+  ],
+  [
+   "Jan Smolnik",
+   "Jan Smolnik",
+   "płaci za łąkę",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Charzykowy",
+  "Nowa Cerkiew",
+  "Borowy Młyn",
+  "Lipienice"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Ten arkusz należy do drugiego egzemplarza tego samego spisu z 1665 roku (pierwszy egzemplarz: skan 42). Dwie kolumny strony przepisane jedna po drugiej. Suma młynów się zgadza. Młyn „Brakrige” w pierwszym egzemplarzu czytany „Barkinge”."
+}

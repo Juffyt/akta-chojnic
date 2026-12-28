@@ -1,0 +1,121 @@
+{
+ "skan": 87,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "86",
+   "tekst": [
+    "[Nro] 32. | Włoki. | Dac Powinno. f. | gr. | Zÿta | Owsa | Maią Bÿdla. Konie | Woli | Krowi | Wÿsieli. Zÿta | Jęczm(ienia) | Owsa",
+    "Borowi Mlin",
+    "ma na 2 Szołtÿstwa 3. włoki",
+    "Do 7 gburstw 10 2/4 włoki",
+    "1 Karczma.",
+    "Szołtÿs Smudda od Łąk",
+    "f. 1 od roli 5 f. 2 gr. | 1 2/4 | 6 | 2 | 2 | 2",
+    "Piotr Kołodzieÿ od Łąki 1 f. | 1 2/4 | 1 |  | 2 | 2",
+    "Karczmarz Morgowego 2 f.",
+    "25 gr. czÿnzu 1 f. 10 gr.",
+    "od Jazu 10 gr. Łącznego 1 f.",
+    "10 gr. |  | 5 | 15",
+    "Z Rÿbÿtwÿ od Gwiazdego",
+    "Wielkiego ÿ małego Jesiora",
+    "na Zÿmę |  | 16",
+    "gburzÿ po 1 f. za Letną wolnosc |  | 7",
+    "Gburzÿ. Michał Przechlewski",
+    "Szarwarkowego 12 f.",
+    "Łącznego 2 f. | 1 2/4 | 14 |  | 2 | 2 | 1 | 2 | 2 | 10 |  | 1",
+    "2. Jakub Rudnik iako mia-",
+    "nowanÿ | 1 2/4 | 14 |  | 2 | 2 | 2 | 8 | 5 | 15 | 3 | 3",
+    "3. Łukasz Skrobacz | 1 2/4 | 14 |  | 2 | 2 | 1 | 4 | 2 | 12 | 2",
+    "4. Stanisław Piklas | 1 2/4 | 14 |  | 2 | 2 | 2 | 8 | 5 | 20 | 3 | 4",
+    "5. Bartosz Olik | 1 2/4 | 15 |  | 2 | 2 | 1 | 4 | 2 | 12 | 2 | 2",
+    "6. Bartosz Kieÿda | 1 2/4 | 14 |  | 2 | 2 | 1 | 2 | 1 | 2 | 1 2/4",
+    "7. Krÿsztof. Kieda alias",
+    "Olik | 1 2/4 | 14 |  | 2 | 2 | 1 | 4 | 1 | 10 | 1 | 1",
+    "Ze nieprzędą daią po 1 f. |  | 7",
+    "Wÿszni. gęsÿ Kurow Jaiec",
+    "ÿ Lnianego Siemienia",
+    "niedaią",
+    "Summa | 13 2/4 | 141 | 17 | 18 | 18 | 9 | 32 | 18 | 87 | 11 2/4 | 11",
+    "Borzÿszkowi Slachec-",
+    "ka Wies.",
+    "Jeno 3 włoki Szołtÿs-",
+    "kie, od ktorÿch tam miesz-",
+    "kaiącÿ, dac powinien",
+    "Rocznie | | 1 | 6"
+   ]
+  }
+ ],
+ "streszczenie": "Drugi egzemplarz spisu Borowego Młyna z 1665 roku, jak skan 38: dwóch sołtysów, karczmarz i siedmiu gburów. Płacą też za rybołówstwo na jeziorach Gwiazdy Wielkie i Małe. Niżej szlachecka wieś Borzyszkowy, która płaci tylko od trzech włók sołeckich.",
+ "osoby": [
+  [
+   "Smudda",
+   "Smuda",
+   "sołtys",
+   "Borowy Młyn"
+  ],
+  [
+   "Piotr Kołodzieÿ",
+   "Piotr Kołodziej",
+   "sołtys",
+   "Borowy Młyn"
+  ],
+  [
+   "Michał Przechlewski",
+   "Michał Przechlewski",
+   "gbur",
+   "Borowy Młyn"
+  ],
+  [
+   "Jakub Rudnik",
+   "Jakub Rudnik",
+   "gbur",
+   "Borowy Młyn"
+  ],
+  [
+   "Łukasz Skrobacz",
+   "Łukasz Skrobacz",
+   "gbur",
+   "Borowy Młyn"
+  ],
+  [
+   "Stanisław Piklas",
+   "Stanisław Piklas",
+   "gbur",
+   "Borowy Młyn"
+  ],
+  [
+   "Bartosz Olik",
+   "Bartosz Ołyk",
+   "gbur",
+   "Borowy Młyn"
+  ],
+  [
+   "Bartosz Kieÿda",
+   "Bartosz Keida",
+   "gbur",
+   "Borowy Młyn"
+  ],
+  [
+   "Krÿsztof. Kieda",
+   "Krzysztof Keida zwany Ołyk",
+   "gbur",
+   "Borowy Młyn"
+  ]
+ ],
+ "miejsca": [
+  "Borowy Młyn",
+  "Borzyszkowy"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Ten arkusz należy do drugiego egzemplarza tego samego spisu z 1665 roku (pierwszy egzemplarz: skan 38). Przy Bartoszu Kiejdzie pisarz wpisał 2 korce żyta i 1 2/4 jęczmienia, a sumy zgadzają się tylko z liczbami z pierwszego egzemplarza (8 i 2/4), więc to jego pomyłka. Pozostałe sumy się zgadzają."
+}

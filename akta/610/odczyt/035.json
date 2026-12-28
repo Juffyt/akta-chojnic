@@ -1,0 +1,165 @@
+{
+ "skan": 35,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "33",
+   "tekst": [
+    "[Nro] 29. | Włoki. | Dac Powinnÿ f. | gr. | Zÿt(a) | Ows(a) | Maią Bÿdł(a): Kon(i) | wol(i) | Krow | Wÿsieli. Zÿta | Jęcz(mienia) | Ows(a)",
+    "Lanken Ma do 2 Szołtÿstw",
+    "6 włok, z tÿch iedno bez bud(ynków) puste. Do 12",
+    "gburstw. 24 włok. Do 3 Karczem we",
+    "wszÿstkie polia 9 morgow. Teras 1. Szołtÿs",
+    "6 gburow. 2 Karczm(arze). Tu iest barzo lichá",
+    "borowa rolia",
+    "Szołtÿs Marcin Kanthak Łączn(ego) 15 gr | 3 |  | 15 | 3 | 3",
+    "Szołtÿstwo Dauid Kathaki calie",
+    "pogorzałe puste | 3",
+    "Karczmarz Jerzÿ Kanthak, czÿnzú daie |  |  | 20",
+    "Ertman Kanthak czÿnzu daie |  |  | 20",
+    "Gburzÿ. Jan Hakerá bud(ynki) mr, Szarwarkowe(go)",
+    "10 f. Łącznego gr. 27. | 2 | 10 | 27 | 3 | 3 | 2 | 4 | 3 | 20 | 2 | 8",
+    "2. Jan Wulslegera chałupká lichá rolia pusta. | 2",
+    "3. Pawel Hauemani bez bud(ynków) pustki | 2",
+    "4. Ertman Geszken domú srąb nieNakriti",
+    "mr Nic więceÿ. Pustki | 2",
+    "5. Bartosz Wulslegera b(udynki). mr ubogi, Ciesla | 2 |  |  |  |  |  |  | 1 |  | 2/4",
+    "6. Piotr Hauemani b(udynki). mr. Szarwarkowe(go)",
+    "iako Haker | 2 | 10 | 27 | 3 | 3 | 1 | 4 | 1 | 15 | 2 | 8",
+    "7. Stephen Mixi b(udynki). mr. Łącznego 15 gr. | 2 | 10 | 15 | 3 | 3 | 1 | 2 | 1 | 12 | 2 | 6",
+    "8. Marcin Bitnerá bez bud(ynków) Pustki | 2",
+    "9. Jakub Micÿ domú srąb dobr(ÿ). bez Stodoli",
+    "Pustki | 2",
+    "10. Jan Mixi b(udynki). mr. Nowo Osadzonÿ | 2 |  |  |  |  |  | 4 | 1 | 10 | 1 | 2",
+    "11. Marcin Geszki b(udynki). mr Łącznego 15 gr.",
+    "Szarwarkowego 10 f. | 2 | 10 | 15 | 3 | 3 |  | 2 | 1 | 10 | 1 | 2",
+    "12. Simon Megerá b(udynki). mr. Nowo Osadzionÿ | 2 |  |  |  |  | 1 | 1 | 1 | 8 | 1 | 1",
+    "Kazdÿ gęs. 1. Kapłuná, 3 Kur(ÿ). 20 Jaiec",
+    "Lnú nic, Przędą 6 sztuk, abo daią",
+    "kazdÿ 1. f.",
+    "Summa | 30 | 44 | 19 | 15 | 15 | 5 | 17 | 9 | 75 | 9 2/4 | 27",
+    "Hamer. Tu ieno Folwark,",
+    "Mlin, Karczmá, á dwuch Ogro-",
+    "dnikow, ktorzÿ Ogrodnicÿ czÿnzú",
+    "nie daią, poniewasz Szarwarkuią",
+    "Co od Mlÿna, ÿ Karczmÿ dac rocznie",
+    "powinno iest pag. 36, miedzÿ in-",
+    "nemÿ specificowano, ÿ generaliter",
+    "mianowano."
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Lanken w 1665 roku, na bardzo lichej ziemi w borze: jeden sołtys, dwóch karczmarzy i sześciu gburów na 12 gburstw. Drugie sołectwo spłonęło i stoi puste. Obok folwark Hamer z młynem, karczmą i dwoma ogrodnikami, którzy zamiast czynszu odrabiają szarwark.",
+ "osoby": [
+  [
+   "Marcin Kanthak",
+   "Marcin Kanthak",
+   "sołtys",
+   "Lanken"
+  ],
+  [
+   "Dauid Kathaki",
+   "Dawid Kanthak",
+   "dawny sołtys, gospodarstwo spalone",
+   "Lanken"
+  ],
+  [
+   "Jerzÿ Kanthak",
+   "Jerzy Kanthak",
+   "karczmarz",
+   "Lanken"
+  ],
+  [
+   "Ertman Kanthak",
+   "Ertman Kanthak",
+   "karczmarz",
+   "Lanken"
+  ],
+  [
+   "Jan Hakerá",
+   "Jan Haker",
+   "gbur",
+   "Lanken"
+  ],
+  [
+   "Jan Wulslegera",
+   "Jan Wulsleger",
+   "dawny gbur, pustka",
+   "Lanken"
+  ],
+  [
+   "Pawel Hauemani",
+   "Paweł Haueman",
+   "dawny gbur, pustka",
+   "Lanken"
+  ],
+  [
+   "Ertman Geszken",
+   "Ertman Geszken",
+   "dawny gbur, pustka",
+   "Lanken"
+  ],
+  [
+   "Bartosz Wulslegera",
+   "Bartosz Wulsleger",
+   "gbur i cieśla",
+   "Lanken"
+  ],
+  [
+   "Piotr Hauemani",
+   "Piotr Haueman",
+   "gbur",
+   "Lanken"
+  ],
+  [
+   "Stephen Mixi",
+   "Stefan Mix",
+   "gbur",
+   "Lanken"
+  ],
+  [
+   "Marcin Bitnerá",
+   "Marcin Bitner",
+   "dawny gbur, pustka",
+   "Lanken"
+  ],
+  [
+   "Jakub Micÿ",
+   "Jakub Mix",
+   "dawny gbur, pustka",
+   "Lanken"
+  ],
+  [
+   "Jan Mixi",
+   "Jan Mix",
+   "gbur nowo osadzony",
+   "Lanken"
+  ],
+  [
+   "Marcin Geszki",
+   "Marcin Geszk",
+   "gbur",
+   "Lanken"
+  ],
+  [
+   "Simon Megerá",
+   "Szymon Meger",
+   "gbur nowo osadzony",
+   "Lanken"
+  ]
+ ],
+ "miejsca": [
+  ""
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Drugi egzemplarz tego samego arkusza: skan 84. Wszystkie sumy się zgadzają. „Kathaki” (bez „n”) tak w oryginale. Dzisiejsze nazwy (niem. Lanken i Hammer) do ustalenia."
+}

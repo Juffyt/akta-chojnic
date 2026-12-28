@@ -1,0 +1,229 @@
+{
+ "skan": 76,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "75",
+   "tekst": [
+    "[Nro] 21. | Włoki. | Dac Powinnÿ. f. | gr. | Zÿta. | Owsa | Maią Bÿdla. Kon(i) | Woł(ow) | Krowi | Wÿsieli. Zÿta | Jęczm(ienia) | Owsa",
+    "Barkenfelt. ma do 2 Szołtÿstw 8 włok",
+    "Do 30 gburstw 60 włok Do 3 Karczem killká morgow",
+    "Do 8 ogrodnictw takze mało roli Teras są 2. Szołtÿsj",
+    "14 gburow, Karczma iedna.",
+    "Szołtÿs Piotr Hoppá | 4 |  |  |  | 5",
+    "Stofer Wulf | 4 |  |  |  | 5",
+    "Karczmarz od Karczem czÿnzú 4 f. Pusta rolia",
+    "Wÿbranieckie włoki dwie | 2 | 1 | 10",
+    "Gburzÿ. Jerzÿ Bahrÿ bud(ynki) mr. | 2 | 1 | 10 |  | 5 |  | 4 | 1 | 7 | 3",
+    "2. Piotr Sÿchÿ rataia dom mr puste włoki | 2",
+    "3 Lorenc Sÿchÿ bud(ynki) miernÿ | 2 | 1 | 10 |  | 5 | 2 |  | 1 | 7 | 3 | 6",
+    "4. Marcin Sÿchÿ pustki bez bud(ynków). | 2",
+    "5. Ertman Sÿchÿ bud(ynki) mr | 2 | 1 | 10 |  | 5 | 3 | 6 | 3 | 18 | 8 | 15",
+    "6. Lorenc Sÿchÿ bud(ynki) mr ubogi | 2 |  |  |  |  |  |  | 1 | 2 | 1 | 2",
+    "7. Jerzÿ Sÿchÿ bez bud(ynków) rolią ma Szołtÿs, ieno Jarzÿnę siał",
+    "Na drugi rok da czÿnz | 2",
+    "8. Ertman Sÿchj bud(ynki) mr. nowo Osadzionj | 2",
+    "9. Jerzÿ Warnera bud(ynki) mr | 2 | 1 | 10 |  | 5 | 2 | 2 | 2 | 10 | 4 | 4",
+    "10. Paweł Sÿchÿ bez bud(ynków) pustki | 2",
+    "11. Tews Smetti bud(ynki) mr. | 2 | 1 | 10 |  | 5 |  | 2 | 1 | 5 | 1 | 4",
+    "12. Pawel Sÿchÿ bud(ynki) mr | 2 | 1 | 10 |  | 5 | 2 |  |  | 5 | 3 | 4",
+    "13. Tews Sÿchj bez bud(ynków) rolia pusta | 2",
+    "14. Jerzÿ Sÿchÿ ieno Srębi mr. rolią ma Xięzÿ gbur | 2 | 20",
+    "15. Stofer Sÿchÿ bez bud(ynków) trzÿma Kowal | 2",
+    "16. Pawel Sÿchÿ bud(ynki) mr. ma Grodzian | 2",
+    "17. Piotr Templina bud(ynki) mr | 2 | 1 | 10 |  | 5 |  | 4 | 2 | 8 | 3 | 6",
+    "18. Ertman Rozwali bud(ynki) mr. | 2 | 1 | 10 |  | 5 | 1 | 2 | 1 | 7 | 2 | 6",
+    "19. Jakub Sÿchj bud(ynki) mr | 2 | 1 | 10 |  | 5 | 1 | 4 | 1 | 8 | 4 | 5",
+    "20. Marcin Jarnera bud(ynki) mr. | 2 | 1 | 10 |  | 5 | 3 | 3 | 4 | 15 | 8 | 10",
+    "21. Jan Sÿchj rolią bez bud(ynków). ma Młÿnarz za 4 f.",
+    "quaerendj czemu tak licho | 2 | 4",
+    "22. Jerzÿ Sÿchj srąb od izbÿ ÿ domu bez innego bud(ynku) | 2",
+    "23. Tews Smetti Stodoła ÿ Szopa dobr(a) NB. srąb",
+    "od Jerzÿ Sÿchÿ dotąd przÿniesc, pustki | 2",
+    "24. Paweł Warnera bud(ynki) dobr(e). | 2 | 1 | 10 |  | 5 | 1 | 2 | 1 | 12 | 3 | 6",
+    "25. Jakub Bonina dom dobr(ÿ) Stodoła niezupełnie",
+    "nakrÿta | 2 | 1 | 10 |  | 5 | 1 | 2 | 1 | 8 | 2 | 4",
+    "26. Jan Milowi bez bud(ynków) trzÿma Borowi | 2 | 20",
+    "27. Piotr Sÿchÿ Vłomnego bud(ynki) mr. on swinie pasie | 2",
+    "28. Marcin Sÿchj bud(ynki) mr. | 2 | 1 | 10 |  | 5 | 1 | 2 | 2 | 6 | 2 | 3",
+    "29. Marcin Jarner od Andres Jarnera Pustek | 2 | 20",
+    "30. Wÿbranieckie włoki iako wÿzeÿ dwie",
+    "Kowal za węgle |  | 2",
+    "Borowi Pawel Baukholt od chałupi czÿnzu |  | 2",
+    "Rÿbÿtnego Pawel ÿ Lorenc Sÿch od Stawu |  | 2",
+    "Łącznego. Tews Smetti 2 f. Ertman Sÿch",
+    "2 f. Pawel Sÿch 2 f. Klam 2 f. Ewalt 2 f. |  | 10",
+    "Wÿszniowe(go) daią 80 gr. Tego roku wÿsznie",
+    "oddali.",
+    "Summa | 68 | 98 | 20 |  | 75 | 17 | 33 | 22 | 118 | 47 | 75"
+   ]
+  }
+ ],
+ "streszczenie": "Drugi egzemplarz spisu wsi Barkenfelt z 1665 roku, jak skan 25: dwóch sołtysów i 14 gburów na 30 gburstw, z czego kilkanaście należało do rodziny Sychów. Jeden z dawnych gospodarzy, Piotr Sych, pasie świnie.",
+ "osoby": [
+  [
+   "Piotr Hoppá",
+   "Piotr Hoppe",
+   "sołtys",
+   "Barkenfelt"
+  ],
+  [
+   "Stofer Wulf",
+   "Krzysztof Wulf",
+   "sołtys",
+   "Barkenfelt"
+  ],
+  [
+   "Jerzÿ Bahrÿ",
+   "Jerzy Bahr",
+   "gbur",
+   "Barkenfelt"
+  ],
+  [
+   "Piotr Sÿchÿ",
+   "Piotr Sych",
+   "dawny gbur, rataj",
+   "Barkenfelt"
+  ],
+  [
+   "Lorenc Sÿchÿ",
+   "Wawrzyniec Sych",
+   "gbur",
+   "Barkenfelt"
+  ],
+  [
+   "Marcin Sÿchÿ",
+   "Marcin Sych",
+   "dawny gbur, pustka",
+   "Barkenfelt"
+  ],
+  [
+   "Ertman Sÿchÿ",
+   "Ertman Sych",
+   "gbur",
+   "Barkenfelt"
+  ],
+  [
+   "Jerzÿ Sÿchÿ",
+   "Jerzy Sych",
+   "dawny gbur",
+   "Barkenfelt"
+  ],
+  [
+   "Jerzÿ Warnera",
+   "Jerzy Warner",
+   "gbur",
+   "Barkenfelt"
+  ],
+  [
+   "Paweł Sÿchÿ",
+   "Paweł Sych",
+   "dawny gbur, pustka",
+   "Barkenfelt"
+  ],
+  [
+   "Tews Smetti",
+   "Tews Schmidt (Smet)",
+   "gbur",
+   "Barkenfelt"
+  ],
+  [
+   "Tews Sÿchj",
+   "Tews Sych",
+   "dawny gbur, pustka",
+   "Barkenfelt"
+  ],
+  [
+   "Stofer Sÿchÿ",
+   "Krzysztof Sych",
+   "dawny gbur",
+   "Barkenfelt"
+  ],
+  [
+   "Piotr Templina",
+   "Piotr Templin",
+   "gbur",
+   "Barkenfelt"
+  ],
+  [
+   "Ertman Rozwali",
+   "Ertman Rozwal",
+   "gbur",
+   "Barkenfelt"
+  ],
+  [
+   "Jakub Sÿchj",
+   "Jakub Sych",
+   "gbur",
+   "Barkenfelt"
+  ],
+  [
+   "Marcin Jarnera",
+   "Marcin Jarner",
+   "gbur",
+   "Barkenfelt"
+  ],
+  [
+   "Jan Sÿchj",
+   "Jan Sych",
+   "dawny gbur",
+   "Barkenfelt"
+  ],
+  [
+   "Paweł Warnera",
+   "Paweł Warner",
+   "gbur",
+   "Barkenfelt"
+  ],
+  [
+   "Jakub Bonina",
+   "Jakub Bonin",
+   "gbur",
+   "Barkenfelt"
+  ],
+  [
+   "Jan Milowi",
+   "Jan Milow",
+   "dawny gbur",
+   "Barkenfelt"
+  ],
+  [
+   "Andres Jarnera",
+   "Andrzej Jarner",
+   "dawny gbur, pustka",
+   "Barkenfelt"
+  ],
+  [
+   "Pawel Baukholt",
+   "Paweł Baukholt",
+   "borowy",
+   "Barkenfelt"
+  ],
+  [
+   "Klam",
+   "Klam",
+   "płaci łączne",
+   "Barkenfelt"
+  ],
+  [
+   "Ewalt",
+   "Ewalt",
+   "płaci łączne",
+   "Barkenfelt"
+  ]
+ ],
+ "miejsca": [
+  ""
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Ten arkusz należy do drugiego egzemplarza tego samego spisu z 1665 roku (pierwszy egzemplarz: skan 25). Suma krów u pisarza 22, z wierszy wychodzi 21: przy Piotrze Sychu (nr 27) pominięto jedną krowę, którą ma pierwszy egzemplarz. Pozostałe sumy się zgadzają. „Quaerendj czemu tak licho” – trzeba zapytać, czemu tak mało. Dzisiejsza nazwa wsi do potwierdzenia (niem. Barkenfelde)."
+}

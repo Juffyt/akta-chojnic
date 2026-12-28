@@ -1,0 +1,101 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "12",
+   "tekst": [
+    "[Nro] 10. | Włoki. | Dac Powinnÿ. f. | gr. | Owsa | Maią Bÿdla: Kon(i) | Woł(ow) | Krow | Wÿsieli. Zÿta | Jęczm(ienia) | Ows(a)",
+    "Gencnik Ma do 2. Szołtÿstw",
+    "6 włok. Do 27 gburstw 54 włok, 1 Wÿ-",
+    "braniecká włoka, 2 Młÿnarskie",
+    "Teras są 2 Szołtÿsÿ. Karczmarz. 1.",
+    "á 2 gburzÿ.",
+    "Szołtÿs Matth(is) Berent | 4 |  |  | 4 2/4",
+    "Szołtÿs Andres Gleser | 2 |  |  | 4 2/4",
+    "Karczemnego czÿnzú |  | 2 | 20",
+    "Gburzÿ. Matth(is) Borkenhogen bud(ynki) dobr(e).",
+    "czÿnzú od | 2 2/4 | 1 | 20 | 3 2/4 | 3 | 8 | 7 | 24 | 9 | 10",
+    "Marcin Remera bud(ynki) dobrÿ | 2 2/4 | 1 | 20 | 3 2/4 | 3 | 6 | 7 | 23 | 8 | 8",
+    "Marcin Splet Karczmarz od",
+    "Walersowÿch pustÿch włok |  | 19 | 20",
+    "Młÿnarz od Lorenc Marko-",
+    "wÿch włok ma dac 11 grzÿ-",
+    "wien, iest 7. f. 20 gr. |  | 7 | 20",
+    "Andres Gleser Szołtÿs od Pustÿch | 2 2/4 | 20",
+    "Radska od Tews Semerowi | 2 2/4 | 20",
+    "Jakub Denng od Junowi",
+    "włoki daie | 1 1/4 | 10",
+    "Jnsze włoki są puste, iak",
+    "wiele na ktorÿch morgow",
+    "siano sequitur. pag(ina) spe-",
+    "cificalie",
+    "Włoká wÿbraniecká pustá",
+    "od teÿ powinno 20 gr",
+    "Za wisznie Cała wies |  |  | 16",
+    "Gęsÿ Kapłunÿ. Kurÿ Jaÿca pag(ina)",
+    "Przędziwo pag(ina)",
+    "Summa |  | 83 | 26 | 16 | 6 | 14 | 14 | 47 | 17 | 18"
+   ]
+  }
+ ],
+ "streszczenie": "Wieś „Gencnik” (zapewne Jęczniki koło Człuchowa) w 1665 roku, prawie zupełnie opustoszała: z 27 gburów zostało dwóch, za to zamożnych. Puste włoki wynajmują sołtys, karczmarz i młynarz.",
+ "osoby": [
+  [
+   "Matth(is) Berent",
+   "Maciej Berent",
+   "sołtys",
+   "Gencznik"
+  ],
+  [
+   "Andres Gleser",
+   "Andrzej Gleser",
+   "sołtys",
+   "Gencznik"
+  ],
+  [
+   "Matth(is) Borkenhogen",
+   "Maciej Borkenhagen",
+   "gbur",
+   "Gencznik"
+  ],
+  [
+   "Marcin Remera",
+   "Marcin Remer",
+   "gbur",
+   "Gencznik"
+  ],
+  [
+   "Marcin Splet",
+   "Marcin Splet",
+   "karczmarz",
+   "Gencznik"
+  ],
+  [
+   "Tews Semerowi",
+   "Tews Semerow",
+   "dawny gbur",
+   "Gencznik"
+  ],
+  [
+   "Jakub Denng",
+   "Jakub Denng",
+   "trzyma pustą rolę",
+   "Gencznik"
+  ]
+ ],
+ "miejsca": [
+  "Jęczniki"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Drugi egzemplarz tego samego arkusza: skan 65. Wszystkie sumy się zgadzają; włók pisarz nie zsumował. Nazwisko „Denng” niepewne. „Radska” – zapewne żona lub wdowa po radnym wsi. Dzisiejsza nazwa wsi do potwierdzenia."
+}

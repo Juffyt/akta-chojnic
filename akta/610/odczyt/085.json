@@ -1,0 +1,250 @@
+{
+ "skan": 85,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "84",
+   "tekst": [
+    "[Nro] 30. | Włoki | Dac Powinnÿ. f. | gr. | Zÿta | Owies | Maią Bÿdla. Konie | Woli | Krowi | Wÿsieli. Zÿta | Jęczm(ien) | Owies",
+    "Koczala. we dwu Szołtÿstwach ma 6 włok",
+    "Na 26 gburstw 52 włok.",
+    "Szołtÿs Thoms Dorow Łączne(go) 1 f. | 3 | 1 |  |  | 4",
+    "Ertman Hinc Łączne(go) 1 2/4 f. | 3 | 1 | 15 |  | 4",
+    "Karczmarz Jerzÿ Kos. czÿnzu ÿ Łączne(go). |  | 1 | 15",
+    "Marcin Kanthak Łączne(go) 18 gr. |  | 1 | 18",
+    "Marcin Stolpman Łączne(go) 15 gr |  | 1 | 15",
+    "Gburzÿ. Marcin Stolpmana bud(ynki) dobr(e). | 2 | 1 | 10 |  | 3 | 2 | 4 | 1 | 18 | 2 | 8",
+    "2 Marcin Kanthak bud(ynki) dobrÿ Szarwarkowe(go) od. | 2 | 31 | 10 |  |  | 1 | 4 | 4 | 20 | 3 | 4",
+    "3 Jerzÿ Kos od Paweł Stolpmana pustek. | 2 | 18",
+    "4 Thomas Broda Łączne(go) 18 gr. | 2 | 1 | 28 |  | 3 |  | 4 | 2 | 15 | 2 | 4",
+    "5 Greger Smuda Łączne(go) | 2 | 1 | 10 |  | 3 | 1 | 4 | 1 | 18 | 3 | 4",
+    "6 Strege ÿ Rok od Andres Stregi włok | 2 | 20",
+    "7 Paweł Wulsleger | 2 | 1 | 10 |  | 3 |  | 4 | 1 | 12 | 2 | 2",
+    "8 Strzelec Ertman Strege ma włokę. | 1",
+    "Greger Ciemkie od włoki | 1 | 10",
+    "9 Greger Stregi włoki trzÿma ad Inter(im) X(iądz) Pleban | 2",
+    "10 Dauid Stregi pustki srąb bez Kozłow | 2",
+    "11 Chrÿstof Strege bud(ynki) słabÿ starÿ | 2 | 1 | 10 |  | 3 |  | 4 | 2 | 20 | 3 | 4",
+    "12 Jerzÿ Strege ubogi | 2",
+    "13 Pawel Megera bud(ynki) mr. | 2 | 1 | 10 |  | 3 |  | 4 | 1 | 10 | 2 | 2",
+    "14 Jakub Kanthak bud(ynki) mr ubogi | 2",
+    "15 Michal Neÿbur od Snazÿ włok | 2 | 20",
+    "16. Marcin Witti bud(ynki). dobrÿ | 2 | 1 | 10 |  | 3 | 2 | 4 | 3 | 20 | 4 | 6",
+    "17 Dauida Stolpmana Pustki | 2",
+    "18. Ertman Stolpman Vbogi | 2",
+    "[1]9. Marcin Stolpman bez bÿdła | 2",
+    "[2]0 Chrÿstof Stolpman czÿnzu | 2 | 1 | 10 |  | 3 | 2 |  | 2 | 12 | 3",
+    "21 Michal Strege ubogi Łączne(go) 9 gr | 2",
+    "22 Chrÿstof Rogenbuki pustki | 2",
+    "23 Adam Berenti bud(ynki) dobrÿ daie czÿnzu",
+    "od | 2 | 1 | 10 |  | 3 |  | 6 | 2 | 20 | 4 | 6",
+    "24. Greger Rogenbuki bud(ynki) mr. Łącz(nego): 9 gr. | 2 | 1 | 19 |  | 3 | 2 | 6 | 3 | 24 | 4 | 6",
+    "25 Marcina Megera Pustki | 2",
+    "26 Michal Bÿtnera Pustki | 2",
+    "Michal Haueman od chałupi zbudo-",
+    "waneÿ |  | 3",
+    "Karczmarz od kępÿ roli |  | 2",
+    "Bakalarz od Kępi roli |  | 2",
+    "Cała wies od włoki wolneÿ |  | 10",
+    "Summa | 58 | 137 | 20 |  | 35 | 10 | 44 | 22 | 189 | 32 | 46"
+   ]
+  }
+ ],
+ "streszczenie": "Drugi egzemplarz spisu wsi Koczała z 1665 roku, jak skan 36: dwóch sołtysów, trzech karczmarzy i 26 gburstw, wiele pustych lub ubogich. We wsi jest strzelec, a także bakalarz, czyli nauczyciel, który płaci od kępy roli.",
+ "osoby": [
+  [
+   "Thoms Dorow",
+   "Tomasz Dorow",
+   "sołtys",
+   "Koczała"
+  ],
+  [
+   "Ertman Hinc",
+   "Ertman Hinc",
+   "sołtys",
+   "Koczała"
+  ],
+  [
+   "Jerzÿ Kos",
+   "Jerzy Koss",
+   "karczmarz",
+   "Koczała"
+  ],
+  [
+   "Marcin Kanthak",
+   "Marcin Kanthak",
+   "karczmarz",
+   "Koczała"
+  ],
+  [
+   "Marcin Stolpman",
+   "Marcin Stolpman",
+   "karczmarz",
+   "Koczała"
+  ],
+  [
+   "Marcin Stolpmana",
+   "Marcin Stolpman",
+   "gbur",
+   "Koczała"
+  ],
+  [
+   "Thomas Broda",
+   "Tomasz Broda",
+   "gbur",
+   "Koczała"
+  ],
+  [
+   "Greger Smuda",
+   "Greger Smuda",
+   "gbur",
+   "Koczała"
+  ],
+  [
+   "Andres Stregi",
+   "Andrzej Strege",
+   "dawny gbur",
+   "Koczała"
+  ],
+  [
+   "Paweł Wulsleger",
+   "Paweł Wulsleger",
+   "gbur",
+   "Koczała"
+  ],
+  [
+   "Ertman Strege",
+   "Ertman Strege",
+   "strzelec",
+   "Koczała"
+  ],
+  [
+   "Greger Ciemkie",
+   "Greger Czemke",
+   "gbur",
+   "Koczała"
+  ],
+  [
+   "Greger Stregi",
+   "Greger Strege",
+   "dawny gbur",
+   "Koczała"
+  ],
+  [
+   "Dauid Stregi",
+   "Dawid Strege",
+   "dawny gbur, pustka",
+   "Koczała"
+  ],
+  [
+   "Chrÿstof Strege",
+   "Krzysztof Strege",
+   "gbur",
+   "Koczała"
+  ],
+  [
+   "Jerzÿ Strege",
+   "Jerzy Strege",
+   "gbur",
+   "Koczała"
+  ],
+  [
+   "Pawel Megera",
+   "Paweł Meger",
+   "gbur",
+   "Koczała"
+  ],
+  [
+   "Jakub Kanthak",
+   "Jakub Kanthak",
+   "gbur",
+   "Koczała"
+  ],
+  [
+   "Michal Neÿbur",
+   "Michał Neybur",
+   "trzyma puste gburstwo",
+   "Koczała"
+  ],
+  [
+   "Marcin Witti",
+   "Marcin Witt",
+   "gbur",
+   "Koczała"
+  ],
+  [
+   "Dauida Stolpmana",
+   "Dawid Stolpman",
+   "dawny gbur, pustka",
+   "Koczała"
+  ],
+  [
+   "Ertman Stolpman",
+   "Ertman Stolpman",
+   "gbur",
+   "Koczała"
+  ],
+  [
+   "Chrÿstof Stolpman",
+   "Krzysztof Stolpman",
+   "gbur",
+   "Koczała"
+  ],
+  [
+   "Michal Strege",
+   "Michał Strege",
+   "gbur",
+   "Koczała"
+  ],
+  [
+   "Chrÿstof Rogenbuki",
+   "Krzysztof Rogenbuk",
+   "dawny gbur, pustka",
+   "Koczała"
+  ],
+  [
+   "Adam Berenti",
+   "Adam Berent",
+   "gbur",
+   "Koczała"
+  ],
+  [
+   "Greger Rogenbuki",
+   "Greger Rogenbuk",
+   "gbur",
+   "Koczała"
+  ],
+  [
+   "Marcina Megera",
+   "Marcin Meger",
+   "dawny gbur, pustka",
+   "Koczała"
+  ],
+  [
+   "Michal Bÿtnera",
+   "Michał Bytner",
+   "dawny gbur, pustka",
+   "Koczała"
+  ],
+  [
+   "Michal Haueman",
+   "Michał Haueman",
+   "chałupnik",
+   "Koczała"
+  ]
+ ],
+ "miejsca": [
+  "Koczała"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Ten arkusz należy do drugiego egzemplarza tego samego spisu z 1665 roku (pierwszy egzemplarz: skan 36). Suma owsa u pisarza 35, z wierszy wychodzi 38: przy Krzysztofie Stolpmanie (nr 20) wpisano tu 3 korce, których nie ma w pierwszym egzemplarzu. Pozostałe sumy się zgadzają. Lewy brzeg wydarty, numery 19 i 20 uzupełnione."
+}

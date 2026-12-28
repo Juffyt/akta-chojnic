@@ -1,0 +1,251 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "30",
+   "tekst": [
+    "[Nro] 26. | Włoki. | Dac Powinnÿ. f. | gr. | Zÿta | Ows(a) | Maią Bÿdł(a): Kon(i) | wol(i). | Krow | Wÿsieli. Zÿta | Jęcz(mienia) | Ow(sa)",
+    "Stegrÿ Ma do 3. Szołtÿstw 8 włok.",
+    "Na 27 gburstw 54 włok, 1 Wÿbra-",
+    "niecká. 2. Strzeleckie.",
+    "Szołtÿs Marcin Dorow | 4 |  |  | 2 | 5",
+    "Jerzÿ Dorow od roli 16 gr | 2 |  | 16 | 2 | 3",
+    "Ertman Dorow | 2 |  |  | 2 | 3",
+    "Karczmarzow dwú, od ktorÿch czÿnzú |  | 2 | 20",
+    "Od trzeciego Czÿnz biorą Szołtÿsÿ",
+    "Gburzÿ. Jerzÿ Brinnÿ bud(ynki) mr. pusti 10 gr. Nowo osadzio(nÿ) | 2 |  |  |  |  |  | 2 | 1",
+    "2. Piotr Brinnÿ bud(ynki) mr Vbogi | 2 |  |  |  |  | 1 |  | 2 | 3 | 2 | 3",
+    "3. Jerzÿ Megera b(udynki). mr. Szarwarkowe(go) 10 f. czÿn(zu) 40 gr | 2 | 11 | 10 | 2 | 3",
+    "4. Marcin Bettini b(udynki). mr. Nic niesiał | 2",
+    "5. Jerzÿ Ridigera b(udynki). popr(awi) godz(ien). | 2 |  |  |  |  |  |  | 1 | 2 | 1 | 1",
+    "6. Chrÿstof Stregi bud(ynki) dobr(e). | 2 | 11 | 10 | 2 | 3 |  | 2 | 1 | 6 | 3 | 3",
+    "7. Jan Dorowi bud(ynki) mr poprawi godzien | 2",
+    "8. Piotr Stanki izbá ÿ dom mr. Stodoła",
+    "wpol dobr(a) | 2",
+    "9. Tews Gerti bud(ynki) lichÿ, niesiał | 2 |  |  |  |  |  | 1 | 1 |  | 2/4 | 1",
+    "10. Kowalia dom mr Stodoła lichá | 2 | 20",
+    "11. Jan Warnera bud(ynki) dobr(e) | 2 | 11 | 10 | 2 | 3 |  | 4 | 2 | 10 | 4 | 5",
+    "12. Marcin Semerowi bud(ynki) dobrÿ | 2 | 11 | 10 | 2 | 3 |  | 2 | 2 | 6 | 3 | 1 2/4",
+    "13. Greger Kassubic b(udynki). dobr(e). | 2 | 11 | 10 | 2 | 3 |  | 4 | 1 | 7 | 3 | 3",
+    "14. Matth(is). Arenti b(udynki). dobr(e). | 2 | 11 | 10 | 2 | 3 |  | 2 | 1 | 5 | 2 | 3",
+    "15. Jakub Dorowi b(udynki). dobr(e). | 2 | 11 | 10 | 2 | 3 |  | 2 | 2 | 6 | 1 2/4 | 1 2/4",
+    "16. Michał Feidi dom odarti, izbá ÿ inni",
+    "bud(ynki) mr. | 2",
+    "17. Marcin Roki b(udynki). mr vbogi | 2 | 1 | 10 |  |  | 1 |  |  | 3 | 1",
+    "18. Pawel Teclawi b(udynki). mr. Tu Strzelec",
+    "mieszká | 2",
+    "19. Michał Cegenhagi b(udynki). mr. Szarwarko-",
+    "wego ÿ czÿnzú od | 2 | 11 | 10 | 2 | 3",
+    "20. Ertman Mansolphi mieszkanie",
+    "słabe, dachú ledaiakie(go) inne mr.",
+    "Nowo Osadzionÿ | 2 | 1 | 10 | 2 | 3 | 1 | 2 | 1 | 5 | 2 | 1 2/4",
+    "21. Szewcá Selniki domu srąb dobr(ÿ) innego",
+    "Nic od | 2 | 20",
+    "22. Michał Arenti bud(ynki) mr | 2 | 11 | 10 | 2 | 3 | 2 | 6 | 3 | 10 | 5 | 8",
+    "23. Ertman Brinnÿ domek mr więceÿ",
+    "Nic Pustki | 2",
+    "24 Marcin Warnera bud(ynki) dobr(e). | 2 | 11 | 10 | 2 | 3 |  | 2 | 2 | 8 | 4 | 6",
+    "25 Jakub Degi ieno Stodola mr ubogi",
+    "bez bÿdła | 2",
+    "26 Simon Letow Karczmarz od włok | 2 | 20",
+    "27. Ertman Koss Karczmarz od gbur(stwa). ma b(udynki) restaur(owac) | 2 | 10",
+    "Szołtÿsÿ od 2 włok pustÿch czÿnzú |  | 4",
+    "Szołtÿs Jerzÿ Dorow morgowego |  |  | 27",
+    "Całá Wies morgowe(go). |  | 7 | 18",
+    "Ogrodnicÿ 2 Szarwarkowi po 7. gr. |  |  | 14",
+    "od 5 chalup gruntowe(go) czÿnzu |  | 10",
+    "Za Rÿbitwę Barg Warner. ÿ Bettin |  | 3",
+    "Łącznego według osobneÿ specificacieÿ |  | 33 | 1",
+    "Za wisznie cała wies 2 f. 20 gr. |  | 2 | 20",
+    "Kowal Węgielnego |  | 6",
+    "Summa | 62 | 256 | 26 | 28 | 44 | 5 | 29 | 20 | 71 | 32 | 37 2/4"
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Rzeczenica (niem. Stegers, w spisie „Stegry”) w 1665 roku: trzech sołtysów Dorowów, 27 gburstw, karczmarze Lettow i Koss, strzelec, szewc i kowal. Lepsi gburzy płacą po 11 zł 10 gr, wielu innych nic nie siało. Wieś płaci też za rybołówstwo.",
+ "osoby": [
+  [
+   "Marcin Dorow",
+   "Marcin Dorow",
+   "sołtys",
+   "Rzeczenica"
+  ],
+  [
+   "Jerzÿ Dorow",
+   "Jerzy Dorow",
+   "sołtys",
+   "Rzeczenica"
+  ],
+  [
+   "Ertman Dorow",
+   "Ertman Dorow",
+   "sołtys",
+   "Rzeczenica"
+  ],
+  [
+   "Jerzÿ Brinnÿ",
+   "Jerzy Brinny",
+   "gbur nowo osadzony",
+   "Rzeczenica"
+  ],
+  [
+   "Piotr Brinnÿ",
+   "Piotr Brinny",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Jerzÿ Megera",
+   "Jerzy Meger",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Marcin Bettini",
+   "Marcin Bettin",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Jerzÿ Ridigera",
+   "Jerzy Ridiger",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Chrÿstof Stregi",
+   "Krzysztof Strege",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Jan Dorowi",
+   "Jan Dorow",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Piotr Stanki",
+   "Piotr Stank",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Tews Gerti",
+   "Tews Gert",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Jan Warnera",
+   "Jan Warner",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Marcin Semerowi",
+   "Marcin Semerow",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Greger Kassubic",
+   "Greger Kassubic",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Matth(is). Arenti",
+   "Maciej Arent",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Jakub Dorowi",
+   "Jakub Dorow",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Michał Feidi",
+   "Michał Feida",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Marcin Roki",
+   "Marcin Rok",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Pawel Teclawi",
+   "Paweł Tecław",
+   "dawny gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Michał Cegenhagi",
+   "Michał Cegenhagen",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Ertman Mansolphi",
+   "Ertman Mansolph",
+   "gbur nowo osadzony",
+   "Rzeczenica"
+  ],
+  [
+   "Michał Arenti",
+   "Michał Arent",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Ertman Brinnÿ",
+   "Ertman Brinny",
+   "dawny gbur, pustka",
+   "Rzeczenica"
+  ],
+  [
+   "Marcin Warnera",
+   "Marcin Warner",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Jakub Degi",
+   "Jakub Dega",
+   "gbur",
+   "Rzeczenica"
+  ],
+  [
+   "Simon Letow",
+   "Szymon Lettow",
+   "karczmarz",
+   "Rzeczenica"
+  ],
+  [
+   "Ertman Koss",
+   "Ertman Koss",
+   "karczmarz",
+   "Rzeczenica"
+  ]
+ ],
+ "miejsca": [
+  "Rzeczenica"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Drugi egzemplarz tego samego arkusza: skan 81. Prawy brzeg zdjęcia jest zepsuty (same poziome smugi), dlatego ostatnia kolumna, owies, jest częściowo ucięta: ułamek w sumie, liczba przy Michale Arencie (na zdjęciu wygląda na 2, w drugim egzemplarzu 8) oraz 2 zł 20 gr za wiśnie i 6 zł kowala, wciśnięte nad sumę, uzupełnione według skanu 81. Wszystkie sumy się zgadzają."
+}

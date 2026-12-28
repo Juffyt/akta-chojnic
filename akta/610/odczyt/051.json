@@ -1,0 +1,51 @@
+{
+ "skan": 51,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "49",
+   "tekst": [
+    "Deputat",
+    "[komu] | Masła Achtelie | Serow Kop. | Połcie Słoninÿ | Siadla. | Skopi. | Marcowki. | Swinie. | Gęsÿ. | Kurÿ. | Soli. Kor(cy).",
+    "Surrogatorowi",
+    "Oeconomowi.",
+    "Podstarosciemú | 4 | 8 |  |  | 12 |  | 4 | 30 | 40 | 3 3/4",
+    "Pisarzowi Prowentowemú | 3 | 4 |  |  | 6 |  | 2 | 15 | 20 | 2 2/4",
+    "Pisarzowi Obrocznemú | 1 | 2 |  |  | 3 |  | 1 | 8 | 15 | 1",
+    "Gospodinÿ ÿ Dziewkom | 2 | 4 |  |  | 4 |  | 2 |  |  | 2",
+    "Mielcarzowi | 1 | 1 |  |  |  | 2 | 1 |  |  | 1",
+    "Piekarzowi | 1 | 1 | 1 | 1 |  | 2 |  |  |  | 2/4",
+    "Ogrodnemú | 1 | 1 | 1 | 1 |  | 2 |  |  |  | 2/4",
+    "Stodolnemú | 1 | 1 | 1 | 1 |  | 2 |  |  |  | 2/4",
+    "Wrotnemú | 2/4 | 1 | 1 | 1 |  | 1 |  |  |  | 2/4",
+    "Grockiemú | 2/4 | 1 | 1 | 1 |  | 1 |  |  |  | 2/4",
+    "Ciesli | 2/4 | 2 |  |  |  | 2 | 1 |  |  | 2/4",
+    "Bartnikowi | 1/3 | 1 | 1 | 1 |  |  |  |  |  | 1/4",
+    "Kalkarzowi | 1/3 | 1 | 1 | 1 |  |  |  |  |  | 2/4",
+    "Na 8. Dwornikow |  |  |  |  |  | 16 | 16 |  |  | 20",
+    "Na 8. Owczarzow |  |  |  |  |  |  |  |  |  | 28",
+    "Na 11. Rataiow | 11 | 11 | 11 | 11 |  | 11 |  |  |  | 5 2/4",
+    "Na 2. Drabie |  | 2 | 2 | 2 |  | 2 |  |  |  | 1",
+    "Na 100 Akteli Masła",
+    "po 1 macÿ Soli |  |  |  |  |  |  |  |  |  | 5",
+    "Summa | 27 | 41 | 20 | 20 | 25 | 41 | 27 | 53 | 75 | 72 2/4"
+   ]
+  }
+ ],
+ "streszczenie": "Deputat, czyli roczny przydział żywności dla służby zamkowej w 1665 roku: masło, sery, słonina, barany, świnie, gęsi, kury i sól dla podstarościego, pisarzy, gospodyni, mielcarza, piekarza, ogrodnika, cieśli, bartnika, owczarzy i ratajów.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Drugi egzemplarz tego samego arkusza: skan 100 (tam sól na 80, tu na 100 achteli masła). Suma soli u pisarza to 72 2/4, z wierszy wychodzi o 1 korzec więcej, tak samo w obu egzemplarzach. Suma masła zaokrąglona. Pozostałe sumy się zgadzają. „Marcowki” – zapewne owce brakowane w marcu, do potwierdzenia. Przy surogatorze i ekonomie nie wpisano nic."
+}
