@@ -1,0 +1,89 @@
+{
+ "skan": 39,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "64",
+   "tekst": [
+    "{Epistola D(omi)ni Officialis}",
+    "{Camenens(is) ad Consulem}",
+    "{Conicens(em) Goedtke A(nn)o 1737.}",
+    "{N(umer)o 3.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "61",
+   "tekst": [
+    "{List Erazma de Platern,archidiakona i oficjała kamieńskiego do radnego}",
+    "{m.Chojnic,Gedtkego w sprawie odwołania się miasta od zakazu.}",
+    "{Platern nie otrzymał jeszcze odpowiedzi od miecznika/?/ i dlatego nie ma}",
+    "{pewności co do terminu przezeń ustalonego w sprawie ugody między O.Superio-}",
+    "{rem a radą.Platern radzi wstrzymać się z odwołaniem się miasta do prymasa,}",
+    "{sam bowiem,kierując się życzliwością i sympatią do rady,pomyśli o takim}",
+    "{sposobie załatwienia sprawy,by był on niekosztowny i pozbawiony niewygód}",
+    "{dla miasta Chojnic.}",
+    "{Kamień,dnia 13.10.1797 r.}",
+    "{/-/ własnoręczny podpis J.E.Platerna}",
+    "{Dopisek:„oczekiwać mego przyjazdu,}",
+    "{a wtedy wszystko da się}",
+    "{ułagodzić.\"}",
+    "{/na kopercie piękny odcisk sygnetu herbowego Platerna/}"
+   ]
+  }
+ ],
+ "streszczenie": "Odwrót koperty listu oficjała kamieńskiego do rajcy (Consul) Goedtkego z dopiskiem kancelarii (1737, nr 3) oraz współczesne streszczenie tego listu. Platern radzi miastu wstrzymać się z odwołaniem do prymasa od zakazu i obiecuje załatwić sprawę bez kosztów; prosi, by czekać na jego przyjazd.",
+ "osoby": [
+  [
+   "Officialis",
+   "Josephus Erasmus de Platern",
+   "oficjał kamieński, nadawca listu",
+   "Kamień Krajeński"
+  ],
+  [
+   "Goedtke",
+   "Goedtke",
+   "rajca (Consul), adresat listu",
+   "Chojnice"
+  ],
+  [
+   "Erazma de Platern",
+   "Josephus Erasmus de Platern",
+   "archidiakon i oficjał kamieński, nadawca listu (w maszynopisie)",
+   "Kamień Krajeński"
+  ],
+  [
+   "Gedtkego",
+   "Goedtke",
+   "adresat listu (w maszynopisie nazwany radnym)",
+   "Chojnice"
+  ],
+  [
+   "miecznika",
+   "",
+   "miecznik, od którego oficjał czeka na odpowiedź (w maszynopisie)",
+   ""
+  ],
+  [
+   "O.Superio-}\n{rem",
+   "",
+   "ojciec superior, strona ugody z radą (w maszynopisie)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1737-12-13"
+ ],
+ "uwagi": "Po lewej odwrót koperty ze skanu 38, leżący na pustej karcie 60; dopisek kancelarii biegnie w poprzek (zdjęcie trzeba obrócić). Pieczęć z ciemnego laku, rysunek nieczytelny na zdjęciu. Numer skrócony do „No” (N z kreską i o). Po prawej na pustej karcie 61 leży współczesny maszynopis archiwum (w klamrach). Data w maszynopisie „13.10.1797” jest błędna: list na skanie 37 ma „13 Xbris 1737”, czyli 13 grudnia 1737, i taką datę podano w polu dat. Obok numeru 61 skreślony ołówkiem starszy numer, zapewne 18 lub 19. Adresata podano w piśmie tylko z nazwiska; forma ujednolicona (Isaac Gottfried Goedtke) za innymi jednostkami. „Consul” w adresie oddano jako rajca, bo w latach 1735–1738 (jednostka 90) był on rajcą i wicekamlarzem, a list biskupa nazywa go „Conseiller”. Przy scalaniu jednostki: forma „Goedtke” bez imion, bo pismo ich nie podaje; to zapewne Isaac Gottfried Goedtke znany z jednostki 90."
+}

@@ -1,0 +1,101 @@
+{
+ "skan": 41,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, francuski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "66",
+   "tekst": [
+    "Assessorialia pro evocatione: Hæc pro tenui sen-",
+    "su~~m~~ meo subggero WmmPanu, Ktorym inte=",
+    "grum est facere quod libet. Do JX. Trzebiato=",
+    "wskiego nie zda mi się pisac, dla racyi Ktorych",
+    "się łatwo domyslic moze: in præsenti casu non",
+    "agitur de Juribus Civitatis |: quorum sum Com=",
+    "protector:) sed de prætensis Privilegijs Dissi=",
+    "dentium. Piszę in annexis volante Sigillo",
+    "do JX. Officyała Kaminskiego, y do Brata mego",
+    "Jestem statecznie zawsze",
+    "WmmPana",
+    "w Gdansku 19 Xmbris",
+    "1737",
+    "Szczerze zyczliwym y powolnym",
+    "sługą",
+    "A[?] B. Ch."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "68",
+   "tekst": [
+    "A monsieur",
+    "Monsieur le Conseiller",
+    "Goedche",
+    "à Conitz",
+    "{[...] go,z Gdańska do radcy}",
+    "{[...] ykanta na wakujące stano-}",
+    "{[...] grzywny oraz ekskomuniki.}",
+    "{[...] atowski,znalazł dobrą}",
+    "{[...] ż chojniczanie dworują}",
+    "{[...] .Oficjał kamieński radzi}",
+    "{[...] riusza,lecz senat m.Chojni}",
+    "{[...] u więc rekurs do prymasa,}",
+    "{[...] towskiego do sądu asesori-}",
+    "{[...] u tego nie wypada uczynić,}",
+    "{[...] jnic,lecz o pretensje dy-}",
+    "{[...] do swego brata/członka}",
+    "{Trybunału Skarbowego w Radomiu ?/.}",
+    "{Gdańsk,dnia 19.12.1737 r.}",
+    "{/piękny odcisk biskupiego herbu na kopercie./}"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie listu biskupa chełmińskiego do Goedtkego z Gdańska z 19 grudnia 1737 r. i koperta. Biskup nie chce pisać do proboszcza Trzebiatowskiego, bo sprawa dotyczy nie praw miasta, których jest współopiekunem, lecz przywilejów dysydentów; pisze natomiast do oficjała kamieńskiego i do swego brata.",
+ "osoby": [
+  [
+   "Trzebiato=\nwskiego",
+   "Josephus Trzebiatowski",
+   "proboszcz",
+   "Chojnice"
+  ],
+  [
+   "JX. Officyała Kaminskiego",
+   "Josephus Erasmus de Platern",
+   "oficjał kamieński, adresat załączonego listu",
+   "Kamień Krajeński"
+  ],
+  [
+   "Brata mego",
+   "",
+   "brat nadawcy, adresat załączonego listu",
+   ""
+  ],
+  [
+   "A[?] B. Ch.",
+   "",
+   "biskup chełmiński, nadawca listu, podpisany inicjałami",
+   ""
+  ],
+  [
+   "Goedche",
+   "Goedtke",
+   "adresat listu (Conseiller)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Chojnice",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1737-12-19"
+ ],
+ "uwagi": "Lewa strona to dalszy ciąg i koniec listu ze skanu 40 („ad Judicia | Assessorialia”). Podpis to same inicjały, pierwsza litera niepewna; „B. Ch.” to zapewne biskup chełmiński. Dopisek kancelarii i maszynopis na skanie 42 nazywają nadawcę Grabowskim, biskupem chełmińskim. „subggero” i „Kaminskiego” tak w rękopisie; w „sensu” ostatnia litera zamazana, początek „statecznie” poprawiany. Nawias autora otwarty znakiem |: i zamknięty :). Po prawej koperta listu, a pod nią współczesny maszynopis archiwum (w klamrach), którego lewą część zasłania koperta; cały jego tekst i odwrót koperty z pieczęcią są na skanie 42. Numer karty na kopercie poprawiany (68 lub 67), obok skreślony starszy numer, zapewne 23. Adresata podano w piśmie tylko z nazwiska; forma ujednolicona (Isaac Gottfried Goedtke) za innymi jednostkami. „Consul” w adresie oddano jako rajca, bo w latach 1735–1738 (jednostka 90) był on rajcą i wicekamlarzem, a list biskupa nazywa go „Conseiller”. Przy scalaniu jednostki: forma „Goedtke” bez imion, bo pismo ich nie podaje; to zapewne Isaac Gottfried Goedtke znany z jednostki 90."
+}
