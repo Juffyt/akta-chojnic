@@ -1,0 +1,82 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "12",
+   "tekst": [
+    "Ao. 1680. Termino Simonis Judæ. von Einem Ehren",
+    "Vesten Rahtt die Interes empfangen von 400. f.",
+    "24. f.",
+    "Sebiegen tages von Paul Ertman die Interes em-",
+    "pfangen von 200 f. hatt bieß hero gegeben von",
+    "100. 8. f. aber auf eines Ehren Vesten Rahts erlas-",
+    "sung giebt itzo 6. von 100. hatt also entrichtet 12 f.",
+    "Folgendes tages ist sie vnter die ~~hauß ar~~ H(erren) Predie-",
+    "gerß, v. H(erren) Cantores, so woll vnter die hauß armen",
+    "auß getheilet. 36. f. vor möge beÿ gelegtem Register",
+    "Ao. 1681. Termino Simonis Judæ hatt E. E. Rahtt. die In",
+    "teres 24. f. so woll Paul Ertman die Interes entrich-",
+    "tet 12. f. entrichtet welche folgendes tages seind ~~si~~",
+    "vnter die H(erren) Predieger, v. H(erren) Cantores, v. hauß armen",
+    "auß getheilet ~~[...]~~ vor möge beÿ gelegtem zettel."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "Ao. 1682. Termino Simonis Judæ von Einem E. E. Rahtt",
+    "die Interes empfang(en) von 400. f. 24. f.",
+    "Selbiegen tages von Paul Ertman die Interes empfan-",
+    "gen von 200. f. 12. f. folgenden tages ist die",
+    "Interes vnter die H(erren) Prediegers alß H(erren) Cantores, v. vnter",
+    "die hauß armen aus getheilet vor möge beÿgelegten",
+    "zettel.",
+    "Ao. 1682. Termino Simonis Judæ. hatt E. E. Rahtt",
+    "die haupt Summa alß 400. f. erleget.",
+    "Ao. 1682. Termino Simonis Judæ hab ich selbiege",
+    "400 f. in Meinen nutzen genomen, v. gelobe so lange",
+    "ich selbiege haben werde mit der selbiegen Interes zu",
+    "vor Interessiren, zu mehrer glaubwürdigung habe ich",
+    "{mich} mit Eÿgener handt vnter geschrieben. alß ein selbst",
+    "schuldener.",
+    "Johan Worleman. Senior."
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek legatu za lata 1680–1682: rada płaci 24 floreny odsetek od 400 florenów, a Paul Ertman, któremu rada obniżyła procent z 8 do 6, 12 florenów od 200; pieniądze dostają kaznodzieje, kantorzy i ubodzy domowi. W 1682 r. rada zwraca kapitał 400 florenów, a Johan Worleman senior bierze go na procent i własnoręcznie podpisuje zobowiązanie.",
+ "osoby": [
+  [
+   "Paul Ertman",
+   "Paul Ertman",
+   "dłużnik legatu na 200 florenów; od 1680 r. płaci 6% zamiast 8%",
+   "Chojnice"
+  ],
+  [
+   "Johan Worleman. Senior",
+   "Johannes Worleman",
+   "od 1682 r. dłużnik legatu na 400 florenów, podpisał zobowiązanie",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1680-10-28",
+  "1680-10-29",
+  "1681-10-28",
+  "1681-10-29",
+  "1682-10-28",
+  "1682-10-29"
+ ],
+ "uwagi": "Znak florena oddano jako „f.”, „H(erren)” to rozwinięty skrót, „v.” znaczy „vnd”. Termin Simonis Judæ (św. Szymona i Judy) to 28 października. „Sebiegen” (zamiast Selbiegen) i dwa razy „entrichtet” w zapisie z 1681 r. tak w rękopisie. W „beÿ gelegtem Register” (1680) litera t wygląda jak b. W zapisie z 1681 r. jedno krótkie słowo zamazane. „mich” dopisane na marginesie. Podpis z parafą; samogłoski w końcówce nazwiska słabo rozróżnialne (Worleman/Worlemen). Utożsamienie z Johannesem Worlemanem, burmistrzem (prezydentem) Chojnic znanym z kwitów z lat 1669–1686 w innych jednostkach, jest prawdopodobne, ale tekst nie podaje urzędu, tylko „Senior”."
+}

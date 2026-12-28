@@ -1,0 +1,68 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "Ao. 1666. Termino Simonis Judæ, hatt Paul",
+    "Ertman die Interes abgegeben. 16. f.",
+    "Eodem die, Ist die Interes den H(erren) Predigern,",
+    "wie auch den hauß armen auß getheilet",
+    "16. f.",
+    "Ao. 1667. Termino Simonis Judæ, hatt Paul",
+    "Ertman die Interes abgegeben. 16. f.",
+    "~~Ao. 166.~~",
+    "Eodem die, Ist die Interes den H(erren) Predie-",
+    "gern, v. den H(erren) Cantorib(us), wie auch den hauß",
+    "armen auß getheilet 16. f."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "Ao. 1668. Termino Simonis Judæ, hatt",
+    "Paul Ertman die Interes abgegeben 16 f.",
+    "Eodem die, Ist die Interes den H(erren) Pre-",
+    "diegern, v. den H(erren) Cantorib(us), wie auch den",
+    "hauß armen auß getheilet. 16. f.",
+    "Ao. 1669. Termino Simonis Judæ, hatt Paul",
+    "Ertman die Interes ab gegeben. 16. f.",
+    "Eodem die, Ist die Interes den H(erren) Prediegern,",
+    "v. den H(erren) Cantorib(us), wie auch vnter die hauß armen",
+    "auß getheilet. 16. f.",
+    "Ao. 1670. Termino Simonis Judæ, hatt Paul",
+    "Ertman die Interes abgegeben. 16. f.",
+    "Eodem die, Ist die Interes den H(erren) Prediegern,"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek legatu za lata 1666–1670: Paul Ertman płaci co roku na św. Szymona i Judy 16 florenów odsetek, które tego samego dnia dostają kaznodzieje i ubodzy domowi, a od 1667 r. także kantorzy.",
+ "osoby": [
+  [
+   "Paul Ertman",
+   "Paul Ertman",
+   "dłużnik legatu, płaci 16 florenów odsetek rocznie",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1666-10-28",
+  "1667-10-28",
+  "1668-10-28",
+  "1669-10-28",
+  "1670-10-28"
+ ],
+ "uwagi": "Znak florena oddano jako „f.”, „H(erren)” to rozwinięty skrót, „v.” znaczy „vnd”. Termin Simonis Judæ (św. Szymona i Judy) to 28 października. Zapis z 1670 r. kończy się na skanie 8. Po prawej przebija pismo z odwrotu karty."
+}

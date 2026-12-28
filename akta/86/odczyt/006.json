@@ -1,0 +1,64 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "Ao. 1662. Termino Simonis Judæ, hatt",
+    "Paul Ertman die Interes ab gegeben.",
+    "16. f.",
+    "Eodem die. ist die Interes vnter die H(erren)",
+    "Predieger, wie auch vnter die hauß armen",
+    "auß getheilet. 16. f.",
+    "Ao. 1663. Termino Simonis Judæ, hatt",
+    "Paul Ertman die Interes abgegeben. 16 f.",
+    "Eodem die. Ist die Interes vnter die H(erren)",
+    "Predieger, wie auch vnter die hauß armen",
+    "auß getheilet 16. f."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "Ao. 1664. Termino Simonis Judæ, hatt Paul",
+    "Ertman die Interes abgegeben 16. f.",
+    "Eodem die, Ist die Interes den H(erren) Predie-",
+    "gern, wie auch den hauß armen auß gethei-",
+    "let. 16. f.",
+    "Ao. 1665. Termino Simonis Judæ, hatt",
+    "Paul Ertman die Interes ab gegeben 16 f.",
+    "Eodem die, Ist die Interes den H(erren) Predie-",
+    "gern, wie auch den hauß armen auß ge-",
+    "theilet. 16. f."
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek legatu za lata 1662–1665: co roku na św. Szymona i Judy Paul Ertman oddaje 16 florenów odsetek, a tego samego dnia rozdaje się je kaznodziejom i ubogim domowym.",
+ "osoby": [
+  [
+   "Paul Ertman",
+   "Paul Ertman",
+   "dłużnik legatu, płaci 16 florenów odsetek rocznie",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1662-10-28",
+  "1663-10-28",
+  "1664-10-28",
+  "1665-10-28"
+ ],
+ "uwagi": "Znak florena oddano jako „f.”, „H(erren)” to rozwinięty skrót, „v.” znaczy „vnd”. Termin Simonis Judæ (św. Szymona i Judy) to 28 października. Kapitał u Ertmana (200 florenów na 8%) jest zapisany na skanie 5."
+}

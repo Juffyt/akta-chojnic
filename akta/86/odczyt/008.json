@@ -1,0 +1,79 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "8",
+   "tekst": [
+    "vndt den H(erren) Cantores, wie auch den hauß armen auß ge-",
+    "theilet. 16. f.",
+    "Ao. 1671. ~~d.~~ Termino Simonis Judæ hatt Paul Ert-",
+    "man die Interes Entrichtet. | 16 f.",
+    "Eodem die Ist die Interes auß getheilet den H(erren) Prediegern",
+    "v. den H(erren) Cantores, wie auch vnter die hauß armen. | 16 f.",
+    "Ao. 1672. Termino Simonis Judæ hatt Paul Ertman",
+    "die Interes entrichtet | 16. f.",
+    "Eodem die Ist die Interes auß getheilet den H(erren) Pre-",
+    "diegern, den H(erren) Cantores, wie auch vnter die hauß",
+    "armen. | 16. f.",
+    "Ao. 1673. Termino Simonis Judæ hatt Paul Ertman die",
+    "Interes entrichtet. | 16.",
+    "Eodem die Ist die Interes auß getheilet den H(erren) Pre-",
+    "diegers, v. H(erren) Cantores, wie auch vnter die hauß",
+    "armen. | 16 f."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "Ao. 1674. Ter(mino) Simonis Judæ hat Paul Ertman die In[...]",
+    "res entrichtet. | 16. f.",
+    "Eodem die Ist die Interes auß getheilet. den H(erren) P[...]",
+    "gern, v. H(erren) Cantores. wie auch den hauß armen. | 16. f.",
+    "Ao. 1675. Term(in)o. Simonis Judæ hatt Paul Ertman",
+    "die Interes entrichtet. | 16. f.",
+    "Eodem die Ist die Interes auß getheilet den H(erren)",
+    "Prediegern, v. H(erren) Cantores. wie auch den hauß armen.",
+    "| 16. f.",
+    "Ao. 1676. Termino. Simonis Judæ Von E. E. Raht",
+    "die Interes empfangen von 3 Jahren alß 6 f.",
+    "von 100. macht | 72. f.",
+    "Eodem die von Paul Ertman empfang(en) | 16 f.",
+    "Eodem die den H(erren) Prediegern v. den H(erren) Cantores v.",
+    "den hauß armen auß getheilet. | 28. f. 3. g.",
+    "behalten also zu d(er) Stadt[?] noht anwendunge beÿ vnß",
+    "60. f. {welche 60. f. seind zum bauw vnser kirchen angewand[...]}"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek legatu za lata 1670 (dokończenie)–1676: Paul Ertman płaci co roku 16 florenów odsetek dla kaznodziejów, kantorów i ubogich domowych. W 1676 r. rada miasta oddaje też 72 floreny odsetek za trzy lata (6 od 100); rozdano 28 florenów 3 grosze, a zatrzymane 60 florenów poszło na budowę kościoła.",
+ "osoby": [
+  [
+   "Paul Ertman",
+   "Paul Ertman",
+   "dłużnik legatu, płaci 16 florenów odsetek rocznie",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1670-10-28",
+  "1671-10-28",
+  "1672-10-28",
+  "1673-10-28",
+  "1674-10-28",
+  "1675-10-28",
+  "1676-10-28"
+ ],
+ "uwagi": "Znak florena oddano jako „f.”, „H(erren)” to rozwinięty skrót, „v.” znaczy „vnd”. Termin Simonis Judæ (św. Szymona i Judy) to 28 października. „g.” to znak grosza. Znaki prowadzące („ „) przed kwotami zastąpiono kreską kolumny. Prawy brzeg karty 9 jest obcięty: brakuje końcówek słów In[te]res, P[redie]gern i angewand[t]. Ostatnia cyfra roku 1673 jest przeprawiona, przy kwocie 16 za ten rok brak znaku florena. W 1676 r. 72 + 16 − 28 fl. 3 gr daje 59 fl. 27 gr, pisarz podał 60. Dopisek o budowie kościoła jest ciemniejszym atramentem. W słowie „Stadt” początek przypomina literę N, odczyt z sensu zdania (tak samo na skanie 9)."
+}
