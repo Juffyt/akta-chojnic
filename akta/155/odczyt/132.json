@@ -1,0 +1,53 @@
+{
+ "skan": 132,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, wtręt łaciński",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Gedenck-Buch,",
+    "darinnen",
+    "die merckwürdigste Begebenheiten,",
+    "die sich in der Stadt Conitz vorgefunden,",
+    "begrieffen sind,",
+    "verzeichnet",
+    "von",
+    "Isaac Gottfried Goedtke,",
+    "Coic.[?] Boruss.",
+    "An. 1761. 1762.",
+    "nebst einem hinlänglichen Register",
+    "über alle und iede",
+    "hierinn vorkommende Sachen."
+   ]
+  }
+ ],
+ "streszczenie": "Karta tytułowa następnej części kroniki chojnickiej Isaaca Gottfrieda Goedtkego, obejmującej lata 1761-1762, z zapowiedzią rejestru rzeczowego.",
+ "osoby": [
+  [
+   "Isaac Gottfried Goedtke",
+   "Isaac Gottfried Goedtke",
+   "autor kroniki, burmistrz",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1761",
+  "1762"
+ ],
+ "uwagi": "Lewa strona pusta. Na prawej ołówkiem numer karty 128. Skrót po nazwisku wygląda na „Coic.” albo „Conic.”, zapewne „Conicensis Borussus” (chojniczanin, Prusak). Od następnego skanu numeracja stron znów od 1."
+}
