@@ -1,0 +1,82 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, wtręty łacińskie",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "14",
+   "tekst": [
+    "{Außzierung des Altares der Evangelischen Kirche}",
+    "{in Conitz. A(nn)o 1675. versprochen von zweÿen Kauf-}",
+    "{leüten auß der Stadt Dantzig.}",
+    "{Num. 25.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "{1685}",
+    "Unsern freundlichen Gruß mit wünschung alles gutten",
+    "Erbare, Namhaffte und Weise Herren, besonders",
+    "gutte[?] Freunde.",
+    "Denenselben können wir nicht ungemeldet laßen, wie",
+    "daß uns zur Kundtschafft gebracht worden, wasmaßen",
+    "an ihrem orte zwischen unterschiedenen Personen eine",
+    "ungemeine Unruhe und Zwiespalt sich ereugnet, wodurch",
+    "so wol das Policey„ und Justitz„ als auch Religions„",
+    "Wesen der Stadt in gefahr gesetzet werden dörffte,",
+    "zumahlen es auch geschehen seyn soll, daß die beyden",
+    "Evangelischen Prediger daselbst immediatè nacher",
+    "Königl. Hoffe ausgeladen und evociret worden.",
+    "So wie nun es allermaßen uns unangenehm",
+    "gewesen zu erfahren, daß dergleichen weit aus„",
+    "sehende Irrungen sich aldort erhoben, also haben",
+    "wir auf den fal, da dem also seyn möchte, un„",
+    "sere darüber empfundene Gemühtsregung zu",
+    "bezeugen nicht umbgang nehmen mögen, des",
+    "gesicherten vertrauens lebende E.E. N. W.",
+    "solches unser wolgemeintes Zuschreiben im",
+    "besten deuten werden, angemerckt die Sache",
+    "dem verlaut nach von der bewandtnüß, daß",
+    "sie die Rechte und das interesse der Sämbtlichen",
+    "Städte, als welche mit einem algemeinen vin-",
+    "culo insonderheit in puncto der Evangelischen",
+    "Religion mit einander verbunden, zugleich",
+    "mit angehet. Wann uns aber die umb„",
+    "stende und eigentliche beschaffenheit solcher alda",
+    "{1685}"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: notatka kancelarii o ozdobieniu ołtarza kościoła ewangelickiego, obiecanym w 1675 r. przez dwóch kupców z Gdańska. Prawa strona: początek listu burmistrzów i rady Gdańska do władz Chojnic z 21 listopada 1685 r.; Gdańsk słyszał o niepokojach w mieście i o pozwaniu obu kaznodziejów ewangelickich wprost przed dwór królewski i uważa sprawę za wspólną wszystkim miastom złączonym religią ewangelicką.",
+ "osoby": [
+  [
+   "zweÿen Kauf-}\n{leüten",
+   "",
+   "dwaj kupcy, którzy obiecali ozdobienie ołtarza (1675)",
+   "Gdańsk"
+  ],
+  [
+   "beyden\nEvangelischen Prediger",
+   "",
+   "dwaj kaznodzieje ewangeliccy pozwani przed dwór królewski",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1675",
+  "1685"
+ ],
+ "uwagi": "Lewa strona (karta 14) to odwrót pisma ze skanu 12; poza notatką pusta, przebija nagłówek z drugiej strony. Dwaj kupcy to według skanów 11 i 12 Albrecht Kindler i Nathanael Möllerknap. Prawa strona: początek listu, dalszy ciąg, data (Gdańsk, 21 listopada 1685) i podpis burmistrzów i rady Gdańska są na skanie 14; w polu dat tylko rok widoczny na tym skanie. Rok 1685 dopisany ołówkiem u góry i u dołu; dawne numery 31 i 85 przekreślone. Skrótu „E.E. N. W.” (zwrot do adresatów) nie rozwinięto. W „gutte” środek słowa niejasny, litery wyglądają jak „tz” lub „th”. Kaznodzieje bez nazwisk. Kreski na lewym marginesie przy kilku wierszach to długie zakończenia liter."
+}

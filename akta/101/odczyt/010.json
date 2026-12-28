@@ -1,0 +1,90 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "10",
+   "tekst": [
+    "Dem Ehrenvesten Vorachtbahren",
+    "undt Wolgelahrten",
+    "Herren David Spielenberg S.S.",
+    "Theolog. Studioso etc.",
+    "Unseren Günstigen Herren vndt",
+    "Freünde.",
+    "{[...]}",
+    "{VOCATIO}",
+    "{Ad munus Ecclesiasticum ritè}",
+    "{subeundum, legitimo more &}",
+    "{modo mihi tradita}",
+    "{ab}",
+    "{Amplissimo Senatu Conitzensi.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "{Zobowiązanie w sprawie polichromowania ołtarza w zborze luterańsko-}",
+    "{augsburskim.-Kupcy gdańscy,Albrecht Kindler i Nathanael Möllerknap zobo-}",
+    "{wiązują się do :}",
+    "{1/pomalowania tła ołtarza farbą olejną;}",
+    "{2/wysrebrzenia wystających części ołtarza jak:kolumny,kapitele,wypukłą}",
+    "{ornamentację roślinną,jak grona winne,motywy roślinne itp.}",
+    "{3/pozłocenie figur apostołów Piotra i Pawła,Mojżesza i Jana,Jana i Marii}",
+    "{z oddaniem twarzy w/w figur w naturalnym kolorycie.}",
+    "{Polichromowanie powinno się mieścić w kwocie 150,-florenów polskich i od-}",
+    "{być się pod gwarancyjnym nadzorem obywateli chojnickich:Marcina Isbernera}",
+    "{i Marcina Benwitza.}",
+    "{Chojnice,dnia 5 marca 1675 r.}"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: adres listu rady Chojnic do studenta teologii Davida Spielenberga (powołanie na kaznodzieję z 26 maja 1668 r., tekst na skanie 8) i łacińska notatka, że jest to powołanie na urząd kościelny wręczone przez radę Chojnic. Prawa strona: współczesna kartka archiwum ze streszczeniem zobowiązania gdańskich kupców Kindlera i Möllerknapa z 5 marca 1675 r. w sprawie pomalowania ołtarza w zborze.",
+ "osoby": [
+  [
+   "David Spielenberg",
+   "David Spielenberg",
+   "student teologii, adresat powołania na kaznodzieję ewangelickiego",
+   ""
+  ],
+  [
+   "Albrecht Kindler",
+   "Albrecht Kindler",
+   "kupiec, fundator malowania ołtarza",
+   "Gdańsk"
+  ],
+  [
+   "Nathanael Möllerknap",
+   "Nathanael Möllerknap",
+   "kupiec, fundator malowania ołtarza",
+   "Gdańsk"
+  ],
+  [
+   "Marcina Isbernera",
+   "Martin Isberner",
+   "nadzorca prac i poręczyciel",
+   "Chojnice"
+  ],
+  [
+   "Marcina Benwitza",
+   "Martin Benwitz",
+   "nadzorca prac i poręczyciel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1675-03-05"
+ ],
+ "uwagi": "Lewa strona (karta 10) to odwrót listu ze skanu 8. Dwie części pisane w poprzek karty, w przeciwnych kierunkach: adres oraz notatka „Vocatio”, zapewne ręką adresata („mihi tradita”). Pod notatką okrągły ślad pieczęci, bez czytelnego rysunku i legendy. Krótkie słowo czarnym atramentem pod adresem, inną ręką, nieczytelne. „S.S. Theolog.” to zapewne „Sacrosanctae Theologiae”. Na prawej stronie na kartę 11 położono współczesną kartkę archiwum z maszynopisem (w klamrach), która zasłania środek zobowiązania z 1675 r.; widać tylko jego początek, końce wierszy i podpisy. Całe pismo jest odsłonięte na skanie 11 i tam jest przepisane. Imiona Isbernera i Benwitza maszynopis podaje po polsku, formy ujednolicone według oryginału i innych jednostek."
+}

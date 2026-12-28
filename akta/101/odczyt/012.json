@@ -1,0 +1,96 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, wtręty łacińskie",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "Wir Burgermeistere, Rath,",
+    "Gericht und sämptliche Ordnungen der Koniglichen St[...]",
+    "Conitz, fügen nebst freündlichem Gruße, Einem jeden nach Stande[?]",
+    "gebühr zuvor, hiemit kundt und zu wißen jedermänniglich, sonderlich de[...]",
+    "solches zu wißen von nöthen, das vor uns persöhnlich erschienen der E:[?] Albrec[...]",
+    "Kindler und Nathanael Möllerknap beÿderseits bürgere und Kauffleut[...]",
+    "von Dantzigk, und sich erkläret, wie sie gesonnen auß sonderlicher Zuneig[...]",
+    "gegen unserer lieben Gemeine, und unserem Gottes Hause zur sonderbahren",
+    "Ehre Gottes, ein freÿwilliges Honorarium zum gutten andencken zu stifft[...]",
+    "Nemlich daß gantze Altar, (: außgenommen denen dazu gehörigen kupffernen",
+    "taffelen:) in unserem Gottes Hause, durch des Mahlers Zierath, gantz außstaffi[?]",
+    "ren zu laßen, folgender Gestalt daß der Grund des Gantzen Altars, solle mit",
+    "gutter oelfarbe gantz angestrichen werden, hingegen alles erhobene schnitzwerck al[...]",
+    "gewundenen, wein= blum und laubrancken, die Captale ober und die postimen[...]",
+    "unter den seülen, die muscheln an den leisten, sampt allem andern Zierath wa[...]",
+    "irgends erhoben ist mit silber überzogen werden, und die sechs darinnen verha[...]",
+    "außgeschnitzte bilder, als unten Petrus & Paulus oben Moises ac Johannes u[...]",
+    "am allerobersten Johannes und Maria, sampt dem droben stehenden crucifix",
+    "mit Golde (: außgenommen die gesichter welche mit Ordinari farben sollen auß[?]",
+    "gezieret werden:) bekleiden zu laßen, auff ihre eigene unkosten, wozu wir ihnen",
+    "beloben an guttem silbergelde auß unserer kämereÿ Floren hundert und",
+    "funfftzig polnisch mit beÿzuschießen an ihre Herren Directoren, nemlich Herren",
+    "Marten Isberner und Herren Marten Benwitz gegenst erlegung einer",
+    "qvitantz zu bezahlen, damit dieselbe die Direction darüber haben möchten",
+    "selbiges wie oben specificiret verfertigen zu laßen, weil also mehrgedachter",
+    "Albrecht Kindler und Nathanael Möllerknap an unß ersuchet, daß wir [...]",
+    "Vergönnen möchten, daß sie daßjenige korn, worüber sie in deser Campagne",
+    "in Pommeren contrahiret für ~~der Schweden~~ {besorglichem feindtlichen} überfall alhier freÿ empfangen [...]",
+    "abschicken möchten, also haben wir nach reiffer erwegung, in consideratione ihrer",
+    "freÿwilliger darbietung, sie auch hierinnen, willfahren und bewilligen wollen",
+    "und sie also mit dieser Freÿheit, auß sonderbahrer ~~Generositæt~~ {affection} gantz Einhellig",
+    "zu ~~[...]~~ {gratific(iren)[?]} Entschloßen, und die vorige den 7 Februarii geschehene bewillig[...]",
+    "hiemit confirmiren wollen. Bewilligen auch hiemit Krafft diesem",
+    "hieruntergedruckten Stadts Insiegel daß sie all daß korn worüber sie laut",
+    "Contracten den 23 und 24 Januarii in Pommeren contrahiret, so auch ihnen",
+    "bereits gelieffert, alhier Freÿ und ungehindert ohne eintzige Stadts gebühr",
+    "empfangen und abschicken, also nach ihrem belieben darüber disponiren",
+    "mögen. Dieses alles zur urkunde der wahrheit mit unserem gewöhnli",
+    "chen Stadts Insiegel unterdrucket und confirmiret Actum in [...]",
+    "Civitatis Conitz Anno Christi 1600 septuagesimo qvinto die [...] Martii [...]"
+   ]
+  }
+ ],
+ "streszczenie": "W marcu 1675 r. burmistrzowie, rada, ława i ordynki Chojnic poświadczają, że gdańscy kupcy Albrecht Kindler i Nathanael Möllerknap chcą na własny koszt ozdobić ołtarz w kościele ewangelickim. Miasto dopłaca im z kamlarii 150 florenów polskich do rąk nadzorców Isbernera i Benwitza, a w zamian pozwala przyjmować w Chojnicach i wysyłać dalej bez opłat miejskich zboże zakontraktowane na Pomorzu 23 i 24 stycznia, zagrożone napadem wroga (skreślono: Szwedów).",
+ "osoby": [
+  [
+   "Albrec[...]\nKindler",
+   "Albrecht Kindler",
+   "kupiec, fundator malowania ołtarza, kupujący zboże na Pomorzu",
+   "Gdańsk"
+  ],
+  [
+   "Nathanael Möllerknap",
+   "Nathanael Möllerknap",
+   "kupiec, fundator malowania ołtarza, kupujący zboże na Pomorzu",
+   "Gdańsk"
+  ],
+  [
+   "Marten Isberner",
+   "Martin Isberner",
+   "dyrektor (nadzorca) prac przy ołtarzu, odbiorca dopłaty",
+   "Chojnice"
+  ],
+  [
+   "Marten Benwitz",
+   "Martin Benwitz",
+   "dyrektor (nadzorca) prac przy ołtarzu, odbiorca dopłaty",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1675-01-23",
+  "1675-01-24",
+  "1675-02-07",
+  "1675-03"
+ ],
+ "uwagi": "Lewa strona (karta 12) pusta, to odwrót pisma ze skanu 11. Obok numeru karty 13 przekreślony dawny numer 29 ołówkiem. Prawy brzeg zniszczony, końce wielu wierszy urwane lub pod paskami naprawczymi ([...]); na jednym pasku drukowane słowo „Nazwisko”, niezwiązane z pismem. Dzień w marcu pod plamą, nie do odczytania (zobowiązanie kupców na skanie 11 ma datę 5 marca 1675). Rok przy 7 lutego oraz 23 i 24 stycznia nie jest podany, przyjęto 1675 z kontekstu. Miejsce wystawienia po „Actum in” nieczytelne. Pismo wygląda na brudnopis: inna, grubsza ręka poprawiła „der Schweden” na „besorglichem feindtlichen”, „Generositæt” na „affection”, a skreślone słowo przed „Entschloßen” (nieczytelne) na „gratific…” ze znakiem skrótu. Tekst mówi o wyciśniętej pieczęci miejskiej, na zdjęciu jej nie widać. „deser” tak w rękopisie. Notatka kancelarii na odwrocie jest na skanie 13."
+}
