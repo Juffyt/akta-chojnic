@@ -1,0 +1,121 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "30",
+   "tekst": [
+    "Confirmatio Electionis Consularis",
+    "Conicens(is), de A(nn)o 1715.",
+    "Num. 136."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "{1723}",
+    "Magnifice et Generose Domine Judex",
+    "Capitaneatus Człuchoviensis Surrogate,",
+    "Domine perqvam colendissime",
+    "Collegium Nostrum Consulare, in qvo hactenus loca",
+    "nonnulla vacantia fuerunt, annuente Supremi Numinis",
+    "gratia Electione libera supplendum esse sumus arbitrati. Com-",
+    "muni igitur nostrûm suffragio in Consulatum sunt recepti",
+    "Spectabiles et Consultissimi Viri,",
+    "D(omi)nus Simon Andreas Poltzin in PræConsulem et Præsidem,",
+    "D(omi)nus Simon Bucholtz in PræConsulem et Vice-Præsidem,",
+    "D(omi)nus Paulus Schnaase in PræConsulem,",
+    "D(omi)nus Joannes Vergin senior in Camerarium,",
+    "D(omi)nus Joannes Andreas Voigt in Vice-Camerarium,",
+    "D(omi)nus Joannes Wolff in Consulem,",
+    "D(omi)nus Joannes Vergin junior in Consulem,",
+    "D(omi)nus Michaël Kresin in Consulem, et",
+    "D(omi)nus Christianus Fridericus Kohls in Judicem.",
+    "Qvam itaq(ue) supra scriptam Electionem ut Magnificentia Vestra nomine",
+    "et authoritate Celsissimæ Principis Annæ de Sanguszkie Radziwiłłowa",
+    "Capitaneæ et Dominæ nostræ gratiosissimæ, confirmare dignetur, perobser-",
+    "vanter rogamus."
+   ]
+  }
+ ],
+ "streszczenie": "Rada Chojnic prosi w 1723 r. sędziego surogatora starostwa człuchowskiego o zatwierdzenie w imieniu starościny Anny z Sanguszków Radziwiłłowej wyborów uzupełniających radę. Wybrani: Simon Andreas Poltzin burmistrzem i prezydentem, Simon Bucholtz burmistrzem i wiceprezydentem, Paulus Schnaase burmistrzem, Joannes Vergin senior kamlarzem, Joannes Andreas Voigt wicekamlarzem, Joannes Wolff, Joannes Vergin junior i Michaël Kresin rajcami, Christianus Fridericus Kohls sędzią. Na lewej stronie opis zatwierdzenia z 1715 r.",
+ "osoby": [
+  [
+   "Simon Andreas Poltzin",
+   "Simon Andreas Poltzin",
+   "burmistrz i prezydent, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Simon Bucholtz",
+   "Simon Buchholtz",
+   "burmistrz i wiceprezydent, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Paulus Schnaase",
+   "Paulus Schnase",
+   "burmistrz, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Joannes Vergin senior",
+   "Joann Vergin senior",
+   "kamlarz, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Joannes Andreas Voigt",
+   "Joann Andreas Voigt",
+   "wicekamlarz, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Joannes Wolff",
+   "Joann Wolff",
+   "rajca, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Joannes Vergin junior",
+   "Joann Vergin junior",
+   "rajca, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Michaël Kresin",
+   "Michel Kresin",
+   "rajca, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Christianus Fridericus Kohls",
+   "Christian Friderich Kohlß",
+   "sędzia miejski, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Annæ de Sanguszkie Radziwiłłowa",
+   "Anna Radziwiłł",
+   "księżna, starościna, w jej imieniu ma być zatwierdzony wybór",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1715",
+  "1723"
+ ],
+ "uwagi": "Lewa strona to odwrocie pisma ze skanów 17-18 (1715), poplamione. Pismo z karty 31 ma dalszy ciąg na skanie 20: zakończenie, data 19 kwietnia 1723 r. i zatwierdzenie z 20 kwietnia. Rok 1723 u góry to późniejszy dopisek. Przebijająca plama pieczęci zaciemnia początek pisma, tekst jest jednak czytelny."
+}

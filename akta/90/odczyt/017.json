@@ -1,0 +1,118 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "26",
+   "tekst": [
+    "Publicata Electio die 7. Febr. 1712.",
+    "Confirmatio Electionis",
+    "Consularis Conicens(is)",
+    "A(nn)o 1712.",
+    "Num. 134."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": [
+    "{1715}",
+    "Magnifice ac Generose Domine Surrogate",
+    "Judex",
+    "Domine ac Patrone colendissime",
+    "Postquam Deo T. O M. placuit Collegium Consulare",
+    "Naturali morte diminuere, durissimum necessi„",
+    "tatis telum, præprimis anxijs hisce temporibus,",
+    "suadet, ut numerus Consulum iterum de novo",
+    "compleatur. Quocirca in Nomine S. S. Trini„",
+    "tatis ordinariam suscepimus electionem, una„",
+    "nimiterq(ue) denominavimus.",
+    "Sp(ectabi)lem D(omi)num Danielem Hancke, Præsidem",
+    "D(omi)num Sim. Andr. Poltzin, Vice= Præsidem",
+    "Tertius ProConsulis locus ad futuram ele„",
+    "ctionem vacat.",
+    "D(omi)num Simonem Buchholtz, Camerarium.",
+    "D(omi)num Paulum Schnaase Vice= Camerarium.",
+    "D(omi)num Joannem Vergin",
+    "D(omi)num Joannem Mogga",
+    "D(omi)n(um) Dan(ielem). Henr(icum). Messerschmidt",
+    "D(omi)num Joh. Andr. Voigt. | Consules.",
+    "D(omi)num Joannem Vergin jun(iorem). Judicem.",
+    "Quam sic dictam Electionem ut Vestra Magnifi„",
+    "centia nomine Serenissimi Principis de"
+   ]
+  }
+ ],
+ "streszczenie": "Rada Chojnic zawiadamia w 1715 r. sędziego surogatora, że po śmierci członków rady uzupełniła jej skład. Wybrano: Daniela Hancke na prezydenta, Simona Andreasa Poltzina na wiceprezydenta, Simona Buchholtza na kamlarza, Paula Schnaase na wicekamlarza, Joannesa Vergina, Joannesa Moggę, Daniela Henricusa Messerschmidta i Joh. Andr. Voigta na rajców, a Joannesa Vergina młodszego na sędziego; trzecie miejsce burmistrza zostaje wolne do następnych wyborów. Na lewej stronie opis pisma z 1712 r. z datą ogłoszenia wyboru 7 lutego 1712 r.",
+ "osoby": [
+  [
+   "Danielem Hancke",
+   "Daniel Hancke",
+   "burmistrz prezydujący (Præses), wybrany",
+   "Chojnice"
+  ],
+  [
+   "Sim. Andr. Poltzin",
+   "Simon Andreas Poltzin",
+   "wiceprezydent (Vice-Præses), wybrany",
+   "Chojnice"
+  ],
+  [
+   "Simonem Buchholtz",
+   "Simon Buchholtz",
+   "kamlarz, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Paulum Schnaase",
+   "Paulus Schnase",
+   "wicekamlarz, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Joannem Vergin",
+   "Joann Vergin senior",
+   "rajca, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Joannem Mogga",
+   "Joannes Mogga",
+   "rajca, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Dan(ielem). Henr(icum). Messerschmidt",
+   "Daniel Henrich Messerschmid",
+   "rajca, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Joh. Andr. Voigt",
+   "Joann Andreas Voigt",
+   "rajca, wybrany",
+   "Chojnice"
+  ],
+  [
+   "Joannem Vergin jun(iorem)",
+   "Joann Vergin junior",
+   "sędzia miejski, wybrany",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1712-02-07",
+  "1715"
+ ],
+ "uwagi": "Lewa strona to odwrocie pisma ze skanów 15-16 (1712). Pismo z karty 27 urywa się na słowach „Principis de”; dalszy ciąg, podpis rady i zatwierdzenie z datą są na skanie 18. Rok 1715 u góry to późniejszy dopisek, zgodny z datą na skanie 18. Klamra łączy czterech rajców (od Joannesa Vergina do Voigta) ze słowem „Consules”. Joannes Vergin wśród rajców nie ma przydomka; „senior” w formie ujednoliconej wynika z odróżnienia od Vergina „jun.” w tym samym spisie i ze skanu 19. Przebija tekst z odwrocia karty."
+}
