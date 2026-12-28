@@ -1,0 +1,84 @@
+{
+ "skan": 109,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "164",
+   "tekst": [
+    "Der Bothe ist 2 fl(oren) 6 gl. verdunge(n)",
+    "Denen WohlEhrenvesten Nam-",
+    "hafften und Wohlweisen Herren",
+    "Herren Burgermeistern und",
+    "Rath der Königl(ichen) Stadt Conitz,",
+    "Insonders Hochzuehrenden",
+    "Herren, und Nachbarlich Ge-",
+    "liebten Freunden in",
+    "Conitz."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "165",
+   "tekst": [
+    "{1750 Pr Stargard}",
+    "WohlEdle Hoch und Wohlgelahrte, WohlEhrenveste",
+    "Nahmhaffte und Wohlweise Herren,",
+    "Insonders Hochgeehrte Herren und Nachbarlich-",
+    "Geliebte Freunde.",
+    "Daß vorzeiger dieses einen Brief dero Wehrten",
+    "Ortes an E. E. Directorium Königl(icher) Stadt Marienburg",
+    "uns richtig {d(en) 2ten hujus} übergeben, und auch selbigen heute dahin,",
+    "maßen keinen Boten habt hafft werden können, ins",
+    "besondere aber von E. E. Directorio uns Briefe ver",
+    "muhtet haben, zustellen werden, notificiren.",
+    "Da uns aber auch die Innotescentiæ bevorstehender",
+    "Commission zugesandt worden, als senden selbige",
+    "Ew. Wohledl(en) Nahmhafften Weißheiten zu; bittende,",
+    "Uns gleich andern Städten dero Assistence laut",
+    "Union zuleisten, und mit Hand anzulegen,",
+    "damit denen Uns verliehenen Privilegien und",
+    "Rescripten Königl(icher) Majestait kein Eintrag geschehen",
+    "möge.",
+    "{Prozeß Dank u Knuth}"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres listu Starogardu do burmistrzów i rady Chojnic, zapewne z 9 czerwca 1745 r. (list na skanach 107 i 108), ze śladem pieczęci i notą, że posłańca umówiono za 2 floreny 6 groszy. Po prawej początek listu burmistrzów i rady Starogardu do Chojnic z 3 września 1750 r. (podpis i data na skanie 110). Starogard dostał 2 września list Chojnic do dyrektorium w Malborku i tego dnia go tam przekazuje. Przesyła też zawiadomienie o zbliżającej się komisji i prosi, by Chojnice, jak inne miasta, udzieliły mu pomocy zgodnie z unią i broniły jego przywilejów i reskryptów królewskich.",
+ "osoby": [
+  [
+   "Dank",
+   "Christianus Danck",
+   "burmistrz, strona procesu (późniejszy dopisek)",
+   "Starogard Gdański"
+  ],
+  [
+   "Knuth",
+   "Joannes Knuth",
+   "rajca, strona procesu (późniejszy dopisek)",
+   "Starogard Gdański"
+  ],
+  [
+   "Königl(icher) Majestait",
+   "",
+   "król, wydał reskrypty dla miasta, nienazwany",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork",
+  "Starogard Gdański"
+ ],
+ "daty": [
+  "1750-09-02",
+  "1750-09-03"
+ ],
+ "uwagi": "Dalszy ciąg i podpis listu na skanie 110 (k. 166); stamtąd rok i miesiąc do „d. 2ten hujus” (2. bieżącego miesiąca). Słowa „den 2ten hujus” dopisano nad wierszem. Pierwszy i ostatni wiersz k. 165 to późniejsze dopiski ołówkiem, „Prozeß” blade; urzędy Danka i Knutha według skanu 90. Zawiadomienie o komisji (łac. innotescentiæ) to zapewne łacińskie pismo z k. 169 (skany 111 i 115). Adres na k. 164 nie ma daty; przypisanie do listu z 1745 r. wynika z kolejności kart. Zdanie o przekazaniu listu jest w rękopisie niegładkie („dahin, maßen keinen Boten habt hafft werden können”): pisarz tłumaczy, że nie mógł znaleźć posłańca. Przy scalaniu jednostki: formy „Christianus Danck” i „Joannes Knuth” przyjęte według pisma komisarzy na skanach 115-116, które podaje imiona; zapis w tekście bez zmian."
+}

@@ -1,0 +1,82 @@
+{
+ "skan": 107,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "160",
+   "tekst": [
+    "Denen WohlEhrenVesten, Namhafften",
+    "Hoch und Wohlweisen Herren,",
+    "BürgerMeisteren und Rath",
+    "Königl(icher) Stadt Conitz, Hochgeehrtesten",
+    "Herren und Nachbarlich geliebten Freunden",
+    "in",
+    "Conitz."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "161",
+   "tekst": [
+    "{1745 Pr. Stargard}",
+    "WohlEhrenveste, Namhaffte",
+    "und Wohlweise Herren",
+    "Insonders Hochzuehrende",
+    "Herren E. E. Magistrats",
+    "Nachbarlich Geliebten Freunde",
+    "Bey Uberlieferung dieses Briefes, haben",
+    "wir die Ehre E. E. N. W. freundnachbarlich",
+    "zuberichten, welcher Gestalt heute Dato",
+    "die Com(m)ission bey uns ihren Anfang nim(m)t,",
+    "auch bereits aus Marienburg der H(err) Foe-",
+    "derowicz u(nd) H(err) Secretarius, aus Dirschau",
+    "aber der H(err) B(ürger)m(ei)st(e)r Zachert tanquam",
+    "Deputati pro attendentia jurium Com(m)uni-",
+    "um sich eingefund(en). Wan(n) nun auf dem",
+    "jüngsten Gremio beredet word(en), daß",
+    "aus allen Plenipotentirten Städten",
+    "sich Deputirte ad ejusmodi negotium",
+    "pro attendentia einstellen mögen;",
+    "dieses auch von den Erb. von Marien-"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres listu do burmistrzów i rady Chojnic; to zapewne odwrocie listu ze Starogardu z 17 sierpnia 1741 r. (skan 106). Po prawej początek listu burmistrzów i rady Starogardu do Chojnic z 9 czerwca 1745 r. (podpis i data na skanie 108): tego dnia zaczyna się w Starogardzie komisja. Jako deputowani do pilnowania wspólnych praw miast przybyli już Foederowicz i sekretarz z Malborka oraz burmistrz Zachert z Tczewa. Na ostatnim zjeździe ustalono, że deputowanych przyślą wszystkie miasta mające pełnomocnictwo.",
+ "osoby": [
+  [
+   "Foe-\nderowicz",
+   "Foederowicz",
+   "deputowany miasta na komisję w Starogardzie",
+   "Malbork"
+  ],
+  [
+   "H(err) Secretarius",
+   "",
+   "sekretarz miasta, deputowany na komisję w Starogardzie, nienazwany",
+   "Malbork"
+  ],
+  [
+   "Zachert",
+   "Zachert",
+   "burmistrz, deputowany na komisję w Starogardzie",
+   "Tczew"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork",
+  "Tczew",
+  "Starogard Gdański"
+ ],
+ "daty": [
+  "1745-06-09"
+ ],
+ "uwagi": "List urywa się w środku słowa „Marien-/burg”, dalszy ciąg na skanie 108 (k. 162). Datę wzięto ze skanu 108. Adres na k. 160 jest napisany w poprzek karty, bez daty i noty; przypisanie do listu z 1741 r. wynika z kolejności kart (k. 158 i 159 nie widać na tych skanach). U góry po lewej wystaje brzeg k. 156 (zob. skan 105). Pierwszy wiersz k. 161 to późniejszy dopisek ołówkiem. Pierwsza litera nazwiska „Zachert” przypomina też L; maszynopis na skanie 108 również czyta Z, ale mylnie robi z „Bmstr” imię Ernest i przypisuje sekretarza do Tczewa. „Erb.” zapewne „Erbaren” (tytuł rady), „E. E. N. W.” to skrót tytułu adresatów; oba zostawiono bez rozwinięcia."
+}
