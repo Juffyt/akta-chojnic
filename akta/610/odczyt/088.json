@@ -1,0 +1,124 @@
+{
+ "skan": 88,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "87",
+   "tekst": [
+    "[Nro] 33. | Włoki | Dac Powinnÿ f. | gr. | Zÿta | Owsa | Maią Bÿdla: Konie | Woli | Krowi | Wÿsieli: Zÿta | Jęczm(ienia) | Owsa",
+    "Woÿsko. ma do 2. Szołtÿstw 6 włok.",
+    "Do 4 gburstw 8 włok. 1 Okupna. 1 Strze-",
+    "lecka włoka.",
+    "Szołtÿs Pawel Rudnik Morgowe(go) 3 f.",
+    "20 gr. Łącznego 20 gr. Za drogi z inszemi",
+    "Szołtÿsami czÿnic niepowinnÿ daie Kazdj",
+    "po 10 f. | 3 | 14 | 10 | 2 | 6",
+    "Szołtÿs Felix Rindwelski morgowe(go)",
+    "4 f., Caetera iako Rudnik | 3 | 14 | 20 | 2 | 6",
+    "Gburzÿ. Michał Virkus Szarwarkowe(go)",
+    "13 f. Morgowego od 4 morgow 40 gr",
+    "Łącznego 1 f. Kądzielnego ze nieprzędzie",
+    "daie 1 f. | 2 | 16 | 10 | 2 | 4",
+    "2 Walentin Virkus morgowego 4 f. 10 gr",
+    "caetera iako Michał Virkus. | 2 | 19 | 10 | 2 | 4",
+    "3 Jan Dorow Morgowe(go) od 16 morgow.",
+    "5 f. 10 gr. caetera pierwszÿm rowne | 2 | 20 | 10 | 2 | 4",
+    "4. Jan ~~Szołtÿs~~ Szÿpert Szarwarkowe(go) 13 f.",
+    "Łącznego 1 f. Kądzielnego 1 f. | 2 | 15 |  | 2 | 4",
+    "Bartosz Rindwelski Strzelec od wolneÿ",
+    "włoki 3 f. 2 kor(ce). Owsa Łącznego 1 f. | 1 | 4 |  |  | 2",
+    "Kołodzieÿ Simon Virkus za lezące",
+    "drzewo |  | 4",
+    "Łącznego Cała Wies |  | 20",
+    "Karczmarz Szÿnkownego ÿ od roli daie",
+    "międzÿ Karczmárze",
+    "Summa | 15 | 128 |  | 12 | 30",
+    "Lubonia Lemanow mieszka 3.",
+    "na 6 włokach. Daią do Zamku",
+    "iako nizeÿ",
+    "Jakub Kielbassa od | 2 | 6",
+    "Jakub Piechowski od | 2 | 6",
+    "Tkacz z Bednarzem od | 2 | 6",
+    "Tenze z Bednarzem od 3. morgow |  |  | 24",
+    "Summa | 6 | 18 | 24"
+   ]
+  }
+ ],
+ "streszczenie": "Drugi egzemplarz spisu wsi Woysko i Lubonia z 1665 roku, jak skan 39: sołtysi Rudnik i Rindwelski, gburzy z rodziny Virkusów (Firkusów), strzelec i kołodziej oraz trzech lemanów w Luboni.",
+ "osoby": [
+  [
+   "Pawel Rudnik",
+   "Paweł Rudnik",
+   "sołtys",
+   "Woysko"
+  ],
+  [
+   "Felix Rindwelski",
+   "Feliks Rindwelski",
+   "sołtys",
+   "Woysko"
+  ],
+  [
+   "Michał Virkus",
+   "Michał Firkus",
+   "gbur",
+   "Woysko"
+  ],
+  [
+   "Walentin Virkus",
+   "Walenty Firkus",
+   "gbur",
+   "Woysko"
+  ],
+  [
+   "Jan Dorow",
+   "Jan Dorow",
+   "gbur",
+   "Woysko"
+  ],
+  [
+   "Szÿpert",
+   "Jan Szypert",
+   "gbur",
+   "Woysko"
+  ],
+  [
+   "Bartosz Rindwelski",
+   "Bartosz Rindwelski",
+   "strzelec",
+   "Woysko"
+  ],
+  [
+   "Simon Virkus",
+   "Szymon Firkus",
+   "kołodziej",
+   "Woysko"
+  ],
+  [
+   "Jakub Kielbassa",
+   "Jakub Kiełbasa",
+   "leman",
+   "Lubonia"
+  ],
+  [
+   "Jakub Piechowski",
+   "Jakub Piechowski",
+   "leman",
+   "Lubonia"
+  ]
+ ],
+ "miejsca": [
+  ""
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Ten arkusz należy do drugiego egzemplarza tego samego spisu z 1665 roku (pierwszy egzemplarz: skan 39). Wszystkie sumy się zgadzają. Dzisiejsze nazwy wsi do potwierdzenia (może Wojsk i Łubnia)."
+}

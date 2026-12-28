@@ -1,0 +1,52 @@
+{
+ "skan": 100,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "99",
+   "tekst": [
+    "Deputat.",
+    "[komu] | Masła Akteli. | Serow Kop | Połce Słoninÿ | Sadla | Skopi | Marcowki | Swÿnie | Gęsÿ | Kurÿ | Soli Kor(cy) | Lnu Kor(cy).",
+    "Surrogatorowi.",
+    "Oeconomowi",
+    "Podstarosciemu | 4 | 8 |  |  | 12 |  | 4 | 30 | 40 | 3 3/4 | 3",
+    "Pisarzowi Prouentowe(mu) | 3 | 4 |  |  | 6 |  | 2 | 15 | 20 | 2 2/4",
+    "Pisarzowi Obroczne(mu) | 1 | 2 |  |  | 3 |  | 1 | 8 | 15 | 1",
+    "Gospodini ÿ Dziewkom | 2 | 4 |  |  | 4 |  | 2 |  |  | 2",
+    "Mielcarzowi | 1 | 1 |  |  |  | 2 | 1 |  |  | 1",
+    "Piekarzowi | 1 | 1 | 1 | 1 |  | 2 |  |  |  | 2/4",
+    "Ogrodnemu | 1 | 1 | 1 | 1 |  | 2 |  |  |  | 2/4",
+    "Stodolnemu | 1 | 1 | 1 | 1 |  | 2 |  |  |  | 2/4",
+    "Wrotnemu | 2/4 | 1 | 1 | 1 |  | 1 |  |  |  | 2/4",
+    "Grockiemu[?] | 2/4 | 1 | 1 | 1 |  | 1 |  |  |  | 2/4",
+    "Ciesli | 2/4 | 2 |  |  |  | 2 | 1 |  |  | 2/4",
+    "Bartnikowi | 1/3 | 1 | 1 | 1 |  |  |  |  |  | 1/4",
+    "Kałkarzowi | 1/3 | 1 | 1 | 1 |  |  |  |  |  | 2/4",
+    "Na 8 Dwornikow |  |  |  |  |  | 16 | 16 |  |  | 20",
+    "Na 8. Owczarzow. |  |  |  |  |  |  |  |  |  | 28",
+    "Na 11 Rataiow | 11 | 11 | 11 | 11 |  | 11 |  |  |  | 5 2/4",
+    "Na 2 Drabie |  | 2 | 2 | 2 |  | 2 |  |  |  | 1",
+    "Na 80 Akteli Ma-",
+    "sła. Po iedneÿ Macÿ",
+    "Soli. |  |  |  |  |  |  |  |  |  | 5",
+    "Summa | 27 | 41 | 20 | 20 | 25 | 41 | 27 | 53 | 75 | 72 2/4"
+   ]
+  }
+ ],
+ "streszczenie": "Deputat, czyli roczny przydział żywności dla służby zamkowej w 1665 roku: masło, sery, słonina, barany, świnie, gęsi, kury i sól dla podstarościego, pisarzy, gospodyni, mielcarza, piekarza, ogrodnika, cieśli, bartnika, owczarzy i ratajów.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Ten arkusz należy do drugiego egzemplarza tego samego spisu z 1665 roku (pierwszy egzemplarz: skan 51). Suma soli u pisarza to 72 2/4, z wierszy wychodzi o 1 korzec więcej: przy pisarzu prowentowym cyfra 2 jest poprawiona, zapewne z 1. Suma masła zaokrąglona. Lnu nie zsumowano. Pozostałe sumy się zgadzają. „Grockiemu” odczytane niepewnie, zapewne stróż grodzki. „Marcowki” – zapewne owce brakowane w marcu, do potwierdzenia. Przy surogatorze i ekonomie nie wpisano nic."
+}
