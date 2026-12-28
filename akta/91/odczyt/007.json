@@ -1,0 +1,61 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "Allen Vnd Jedermenniglich Wes Hocheit Digni:",
+    "tet Standts oder Condition die sein, Jnsonderheit",
+    "denen hirumb Zu Wissen Von nothen Vnd diesen",
+    "unsern offenen brieff sehen oder horen Vorlesen",
+    "nebenst erpietung unserer schultpflichtigen Dien:",
+    "sten Vnd aller Nachbarlicher Wilfertigkeit thuen",
+    "kundt Vnd offenbar Wyr Burgermeyster Vnd Rath",
+    "manne konniglichen Stedleins Hammerstein auch",
+    "im namen der gantzen gemeine. Demnach Wyr",
+    "Kon(iglicher): M(aieste)t unsers Allergnedigesten hern Mandath",
+    "Vnd befehlich bekomme(n), das Wyr mit hoher Vnd ge:",
+    "burlicher Reuerentz empfangen, Vnd nach Vorle:",
+    "sung desselbigen Jnhalt Vornomme(n), als das Wir",
+    "nebenst andern hern Vnd Stetten dieser Lande",
+    "Preussen auff bemelten Vnd angesettzeten Landtag",
+    "auff den 5 January kegen Graudentz Zu com:",
+    "pariren Vnd erscheynen beruffen worden. Vnd",
+    "wie Woll Wyr Zu hoher Reuerentz Jhrer Ko(niglicher). M(aieste)t:",
+    "Vnd unterdehnigem gehorsamb Zugeschickten Man:",
+    "dats, darselbest hin personlich uns uorfuget Vnd",
+    "eyngestellet hetten. Wan Wyr aber die geringe",
+    "Vnd gar arme gelegenheit unsers Stedleins Vnd",
+    "gantzen gemeinheit :/: Wie sie dan Jedermennig:",
+    "lich bewust :/: behertziget, Vnd es in unserm Vormu:",
+    "gen nicht befunden, das Wyr Zu gemelter auch",
+    "nach [?] Zukunfftigen Tagefarten unsere eygene"
+   ]
+  }
+ ],
+ "streszczenie": "Burmistrz i rajcy królewskiego miasteczka Hammerstein (Czarne) ogłaszają, że otrzymali królewski mandat wzywający ich z innymi panami i miastami Prus na sejmik w Grudziądzu 5 stycznia [1577 r.]. Chętnie stawiliby się osobiście, ale miasteczka z powodu ubóstwa nie stać na wysyłanie własnych posłów na ten i przyszłe zjazdy. Dalszy ciąg (pełnomocnictwo dla Chojnic) na skanie 8.",
+ "osoby": [
+  [
+   "Kon(iglicher): M(aieste)t",
+   "",
+   "król polski, zwołał sejmik",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Czarne",
+  "Grudziądz"
+ ],
+ "daty": [
+  "1577-01-05"
+ ],
+ "uwagi": "Pismo zaczyna się tutaj i kończy na skanie 8 (karta 6), stamtąd wzięto rok. Dzień sejmiku czytam „5” (cyfra jak w dacie 1577 na skanie 8). W ostatnim wierszu „nach” może być też „noch”, co lepiej pasuje do sensu. Lewa strona to karta 4, ta sama co na skanie 6 (tam jej tekst), tu częściowo zasłonięta pustym drukowanym rewersem archiwum. Dawny numer 9 skreślony. Kreskę nad u i podwójne kropki nad y pominięto; rozwinięcia skrótów tytułu królewskiego są umowne."
+}

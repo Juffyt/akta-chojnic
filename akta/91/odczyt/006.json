@@ -1,0 +1,59 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "Chonicz",
+    "Redditae [?] Anno",
+    "1564. feria Quin.",
+    "ta post Inuocauit.",
+    "Poenale m(an)d(a)t(u)m et Citta(ti)o ob",
+    "non repositionem pensionis",
+    "Nuncijs minor(um) Civitatum",
+    "Terraru(m) Prussiae laudatae [?]",
+    "Rescriptum S(acrae) R(egiae) M(aies)tis ad Civitatem Coni=",
+    "censem ratione sumtuum erogandorum in",
+    "com(m)odum Reipub(licae) de A(nn)o 1564.",
+    "Num. 24."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Pełnomocnictwo m. Czarne udzielone miastu Chojnice w sprawie",
+    "zastępowania przez Chojnice interesów Czarnego na sejmiku",
+    "w Grudziądzu.",
+    "Czarne, dnia 1 stycznia 1577 r."
+   ]
+  }
+ ],
+ "streszczenie": "Odwrocie królewskiego pisma z 1564 r. (treść na poprzednich skanach) z notami kancelaryjnymi: oddano je w Chojnicach w czwartek po niedzieli Invocavit 1564 r.; to mandat pod karą i pozew za niewypłacenie pensji posłom mniejszych miast ziem pruskich. Późniejsza nota nazywa je reskryptem królewskim do Chojnic w sprawie wydatków na rzecz Rzeczypospolitej. Po prawej współczesna kartka archiwum streszcza pełnomocnictwo miasta Czarne dla Chojnic na sejmik w Grudziądzu, z 1 stycznia 1577 r.",
+ "osoby": [
+  [
+   "S(acrae) R(egiae) M(aies)tis",
+   "",
+   "król polski, wystawca pisma z 1564 r.",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Czarne",
+  "Grudziądz"
+ ],
+ "daty": [
+  "1564-02-24",
+  "1577-01-01"
+ ],
+ "uwagi": "Lewa strona to odwrocie pisma, które kończy się na skanie 5. Pierwsze 8 wierszy zapisano do góry nogami względem reszty karty, dwiema rękami („Chonicz” drobniejszym pismem); od słowa „Rescriptum” późniejsza nota innej ręki. Data „feria quinta post Invocavit” 1564 r. to 24 lutego (Wielkanoc 2 kwietnia), pasuje do daty pisma (1 lutego) i terminu 6 marca na skanie 5. Nad „Quin” i „Inuocauit” kreski lub łuczki pisarza. Końcówki słów „Redditae” i „laudatae” niepewne. Na prawej stronie leży współczesna, ręcznie pisana kartka archiwum i to jej tekst przepisano; zasłania ona część karty 5 (dawny skreślony numer 9), której pełny tekst jest na skanie 7."
+}

@@ -1,0 +1,56 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "8",
+   "tekst": [
+    "Plenipotentia",
+    "Civitati Conicensi data a Civitate",
+    "Hamersteinensi, negotia sua tractandi",
+    "in Comitijs Grudentinis A(nn)o 1577.",
+    "N(umer)o 32."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Jan Chryzostom Szembek, bp. warmijski, prezes ziem pruskich",
+    "zaprasza w liście magistrat chojnicki na sejmik generalny do",
+    "Malborka w r. 1733 z racji bezkrólewia",
+    "Heilsberg (Lidzbark) dnia 3 marca 1733 r.",
+    "(-) Chryzostom Jan Szembek",
+    "bkp. warmijski, prezes ziem pruskich."
+   ]
+  }
+ ],
+ "streszczenie": "Odwrocie pełnomocnictwa ze skanów 7-8 z notą kancelaryjną: pełnomocnictwo dane Chojnicom przez miasto Hammerstein (Czarne) do prowadzenia jego spraw na sejmiku w Grudziądzu w 1577 r. Po prawej współczesna kartka archiwum streszcza list biskupa warmińskiego Szembeka z Lidzbarka z 3 marca 1733 r., wzywający magistrat Chojnic na sejmik generalny do Malborka w czasie bezkrólewia.",
+ "osoby": [
+  [
+   "Jan Chryzostom Szembek",
+   "Christophorus Joannes Szembek",
+   "biskup warmiński, prezes ziem pruskich",
+   "Lidzbark Warmiński"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Czarne",
+  "Grudziądz",
+  "Malbork",
+  "Lidzbark Warmiński"
+ ],
+ "daty": [
+  "1577",
+  "1733-03-03"
+ ],
+ "uwagi": "Na prawej stronie leży współczesna, ręcznie pisana kartka archiwum i to jej tekst przepisano; zasłania ona część karty 9, której pełny tekst jest na skanie 10. Imię na kartce archiwum („Jan Chryzostom”, „Chryzostom Jan”) jest błędne: podpis na skanie 11 brzmi „Christophorus Joannes Szembek” i stąd forma ujednolicona."
+}
