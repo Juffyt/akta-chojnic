@@ -1,0 +1,46 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "2",
+   "tekst": [
+    "Perillustri ac Magnifico D(omi)no",
+    "Domino Szymanowski Mareschal=",
+    "co Celsissimi P(rinci)pis de Radziwil",
+    "Domino ac Fautori nostro",
+    "colendissimo",
+    "pateant",
+    "Neosedini.",
+    "{A° 1717.[?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Strona adresowa listu rady Chojnic do Szymanowskiego, marszałka dworu księcia Radziwiłła, skierowanego do Szczecinka („Neosedini”).",
+ "osoby": [
+  [
+   "Szymanowski",
+   "Szymanowski",
+   "marszałek dworu księcia Radziwiłła, adresat",
+   ""
+  ],
+  [
+   "P(rinci)pis de Radziwil",
+   "",
+   "książę, w którego służbie jest adresat",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Szczecinek"
+ ],
+ "daty": [],
+ "uwagi": "Strona adresowa listu ze skanu 3 (Chojnice, 26 marca 1707). Na środku pieczęć przykryta papierem, obraz i legenda nieczytelne. Dopisek z rokiem jest bledszy, zapewne inną ręką: wygląda na 1717, choć list ma datę 1707; trzecia cyfra niepewna. „Neosedini” (Neosedinum) to łacińska nazwa Szczecinka (Neustettin). Imienia księcia Radziwiłła nie podano. Karta podarta i podklejona."
+}

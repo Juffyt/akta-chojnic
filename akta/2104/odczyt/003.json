@@ -1,0 +1,86 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "1",
+   "tekst": [
+    "{AR, dz. V}",
+    "Perillustris ac Magnifice D(omi)ne Mareschalce",
+    "Domine ac Fautor gratiosissime",
+    "{Chojnic}",
+    "Pecunias concreditas in Civitatem n(ost)ram",
+    "reperimus in Registris, ab olim Famato Andrea",
+    "Kusch[?], Socero Famati Christiani Zonnebergk",
+    "usq(ue) ad sum(m)am 3000 fl. a Famato Christiano",
+    "Zonnebergk ad sum(m)am 2000 fl., a Fratre",
+    "Erico Zonnebergk ad sum(m)am 1000 fl. esse;",
+    "Qvod inhibitam exsolutionem Capitalis ejusdem",
+    "sum(m)æ et provisionum attinet, ut et arresta-",
+    "tionem mandatis Celsissimi P(rinci)pis D(omi)ni n(ost)ri",
+    "clementissimi parebim(us) inprimis[?] cum contri-",
+    "butionib(us) plane exsugillati nullas sum(m)as",
+    "in Civitatem contractas exsolvere qvea-",
+    "mus. Ad[?] hæc nos favori Perill(ust)ris",
+    "Magnificentiæ V(est)ræ recom(m)endantes testa-",
+    "mur nos esse",
+    "Perill(ust)ris Magnificentiæ",
+    "V(est)ræ D(omi)ni et Fautoris",
+    "N(ost)ri gratiosissimi",
+    "{110-29}",
+    "obstrictissimi",
+    "Consules R(egi)æ C(ivita)tis",
+    "Conecens(is)",
+    "Dabant(ur) Conecij",
+    "d. 26 Martij A(nn)o 1707."
+   ]
+  }
+ ],
+ "streszczenie": "Burmistrzowie i rada Chojnic odpowiadają marszałkowi dworu 26 marca 1707 r., jakie pieniądze pożyczone miastu znaleźli w rejestrach: 3000 fl. od nieżyjącego Andreasa Kuscha[?], 2000 fl. od jego zięcia Christiana Zonnebergka i 1000 fl. od brata Erica Zonnebergka. Zapowiadają posłuszeństwo nakazowi księcia, który zabronił wypłaty kapitału i odsetek i kazał je zająć, tym bardziej że miasto wycieńczone kontrybucjami i tak nie może spłacać długów.",
+ "osoby": [
+  [
+   "Mareschalce",
+   "",
+   "marszałek dworu księcia, adresat",
+   ""
+  ],
+  [
+   "Andrea\nKusch[?]",
+   "",
+   "zmarły wierzyciel miasta (3000 fl.), teść Christiana Zonnebergka",
+   ""
+  ],
+  [
+   "Christiani Zonnebergk",
+   "Christianus Zonnebergk",
+   "wierzyciel miasta (2000 fl.)",
+   ""
+  ],
+  [
+   "Erico Zonnebergk",
+   "Ericus Zonnebergk",
+   "brat Christiana Zonnebergka, wierzyciel miasta (1000 fl.)",
+   ""
+  ],
+  [
+   "Celsissimi P(rinci)pis",
+   "",
+   "książę, zakazał wypłaty kapitału i odsetek",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1707-03-26"
+ ],
+ "uwagi": "List; strona adresowa jest na skanie 4 i tam podano nazwisko adresata (marszałek Szymanowski, dwór księcia Radziwiłła). W nazwisku „Kusch” pierwsza litera niepewna: K albo R. W „Zonnebergk” początkowe Z jest wyraźne w pierwszym wystąpieniu, w dwóch dalszych poprawiane. „Andrea” ściśnięte przy brzegu karty. Wyraz „inprimis” zapisany nietypowym skrótem; „Ad” zlane, możliwe inne odczytanie. Słowo „Registris” poplamione. Podpis zbiorowy, bez nazwisk. „Chojnic”, „110-29” i pieczątka „AR, dz. V” to późniejsze dopiski kancelaryjne i archiwalne; prawy brzeg i dolny róg karty uszkodzone."
+}
