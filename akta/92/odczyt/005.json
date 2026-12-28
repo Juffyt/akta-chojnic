@@ -1,0 +1,73 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "prærogativam prætendentes, ad Jurisdicti[...]",
+    "Civilem agnoscendam et onera tam publi[...]",
+    "qvam privata Civitatis ferenda omnino s[...]",
+    "gant et adigant. In refractarios vero ser[...]",
+    "animadvertant, et extremæ Civitatis Nost[...]",
+    "Mariæburgen(sis) ruinæ inde subsecuturæ [...]",
+    "spiciant. Secus F. F. V. V. non facturæ, [...]",
+    "Gra(ti)a N(ost)ra et Off(ici)orum suorum debito. D[...]",
+    "Varsaviæ, Die XII. Mensis Maji Anno",
+    "D(omi)ni. MDCLXXIX. Regni N(ost)ri A(nn)o. [...]",
+    "Joannes Rex. L. S.",
+    "Christoph Tara[...]",
+    "Vars(avi)æ Can(oni)cus R(e)g(i)æ [...]",
+    "Sec[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "Odpis reskryptu krola Jana III Sobieskiego do magisstratu",
+    "m.Malborka w sprawie uchylania się od służebmości powinnych",
+    "miastu przez obywateli uznających służebności wobec króla.",
+    "Reskrypt uważa tego rodzaju samowolę za bezprawie przy-",
+    "czyniające się do spychania miasta w krańcową ruinę.I dlatego",
+    "[...]ról w reskrypcie zmusza malborczyków do podporządkowania się",
+    "[...]od jurysdykcję miasta i opłacania zarówno publicznych jak i",
+    "[...]rywatnych podatków miastu.",
+    "Warszawa,dnia 12 maja 1670 r.",
+    "Jan król",
+    "uwierzytelnił Krzysztof Tarański",
+    "kanonik warszawski i sekr.JKM"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie reskryptu króla Jana III do magistratu Malborka, wydanego w Warszawie 12 maja 1679 r.: magistrat ma zmusić osoby powołujące się na listy serwitoriatu do uznania sądów miejskich i ponoszenia ciężarów, opornych karać i zapobiec ruinie miasta. Podpisali król i Christoph Tara[ński], kanonik warszawski i sekretarz królewski. Obok współczesne streszczenie po polsku.",
+ "osoby": [
+  [
+   "Joannes Rex",
+   "Joannes III",
+   "król Polski, wystawca reskryptu",
+   ""
+  ],
+  [
+   "Christoph Tara[...]",
+   "Christoph Tarański",
+   "kanonik warszawski, sekretarz królewski",
+   "Warszawa"
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Warszawa"
+ ],
+ "daty": [
+  "1679-05-12"
+ ],
+ "uwagi": "Dokończenie pisma zaczętego na skanie 4. Końce wierszy lewej strony giną w oprawie; „[...]” na końcu wiersza oznacza brakujące litery lub słowa, także rok panowania króla. Rok w rękopisie to wyraźnie MDCLXXIX (1679), a współczesny maszynopis podaje błędnie 1670; Jan III panował dopiero od 1674 r. „L. S.” oznacza miejsce pieczęci, więc to odpis. Nazwisko sekretarza urywa się po „Tara”; pełne brzmienie „Tarański” znane tylko z maszynopisu. Skrót „F. F. V. V.” (zapewne Fidelitates Vestrae) zostawiono bez rozwinięcia. Strona prawa (karta 3) jest pusta, leży na niej współczesna maszynopisowa kartka archiwum ze streszczeniem, przepisana z błędami maszynistki; początki kilku jej wierszy są zasłonięte."
+}

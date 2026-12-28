@@ -1,0 +1,69 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "92."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "Joannes Tertius Dei Gratia Rex Poloniæ",
+    "Magnus Dux Lithuaniæ, Russiæ Prussiæ",
+    "Masoviæ, Samogitiæ, Kiioviæ Volhÿniæ",
+    "Podoliæ, Podlachiæ, Livoniæ Smolensciæ",
+    "Severiæ Czerniechoviæq(ue).",
+    "Sp(ectabi)libus et Honor(atis) PræCons(ulibus), Consulibus, totiq(ue)",
+    "Magistratui Civitatis N(ost)ræ Mariæburgen(si)",
+    "Fidel(ite)r Nobis Dilectis, Gratiam Nostram Regiam.",
+    "Sp(ectabi)les et Honor(ati) Fidel(ite)r Nobis Dilecti. Expo",
+    "situm Nobis est, plurimos in Civitate Nostra",
+    "Mariæburgen(si) reperiri, qvi impetratis ad malam",
+    "informationem L(ite)ris Servitoratuum N(ost)rorum,",
+    "Jurisdi(cti)onem Civilem agnoscere, eid(e)m parere",
+    "Onera Civilia ferre detrectent et supter fu-",
+    "giant. Quod cum agatur contra manifestas",
+    "Legum Dispo(siti)ones et Decreta Nostra Regia,",
+    "qvæ, Civibus victum in Civitatibus N(ost)ris",
+    "qværitantibus, solutionem Contributionum",
+    "imponant, et Jurisdictionem Civilem agno-",
+    "scere præscribant, tum quod Literæ Servito-",
+    "ratuum N(ost)rorum iis duntaxat serviant, qvi",
+    "realiter aulam N(ost)ram continuo sequantur",
+    "injustumq(ue) et non congruum sit, ut unus",
+    "pro alio concive suo, Contribu(ti)onibus prægra-",
+    "vetur. Proinde serio F. F. V. V. non attentis",
+    "hisce Servitoratuum N(ost)rorum L(ite)ris, eosd(e)m hanc",
+    "{[...]mus}",
+    "{[...]7 7br.}"
+   ]
+  }
+ ],
+ "streszczenie": "Początek reskryptu króla Jana III do burmistrzów, rajców i całego magistratu Malborka (12 maja 1679 r., data na skanie 5), w odpisie. Król dowiedział się, że wielu mieszkańców miasta, wyjednawszy sobie listy serwitoriatu (królewskiej służby), nie uznaje sądów miejskich i uchyla się od ciężarów. Stwierdza, że listy te służą tylko tym, którzy rzeczywiście stale przebywają przy dworze.",
+ "osoby": [
+  [
+   "Joannes Tertius",
+   "Joannes III",
+   "król Polski, wystawca reskryptu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Malbork"
+ ],
+ "daty": [
+  "1679-05-12"
+ ],
+ "uwagi": "Skan kończy się w środku zdania; dokończenie z datą i podpisami na skanie 5. Lewa strona to wewnętrzna strona okładki z numerem „92.” ołówkiem. Dwa wiersze w klamrach na końcu to dopisek na lewym marginesie obok dwóch ostatnich wierszy; jego początek zasłania okładka („7br.” to wrzesień, dzień kończy się zapewne cyfrą 7). Skrót „F. F. V. V.” (zapewne Fidelitates Vestrae, tytuł adresatów) zostawiono bez rozwinięcia. Słowo „aulam” poprawiane przez pisarza. Pisownia „supter fu-giant” jak w rękopisie. Datę przyjęto ze skanu 5."
+}

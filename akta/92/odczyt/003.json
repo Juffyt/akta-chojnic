@@ -1,0 +1,47 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "Gdańskie Zakłady Papiernicze Przemysłu Terenowego Gd. - Wrzeszcz, Grunwaldzka 209",
+    "GZP Druk. Malbork Nr zlec. 901 karton 250 g nakład 100.000 cena detal. zł 0.70",
+    "92"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Powiatowe Archiwum Państwowe",
+    "w Chojnicach",
+    "[...]",
+    "Akta m. Chojnic",
+    "Okładka do akt",
+    "Listy z Malborka do burmistrza",
+    "i rady miejskiej w Chojnicach",
+    "1670.12.05 - 12.04.1757",
+    "92"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesna okładka teczki z tytułem jednostki: listy z Malborka do burmistrza i rady miejskiej w Chojnicach, z datami 1670-1757.",
+ "osoby": [],
+ "miejsca": [
+  "Malbork",
+  "Chojnice"
+ ],
+ "daty": [
+  "1670",
+  "1757-04-12"
+ ],
+ "uwagi": "Współczesna drukowana okładka archiwum: tytuł i daty na naklejonej kartce maszynopisu, reszta to druk i pieczątki, numer 92 odbity na obu stronach. Druga pieczątka na prawej stronie zatarta i nieczytelna. Data początkowa 1670.12.05 jest błędna: pierwsze pismo w teczce (skany 4-5) ma datę 12 maja 1679 r., a liczby dnia i miesiąca zapewne przestawiono (12.05). Stopka drukarska częściowo zamazana. Naklejka mówi tylko o listach z Malborka do Chojnic."
+}
