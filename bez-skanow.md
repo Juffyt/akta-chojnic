@@ -2,7 +2,7 @@
 
 Stan z 27 grudnia 2026, według katalogów w internecie. „Bez skanów” znaczy, że katalog ich nie pokazuje;
 archiwum może mieć własną kopię, więc przed zamówieniem warto o nią zapytać (gotowa kopia zwykle nic nie kosztuje).
-Kolejność i opisy źródeł: [na-pozniej.md](na-pozniej.md).
+Kolejność i opisy źródeł: [na-pozniej.md](na-pozniej.md). Krótka lista, co i gdzie zdobyć samemu: [do-zdobycia.md](do-zdobycia.md).
 
 ## Ile tego jest i ile kosztuje skan
 

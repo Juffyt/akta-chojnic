@@ -37,6 +37,7 @@ Plany miasta: 1822 (6/2255, nr 249), 1896 (6/2263/0/2/9), z lat 1920–1939 (6/4
 - Hasło „Chojnice” ma w polskim katalogu ponad 5 tysięcy trafień. Pozycje ze skanami przejrzano, te bez skanów tylko częściowo. Pod nazwą „Konitz” nie sprawdzono osobno
   archiwów w Poznaniu, Szczecinie, Koszalinie, Słupsku i Szczecinku.
 - Kielce, PAN w Warszawie i „Chojnica” w Poznaniu dotyczą innych miejscowości.
+- **AGAD w Warszawie**: inwentarze starostwa człuchowskiego 1530–1771, część ze skanami: [do-zdobycia.md](do-zdobycia.md#warszawa-archiwum-główne-akt-dawnych-agad).
 
 ## Na miejscu: Muzeum Historyczno-Etnograficzne w Chojnicach
 
@@ -426,7 +427,7 @@ Katalog nie pokazuje treści ani skanu. To jedyne trafienie, pisownie „Conitz�
 - E. Kloß, „Das Bürgerbuch der Stadt Konitz von 1550–1850”, 1927: druk księgi z jednostek 32 i 32a, dobry do sprawdzania nazwisk.
 - J. Knopek, „Poczet jezuitów chojnickich”, Chojnice 2006. P. Panske, „Handfesten der Komturei Schlochau”, 1921.
 - M. Grala, „Źródła kartograficzne do historii Chojnic”, Zeszyty Chojnickie 24, 2009.
-- Archiwum Diecezjalne w Pelplinie: wizytacje i metryki, bez katalogu w internecie.
+- Archiwum Diecezjalne w Pelplinie: wizytacje i metryki, bez katalogu w internecie. Co mają: [do-zdobycia.md](do-zdobycia.md#pelplin-archiwum-diecezjalne).
 - Kronika jezuitów, „Historia residentiae Conecensis Societatis Iesu”: łaciński tekst wydał ks. P. Panske w serii Fontes, polski przekład L. Stoltmann (Bielefeld 2006). Skanu nie znaleziono.
 - „Liber Memorialium” chojnickich jezuitów: [Acta Pomerania nr 6](https://www.pomeraniachojnice.edu.pl/wp-content/uploads/rozne/Acta_nr6-tekst.pdf) podaje raz archiwum parafii, raz muzeum w Chojnicach. Trzeba zapytać w obu miejscach.
 - Rękopis Józefa Kujawskiego z Łęga z lat 1893–1896, odpisy korespondencji do „Gazety Gdańskiej”: [fragmenty w internecie](http://historiachojnic.com/xix-wiek/15-z-kart-historii/xix-wiek/43-rekopis-sprzed-lat-cz-2.html), oryginał znaleziono u rodziny.
