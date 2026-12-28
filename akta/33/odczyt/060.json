@@ -1,0 +1,180 @@
+{
+ "skan": 60,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "111",
+   "tekst": [
+    "{Scheplers garten bey des Klosters Kirchhofe.}",
+    "Wissentlich ist eyne(n) ersamen Rothe {d(er) stad Chonitz} das sich dy vorsichtige(n)",
+    "pet(er) moderhacke Thomas Scheppeler kirchstiffnether Sa(nc)ti",
+    "Johannis haben sich entlich entscheiden vmb den",
+    "garte(n) vor der moncher [?] pforthe gelegen an desz Closters",
+    "kirchoue mit dem erkentlichenn nickel Jericken also",
+    "das der itzt genanthe nickel Jericke Im gedackt",
+    "gutter betzalunge Vnnd yn gut gesaget vo(n) alle(n)",
+    "weitere(n) eynsprechens vnnd anfall vo(n) wegen",
+    "desz oben beschrybenen garte(n) Act(um) 1527",
+    "Wissentlich ist eyne(n) Ersamen rothe der Stad Chonitz",
+    "Das vor Im In Sitzendem rothe ist erschynen Stentzel",
+    "wasser treger der labbanicken [?] ~~[...]~~ {noch gelosse witwe hot [?]} hot vorlossunge",
+    "gethan dem ersamen vnd vorsichtigen hans schultze(n)",
+    "vo(n) wegen eynes gårten gelegen bey dem moltamen [?]",
+    "zwuschen Asmus Schumans vnd Michel Sellen",
+    "gerten gelegen alzo das der genanthe Stentzel",
+    "desz garthenn halben {zu} obgemelten hansz schultze weither",
+    "keyn ansproche zu haben Act(um) Im xxiiij [?] Jor",
+    "~~Wissentlich ist eyne(n) erszame(n) sitzende(n) rothe das vor Ihn~~",
+    "~~sey(n) erschynen der vorsichtighe Thomas Jerick [?] vo(n)~~",
+    "~~eynem vnd dy togentsame elizabet vo(n) andren teile~~",
+    "Wissentlich ist eyne(n) ersame(n) rothe d(er) stad Chonitz das d(er)",
+    "vorsichtige Tewes moltzan hot gekawfft ey(n) eyn",
+    "hawsz von ey(n) erszamen rothe vnd kirchen Stiffeter",
+    "gemelther stad/ gelegen zwuschenn Michel sellen",
+    "vnd schmollum [?] geleg(en) welches er zu voller ge",
+    "nuge betzalt hot Vnd ~~[...]~~ hot Ihm eyn ersam",
+    "roth vorlossunghe gethan Im Jore 1528",
+    "{Moltzans haus}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "112",
+   "tekst": [
+    "Wissentlich ist eyne(n) ersamen sitzenden rothe koniglicher",
+    "Stadt konitz Das vor Ihn {d(er) vorsichtige} Matz schmidt schepmeister",
+    "vnd dy tuchtig(en)",
+    "Benedict Schepler Jacob pribe",
+    "Demenach Jacob pribe weder her benedict",
+    "Schepleren vndt eine(n) Ersamen Rodt schympliche",
+    "dreue [?] wort gehat welche gena(n)tem benedict",
+    "Schepler vndt ein Ersamen Rodt nicht zu dulden",
+    "vnd zu leiden sein Dorumb ein Rodt In Ihn",
+    "Stroff zu Nemen vorursacht Derhalben ehr baldt",
+    "eine(n) erbarn Rodt hat mussen drei m(a)rgk abelegenn",
+    "vndt eine(n) erbarn {rodt} mussen globen scholche schimpliche",
+    "Sache kegen eine(n) Erbarn {rodt} mit worten noch mit wercke(n)",
+    "{nymer}",
+    "{meher} vorzuneme(n) Whu ehr och dowidder tedt mit worten",
+    "vndt wercken schal dy sach hals bruchig schon erkant sein",
+    "~~werden~~ vndt wil sich bynnen landes an recht",
+    "genissen lossen ~~Merten~~ doner [?] sein were burge wurd(en)",
+    "Merten bruder pavl pribe"
+   ]
+  }
+ ],
+ "streszczenie": "Peter Moderhacke i Thomas Schepeler, zarządcy kościoła św. Jana, kończą spór z Nickelem Jericke o ogród przy cmentarzu klasztornym (1527). Stentzel Wassertreger zrzeka się na rzecz Hansa Scholtze ogrodu, a Tewes Moltzan kupuje od rady i zarządców kościoła dom (1528). Na prawej stronie Jacob Pribe za obelżywe słowa wobec Benedicta Schepelera i rady płaci 3 grzywny i przyrzeka poprawę pod groźbą kary gardłowej; ręczy za niego brat.",
+ "osoby": [
+  [
+   "pet(er) moderhacke",
+   "Peter Moderhacke",
+   "zarządca kościoła św. Jana",
+   "Chojnice"
+  ],
+  [
+   "Thomas Scheppeler",
+   "Thomas Schepeler",
+   "zarządca kościoła św. Jana",
+   "Chojnice"
+  ],
+  [
+   "nickel Jericke",
+   "Nickel Jericke",
+   "strona ugody o ogród",
+   "Chojnice"
+  ],
+  [
+   "Stentzel",
+   "Stentzel Wassertreger",
+   "zrzeka się ogrodu",
+   "Chojnice"
+  ],
+  [
+   "labbanicken [?]",
+   "",
+   "wdowa wymieniona przy Stentzelu",
+   "Chojnice"
+  ],
+  [
+   "hans schultze(n)",
+   "Hans Scholtze",
+   "nabywca ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Asmus Schumans",
+   "Asmus Schuman",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Michel Sellen",
+   "Michel Selle",
+   "sąsiad ogrodu i domu",
+   "Chojnice"
+  ],
+  [
+   "Thomas Jerick [?]",
+   "",
+   "strona urwanego, skreślonego wpisu",
+   "Chojnice"
+  ],
+  [
+   "elizabet",
+   "",
+   "strona urwanego, skreślonego wpisu",
+   "Chojnice"
+  ],
+  [
+   "Tewes moltzan",
+   "Tewes Moltzan",
+   "kupujący dom",
+   "Chojnice"
+  ],
+  [
+   "schmollum [?]",
+   "",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Matz schmidt",
+   "Matz Schmidt",
+   "schepmeister (starszy ławy)",
+   "Chojnice"
+  ],
+  [
+   "Benedict Schepler",
+   "Benedict Schepeler",
+   "obrażony przez Jacoba Pribe",
+   "Chojnice"
+  ],
+  [
+   "Jacob pribe",
+   "Jacob Pribe",
+   "ukarany za obrazę rady",
+   "Chojnice"
+  ],
+  [
+   "pavl pribe",
+   "Pawel Pribe",
+   "brat, poręczyciel",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1527",
+  "1528"
+ ],
+ "uwagi": "Numery stron atramentem 111 i 112 (przekreślone), nowsze ołówkiem 112 i 113. Pierwszy wpis objęto z boku klamrą, przy pierwszym wpisie i przy wpisie Moltzana na marginesie stoi krzyżyk; nagłówki dopisała późniejsza ręka. Trzeci wpis strony 111 urywa się po trzech wierszach i jest skreślony. Rok przy Stentzelu zapisano rzymskimi cyframi bez kropek; po „xx” stoi kilka jednakowych kresek; możliwe „xxiiij”, „xxvij” albo „xxviij” (sąsiednie wpisy są z 1527 i 1528 roku), więc nie ma go w datach. Wpis o Jacobie Pribe pisała inna ręka i nie ma on daty; ostatnie dwa wiersze o poręce są niejasne. Niepewne: „labbanicken”, „moltamen”, „schmollum”, „Jerick”, „moncher”, „dreue”, „doner”. „Wasser treger” (nosiwoda) może być zawodem."
+}

@@ -1,0 +1,145 @@
+{
+ "skan": 57,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "105",
+   "tekst": [
+    "Wissenthlich ist eyne(n) Erszame(n) Sitczendem",
+    "vnd zcw komfftige(n) Rathe der stadt Conitz",
+    "Dasz vor sy ist gekome(n) vnd erscheine(n)",
+    "der wolbekante Greger Diderich vnd hot",
+    "bekant dasz her hot vorkaufft eyne(n) stete",
+    "bei Drawes meltstete(n) ~~vor xij m(a)r(k) preuscher~~",
+    "~~ge(n)ger vnd geber mu(n)tzcer dem zeugwinde(n) [?]~~",
+    "dem geschwore(n) manne Tomas Schepeler {vn(d)} ym ge",
+    "dancket gutter bezcalu(n)ge vnd mit hande mitt",
+    "mu(n)de im vorlossunge getha(n)",
+    "Vnd dor nebe(n) gesta(n)dem vnd bekant der",
+    "Erszame Pauel Judas dasz {er} Tomas Schepeler",
+    "hot vorkaufft eyne(n) garte(n) bei vorge(n) gescribe",
+    "ne(n) meltzhausse vnd ym gedancket gutter",
+    "bezcalu(n)ge vnd im vorlosse(n) mit hande mit",
+    "mu(n)de {getha(n)} Dat(um) Anno 26 2 f(er)i(a) p(os)t Letare"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "106",
+   "tekst": [
+    "{Hans ReiffSleger}",
+    "Wissentlich ist eyne(n) Erszamene(n) sitczende(n) vnd zcw=",
+    "kunftige(n) rathe der stadt Conitz das peter fritsche",
+    "hot vorkaufft eyne(n) garte(n) vff de(n) schonefeldische(n) e(n)de",
+    "hans gesken [?] de(n) raffsleger vor viij geri(n)ge m(a)r(k)",
+    "Vnd ist zcw voller nuge wolbezcalt/ zal der selbige",
+    "peter fritsche mit zeiner hausffrawe(n) zcw ire(n)",
+    "lebe(n) vff de(n) garte(n) wone(n)/ dor zcw sal her habe(n)",
+    "eyne(n) rucke(n) landes kol dar vff zcw setczen Act(um)",
+    "A(nn)o 1526 pentecoste(n)",
+    "{Hans Scholtze}",
+    "Wissentlich ist eyne(n) Erszame(n) sitczende(n) vnd zcwkunfftige(n)",
+    "rathe der stadt Conitz das dy vorsichtige(n) here(n) Hans",
+    "Schultcze vnd Tomas Balaw des hilige(n) gestes steff=",
+    "neter habe(n) vorkaufft eyne(n) garte(n) zcwische(n) Jorge(n) Otte(n)",
+    "vnd Hans Capsche(n) gelege(n) vor xij marck geri(n)ge",
+    "Dem erszame(n) Jorge(n) witte(n)/ vnd zcw voller nuge bezcalt",
+    "mit hande mit mu(n)de gedankt/ vff gebe(n) frei/ vnd",
+    "vorlossunge gethan Welche(n) garte(n) sy hette(n) angename(n)",
+    "vor xij marck vo(n) der andreas Janicksche(n) act(um)",
+    "A(nn)o 26 f(eri)a 6 p(os)t 8 pentecost(es)"
+   ]
+  }
+ ],
+ "streszczenie": "Cztery wpisy z 1526 roku. Greger Diderich sprzedaje Thomasowi Schepelerowi plac obok słodowni Drewesa, a Pawel Judas temu samemu nabywcy ogród przy tej słodowni. Peter Fritsche sprzedaje powroźnikowi (reiffsleger) Hansowi ogród na końcu Schönfeldzkim za 8 lekkich grzywien, zachowując dla siebie i żony dożywotnie mieszkanie oraz zagon pod kapustę. Zarządcy Świętego Ducha Hans Scholtze i Thomas Balaw sprzedają Jorge Wittemu za 12 lekkich grzywien ogród przejęty wcześniej od wdowy lub żony Andreasa Janicke.",
+ "osoby": [
+  [
+   "Greger Diderich",
+   "Greger Diderich",
+   "sprzedający plac",
+   "Chojnice"
+  ],
+  [
+   "Drawes",
+   "",
+   "właściciel sąsiedniej słodowni",
+   "Chojnice"
+  ],
+  [
+   "Tomas Schepeler",
+   "Thomas Schepeler",
+   "kupujący plac i ogród",
+   "Chojnice"
+  ],
+  [
+   "Pauel Judas",
+   "Pawel Judas",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "peter fritsche",
+   "Peter Fritsche",
+   "sprzedający ogród z dożywociem",
+   "Chojnice"
+  ],
+  [
+   "hans gesken [?]",
+   "",
+   "powroźnik, kupujący ogród",
+   "Chojnice"
+  ],
+  [
+   "Tomas Balaw",
+   "Thomas Balaw",
+   "zarządca Świętego Ducha",
+   "Chojnice"
+  ],
+  [
+   "Hans Scholtze",
+   "Hans Scholtze",
+   "zarządca Świętego Ducha",
+   "Chojnice"
+  ],
+  [
+   "Jorge(n) Otte(n)",
+   "Jorge Otte",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Hans Capsche(n)",
+   "",
+   "sąsiadka ogrodu, nazwana od męża Hansa",
+   "Chojnice"
+  ],
+  [
+   "Jorge(n) witte(n)",
+   "Jorge Witte",
+   "kupujący ogród",
+   "Chojnice"
+  ],
+  [
+   "andreas Janicksche(n)",
+   "",
+   "poprzednia właścicielka ogrodu, nazwana od męża Andreasa",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1526",
+  "1526-03-12",
+  "1526-06-01"
+ ],
+ "uwagi": "Numery stron atramentem 105 i 106 (przekreślone), nowsze ołówkiem 106 i 107. „26 2 feria post Letare”: poniedziałek po niedzieli Laetare (11 marca 1526), czyli 12 marca. „feria 6 post 8 pentecostes”: piątek po oktawie Zesłania Ducha Świętego (20 maja 1526), czyli 1 czerwca. Wpis Petera Fritsche ma datę Zielonych Świąt bez dnia, więc podano rok. Nagłówki dopisała późniejsza ręka; przy wpisie o Świętym Duchu na marginesie stoi krzyżyk. W pierwszym wpisie kwotę 12 grzywien skreślono, ostatnie słowo skreślenia jest niepewne. Niepewne nazwiska: „gesken” (możliwe „gefken”) i „Capsche(n)” (litera C jest tu wyraźna, ale na skanie 59 stoi „Hansz tapsche”, zapewne ta sama kobieta). Hans Scholtze w treści wpisu jest zapisany „Hans / Schultcze”."
+}

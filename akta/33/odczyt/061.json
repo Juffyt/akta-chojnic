@@ -1,0 +1,183 @@
+{
+ "skan": 61,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "113",
+   "tekst": [
+    "{Musolfs haus}",
+    "Wissentlich ist eyne(n) Ersamen sitzende(n) kegenwertig(en)",
+    "vnd zukunfftig(en) rodte d(er) stad Chonitz das d(er)",
+    "vorsichtige Simon Jericke vor Ihm {In} Sitzendem",
+    "rothe In volmacht desz ersamen Jacob bowitz [?]",
+    "ist erschynen vnd hot doselbst dem ersamen",
+    "pawel mötsolff [?] gedanckt voller betzalunghe vnd",
+    "vorlossunghe gethan vo(n) wege(n) desz hawszes ge",
+    "legen zwuschen Jorg(en) luder vnd ~~pawel~~ {hans} ludicke",
+    "{mit hand}",
+    "{vnd mit}",
+    "{mundt}",
+    "vnd hot Ihm gedachter Simon Jericke ~~desz selbig(en)~~",
+    "gut gesagt desz selbig(en) keynen anfall weither",
+    "wy sich das begebn mochte zu leyden Act(um)",
+    "Im Jore 1528 Sontagk noch decollac(i)o(nis)",
+    "Johannis bap(tis)te",
+    "{Bewthener Anno 1529}",
+    "Wissentlich ist eynem Ersamen sytzendem kegenwertig(en) vnd zukunffti",
+    "g(en) rothe der Stadt Chonitz das eyn Erbar radt sich mit",
+    "dem bewthener falcke genomet vortrag(en) hot der heyden",
+    "halben vnd ym gegeb(en) j fyrd(ung) vnd iiij m(a)r(k) dorume",
+    "er keyne ansproch von weg(en) der beuthe haben szoll",
+    "vnd ouch nicht kan den er ist allenthalb(en) noch seynem",
+    "beger vornuget vnd hot ouch szelbst orlob genomen vnd",
+    "freuntlich von vns gescheyd(en) Act(um) vts(upra) Im freitage",
+    "ante mi(sericordi)as [?] d(omi)ni [...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "114",
+   "tekst": [
+    "Wissentlich ist eynem Ersamen szytzendem kegenwertig(en) vnd zukunfftig(en)",
+    "Rothe der ko(nigliche)n Stadt Chonitz das die Ersamen menner Hans Jane",
+    "ke vnd pauel Janicke vnd Jerke [?] vnd ere susteren szeynt erschyne(n)",
+    "vor dem Ersamen sytzendem rothe mit dem vorsichtigen Jorgen",
+    "danckwert doselbest die obengeschriben menner Janicken vorlossunghe",
+    "gethan haben dem vorsichtig(en) danckwert von wegen eynem hausz",
+    "des ym vorkaufft gelegen bey Thews hutter [?] vnd Hans",
+    "schulten vnd ym gedanckt haben gutter vnd voller bezcalunghe",
+    "yn allen zukommenden czeiten tyffer ader mehr von ym ader",
+    "den szeynen szoll gefordert ader gemant werden Act(um) Im Jore",
+    "vnsers herre(n) thausent vunffhundert vnd xxix Jor",
+    "den Sontagk mi(sericordi)a [?] d(omi)ni",
+    "{Jorgen keppe / matias gysze}",
+    "Wyssentlich ist eynem Ersamen sitczendem kegenwertig(en) vnd zukunfftigen",
+    "Rothe der ko(nigliche)n Stadt Chonitz das der Ersame Jorgen köppe ist erschenen",
+    "vor dem Ersame(n) sytzendeme rothe mit dem vorsichtigen Mathias",
+    "grisse doselbest der benompte Jorgen köppe vorlossunghe gethan hat",
+    "dem Ersamen Mathia grisse von wegen eynem hausze des ym",
+    "vorkaufft gelegen bey Matzke schmidt vnd Thewes Tholen [?] yn",
+    "der Schlochawschen gassen vnd ym gedanckett gutter vnd voller",
+    "bezalunghe yn allen zukomenden czeiten tyffer ader mehr von ym",
+    "ader den szeynen szoll gefoddert ader gemanet werden Act(um) Im",
+    "Jore vnszers herren Thauszent vunffhundert vnd xxix Jor",
+    "den Sontagk Cantate etc"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy przekazania domów i jedna ugoda. Simon Jericke jako pełnomocnik Jacoba B. przekazuje dom Pawelowi Musolfowi (1528); bracia Janicke z siostrami sprzedają dom Jorgenowi Danckwertowi, a Jorgen Köppe swój dom przy ulicy Człuchowskiej Mathiasowi Grisse (1529). Rada rozlicza się z bartnikiem (bewthener) zwanym Falcke, płacąc mu za bór i barcie 4 grzywny i 1 wiardunek.",
+ "osoby": [
+  [
+   "Simon Jericke",
+   "Simon Jericke",
+   "pełnomocnik sprzedającego dom",
+   "Chojnice"
+  ],
+  [
+   "Jacob bowitz [?]",
+   "",
+   "sprzedający dom",
+   "Chojnice"
+  ],
+  [
+   "pawel mötsolff [?]",
+   "",
+   "kupujący dom, w nagłówku Musolf",
+   "Chojnice"
+  ],
+  [
+   "Jorg(en) luder",
+   "Jorgen Luder",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "ludicke",
+   "Hans Ludicke",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "falcke",
+   "Falcke",
+   "bartnik",
+   "Chojnice"
+  ],
+  [
+   "pauel Janicke",
+   "Pawel Janicke",
+   "sprzedający dom",
+   "Chojnice"
+  ],
+  [
+   "Hans Jane",
+   "Hans Janicke",
+   "sprzedający dom",
+   "Chojnice"
+  ],
+  [
+   "Jerke [?]",
+   "",
+   "współsprzedający dom",
+   "Chojnice"
+  ],
+  [
+   "danckwert",
+   "Jorgen Danckwert",
+   "kupujący dom",
+   "Chojnice"
+  ],
+  [
+   "Thews hutter [?]",
+   "",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "schulten",
+   "Hans Scholtze",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Jorgen köppe",
+   "Jorgen Köppe",
+   "sprzedający dom",
+   "Chojnice"
+  ],
+  [
+   "Mathia grisse",
+   "Mathias Grisse",
+   "kupujący dom",
+   "Chojnice"
+  ],
+  [
+   "Matzke schmidt",
+   "Matzke Schmidt",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Thewes Tholen [?]",
+   "",
+   "sąsiad domu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1528-08-30",
+  "1529",
+  "1529-04-25"
+ ],
+ "uwagi": "Numery stron atramentem 113 i 114 (przekreślone), nowsze ołówkiem 114 i 115. Ścięcie św. Jana (29 sierpnia) w 1528 roku było w sobotę, więc „Sontagk noch” to 30 sierpnia. Niedziela Cantate 1529 to 25 kwietnia. Dwie inne daty z 1529 roku zapisano silnym skrótem; jeżeli to Misericordias Domini (11 kwietnia), wpis o bartniku jest z piątku 9 kwietnia, a wpis Danckwerta z 11 kwietnia, ale odczyt skrótu jest niepewny, dlatego w datach jest sam rok. Nagłówki dopisała późniejsza ręka, słowa „mit hand vnd mit mundt” stoją na lewym marginesie ze znakiem odsyłacza. Nabywca domu od Köppego w nagłówku nazywa się „gysze”, w tekście dwa razy „grisse”. Niepewne: „bowitz”, „mötsolff” (nagłówek ma „Musolfs”), „Jerke”, „hutter”, „Tholen”. „Bewthener” to bartnik, „beuthe” barć, a „heyden” zapewne bór (Heide), w którym stały barcie."
+}
