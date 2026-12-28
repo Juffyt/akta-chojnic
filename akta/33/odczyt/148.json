@@ -1,0 +1,130 @@
+{
+ "skan": 148,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "290",
+   "tekst": [
+    "[...]",
+    "[...]n soll xxxiiij mergk als vffn zukomend[...]",
+    "[...]t Johan(n)is xj mergk dornach vffen Gr[...]ssen",
+    "[...]stag xj mergk vndt widderumb vffn Johan[...]",
+    "xlvj Jor xij mergk ~~vndt dornach vff~~",
+    "~~[...]n dornstag Im xlvij Jar xj [?] mergk~~ Ge[...]",
+    "[...]ulich vndt vngeferlich Act(um) anno et die v[...]",
+    "1545 dt ~~[...]~~ {20 [?]} mergk   dt anno 1546 xiiij [?]",
+    "Burge vor ~~ridiken [?]~~ Janiken",
+    "belangent Marx Iszberners haus act(um) Im [...]",
+    "[...]ge Ludike Hans radeke Michel Ninast",
+    "Merten Schumacher haben gelobt",
+    "vor ~~Andres [?]~~ Marx Janike was ehr",
+    "vormeint widder eine(n) Ersame(n) rodt vndt",
+    "gemene Stadt Chonicz zu thun dergleichen",
+    "widder Marx Iszbernern das soll",
+    "ehr bynnen Landes mit geordenthen rech[...]",
+    "thun bey[...]",
+    "Burge vor Hans habenichst   Lud[...]",
+    "[...]ther vicc [?] Bartholomeus Alexius",
+    "[...]ans Kruger [...] schock [?] vo(n) wegen",
+    "des vrbhutten [?]",
+    "{[...]mo lemk[...]}",
+    "Burge vor Nich marreng [?]",
+    "[...]mo(n) lemken ein haus vorkofft vff der Newstadt",
+    "[...]st [...] Schel[...] haus [...]en szo zuuor der",
+    "[...]ken erczehin [?] gewest vor xv mergk [...]",
+    "[...] aufweisung geb[...] iij [?] mergk vndt [...]",
+    "{[...] alle Jor}",
+    "[...]ichaelis Im xlix Jo[...] soll iij [?] mergken [...]",
+    "[...]cher beczalung d[...] mergk act(um) vff [?]",
+    "[...]s xlviij^t(en) Jor [...] 49 dt iij [?] m[...]",
+    "Anno [...]"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec księgi, karta mocno uszkodzona. Wpis o długu 34 grzywien płatnym w ratach, z wpłatami z 1545 i 1546 r. Czterej poręczyciele ręczą, że Marx Janike będzie dochodził swoich roszczeń wobec rady, miasta i Marxa Isbarnera w kraju, zwykłą drogą prawną. Dalej poręczyciele Hansa Hafenichta oraz sprzedaż domu na Nowym Mieście za 15 grzywien [...]mo(n) Lemkemu (1548).",
+ "osoby": [
+  [
+   "Marx Iszberners",
+   "Marx Isbarner",
+   "właściciel domu, strona sporu",
+   "Chojnice"
+  ],
+  [
+   "[...]ge Ludike",
+   "Jorge Ludicke",
+   "poręczyciel",
+   "Chojnice"
+  ],
+  [
+   "Hans radeke",
+   "Hans Radicke",
+   "poręczyciel",
+   "Chojnice"
+  ],
+  [
+   "Michel Ninast",
+   "Michel Nynast",
+   "poręczyciel",
+   "Chojnice"
+  ],
+  [
+   "Merten Schumacher",
+   "Merten Schumacher",
+   "poręczyciel",
+   "Chojnice"
+  ],
+  [
+   "Marx Janike",
+   "Marx Janicke",
+   "ma roszczenia wobec rady i Marxa Isbarnera",
+   "Chojnice"
+  ],
+  [
+   "Hans habenichst",
+   "Hans Hafenicht",
+   "osoba, za którą ręczono",
+   "Chojnice"
+  ],
+  [
+   "Bartholomeus Alexius",
+   "Bartolomeus Alexius",
+   "poręczyciel",
+   "Chojnice"
+  ],
+  [
+   "[...]ans Kruger",
+   "Hans Kruger",
+   "poręczyciel",
+   "Chojnice"
+  ],
+  [
+   "Nich marreng [?]",
+   "",
+   "osoba, za którą ręczono",
+   "Chojnice"
+  ],
+  [
+   "[...]mo(n) lemken",
+   "",
+   "kupujący dom na Nowym Mieście",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1545",
+  "1546",
+  "1548",
+  "1549"
+ ],
+ "uwagi": "Karta 290 (ołówkiem), podarta, z ubytkami na brzegach i u dołu. Po prawej czysta tylna część okładziny, bez tekstu. U góry ok. 4-5 wierszy całkiem starte, oddane jednym [...]. Przekreślone w całości są wpisy: o 34 grzywnach, o poręce za Janikego i o domu na Nowym Mieście. Raty zapisane w umowie: 11 + 11 + 12 = 34 grzywny. Wpłata z 1545 r.: pierwotna liczba zamazana, nad nią dwa razy „20”, w tym raz przekreślone; 20 + 14 = 34, co potwierdza odczyt. „Burge vor Nich marreng” napisano na starszym, startym nagłówku. Imię Lemkego urwane, zapewne Simon. Imię Jorge przy Ludike uzupełnione tylko w formie ujednoliconej, na podstawie innych skanów. Słowa po „Kruger” nie odczytano, może to być kwota; „schock”: możliwe też „schuld”."
+}

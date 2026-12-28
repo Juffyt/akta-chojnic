@@ -1,0 +1,169 @@
+{
+ "skan": 147,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "288",
+   "tekst": [
+    "{Hans forwergk} [...]",
+    "Hans forwergk hat eine(m) Ersame(n) rodt",
+    "abgekofft das haus Nest Gengerchen [?]",
+    "am eck In der engen gasse belegenn",
+    "vor funfftzigk mergk vndt Im 42 [?]",
+    "geben sol v mergk {vff} Martinj vndt alle",
+    "Jar geben sol 5 mergk bes Zur entliche(n)",
+    "beczalung der funfftzigk mergk Act(um)",
+    "Grossen dornstag Im xliij [?] Jor",
+    "dt Anno 1543 v m(e)rg",
+    "dt Anno 1544 v mergk",
+    "dt Anno 1545 v mergk",
+    "dt A(nn)o 1546 v mergk",
+    "dt A(nn)o 1547 v mergk",
+    "Dedit Anno 1548. 5. mr.",
+    "Dedit Anno. 1549. 5. mr.",
+    "Anno (etc) 1554 [...] dedit 15. mr domit das Haws",
+    "gentzlich betzalett ist worden",
+    "{kentmergeske [?]}",
+    "{Hans weima(n)}",
+    "It(em) Hans weyma(n) ist eine(m) Ersame(n) rodt vo(n) seyne(m)",
+    "haus schuldig xxx mergk alle Jar Jerlich",
+    "vff Johan(n)is mit v mergken zubeczalen",
+    "It(em) Anno 1546 vff Johan(n)is geben v mergk",
+    "It(em) Anno 1547 vff Johan(n)is geben v mergk",
+    "It(em) A(nn)o 1548 vff Johan(n)is gebe(n) v mergk",
+    "Hans weima(n) hat zugesaget auff den Oelmarckt [?] 7½ mr",
+    "vnd auff Johannis die hinterstellige Su(m)ma abzuleg(en)",
+    "Actu(m) Anno (etc) 52 in die Andreae",
+    "Anno 1.5.59. den dinstag nach Catharinae d(edi)t 5 mr soll auff",
+    "den oelichmarckt [?] auch 5 mr geben vnd auff Johan(nis) den rest",
+    "[...] A(nn)o (etc) [...] d(edi)t 5 mr [...]",
+    "[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "289",
+   "tekst": [
+    "{Peter S[...]wantzy [?]}",
+    "peter Swantzy [?] hat eine(m) Ersamen ro[...]",
+    "Sein [?] haus dy alde fleisch bank genant",
+    "peter Klatten vndt Mathes schonfeldt im [...]",
+    "gelegenn vor ij^c mergk vndt acht mergk [...]",
+    "baldt Zur aufweisung gebe(n) xxx mergk vn[...]",
+    "Jerlich vff weinachten gebe(n) sol x mergk",
+    "Zur entlicher beczalung der ij^c vndt viij me[...]",
+    "Eod(em) anno x mergk act(um) weinach Im [...]",
+    "dt vff weinachten Im xlv^t(en) x mergk",
+    "dt vff weinachten Im xlvj^t(en) x mergk",
+    "[...]nno 1547 dt x mergk   A(nn)o 1548 dt [...]",
+    "~~Anno 1548 dt x mergk~~",
+    "{A(nn)o (etc) 49 [...]}",
+    "{dt 10 mr A[...]}",
+    "{Anno (etc) 51 [?] [...]}",
+    "{[...]nno 1552 [...] d(edi)t 10 mr Idem d(edi)t Anno}",
+    "{[...]553 [...] 10 mr Anno 1554 [...] dedit Lorentz hoppe}",
+    "{Valten der Satler}",
+    "[...]in Erbar rodt hat dem Satler eine(n) garten",
+    "[...]elegen bey den Neuen gartenn Nest polter[...]",
+    "[...]dt des binders [?] vor ix mergk act I[...]",
+    "dt eod(em) anno ij mergk   dt v ~~gr [?]~~ zins",
+    "[...]nno 1545 ij mergk   Solutu(m) est",
+    "{Lorentz hoppe.}",
+    "Anno 1555 [...] d(edi)t hoppe. 10 mr",
+    "Anno 1558. d(edi)t 1. post Trinitatis einn[...]",
+    "das letzte gelt von Lorentz hoppen.",
+    "{Poltere Jacob}",
+    "poltere Jacobe ein Garten vorkofft Nest der S[...]",
+    "garten belegenn vor ix mergk act Im xliiij Jor",
+    "eod(em) anno entphang(en) ij mergk   v gr [?] zins",
+    "eod(em) anno 1545 entphang[...] [...]j mergk",
+    "Anno 1546 en[...] ij mr",
+    "Anno 1547 e[...] ij mergk",
+    "Anno 1549 [...] j mergk"
+   ]
+  }
+ ],
+ "streszczenie": "Księga długów wobec miasta za kupione nieruchomości, z notatkami o ratach. Hans Forwergk kupił od rady dom na rogu wąskiej uliczki za 50 grzywien, spłacony do 1554 r. Hans Weiman jest winien radzie 30 grzywien z domu, płatne po 5 grzywien na św. Jana. Peter Swantzy [?] kupił dom zwany starą ławą mięsną, przy Peterze Klatte i Mathisie Schonfelcie, za 208 grzywien; późniejsze raty (1554-1558) wpłacał Lorentz Hoppe. Siodlarz Valten i Poltere Jacob kupili ogrody po 9 grzywien.",
+ "osoby": [
+  [
+   "Hans forwergk",
+   "Hans Forwergk",
+   "kupujący dom od rady",
+   "Chojnice"
+  ],
+  [
+   "Gengerchen [?]",
+   "",
+   "sąsiad domu na rogu wąskiej uliczki",
+   "Chojnice"
+  ],
+  [
+   "Hans weima(n)",
+   "Hans Weiman",
+   "dłużnik rady, właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "peter Swantzy [?]",
+   "",
+   "kupujący dom zwany starą ławą mięsną",
+   "Chojnice"
+  ],
+  [
+   "peter Klatten",
+   "Peter Klatte",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Mathes schonfeldt",
+   "Mathis Schonfelt",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Lorentz hoppe",
+   "Lorentz Hoppe",
+   "wpłaca dalsze raty za dom",
+   "Chojnice"
+  ],
+  [
+   "Valten der Satler",
+   "",
+   "siodlarz, kupujący ogród",
+   "Chojnice"
+  ],
+  [
+   "Poltere Jacob",
+   "Jacob Poltere",
+   "kupujący ogród",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1543",
+  "1544",
+  "1545",
+  "1546",
+  "1547",
+  "1548",
+  "1549",
+  "1552-11-30",
+  "1553",
+  "1554",
+  "1555",
+  "1558-06-12",
+  "1559-11-28"
+ ],
+ "uwagi": "Karty 288 i 289 ołówkiem; na prawej u góry także stara liczba atramentem, ok. „139” albo „131”. Prawa karta jest podarta, brakuje brzegów i kawałka u dołu. Wpisy Forwergka, Weimana, Valtena i Poltere Jacoba są w całości przekreślone. Za nagłówkiem Forwergka krótkie nieczytelne słowo; „kentmergeske” to podkreślona notka na marginesie, odczyt niepewny. Po kilku datach stoi znak podobny do „h”, nierozwiązany, oddany jako [...]. Wielki Czwartek „xliij”: kleks, możliwe też xliiij; za 1543 przemawiają raty Forwergka: 7 razy 5 (1543-1549) i 15 grzywien daje 50. Rok „42” w tym wpisie niepewny. Kwoty: v = 5, ix = 9, x = 10, xxx = 30, ij^c vndt viij = 208 grzywien. Swantzy: możliwe też Smantzy; na skanie 140 przy tym samym domu Peter Swantes [?]. Drobne dopiski z lat 49-54 są wciśnięte wokół nagłówka Valtena, ale należą do domu Swantzy. „51”: możliwe też 57. „binders”: możliwe też „bruders”. „Oelmarckt”, „oelichmarckt”: zapewne nazwa targu jako terminu płatności. Dzień św. Andrzeja 1552 = 30 listopada; wtorek po św. Katarzynie 1559 = 28 listopada. „1. post Trinitatis” 1558 odczytano jako pierwszą niedzielę po Trójcy, 12 czerwca. Dwa ostatnie wiersze lewej strony prawie całkiem starte."
+}
