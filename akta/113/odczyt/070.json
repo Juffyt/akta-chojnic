@@ -1,0 +1,78 @@
+{
+ "skan": 70,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, wtręt łaciński",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "92",
+   "tekst": [
+    "Edlen hierdurch ersuchen, Sich von dero, bey",
+    "mir geführten Klage nichts gegen den Serge[...]",
+    "Mielcken herauszulaßen, damit er sich nich[...]",
+    "absentire und ich ihn wieder zum Regimen[...]",
+    "ziehen kann, da ich ihm dann vor Sein Un[...]",
+    "ternehmen, das gehörige wiederfahren zu l[...]",
+    "ßen wißen werde. Ich verharre übrigen[...]",
+    "allstets",
+    "Ewr. HochEdelgebohren, Hoch- und WohlEdle[...]",
+    "Bereitwilliger Freu[...]",
+    "Moritz f[?] Anh[...]",
+    "Stargard",
+    "den 28n: Octobr.",
+    "1755."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "93",
+   "tekst": [
+    "{Brieff des Durchl. Fürsten von Anhalt-Dessau Moritz}",
+    "{wegen des Sergeant Mielcke.}",
+    "{1755.}",
+    "{9}",
+    "{Reddit. d. 6. Novbr. a. 1755.}"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie listu Moritza von Anhalt-Dessau do władz Chojnic, Stargard, 28 października 1755 r. Książę prosi, by nie zdradzano sierżantowi Mielckemu nic o skardze, żeby nie uciekł i dał się ściągnąć z powrotem do pułku, gdzie spotka go należna kara. Obok koperta z dopiskiem kancelarii i datą doręczenia 6 listopada 1755 r.",
+ "osoby": [
+  [
+   "Mielcken",
+   "Mielcke",
+   "sierżant pruski, oskarżony o wybryki w Chojnicach",
+   ""
+  ],
+  [
+   "Moritz f[?] Anh[...]",
+   "Moritz von Anhalt-Dessau",
+   "książę, dowódca pułku, autor listu",
+   "Stargard"
+  ],
+  [
+   "Fürsten von Anhalt-Dessau Moritz",
+   "Moritz von Anhalt-Dessau",
+   "książę, autor listu (w dopisku kancelarii)",
+   ""
+  ],
+  [
+   "Sergeant Mielcke",
+   "Mielcke",
+   "sierżant pruski (w dopisku kancelarii)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Stargard"
+ ],
+ "daty": [
+  "1755-10-28",
+  "1755-11-06"
+ ],
+ "uwagi": "Ciąg dalszy listu ze skanu 69 (= 62). Końce wierszy lewej strony giną w grzbiecie ([...]), m.in. „Serge[ant]”, „nich[t]”, „Regimen[t]”, „Un[-]ternehmen”, „l[a]ßen”; ucięty jest też podpis. Litera po „Moritz” niepewna, może skrót od „Fürst”; nazwisko potwierdza dopisek na kopercie. List prosi o zachowanie skargi w tajemnicy przed sierżantem („nichts gegen den Serge[ant] Mielcken herauszulaßen”), więc streszczenie na kartce archiwum (skany 61 i 68), mówiące o prośbie o ujawnienie wykroczeń, nie zgadza się z rękopisem. Prawa strona: czysta karta, na niej odwrót złożonej koperty z numerem 93, zapisany ukośnie; notatka o doręczeniu („Reddit.”) do góry nogami względem dopisku kancelarii. Koperta ma dwie ciemne pieczęcie lakowe, większą i mniejszą, obrazu i legendy nie widać. Duża 9 ołówkiem to dawny numer. U góry lewej strony przebija 9 z drugiej strony karty. Stronę z adresem koperty widać na skanie 71."
+}
