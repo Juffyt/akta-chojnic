@@ -1,0 +1,117 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski, niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "Nos Janusius Ostromieczkj Vexillifer Culmen(sis), Christophorus Ko",
+    "narskj Judex Ter(rest)ris Sluchowien(sis), Barthollomeus Thurzinskj Burgrabius",
+    "Naklensis. Procopius Samostrzelskj Com(m)issarij a Sacr(a) Regia M(aies)t(a)te. ad",
+    "infrascripta p(er)agenda deputati. Vobis famatis. Proconsuli cu(m) consulib(us)",
+    "aduocato et Scabinis Deniq(ue) toti communnitati Scultetiæ in Ciuitate Choinic=[?]",
+    "zensi[?] occupatoribus seu quocunq(ue) iure poss(ess)oribus nec non et alijs ius [...]",
+    "interesse ad eand(em) Scultitiam se habere p(ræ)tendentib(us) quorum nomina hic pro ex=",
+    "pressis habere Volumus, Innotescimus oblatu(m) esse nobis decretu(m)[?] Sacræ",
+    "Regiæ M(aies)t(a)tis. int(er) Vos. et nobil(em) Albertum Jezowskj stipatorem Sacr(æ) Regiæ",
+    "M(aies)t(a)tis Vni[?] Scultitiæ in Ciuitate Choinicza, consisten(tis) lat(um)[?] tu(m) deniq(ue)",
+    "l(itte)ras com(m)ission(is) nobis iniunctu(m) ac demandatu(m) ess(e) vt nacto oportuno",
+    "tempore ad ciuitate(m) p(ræ)fata(m) Choiniczen(sem). descenderemus, ibid(em)q(ue) dilligenter",
+    "inquiramus[?]. Vtru(m) Scultecia in Ciuitate illa fuerit, et vtrum ciues, aliqua",
+    "bona ad Scultitiam p(er)tinen(tia) possideant nec ne, Quocirca Vigore Regio",
+    "et n(ost)ra authoritate Com(m)issoriali[?], qua ad p(ræse)ns fungimur. Mandam(us) Vt in",
+    "loco quo per partem Actorea(m) constituti fuerimus in Ciuitate Choinicza",
+    "feria tercia post festu(m) S(anc)ti Petri Ap(osto)li in[?] Vincul(is) proxi(ma) Anno D(omi)ni 1603 [...] ad instan(tiam)",
+    "Nobil(is) Alberti Jezowskj stipatoris Sacr(æ) Regiæ M(aies)t(a)tis compareatis",
+    "ibid(em)q(ue) iura et priuillegia V(est)ra si quæ sunt p(ro)ducetis. Summamq(ue) ex eisd(em)",
+    "priuillegijs Vel ex taxa p(ro)uenien(tem) leuabetis ac de ead(em) leuata quietabitis,",
+    "Certificando Vos quod siue in dicto ter(mi)no comparueritis siue non Nos Nihilo=",
+    "minus ad ea quæ nobis ex debito officij n(ost)ri competunt p(ro)cedemus, contumacia",
+    "v(est)ra in p(ræ)miss(is) minime obstan(te). Datt(um) in Ædibus nostris feria secunda",
+    "an(te) Festum Sancti Joannis Baptistæ proxima Anno D(omi)ni Millesi(mo) sexcentesimo T(er)tio",
+    "Janusz Ostromÿ",
+    "eczkÿ Vexilifer Culmen",
+    "Prokop Samostrzel",
+    "lskÿ, ręka własna mpp",
+    "Bartholomæus Thu",
+    "rzinskj. Bur: terr(estris)[?]:",
+    "Nakl(ensis). mpp",
+    "{Das Konitzer Schulzengut 1603}"
+   ]
+  }
+ ],
+ "streszczenie": "Pozew komisarzy królewskich do burmistrza, rajców, wójta, ławników i całej gminy Chojnic oraz posiadaczy tamtejszego sołectwa, wydany w poniedziałek przed św. Janem Chrzcicielem (23 czerwca) 1603 r. Komisarze mają zbadać, czy w mieście było sołectwo i czy mieszczanie trzymają należące do niego dobra. Na wniosek szlachetnego Alberta Jezowskiego (Jezewskiego) wzywają ich do Chojnic na wtorek po św. Piotrze w okowach 1603 r., z prawami i przywilejami, i zapowiadają, że niestawiennictwo nie wstrzyma postępowania.",
+ "osoby": [
+  [
+   "Janusius Ostromieczkj",
+   "Janusius Ostromieczki",
+   "chorąży chełmiński, komisarz królewski",
+   ""
+  ],
+  [
+   "Janusz Ostromÿ\neczkÿ",
+   "Janusius Ostromieczki",
+   "chorąży chełmiński, komisarz królewski",
+   ""
+  ],
+  [
+   "Christophorus Ko\nnarskj",
+   "Christophorus Conarski",
+   "sędzia ziemski, komisarz królewski",
+   "Człuchów"
+  ],
+  [
+   "Barthollomeus Thurzinskj",
+   "Bartholomeus Thurzynski",
+   "burgrabia, komisarz królewski",
+   "Nakło nad Notecią"
+  ],
+  [
+   "Bartholomæus Thu\nrzinskj",
+   "Bartholomeus Thurzynski",
+   "burgrabia, komisarz królewski",
+   "Nakło nad Notecią"
+  ],
+  [
+   "Procopius Samostrzelskj",
+   "Procopius Samostrzelski",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "Prokop Samostrzel\nlskÿ",
+   "Procopius Samostrzelski",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "Albertum Jezowskj",
+   "Albertus Jezewski",
+   "szlachcic, przyboczny (stipator) króla, powód w sprawie o wójtostwo w Chojnicach",
+   ""
+  ],
+  [
+   "Alberti Jezowskj",
+   "Albertus Jezewski",
+   "szlachcic, przyboczny (stipator) króla, powód w sprawie o wójtostwo w Chojnicach",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Nakło nad Notecią"
+ ],
+ "daty": [
+  "1603-06-23",
+  "1603"
+ ],
+ "uwagi": "Pismo jest całe na jednej stronie. Na lewej stronie karta 14 z notą przepisaną na skanie 18, częściowo zasłonięta odwróconą pustą kartką. Poniedziałek przed św. Janem Chrzcicielem (24 czerwca 1603, wtorek) to 23 czerwca. Termin stawienia się: słowa „Ap(osto)li in Vincul(is)” zapisane skrótami i zatarte; jeśli to św. Piotr w okowach (1 sierpnia), termin wypadał 5 sierpnia 1603. Plama zakrywa koniec szóstego wiersza. Słowo przed „Sacræ” w ósmym wierszu niejasne, „decretu(m)” odczytane głównie z sensu. Nazwisko powoda pisane tu „Jezowskj”, to ta sama osoba co Jezewski z 1600 r. Podpisy są łamane na dwa wiersze, u Samostrzelskiego litera „l” wydaje się powtórzona. Konarski wymieniony na początku, ale bez podpisu; śladów pieczęci jest cztery, podpisy trzy. „Das Konitzer Schulzengut 1603” to późniejszy dopisek ołówkiem."
+}
