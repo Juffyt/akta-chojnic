@@ -1,0 +1,191 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20",
+   "tekst": [
+    "Anno 1677",
+    "Hr Predieger a 3 fl. | 6 |",
+    "Fr Daniel Siebertsche ~~Prister~~ Wittwe | 1 | 15",
+    "Fr Ursula Priester Wittwe | 1 |",
+    "Die Alte Kupferschmiedsche | | 18",
+    "Fr Wollfgansche | 1 | 15",
+    "Hans Apitzsche | | 18",
+    "Hans Langsche | | 18",
+    "Badersche | | 18",
+    "Hans Kafsche | | 18",
+    "Orban Hellflingsche | | 18",
+    "Die Alte Jansche | | 18",
+    "Peter Landmeßersche | | 18",
+    "Den Hospital ihrer Zweÿ a 12 g | | 24",
+    "Die Alte Garde von d(er) Vorstadt | | 9",
+    "Die Alte Meurersche Anna | | 9"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "A(nn)o 1678.",
+    "Hrn Predigern ä 3 f. | f 6. | g.",
+    "Fraw. Daniel Siebertsche Priester wittwe. | f 1 | 15.",
+    "Fr. Ursula Priester wittwe | f 1. |",
+    "Die alte Kupferschmiedsche | | 18.",
+    "Fraw Wolffgangsche | f 1 | 15.",
+    "Hanß Apitzsche | | 18",
+    "Hanß Langsche | | 18.",
+    "Badersche | | 18.",
+    "Hanß Kafische | | 18.",
+    "Urban Helfflingsche | | 18.",
+    "Die alte Jansche | | 18.",
+    "Peter Landtmersche [?] | | 18.",
+    "Dem Hospital ihrer Zwei à 9 g | | 18.",
+    "Die alte Garde von d(er) Vohrstatt | | 9.",
+    "Die alte Maurersche Anna | | 9"
+   ]
+  }
+ ],
+ "streszczenie": "Listy podziału odsetek z legatu Burcharda Bucholtza za 1677 i 1678 r. Obdarowani są w obu latach ci sami: kaznodzieje, wdowy po duchownych (Siebertowa i Ursula), dwie osoby ze szpitala oraz ubogie wdowy, w tym stara Garde z przedmieścia i stara mularka Anna.",
+ "osoby": [
+  [
+   "Daniel Siebertsche",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym Danielu Siebercie",
+   ""
+  ],
+  [
+   "Ursula Priester Wittwe",
+   "",
+   "wdowa po duchownym, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ursula Priester wittwe",
+   "",
+   "wdowa po duchownym, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kupferschmiedsche",
+   "",
+   "obdarowana z legatu, żona lub wdowa kotlarza (albo nazwisko Kupferschmidt)",
+   ""
+  ],
+  [
+   "Wollfgansche",
+   "Wolffgang",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wolffgangsche",
+   "Wolffgang",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Apitzsche",
+   "Apitz",
+   "żona lub wdowa Hansa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hanß Apitzsche",
+   "Apitz",
+   "żona lub wdowa Hansa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Langsche",
+   "Lang",
+   "żona lub wdowa Hansa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hanß Langsche",
+   "Lang",
+   "żona lub wdowa Hansa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Badersche",
+   "",
+   "obdarowana z legatu, żona lub wdowa łaziebnika (balwierza); określenie od zawodu",
+   ""
+  ],
+  [
+   "Hans Kafsche",
+   "Kaff",
+   "żona lub wdowa Hansa Kaffa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hanß Kafische",
+   "Kaff",
+   "żona lub wdowa Hansa Kaffa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Orban Hellflingsche",
+   "Helffling",
+   "żona lub wdowa Orbana (Urbana), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Urban Helfflingsche",
+   "Helffling",
+   "żona lub wdowa Urbana, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jansche",
+   "",
+   "stara uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Peter Landmeßersche",
+   "",
+   "żona lub wdowa Petera, mierniczego; obdarowana z legatu",
+   ""
+  ],
+  [
+   "Peter Landtmersche",
+   "",
+   "żona lub wdowa Petera, mierniczego; obdarowana z legatu",
+   ""
+  ],
+  [
+   "Garde",
+   "",
+   "stara uboga z przedmieścia, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Meurersche Anna",
+   "",
+   "stara uboga, żona lub wdowa murarza (albo nazwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maurersche Anna",
+   "",
+   "stara uboga, żona lub wdowa murarza (albo nazwisko), obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1677",
+  "1678"
+ ],
+ "uwagi": "Znak florena oddano jako „fl”, znak grosza jako „g”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot pominięto. Na karcie 21 znak florena ma kształt „f”. Sum nie podano: karta 20 daje 16 fl 6 g (o 6 g więcej niż 16 fl, tyle zostało z roku 1676, zob. skan 13), karta 21 dokładnie 16 fl. Na karcie 20 kreska przechodzi przez „Prister” przy Siebertowej. „Landtmersche” na karcie 21 zapisano bez „-es-”, na pozostałych listach jest Landmesersche. Słowo „Vorstadt” na karcie 20 pisano na zamazanym. „Vorstadt” to przedmieście Chojnic. Przy scalaniu jednostki: forma „Ursula” usunięta (osoba znana tylko z imienia)."
+}

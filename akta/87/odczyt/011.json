@@ -1,0 +1,196 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "14",
+   "tekst": [
+    "A(nn)o 1671 am tage Burchardi die",
+    "gewöhnliche 16 fl interes nach folgenden",
+    "außgetheilet worden. | fl | g",
+    "Herren Predigern à 3 fl | 6 |",
+    "Frauw Sÿebertschen | 1 | 15",
+    "Hospitel armen x | 1 | 18",
+    "Hans Kafsche x | - | 12",
+    "Die alte Wegnersche | 1 |",
+    "Hans Begerow x | | 12",
+    "Die alte Hans Semerowsche x | 1 | -",
+    "Paul Berendtsche x | | 12",
+    "Greger Labentzsch x | - | 15",
+    "Andreas Wolleschlägersche x | - | 12",
+    "Die Alte x Jlausche | 1 |",
+    "Mathis Teche x | - | 15",
+    "dem Alten Bader x | 1 | -",
+    "unterschiedl(iche) Armen | | 9",
+    "Die 16 fl dies jahr außgethe[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "A(nn)o 1672 auf Burchardi",
+    "die gewönlichen interreßen 16 fl",
+    "unter folgende arme außgetheilet",
+    "Herrn Predieger a 3 fl | 6 |",
+    "Frau Daniel Siebertsche | 1 | 15",
+    "Hospital Armen | 1 | 18",
+    "Fr Apitzsche | \" | 15",
+    "Bartel Aschberner | 1 |",
+    "Hans Kafsche | | 12",
+    "Hans Beierow | | 12",
+    "Die Alte Hans Semerausche | 1 |",
+    "Paul Berendsche | | 12",
+    "Greger Labentzsche | | 15",
+    "Andreas Wollenschlägers | | 12",
+    "Matthias Teche | | 15",
+    "Der Alten Baderschen | 1 |",
+    "Ettliche Armen ausgetheilt | | 24",
+    "Dies jahr abermahl die 16 fl",
+    "ausgetheilt."
+   ]
+  }
+ ],
+ "streszczenie": "Listy podziału 16 florenów rocznych odsetek z legatu Burcharda Bucholtza w dzień św. Burcharda 1671 i 1672 r. Po 3 floreny dostają dwaj kaznodzieje, resztę wdowa po Danielu Siebercie, ubodzy ze szpitala i imiennie wymienieni ubodzy.",
+ "osoby": [
+  [
+   "Sÿebertschen",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym Danielu Siebercie",
+   ""
+  ],
+  [
+   "Daniel Siebertsche",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym Danielu Siebercie",
+   ""
+  ],
+  [
+   "Hans Kafsche",
+   "Kaff",
+   "żona lub wdowa Hansa Kaffa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wegnersche",
+   "Wegner",
+   "stara uboga, żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Begerow",
+   "Hans Begerow",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Hans Beierow",
+   "Hans Begerow",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Hans Semerowsche",
+   "Semrau",
+   "stara uboga, żona lub wdowa Hansa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Semerausche",
+   "Semrau",
+   "stara uboga, żona lub wdowa Hansa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Paul Berendtsche",
+   "Behrendt",
+   "żona lub wdowa Paula, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Paul Berendsche",
+   "Behrendt",
+   "żona lub wdowa Paula, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Greger Labentzsch",
+   "Labentz",
+   "żona lub wdowa Gregera, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Greger Labentzsche",
+   "Labentz",
+   "żona lub wdowa Gregera, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Andreas Wolleschlägersche",
+   "Wollschleger",
+   "żona lub wdowa Andreasa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Andreas Wollenschlägers",
+   "Wollschleger",
+   "zapewne żona lub wdowa Andreasa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jlausche",
+   "Jlow",
+   "stara uboga, żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mathis Teche",
+   "Matthias Teche",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Matthias Teche",
+   "Matthias Teche",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Bader",
+   "",
+   "obdarowany z legatu, stary łaziebnik (balwierz); określenie od zawodu",
+   ""
+  ],
+  [
+   "Baderschen",
+   "",
+   "obdarowana z legatu, żona lub wdowa łaziebnika (balwierza); określenie od zawodu",
+   ""
+  ],
+  [
+   "Apitzsche",
+   "Apitz",
+   "żona lub wdowa (Hansa, według późniejszych list), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bartel Aschberner",
+   "Bartel Aschberner",
+   "obdarowany z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1671",
+  "1672"
+ ],
+ "uwagi": "Znak florena oddano jako „fl”, znak grosza jako „g”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot pominięto. Dzień św. Burcharda (Burchardi) przypada w połowie października; dnia nie podano, więc w datach jest sam rok. Krzyżyki („x”) przy nazwiskach na karcie 14 to dopiski, przy szpitalu krzyżyk jest zamazany. Końcówka nazwiska „Wolleschlägersche” wyblakła, koniec ostatniego wiersza karty 14 („außgethe...”) zatarty. Kwota przy Techem na karcie 15 (15) leży tuż nad kleksem. Przez początek słowa „Ettliche” na karcie 15 idzie kreska, raczej ozdobnik niż skreślenie. Obie listy sumują się dokładnie do 16 fl. „Hans Begerow” i „Hans Beierow” to ta sama osoba."
+}

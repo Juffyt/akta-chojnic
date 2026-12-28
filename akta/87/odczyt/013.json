@@ -1,0 +1,171 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "18",
+   "tekst": [
+    "A(nn)o 1675 die Gewöhnliche Burchard",
+    "Interessen ausgetheilet alß folget",
+    "Herren Prediger | 6 fl |",
+    "Fr D. Sibertsche | 1 | 15 g",
+    "Hospital Armen | 1 | 18 g",
+    "+ Barthol Aschberner | 1 |",
+    "+ Matth. Teche | | 18 g",
+    "Die Badersche | 1 | -",
+    "Fr Apitzsche | - | 18 g",
+    "Hanß Kafsche | | 12 g",
+    "Fr Ursula Kupferschmidsch tochter | 1 | -",
+    "Einem lahmen Knecht so d(a)ß bein abgenom(m)en | - | 15 g",
+    "+ Die Alte Peter schultsche | | 18 g",
+    "+ Die alte Anna | | 6 g"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "19",
+   "tekst": [
+    "Anno 1676",
+    "Herren Predieger | 6 |",
+    "Frau Daniel Siebertsche ~~Priester Wittwe~~ | 1 | 15",
+    "Frau Ursula Priester Wittwe | 1 |",
+    "Die Kupferschmiedsche | | 18",
+    "Fr Apitzsche | | 18",
+    "Fr Wollfgangsche | 1 | 15",
+    "Hans Langsche | | 18",
+    "Badersche | | 24",
+    "Hans Kafsche | | 18",
+    "Orban Hellfflingsche | | 18",
+    "Die Alte Janiksche | | 18",
+    "Peter Landmesersche | | 18",
+    "Des Hospital Armen 2 Persohn a. 12 g. | | 24",
+    "ist dies jahr vblieb(en) 6 g.",
+    " | 15. | 24"
+   ]
+  }
+ ],
+ "streszczenie": "Listy podziału odsetek z legatu Burcharda Bucholtza za 1675 i 1676 r. Pieniądze dostają kaznodzieje, wdowa po Danielu Siebercie, Ursula (córka kotlarza, wdowa po duchownym), szpital i imiennie wymienieni ubodzy, w tym parobek, któremu odjęto nogę. W 1676 r. wydano 15 florenów 24 grosze, 6 groszy zostało.",
+ "osoby": [
+  [
+   "Burchard",
+   "Burchardt Bucholtz",
+   "fundator legatu; w nagłówku odsetki nazwane od jego imienia",
+   ""
+  ],
+  [
+   "D. Sibertsche",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym Danielu Siebercie",
+   ""
+  ],
+  [
+   "Daniel Siebertsche",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym Danielu Siebercie",
+   ""
+  ],
+  [
+   "Barthol Aschberner",
+   "Bartel Aschberner",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Matth. Teche",
+   "Matthias Teche",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Badersche",
+   "",
+   "obdarowana z legatu, żona lub wdowa łaziebnika (balwierza); określenie od zawodu",
+   ""
+  ],
+  [
+   "Apitzsche",
+   "Apitz",
+   "żona lub wdowa Hansa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hanß Kafsche",
+   "Kaff",
+   "żona lub wdowa Hansa Kaffa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Kafsche",
+   "Kaff",
+   "żona lub wdowa Hansa Kaffa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ursula Kupferschmidsch tochter",
+   "",
+   "córka kotlarza (lub Kupferschmidta), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ursula Priester Wittwe",
+   "",
+   "wdowa po duchownym, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Peter schultsche",
+   "Schultz",
+   "stara uboga, żona lub wdowa Petera, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kupferschmiedsche",
+   "",
+   "obdarowana z legatu, żona lub wdowa kotlarza (albo nazwisko Kupferschmidt)",
+   ""
+  ],
+  [
+   "Wollfgangsche",
+   "Wolffgang",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Langsche",
+   "Lang",
+   "żona lub wdowa Hansa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Orban Hellfflingsche",
+   "Helffling",
+   "żona lub wdowa Orbana (Urbana), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Janiksche",
+   "",
+   "stara uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Peter Landmesersche",
+   "",
+   "żona lub wdowa Petera, mierniczego; obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1675",
+  "1676"
+ ],
+ "uwagi": "Znak florena oddano jako „fl”, znak grosza jako „g”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot pominięto. Fundatora nazywa się w nagłówku tylko imieniem (Burchard); może tu też chodzić o termin wypłaty, dzień św. Burcharda. Karta 18: krzyżyki („+”) na lewym marginesie; pionowe kreski między kolumnami pominięto; sumy nie podano, z kwot wychodzi 15 fl. W roku 1676 cyfra 7 jest poprawiana. Na karcie 19 dopisek „Priester Wittwe” przy Siebertowej przekreślono. Kwoty karty 19 stoją nieco niżej niż nazwiska, przypisano je po kolei; suma 15 fl 24 g zgadza się dokładnie. Przy scalaniu jednostki: fundator „Burchard Bucholtz” → „Burchardt Bucholtz” (jak w tytule rejestru na skanie 4); forma „Ursula” usunięta (osoba znana tylko z imienia)."
+}

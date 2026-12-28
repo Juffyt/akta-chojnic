@@ -1,0 +1,211 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "22",
+   "tekst": [
+    "A(nn)o 1679",
+    " | fl | g",
+    "Hr Predieger a 3 fl. | 6 |",
+    "Fr Daniel Siebertsche Prister Wittwe | 1 | 15",
+    "Fr Ursula Priester Wittwe | 1 |",
+    "Die Alte Kupferschmidsche | \" | 18. n.",
+    "Fr Wollfgangsche | 1 | 15.",
+    "Hanß Apitzsche | 0 | 18.",
+    "Hanß Langsche | 0 | 18.",
+    "Badersche | 0 | 18.",
+    "Hanß Kafische | 0 | 18.",
+    "Vrban Helfflingsche | 0 | 18.",
+    "Die Alte Jansche | 0. | 18.",
+    "Peter Landtmessersche | 0. | 18.",
+    "Dem Hospital ihrer dreÿ a gl 6 | 0 | 18.",
+    "Der Alten Garden von der vorstadt | 0 | 9.",
+    "D(er) Alten Maurerschen Annen | 0 | 9."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "Anno 1680 Die Gewönliche Burchards",
+    "Interreße 16 fl außgetheilet.",
+    "Hr Predieger. a 3 fl. | 6 |",
+    "Fr Daniel Siebertsche | 1. | 15",
+    "Fr Vrsula Böümannin [?] Prister Wittwe | 1 |",
+    "Fr Wollffgangsche | 1 | 15",
+    "Die Alte Kupfferschmidsche | | 18",
+    "Hans Langsche | | 18",
+    "Badersche | | 18",
+    "Hans Kaffsche | | 18",
+    "Orban Hellflingsche | | 18",
+    "Der Alten Janschen | | 18",
+    "Peter Landmeßerschen | | 18",
+    "Den Hospitall Armen | | 18",
+    "Der Alten Maurerschen Annen. | | 9",
+    "Die Alte Jacob Erdmansche. | | 9",
+    "Dem Alten Zitzken | | 18."
+   ]
+  }
+ ],
+ "streszczenie": "Listy podziału 16 florenów odsetek z legatu Burcharda Bucholtza za 1679 i 1680 r. Pieniądze dostają kaznodzieje, wdowy po duchownych (Siebertowa i Ursula, w 1680 r. nazwana z nazwiska), szpital i ubodzy, prawie ci sami co w poprzednich latach; w 1680 r. dochodzą stara Jacobowa Erdmanowa i stary Zitzke.",
+ "osoby": [
+  [
+   "Burchards",
+   "Burchardt Bucholtz",
+   "fundator legatu; w nagłówku odsetki nazwane od jego imienia",
+   ""
+  ],
+  [
+   "Daniel Siebertsche",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym Danielu Siebercie",
+   ""
+  ],
+  [
+   "Ursula Priester Wittwe",
+   "",
+   "wdowa po duchownym, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Vrsula Böümannin",
+   "",
+   "wdowa po duchownym, obdarowana z legatu; nazwisko Böümann (Bäumann)",
+   ""
+  ],
+  [
+   "Kupferschmidsche",
+   "",
+   "obdarowana z legatu, żona lub wdowa kotlarza (albo nazwisko Kupferschmidt)",
+   ""
+  ],
+  [
+   "Kupfferschmidsche",
+   "",
+   "obdarowana z legatu, żona lub wdowa kotlarza (albo nazwisko Kupferschmidt)",
+   ""
+  ],
+  [
+   "Wollfgangsche",
+   "Wolffgang",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wollffgangsche",
+   "Wolffgang",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hanß Apitzsche",
+   "Apitz",
+   "żona lub wdowa Hansa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hanß Langsche",
+   "Lang",
+   "żona lub wdowa Hansa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Langsche",
+   "Lang",
+   "żona lub wdowa Hansa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Badersche",
+   "",
+   "obdarowana z legatu, żona lub wdowa łaziebnika (balwierza); określenie od zawodu",
+   ""
+  ],
+  [
+   "Hanß Kafische",
+   "Kaff",
+   "żona lub wdowa Hansa Kaffa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Kaffsche",
+   "Kaff",
+   "żona lub wdowa Hansa Kaffa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Vrban Helfflingsche",
+   "Helffling",
+   "żona lub wdowa Urbana, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Orban Hellflingsche",
+   "Helffling",
+   "żona lub wdowa Orbana (Urbana), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jansche",
+   "",
+   "stara uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Janschen",
+   "",
+   "stara uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Peter Landtmessersche",
+   "",
+   "żona lub wdowa Petera, mierniczego; obdarowana z legatu",
+   ""
+  ],
+  [
+   "Peter Landmeßerschen",
+   "",
+   "żona lub wdowa Petera, mierniczego; obdarowana z legatu",
+   ""
+  ],
+  [
+   "Garden",
+   "",
+   "stara uboga z przedmieścia, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maurerschen Annen",
+   "",
+   "stara uboga, żona lub wdowa murarza (albo nazwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jacob Erdmansche",
+   "Erdtmann",
+   "stara uboga, żona lub wdowa Jacoba, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zitzken",
+   "",
+   "stary ubogi, obdarowany z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1679",
+  "1680"
+ ],
+ "uwagi": "Znak florena oddano jako „fl”, znak grosza jako „g”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot pominięto. W wierszu szpitala na karcie 22 grosz ma skrót „gl”. Obie listy sumują się dokładnie do 16 fl. Fundatora nazywa się w nagłówku karty 23 tylko imieniem (Burchards); może tu też chodzić o termin wypłaty, dzień św. Burcharda. „n.” po kwocie Kupferschmidsche na karcie 22 to znak niejasny. Nazwisko Ursuli na karcie 23 pisane drobno, środek i koniec niepewne. Od wiersza Apitzsche karta 22 pisana inną ręką. „Vorstadt” to przedmieście Chojnic. Przy scalaniu jednostki: fundator „Burchard Bucholtz” → „Burchardt Bucholtz” (jak w tytule rejestru na skanie 4); forma „Ursula” usunięta (osoba znana tylko z imienia)."
+}
