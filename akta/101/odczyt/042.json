@@ -1,0 +1,101 @@
+{
+ "skan": 42,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "67",
+   "tekst": [
+    "{Epistola Excell(entissi)mi D(omi)ni Episcopi}",
+    "{Culmensis Grabowski ad[?]}",
+    "{Consulem Conicens(em) Goedtke}",
+    "{A. 1737.}",
+    "{N° 4.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "69",
+   "tekst": [
+    "{Odręczny list biskupa chełmińskiego,Grabowskiego,z Gdańska do radcy}",
+    "{m.Chojnic,Goedke'go w sprawie zakazu sukcesji predykanta na wakujące stano-}",
+    "{wisko luterańskiego ministra w Chojnicach i groźby grzywny oraz ekskomuniki.}",
+    "{Biskup stwierdza,że proboszcz chojnicki,Trzebiatowski,znalazł dobrą}",
+    "{okazję do szykanowania luteran chojnickich,ponieważ chojniczanie dworują}",
+    "{sobie zeń,nie chcąc odbudować mu spalonej plebanii.Oficjał kamieński radzi}",
+    "{senatowi Chojnic zwrócić się do miejscowego ordynariusza,lecz senat m.Chojni}",
+    "{nie chce uznać duchownej zwierzchności.Pozostaje mu więc rekurs do prymasa,}",
+    "{który może przynieść w efekcie pozwanie ks.Trzebiatowskiego do sądu asesori-}",
+    "{alnego.}",
+    "{Biskup nie napisze do ks.Trzebiatowskiego,bo mu tego nie wypada uczynić,}",
+    "{gdyż nie chodzi w tej sprawie o prawa miejskie Chojnic,lecz o pretensje dy-}",
+    "{sydentów do przywilejów.}",
+    "{Biskup napisze zato do oficjała kamieńskiego i do swego brata/członka}",
+    "{Trybunału Skarbowego w Radomiu ?/.}",
+    "{Gdańsk,dnia 19.12.1737 r.}",
+    "{/piękny odcisk biskupiego herbu na kopercie./}"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrotna strona koperty listu biskupa chełmińskiego Grabowskiego do rajcy chojnickiego Goedtkego z 1737 r., z łacińską notatką kancelarii i pieczęcią lakową. Po prawej współczesne streszczenie tego listu, pisanego w Gdańsku 19 grudnia 1737 r. w sprawie zakazu obsadzenia posady kaznodziei ewangelickiego. Biskup nie chce pisać do proboszcza Trzebiatowskiego, napisze za to do oficjała kamieńskiego i do swego brata.",
+ "osoby": [
+  [
+   "Grabowski ad",
+   "Adam Stanisław Grabowski",
+   "biskup chełmiński, nadawca listu",
+   ""
+  ],
+  [
+   "Goedtke",
+   "Goedtke",
+   "rajca, adresat listu",
+   "Chojnice"
+  ],
+  [
+   "Grabowskiego",
+   "Adam Stanisław Grabowski",
+   "biskup chełmiński, nadawca listu (w maszynopisie)",
+   ""
+  ],
+  [
+   "Goedke'go",
+   "Goedtke",
+   "rajca, adresat listu (w maszynopisie)",
+   "Chojnice"
+  ],
+  [
+   "Trzebiatowski",
+   "Josephus Trzebiatowski",
+   "proboszcz (w maszynopisie)",
+   "Chojnice"
+  ],
+  [
+   "Oficjał kamieński",
+   "",
+   "oficjał, biskup ma do niego napisać (w maszynopisie)",
+   "Kamień Krajeński"
+  ],
+  [
+   "swego brata",
+   "",
+   "brat biskupa, bez imienia (w maszynopisie)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Kamień Krajeński",
+  "Radom"
+ ],
+ "daty": [
+  "1737-12-19"
+ ],
+ "uwagi": "Odwrotna strona koperty; jej przód z adresem jest na skanie 41 (karta 68), tam też koniec listu. Notatka kancelarii i „N° 4.” są napisane w poprzek (na zdjęciu obrócone o 90 stopni), numer karty 67 ołówkiem do góry nogami. Pieczęć z ciemnego laku z tarczą herbową; legendy nie da się odczytać. Słowo „ad” na końcu drugiego wiersza jest zalane i dochodzi do oderwanego papieru przy laku. Po prawej cały tekst to współczesny maszynopis archiwum, naklejony na pustej karcie 69; ostatnia litera „Chojni[c]” nie zmieściła się na kartce, a w roku 1737 cyfrę 3 poprawiono ręcznie. Obok numeru 69 widać górę drugiej liczby, zasłoniętej maszynopisem. Imion biskupa, rajcy i proboszcza na skanie nie ma; formy ujednolicone za innymi jednostkami tego archiwum. Przy scalaniu jednostki: forma „Goedtke” bez imion, bo pismo ich nie podaje; to zapewne Isaac Gottfried Goedtke znany z jednostki 90."
+}

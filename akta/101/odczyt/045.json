@@ -1,0 +1,97 @@
+{
+ "skan": 45,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, wtręty łacińskie, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "74",
+   "tekst": [
+    "{Responsio Magn(ifi)ci Senatus Gedanens(is) ad Magistratum}",
+    "{Conicens(em). A° 1737.}",
+    "{N° 5.}",
+    "Denen Ehrbaren, Nahmhafften",
+    "und Wohlweisen Herren",
+    "Bürgermeistern und Raht der",
+    "Stadt Conitz",
+    "Unsern Günstigen Guten",
+    "Freünden und Nachbaren.",
+    "Conitz."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "75",
+   "tekst": [
+    "Kund, und zuwissen sey hiemit Jedermänniglich,",
+    "insonderheit denen daran gelegen; daß, auf Nachgebung",
+    "des Herrn Burgermeisters, Ihro Hoch-Edlen, Gestr(engen) Vesten",
+    "und Hochweisen Herrligkeiten Herrn, Johann-Gottfried",
+    "von Diesseldorff, jetziger Zeit Königl(ichen) Burggrafen,",
+    "und des Höhischen Districts, hochverordneten Administra-",
+    "toris, in untem gesetzten Dato, ein aufrichtiger, und",
+    "Zurecht beständiger Contract, zwischen denen sämtlichen",
+    "Kirchen-Vorstehern in Praust, an einem- und dem Or-",
+    "gelbauer Andreæ Hildebrand, am andern Theile",
+    "wegen Erbauung eines neuen Orgelwercks, in die Kirche",
+    "zu Praust folgender gestalt ist berahmet und ge-",
+    "schlossen worden:",
+    "Es verspricht obbemeldter Andreas Hildebrand, ein gantz",
+    "neu Orgel-Werck, mit voller Octava, auß seinen eigenen",
+    "Mitteln, nach beygefügter Disposition, tüchtig, und gut sol-",
+    "chergestalt zu verfertigen, daß bey Lieferung desselben",
+    "mit Fuge dawider nichts einzuwenden sey.",
+    "Und Zwar:",
+    "Eine zierliche Structur von Fichten Holtz, in welcher das Pe-",
+    "dal zu beyden-Seiten im Gesichte stehen soll.",
+    "Ferner: Das Bild- oder Schnitz-Werck von Linden Holtz, und",
+    "beyde Windladen, von Eichen-Holtz.",
+    "Item, Drey Bälge, nach bester Invention von Fichten Holtz, und",
+    "das Clavir von schwartz Ebenholtz, und Elffenbeinen Semitonien,",
+    "mit Messingen Schrauben.",
+    "Dann ferner:",
+    "Im Manual:",
+    "1. | Principal | von 8 Fuß, aus Zinn,",
+    "2. | Hollflöet | \" 8 Fuß, aus Metall",
+    "3 | Qvinta dena | \" 16 Fuß von Metall, aber die",
+    "unterste Octava von Holtz.",
+    "4."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres listu rady Gdańska do burmistrzów i rady Chojnic (tekst na skanach 43 i 44) z łacińską notatką kancelarii z 1737 r. Po prawej początek umowy przełożonych kościoła w Pruszczu z organmistrzem Andreasem Hildebrandem o budowę nowych organów, zawartej za zgodą burmistrza Johanna Gottfrieda von Diesseldorff. Opisano szafę, rzeźby, wiatrownice, trzy miechy i klawiaturę oraz trzy pierwsze głosy manuału.",
+ "osoby": [
+  [
+   "Johann-Gottfried\nvon Diesseldorff",
+   "Johann Gottfried von Diesseldorff",
+   "burmistrz, burgrabia królewski, administrator okręgu Höhe",
+   "Gdańsk"
+  ],
+  [
+   "Andreæ Hildebrand",
+   "Andreas Hildebrand",
+   "organmistrz, wykonawca organów",
+   ""
+  ],
+  [
+   "Andreas Hildebrand",
+   "Andreas Hildebrand",
+   "organmistrz, wykonawca organów",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Pruszcz Gdański"
+ ],
+ "daty": [
+  "1737"
+ ],
+ "uwagi": "Lewa strona: odwrocie listu ze skanów 43 i 44, z okrągłym, nieczytelnym odciskiem pieczęci pod papierem; notatka kancelarii i „N° 5.” zapisane do góry nogami. Prawa strona zaczyna inne pismo: umowę o organy, która ciągnie się na skanie 46; tam jest jej data (Gdańsk, 20 sierpnia 1727) i podpisy. „4.” u dołu to kustosz (czwarty głos). Miasto burmistrza von Diesseldorff nie jest nazwane; Gdańsk wynika z urzędu i miejsca zawarcia umowy. „Höhischen” (okręg Höhe, czyli Wyżyna Gdańska): pierwsza litera pisana jak w „Hochweisen” i „Holtz”. Poprawiane przez pisarza: „Contract”, „Gesichte” i cyfra 8 przy drugim głosie. Kreska | rozdziela kolumny wykazu głosów; kreski wypełniające pominięto. Obok numeru 75 skreślony ołówkiem starszy numer, zapewne 17."
+}
