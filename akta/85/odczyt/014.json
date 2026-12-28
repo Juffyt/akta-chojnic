@@ -1,0 +1,255 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20",
+   "tekst": [
+    "{Pro Ao. 1749.}",
+    "Daß am Tage St. Jacobi. fällige Testament des Weÿl.",
+    "Jacobi Georgiis. fl: 150. Capital auff der Stadt",
+    "Conitz stehende Capital ein Jährige Interessen. 9. fl:",
+    "vertheilet worden. d(en) 24. February. Ao. 1750.",
+    "Die beÿden Herrn Prediger empfingen fl | 4 |",
+    "Die Herrn Schul Collegen empfingen | 2. |",
+    "Unsere Hospital Armen | 1. |",
+    "Frau Wittibe Schnaasin | | 3",
+    "Frau Wigantin et Fr. Hogin | | 6.",
+    "Frau Goerkin et Fr. Schuman(n)in | | 6.",
+    "Jungfr Brom(m)in, et Fr Domakowskin | | 6",
+    "Fr. Wittibe Schlunkin. et Krafftin | | 6.",
+    "Fr. Wittibe Müllerin | | 3",
+    "Ehrb. Jacob Mahlken Krancke Ehefrau | | 3",
+    "Ehrb. Isaac. Marven[?] Krancke Ehefraue | | 3",
+    "Chatarina Schnitterin und Simonin | | 6",
+    "Frau Wittibe Schultzin | | 3",
+    "dem Glöckner | | 3",
+    "dem Bettel Voigt | | 3",
+    "Radsche und Kählersche[?] | | 3",
+    "Michael Kruvatz[?] | | 3",
+    "Fuhrman(n)s Hedewig – und Rücksche | | 3",
+    "Summa fl: | 9. |",
+    "Wegen richtiger ein Theilung dieses obigen Testam(ents)",
+    "Werden Hr: Curatores, als H: David Wilhelm Schönink",
+    "und H: Peter Zachert darüber gebührend qviettiret",
+    "Conitz d(en) 26 February MKohls",
+    "Præses des Weÿsen Gericht",
+    "mppr"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "{Pro 1750.}",
+    "Daß am Tage St. Jacobi. fällige Testament des Jacobi",
+    "Georgiis. fl: 150. Capital so auff der Stadt Conitz stehendes",
+    "ein Jährige Interessen 9. fl: vertheilet worden",
+    "d(en) 30. Xbr. 1750.",
+    "Beÿden Herrn Prediger Empfingen fl: | 4. |",
+    "Beÿden Herrn Schul Collegen | 2. |",
+    "Unsere Hospital Armen | 1 |",
+    "Frau Wittibe Schnaasin | | [...]",
+    "Fr. Wittibe Wigantin et Hoogin | | 6",
+    "Fr Goerkin, et Schumannin | | 6",
+    "Jungfr Brom(m)in et Domakowskin | | 6.",
+    "Fr. Wittibe Schlunckin et Krafftin | | 6",
+    "Fr. Wittibe Müllerin et Schultzin | | 6",
+    "Chatarina Schnitterin et Simonin | | 6",
+    "dem Glöckner | | 3",
+    "dem Bettel Voigt | | 3",
+    "Radsche und Kehlersche | | 3",
+    "Fr. Wittibe Treÿdlerin | | 3",
+    "Ephraim Bornhäuser | | 3",
+    "Michael Kruvatz[?] | | 3",
+    "Fuhrmans Hedewig und Rücksche | | 3",
+    "Suma fl: | 9 |",
+    "Wegen Obiger Richtiger eintheilung",
+    "des Weÿl: Seel Jacobi Georgiis Testament",
+    "Werden dHr. Curatores, als Hr. David Wilhelm",
+    "Schönink und Hr. Peter Zachert darüber",
+    "gebührend Qvittiret Conitz d(en) 31 Decembris Ao 1750",
+    "MKohls",
+    "Præses des Weÿsen Gerichts",
+    "[...]"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział po 9 florenów rocznych odsetek z legatu Jacoba Georgisa, którego kapitał 150 florenów stoi u miasta Chojnic: za 1749 r. wypłacone 24 lutego 1750 r., za 1750 r. wypłacone 30 grudnia 1750 r. Wśród obdarowanych są wdowy, ubodzy oraz chore żony Jacoba Mahlkena i Isaaca Marvena. Martin Kohlß, przewodniczący sądu sierocego, pokwitował wykonawcom Davidowi Wilhelmowi Schöninkowi i Peterowi Zachertowi 26 lutego i 31 grudnia 1750 r.",
+ "osoby": [
+  [
+   "Jacobi Georgiis",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Wigantin",
+   "Wiegandt",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Hogin",
+   "Hoog",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Goerkin",
+   "Görck",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Schuman(n)in",
+   "Schuman",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Brom(m)in",
+   "Bromm",
+   "obdarowana, panna",
+   "Chojnice"
+  ],
+  [
+   "Domakowskin",
+   "Domachowski",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Schlunkin",
+   "Schlunck",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Krafftin",
+   "Krafft",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Müllerin",
+   "Miller",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Jacob Mahlken",
+   "Jacob Malke",
+   "jego chora żona dostała wsparcie",
+   "Chojnice"
+  ],
+  [
+   "Marven[?]",
+   "",
+   "Isaac, jego chora żona dostała wsparcie",
+   "Chojnice"
+  ],
+  [
+   "Chatarina Schnitterin",
+   "",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Simonin",
+   "Siemon",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Schultzin",
+   "Schultz",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Radsche",
+   "",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Kählersche[?]",
+   "",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Michael Kruvatz[?]",
+   "Michael Krupatsch",
+   "obdarowany",
+   "Chojnice"
+  ],
+  [
+   "Fuhrman(n)s Hedewig",
+   "",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Rücksche",
+   "",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "David Wilhelm Schönink",
+   "David Vilhelm Schoening",
+   "wykonawca legatu",
+   "Chojnice"
+  ],
+  [
+   "Peter Zachert",
+   "Peter Zachert",
+   "wykonawca legatu",
+   "Chojnice"
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "przewodniczący sądu sierocego (Præses Pupillaris), podpisał kwit",
+   "Chojnice"
+  ],
+  [
+   "Treÿdlerin",
+   "",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Ephraim Bornhäuser",
+   "Ephraim Bornheyser",
+   "obdarowany",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1749",
+  "1750-02-24",
+  "1750-02-26",
+  "1750-12-30",
+  "1750-12-31"
+ ],
+ "uwagi": "Lewa strona ma numer strony 20; prawa ma dwa numery: starszy numer strony 21 i późniejszy, grubszy numer karty 11. Kolumny kwot: floreny i grosze (1 fl = 30 gl); znak florena oddano jako „fl”, grosza jako „gl”; kreski i kropki prowadzące pominięto, „–” to kreska w miejscu kwoty. Rok z marginesu wpisano przed listą. Formę „Jacob Georgis” przyjęto jak na skanach 4 i 5. „Xbr.” to grudzień. Kwota przy Schnaasin w liście za 1750 r. jest zalana atramentem; z sumy wynika 3 gl. Pozostałe pozycje i sumy się zgadzają. „Radsche” w liście za 1749 r. częściowo pod kleksem, odczytane z porównania z drugą stroną. „Marven” może też brzmieć „Marren” lub „Marwen” (por. „Marwin” na skanie 13). W „Kruvatz” trzecia spółgłoska może być „p”: na skanie 15 stoi „Krupatz” i „Krupatsch”. Pierwszy kwit jest wyblakły i nie podaje roku. Pod drugim podpisem nieczytelny skrót przy zniszczonym rogu (zapewne „mppr”)."
+}

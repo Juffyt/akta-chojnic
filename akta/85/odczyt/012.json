@@ -1,0 +1,235 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "{Anno 1741.}",
+    "Das am Tage St: Jacobi fällige Test:",
+    "des Weÿhl: seel: Jacobi Georgii 150 fl",
+    "Capital auff Ehrb: Joh: Christ: Kleinen",
+    "Hause stehende 9 fl Intress: vertheilet",
+    "worden. | fl | gl",
+    "Beÿden Herren Predigern. | 4. |",
+    "Den Herrn Schuhl Collegen | 2. |",
+    "Unserm Evangel: Hospitahl. | 1. | 3.",
+    "Fr: Schnaasin. | – | 6.",
+    "Fr: Marotzkin. Heÿdmannin | – | 3.",
+    "Fr: Kundin. | – | 6.",
+    "Mstr: Puschmann. | – | 6.",
+    "Fr: Wiegantin | – | 6.",
+    "Dem Glöckner | – | 15.",
+    "Jfr: Brommin | – | 6.",
+    "Dem alten Jochem | – | 3.",
+    "Dem Bettel Voigt | – | 3.",
+    "Der alten Bettel Voigtin | – | 3.",
+    "Summa fl | 9. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "{9. Novembr}",
+    "{Ao. 1746}",
+    "{Pro Ao 1742.}",
+    "{et Ao. 1743}",
+    "Daß am Tage St: Jacobi fällige Test: deß Weÿl:",
+    "Jacobi Georgiis: 150. fl. Capital. auff Ehrb:",
+    "Joh: Christ: Kleinen gewesenen Häcker bude[?]",
+    "gestandenen Capital Interessen 15. fl. vertheilet",
+    "Denen beÿden HH. Predigern fl. | 7 |",
+    "beÿden HH. Schul Collegen | 3 | 15",
+    "Unsern Evang: Hospital Armen | 1 | 24.",
+    "Fr: Wittwe Wigantin, und Jfr: Brom(m)in à 4½ grl. | – | 9",
+    "Fr: Wittwe Schlunckin, und fr: Banckin à 4½ gl. | – | 9",
+    "Fr: Wittwe Schnaasin | – | 6",
+    "Fr: Wittwe Schuman(n)in, und Elisabeth Simonin. | – | 9",
+    "Fr. Wittw. Domakowskin, und Fr. Schultzin à 4½ gl. | – | 9",
+    "Fr: Wittwe Krafftin, und fr. Görckin à 4½ gl | – | 9",
+    "Fr: Witt(we) Pichlin[?] | – | 4½",
+    "dem alten Joachim | – | 4½",
+    "dem Lahmen Jungen, und alten Radschen à 2. gl | – | 4",
+    "der alten Arendschen, und alten Rückschen à 1. gl | – | 2",
+    "Elisabeth Schnitterin | – | 3",
+    "der alten alten Bettel Voigtin | – | 4",
+    "der alten Kehlerschen | – | 2",
+    "dem Glöckner | – | 6",
+    "Summa fl. | 15 | –",
+    "{NB} die hierzu fehlende fl. 3. sind auff",
+    "folgender Seite befindlich."
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Jacoba Georgisa: 9 florenów za 1741 r. oraz 15 florenów za lata 1742 i 1743, wypłacone dopiero 9 listopada 1746 r. Kapitał 150 florenów stał wcześniej na domu, a potem na dawnej budzie kramarskiej Joanna Christopha Kleina. Obok kaznodziejów, nauczycieli i szpitala listy wymieniają wdowy i ubogich; brakujące 3 floreny z dwóch lat rozliczono na następnej stronie.",
+ "osoby": [
+  [
+   "Jacobi Georgii",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Joh: Christ: Kleinen",
+   "Joann Christoph Klein",
+   "dłużnik, na jego nieruchomości stało 150 florenów",
+   "Chojnice"
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Marotzkin",
+   "",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Heÿdmannin",
+   "Heidmann",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Kundin",
+   "",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Puschmann",
+   "Puschmann",
+   "mistrz, obdarowany",
+   "Chojnice"
+  ],
+  [
+   "Wiegantin",
+   "Wiegandt",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Brommin",
+   "Bromm",
+   "obdarowana, panna",
+   "Chojnice"
+  ],
+  [
+   "Jochem",
+   "",
+   "ubogi starzec, obdarowany",
+   "Chojnice"
+  ],
+  [
+   "Schlunckin",
+   "Schlunck",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Banckin",
+   "Banck",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Schuman(n)in",
+   "Schuman",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Elisabeth Simonin",
+   "Siemon",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Domakowskin",
+   "Domachowski",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Schultzin",
+   "Schultz",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Krafftin",
+   "Krafft",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Görckin",
+   "Görck",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Pichlin[?]",
+   "",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Joachim",
+   "",
+   "ubogi starzec, obdarowany",
+   "Chojnice"
+  ],
+  [
+   "Radschen",
+   "",
+   "uboga starsza kobieta, obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Arendschen",
+   "",
+   "uboga starsza kobieta, obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Rückschen",
+   "",
+   "uboga starsza kobieta, obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Elisabeth Schnitterin",
+   "",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Kehlerschen",
+   "",
+   "uboga starsza kobieta, obdarowana",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1741",
+  "1742",
+  "1743",
+  "1746-11-09"
+ ],
+ "uwagi": "Lewa strona ma numer strony 16; prawa ma dwa numery: starszy numer strony 17 i późniejszy, grubszy numer karty 9. Kolumny kwot: floreny i grosze (1 fl = 30 gl); znak florena oddano jako „fl”, grosza jako „gl”; kreski i kropki prowadzące pominięto, „–” to kreska w miejscu kwoty. Rok z marginesu wpisano przed listą. Formę „Jacob Georgis” przyjęto jak na skanach 4 i 5. Sumy obu list zgadzają się z pozycjami. Nazwisko „Marotzkin” jest podkreślone, a obok dopisano „Heÿdmannin”; nie wiadomo, czy to następczyni, czy druga osoba. Koniec słowa „bude” zasłania późniejsza liczba 17; „Häcker bude” zrozumiano jako budę kramarza. Powtórzenie „alten alten” jest w rękopisie. „Pichlin” niepewne (może „Pischlin”). „Schnitterin” może być nazwiskiem albo zawodem, dlatego forma ujednolicona pusta. Pod listą z lat 1742–1743 nie ma kwitu, tylko przebija pismo z odwrotu (kwit ze skanu 13)."
+}

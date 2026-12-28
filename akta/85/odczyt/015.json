@@ -1,0 +1,208 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "22",
+   "tekst": [
+    "{Ao. 1751}",
+    "Daß Am Tage St: Jacobi: fällige Testament des Weÿl:",
+    "Jacobi Georgiis fl: 150. Capital, So auff der Stadt",
+    "Conitz stehende Capital, ein Jährig. Provision fl: 9. sind",
+    "vertheilet worden d(en) 12. 9br. 1751.",
+    "Beÿde Herrn Prediger Empfingen fl: | 4. |",
+    "Beÿde Herrn Schul Collegen | 2. |",
+    "Unsern Hospital Armen | 1. |",
+    "Frau Wittibe Schnaasin | | 3.",
+    "Fr: Wittibe Wigantin, et Hogin | | 6.",
+    "Fr: Wittibe Goerckin, et Schumanin | | 6.",
+    "Fr: Wittibe Domakowskin et Jungfr. Brom(m)in | | 6.",
+    "Fr: Wittibe Schlunckin, et Krafftin | | 6.",
+    "Cath: Schnitterin, et Simonin | | 6.",
+    "dem Glöckner Lauff Geldt | | 3.",
+    "Fr: Wittibe Treÿdlerin | | 3.",
+    "Ehrb. Ephraim Bornhäuser | | 3.",
+    "Michael Krupatz | | 3.",
+    "der Bettel Voigt | | 3.",
+    "Fuhrmans Hedwig und Rücksche | | 3.",
+    "der Kirchen-Cassa ist eingesendet | | 9.",
+    "Sum(m)a fl: | 9. |",
+    "Die Herren Curatores des legati Georgiani haben die",
+    "einjährige Zinsen von dem Capital der 150 fl unter die ob=",
+    "gemeldete Personen richtig vertheilet, worüber dieselben",
+    "officiose qvietiret werden. Conitz, d(en). 25. Novbr. a. 1751.",
+    "J G Goedtke mppa.",
+    "Præses Judicii Pupillaris."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "12",
+   "tekst": [
+    "{Anno}",
+    "{1752}",
+    "Daß Am Tage St Jacobi fällige Testament Des",
+    "Weÿl Jacobi Georgis von fl 150 Capital So",
+    "auff der Stadt Conitz stehet ein Jahrige Provision",
+    "fl 9 sind an folgende Vertheilet d(en) 8 Decembr 1752",
+    "Beÿde HH Prediger empfiengen fl | 4 |",
+    "Die HH Schul Collegen | 2 |",
+    "Unsere Hospital. Armen | 1 | 7½",
+    "Fr Wittwe Schnaasin et Wigantin | | 6",
+    "Fr Wittwe Hogin et Schumannin | | 6",
+    "Fr Wittwe Goerckin et Domakowskin | | 6",
+    "Fr Wittwe Schlunckin et Krafftin | | 6",
+    "Fr Wittwe Tiedin et Treÿdlerin | | 6",
+    "Jfr Brommin et Simonin | | 6",
+    "Catarina Elisabeth Schnitterin | | 3",
+    "Dem Glöckner | | 3",
+    "{NB. Künfftig dem}",
+    "{Glöckner ein meh=}",
+    "{reres zu geben.}",
+    "Ehr Ephraim Bornhäuser | | 3",
+    "Der Bettel Voigt | | 3",
+    "Krupatsch und Fuhr Mans Hedwig | | 4½",
+    "Sum(m)a fl | 9 |",
+    "Die einjährige Zinsen von dem Capital der 150 fl prß. haben die",
+    "Herren Curatores legati Georgiani richtig vertheilet, worüber sie",
+    "hiemit von Ammts wegen qvietiret werden. Conitz, d(en). 12. Decbr. a. 1752.",
+    "J G Goedtke mppa.",
+    "Præses Judicii Pupillaris."
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział po 9 florenów rocznych odsetek z legatu Jacoba Georgisa (150 florenów u miasta Chojnic) 12 listopada 1751 r. i 8 grudnia 1752 r. Pieniądze dostali kaznodzieje, nauczyciele, ubodzy szpitala, wdowy i inni ubodzy, a w 1751 r. także kasa kościelna; przy 1752 r. zanotowano, by dzwonnikowi dawać odtąd więcej. Isaac Gottfried Goedtke, przewodniczący sądu sierocego, pokwitował rozdział 25 listopada 1751 r. i 12 grudnia 1752 r.",
+ "osoby": [
+  [
+   "Jacobi Georgiis",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Wigantin",
+   "Wiegandt",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Hogin",
+   "Hoog",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Goerckin",
+   "Görck",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Schumanin",
+   "Schuman",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Domakowskin",
+   "Domachowski",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Brom(m)in",
+   "Bromm",
+   "obdarowana, panna",
+   "Chojnice"
+  ],
+  [
+   "Schlunckin",
+   "Schlunck",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Krafftin",
+   "Krafft",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Simonin",
+   "Siemon",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Treÿdlerin",
+   "",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Ephraim Bornhäuser",
+   "Ephraim Bornheyser",
+   "obdarowany",
+   "Chojnice"
+  ],
+  [
+   "Michael Krupatz",
+   "Michael Krupatsch",
+   "obdarowany",
+   "Chojnice"
+  ],
+  [
+   "Fuhrmans Hedwig",
+   "",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Rücksche",
+   "",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "J G Goedtke",
+   "Isaac Gottfried Goedtke",
+   "przewodniczący sądu sierocego (Præses Judicii Pupillaris), podpisał kwity",
+   "Chojnice"
+  ],
+  [
+   "Tiedin",
+   "",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Catarina Elisabeth Schnitterin",
+   "",
+   "obdarowana",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1751-11-12",
+  "1751-11-25",
+  "1752-12-08",
+  "1752-12-12"
+ ],
+ "uwagi": "Lewa strona ma numer strony 22; prawa ma dwa numery: starszy numer strony 23 i późniejszy, grubszy numer karty 12. Kolumny kwot: floreny i grosze (1 fl = 30 gl); znak florena oddano jako „fl”, grosza jako „gl”; kreski i kropki prowadzące pominięto, „–” to kreska w miejscu kwoty. Rok z marginesu wpisano przed listą. Formę „Jacob Georgis” przyjęto jak na skanach 4 i 5. Sumy obu list zgadzają się z pozycjami; połówki groszy z osobnej kolumny dopisano do groszy. „9br.” to listopad, „prß.” to waluta pruska. Uwaga „NB. Künfftig dem Glöckner ein mehreres zu geben” stoi na marginesie przy dzwonniku. „Schnitterin” może być nazwiskiem albo zawodem, dlatego forma ujednolicona pusta. W 1751 r. po „Collegen” jest zbędny zawijas lub „s”."
+}

@@ -1,0 +1,179 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "14",
+   "tekst": [
+    "{Ao 1739}",
+    "{d(en) 9 Maÿ}",
+    "Gefellig Am Tage S. Jacobi des Weÿlandt Seel:",
+    "Jacobi Georgis Testament Capitahl fl: 150, so beÿ Ehrb: Mstr:",
+    "Johan Christoff Kleinen Hause stehet, die Interessen fl: 9. an",
+    "Nach folgende ein getheilet Worden",
+    "Laut Zettzel Von Seel: Hr: Jacob Tietzen | fl: | glr:",
+    "Vnd Hr. Georgen Werner geschehen",
+    "Beÿden Hr: Prädigern empfangen fl | 4 | –",
+    "dHr. Schuel Collegen [...] | 2 | –",
+    "Unseren Ewangelischen Luterischem Hospitahl | 1 | –",
+    "Fr: Kundtsen[?] Wittibte | – | 6",
+    "Fr: Alte Pichnersche | – | 6",
+    "Fr: Wittibte Schnasen[?] | – | 6",
+    "Mstr: Püshman | – | 6",
+    "den Klöckner H: Mstr: Teichman Lauffgeldt | – | 6",
+    "Fr: Wittibten Schlichtingschen | – | 6",
+    "dem bettzel Voigt 3 gl: der ander Frauen[?] 3 gl: | – | 6",
+    "Fr. Marutzchin | – | 6",
+    "dem Alten Jochem | | 3",
+    "Noch an gaßen Armen Vertheilet | – | 9",
+    "Sum(m)a fl | 9 | –",
+    "daß dieses obstehende Testament Auf dieses",
+    "{Vnd Ao 35: 36.} Ao 1739 Jahr Richtig außgetheilet, vnd dH Curato=",
+    "{37: 38:} res darüber qvitieret, die Ao: ut Supra. Martin Kohls",
+    "Præses Pupillaris",
+    "mppr."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "8",
+   "tekst": [
+    "{Ao 1740.}",
+    "{d(en) 21. Jun:}",
+    "Das am Tage S. Jacobi fällige Testament des Weÿhl:",
+    "seel: Jacobi Georgi 150 fl Capital auff Ehrb: Johann",
+    "Christ: Kleinen Hause stehend 9 fl Interessen an",
+    "nachfolgende eingetheilet worden.",
+    "| fl. | gl.",
+    "Beÿden Herren Predigern. | 4. |",
+    "dHerrn Schuhl Collegen. | 2. |",
+    "Unserm Evangelischen Hospitahl. | 1. |",
+    "Frau Schnaasin. | – | 6.",
+    "Frau Marotzkin. | – | 6.",
+    "Frau Kundin. | – | 6.",
+    "Frau Pichnerin. | – | 6.",
+    "Mstr: Puschmann. | – | 6.",
+    "Fr: Wiegantin. | – | 6.",
+    "Mstr Teichmann Lauff Geld. | – | 9.",
+    "Jfr: Brommin | – | 6.",
+    "Dem alten Jochem | – | 3.",
+    "Dem Bettel Voigt. | – | 3.",
+    "Der alten ~~Peintzin[?]~~ Bett: Voigtin | – | 3.",
+    "Sum(m)a fl | 9. | –",
+    "Obiges Testament auf dieses Ao 1740 Jahr",
+    "ist So Weit richtig Von dH: Curatores eingetheilet Worden.",
+    "MKohls",
+    "Præses Pupillaris",
+    "[...]"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział 9 florenów rocznych odsetek z legatu Jacoba Georgisa (150 florenów na domu Joanna Christopha Kleina) w latach 1739 i 1740. Pieniądze dostali kaznodzieje, nauczyciele, ewangelicki szpital, dzwonnik, dziadowski wójt oraz wymienione z nazwiska wdowy i ubodzy. Pod oboma rachunkami Martin Kohlß pokwitował wykonawcom rozdział, w 1739 r. także za lata 1735–1738.",
+ "osoby": [
+  [
+   "Jacobi Georgis",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Johan Christoff Kleinen",
+   "Joann Christoph Klein",
+   "mistrz, dłużnik, na jego domu zabezpieczono 150 florenów",
+   "Chojnice"
+  ],
+  [
+   "Jacob Tietzen",
+   "Jacob Tietz",
+   "wykonawca legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Georgen Werner",
+   "George Werner",
+   "wykonawca legatu",
+   "Chojnice"
+  ],
+  [
+   "Kundtsen[?]",
+   "",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Schnasen[?]",
+   "Schnase",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Püshman",
+   "Puschmann",
+   "mistrz, obdarowany",
+   "Chojnice"
+  ],
+  [
+   "Teichman",
+   "Teichmann",
+   "mistrz, dzwonnik",
+   "Chojnice"
+  ],
+  [
+   "Schlichtingschen",
+   "",
+   "obdarowana, wdowa",
+   "Chojnice"
+  ],
+  [
+   "Marutzchin",
+   "",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Jochem",
+   "",
+   "ubogi starzec, obdarowany",
+   "Chojnice"
+  ],
+  [
+   "Martin Kohls",
+   "Martin Kohlß",
+   "przewodniczący sądu sierocego (Præses Pupillaris), podpisał kwit",
+   "Chojnice"
+  ],
+  [
+   "Wiegantin",
+   "Wiegandt",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Brommin",
+   "Bromm",
+   "obdarowana, panna",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1739-05-09",
+  "1740-06-21"
+ ],
+ "uwagi": "Lewa strona ma numer strony 14; prawa ma dwa numery: starszy numer strony 15 i późniejszy, grubszy numer karty 8. Kolumny kwot: floreny i grosze (1 fl = 30 gl); znak florena oddano jako „fl”, grosza jako „gl”; kreski i kropki prowadzące pominięto, „–” to kreska w miejscu kwoty. Rok z marginesu wpisano przed listą. Formę „Jacob Georgis” przyjęto jak na skanach 4 i 5. Sumy obu list zgadzają się z pozycjami. W pierwszej liście po „Collegen” stoi zamazany znak, a w wierszu Marutzchin przypadkowe „6” to pętla litery z wiersza wyżej. „Kundtsen” (1739) i „Kundin” (1740) to zapewne ta sama wdowa. Skreślone słowo przed „Bett: Voigtin” odczytano niepewnie. Kwota przy Jochemie w 1740 r. jest poprawiana. Dopisek „Vnd Ao 35: 36. 37: 38:” stoi na marginesie obok kwitu. Po podpisie z 1740 r. nieczytelny znak (zapewne „mppr”) na zagiętym rogu. Na prawej stronie okrągła pieczęć archiwum w Bydgoszczy."
+}
