@@ -1,0 +1,92 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "44",
+   "tekst": [
+    "Oblata L(ite)rarum Vniver,,",
+    "salium ad GG Milites",
+    "Desertores, de A(nn)o 1674.",
+    "Num. 98."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "45",
+   "tekst": [
+    "Actum Tucholiæ Coram Iudicio Ciuili Aduocatiali Tucholien(si)",
+    "Opportuno Die Vigesima Octaua Mensis Martÿ Anno",
+    "Millesimo Sexcentesimo Septuagesimo Sexto",
+    "Comparentes perso(na)l(ite)r Coram Iudicio et Actis Ciuilibus Tucholien(sibus) Sp(ecta)b(i)les[?]",
+    "ac Famati Ioannes Erthman Consul, et Petrus Fanke Scabinus No(min)e",
+    "Sp(ecta)b(i)lis Magistratus, ut et totius Communitatis R(e)g(iae)[?] Ciuitatis Conicen(sis)",
+    "ibidem Solennem fecerunt protesta(ti)onem, in et Contra N(o)b(i)lem An,,",
+    "dream Schroderski Legionis Illustrimi Palatini Szyradien(sis) Capitanum",
+    "ex eo: Quia ipse die decima Nona Martÿ Anno Currenti Mill(esi)mo Sexcent(esi)mo",
+    "Septuagesimo Sexto Conicium cum aliquot Centum militibus Veniens non Con,,",
+    "tentus eo: quod Militi tam Ciuitas, q(ua)m Suburbani ibidem Cereuisiam panem",
+    "aliaq(ue) alimenta ad Centum floren(os) et Supra taxanda ultro porrexerint",
+    "Sed nullis productis literis Ordinantÿs â Ciuitate Sexcentos floren(os) po-",
+    "lonicales in parata pecunia, tum et Varia ab eo Specificata ad ducentos",
+    "floren(os) taxanda postulauerit, hæc Vt cum Ciuitas ob impossibilitatem dare",
+    "haud potuerit, ipse floccipensis legibus R(e)gni et Prouinciæ Prussiæ",
+    "Varias Violentias p(er) Milites Vi et Violento modo Seras in granarÿs",
+    "frangendo, granaria de facto aperiendo, militem in ea locan(do) Suburba,,",
+    "nos Verberibus afficien(do), pecora mactando, Castra in Suburbio",
+    "formando, Sepes euertendo, has igne Creman(do), exercere imo irruption(em)",
+    "in Ciuitatem p(rae)sumere ausus, et Spoliation(em) minatus fuerit, ita ut",
+    "Sp(ecta)b(i)lis Magistratus, ne Ciuitati maiora Causarentur incommoda,",
+    "Coactus p(rae)dicto Capitano aliquot Centenos floren(os) polonicales",
+    "{skargi na dopuszcz. się}",
+    "{nadużyć i gwałtów przez}",
+    "{wojsko}",
+    "{Militaria}"
+   ]
+  }
+ ],
+ "streszczenie": "Protest wniesiony 28 marca 1676 r. przed sądem w Tucholi przez rajcę i ławnika Chojnic w imieniu magistratu i miasta przeciw kapitanowi Andrzejowi Schroderskiemu z regimentu wojewody sieradzkiego. Przybył do Chojnic 19 marca z kilkuset żołnierzami, bez okazania ordynansu żądał 600 florenów gotówką i rzeczy za 200 florenów, a gdy miasto nie mogło zapłacić, jego żołnierze wyłamywali spichrze, bili ludzi z przedmieścia i zabijali bydło. Dalszy ciąg na skanie 30.",
+ "osoby": [
+  [
+   "Ioannes Erthman",
+   "Ioannes Erthman",
+   "rajca, wnosi protest w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "Petrus Fanke",
+   "Petrus Fanke",
+   "ławnik, wnosi protest w imieniu miasta",
+   "Chojnice"
+  ],
+  [
+   "An,,\ndream Schroderski",
+   "Andreas Schroderski",
+   "kapitan regimentu wojewody sieradzkiego, oskarżony o gwałty",
+   ""
+  ],
+  [
+   "Palatini Szyradien(sis)",
+   "",
+   "wojewoda sieradzki",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Tuchola",
+  "Chojnice"
+ ],
+ "daty": [
+  "1676-03-28",
+  "1676-03-19",
+  "1674"
+ ],
+ "uwagi": "Lewa strona (karta 44) to odwrót uniwersału ze skanów 27–28 z zapiskiem kancelarii. Prawa strona (karta 45) to początek innego pisma, ciąg dalszy na skanie 30. „Sexcentos” jest podkreślone. „Illustrimi” tak w rękopisie (zamiast Illustrissimi). Słowo „Szyradien(sis)” wygląda jak „Szgradien”; maszynopis archiwum na skanie 30 też ma wojewodę sieradzkiego. Rajca zapisany tu „Erthman”; forma ujednolicona według jednostek 72 i 90, utożsamienie prawdopodobne. Notatka polska ołówkiem u dołu współczesna. Przy scalaniu jednostki: forma „Ioannes Erthman” jak w rękopisie; utożsamienie z „Johan Erdtman” z jednostek 72 i 90 jest tylko prawdopodobne."
+}

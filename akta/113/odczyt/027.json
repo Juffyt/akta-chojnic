@@ -1,0 +1,95 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "40",
+   "tekst": [
+    "(-)Paweł Białobłocki",
+    "notariusz grodzki skarszewski"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "41",
+   "tekst": [
+    "{1674}",
+    "{~~-13-~~}",
+    "{8}",
+    "ACTum in Castro Skarszeviensi",
+    "Sub Iudicÿs Interregni Feria quarta post",
+    "Dominicam Invocavit Quadragesimalem proxi,,",
+    "ma Anno Domini Millesimo Sexcentesimo Sep,,",
+    "tuagesimo Quarto. Idq(ue) vigore Laudi Conventus",
+    "Generalis Terrarum Prussiæ, quo acta aperiri",
+    "Sub tempus Interregni iniunctum est.",
+    "Ad Officium et Acta p(rae)sentia Pal(atina)t(us) Pomeran(iæ) Castren(sia) Skarszevien(sia)",
+    "p(e)r(sona)l(ite)r veniens G(e)n(er)osus Ioannes Dobrski obtulit officio p(rae)senti ad acticandum",
+    "actisq(ue) p(rae)sentib(us) ingrossandum L(ite)ras Vniversales infra scriptas A Republ: ex",
+    "Convocatione G(e)n(er)ali Warsaviensi ad G(e)n(er)osos Milites editas de tenore tali.",
+    "My Rady Duchowne y Swieckie Korony Polskiey Wielkiego Xięstwa Litew,,",
+    "skiego y Panstw do niey nalezących po zesciu Swietey pamieci Krola",
+    "IEMći Michala na Convocatią Generalną do Warszawy zgromadzone.",
+    "Wszem wobec y Kazdemu zosobna Komo tu wiedziec nalezy oznaymuiemy",
+    "nie baczac pretszego y skutecznieyszego sposobu Zabiezenia niebespieczen,,",
+    "stwom, o Ktorych Czuly y przezorny Wodz Iasnie Wielmozny IEMći Pan",
+    "Marszalek y Hetman Wielki Koronny znac daie y przestrzega ze woy,,",
+    "ska Swieze gromadne Tureckie y Tatarskie w Ziemię Woloską weszly dla",
+    "Czego czesc woyska naszego w Woloszech pod Kommendą Wielmoznego IEMći",
+    "Pana Chorazego Koronnego na ten czas zostaiaca Ku granicy Polskiey",
+    "Pod Sniatym zemknac się musiała. Ten nay pretszy za zgoda powszech,,",
+    "ną nas wszystkich tey Rzptey Stanow przed się bierzemy. Poniewasz",
+    "Wielką w tym Rzeczy pospolity byc uznawamy szkodę et metum tych tam",
+    "Kraiow w Ktorych Zolnierz powinien za calosc Rzptey excubare"
+   ]
+  }
+ ],
+ "streszczenie": "Wypis z ksiąg grodzkich skarszewskich z 14 lutego 1674 r.: Ioannes Dobrski wnosi do akt uniwersał konwokacji warszawskiej do żołnierzy. Rady Korony i Litwy, zebrane po śmierci króla Michała, ogłaszają, że świeże wojska tureckie i tatarskie weszły na Wołoszczyznę, a część wojska polskiego musiała cofnąć się ku granicy pod Śniatyn. Dalszy ciąg na skanie 28.",
+ "osoby": [
+  [
+   "Ioannes Dobrski",
+   "Ioannes Dobrski",
+   "szlachcic, wnosi uniwersał do ksiąg grodzkich",
+   ""
+  ],
+  [
+   "Krola\nIEMći Michala",
+   "",
+   "zmarły król Polski",
+   ""
+  ],
+  [
+   "Marszalek y Hetman Wielki Koronny",
+   "",
+   "marszałek i hetman wielki koronny",
+   ""
+  ],
+  [
+   "Chorazego Koronnego",
+   "",
+   "chorąży koronny, dowódca części wojska na Wołoszczyźnie",
+   ""
+  ],
+  [
+   "Paweł Białobłocki",
+   "Paulus Białłobłocki",
+   "notariusz (pisarz) grodzki skarszewski",
+   "Skarszewy"
+  ]
+ ],
+ "miejsca": [
+  "Skarszewy",
+  "Warszawa"
+ ],
+ "daty": [
+  "1674-02-14"
+ ],
+ "uwagi": "Prawa strona to początek pisma, które kończy się na skanie 28. Lewa strona (karta 40, odwrót karty 39) jest pusta; leży na niej współczesna kartka maszynopisu archiwum z końcem streszczenia tego pisma (przepisano dwa widoczne wiersze). Druga strona kartki prześwituje w lustrzanym odbiciu i nie jest przepisana. Forma nazwiska Białobłockiego według podpisu na skanie 28. Datę dzienną wyliczono: środa po niedzieli Invocavit 1674 r. to 14 lutego. „Sniatym” to zapewne Śniatyn. „Rzptey” = Rzeczypospolitej, „IEMći” = Jegomości. Numery u góry późniejsze, „13” skreślone."
+}
