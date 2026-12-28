@@ -1,0 +1,159 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "40",
+   "tekst": [
+    "Anno 1713. Die S: Burchardi haben Wir",
+    "wie zu ersehen ist, wiederumb die Interesen",
+    "richtig außgetheilet.",
+    "Den H(err)en Predigern â 3. | 6. |",
+    "H(err)en Schulbedienten â 1. | 2. |",
+    "Hospitahl — â — | 0 | 12.",
+    "Alt Weißgerberschen | 0 | 9.",
+    "Bahrtmanschen | 0 | 9.",
+    "Messerschmiedschen | 0 | 9.",
+    "Röcker Peterschen | 0. | 7 1/2.",
+    "Der alten blinden Polnischen Frauen | 0 | 9.",
+    "Panckenihnschen | 0 | 15",
+    "Dem alten blinden Mann Vom | 0 | ~~[...]~~",
+    "Minchangel [?] | 0 | 7 1/2.",
+    "alt Aschbennerschen | 0 | 12.",
+    "Einer armen Freÿndin | 4 | 0.",
+    "Summa fl | 15. | 0."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "41",
+   "tekst": [
+    "Anno 1714 die S. Burchardi, seÿnd die ge„",
+    "wöhnlichen Interessen richtig wie zu ersehen ist, außge„",
+    "theilet.",
+    "Den H(err)en Prædigern â 3 fl | 6. |",
+    "H(err)en Schulbedienten a 1 | 2. |",
+    "Hospitahl — 0 — | 0 | 12.",
+    "Die alte Weißgärbersche 0. | 0 | 9.",
+    "bahrtmansche 0. | 0 | 9.",
+    "alt Messerschmidsche 0 | 0 | 9",
+    "Röcker Petersche 0 | 0 | 7 1/2.",
+    "Pancknihnschen 0. | 0 | 15.",
+    "Die arme Secksische Schneiderin | 0 | 7 1/2.",
+    "alt Aschbennersche | 0 | 12.",
+    "einem armen Freÿnd Bergen [?]",
+    "Bucholtzen | 4 | 9.",
+    "Welches Er Von H(errn) Bürgemeister Hancken zu empfangen hatt.",
+    "~~hier zu ist die Mühte Von dem Wickhenßchen [?]~~",
+    "~~eingekom(m)en nehmlich fl [...]~~",
+    "Summa fl | 15. |"
+   ]
+  }
+ ],
+ "streszczenie": "Listy podziału 15 florenów odsetek z legatu Bucholtza za 1713 i 1714 r. Poza kaznodziejami, nauczycielami i szpitalem dostają je ubogie wdowy, niewidoma Polka, niewidomy starzec i uboga krawcowa z Saksonii. W 1714 r. 4 floreny 9 groszy przypadły ubogiemu krewnemu nazwiskiem Bucholtz, który miał je odebrać od burmistrza Hanckego.",
+ "osoby": [
+  [
+   "Weißgerberschen",
+   "",
+   "obdarowana z legatu; określenie od zawodu: żona lub wdowa białoskórnika",
+   ""
+  ],
+  [
+   "Weißgärbersche",
+   "",
+   "obdarowana z legatu; określenie od zawodu: żona lub wdowa białoskórnika",
+   ""
+  ],
+  [
+   "Bahrtmanschen",
+   "Bartmann",
+   "uboga, obdarowana z legatu, żona lub wdowa",
+   ""
+  ],
+  [
+   "bahrtmansche",
+   "Bartmann",
+   "uboga, obdarowana z legatu, żona lub wdowa",
+   ""
+  ],
+  [
+   "Messerschmiedschen",
+   "",
+   "obdarowana z legatu; określenie od zawodu: żona lub wdowa nożownika (albo nazwisko Messerschmidt)",
+   ""
+  ],
+  [
+   "Messerschmidsche",
+   "",
+   "obdarowana z legatu; określenie od zawodu: żona lub wdowa nożownika (albo nazwisko Messerschmidt)",
+   ""
+  ],
+  [
+   "Röcker Peterschen",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa Petera zwanego Röcker",
+   ""
+  ],
+  [
+   "Röcker Petersche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa Petera zwanego Röcker",
+   ""
+  ],
+  [
+   "Panckenihnschen",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa",
+   ""
+  ],
+  [
+   "Pancknihnschen",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa",
+   ""
+  ],
+  [
+   "Aschbennerschen",
+   "Aschberner",
+   "stara uboga, żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbennersche",
+   "Aschberner",
+   "stara uboga, żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Secksische Schneiderin",
+   "",
+   "uboga krawcowa (albo żona krawca) z Saksonii, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bergen [?]\nBucholtzen",
+   "Bucholtz",
+   "ubogi krewny fundatora, obdarowany z legatu; imię niepewne, zapewne George (Gergen)",
+   ""
+  ],
+  [
+   "Hancken",
+   "Daniel Hancke",
+   "burmistrz, wypłaca część odsetek",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1713",
+  "1714"
+ ],
+ "uwagi": "Znak florena oddano jako „fl” lub „f”, znak grosza jako „gl” lub „g”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot pominięto. Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę. Obie listy sumują się do 15 fl. Na karcie 40 kleksy, jeden zakrywa zero przy „Polnischen Frauen”; kwota groszy przy „blinden Mann Vom” zamazana kreskami i wpisana wiersz niżej. „Minchangel” czytelne literowo, ale znaczenie niepewne (przydomek albo miejsce). Imię krewnego na karcie 41 wygląda na „Bergen”, sens i lista z 1715 r. (Georg Bucholtzen) wskazują na „Gergen”, czyli George. Dwa przekreślone wiersze mówią o czynszu („Mühte” = Miete) z domku, zapewne Wiekhäuschen (domek przy baszcie); cyfra kwoty niepewna, 5 albo 8. „0” przed kolumną florenów na karcie 41 powtórzono za rękopisem."
+}

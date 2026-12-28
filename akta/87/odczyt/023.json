@@ -1,0 +1,184 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "38",
+   "tekst": [
+    "Ao. 1711. in Festo Burchardi. seind Von Uns als Tit.",
+    "H. Andr. Klatten und H. Daniel Hancken. als in",
+    "Locum Defunctorum Executor. Testamenti Bucholtziani",
+    "Von E. E. W. Raht. Constituirten Executoren die, Von dem",
+    "bey Tit. H. Petro Vergin auff deßen Wohnhause",
+    "stehende 200 f. Capital. Davon jährlich a 6. p Cent.",
+    "12 f. Wie auch Vonn dem auff dem Rahthause",
+    "alhier stehende f 50. Davon jährlich f 3. und also",
+    "Von den 250. f. Capitall. gefallenen Intressen folgends",
+    "auß getheilet worden. als.",
+    "Tit H. Predigern | f. 6. |",
+    "Denn H. Cantores. | 1. |",
+    "der Blinden alten Frauen. | 1. |",
+    "Ins Spitahl. | 0 | 12.",
+    "der Weißgerberschen. | 0 | 9.",
+    "der Orgelbaurschen. | 0 | 9",
+    "Die alte Messerschmidsche | 0 | 9.",
+    "die alte Panckeninsche | 0 | 9.",
+    "Alte Zim(m)ermansche | 0 | 9.",
+    "Röcker Peterschen | 0 | 3",
+    "Einem armen Menschen | 0 | 6",
+    "NB. Einer Armen Freÿndin | 4 | 24.",
+    "B: A: B: gebohrne Hoppin.",
+    "Summa | 15. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "39",
+   "tekst": [
+    "Anno 1712 die S. Burchardi.",
+    "Seÿnd die gewöhnlichen Interessen, wie zu ersehen,",
+    "richtig außgetheilet.",
+    "Alß den H(erren) Predigern | 6 |",
+    "Cantores | 2. |",
+    "Hospitahl | 0 | 12",
+    "Weißgärbersche | 0 | 9.",
+    "Alte Bahrtmansche | 0 | 9.",
+    "Alte Messerschmidsche | 0 | 9.",
+    "alte Panckninsche | 0 | 12",
+    "Alte Zimmermansche | 0 | 9.",
+    "Röcker Petersche | 0 | 6.",
+    "dem Diener Vors einfodern | 0 | 6.",
+    "der alten Aschben(n)erschen | 0 | 12.",
+    "der Magd Vors herumbtragen",
+    "zu den Nateln [?] gegeben | 0 | 6.",
+    "Einer armen Freÿndin",
+    "B: A: Hoppin | 4 | 0.",
+    "Summa fl | 15 | 0."
+   ]
+  }
+ ],
+ "streszczenie": "Listy podziału 15 florenów odsetek z legatu Bucholtza za 1711 i 1712 r. Wykonawcami są w 1711 r. Andreas Klatt i Daniel Hancke, a kapitał 250 florenów stoi na domu Petera Vergina i na ratuszu. Pieniądze dostają kaznodzieje, kantorzy, szpital, ubogie kobiety i uboga krewna z domu Hopp, a w 1712 r. także sługa za ściąganie i służąca za roznoszenie pieniędzy.",
+ "osoby": [
+  [
+   "Andr. Klatten",
+   "Andreas Klatt",
+   "wykonawca testamentu Bucholtza wyznaczony przez radę miejską",
+   ""
+  ],
+  [
+   "Daniel Hancken",
+   "Daniel Hancke",
+   "wykonawca testamentu Bucholtza wyznaczony przez radę miejską",
+   ""
+  ],
+  [
+   "Petro Vergin",
+   "Peter Vergin",
+   "dłużnik legatu: 200 florenów kapitału na jego domu",
+   ""
+  ],
+  [
+   "Testamenti Bucholtziani",
+   "Burchardt Bucholtz",
+   "fundator legatu (w tekście tylko w nazwie testamentu)",
+   ""
+  ],
+  [
+   "Weißgerberschen",
+   "",
+   "obdarowana z legatu; określenie od zawodu: żona lub wdowa białoskórnika",
+   ""
+  ],
+  [
+   "Weißgärbersche",
+   "",
+   "obdarowana z legatu; określenie od zawodu: żona lub wdowa białoskórnika",
+   ""
+  ],
+  [
+   "Orgelbaurschen",
+   "",
+   "obdarowana z legatu; określenie od zawodu: żona lub wdowa organmistrza",
+   ""
+  ],
+  [
+   "Messerschmidsche",
+   "",
+   "obdarowana z legatu; określenie od zawodu: żona lub wdowa nożownika (albo nazwisko Messerschmidt)",
+   ""
+  ],
+  [
+   "Panckeninsche",
+   "",
+   "stara uboga, żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckninsche",
+   "",
+   "stara uboga, żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zim(m)ermansche",
+   "",
+   "obdarowana z legatu; określenie od zawodu: żona lub wdowa cieśli (albo nazwisko Zimmermann)",
+   ""
+  ],
+  [
+   "Zimmermansche",
+   "",
+   "obdarowana z legatu; określenie od zawodu: żona lub wdowa cieśli (albo nazwisko Zimmermann)",
+   ""
+  ],
+  [
+   "Röcker Peterschen",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa Petera zwanego Röcker",
+   ""
+  ],
+  [
+   "Röcker Petersche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa Petera zwanego Röcker",
+   ""
+  ],
+  [
+   "B: A: B: gebohrne Hoppin",
+   "Hopp",
+   "uboga krewna fundatora, B. A. B. z domu Hopp, obdarowana z legatu",
+   ""
+  ],
+  [
+   "B: A: Hoppin",
+   "Hopp",
+   "uboga krewna fundatora, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bahrtmansche",
+   "Bartmann",
+   "stara uboga, żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschben(n)erschen",
+   "Aschberner",
+   "stara uboga, żona lub wdowa, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1711",
+  "1712"
+ ],
+ "uwagi": "Znak florena oddano jako „fl” lub „f”, znak grosza jako „gl” lub „g”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot pominięto. Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę. Obie listy sumują się do 15 fl; „15” w sumie z 1711 r. jest poprawiane. „Nateln” (igły, szpilki) niepewne, możliwe też „Nakeln”: 6 groszy dostała służąca za roznoszenie. „Freÿndin” znaczy tu zapewne krewną fundatora. „Dies S. Burchardi” to dzień św. Burcharda. Kropki na lewym brzegu karty 38 przed wierszami listy pominięto."
+}

@@ -1,0 +1,236 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "34",
+   "tekst": [
+    "Anno 1704 in Festo Burchardi sind",
+    "von Uns als Tit: Hn Hancken und Joann",
+    "Salomon als in locum defunctorum Exe:",
+    "cutorum Testamenti Bucholtziani von",
+    "E. E. W. Raht constituirten Executoren,",
+    "die, von dem bey Tit: Hn Petro",
+    "Vergin auff dessen Wohnhause ste:",
+    "henden 200 fl Capital, davon jährl",
+    "a 6 p Cent: 12 fl, wie auch von dem",
+    "auff dem Rahthause alhier stehenden",
+    "und von weyl. Tit. Hn Jaschno [?] Wohn„",
+    "hause als Zinsen [?] doch aber von",
+    "E. E. W. Raht laut dessen in Actis",
+    "Consularibus Anno p(rae)senti zu vorigten",
+    "200 fl zugeschlagenen 50 fl, davon",
+    "jährlich 3 fl. Und also pro a(nno) [?] von",
+    "den 250 fl. Capital gefallenen Interessen",
+    "folgends auß getheilet worden; alß: | fl | gl",
+    "Tit: Hn Predigern a 3 fl | 6 |",
+    "den Hospital Armen | \" | 21",
+    "Paul Landtmessers Wittib | \" | 9",
+    "der Lahmen Lehnen | \" | 6",
+    "der alten Klütschen | \" | 9",
+    "der Bortenmacherschen | \" | 9",
+    "der Kannengiesserschen | \" | 6",
+    "Kortenmachers [?] Mutter | \" | 3",
+    "Lahmen Kundtpeitscherschen [?] | \" | 6",
+    "Simon Lubnauschen | \" | 3",
+    "Kleinschmidtschen | \" | 9",
+    "Woywanschen | \" | 6",
+    "Einem armen Bucholtzischen Verwandten | 4 | 18",
+    "fl | 13 | 15 gl",
+    "NB. weil die Stadt nur 1/2 Jahr",
+    "obige 50 fl gehabt, als sind auch",
+    "nicht mehr als nur 1/2 Jährige",
+    "Interessen nehmlich 1 fl 15 gl entrichtet."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "Anno. 1705. sindt die Gewöhnliche Intressen auff F. Burchard.",
+    "außgetheilet worden follgenden.",
+    "T. H. Prediger | f 6. |",
+    "den Hospital Armen | | 21 g",
+    "Seel H. Gödtcken Fr. Mutter | f 1 | 6 g",
+    "Einer armen Freündin Andres Helflinckschen | f 1 | 15.",
+    "Landmeßerschen | | 9. g",
+    "Sperlingschen | | 3. g",
+    "~~alte~~ Eine alte Fr. | | 6 g",
+    "~~[...] brodt [?]~~ Fr [?] Woywandtsche | | 6 gl",
+    "einner armen Frauen | | 3 gl",
+    "Einem armen Student. Von diesem Testament, einnacher [?]",
+    "Verwanter. | f. 4 | 15 [?] g",
+    "Gottschalckschen | | 6 gl",
+    "~~der G[...]~~ | | ~~[...]~~",
+    " | f. 15. |",
+    "Ao. 1706. sindt die Gewenlichen Intressen auff F Burchard.",
+    "Außgetheilet worden follgenden.",
+    "T. H. Prediger | f. 6. |",
+    "Seel. H. Gödtcken Fr. Mutter | f 1. | 6. g",
+    "Denn Hospital Armen | | 21.",
+    "Unterschiedtlichen Armen | f. 2 |",
+    "Einer Bluhts Verwantin so ihr ein Futter Hembde [?]",
+    "habe Machen laßen | f. 4. | 12.",
+    "Gottschallckschen | | 6. g",
+    "Einer armen Tuchmacher Frauen Woywanschen | | 6 g",
+    "Einer armen Schuster Fr. Landmeßerschen. | | 9. g",
+    " | f 15. |"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy listy podziału odsetek z legatu Bucholtza, z lat 1704, 1705 i 1706. W 1704 r. nowi wykonawcy, Hancke i Joann Salomon, wyznaczeni przez radę miejską, rozliczają kapitał 250 florenów na 6 procent: 200 na domu Petera Vergina i 50 na ratuszu. Pieniądze dostają kaznodzieje, szpital, ubogie kobiety i krewni fundatora, w 1705 r. także ubogi student z rodziny.",
+ "osoby": [
+  [
+   "Hancken",
+   "Daniel Hancke",
+   "wykonawca testamentu Bucholtza wyznaczony przez radę miejską",
+   ""
+  ],
+  [
+   "Joann\nSalomon",
+   "Joann Salomon",
+   "wykonawca testamentu Bucholtza wyznaczony przez radę miejską",
+   ""
+  ],
+  [
+   "Petro\nVergin",
+   "Peter Vergin",
+   "dłużnik legatu: 200 florenów kapitału na jego domu",
+   ""
+  ],
+  [
+   "Jaschno",
+   "",
+   "zmarły; z jego domu pochodziło 50 florenów przeniesione na ratusz; odczyt nazwiska niepewny",
+   ""
+  ],
+  [
+   "F. Burchard",
+   "Burchardt Bucholtz",
+   "fundator legatu; w nagłówku skrót może też oznaczać dzień św. Burcharda (Festum Burchardi)",
+   ""
+  ],
+  [
+   "Paul Landtmessers Wittib",
+   "",
+   "wdowa po Paulu Landtmesserze (nazwisko albo zawód: mierniczy), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lahmen Lehnen",
+   "",
+   "kulawa Lehn (Lena), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klütschen",
+   "",
+   "stara uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bortenmacherschen",
+   "",
+   "obdarowana z legatu; określenie od zawodu: żona lub wdowa pasamonika",
+   ""
+  ],
+  [
+   "Kannengiesserschen",
+   "",
+   "obdarowana z legatu; określenie od zawodu: żona lub wdowa konwisarza",
+   ""
+  ],
+  [
+   "Kortenmachers",
+   "",
+   "jego matka została obdarowana z legatu; określenie od zawodu lub nazwisko, odczyt niepewny",
+   ""
+  ],
+  [
+   "Kundtpeitscherschen",
+   "",
+   "kulawa uboga, obdarowana z legatu; odczyt niepewny",
+   ""
+  ],
+  [
+   "Simon Lubnauschen",
+   "Lubnau",
+   "uboga, obdarowana z legatu, żona lub wdowa Simona",
+   ""
+  ],
+  [
+   "Kleinschmidtschen",
+   "",
+   "obdarowana z legatu; określenie od zawodu: żona lub wdowa ślusarza (albo nazwisko Kleinschmidt)",
+   ""
+  ],
+  [
+   "Woywanschen",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa",
+   ""
+  ],
+  [
+   "Gödtcken",
+   "Goedtke",
+   "zmarły pan Goedtke; jego matka została obdarowana z legatu",
+   ""
+  ],
+  [
+   "Andres Helflinckschen",
+   "Helffling",
+   "uboga krewna fundatora, żona lub wdowa Andresa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Landmeßerschen",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa szewca (1706); nazwisko Landmesser",
+   ""
+  ],
+  [
+   "Sperlingschen",
+   "Sperling",
+   "uboga, obdarowana z legatu, żona lub wdowa",
+   ""
+  ],
+  [
+   "Woywandtsche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa",
+   ""
+  ],
+  [
+   "Gottschalckschen",
+   "Gottschalk",
+   "uboga, obdarowana z legatu, żona lub wdowa",
+   ""
+  ],
+  [
+   "Gottschallckschen",
+   "Gottschalk",
+   "uboga, obdarowana z legatu, żona lub wdowa",
+   ""
+  ],
+  [
+   "Tuchmacher Frauen Woywanschen",
+   "",
+   "uboga, żona lub wdowa sukiennika, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1704",
+  "1705",
+  "1706"
+ ],
+ "uwagi": "Znak florena oddano jako „fl” lub „f”, znak grosza jako „gl” lub „g”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot pominięto. Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę. Lista z 1704 r. sumuje się do 13 fl 15 gl, a lista z 1706 r. do 15 fl. W 1705 r. druga cyfra groszy studenta jest poprawiana (15 albo 18); suma 15 fl wychodzi tylko przy 15. Na końcu listy z 1705 r. zamazano cały wiersz razem z kwotą. Nazwisko Jaschno wpisane drobno, może też brzmieć Jaschens; sens wiersza o jego domu niejasny. „Festum Burchardi” to dzień św. Burcharda. „Freündin” znaczy tu zapewne krewną fundatora. „E. E. W. Raht” to Ein Ehrbarer Wohlweiser Rat, rada miejska Chojnic. Hancke bez imienia w tekście; imię Daniel według karty 38."
+}

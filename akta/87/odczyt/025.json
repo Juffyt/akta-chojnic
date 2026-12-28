@@ -1,0 +1,220 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "42",
+   "tekst": [
+    "Anno 1715. in Die S. Burchardi sindt",
+    "die von dem beÿ Tit. Hn. Peter Vergin auff",
+    "deßen Wohnhause stehenden 200. fl. Capital",
+    "wie auch von denen auff dem Rahthause alhier",
+    "stehenden 50. fl. und also von den 250. fl. Capital",
+    "à 6. procent: gefallenen Interessen, richtig",
+    "eingekommen, und wie folget, ausgetheilet | fl. | gl",
+    "Denen Hn. Predigern jeden à 3 fl. fac: | 6 | ~~gl~~",
+    "denen Hn. Schul„ Collegen à 1. fl. | 2 |",
+    "Ins Hospital | 0 | 12.",
+    "der Alten Barthmannschen | | 9.",
+    "der Röcker Peterschen | | 7 1/2",
+    "der Alten Meßerschmiedschen | | 12.",
+    "der alten Aschbernerschen | | 12.",
+    "der Panckeninschen | | 12.",
+    "dem Pracher Könige | | 6.",
+    "dem Armen Georg Bucholtzen | 3. | 4 1/2",
+    "dem Fallentin Burschin | | 9.",
+    "der Kundeschen | | 15.",
+    "dem Stadt„ Diener vors ümbtragen | | 6.",
+    "der Sperlingschen | | 6.",
+    "der Zartschen | | 3.",
+    "der Hafer Han(n)schen | | 6.",
+    "Summa fl. | 15. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "Anno 1716. in Die S. Burchardi sind die",
+    "von dem beÿ Tit. Hn. Peter Vergin auff",
+    "deßen Wohnhause stehenden 200. fl. Capital",
+    "wie auch von denen auff dem Rahthause",
+    "alhier stehenden 50. fl und also von den",
+    "250. fl. Capital à 6. procent gefallenen",
+    "Interessen richtig eingekommen, undt",
+    "wie folget, ausgetheilet | fl. | gl.",
+    "Denen Hn. Predigern jeden à 3. fl. | 6. |",
+    "den Hn Schul„ Collegen a 1. fl. | 2. |",
+    "jns Hospital | | 12.",
+    "der alten Bahrtmannschen | | 6.",
+    "Röcker Peterschen | | 6.",
+    "~~Grönings Tochter~~ Anne Bleckin | | 6.",
+    "Panckeninsche | | 12.",
+    "Pracher Köning | | 6.",
+    "Haber Hannsche | | 6.",
+    "Fischer Michelsche | | 9.",
+    "Kundschen | | 18.",
+    "Sperlingschen | | 6.",
+    "den Stadt„ Dienern vors ümbtragen | | 6.",
+    "Fallentin Bursche | | 9.",
+    "Georg Bucholtzen | 3. | 12.",
+    "der alten Annuschen auff der Schulen | | 6.",
+    "Summa | 15. fl. |"
+   ]
+  }
+ ],
+ "streszczenie": "Listy podziału 15 florenów odsetek z legatu Bucholtza za 1715 i 1716 r., od kapitału 250 florenów na domu Petera Vergina i na ratuszu. Obdarowani to kaznodzieje, nauczyciele, szpital, ubogie wdowy, ubogi zwany „królem żebraków” i Georg Bucholtz, który dostaje ponad 3 floreny. Słudzy miejscy dostają 6 groszy za roznoszenie pieniędzy.",
+ "osoby": [
+  [
+   "Peter Vergin",
+   "Peter Vergin",
+   "dłużnik legatu: 200 florenów kapitału na jego domu",
+   ""
+  ],
+  [
+   "Barthmannschen",
+   "Bartmann",
+   "stara uboga, żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bahrtmannschen",
+   "Bartmann",
+   "stara uboga, żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Röcker Peterschen",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa Petera zwanego Röcker",
+   ""
+  ],
+  [
+   "Meßerschmiedschen",
+   "",
+   "obdarowana z legatu; określenie od zawodu: żona lub wdowa nożownika (albo nazwisko Messerschmidt)",
+   ""
+  ],
+  [
+   "Aschbernerschen",
+   "Aschberner",
+   "stara uboga, żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckeninschen",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa",
+   ""
+  ],
+  [
+   "Panckeninsche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa",
+   ""
+  ],
+  [
+   "Pracher Könige",
+   "",
+   "ubogi z przydomkiem „król żebraków”, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Pracher Köning",
+   "",
+   "ubogi z przydomkiem „król żebraków”, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Georg Bucholtzen",
+   "George Bucholtz",
+   "ubogi (krewny fundatora), obdarowany z legatu",
+   ""
+  ],
+  [
+   "Fallentin Burschin",
+   "Valentin Borsch",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Fallentin Bursche",
+   "Valentin Borsch",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Kundeschen",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa",
+   ""
+  ],
+  [
+   "Sperlingschen",
+   "Sperling",
+   "uboga, obdarowana z legatu, żona lub wdowa",
+   ""
+  ],
+  [
+   "Zartschen",
+   "Zart",
+   "uboga, obdarowana z legatu, żona lub wdowa",
+   ""
+  ],
+  [
+   "Hafer Han(n)schen",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa Hansa z przydomkiem Hafer (Haber), „owies”",
+   ""
+  ],
+  [
+   "Haber Hannsche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa Hansa z przydomkiem Hafer (Haber), „owies”",
+   ""
+  ],
+  [
+   "Grönings Tochter",
+   "Gröning",
+   "ojciec ubogiej; wpis o córce skreślony",
+   ""
+  ],
+  [
+   "Anne Bleckin",
+   "Anne Bleck",
+   "uboga, obdarowana z legatu w miejsce skreślonego wpisu",
+   ""
+  ],
+  [
+   "Fischer Michelsche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa Michela, rybaka",
+   ""
+  ],
+  [
+   "Annuschen",
+   "",
+   "stara uboga przy szkole, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1715",
+  "1716"
+ ],
+ "uwagi": "Znak florena oddano jako „fl” lub „f”, znak grosza jako „gl” lub „g”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot pominięto. Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę. Obie listy sumują się do 15 fl. W 1715 r. przed „Burschin” stoi „dem”, więc chodzi o mężczyznę; końcówka „-in” pewna literowo. Kreska skreślająca „Grönings” obejmuje też początek słowa „Tochter”; możliwe, że słowo „Tochter” miało zostać. Znaki „\"” w pustych polach kolumn pominięto. „fac:” to skrót od łac. facit (czyni)."
+}

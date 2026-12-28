@@ -1,0 +1,150 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "36",
+   "tekst": [
+    "Ao. 1707. sint die Gewehnliche Intressen auff F. Burchard.",
+    "außgetheilet worden. follgenden.",
+    "T. H. Predigern | f 6. |",
+    "Einer armen Wittfrauen Landmeßerschen | f. — | 15 g",
+    "Einer armen Freündin Fr. Helflingschen. | f. 8. | 15 g",
+    " | f. 15. |",
+    "Ao. 1708 sint die Gewehnliche Intressen auff F. Burchard",
+    "außgetheilet worden follgenden.",
+    "T. H. Predigern | f 6 |",
+    "Einer armen Witt Frauen Landmeßerschen | | 9 g",
+    "Einer armen Witt Frauen Mosolffschen. | | 6. g",
+    "der lhamen Lehnen. | | 3. g",
+    "Einer armen Freündin Fr. Helflingschen. | f. 8. | 12",
+    " | f. 15. | ~~18 g~~",
+    "Ao. 1709. sint die Gewehnliche Intressen, auff F. Burchard",
+    "außgetheilet Worden follgenden.",
+    "T. H. Predigern | f 6. |",
+    "der Sperlingschen | | 6 g",
+    "Einer armen Witt Frauen Landmeßerschen | | 12",
+    "Einer armen Witt Frauen Mosolffschen | | 6.",
+    "der lhamen Lehnen. | | 6 [?]",
+    "dem alten Krüger. | | 6.",
+    "Einem armen Tuchmacher | | 12",
+    "Einer blinden Fr. | | 6.",
+    "Noch eine arme Fr. | | 6.",
+    "Einer armen Freündin Fr. Helflingschen. | f. 7. |",
+    " | f. 15. | 0."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "37",
+   "tekst": [
+    "Ao. 1710. sint die Gewehnliche Intressen auff F. Burchard.",
+    "außgetheilet worden follgenden.",
+    "T. H. Predigern | f 6. |",
+    "Einner armen Wit Frauen Landtmesersch(en) | | 9 gl",
+    "Einner armen Witt Frauen Mosolffsch(en) | | 12. gl",
+    "Einner blinden Frauen | | 6",
+    "Dem alten Krüger | | 6 gl",
+    "Einner armen Witt Frauen Lubnausche | | 9 gl",
+    "Der lhamen Lehnen | | 6 gl",
+    "Noch einne arme Frau | | 6",
+    "noch einner armen Frauen | | 6",
+    "Noch einner armen Frauen | | 6",
+    "der alten Sperlingschen | | 6.",
+    "Einner armen Witt Fr. Orgelbauersch(en) | f 1 |",
+    "Einner armen Freündin Hälfflingsch(en). | f 5 | 12 [?] gl",
+    " | f 15. |"
+   ]
+  }
+ ],
+ "streszczenie": "Listy podziału 15 florenów rocznych odsetek z legatu Bucholtza za lata 1707–1710. Kaznodzieje dostają co roku 6 florenów, uboga krewna Helfflingowa od 5 do 8 i pół florena, a resztę dzielą między siebie ubogie wdowy, kulawa Lehn, stary Krüger, ubogi sukiennik i niewidoma kobieta.",
+ "osoby": [
+  [
+   "F. Burchard",
+   "Burchardt Bucholtz",
+   "fundator legatu; w nagłówku skrót może też oznaczać dzień św. Burcharda (Festum Burchardi)",
+   ""
+  ],
+  [
+   "Landmeßerschen",
+   "",
+   "uboga wdowa, obdarowana z legatu; nazwisko Landmesser (albo od zawodu mierniczego)",
+   ""
+  ],
+  [
+   "Landtmesersch(en)",
+   "",
+   "uboga wdowa, obdarowana z legatu; nazwisko Landmesser (albo od zawodu mierniczego)",
+   ""
+  ],
+  [
+   "Helflingschen",
+   "Helffling",
+   "uboga krewna fundatora, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hälfflingsch(en)",
+   "Helffling",
+   "uboga krewna fundatora, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mosolffschen",
+   "Mosolff",
+   "uboga wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mosolffsch(en)",
+   "Mosolff",
+   "uboga wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "lhamen Lehnen",
+   "",
+   "kulawa Lehn (Lena), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sperlingschen",
+   "Sperling",
+   "stara uboga, żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krüger",
+   "Krüger",
+   "stary ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Lubnausche",
+   "Lubnau",
+   "uboga wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Orgelbauersch(en)",
+   "",
+   "uboga wdowa po organmistrzu, obdarowana z legatu; określenie od zawodu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1707",
+  "1708",
+  "1709",
+  "1710"
+ ],
+ "uwagi": "Znak florena oddano jako „fl” lub „f”, znak grosza jako „gl” lub „g”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot pominięto. Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę. Wszystkie cztery listy sumują się do 15 fl. Dwie kwoty są poprawiane: w 1709 r. u Lehn 3 lub 6, a w 1710 r. u Hälfflingschen 12 lub 18; suma wychodzi przy 6 i 12. Poprawiana jest też 9 u Landmeßerschen w 1708 r. Skreślone „18 g” przy sumie 1708 r. słabo czytelne. Wiersz Sperlingschen w 1709 r. dopisany między wierszami. Pod listą z 1710 r. mały zamazany ślad pisma, nieczytelny. „Freündin” znaczy tu zapewne krewną fundatora."
+}
