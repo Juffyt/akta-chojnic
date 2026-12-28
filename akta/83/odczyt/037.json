@@ -1,0 +1,246 @@
+{
+ "skan": 37,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "66",
+   "tekst": [
+    "Anno 1710 d(en) 21 decembr. haben wir VohrMünder",
+    "Von d(en) 200 fl die Interessen so auff der Stadt stehen",
+    "richtig außgetheilet, wie zu ersehen, Von d(en) 100 fl",
+    "bleibet wieder am Vohrigem ohrte pro resto.",
+    "Alß d(en) Herren Prædigern | 6 | 0.",
+    "Schulbedienten | 2. | 0.",
+    "Fr. Helfflingschen | 3 | 0.",
+    "Mosolffschen | 0 | 18.",
+    "alt Pagloschen | 0 | 6.",
+    "Pancknihnschen | | 6.",
+    "Summa | 12 | 0.",
+    "Anno 1712 d(en) 21 Decembr. haben wir VohrM:",
+    "Von den 200 fl, so auff der Stadt stehende Interessen",
+    "wie zu ersehen, richtig außgetheilet. die 100 fl aber",
+    "so beÿ Seeligen H. Georg Braunen gestanden, tritt",
+    "Von obbemeldeten dato an, H. N: Wolff, wel=",
+    "cher Sie auff seinem hauße behelt, undt soll die Jähr=",
+    "{NB.} lichen Interessen auff S. Tohmæ tag abzutragen schuldig",
+    "seyn. Vohr die Verstandenen Interessen aber, ist Unß daß",
+    "Kleine Wickheüßchen in der Maure, beÿ M: Mews an dem",
+    "Mühlen Tohr angeschlagen.",
+    "Alß den H(erren) Prædigern | 6 | 0.",
+    "Schulbedienten | 2 | 0.",
+    "ZimmerManschen | 0 | 9",
+    "Alte Bahrtmansche | 0 | 9",
+    "Panckninsche | 0 | 9."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "67",
+   "tekst": [
+    "der alten Bucholtzschen | 0 | 9.",
+    "Alte Messerschmidsche | 0 | 9.",
+    "der Orgelbauerschen | 0. | 9.",
+    "Alte Weisgerbersche | 0 | 9.",
+    "die alte Paglosche | 1. | 0",
+    "Ins Hospitahl | ~~1~~ | 12.",
+    "Röcker Peterschen | 0 | 3.",
+    "NB. Einer VerArmten freÿndin | 0. | 21.",
+    "Summa | 12. | 9.",
+    "Anno 1713 [?] d(en) 21 Decembr. haben Wir so Von denen 200 fl",
+    "alß auch Von den 100 so beÿ H. Wolffen die Interessgelder",
+    "richtig erhalten, undt Unter die Armen wie zu ersehen ist",
+    "außgetheilet.",
+    "Alß d(en) H(erren) Prædigern iedem a fl 3 | 6 | 0.",
+    "Schulbedienten | 1 | 6.",
+    "Hospitahl | 0 | 12.",
+    "Weißgärberschen | 0 | 9.",
+    "Alt MeßerSchmidschen | 0 | 9.",
+    "Röcker Peterschen | 0 | 6.",
+    "Alt Bahrtmanschen | 0 | 9.",
+    "alt Aschbennerschen | 0. | 12.",
+    "Panckenihnschen | 0 | 12.",
+    "Zimmermanschen | 0 | 12.",
+    "frau Tischlerschen | 1 | 6.",
+    "Einer Verarmten freÿndin | 6 | 21.",
+    "B. A. Hoppin der rest",
+    "It. der Magd vors umbtragen | 0 | 6.",
+    "Summa fl | 18 | 9 [?].",
+    "{NB. Noch Kömt zu dießem Testament}",
+    "{daß Wickhäußchen so belegen an den Stachetten}",
+    "{beÿm Mühlen Tohr, Träget Jährlich 5 fl.}",
+    "{wo Von Anno 1712 ein armer freÿnd}",
+    "{5 fl 18 gl empfangen. welches herrühret wegen}",
+    "{der Verseßenen Interessen Von H. Braunen.}"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu Thomasa Klatte za 1710, 1712 i zapewne 1713 r. Sto złotych po zmarłym Georgu Braunie przejął na swój dom Wolff, a za zaległe odsetki testament dostał mały domek w murze (Wickhäuschen) przy Bramie Młyńskiej, dający 5 fl rocznie. Od tego czasu odsetki wpływają od całych 300 fl.",
+ "osoby": [
+  [
+   "Fr. Helfflingschen",
+   "Helffling",
+   "obdarowana z legatu, wdowa",
+   ""
+  ],
+  [
+   "Mosolffschen",
+   "Mosolff",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pagloschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Paglosche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pancknihnschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckninsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckenihnschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Georg Braunen",
+   "Georg Braun",
+   "dłużnik 100 fl, zmarły",
+   ""
+  ],
+  [
+   "H. Braunen",
+   "Georg Braun",
+   "dłużnik zaległych odsetek",
+   ""
+  ],
+  [
+   "H. N: Wolff",
+   "Wolff",
+   "dłużnik 100 fl zapisanych na jego domu",
+   ""
+  ],
+  [
+   "H. Wolffen",
+   "Wolff",
+   "dłużnik 100 fl",
+   ""
+  ],
+  [
+   "M: Mews",
+   "Mews",
+   "sąsiad domku przy Bramie Młyńskiej",
+   ""
+  ],
+  [
+   "ZimmerManschen",
+   "",
+   "obdarowana z legatu (nazwisko albo zawód)",
+   ""
+  ],
+  [
+   "Zimmermanschen",
+   "",
+   "obdarowana z legatu (nazwisko albo zawód)",
+   ""
+  ],
+  [
+   "Bahrtmansche",
+   "Bartmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bucholtzschen",
+   "Bucholtz",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Messerschmidsche",
+   "",
+   "obdarowana z legatu (nazwisko albo zawód męża)",
+   ""
+  ],
+  [
+   "Orgelbauerschen",
+   "",
+   "obdarowana z legatu, żona lub wdowa po organmistrzu",
+   ""
+  ],
+  [
+   "Weisgerbersche",
+   "",
+   "obdarowana z legatu (nazwisko albo zawód męża)",
+   ""
+  ],
+  [
+   "Weißgärberschen",
+   "",
+   "obdarowana z legatu (nazwisko albo zawód męża)",
+   ""
+  ],
+  [
+   "Alt MeßerSchmidschen",
+   "",
+   "obdarowana z legatu (nazwisko albo zawód męża)",
+   ""
+  ],
+  [
+   "Röcker Peterschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbennerschen",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tischlerschen",
+   "",
+   "obdarowana z legatu (nazwisko albo zawód męża)",
+   ""
+  ],
+  [
+   "B. A. Hoppin",
+   "Hopp",
+   "obdarowana z legatu, zubożała krewna",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1710-12-21",
+  "1712-12-21",
+  "1713-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl” lub „f”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy. Końcówka „-sche(n)” oznacza żonę lub wdowę. Na karcie 67 obok jest starszy numer 87. Rozliczenie z 1712 r. przechodzi z karty 66 na 67; suma obu stron, 12 fl 9 gl, zgadza się. Skreślona cyfra przy szpitalu znaczy zero. Ostatnia cyfra roku drugiego zapisu na karcie 67 jest poprawiana (2 lub 3), a rok 1713 ma też następny zapis na skanie 38, więc data jest niepewna. Pozycje tego zapisu dają równo 18 fl; „9” przy sumie jest wyblakłe lub poprawiane. „N:” przy Wolffie zostawiono zamiast imienia. Dopisek o Wickhäußchen biegnie pionowo na lewym marginesie karty 67. Przy scalaniu jednostki usunięto z miejsc „Mühlen Tohr” (Brama Młyńska to obiekt w Chojnicach, nie miejscowość), a forma ujednolicona „Zimmermanschen” jest pusta, bo może to być określenie zawodu."
+}

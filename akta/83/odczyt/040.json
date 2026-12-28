@@ -1,0 +1,324 @@
+{
+ "skan": 40,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "72",
+   "tekst": [
+    "Anno 1717 Mens. Decembr bin ich Daniel",
+    "Mosolff an stelle Seel. Herrn Burgermeister Daniel",
+    "Hancken Tit Herr Andreas Klatten adjungiret und",
+    "zum Executor des Seel Herrn Thomas Klatten",
+    "Testament Von BurgM. Ambte constituiret word(en)",
+    "und nach dem die intressen Von dem capital 200 f",
+    "auff der Stadt a 6 p cento und deßgleich Von Herrn Johan",
+    "Wolffen der 100 f capital so auff seinem Wohn",
+    "hause stehen, richtig eingekommen, sündt selbige",
+    "folgender gestalt distribuiret.",
+    "Den beÿden Herrn Predigern ied(em) 3 f. | f. 6 | –",
+    "Den beÿden Herrn Schul Collegen iedem a 1 f | f 2 | –",
+    "Die Arme im Hospital | | 24",
+    "Kundsche | | 27.",
+    "Bahrtmansche | | 9.",
+    "Panckniensche | | 27.",
+    "Aschbarnersche | | 27.",
+    "Valentin Borsch | | 18.",
+    "Bucholtzsche | | 27.",
+    "Zartsche | | 15",
+    "Lubnowsche | | 15.",
+    "Grehten | | 15.",
+    "Anna Wellingsche | | 12.",
+    "Anna Ottsche | | 6.",
+    "Gergen Feldt | | 9",
+    "der Bettel Vogt | | 12.",
+    "Maria Fischersche | | 6.",
+    "Haber Hansche | | 6",
+    "Cördeln | | 6",
+    "Jochemsche | | 6",
+    "Regin | | 6",
+    "Nathanel Feldt | | 6",
+    "die Alte Ann | | 6",
+    "Anna Maria Zabelsche | | 3",
+    "Maria Wolffsche | | 3",
+    "Pagelsche | | 3",
+    "In den Gottes Kasten | | 6",
+    "Summa | f. 18 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "73",
+   "tekst": [
+    "{Daß Capital 100 f so auff H. Wolffen Hauß gestand(en) hat künfftig}",
+    "{[?] die Stadt zu entrichten}",
+    "Anno 1718. Am tage S. Tohmæ, sind die gewöhnlichen",
+    "Interessen richtig eingekommen, undt Unter dieße",
+    "Nachfolgende Perschonen, wie zu ersehen ist, außgetheilet",
+    "Herren Prædigern â 3 fl | 6 | 0.",
+    "den beÿden H. Schul Collegen, â 1 fl | 2. | –",
+    "– den armen im Hospital | | 24.",
+    "– Kundsche | | 27.",
+    "– Panckniensche | | 27.",
+    "– Aschbarnersche | | 24.",
+    "– Bucholtzsche | | 24.",
+    "– Zartsche | | 15.",
+    "+ Lubnowsche | | 15.",
+    "+ Grete | | 15",
+    "+ Anna Wellingsche | | 12.",
+    "+ Anna Ottsche | | 6.",
+    "+ Maria Fischersche | | 6.",
+    "– Haber Hansche | | 6.",
+    "– Cördlen | | 6.",
+    "– Jochemsche | | 6.",
+    "Bettel Vogt | | 6",
+    "– Regin | | 6.",
+    "+ Maria Wolffsche | | 6.",
+    "– Pagelsche | | 3.",
+    "– Alte Anne | | 6.",
+    "– Gremer Mans [?] Tochter | | 3.",
+    "Anna Maria Zabelsche {Prälsche [?]} | | 3.",
+    "– Nathanael Feldt | | 3.",
+    "– Gergen Felt | | 3.",
+    "– Scherocksche [?] | | 12",
+    "– Maria Wellingsche | | 3.",
+    "– Dreßlersche [?] | | 3.",
+    "In den Kirchen Kasten | 1 f | –",
+    "Summa | 18 f. |"
+   ]
+  }
+ ],
+ "streszczenie": "W grudniu 1717 r. Daniel Mosolff zastąpił zmarłego burmistrza Daniela Hanckego jako wykonawca testamentu Thomasa Klatte, obok Andreasa Klatta. Dalej podział 18 fl odsetek za 1717 i 1718 r. między kaznodziejów, szkołę, szpital, wdowy i ubogich oraz skarbonę kościelną. Dopisek podaje, że 100 fl z domu Wolffa ma odtąd spłacać miasto.",
+ "osoby": [
+  [
+   "Daniel\nMosolff",
+   "Daniel Mosolff",
+   "wykonawca testamentu od grudnia 1717 r., autor zapisu",
+   ""
+  ],
+  [
+   "Daniel\nHancken",
+   "Daniel Hancke",
+   "burmistrz, zmarły, dotychczasowy wykonawca testamentu",
+   ""
+  ],
+  [
+   "Andreas Klatten",
+   "Andreas Klatt",
+   "wykonawca testamentu",
+   ""
+  ],
+  [
+   "Thomas Klatten",
+   "Thomas Klatte",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Johan\nWolffen",
+   "Joann Wolff",
+   "dłużnik 100 fl zapisanych na jego domu",
+   ""
+  ],
+  [
+   "H. Wolffen",
+   "Joann Wolff",
+   "dłużnik 100 fl zapisanych na jego domu",
+   ""
+  ],
+  [
+   "Kundsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bahrtmansche",
+   "Bartmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckniensche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbarnersche",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Valentin Borsch",
+   "Valentin Borsch",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Bucholtzsche",
+   "Bucholtz",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zartsche",
+   "Zart",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lubnowsche",
+   "Lubnau",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Grehten",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Grete",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Anna Wellingsche",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Ottsche",
+   "Anna Ott",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gergen Feldt",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Gergen Felt",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Maria Fischersche",
+   "Maria Fischer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hansche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Cördeln",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Cördlen",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Jochemsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Regin",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Nathanel Feldt",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Nathanael Feldt",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Anna Maria Zabelsche",
+   "Anna Maria Zabel",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Prälsche",
+   "",
+   "obdarowana z legatu, dopisana przy Annie Marii Zabel",
+   ""
+  ],
+  [
+   "Maria Wolffsche",
+   "Maria Wolff",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pagelsche",
+   "Pagel",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gremer Mans",
+   "",
+   "jego córka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Scherocksche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria Wellingsche",
+   "Maria Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dreßlersche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1717-12",
+  "1718-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl” lub „f”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy. Końcówka „-sche(n)” oznacza żonę lub wdowę. Na karcie 73 obok jest starszy numer 93; numery wpisano na tekście. Sumy obu lat zgadzają się z pozycjami. Kreski i krzyżyki przed nazwiskami w 1718 r. to znaki kontrolne z oryginału; Lubnowsche, Maria Wolffsche i Anna Maria Zabelsche są podkreślone. Kwoty z 1718 r. są przesunięte w górę względem nazwisk, przypisano je po kolei. Dopisek u góry karty 73 wciśnięto później; przed „die Stadt” jest jeszcze krótki, niejasny znak (może zaczęte „hat”). Nazwiska Scherocksche, Dreßlersche, Prälsche i Gremer Mans są niepewne."
+}

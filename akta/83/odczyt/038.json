@@ -1,0 +1,171 @@
+{
+ "skan": 38,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "68",
+   "tekst": [
+    "Anno 1713 S. Thomæ Apostoli. sind die",
+    "gewöhnliche Interessen richtig außgetheilet.",
+    "| fl | gl.",
+    "Den H(err)en Prædigern a 3 fl | 6. | 0.",
+    "H(err)en Schul Collegen | 2. | 0.",
+    "Inß Hospitahl. | 0 | 15",
+    "Alt Bahrtmansche | 0 | 9",
+    "Röcker Petersche | 0 | 7 1/2",
+    "Weißgärbersche | 0. | 12.",
+    "Alt Messerschmidsche | 0 | 15.",
+    "~~alt Bahrtmansche~~",
+    "alt Aschbännersche | 0. | 15.",
+    "Panckenihnsche | 0 | 15",
+    "dem Pracher Könige | | 6.",
+    "Dem alten blinden Mann Vom",
+    "Minchängel [?] | – | 12.",
+    "Der Armen freÿndin",
+    "B: A: Hoppin | 10 | 25 1/2.",
+    "Summa fl | 22 | 12 gl",
+    "NB. Auff Unßerem Rahthauße, stehen",
+    "fl 200. Undt beÿ H. Wolffen fl 100.",
+    "welche â 6 pro Cento Jährlich am",
+    "Tage S. Tohmæ Apostoli müßen",
+    "præcise VerInteressiret, und unter die",
+    "armen wie zu ersehen ist, außgetheilet",
+    "werden.",
+    "{NB: Vom Wickhäußchen Kömt die}",
+    "{Mühte fl 5 Vor dieß Jahr ein.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "69",
+   "tekst": [
+    "Anno 1714. S. Tohmæ Apostoli tage, seÿnd die",
+    "Interessen wie zu ersehen, wie gewöhnlich, richtig",
+    "außgetheilet. {It. Vom Wickhäußchen die fl 5. sind hierzu außgetheilet worden.}",
+    "Den H(err)en Predigern ieden â 3 fl | 6. |",
+    "Schul Collegen â 1 | 2. |",
+    "Inß Hospitahl – 0 | 0. | 12 gl",
+    "Alt Bahrtmansche – 0. | 0. | 9.",
+    "Röcker Petersche – 0. | 0. | 7 1/2.",
+    "Weißgärbersche – 0. | 0. | 12.",
+    "alt Messerschmidsche 0. | 0. | 15.",
+    "alt aschbennersche – 0. | 0. | 15.",
+    "Pancknihnsche – 0. | 0. | 15.",
+    "Pracher Könige – 0. | 0. | 7 1/2.",
+    "Die Sächsische arme Schneidersche | 0 | 7 1/2.",
+    "dem armen Gergen Bucholtzen | 6 | 19.",
+    "Fallentin Burschin | 0 | 7 1/2.",
+    "NB. das was der arme freÿnd Bucholtz empfangen soll,",
+    "bleibet beÿ Meinem Collegen H(errn) Hancken welcher es Ihm",
+    "nach guttbefinden wird zufließen laßen.",
+    "Summa fl | 23 | 0.",
+    "{NB. hie haben Wir VohrMünder auß}",
+    "{Commiseration daß Wickhäußchen Zweÿ}",
+    "{armen freÿnden eingegeben, bleibt also}",
+    "{die mühte da Von Zurücke.}"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu Thomasa Klatte za 1713 i 1714 r.: kaznodzieje, koledzy szkolni, szpital, „król żebraków”, wdowy i ubodzy krewni. Kapitał to 200 fl na ratuszu i 100 fl u Wolffa, na 6 procent. Doszedł czynsz 5 fl z domku w murze (Wickhäuschen), który zarządcy oddali potem na mieszkanie dwojgu ubogich krewnych.",
+ "osoby": [
+  [
+   "Bahrtmansche",
+   "Bartmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Röcker Petersche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Weißgärbersche",
+   "",
+   "obdarowana z legatu (nazwisko albo zawód męża)",
+   ""
+  ],
+  [
+   "Messerschmidsche",
+   "",
+   "obdarowana z legatu (nazwisko albo zawód męża)",
+   ""
+  ],
+  [
+   "Aschbännersche",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "aschbennersche",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckenihnsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pancknihnsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "B: A: Hoppin",
+   "Hopp",
+   "obdarowana z legatu, uboga krewna",
+   ""
+  ],
+  [
+   "H. Wolffen",
+   "Wolff",
+   "dłużnik 100 fl",
+   ""
+  ],
+  [
+   "Sächsische arme Schneidersche",
+   "",
+   "obdarowana z legatu, uboga z Saksonii (nazwisko albo zawód męża)",
+   ""
+  ],
+  [
+   "Gergen Bucholtzen",
+   "George Bucholtz",
+   "obdarowany z legatu, ubogi krewny",
+   ""
+  ],
+  [
+   "Fallentin Burschin",
+   "Borsch",
+   "obdarowana z legatu, żona lub wdowa po Valentinie Borschu",
+   ""
+  ],
+  [
+   "Hancken",
+   "Daniel Hancke",
+   "współzarządca testamentu, przechowywał kwotę dla Bucholtza",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1713-12-21",
+  "1714-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl” lub „f”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy. Końcówka „-sche(n)” oznacza żonę lub wdowę. Na karcie 69 obok jest starszy numer 89. Ostatnia cyfra roku 1713 jest poprawiana (3 na 4 lub 4 na 3). Kwotę dla szpitala w 1713 r. poprawiono z 12 na 15; z nią suma 22 fl 12 gl się zgadza. Pozycje z 1714 r. dają tylko 18 fl 7 gl, a zapisano 23 fl, czyli zapewne 18 fl odsetek i 5 fl czynszu z domku. „Mühte” to Miete (czynsz). „Pracher König” to przezwisko lub urząd („król żebraków”). „Minchängel” to zapewne nazwa miejsca, odczyt niepewny. Dopiski „NB.” o domku na obu kartach biegną pionowo na marginesach."
+}

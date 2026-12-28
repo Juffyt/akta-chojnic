@@ -1,0 +1,174 @@
+{
+ "skan": 36,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "64",
+   "tekst": [
+    "Ao. 1705 d(en) 21. Xbr. Am tage S. Tomæ Seindt die Gewehnliche",
+    "Intressen Von H. Andreas Klatten. vnd Daniel Hanken. außtheilet",
+    "{worden.}",
+    "T. [?] H. Prediger. â 3 fl | f. 6. | –",
+    "H. Schul Collegen – â 1 fl | f 2. |",
+    "Mons Gergen Bucholtz",
+    "zu fortsetzungk Seines Studirens | fl. 3. m 3 gl |",
+    "Anna Dorothea der Verwittibten Helfflingschen | 0 | 15 gl",
+    "d(en) Hospitahl Armen | 0 | 15.",
+    "Der Lahmen Woÿwahnschen mitt der einen handt | | 3.",
+    "Von den 200 fl so auff der Stadt stehen seÿnd die Interessen",
+    "woll richtig außgetheilet, aber Von dem dritten hundert, so beÿ",
+    "der Verwittibten frau Braunin stehet, ist auch dießes Jahr die",
+    "interesse nicht abgetragen: Verbleibet es wieder pro resto fl 6.",
+    "Anno 1706 d(en) 27 February ist die Intress, weil Mann Sie nicht ehr Von",
+    "der Stadt hatt in dießer triblen Zeit heben Können, auch richtig außge=",
+    "theilet, Von den 200 fl wie zu ersehen: Von den 100 fl so beÿ der Verwittibten",
+    "frau Braunin stehen, Verbleibet Sie wieder auch dießes Jahr pro resto.",
+    "Alß H(err) Seÿdler weil Er Vor an ietzo nuhr allein, undt doch Vor Zweÿ",
+    "arbeÿten muß | fl 6. | 0.",
+    "dem Rector an der Schule H. Boltzen | 1. | 0.",
+    "der Verwittibten Helfflingschen | 1. | 15.",
+    "M: Gergen Bucholtz zu fortsetzungk Seines Study | 3. | 0.",
+    "den Hospitahl Armen | 0 | 15.",
+    "fl | 12. |",
+    "Anno 1707 d(en) 28 February, hatt H(err) Hancke die gewöhnliche",
+    "Interessen Von 200 fl außgetheilet, Von dem dritten 100, so beÿ",
+    "frau Braunschen stehet, Verbleibet Sie wieder pro resto.",
+    "Alß den H(err)en Prædigern | 6. |",
+    "den Zweÿ H. Schulbedienten | 3. |",
+    "der Verwittibten Helfflingschen | 3. |",
+    "Facit fl | 12. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "65",
+   "tekst": [
+    "Anno 1708 d(en) 19 decembr. haben wir VohrMünder",
+    "Von d(en) 200 fl die Interessen so auff der Stadt stehen richtig",
+    "außgetheilet, Von den 100 fl so beÿ der frau Braunin",
+    "stehen, bleibet wieder pro resto.",
+    "Alß den H(err)en Prædigern | 6 | 0.",
+    "den Zweÿ H. Schulbedinten | 3. | 0.",
+    "der Verwittibten Helfflingschen | 3. | 0.",
+    "Facit fl | 12 | 0.",
+    "Anno 1709 d(en) 20sten decembr. haben Wir VohrMünder",
+    "Von d(en) 200 fl die Interessen, so auff der Stadt stehen,",
+    "richtig außgetheilet wie zu ersehen. Von den 100 fl",
+    "bleibet wieder beÿ der frau Braunin pro resto.",
+    "Alß den H(err)en Prædigern | 6. | 0.",
+    "d(en) H(err)en Schulbedienten | 2 | 0.",
+    "der Verwittibten Helfflingschen | 3 | 0.",
+    "Mosolffschen | 0 | 12.",
+    "Felten Sohn dem TuchMacher | 0 | 6.",
+    "der alten Pancknihnschen | 0 | 3.",
+    "dem Krancken TuchMacher Lubnauen | 0 | 9.",
+    "facit fl | 12. |"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu Thomasa Klatte za lata 1705–1709, po 12 fl rocznie od 200 fl ulokowanych u miasta: kaznodzieje, szkoła, szpital, wdowa Helffling, student Gergen Bucholtz i ubodzy. Odsetek od trzeciej setki, ulokowanej u wdowy Braunowej, co roku nie płacono.",
+ "osoby": [
+  [
+   "Andreas Klatten",
+   "Andreas Klatt",
+   "zarządca testamentu",
+   ""
+  ],
+  [
+   "Daniel Hanken",
+   "Daniel Hancke",
+   "zarządca testamentu",
+   ""
+  ],
+  [
+   "Hancke",
+   "Daniel Hancke",
+   "zarządca testamentu, rozdzielał odsetki",
+   ""
+  ],
+  [
+   "Gergen Bucholtz",
+   "George Bucholtz",
+   "student, zasiłek na studia",
+   ""
+  ],
+  [
+   "Anna Dorothea der Verwittibten Helfflingschen",
+   "Helffling",
+   "obdarowana z legatu, wdowa (Anna Dorothea to jej imię albo imię córki)",
+   ""
+  ],
+  [
+   "Woÿwahnschen",
+   "",
+   "obdarowana z legatu, kaleka z jedną ręką",
+   ""
+  ],
+  [
+   "frau Braunin",
+   "Braun",
+   "dłużniczka 100 fl, wdowa",
+   ""
+  ],
+  [
+   "frau Braunschen",
+   "Braun",
+   "dłużniczka 100 fl, wdowa",
+   ""
+  ],
+  [
+   "Seÿdler",
+   "Seidler",
+   "kaznodzieja",
+   ""
+  ],
+  [
+   "Boltzen",
+   "Boltz",
+   "rektor szkoły",
+   ""
+  ],
+  [
+   "Mosolffschen",
+   "Mosolff",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Felten Sohn",
+   "",
+   "sukiennik, obdarowany z legatu (syn Feltena albo nazwisko)",
+   ""
+  ],
+  [
+   "Pancknihnschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lubnauen",
+   "Lubnau",
+   "chory sukiennik, obdarowany z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1705-12-21",
+  "1706-02-27",
+  "1707-02-28",
+  "1708-12-19",
+  "1709-12-20"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl” lub „f”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy. Końcówka „-sche(n)” oznacza żonę lub wdowę. Na karcie 65 obok jest starszy numer 85. „m 3 gl” przy Bucholtzu w 1705 r. to zapewne „minus 3 gl”: tylko tak pozycje dają 12 fl. Pozostałe sumy zgadzają się z pozycjami. „Study” to łacińskie „Studii”."
+}

@@ -1,0 +1,197 @@
+{
+ "skan": 39,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "70",
+   "tekst": [
+    "Anno 1715. am Tage S. Thomæ Apostoli",
+    "sind die gewöhnliche Interessen von denen",
+    "200. fl so auff dem Rahthause, und denen",
+    "100. fl. so beÿ Hn. Wolfen stehen mit 6. p cent",
+    "richtig eingekommen, und unter die Armen",
+    "eingetheilet. Und weil in dem Wieckhäusgen",
+    "wie pag: præcedenti zuersehen Zweÿ arme",
+    "Freunde wohnen, alß kann nichtes daraus",
+    "erfolgen.",
+    "| fl. | gl.",
+    "Den [?] Hn. Predigern, jeden à 3. fl. | 6. | –",
+    "denen Hn. Schul Collegen – à. 1. fl | 2. | –",
+    "Ins Hospital | 0. | 12.",
+    "der Alten Bahrtmanschen | – | 9.",
+    "Röcker Peterschen | – | 7 1/2.",
+    "Alt Messerschmiedsche | – | 12.",
+    "Alt Aschbernersche | – | 12.",
+    "Panckeninsche | – | 12.",
+    "dem Pracher Könige | – | 6.",
+    "dem armen Georg Bucholtzen | 6. | 4 1/2.",
+    "Fallentin Burschin | – | 9.",
+    "Kundeschen | – | 15.",
+    "dem Stadt Diener vors umbtragen | – | 6.",
+    "der Sperlingschen | – | 6.",
+    "der Zartschen [?] | – | 3.",
+    "der Haferhanschen | – | 6",
+    "Summa | 18. fl | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "71",
+   "tekst": [
+    "Anno 1716 am Tage S. Thomæ Apostoli",
+    "sind die gewöhnlichen Interessen von",
+    "denen 200. fl. so auff dem Rahthause, undt",
+    "denen 100. fl. so beÿ Hn. Wolfen stehen mit",
+    "6. procent richtig eingekommen und unter",
+    "nachgesetzte Armen eingetheilet. Undt weil",
+    "in dem Wieckhäußgen wie ex antece-",
+    "denti zu ersehen Zweÿ arme Freunde woh-",
+    "nen, alß kann nichtes daraus erfolgen.",
+    "| fl. | gl.",
+    "Die Hn. Prediger, jeden à 3. fl | 6 | –",
+    "denen Hn. Schul Collegen à 1. fl. | 2. | –",
+    "Ins Hospital | – | 12.",
+    "der alten Bahrtmannschen | – | 6.",
+    "Röcker Peterschen | – | 6.",
+    "~~[...]~~ {[...]} ein alt arm Mensch | – | 6.",
+    "Panckeninsche | – | 12.",
+    "dem Pracher Könige | – | 6.",
+    "Haber Hansche | – | 6.",
+    "Fischer [?] Michelsche | – | 9.",
+    "Kundschen | – | 18.",
+    "Sperlingschen | – | 6.",
+    "dem Stadt Diener vors umbtragen | – | 6.",
+    "Fallentin Bursche | – | 9",
+    "Georg Bucholtzen | 6 | 12 [?]",
+    "der alten Annischen auff der Schulen | – | 6 [?].",
+    "Summa | 18 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 fl odsetek z legatu Thomasa Klatte w dniu św. Tomasza 1715 i 1716 r.: kaznodzieje, koledzy szkolni, szpital, wdowy i ubodzy, najwięcej Georg Bucholtz (ponad 6 fl). Domek w murze (Wieckhäusgen) nie daje dochodu, bo mieszka w nim dwoje ubogich krewnych.",
+ "osoby": [
+  [
+   "Wolfen",
+   "Wolff",
+   "dłużnik 100 fl",
+   ""
+  ],
+  [
+   "Bahrtmanschen",
+   "Bartmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bahrtmannschen",
+   "Bartmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Röcker Peterschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alt Messerschmiedsche",
+   "",
+   "obdarowana z legatu (nazwisko albo zawód męża)",
+   ""
+  ],
+  [
+   "Aschbernersche",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckeninsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Georg Bucholtzen",
+   "George Bucholtz",
+   "obdarowany z legatu, ubogi krewny",
+   ""
+  ],
+  [
+   "Fallentin Burschin",
+   "Borsch",
+   "obdarowana z legatu, żona lub wdowa po Valentinie Borschu",
+   ""
+  ],
+  [
+   "Fallentin Bursche",
+   "Borsch",
+   "obdarowana z legatu, żona lub wdowa po Valentinie Borschu",
+   ""
+  ],
+  [
+   "Kundeschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sperlingschen",
+   "Sperling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zartschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haferhanschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hansche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michelsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Annischen",
+   "",
+   "obdarowana z legatu, mieszkała w szkole",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1715-12-21",
+  "1716-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl” lub „f”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy. Końcówka „-sche(n)” oznacza żonę lub wdowę. Na karcie 71 obok jest starszy numer 91. Sumy obu lat zgadzają się z pozycjami. W 1716 r. przed „ein alt arm Mensch” grubo skreślono kilka słów, a drobny dopisek nad nimi (na początku może „gemine” lub „...nnie”) jest nieczytelny. Prawy dolny róg karty 71 wyblakły: kwoty 12 i 6 na końcu odczytano słabo, potwierdza je suma. „Zartschen” może też być „Bartschen”, „Fischer” – „Tischer”."
+}
