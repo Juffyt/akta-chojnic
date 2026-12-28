@@ -1,0 +1,126 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "iuz sie kupią, y iego Imie wywoływaią. W Hiszpaniey ieszcze",
+    "gorzey iako w Polszcze.   Z Gdanska d(ie) 23 Octobr:",
+    "Tey nocy niektorzy Sapiezynscy Wołosza w Orze staneli, pretenduią",
+    "cokolwiek pieniędzy, na ktory głos kilkanascie naszych Zołnierzow z Miasta",
+    "komenderowano, aby tam zadnego hałasu nie czynili, powiedaią ze do Oliwy",
+    "takze y do Pucka kilkanascie ich poszło, drudzy maią pusc za Chomen:",
+    "towskim, ktory albo ku Bidgoszczy albo ku Toraniowi[?] sie udał, są tu",
+    "nowiny ze na Partią Szwedow trafił, ktorych zabrał y ku Warszawie poszedł.",
+    "Krol Augustus takze z 18/m Swego Woyska przeszedł Odre, Czas po:",
+    "kaze czy prawda, czy nie, tak w iednym iako y drugim, powiedaią",
+    "takze ze JP Kawaczynski iako Comisarz[?] Krola Stanisława tu ma ziechac",
+    "w iakich interessach, non constat. Die 12 p(rae)sentis Posłał Nieboszczyk",
+    "Xze Cardinał po Vrząd Ławnicki, ktorym Testament swoy oddał, prosząc",
+    "aby zaraz po iego Smierci urządnie otworzony był. Die 13 eiusdem o",
+    "puł dwanasty przed południem zasnął. d(ie) 14. w kazdym Kosciele mu dz:",
+    "woniono przez całe Miasto asz do wczorayszego dnia, dzisiay go mieli",
+    "zaniesc do Dominikanow, iednak JeyM Pani Tobianska nie mogła",
+    "sie z Miastem zgodzic o Ceremonie, ztąd podobno tey nocy go cicho do",
+    "Koscioła zawiozą.   Z Torunia d(ie) 22 p(rae)sentis piszą ze JP.",
+    "Wdy Kiowskiego Woyska przy Mieyskiey Warcie na Moscie ze",
+    "12 Swoich postawili, tak długo ządaią stac, poki na tamtey",
+    "stronie Pobory nie wybierą, od Miasta pretenduią Chleba",
+    "Piwa y Pieniędzy etc: Powiedaią ze Generał Piper[?] do",
+    "Szweciey odiedzie, aby w pokoiu dni swoie skonczył."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "Testament Xcia Jm Cardinała",
+    "Naprzod Kosciołowi Warszawskiemu S. Jana gdzie ządał byc",
+    "pochowanym | Talarow bitych. 10/m",
+    "Tamze na Swoie Epithaphium | Talarow bitych 4/m",
+    "Za Odprawowanie Mszy S. w Warszawie | Talar bit: 7/m",
+    "Vbogim tu we Gdansku Bona Moneta | fl 3/m",
+    "Metropolitanskiemu Kosciołowi w Polszcze | fl 12/m",
+    "Kosciołowi Gnieznienskiemu | fl 100/m",
+    "Collegiatis ibidem | fl 30/m",
+    "Uniwersis ibidem | fl 10/m",
+    "Jeszcze według swoiey dispositiey | fl 15/m",
+    "Collegiatis Varsauiensis | fl 10/m",
+    "Ibidem pro Officium S. | fl 10/m",
+    "Na Ołtarz ~~[?]~~ w Łowiczu | fl 5/m",
+    "Uniuersis ibidem | fl 3/m",
+    "Kosciołowi Nieszawskiemu | fl 5/m",
+    "Osobliwie tamze | fl 6/m"
+   ]
+  }
+ ],
+ "streszczenie": "Wiadomości z Gdańska i Torunia z października 1705: przemarsze oddziałów sapieżyńskich, pogłoski o Chomętowskim i królu Auguście oraz śmierć kardynała 13 października w Gdańsku. Na prawej stronie zaczyna się wykaz zapisów z testamentu kardynała dla kościołów w Warszawie, Gnieźnie, Łowiczu i Nieszawie.",
+ "osoby": [
+  [
+   "Krol Augustus",
+   "August II",
+   "król",
+   ""
+  ],
+  [
+   "JP Kawaczynski",
+   "Kawaczyński",
+   "przedstawiciel króla Stanisława",
+   ""
+  ],
+  [
+   "Krola Stanisława",
+   "Stanisław Leszczyński",
+   "król",
+   ""
+  ],
+  [
+   "Xze Cardinał",
+   "Michał Radziejowski",
+   "kardynał, zmarły",
+   "Gdańsk"
+  ],
+  [
+   "Pani Tobianska",
+   "Tobiańska",
+   "wykonuje testament kardynała",
+   "Gdańsk"
+  ],
+  [
+   "Piper[?]",
+   "Piper",
+   "generał",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Oliwa",
+  "Puck",
+  "Bydgoszcz",
+  "Warszawa",
+  "Toruń",
+  "Odra",
+  "Gniezno",
+  "Łowicz",
+  "Nieszawa",
+  "Hiszpania",
+  "Szwecja"
+ ],
+ "daty": [
+  "1705-10-23",
+  "1705-10-12",
+  "1705-10-13",
+  "1705-10-14",
+  "1705-10-22"
+ ],
+ "uwagi": "Zapis typu „90/m” oddaje ułamek z literą m pod kreską i znaczy tysiące. Kardynał nie jest nazwany z nazwiska; Michał Radziejowski to wniosek z daty i miejsca śmierci. „w Orze”: przypuszczalnie Orunia pod Gdańskiem. „Toraniowi” niepewne, może Toruń. „Comisarz” zaciemnione, „Piper” przerobione w piśmie. „Wdy Kiowskiego”: skrót od „Wojewody”. Znak przed kwotami odczytany jako fl (floreny)."
+}

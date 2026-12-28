@@ -1,0 +1,97 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "1",
+   "tekst": [
+    "Z Choinic d(ie) 17 Octobr: 1705",
+    "Tu dwie Chorągnie z Diwiziey P. Chomentowskiego przeszłey Sro[?]-",
+    "dy tu w miasteczku staneli pod Regimentarzem P. Kozinskiego, ktory w Ka-",
+    "mienicy na Rynku stanąwszy, Całą Rade mieyską do Siebie zawołał, y swoiemi",
+    "obstąpił poki 90/m Talarow mu nie wyliczą, widząc niemoznosc, kontentował",
+    "sie 2/m Talarami, ktore odebrawszy bez Kwitu myslił ustąpic, wczorayszey",
+    "nocy o 10. w czym Mieszczanie JEoMsci przeszkodzili, ztąd sie Tumult",
+    "wszczął, w ktorym ieden Mieszczanin y ieden z pod Chorągwi zgineli, y",
+    "rozni ranieni osobliwie niektorzy Polacy, gdyby nie Rada przypadła,",
+    "nie bez krwi rozlania by sie ten tumult zkonczył.",
+    "Z Elbiąga d(ie) 20 Octobr:",
+    "Wczorayszego dnia nadeszło kilkadziesiąt ludzi Brandeburskich,",
+    "Ktorzy wszytkie Przedmiescia tuteczne z ich Jurisdictią odebrali, z tym",
+    "rozkazem, zeby zaden do Prawa Mieyskiego sie nie udawał, ale wszytkie",
+    "Querele przed JP Huwalda, do tego od Krola Pruskiego postanowionego",
+    "maią byc sądzone, powiedaią takze ze tuteczny Commendant od Malborga",
+    "28/m Talarow pretenduią zato, ze 28 Szwedow tam zgineło. JP. Kawa",
+    "czynski Neonominatus Palati(nus) Marienburg(ensis) kazał Elbiączanom aby Sa:",
+    "pizynskim Ludziom 4 Talary od Włoku dano, Szwedom zakazał co dac,",
+    "ktorzy 8 Talarow od Włoku pretenduią.",
+    "Z Berlina d(ie) 13 Octobr:",
+    "Oznaymuią ze JP Princ ktory do Krola Szwedzkiego od Krola Pru:",
+    "skiego był posłany, tam sie powrocił, z iaką expeditią, cicho trzymaią.",
+    "Xze Galicin wybiera sie ztamtąd od Cara Moskiewskiego do Cesarza",
+    "Chrzescianskiego iako Wielki Poseł.",
+    "Z Angliey oznaymuią ze Poseł Szwedzki niektore Propositie",
+    "Krolowey Angielskiey podał, z iakim sposobem do przeszłego Pokoiu Polska",
+    "moze przysc, iednak ich nie wyrazono.",
+    "Z Catoloniey są nowiny ze Barcelona sie poddała Carolo 3tio",
+    "z roznemi innemi fortecami y 3 Prouinciami, nawet y w Arragonie"
+   ]
+  }
+ ],
+ "streszczenie": "Gazetka pisana z października 1705. Z Chojnic donosi, że regimentarz Koziński z dwiema chorągwiami z dywizji Chomentowskiego otoczył radę miejską i zażądał 90 tysięcy talarów, a wziął 2 tysiące. Gdy chciał odejść nocą bez pokwitowania, doszło do rozruchu, w którym zginęli jeden mieszczanin i jeden żołnierz.",
+ "osoby": [
+  [
+   "P. Chomentowskiego",
+   "Chomętowski",
+   "dowódca dywizji",
+   ""
+  ],
+  [
+   "P. Kozinskiego",
+   "Koziński",
+   "regimentarz",
+   "Chojnice"
+  ],
+  [
+   "JP Huwalda",
+   "Huwald",
+   "wyznaczony przez króla pruskiego do sądzenia skarg",
+   "Elbląg"
+  ],
+  [
+   "Xze Galicin",
+   "Golicyn",
+   "wielki poseł cara do cesarza",
+   ""
+  ],
+  [
+   "Carolo 3tio",
+   "Karol III",
+   "pretendent do tronu Hiszpanii",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Elbląg",
+  "Malbork",
+  "Berlin",
+  "Anglia",
+  "Katalonia",
+  "Barcelona",
+  "Aragonia"
+ ],
+ "daty": [
+  "1705-10-17",
+  "1705-10-20",
+  "1705-10-13"
+ ],
+ "uwagi": "Zapis typu „90/m” oddaje ułamek z literą m pod kreską i znaczy tysiące. „Sro[?]-dy” zaciemnione na brzegu, z sensu „środy”. Nazwisko Kawaczyński jest rozdzielone między wiersze („Kawa / czynski”), nazwany nowo mianowanym wojewodą malborskim. Osoby w kolumnie „forma ujednolicona” nie były sprawdzane w innych źródłach."
+}
