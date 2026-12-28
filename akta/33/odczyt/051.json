@@ -1,0 +1,209 @@
+{
+ "skan": 51,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "93",
+   "tekst": [
+    "{Zcigelstreicher}",
+    "Jtem wiszentlich Jst Eynem Erszamen vorsichtigem Roth",
+    "das der Jrkentliche Andreas Schultcze hot gestanden vor",
+    "sargenden [?] Rothe sich noch gutter billicher rechenschafft myt",
+    "den kemeren des Rot(is) hat abgerechent Nemlich alszo",
+    "bequeme rechenschafft gescheen Gemelter Andreas Zci",
+    "gelstreicher benu(m)pten herren schuldigk ist blyben x",
+    "prewesch m(a)rk(e) durch eygene vorwillunghe vf sant Jo",
+    "annes tagk des Toffers geben wil vnd szal v m(a)rk(e)",
+    "vber ey(n) Jor vfgenathen tagk v m(a)rk(e) Dat(um) am Sant",
+    "Stephans tage yn den weynachten Jm Jore Tauset",
+    "etc vnde xvj st(en) etc",
+    "{Jacob Pomerenigk}",
+    "Jtem wissentlich Jst Eynem vorsichtigem Ersamen",
+    "Sitzendem vnde zcuckunfftigem Rothe das d(er) Jrkent=",
+    "liche Jacob Pomerenigk hot zcu voll(er) genunghe vorgulde(n)",
+    "vnde bezcalet Valentin das erbe adir hausz belegen nhest",
+    "bey Simon leppin vnde selbigen pomerenigk vorlosse(n)",
+    "hot vnd gedanckt gutt(er) bezcalunghe Act(um) d(omi)ca Judica",
+    "Anno 1516",
+    "{hinrich Brasze}",
+    "Jtem Eynem vorsichtigem sitczendem och zcukunfti=",
+    "gem Rothe Wissentlich ist das der Jrkentliche hin=",
+    "rich Brase hot entlich zcu voll(er) gnuge vorgulden",
+    "vnde bezcalet dem wirdigen herren Petro Ebel eyn",
+    "hausz adir erbe belegen {zw} zcwieschen Peter zcirotten vnd",
+    "vrban klatten Vndt d(er) Ersame hans tengel yn vol=",
+    "macht her Peters entfangen hot das letzte gelth",
+    "xv m(a)rk(e) do selbst gemeltem hinrick Brasen",
+    "vorlossunge gescheen ist nicht weither angelanget",
+    "adir gemanet sal werden Act(um) Mitwoch vor",
+    "Margarete Jm Jore Tausent etc vndt xvj sten"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "94",
+   "tekst": [
+    "{hans gorre}",
+    "Eynem Erszamen vorsichtigen Rathe wissentlich ist",
+    "das der Namafftige dico(w) [?] vnde Ersame hans schon=",
+    "felt haben vberlangt vnde geben hans eynen Noch=",
+    "gelossenem zoen mu(n)tlich von Joren seyn vater erbe",
+    "zeligers Jacob gorren Nemlich iiij m(a)rk volkom=",
+    "lich vnde entlich vor eynem Ersamen Gescheen",
+    "am tage Thome Ap(osto)li Anno etc vnde xvj st(en)",
+    "{Schultz Ampt zcu Hermszdorf}",
+    "It(em) wissentlich Jst eynem rothe d(er) stadt konitz das",
+    "eyn Ersam radt zcu voller gnughe bezcalet hat {Jorgen wolffleger [?]}",
+    "das schultz ampt zcu hermensdorf ~~de Jrkentlich(en)~~ Nem=",
+    "lich ij huben {d(er) Radt} vnd der schultze do selbst j hube den",
+    "Jrkentlichen tachtermanesz zeligers Peteke(n)hawersz",
+    "ane Jrkeyn ansproch vn(d) anreden das zcubrauchen",
+    "vnde zcugenyszen Act(um) d(omi)ca xl Anno tauset etc vn(d) xviij",
+    "{Hausz in der Schuchgaszen}",
+    "Jt(em) wiszentlich Jst eynem sitzendem vnde zcukunftigem",
+    "Radt das Matzkij molner hot gekoft eyn hausz adir",
+    "erbe von Caspar Teszken belegen yn der schugassen",
+    "zcwieschen Pawel gropel vnd Martinen Welchs caspar",
+    "teszken wi eher spricht von gemelten Matzken mol=",
+    "ner zcu voller gnunghe bezcalet vnd vorgulden ist Act(um)",
+    "Anno Millesimo etc vndt xviij st(en) d(omi)ca Jubilate"
+   ]
+  }
+ ],
+ "streszczenie": "Wpisy rady miejskiej Chojnic z lat 1516–1518: strycharz Andreas Schultcze po rozliczeniu z kamlarzami jest winien 10 grzywien pruskich, płatnych w dwóch ratach po 5. Jacob Pomerenigk kupuje od Valentina dom obok Simona Leppina, a Hinrich Brasze dom od księdza Petra Ebela; ostatnie 15 grzywien odbiera w jego imieniu Hans Tengel. Hans Gorre dostaje 4 grzywny ojcowizny po Jacobie Gorrem. Rada spłaca urząd sołtysi w Hermszdorf zięciowi zmarłego Petekenhawera. Matzkij Molner kupuje dom przy ulicy Szewskiej od Caspara Teszke.",
+ "osoby": [
+  [
+   "Andreas Schultcze",
+   "Andreas Schultcze",
+   "strycharz (cegielnik), dłużnik miasta",
+   "Chojnice"
+  ],
+  [
+   "Jacob Pomerenigk",
+   "Jacob Pomerenigk",
+   "nabywca domu",
+   "Chojnice"
+  ],
+  [
+   "Valentin",
+   "",
+   "sprzedawca domu",
+   "Chojnice"
+  ],
+  [
+   "Simon leppin",
+   "Simon Leppyn",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "hinrich Brasze",
+   "Hinrich Brasze",
+   "nabywca domu",
+   "Chojnice"
+  ],
+  [
+   "Petro Ebel",
+   "Peter Ebel",
+   "ksiądz, sprzedawca domu",
+   "Chojnice"
+  ],
+  [
+   "Peter zcirotten",
+   "Peter Zcirotte",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "vrban klatten",
+   "Vrban Klatte",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "hans tengel",
+   "Hans Tengel",
+   "pełnomocnik księdza Petera Ebela",
+   ""
+  ],
+  [
+   "dico(w)",
+   "",
+   "przekazuje ojcowiznę Hansowi Gorremu (nazwisko niepewne)",
+   "Chojnice"
+  ],
+  [
+   "hans schon=",
+   "Hans Schonfelt",
+   "przekazuje ojcowiznę Hansowi Gorremu",
+   "Chojnice"
+  ],
+  [
+   "hans gorre",
+   "Hans Gorre",
+   "syn Jacoba Gorrego, odbiera ojcowiznę",
+   "Chojnice"
+  ],
+  [
+   "Jacob gorren",
+   "Jacob Gorre",
+   "zmarły, spadkodawca",
+   "Chojnice"
+  ],
+  [
+   "Jorgen wolffleger",
+   "",
+   "zięć Petekenhawera, spłacony za urząd sołtysi (nazwisko niepewne)",
+   "Hermszdorf"
+  ],
+  [
+   "Peteke(n)hawersz",
+   "Petekenhawer",
+   "zmarły teść Jorgena, poprzedni posiadacz urzędu sołtysiego [?]",
+   "Hermszdorf"
+  ],
+  [
+   "Matzkij molner",
+   "Matzkij Molner",
+   "nabywca domu",
+   "Chojnice"
+  ],
+  [
+   "Caspar Teszken",
+   "Caspar Teszke",
+   "sprzedawca domu",
+   "Chojnice"
+  ],
+  [
+   "Pawel gropel",
+   "Pawel Gropel",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Martinen",
+   "",
+   "sąsiad domu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1516",
+  "1516-03-09",
+  "1516-07-09",
+  "1516-12-21",
+  "1518-02-21",
+  "1518-04-25"
+ ],
+ "uwagi": "Nagłówki wpisów (nad tekstem) podano w klamrach { }. Numery kart atramentem 93 i 94, ołówkiem 94 i 95. Dopiski ze znakiem odsyłacza wstawiono w miejsce, do którego należą; „d(er) Radt” stoi na lewym marginesie przy „huben”. Wpis strycharza z dnia św. Szczepana 1516 stoi przed wpisem z marca 1516, więc przy roku liczonym od Bożego Narodzenia chodzi zapewne o 26 grudnia 1515. „d(omi)ca xl” odczytano jako niedzielę Quadragesima (21 lutego 1518). Pierwsza litera nazwiska „Brasze” to raczej B niż K (tak samo pisane B w „Brugkman” na skanie 050). Nazwisko „zcirotten” można też czytać „zcurotten”. „dico(w)” to zapewne ta sama osoba co na skanach 049 i 050. Hermszdorf / hermensdorf – wieś nieustalona. Dwa wpisy na prawej stronie ujęto w ozdobne klamry."
+}

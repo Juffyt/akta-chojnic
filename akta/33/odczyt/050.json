@@ -1,0 +1,204 @@
+{
+ "skan": 50,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "91",
+   "tekst": [
+    "{Hans Gyersz}",
+    "It(em) Wiszentlich Eynem Ersamen vnde zcukunftig(en) Rothe",
+    "das hans gerszick hot gekoft eyn hausz vnde erbe von",
+    "Jacob huter belegen zcwieszchen Stossers vnd Jorgen",
+    "krolleschenn Welchs hausz genather hans gedochtem",
+    "Jacob vnde den kirchenveteren von sunthe Jorg(en) di etz=",
+    "lich gelt von ym gekofft haben zcu voll(er) gnunghe wol",
+    "bezcalet vnde vorgulden hat Ge(scheen) am Sonntage s(ecund)o [?]",
+    "s(e)q(ue)ns Epiphanie Jm Jore Tauset etc vnd xv",
+    "{Jacobus dicow [?] Remen}",
+    "It(em) wissentlich Jst Eynem Erszamen och zcukunfftigem",
+    "Rothe das ~~dor~~ [?] eyn vorsichtigk Rodt zcugelossen vnde",
+    "vorlobet hot wi das d(er) Ersame Jacobus dicow [?] bawen magk",
+    "vnd sal eynem belegen vffr stadt mawr bey dem molen",
+    "thoer hynder Andres Janicken der selbige Jacob dicow [?]",
+    "och alle seyne erbe vnde nochfolgenden den gebrauchen",
+    "meghen vnde szollen ane schade d(er) stadt Von Wechem",
+    "Remen her vnde alle seyne Nochkomlinge alle Jore Jer=",
+    "lich vfs rodthausz zcynsen sollen ½ m(a)rk vf sunth Mer=",
+    "tens tagk Act(um) Jm Jore Tauset etc (et) xv d(omi)ca",
+    "3a p(ro)x(im)a s(e)q(ue)ns Epiphanie",
+    "{Greger Berenth Peter lindow Pawel gleszer}",
+    "Wiszen sal ey(n) erszam zcukunfftigk roth das Greger",
+    "berenth ey(n) hausz gekofft hot von Peter lindow vnde Pa=",
+    "wel gleszer belegen yn d(er) Molengassen vffm Orth bey",
+    "Greg(er) becker Welche gemelt(en) Peter lindow vnd Pawel",
+    "gleser gesagetem greger v(or)lossung(e) gethon habe vor",
+    "eynem ersamen rothe vnde gedancket genugszamer be=",
+    "zcalunge gelobende yn zcukomend(er) zceit(en) keyn zcusproch",
+    "dor yn haben entpfang(en) adir leiden sal Act(um) Anno vt sup(ra)",
+    "d(omi)ca Judica"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "92",
+   "tekst": [
+    "{Her Thoms brugkma(n) Anna brugkmansch(e)}",
+    "Wissentlich ist Eynem Ersamen vnd zcukunfftigem",
+    "Rodt das d(er) Wirdige her Thoms Brugkman yn",
+    "vormuntschafft(en) Peter losemans vnd seyne(r) swest(er) Bar=",
+    "bara zcappeszchen haben vorlassunge gethoen der togunt=",
+    "szam Anne eyner nochgelossenen frawen yn got vor=",
+    "scheiden hansz brugkmans erbschichtunge halben vnde",
+    "teilunghe von weg(en) gemelt(en) hans brugkmans Act(um)",
+    "Jm Jore Tausetvonff etc vnde xv st(en) Jm Mon=",
+    "tage noch d(er) hilgen drifaldickeit(en)",
+    "{Simon Molnersche vnd Merten Jre Soen}",
+    "Jtem Wissentlich Jst Eynem Ersamen vnde zcukunff=",
+    "tighem rothe der Stad konitz das di zcuchtige Mar",
+    "ghareta ey(n) Nochgelossene wittwe Simon Molners",
+    "zeligers ~~ey~~ von eynem teyl vnde Merten Jre",
+    "Naturliche zoen vom anderm teyl Do selbst gedochte",
+    "frawe Margareta Jrem soen Merten vater erbe",
+    "durch seyn begher gesatzt ~~vnd gemacht~~ vorhyn",
+    "yn kegenwertigkeit gutter leuthe {gemacht hot} vnde vor eyne(m)",
+    "Ersamen rade Nemlich iij m(a)rk gering(e) wi ge=",
+    "macht gemelden Merten molner bedochte frawe",
+    "Margareta seyn muter gegeben vnd zcugezcelt",
+    "hot Och vfgemelter Merte(n) wi gelobet hat yn",
+    "zcukomender zceit von vater erbe nicht tiffer wei=",
+    "ther adir hoeger peynighen {seyn muter} adir anlangen szal",
+    "adir wil Gescheen am Sontage noch all(er) got(is)",
+    "hilg(en) tage Jm Jore Tauset etc vnd xv sten"
+   ]
+  }
+ ],
+ "streszczenie": "Wpisy rady miejskiej Chojnic z 1515 r.: Hans Gerszick kupuje dom od Jacoba Hutera i spłaca jego oraz witryków św. Jerzego. Rada pozwala Jacobowi Dicow [?] zbudować ramę (Remen, zapewne sukienniczą) przy murze miejskim koło Bramy Młyńskiej za czynsz ½ grzywny na św. Marcina. Greger Berenth kupuje narożny dom przy ulicy Młyńskiej od Petera Lindowa i Pawela Gleszera. Ksiądz Thoms Brugkman, także za Petera Losemana i jego siostrę Barbarę, zrzeka się roszczeń wobec Anny, wdowy po Hansie Brugkmanie. Margareta, wdowa po Simonie Molnerze, wypłaca synowi Mertenowi 3 liche grzywny ojcowizny.",
+ "osoby": [
+  [
+   "hans gerszick",
+   "",
+   "nabywca domu (w nagłówku „Hans Gyersz”)",
+   "Chojnice"
+  ],
+  [
+   "Jacob huter",
+   "Jacob Huter",
+   "sprzedawca domu",
+   "Chojnice"
+  ],
+  [
+   "Stossers",
+   "Stosser",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "krolleschenn",
+   "",
+   "kobieta nazwana od Jorgena Krolla [?], sąsiadka domu",
+   "Chojnice"
+  ],
+  [
+   "Jacobus dicow",
+   "",
+   "budujący ramę przy murze miejskim (nazwisko niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Andres Janicken",
+   "Andres Janicke",
+   "sąsiad przy Bramie Młyńskiej",
+   "Chojnice"
+  ],
+  [
+   "Greger Berenth",
+   "Greger Berenth",
+   "nabywca domu",
+   "Chojnice"
+  ],
+  [
+   "Peter lindow",
+   "Peter Lindow",
+   "sprzedawca domu",
+   "Chojnice"
+  ],
+  [
+   "Pawel gleszer",
+   "Pawel Gleszer",
+   "sprzedawca domu",
+   "Chojnice"
+  ],
+  [
+   "Greg(er) becker",
+   "Greger Becker",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "Thoms Brugkman",
+   "Thoms Brugkman",
+   "ksiądz, spadkobierca i pełnomocnik",
+   ""
+  ],
+  [
+   "Peter losemans",
+   "Peter Loseman",
+   "spadkobierca reprezentowany przez Thomsa Brugkmana",
+   ""
+  ],
+  [
+   "zcappeszchen",
+   "",
+   "Barbara, siostra Petera Losemana, nazwana od męża Zcappe [?]",
+   ""
+  ],
+  [
+   "Anna brugkmansch(e)",
+   "",
+   "wdowa po Hansie Brugkmanie",
+   "Chojnice"
+  ],
+  [
+   "hansz brugkmans",
+   "Hans Brugkman",
+   "zmarły, spadkodawca",
+   "Chojnice"
+  ],
+  [
+   "Simon Molners",
+   "Simon Molner",
+   "zmarły, spadkodawca",
+   "Chojnice"
+  ],
+  [
+   "frawe Margareta",
+   "",
+   "wdowa po Simonie Molnerze",
+   "Chojnice"
+  ],
+  [
+   "Merten molner",
+   "Merten Molner",
+   "syn Simona Molnera i Margarety",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1515",
+  "1515-01-21",
+  "1515-03-25",
+  "1515-06-04",
+  "1515-11-04"
+ ],
+ "uwagi": "Nagłówki wpisów (nad tekstem) podano w klamrach { }. Numery kart atramentem 91 i 92, ołówkiem 92 i 93. Dopiski ze znakiem odsyłacza wstawiono w miejsce, do którego należą. Datę pierwszego wpisu czytamy „am Sonntage s(ecund)o s(e)q(ue)ns Epiphanie”, czyli zapewne 14 stycznia 1515, ale skrót jest niepewny; druga to trzecia niedziela po Trzech Królach (21 stycznia), o ile skrót przed „3a” to d(omi)ca, a nie feria. „½” to przekreślone j. Nazwisko „dicow” niepewne, możliwe też „ditow” lub „drcow”; to ta sama osoba co na skanach 049 i 051. Nabywca domu ma w nagłówku i w tekście różne formy nazwiska. „Remen” to rama, zapewne do rozciągania sukna. „Anno vt sup(ra)” przy św. Judica odniesiono do 1515 r."
+}
