@@ -1,0 +1,241 @@
+{
+ "skan": 72,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "242",
+   "tekst": [
+    "Anno.",
+    "1.7.54.",
+    "d(en) 21. t(en) Decembr:",
+    "Sind die Intressen v(on) des Seel. Herrn Simon Peters",
+    "Capital v(on) fl. 400 so auf der Stadt Conitz stehende",
+    "einjahrige Provission a 6 pro Cent: an folgende",
+    "aus getheilet word(en). | fl | gl",
+    "Beÿde Herren Prediger empfing(en) | 8 |",
+    "–„ –„ Schul= Collegen. | 4 |",
+    "unsern Evangel Hospital Armen | 2 | 13 1/2",
+    "der Glöckner | – | 18",
+    "Fr: Wittibe Schnaasin | – | 22 1/2",
+    "Bornheyser. | – | 7 1/2",
+    "Fr: Wittibe. Krafftin et Schlunkin | – | 21",
+    "–„ –„ Görkin. 10 1/2 gl. Domakowskin 9 gl | – | 19 1/2",
+    "–„ –„ Nordin 9 gl. et Tidin 7 1/2 gl | – | 16 1/2",
+    "–„ –„ Hoogin 10 1/2 gl et Kliwerin. 9 gl | – | 19 1/2",
+    "Kliwertin Sohn | – | 3",
+    "Schumanin 10 1/2 gl. et Tredlerin 9 gl | – | 19 1/2",
+    "Bettins= Töchter an Brom̄in stelle[?] | – | 10 1/2",
+    "Catharina Schnitterin so blind. | – | 12",
+    "Krupatsch | – | 6",
+    "der lahme Junge u. Raddin | – | 12",
+    "Hans Georgin | – | 3",
+    "Hakkin et Arendtin | – | 12",
+    "Simonin 10 1/2 gl. et Fuhrmans Hedw: 6 gl | – | 16 1/2",
+    "dem Bettel= Voigt | – | 15",
+    "in die Kirch= Cassa zum S: Geist | 1 | 22 1/2",
+    "Sum̄a 24 fl.",
+    "über Richtige Vertheillung der Verfloßenen",
+    "pro Termino 1754 Werd(en) die H(er)rn Curatores"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "243",
+   "tekst": [
+    "Anno.",
+    "1754.",
+    "d(en) 21. Dec:",
+    "Sind die Intressen v(on) des Seel Herrn Simon Peters",
+    "Capital v(on) 200 fl. so auf Herrn Elias Korns",
+    "Hause stehet a 6 proCent: an folgende vertheilet",
+    "word(en). | fl | gl.",
+    "Beÿde Herren Prediger | 4 |",
+    "–„ –„ –„ Schul= Collegen | 2 |",
+    "unsern Evangel: Hospital= Armen | 1 | 3",
+    "der Glöckner | – | 9",
+    "Fr: Witt: Schnaasin | – | 7 1/2",
+    "–„ Schlunkin et Krafftin | – | 9",
+    "Görkin et Tidin | – | 9",
+    "Domakoskin et Schuman̄in | – | 9",
+    "Hoogin et Kliwerin | – | 9",
+    "Nordin et Tredlerin | – | 9",
+    "Simonin 9 gl Cathar: Schnitterin 9 gl | – | 18",
+    "Bornheyser. et Bettins= tochter | – | 12",
+    "Krupatsch. 6 gl. Raddin 6 gl. | – | 12",
+    "der lahme Junge 3 gl. Bettel= Voigt 3 gl | – | 6",
+    "in die Kirch= Cassa zum H: Geist. | 1 | 7 1/2",
+    "Sum̄a 12 fl.",
+    "– Zinßen des Weÿlandt Simon Petrischen Legati",
+    "Officiose Gebührend Qvitiret Conitz Ao 1755 d(en) 28[?] January",
+    "J M Lesse Præses Pupillar[...]"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera za 1754 r.: 24 floreny od 400 fl ulokowanych u miasta Chojnic i 12 florenów od 200 fl na domu Eliasa Korna. Pieniądze dostali 21 grudnia 1754 r. pastorzy, nauczyciele, ewangelicki szpital, wdowy, ubodzy i kasa kościoła św. Ducha. W styczniu 1755 r. J. M. Lesse pokwitował podział.",
+ "osoby": [
+  [
+   "Simon Peters",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korns",
+   "Elias Korn",
+   "dłużnik legatu (200 fl na jego domu)",
+   ""
+  ],
+  [
+   "J M Lesse",
+   "Joann Matthias Lesse",
+   "przewodniczący sądu sierocego, kwituje podział",
+   "Chojnice"
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bornheyser",
+   "Bornheyser",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Krafftin",
+   "Krafft",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlunkin",
+   "Schlunck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Görkin",
+   "Görck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domakowskin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tidin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoogin",
+   "Hoog",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwerin",
+   "Kliewert",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schumanin",
+   "Schuman",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tredlerin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bettins",
+   "Betthin",
+   "córki obdarowane z legatu",
+   ""
+  ],
+  [
+   "Brom̄in",
+   "Bromm",
+   "wymieniona jako poprzednia obdarowana, zastąpiona przez córki Bettinów",
+   ""
+  ],
+  [
+   "Catharina Schnitterin",
+   "",
+   "niewidoma, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Raddin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Georgin",
+   "",
+   "żona lub wdowa, obdarowana z legatu (mąż: Hans Georg)",
+   ""
+  ],
+  [
+   "Hakkin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Arendtin",
+   "Arndt",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Simonin",
+   "Siemon",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fuhrmans Hedw:",
+   "",
+   "obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1754-12-21"
+ ],
+ "uwagi": "Znak florena oddano jako „fl”, „–” to kreska zamiast kwoty. Kolumny: komu, floreny, grosze (1 fl = 30 gr); kreski prowadzące do kwot pominięto. Kwoty przy dwóch lub trzech osobach są łączne, chyba że podano je przy nazwisku. „Bettel Voigt” to dozorca żebraków. Obie sumy się zgadzają (24 i 12 fl). Rok i dzień stoją na marginesie obu stron. Na karcie 243 skreślony poprzedni numer 245, na marginesie stary numer 60. Kwit pisany inną ręką biegnie przez obie strony: pierwszy wiersz z karty 242 łączy się z pierwszym na karcie 243, drugi z drugim. Dzień w dacie kwitu (styczeń 1755) jest niepewny, więc nie ma go w polu dat. Słowo po „an Brom̄in” jest zalane atramentem; sens: „na miejsce panny Bromm”. Przy prawym brzegu zdjęcia widać „397 / 5” z innej, wystającej karty."
+}

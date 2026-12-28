@@ -1,0 +1,249 @@
+{
+ "skan": 71,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "240",
+   "tekst": [
+    "Anno.",
+    "1.7.53.",
+    "Am Tage Simonis= Judæ. sind die Intressen vom Capital",
+    "Testaments: Geld fl 200. v(on) Weÿland H. Sim: Peters",
+    "auf H. Elias Korn Hause stehende fällig gewesen; Und",
+    "ist selbiges, nemlich 1. jährige Intresse fl: 12. aus„",
+    "getheilet word(en). d(en) 21. Xbr: 1753.",
+    "Die beÿden Herrn Prediger empfing(en). fl: | 4 | gl.",
+    "die beÿden Schul= Herren | 2 |",
+    "die Hospital= Armen | 1 | 3",
+    "Fr: Wittibe Schnaasin | | 7 1/2",
+    "–„ –„ Schlunkin et Krafftin | – | 9",
+    "–„ –„ Görkin et Wigandtin | – | 9",
+    "–„ –„ Domakoskin et Schuman̄in | – | 9",
+    "–„ –„ Hoogin et Kliwerin | – | 9",
+    "–„ –„ Nordin et Tredlerin | – | 9",
+    "–„ –„ Tiedin | – | 4 1/2",
+    "Jgfr: Brom̄in. et Simonin | – | 9",
+    "Catarina Schnitterin so blind. | – | 6",
+    "Bornhayser. | – | 6",
+    "dem Glöckner | – | 9",
+    "dem Bettel Voigt | – | 3",
+    "dem lahmen Jungen. | – | 3",
+    "Bettins= Töchter | – | 6",
+    "in die Kirch Cassa eingesendet. | 1 | 18",
+    "Summa 12 fl.",
+    "über die Richtige Vertheillung der Verfloßenen Zinß(en)",
+    "pro termino 1753[?] von obigem Testament Werd(en) d(ie) H(er)rn Curatores",
+    "Officiose Qvitiret Conitz Ao 1754 d(en) 2 January J M Lesse. Pr. Pupill"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "241",
+   "tekst": [
+    "Anno.",
+    "1.7.53.",
+    "Am Tage Simonis= Judæ. sind die Intressen vom Capital Tes=",
+    "taments= Geld fl. 400. des Weÿl: Herrn Simon Peters",
+    "so auf der Stadt Conitz, stehet 1. jährige Provision",
+    "fällig gewesen fl: 24. u. wurde aus getheilt. d(en) 21. Xbr:",
+    "1753.",
+    "die beÿden Herrn Prediger fl | 8 |",
+    "die beÿden Schul= Herren | 4 |",
+    "die Hospital= Armen | 2 | 13 1/2",
+    "Fr: Wittibe Schnaasin | – | 22 1/2",
+    "–„ Krafftin et Schlunkin | – | 21",
+    "–„ Görkin et Wigandtin | – | 21",
+    "–„ Schuman̄in et Hoogin | – | 21",
+    "–„ Kliwerin et Domokoskin | – | 18",
+    "–„ Nordin et Tredlerin | – | 18",
+    "–„ Tidin et Bornhayser. | – | 15",
+    "~~Jfr: Brom̄in~~ et Simonin | – | 21",
+    "dem Glöckner | – | 18",
+    "Catarina Schnitterin so blind. | – | 12",
+    "Arendtin et Fuhrmans Hedewig. | – | 12",
+    "Raddin mit dem lahmen Jung(en) | – | 12",
+    "Krupatsch et Hakkertin. | – | 12",
+    "der Bettel= Voigt | – | 15",
+    "Hans Georgin. | – | 3",
+    "Kliwertin Sohn | – | 3",
+    "in die Kirch Cassa gesandt[?] | 1 | 12",
+    "Summa fl 24."
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera za 1753 r.: 12 florenów od 200 fl na domu Eliasa Korna i 24 floreny od 400 fl ulokowanych u miasta Chojnic. Pieniądze dostali 21 grudnia 1753 r. pastorzy, nauczyciele, szpital, wdowy, ubodzy i kasa kościelna. 2 stycznia 1754 r. J. M. Lesse pokwitował podział.",
+ "osoby": [
+  [
+   "Sim: Peters",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "dłużnik legatu (200 fl na jego domu)",
+   ""
+  ],
+  [
+   "J M Lesse",
+   "Joann Matthias Lesse",
+   "przewodniczący sądu sierocego, kwituje podział",
+   "Chojnice"
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlunkin",
+   "Schlunck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krafftin",
+   "Krafft",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Görkin",
+   "Görck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wigandtin",
+   "Wiegandt",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domakoskin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schuman̄in",
+   "Schuman",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoogin",
+   "Hoog",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwerin",
+   "Kliewert",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tredlerin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tiedin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Brom̄in",
+   "Bromm",
+   "panna, obdarowana z legatu; na karcie 241 skreślona",
+   ""
+  ],
+  [
+   "Simonin",
+   "Siemon",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Catarina Schnitterin",
+   "",
+   "niewidoma, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bornhayser",
+   "Bornheyser",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Bettins",
+   "Betthin",
+   "córki obdarowane z legatu",
+   ""
+  ],
+  [
+   "Arendtin",
+   "Arndt",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fuhrmans Hedewig",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Raddin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Hakkertin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Georgin",
+   "",
+   "żona lub wdowa, obdarowana z legatu (mąż: Hans Georg)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1753-10-28",
+  "1753-12-21",
+  "1754-01-02"
+ ],
+ "uwagi": "Znak florena oddano jako „fl”, „–” to kreska zamiast kwoty. Kolumny: komu, floreny, grosze (1 fl = 30 gr); kreski prowadzące do kwot pominięto. Kwoty przy dwóch lub trzech osobach są łączne, chyba że podano je przy nazwisku. „Bettel Voigt” to dozorca żebraków. Obie sumy się zgadzają (12 i 24 fl). Dzień św. Szymona i Judy to 28 października. „Anno. 1.7.53.” stoi na marginesie obu stron. Na karcie 241 skreślony poprzedni numer 243, na marginesie stary numer 59. Kwit na karcie 240 pisała inna ręka; ostatnia cyfra roku „1753” jest poprawiana. Na karcie 241 „Jfr: Brom̄in” skreślono, ale kwota 21 gr została. Słowo po „Kirch Cassa” na karcie 241 jest zamazane. „Domakoskin” i „Domokoskin” oraz „Tiedin” i „Tidin” to zapewne te same osoby. Przy prawym brzegu zdjęcia widać „397 / 5” z innej, wystającej karty."
+}

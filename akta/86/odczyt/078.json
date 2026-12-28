@@ -1,0 +1,191 @@
+{
+ "skan": 78,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "254",
+   "tekst": [
+    "An̄o.",
+    "1760",
+    "d. Decem",
+    "br.",
+    "Ist die Provission von den seel Peters Capital von 200 fl",
+    "so auff des Titl. Herrn Elias Korn Hause stehet â. 6. Pr: C:",
+    "an folgende vertheilet.",
+    "beÿde Herren Prediger | 4 |",
+    "beÿde Herrn Schul Collegen | 2 |",
+    "Unsre Hospital Armen | 1 |",
+    "Titl. Frau. Wittib Kohlsin | „ | 21",
+    "Der Glöckner | „ | 15",
+    "Frau Hoffmanin et. Klivertsche â 6 g | „ | 12",
+    "Frau. Nordin u(nd) Hartwigin â. 6 g. | „ | 12",
+    "Frau Domakowskin u(nd) Düringin | „ | 12",
+    "Frau Dalckin u(nd) Klivers Sohn | „ | 12",
+    "Erdmuth. u(nd) Prochsche â. 4 1/2 g. | „ | 9",
+    "Krupatsche 6 g u(nd) der Lahme Jung 3 g | „ | 9",
+    "Hedewig. 6 g. bettel Voigt. â. 6 g. | „ | 12",
+    "Valentische u(nd) Zittsche. â 3 g. | „ | 6",
+    "An die Kirche zum Heil. Geist | 1. |",
+    "fl. | 12. |",
+    "Obstehende Berechnung und Vertheilung derer von dem legato Petrino herrührenden",
+    "tal-Kirche zum H. Geist, alß constituti perpetui executores prærecensiti legati,",
+    "J G Goedtke, Præconsul & Vice-Præses mppa."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "255",
+   "tekst": [
+    "Ao 1760",
+    "d(en) 2 Xbr.",
+    "Sind die Intressen von des seel. Simon Peters Capital",
+    "von 400 fl. so auff der Stadt stehet a. 6 pr. C: an",
+    "folgende vertheilet worden.",
+    "beÿde Herrn Prediger | 8 |",
+    "Die beyde Herrn Schul Colleg. | 4 |",
+    "Unsre Hospital Armen | 2 | 15",
+    "Titl. Frau Wittb Kohlßin | 2 |",
+    "Dem Klöckner | „ | 18",
+    "Frau Nordin Fr. Hoffmanin â 9 g. | „ | 18",
+    "Frau Klivertin Fr. Düringin â 9 g. | „ | 18",
+    "Frau Hartwigin Fr. Domakowskin â 9 g. | „ | 18",
+    "Fr: Dalckin ~~Fr~~ u(nd) Kliverts Sohn. | „ | 15",
+    "Krupatsche 9 g. u(nd) Erdmuth. 6 g. | „ | 15",
+    "Hedwig u(nd) Prochsche | „ | 12",
+    "Valentische u(nd) Zittsche â. 6 g. | „ | 12",
+    "Der bettel Voigt u(nd) Lahme Jung â. 6 g. | „ | 12",
+    "An die Kirche zum Heil Geist | 2 | 27",
+    "fl. | 24 |",
+    "einjährigen Zinsen wird hierdurch genehmiget, es werden auch die Herren Vorstehere der Hospi-",
+    "darüber gebührend qvietiret. Conitz, d. 25. Februarii an. 1761."
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera w grudniu 1760 r.: 12 florenów od 200 fl na domu Eliasa Korna i 24 floreny od 400 fl u miasta, między pastorów, nauczycieli, szpital, wdowy, ubogich i kościół św. Ducha. 25 lutego 1761 r. burmistrz i wiceprzewodniczący J. G. Goedtke zatwierdził podział i pokwitował przełożonych kościoła szpitalnego.",
+ "osoby": [
+  [
+   "Simon Peters",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "dłużnik legatu (200 fl na jego domu)",
+   ""
+  ],
+  [
+   "Kohlsin",
+   "Kohlß",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffmanin",
+   "Hoffmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klivertsche",
+   "Kliewert",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwigin",
+   "Hartwig",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domakowskin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Düringin",
+   "Dirring",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dalckin",
+   "Dalcke",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliverts Sohn",
+   "Kliewert",
+   "syn Kliverta, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Erdmuth",
+   "",
+   "kobieta, obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Prochsche",
+   "",
+   "kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsche",
+   "Krupatsch",
+   "kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hedewig",
+   "",
+   "kobieta, obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Valentische",
+   "Valentin",
+   "kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zittsche",
+   "",
+   "kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "J G Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz i wiceprzewodniczący (Præconsul & Vice-Præses), zatwierdza podział",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1760-12",
+  "1760-12-02",
+  "1761-02-25"
+ ],
+ "uwagi": "Kolumny: komu, floreny, grosze (1 fl = 30 gr); kwoty przy dwóch osobach są łączne; kreski i kropki prowadzące do kwot pominięto. „Bettel Voigt” to dozorca żebraków. Kwit pod rachunkami biegnie wierszami przez obie strony (wiersz lewej, potem ten sam wiersz prawej); zapisano go na każdej stronie tak, jak tam leży. Obie sumy zgadzają się z pozycjami (12 fl i 24 fl). Przy prawym brzegu zdjęcia widać „97 / 5” z innej, wystającej karty. Daty stoją na marginesie; na lewej stronie miesiąc zapisano bez dnia, po prawej „Xbr.” jest zamazane. Podpis Goedtkego pod kwitem leży na lewej stronie. „Düringin” to ta sama osoba co „Diringin” rok wcześniej. Na karcie 255 skreślony numer 257 i bardzo blady stary numer 66."
+}

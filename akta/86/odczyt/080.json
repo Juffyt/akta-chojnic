@@ -1,0 +1,192 @@
+{
+ "skan": 80,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "258",
+   "tekst": [
+    "Anno 1762",
+    "d(en) 20 Decemb",
+    "Ist die Provision Von dem seeligen Simon Peters Capitl[...]",
+    "von 200 fl so auf des Titl Herren Elias Korn Hause",
+    "stehet a 6 procent an folgende vertheilet | fl |",
+    "Beyde Herren Prediger | 4 |",
+    "Beyde Herren Schul Collegen | 2 |",
+    "Hospital Armen | 1 |",
+    "Titl Fr. Witwe Kohlsin | 1 |",
+    "Fr. Schmittin | – | 6 gl",
+    "dem Glöckner | | 24 gl",
+    "Fr Hoffman̄in Fr Hartwigin a 6 gl | – | 12 gl",
+    "Fr Nordin Fr Dahlckin a 6 gl | – | 12 gl",
+    "Fr Niemannin[?] Fr Haskin a 6 gl | – | 12 gl",
+    "Krupatsche | – | 6 gl",
+    "Erdmuth und Michel Goerk a 4 1/2 gl | – | 9 gl",
+    "Valentinsche und Zadacks a 3 gl | – | 6 gl",
+    "Hedwig | – | 4 1/2 gl",
+    "der Bettel Voigt | – | 7 1/2 gl",
+    "an die Kirche zum Heiligen Geist | – | 21",
+    "fl | 12. |",
+    "Vorstehende Rechnung und Vertheilung derer von",
+    "billiget, und die Herren Vorstehere der Kirchen zum",
+    "tiret. Datum Conitz d(en) 18 Xbr Ao 1762."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "259",
+   "tekst": [
+    "Anno 1762",
+    "d(en) 20 Decemb",
+    "Ist die Provision von dem seeligen Simon Peters Capital",
+    "von 400 fl so auf der Stadt stehet a 6 procent",
+    "an folgende vertheilet | fl |",
+    "Beyde Herren Prediger | 8 |",
+    "Beyde Herren Schul Collegen | 4 |",
+    "Hospital Armen | 2 | 15 gl",
+    "Titl Fr Witwe Kohlsin | 2 |",
+    "Fr Schmittin | „ | 18 gl",
+    "Fr Hoffman̄in et Hartwigin a 9 gl | „ | 18 gl",
+    "Fr Nordin et Dahlckin a 9 gl | „ | 18 gl",
+    "Dem Glöckner | 1 |",
+    "Fr. Haskin et Niemannin[?] a 7 1/2 gl | „ | 15 gl",
+    "Krupatsche 9 gl Erdmuth 6 gl | „ | 15 gl",
+    "Hedwig et Michel Goerk. a 6 gl | „ | 12 gl",
+    "Fr Witwe Haßman̄in | „ | 18 gl",
+    "Valentinsche und Zadacks a 6 gl | „ | 12 gl",
+    "dem Bettel Voigt | „ | 9 gl",
+    "An die Kirche zum Heiligen Geist | 2 fl |",
+    "fl | 24 |",
+    "dem legato Petrino herrührende Zinsen wird hierdurch ge",
+    "Heil. Geist als perpetui executores hiemit gebührend quie-",
+    "J A. Klevert",
+    "Præconsul et Jud. Pupill. Præses mppria"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera z datą 20 grudnia 1762 r.: 12 florenów od 200 fl na domu Eliasa Korna i 24 floreny od 400 fl u miasta, między pastorów, nauczycieli, szpital, dzwonnika, wdowy, ubogich i kościół św. Ducha. Podział zatwierdził i przełożonych kościoła pokwitował burmistrz i przewodniczący sądu sierocego J. A. Klevert (kwit z datą 18 grudnia).",
+ "osoby": [
+  [
+   "Simon Peters",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "dłużnik legatu (200 fl na jego domu)",
+   ""
+  ],
+  [
+   "Kohlsin",
+   "Kohlß",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schmittin",
+   "Schmitt",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffman̄in",
+   "Hoffmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwigin",
+   "Hartwig",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dahlckin",
+   "Dalcke",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Niemannin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haskin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsche",
+   "Krupatsch",
+   "kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Erdmuth",
+   "",
+   "kobieta, obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Michel Goerk",
+   "Michel Görck",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zadacks",
+   "Zaddak",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hedwig",
+   "",
+   "kobieta, obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Haßman̄in",
+   "Haasemann",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "J A. Klevert",
+   "Joannes Albertus Klewert",
+   "burmistrz i przewodniczący sądu sierocego, zatwierdza podział",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1762-12-20",
+  "1762-12-18"
+ ],
+ "uwagi": "Kolumny: komu, floreny, grosze (1 fl = 30 gr); kwoty przy dwóch osobach są łączne; kreski i kropki prowadzące do kwot pominięto. „Bettel Voigt” to dozorca żebraków. Kwit pod rachunkami biegnie wierszami przez obie strony (wiersz lewej, potem ten sam wiersz prawej); zapisano go na każdej stronie tak, jak tam leży. Obie sumy zgadzają się z pozycjami (12 fl i 24 fl). Przy prawym brzegu zdjęcia widać „97 / 5” z innej, wystającej karty. Kwit pisała inna ręka i nosi datę 18 grudnia, wcześniejszą niż nagłówki obu rachunków (20 grudnia); tak stoi w rękopisie. „Niemannin” niepewne: pierwsza litera przypomina też W lub R, w późniejszych listach tych legatów występuje „Riemann”. Cyfra 2 przy kościele św. Ducha na prawej stronie jest poprawiana. Koniec pierwszego wiersza tytułu na lewej stronie ucięty. Na karcie 259 skreślony numer 261. Przy scalaniu jednostki: forma ujednolicona „Zadacks” → „Zaddak” (jak „Martin Zaddak” na wcześniejszych skanach; czy to ta sama rodzina, nie wiadomo)."
+}

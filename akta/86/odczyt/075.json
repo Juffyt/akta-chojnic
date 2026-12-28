@@ -1,0 +1,212 @@
+{
+ "skan": 75,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "248",
+   "tekst": [
+    "An̄o. 1.7.57.",
+    "d(en). 5. Xbr:",
+    "Ist die Provision, von des seel. Simon Peters Capital v(on) 200 fl",
+    "so auf des H. Elias Korn Hause stehet. a 6 p. c: an folgen",
+    "de verintressirt, u. vertheilet word(en). | fl | gl",
+    "Beÿde Herrn Prediger. | 4 |",
+    "–„ –„ Schul= Collegen. | 2 |",
+    "unsre Evangel: Hospital Armen. | 1 | 6",
+    "der Glöckner. | – | 12",
+    "Wittibe Schnaasin. | – | 7[...]",
+    "Nordin. 4 1/2 gl. Hoffmanin. 4 1/2 gl. | – | 9",
+    "Görkin 4 1/2 gl. Kliwerin. 4 1/2 gl. Tredlerin. 4 1/2 gl. | – | 13[...]",
+    "Domakoskin 4 1/2 gl. Hartwichin 6 gl. | – | 10[...]",
+    "Krupatsch. 6 gl. Heede 6 gl. | – | 12",
+    "Bettins Tochter 6 gl. Kliwerin ihr Soh(n) 6 gl | – | 12",
+    "beÿde lahme Jungens a 3 gl. Mich: Jacobi 3 gl. | – | 9",
+    "Bornheiser. 6 gl. | – | 6",
+    "Erdmuth. 3 gl Martin Kop. 3 gl | – | 6",
+    "Arndtin. 6 gl. der Bettel Voigt 6 gl | – | 12",
+    "Joachim Totz. | – | 6",
+    "an die Kirche zum S: Geist. | – | 2[...]",
+    "Summa. 12 fl",
+    "Über die richtige Vertheilung und Berechnung derer Zinsen von dem gantzen Capital des",
+    "werden die Herren Provisores der Hospital= Kirche zum Heiligen Geist, als perpetui"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "249",
+   "tekst": [
+    "An̄o. 1.7.57.",
+    "d(en) 5. Xbr:",
+    "Sind die Intressen v(on) des seel H. Simon Peters=",
+    "Capital v(on) 400 fl. so auf der Stadt Conitz stehet, a 6 p. C:",
+    "verintressirt u. an folgende vertheilet word(en). | fl | gl",
+    "Beÿde H. Prediger empfing(en). | 8 |",
+    "–„ –„ Schul= Collegen. | 4 |",
+    "die Hospital= Armen. | 2 | 15",
+    "der Glöckner. | – | 18",
+    "Wittibe Schnaasin. | – | 7 1/2",
+    "Nordin. 4 1/2 gl. Hoffman̄in Bütchrin[?] 4 1/2 gl. Görkin 4 1/2 gl | – | 13 1/2",
+    "Kliwerin. 4 1/2 gl. Tredlerin. 4 1/2 gl. Domakoskin 4 1/2 gl | – | 13 1/2",
+    "Hartwichin 6 gl. Kliwerin ihr Soh(n). 6 gl. | – | 12",
+    "Bettins Tochter. 6 gl. Krupatsch 6 gl. | – | 12",
+    "beÿde lahme Jungens a 6 gl. | – | 12",
+    "Bettel Voigt 6 gl. Heede. 6 gl. Erdmuth 6 gl. | – | 18",
+    "Michl Jacobi. 3 gl. | – | 3",
+    "Bornheiser. | – | 6",
+    "Joachim Totz. | – | 6",
+    "Arndtin. | – | 12",
+    "{einer sehr elenden Frauen. Wolffin",
+    "welche war vergeß(en) worden.} | 1 |",
+    "Martin Kop. | – | 6",
+    "an die Kirche zum S: Geist. | 3 | 25 1/2",
+    "Summa. 24 fl.",
+    "[...]gati Petrini, so theils auf das Rahthauß theils auf des H(er)rn Elias Korn Wohnhauß lociret ist,",
+    "[...]xecutores eiusdem legati, officiose quietiret. Conitz, d(en) 11. Januarii an. 1758. Goedtke Præs. Jud. Pupil. mppa."
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera z 5 grudnia 1757 r.: 12 florenów od 200 fl na domu Eliasa Korna i 24 floreny od 400 fl ulokowanych u miasta Chojnic. Pieniądze dostali pastorzy, nauczyciele, szpital, wdowy, ubodzy i kościół św. Ducha. 11 stycznia 1758 r. Goedtke, przewodniczący sądu sierocego, pokwitował podział prowizorom kościoła szpitalnego św. Ducha jako stałym wykonawcom legatu.",
+ "osoby": [
+  [
+   "Simon Peters",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "dłużnik legatu (200 fl na jego domu)",
+   ""
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "przewodniczący sądu sierocego (Præs. Jud. Pupil.), kwituje podział",
+   "Chojnice"
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffmanin",
+   "Hoffmann",
+   "zapewne bednarka lub żona bednarza („Bütchrin”), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Görkin",
+   "Görck",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwerin",
+   "Kliewert",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tredlerin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domakoskin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Heede",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bettins",
+   "Betthin",
+   "córka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mich: Jacobi",
+   "",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Bornheiser",
+   "Bornheyser",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Erdmuth",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Martin Kop",
+   "Martin Kopp",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Arndtin",
+   "Arndt",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Joachim Totz",
+   "Joachim Totz",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Wolffin",
+   "Wolff",
+   "uboga kobieta, dopisana, bo o niej zapomniano",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1757-12-05",
+  "1758-01-11"
+ ],
+ "uwagi": "Znak florena oddano jako „fl”, „–” to kreska zamiast kwoty. Kolumny: komu, floreny, grosze (1 fl = 30 gr); kreski prowadzące do kwot pominięto. Kwoty przy dwóch lub trzech osobach są łączne, chyba że podano je przy nazwisku. „Bettel Voigt” to dozorca żebraków. Na karcie 248 końce kwot w groszach giną w grzbiecie: z kwot cząstkowych wynika 7 1/2, 13 1/2 i 10 1/2, a z sumy 12 fl dla kościoła 28 1/2 gr. Suma na karcie 249 (24 fl) się zgadza razem z dopisanym florenem dla Wolffin; kwota „12” przy Arndtin jest poprawiana i potwierdza ją rachunek. Kwit pisany inną ręką biegnie przez obie strony: pierwszy wiersz z karty 248 łączy się z pierwszym na karcie 249 („des [Le]gati Petrini”), drugi z drugim („perpetui [E]xecutores”). Rok, dzień i słowo „Wittibe” stoją na marginesie; ostatnia cyfra numeru 248 jest poprawiana. Kleks na karcie 248 zakrywa środek nazwiska „Bornheiser”. Na karcie 249 skreślony poprzedni numer 251, na marginesie stary numer 63. Przy prawym brzegu zdjęcia widać „397 / 5” z innej, wystającej karty."
+}

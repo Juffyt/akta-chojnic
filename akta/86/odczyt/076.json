@@ -1,0 +1,212 @@
+{
+ "skan": 76,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "250",
+   "tekst": [
+    "Anno",
+    "1758",
+    "d(en) 8 Dece[...]",
+    "Ist die Profision von des seel. Simon Peters Capital v 20[...]",
+    "so auff des H(errn) Elias Korns Hause stehet a 6 pC",
+    "an folgende Vertheilet",
+    "beÿde H(erren) Prediger | 4 |",
+    "H(erren) Schul Collegen | 2 |",
+    "Unsere Hospital Armen | 1 | 6",
+    "der Glöckner | | 15",
+    "Fr Schnasin | | 9",
+    "Fr Goerckin 6 gl Kliverin 6 gl | | 12",
+    "Fr Nordin 6 gl Hoffman̄in 6 gl | | 12",
+    "Fr Hartwigin 6 gl Treidlerin 6 gl | | 12",
+    "Fr Domakowskin 6 gl Dirringin 6 gl | | 12",
+    "Fr Dalckin[?] 6 gl Kliverts Sohn 6 gl | | 12",
+    "Arendsche 6 gl Erdmuth 6 gl | | 12",
+    "Neumansch 3 gl Prochs 3 gl | | 6",
+    "der Lahme Jung 3 gl Kruppatsch 6 g[...] | | 9",
+    "Heedewig 6 gl der bettel Voigt 6 g[...] | | 12",
+    "einem Krancken | | 6",
+    "an die Kirche zum H Geist | | 15",
+    "Sum̄a fl | 12 |",
+    "Die distribution derer einjährigen Zinsen von dem gantzen Capital 600 f des legati",
+    "Kirche zum H. Geist, alß perpetui executores eiusdem legati darüber"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "251",
+   "tekst": [
+    "Anno 1758",
+    "d(en) 8 Decemb",
+    "Sind die Intressen Von des seel H(errn) Simon",
+    "Peters Capital 400 fl so auff der Stadt stehet",
+    "a 6 pC an folgende Vertheilet worden",
+    "beÿde H Prediger | 8 |",
+    "H Schul Collegen | 4 |",
+    "Unsere Hospital Armen | 2 | 15",
+    "Titl Verwittwete Fr Kohlsin | 2 |",
+    "der Glöckner | | 18",
+    "Fr Schnasin | | 15",
+    "Fr Nordin 9 gl Hoffman̄in 9 g[...] | | 18",
+    "Fr Göerckin 9 gl Kliverin 9 gl | | 18",
+    "Fr Domakowskin 9 gl Treidlerin 9 gl | | 18",
+    "Fr Hartwigin 9 gl Dirringin 9 gl | | 18",
+    "Fr Dahlckin 6 gl Kliverts Sohn 9 g[...] | | 15",
+    "Kruppatsch 9 gl Arendtin 9 g[...] | | 18",
+    "Ertmuth 6 gl Heedewig 6 gl | | 12",
+    "Prochs 6 gl. Neümansche 6 | | 12",
+    "Einem Krancken Menschen | | 6",
+    "Dem bettel Voigt | | 6",
+    "An die Kirche Zum Heil Geist | 1 | 21",
+    "Sum̄a fl | 24 |",
+    "Petrini wird hierdurch bestätiget, und werden die Herren Vorstehere der Hospital-",
+    "gebührend qvietiret. Conitz, d. 18. Januarii a. 1759.",
+    "J G Goedtke Præses Judicii Pupillaris mppa."
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Simona Petera 8 grudnia 1758 r.: 12 florenów od 200 fl na domu Eliasa Korna i 24 floreny od 400 fl u miasta. Pieniądze dostali pastorzy, nauczyciele, szpital, dzwonnik, wdowy, ubodzy i kościół św. Ducha. 18 stycznia 1759 r. J. G. Goedtke, przewodniczący sądu sierocego, zatwierdził podział i pokwitował przełożonych kościoła szpitalnego.",
+ "osoby": [
+  [
+   "Simon Peters",
+   "Simon Peter",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korns",
+   "Elias Korn",
+   "dłużnik legatu (200 fl na jego domu)",
+   ""
+  ],
+  [
+   "Schnasin",
+   "Schnase",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Goerckin",
+   "Görck",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliverin",
+   "Kliewert",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffman̄in",
+   "Hoffmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwigin",
+   "Hartwig",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Treidlerin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domakowskin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dirringin",
+   "Dirring",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dahlckin",
+   "Dalcke",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliverts Sohn",
+   "Kliewert",
+   "syn Kliverta, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Arendsche",
+   "",
+   "kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Erdmuth",
+   "",
+   "kobieta, obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Neumansch",
+   "",
+   "kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Prochs",
+   "",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kruppatsch",
+   "Krupatsch",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Heedewig",
+   "",
+   "kobieta, obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Kohlsin",
+   "Kohlß",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "J G Goedtke",
+   "Isaac Gottfried Goedtke",
+   "przewodniczący sądu sierocego, zatwierdza podział",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1758-12-08",
+  "1759-01-18"
+ ],
+ "uwagi": "Kolumny: komu, floreny, grosze (1 fl = 30 gr); kwoty przy dwóch osobach są łączne; kreski i kropki prowadzące do kwot pominięto. „Bettel Voigt” to dozorca żebraków. Kwit pod rachunkami biegnie wierszami przez obie strony (wiersz lewej, potem ten sam wiersz prawej); zapisano go na każdej stronie tak, jak tam leży. Obie sumy zgadzają się z pozycjami (12 fl i 24 fl). Przy prawym brzegu zdjęcia widać „97 / 5” z innej, wystającej karty. Na lewej stronie nazwisko „Dalckin” jest zamazane i przerobione; w tym samym miejscu listy po prawej stoi „Dahlckin”. Końce wierszy lewej strony przy grzbiecie ucięte (kapitał 200 fl). Daty stoją na marginesie. Na karcie 251 skreślony numer 253 i stary numer 64. „Arendtin” po prawej to ta sama osoba co „Arendsche” po lewej."
+}
