@@ -1,0 +1,163 @@
+{
+ "skan": 53,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "98",
+   "tekst": [
+    "Pro. 1795. und 1796.",
+    "Wurden von dem Buchholtzschen Legat von 50. fl.",
+    "Capital so bei Thiesel[?] steht die Zinßen mit 6. fl",
+    "folgendermaßen ausgegeben, als;",
+    "An die Herrn Prediger | 3. fl. | ~~[...]~~ gl",
+    "„ „ „ Schul Lehrer | 2 | –",
+    "„ „ Hospital Armen | – | 24. gl",
+    "„ den Glöckner Michaelis | – | 6",
+    "Thut. | 6. fl. | –",
+    "[inną ręką:] Richtig erhalten d. 23t Januar 1797.",
+    "Orthmann.",
+    "Mützell",
+    "Lorek.",
+    "Rostkovius",
+    "Pro. 1797.",
+    "Wurden von dem Buchholtzschen Legat von",
+    "50. fl. Capital die Zinßen mit 3. fl. nachste-",
+    "hend ausgezahlt, als",
+    "An die Herrn Prediger | 1. fl. | 15. gl",
+    "„ „ „ Schul Lehrer | 1 | –",
+    "„ „ Hospital Armen | – | 12",
+    "„ den Glöckner | – | 3",
+    "Thut. | 3. fl. | –",
+    "[inną ręką:] Unser Antheil richtig erhalten zu haben,",
+    "bescheinigen wir hiemit quittirend d 9t Novbr 1797.",
+    "Orthmann.",
+    "Mützell. et Lorek",
+    "[inną ręką:] 15 gl aus obig(em) Legat ad rat: erhalte(n) zu habe(n) quittirt d 11te(n) Nov. 97 Rostkovius",
+    "[inną ręką:] Pro 1798. Von 50 fl Capital",
+    "Unsern Antheil {mit 1 fl} richtig erhalten zu haben bescheinigen wir",
+    "hiemit quittirend d 18t(en) Octobr 1798.",
+    "Lorek.",
+    "Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "99",
+   "tekst": [
+    "Pro 1798",
+    "Von den Zinsen des Buchholzischen Legats für mich",
+    "22½ pgl. richtig erhalten zu haben, bescheinige ich hiemit",
+    "quittirend d. 19t October 1798",
+    "Orthmann.",
+    "[inną ręką:] 22½ gl dieser Legat=Zinsen hat erhalten d 19t(en) October 1798",
+    "Mützell.",
+    "[inną ręką:] An die Hospitaliten | 12 gl",
+    "„ Michaelis | 3",
+    "d 19. Novbr. 1798. baar ausgezahlt",
+    "Rotzoll[?].",
+    "Pro. 1799.",
+    "[inną ręką:] Mein Antheil mit 22½ pgl. richtig erhalten",
+    "d. 31t Aug(ust) 1799 Orthmann.",
+    "[inną ręką:] 22½ pgl erhalten zu haben, bescheiniget d. 31 August",
+    "1799. Mützell",
+    "[inną ręką:] 15 gl erhalte(n) zu haben bescheinige d 21te(n) Dec. 1799. Rostkovius",
+    "[inną ręką:] den Empfang von 15 gl bescheinige d 21t xbr 1799 Loreck.",
+    "Pro. 1800.",
+    "[inną ręką:] 22½ gl. richtig erhalten zu haben bescheiniget",
+    "quittirend d. 21t Aug(ust) 1800 Orthmann.",
+    "[inną ręką:] 22½ pgl richtig erhalten d. 21 Aug. 1800 Mützell.",
+    "[inną ręką:] 15 gl richtig erhalten den 24t xbr 1800 Loreck",
+    "[inną ręką:] 15 gl richtig erhalte(n) d 24te(n) Xbr 1800 Rostkovius",
+    "Pro. 1801.",
+    "[inną ręką:] 15 gl richtig erhalten d 23[?]te(n) Xbr 1801. Rostkovius",
+    "[inną ręką:] 15 gl richtig empfangen d 24t xbr 1801. Loreck."
+   ]
+  }
+ ],
+ "streszczenie": "Rozliczenia odsetek od 50 fl legatu Bucholtza za lata 1795–1801: 6 fl za 1795 i 1796 r., potem po 3 fl rocznie dla kaznodziejów, nauczycieli, ubogich ze szpitala i dzwonnika. Dalej są własnoręczne kwity Orthmanna i Mützella (po 22½ gl) oraz Lorka i Rostkoviusa (po 15 gl).",
+ "osoby": [
+  [
+   "Buchholtzschen",
+   "Burchardt Bucholtz",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Buchholzischen",
+   "Burchardt Bucholtz",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Thiesel[?]",
+   "",
+   "stoi u niego 50 fl kapitału legatu; odczyt niepewny",
+   ""
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik, odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Mützell",
+   "Mützell",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "rektor, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Loreck",
+   "Lorek",
+   "rektor, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "konrektor, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rotzoll[?]",
+   "",
+   "podpis pod wypłatą z 19 listopada 1798 r., odczyt niepewny",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1797-01-23",
+  "1797-11-09",
+  "1797-11-11",
+  "1798-10-18",
+  "1798-10-19",
+  "1798-11-19",
+  "1799-08-31",
+  "1799-12-21",
+  "1800-08-21",
+  "1800-12-24",
+  "1801-12-23",
+  "1801-12-24"
+ ],
+ "uwagi": "Znak złotego oddano jako „f” lub „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), kropki, kreski i znaki powtórzenia prowadzące do kwot pominięto. „xbr” to grudzień. Sumy 6 fl i 3 fl się zgadzają; kwoty za 1798 r. z obu stron też dają 3 fl. Na karcie 98 liczba groszy przy kaznodziejach jest zamazana. Nazwisko „Thiesel” (może „Thiesels”) to zapewne ten sam właściciel domu, którego na skanie 52 zapisano „Theissel”. Na karcie 99 kwoty 12 i 3 są grubo poprawiane, tak samo początek kwitu „15 gl” Rostkoviusa z 1799 r. Litera „p” w skrócie „pgl” jest niejasna (może „polnische” lub „preußische” Groschen). Podpis „Rotzoll” jest ten sam co w jednostkach 83–86. Dzień 23 grudnia 1801 r. jest niewyraźny, w jednostkach 83 i 86 przy takim samym kwicie odczytano 23. Numer 99 jest blady."
+}
