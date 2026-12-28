@@ -1,0 +1,156 @@
+{
+ "skan": 97,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "187",
+   "tekst": [
+    "Ein Erbar Rath",
+    "Mats Vchala.",
+    "Es hatt ein Erbar Rath Matz, Vchalen son von polnicz [?]",
+    "die Buede, do valtin Berner seliger ein gewonet zugesa[...]",
+    "get, das ehr diselbe bezihen vnd bewone(n) muge, ~~vnd~~ {also das} jer[...]",
+    "lichen zins 3 m(a)r(k) dauon zu geben vnd dieselbe auf sein[...]",
+    "vnkost ~~zu~~bawen, {muge.} Soll aber danebest [?] sein burgerrech[...]",
+    "gewinnen, vnd der stadt ~~butner~~ heiden als ein ord[...]",
+    "licher butner, ~~wars [?]~~ verwachten vnd treulichen versor-",
+    "gen, die besoltung dauon von eine(m) Erbare(n) Rath er-",
+    "wartende. ~~Dise zusage aber {gelobet} soll~~ Jme ~~wan ehr~~",
+    "~~als auf kunftige~~ treulich Gelobende Jme solche zu-",
+    "sage treulich zu halten, ohn alle geferde Actum de[...]",
+    "Montages nach exaltationis crucis Anno 156[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "188",
+   "tekst": [
+    "Greger niczsche 1535 Jorgenn Schonnfelth",
+    "Wyßentlich vnde Czeugbar ysth B: vnde: R: der ko(nigliche)n Sadt konicz",
+    "wy daß vor eynem erßamenn Rothe gestandenn der erßame",
+    "greger nyczsche vnde dem erßamenn Jorgenn lüdthkenn myth",
+    "hande vnde munde gedancketh vnde vor alle noch ma-",
+    "nunge guth geßageth gutther beczalunge vor denn",
+    "heff gethann Lygende Czwyschenn greger Judas",
+    "vnde schonefelth Daß Czeugeth B: vnde: R: Actum",
+    "deß Sontags noch margrethe Annor 1535 tc",
+    "Jorgenn wytthe Kaspar burße",
+    "Wyßentlich vnde Czeugbar ysth B: vnde R: der",
+    "ko(nigliche)n Stadt konicz wy daß vor eynem erßamenn",
+    "Rothe gestandenn ßeinn dy erßamenn vnde vorßichti-",
+    "genn Jorgenn wytthe vnde caspar burße vnde",
+    "dem erßamenn greger nyczschenn gutther beczalunge",
+    "myth hande vnde munde gedancketh ouch vor alle",
+    "noch manunge guth geßageth deß scheun houes",
+    "halbenn gelegenn Czwyschenn Schumann vnde",
+    "greger dyderich Das Czeugth B: vnde R: Actum",
+    "des Sontags noch margrete Annor 1535 tc",
+    "Pawl Otthe : Jorgen lüdthke",
+    "Weßentlich vnde Czeugbar isth B: vnde R: der",
+    "ko(nigliche)n Sadt konicz wy daß vor eynem erßamenn Rothe",
+    "isth gestandenn der erßame pawel otthe vnde dem",
+    "erßamenn Jorgenn lüdthkenn gedancketh gutther",
+    "beczalunge myth hande vnde munde ouch vor alle",
+    "noch manunge guth gesageth deß haußes halbenn",
+    "gelegenn Czwischenn den flesch benckenn vnde",
+    "peter klatthenn Daß Czeugeth B: vnde: R: Actum",
+    "deß Sontag noch margrete Annor 1535 tc"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona, wpis późniejszą ręką z lat 60. XVI w.: rada pozwala synowi Matsa Vchali zamieszkać w budzie, w której mieszkał zmarły Valtin Berner, za 3 marki rocznego czynszu i z prawem przebudowy na własny koszt; ma zdobyć prawo miejskie i jako porządny „butner” (zapewne bartnik) pilnować miejskich borów za wynagrodzeniem od rady. Prawa strona, trzy pokwitowania z 1535 r.: Greger Nicze kwituje Jorgego Ludicke z zapłaty za dwór między Gregerem Judasem a Schonfeltem; Jorge Witte i Caspar Bursze kwitują Gregera Nicze z zapłaty za podwórze ze stodołą między Schumanem a Gregerem Diderichem; Pawel Otte kwituje Jorgego Ludicke z zapłaty za dom między jatkami mięsnymi a Peterem Klatte.",
+ "osoby": [
+  [
+   "Mats Vchala",
+   "Mats Vchala",
+   "ojciec osadzonego w budzie (nagłówek wpisu)",
+   ""
+  ],
+  [
+   "Matz, Vchalen son",
+   "",
+   "obejmujący miejską budę, stróż borów",
+   ""
+  ],
+  [
+   "valtin Berner",
+   "Valtin Berner",
+   "dawny mieszkaniec budy (zmarły)",
+   ""
+  ],
+  [
+   "Greger niczsche",
+   "Greger Nicze",
+   "sprzedający dwór, potem kupujący podwórze ze stodołą",
+   "Chojnice"
+  ],
+  [
+   "Jorgenn Schonnfelth",
+   "Jorgen Schonfelt",
+   "sąsiad działki (wymieniony w nagłówku)",
+   "Chojnice"
+  ],
+  [
+   "Jorgenn lüdthkenn",
+   "Jorge Ludicke",
+   "kupujący dwór i dom",
+   "Chojnice"
+  ],
+  [
+   "greger Judas",
+   "Greger Judas",
+   "sąsiad działki",
+   "Chojnice"
+  ],
+  [
+   "Jorgenn wytthe",
+   "Jorge Witte",
+   "sprzedający",
+   "Chojnice"
+  ],
+  [
+   "Kaspar burße",
+   "Caspar Bursze",
+   "sprzedający",
+   "Chojnice"
+  ],
+  [
+   "Schumann",
+   "Schumann",
+   "sąsiad działki",
+   "Chojnice"
+  ],
+  [
+   "greger dyderich",
+   "Greger Diderich",
+   "sąsiad działki",
+   "Chojnice"
+  ],
+  [
+   "Pawl Otthe",
+   "Pawel Otte",
+   "sprzedający dom",
+   "Chojnice"
+  ],
+  [
+   "peter klatthenn",
+   "Peter Klatte",
+   "sąsiad działki",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1535-07-18"
+ ],
+ "uwagi": "Karty stemplem 187 i 188; ołówkiem 186 oraz 187 (obok skreślone 189); na prawej stronie także atramentem 31. Lewa strona zapisana inną, późniejszą ręką; ostatnia cyfra roku ukryta w zgięciu karty (156..), dlatego nie ma jej w datach. Prawy brzeg lewej strony wchodzi w zgięcie. „polnicz” niepewne (może Polnica), nie wpisano do miejsc. „butner” znaczy tu zapewne „Beutner” (bartnik), bo ma pilnować borów („heiden”). Zapis „Matz, Vchalen son” można rozumieć jako „Matz, syn Vchali” albo „syn Matza Vchali”. W nagłówku pierwszego wpisu z 1535 r. stoi Schonnfelth, ale w treści płaci Jorgenn lüdthke, a schonefelth jest sąsiadem działki. „Sadt” (zamiast „Stadt”) i „Annor” tak w oryginale. Niedziela po św. Małgorzacie 1535 = 18 lipca (Małgorzata 13 lipca). Formy różne od zapisu: niczsche → Nicze, lüdthke → Ludicke, burße → Bursze, jak na innych skanach jednostki."
+}

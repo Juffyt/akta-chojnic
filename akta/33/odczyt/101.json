@@ -1,0 +1,178 @@
+{
+ "skan": 101,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "195",
+   "tekst": [
+    "1536",
+    "Erschinenn Sein Dy vorßichtigenn vrban wytthe",
+    "vnde Simo(n) gericke von Seiner mutther wegenn",
+    "Durch vulmacht Vnde aldo myth reyffem Synne",
+    "gedancketh Dem vorßichtigenn vrban wytthenn myth",
+    "hande vnde myth munde gutther beczalunge vnde",
+    "vuller gnuge gnomether Elßen gerickenn gegulth [?]",
+    "vnde beczalth hoth daß hauß welchs gelegenn",
+    "isth yn der Stadt konicz Czwischenn Caspar burßenn",
+    "vnde matias ~~[...]~~ grubenn am Ringe gelegenn",
+    "Szy adder alle Dy yrenn nymer Dor auff Czu",
+    "Szachen adder vorderenn ithwaß Dor von gebor(e)nn",
+    "adder vngeborenn baußenn adder bynnen landes",
+    "geßeßenn tc Actum Deß Szontagk noch des",
+    "heyligenn leychnams tage Annor 1536",
+    "Vor merthen Schumacher borge wordenn",
+    "Anno Domi(ni) 1536 deß freytagk noch visita-",
+    "tionis marie Sein borge wordenn Dy vorsichtigenn",
+    "Kaspar burße, nacz flescher, michel nymanth [?] vnde",
+    "Hans hafenicht Vor mertenn Schumacher Der tadt",
+    "halbenn myth Jacob Judas geschenn Welchenn",
+    "Swerlich vorwunth Welche yczt gnomethe burgenn",
+    "Sein guth wordenn Czu Vor tracht Deß Schadens Alße",
+    "herrenn bruche, Deß rat(es) bruche Vnde alles waß",
+    "rechtes weyße erkanth wyrth Deß Szaltige alße",
+    "gelobeth auß Czu richtenn vnde ane widder Spruch",
+    "beczalenn Szal tc Actum Anno vt Sup(ra)",
+    "~~Wyssentlich~~ Jorgen lüthke ambrosius alde",
+    "Wysßentlich vnde Czeugbar isth Burgermeysther",
+    "vnde Radtmane Der ko(nigliche)n Stadt konicz wy daß",
+    "vor eynem E: R: erschinenn isth Der vorßichtige",
+    "ambrosius alde vnde bedancket {isth wordenn von} dem vorßichtige(n)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "196",
+   "tekst": [
+    "1536",
+    "Jorgenn lüthkenn gutther beczalunge deß garthens",
+    "halbenn welchenn garthenn ambrosius alde von dem",
+    "yczt gemelthenn Jorgenn lütkenn gekaufft hoth vnde",
+    "Czu vuller gnuge beczalth nymer meer Dor auff",
+    "Czu Sachenn gebor(e)n adder vngeborenn Actu(m) Deß",
+    "Sontagk noch bartolomei Annor 1536 Der",
+    "garthe isth gelegenn Czwischen Jacob Judas vnde",
+    "adams Scheune bey dem winth molen berge tc",
+    "Auff abraw gegebenn",
+    "Ite(m) wysßentlich isth Burgermeisther vnde",
+    "Radtmane Der ko(nigliche)n Stadt konicz Wy daß eyn",
+    "Erßamer Radt hoth gekaufft von dem wirdigen",
+    "magistro Jorgenn don(n)er genompt pfarner Czu",
+    "Danczig Czu Sant Katharinenn, eyn Dorff",
+    "genanth abraw ym tuchlischenn gelegenn vor",
+    "v^c marck preuscher ganghafftiger muncze vnde",
+    "Daß Saltige Dorff Czu vuller gnuge beczalt",
+    "Wy Dan ym lanth Scheppenn buche befundenn",
+    "wyrth tc Actu(m) ym lanth dinge vor matei",
+    "Annor 1536",
+    "{ABeraw.}"
+   ]
+  }
+ ],
+ "streszczenie": "Wpisy z 1536 r. Lewa strona: Simon Gericke jako pełnomocnik matki Elzy kwituje Urbana Witte z zapłaty za dom przy Rynku, między Casparem Bursze a Mathiasem Grube (dokończenie wpisu ze skanu 100); Caspar Bursze, Nacz Flescher, Michel Nymanth (?) i Hans Hafenicht ręczą za Mertena Schumachera, który ciężko zranił Jacoba Judasa; Jorge Ludicke kwituje Ambrosiusa Alde z zapłaty za ogród (dokończenie na prawej stronie: ogród leży między Jacobem Judasem a stodołą Adama przy górze wiatracznej). Prawa strona: rada kupuje za 500 marek pruskich wieś Obrowo (Abraw) w Tucholskiem od magistra Jorgena Donnera, proboszcza św. Katarzyny w Gdańsku; transakcję wpisano do księgi ławy ziemskiej.",
+ "osoby": [
+  [
+   "vrban wytthe",
+   "Orban Witte",
+   "kupujący dom",
+   "Chojnice"
+  ],
+  [
+   "Simo(n) gericke",
+   "Simon Gericke",
+   "pełnomocnik matki sprzedającej dom",
+   "Chojnice"
+  ],
+  [
+   "Elßen gerickenn",
+   "",
+   "sprzedająca dom, matka Simona Gericke",
+   "Chojnice"
+  ],
+  [
+   "Caspar burßenn",
+   "Caspar Bursze",
+   "sąsiad domu, poręczyciel",
+   "Chojnice"
+  ],
+  [
+   "grubenn",
+   "Mathias Grube",
+   "sąsiad domu",
+   "Chojnice"
+  ],
+  [
+   "merthen Schumacher",
+   "Merten Schumacher",
+   "sprawca zranienia",
+   "Chojnice"
+  ],
+  [
+   "nacz flescher",
+   "Nacz Flescher",
+   "poręczyciel",
+   "Chojnice"
+  ],
+  [
+   "michel nymanth [?]",
+   "",
+   "poręczyciel",
+   "Chojnice"
+  ],
+  [
+   "Hans hafenicht",
+   "Hans Hafenicht",
+   "poręczyciel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Judas",
+   "Jacob Judas",
+   "ranny, sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Jorgen lüthke",
+   "Jorge Ludicke",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "ambrosius alde",
+   "Ambrosius Alde",
+   "kupujący ogród",
+   "Chojnice"
+  ],
+  [
+   "adams",
+   "Adam",
+   "właściciel stodoły, sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Jorgenn don(n)er",
+   "Jorgen Donner",
+   "magister, proboszcz św. Katarzyny, sprzedający wieś",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Obrowo",
+  "Tuchola"
+ ],
+ "daty": [
+  "1536",
+  "1536-06-18",
+  "1536-07-07",
+  "1536-08-27"
+ ],
+ "uwagi": "Karty stemplem 195 i 196; ołówkiem 194 oraz 195 (obok skreślone 197); na prawej stronie także atramentem 35. Pierwszy wpis to dokończenie wpisu ze skanu 100. Słowa „isth wordenn von” stoją pod ostatnim wierszem lewej strony, krzyżyk każe je wstawić po „bedancket”. „ABeraw.” na dole prawej strony dopisała późniejsza ręka; przy „Auff abraw gegebenn” krzyżyk na marginesie. „Abraw ym tuchlischenn” = Abrau, dziś Obrowo koło Tucholi. Niepewne: „gegulth”, „nymanth”. Skreślone słowo stoi między „matias” a „grubenn”. „adams Scheune”: może chodzić o Hansa Adama znanego z innych skanów, dlatego w formie tylko nazwisko. Jorgen Donner to osoba inna niż Jurge Donner z XV w. lüthke → Ludicke, vrban → Orban jak na innych skanach. „Szaltige/Saltige” tak w oryginale. Daty: niedziela po Bożym Ciele = 18 czerwca, piątek po Nawiedzeniu NMP = 7 lipca, niedziela po św. Bartłomieju = 27 sierpnia 1536; „vor matei” może oznaczać św. Mateusza (21 września) albo Macieja (luty), dlatego podano tylko rok."
+}

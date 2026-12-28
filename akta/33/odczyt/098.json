@@ -1,0 +1,224 @@
+{
+ "skan": 98,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "189",
+   "tekst": [
+    "1535",
+    "Gerth kyndermann",
+    "Anno 1535 habenn dy wegener myth namen peter",
+    "vnde michel, pauel vormann, hans Slycht",
+    "holcz ij^c vnde xviij [?] elenn lawmeth [?] ~~daß~~ von wegen",
+    "gerth kyndermans entfangenn durch vor schryfth vnße[...]",
+    "herenn woywodenn etlicher schuld halbenn",
+    "Actum des Sontag noch margrete Annor 1535 tc",
+    "Cristina nyrnheymsche / Tomas kunaw Simo(n)",
+    "workemann",
+    "Wissentlich vnde Czeugbar isth B: vnde: R: der ko(nigliche)n",
+    "Stadt konicz wy daß der vorßichtige tomas kunaw",
+    "vnde Simon workemann Szeyn vor eynem",
+    "erßamenn Rothe erschinenn vnde eyn fruntlich vor-",
+    "tragk gemacht myth der thugenthßamenn frawen",
+    "Cristina nyrnheymschenn der erbe schycht vnde thelung[...]",
+    "von wegenn gemelthen tomas kunaw groß",
+    "vater vnde groß mutther halbenn Szo das gemelter",
+    "tomas kunaw hoth der thugenthßamenn genomt(en)",
+    "Cristina nyrnheymschenn vor lessunge gethann",
+    "gutther schycht vnde thelunge myt hande vnde",
+    "myth munde nymer mer der ßachenn mer",
+    "vor Czw [?] Czyhenn, adder gedenckenn vnde vor",
+    "alle noch manunge guth gesageth tc Das Czeu-",
+    "geth B: vnde R: Actum des anderenn Son-",
+    "tags noch bartolomei Annor 1535 tc",
+    "Simon gercke / vrbann publycz [?]",
+    "Wyßentlich vnde Czeugbar isth B vnde R der ko(nigliche)n"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "190",
+   "tekst": [
+    "1535",
+    "Jacob Dykaw peter moderhake Caspar teschke",
+    "Wissentlich vnde Czeugbar isth B: vnde R: Der ko(nigliche)n Stadt",
+    "konicz wy daß vor eynem erßame(n) Rothe erschynenn Sein dy",
+    "erßamenn Jacob Dykaw vnde peter moderhake Czur Czeith",
+    "kyrchen vether vnde aldo dem erßame(n) Caspar teschkenn ge-",
+    "dancketh, gudder beczalunge myth hande vnde myth munde",
+    "Deß haußes halbenn gelegenn Czwischenn matias Schone",
+    "felth vnde peter dyderich Szo von der kirchen gekofft, vnd",
+    "ym gelobeth vor allen an Sproch adder noch manunge",
+    "Actum des Sontags noch martini Annor 1535 tc",
+    "Jorgen fenczke / peter matey",
+    "Wissentlich isth Burgermeisther vnde R: der ko(nigliche)n Stadt ko",
+    "nicz wy daß der erßame Jorgen fenczky hoth dem erßam(en)",
+    "peter matei vor eyne(m) ersame(n) Rothe gedancket gutther becza",
+    "llung deß gartens halben So von ym gekofft negst",
+    "by tymen [?] gelegen actum des mo(n)tags noch martini",
+    "Annor 1535",
+    "Peter klatthe vnde hans Buch",
+    "Wissentlich vnde Czeugbar isth B vnde R der ko(nigliche)n stadt",
+    "konicz wy vor eynem E: R: erschinen Sein der erßame",
+    "peter klatthe vnde vnde gedancket dem vorßichtigen hans",
+    "buch gutther beczalung myt hande vnde myth munde deß",
+    "gartens halben gelegen bey hanß teschkenn vnde ym",
+    "vor alle noch manung guth gesagth Actum des Sontag",
+    "vor Katharine Annor 1535 tc"
+   ]
+  }
+ ],
+ "streszczenie": "Wpisy z 1535 r. Lewa strona: woźnice Peter i Michel, Pawel Vormann i Hans Slychtholcz odbierają z polecenia wojewody za długi ponad 200 łokci tkaniny (?) należącej do Gertha Kyndermanna; ugoda Thomasa Kunawa i Symona Workemanna z Cristiną Nyrnheymsche o dział spadku po dziadkach Kunawa; nagłówek i pierwszy wiersz niedokończonego wpisu Simona Gericke i Urbana Publycza (?). Prawa strona: witrycy kościelni Jacob Dicow i Peter Moderhacke kwitują Caspara Teszke z zapłaty za dom kupiony od kościoła, między Mathiasem Schonfeltem a Peterem Diterichem; Jorgen Fenczky kwituje Petera Matey, a Peter Klatte Hansa Bucha z zapłaty za ogrody (drugi leży przy Hansie Teske).",
+ "osoby": [
+  [
+   "Gerth kyndermann",
+   "Gerth Kyndermann",
+   "dłużnik, właściciel zabranego towaru",
+   ""
+  ],
+  [
+   "peter",
+   "",
+   "woźnica",
+   ""
+  ],
+  [
+   "michel",
+   "",
+   "woźnica",
+   ""
+  ],
+  [
+   "pauel vormann",
+   "Pawel Vormann",
+   "odbierający towar (woźnica)",
+   ""
+  ],
+  [
+   "hans Slycht",
+   "Hans Slychtholcz",
+   "odbierający towar (woźnica)",
+   ""
+  ],
+  [
+   "herenn woywodenn",
+   "",
+   "wojewoda, z którego pisma wydano towar",
+   ""
+  ],
+  [
+   "Cristina nyrnheymsche",
+   "",
+   "strona ugody spadkowej",
+   "Chojnice"
+  ],
+  [
+   "Tomas kunaw",
+   "Thomas Kunaw",
+   "spadkobierca, strona ugody",
+   ""
+  ],
+  [
+   "Simon workemann",
+   "Symon Workemann",
+   "strona ugody",
+   ""
+  ],
+  [
+   "Simon gercke",
+   "Simon Gericke",
+   "wymieniony w nagłówku niedokończonego wpisu",
+   ""
+  ],
+  [
+   "vrbann publycz [?]",
+   "",
+   "wymieniony w nagłówku niedokończonego wpisu",
+   ""
+  ],
+  [
+   "Jacob Dykaw",
+   "Jacob Dicow",
+   "witryk kościelny",
+   "Chojnice"
+  ],
+  [
+   "peter moderhake",
+   "Peter Moderhacke",
+   "witryk kościelny",
+   "Chojnice"
+  ],
+  [
+   "Caspar teschke",
+   "Caspar Teszke",
+   "kupujący dom od kościoła",
+   "Chojnice"
+  ],
+  [
+   "matias Schone",
+   "Mathias Schonfelt",
+   "sąsiad działki",
+   "Chojnice"
+  ],
+  [
+   "peter dyderich",
+   "Peter Diterich",
+   "sąsiad działki",
+   "Chojnice"
+  ],
+  [
+   "Jorgen fenczke",
+   "Jorgen Fenczky",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "peter matey",
+   "Peter Matey",
+   "kupujący ogród",
+   "Chojnice"
+  ],
+  [
+   "tymen [?]",
+   "",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Peter klatthe",
+   "Peter Klatte",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "hans Buch",
+   "Hans Buch",
+   "kupujący ogród",
+   "Chojnice"
+  ],
+  [
+   "hanß teschkenn",
+   "Hans Teske",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1535-07-18",
+  "1535-09-05",
+  "1535-11-14",
+  "1535-11-15",
+  "1535-11-21"
+ ],
+ "uwagi": "Karty stemplem 189 i 190; ołówkiem 188 oraz 189 (obok skreślone 191); liczba atramentem na prawej stronie zamazana. Nazwiska Slycht|holcz i Schone|felth rozdzielone końcem wiersza, w osobach zapis obejmuje tylko pierwszą część. Nad „peter” w pierwszym wpisie oraz na lewym marginesie prawej strony przy pierwszym wpisie stoją krzyżyki. Ostatni wpis na lewej stronie urwany po pierwszym wierszu. Niepewne: liczba łokci („xviij”), słowo „lawmeth” (zapewne rodzaj tkaniny), „publycz” (może „puklycz”), „tymen”. „vnde vnde” powtórzone w oryginale. Simon gercke: ta sama osoba zapewne na skanie 067 jako Symon Gerke, a na 101 i 102 jako Simon Gericke; przyjęto tę drugą formę. Dykaw → Dicow, teschke → Teszke/Teske, dyderich → Diterich jak na innych skanach. Daty: niedziela po św. Małgorzacie = 18 lipca; druga niedziela po św. Bartłomieju = 5 września; niedziela i poniedziałek po św. Marcinie = 14 i 15 listopada; niedziela przed św. Katarzyną = 21 listopada 1535."
+}
