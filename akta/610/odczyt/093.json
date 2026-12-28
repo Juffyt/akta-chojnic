@@ -1,0 +1,48 @@
+{
+ "skan": 93,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "92",
+   "tekst": [
+    "39. Na Folwarkach od wÿsianego Zbozá wezniwiono, ktorego",
+    "według Probÿ rachowac się moze.",
+    "[folwark] | Zÿto: Wÿsiano Kor(cy) | Wezniwiono Kop | Proba z Kop(ÿ) | Summa Korcow | Jęczmien: Wÿsiano Kor(cy) | Znÿwiono Kop | Proba z Kopi | Summa Kor(cy) | Owies: Siano Korcow | Znÿwiono Kop | Proba z Kopi | Summa Korcow",
+    "Przed Zamkiem | 543 | 800 | 1 1/16 | 850 | 134 | 286 | 2 2/4 | 715 | 277 3/4 | 209 | 3 3/8 | 705 1/4",
+    "w Buchholcu | 378 | 284 | 1 3/4 | 497 | 84 | 130 | 3 | 390 | 255 3/4 | 132 | 3 2/4 | 462",
+    "w Moszÿnie | 175 2/4 | 152 2/4 | 2 | 305 | 88 | 59 2/4 | 2 3/4 | 164 | 124 | 45 | 2 15/16 | 132 1/4",
+    "w Strzeczoneÿ | 386 | 391 | 1 3/4 | 684 1/4 | 118 | 82 | 2 15/16 | 241 | 310 | 152 | 2 7/8 | 437",
+    "w Prÿcenwaldzie | 235 | 181 | 1 7/8 | 339 2/4 | 72 2/4 | 72 | 2 5/8 | 189 | 140 | 62 | 3 | 186",
+    "w Krÿstfeldzie | 145 | 126 | 1 2/4 | 189 | 64 2/4 | 75 | 2 3/4 | 207 | 89 | 45 | 3 1/16 | 137 3/4",
+    "w Hamrze | 183 | 147 | 2 1/8 | 312 1/4 | 44 | 38 | 3 2/4 | 133 | 95 | 46 | 4 | 184",
+    "w Przechlewie | 280 | 268 | 2 1/4 | 603 | 88 | 99 | 3 1/8 | 309 | 128 | 75 | 2 15/16 | 220 1/4",
+    "Na Pustÿch",
+    "Włokach według",
+    "Specificacieÿ | 153 | 135 1/2 | 2 | 271 | 23 | 32 | 3 | 96 | 23 | 17 2/4 | 3 | 52 1/2",
+    "Summa | 2478 | 2486 |  | 4051 | 716 | 873 1/2 |  | 2444 | 1442 2/4 | 783 2/4 |  | 2517",
+    "Jarki przÿ Folwarkach 12 1/2 Kor(cy). 13 Kop, z teÿ posito ze będzie | 20 Kor(cy)",
+    "Pszenicÿ. 27 2/4 Kop z teÿ, posito ze będzie | 35",
+    "Tatarki. 61. Kop, z teÿ iezeli będzie. | 100.",
+    "Grochu. 60. Kop. | 40"
+   ]
+  }
+ ],
+ "streszczenie": "Drugi egzemplarz zestawienia zbiorów zboża na folwarkach z 1665 roku, jak skan 44: razem około 4051 korców żyta, 2444 jęczmienia i 2517 owsa, do tego trochę jarki, pszenicy, tatarki i grochu.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Strzeczona",
+  "Przechlewo"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Ten arkusz należy do drugiego egzemplarza tego samego spisu z 1665 roku (pierwszy egzemplarz: skan 44). Sumy zgadzają się z dokładnością do 1 korca lub kopy (żyto wysiane 2478 wobec 2478½ z wierszy, kopy żyta 2486 wobec 2485). Jarki wysiano tu 12½ korca, a w pierwszym egzemplarzu 17½. Prawy brzeg karty przycięty na skanie."
+}

@@ -1,0 +1,58 @@
+{
+ "skan": 90,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "89",
+   "tekst": [
+    "35. | Debet. f. | gr.",
+    "Zÿchce Slachecska Wies, w teÿ mieszka Karczmarz Szÿnkowne",
+    "daie. iako miedzÿ Karczmarzami znaÿduie się. | |",
+    "Z Rÿbitwi tego Roku P. Peter Berent Kleist z Pod Peters-",
+    "waldem z Jesiorá | | 6.",
+    "z Glistna Grzegorz Hamer Gliszczÿnski od Jesiorá Kaminczná | 10. |",
+    "z Debrzska Jeziorá wÿnaięcia tego roku na wiosnę. | 6. |",
+    "Jesiora w tÿm Starostwie, kiedÿ się rok szczęśliwego połowu Zimie",
+    "z Niewodami trafi, wielkÿ pozÿtek ÿ Jntratę czÿnic mogą;",
+    "Niektoreÿ tez zÿmi małą. ze się ledwo siecie ÿ Niewodi sprawione",
+    "zapłacą; Takową Jntratę mutabilem rachuiąc iednak rocznie",
+    "do pozÿtku plus vel minus bez Niewodow sprawienia Na | 200. |",
+    "Od Pastwiska z Karpna 3. mieszkaiącÿch po | 4. | 15.",
+    "1 1/2 f.",
+    "z Młÿna Nadolnika | 2. | 20.",
+    "z Młÿna Wrzeczÿnskie(go). | 1. | 10."
+   ]
+  }
+ ],
+ "streszczenie": "Drugi egzemplarz drobnych dochodów starostwa z 1665 roku, jak skan 41: Zychce z karczmarzem, dzierżawa jezior, uwaga o ryzyku zimowych połowów niewodem i opłaty za pastwiska.",
+ "osoby": [
+  [
+   "Peter Berent Kleist",
+   "Piotr Berent Kleist",
+   "pan, dzierżawca jeziora",
+   "okolice Peterswaldu"
+  ],
+  [
+   "Grzegorz Hamer Gliszczÿnski",
+   "Grzegorz Hamer Gliszczyński",
+   "dzierżawca jeziora",
+   "Glisno"
+  ]
+ ],
+ "miejsca": [
+  "Zychce",
+  "Glisno",
+  "Karpno"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Ten arkusz należy do drugiego egzemplarza tego samego spisu z 1665 roku (pierwszy egzemplarz: skan 41). Przy Kleiście „6” stoi w kolumnie groszy. Dzisiejsze nazwy jezior i młynów do ustalenia."
+}
