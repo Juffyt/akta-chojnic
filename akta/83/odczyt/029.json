@@ -1,0 +1,205 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "50",
+   "tekst": [
+    "Anno 1691 am Tage S. Thomæ Apostoli",
+    "sindt Die gewönliche Interesse von d(en) 300 fl. Unter",
+    "nachfolgende außgeteilet word(en)",
+    "Herren Prædigern jedem 3 fl. | 6 | –",
+    "Hern Cantores a 1 fl. | 2 | –",
+    "Fr Sibertschen | 1 | –",
+    "Fr Urschula | – | 18",
+    "Bartmanschen | – | 12",
+    "alten greten | – | 12",
+    "alten annen | – | 12",
+    "Mathies Brauerschen | – | 12",
+    "ins Hospital ihrer 4. | – | 24",
+    "Lucien | – | 12",
+    "der Sophien die dz bein Zerbrochen | – | 12",
+    "Pancknischen | – | 12",
+    "Klütschen | – | 6",
+    "Patschen | – | 12",
+    "+ Aschbarnerschen | – | 12",
+    "Fr. Balbierschen | – | 12",
+    "Even Kokoffsken Schwester | – | 12",
+    "Anna Sichschen [?] | – | 12",
+    "alten Nilkschen | – | 12",
+    "der Woÿwanschen | – | 12",
+    "alten Stad Dienerschen | – | 6",
+    "der Schwartzen tischerschen | – | 6",
+    "+ alten Hancken | – | 12",
+    "Fr Florent. Zadackin | 1 | –",
+    "Jst also Richtig außgeteilt | 18 fl | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "51",
+   "tekst": [
+    "Anno 1692 am Tage S. Thomæ Apostoli",
+    "sindt die gewönlichen Interesse Unter Nachfolgende",
+    "getheilet.",
+    "Hrn. Prædigern à 3 fl. | 6 | –",
+    "H. Cantores a 1 fl. | 2 | –",
+    "Fr Sivertschen | 1 | –",
+    "Fr. Ursula | – | 18",
+    "Bartmansch(en). | – | 12",
+    "Mathies Brauerschen | – | 12",
+    "ins Hospital | 1 | –",
+    "Lucien | – | 12",
+    "Sophien die dz bein Zerbrochen | – | 18",
+    "Pancknienschen | – | 12",
+    "Klütschen | – | 12",
+    "Patschen | – | 12",
+    "Aschbarnerschen | – | 12",
+    "Fr. Balbirerschen | – | 12",
+    "Eva Kokofsken Schwester | – | 12",
+    "Anna Sichen [?] | – | 12",
+    "Woÿwanschen | – | 12",
+    "alt Stad Dienersch(en). | – | 6",
+    "Schwartz Tischersch(en). | – | 12",
+    "alten Hancken | – | 12",
+    "Lahm Lehnen | – | 6",
+    "Stöckschen | – | 12",
+    "der Hinckend(en) Hundtpeitzerschen | – | 6",
+    "dem alten Jacob auff der Vorstadt | – | 6",
+    "der alten Nachtwechterschen | – | 6",
+    "Michel Möller | – | 6",
+    "ist richtig außgetheilt | 18 fl. |"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 fl odsetek od legatu 300 fl w dniu św. Tomasza Apostoła w latach 1691 i 1692: kwoty dla kaznodziejów, kantorów, szpitala, wdów i ubogich.",
+ "osoby": [
+  [
+   "Fr Sibertschen",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym",
+   ""
+  ],
+  [
+   "Fr Sivertschen",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym",
+   ""
+  ],
+  [
+   "Bartmanschen",
+   "Bartmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mathies Brauerschen",
+   "",
+   "obdarowana z legatu, żona lub wdowa po Mathiesie Brauerze (nazwisko albo zawód)",
+   ""
+  ],
+  [
+   "Pancknischen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pancknienschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klütschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Patschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbarnerschen",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Even Kokoffsken",
+   "",
+   "jej siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Eva Kokofsken",
+   "",
+   "jej siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Sichschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Sichen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nilkschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woÿwanschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "alten Hancken",
+   "Hanke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Fr Florent. Zadackin",
+   "Florentina Zadack",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Stöckschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michel Möller",
+   "Michel Möller",
+   "obdarowany z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1691-12-21",
+  "1692-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl” lub „g”; „|” dzieli tekst od kolumn złotych i groszy. Końcówka „-sche(n)” oznacza żonę lub wdowę. Na karcie 51 obok jest starszy numer 71. Kwoty na karcie 51 stoją nieco niżej niż nazwiska; przypisano je po kolei, bo liczba kwot równa się liczbie pozycji, a suma daje 18 fl. Przy części nazwisk są kreski lub krzyżyk. „Schwartz Tischerschen” i „Hundtpeitzerschen” to raczej zawody lub przezwiska niż nazwiska. „Sichschen”/„Sichen” niepewne."
+}

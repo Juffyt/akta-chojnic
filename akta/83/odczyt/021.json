@@ -1,0 +1,197 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "34",
+   "tekst": [
+    "| f | g",
+    "Der alten Kafschen | — | 12",
+    "Dem alten Techen | — | 18",
+    "Andreß Wolschlagersche | — | 6",
+    "der alten Janschen | — | 12",
+    "dem Hospital S. Spiritus 4. Armen | 2 | 12",
+    "Hans Langsche | — | 15",
+    "der Schwartzen Tischerschen | — | 6",
+    "Fr. Wolfgangschen | 3 | —",
+    "der alten Kupferschmidschen | — | 12",
+    "Paul Berendtsche | — | 12",
+    "S(umm)a f | 20 | —",
+    "Ist also auch dieses Jahr die Intereß d(er) f 20. richtig",
+    "außgetheilet, alß auß gegenwertigem zusehen ist.",
+    "A(nn)o. 1673. Am tage S. Thomæ Apostoli sindt von",
+    "f 300. die Interessen f 20. richtig außgethei-",
+    "let worden, unter die HH(er)n Prediger, Schulbe-",
+    "dienten undt Hauß=Armen.",
+    "Den HH(er)n Predigern ied(en) a 3 f | 6 | —",
+    "den HH(er)n Schulbedienten iedem a 1 f | 2 | —",
+    "Fr. D. Sivertschen Prediger Witwe | 1 | 15",
+    "die alte Magdt Anna | — | 6",
+    "Bartel Aschberner | — | 24",
+    "die alte Kafsche | — | 12",
+    "dem alten Techen | — | 12",
+    "Andreß Wolschlägersche | — | 6",
+    "die alte Jansche | — | 12",
+    "den Armen im S. Sp(irit)us Hospital | 2 | —",
+    "Hanß Langsche | — | 15",
+    "der schwartzen Tischerschen | — | 6",
+    "Fr. Wolfganschen | 3 |",
+    "d(er) alten Kupfer-Schmidschen | — | 12",
+    "Paul Berentschen | — | 9"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "| f | g",
+    "Der alten Wilschen | — | 24",
+    "Dudel Marten | — | 12",
+    "Alte Landtmessersche | — | 15",
+    "S(umm)a | 20 | —",
+    "Sindt also die f 20. Interesse richtig auß-",
+    "getheilet, alß auß obigem zusehen ist.",
+    "A(nn)o. 1674. von fl. 300. die Interessen, welche",
+    "am Tage S. Thomæ Apostoli gefellig sein",
+    "f 20. richtig außgetheilet, unter die HH(er)n",
+    "Prediger, Schuelbedienten undt Haußarmen.",
+    "Den HH(er)n Predigern ieden a 3. f. | 6 | —",
+    "den H(er)n Schuelbedienten ied(en) a 1. f | 2 | —",
+    "Fr. Daniel Sivertschen Prediger Witwen | 1 | 15",
+    "der alten Magdt Annæ | — | 6",
+    "Bartel Aschberner | — | 24",
+    "der alten Kafschen | — | 12",
+    "dem alten Techen | — | 12",
+    "Andreß Wollschlägerschen | — | 6",
+    "der alten Janschen | — | 15",
+    "den Armen im S. Sp(irit)us Hospital | 1 | 15",
+    "Hanß Langsche | — | 15",
+    "der Schwartzen Tischerschen | — | 6",
+    "Fr. Wolfgangschen | 3 | —",
+    "der alten Kupfer-Schmidschen | — | 15",
+    "Paul Berentschen | — | 9",
+    "der alten Wilschen | — | 24",
+    "Dudel Marten | — | 12",
+    "Alte Landtmessersche | — | 15",
+    "Henrich dem Kupferschmidt | — | 9",
+    "S(umm)a | 20 | —",
+    "Also sindt auch dieses Jahr die Interessen",
+    "richtig außgetheilet."
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek z podziału odsetek od legatu 300 florenów, wypłacanych w dniu św. Tomasza: koniec wykazu za 1672 r. oraz pełne wykazy za 1673 i 1674 r. Po 20 florenów rozdzielono między kaznodziejów, nauczycieli, szpital św. Ducha i ubogich miasta.",
+ "osoby": [
+  [
+   "Kafschen",
+   "Kaff",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "Techen",
+   "Teche",
+   "ubogi, stary",
+   "Chojnice"
+  ],
+  [
+   "Andreß Wolschlagersche",
+   "Wollschleger",
+   "uboga; żona lub wdowa Andreasa Wollschlägera",
+   "Chojnice"
+  ],
+  [
+   "Janschen",
+   "",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "Hans Langsche",
+   "Lang",
+   "uboga; żona lub wdowa Hansa Langego",
+   "Chojnice"
+  ],
+  [
+   "Schwartzen Tischerschen",
+   "Tischer",
+   "uboga, zwana czarną; może określenie: stolarka",
+   "Chojnice"
+  ],
+  [
+   "Fr. Wolfgangschen",
+   "Wolffgang",
+   "obdarowana, wdowa lub żona",
+   "Chojnice"
+  ],
+  [
+   "Kupferschmidschen",
+   "",
+   "uboga, stara; określenie: kotlarka",
+   "Chojnice"
+  ],
+  [
+   "Paul Berendtsche",
+   "Behrendt",
+   "uboga; żona lub wdowa Paula Berendta",
+   "Chojnice"
+  ],
+  [
+   "Fr. D. Sivertschen",
+   "Siebert",
+   "wdowa po kaznodziei Danielu Siebercie",
+   "Chojnice"
+  ],
+  [
+   "Magdt Anna",
+   "Anna",
+   "stara służąca",
+   "Chojnice"
+  ],
+  [
+   "Bartel Aschberner",
+   "Bartel Aschberner",
+   "ubogi",
+   "Chojnice"
+  ],
+  [
+   "Wilschen",
+   "",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "Dudel Marten",
+   "Dudel Marten",
+   "ubogi",
+   "Chojnice"
+  ],
+  [
+   "Alte Landtmessersche",
+   "",
+   "uboga, stara; określenie: żona lub wdowa mierniczego",
+   "Chojnice"
+  ],
+  [
+   "Henrich dem Kupferschmidt",
+   "Henrich",
+   "kotlarz, ubogi",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1673-12-21",
+  "1674-12-21"
+ ],
+ "uwagi": "Początek lewej strony to ciąg dalszy wykazu za 1672 r. ze skanu 20. Kolumny: floreny i grosze (1 floren = 30 groszy). Sumy za 1673 i 1674 r. zgadzają się z pozycjami. Kwota 12 przy „Techen” w 1673 r. poprawiana, zapewne z 18; poprawiana też 2 przy nauczycielach w 1674 r. Na karcie 35 starszy numer 55. Końcówki „-sche”, „-schen” i „-in” oznaczają żony lub wdowy; formy ujednolicone zostawiono w tej postaci. Haczyk nad u pominięto. Nie jest pewne, czy „Kupferschmid-”, „Landtmesser-” i „Tischer-” to nazwiska, czy zawody. W „Dudel Marten” Marten może być imieniem. Formy ujednolicone kobiet nazwanych po mężu („-sche”, „-in”) sprowadzono przy scalaniu jednostki do samego nazwiska, gdy jest pewne (jak na skanach 16–20 i 26–30); przy określeniach od zawodu i niepewnych nazwiskach forma jest pusta."
+}

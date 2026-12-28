@@ -1,0 +1,143 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "38",
+   "tekst": [
+    "A(nn)o 1678 die von 300 fl. jährliche fällige Inter-",
+    "essen als 20 f. so am tage S. Thomæ",
+    "außzuteilen geordnet, auch dießes Jahr wie",
+    "folget außgespendet. | f |",
+    "Herren Predigern jed(em) 3 f. | 6. |",
+    "Herrn Cantores Jed(em). 1 f. | f 2. |",
+    "Fraw Siebertschen | 1 | 15 g",
+    "Im Hospital | | 12",
+    "die alte Kupferschmiedsche | | 15 g",
+    "Fraw Ursula Predigerin | | 15",
+    "die[?] alten Janschen | | 15",
+    "der alten Kaffschen | | 15",
+    "Hanß Langsche | | 15",
+    "alte Landmesersche | | 15",
+    "Fraw Wolffgangsche | f 6 | —",
+    "Paul Berendsche | | 15",
+    "die alte Helfflingsche | | 12",
+    "Koster tochter | | 6",
+    "S(umma) | 20. |",
+    "Sindt also auch dießes Jahr solche 20 f. wie obge-",
+    "setzet unter gewiße persohnen außgeteilet"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "39",
+   "tekst": [
+    "A(nn)o 1679 sindt die von den 300 fl. jährlich",
+    "fällige Interessen so am tage S. Thomæ",
+    "außzuteilen geordnet, auch dießes jahr wie folget",
+    "außgeteilet | fl. |",
+    "Herrn Predigern. | 6. |",
+    "H(er)rn Cantores | 2. |",
+    "Fraw Siebertschen | 1 | 15 g",
+    "Hospital | | 18 g",
+    "Fr. Wolffgangsche | 6. |",
+    "Fr. Ursula die Predigersche | | 15",
+    "die alte Kupferschmiedsche | | 15",
+    "die alte Jansche | | 15",
+    "Kaffsche | | 15",
+    "Hanß Langsche | | 15",
+    "Landtmessersche[?] | | 15",
+    "die alte Helfflingsche | | 12",
+    "die alte Berendsche | | 15",
+    "S(umma) fl. | 20 | —",
+    "Sindt also auch dießes 1679 Jahr solche 20 fl.",
+    "Interessen unter vorgeschriebene persohnen auß-",
+    "gespendet."
+   ]
+  }
+ ],
+ "streszczenie": "Wykazy podziału 20 florenów odsetek od legatu 300 florenów w dniu św. Tomasza za lata 1678 i 1679. Obdarowano kaznodziejów, kantorów, szpital, wdowy po kaznodziejach i ubogie kobiety, a w 1678 r. także córkę kościelnego.",
+ "osoby": [
+  [
+   "Fraw Siebertschen",
+   "Siebert",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Kupferschmiedsche",
+   "",
+   "uboga, stara; określenie: kotlarka",
+   "Chojnice"
+  ],
+  [
+   "Fraw Ursula Predigerin",
+   "Ursula",
+   "wdowa po kaznodziei",
+   "Chojnice"
+  ],
+  [
+   "Janschen",
+   "",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "Kaffschen",
+   "Kaff",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "Hanß Langsche",
+   "Lang",
+   "uboga; żona lub wdowa Hansa Langego",
+   "Chojnice"
+  ],
+  [
+   "alte Landmesersche",
+   "",
+   "uboga, stara; określenie: żona lub wdowa mierniczego",
+   "Chojnice"
+  ],
+  [
+   "Fraw Wolffgangsche",
+   "Wolffgang",
+   "obdarowana, wdowa lub żona",
+   "Chojnice"
+  ],
+  [
+   "Paul Berendsche",
+   "Behrendt",
+   "uboga; żona lub wdowa Paula Berendta",
+   "Chojnice"
+  ],
+  [
+   "die alte Helfflingsche",
+   "Helffling",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "die alte Berendsche",
+   "Behrendt",
+   "uboga, stara",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1678-12-21",
+  "1679-12-21"
+ ],
+ "uwagi": "Kolumny: floreny i grosze. Obie sumy (20 fl.) zgadzają się z pozycjami. Początek wiersza „die alten Janschen” poprawiany (die/der). W 1679 r. „Kaffsche” poprawiane w środku wyrazu, a końcówka „Landtmessersche” pisana niewyraźnie. „Koster tochter” to córka kościelnego, bez nazwiska. Siebertsche to zapewne wdowa po kaznodziei z wcześniejszych wykazów. Na karcie 39 starszy numer 59, na dole plamy. Końcówki „-sche”, „-schen” i „-in” oznaczają żony lub wdowy; formy ujednolicone zostawiono w tej postaci. Haczyk nad u pominięto. Nie jest pewne, czy „Kupferschmied-” i „Landtmesser-” to nazwiska, czy zawody. Formy ujednolicone kobiet nazwanych po mężu („-sche”, „-in”) sprowadzono przy scalaniu jednostki do samego nazwiska, gdy jest pewne (jak na skanach 16–20 i 26–30); przy określeniach od zawodu i niepewnych nazwiskach forma jest pusta."
+}

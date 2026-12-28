@@ -1,0 +1,190 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "36",
+   "tekst": [
+    "A(nn)o. 1675. Am Tage S. Thomæ die von den",
+    "f 300 Capital gefällige Interessen an die HH(er)n Pre-",
+    "diger Cantores und Haußarmen außgetheilet",
+    "wie folget. | f | g",
+    "Den HH(er)n Predigern jedem a 3. f | 6 |",
+    "den HH(er)n Schuelbedienten jedem a 1. f | 2 |",
+    "Fr. Daniel Sivertschen Prediger Witwe | 1 | 15",
+    "der alten Janischen | — | 15",
+    "den Armen in S. Sp(irit)us Hospital | 1 | —",
+    "der alten Magdt Annæ | — | 6",
+    "Bartel Aschberner | — | 24",
+    "der alten Kafschen | — | 12",
+    "dem alten Techen | — | 12",
+    "Andreß Wollschlagerschen | — | 6",
+    "Hanß Langsche | — | 15",
+    "Fr. Wolfgangschen | 4 | 24",
+    "der alten Kupfer Schmidschen | — | 15",
+    "Paul Berentschen | — | 9",
+    "Alte Landtmessersche | — | 15",
+    "Alte Schuldtsche Kirschnersche | — | 15",
+    "Also ist auch dieses Jahr die Interesse außgethei-",
+    "let worden nebenst noch 3. gl | 20 | 3",
+    "A(nn)o 1676 Am tage S. Thomæ die von den",
+    "f 300 Capital gefellige Interessen an die",
+    "H(er)n Prediger Cantores undt Hauß Armen",
+    "außgetheilet, wie folget.",
+    "Den HH(er)n Predigern jedem a 3 f | 6 | —",
+    "den HH(er)n Schulbedienten jedem 1. f | 2 | —",
+    "Fr. Daniel Sivertschen Prediger Witwen | 1 | 15",
+    "den Armen"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "37",
+   "tekst": [
+    "A(nn)o. 1676. Am tag S. Thomæ.",
+    "den Armen in S. Sp(irit)us Hospital | — | 2[...]",
+    "Der alten Kupfer-Schmidschen | — | 15",
+    "der alten Janschen | — | 15",
+    "der alten Magdt Annæ | — | 6",
+    "der alten Kafschen | — | 12",
+    "dem alten Techen | — | 12",
+    "Hanß Langschen | — | 15",
+    "d(er) alten Landtmesserschen | — | 15",
+    "Andreß Wollschlagerschen | — | 9",
+    "Alte Schultsche | — | 15",
+    "Fr. Wolfganschen | 5 | —",
+    "Paul Berentschen | — | 15",
+    "d(er) alten Helflingkschen | — | 13",
+    "Ist also auch dieses Jahr die Interesse auß-",
+    "getheilet | 20 |",
+    "A(nn)o 1677 am Tage S. Thomæ die von f 300 Capital",
+    "gefällige Interessen an die HH(erren) Prediger Cantores undt",
+    "Haußarmen außgetheilet, wie folget.",
+    "Den HH(erren) Predigern jedem a 3 f. | 6 |",
+    "den HH(erren) Schulbedienten jedem a 1 f | 2 |",
+    "Fr. Daniel Sivertschen Prediger wittwen | 1 | 15",
+    "Den Armen in S Sp(irit)us Hospital | — | 18",
+    "Der alten Kupfer-Schmiedschen | „ | 15",
+    "Fr: Ursula Prediger wittwen | — | 15",
+    "Der alten Janschen | „ | 15",
+    "Der alten Kafschen | — | 15",
+    "Hanß Langschen | „ | 15",
+    "Der alten Landtmesserschen | — | 15",
+    "Fr. Wolffgangschen | 6 |",
+    "Paul Berentschen | „ | 15",
+    "Der alten Helfflingkschen | — | 12",
+    "Ist also auch dieses Jahr die Intereß f 20 außgetheilet",
+    "worden, alß auß Kegenwertigem zusehen ist."
+   ]
+  }
+ ],
+ "streszczenie": "Wykazy podziału odsetek od legatu 300 florenów w dniu św. Tomasza za lata 1675, 1676 i 1677. Pieniądze (po około 20 florenów rocznie) dostali kaznodzieje, kantorzy, szpital św. Ducha, wdowy po kaznodziejach i ubodzy.",
+ "osoby": [
+  [
+   "Fr. Daniel Sivertschen",
+   "Siebert",
+   "wdowa po kaznodziei Danielu Siebercie",
+   "Chojnice"
+  ],
+  [
+   "Janischen",
+   "",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "Magdt Annæ",
+   "Anna",
+   "stara służąca",
+   "Chojnice"
+  ],
+  [
+   "Bartel Aschberner",
+   "Bartel Aschberner",
+   "ubogi",
+   "Chojnice"
+  ],
+  [
+   "Kafschen",
+   "Kaff",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "Techen",
+   "Teche",
+   "ubogi, stary",
+   "Chojnice"
+  ],
+  [
+   "Andreß Wollschlagerschen",
+   "Wollschleger",
+   "uboga; żona lub wdowa Andreasa Wollschlägera",
+   "Chojnice"
+  ],
+  [
+   "Hanß Langsche",
+   "Lang",
+   "uboga; żona lub wdowa Hansa Langego",
+   "Chojnice"
+  ],
+  [
+   "Fr. Wolfgangschen",
+   "Wolffgang",
+   "obdarowana, wdowa lub żona",
+   "Chojnice"
+  ],
+  [
+   "Kupfer Schmidschen",
+   "",
+   "uboga, stara; określenie: kotlarka",
+   "Chojnice"
+  ],
+  [
+   "Paul Berentschen",
+   "Behrendt",
+   "uboga; żona lub wdowa Paula Berendta",
+   "Chojnice"
+  ],
+  [
+   "Alte Landtmessersche",
+   "",
+   "uboga, stara; określenie: żona lub wdowa mierniczego",
+   "Chojnice"
+  ],
+  [
+   "Alte Schuldtsche Kirschnersche",
+   "",
+   "uboga, stara; kuśnierka",
+   "Chojnice"
+  ],
+  [
+   "Helflingkschen",
+   "Helffling",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "Fr: Ursula",
+   "Ursula",
+   "wdowa po kaznodziei",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1675-12-21",
+  "1676-12-21",
+  "1677-12-21"
+ ],
+ "uwagi": "Kolumny: floreny i grosze. „den Armen” na dole lewej strony to kustosz, a nagłówek 1676 r. powtórzono na prawej. W 1676 r. druga cyfra kwoty dla szpitala jest ucięta na brzegu; do sumy 20 fl. brakuje 23 gr. Sumy za 1675 r. (20 fl. 3 gr) i 1677 r. zgadzają się. Kwota 15 przy „Kupfer Schmidschen” w 1675 r. poprawiana. Wykaz za 1677 r. pisała inna, ozdobna ręka. W 1675 r. zapisano wyraźnie „Janischen”, w innych latach „Janschen”; to zapewne ta sama osoba. Na karcie 37 starszy numer 57. Końcówki „-sche”, „-schen” i „-in” oznaczają żony lub wdowy; formy ujednolicone zostawiono w tej postaci. Haczyk nad u pominięto. Nie jest pewne, czy „Kupferschmid-” i „Landtmesser-” to nazwiska, czy zawody. Formy ujednolicone kobiet nazwanych po mężu („-sche”, „-in”) sprowadzono przy scalaniu jednostki do samego nazwiska, gdy jest pewne (jak na skanach 16–20 i 26–30); przy określeniach od zawodu i niepewnych nazwiskach forma jest pusta."
+}

@@ -1,0 +1,200 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "52",
+   "tekst": [
+    "Anno 1693 ist Von Einem WollEhrenvesten vndt Wolweisen",
+    "Rath zu dießem Testament adjungiret word(en) H(err) [?]",
+    "H. Andreas Klatt. vndt sindt die Gewönlichen Interesse",
+    "Unter folgende Personen Getheilet Word(en)",
+    "Herren Prädigern a 3 fl. | 6 | –",
+    "d(en) 3n H. Cantores a 1 fl. | 3 | –",
+    "Fr. Sivertschen | 1 | –",
+    "Fr. Ursula Kupferschmidtz Schwester | – | 18",
+    "Klütschen | – | 12",
+    "Lucien | – | 12",
+    "Lam Lehnen | – | 6",
+    "alt Hancken | – | 12",
+    "alt Staddienerschen | – | 6",
+    "alt. Elsen | – | 6",
+    "alt Bartmanschen | – | 12",
+    "ins Hospital | – | 24",
+    "alt Nachtwechterschen | – | 6",
+    "Pancknienschen | – | 12",
+    "Mathies Brauerschen | – | 12",
+    "alt Aschbarnerschen | – | 12",
+    "Eva Kockofsken Schwester | – | 12",
+    "Hinckende Hundtpeitzerschen | – | 6",
+    "~~Pancknienschen~~ {einer} alten Brauen [?] Stöckschen | – | 12",
+    "Woÿwanschen | – | 12",
+    "Anna Sichen [?] | – | 12",
+    "Schwartz Tischerschen | – | 12",
+    "~~[...]~~ einer armen Witwen {Fr. Fl. Zadack.} | – | 24",
+    "ist also richtig",
+    "außgetheilet | 18 fl |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "53",
+   "tekst": [
+    "Anno 1694 am Tage S. Thomæ sindt die",
+    "gewönlichen Interessen außgetheilet word(en)",
+    "unter folgende Personen",
+    "Herrn Prædigern à 3 fl. | 6 | –",
+    "3. Hern Cantores a 1 fl. | 3 | –",
+    "Fr Sivertschen | 1 | –",
+    "Fr. Ursul Kupferschmidtz Schwester | – | 18",
+    "Klütschen | – | 12",
+    "~~Lucien~~ | – | ~~12~~",
+    "Lahm Lehnen | – | 6",
+    "alten Hancken | – | 12",
+    "alt Stadt Dienerschen",
+    "der Fr. Mendischen [?] Cantorsch(en). | – | 18",
+    "alt Bartmanschen | – | 12",
+    "ins Hospital | – | 24",
+    "alten Elßen | – | 6",
+    "alt Nachtwechterschen | – | 6",
+    "Pancknienschen | – | 12",
+    "alt Aschbarnerschen | – | 12",
+    "Stöckschen | – | 12",
+    "Eva Kockofsken Schwester | – | 12",
+    "Hinckende Hundt Peitzerschen | – | 6",
+    "Woÿwanschen | – | 12",
+    "Anna Sichen [?] | – | 12",
+    "Schwartz Tischerschen | – | 12",
+    "Einer armen Witwen {Fr. Flor. Zadk.} | 1 | –",
+    "Meibaumschen | – | 6",
+    "ist also außgeth. | 18 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 fl odsetek z legatu w latach 1693 i 1694 (w 1694 r. w dniu św. Tomasza): kwoty dla kaznodziejów, trzech kantorów, szpitala, wdów i ubogich. W 1693 r. rada dodała do zarządu testamentem Andreasa Klatta.",
+ "osoby": [
+  [
+   "Andreas Klatt",
+   "Andreas Klatt",
+   "dodany przez radę do zarządu testamentem",
+   ""
+  ],
+  [
+   "Fr. Sivertschen",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym",
+   ""
+  ],
+  [
+   "Ursula Kupferschmidtz Schwester",
+   "",
+   "obdarowana z legatu, siostra kotlarza (lub Kupferschmidta)",
+   ""
+  ],
+  [
+   "Klütschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "alt Hancken",
+   "Hanke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "alten Hancken",
+   "Hanke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Bartmanschen",
+   "Bartmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pancknienschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mathies Brauerschen",
+   "",
+   "obdarowana z legatu, żona lub wdowa po Mathiesie Brauerze (nazwisko albo zawód)",
+   ""
+  ],
+  [
+   "Aschbarnerschen",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Eva Kockofsken",
+   "",
+   "jej siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Stöckschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woÿwanschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Sichen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Fl. Zadack.",
+   "Florentina Zadack",
+   "obdarowana z legatu, uboga wdowa",
+   ""
+  ],
+  [
+   "Fr. Flor. Zadk.",
+   "Florentina Zadack",
+   "obdarowana z legatu, uboga wdowa",
+   ""
+  ],
+  [
+   "Mendischen",
+   "",
+   "obdarowana z legatu, żona lub wdowa po kantorze",
+   ""
+  ],
+  [
+   "Meibaumschen",
+   "Meybaum",
+   "obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1693",
+  "1694-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl” lub „g”; „|” dzieli tekst od kolumn złotych i groszy. Końcówka „-sche(n)” oznacza żonę lub wdowę. Na karcie 53 obok jest starszy numer 73. Zapis z 1693 r. nie podaje dnia. W 1694 r. kwota przy skreślonej Lucien jest zamazana (12 lub 6), kwota 12 przy Pancknienschen poprawiana (12 lub 6), a przy „alt Stadt Dienerschen” brak kwoty; tak przypisane kwoty dają zapisaną sumę 18 fl. Nazwisko Zadack dopisano przy ubogiej wdowie jaśniejszym atramentem; imię Florentina ze skanu 28. „alten Brauen” może też być „alten Grauen”, a „Mendischen” – „Mondischen”. Andreas Klatt to zapewne inna, młodsza osoba niż Andreas Klatte z zapisów z 1. poł. XVII w."
+}

@@ -1,0 +1,192 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "44",
+   "tekst": [
+    "Anno 1685. am tage S. Tomæ Apostoli sind",
+    "die gewöhnliche Interes gelder, Von d(en) 300 fl auch",
+    "richtig außgetheület wie zu ersehen.",
+    "{Den Herrn Prediegern „ „} | {6 fl.}",
+    "Den HHen Cantores iedem 1 fl | 2 – 0.",
+    "frau Sibertin | 1. – 15.",
+    "Orschula | 1 – 0.",
+    "Klahrsche | 0 – 18.",
+    "Matids Hancke | 0 – 18.",
+    "Die alte Anna | 0 – 24.",
+    "alte Dorotea beÿm Mahler | 0 – 18.",
+    "Die alte Elisabeth | 0 – 12",
+    "Jacob Erdtmansche | 1. – 0",
+    "Patsche | 0 – 18.",
+    "Der alten greten | 0 – 18.",
+    "Even Der Plinckenführerschen [?] | 0 – 12.",
+    "Kaßschen [?] | 0 – 12",
+    "Landmeßerschen | 0 – 18.",
+    "Zawatsche | 0 – 12.",
+    "Bahrtmanschen | 0 – 15.",
+    "Mathis bürger | 1 – 0.",
+    "Matihs dem alten Maltzführer | 0 – 18.",
+    "Der Kantor witwen frau Ronschen [?] | 1. – 0",
+    "Anna Aschbernerin | 1. – 0.",
+    "hier habe fl 3 auch 18 gl zugeleget von Meinem | 21 – 18.",
+    "wie zu ersehen ist."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "45",
+   "tekst": [
+    "Anno 1686 am tage S. Tohmæ Apostoli seÿnd die",
+    "gewöhnlichen Interes gelder Von d(en) 300 fl richtig auß",
+    "geteihlet wie zu ersehen. auch dz so im vohrigen Jahre",
+    "übergeblieben, ist in dießem außgeteület worden. Alß",
+    "{Den Herrn Prediegern „ „} | {fl 6}",
+    "Den HHen Cantores ihrer dreÿen ieder | fl 1.",
+    "Der Priester Witwen frau Siebertschen | 1. – 15.",
+    "frau Orschulen | 1.",
+    "dem alten Maltzführer | 0. – 18.",
+    "Klahrschen | 0. – 18.",
+    "Matihs Hancken | 0 – 18",
+    "Der alten Annen | 0. – 18.",
+    "Dorten beÿm Mahler | 0. – 18",
+    "alten Elisabeth | 0 – 12",
+    "Jacob Ertmanschen | 1 – 0",
+    "Patschen | 0 – 18",
+    "Greten | 0. – 18.",
+    "Even | 0 – 12",
+    "Landtmesserschen | 0 – 18.",
+    "Bürger | 0 – 18.",
+    "bahrtmanschen | 0 – 15.",
+    "Savatschen | 0 – 12.",
+    "{Aschbarnerschen „ „ „ „} | {0 18}",
+    "hier habe Vom Meinen zugeleget | 20 – 6",
+    "wie zu ersehen ist, fl 2. gl 6."
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek od legatu 300 fl w dniu św. Tomasza Apostoła w latach 1685 i 1686: kwoty dla kaznodziejów, kantorów, wdów i ubogich. Rozdano 21 fl 18 gr i 20 fl 6 gr, a nadwyżkę ponad odsetki szafarz dołożył z własnych pieniędzy (3 fl 18 gr i 2 fl 6 gr).",
+ "osoby": [
+  [
+   "frau Sibertin",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym",
+   ""
+  ],
+  [
+   "frau Siebertschen",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym",
+   ""
+  ],
+  [
+   "Matids Hancke",
+   "Matthias Hanke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Matihs Hancken",
+   "Matthias Hanke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Jacob Erdtmansche",
+   "Erdtmann",
+   "obdarowana z legatu, żona lub wdowa po Jacobie Erdtmannie",
+   ""
+  ],
+  [
+   "Jacob Ertmanschen",
+   "Erdtmann",
+   "obdarowana z legatu, żona lub wdowa po Jacobie Erdtmannie",
+   ""
+  ],
+  [
+   "Klahrsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Patsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kaßschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zawatsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Savatschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bahrtmanschen",
+   "Bartmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "bahrtmanschen",
+   "Bartmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mathis bürger",
+   "Matthias Bürger",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Matihs dem alten Maltzführer",
+   "",
+   "obdarowany z legatu, dawny wozak słodu",
+   ""
+  ],
+  [
+   "frau Ronschen",
+   "",
+   "obdarowana z legatu, wdowa po kantorze",
+   ""
+  ],
+  [
+   "Anna Aschbernerin",
+   "Anna Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbarnerschen",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1685-12-21",
+  "1686-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl” lub „g”; „|” dzieli tekst od kolumn złotych i groszy. Końcówka „-sche(n)” oznacza żonę lub wdowę. Na karcie 45 obok jest starszy numer 65. Wiersze o kaznodziejach (obie strony) i „Aschbarnerschen” dopisano później innym piórem. Imię zapisane „Matids” i „Matihs” to Mathis. Sumy zgadzają się z pozycjami. Niepewne: „Plinckenführerschen” (może żona woźnicy), „Kaßschen” (może „Kafsschen” lub „Kaffschen”), „Ronschen” (może „Konschen”)."
+}

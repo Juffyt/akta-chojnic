@@ -1,0 +1,149 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "40",
+   "tekst": [
+    "Anno 1680 sind von den 300 fl Jährlich fallende Interesse",
+    "so am tage S: Tomæ außzuteülen geordnet, auch die-",
+    "ßes Jahr richtig wie folget außgetheilet. alß 18 fl. | fl | gl",
+    "Herren Predigern | 6. | 0",
+    "Herren Cantores | 2. |",
+    "Hospital | 0 | 18",
+    "Frau Sibertin | 1 | 15",
+    "die alte Kupfferschmidsche | 0 | 15",
+    "Frau Orschula predgerin | 0 | 15",
+    "der alten Janckschen | 0 | 15",
+    "alte Kafsche | 0 | 9",
+    "alte Landmeßerschen | 0 | 15",
+    "Hanß Langschen. | 0 | 15",
+    "alte Helwlingschen | 0 | 12",
+    "Frau Wolffgangschen | 4 | 21",
+    "fl | 18 | 0",
+    "Seÿnd also auch dieses iahr die 18 fl",
+    "tragende rente richtig unter die ob",
+    "gedachten unter geteület wie dar auß",
+    "zu ersehen ist."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "41",
+   "tekst": [
+    "Anno 1681 sind auch die von den 300 fl tragenden",
+    "Interes geldern, so am tage S. Tomæ verordnet wor[...]",
+    "richtig unter die unten bemeldete außgeteület wie",
+    "nachfolgends zu ersehen ist. | fl | gl.",
+    "Herren Prædigern | 6 | 0",
+    "Cantores | 2 | 0",
+    "Frau Sibertin | 1 | 15",
+    "Inß Hospital. | 0 | 18",
+    "der alten Kupffer Schmidschen | 0 | 15",
+    "Frau Orschula predgerin | 0 | 15",
+    "der alten Janckschen | 0 | 15",
+    "alten Landtmeßerschen | 0 | 15",
+    "Kaffschen | 0 | 9",
+    "Hanß Langschen | 0 | 15",
+    "alten Helwlingschen. | 0 | 12",
+    "Uhrbanß Mutter die alte Grete | 0 | 6",
+    "Frau Wolffgangschen | 4 | 15",
+    "fl | 18 | 0",
+    "Also ist auch dießes Jahr die interesse richtig auß-",
+    "geteület worden.",
+    "Anno 1682 seÿnd auch dießes Jahr die von den 300 fl",
+    "polnisch fallende Interes gelder, so am tage S. Tomæ außzutheülen",
+    "üblich, richtig wie nach folgends zu sehen außgetheület worden.",
+    "Herren Prædigern | 6 | 0",
+    "Cantores. | 2 | 0",
+    "Frau Sibertin. | 1 | 15",
+    "Inß Hospitahl. | 0 | 18"
+   ]
+  }
+ ],
+ "streszczenie": "Wykazy podziału odsetek od legatu 300 florenów polskich w dniu św. Tomasza za lata 1680 i 1681 oraz początek wykazu za 1682 r. Od 1680 r. dzielono 18, a nie 20 florenów. Obdarowano kaznodziejów, kantorów, szpital, wdowy po kaznodziejach i ubogie kobiety.",
+ "osoby": [
+  [
+   "Frau Sibertin",
+   "Siebert",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Kupfferschmidsche",
+   "",
+   "uboga, stara; określenie: kotlarka",
+   "Chojnice"
+  ],
+  [
+   "Frau Orschula predgerin",
+   "Ursula",
+   "wdowa po kaznodziei",
+   "Chojnice"
+  ],
+  [
+   "Janckschen",
+   "",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "alte Kafsche",
+   "Kaff",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "alte Landmeßerschen",
+   "",
+   "uboga, stara; określenie: żona lub wdowa mierniczego",
+   "Chojnice"
+  ],
+  [
+   "Hanß Langschen",
+   "Lang",
+   "uboga; żona lub wdowa Hansa Langego",
+   "Chojnice"
+  ],
+  [
+   "alte Helwlingschen",
+   "Helffling",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "Frau Wolffgangschen",
+   "Wolffgang",
+   "obdarowana, wdowa lub żona",
+   "Chojnice"
+  ],
+  [
+   "Uhrbanß",
+   "Urban",
+   "syn starej Grete",
+   "Chojnice"
+  ],
+  [
+   "alte Grete",
+   "Grete",
+   "uboga, stara; matka Urbana",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1680-12-21",
+  "1681-12-21",
+  "1682-12-21"
+ ],
+ "uwagi": "Kolumny: floreny i grosze (gl). Sumy za 1680 i 1681 r. (18 fl.) zgadzają się z pozycjami. Wykaz za 1682 r. kończy się na skanie 25. Koniec drugiego wiersza karty 41 ucięty, zapewne „worden”. „Janckschen” to zapewne ta sama osoba, którą wcześniej pisano „Janschen”, a „Helwlingschen” to „Helfflingsche”; pisownię w tekście zachowano. Na karcie 41 starszy numer 61. Końcówki „-sche”, „-schen” i „-in” oznaczają żony lub wdowy; formy ujednolicone zostawiono w tej postaci. Haczyk nad u pominięto. Nie jest pewne, czy „Kupferschmid-” i „Landtmesser-” to nazwiska, czy zawody. Formy ujednolicone kobiet nazwanych po mężu („-sche”, „-in”) sprowadzono przy scalaniu jednostki do samego nazwiska, gdy jest pewne (jak na skanach 16–20 i 26–30); przy określeniach od zawodu i niepewnych nazwiskach forma jest pusta."
+}

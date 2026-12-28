@@ -1,0 +1,167 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "46",
+   "tekst": [
+    "Anno 1687 am Tage S. Thomæ Apost.",
+    "Di gewönlichen Interessen außgetheilet word(en)",
+    "unter folgende – | fl | g",
+    "d(en) Herrn Prediegern à 3 fl. | 6 | –",
+    "d(en) 3 Hern Cantores a 1 fl. | 3 | –",
+    "Fr. Siebertschen | 1 | 15",
+    "Fr. Orschulen | 1 | –",
+    "der alten Ertmanschen | 1 | –",
+    "der alten Annen | – | 18",
+    "Patschen | – | 18",
+    "Bartmanschen | – | 18",
+    "+ Aschbernschen | – | 18",
+    "Dorten beÿ dem Mahler | – | 12",
+    "alten greten | – | 18",
+    "Ewen | – | 12",
+    "Lantmeßerschen | – | 15",
+    "Mathies Bürgen [?] | – | 18",
+    "Mathias Hancken | – | 18",
+    "ist also diß Jahr Richtig",
+    "außgeteilet Facit fl | 18. | 0"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "47",
+   "tekst": [
+    "Nach dem Von Einem {wol} Ehren Vesten vndt",
+    "wollweÿßen Rath alhier der Ehren Veste Vorachtbahre",
+    "vndt Wollweÿße Herr Abraham Hancke",
+    "vndt ich Christin [?] L. Holtzhutter alß Dispensatores",
+    "dißes Testamentes verordenet. ~~a[...]~~ so haben wir",
+    "selbiges dißes 1688 angefangen außzuteilen",
+    "unter Nachfolgende | fl | gl",
+    "Den Herrn Prädigern à 3 fl. | 6 | –",
+    "den H. Cantores à 1 fl. | 2 | –",
+    "Fr. Siebertschen | 1 | –",
+    "Fr Urschulen | – | 15",
+    "der alten Ertmanschen | – | 18",
+    "Mathies Hancken | – | 18",
+    "Bartmanschen | – | 15",
+    "der alten annen | – | 12",
+    "Patschen | – | 12",
+    "Dorthen beÿ dem Mahler | – | 12",
+    "der alten Greten | – | 12",
+    "Mathies Bürgern | – | 18",
+    "der alten Lantmeßerschen | – | 15",
+    "Eewen | – | 12",
+    "+ der alten Savatschen | – | 6",
+    "dem Lamen Hanßen | – | 6",
+    "der Scheer Macherschen Mutter | – | 9",
+    "Weil der Liebe Gott die Fr Braunschen [?] heimgesucht",
+    "ist ihr auch mit getheilt | 3 | –",
+    "Wie zu ersehen, ist dißes Jaar auch Richtig",
+    "außgetheilet | 18 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 fl odsetek z legatu w dniu św. Tomasza 1687 r. oraz w 1688 r. Przy roku 1688 zapisano, że rada wyznaczyła na szafarzy testamentu Abrahama Hanckego i piszącego te słowa Ch. L. Holtzhuttera; wśród ubogich 3 fl dostała kobieta dotknięta nieszczęściem.",
+ "osoby": [
+  [
+   "Fr. Siebertschen",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym",
+   ""
+  ],
+  [
+   "Ertmanschen",
+   "Erdtmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Patschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bartmanschen",
+   "Bartmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbernschen",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mathies Bürgen",
+   "Matthias Bürger",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Mathies Bürgern",
+   "Matthias Bürger",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Mathias Hancken",
+   "Matthias Hanke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Mathies Hancken",
+   "Matthias Hanke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Abraham Hancke",
+   "Abraham Hankie",
+   "rajca, szafarz (dyspensator) testamentu",
+   ""
+  ],
+  [
+   "Christin [?] L. Holtzhutter",
+   "Christian Lorentz Holtzhütter",
+   "szafarz (dyspensator) testamentu, autor zapisu",
+   ""
+  ],
+  [
+   "Savatschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lamen Hanßen",
+   "",
+   "obdarowany z legatu, kulawy Hans",
+   ""
+  ],
+  [
+   "Fr Braunschen",
+   "",
+   "obdarowana z legatu, dotknięta nieszczęściem",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1687-12-21",
+  "1688"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl” lub „g”; „|” dzieli tekst od kolumn złotych i groszy. Końcówka „-sche(n)” oznacza żonę lub wdowę. Na karcie 47 obok jest starszy numer 67. Przy nazwiskach z 1687 r. są kreseczki, a przy dwóch osobach krzyżyk. „Von”, „Vorachtbahre” i początek słowa „Lantmeßerschen” na karcie 47 są poprawiane. Pełne imiona Holtzhüttera przyjęto z księgi obywateli (jednostka 32, skan 79), tu jest tylko „Christin [?] L.”. Zapis z 1688 r. nie podaje dnia. Sumy zgadzają się z pozycjami. „Braunschen” może też być „Brauerschen”."
+}

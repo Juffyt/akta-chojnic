@@ -1,0 +1,216 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "32",
+   "tekst": [
+    "| fl | g",
+    "Der Alten Kaffschen | [...] | 12",
+    "Der Alten Labentzschen | | 12",
+    "Der Alten Ester | | 6",
+    "Hans Beggerow | | 9",
+    "Andres Wollschlegerschen | | 6",
+    "Maltzmullers Annen | | 6",
+    "Orban Jangschen | | 12",
+    "Der Prædigerschen Fraw Sybertschen | 1 | 15",
+    "Görgen Kost mit der Tochter | - | 18",
+    "Einem lahmen Jungen | | 6",
+    "Der Alten Savatzschen | | 6",
+    "Paul Behrendtsche | | 12",
+    "Der Alten Magd Annen | | 6",
+    "Einem Alten weibe | | 2",
+    "Ist also dieses Jahr die Intresse als",
+    "20 fl min(us) 12 g außgetheilet Vnter die",
+    "armen wie zue sehen ist.",
+    "A(nno). 1671. Am Tage S. Thomæ Apostoli sindt von",
+    "fl 300. die Interessen fl 20. richtig außgetheilet",
+    "worden, unter die herren Predicanten, Schulbedienten",
+    "undt hauß„Armen.",
+    "Den herren Predigern ieden a 3. fl | 6 | -",
+    "Den H(err)n Schulbedienten ied(en) 1. fl | 2 |",
+    "Fr. Daniel Sivertschen alß Predig(er) Witwe | 1 | 1[...]",
+    "Der Alten Jlowschen | 1 | -",
+    "Alte Semerausche | - | 2[...]",
+    "Der Alten Wehlauschen | - | 1[...]",
+    "Dem Sohne auch | - | 1[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "33",
+   "tekst": [
+    "Der Alten Kafschen | - | 12",
+    "Der Alten Labentzschen | - | 9",
+    "Der Alten Ester | - | 6",
+    "Hanß Beggerau | - | 6",
+    "Andreß Wollschlagersche | - | 6",
+    "d(er) Alten Janschen | - | 12",
+    "Einem lamen Jungen | - | 6",
+    "Dem Alten Techen | - | 20",
+    "Dem Hospital S. Spiritus auff 4. Personen | 2 | 20",
+    "Paul Berentsche | - | 12",
+    "Der Alten Magdt Annen | - | 6",
+    "Hanß Langsche | - | 20",
+    "d(er) Schwartzen Tischerschen | - | 6",
+    "Dem Alten Bartel Aschberner | - | 24",
+    "Der Alten Lÿdikschen | - | 12",
+    "Noch einer alten frauen | - | 3",
+    "Ist also dieses Jahr die Interesse alß 20. fl nebenst",
+    "den 12 g(roschen) vom Vergangenen Jahr außgetheilet laut",
+    "dem Testament, alß hier Zusehen ist.",
+    "S(umm)a. | 20 | 12",
+    "A(nno). 1672 Am tage S. Thomæ Apostoli sindt von",
+    "fl 300. die Interessen fl 20. richtig außgetheilet word(en)",
+    "unter die herrn Prediger, Schulbedienten und haußar„",
+    "men.",
+    "Den H(err)n Predigern iedem a 3. fl | 6 | -",
+    "Den H(err)n Schulbedienten a 1. fl | 2 | -",
+    "Der Fr. D. Sivertschen Prediger Witwe | 1 | 15",
+    "Der Alten Magdt Annen | - | 6",
+    "d(er) Alten Labentzschen | - | 9",
+    "Dem Alten Bartel Aschberner | - | 24",
+    "Der Alten Semrauschen | - | 21"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie rozdziału odsetek od legatu Klattego za 1670 r., pełna lista za 1671 r. (suma 20 florenów 12 groszy) i początek listy za 1672 r. Obok predykantów, pomocników szkolnych i szpitala św. Ducha wsparcie dostają ubodzy miasta oraz wdowa po predykancie Danielu Sivercie.",
+ "osoby": [
+  [
+   "Kaffschen",
+   "Kaff",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Labentzschen",
+   "Labentz",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Ester",
+   "Ester",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Hans Beggerow",
+   "Hans Begerow",
+   "ubogi",
+   "Chojnice"
+  ],
+  [
+   "Andres Wollschlegerschen",
+   "Wollschleger",
+   "uboga, żona lub wdowa Andreasa Wollschlegera",
+   "Chojnice"
+  ],
+  [
+   "Maltzmullers Annen",
+   "Anna Maltzmüller",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Orban Jangschen",
+   "Jang",
+   "uboga, żona lub wdowa Orbana Janga",
+   "Chojnice"
+  ],
+  [
+   "Daniel Sivertschen",
+   "Siebert",
+   "wdowa po predykancie Danielu Sivercie",
+   "Chojnice"
+  ],
+  [
+   "Görgen Kost",
+   "George Kost",
+   "ubogi, z córką",
+   "Chojnice"
+  ],
+  [
+   "Savatzschen",
+   "Savatz",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Paul Behrendtsche",
+   "Behrendt",
+   "uboga, żona lub wdowa Paula Behrendta",
+   "Chojnice"
+  ],
+  [
+   "Magd Annen",
+   "Anna",
+   "stara służąca, uboga",
+   "Chojnice"
+  ],
+  [
+   "Jlowschen",
+   "Jlow",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Semerausche",
+   "Semrau",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Wehlauschen",
+   "Wehlau",
+   "uboga, z synem",
+   "Chojnice"
+  ],
+  [
+   "Techen",
+   "Teche",
+   "ubogi",
+   "Chojnice"
+  ],
+  [
+   "Hanß Langsche",
+   "Lang",
+   "uboga, żona lub wdowa Hansa Langa",
+   "Chojnice"
+  ],
+  [
+   "Tischerschen",
+   "Tischer",
+   "uboga, zwana czarną",
+   "Chojnice"
+  ],
+  [
+   "Bartel Aschberner",
+   "Bartel Aschberner",
+   "ubogi",
+   "Chojnice"
+  ],
+  [
+   "Lÿdikschen",
+   "Lydik",
+   "uboga",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1670-12-21",
+  "1671-12-21",
+  "1672-12-21"
+ ],
+ "uwagi": "Od rachunku za 1671 r. pisze nowa ręka. Karta 33 ma skreślony starszy numer 53. W pierwszym wierszu kolumnę florenów zasłania kleks. Ostatnie cyfry groszy na dole karty 32 giną w oprawie: przy wdowie Sivertowej zapewne 15 (tyle dostała w 1670 i 1672 r.). „d(er) Alten Janschen” (1671) to zapewne ta sama osoba co „Orban Jangschen”. Lista za 1672 r. biegnie dalej na następnym skanie. Kobiety zapisano nazwiskiem (zwykle męża) z końcówką -sche(n); forma ujednolicona to samo nazwisko, a imię męża podano w roli."
+}

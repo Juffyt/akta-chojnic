@@ -1,0 +1,187 @@
+{
+ "skan": 28,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "48",
+   "tekst": [
+    "Anno 1689 am Tage S. Thomæ",
+    "Apostoli sindt die gewönligen Interes gelder",
+    "so verordenet auch außgetheilet worden – | fl |",
+    "Den Herren Prädigern | 6 |",
+    "den Hern. Schul Collegen | 2 |",
+    "Fr. Sibertschen | 1 |",
+    "Fr. Urschulen | – | 18",
+    "Bartmanschen | – | 12",
+    "der alten Greten | – | 18",
+    "der alten Eewen | – | 12",
+    "Lan Meßerschen | – | 18",
+    "der alten Dohrten beÿ dem Mahler | – | 24",
+    "der alten annen | – | 18",
+    "Ertmanschen | – | 18",
+    "dem alten Hancken | – | 18",
+    "der alten Mathies Brauerschen | – | 12",
+    "Jns Spietal ihren 2. | – | 18",
+    "der Savatschen | – | 12",
+    "Patschen | – | 18",
+    "Lucien | – | 12",
+    "Pancknienschen | – | 12",
+    "dem ~~alten~~ {Lamen} Hanßen | – | 12",
+    "der Aschbarnerschen | – | 12",
+    "~~Tons [?] Pagelschen~~ {Klütcksche} | – | 6",
+    "ist also Richtig außgetheilt | 18 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "49",
+   "tekst": [
+    "Anno 1690 am Tage S. Thomæ Apostoli",
+    "sindt die gewönlichen {18 fl} Interessen Von d(en) 300 f. Capital",
+    "Unter nach gesetzte Personen außgetheilet word(en). | fl | gl.",
+    "Den Herren Prädigern à 3 fl | 6 | –",
+    "Beÿden Hern Cantores a 1 fl | 2 | –",
+    "Fr Siebertschen | 1 | –",
+    "Fr Urschulen | – | 18",
+    "Bartmanschen | – | 12",
+    "der alten Greten | – | 18",
+    "Lantmeßerschen | – | 18",
+    "alten annen | – | 12",
+    "dem alten Hancken | – | 12",
+    "der Matthies Braurschen | – | 12",
+    "ins Spital | – | 18",
+    "der Savatschen | – | 12",
+    "Lucien | – | 12",
+    "der Sopfien die dz bein Zerbrochen | – | 12",
+    "Pancknienschen | – | 12",
+    "Klütckschen | – | 6",
+    "Patschen | – | 12",
+    "Aschbernerschen | – | 12",
+    "alten Ewen | – | 12",
+    "Fr Balbiersche | – | 18",
+    "Fr Florentina Zadackin | 1 | 6",
+    "Der Even Kokofskschen [?] Schwester | – | 6",
+    "ist also dießes Jahr richtig",
+    "außgetheilt fl | 18 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 fl odsetek od kapitału legatu 300 fl w dniu św. Tomasza Apostoła w latach 1689 i 1690: kwoty dla kaznodziejów, nauczycieli szkoły (kantorów), szpitala, wdów i ubogich.",
+ "osoby": [
+  [
+   "Fr. Sibertschen",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym",
+   ""
+  ],
+  [
+   "Fr Siebertschen",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym",
+   ""
+  ],
+  [
+   "Bartmanschen",
+   "Bartmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ertmanschen",
+   "Erdtmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "dem alten Hancken",
+   "Hanke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Mathies Brauerschen",
+   "",
+   "obdarowana z legatu, żona lub wdowa po Mathiesie Brauerze (nazwisko albo zawód)",
+   ""
+  ],
+  [
+   "Matthies Braurschen",
+   "",
+   "obdarowana z legatu, żona lub wdowa po Mathiesie Brauerze (nazwisko albo zawód)",
+   ""
+  ],
+  [
+   "Savatschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Patschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pancknienschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbarnerschen",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbernerschen",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pagelschen",
+   "Pagel",
+   "wpis skreślony",
+   ""
+  ],
+  [
+   "Klütcksche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klütckschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Florentina Zadackin",
+   "Florentina Zadack",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Even Kokofskschen",
+   "",
+   "jej siostra obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1689-12-21",
+  "1690-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl” lub „g”; „|” dzieli tekst od kolumn złotych i groszy. Końcówka „-sche(n)” oznacza żonę lub wdowę. Na karcie 49 obok jest starszy numer 69. Kwoty poprawiane: 1689 przy Lamen Hanßen; 1690 przy Urschulen, Hancken, Klütckschen i Patschen; przyjęte odczyty zgadzają się z sumą 18 fl. „Klütcksche” dopisano jaśniejszym atramentem w miejsce skreślonej „Tons [?] Pagelschen”. „Kokofskschen” jest w środku poprawiane; na skanach 29–30 zapis „Kokoffsken”, „Kockofsken”."
+}

@@ -1,0 +1,243 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "26",
+   "tekst": [
+    "diger, richtig außgetheilet Vndt hat eine jede Perschon ent",
+    "fangen wie folget. | fl | g",
+    "Erstlich den H(er)rn Prædicanten jederem 4 | 8 |",
+    "Dem H(er)rn Schulgesellen | 1 |",
+    "Den Armen im Hospital S: Spirit(us) ihrer dreÿ | 1 | 15",
+    "Der Alten Jloiwschen | | 20",
+    "Andreas Wollschlegerschen | | 6",
+    "Die Alte Pattinsche | | 30",
+    "Hans Kaffsche | | 8",
+    "Der Alten Gretten | | 8",
+    "Einem lahmen Jungen | | 8",
+    "Der Alten Lingmanschen | | 9",
+    "Else Karstensche | | 6",
+    "Hans Begerow | - | 10",
+    "Die Alte Leginsche | 1 |",
+    "Der Alten Wrögelschen | | 15",
+    "Adem Nickelschen | | 10",
+    "Der Alten Heßingschen | | 15",
+    "Teves Rostschen | - | 15",
+    "Der Alten Semrogschen | - | 20",
+    "Peter Kleeschen | - | 15",
+    "Martin Patzschen | | 8",
+    "Einem Weibe gegeben | | 3",
+    "Der Alten Wöignerschen | 1 |",
+    "Dem diener pro labore gegeben | | 4",
+    "Der Alten Ester gegeben | | 3",
+    "Item Einem Armen frembden Manne gegeben | | 10",
+    "A(nn)o 1665 am Tage S. Thomæ Apostoli sindt Von 3hun",
+    "dert fl die intressen eingekommen als 20 fl, welche sindt",
+    "Vnter die H(er)rn Prædigern, Schulgesellen Vndt Hausarmen, auß",
+    "getheÿlet laut dem Testament."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": [
+    "| fl | g",
+    "Erstlich den H(er)rn Prædicanten jederem 4 | 8 |",
+    "Dem H(er)rn Schulgesellen | 1 |",
+    "Den Armen im Hospital S: Spirit(us) ihrer 3 | 1 | 15",
+    "Der Alten Jloiwschen | 1 |",
+    "Else Karstensche | | 6",
+    "Andres Wollschlegersche | - | 6",
+    "Die Alte Pattinsche | 1 |",
+    "Hans Kaffsche | - | 8",
+    "Der Alten Greten | - | 8",
+    "Einem lamen Jungen | - | 7",
+    "Der Alten Lingmanschen | - | 8",
+    "Hans Beggerow | - | 10",
+    "Die Alte Leginsche | - | 20",
+    "Der Alten Wrögelschen | - | 20",
+    "Der Alten Heßingschen | - | 10",
+    "Der Alten Semrowschen | - | 15",
+    "Peter Kleeschen | - | 15",
+    "Der Alten Wögnerschen | - | 15",
+    "Der Alten Ester | - | 5",
+    "Einem Weibe Lucÿ | - | 4",
+    "Martin Discherschen | - | 15",
+    "Einem Armen Weibe | - | 15",
+    "Martin Patzschen | - | 8",
+    "Dem diener pro labore gegeben | - | 4",
+    "Adem Nickelschen | | 8",
+    "sindt also noch beÿm Register Verblieben an roten schilling(e) | | 20",
+    "~~Einem armen Vertriebenem Manne gegeben~~ | - | ~~20~~",
+    "Anno. 1666 am Tage S: Thomæ Apostoli sindt Von",
+    "3hundert fl die intressen eingekom(m)en als Von zwohundert",
+    "12 fl Vndt Von einhundert fl 8 facit | 20 |",
+    "Ein hundert fl so Adam Koroffsk[?] hat, giebt 8 p(er) cento",
+    "Ein hundert f so meine Schwester Fraw Wolffgangsche hat",
+    "giebt 6 fl",
+    "Ein hundert so meine Tochter Dorotea hat giebt auch 6 fl",
+    "Welche gedachte 20 fl intresse sindt Vnter die H(er)rn Præ=",
+    "digern, Schulgesellen Vndt Hausarmen außgetheilet laut",
+    "dem Testament."
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek od legatu Klattego (20 florenów od kapitału 300 florenów) za 1664 i 1665 r.: predykanci, pomocnicy szkolni, szpital św. Ducha i lista ubogich. Zapis z 1666 r. podaje, kto trzyma kapitał: po 100 florenów Adam Kuroffsky (zapis niepewny), siostra piszącego pani Wolffgangowa i jego córka Dorotea.",
+ "osoby": [
+  [
+   "Jloiwschen",
+   "Jlow",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Andreas Wollschlegerschen",
+   "Wollschleger",
+   "uboga, żona lub wdowa Andreasa Wollschlegera",
+   "Chojnice"
+  ],
+  [
+   "Pattinsche",
+   "Pattin",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Hans Kaffsche",
+   "Kaff",
+   "uboga, żona lub wdowa Hansa Kaffa",
+   "Chojnice"
+  ],
+  [
+   "Gretten",
+   "Grete",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Lingmanschen",
+   "Lingman",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Else Karstensche",
+   "Else Karsten",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Hans Begerow",
+   "Hans Begerow",
+   "ubogi",
+   "Chojnice"
+  ],
+  [
+   "Leginsche",
+   "Legin",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Wrögelschen",
+   "Wrögel",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Adem Nickelschen",
+   "Nickel",
+   "uboga, żona lub wdowa Adama Nickela",
+   "Chojnice"
+  ],
+  [
+   "Heßingschen",
+   "Heßing",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Teves Rostschen",
+   "Rost",
+   "uboga, żona lub wdowa Tevesa Rosta",
+   "Chojnice"
+  ],
+  [
+   "Semrogschen",
+   "Semrau",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Peter Kleeschen",
+   "Klee",
+   "uboga, żona lub wdowa Petera Klee",
+   "Chojnice"
+  ],
+  [
+   "Martin Patzschen",
+   "Patz",
+   "uboga, żona lub wdowa Martina Patza",
+   "Chojnice"
+  ],
+  [
+   "Wöignerschen",
+   "Wögner",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Ester",
+   "Ester",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Lucÿ",
+   "Lucy",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Martin Discherschen",
+   "Tischer",
+   "uboga, żona lub wdowa Martina Tischera",
+   "Chojnice"
+  ],
+  [
+   "Adam Koroffsk",
+   "",
+   "dłużnik legatu, 100 florenów na 8%",
+   ""
+  ],
+  [
+   "Wolffgangsche",
+   "Wolffgang",
+   "siostra piszącego, trzyma 100 florenów legatu",
+   ""
+  ],
+  [
+   "Dorotea",
+   "Dorotea",
+   "córka piszącego, trzyma 100 florenów legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1664-12-21",
+  "1665-12-21",
+  "1666-12-21"
+ ],
+ "uwagi": "Początek jest dokończeniem rachunku za 1664 r. ze skanu 16. Karta 27 ma skreślony starszy numer 47. Końcówka nazwiska „Koroffsk” zalana atramentem; na skanie 18 ten sam dłużnik to „Kuroffskÿ”. Piszący nie podaje nazwiska, zapewne to szafarz Andreas Klatte. „30” g przy Pattinsche tak w rękopisie. „an roten schilling(e)”: w miedzianych szelągach. Pozycja o wypędzonym człowieku skreślona. Lista za 1666 r. jest na skanie 18. Kobiety zapisano nazwiskiem (zwykle męża) z końcówką -sche(n); forma ujednolicona to samo nazwisko, a imię męża podano w roli."
+}

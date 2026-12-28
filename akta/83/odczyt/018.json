@@ -1,0 +1,252 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "28",
+   "tekst": [
+    "Erstlich d(en) H(er)rn Prædicanten jederm 4 | 8 |",
+    "d(en) H(er)rn Schulgesellen ihrer zwo jederm 1 | 2 |",
+    "d(en) Armen im Hospital S. Spirit(us) ihrer 4. 15 g | 2 |",
+    "Der Alten Jloiwschen | ~~18~~ | 18",
+    "Else Karstensche | - | 6",
+    "Der Alten Wrögelschen | - | 18",
+    "Andres Wollschlegersche | - | 6",
+    "Die Alte Pattinsche | - | 24",
+    "Hans Kaffsche | - | 8",
+    "Der Alten Gretten | - | 7½",
+    "Einem lamen Jungen | - | 6",
+    "Hans Begerow | - | 9",
+    "Die Alte Leginsche | - | 18",
+    "Der Alten Heßingschen | - | 16",
+    "Der Alten Semrowschen | | 18",
+    "Der Alten Woignerschen | - | 18",
+    "Der Alten Ester | - | 6",
+    "Einem Weibe Lucÿ | - | 4",
+    "Marten Klotzmanschen | | 18",
+    "Einer Armen betagten Magd Anna genandt | - | 12",
+    "Paul Berendsche | - | 12",
+    "Adem Nickelschen | - | 16",
+    "Der Alten Labentzschen gegeben 20 g rote schilling(e) | | 20",
+    "Anno 1667 am Tage S: Thomæ Apostoli, sindt Von",
+    "3hundert fl die intressen eingekom(m)en als Von zwohun=",
+    "dert 12 fl Vndt Vom 3ten hundert 8 fl. facit | 20 |",
+    "Ein hundert fl so Adam Kuroffskÿ hat giebt 8 fl p(er) cento",
+    "Ein hundert fl so meine Schwester Fraw Wolffgangsche hat",
+    "giebt zue dieser beschwerlichen zeit 6 fl.",
+    "Einhundert so meine Tochter Dorotea beÿ sich hat giebt auch 6 fl",
+    "facit also die intresse 20 fl",
+    "welche gedachte 20 fl intresse sindt Vnter die H(er)rn Prædigern"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "29",
+   "tekst": [
+    "Schulgesellen Vndt haußarmen außgetheilet laut d(em) Testament",
+    "wie folget",
+    "Erstlich d(en) H(er)rn Prædicanten ~~jederm~~ | 3 |",
+    "d(en) H(er)rn Schulgesellen ihrer zwo jedrem 1 fl | 2 |",
+    "Der Fraw Daniel Sÿvertschen gegeben | 3 |",
+    "Den Armen im Hospital S. Spirit(us) ihrer 3 20 g. | 2 |",
+    "Der Alten Jloiwschen | 1 |",
+    "Else Karstensche | - | 6",
+    "Andres Wollschlegersche | - | 6",
+    "Der Alten ~~Patinschen~~ Leginschen | 1 | -",
+    "Martin Klotzmanschen | 1 | -",
+    "Der Alten Greten | | 12",
+    "Hans Begerow | | 9",
+    "Einem lamen Jungen | | 6",
+    "Der Alten Woignerschen | 1 |",
+    "Der Alten Semroigschen | 1 |",
+    "Der Alten Ester | | 8",
+    "Einem Alten Weibe Lucÿ | - | 6",
+    "Paul Behrendtsche | | 12",
+    "Adem Nickelschen | | 15",
+    "Einer Armen betagten Magd Anna genandt | - | 9",
+    "Hans Kaffschen gegeben | | 7½",
+    "Dem Alten Techen gegeben | 1 |",
+    "Ihrer zwo armen gegeben | | 12",
+    "Der alten Labentzschen | | 9",
+    "Der Alten Savadschen | | 8",
+    "sindt also dieses Jahr die intresse als 20 fl. richtig",
+    "Vnter die armen außgetheilet wie oben zue ersehen ist.",
+    "A(nn)o 1668 am Tage S: Thomæ Apostoli sindt",
+    "Von dreÿhundert fl. die intressen als 20 fl richtig",
+    "Vnter die H(er)rn Prædicanten Schulgesellen Vndt Haus",
+    "armen richtig außgetheilet wie folget.",
+    "Erstlich den H(er)rn Prædigern jedrem 3 | 6 |",
+    "Den H(er)rn Schulgesellen ihrer zwo jedrem 1 | 2 |"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział 20 florenów odsetek od legatu Klattego za 1666 i 1667 r. między predykantów, pomocników szkolnych, szpital św. Ducha i ubogich. Kapitał 300 florenów trzymają Adam Kuroffsky, siostra piszącego pani Wolffgangowa i jego córka Dorotea. Na dole zaczyna się rachunek za 1668 r.",
+ "osoby": [
+  [
+   "Jloiwschen",
+   "Jlow",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Else Karstensche",
+   "Else Karsten",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Wrögelschen",
+   "Wrögel",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Andres Wollschlegersche",
+   "Wollschleger",
+   "uboga, żona lub wdowa Andreasa Wollschlegera",
+   "Chojnice"
+  ],
+  [
+   "Pattinsche",
+   "Pattin",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Hans Kaffsche",
+   "Kaff",
+   "uboga, żona lub wdowa Hansa Kaffa",
+   "Chojnice"
+  ],
+  [
+   "Gretten",
+   "Grete",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Hans Begerow",
+   "Hans Begerow",
+   "ubogi",
+   "Chojnice"
+  ],
+  [
+   "Leginsche",
+   "Legin",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Heßingschen",
+   "Heßing",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Semrowschen",
+   "Semrau",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Woignerschen",
+   "Wögner",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Ester",
+   "Ester",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Lucÿ",
+   "Lucy",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Marten Klotzmanschen",
+   "Klotzman",
+   "uboga, żona lub wdowa Martina Klotzmana",
+   "Chojnice"
+  ],
+  [
+   "Magd Anna",
+   "Anna",
+   "stara, uboga służąca",
+   "Chojnice"
+  ],
+  [
+   "Paul Berendsche",
+   "Behrendt",
+   "uboga, żona lub wdowa Paula Behrendta",
+   "Chojnice"
+  ],
+  [
+   "Adem Nickelschen",
+   "Nickel",
+   "uboga, żona lub wdowa Adama Nickela",
+   "Chojnice"
+  ],
+  [
+   "Labentzschen",
+   "Labentz",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Adam Kuroffskÿ",
+   "Adam Kuroffsky",
+   "dłużnik legatu, 100 florenów na 8%",
+   ""
+  ],
+  [
+   "Wolffgangsche",
+   "Wolffgang",
+   "siostra piszącego, trzyma 100 florenów legatu",
+   ""
+  ],
+  [
+   "Dorotea",
+   "Dorotea",
+   "córka piszącego, trzyma 100 florenów legatu",
+   ""
+  ],
+  [
+   "Daniel Sÿvertschen",
+   "Siebert",
+   "żona lub wdowa Daniela Siverta, predykanta",
+   "Chojnice"
+  ],
+  [
+   "Techen",
+   "Teche",
+   "ubogi",
+   "Chojnice"
+  ],
+  [
+   "Savadschen",
+   "Savatz",
+   "uboga",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1666-12-21",
+  "1667-12-21",
+  "1668-12-21"
+ ],
+ "uwagi": "Lewa strona to lista za 1666 r., zapowiedziana na skanie 17. Karta 29 ma skreślony starszy numer 49. Skreślona liczba 18 stała omyłkowo w kolumnie florenów. „8” przy Ester (1667) poprawione z 6. Przy pomocnikach szkolnych (1667) kleks w kolumnie groszy. Suma pozycji z 1667 r. według odczytu to 20 fl 5½ g, w rękopisie „20 fl.”. To, że Sivert był predykantem, wynika ze skanu 20. Dalszy ciąg listy za 1668 r. na skanie 19. Kobiety zapisano nazwiskiem (zwykle męża) z końcówką -sche(n); forma ujednolicona to samo nazwisko, a imię męża podano w roli."
+}

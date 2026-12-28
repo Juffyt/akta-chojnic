@@ -1,0 +1,217 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "42",
+   "tekst": [
+    "Frau Orschula prædiger Wittib | 0 | 15",
+    "alten Landtmeßerschen | 0 | 15",
+    "Kaffschen | 0 | 9",
+    "Hanß Langschen. | 0 | 15",
+    "Helfflingschen | 0 | 12",
+    "der alten Greten | 0 | 6",
+    "Frau Wolffgangsche | 5 | 15",
+    "fl | 18 | 0",
+    "Wie oben zu ersehen, ist dieß obbemeldte Jahr auch richtig",
+    "die Interes auß getheület.",
+    "Anno 1683 Am Tage S. Thomæ Apostoli sind von",
+    "fl 300 die Interessen fl 18. richtig außgetheilet worden.",
+    "wie nachfolgends zu ersehen ist. D(en)[?]",
+    "H(erren). Prædicanten | 6. | 0",
+    "Cantores | 2 | 0",
+    "Fr. Siebertin. | 1 | 15",
+    "Fr. Gottwaltin. | 1. | 0",
+    "Orschula Prædiger Witwe | 0 | 15",
+    "Inß Hoßpitahl. | 0 | 12",
+    "der alten Aunschen[?] | 0 | 15",
+    "alten Greten | 0 | 15",
+    "Martin Bucholtzin | 1. | 9",
+    "der Pommerschen Annen | 0 | 12",
+    "der alten Ortigen beÿm Mahler haußinliegend. | — | 12",
+    "Hanß langschen | 0 | 18",
+    "Peter Landtmeßersche. | 0 | 18",
+    "Kaffschen. | 0 | 12",
+    "bartel patsche | 0 | 12",
+    "Matis Hancke | 0 | 15"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "Jackob Ertmansche | 1 | 0",
+    "fl | 18 | 0",
+    "Ist also auch die Interesse auß geteühlet wie zu ersehen.",
+    "Anno 1684 Am Tage S: Thomæ Apostoli sindt die",
+    "gewöhnlichen Interes gelder von den 300 fl richtig außge-",
+    "theilet, wie nachfolgens zu ersehen ist.",
+    "Den H(erren) Prædigern | 6. | 0",
+    "Cantorib(us). | 3. | 0",
+    "Frau Siebertin. | 1. | 15",
+    "Orschula prædiger Witwe | 1. | 0",
+    "der alten Klahrschen | 0. | 18",
+    "Inß Hospitahl dreÿen | 0. | 18",
+    "Matihs dem Brauer | 0. | 18",
+    "der alten Annen | 0. | 12",
+    "alten Greten | 0. | 15",
+    "alten Kaffschen | 0 | 12",
+    "alten Landtmesserschen | 0. | 18",
+    "beÿm M[...]hler der alten Ortigen | 0. | 12",
+    "Bartel patschen | 0. | 12",
+    "Jacob Ertmanschen | 1. | 0",
+    "Matihs Hancken | 0 | 15",
+    "der alten Ließbethen | 0. | 15",
+    "fl | 18 | 0",
+    "Ist, noch mahlen wie zu ersehen ~~ist~~",
+    "auch dieß verfloßene Jahr unter die",
+    "Armen, die Interes. richtig außgetheilet."
+   ]
+  }
+ ],
+ "streszczenie": "Koniec wykazu za 1682 r. oraz pełne wykazy za 1683 i 1684 r. podziału 18 florenów odsetek od legatu 300 florenów w dniu św. Tomasza. Obdarowano kaznodziejów, kantorów, szpital, wdowy po kaznodziejach oraz ubogich, wśród nich piwowara Matthisa.",
+ "osoby": [
+  [
+   "Frau Orschula prædiger Wittib",
+   "Ursula",
+   "wdowa po kaznodziei",
+   "Chojnice"
+  ],
+  [
+   "alten Landtmeßerschen",
+   "",
+   "uboga, stara; określenie: żona lub wdowa mierniczego",
+   "Chojnice"
+  ],
+  [
+   "Kaffschen",
+   "Kaff",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "Hanß Langschen",
+   "Lang",
+   "uboga; żona lub wdowa Hansa Langego",
+   "Chojnice"
+  ],
+  [
+   "Helfflingschen",
+   "Helffling",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "alten Greten",
+   "Grete",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "Frau Wolffgangsche",
+   "Wolffgang",
+   "obdarowana, wdowa lub żona",
+   "Chojnice"
+  ],
+  [
+   "Fr. Siebertin",
+   "Siebert",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Fr. Gottwaltin",
+   "Gottwalt",
+   "obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Aunschen[?]",
+   "",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "Martin Bucholtzin",
+   "Bucholtz",
+   "obdarowana; żona lub wdowa Martina Bucholtza",
+   "Chojnice"
+  ],
+  [
+   "Pommerschen Annen",
+   "Anna",
+   "uboga, zwana pomorską",
+   "Chojnice"
+  ],
+  [
+   "alten Ortigen",
+   "Ortige",
+   "uboga, stara; mieszka u malarza",
+   "Chojnice"
+  ],
+  [
+   "Peter Landtmeßersche",
+   "",
+   "uboga; żona lub wdowa Petera",
+   "Chojnice"
+  ],
+  [
+   "bartel patsche",
+   "",
+   "ubogi albo uboga",
+   "Chojnice"
+  ],
+  [
+   "Matis Hancke",
+   "Matthias Hanke",
+   "ubogi",
+   "Chojnice"
+  ],
+  [
+   "Jackob Ertmansche",
+   "Erdtmann",
+   "obdarowana; żona lub wdowa Jacoba Ertmanna",
+   "Chojnice"
+  ],
+  [
+   "Klahrschen",
+   "",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "Matihs dem Brauer",
+   "Matthis",
+   "piwowar, ubogi",
+   "Chojnice"
+  ],
+  [
+   "alten Annen",
+   "Anna",
+   "uboga, stara",
+   "Chojnice"
+  ],
+  [
+   "Ließbethen",
+   "Liesbeth",
+   "uboga, stara",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1682-12-21",
+  "1683-12-21",
+  "1684-12-21"
+ ],
+ "uwagi": "Początek lewej strony to ciąg dalszy wykazu za 1682 r. ze skanu 24. Kolumny: floreny i grosze. Wszystkie trzy sumy (18 fl.) zgadzają się z pozycjami (1682 r. razem ze skanem 24). Znak po „ersehen ist.” w 1683 r. odczytano jako skrót „Den” do następnego wiersza, niepewnie. „Aunschen” można czytać też „Annschen”; może to ta sama osoba co „Jansche” z wcześniejszych lat, ale tego nie przesądzano. W 1684 r. plama zakrywa środek słowa „M[...]hler”, zapewne „Mahler” jak rok wcześniej. Suma 18 w 1684 r. poprawiana. Nie wiadomo, czy „Bartel Patsche” to mężczyzna, czy żona Bartla. Na karcie 43 starszy numer 63. Końcówki „-sche”, „-schen” i „-in” oznaczają żony lub wdowy; formy ujednolicone zostawiono w tej postaci. Haczyk nad u pominięto. Formy ujednolicone kobiet nazwanych po mężu („-sche”, „-in”) sprowadzono przy scalaniu jednostki do samego nazwiska, gdy jest pewne (jak na skanach 16–20 i 26–30); przy określeniach od zawodu i niepewnych nazwiskach forma jest pusta."
+}

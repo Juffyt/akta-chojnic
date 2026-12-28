@@ -1,0 +1,220 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "30",
+   "tekst": [
+    "| fl | g",
+    "Den armen ins Hospital S: Spirit(us) ihrer 3 | 2 |",
+    "Der Alten Jloiwschen | 1 |",
+    "Der Alten Leginschen | 1 |",
+    "Der Alten Gretten | | 18",
+    "Der Alten Woignerschen | 1 |",
+    "Der Alten Semrogschen | 1 |",
+    "Dem Alten Techen | 1 |",
+    "Der Alten Labentzschen | - | 9",
+    "Der Alten Savatzschen | - | 8",
+    "Der Alten Ester | - | 8",
+    "Hans Kaffschen | - | 9",
+    "Einer Magd Anna genandt | - | 6",
+    "Hans Begerow | | 9",
+    "Andres Wollschlegerschen | - | 6",
+    "Einem lamen Jungen | | 6",
+    "Einem Alten Weibe | - | 6",
+    "Paul Berendtsche | - | 12",
+    "Zwo alten frawens gegeben | - | 12",
+    "Adem Nickelschen gegeben | - | 15",
+    "Der Alten Kolsschen | | 15",
+    "sindt also dieses Jahr die intresse als 20 fl mi: 11 g",
+    "richtig Vnter die armen außgetheilet wie folget.",
+    "A(nn)o 1669 d(en) Tag S: Thomæ Apostoli sindt",
+    "Von dreÿhundert fl, die intressen als 20 fl richtig",
+    "nach laut d(em) Testament, Vnter die H(er)rn Prædicant(en)",
+    "Schulgesellen Vndt Hausarmen richtig außgetheilet",
+    "wie folget | fl | g",
+    "Erstlich den H(er)rn Prædigern jedrem 3 | 6 |",
+    "Dem H(er)rn Schulgesellen | 1 |",
+    "Den Armen ins Hospital S: Spirit(us) ihrer 3 | 2 |",
+    "Der Alten Jloiwschen | 1 |",
+    "Der Alten Kaffschen | | 12"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "Der Alten Gretten | | 12[?]",
+    "Der Alten Woignerschen | 1 |",
+    "Der Alten Semroigschen | 1 | 9[?]",
+    "Dem Alten Techen | 1 | 6[?]",
+    "Der Alten Labentzschen | - | 12",
+    "Der Alten Ester | - | 6",
+    "Hans Beggerow | - | 9",
+    "Eine Magd Anna genandt | - | 6",
+    "Andres Wollschlegerschen | | 6",
+    "Einem lahmen Jungen | - | 6",
+    "Paul Behrendsche | - | 12",
+    "Der Alten Kolsschen | - | 18",
+    "Dreÿ Alten Frawens gegeben | - | 18",
+    "Maltzmüllers Annen | - | 6",
+    "Orban Jangschen | - | 18",
+    "Der Alten Savatzschen | - | 9",
+    "Gorgen Kosts krancken Tochter | | 14",
+    "Der Prædigerschen Fraw Sÿbertschen | 1 | 15",
+    "sindt also dieses Jahr die Intresse als 20 fl",
+    "11 g(roschen) richtig Vnter die armen außgetheilet",
+    "wie folget.",
+    "A(nn)o. 1670. am Tage S. Thomæ Apostoli sindt",
+    "Von dreÿhundert fl, die intressen als 20 fl richtig",
+    "außgetheilet worden Vnter die H(er)rn Prædicanten",
+    "Schulgesellen Vndt Hausarmen, wie folget. | fl | g",
+    "Erstlich den H(er)rn Prædigern jederm 3 | 6 |",
+    "Denn H(er)rn Schulgesellen jederm 1 | 2 |",
+    "Den Armen ins Hospital S: Spirit(us) ihrer 5 | 3 | 10",
+    "Der Alten Jloiwschen | 1 |",
+    "Der Alten Woignerschen | 1 |",
+    "Der Alten Semroigschen | 1 |"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie rozdziału odsetek od legatu Klattego za 1668 r., cała lista za 1669 r. i początek listy za 1670 r. Co roku dzielono około 20 florenów od kapitału 300 florenów między predykantów, pomocników szkolnych, szpital św. Ducha i ubogich, w tym wdowę po predykancie Sivercie.",
+ "osoby": [
+  [
+   "Jloiwschen",
+   "Jlow",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Leginschen",
+   "Legin",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Gretten",
+   "Grete",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Woignerschen",
+   "Wögner",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Semrogschen",
+   "Semrau",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Techen",
+   "Teche",
+   "ubogi",
+   "Chojnice"
+  ],
+  [
+   "Labentzschen",
+   "Labentz",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Savatzschen",
+   "Savatz",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Ester",
+   "Ester",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Hans Kaffschen",
+   "Kaff",
+   "uboga, żona lub wdowa Hansa Kaffa",
+   "Chojnice"
+  ],
+  [
+   "Magd Anna",
+   "Anna",
+   "uboga służąca",
+   "Chojnice"
+  ],
+  [
+   "Hans Begerow",
+   "Hans Begerow",
+   "ubogi",
+   "Chojnice"
+  ],
+  [
+   "Andres Wollschlegerschen",
+   "Wollschleger",
+   "uboga, żona lub wdowa Andreasa Wollschlegera",
+   "Chojnice"
+  ],
+  [
+   "Paul Berendtsche",
+   "Behrendt",
+   "uboga, żona lub wdowa Paula Behrendta",
+   "Chojnice"
+  ],
+  [
+   "Adem Nickelschen",
+   "Nickel",
+   "uboga, żona lub wdowa Adama Nickela",
+   "Chojnice"
+  ],
+  [
+   "Kolsschen",
+   "Kols",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Maltzmüllers Annen",
+   "Anna Maltzmüller",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Orban Jangschen",
+   "Jang",
+   "uboga, żona lub wdowa Orbana Janga",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Kosts",
+   "George Kost",
+   "ojciec chorej córki, która dostaje wsparcie",
+   "Chojnice"
+  ],
+  [
+   "Sÿbertschen",
+   "Siebert",
+   "żona lub wdowa predykanta Siverta",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1668-12-21",
+  "1669-12-21",
+  "1670-12-21"
+ ],
+ "uwagi": "Karta 31 ma skreślony starszy numer 51. Prawy brzeg karty 31 poplamiony: niepewne kwoty przy Gretten, Semroigschen i Techen. Suma pozycji z 1669 r. według odczytu to 20 fl 14 g, a w rękopisie „20 fl 11 g”, więc jedna z tych liczb jest zapewne inna. „mi:” to minus. „Maltzmüllers Annen” może znaczyć nazwisko albo zawód (słodownik). Dalszy ciąg listy za 1670 r. na skanie 20. Kobiety zapisano nazwiskiem (zwykle męża) z końcówką -sche(n); forma ujednolicona to samo nazwisko, a imię męża podano w roli."
+}

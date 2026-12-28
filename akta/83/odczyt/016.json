@@ -1,0 +1,221 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "24",
+   "tekst": [
+    "{1661. bis} | fl | g",
+    "A(nn)o 1662 am Tage S. Thomæ Apostoli sindt Von",
+    "hundert fl zwo intresse eingekommen als 16 fl.",
+    "welche sindt Vnter die H(er)rn Prædiger, Schulgesellen",
+    "Vndt Hausarmen außgetheilet laut d(em) Testament.",
+    "Erstlich den H(er)rn Prædicanten jedrem 3 | 6 |",
+    "d(en) H(er)rn Schulgesellen gegeben worden | 1 |",
+    "d(en) Armen im Hospital Spirit(us) S: 3 perschonen zue 10 g | 1 | 6",
+    "Der Alten Jlowschen | | 20",
+    "Dem Alten hinckenen Teves | | 10",
+    "Der Alten Wiedermanschen ist gegeben worden | - | 8",
+    "Der Alten Greten | | 6",
+    "Gorgen Tischers nachgelaßenes Weiblein gegeben | 1 |",
+    "Der Alten Andres Behrendtsen gegeben | 1 |",
+    "Garde Schmölterschen[?] ist gegeben worden | - | 10",
+    "Einem lahmen Jungen forwercks Sohn genant | - | 6",
+    "Der Alten Heßingschen | | 8",
+    "Else Kaffschen | | 8",
+    "Hans Kaffschen | | 6",
+    "Schnitzken Annen ist gegeben worden | | 9",
+    "Der Alten Lingmanschen | | 9",
+    "Nitzen Garden ihrem lahmen jungen | | 6",
+    "Ihrer etzlichen armen perschonen ist gegeben word(en) | | 23[?]",
+    "Der Alten Wrögelschen | | 10",
+    "Seindt also per Gratiam Dei die intressen als 16 fl poln:",
+    "{Von 100 fl} Von zwo Jahren richtig distribuiret, ist aber noch beÿm",
+    "register Verblieben 1 fl 4 ~~½~~ g"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "A(nn)o. 1663 am Tage S. Thomæ Apostoli haben die dis,",
+    "pensatores, als Andreas Klatte Vndt H(er)r Martin Kols,",
+    "Weÿlandt des Ehrenvest(en) H(er)rn Thomæ Klatten Testaments",
+    "die intresse Von hundert fl richtig Vnter die armen wie auch",
+    "Vnter die H(er)rn Prædigern außgetheilet Vndt hat eine jede per",
+    "schon entfangen wie folget, weil aber die zwo hundert fl",
+    "wegen kriegs Vndt gefehrligkeit der zeit nicht sindt auff",
+    "intresse außgethan worden, alß ist d(en) haußarmen zue",
+    "gutte 6 fl da Von gegeben worden welche sindt außgetheilet.",
+    "Erstlich d(en) H(er)rn Prædicanten jedrem 3 | 6 |",
+    "d(en) H(er)rn Schulgesellen gegeben | 1 |",
+    "d(en) Armen im Hospital Spirit(us) S. 3 pesonen | 1 | 15",
+    "d(er) Alten Andreas Behrendtschen gegeben | 1 | 15",
+    "d(er) Alten Jlowschen | - | 20",
+    "Einem lahmen Jungen Nitzen garden genant | - | 10",
+    "Der Alten Heßingschen gegeben worden | - | 8",
+    "Der Alten Gretten | - | 6",
+    "Hans Kaffschen | - | 6",
+    "Der Alten Lingmanschen | - | 9",
+    "Dem Pracherkönig | | 6",
+    "Der Alten Wiedermanschen | - | 9",
+    "Der Alten Wrögelschen | - | 10",
+    "Else Karstensche | | 6",
+    "Andres Wollschlegersche | | 6",
+    "Einem Armen weiblein Borckenhagens Tochter | 1 | 15",
+    "Hans Begerow gegeben | - | 5",
+    "Ihrer dreÿ Armen gegeben | - | 9",
+    "A(nn)o. 1664 am Tage S. Thomæ Apostoli haben",
+    "die dispensatores, als Andreas Klatte Vndt H(er)r -",
+    "Martin Kols, Weÿlandt des Ehrenvest(en) H(er)rn Thomæ",
+    "Klatten Testaments die intresse Von 3hundert fl | 20 |",
+    "richtig Vnter die armen wie auch Vnter die H(er)rn Præ"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek z rozdziału odsetek od legatu Thomasa Klattego w dniu św. Tomasza (21 grudnia) 1662 i 1663 r. między predykantów, pomocników szkolnych, ubogich szpitala św. Ducha i ubogich miasta. Wypłat dokonywali szafarze Andreas Klatte i Martin Kols; w 1663 r. 200 florenów nie dało się wypożyczyć z powodu wojny. Na dole zaczyna się rachunek za 1664 r.",
+ "osoby": [
+  [
+   "Andreas Klatte",
+   "Andreas Klatte",
+   "szafarz legatu, syn fundatora",
+   "Chojnice"
+  ],
+  [
+   "Martin Kols",
+   "Martin Kols",
+   "szafarz legatu",
+   "Chojnice"
+  ],
+  [
+   "Thomæ Klatten",
+   "Thomas Klatte",
+   "fundator legatu, zmarły",
+   "Chojnice"
+  ],
+  [
+   "Jlowschen",
+   "Jlow",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Teves",
+   "Teves",
+   "ubogi, kulawy",
+   "Chojnice"
+  ],
+  [
+   "Wiedermanschen",
+   "Wiederman",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Greten",
+   "Grete",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Gorgen Tischers",
+   "George Tischer",
+   "zmarły, wsparcie dostaje wdowa",
+   "Chojnice"
+  ],
+  [
+   "Andres Behrendtsen",
+   "Behrendt",
+   "uboga, żona lub wdowa Andreasa Behrendta",
+   "Chojnice"
+  ],
+  [
+   "Garde Schmölterschen",
+   "",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Heßingschen",
+   "Heßing",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Else Kaffschen",
+   "Else Kaff",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Hans Kaffschen",
+   "Kaff",
+   "uboga, żona lub wdowa Hansa Kaffa",
+   "Chojnice"
+  ],
+  [
+   "Schnitzken Annen",
+   "Anna Schnitzke",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Lingmanschen",
+   "Lingman",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Nitzen Garden",
+   "",
+   "uboga z kulawym chłopcem (w 1663 r. tak nazwany sam chłopiec)",
+   "Chojnice"
+  ],
+  [
+   "Wrögelschen",
+   "Wrögel",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Else Karstensche",
+   "Else Karsten",
+   "uboga",
+   "Chojnice"
+  ],
+  [
+   "Andres Wollschlegersche",
+   "Wollschleger",
+   "uboga, żona lub wdowa Andreasa Wollschlegera",
+   "Chojnice"
+  ],
+  [
+   "Borckenhagens Tochter",
+   "Borckenhagen",
+   "uboga, córka Borckenhagena",
+   "Chojnice"
+  ],
+  [
+   "Hans Begerow",
+   "Hans Begerow",
+   "ubogi",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1662-12-21",
+  "1663-12-21",
+  "1664-12-21"
+ ],
+ "uwagi": "Karta 25 ma skreślony starszy numer 45. „Schmölterschen” niepewne. W kwocie „23” druga cyfra poprawiana, może 24; z 24 g rachunek za 1662 r. zgadza się dokładnie z resztą 1 fl 4 g. Ułamek po „4” skreślony. „pesonen” tak w rękopisie. „Pracherkönig” to przezwisko: król żebraków. „forwercks Sohn” może być określeniem albo nazwiskiem, dlatego nie ma go w osobach. Rachunek za 1664 r. biegnie dalej na skanie 17. Kobiety zapisano nazwiskiem (zwykle męża) z końcówką -sche(n); forma ujednolicona to samo nazwisko, a imię męża podano w roli."
+}
