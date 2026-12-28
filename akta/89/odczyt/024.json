@@ -1,0 +1,81 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski (dopisek)",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "36",
+   "tekst": [
+    "Ihro G. Herr[?] Jacob Weÿher",
+    "will die Stadt Conitz hinfuhro",
+    "nicht mehr turbiren weg(en) deß",
+    "frei Vollfleisches[?].",
+    "Assecuratio Ill(ustrissi)mi Palatini Weiher",
+    "Civitati Conicensi data, ratione privilegi-",
+    "orum et onerum non mutandorum aut",
+    "aggravandorum, de Anno 1645.",
+    "Num. 67. {27. lipiec 1645}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "37",
+   "tekst": [
+    "{1724}",
+    "Universis et singulis, cujuscunq(ue) gradûs, sta-",
+    "tûs, dignitatis vel præeminentiæ fuerint, præ-",
+    "missâ humillimorum et paratissimorum",
+    "obsequiorum ac officiorum nostrorum",
+    "commendatione, Præ-Consules et Consu-",
+    "les Civitatis Regiæ Mariæburgensis",
+    "notum testatumq(ue) facimus, coram",
+    "Nobis personaliter comparentes Spe-",
+    "ctabiles Judicem et Scabinos hujus",
+    "Civitatis Juratos, nobis testato ob-",
+    "tulisse infrascriptum ex Actis suis",
+    "Civilibus depromptum Actum, cu-",
+    "jus tenor de verbo ad verbum ta-",
+    "lis est qui sequitur: Actum",
+    "coram Judicio Civili Bannito",
+    "Regiæ Civitatis Mariæburgen(sis)",
+    "Die 1ma Mensis Augusti, Anno",
+    "Domini MDCCXXIVto Co-",
+    "ram Spectabili Judicio Civili",
+    "Bannito Regiæ Civitatis Ma-",
+    "riæburgensis Actisq(ue) præsenti-",
+    "bus personaliter comparens",
+    "Sp(ecta)b(i)lis"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie pisma z 1645 r. z zapiskami o jego treści: wojewoda Jacob Weiher zapewnia Chojnice, że nie zmieni ich przywilejów i nie zwiększy ciężarów. Po prawej początek dokumentu, w którym burmistrzowie i rajcy Malborka poświadczają wypis z akt tamtejszego sądu ławniczego z 1 VIII 1724. Dotyczy on potwierdzenia przywilejów Chojnic, opisanego na następnym skanie.",
+ "osoby": [
+  [
+   "Jacob Weÿher",
+   "Jacob Weiher",
+   "wojewoda, wystawca zapewnienia dla miasta z 1645 r.",
+   ""
+  ],
+  [
+   "Palatini Weiher",
+   "Jacob Weiher",
+   "wojewoda, wystawca zapewnienia dla miasta z 1645 r.",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork"
+ ],
+ "daty": [
+  "1645-07-27",
+  "1724-08-01"
+ ],
+ "uwagi": "Lewa strona to odwrocie pisma ze skanu 23. Pierwsze cztery wiersze zapisano do góry nogami względem reszty; ostatni wyraz („Vollfleisches”) niepewny i niejasny. Dzień i miesiąc po polsku dopisane ołówkiem, zgodne ze skanem 23. Prawa strona zaczyna nowy dokument, dalszy ciąg na skanie 25; ostatni wiersz to kustosz. Data 1 VIII 1724 to dzień czynności przed sądem. Numer karty 37 obok skreślonych starszych 27 i 39. Rok „1724” na górze to dopisek ołówkiem."
+}

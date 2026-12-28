@@ -1,0 +1,83 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "34",
+   "tekst": [
+    "19:",
+    "Roboratio 4 Priuil(egio)",
+    "rum Ciuitatis Conicens(is)[?]",
+    "a Sigismu(ndo) III°",
+    "A(nn)o 1613",
+    "N° 6[...]",
+    "[S]igismundi III. Regis Poloniæ",
+    "Confirmatio et correctio privilegij Civi-",
+    "tati Conicensi a Cruciferis dati, de A(nn)o 1613.",
+    "Num. 47. {4. IX. 1613}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "{1645}",
+    "Eß ist vnser Ernstliger wielle vnndt befehlich",
+    "Daß vnsere beämbten des haußes Schlochauw",
+    "die Stadt Konitz vnge turbüret[?] laßen werd(en).",
+    "Alßo geloben wier dero gantzen Stadt",
+    "Konitz vnndt gantzer bürgerschafft, daß",
+    "wier von denen Zeit vnser Regierunk nicht",
+    "mer vordern, besondern Selbe alter",
+    "ge wonheit nach, wie sie den die Zinßer",
+    "vnserem in Gottruhend(en) S: herren Fettern",
+    "ent richtet, So woel[?] selbe ~~selbe~~ in ihren",
+    "grentzen vnndt mahlen Schützen vnndt vor",
+    "bleiben wollen laßen. Zu verkundt deßen",
+    "vnndt Zu beßerem glauben mit vnserem",
+    "angebornen Pitschafft vnndt vnterschreibun(g)",
+    "vnser Eigener handt be krefftigett",
+    "Geschehen vuff[?] dem hausse Schlochauw",
+    "d(en) 27 Julij A(nn)o 1645.",
+    "JWeiher m(anu)p(ro)p(ria)"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie dokumentu Zygmunta III z 1613 r. z zapiskami kancelaryjnymi o potwierdzeniu i poprawieniu przywilejów krzyżackich Chojnic. Po prawej pismo Weihera z zamku w Człuchowie z 27 VII 1645: nakazuje swoim urzędnikom nie niepokoić miasta. Obiecuje nie żądać więcej niż czynsze płacone dawnym zwyczajem jego zmarłemu krewnemu i chronić miasto w jego granicach.",
+ "osoby": [
+  [
+   "Sigismu(ndo) III°",
+   "Sigismundus Tertius",
+   "król polski, wystawca potwierdzenia z 1613 r.",
+   ""
+  ],
+  [
+   "[S]igismundi III.",
+   "Sigismundus Tertius",
+   "król polski, wystawca potwierdzenia z 1613 r.",
+   ""
+  ],
+  [
+   "JWeiher",
+   "Jacob Weiher",
+   "pan zamku człuchowskiego, wystawca",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1613-09-04",
+  "1645-07-27"
+ ],
+ "uwagi": "Lewa strona to odwrocie dokumentu ze skanów 19-22. Pierwsze sześć wierszy zapisano do góry nogami względem reszty; numer „N° 6” urywa się przy uszkodzonym brzegu. Dzień i miesiąc „4. IX.” dopisane ołówkiem, zgodne ze skanem 22. Prawa strona: cały dokument, oryginał z podpisem i pieczęcią; jego odwrocie jest na skanie 24. Podpis zaczyna się od splecionych liter J i W; pełne imię „Jacob” według skanu 24. Wystawca nie podaje tu urzędu, a zmarłego krewnego („Fettern”) nie nazywa. Rok „1645” na górze to dopisek ołówkiem. Niepewne słowa: „turbüret”, „woel”, „vuff”. Przy scalaniu jednostki: forma „Sigismundus Tertius” jak w pełnym zapisie na skanie 19."
+}

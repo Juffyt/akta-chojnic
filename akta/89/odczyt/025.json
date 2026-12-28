@@ -1,0 +1,91 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "38",
+   "tekst": [
+    "Sp(ecta)b(i)lis Isaacus Godofretus Goedtke No-",
+    "tarius Civitatis S(ac)ræ R(egi)æ M(ajesta)tis Cone-",
+    "censis, nomine et ex speciali com-",
+    "misso Sp(ecta)b(i)lis Magistratûs Consu-",
+    "laris et Judicii Civilis totiusq(ue)",
+    "Communitatis prædictæ Civita-",
+    "tis, produxit in Originali illæsô,",
+    "in pergameno scripto, manuq(ue)",
+    "propria Serenissimi Regis felici-",
+    "ter nunc regnantis subscripto, Si-",
+    "gillôq(ue) Regni pensili Majori com-",
+    "munito, confirmationem Privi-",
+    "legiorum publicorum, et exerciti[j]",
+    "Religionis Augustanæ Confessio-",
+    "nis de data Varsaviæ die Xma",
+    "Mensis Junii Anno Domini 1724",
+    "insuper exhibuit in parata Co-",
+    "pia exemplar, ejusdem cum Ori-",
+    "ginali tenoris, petens illud ex-",
+    "emplar cum Originali conferri,",
+    "legi et auscultari, illudq(ue) ad Acta",
+    "præsentia"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "39",
+   "tekst": [
+    "præsentia suscipi, exindeq(ue) toties quo-",
+    "ties opus fuerit, sibi et Principalibus",
+    "suis authenticè sub Sigillo Civita-",
+    "tis extradi. Id quod etiam Judi-",
+    "cium præsens postquam oblatam",
+    "cum Originali sedulo contulit,",
+    "fideliter perlegit et vidit, Com-",
+    "parenti concedendum esse duxit, et",
+    "secundum petita ejus concessit,",
+    "Jure in præmissis mediante.",
+    "Est autem producta et visa",
+    "Privilegiorum Confirmatio quæ",
+    "sequitur talis: Augustus",
+    "Secundus Dei Gratia Rex",
+    "Poloniæ Magnus Dux Lithvaniæ",
+    "Russiæ, Prussiæ, Masoviæ, Sa-",
+    "mogitiæ, Kijoviæ, Volhyniæ Po-",
+    "doliæ, Podlachiæ, Livoniæ, Smo-",
+    "lensciæ, Severiæ, Czernicho-",
+    "viæq(ue), nec non Hæreditarius",
+    "Dux Saxoniæ et Princeps Ele-",
+    "ctor."
+   ]
+  }
+ ],
+ "streszczenie": "Notariusz Chojnic Isaac Gottfried Goedtke, w imieniu rady, sądu i całej gminy, przedstawia sądowi w Malborku oryginał królewskiego potwierdzenia przywilejów miasta i swobody wyznania augsburskiego, wydanego w Warszawie 10 VI 1724. Prosi o porównanie odpisu z oryginałem, wpisanie do akt i wydawanie wypisów, na co sąd się zgadza. Na końcu zaczyna się tekst potwierdzenia Augusta II.",
+ "osoby": [
+  [
+   "Isaacus Godofretus Goedtke",
+   "Isaac Gottfried Goedtke",
+   "notariusz miejski, przedstawiciel miasta przed sądem",
+   "Chojnice"
+  ],
+  [
+   "Augustus\nSecundus",
+   "Augustus Secundus",
+   "król polski, wystawca potwierdzenia przywilejów",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Warszawa"
+ ],
+ "daty": [
+  "1724-06-10"
+ ],
+ "uwagi": "Środek dokumentu: początek na skanie 24, dalszy ciąg na skanie 26. Sąd malborski i data czynności (1 VIII 1724) podane na skanie 24. Ostatnie wiersze obu stron stoją na dole jako kustosz lub koniec wiersza tytulatury. Końce wierszy lewej strony wchodzą w oprawę, także ostatnia cyfra roku „1724”. Numer karty 39 obok skreślonych starszych 29 i 41."
+}
