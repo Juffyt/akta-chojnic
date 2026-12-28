@@ -1,0 +1,239 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "8",
+   "tekst": [
+    "Anno 1766 d(en) 25t(en) Martÿ ist gegenwärtiges Testament revi-",
+    "[di]ret und in soweit richtig befunden, daß 50 fl(oren) auf der Stadt, und",
+    "150 fl auf des H. Pet. Sal. Gilczewski Hause stehen, dagegen 150 fl(oren) auf",
+    "der wüsten Haußstelle, so von weyl(and) Herren George Martin Nitz",
+    "herrühret, versichert sind, und von demselben ab anno 1742[?]",
+    "für 25 Jahr a 9 fl(oren) in Summa 225 fl(oren) Provision schuldig {sind} und restiren.",
+    "Zu Executoribus dieses Testaments ist bestättiget worden",
+    "H. Dav. Vilhelm Schoening Scabinus und H. David Engel Vorstehe-",
+    "re zum Heil(igen) Geist.",
+    "von 1766 bis 95. 30 Jahr — | 270 fl",
+    "obige — | 225",
+    "| 495 fl"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "Anno 1640 ipso die S. Thomæ Ap(osto)li haben die H(er)rn Exe-",
+    "qvutores des Testaments von Weilandtt des Ehrenvhe-",
+    "sten H(er)rn Thomæ Klatten Erben a(nn)o huj(us)[?] auffgerichtett",
+    "als die Ehrsahmen H(er)rn Simon Erttman Scabinus Jud(ic)ij",
+    "Civilis Choniczen(sis) vnd Johannes Klatte die Interessen Von",
+    "300 f p. principall summ distribuirett, vnd haben vnter geschri-",
+    "bene Persohnen ein Jeder percipirett als folgett : | f | gr | d",
+    "Erstlich die H(er)rn Prædicanten lautt dem Testament jeder 4 f. | 8 | – | –",
+    "Jt(em) die H(er)rn Schull Collegen à 3 jeder 40 gr facit | 4 | – | –",
+    "Jt(em) dz Hospitall S. Spiritus darin 9. Persohnen vnd Jed(er) 6 gl. | 1 | 24 | –",
+    "Jt(em) Repkowen Anna | – | 6 | –",
+    "Jt(em) Nickell Pieper | – | 12 | –",
+    "Jt(em) eine krancke Mewerersche[?] | – | 6 | –",
+    "Jt(em) Tempellmanschen | – | 3 | –",
+    "Jt(em) Pater | – | 9 | –",
+    "Jt(em) Damaßcken Eva | – | 6 | –",
+    "Jt(em) die alte Hornsche | – | 6 | –",
+    "Jt(em) die alte Caßubsche | – | 6 | –",
+    "Jt(em) Lorentz Landsbergk | – | 6 | –",
+    "Jt(em) die alte tohtengrabersche | – | 6 | –",
+    "Jt(em) Barsuntsche | – | 6 | –",
+    "Jt(em) Degnersche | – | 6 | –",
+    "Jt(em) Costirsche | – | 6 | –",
+    "Jt(em) Greger Schwartzen | – | 15 | –",
+    "Jt(em) Barttmansche die alte | – | 9 | –",
+    "Jt(em) Hasenledersche | – | 9 | –",
+    "Jt(em) Andres Galow | – | 15 | –",
+    "Jt(em) Marten ein frembd Kerll | – | 3 | –",
+    "Jt(em) Christen ein Weib | – | 7 | 9",
+    "Jt(em) Jochim Struck | – | 3 | –",
+    "Jt(em) Schluncken tochter | – | 15 | –",
+    "Jt(em) Dignats Ludecksche | – | 10 | –",
+    "Jt(em) die alte Kehlsche[?] | – | 9 | –",
+    "Jt(em) Jacob Feyde | – | 10 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: rewizja testamentu z 25 marca 1766 r. Kapitał stoi na mieście (50 florenów), na domu Gilczewskiego (150) i na pustym placu po George’u Martinie Nitzu (150), z którego zalega 225 florenów odsetek; wykonawcami zostali Schoening i Engel. Niżej doliczono zaległość do 1795 r., razem 495 florenów. Prawa strona: pierwszy rozdział odsetek w dniu św. Tomasza 1640 r. przez Simona Erttmana i Johannesa Klattego, z listą kaznodziejów, nauczycieli, szpitala Św. Ducha i ubogich; lista kończy się na następnym skanie.",
+ "osoby": [
+  [
+   "Pet. Sal. Gilczewski",
+   "P. S. Gilczewski",
+   "właściciel domu obciążonego kapitałem legatu",
+   "Chojnice"
+  ],
+  [
+   "George Martin Nitz",
+   "George Martin Nitz",
+   "dawny właściciel pustego placu, dłużnik legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Dav. Vilhelm Schoening",
+   "David Vilhelm Schoening",
+   "ławnik, wykonawca testamentu",
+   "Chojnice"
+  ],
+  [
+   "David Engel",
+   "David Engel",
+   "przełożony szpitala Św. Ducha, wykonawca testamentu",
+   "Chojnice"
+  ],
+  [
+   "Thomæ Klatten",
+   "Thomas Klatte",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Simon Erttman",
+   "Simon Erttman",
+   "ławnik sądu miejskiego, wykonawca legatu",
+   "Chojnice"
+  ],
+  [
+   "Johannes Klatte",
+   "Johannes Klatte",
+   "wykonawca legatu",
+   "Chojnice"
+  ],
+  [
+   "Repkowen Anna",
+   "Anna Repkow",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Nickell Pieper",
+   "Nickell Pieper",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Tempellmanschen",
+   "Tempellman",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Pater",
+   "Pater",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Damaßcken Eva",
+   "Eva Damaschke",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Hornsche",
+   "Horn",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Lorentz Landsbergk",
+   "Lorentz Landsberg",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Barsuntsche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Degnersche",
+   "Degner",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Costirsche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Greger Schwartzen",
+   "Greger Schwartz",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Barttmansche",
+   "Barttman",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Hasenledersche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Andres Galow",
+   "Andreas Galow",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Jochim Struck",
+   "Jochim Struck",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Schluncken tochter",
+   "",
+   "córka Schlunckego, uboga",
+   ""
+  ],
+  [
+   "Dignats Ludecksche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Kehlsche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Jacob Feyde",
+   "Jacob Feyde",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1640-12-21",
+  "1742",
+  "1766-03-25",
+  "1795"
+ ],
+ "uwagi": "Ostatnia cyfra roku 1742 oraz liczby 25 i 225 są poprawiane grubszym piórem. Rachunki się zgadzają: 25 × 9 = 225, 30 × 9 = 270, razem 495. Trzy ostatnie wiersze lewej strony dopisała późniejsza ręka, zapewne około 1795 r. Wpis z 1766 r. stoi przed rachunkiem z 1640 r., bo użyto wolnej strony. Kwoty z 1640 r. razem z początkiem skanu 9 dają dokładnie 24 floreny (30 groszy we florenie, 18 denarów w groszu). Kwota przy „Kehlsche” poprawiana, 9 potwierdza suma; nazwisko można też czytać „Rehlsche”. Formy na „-sche” to kobiety nazwane po mężu lub ojcu; ujednolicono tylko pewne nazwiska. „Mewerersche” to zapewne murarzowa. Forma ujednolicona „P. S. Gilczewski”: imiona są w tekście skrócone („Pet. Sal.”) i nie rozwinięto ich."
+}

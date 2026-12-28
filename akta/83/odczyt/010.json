@@ -1,0 +1,350 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "12",
+   "tekst": [
+    "[fl] | gl | d |",
+    "| 15 | | dem Alten Orban Koppe",
+    "| 15 | | Item Garde Schmöltersche",
+    "| 3 | | Item Martten einem kerl",
+    "| 4 | | Einem Weibe Quickstartsche",
+    "| 6 | | Adam Kaffken",
+    "| 4 | | Schorsteinfegerschen",
+    "| 4[?] | 6 | beÿ der ~~[...]~~ Session auffgangen",
+    "| 1 | 6 | Einer Frawen gegeben",
+    "| 18 | | Jn dz Hospital S: Georgij an bier zweÿ Achtelkan.",
+    "Ao 1643. am tage S. Thomæ Apostoli, haben die H(er)rn Dispensatores",
+    "als die Ehrsahmen H(er)rn Simon Erttman Scabinus Judicij Civilis",
+    "Chonicen(sis) vndt Johannes Klatte weylandt H(er)rn Thomæ Klatten",
+    "Testaments, die interessen von 300 fl. principal summ distribuiret, vndt",
+    "haben Vntergeschriebene Persohnen ein jeder percepiret als folget",
+    "| fl | gl | d",
+    "Denn H(er)rn Evangelischen Prædicanten jederm | 3 | |",
+    "Item in dz Hospital S. Spiritus ihrer 9 à 5 gl | 1 | 15 |",
+    "Item in dz Hospital S. Georgij an bier zwey achtelkan | – | 18 |",
+    "Item Repkowen Anna | – | 6 |",
+    "Item der Alten Barttmanschen | – | 7 |",
+    "Item Andres Galowen | 1 | |",
+    "Item der Alten Oelschlagerschen | – | 9 |",
+    "Item der Alten Degnerschen | – | 6 |",
+    "Item Meister Cortt Kohnen | – | 18 |",
+    "Item Damaschken Eva | – | 6 |",
+    "Item Jacob Feydschen | – | 6 |",
+    "Item dem Alten Pater | – | 15 |",
+    "Item Nickel Pieper | – | 15 |",
+    "Item Davidt Wolff | – | 12 |",
+    "Item die Alte Salerterschen[?] | – | 15 |",
+    "Item die Alte Hornsche | – | 5 |",
+    "Item Lorentz Lantzberk {zum andren mahl gegeben 12 gl} | – | 6 |",
+    "Item Pflugraths Schwester | – | 6 |",
+    "Item die Alte Caschubsche | – | 6 |",
+    "Item die Alte Jloiwsche[?] | – | 6 |",
+    "Item der Alten Schwackschen | – | 12 |",
+    "Item des Turmpfeiffers Mutter | – | 12 |",
+    "Item einem Alten Manne Tÿges Husen | – | 12 |",
+    "Item Krehmers frawen Mutter | – | 12 |",
+    "Item der Alten Hasenlegerschen | – | 15 |",
+    "Item der Alten Costierschen | – | 6 |",
+    "Item einem alten Weibe Engel | – | 4 |",
+    "Item der Alten Köpschen | – | 20 |",
+    "Item Martten einem Kerl | – | 3 |",
+    "Item einem Weibe ~~Quickst~~ Flechkesche[?] | – | 4 |",
+    "Item Schorstein fegerschen | – | 4 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "| fl | gl",
+    "Item Anna Rennerschen | – | 9",
+    "Item einem Weibe Garde | – | 6",
+    "Item Kremers frawen Mutter | – | 12",
+    "Item dem Jungen pro labore | – | 6",
+    "Item der alten Dreslerschen | – | 15",
+    "Zum begrebnuß des alten Paters gegeben ~~[...]~~ d(em) totengreber | 1 | 3",
+    "Die gelder sindt richtig distribuiret bis auff 3 gl nach.",
+    "Einem Weibe (Eva) dieselbe gegeben mit nahmen Hasmansche[?] | | 3",
+    "Item der alten Paterschen gegeben zum begrebnuß ihres Mannes | | 23",
+    "Dem Alten Galowen zum begrebnuß gegeben | 1 |",
+    "Die gelder sindt richtig distribuiret biß auff 2 fl nach welche im re-",
+    "gister verbleiben thuen.",
+    "Ao 1645 am Tage S. Thomæ Apostoli, haben die H(er)rn Dispen-",
+    "satores, als die Ehrsahmen H(er)rn Simon Ertman Scabinus Judicij Civ(ilis)",
+    "Chonicen(sis) vndt Johannes Klatte weylandt H(er)rn Thomæ Klatten",
+    "Testaments, die Intressen von 300 fl principal summ distribuiret,",
+    "vndt haben Vnter geschriebene Perschonen ein jeder percepiret als folget | fl | gl | d",
+    "Den H(er)rn Evangelischen Prædicanten zweyen jederm | 3[?] | |",
+    "Jn dz Hospital S. Spiritus Ihrer 9 à 5 gl | 1 | 15 |",
+    "Item der Alten Bartmanschen | – | 7 |",
+    "Jn dz Hospital S. Georgij | – | 18 |",
+    "Die Alte Badegretge Kadowysche | – | 6 |",
+    "Damaschken Eva | – | 6 |",
+    "Jacob Feydschen | – | 6 |",
+    "Der Alten Paterschen | – | 10 |",
+    "Der Alten Hornschen | – | 5 |",
+    "Davidt Wolff | – | 12 |",
+    "Plugrats schwester | – | 6 |",
+    "Einem Manne Tyges Husen | – | 12 |",
+    "Der Alten Costirschen | – | 6 |",
+    "Einem Alten Weib Engel | – | 6 |",
+    "Der Alten Köpschen | – | 20 |",
+    "Dem Schorsteinfeger | – | 6 |",
+    "Garde Schmölterschen | – | 15 |",
+    "Annen Starschen | – | 9 |",
+    "Tyges Sonnenbarck | – | 6 |",
+    "Einem Weibe Garde | – | 6 |",
+    "Kremersfrawen Mutter | – | 15 |",
+    "Der Alten Dreslerschen | – | 15 |",
+    "Dem Alten Adam Kaffken | – | 9 |",
+    "Der Alten Teweswolffschen[?] | – | 15 |",
+    "Lorentz Lantzbergk | – | 9 |",
+    "Hans Bonnin | – | 6 |",
+    "Der Paternaschen | – | 6 |"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec listy wsparcia z 1642 r., cała lista z dnia św. Tomasza 1643 r. i początek listy z 1645 r. Odsetki od 300 florenów rozdzielają Simon Erttman i Johannes Klatte: kaznodziejom, szpitalom Św. Ducha i Św. Jerzego oraz ubogim. Dopisano wydatki na pogrzeb starego Patera i starego Galowa oraz uwagi o nierozdanej reszcie: 3 grosze, potem 2 floreny.",
+ "osoby": [
+  [
+   "Orban Koppe",
+   "Orban Koppe",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Garde Schmöltersche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Quickstartsche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Adam Kaffken",
+   "Adam Kaffke",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Simon Erttman",
+   "Simon Erttman",
+   "ławnik sądu miejskiego, wykonawca legatu",
+   "Chojnice"
+  ],
+  [
+   "Johannes Klatte",
+   "Johannes Klatte",
+   "wykonawca legatu",
+   "Chojnice"
+  ],
+  [
+   "Thomæ Klatten",
+   "Thomas Klatte",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Repkowen Anna",
+   "Anna Repkow",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Barttmanschen",
+   "Barttman",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Andres Galowen",
+   "Andreas Galow",
+   "ubogi, w dopisku mowa o jego pogrzebie",
+   ""
+  ],
+  [
+   "Degnerschen",
+   "Degner",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Cortt Kohnen",
+   "Cortt Kohn",
+   "majster, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Damaschken Eva",
+   "Eva Damaschke",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Jacob Feydschen",
+   "Feyde",
+   "żona lub wdowa Jacoba Feydego, uboga",
+   ""
+  ],
+  [
+   "Pater",
+   "Pater",
+   "ubogi, w dopisku mowa o jego pogrzebie",
+   ""
+  ],
+  [
+   "Nickel Pieper",
+   "Nickell Pieper",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Davidt Wolff",
+   "David Wolff",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Salerterschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Hornsche",
+   "Horn",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Lorentz Lantzberk",
+   "Lorentz Landsberg",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Pflugraths Schwester",
+   "",
+   "siostra Pflugratha, uboga",
+   ""
+  ],
+  [
+   "Jloiwsche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Schwackschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Tÿges Husen",
+   "Tyges Husen",
+   "ubogi",
+   ""
+  ],
+  [
+   "Hasenlegerschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Costierschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Köpschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Flechkesche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Anna Rennerschen",
+   "Anna Renner",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Hasmansche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Paterschen",
+   "Pater",
+   "wdowa po starym Paterze, uboga",
+   ""
+  ],
+  [
+   "Badegretge Kadowysche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Annen Starschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Tyges Sonnenbarck",
+   "Tyges Sonnenbarck",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Teweswolffschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Hans Bonnin",
+   "Hans Bonnin",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Paternaschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1642",
+  "1643-12-21",
+  "1645-12-21"
+ ],
+ "uwagi": "Na górze karty 12 kwoty stoją w kolumnach po lewej stronie; kolumna florenów jest przy uszkodzonym brzegu. Kwota wydatku na posiedzenie poprawiana i zamazana. Suma listy z 1642 r. (skany 9 i 10) wychodzi z tych odczytów około 24 florenów i 6 groszy, więc jedna z drobnych kwot może być odczytana lub zapisana błędnie. Listy z 1644 r. tu nie ma. Przy „Lorentz Lantzberk” dopisek inną ręką. Przez wiersz o „Paterschen” na karcie 13 biegnie pozioma linia przez całą szerokość strony; wygląda na linię oddzielającą, nie skreślenie. Kwota 3 przy kaznodziejach w 1645 r. zamazana. „Hasmansche” można też czytać „Hafmansche”, „Teweswolffschen” może „Tewswolffschen”, „Badegretge” to zapewne Gretge z łaźni. Starszy numer karty 13 blady, zapewne 33. Formy na „-sche” to kobiety nazwane po mężu lub ojcu; ujednolicono tylko pewne nazwiska."
+}

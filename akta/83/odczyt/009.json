@@ -1,0 +1,293 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "10",
+   "tekst": [
+    "| f | gr | d",
+    "Krämerß Frawen Mutter | – | 12 | –",
+    "Jt(em) dz Hospitall S. Georgij an bier Zwey Achtell Kan | – | 18 | –",
+    "Jt(em) Jonæ deß Thurmpfeiffers haußfraw | – | 12 | –",
+    "Jt(em) die alte Jerminsche | – | 12 | –",
+    "Jt(em) die alte Cujatsche[?] | – | 12 | –",
+    "Jt(em) ein vmbgehender frembder Mann | – | 1 | 9",
+    "Jt(em) Notari(us) pro labore | – | 15 | –",
+    "Jt(em) Davidtt Wollff | – | 10 | –",
+    "Jt(em) bey der session consumirett | – | 6 | –",
+    "Jt(em) die vmbgehende armen | – | 18 | –",
+    "Seyndtt also per D(e)i gra(ti)am die Interessen als 24 f",
+    "polnisch pro hoc anno 1640 Richtig distribuirett.",
+    "Ao 1641 am tage S. Thomæ Apostoli | fl | gr | d",
+    "haben die H(er)rn Dispensatores weilandt H(er)rn Thomæ",
+    "Klatten Testaments, Von der Capital summa Vnter",
+    "nachgesatzte Persohnen die Zinser außgetheilett",
+    "wie folgett:",
+    "Den H(er)rn Evangelischen Prædicanten iederem 4 f fac(it) | 8 | – | –",
+    "Jt(em) den H(er)rn dreyen Schulgesellen iederem 40 gr fac(it) | 4 | – | –",
+    "Jt(em) Andreas Galowen | – | 24 | –",
+    "Jt(em) der alten Öelschlägerschen | – | 9 | –",
+    "Jt(em) Degenerschen | – | 6 | –",
+    "Jt(em) Repkowen Anna | – | 6 | –",
+    "Jt(em) Meister Cortt Köhnen | – | 18 | –",
+    "Jt(em) Damaßken Eva | – | 6 | –",
+    "Jt(em) Jacob Feydtschen | – | 6 | –",
+    "Jt(em) ~~die alte Todtengrebersche~~ | – | 6 | –",
+    "Jt(em) Pater | – | 12 | –",
+    "Jt(em) Nickel Piper | – | 12 | –",
+    "Jt(em) Davidt Wolff | – | 12 | –",
+    "Jt(em) Saleterschen | – | 15 | –",
+    "Jt(em) in das Hospital S Spiritus ihrer 9 à 5 gr | 1 | 15 | –",
+    "Jt(em) die alte Hornsche | – | 5 | –",
+    "Jt(em) der alten Barttmanschen | – | 7 | 9",
+    "Jt(em) ~~Sluncken[?] tochter~~ | – | 15 | –",
+    "Jt(em) ~~Christen einem Weibe~~ | – | 6[?] | –",
+    "Jt(em) Lorentz Landtberg | – | 6 | –",
+    "Jt(em) Plugraths Schwester | – | 6 | –",
+    "Jt(em) ~~Dignats Lüdtkschen[?]~~ | – | 10 | –",
+    "Jt(em) die alte Caßubische | – | 6 | –",
+    "Jt(em) Jloiwische[?] | – | 6 | –",
+    "Jt(em) ~~Gergen[?] Kaffken Mutter~~ | – | 6 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "| fl | gl",
+    "Barsuntschen | – | [...]",
+    "Jt(em) der alten Schwackschen | – | 6[?]",
+    "Jt(em) der alten Wolffschen | – | 3",
+    "Jt(em) des Thurmpfeiffers Mutter | – | 9",
+    "Jt(em) Jerminschen Mutter | – | 12",
+    "Jt(em) einem alten Krüpel Tygeß Husen | – | 12",
+    "Jt(em) Krämers frawen Mutter | – | 12",
+    "Jt(em) Marten einem alten Kerl | – | 3",
+    "Jt(em) dem Jungen pro labore | – | 3",
+    "Jt(em) Bey der session auffgangen | – | 3",
+    "Jt(em) einem lahmen manne | – | 3",
+    "Anno 1642 am tage S. Thomæ Apostoli haben | fl | gl | d",
+    "die H(er)rn Dispensatores weylandt H(er)rn Thomæ Klatten Testaments",
+    "Von der Capital summa Vnter nachgesatzte Persohnen die zenser[?]",
+    "ausgetheilet wie folget.",
+    "Den H(er)rn Evangelischen Prædicanten jederem 4 fl. facit | 8 | – | –",
+    "Item den H(er)rn dreyen Schulgesellen jederem 40 gl facit | 4 | – | –",
+    "Item in das Hospital S. Spiritus ihrer 9 à 5 gl | 1 | 15 | –",
+    "Item der Alten Barttmanschen | – | 7 | 9",
+    "Item Andreas Galowen | – | 24 | –",
+    "Item der Alten Öelschlagerschen | – | 9 | –",
+    "Item der Alten Degnerschen | – | 6 | –",
+    "Item Repkowen Anna | – | 6 | –",
+    "Item Meister Kortt Kohnen | – | 18 | –",
+    "Item Damasken Eva | – | 6 | –",
+    "Item Jacob Feydschen | – | 6 | –",
+    "Item Pater | – | 12 | –",
+    "Item Nickel Piper | – | 12 | –",
+    "Item Davidt Wolff | – | 12 | –",
+    "Item Saleterschen | – | 15 | –",
+    "Item die Alte Hornsche | – | 5 | –",
+    "Item Lorentz Landbergk | – | 6 | –",
+    "Item Plugraths Schwester | – | 6 | –",
+    "Item die alte Caßubische | – | 6 | –",
+    "Item Jloiwische[?] | – | 6 | –",
+    "Item der Alten Barsuntschen | – | 6 | –",
+    "Item der Alten Schwackschen | – | 6 | –",
+    "Item des Thurmpffeiffers Mutter | – | 12 | –",
+    "Item ~~Jeremischen Mutter~~ | – | 12 | –",
+    "Item einem alten krüppel Tyges Husen | – | 12 | –",
+    "Item Krämers Frauwen Mutter | – | 12 | –",
+    "Item dem Jungen pro labore | – | 6 | –",
+    "Item Hasenlegerschen | – | 12 | –",
+    "Item die Alte Costirsche | – | 6 | –",
+    "Item einem Alten Weibe Engel | – | 4 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec rozdziału odsetek z 1640 r. (razem 24 floreny polskie), potem pełna lista z dnia św. Tomasza 1641 r. i początek listy z 1642 r. Pieniądze dostają kaznodzieje ewangeliccy, trzej nauczyciele, szpitale Św. Ducha i Św. Jerzego oraz ubodzy miasta wymienieni z nazwiska lub zajęcia; drobne sumy idą na posiedzenie, notariusza i chłopca do pomocy.",
+ "osoby": [
+  [
+   "Jonæ",
+   "Jonas",
+   "trębacz wieżowy; wsparcie dostaje jego żona",
+   "Chojnice"
+  ],
+  [
+   "Jerminsche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Cujatsche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Davidtt Wollff",
+   "David Wolff",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Thomæ\nKlatten",
+   "Thomas Klatte",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Andreas Galowen",
+   "Andreas Galow",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Degenerschen",
+   "Degner",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Repkowen Anna",
+   "Anna Repkow",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Cortt Köhnen",
+   "Cortt Kohn",
+   "majster, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Damaßken Eva",
+   "Eva Damaschke",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Jacob Feydtschen",
+   "Feyde",
+   "żona lub wdowa Jacoba Feydego, uboga",
+   ""
+  ],
+  [
+   "Pater",
+   "Pater",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Nickel Piper",
+   "Nickell Pieper",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Saleterschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Hornsche",
+   "Horn",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Barttmanschen",
+   "Barttman",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Sluncken",
+   "",
+   "ojciec odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Lorentz Landtberg",
+   "Lorentz Landsberg",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Plugraths Schwester",
+   "",
+   "siostra Pflugratha, uboga",
+   ""
+  ],
+  [
+   "Dignats Lüdtkschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Jloiwische",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Kaffken Mutter",
+   "",
+   "matka Kaffkego, uboga",
+   ""
+  ],
+  [
+   "Barsuntschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Schwackschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Wolffschen",
+   "Wolff",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Tygeß Husen",
+   "Tyges Husen",
+   "ubogi kaleka",
+   ""
+  ],
+  [
+   "Hasenlegerschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Costirsche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1640",
+  "1641-12-21",
+  "1642-12-21"
+ ],
+ "uwagi": "Przez pozycje oddane jako skreślone biegnie linia dołem liter; tych osób nie ma już na liście z następnego roku, więc to raczej skreślenie niż podkreślenie. Prawy górny brzeg karty 11 ubity: przy „Barsuntschen” z kwoty został tylko ślad, przy „Schwackschen” cyfra uszkodzona (na liście z 1642 r. obie mają po 6 groszy). Kwota przy „Christen einem Weibe” zamazana. „Jloiwische” (I/J na początku jak w „Jacob”), może „Ilowische”, można też czytać „Floiwische”. Pierwsza litera „Cujatsche” niepewna. „Hasenlegerschen” to zapewne ta sama osoba co „Hasenledersche” ze skanu 8. Tak samo „Cortt Köhnen” i „Kortt Kohnen” to jedna osoba. Lista z 1642 r. kończy się na skanie 10. „Notari(us)”: końcówka skrócona."
+}
