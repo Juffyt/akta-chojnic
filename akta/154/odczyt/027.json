@@ -1,0 +1,130 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "44",
+   "tekst": [
+    "44.",
+    "{An. 1749. mens. Octob.}",
+    "Ulica Człuchowska z Rynku do bramy Człuchowskiey idąca.",
+    "Na stronie od południa.",
+    "Na stronie od pułnocy.",
+    "Ulica Gdanska z Rynku do bramy Gdanskiey idąca.",
+    "Na stronie od południa.",
+    "Na stronie pułnocney.",
+    "Ulica Młynska z Rynku do bramy Młinskiey idąca.",
+    "Strona od pułnocy.",
+    "Strona od południa.",
+    "Ulica z Rynku do Kollegium Jezwickiego idąca.",
+    "Strona od pułnocy.",
+    "Strona południowa.",
+    "Ulica Wegnerowska, alias Wegner-Strasse nazwana,",
+    "z Ulicy Młynskiey w Człuchowską wchodząca.",
+    "Strona wschodnia.",
+    "Strona od zachodu.",
+    "Ulica Kacza, {alias Enten-Gasse nazwana} z Ulicy Człuchowskiey w Szkołą wchodząca.",
+    "Strona wschodnia.",
+    "Strona od zachodu.",
+    "Ulica Szkołna w Michowską Ulicę wchodząca.",
+    "Strona od południa.",
+    "Strona pułnocna.",
+    "Ulica Mnichowska w Rynek od bramy Mnichowskiey wchodząca.",
+    "Strona wschodnia.",
+    "Strona od zachodu.",
+    "Ulica Kowalska z Rynku w Szkołną Ulicę wchodząca.",
+    "Strona zachodnia.",
+    "Strona wschodnia.",
+    "Domki male w murach od bramy Człuchowskiey",
+    "aż do Forty Mnichowskiey.",
+    "Mała Uliczka od Rynku koło Jana Spilmana Raycy y",
+    "Adama Ryska[?] Krawca na nowe Miasta wchodząca.",
+    "Mała"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "45",
+   "tekst": [
+    "45.",
+    "{An. 1749. mens. Octob.}",
+    "Mała Uliczka koło Jakuba Cwiekowskiego Smukłerza y Joachyma",
+    "Hutta Rzeznika na nowe Miasta wchodząca.",
+    "Ulica od Gdanskiey Ulicy az do Ulicy do Kollegium Jezwickiego idąca.",
+    "Na stronie wschodniey.",
+    "Na stronie od zachodu.",
+    "Uliczka od Kościoła Jezwickiego na Nowe Miasto idąca.",
+    "Na stronie wchodniey.",
+    "Na stronie od zachodu.",
+    "Nowe Miasto.",
+    "Kwatera pułnocna.",
+    "Kwatera południowa.",
+    "Ulica Nowego Miasta od Rynku pułnocna, y naywiększą",
+    "częscią pusta.",
+    "Domki małe w murach od bramy Człuchowskiey, az do",
+    "Rezydencyi JchMC XX. Jezwitow.",
+    "Trzy domki na Nowym Mieysce przy studni stoiące.",
+    "Koniec opisania Miasta samego Choynic: seqvitur opisanie Przedmiast Choynickich.",
+    "Przedmiescie Człuchowskie.",
+    "Ulica od bramy Człuchowskiey do samego Przedmieyscia idąca.",
+    "Strona od południa.",
+    "Strona pułnocna.",
+    "Ulica od bramy Młynskiey do samego Przedmiescia idąca.",
+    "Strona południowa.",
+    "Strona pułnocna.",
+    "Same Przedmiescie Człuchowskie, na ktorym osiadłosc gburow.",
+    "Strona od zachodu.",
+    "Dalsze opisanie Przedmiast Choynickich.",
+    "Przedmiescie Człuchowskie.",
+    "Strona południowa.",
+    "Strona wschodnia.",
+    "Strona pułnocna.",
+    "Z bramy Młinskiey ku pułnocy idąc znayduię się.",
+    "Dalsze opisanie Przedmiast Choynickich nad ieziorkiem.",
+    "Przedmiescie za bramą Gdanską.",
+    "Po lewey"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg polskiego odpisu opisu Chojnic z października 1749 r.: same nagłówki ulic, bez liczb. Po lewej ulice Człuchowska, Gdańska, Młyńska, do kolegium jezuitów, Wegnerowska (Wegner-Strasse), Kacza (Enten-Gasse), Szkolna, Mnichowska i Kowalska, domki w murach od Bramy Człuchowskiej do Furty Mnichowskiej oraz uliczka koło domów rajcy Spielmana i krawca Adama. Po prawej uliczki prowadzące na Nowe Miasto, samo Nowe Miasto (ulica na północ od rynku w większości pusta), domki przy rezydencji jezuitów i przy studni, a potem przedmieścia: Człuchowskie, za Bramą Młyńską, nad jeziorkiem i za Bramą Gdańską.",
+ "osoby": [
+  [
+   "Jana Spilmana",
+   "Johan Spielman",
+   "rajca, właściciel domu przy uliczce od Rynku",
+   "Chojnice"
+  ],
+  [
+   "Adama Ryska[?]",
+   "",
+   "krawiec, właściciel domu przy uliczce od Rynku",
+   "Chojnice"
+  ],
+  [
+   "Jakuba Cwiekowskiego",
+   "Jacob Cwikowski",
+   "szmuklerz, właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "Joachyma\nHutta",
+   "Joachim Hutt",
+   "rzeźnik, właściciel domu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1749-10"
+ ],
+ "uwagi": "Środek odpisu: początek na skanie 26, koniec na skanie 28. Wzór tabeli miał kolumny z liczbami, tu wpisano tylko nazwy ulic. Pisownia rękopisu zachowana: „w Szkołą” (Szkolną), „Michowską” (Mnichowską), „wchodniey”, „nowe Miasta”, „Przedmieyscia”, „Mieysce”, „Smukłerza”. Nazwisko krawca można czytać Ryska albo Ryka (między y a k długa kreska, zapewne s). „JchMC XX.” to „Ichmość Księży”. „alias Enten-Gasse nazwana” dopisano nad wierszem. Znak \" przy wierszach to cudzysłów powtarzany. Rok z nagłówków na marginesie. Na prawej stronie ołówkiem numer karty 24. Wiersze w klamrach to dopiski na marginesie, umieszczone przy zapisce, obok której stoją. Ostatni krótki wiersz strony to kustosz (początek następnej strony)."
+}
