@@ -1,0 +1,352 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "54",
+   "tekst": [
+    "Anno 1727 Termin S. Burchard sindt die",
+    "intressen von Fr: Peter Virginen und Ehrb.",
+    "Gilczewsken an folgende ausgetheilet",
+    "Denen Beÿden Herrn Prediegern | 6 | –",
+    "Schull Collegen | 2 | –",
+    "Hospitahl Arme(n) | – | 24",
+    "Kundschen | – | 18",
+    "Drechslerschen | – | 6",
+    "Ziemermans Barben | – | 6",
+    "Gürgen und Nathanael Feldt | – | 6",
+    "Gretschen | – | 15",
+    "Hartckschen | – | 15",
+    "Prillschen | – | 6",
+    "Bettel Vogt | – | 3",
+    "Ottschen | – | 6",
+    "Haber Hanschen | – | 6",
+    "Ambros Bucholtzsche(n) | – | 9",
+    "Anna Welliengsche | – | 6",
+    "Schwanschen | – | 3",
+    "Even | – | 6",
+    "Marie | – | 6",
+    "den Dienern Lauffgeldt | – | 6",
+    "Jannckschen | – | 3",
+    "Hans Dalcken | – | 3",
+    "Deutschen Dorffsche | – | 9",
+    "die Lahme Altflickersche | – | 3",
+    "die Alte Kuhhirtsche | – | 3",
+    "Michelsche | – | 3",
+    "Sebastian | – | 3",
+    "Anna Stermansche | – | 3",
+    "die Ziemermansche Anna | – | 3",
+    "die Alte Duriengsche | – | 3",
+    "Pichnersche | – | 3",
+    "Richtersche Anna Margareth | – | 3",
+    "Catharin | – | 3",
+    "der Alte Michel | – | 3",
+    "Anna Sichsche | – | 3",
+    "Euphrosina Bromin | – | 3",
+    "Tilsche | – | 6",
+    "Gescksche | – | 3",
+    "Summa f | 15 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "55",
+   "tekst": [
+    "Anno 1728 Termin S. Burchardi sindt die in-",
+    "tressen von Fr: Peter Virginin und Ehrbahren",
+    "Meister Gilczewsken wie folget ausgetheilt.",
+    "den Beÿden H(errn) Prediegern | 6 | –",
+    "Schull Collegen | 2 | –",
+    "Hospithal Armen | – | 24",
+    "Kundschen | – | 18",
+    "Drechslerschen | – | 6",
+    "Ziem̄ermans Barben | – | 6",
+    "Gürgen und Nathanael Feldt | – | 6",
+    "Gretckschen und Hartckschen | 1 | ~~[...]~~",
+    "Prillschen | – | 6",
+    "Bettel Vogt | – | 3",
+    "Ottschen | – | 6",
+    "Ambros Bucholtzschen | – | 9",
+    "Anna Welliengsche | – | 6",
+    "Schwanschen | – | 3",
+    "Even | – | 6",
+    "Marie | – | 6",
+    "den Dienern Lauffgeldt | – | 6",
+    "Janckschen | – | 3",
+    "Deütschen Dorffsche | – | 9",
+    "die Lahme Altflickersche | – | 3",
+    "Kuh Hirtsche | – | 3",
+    "Michelsche | – | 3",
+    "Sebastian | – | 3",
+    "Anna Stermansche | – | 3",
+    "Die Alte Düringsche | – | 3",
+    "Pichnersche | – | 3",
+    "Richtersche der Rückschen Mutter | – | 3",
+    "Anna Sichsche | – | 3",
+    "Euphrosina Bromin | – | 3",
+    "Tihlsche | – | 6",
+    "Gesicksche | – | 3",
+    "Tohmsche | – | 3",
+    "Dorthie beÿ H. Godtcken | – | 3",
+    "An Gassen Arme | – | 12",
+    " | 15 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu Burcharda Bucholtza na dzień św. Burcharda w latach 1727 i 1728. Odsetki wpłacili wdowa po Peterze Verginie i majster Gilczewski; dostali je kaznodzieje, nauczyciele, ubodzy ze szpitala i kilkadziesiąt ubogich osób. Każdego roku rozdano 15 florenów.",
+ "osoby": [
+  [
+   "Fr: Peter Virginen",
+   "Vergin",
+   "żona lub wdowa po Peterze, płaci odsetki od kapitału legatu",
+   ""
+  ],
+  [
+   "Gilczewsken",
+   "Gilczewski",
+   "majster, płaci odsetki od kapitału legatu",
+   ""
+  ],
+  [
+   "Gürgen und Nathanael Feldt",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Nathanael Feldt",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Drechslerschen",
+   "",
+   "żona lub wdowa po tokarzu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ziemermans Barben",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gretschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Prillschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ottschen",
+   "Ott",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hanschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambros Bucholtzsche(n)",
+   "Bucholtz",
+   "żona lub wdowa po Ambrosie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Welliengsche",
+   "Anna Welling",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schwanschen",
+   "Schwan",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Even",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Marie",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Jannckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Dalcken",
+   "Hans Dalcke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Deutschen Dorffsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Altflickersche",
+   "",
+   "chroma kobieta, żona lub wdowa po łataczu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kuhhirtsche",
+   "",
+   "stara kobieta, żona lub wdowa po pastuchu krów, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michelsche",
+   "Michel",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sebastian",
+   "",
+   "obdarowany z legatu, znany tylko z imienia",
+   ""
+  ],
+  [
+   "Anna Stermansche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ziemermansche Anna",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Duriengsche",
+   "Dirring",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Richtersche Anna Margareth",
+   "Anna Margaretha Richter",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Catharin",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "der Alte Michel",
+   "",
+   "stary mężczyzna, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Anna Sichsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Euphrosina Bromin",
+   "Euphrosina Bromm",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tilsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gescksche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Richtersche der Rückschen Mutter",
+   "Richter",
+   "matka Rückschen, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Rückschen",
+   "",
+   "córka Richterschen",
+   ""
+  ],
+  [
+   "Tohmsche",
+   "Thom",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dorthie",
+   "",
+   "obdarowana z legatu, znana tylko z imienia (Dorota), przebywa u pana Goedtke",
+   ""
+  ],
+  [
+   "Godtcken",
+   "Goedtke",
+   "pan, u którego przebywa obdarowana Dorota",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1727",
+  "1728"
+ ],
+ "uwagi": "1 floren (f, fl) = 30 groszy (gl). Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę po mężczyźnie danego nazwiska albo zawodu. „Bettel Vogt” to urząd (wójt żebraków), nie nazwisko. Kreski zastępują puste kolumny kwot. Obie sumy (15 fl) zgadzają się z pozycjami. Fundator, Burchard Bucholtz, nie jest tu wymieniony; wynika to z sąsiednich kart. Na dole karty 54 obliczenia ołówkiem, słabo czytelne; ukośna kreska przy Ottschen i Haber Hanschen. Na karcie 55 numer karty jest blady, 6 gl przy Feldt poprawiane, a przy „Gretckschen und Hartckschen” wpisano 1 fl, grosze są zamazane. „Gürgen” to zapewne George Feldt. Przy scalaniu jednostki: forma ujednolicona „P. S. Gilczewski” → „Gilczewski” (w tekście bez inicjałów; jak na sąsiednich skanach)."
+}

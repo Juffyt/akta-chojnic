@@ -1,0 +1,347 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "44",
+   "tekst": [
+    "Anno 1717 Mens: Decembr. Bin ich Daniel Mosolff",
+    "nach seeligem hintritt aus dieser Welt H. Burgemeister",
+    "Daniel Hanckens stelle Tit H. Andras Klatten adjungiret",
+    "und Zum Executor des Wohlseelig(en) Herrn Burchard",
+    "Bucholtzen Testament Von Burger Meisterl. Ambte con",
+    "stituiret word(en), da dan die 200 fl. capital so auff der",
+    "Fr: Verginin Hauß, imgleich(en) 50 fl capital so auff der",
+    "Stadt stehen 15 fl intressen getragen, welche an",
+    "benante Persohn(en) distribuiret siend.",
+    "Den Herren Predigern ied(en) a 3 fl. | fl 6 | –",
+    "Den Herrn Schul collegen ied(en) a 1 fl. | fl 2 | –",
+    "Hoßpitall | – | 24",
+    "Kundschen | – | 18",
+    "Bahrtmanschen | – | 9",
+    "Panckneinschen | – | 18",
+    "Aschbarnerschen | – | 18",
+    "Valtien Borschen | – | 9",
+    "Bucholtzschen | – | 12",
+    "Zahrtschen | – | 6",
+    "Lubnauschen | – | 6",
+    "Grehten | – | 6",
+    "Anna Wellingsche | – | 6",
+    "Anna Ottschen | – | 6",
+    "Der Bettel Vogt | – | 6",
+    "Maria Fischerschen | – | 6",
+    "Haber Hanschen | – | 6",
+    "Cordelin | – | 6",
+    "Jochemschen | – | 6",
+    "Regin | – | 6",
+    "Nathanel Feldt | – | 6",
+    "Die Alte Ann | – | 6",
+    "Anna Maria Zabelsch | – | 3",
+    "Gergen Feldt | – | 6",
+    "~~Nathanael Feldt~~",
+    "Maria Wolffsche | – | 3",
+    "Pagelsche | – | 3",
+    "Maria Wellingsche | – | 3",
+    "Einer Armen Frauen | – | 6",
+    "Summa | 15 fl. | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "45",
+   "tekst": [
+    "Anno 1718 Termino S. Burchardÿ seind Von",
+    "dem Capital 250 fl. so auff der Fr. Peter Ver-",
+    "ginin Hauß und der Stadt stehen, die intressen",
+    "abgegeben und an folgende distribuiret word(en) –",
+    "Denen Beÿden Herren Predigern iedem a 3 fl. | 6 fl | –",
+    "Denen Herren Schul Collegen iedem 1 fl. | 2 | gl –",
+    "Dem Hospital | – | 24",
+    "Kundschen | – | 18",
+    "Panckniensche(n) | – | 18",
+    "Aschbarnerschen | – | 18",
+    "Bucholtz | – | 12",
+    "Zahrtschen | – | 6",
+    "Lubnauschen | – | 6",
+    "Greten | – | 6",
+    "Anna Wellingsche | – | 6",
+    "Anna Ottsche | – | 6",
+    "Maria Fischerschen | – | 6",
+    "Haber Hanschen | – | 6",
+    "Cordlen | – | 6",
+    "Jochemschen | – | 6",
+    "Bettel Vogt | – | 6",
+    "Regin | – | 6",
+    "Maria Wolffsche | – | 3[?]",
+    "Pagelsche | – | 3[?]",
+    "Maria Wellingsche | – | 3",
+    "Scherocksche[?] | – | 9",
+    "Alte Anna | – | 6",
+    "Ziemermans Tochter | – | 3",
+    "Ann Marie Zabelsche | – | 3",
+    "Nathanael Feldt | – | 3",
+    "Gergen Feldt | – | 3",
+    "Droßlersche | – | 3",
+    "Einer Armen Frauen | – | 6",
+    "In den Kirchen Kasten | – | 9",
+    "Summa | 15 fl. | –"
+   ]
+  }
+ ],
+ "streszczenie": "W grudniu 1717 r. Daniel Mosolff zostaje po śmierci burmistrza Daniela Hanckego wykonawcą testamentu Burcharda Bucholtza. Pod spodem rozdział 15 florenów odsetek od 200 florenów na domu pani Vergin i 50 florenów u miasta. Po prawej taki sam rozdział z 1718 r., między pastorów, nauczycieli, szpital i ubogich.",
+ "osoby": [
+  [
+   "Burchard\nBucholtzen",
+   "Burchardt Bucholtz",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Fr. Peter Ver-\nginin",
+   "Vergin",
+   "pani, płaci odsetki od 200 florenów kapitału legatu",
+   ""
+  ],
+  [
+   "Daniel Mosolff",
+   "Daniel Mosolff",
+   "wykonawca testamentu Bucholtza po Danielu Hanckem, autor zapisu",
+   ""
+  ],
+  [
+   "Daniel Hanckens",
+   "Daniel Hancke",
+   "burmistrz, poprzedni wykonawca testamentu, zmarły",
+   ""
+  ],
+  [
+   "Andras Klatten",
+   "Andreas Klatt",
+   "pan, wykonawca testamentu",
+   ""
+  ],
+  [
+   "Fr: Verginin",
+   "Vergin",
+   "pani, płaci odsetki od 200 florenów kapitału legatu",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bahrtmanschen",
+   "Bartmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckneinschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbarnerschen",
+   "Aschberner",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Valtien Borschen",
+   "Valentin Borsch",
+   "żona lub wdowa po Valentinie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bucholtzschen",
+   "Bucholtz",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zahrtschen",
+   "Zart",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lubnauschen",
+   "Lubnau",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Grehten",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Anna Wellingsche",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Ottschen",
+   "Anna Ott",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria Fischerschen",
+   "Maria Fischer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hanschen",
+   "",
+   "żona lub wdowa po Hansie zwanym Haber (nazwisko albo przezwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Cordelin",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Jochemschen",
+   "Jochem",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Regin",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Nathanel Feldt",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Alte Ann",
+   "",
+   "„stara Anna”, obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Anna Maria Zabelsch",
+   "Anna Maria Zabel",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gergen Feldt",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Maria Wolffsche",
+   "Maria Wolff",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pagelsche",
+   "Pagel",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria Wellingsche",
+   "Maria Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckniensche(n)",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bucholtz",
+   "Bucholtz",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Greten",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Anna Ottsche",
+   "Anna Ott",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Cordlen",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Scherocksche[?]",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alte Anna",
+   "",
+   "„stara Anna”, obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Ziemermans Tochter",
+   "",
+   "córka Zimmermanna (albo cieśli), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ann Marie Zabelsche",
+   "Anna Maria Zabel",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nathanael Feldt",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Droßlersche",
+   "",
+   "obdarowana z legatu, żona lub wdowa tokarza; określenie od zawodu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1717-12",
+  "1718"
+ ],
+ "uwagi": "Kolumny: treść | floreny | grosze. Znak florena oddano jako „fl”, znak grosza jako „gl”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot pominięto. Końcówka „-sche(n)” oznacza żonę lub wdowę. „S. Burchard” w nagłówku karty 45 to termin wypłaty (dzień św. Burcharda w październiku). „Bettel Vogt” to urząd (wójt żebraków). Sumy obu list się zgadzają (15 fl). Po prawej kwoty przy Maria Wolffsche i Pagelsche są zamazane przy poprawianiu; „3” odczytano przy pomocy sumy. Po lewej poprawiana kwota przy Kundschen, a kwoty stoją trochę wyżej niż nazwiska i przypisano je po kolei; skreślony wiersz „Nathanael Feldt” nie ma kwoty. „Fr. Peter Verginin” po prawej jest podzielona między wiersze. „Bucholtz” po prawej bez końcówki, to zapewne Bucholtzsche z listy obok."
+}

@@ -1,0 +1,367 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "56",
+   "tekst": [
+    "A(nn)o 1729 d(en) 21 9br: bin Ich Christian Heinr: Poltzin und Herr Steffen Seelig. nach",
+    "absterben Seel. Daniel Mosolffen Zum Executore Seel: Burchard Buchholtz",
+    "Testamets Vom hiesigen[?] Ambt constituiret Word(en). davon die 200 f Capital",
+    "so auff Ehrb. Martin Zadacken Hauß Interessen 12 f imgleichen 50 f Capital",
+    "so auff Ehrb. Mstr. Gilczewsken Hauß Interessen 3 f getragen Welche an",
+    "genante Persohnen aus getheilet Word(en). | f | gl",
+    "{Fest: S. Burchard[?]}",
+    "Denen beÿd(en) Herrn Predigern | 6 | –",
+    "Schul Collegen | 2 | –",
+    "Hospital Armen | – | 24",
+    "den Dienern Lauffgeld | – | 6",
+    "Kundschen | – | 18",
+    "Pichnersche 3 gl. Zim̄ermans Barben 6 gl. Jergen u(nd) Nathaniel Feldt 6 gl. | – | 15",
+    "Gretckschen u(nd) Harckschen | 1 | –",
+    "Prillschen 6 gl. bettel Vogt 3 gl. Ottschen 6 gl | – | 15",
+    "Ambros Buchholtzen | – | 9",
+    "Anna Welingsche 6 gl Schwansche 3 gl. Marie 6 gl. | – | 15",
+    "die Lame Altflickersche 3 gl. | – | 3",
+    "die Alte Kuhhirtin 3 gl. | – | 3",
+    "Anna Stermensche 3 gl | – | 3",
+    "die Döringsche | – | 3",
+    "Even | – | 3",
+    "Anna Sichsche | – | 6",
+    "Deutschen Dorffsche | – | 6",
+    "Euphrosina Bromin | – | 3",
+    "Tiehlsche[?] | – | 6",
+    "Geschcksche | – | 3",
+    "der Dorten beÿ Herrn Goedken | – | 3",
+    "Janckschen | – | 3",
+    "Trin Ulrichsche | – | 6",
+    "3 gl. einer Alten Fr. Fr. Waschetin 18 gl. Fr Nauwerckin 6 gl. | – | 27",
+    "f | 15 | –",
+    "[inną ręką:]",
+    "1729 Term S. Burchardi haben d(ie) H(erren) Curatores",
+    "des Seel H(errn) Burgmstr[?] Burchard Bucholtzen die provision.",
+    "wegen des gemachten Testament. E W W Gericht Vorgewiesen",
+    "welches Richtig befund(en). und sie desfals quitieret.",
+    "Joh: Wolff",
+    "Præs. des Pupillen Ampts."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "57",
+   "tekst": [
+    "A(nn)o 1730 Termin S. Burchard sind die Interessen",
+    "Vo(n) Ehrb. Martin Zadacken und Ehrb. Seel: Gilczewsken",
+    "[...] an folgende genandte Persohnen ausgetheilet. | f | gl",
+    "Denen beÿden Herrn Predigern | 6 | –",
+    "Schull Collegen | 2 | –",
+    "Hospital Armen | 1 | ~~[...]~~",
+    "Kundschen | – | 21",
+    "den Dienern Lauffgeld | – | 6",
+    "Dieringsche | – | 3",
+    "die Lame Altflickersche | – | 3",
+    "Pichnersche | – | 3",
+    "Zim̄ermanschen Barben | – | 6",
+    "Schwansche | – | 3",
+    "Tielsche | – | 6",
+    "die alte Kuhhirtin | – | 3",
+    "Deutschen Dorffsche | – | 6",
+    "Gretcksche | – | 24",
+    "Euphrosina Brom̄in | – | 3",
+    "Hopsche | – | 6",
+    "Engel Ulrichsche | – | 3",
+    "Böngsche[?] | – | 3",
+    "Ginauschen | – | 6",
+    "der Dorten beÿ Herrn Göedken | – | 3",
+    "Geschcksche | – | 3",
+    "Anna Sichsche | – | 6",
+    "Gergen Feldt | – | 6",
+    "Anna Welingsche | – | 6",
+    "Nauwerckin | – | 6",
+    "bettel. Vogt | – | 3",
+    "Prielschen | – | 6",
+    "Ewen | – | 3",
+    "Marie | – | 3",
+    "Einem Mann der der schlag gerieret hat | – | 3",
+    "Rückschen | – | 3",
+    "Anna Litzosche | – | 3",
+    "Fr. Waschetin | – | 18",
+    "Trin Ullerichsche | – | 3",
+    "f | 15 | –",
+    "[inną ręką:]",
+    "Die Respective Herren Executres des Burchard Buch-",
+    "holtzischen Testament, werden Von E. E. W. Wäisen Gericht",
+    "gebührend quittirt."
+   ]
+  }
+ ],
+ "streszczenie": "21 listopada 1729 Christian Heinrich Poltzin i Steffen Seelig zostali po śmierci Daniela Mosolffa wykonawcami testamentu Burcharda Buchholtza. Kapitał legatu to 200 florenów na domu Martina Zadacka i 50 florenów na domu majstra Gilczewskiego, razem 15 florenów odsetek rocznie. Dalej podział odsetek w latach 1729 i 1730 oraz pokwitowania sądu sierocego.",
+ "osoby": [
+  [
+   "Christian Heinr: Poltzin",
+   "Christian Henrich Poltzin",
+   "wykonawca testamentu Burcharda Bucholtza, pisze zapiskę",
+   ""
+  ],
+  [
+   "Steffen Seelig",
+   "Stephan Seelig",
+   "wykonawca testamentu Burcharda Bucholtza",
+   ""
+  ],
+  [
+   "Daniel Mosolffen",
+   "Daniel Mosolff",
+   "zmarły poprzedni wykonawca testamentu",
+   ""
+  ],
+  [
+   "Burchard Buchholtz",
+   "Burchardt Bucholtz",
+   "zmarły fundator legatu",
+   ""
+  ],
+  [
+   "Martin Zadacken",
+   "Martin Zaddak",
+   "właściciel domu, na którym stoi 200 florenów legatu",
+   ""
+  ],
+  [
+   "Gilczewsken",
+   "Gilczewski",
+   "majster, właściciel domu, na którym stoi 50 florenów legatu; w 1730 nazwany zmarłym",
+   ""
+  ],
+  [
+   "Joh: Wolff",
+   "Joann Wolff",
+   "prezes urzędu sierocego, kwituje rachunek",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zim̄ermans Barben",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jergen u(nd) Nathaniel Feldt",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Nathaniel Feldt",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Gretckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Harckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Prillschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ottschen",
+   "Ott",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambros Buchholtzen",
+   "Bucholtz",
+   "żona lub wdowa po Ambrosie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Welingsche",
+   "Anna Welling",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schwansche",
+   "Schwan",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Marie",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Altflickersche",
+   "",
+   "chroma kobieta, żona lub wdowa po łataczu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kuhhirtin",
+   "",
+   "stara kobieta, żona lub wdowa po pastuchu krów, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Stermensche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Döringsche",
+   "Dirring",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Even",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Anna Sichsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Deutschen Dorffsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Euphrosina Bromin",
+   "Euphrosina Bromm",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tiehlsche[?]",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Geschcksche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dorten",
+   "",
+   "obdarowana z legatu, znana tylko z imienia (Dorota), przebywa u pana Goedtke",
+   ""
+  ],
+  [
+   "Goedken",
+   "Goedtke",
+   "pan, u którego przebywa obdarowana Dorota",
+   ""
+  ],
+  [
+   "Janckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Trin Ulrichsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Waschetin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Nauwerckin",
+   "Nowerck",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hopsche",
+   "Hop",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Engel Ulrichsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Böngsche[?]",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ginauschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Rückschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Litzosche",
+   "Anna Litzo",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1729",
+  "1729-11-21",
+  "1730"
+ ],
+ "uwagi": "1 floren (f, fl) = 30 groszy (gl). Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę po mężczyźnie danego nazwiska albo zawodu. „Bettel Vogt” to urząd (wójt żebraków), nie nazwisko. Kreski zastępują puste kolumny kwot. Obie sumy (15 fl) zgadzają się z pozycjami. Karty bardzo wyblakłe. Niepewne: „hiesigen”, „Burgmstr” (skrót tytułu fundatora), „Tiehlsche”, „Böngsche” i częściowo zatarty dopisek na lewym marginesie „Fest: S. Burchard”. Na karcie 57 nie odczytano pierwszego słowa trzeciego wiersza, a kwoty 21 (Kundschen), 3 (Engel Ulrichsche) i 18 (Waschetin) były poprawiane. „Testamets” i „Executres” tak w oryginale. W zapisce z 1729 „Ambros Buchholtzen” to ta sama osoba co „Ambros Bucholtzsche” z lat sąsiednich. Podkreślone: Nathaniel Feldt, u. Harckschen, Ambros Buchholtzen (k. 56); Altflickersche, Tielsche, Böngsche, Anna Welingsche, Waschetin, Trin Ullerichsche (k. 57). Przy scalaniu jednostki: forma ujednolicona „P. S. Gilczewski” → „Gilczewski” (w tekście bez inicjałów; jak na sąsiednich skanach)."
+}

@@ -1,0 +1,326 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "58",
+   "tekst": [
+    "A(nn)o 1731. Termin S. Burchard sind die Interessen Vom Ehrb.",
+    "Martin Zadacken, und Ehrb. Johan Michael Eilert hauß stehendes",
+    "Capital an genandte Persohnen außgetheilet | f | gl",
+    "Denen beÿden Herrn Predigern | 6 | –",
+    "Schul Collegen | 2 | –",
+    "Hospital Armen | – | 21",
+    "Fr. Verginin | – | 21",
+    "Kundschen | 1 | 6",
+    "den Dienern | – | 6",
+    "Gretckschen | – | 18",
+    "Zim̄erMans Barben | – | 6",
+    "Pichnersche | – | 3",
+    "Georgen Feld | – | 6",
+    "Ambros Buchholtzsche | – | 9",
+    "Anna Litzosche | – | 3",
+    "Even | – | 3",
+    "Prielschen | – | 6",
+    "der Dorten beÿ Herrn Goedken | – | 3",
+    "Anna Heidmannin | – | 3",
+    "Sichschen | – | 6",
+    "Mstr. Hop. | – | 6",
+    "Schwanschen | – | 3",
+    "Alte Kuhhirtin | – | 3",
+    "Ephraim Brommin | – | 3",
+    "Ginauschen | – | 6",
+    "GroßManschen | – | 6",
+    "Geschcksche | – | 3",
+    "Nauwerckin | – | 6",
+    "Ruckschen | – | 3",
+    "bettel Viogt | – | 6",
+    "Maria Golnickin | – | 3",
+    "Deutschen Dorffsche | – | 3",
+    "Trin Ullerichsche | – | 3",
+    "An Gaßen Armen | – | 6",
+    "Summa f | 15 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "59",
+   "tekst": [
+    "A(nn)o 1732. Term: S. Burchard sind die Interessen Von Ehrb. Martin Zadacken",
+    "und Ehrb. Johan Michael Eilert hauß stehendes Capital an benante Persohnen",
+    "aus getheilet. | f |",
+    "Denen beÿd(en) Herr(n) Predigern | 6 | –",
+    "Schul Collegen | 2 | –",
+    "Hospital Armen | 1 | –",
+    "Den Dienern | – | 6",
+    "Ambros Buchholtzen | – | 9",
+    "Pichnersche | – | 9",
+    "Schwanschen | – | 6",
+    "Brommin | – | 6",
+    "Dieringsche | – | 9",
+    "Nauwerckin | – | 6",
+    "GroßManschen | – | 9",
+    "Sichin | – | 6",
+    "bettel Voigt | – | 6",
+    "der Dortin beÿ Herrn Goedken | – | 3",
+    "Anna HeidManin | – | 6",
+    "Mstr. Hop. | – | 9",
+    "Gretckschen | – | 18",
+    "Tomschen | – | 3",
+    "Alte Kuhirtin | – | 3",
+    "Anna Burchhardin | – | 3",
+    "Anna Nitzin | – | 3",
+    "Engel Bartz | – | 3",
+    "Maria Golnickin | – | 3",
+    "Ruckschen | – | 3",
+    "Ginauin | – | 6",
+    "Maria Krigs[?] | – | 3",
+    "Ottschen | – | 3",
+    "Eine blinde Frau | – | 6",
+    "Noch eine Arme Frau | – | 1½",
+    "Arme Weÿse Von Seel. Kirbacken mit Nahmen Simon Peter. | – | 7½",
+    "An Weÿsen Kinder | – | 12",
+    "An Hauß Armen | – | 12",
+    "Sum̄a f | 15 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu Burcharda Bucholtza na dzień św. Burcharda w latach 1731 i 1732. Kapitał stoi na domach Martina Zadacka i Johana Michaela Eilerta. Wśród obdarowanych są kaznodzieje, nauczyciele, szpital, ubogie kobiety i sierota Simon Peter Kirbach; co roku rozdano 15 florenów.",
+ "osoby": [
+  [
+   "Martin Zadacken",
+   "Martin Zaddak",
+   "właściciel domu, na którym stoi 200 florenów legatu",
+   ""
+  ],
+  [
+   "Johan Michael Eilert",
+   "Johann Michael Ehlert",
+   "właściciel domu, na którym stoi 50 florenów legatu",
+   ""
+  ],
+  [
+   "Fr. Verginin",
+   "Vergin",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gretckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zim̄erMans Barben",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Georgen Feld",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Ambros Buchholtzsche",
+   "Bucholtz",
+   "żona lub wdowa po Ambrosie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Litzosche",
+   "Anna Litzo",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Even",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Prielschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dorten",
+   "",
+   "obdarowana z legatu, znana tylko z imienia (Dorota), przebywa u pana Goedtke",
+   ""
+  ],
+  [
+   "Goedken",
+   "Goedtke",
+   "pan, u którego przebywa obdarowana Dorota",
+   ""
+  ],
+  [
+   "Anna Heidmannin",
+   "Anna Heidmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sichschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mstr. Hop.",
+   "Hop",
+   "majster, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Schwanschen",
+   "Schwan",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kuhhirtin",
+   "",
+   "stara kobieta, żona lub wdowa po pastuchu krów, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ephraim Brommin",
+   "Bromm",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ginauschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "GroßManschen",
+   "Großmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Geschcksche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nauwerckin",
+   "Nowerck",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ruckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria Golnickin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Deutschen Dorffsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Trin Ullerichsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dieringsche",
+   "Dirring",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tomschen",
+   "Thom",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Burchhardin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Nitzin",
+   "Anna Nitz",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Engel Bartz",
+   "Engel Bartz",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria Krigs[?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ottschen",
+   "Ott",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Simon Peter",
+   "Simon Peter Kirbach",
+   "sierota, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Seel. Kirbacken",
+   "Kirbach",
+   "zmarły ojciec sieroty Simona Petera",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1731",
+  "1732"
+ ],
+ "uwagi": "1 floren (f, fl) = 30 groszy (gl). Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę po mężczyźnie danego nazwiska albo zawodu. „Bettel Vogt” to urząd (wójt żebraków), nie nazwisko. Kreski zastępują puste kolumny kwot. Obie sumy (15 fl) zgadzają się z pozycjami, na karcie 59 razem z połówkami groszy (1½ i 7½). Numer karty 59 słabo widoczny, przyjęty z ciągu numeracji. „Ephraim Brommin” tak w oryginale; to zapewne Euphrosina Bromm z lat 1727–1730. Nazwisko „Krigs” przy Marii jest niepewne. Kwota przy Gretckschen (1732) zamazana, potwierdzona rachunkiem. „Viogt” tak w oryginale. Podkreślone (k. 58): Fr. Verginin, Kundschen, Zimmermans Barben, Anna Litzosche, Prielschen."
+}

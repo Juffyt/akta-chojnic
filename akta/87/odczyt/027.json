@@ -1,0 +1,282 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "46",
+   "tekst": [
+    "Anno 1719 Termin. S. Burchardi sindt",
+    "die Interessen an folgende außgetheilet.",
+    " | fl | gl",
+    "Den H. Predigern a 3 fl | 6 | –",
+    "Den H. Schul Collegen a 1 fl | 2 | –",
+    "Denen in Hospital | – | 24",
+    "Kundschen | – | 18",
+    "Pancknieschen | – | 18",
+    "Aschbernerschen | – | 18",
+    "Bucholtzschen | – | 12",
+    "Zahrtschen | – | 6",
+    "Greten | – | 6",
+    "Anna Wellingsche | – | 6",
+    "Anna Ottsche | – | 6",
+    "Der Bettel Vogt | – | 6",
+    "Maria Fischerschen | – | 6",
+    "Haber Hansche | – | 6",
+    "Cordel | – | 6",
+    "Jochemsche | – | 6",
+    "Regin | – | 6",
+    "Pagelsche | – | 6",
+    "Maria Wellingsche | – | 6",
+    "Scherocksche[?] | – | 18",
+    "Alte Anne | – | 6",
+    "Ziemermanß Tochter | – | 3",
+    "~~Anna Maria~~ Zabelsche an[?] der Stelle Pretzsche[?] | – | 3",
+    "Nathanael und Gürgen Feldt | – | 6",
+    "Droßlersche | – | 6",
+    "Jacob Peck | – | 3",
+    "andere(n) Armen | – | 6",
+    "Summa | 15 | 3"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "47",
+   "tekst": [
+    "Anno 1720 Termino S. Burchardi siend",
+    "die intressen so die Stadt und Fr: Verginin",
+    "entrichtet, an folgende außgetheilet",
+    "Denen Herrn Predigern iedem 3 fl. | 6 | –",
+    "Den H. Schul Collegen a 1 fl | 2 | –",
+    "Denen Hospital Armen | – | 24",
+    "Aschbernersche | – | 18",
+    "Cordel | – | 6",
+    "Bucholtzschen | – | 12",
+    "Zartsche | – | 6",
+    "Panckneinsche und Regin | – | 24",
+    "Haber Hansche. Anna Wellingsche | – | 12",
+    "Barbara Ziem̄ermansche | – | 3",
+    "Einem Armen Mann | – | 3",
+    "der Drechslerschen | – | 6",
+    "Gürgen Feldt | – | 6",
+    "Jacob Peck | – | 3",
+    "Anna Ottsche | – | 6",
+    "Scherocksche[?] | – | 12",
+    "Alte Anne | – | 9",
+    "Der Bettel Vogt | – | 6",
+    "Die Alte Grete | – | 6",
+    "Maria Fischersche | – | 6",
+    "Maria Wellingsche | – | 6",
+    "In den Kirch(en) Kasten und Gaßen Arme | 1 | 6",
+    "Summa | 15 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z legatu Bucholtza na św. Burcharda w 1719 i 1720 r., po około 15 florenów rocznie. Dostają je pastorzy, nauczyciele, ubodzy ze szpitala i ubogie kobiety. W 1720 r. zapisano, że odsetki zapłaciło miasto i pani Vergin.",
+ "osoby": [
+  [
+   "Kundschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pancknieschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbernerschen",
+   "Aschberner",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bucholtzschen",
+   "Bucholtz",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zahrtschen",
+   "Zart",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Greten",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Anna Wellingsche",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Ottsche",
+   "Anna Ott",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria Fischerschen",
+   "Maria Fischer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hansche",
+   "",
+   "żona lub wdowa po Hansie zwanym Haber (nazwisko albo przezwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Cordel",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Jochemsche",
+   "Jochem",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Regin",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Pagelsche",
+   "Pagel",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria Wellingsche",
+   "Maria Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Scherocksche[?]",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alte Anne",
+   "",
+   "„stara Anna”, obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Ziemermanß Tochter",
+   "",
+   "córka Zimmermanna (albo cieśli), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zabelsche",
+   "Anna Maria Zabel",
+   "obdarowana z legatu; imiona „Anna Maria” przekreślone albo podkreślone",
+   ""
+  ],
+  [
+   "Pretzsche[?]",
+   "",
+   "osoba, na której miejsce weszła Zabelsche; zapis niepewny",
+   ""
+  ],
+  [
+   "Nathanael",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Gürgen Feldt",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Droßlersche",
+   "",
+   "obdarowana z legatu, żona lub wdowa tokarza; określenie od zawodu",
+   ""
+  ],
+  [
+   "Jacob Peck",
+   "Jacob Peck",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Fr: Verginin",
+   "Vergin",
+   "pani, płaci odsetki od 200 florenów kapitału legatu",
+   ""
+  ],
+  [
+   "Aschbernersche",
+   "Aschberner",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zartsche",
+   "Zart",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckneinsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Barbara Ziem̄ermansche",
+   "Barbara Zimmermann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Drechslerschen",
+   "",
+   "obdarowana z legatu, żona lub wdowa tokarza; określenie od zawodu",
+   ""
+  ],
+  [
+   "Alte Grete",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Maria Fischersche",
+   "Maria Fischer",
+   "obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1719",
+  "1720"
+ ],
+ "uwagi": "Kolumny: treść | floreny | grosze. Znak florena oddano jako „fl”, znak grosza jako „gl”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot pominięto. Końcówka „-sche(n)” oznacza żonę lub wdowę. „S. Burchard” w nagłówku to termin wypłaty (dzień św. Burcharda w październiku). „Bettel Vogt” to urząd (wójt żebraków). Sumy obu list się zgadzają (15 fl 3 gl i 15 fl). Po lewej kwota przy Scherocksche jest kilka razy poprawiana, „18” potwierdza suma. „Anna Maria” przy Zabelsche ma kreskę u dołu liter: skreślenie albo podkreślenie; koniec tego wiersza jest niepewny („Pretzsche”, może „Prertzsche” lub „Prillsche”). Krzyżyk na marginesie przy Anna Wellingsche po lewej pominięto. Fundatora na tym skanie nie wymieniono z nazwiska."
+}

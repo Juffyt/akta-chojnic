@@ -1,0 +1,360 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "52",
+   "tekst": [
+    "Anno 1725 Term S. Burchard sindt die",
+    "intressen von Frau Peter Verginin und Ehrb:",
+    "Gilczewsken vertheilet word(en).",
+    "Den Beyden Herren Prediegern | 6 | –",
+    "H. Schull Collegen | 2 | –",
+    "Hospithal Armen | – | 24",
+    "Drechslerschen | – | 6",
+    "Zartschen | – | 6",
+    "Kundschen | – | 18",
+    "Ziemermans Barben | – | 6",
+    "~~Lubnauschen~~",
+    "Gürgen Feldt und Nathanael | – | 6",
+    "Prillschen | – | 6",
+    "Morgensternsche | – | 6",
+    "Bettel Vogt | – | 3",
+    "Ottschen | – | 6",
+    "Haber Hansche | – | 6",
+    "Ambros Bucholschen | – | 9",
+    "Anna Welliengschen | – | 9[?]",
+    "Schwanschen | – | 6",
+    "Even | – | 3",
+    "Jochemsche | – | 6",
+    "Marie | – | 6",
+    "Den Dienern | – | 6",
+    "Gretschen | – | 15",
+    "Hartckschen | – | 15",
+    "Kochschen | – | 15",
+    "Jannckschen | – | 3",
+    "Hans Dalcke | – | 3",
+    "Deütschen Dorffsche | – | 9",
+    "Altflückerschen der Lahmen | – | 3",
+    "der alten Kuhhirtschen | – | 3",
+    "der alten Annen Tilschen | – | 3",
+    "Noch den Dienern | – | 3",
+    " | 15 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "53",
+   "tekst": [
+    "Anno 1726 Term. S. Burchard siend die intressen",
+    "von Frau Peter Verginin und Ehrb: Gilczewskÿ",
+    "an unten benante außgetheilet.",
+    "Den Beyden Herren Prediegern | 6 | –",
+    "Schull Collegen | 2 | –",
+    "Hospithal Armen | – | 24",
+    "Der alten Drechslerschen | – | 6",
+    "Zartschen | – | 6",
+    "Kundschen | – | 18",
+    "Ziem̄ermans Barben | – | 6",
+    "Gürgen und Nathanael Feldt | – | 6",
+    "Prillschen | – | 6",
+    "Morgensternschen | – | 6",
+    "Bettel Vogt | – | 3[?]",
+    "Ottschen | – | 6",
+    "Haber Hanschen | – | 6",
+    "Ambros Bucholtzschen | – | 9",
+    "Anna Welliengschen | – | 6",
+    "Schwanschen | – | 6",
+    "Even | – | 3",
+    "Marie | – | 6",
+    "Den Dienern | – | 6",
+    "Gretckschen und Hartckschen | 1 | –",
+    "Kochsen | – | 15",
+    "Jannckschen | – | 3[?]",
+    "Hans Dalcke | – | 3",
+    "Der Lahmen Altflückerschen | – | 3",
+    "Alten Kuhhirtschen | – | 3",
+    "Deütschen Dorffschen | – | 9",
+    "Sebastian | – | 3",
+    "Alte Ann Störmansche | – | 3",
+    "″ Ziemermansche An̄a. Sophia Geskin | – | 3",
+    "″ Michel | – | 3",
+    " | 15 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział 15 florenów odsetek z legatu Bucholtza na św. Burcharda w 1725 i 1726 r., zapłaconych przez panią Vergin i Gilczewskiego. Dostają je pastorzy, nauczyciele, ubodzy ze szpitala, słudzy miejscy i ubogie osoby, między innymi kulawa żona łatacza i stara żona pastucha.",
+ "osoby": [
+  [
+   "Frau Peter Verginin",
+   "Vergin",
+   "pani, płaci odsetki od 200 florenów kapitału legatu",
+   ""
+  ],
+  [
+   "Gilczewsken",
+   "Gilczewski",
+   "rzemieślnik (Ehrbar), płaci odsetki od 50 florenów kapitału legatu na swoim domu",
+   ""
+  ],
+  [
+   "Drechslerschen",
+   "",
+   "obdarowana z legatu, żona lub wdowa tokarza; określenie od zawodu",
+   ""
+  ],
+  [
+   "Zartschen",
+   "Zart",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ziemermans Barben",
+   "",
+   "Barbara, zapewne córka Zimmermanna (albo cieśli), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lubnauschen",
+   "Lubnau",
+   "żona lub wdowa, wpis skreślony",
+   ""
+  ],
+  [
+   "Gürgen Feldt",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Nathanael",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Prillschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Morgensternsche",
+   "Morgenstern",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ottschen",
+   "Ott",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hansche",
+   "",
+   "żona lub wdowa po Hansie zwanym Haber (nazwisko albo przezwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambros Bucholschen",
+   "Bucholtz",
+   "żona lub wdowa po Ambrosie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Welliengschen",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schwanschen",
+   "Schwan",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Even",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Jochemsche",
+   "Jochem",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Marie",
+   "",
+   "stara służąca („alte Magdt” w 1723 r.), obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Gretschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kochschen",
+   "Koch",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jannckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Dalcke",
+   "Hans Dalcke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Deütschen Dorffsche",
+   "",
+   "obdarowana z legatu; określenie zapewne od nazwy lub pochodzenia",
+   ""
+  ],
+  [
+   "Altflückerschen",
+   "",
+   "kulawa żona lub wdowa łatacza (szewca lub krawca), obdarowana z legatu; określenie od zawodu",
+   ""
+  ],
+  [
+   "Kuhhirtschen",
+   "",
+   "stara żona lub wdowa pastucha krów, obdarowana z legatu; określenie od zawodu",
+   ""
+  ],
+  [
+   "Annen Tilschen",
+   "",
+   "stara kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gilczewskÿ",
+   "Gilczewski",
+   "rzemieślnik (Ehrbar), płaci odsetki od 50 florenów kapitału legatu na swoim domu",
+   ""
+  ],
+  [
+   "Ziem̄ermans Barben",
+   "",
+   "Barbara, zapewne córka Zimmermanna (albo cieśli), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gürgen",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Nathanael Feldt",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Morgensternschen",
+   "Morgenstern",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hanschen",
+   "",
+   "żona lub wdowa po Hansie zwanym Haber (nazwisko albo przezwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambros Bucholtzschen",
+   "Bucholtz",
+   "żona lub wdowa po Ambrosie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gretckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kochsen",
+   "Koch",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Deütschen Dorffschen",
+   "",
+   "obdarowana z legatu; określenie zapewne od nazwy lub pochodzenia",
+   ""
+  ],
+  [
+   "Sebastian",
+   "",
+   "obdarowany z legatu, znany tylko z imienia",
+   ""
+  ],
+  [
+   "Ann Störmansche",
+   "",
+   "stara kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ziemermansche",
+   "",
+   "określenie Anny Sophii Geske (nazwisko albo żona lub wdowa cieśli)",
+   ""
+  ],
+  [
+   "An̄a. Sophia Geskin",
+   "Anna Sophia Geske",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michel",
+   "Michel",
+   "obdarowany z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1725",
+  "1726"
+ ],
+ "uwagi": "Kolumny: treść | floreny | grosze. Znak florena oddano jako „fl”, znak grosza jako „gl”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot pominięto. Końcówka „-sche(n)” oznacza żonę lub wdowę. „S. Burchard” w nagłówku to termin wypłaty (dzień św. Burcharda w październiku). „Bettel Vogt” to urząd (wójt żebraków). Po lewej kwota przy Anna Welliengschen jest poprawiana (6 i 9 jedna na drugiej); przy „9” suma się zgadza (15 fl), przy „6” brakłoby 3 gl. Po prawej pozycje dają 14 fl 27 gl, a w rękopisie jest 15 fl: kwoty przy Bettel Vogt i Jannckschen pisarz poprawiał (3 i 6 jedna na drugiej), więc jedna z nich może oznaczać 6. Skreślony wiersz „Lubnauschen” nie ma kwoty. Kreski i kropki kontrolne przed wierszami pominięto, znak powtórzenia („alte”) oddano jako „″”. „Altflücker” to łatacz butów lub odzieży."
+}

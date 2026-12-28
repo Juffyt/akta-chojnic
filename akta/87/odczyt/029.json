@@ -1,0 +1,350 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "50",
+   "tekst": [
+    "Anno 1723 Termin S. Burchard sind",
+    "die intressen von Fr. Peter Virginin und",
+    "Ehrb. Gilczewskÿ vertheilet word(en).",
+    "Denen Beyden H. Pregdiegern[?] a 3 fl. | 6 | –",
+    "Beyden H. Schul Collegen a 1 fl | 2 | –",
+    "Hospitahl Armen | – | 24",
+    "Drechslersche | – | 6",
+    "Grehte | – | 9",
+    "Cordlen | – | 9",
+    "Zahrtschen | – | 6",
+    "Kundschen | – | 18",
+    "Ziem̄ermans Barbe | – | 6",
+    "Lubnauschen | – | 6",
+    "Gürgen Feldt | – | 6",
+    "Prillschen | – | 6",
+    "Pantzcken | – | 6",
+    "Morgensternsche oder Hoffmansche | – | 3",
+    "Bettel Vogt | – | 3",
+    "Ottschen | – | 6",
+    "Haber Hansche | – | 6",
+    "Ambros Bucholtze | – | 9",
+    "Anna Welliengsche | – | 6",
+    "Maria Welliengsche | – | 3",
+    "Dort. Fransche | – | 3",
+    "Grehte | – | 9",
+    "Schwansche | – | 3",
+    "Even | – | 3",
+    "Maria Fischersche | – | 6",
+    "~~P[...]schen~~ Anna. Jochimsche | – | 6",
+    "Gretzschen | – | 9",
+    "Hartckschen | – | 9",
+    "Marie eine alte Magdt | – | 3",
+    "Den Dienern | – | 3",
+    "Kochschen | – | 15",
+    "Janckschen | – | 3",
+    "Summa fl | 15 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "51",
+   "tekst": [
+    "Anno 1724 Termin: S. Burchard sindt",
+    "die intressen von Frau Peter Virgin",
+    "und Ehrb. Gilczewsky vertheilet word(en).",
+    "Beyden Herren Predigern a 3 fl. | 6 | –",
+    "Schul Collegen a 1 fl | 2 | –",
+    "Den Hospital Armen | – | 24",
+    "Kundschen | – | 18",
+    "Kochsen | – | 15",
+    "Grehtschen und Hartckschen a 15 gl | 1 | –",
+    "Drechslersche oder Hoffmansche | – | 6",
+    "Zahrtschen, Lubnauschen Ziemerans Barben a 6 gl | – | 18",
+    "Haber Hansche, Prillschen a 6 gl | – | 12",
+    "Schwanschen | – | 3",
+    "Morgensternsche | – | 3",
+    "Anna Ottschen | – | 6",
+    "Gürgen Feldt | – | 6",
+    "Cordlen | – | 9",
+    "Barb Deütschen Dorffsche | – | 6",
+    "Alte Grehte | – | 9",
+    "Pantzcken | – | 6",
+    "Bettel Vogt | – | 3",
+    "Ambros Bucholtzsche 9 gl Anna Welliengsche 6 gl | – | 15",
+    "Dort Fransche | – | 3",
+    "Even | – | 3",
+    "Jochemsche | – | 6",
+    "Marie | – | 3",
+    "Jannckschen | – | 3",
+    "Den Dienern Lauffgeldt | – | 3",
+    "Summa fl | 15 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział 15 florenów odsetek z legatu Bucholtza na św. Burcharda w 1723 i 1724 r., zapłaconych przez panią Vergin i Gilczewskiego. Dostają je pastorzy, nauczyciele, ubodzy ze szpitala, słudzy miejscy i kilkadziesiąt ubogich osób, głównie kobiet.",
+ "osoby": [
+  [
+   "Fr. Peter Virginin",
+   "Vergin",
+   "pani, płaci odsetki od 200 florenów kapitału legatu",
+   ""
+  ],
+  [
+   "Gilczewskÿ",
+   "Gilczewski",
+   "rzemieślnik (Ehrbar), płaci odsetki od 50 florenów kapitału legatu na swoim domu",
+   ""
+  ],
+  [
+   "Drechslersche",
+   "",
+   "obdarowana z legatu, żona lub wdowa tokarza; określenie od zawodu",
+   ""
+  ],
+  [
+   "Grehte",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Cordlen",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Zahrtschen",
+   "Zart",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ziem̄ermans Barbe",
+   "",
+   "Barbara, zapewne córka Zimmermanna (albo cieśli), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lubnauschen",
+   "Lubnau",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gürgen Feldt",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Prillschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pantzcken",
+   "Pantzke",
+   "chory mężczyzna, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Morgensternsche",
+   "Morgenstern",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffmansche",
+   "Hoffmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ottschen",
+   "Ott",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hansche",
+   "",
+   "żona lub wdowa po Hansie zwanym Haber (nazwisko albo przezwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambros Bucholtze",
+   "Bucholtz",
+   "żona lub wdowa po Ambrosie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Welliengsche",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria Welliengsche",
+   "Maria Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dort. Fransche",
+   "",
+   "obdarowana z legatu, żona, wdowa lub córka Franza",
+   ""
+  ],
+  [
+   "Schwansche",
+   "Schwan",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Even",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Maria Fischersche",
+   "Maria Fischer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna. Jochimsche",
+   "Jochem",
+   "obdarowana z legatu; wpisana na miejsce skreślonej osoby",
+   ""
+  ],
+  [
+   "Gretzschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Marie",
+   "",
+   "stara służąca („alte Magdt” w 1723 r.), obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Kochschen",
+   "Koch",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Janckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Frau Peter Virgin",
+   "Vergin",
+   "pani, płaci odsetki od 200 florenów kapitału legatu",
+   ""
+  ],
+  [
+   "Gilczewsky",
+   "Gilczewski",
+   "rzemieślnik (Ehrbar), płaci odsetki od 50 florenów kapitału legatu na swoim domu",
+   ""
+  ],
+  [
+   "Kochsen",
+   "Koch",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Grehtschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ziemerans Barben",
+   "",
+   "Barbara, zapewne córka Zimmermanna (albo cieśli), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schwanschen",
+   "Schwan",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Ottschen",
+   "Anna Ott",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Barb Deütschen Dorffsche",
+   "",
+   "obdarowana z legatu; określenie zapewne od nazwy lub pochodzenia",
+   ""
+  ],
+  [
+   "Alte Grehte",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Ambros Bucholtzsche",
+   "Bucholtz",
+   "żona lub wdowa po Ambrosie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dort Fransche",
+   "",
+   "obdarowana z legatu, żona, wdowa lub córka Franza",
+   ""
+  ],
+  [
+   "Jochemsche",
+   "Jochem",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jannckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1723",
+  "1724"
+ ],
+ "uwagi": "Kolumny: treść | floreny | grosze. Znak florena oddano jako „fl”, znak grosza jako „gl”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot pominięto. Końcówka „-sche(n)” oznacza żonę lub wdowę. „S. Burchard” w nagłówku to termin wypłaty (dzień św. Burcharda w październiku). „Bettel Vogt” to urząd (wójt żebraków). Sumy obu list się zgadzają (15 fl). „Grehte” jest po lewej dwa razy, z kwotą 9 gl za każdym razem. Na miejscu grubo skreślonego nazwiska na „P” (zapewne „Prillschen”, wpisana już wyżej) dopisano „Anna Jochimsche”. Kwoty poprawiane po lewej: przy Dort. Fransche i Kochschen; po prawej „9 gl” przy Ambros Bucholtzsche. „Pregdiegern” i „Ziemerans” (bez m) tak w rękopisie. Kreski i kropki na marginesie oraz krzyżyki po nazwiskach po lewej to znaki kontrolne, pominięto je."
+}

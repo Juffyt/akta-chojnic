@@ -1,0 +1,299 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "60",
+   "tekst": [
+    "A(nn)o 1733. Term: S. Burchard sind die Interessen Von",
+    "Ehrb. Martin Zadacken und Ehrb. Johan Michael Eilert hauß",
+    "stehenden Capital an genandte Persohnen außgetheilet | f | gl",
+    "Denen beÿden Herrn Predigern | 6 | –",
+    "Schul Colegen | 3 | –",
+    "Hospital Armen | 1 | –",
+    "Den Dienern | – | 6",
+    "Kundschen | 1 | 6",
+    "Mstr. Hop | – | 6",
+    "Ambrows Bucholtzsche | – | 9",
+    "Pichnersche | – | 3",
+    "Dieringsche | – | 6",
+    "Orbansche | – | 3",
+    "George Feld | – | 3",
+    "Gö[...]sche | – | 9",
+    "der Dorten beÿ Herrn Gödken | – | 3",
+    "Engel barschts[?] | – | 3",
+    "Alte Kuhirtin | – | 3",
+    "Nauwerckin | – | 3",
+    "GroßMansch(e) | – | 6",
+    "Brommin | – | 3",
+    "Sichin | – | 3",
+    "Anna Heidmannin | – | 3",
+    "abgebrandte wittbe Von Andreas Lorentz | – | 6",
+    "Thomschen | – | 3",
+    "Ruckschen | – | 3",
+    "Geschcksche | – | 3",
+    "Alte SchuMansche | – | 6",
+    "Arme Weÿse Von Seel. Kirbacken mit Nahmen Simon Peter | – | 3",
+    "bettel Viogt | – | 6",
+    "Ottschen 3 gl StellMachersche. 3 gl. Elisabeth Simonin 3 gl. | – | 9",
+    "Draheim 3 gl | – | 3",
+    "Sum̄a f | 15 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "61",
+   "tekst": [
+    "A(nn)o 1734. Term: S. Burchard sind die Interessen Von Ehrb.",
+    "Martin Zadacken stehende f 200 und Ehrb. Johan Michael Eilert hauß",
+    "an benandte Persohnen aus getheilet. | f | gl",
+    "Denen beÿden Herrn Predigern | 6 | –",
+    "Schul Collegen | 3 | –",
+    "Hospital Armen | 1 | –",
+    "Kundschen | – | 27",
+    "den Dienern | – | 6",
+    "Ambros Bucholsche | – | 9",
+    "Pichnersche | – | 6",
+    "Dierinsche | – | 6",
+    "George Feld | – | 6",
+    "der Dorten beÿ Herrn Goedken | – | 3",
+    "Engel barsch | – | 3",
+    "Nauwerckin | – | 3",
+    "Groß Mansche x | – | 6",
+    "Brommin | – | 3",
+    "Sichin | – | 3",
+    "Anna Heidmannin | – | 3",
+    "Thomschen | – | 3",
+    "Rücksche | – | 3",
+    "Geschcksche x | – | 6",
+    "Simon Peter Von Seel. Kirbacken | – | 6",
+    "bettel Viogt | – | 6",
+    "Maria Schlichtinsche | – | 6",
+    "Orbansche | – | 3",
+    "An unterschiedene Armen | 1 | 3",
+    "Summa | 15 | –",
+    "[inną ręką:]",
+    "Anno 1735. d(en) 4. Julÿ haben die Herren Curatores wegen Seel. Herrn Burchard",
+    "Buchholtzen Testament, auch Austheilung wegen der Provision ihre Rech-",
+    "nungen Von Anno 1731. 32. 33. und 34 producirt, sind richtig befun-",
+    "den, und gebührend darüber quittirt worden, die et Anno ut supra.",
+    "JAVoigt. Præses Pupillaris mppria"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu Burcharda Bucholtza na dzień św. Burcharda w latach 1733 i 1734, po 15 florenów. Wśród obdarowanych jest pogorzelka, wdowa po Andreasie Lorentzu. 4 lipca 1735 przewodniczący sądu sierocego J. A. Voigt pokwitował kuratorom rachunki za lata 1731–1734.",
+ "osoby": [
+  [
+   "Martin Zadacken",
+   "Martin Zaddak",
+   "właściciel domu, na którym stoi 200 florenów legatu",
+   ""
+  ],
+  [
+   "Johan Michael Eilert",
+   "Johann Michael Ehlert",
+   "właściciel domu, na którym stoi 50 florenów legatu",
+   ""
+  ],
+  [
+   "Burchard\nBuchholtzen",
+   "Burchardt Bucholtz",
+   "zmarły fundator legatu",
+   ""
+  ],
+  [
+   "JAVoigt",
+   "Joann Andreas Voigt",
+   "przewodniczący sądu sierocego, kwituje rachunki",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mstr. Hop",
+   "Hop",
+   "majster, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Ambrows Bucholtzsche",
+   "Bucholtz",
+   "żona lub wdowa po Ambrosie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dieringsche",
+   "Dirring",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Orbansche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "George Feld",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Gö[...]sche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dorten",
+   "",
+   "obdarowana z legatu, znana tylko z imienia (Dorota), przebywa u pana Goedtke",
+   ""
+  ],
+  [
+   "Gödken",
+   "Goedtke",
+   "pan, u którego przebywa obdarowana Dorota",
+   ""
+  ],
+  [
+   "Engel barschts[?]",
+   "Engel Bartz",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kuhirtin",
+   "",
+   "stara kobieta, żona lub wdowa po pastuchu krów, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nauwerckin",
+   "Nowerck",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "GroßMansch(e)",
+   "Großmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Brommin",
+   "Bromm",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sichin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Heidmannin",
+   "Anna Heidmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "wittbe Von Andreas Lorentz",
+   "Lorentz",
+   "wdowa po Andreasie, pogorzelka, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Thomschen",
+   "Thom",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ruckschen",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Geschcksche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alte SchuMansche",
+   "Schuman",
+   "stara kobieta, żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Simon Peter",
+   "Simon Peter Kirbach",
+   "sierota, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Seel. Kirbacken",
+   "Kirbach",
+   "zmarły ojciec sieroty Simona Petera",
+   ""
+  ],
+  [
+   "Ottschen",
+   "Ott",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "StellMachersche",
+   "",
+   "żona lub wdowa po stelmachu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Elisabeth Simonin",
+   "Elisabeth Siemon",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Draheim",
+   "Draheim",
+   "obdarowany(a) z legatu",
+   ""
+  ],
+  [
+   "Maria Schlichtinsche",
+   "Maria Schlichting",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1733",
+  "1734",
+  "1735-07-04"
+ ],
+ "uwagi": "1 floren (f, fl) = 30 groszy (gl). Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę po mężczyźnie danego nazwiska albo zawodu. „Bettel Vogt” to urząd (wójt żebraków), nie nazwisko. Kreski zastępują puste kolumny kwot. Obie sumy (15 fl) zgadzają się z pozycjami. Niepewne: nazwisko „Gö…sche” (k. 60, 9 gl, podkreślone) i końcówka „barschts”; to zapewne Engel Bartz z 1732 i „Engel barsch” z 1734. Przy „1” u Kundschen (1733) kleks; 3 gl u „unterschiedene Armen” (1734) poprawiane. Znak „x” oddaje czarne krzyżyki przy nazwiskach. „Viogt” tak w oryginale na obu kartach. Podkreślone: Alte Kuhirtin, „Alte” przy SchuMansche, „Anno 1735.”."
+}
