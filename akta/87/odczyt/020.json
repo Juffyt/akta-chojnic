@@ -1,0 +1,286 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "32",
+   "tekst": [
+    "Anno 1701 sindt die Gewönlich(en)",
+    "Interess(en) auff Burchardi außgetheilet",
+    "unter Nachfolgende | fl | gl",
+    "Herren Prädiegern à 3 fl | 6 | –",
+    "Fr Danielsche | 1 | –",
+    "Fr Bonemansche | 1 | –",
+    "Hospital | 1 | –",
+    "der blinden Kaschen | – | 12",
+    "Lucien | – | 6",
+    "Klütsch(en) | – | 6",
+    "Lahm Lehnen | – | 6",
+    "Woÿwan | – | 6",
+    "alt Kannengießersch(en) | – | 9",
+    "der Krancken Magdt | – | 6",
+    "Stocksche [...] | – | 9",
+    "Fr Zadacksche Florentina | 1 |",
+    "Facit fl. | 12 | –",
+    "Ao 1702 sindt {die} 50 fl, so auff H David",
+    "Jasch(en) Hauße gestanden abgetragen word(en) ohne Interess(en)",
+    "welche 50 fl weilen {Tit} H Nitze[?] solche ~~[...]~~ zu[?] maße[...] will",
+    "auff erkentniß E Ehr. Raths. Verbleiben ~~[...]~~",
+    "weilen Titul H B. Ertman mier injungiret ohne",
+    "E E Raths consens nicht zu extradiren:",
+    "bin auch 7b(er)[?] beÿ Tit. H. BurgerMeister Techen",
+    "als Præsidenten gebethen er möchte es E Edelen Rath",
+    "beÿ bringen undt dan Kundtthun waß beÿ der",
+    "Sach soll gethan werd(en), solches auch [...] angenom̄en",
+    "aber biß dato noch kein antwort erhalten",
+    "Ao 1704 d(en) 14 January sind obige 50 fl",
+    "Von verwittibten Fr. Holtzhütterin Hln",
+    "Daniel Hancken[?] abgeliefert worden."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "33",
+   "tekst": [
+    "Anno 1702 Fest Burchardi sindt",
+    "die gewönlichen Interess(en) außgetheilet",
+    "unter folgende. | fl | gl",
+    "Hern Prädigern a 3 fl | 6 | –",
+    "Fr Daniel Sivertsch(en) | 1 | –",
+    "Fr Bonemanschen | 1 | –",
+    "Hospital | 1 | –",
+    "der Krancken Magdt | – | 6",
+    "Lahmen Medch(en) Lauen[?] Schwester | – | 6",
+    "Lahmen Lehnen | – | 6",
+    "der Verarmten bodenmachersche | – | 12",
+    "Woÿwan | – | 6",
+    "alt Kannengießersche | – | 9",
+    "der blinden Kaschen | – | 12",
+    "der Lamen Hundtpeitzersch(en) | – | 3",
+    "der alten Klütschen | – | 6",
+    "Fr. Flor Zaddacksche | – | 24",
+    "fl | 12 |",
+    "Anno 1703 Fest Burchard",
+    "sindt die Gewonlichen Interess(en) außgetheilet",
+    "Herren Prädigern a 3 fl | 6 | –",
+    "Fr Daniel Sivertsche weilen sie beschwerlich Kranck | 2 | –",
+    "Hospital | 1 | 6",
+    "Lauen[?] Lahme Schwester | – | 9",
+    "Lahmen Lehnen | – | 6",
+    "der alten Klütschen | – | 9",
+    "der Verarmten bodenmacherschen | – | 12",
+    "alte Kannengießersche | – | 9",
+    "Woÿwanschen | – | 6",
+    "der Alexandersch(en) Kleinschmidschen | – | 9",
+    "der Lahmen Hundpeitzerschen | – | 6",
+    "der alten Mosolffschen | – | 9",
+    "der alten Trexlerschen | – | 9",
+    "Summ. fl | 12 | 0"
+   ]
+  }
+ ],
+ "streszczenie": "Listy rozdziału odsetek na św. Burcharda za lata 1701, 1702 i 1703, po 12 florenów, dla kaznodziejów, szpitala i ubogich kobiet. Między nimi zapis z 1702 r.: 50 florenów z domu Davida Jaschena spłacono bez odsetek, a piszący miał ich nie wydawać bez zgody rady i prosił burmistrza Techego o jej decyzję. 14 stycznia 1704 r. owdowiała Holtzhütterin oddała te 50 florenów, najpewniej na ręce Daniela Hanckego.",
+ "osoby": [
+  [
+   "Danielsche",
+   "Siebert",
+   "wdowa po duchownym Danielu Siebercie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Daniel Sivertsch(en)",
+   "Siebert",
+   "wdowa po duchownym Danielu Siebercie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Daniel Sivertsche",
+   "Siebert",
+   "wdowa po duchownym Danielu Siebercie, obdarowana z legatu, w 1703 r. ciężko chora",
+   ""
+  ],
+  [
+   "Bonemansche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bonemanschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kaschen",
+   "",
+   "uboga, obdarowana z legatu, niewidoma (imię lub nazwisko niepewne)",
+   ""
+  ],
+  [
+   "Lucien",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klütsch(en)",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klütschen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lahm Lehnen",
+   "",
+   "uboga, obdarowana z legatu, chroma",
+   ""
+  ],
+  [
+   "Lahmen Lehnen",
+   "",
+   "uboga, obdarowana z legatu, chroma",
+   ""
+  ],
+  [
+   "Woÿwan",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woÿwanschen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kannengießersch(en)",
+   "",
+   "uboga, obdarowana z legatu, nazwisko albo zawód męża (konwisarz)",
+   ""
+  ],
+  [
+   "Kannengießersche",
+   "",
+   "uboga, obdarowana z legatu, nazwisko albo zawód męża (konwisarz)",
+   ""
+  ],
+  [
+   "Stocksche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zadacksche Florentina",
+   "Florentina Zaddak",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Flor Zaddacksche",
+   "Florentina Zaddak",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nitze",
+   "",
+   "osoba, która chciała otrzymać 50 florenów (nazwisko i sens niepewne)",
+   ""
+  ],
+  [
+   "B. Ertman",
+   "Ertman",
+   "polecił nie wydawać pieniędzy bez zgody rady",
+   ""
+  ],
+  [
+   "Techen",
+   "Teche",
+   "burmistrz, prezydent rady",
+   ""
+  ],
+  [
+   "Holtzhütterin",
+   "Holtzhütter",
+   "wdowa, oddała 50 florenów w 1704 r.; zapewne po opiekunie legatu",
+   ""
+  ],
+  [
+   "Daniel Hancken",
+   "Daniel Hancke",
+   "odbiorca 50 florenów w 1704 r. (odczyt nazwiska niepewny)",
+   ""
+  ],
+  [
+   "Lauen",
+   "",
+   "uboga, obdarowana z legatu, chroma, określona jako siostra (imię lub nazwisko niepewne)",
+   ""
+  ],
+  [
+   "bodenmachersche",
+   "",
+   "uboga, obdarowana z legatu, zubożała, nazwisko albo zawód męża",
+   ""
+  ],
+  [
+   "bodenmacherschen",
+   "",
+   "uboga, obdarowana z legatu, zubożała, nazwisko albo zawód męża",
+   ""
+  ],
+  [
+   "Hundtpeitzersch(en)",
+   "",
+   "uboga, obdarowana z legatu, chroma, nazwisko albo zajęcie męża",
+   ""
+  ],
+  [
+   "Hundpeitzerschen",
+   "",
+   "uboga, obdarowana z legatu, chroma, nazwisko albo zajęcie męża",
+   ""
+  ],
+  [
+   "Alexandersch(en) Kleinschmidschen",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa po Alexandrze, zapewne ślusarzu",
+   ""
+  ],
+  [
+   "Mosolffschen",
+   "Mosolff",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Trexlerschen",
+   "",
+   "uboga, obdarowana z legatu, nazwisko albo zawód męża (tokarz)",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1701-10",
+  "1702-10",
+  "1703-10",
+  "1704-01-14"
+ ],
+ "uwagi": "Kolumny: floreny i grosze; kwoty stoją niżej niż nazwiska, przypisano je po kolei, a wszystkie trzy sumy po 12 florenów się zgadzają. W 1701 r. kwota przy Lucien poprawiana; po „Stocksche” stoją znaki podobne do „2” i „1”, bez jasnego sensu. W zapisie z 1702 r. niepewne: nazwisko Nitze (możliwe też Ritz) i słowa po nim (może „solche zu maßen will”, czyli rości sobie do nich prawo), skrót „7b(er)” (wrzesień) oraz nieodczytane słowo przed „angenom̄en”. Skreślone słowa po „Verbleiben” to może „beÿ mir”. Zapis z 1704 r. pisała inna ręka; z budowy zdania wynika, że Holtzhütterin oddała, a Daniel Hancke przyjął, lecz początek nazwiska jest niewyraźny. Imienia Techego nie podano. Kreski na lewym marginesie karty 33 pominięto; na wysokości początku listy z 1703 r. stoi tam znak podobny do „d(en)”. Nazwa Chojnic nie pada. Przy scalaniu jednostki: forma ujednolicona „Florentina Zadack” → „Florentina Zaddak”."
+}

@@ -1,0 +1,217 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "28",
+   "tekst": [
+    "Anno 1696 ~~sind~~ Ist ds ~~ds~~ Capital der 200 fl",
+    "so auff Seel Paul Ertmans Hauß gestanden ~~[...]~~ beÿ dem",
+    "Ehrngeach(ten) Peter Vergin {biß dato} verblieben. mit 6 p Cent zu Verrente(n);",
+    "welcher dieses Hauß gekauffet, da denn von dem Kauff-Gelde",
+    "die bißhero verseßene Intereßen gezahlet, und {sowol} ~~den~~",
+    "HHln Predigern alß auch den armen außgetheilet worden."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "29",
+   "tekst": [
+    "Anno 1696 umb Burchardi sindt {Von} die[?] Interes geldern",
+    "so von viel Jahr her beÿ Seel Paul Ertman gestanden ~~Unter~~",
+    "vndt auff 144 fl belauffen wiefolget außgetheilet",
+    "H(erren) Prædigern jedem 36 fl | 72 | –",
+    "Fr Danielsche(n) | 1 | –",
+    "Fr Bonnmannin | 1 | –",
+    "Fr Mendsche(n) | – | 12",
+    "Klutsche | – | 12",
+    "Bartmansche | – | 12",
+    "Hospital | 1 | –",
+    "Woÿwansche | – | 12",
+    "Stocksche | – | 6",
+    "Lamen Lucien | – | 6",
+    "Eva Kokofskeh[?] Schwester | – | 12",
+    "Fr Florent Zaddacksche | – | 18",
+    "| 78 | 0",
+    "Verbleiben noch fl. 66 ~~[...]~~ zur disposition E Ehr. Raths",
+    "Anno 1697 auff Burchardi sind die Intereßen von diesen Lega„",
+    "to außgetheilet wie folget:",
+    "Den HHln Predigern – a 3 fl | 6 |",
+    "Fr. Danielschen | 1 |",
+    "Fr. Böhnmannin | 1 | 6",
+    "Lahmen Lehnen | – | 3",
+    "Klühtschen | – | 12",
+    "Alte Bartmanschen | – | 12",
+    "Hospital | 1 |",
+    "Woywahnen | – | 9",
+    "Stockschen | – | 6",
+    "Lahme Lucien | – | 6",
+    "Kockowschen Schwester | – | 9",
+    "H(err)[?] Feldt | | 24",
+    "Hanß Krohnschen | | 3",
+    "| 12 |"
+   ]
+  }
+ ],
+ "streszczenie": "W 1696 r. dom zmarłego Paula Ertmana kupił Peter Vergin i przejął kapitał 200 florenów na 6 procent, a z ceny kupna spłacono zaległe odsetki, 144 floreny. Z tej sumy rozdano 78 florenów (kaznodzieje po 36), a 66 zostało do dyspozycji rady. Niżej lista rozdziału 12 florenów za 1697 r.",
+ "osoby": [
+  [
+   "Paul Ertmans",
+   "Paul Ertman",
+   "zmarły dłużnik kapitału, właściciel domu",
+   ""
+  ],
+  [
+   "Paul Ertman",
+   "Paul Ertman",
+   "zmarły dłużnik kapitału, właściciel domu",
+   ""
+  ],
+  [
+   "Peter Vergin",
+   "Peter Vergin",
+   "nabywca domu Ertmana, dłużnik kapitału 200 florenów na 6 procent",
+   ""
+  ],
+  [
+   "Danielsche(n)",
+   "Siebert",
+   "wdowa po duchownym Danielu Siebercie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Danielschen",
+   "Siebert",
+   "wdowa po duchownym Danielu Siebercie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bonnmannin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Böhnmannin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mendsche(n)",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klutsche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klühtschen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bartmansche",
+   "Bartmann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bartmanschen",
+   "Bartmann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woÿwansche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woywahnen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Stocksche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Stockschen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lamen Lucien",
+   "",
+   "uboga, obdarowana z legatu, chroma",
+   ""
+  ],
+  [
+   "Lahme Lucien",
+   "",
+   "uboga, obdarowana z legatu, chroma",
+   ""
+  ],
+  [
+   "Lahmen Lehnen",
+   "",
+   "uboga, obdarowana z legatu, chroma",
+   ""
+  ],
+  [
+   "Eva Kokofskeh",
+   "Kokowski",
+   "uboga, obdarowana z legatu, w tekście z dopiskiem „Schwester” (siostra)",
+   ""
+  ],
+  [
+   "Kockowschen Schwester",
+   "Kokowski",
+   "uboga, obdarowana z legatu, siostra osoby o tym nazwisku",
+   ""
+  ],
+  [
+   "Florent Zaddacksche",
+   "Florentina Zaddak",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Feldt",
+   "Feldt",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hanß Krohnschen",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa po Hansie",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1696",
+  "1696-10",
+  "1697-10"
+ ],
+ "uwagi": "Kolumny: floreny i grosze. Obie sumy (78 i 12 florenów) zgadzają się z pozycjami; 78 i 66 daje 144. Kwota przy Zaddacksche poprawiana, suma potwierdza 18. Po „66” starte słowo, pod wierszem ślad drugiego. Na lewej stronie drugie „ds” wygląda na skreślone powtórzenie; „alß” pisane na zamazanym słowie. Odczyt „Kokofskeh” niepewny w zakończeniu; w 1697 r. „Kockowschen Schwester”. Tytuł przed „Feldt” to znak skrótu, najpewniej „Herr”. Nazwisko „Krohnschen” zostawiono bez formy ujednoliconej. Listę z 1697 r. pisała inna ręka niż listę z 1696 r. Nazwa Chojnic nie pada. Przy scalaniu jednostki: forma ujednolicona „Florentina Zadack” → „Florentina Zaddak”."
+}

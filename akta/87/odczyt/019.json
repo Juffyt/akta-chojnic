@@ -1,0 +1,219 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "30",
+   "tekst": [
+    "NB Von den übrigen 66 fl seyn 8 fl einer abgebrandten Pre„",
+    "diger- Wittwen von Friedland, und 8 fl einigen Hauß",
+    "Armen gereichet worden: bleiben noch 50 fl, so beÿ {mir} Da„",
+    "vid Jaschen stehen",
+    "Ao 1698 sindt die gewonlichen Interessen Fest. Burchard.",
+    "außgetheilet Unter folgende.",
+    "H Prädigern a 3 fl | 6 | –",
+    "Fr Danielsche | 1 |",
+    "Fr Bönemanschen | 1 |",
+    "Lam Lehna[?] | – | 3",
+    "Klütsch(en) | – | 12",
+    "blinde Bartmansche | – | 12",
+    "Woÿwahn | – | 9",
+    "Stocksch(en) | – | 6",
+    "Lam Lucie | – | 6",
+    "Hospital | 1 | –",
+    "der Armen Krancken Magdt | – | 9",
+    "Einer Betrübten ~~[...]~~ Person | 1 | –",
+    "Einem Armen Mensch(en) | – | 3",
+    "Facit fl. | 12 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "Ao 1699 Fest. Burchardi sindt die gewönlich(en)",
+    "Interessen außgetheilet word(en).",
+    "Den Hern Predigern . a 3 fl | 6 | –",
+    "Fr Daniel Sibertsch(en) | 1 | –",
+    "Fr Bönemansche | 1 | –",
+    "Lahm Lehnen | – | 3",
+    "Klütschen | – | 12",
+    "Woÿwansche | – | 9",
+    "Stockschen | – | 6",
+    "Lam Lucie | – | 6",
+    "Hospital | 1 | –",
+    "der Krancken Magdt | – | 9",
+    "der blinden Baders Kaschen[?] | – | 12",
+    "Einer benötigten Person. {H. D[?] Jasch(en)} | 4 | 3",
+    "Summa fl | 15 | –",
+    "Ao 1699 sindt die 50 fl so beÿ H Jaschen",
+    "gestanden auff sein Wohnhauß geblieben, davon",
+    "die Interess(en) müßen gesucht[?] werden.",
+    "Ao 1700 Fest Burchardi sindt {unter} folgende",
+    "die Interess(en) außgetheilet",
+    "d(en) H. Prädigern a 3 fl | 6 | –",
+    "Frau Daniel Sivertsch(en) | 1 | –",
+    "Fr: Bönemansche | 1 | –",
+    "Hospital | 1 | –",
+    "der blinden Kaschen | – | 12",
+    "Lahm Lehnen | – | 6",
+    "Lahm Lucie | – | 6",
+    "Klütkschen[?] | – | 12",
+    "Stockschen | – | 6",
+    "Woÿwan | – | 9",
+    "der alten Kannengießersche(n) | – | 9",
+    "Einer Armen Haußwitwen | 1 |",
+    "dießes Jahr bleibet auffm Hauß 3 fl. ist also außgetheilet | 12 |"
+   ]
+  }
+ ],
+ "streszczenie": "Z pozostałych 66 florenów dano 8 pogorzałej wdowie po kaznodziei z Friedland i 8 ubogim, a 50 zostało u Davida Jaschena, od 1699 r. zapisane na jego domu. Dalej listy rozdziału odsetek na św. Burcharda za lata 1698 (12 florenów), 1699 (15 florenów) i 1700 (12 florenów, 3 pozostały na domu).",
+ "osoby": [
+  [
+   "Jaschen",
+   "David Jaschius",
+   "opiekun legatu, dłużnik 50 florenów zapisanych na jego domu",
+   ""
+  ],
+  [
+   "Danielsche",
+   "Siebert",
+   "wdowa po duchownym Danielu Siebercie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Daniel Sibertsch(en)",
+   "Siebert",
+   "wdowa po duchownym Danielu Siebercie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Daniel Sivertsch(en)",
+   "Siebert",
+   "wdowa po duchownym Danielu Siebercie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bönemanschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bönemansche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lam Lehna",
+   "",
+   "uboga, obdarowana z legatu, chroma",
+   ""
+  ],
+  [
+   "Lahm Lehnen",
+   "",
+   "uboga, obdarowana z legatu, chroma",
+   ""
+  ],
+  [
+   "Klütsch(en)",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klütschen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klütkschen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bartmansche",
+   "Bartmann",
+   "uboga, obdarowana z legatu, niewidoma",
+   ""
+  ],
+  [
+   "Woÿwahn",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woÿwansche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woÿwan",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Stocksch(en)",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Stockschen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lam Lucie",
+   "",
+   "uboga, obdarowana z legatu, chroma",
+   ""
+  ],
+  [
+   "Lahm Lucie",
+   "",
+   "uboga, obdarowana z legatu, chroma",
+   ""
+  ],
+  [
+   "Baders Kaschen",
+   "",
+   "uboga, obdarowana z legatu, niewidoma (imię lub nazwisko niepewne)",
+   ""
+  ],
+  [
+   "Kaschen",
+   "",
+   "uboga, obdarowana z legatu, niewidoma (imię lub nazwisko niepewne)",
+   ""
+  ],
+  [
+   "Kannengießersche(n)",
+   "",
+   "uboga, obdarowana z legatu, nazwisko albo zawód męża (konwisarz)",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1698-10",
+  "1699-10",
+  "1700-10"
+ ],
+ "uwagi": "Kolumny: floreny i grosze; brak kwoty oznaczony w rękopisie podwójną kreską lub dwukropkiem oddano jako „–”. Kwoty stoją zwykle o pół do jednego wiersza niżej niż nazwiska, przypisano je po kolei; wszystkie trzy sumy się zgadzają. „Friedland”: tak nazywało się kilka miast (między innymi dzisiejsze Debrzno), dlatego miejscowości nie rozstrzygnięto. Dopisek z nazwiskiem Jaschen przy „benötigten Person” jest bardzo blady. Słowo „gesucht” poprawiane i zamazane. Skreślone słowo przed „Person” zaczyna się od M. „Kaschen” może być imieniem albo nazwiskiem. Uwagę o 66 florenach pisała inna ręka niż listy. Nazwa Chojnic nie pada."
+}

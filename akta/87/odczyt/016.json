@@ -1,0 +1,169 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "24",
+   "tekst": [
+    "Anno 1681 Die gewönlichen",
+    "interreßen außgetheilet",
+    "den Hr. Predigern à 3 fl | 6 |",
+    "Frau Daniel Siebertschen | 1 | 15",
+    "Frau Ursula Bönmannin | 1 |",
+    "Frau Wolffgangsche | 1 | 15",
+    "Die Alte Kupferschmidsche | | 18",
+    "Hans Langsche | | 18",
+    "Orban Helfflingsche | | 18",
+    "Hans Kaffschen | | 18",
+    "Jacob Erdmanschen | | 18",
+    "Peter Landmeßerschen | | 18",
+    "der Alten Janschen | 1 | ~~[...]~~",
+    "die Alte Gertrud orbans Mutter | | 18",
+    "den Hospitahl Armen 4 Personen a 6 g | | 24"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "Anno 1682 Die Gewönlichen Interessen",
+    "außgeteihlet.",
+    "| fl | gl",
+    "Den Herren Prädigern à 3 fl | 6 | –",
+    "Fraw Daniel Siebertschen | 1 | 15",
+    "Fr. Ursula Bönmannin | 1 | –",
+    "Fraw Wolffgangsche | 1 | 15",
+    "Woÿwansche die auff Krüken geht Tuchmachersche | – | 18",
+    "Orban Helfflingsche | – | 18",
+    "Hans Kafsche | – | 18",
+    "Jacob Ertmansche | – | 18",
+    "Peter Lantmeßerschen | – | 18",
+    "Die Alte Gertrud Orbans Mutter | – | 18",
+    "Hanß Langsche | – | 18",
+    "Den Hospithal Armen 4 Persohnen a 6 gl | – | 24",
+    "{S(umm)a[?] 15 fl. bleibet}",
+    "{übrig 1 fl dauon[?] [...] [...]man[?]}",
+    "{[...] – 12 g v. einen[?] abge[?]}",
+    "{brantte leute[?] – 18 g [...]}"
+   ]
+  }
+ ],
+ "streszczenie": "Listy rozdziału rocznych odsetek z legatu za lata 1681 i 1682: 6 florenów dla kaznodziejów, reszta dla wdów, ubogich kobiet i czterech osób ze szpitala. W 1682 r. rozdano 15 florenów, a blady dopisek mówi, że pozostały 1 floren podzielono na 12 i 18 groszy, zapewne między innymi dla pogorzelców.",
+ "osoby": [
+  [
+   "Daniel Siebertschen",
+   "Siebert",
+   "wdowa po duchownym Danielu Siebercie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ursula Bönmannin",
+   "",
+   "obdarowana z legatu, zapewne ta sama co „Ursula Priester Wittwe” z wcześniejszych lat",
+   ""
+  ],
+  [
+   "Wolffgangsche",
+   "Wolffgang",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kupferschmidsche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa po kotlarzu",
+   ""
+  ],
+  [
+   "Hans Langsche",
+   "Lang",
+   "uboga, obdarowana z legatu, żona lub wdowa po Hansie",
+   ""
+  ],
+  [
+   "Hanß Langsche",
+   "Lang",
+   "uboga, obdarowana z legatu, żona lub wdowa po Hansie",
+   ""
+  ],
+  [
+   "Orban Helfflingsche",
+   "Helffling",
+   "uboga, obdarowana z legatu, żona lub wdowa po Orbanie",
+   ""
+  ],
+  [
+   "Hans Kaffschen",
+   "Kaff",
+   "uboga, obdarowana z legatu, żona lub wdowa po Hansie",
+   ""
+  ],
+  [
+   "Hans Kafsche",
+   "Kaff",
+   "uboga, obdarowana z legatu, żona lub wdowa po Hansie",
+   ""
+  ],
+  [
+   "Jacob Erdmanschen",
+   "Erdtmann",
+   "uboga, obdarowana z legatu, żona lub wdowa po Jacobie",
+   ""
+  ],
+  [
+   "Jacob Ertmansche",
+   "Erdtmann",
+   "uboga, obdarowana z legatu, żona lub wdowa po Jacobie",
+   ""
+  ],
+  [
+   "Peter Landmeßerschen",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa po Peterze (nazwisko albo zawód: mierniczy)",
+   ""
+  ],
+  [
+   "Peter Lantmeßerschen",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa po Peterze (nazwisko albo zawód: mierniczy)",
+   ""
+  ],
+  [
+   "Janschen",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gertrud orbans Mutter",
+   "",
+   "uboga, obdarowana z legatu, matka Orbana",
+   ""
+  ],
+  [
+   "Gertrud Orbans Mutter",
+   "",
+   "uboga, obdarowana z legatu, matka Orbana",
+   ""
+  ],
+  [
+   "Woÿwansche",
+   "",
+   "uboga, obdarowana z legatu, chodząca o kulach, sukienniczka lub żona sukiennika",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1681",
+  "1682"
+ ],
+ "uwagi": "Kolumny: floreny i grosze (1 floren = 30 groszy). Ostatnia cyfra roku 1681 była poprawiana; rok potwierdza lista z 1682 r. obok. Wpisy „Die Alte Kupferschmidsche” i „der Alten Janschen” są podkreślone. Przy Janschen grosze zamazane, zapewne skreślone 18; kwota groszy przy Gertrud poprawiana. Sumy za 1681 r. nie wypisano; pozycje dają 16 florenów. Pozycje za 1682 r. dają 15 florenów, zgodnie z dopiskiem. Dopisek pod kreską na karcie 25 jest inną ręką, bardzo blady; pewne są kwoty 15 fl, 1 fl, 12 g i 18 g (razem 1 floren), a imienia lub nazwiska pierwszej osoby nie udało się odczytać. „Pogorzelcy” to odczyt niepewny. Znak florena oddano jako „fl”, grosza jako „gl”. Nazwa Chojnic nie pada."
+}

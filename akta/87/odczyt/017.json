@@ -1,0 +1,210 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "26",
+   "tekst": [
+    "Weil dz 83ste Jahr auß gewißen Vhrsachen",
+    "Vberschritten, {seyn} ~~[...]~~ die Interess gelder ~~[...]~~ dieß 1684ste",
+    "Jahr, wie gebreüchlich aller erst ~~[...]~~ außge„",
+    "theilet worden, wie {folgich} zu ersehen ist. Alß.",
+    "Den HHen Praedigern iedem {à fl 3.} | 6 | 0",
+    "Frau Danielsche, die Priester witwe | 3 | 0",
+    "Frau Vrschula Bönman̄in | 2 | 0",
+    "Herren Salomon dem Cantor | 3 | 0",
+    "Woÿwahnsche die auff Kricken gehet | 1 | 6",
+    "Hanß Kahfsche | 1 | 6",
+    "Jacob Ertmansche | 1 | 6",
+    "Peter Landtmessersche | 1 | 6",
+    "die Alte Gertrud Ohrbans Mutter | 1 | 6",
+    "den Hospitahl Armen | 0 | 24",
+    "dem Pracher Könige | 0 | 12",
+    "Peter Bahrtmanschen | 0 | 18",
+    "Klahrsche die Alte bilthauersche | 0 | 18",
+    "dem Tuchmacher Hanß Hancken | 0 | 18",
+    "Michel Krupatzen seiner Frauen | 0 | 12",
+    "der Pom̄erschen Annen | 0 | 12",
+    "beÿm Mahler die Alte Anne | 0 | 12",
+    "Aschbännersch[?] Annen | 1 | 0",
+    "dem Alten Sperlinge | 0 | 24",
+    "Zweÿ Vngarisch Vertriebenen Priestern | à 3 | 0",
+    "Ist also auch dießes Jahr wie zu ersehen,",
+    "{Von zweÿ Jahren} alles richtig außgetheilet worden. A:[?] Klatt"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": [
+    "Anno 1693 d(en) 1 Octobris seyn wir David Jaschius und",
+    "{Christian Laurentz Holthutter[?]} vom E E Raht zur diesem Seel. Hln",
+    "B. Burchard Bucholtzen Legato constituirte Vormün„",
+    "der confirmirt worden, da wir dann befunden, daß",
+    "seel. Paul Ertman dieses Capital in 200 fl poln. beste„",
+    "hend auff Intereße nemlich 8 pro Cento außgethan, wel„",
+    "che Intereßen {auff Burchardi (so im October ein falt) fällig} Er von 9 Jahren schuldig geblieben; Weila„",
+    "ber deßen Successor Andreas Arndt, beÿ E. E RHat umb miti„",
+    "girung der Zinsen wegen seines schlechten Zustandes inständigst",
+    "angehalten, seyn ihm sowol die verseßenen, alß künffti„",
+    "ge auff 6 pro cent. gelaßen, hac conditione, daß Er die ver„",
+    "seßenen Intereßen innerhalb 2 Wochen sub parata Executio„",
+    "ne abtrag(en) solle.",
+    "Anno 95 d(en) 14 Aprilis haben wir d(en) Ehrb. Andreas Arndt wieder vorla„",
+    "den laßen, und uns auff vorigen Bescheid beziehend die Zah„",
+    "lung der Intereßen urgiret, da Er dilation biß künffti„",
+    "gen Sontag zu publicirung seiner Güter erhalten, salvo",
+    "tamen vigore Decreti d. 1 Octob. Anno 93 lati."
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: rozdział odsetek w 1684 r. za dwa lata naraz, bo rok 1683 pominięto; obdarowano kaznodziejów, kantora Salomona, ubogich i dwóch wygnanych duchownych węgierskich. Prawa strona: 1 października 1693 r. rada zatwierdziła Davida Jaschiusa i Christiana Laurentza Holtzhüttera na opiekunów legatu; odsetki od 200 florenów, zaległe od 9 lat po Paulu Ertmanie, obniżono jego następcy Andreasowi Arndtowi z 8 do 6 procent. 14 kwietnia 1695 r. Arndta wezwano ponownie i dostał krótką zwłokę.",
+ "osoby": [
+  [
+   "Danielsche",
+   "Siebert",
+   "wdowa po duchownym Danielu Siebercie, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Vrschula Bönman̄in",
+   "",
+   "obdarowana z legatu, zapewne ta sama co „Ursula Priester Wittwe” z wcześniejszych lat",
+   ""
+  ],
+  [
+   "Salomon",
+   "Salomon",
+   "kantor, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Woÿwahnsche",
+   "",
+   "uboga, obdarowana z legatu, chodząca o kulach",
+   ""
+  ],
+  [
+   "Hanß Kahfsche",
+   "Kaff",
+   "uboga, obdarowana z legatu, żona lub wdowa po Hansie",
+   ""
+  ],
+  [
+   "Jacob Ertmansche",
+   "Erdtmann",
+   "uboga, obdarowana z legatu, żona lub wdowa po Jacobie",
+   ""
+  ],
+  [
+   "Peter Landtmessersche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa po Peterze (nazwisko albo zawód: mierniczy)",
+   ""
+  ],
+  [
+   "Gertrud Ohrbans Mutter",
+   "",
+   "uboga, obdarowana z legatu, matka Orbana",
+   ""
+  ],
+  [
+   "Peter Bahrtmanschen",
+   "Bartmann",
+   "uboga, obdarowana z legatu, żona lub wdowa po Peterze",
+   ""
+  ],
+  [
+   "Klahrsche",
+   "",
+   "uboga, obdarowana z legatu, stara rzeźbiarka, zapewne wdowa po rzeźbiarzu",
+   ""
+  ],
+  [
+   "Hanß Hancken",
+   "Hans Hanke",
+   "sukiennik, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Michel Krupatzen",
+   "Michel Krupatsch",
+   "mąż kobiety obdarowanej z legatu",
+   ""
+  ],
+  [
+   "Pom̄erschen Annen",
+   "",
+   "uboga, obdarowana z legatu, z przydomkiem „pomorska”",
+   ""
+  ],
+  [
+   "Alte Anne",
+   "",
+   "uboga, obdarowana z legatu, mieszkająca u malarza",
+   ""
+  ],
+  [
+   "Aschbännersch",
+   "Aschberner",
+   "uboga, obdarowana z legatu (identyfikacja prawdopodobna)",
+   ""
+  ],
+  [
+   "Sperlinge",
+   "Sperling",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Klatt",
+   "Klatt",
+   "podpisany pod rozliczeniem 1684 r. (inicjał niepewny)",
+   ""
+  ],
+  [
+   "David Jaschius",
+   "David Jaschius",
+   "opiekun legatu zatwierdzony w 1693 r.",
+   ""
+  ],
+  [
+   "Christian Laurentz Holthutter",
+   "Christian Lorentz Holtzhütter",
+   "opiekun legatu zatwierdzony w 1693 r.",
+   ""
+  ],
+  [
+   "Burchard Bucholtzen",
+   "Burchardt Bucholtz",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Paul Ertman",
+   "Paul Ertman",
+   "zmarły dłużnik kapitału 200 florenów",
+   ""
+  ],
+  [
+   "Andreas Arndt",
+   "Andreas Arndt",
+   "następca Paula Ertmana, dłużnik zaległych odsetek",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1684",
+  "1693-10-01",
+  "1695-04-14"
+ ],
+ "uwagi": "Lewa strona: kolumny florenów i groszy; wpisane kwoty dają razem 32 floreny, czyli dwa lata po 16, gdy duchownym z Węgier policzyć po 3 floreny (razem 6). Zdanie w nagłówku i na dole poprawiano: „seyn” wpisano nad zamazanym słowem, a „Von zweÿ Jahren” dopisano na marginesie i częściowo zatarto. „Pracher König” to starszy żebraków, bez nazwiska. Pierwsza litera w „Hancken” jest taka sama jak w „Hospitahl”, stąd H, nie V. Inicjał przed „Klatt” może być też „Ac.”. Prawa strona: dzień 1 października poprawiany, ale powtarza go ostatni wiersz. Nazwisko drugiego opiekuna wpisano w puste miejsce bladym atramentem, inną ręką; formę ujednolicono według sąsiednich jednostek. Cyfra 8 przy procencie poprawiana; 16 florenów rocznie od 200 ją potwierdza. „E E Raht” to „Ein Ehrbarer Raht”. David Jaschius to na dalszych skanach „David Jaschen”. Nazwa Chojnic nie pada. Przy scalaniu jednostki: forma ujednolicona „Anna Aschberner” → „Aschberner”; „Andreas Klatt” → „Klatt” (w tekście bez pewnego imienia)."
+}
