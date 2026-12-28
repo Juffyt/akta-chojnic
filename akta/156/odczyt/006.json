@@ -1,0 +1,279 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "3",
+   "tekst": [
+    "Reihenfolge der Lutherischen Prediger, zu Conitz, nach Einführung der Reformazion daselbst, im Jahre 1555.,",
+    "Ausgezogen aus Js. Gottfr: Goedtkes geschriebener Kirchengeschichte v. J. 1763.",
+    " |  | Kam hin | Ging weg | Starb. | geboren | ",
+    "1 | Eleuterus Berent. | 1555 | – | 1568 | – | Vormals Dominikaner Prior in Kulm, nachher die Reformazion angenom(m)en.",
+    "2 | Peter Taubenheim. | 1567 | – | 1590 |  | NB. Die ersten 10. Lutherischen Prediger hießen",
+    "3 | Bernhard Alfter. | 1568 | 1580 | 1600 |  | damals ~~Kom(m)endarius,~~ Plebani, und ihre Adjunkti hießen",
+    "4 | David Rast[?]. | 1580 | – | 1588 |  | Kom(m)endarii, auch der 2t(e) Prediger. Diese Benennungen waren",
+    "5 | Johann Neuhost[?]. | 1588 | – | 1604 |  | noch v. d. Katholiken entlehnt.",
+    "6 | Kaspar Schumann | 1591 | 1609 | 1639 | 1566 | In Conitz geboren.",
+    "7 | Klemens Möller. | 1604 | – | 1613 | 15 . | ",
+    "8 | Adam Petzoldus. | 1609 | 1611 | 16 . | 15 . | ",
+    "9 | Johann Pischelius. | 1611 | – | 1631 | 15 . | ",
+    "10 | Xstian Gröning[?]. | 1613 | – | 1620 | 15 . | zu Templin in der Mark Brandenburg geboren.",
+    "11 | Valentin Lizäus. | 1620 | 1644 | 1645 | 1582 | zu Conitz geboren.",
+    "12 | Georg Val. Gerheuser | 1631 | – | 1657 | 15 . | zu Anspach d.—\"",
+    "13 | Xstian Lach[?]. | 1644 | – | 1657 | 16 . | zu Köslin d.—\"",
+    "14 | Xstian von Holzen. | 1657 | – | 1663 | 16 . | zu Ratzebuhr d.—\"",
+    "15 | Michael Glagau[?]. | 1659 | 1667 | 1684 | 16 . | zu Königsberg in Pr: geboren.",
+    "16 | Daniel Siebert. | 1663 | – | 1667 | 1622 | zu Elbing geboren.",
+    "17 | George Stephani. | 1667 | – | 1681 | 1639 | d. 12. 8bre zu Belgard d.—\"",
+    "18 | David Spielberger. | 1668 | – | 1704 | 1643 | d. 12. Juli zu Stolpe d.—\"",
+    "19 | Xstian Goedtke. | 1681 | – | 1705 | 1654 | d. 27. April zu Perschke[?] im Amte Brandenburg bei Königsberg in",
+    " |  |  |  |  |  | Pr: geboren; Vater des Verfass: der Conitzer Chronik u.s.w. geb: 1691. {u zu Conitz — gest 1765.}",
+    "20 | Joachim Ernst Harliz[?]. | 1704 | 1706 | 1709 |  | an der Pest gestorben.",
+    "21 | Johann Seidel | 1705 | – | 1711 |  | An der Pest gestorben.",
+    "22 | Johann Wilke. | 1707 | – | 1737 | 1682 | d. 8. Juni zu Conitz geboren.",
+    "23 | Johann Val. Vieweg. | 1712 | 1749 | 1753 | 1676 | d. 17. 9br: zu Halle d.—\"",
+    "24 | Johann Daniel Hewelke | 1738 | – | 1785 | 1714 | d. 6. Juli zu Bütow d.—\"",
+    "25 | Andreas Hanisch. | 1749 | – | 1761 | 1710 | d. 11. April zu Wronke d.—\"",
+    "26 | Joh: Paul Julius Ribbe | 1761 | 1765 |  |  | Abgesetzt wegen Verrückung.",
+    "27 | Jakob Ephraim Fromm | 1766 | – | 1786 | 17 . | ",
+    "28 | Arthmann | 1784 |  | 18 | 17 . | zu Berlin geboren.",
+    "29 | Bogislaus Gottlieb Richardi | 1787 | 1795 | 179 . | 17 . | Abgesetzt wegen Unzucht.",
+    "30 | Joh: Nath. Aug. Mützell | 1795 | 1810 | 18 . | 17 . | 1810. d. 20. Febr: nach Elbing als Superintendent gegangen."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "verte."
+   ]
+  }
+ ],
+ "streszczenie": "Wykaz 30 kaznodziejów luterańskich w Chojnicach od wprowadzenia reformacji w 1555 roku do początku XIX wieku, wypisany z rękopiśmiennej historii Kościoła Goedtkego z 1763 roku. Podaje lata przybycia, odejścia, śmierci i urodzenia oraz miejsce urodzenia. Uwagi mówią o zmarłych na dżumę i o dwóch duchownych złożonych z urzędu.",
+ "osoby": [
+  [
+   "Js. Gottfr: Goedtkes",
+   "Isaac Gottfried Goedtke",
+   "autor historii Kościoła w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Eleuterus Berent",
+   "Eleuterus Berent",
+   "kaznodzieja luterański w Chojnicach, wcześniej przeor dominikanów w Chełmnie",
+   "Chojnice"
+  ],
+  [
+   "Peter Taubenheim",
+   "Peter Taubenheim",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Bernhard Alfter",
+   "Bernhard Alfter",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "David Rast[?]",
+   "",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Johann Neuhost[?]",
+   "",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Kaspar Schumann",
+   "Kaspar Schumann",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Klemens Möller",
+   "Klemens Möller",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Adam Petzoldus",
+   "Adam Petzoldus",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Johann Pischelius",
+   "Johann Pischelius",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Xstian Gröning[?]",
+   "",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Valentin Lizäus",
+   "Valentin Lizäus",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Georg Val. Gerheuser",
+   "Georg Valentin Gerheuser",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Xstian Lach[?]",
+   "",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Xstian von Holzen",
+   "Christian von Holzen",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Michael Glagau[?]",
+   "",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Daniel Siebert",
+   "Daniel Siebert",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "George Stephani",
+   "George Stephani",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "David Spielberger",
+   "David Spilenberger",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Xstian Goedtke",
+   "Christianus Goedtke",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Joachim Ernst Harliz[?]",
+   "",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Johann Seidel",
+   "Joannes Seidel",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Johann Wilke",
+   "Joann Wilck",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Johann Val. Vieweg",
+   "Joann Valentin Vieweg",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Johann Daniel Hewelke",
+   "Joann Daniel Hewelcke",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Andreas Hanisch",
+   "Andreas Hanisch",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Joh: Paul Julius Ribbe",
+   "Joann Julius Paul Ribbe",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Jakob Ephraim Fromm",
+   "Jakob Ephraim Fromm",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Arthmann",
+   "Arthmann",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Bogislaus Gottlieb Richardi",
+   "Bogislaus Gottlieb Richardi",
+   "kaznodzieja luterański w Chojnicach",
+   "Chojnice"
+  ],
+  [
+   "Joh: Nath. Aug. Mützell",
+   "Johann Nathanael August Mützell",
+   "kaznodzieja luterański w Chojnicach, później superintendent w Elblągu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Chełmno",
+  "Templin",
+  "Ansbach",
+  "Koszalin",
+  "Okonek",
+  "Królewiec",
+  "Elbląg",
+  "Białogard",
+  "Słupsk",
+  "Halle",
+  "Bytów",
+  "Wronki",
+  "Berlin"
+ ],
+ "daty": [
+  "1555",
+  "1639-10-12",
+  "1643-07-12",
+  "1654-04-27",
+  "1682-06-08",
+  "1676-11-17",
+  "1691",
+  "1710-04-11",
+  "1714-07-06",
+  "1763",
+  "1765",
+  "1810-02-20"
+ ],
+ "uwagi": "Kolumny: numer, nazwisko, „Kam hin” (przybył), „Ging weg” (odszedł), „Starb.” (zmarł), „geboren” (urodzony), uwagi. Dwie pierwsze i ostatnia nie mają nagłówków. „Xstian” to Christian. Niepełne lata (15 ., 16 ., 17 ., 18 .) autor zostawił do uzupełnienia; przy numerze 28 brak imienia. Uwaga NB. przy numerach 2-5 dotyczy pierwszych dziesięciu kaznodziejów, nie poszczególnych osób. Uwaga „an der Pest gestorben.” przy numerze 20 stoi tuż pod uwagą do numeru 19. Chronikę napisał syn Christiana Goedtkego, ur. 1691, zm. 1765. Prawa strona pusta poza słowem „verte.”. Przy scalaniu: formy siedmiu kaznodziejów (Spilenberger, Goedtke, Seidel, Wilck, Vieweg, Hewelcke, Ribbe) wzięto z jednostki 155, gdzie występują te same osoby."
+}
