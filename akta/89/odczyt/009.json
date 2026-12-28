@@ -1,0 +1,61 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "13",
+   "tekst": [
+    "Sigismundus Augustus Dei gratia Rex Poloniæ. magnus Dux",
+    "Lithuaniæ. Russiæ. Prussiæ. Masouiæ. &c d(omi)nus et hæres.",
+    "Mag(nifi)co Ianussio a Liatalicze. Comiti in Labischin. Palatino Posnanien(si). et Capitaneo Sluchouien(si). Syncerè nobis dilecto. in absen:",
+    "tia eius Vicecapitaneo. gratiam n(ost)ram Regiam. Mag(nifi)ce Syncerè nobis dilecte. Queruntur Ciues Choinicen(ses). quosdam Sub:",
+    "urbanos. eiusdem Ciuitatis Choinicen(sis). agros in suburbio haben(tes), nolle ferre labores ex eisdem agris, præstari, iuxta declara-",
+    "tionem priuilegii. Ser(enissi)mi olim Sigismundi parentis n(ost)ri. eisdem per nos factam, debitos. vti ea in l(ite)ris priuilegii lacius continen:",
+    "tur. Quare mandamus. posteaq(uam) memorati Ciues Choinicen(ses) nomina illorum S. tuæ detulerint, vt eos ad labores h(uius)mo(d)i feren:",
+    "dos. iuxta priuilegiu(m). ac declarationem eisdem per nos factam: pænis etiam adhibitis cogat et compellat. Factur(a) S. tua pro",
+    "gratia n(ost)ra et officio suo. Dat(um) Vilnæ vltima mensis Augusti. Anno domini M° D° L° iiij° Regni vero n(ost)ri XXV.",
+    "Ad mandatum Sacræ Re:",
+    "giæ M(aies)t(a)tis proprium."
+   ]
+  }
+ ],
+ "streszczenie": "Mandat króla Zygmunta Augusta (Sigismundus Augustus), Wilno, 31 sierpnia 1554 r., do Janusza z Latalic, hrabiego na Łabiszynie, wojewody poznańskiego i starosty człuchowskiego, a pod jego nieobecność do podstarościego. Mieszczanie chojniccy skarżą się, że niektórzy przedmieszczanie mający role na przedmieściu nie chcą odrabiać należnych robocizn; starosta ma ich do tego zmusić, także karami.",
+ "osoby": [
+  [
+   "Sigismundus Augustus",
+   "Sigismundus Augustus",
+   "król polski, wystawca",
+   ""
+  ],
+  [
+   "Ianussio a Liatalicze",
+   "Ianussius a Liatalicze",
+   "hrabia na Łabiszynie, wojewoda poznański, starosta człuchowski, adresat",
+   ""
+  ],
+  [
+   "Sigismundi",
+   "Sigismundus",
+   "król polski, ojciec wystawcy, wystawca wcześniejszego przywileju",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Łabiszyn",
+  "Poznań",
+  "Wilno"
+ ],
+ "daty": [
+  "1554-08-31"
+ ],
+ "uwagi": "Tekst kompletny, pisany w poprzek karty (obrócony o 90 stopni), ze śladami odciśniętej pieczęci: to zapewne oryginał, nie odpis. Pismo na zagięciach wyblakłe. Liczba „iiij” w roku leży na zagięciu i jest słabo widoczna; rok 1554 potwierdzają 25. rok panowania i napis na odwrocie (skan 10). „a Liatalicze” częściowo wyblakłe; to Janusz Latalski. „Labischin” to Łabiszyn. Strona prawa (karta 14) pusta, tylko plamy."
+}

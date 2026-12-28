@@ -1,0 +1,47 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "14a",
+   "tekst": [
+    "Mandatu(m) R. M(aies)t(a)tis. ad Capitaneu(m)",
+    "Slu{c}houien(sem). de laborib(us) suburbanoru(m)",
+    "Conicensib(us) prestandis",
+    "de A(nn)o 1554. {31. 8.}",
+    "Num. 12."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "16",
+   "tekst": [
+    "Rescriptum S. R. M(aies)t(a)tis",
+    "de modo appellandi in Prussia",
+    "de Anno 1553.",
+    "Civitatem Conicens(em) concernens.",
+    "Num. 11.",
+    "Quomodo Appellationes ordinarie[?] [...]",
+    "[...]"
+   ]
+  }
+ ],
+ "streszczenie": "Napisy na odwrociach dwóch dokumentów. Po lewej: mandat królewski do starosty człuchowskiego o robociznach, które przedmieszczanie mają świadczyć chojniczanom, z 1554 r. (nr 12). Po prawej: reskrypt królewski z 1553 r. o sposobie wnoszenia apelacji w Prusach, dotyczący miasta Chojnice (nr 11).",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1553",
+  "1554-08-31"
+ ],
+ "uwagi": "Lewa strona to odwrocie mandatu ze skanu 9, prawa to odwrocie reskryptu ze skanu 11 (karta 15). Napisy obrócone o 90 stopni („Num. 12.” do góry nogami), „Quomodo Appellationes...” biegnie w poprzek nich (na zdjęciu do góry nogami), zapewne inną, starszą ręką. Karta 16 silnie zabrudzona i wyblakła: koniec tego wiersza i krótki wiersz pod nim są nieczytelne. „31. 8.” to blady dopisek ołówkiem, czyli 31 sierpnia, zgodnie z datą mandatu. Litera „c” w „Sluchouien.” dopisana nad wierszem."
+}

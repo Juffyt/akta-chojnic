@@ -1,0 +1,45 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "omnino, agatis illosq(ue) obire seu prestare no(n) recusetis sub",
+    "penis in talibus fieri consuetis, per ipsos proconsulem &",
+    "consules exigendis ac pro ipsius Ciuitatis reparacione co(n)uerte(n)dis",
+    "& pro gracia nostra no(n) aliter facturum haru(m) testimon[...]",
+    "l(ite)rarum quibus sigillum nostrum est appensum Dat(um) in",
+    "conuencione generali piotrkouien(si) die sancte Barbare",
+    "virginis Anno domini Millesimo quingentesimo vigesim[...]",
+    "tercio Regni n(ost)ri Decimoseptimo",
+    "R(ela)t(i)o Reueren(di) in Chr(ist)o p(at)ris d(omi)ni petri Ep[...]",
+    "posnamensis & Regni polonie vicecan[...]"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie przywileju króla Zygmunta (Sigismundus) dla Chojnic o robociznach przedmieszczan: posiadacze ról na przedmieściu mają pracować na rzecz miasta, a zwyczajowe kary ściągają burmistrz i rajcy na naprawę miasta. Dano na sejmie w Piotrkowie w dniu św. Barbary 1523 r.; relacja Piotra, biskupa poznańskiego i podkanclerzego Królestwa Polskiego.",
+ "osoby": [
+  [
+   "petri",
+   "",
+   "biskup poznański, podkanclerzy Królestwa Polskiego, relator",
+   "Poznań"
+  ]
+ ],
+ "miejsca": [
+  "Piotrków Trybunalski",
+  "Poznań"
+ ],
+ "daty": [
+  "1523-12-04"
+ ],
+ "uwagi": "Skan zaczyna się w środku dokumentu: początek przywileju (wystawca „Sigismundus”) jest na skanie 5. Końce kilku wierszy giną w oprawie („testimon[...]” zapewne „testimonio”, „vigesim[...]” – „vigesimo”, „Ep[...]” – „Episcopi”, „vicecan[...]” – „vicecancellarii”). Dzień św. Barbary to 4 grudnia; siedemnasty rok panowania zgadza się z 1523 r. Znak przed „Reuerendi” (R z literami w górze) czytam jako skrót od „Relatio”, zapisany „R(ela)t(i)o”. Strona prawa (karta 7) pusta."
+}

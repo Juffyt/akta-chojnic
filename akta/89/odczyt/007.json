@@ -1,0 +1,100 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "8",
+   "tekst": [
+    "Priuilegium de Sub„",
+    "urbanor(um) laborib(us).",
+    "1523.",
+    "Num. 9."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "Sigismundus Augustus Von Gots gnaden Konig",
+    "Jn Polen, grosfurst Jn Littawe(n) Reusen Preusen, &c",
+    "Thun kund, vnd bekenne(n) durch kegenwertigen brief, fur allen",
+    "vndt itzlichen, denen solches zu wissen von nothen Wie das vns vber",
+    "reicht[?] worden, Des Durchleuchtigen herren Sigismundi vnsers se",
+    "ligen Vatern, briefe, auf pergamen geschrieben, vnd mit dem kleine(n)",
+    "anhangenden sigill befestiget ohn allen argwan, Jm nhamen der bur,",
+    "ger zur Conitz, Jn Welchen, Weill dis particul oder punct",
+    ":/ Whir setzen vnd ordenen, das alle vnd Jedere burgere vnd vor[...]",
+    "[...]teter/ gemelter stadt Conitz, so daselbst acker Jn der Vorstadt haben",
+    "dauon sie Vnserem hause Schluchow alle Jaer zins geben, das dieselben",
+    "derselben stadt, zu Jrer gemeinen nutz, allein drej tage, alle Jaer Vom",
+    "gemeltem acker zu erbeiten schuldig sein solten, /: tunckel gewesen",
+    "derhalben das vnter dem nhamen, acker, kein gewis masse, magk ver,",
+    "standen werden, Vnd die so drej huben ackers hetten, nicht mher als zu",
+    "drej tagen {erbeite(n)}, eben als die so nur eine hube hetten, schuldig sein wolten,",
+    "Derwegen whir Jm nhame(n) der von der Conitz, bitlich angelanget",
+    "worden, Whir wolten solchen zweifell aufheben vnd declariren, Damit",
+    "die vrsachen zu ferner disputation mochten Verschlossen sein, &c.",
+    "Derhalben whir, als denen Vnsere {briefe} auszulegen vnd deuten geburet, Diselbe",
+    "gemelte clausul also zu declariren fur gut angesehen, Whie wir den auch",
+    "durch kegenwertigen brief declariren, Das ein Jeder burger vnd vor,",
+    "stether, so eine hube ackers besitzett, von derselben huben, zu der stadt",
+    "gemeinen nutz drej tage zu erbeiten schuldig sein soll, Welcher aber zwe",
+    "huben hatt, Sechs tage, vnd welcher drej huben, Neun tage erbeitenn",
+    "soll, vnd also vorthan, zu thun verpflichtet sein sollen, Solche Vnsere",
+    "declaration, Whir euch burgeren vnd vorstetern zur Conitz, so daselbst",
+    "Jn der Vorstadt acker haben, kundt wollen gethan haben, Gebittend[...]",
+    "das sich ein Jder nach diser vnser declaration verhalthe soll, vnd von",
+    "Jder hube ackers alle Jaer drej tage, den erbeit leiste, bej gewonlicher",
+    "[...]rafe, Welche ~~durch~~ den h(er)n burgemeister vnd Rademan(n)en von Euch",
+    "zu forderen, vnd ahn die besserung wenden sollen, Bej vnser konigliche(n)",
+    "gnaden, disem also vnd nicht anders nachzuleben, Zu Vrkundt vndt",
+    "mherem glauben, kegenwertigen briefe Vnser Sigill angehangenn,",
+    "Datum Zu Cracow Mittwoch ahm abent Sanct Adalberti Jm Jaer,",
+    "1551 vnsers regiments Jm 22 st(en).",
+    "Joannes Oczieskj",
+    "R. P. vnter Cantzler",
+    "{[Scharwerksdienste der Vorstädter",
+    "Gerechtsame der Vorstädter 15[...]",
+    "22 IV 15[...]}"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej napis na odwrocie przywileju z 1523 r. o robociznach przedmieszczan (nr 9). Po prawej niemiecki tekst deklaracji króla Zygmunta Augusta (Sigismundus Augustus), Kraków, wigilia św. Wojciecha 1551 r.: król wyjaśnia niejasny punkt przywileju swego ojca Zygmunta i postanawia, że mieszczanie i przedmieszczanie Chojnic mają pracować dla miasta trzy dni w roku od każdej włóki (hube) roli na przedmieściu, czyli sześć dni od dwóch i dziewięć od trzech. Podpisany podkanclerzy Joannes Oczieskj.",
+ "osoby": [
+  [
+   "Sigismundus Augustus",
+   "Sigismundus Augustus",
+   "król polski, wystawca",
+   ""
+  ],
+  [
+   "Sigismundi",
+   "Sigismundus",
+   "król polski, ojciec wystawcy, wystawca wcześniejszego przywileju",
+   ""
+  ],
+  [
+   "Joannes Oczieskj",
+   "Joannes Oczieski",
+   "podkanclerzy Królestwa Polskiego",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Kraków"
+ ],
+ "daty": [
+  "1523",
+  "1551-04-22"
+ ],
+ "uwagi": "Karta 8 to odwrocie dokumentu ze skanów 5-6, napis (poza „Num. 9.”) obrócony o 90 stopni. Tekst na karcie 9 jest kompletny; to niemiecka wersja (przekład lub odpis) z poprawkami, bez śladu pieczęci. Trzecia cyfra roku w datacji poprawiana i zalana atramentem, czytam „5”: rok 1551 potwierdzają 22. rok panowania i napis na odwrocie (skan 8). Wigilia św. Wojciecha (Adalberti) to 22 kwietnia, w 1551 r. rzeczywiście środa. Dopiski „erbeiten” i „briefe” stoją na lewym marginesie, a ich miejsce w tekście wskazują odsyłacze w kształcie litery F. Prawy brzeg karty wyblakły, przy lewym zagięciu uszkodzone początki słów „[...]teter” (zapewne „vor[s]teter”) i „[...]rafe” (zapewne „strafe”); „reicht” niepewne co do końcówki. Pod podpisem podkanclerzego nieodczytany znak lub ozdobnik. Trzy ostatnie wiersze to późniejszy dopisek ołówkiem; końcówki lat nieczytelne. „Schluchow” to zamek Człuchów."
+}
