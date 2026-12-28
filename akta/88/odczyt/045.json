@@ -1,0 +1,102 @@
+{
+ "skan": 45,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "126",
+   "tekst": [
+    "1777 im 7br. Sind auß der Anna Landmesserin Legat",
+    "von 200 f Capital a 6 p. C. die Interessen mit 12 f",
+    "Eingekommen, und im 8br. Vertheilet worden",
+    "| f | gl",
+    "den Herrn Predigern | 6 | –",
+    "den Herrn Schull Collegen | 3 | –",
+    "dem Hosspit | 1 | 15",
+    "- Glökner | – | 6",
+    "den Hauß Armen und Bettel Vogt | 1 | 9",
+    "| 12 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "127",
+   "tekst": [
+    "1779. d(en) 13 Ap. sind die Interessen vom Landmesserschen",
+    "Legat von 200 fl à 6 p. mit[?] 12 fl eingekomm(en) u(nd) vertheilet.",
+    "so aber 1778. am S: Anna Tage fällig gewesen",
+    "Denen Herrn Predigern | f 6 | –",
+    "H(errn) Schull Collegen | 3 | –",
+    "[inną ręką:] habe mein Antheil richtig empfangen. 3 fl. Hevelcke",
+    "d. 13. April. 1779.",
+    "[inną ręką:] daß ich von diesem Legat 3 fl empfangen",
+    "bescheinige hiemit",
+    "d. 13 April 1779 From",
+    "[inną ręką:] Vorstehendes Leg: empfangen zu haben, hat",
+    "hiemit danckbahrlich qvittiren wollen. d 13 Apr:",
+    "1779. Ephr: Kleiner.",
+    "[inną ręką:] Dieses Leg: habe ebenfalls richtig erhalten,",
+    "worüber danckbarlich quittire",
+    "Joh: Jac:",
+    "Masuch.",
+    "[pierwszą ręką:] den Hospitaliten | 1 | 15",
+    "dem Glokner | – | 6",
+    "den Hauß-Armen u(nd) Bett Vogt | 1 | 9",
+    "f 12 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa podziały odsetek z legatu Anny Landmesser (200 florenów na 6%), po 12 florenów. Pierwsze wpłynęły we wrześniu 1777 r. i zostały rozdane w październiku; drugie, płatne na świętą Annę 1778 r., rozdano dopiero 13 kwietnia 1779 r. Kaznodzieje dostali po 6 florenów, nauczyciele szkolni po 3, szpital po 1 florenie 15 groszy, dzwonnik po 6 groszy, a ubodzy domowi z dozorcą żebraków po 1 florenie 9 groszy. W 1779 r. odbiór pokwitowali własnoręcznie Hevelcke i From (po 3 floreny) oraz Kleiner i Masuch.",
+ "osoby": [
+  [
+   "Anna Landmesserin",
+   "Anna Landmesser",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Landmesserschen",
+   "Anna Landmesser",
+   "fundatorka legatu (tu tylko w nazwie legatu)",
+   "Chojnice"
+  ],
+  [
+   "Hevelcke",
+   "J. D. Hevelcke",
+   "pastor, kwituje odbiór 3 florenów",
+   "Chojnice"
+  ],
+  [
+   "From",
+   "From",
+   "kaznodzieja, kwituje odbiór 3 florenów",
+   "Chojnice"
+  ],
+  [
+   "Ephr: Kleiner",
+   "Ephraim Kleiner",
+   "rektor szkoły, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Joh: Jac:\nMasuch",
+   "Johann Jacob Masuch",
+   "nauczyciel, kwituje odbiór",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1777-09",
+  "1777-10",
+  "1778-07-26",
+  "1779-04-13"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Kreski i kropki prowadzące do kwot pominięto. Zapis dotyczy innego legatu niż tytułowy: 200 florenów Anny Landmesser. „7br.” to wrzesień, „8br.” październik; dzień świętej Anny to 26 lipca. Znak grosza w nagłówku kolumny oddano jako „gl”. Na prawej stronie kwity odbiorców wpisano między pozycje rachunku; słowo przed „12 fl” jest zamazane (najpewniej „mit”), nie wiadomo, czy skreślone. Masuch podpisał się tu „Joh: Jac:”, a w innych jednostkach zapisano go jako „J. F. Masuch”: to zapewne ten sam nauczyciel, inicjał do sprawdzenia. „Bett Vogt” to skrócone „Bettel Vogt”, dozorca żebraków. Kropki na dole lewej strony to plamki atramentu. Przy scalaniu jednostki: forma „Johann Jacob Masuch” zamiast „J. F. Masuch” (podpisy „Joh: Jac: Masuch” w 88/021 i 88/045; inicjały w 83/068 to „J. J.”, nie „J. F.”)."
+}

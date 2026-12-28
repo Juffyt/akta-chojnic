@@ -1,0 +1,96 @@
+{
+ "skan": 41,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "118",
+   "tekst": [
+    "A(nn)o 1770 d(en). 18 Jan. Sind die Zinsen des Legati",
+    "Seel Frau Annæ Landmesserin wie gewohnl:",
+    "vertheilet",
+    "DHerrn Predigern U. A. C. | f: 6 | –",
+    "DHerrn Schul collegen | 3 | –",
+    "den Hospitals Armen | 1 | 15",
+    "den Hauß-armen nebst Glöckner | 1 | 15",
+    "f 12 | –",
+    "JGEwerbeck",
+    "Christoph Splitgarbe"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "119",
+   "tekst": [
+    "A(nn)o 1771. d(en). 25 Jan(n) Sind die Zinsen von dem Legat",
+    "der Seel. Fr Anna Landmesserin von Capital",
+    "f 200. a 6 proCto vertheilet worden.",
+    "denen H(er)rn Predigern | f 6 | –",
+    "den H(er)rn Schul Collegen | 3 | –",
+    "dem Evangelisch Hospitahl | 1 | 15",
+    "dem Glockner Dalstrom | | 6",
+    "denen andern Armen u(nd) KirchenKnecht | 1 | 9",
+    "f 12 | –",
+    "Joh. Laur. Goede",
+    "Joh Georg Lesse."
+   ]
+  }
+ ],
+ "streszczenie": "Dwa podziały odsetek z legatu Anny Landmesser (200 florenów na 6%), po 12 florenów: z 18 stycznia 1770 r. i z 25 stycznia 1771 r. Kaznodzieje dostali po 6 florenów, nauczyciele szkolni po 3, szpital po 1 florenie 15 groszy, a ubodzy z dzwonnikiem (w 1771 r. także ze sługą kościelnym) razem po 1 florenie 15 groszy. W 1770 r. podpisali Ewerbeck i Splitgarbe, w 1771 r. Goede i Lesse.",
+ "osoby": [
+  [
+   "Annæ Landmesserin",
+   "Anna Landmesser",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Christoph Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Anna Landmesserin",
+   "Anna Landmesser",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Dalstrom",
+   "Dahlstrom",
+   "dzwonnik, dostał 6 groszy",
+   "Chojnice"
+  ],
+  [
+   "Joh. Laur. Goede",
+   "Joann Laurentius Goede",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Joh Georg Lesse",
+   "Joann George Lesse",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1770-01-18",
+  "1771-01-25"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Kreski i kropki prowadzące do kwot pominięto. Zapis dotyczy innego legatu niż tytułowy: 200 florenów Anny Landmesser. „U. A. C.” to skrót wyznania (Ungeänderte Augsburgische Confession). „DHerrn” to ściągnięte „Den Herrn”. Koniec nazwiska Splitgarbe wchodzi w zszycie i jest słabo widoczny."
+}

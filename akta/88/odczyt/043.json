@@ -1,0 +1,85 @@
+{
+ "skan": 43,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "122",
+   "tekst": [
+    "A(nn)o 1774/. d(en). 22 Martij Sind die Intressen von dem Legat",
+    "der Seel Fr Anna Landmesserin von Cap. f 200.",
+    "a 6 proCto vertheilet",
+    "Denen H(er)rn Predigern | f 6 | –",
+    "denen H(errn) Schul Collegen | 3 | –",
+    "dem Hospithal | 1 | 15",
+    "dem Glöckner Dalstrom | – | 6",
+    "denen Gaßen Armen u(nd) bettel Vogt | 1 | 9",
+    "f 12 | –",
+    "Joh. Laur. Goede.",
+    "Johann George Lesse"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "123",
+   "tekst": [
+    "A(nn)o 1775/. d(en) 21. Martij Sind die Intressen von dem",
+    "Legat der Seel. Fr. Anna Landmesserin von",
+    "Capital f 200. a 6 proCto vertheilet worden",
+    "den H(er)rn Predigern | f 6 | –",
+    "den H(errn) Schul Collegen | 3 | –",
+    "dem Hospitahl | 1 | 15",
+    "dem Glöckner Dalstrom | – | 6",
+    "den Gaßen Armen u(nd) Bettel Vogt | 1 | 9",
+    "f 12 | –",
+    "Joh. Laur. Goede",
+    "Joh Georg Lesse"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa podziały odsetek z legatu Anny Landmesser (200 florenów na 6%), po 12 florenów: z 22 marca 1774 r. i z 21 marca 1775 r. Kaznodzieje dostali po 6 florenów, nauczyciele szkolni po 3, szpital po 1 florenie 15 groszy, dzwonnik Dalstrom po 6 groszy, a ubodzy uliczni razem z dozorcą żebraków po 1 florenie 9 groszy. Podpisali Goede i Lesse.",
+ "osoby": [
+  [
+   "Anna Landmesserin",
+   "Anna Landmesser",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Dalstrom",
+   "Dahlstrom",
+   "dzwonnik, dostał 6 groszy",
+   "Chojnice"
+  ],
+  [
+   "Joh. Laur. Goede",
+   "Joann Laurentius Goede",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Johann George Lesse",
+   "Joann George Lesse",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Joh Georg Lesse",
+   "Joann George Lesse",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1774-03-22",
+  "1775-03-21"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Kreski i kropki prowadzące do kwot pominięto. Zapis dotyczy innego legatu niż tytułowy: 200 florenów Anny Landmesser. Podwojone „n” w „Johann” zaznaczono kreską nad literą. „Bettel Vogt” to dozorca żebraków, nie nazwisko. „Gaßen Armen” to ubodzy uliczni (na innych skanach „Hauß Armen” lub „andern Armen”)."
+}

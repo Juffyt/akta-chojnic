@@ -1,0 +1,79 @@
+{
+ "skan": 42,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "120",
+   "tekst": [
+    "A(nn)o 1772. d(en) 16 Jan(n) Sind die Interessen von dem Legat",
+    "der Seel Fr Anna Landmesserin von Cap f 200",
+    "a 6 proCto vertheilet.",
+    "Denen H(er)rn Predigern | f 6 |",
+    "den H(er)rn Schul Collegen | 3 |",
+    "dem Hospitahl | 1 | 15",
+    "dem Glöckner Dalstrom | | 6",
+    "denen andern Armen und Kirchen Knecht | 1 | 9",
+    "f 12 | –",
+    "Joh. Laur. Goede",
+    "Johann George Lesse"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "121",
+   "tekst": [
+    "Der Seel. Fr Anna Landmesserin ihrem Legat von",
+    "f 200 sind die Intressen d(en) 18 Martij 1773. verthei=",
+    "let worden.",
+    "denen Herrn Predigern | f 6 | –",
+    "~~denen~~ \" Schul Collegen | 3 | –",
+    "dem Hospitahl | 1 | 15",
+    "dem Glöckner Dalstrom | – | 6",
+    "denen andern Armen u(nd) Bettel Voigt | 1 | 9",
+    "f 12 | –",
+    "Joh. Laur. Goede.",
+    "Johann George Lesse"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa podziały odsetek z legatu Anny Landmesser (200 florenów), po 12 florenów: z 16 stycznia 1772 r. i z 18 marca 1773 r. Kaznodzieje dostali po 6 florenów, nauczyciele szkolni po 3, szpital po 1 florenie 15 groszy, dzwonnik Dalstrom po 6 groszy, a pozostali ubodzy razem ze sługą kościelnym (1772) lub dozorcą żebraków (1773) po 1 florenie 9 groszy. Podpisali Goede i Lesse.",
+ "osoby": [
+  [
+   "Anna Landmesserin",
+   "Anna Landmesser",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Dalstrom",
+   "Dahlstrom",
+   "dzwonnik, dostał 6 groszy",
+   "Chojnice"
+  ],
+  [
+   "Joh. Laur. Goede",
+   "Joann Laurentius Goede",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Johann George Lesse",
+   "Joann George Lesse",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1772-01-16",
+  "1773-03-18"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Kreski i kropki prowadzące do kwot pominięto. Zapis dotyczy innego legatu niż tytułowy: 200 florenów Anny Landmesser. Podwojone „n” w „Johann” zaznaczono kreską nad literą. „Bettel Voigt” to dozorca żebraków, nie nazwisko. Na prawej stronie słowo „denen” przed nauczycielami wygląda na skreślone, a znak „\"” powtarza „Herrn” z wiersza wyżej. Kilka cyfr (6 groszy dzwonnika, suma 12) pisarz poprawił grubszą kreską."
+}

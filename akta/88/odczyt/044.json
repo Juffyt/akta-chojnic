@@ -1,0 +1,60 @@
+{
+ "skan": 44,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "124",
+   "tekst": [
+    "1776 im Febr. Sind auß dem Landmesserschen, so auf S. Anna",
+    "1775. fälig gewößen, von 200 f Capit a 6 p. C. die Interessen",
+    "Mit 12 f Eingekommen, u(nd) den 13. Febr. Vertheilet worden",
+    "| f | gl",
+    "den Herrn Predigern | 6 | –",
+    "- Herrn Schull Collegen | 3 | –",
+    "dem Hosspitahl | 1 | 15",
+    "- Glökner | – | 6",
+    "den Hauß Armen u(nd) Bettl Vogt | 1 | 9",
+    "| 12 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "125",
+   "tekst": [
+    "1776 im 7br. Sind auß dem Landmesserschen Legat",
+    "so auf S. Anna fälig gewößen, von Cap 200 f a 6 p C.",
+    "die Interessen mit 12 f Eingekommen und den 10 7br.",
+    "Vertheilet worden",
+    "den Herrn Predigern | 6 | –",
+    "- Herrn Schull Collegen | 3 | –",
+    "dem Hosspitahl | 1 | 15",
+    "Glökner | – | 6",
+    "den Hauß Armen u(nd) Bettel Vogt | 1 | 9",
+    "| 12 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa podziały odsetek z legatu Anny Landmesser (200 florenów na 6%), po 12 florenów, płatnych na świętą Annę. Odsetki za 1775 r. wpłynęły w lutym 1776 r. i rozdano je 13 lutego, a odsetki za 1776 r. wpłynęły we wrześniu i rozdano je 10 września 1776 r. Kaznodzieje dostali po 6 florenów, nauczyciele szkolni po 3, szpital po 1 florenie 15 groszy, dzwonnik po 6 groszy, a ubodzy domowi razem z dozorcą żebraków po 1 florenie 9 groszy.",
+ "osoby": [
+  [
+   "Landmesserschen",
+   "Anna Landmesser",
+   "fundatorka legatu (tu tylko w nazwie legatu)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1775-07-26",
+  "1776-02-13",
+  "1776-09-10"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Kreski i kropki prowadzące do kwot pominięto. Zapis dotyczy innego legatu niż tytułowy: 200 florenów Anny Landmesser. „7br.” to wrzesień; dzień świętej Anny to 26 lipca. Na lewej stronie po „Landmesserschen” pisarz opuścił słowo „Legat”, a koniec tego wyrazu poprawiał. Ostatnia cyfra roku 1776 na prawej stronie jest poprawiona grubą kreską. Znak grosza w nagłówku kolumny oddano jako „gl”. Obie strony bez podpisów. „S. Anna” to dzień płatności, nie osoba; „Bettel Vogt” to dozorca żebraków. Ani on, ani dzwonnik nie są wymienieni z nazwiska."
+}
