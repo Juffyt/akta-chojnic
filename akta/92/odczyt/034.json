@@ -1,0 +1,78 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "52",
+   "tekst": [
+    "Der bohte ist hier bezahlt word(en).",
+    "Denen Wohlehrenvesten, Nahmhaften,",
+    "und Wohlweisen Herren, Herren",
+    "Bürgermeistern und Rath",
+    "Königlicher Stadt Conitz,",
+    "Insonders Hochgeehrten Herren,",
+    "und Nachbarlich-Geliebten Freunden",
+    "in",
+    "Conitz."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "53",
+   "tekst": [
+    "1741",
+    "WohlEhrenVeste Nahmhaffte und Wohlweise",
+    "Insonders HochgeEhrte Herren und Nachbar„",
+    "lich Geliebte Freunde!",
+    "Was E. E. N W. bey Gelegenheit eines von dem Herren",
+    "Obristen Sokolnicki, auf ordre Sr Excell des Cron Groß„",
+    "Feldherren, wegen verbothener Ausfuhre des Getray„",
+    "des über die Gräntzen dieser Provintz, publicirten",
+    "und denen Erbb. von Flatau und Friedland zugeschick„",
+    "ten Universals, an Uns gelangen laßen wollen, das",
+    "haben Wir aus Dero Wehrtem Schreiben vom 15 p(raesen)tis",
+    "und den demselben beygefügt gewesenem Anschluß,",
+    "mit mehrerem Inhalt ersehen: Wenn nun dieses",
+    "eines Theils eine Sache ist, welche eigentlich das Com„",
+    "mercium afficiret und die durch den von E. E. N W.",
+    "an hochgedachten HErrn Cron Groß feldherren, vor„",
+    "geschlagen recurs, wohl schwerlich gewandelt",
+    "werden dürffte; andern Theils aber auch der Umstand",
+    "hiebey vorkom(m)et, daß sothanes Universal die Preußi„",
+    "schen Städte noch zur Zeit um so viel desto weniger"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres listu Malborka do burmistrzów i rady Chojnic z 21 lutego 1741, z dopiskiem, że posłańca opłacono na miejscu. Po prawej początek listu Malborka do Chojnic z 18 marca 1741, odpowiedź na pismo z 15 marca: chodzi o uniwersał pułkownika Sokolnickiego, wydany z rozkazu hetmana wielkiego koronnego i przesłany do Flatau i Friedlandu, który zakazuje wywozu zboża poza granice prowincji. Malbork wątpi, by odwołanie do hetmana coś zmieniło.",
+ "osoby": [
+  [
+   "Sokolnicki",
+   "Sokolnicki",
+   "pułkownik, wydał uniwersał o zakazie wywozu zboża",
+   ""
+  ],
+  [
+   "Cron Groß„\nFeldherren",
+   "",
+   "hetman wielki koronny, nienazwany z nazwiska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Złotów"
+ ],
+ "daty": [
+  "1741-02-21",
+  "1741-03-15",
+  "1741-03-18"
+ ],
+ "uwagi": "K. 52 to adres listu ze skanów 31–32, stamtąd data 21 II 1741. Pierwszy wiersz („Der bohte…”) napisano do góry nogami względem adresu. Nad nim pieczęć pod papierem, na zdjęciu odwrócona: trzy wieże, w otoku słabo czytelna legenda, zapewne „SIGILLUM CIVITATIS MARIENBURGENSIS”. U góry po lewej wystaje „48” z karty pod spodem. List na k. 53 pisała inna ręka; ciąg dalszy na skanie 35, zakończenie z datą 18 III 1741 na skanie 36. „1741” na górze k. 53 dopisano ołówkiem. „15 p(raesen)tis” to 15 dzień bieżącego miesiąca, czyli marca. „Erbb.” zostawiono bez rozwinięcia (zapewne Erbare, tytuł rad miejskich). Friedland to zapewne Debrzno (Preußisch Friedland), ale możliwy też Mirosławiec (Märkisch Friedland), dlatego nie ma go w miejscach. „E. E. N. W.” to skrót tytułu grzecznościowego rady, nierozwinięty. "
+}

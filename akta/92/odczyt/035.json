@@ -1,0 +1,90 @@
+{
+ "skan": 35,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina; współczesna kartka po polsku",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "54",
+   "tekst": [
+    "zu stringiren scheinet, da solches nicht auf die[...]",
+    "ben Nahmentlich gerichtet noch gehörigerma[...]",
+    "publiciret ist, indem dergleichen Verordnunge[...]",
+    "wenn solche anders ihre Krafft erreichen soll[...]",
+    "hiesiger Landes„Gewohnheit nach, denen Pala[...]",
+    "naten, von diesen aber so dann denen Städte[...]",
+    "zugeschicket {worden} und dadurch vim legis obliganti[...]",
+    "halten müßen: Alß wolten Wir E. E. N. [...]",
+    "ohnmaßgeblich rathen, daß Sie diesen Vorfall h[...]",
+    "sächlich an Dero Qvartier„Stadt als welche libertat[...]",
+    "Com(m)erciorum am besten unterstützen kan, ber[...]",
+    "und bey derselben anzufragen belieben möchte[...]",
+    "wie Sie Sich dabey verhalten sollen. Und we[...]",
+    "Ihres Wehrten Ortes, sich laut Dero Bericht, vorje[...]",
+    "noch ein genungsamer Vorrath an Getrayde [...]",
+    "findet, so werden E. E. N. W. indeßen wohl [...]",
+    "Sich hiemit nebst den bereits angeführten Ra[...]",
+    "nibus zu schützen, und mit dem H(er)rn Sokolnick[...]",
+    "bonis modis abzufinden. Welches w[...]",
+    "also E. E. N. W. bey verlangter Zurücksen[...]",
+    "derer Beylagen hiemit in freundlicher Antwo[...]",
+    "zu ertheilen nicht ermangeln wollen, unt[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Odpowiedź m.Malborka na listowny meldunek Chojnic o zaka-",
+    "zie płk.Sokolnickiego/Obrister/wywozu zboża poza granice pro-",
+    "wincji.",
+    "Poniewż Chojnice mają-zgodnie z listem-wystarczający za-",
+    "pas zboża pozakonsumcyjnego,dobrze więc zrobią,zwracając się",
+    "się do swego terenowo właściwego miasta kwartałowego z prośbą",
+    "o radę,czy honorować rozkaz wojskowy.",
+    "Zdaniem Malborka,nakazy nie adresowane wyraźnie na konkret",
+    "nego adresata i nie opublikowane należycie,musiały by wpierw",
+    "nabyć prowomocności/vim legis obligantis/.",
+    "Zresztą Chojnice mogą z powołaniem się na swe racje gospo-",
+    "darczo społeczne odnieść się wprost do Sokolnickiego i z nim",
+    "się ułożyć/mit dem H.Sokolnicki bonis modis abzufinden/.",
+    "Malbork,dnia 18 marca 1741 r.",
+    "Burmistrz i rada m.Malborka."
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy listu Malborka do Chojnic z 18 marca 1741 o zakazie wywozu zboża. Uniwersał nie wiąże miast pruskich, bo nie wymienia ich z nazwy i nie ogłoszono go należycie: takie rozporządzenia idą najpierw do wojewodów, a od nich do miast. Malbork radzi zapytać miasto kwartałowe, zasłaniać się wystarczającym zapasem zboża i podanymi już racjami oraz ułożyć się polubownie z Sokolnickim; odsyła też załączniki. Po prawej maszynopis archiwum ze streszczeniem listu.",
+ "osoby": [
+  [
+   "Sokolnick[...]",
+   "Sokolnicki",
+   "pułkownik, wydał uniwersał o zakazie wywozu zboża",
+   ""
+  ],
+  [
+   "Sokolnickiego",
+   "Sokolnicki",
+   "ten sam pułkownik (w maszynopisie)",
+   ""
+  ],
+  [
+   "Sokolnicki",
+   "Sokolnicki",
+   "ten sam pułkownik (w maszynopisie)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Chojnice"
+ ],
+ "daty": [
+  "1741-03-18"
+ ],
+ "uwagi": "Początek listu na skanie 34 (k. 53), zakończenie na skanie 36 (k. 55). Końce wierszy na k. 54 chowają się w oprawie; z sensu wynika m.in. „h[aupt]sächlich”, „Ra[tio]nibus”, „Zurücksen[dung]”. „worden” dopisano nad wierszem. Po prawej współczesna kartka maszynopisowa archiwum zakrywa k. 55; spod niej wystają tylko końce wierszy „[...]hutt be„”, „Rath”, „[...]nburg.”, cała karta jest na skanie 36 i tam należy jej szukać. Błędy maszynopisu („Poniewż”, „prowomocności”, powtórzone „się”) zachowane. „E. E. N. W.” to skrót tytułu grzecznościowego rady, nierozwinięty. "
+}
