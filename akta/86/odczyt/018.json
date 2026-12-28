@@ -1,0 +1,337 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "146",
+   "tekst": [
+    "A(nn)o 1693 Simon Jud hab | fl | g",
+    "d(en) H Prediger Cantores v(nd) Andern Haus",
+    "Armen außgetheillet wie Folget",
+    "Von 24 fl so Fr Bürg M: Worlemansch ge",
+    "zahlt",
+    "H Predigern Jeden 4 fl | 8 |",
+    "H Cantores | 2 |",
+    "Fr: Siwertsch | 2 |",
+    "Fr Vrschula Kupperschmids tochter | 1 | 6",
+    "Fr greger Woiksch | 1 | 6",
+    "Fr Dalksch | | 18",
+    "Ilogen Annen | | 18",
+    "Woiwanschen | | 18",
+    "Hospital | 1 | 6",
+    "Mattis Hancken | | 9",
+    "pankninsch | | 9",
+    "Stokschen 18 g | | 18",
+    "Alt Luci 6 g | | 6",
+    "Alt Fr: Von Flatau 6 g | | 6",
+    "Zabinschen Schwester 6 | | 6",
+    "Valentin Burschen Mutter 6 g | | 6",
+    "Lahm Lehn 6 g | | 6",
+    "der blinden Jüngschen 18 g | | 18",
+    "der Alten Ruschen 6[?] g | | 3",
+    "Pracher Köningschen 6 g | | 6",
+    "der Alten gergenschen 6 g der Alten Sichschen 6 g | | 12",
+    "der Magt mit einem bein | | 9",
+    "Schwartz Tischerschen 9 g Kronhanschen 6 g | | 15",
+    "Wrukschen 3 g teichgräberschen 3 g Grabowsk[?] 6 g | | 12",
+    "Repschlegerschen 6 g Alt Nagel Schmidsch 12 g | | 18",
+    "Fr Mendschen Cantersch 1 fl | 1 |",
+    "Vnterschiedlichen Armen | | 9",
+    "fl | 24 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "147",
+   "tekst": [
+    "12",
+    "A(nn)o 1694 Simon Jud hab | fl | g | d",
+    "Außgetheillet wie Folget",
+    "d(en) H Predigern Jeden 4 fl | 8 |",
+    "H Cantores | 2 |",
+    "Fr Siwertschen | 2 |",
+    "Kuperschmids Vrschulen | 1 | 6",
+    "Fr Canterschen Mendsch genant | 1 |",
+    "Fr Woikschen | 1 | 6",
+    "Hospital armen | 1 | 6",
+    "Ilogen Annen | | 18",
+    "Woiwanschen | | 18",
+    "Dalkschen | | 18",
+    "Stokschen | | 18",
+    "Nagel Schmidschen | | 12",
+    "Alten Sichschen 6 g Kron hanschen 6 g | | 12",
+    "Schwartz Tischersch 9 g pankninsch 9 g | | 18",
+    "Lahm Lehn 6 g pracher Königsch 6 g | | 12",
+    "Alt gergensch 6 g Alt gergenschen Mutter 6 g | | 12",
+    "Alt frau Von flatau 6 g Alten Krüger 12 g | | 18",
+    "der Magt mit einem bein | | 6",
+    "die Alt dienersch Kasch genant | | 6",
+    "einem Kranken Knaben 6 g Alten Rußen {6 g} | | 12",
+    "der Vmbütterschen genant Annusch 6 | | 6",
+    "einem Armen Man so ihm Krug gelegen | | 12",
+    "Alt Luci 6 g Alt Rusch 3 g | | 9",
+    "Vnter Vnterschiedliche Armen zu gl",
+    "v(nd) schilling getheillet | | 15[?]",
+    "fl | 24 |"
+   ]
+  }
+ ],
+ "streszczenie": "Listy podziału 24 florenów odsetek z legatu Simona Petera na św. Szymona i Judy 1693 i 1694 r. (za 1693 r. wpłaciła je wdowa po burmistrzu Worlemanie). Dostają je kaznodzieje, kantorzy, szpital oraz imiennie wdowy i ubodzy, od 3 groszy do 2 florenów.",
+ "osoby": [
+  [
+   "Worlemansch",
+   "Worleman",
+   "wdowa po burmistrzu Worlemanie, wpłaciła 24 fl odsetek",
+   ""
+  ],
+  [
+   "Siwertsch",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym",
+   ""
+  ],
+  [
+   "Siwertschen",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym",
+   ""
+  ],
+  [
+   "Vrschula Kupperschmids tochter",
+   "",
+   "obdarowana z legatu, córka kotlarza (lub Kupferschmidta)",
+   ""
+  ],
+  [
+   "Kuperschmids Vrschulen",
+   "",
+   "obdarowana z legatu, córka kotlarza (lub Kupferschmidta)",
+   ""
+  ],
+  [
+   "greger Woiksch",
+   "",
+   "obdarowana z legatu, żona lub wdowa Gregera",
+   ""
+  ],
+  [
+   "Woikschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dalksch",
+   "Dalcke",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dalkschen",
+   "Dalcke",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ilogen Annen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woiwanschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mattis Hancken",
+   "Matthias Hanke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "pankninsch",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Stokschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Luci",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "Fr: Von Flatau",
+   "",
+   "uboga ze Złotowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "frau Von flatau",
+   "",
+   "uboga ze Złotowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zabinschen",
+   "",
+   "jej siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Valentin Burschen",
+   "",
+   "jego matka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lahm Lehn",
+   "",
+   "kulawa Lehn (Lena), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jüngschen",
+   "",
+   "niewidoma, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ruschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Rusch",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Rußen",
+   "",
+   "obdarowany z legatu lub obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pracher Köningschen",
+   "",
+   "obdarowana z legatu, „żebracza królowa”",
+   ""
+  ],
+  [
+   "pracher Königsch",
+   "",
+   "obdarowana z legatu, „żebracza królowa”",
+   ""
+  ],
+  [
+   "gergenschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "gergensch",
+   "",
+   "obdarowana z legatu; osobno jej matka",
+   ""
+  ],
+  [
+   "Sichschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schwartz Tischerschen",
+   "",
+   "uboga, zwana czarną; może określenie: stolarka",
+   ""
+  ],
+  [
+   "Schwartz Tischersch",
+   "",
+   "uboga, zwana czarną; może określenie: stolarka",
+   ""
+  ],
+  [
+   "Kronhanschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kron hanschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wrukschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Grabowsk",
+   "",
+   "obdarowana z legatu, koniec nazwiska niepewny",
+   ""
+  ],
+  [
+   "Mendschen",
+   "",
+   "obdarowana z legatu, wdowa po kantorze",
+   ""
+  ],
+  [
+   "Mendsch",
+   "",
+   "obdarowana z legatu, wdowa po kantorze",
+   ""
+  ],
+  [
+   "Krüger",
+   "Krüger",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Kasch",
+   "",
+   "obdarowana z legatu, stara służąca lub żona sługi miejskiego",
+   ""
+  ],
+  [
+   "Annusch",
+   "",
+   "obdarowana z legatu, posłanka zwołująca (Umbitterin)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Złotów"
+ ],
+ "daty": [
+  "1693-10-28",
+  "1694-10-28"
+ ],
+ "uwagi": "Znak florena oddano jako „fl”, znak grosza jako „g”; 1 floren = 30 groszy. „Simon Jud” to dzień św. Szymona i Judy (28 października). „12” na karcie 147 to starszy numer karty; nagłówek „d” to kolumna fenigów, pusta. Kreski prowadzące do kwot pominięto. Obie listy sumują się dokładnie do 24 fl. Przy „Ruschen” w tekście stoi 6 g (cyfra poprawiana), a w kolumnie 3; suma zgadza się przy 3. W 1694 r. ostatnia kwota jest poprawiana (14 lub 15), suma wymaga 15; poprawiane są też kwoty przy „gergensch” i „Krüger”. „Rusch” i „Ruß” to dwa osobne wpisy. Zawody zapisane jak nazwiska (teichgräberschen, Repschlegerschen, Nagel Schmidsch, dienersch, Vmbütterschen) zostawiono poza listą osób. „Ilogen Annen”: pierwszy wyraz może być też „Jlogen”. „zu gl v(nd) schilling”: po groszu i szelągu. Flatau to niemiecka nazwa Złotowa."
+}

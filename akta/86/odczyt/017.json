@@ -1,0 +1,112 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "78",
+   "tekst": [
+    "A(nn)o 1696 Simon v(nd) Jude hat H Peter",
+    "Vorgin Von Seligen Paul Ertman auff",
+    "seinem Hauß behalten 200 fl welche",
+    "er gelobet Järlich mit 6 pro C zu Ver",
+    "renten | fl",
+    "A(nn)o 1697 dt Interes | 12",
+    "A(nn)o 1698 dt Interes | 12",
+    "A(nn)o 1699 dt | 12",
+    "A(nn)o 1700 dt | 12",
+    "A(nn)o 1701 dt | 12",
+    "A(nn)o 1702 dt | 12",
+    "A(nn)o 1703 dt | 12",
+    "A(nn)o 1704 dt | 12",
+    "A(nn)o 1705 dd | 12",
+    "A(nn)o 1706 dd | 12",
+    "A(nn)o 1707 dd | 12",
+    "A(nn)o 1708 dd | 12",
+    "A(nn)o 1709 dd | 12",
+    "A(nn)o 1710 dd | 12",
+    "A(nn)o 1711 dd | 12",
+    "A(nn)o 1712 dd | 12",
+    "A(nn)o 1713 dd | 12",
+    "A(nn)o 1714 dd | 12",
+    "A(nn)o 1715 dd | 12",
+    "A(nn)o 1716 dd | 12",
+    "A(nn)o 1717 dd | 12"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "79",
+   "tekst": [
+    "11a",
+    "A(nn)o 1718. dd Fr. Peter Verginin | fl 12 – \"",
+    "1719. dd | 12 – \"",
+    "1720. dd | 12 – \"",
+    "1721. dd | 12 – \"",
+    "1722. dd | 12 – \"",
+    "1723. dd | 12 – \""
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek odsetek od 200 florenów legatu Simona Petera, które w 1696 r. po zmarłym Paulu Ertmanie zatrzymał na swoim domu Peter Vorgin, na 6 procent. Za lata 1697–1723 wpływa po 12 florenów rocznie, w 1718 r. płaci pani Verginin.",
+ "osoby": [
+  [
+   "Peter\nVorgin",
+   "Peter Vergin",
+   "dłużnik 200 fl legatu od 1696 r., zabezpieczonych na jego domu",
+   "Chojnice"
+  ],
+  [
+   "Paul Ertman",
+   "Paul Ertman",
+   "poprzedni dłużnik 200 fl, nieżyjący w 1696 r.",
+   "Chojnice"
+  ],
+  [
+   "Fr. Peter Verginin",
+   "Vergin",
+   "żona lub wdowa Petera Vergina, płaci odsetki w 1718 r.",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1696-10-28",
+  "1697-10-28",
+  "1698-10-28",
+  "1699-10-28",
+  "1700-10-28",
+  "1701-10-28",
+  "1702-10-28",
+  "1703-10-28",
+  "1704-10-28",
+  "1705-10-28",
+  "1706-10-28",
+  "1707-10-28",
+  "1708-10-28",
+  "1709-10-28",
+  "1710-10-28",
+  "1711-10-28",
+  "1712-10-28",
+  "1713-10-28",
+  "1714-10-28",
+  "1715-10-28",
+  "1716-10-28",
+  "1717-10-28",
+  "1718-10-28",
+  "1719-10-28",
+  "1720-10-28",
+  "1721-10-28",
+  "1722-10-28",
+  "1723-10-28"
+ ],
+ "uwagi": "„dt” i „dd” (z kreską skrótu) znaczy dedit: zapłacono. Znak florena oddano jako „fl”, znak grosza jako „g”; 1 floren = 30 groszy. „Simon Jud” to dzień św. Szymona i Judy (28 października). „11a” na karcie 79 to starszy numer karty. Kreski prowadzące do kwot pominięto. To samo nazwisko zapisano „Vorgin” (1696) i „Verginin” (1718, forma żeńska). Nazwa Chojnic nie pada; miejscowość wynika z całej księgi. Dzień 28 października przyjęto z nagłówka dla wszystkich lat. Dół karty 79 pusty."
+}

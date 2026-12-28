@@ -1,0 +1,100 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "76",
+   "tekst": [
+    "Simon v(nd) Jud",
+    "A(nn)o 1696 sind 400 fl Von Selig H Burgm",
+    "Worleman auff Vnser Rahthaus genomen",
+    "Versprochen, da Von Järlig 6 pro C",
+    "| fl",
+    "A(nn)o 1697 dt Interes | 24",
+    "A(nn)o 1698 dt Interes | 24",
+    "A(nn)o 1699 dt Interes | 24",
+    "A(nn)o 1700 dt Interes | 24",
+    "A(nn)o 1701 dt Interes | 24",
+    "A(nn)o 1702 dt Interes | 24",
+    "A(nn)o 1703 dt Interes | 24",
+    "A(nn)o 1704 dt Interes | 24",
+    "A(nn)o 1705 dd Interes | 24",
+    "A(nn)o 1706 ~~restiret die Stadt die Interessen.~~ dd | 24.",
+    "A(nn)o 1707. ~~restiret die Stadt die Interessen.~~ dd | 24.",
+    "A(nn)o 1708 ~~restiret die Stadt die Interessen~~ dd | 24",
+    "A(nn)o 1709 ~~restiret die Stadt die Interessen.~~ dd | 24.",
+    "A(nn)o 1710 ~~restiret die Stadt die Interessen~~ dd | 24",
+    "A(nn)o 1711. ~~restiret die Stadt die Interessen~~ dd | 24",
+    "A(nn)o 1712. ~~restiret die Stadt die Interessen~~ dd | 24.",
+    "A(nn)o 1713. dd | 24.",
+    "A(nn)o 1714. dd | 24.",
+    "A(nn)o 1715. dd | 24.",
+    "A(nn)o 1716. dd | 24.",
+    "A(nn)o 1717. dd[?] | 24."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "77",
+   "tekst": [
+    "11.",
+    "A(nn)o 1718. dd die Stadt | fl 24 – \"",
+    "A(nn)o 1719. dd | 24 – \"",
+    "A(nn)o 1720. dd | 24 – \"",
+    "A(nn)o 1721. dd | 24 – \"",
+    "A(nn)o 1722. dd | 24 – \"",
+    "A(nn)o 1723. dd | 24 – \""
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek odsetek od 400 florenów legatu Simona Petera, które w 1696 r. po zmarłym burmistrzu Worlemanie przejął ratusz na 6 procent. Za lata 1697–1723 miasto płaci po 24 floreny rocznie; przy latach 1706–1712 skreślono uwagę, że zalega z odsetkami, i dopisano zapłatę.",
+ "osoby": [
+  [
+   "Burgm\nWorleman",
+   "Johannes Worleman",
+   "burmistrz, nieżyjący w 1696 r., dawny dłużnik 400 fl legatu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1696-10-28",
+  "1697-10-28",
+  "1698-10-28",
+  "1699-10-28",
+  "1700-10-28",
+  "1701-10-28",
+  "1702-10-28",
+  "1703-10-28",
+  "1704-10-28",
+  "1705-10-28",
+  "1706-10-28",
+  "1707-10-28",
+  "1708-10-28",
+  "1709-10-28",
+  "1710-10-28",
+  "1711-10-28",
+  "1712-10-28",
+  "1713-10-28",
+  "1714-10-28",
+  "1715-10-28",
+  "1716-10-28",
+  "1717-10-28",
+  "1718-10-28",
+  "1719-10-28",
+  "1720-10-28",
+  "1721-10-28",
+  "1722-10-28",
+  "1723-10-28"
+ ],
+ "uwagi": "„dt” i „dd” (z kreską skrótu) znaczy dedit, dederunt: zapłacono. Znak florena oddano jako „fl”, znak grosza jako „g”; 1 floren = 30 groszy. „Simon Jud” to dzień św. Szymona i Judy (28 października). „11.” na karcie 77 to starszy numer karty. Kreski prowadzące do kwot pominięto. Rok 1709 ma poprawioną ostatnią cyfrę, w 1721 poprawiona cyfra dziesiątek; oba lata potwierdza kolejność. Przy 1717 r. skrót „dd” zamazany. Imię burmistrza (Johan) podaje skan 13. Dzień 28 października przyjęto z nagłówka dla wszystkich lat. Dół karty 77 pusty."
+}

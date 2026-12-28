@@ -1,0 +1,389 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "150",
+   "tekst": [
+    "A(nn)o 1698 d[?] Simon Jud haben Wir Vor Münder",
+    "dieses Testamentes als H Peter Tank",
+    "v(nd) Simon Polzin folgend ausgeteilet | fl | g | d",
+    "den H Predigern Jeden 6 fl. | 12 |",
+    "d(en) H Cantores Jeden 1 fl | 2 |",
+    "Fr Danielsch 2 fl | 2 |",
+    "Fr Woiksch 2 fl | 2 |",
+    "Kuperschmids Orschulken 1 fl 6 g | 1 | 6",
+    "Dalkschen 1 fl Woiwan 1 fl | 2 |",
+    "Hospital 2 fl Stokschen 18 g flintschen 18 g | 3 | 6",
+    "Hartken 12 g Kokowsken 1 fl | 1 | 12",
+    "pankninsch 12 g Michel Mosolffsch 18 | 1 |",
+    "gard 9 g Kasch der Alten dienerschen 9 g | | 18",
+    "Valentin Burschen Mutter 12 g Alten Krüger 9 g | | 18",
+    "Margret Von flatau 9 g Alten Fr: fridlen[?] {1 fl} | 1 | 9",
+    "der Kranken Magt im Spital 18 g Luci 9 g | | 27",
+    "Kokowsken Jungen 3 g Alten Kannengisserschen {6 g} | | 9",
+    "pracher Königschen 9 g pracher König 6 g | | 15",
+    "wrukschen 9 g Lahm Lehn 9 g | | 18",
+    "Salat Jacob 9 g der Magt auff d(en) Krüken {9 g} | | 18",
+    "Zabinschen Schwester 9 g Pelz Elsen 6 g | | 15",
+    "Alten Fr bei Dalkschen 9 g Annuschen umbiters {9 g} | | 18",
+    "Simon Lubnausch 9 g alte Kleinsch 9 g | | 18",
+    "ihrer Schwester 9 g der Alte gergen Mutter {9 g} | | 18",
+    "an Vnterschidliche Armen d(en) rest 1 fl 15 g | 1 | 15",
+    "fl | 36 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "151",
+   "tekst": [
+    "14",
+    "A(nn)o 1699 Simon v(nd) Judæ haben wir | fl | g",
+    "Vorsteher dieses Testamentes so",
+    "herühret Von Selig Simon Peter",
+    "Folgend ausgetheilet",
+    "H Predigern Jeden 6 fl | 12 |",
+    "H Cantores Jeden 1 fl | 2 |",
+    "Fr Siwertschen 2 fl Fr Woikschen 2 fl | 4 |",
+    "Kuperschmids Orschulken 1 fl 6 g Woiwan {1 fl} | 2 | 6",
+    "Hospital 2 fl Dalkschen 1 fl | 3 |",
+    "Simon Lubnausch 9 g der Magt in Hospital {9 g} | ~~1~~ | 18",
+    "Kokowsken 1 fl pracher Köningsch 9 g | 1 | 9",
+    "Hartk[?] 12 g Martin Bucholzschen Schwester 12 g | | 24",
+    "Stokschen 18 g flintschen 18 g gotschalksch 9 g | 1 | 15",
+    "Landmesserschen 12 g Alten flintschen fridland {1 fl} | 1 | 12",
+    "Kaschen der Alten dienerschen 9 g Anna Vossch[?] 9 g | | 18",
+    "Mosolffsch 18 g Luci 9 g Lam Lehn 9 g | 1 | 6[?]",
+    "Valentin Burschen Mutter 12 g Alt gard[?] 9 g | | 21",
+    "Kannen giesersch 6 g Pelz Els 6 g | | 12",
+    "Anna Von fridland 6 g Wruksch 6 g Prach König 6 g | | 18",
+    "Salat Jacob 9 g Zabinschen Schwester 9 g | | 18",
+    "Truß[?] tochter fridland 3 g Grönings tochter 6 g | | 9",
+    "Meister Hansch bei bötcher[?] 6 g Pankninsch 12 g | | 18",
+    "Kleinksch 9 g Alt Krüger 9 g | | 18",
+    "Annusch der umbiterschen 9 g | | 18",
+    "einer Alten frauen in Dalkschen Haus 9 g | | 9[?]",
+    "Vnterschiedlichen Armen 18[?] g | | 18[?]",
+    "fl | 36 |"
+   ]
+  }
+ ],
+ "streszczenie": "Listy podziału 36 florenów odsetek z legatu Simona Petera na św. Szymona i Judy 1698 i 1699 r. W 1698 r. rozdzielali je opiekunowie testamentu Peter Tank i Simon Polzin. Pieniądze dostają kaznodzieje, kantorzy, szpital i imiennie wymienieni ubodzy, także ze Złotowa i Fridlandu.",
+ "osoby": [
+  [
+   "Peter Tank",
+   "Peter Tanck",
+   "opiekun (zarządca) legatu",
+   ""
+  ],
+  [
+   "Simon Polzin",
+   "Simon Poltzin",
+   "opiekun (zarządca) legatu",
+   ""
+  ],
+  [
+   "Simon Peter",
+   "Simon Peter",
+   "fundator legatu, nieżyjący",
+   ""
+  ],
+  [
+   "Danielsch",
+   "",
+   "obdarowana z legatu, zapewne wdowa po Danielu Siebercie",
+   ""
+  ],
+  [
+   "Siwertschen",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym",
+   ""
+  ],
+  [
+   "Woiksch",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woikschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kuperschmids Orschulken",
+   "",
+   "obdarowana z legatu, córka kotlarza (lub Kupferschmidta)",
+   ""
+  ],
+  [
+   "Dalkschen",
+   "Dalcke",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woiwan",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Stokschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "flintschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "flintschen fridland",
+   "",
+   "stara Flintowa z Fridlandu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartken",
+   "",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Hartk",
+   "",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Kokowsken",
+   "",
+   "obdarowany z legatu; także jego chłopiec (syn lub uczeń)",
+   ""
+  ],
+  [
+   "pankninsch",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pankninsch",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michel Mosolffsch",
+   "Mosolff",
+   "obdarowana z legatu, żona lub wdowa Michela",
+   ""
+  ],
+  [
+   "Mosolffsch",
+   "Mosolff",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "gard",
+   "",
+   "obdarowana z legatu, żona sługi miejskiego lub służąca",
+   ""
+  ],
+  [
+   "Kasch",
+   "",
+   "obdarowana z legatu, stara służąca lub żona sługi miejskiego",
+   ""
+  ],
+  [
+   "Kaschen",
+   "",
+   "obdarowana z legatu, stara służąca lub żona sługi miejskiego",
+   ""
+  ],
+  [
+   "Valentin Burschen",
+   "",
+   "jego matka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krüger",
+   "Krüger",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Margret Von flatau",
+   "",
+   "uboga ze Złotowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Luci",
+   "",
+   "obdarowana z legatu, znana tylko z imienia",
+   ""
+  ],
+  [
+   "pracher Königschen",
+   "",
+   "obdarowana z legatu, „żebracza królowa”",
+   ""
+  ],
+  [
+   "pracher Köningsch",
+   "",
+   "obdarowana z legatu, „żebracza królowa”",
+   ""
+  ],
+  [
+   "wrukschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wruksch",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lahm Lehn",
+   "",
+   "kulawa Lehn (Lena), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lam Lehn",
+   "",
+   "kulawa Lehn (Lena), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Salat Jacob",
+   "",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Zabinschen",
+   "",
+   "jej siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pelz Elsen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pelz Els",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Annuschen",
+   "",
+   "obdarowana z legatu, posłanka zwołująca (Umbitterin)",
+   ""
+  ],
+  [
+   "Annusch",
+   "",
+   "obdarowana z legatu, posłanka zwołująca (Umbitterin)",
+   ""
+  ],
+  [
+   "Simon Lubnausch",
+   "Lubnau",
+   "obdarowana z legatu, żona lub wdowa Simona",
+   ""
+  ],
+  [
+   "Kleinsch",
+   "",
+   "obdarowana z legatu; także jej siostra",
+   ""
+  ],
+  [
+   "Kleinksch",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "gergen",
+   "",
+   "matka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Martin Bucholzschen",
+   "Bucholtz",
+   "żona lub wdowa Martina Bucholtza, jej siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "gotschalksch",
+   "Gottschalk",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Vossch",
+   "",
+   "obdarowana z legatu, nazwisko niepewne",
+   ""
+  ],
+  [
+   "Anna Von fridland",
+   "",
+   "uboga z Fridlandu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Truß",
+   "",
+   "córka z Fridlandu obdarowana z legatu, nazwisko niepewne",
+   ""
+  ],
+  [
+   "Grönings",
+   "Gröning",
+   "jego córka obdarowana z legatu",
+   ""
+  ],
+  [
+   "Meister Hansch",
+   "",
+   "obdarowana z legatu, żona lub wdowa mistrza Hansa, mieszka u bednarza[?]",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Złotów"
+ ],
+ "daty": [
+  "1698-10-28",
+  "1699-10-28"
+ ],
+ "uwagi": "Znak florena oddano jako „fl”, znak grosza jako „g”; 1 floren = 30 groszy. „Simon Jud” to dzień św. Szymona i Judy (28 października). „14” na karcie 151 to starszy numer karty; nagłówek „d” na karcie 150 to kolumna fenigów, pusta. Kreski prowadzące do kwot pominięto. Karta 150 sumuje się dokładnie do 36 fl, choć przy Burschu i Krügerze 12 i 9 g zapisano w kolumnie jako 18. Karta 151: z odczytanych liczb wychodzi 35 fl 27 g zamiast 36 fl. Kwota przy Mosolffsch jest zamazana (poprawiona na 6; 18 + 9 + 9 g to 1 fl 6 g), przy Annusch stoi 18, choć w tekście 9 g, a ostatni wiersz jest zamazany (18 poprawiane, w obu miejscach). Wiersze od „Valentin Burschen” w dół wyblakłe. Po roku 1698 krótki znak, zapewne „d” lub „v”. „fridlen” (koniec stłoczony) i „fridland” to zapewne ta sama miejscowość: Preußisch Friedland (Debrzno), możliwy też Märkisch Friedland (Mirosławiec). Flatau to Złotów. Simon Polzin może być późniejszym burmistrzem Simonem Andreasem Poltzinem, ale tekst podaje jedno imię. Zawody zapisane jak nazwiska (Landmesserschen, Kannengisserschen) i „pracher König” (król żebraków) zostawiono poza listą osób."
+}
