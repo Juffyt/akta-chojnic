@@ -1,0 +1,128 @@
+{
+ "skan": 39,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "74",
+   "tekst": [
+    "Ignatii Działowski Confirmatio electionis",
+    "in Civitate Conicensi peractæ. A(nn)o. 1742.",
+    "Num. 225."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "75",
+   "tekst": [
+    "{1749 [?]}",
+    "Magnifice Domine,",
+    "Domine benignissime",
+    "Qvoniam Gratiâ D(ei) T(er) O(ptimi) M(aximi) accidit, ut vacantia Collegii",
+    "Consularis loca, per electionem Spectabilium Geor-",
+    "gii Lesse, et Caroli Detlai Lembcke suppleta sint. Sunt",
+    "vero ad præsens in Ordine nostro Consulari Spectabiles",
+    "et Consultissimi Domini.",
+    "Dominus Isaacus Godefridus Goedtcke Consiliarius S(acr)æ R(egi)æ",
+    "M(aies)t(a)tis Aul(icus) [?] Præconsul et Præses",
+    "Dominus Joannes Matthias Lesse, Præconsul et Vice Præse[...]",
+    "Dominus Martinus Kohls, Præconsul,",
+    "Dominus Joannes Spielman(n) Consul et Camerarius.",
+    "Dominus Michael Kupisch Consul et Vice-Camerarius.",
+    "Dominus David Mosanski Consiliarius S(acr)æ R(egi)æ M(aies)t(a)tis, Consul",
+    "Dominus Joannes Albertus Klevert Consul.",
+    "Dominus Georgius Lesse Consul.",
+    "Dominus Carolus Detlaus Lembcke Consiliarius",
+    "S(acræ) R(egiæ) M(aies)t(a)tis Consul.",
+    "Dominus Simon Godefridus Pahncke Judex.",
+    "Proinde præsentem Electionem rite decenterq(ue) per-",
+    "actam, ut Magnificus Dominus, vigore muneris",
+    "sui Surrogatorialis nomine Celsissimi Principis",
+    "Micha[...]"
+   ]
+  }
+ ],
+ "streszczenie": "Strona lewa: notatka na odwrocie zatwierdzenia wyboru z 1742 r. przez Ignacego Działowskiego (skan 38). Strona prawa: początek pisma rady Chojnic do surogatora człuchowskiego z 3 marca 1749 r. (data na skanie 40): wolne miejsca w radzie zajęli Georgius Lesse i Carolus Detlaus Lembcke; następuje lista burmistrzów, rajców i sędziego z prośbą o zatwierdzenie.",
+ "osoby": [
+  [
+   "Ignatii Działowski",
+   "Ignatius Działowski",
+   "surogator człuchowski, zatwierdził wybór w 1742 r.",
+   ""
+  ],
+  [
+   "Isaacus Godefridus Goedtcke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz i prezydent, radca królewski",
+   "Chojnice"
+  ],
+  [
+   "Joannes Matthias Lesse",
+   "Joann Matthias Lesse",
+   "burmistrz i wiceprezydent",
+   "Chojnice"
+  ],
+  [
+   "Martinus Kohls",
+   "Martin Kohlß",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Joannes Spielman(n)",
+   "Johan Spielman",
+   "rajca i kamlarz",
+   "Chojnice"
+  ],
+  [
+   "Michael Kupisch",
+   "Michäel Kuppisch",
+   "rajca i wicekamlarz",
+   "Chojnice"
+  ],
+  [
+   "David Mosanski",
+   "David Mozanski",
+   "rajca, radca królewski",
+   "Chojnice"
+  ],
+  [
+   "Joannes Albertus Klevert",
+   "Joannes Albertus Klewert",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Georgius Lesse",
+   "George Lesse",
+   "rajca, nowo wybrany",
+   "Chojnice"
+  ],
+  [
+   "Carolus Detlaus Lembcke",
+   "Carolus Detlaus Lembcke",
+   "rajca, radca królewski, nowo wybrany",
+   "Chojnice"
+  ],
+  [
+   "Simon Godefridus Pahncke",
+   "Simon Gottfried Pahncke",
+   "sędzia",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1742",
+  "1749"
+ ],
+ "uwagi": "Napis na stronie lewej jest na zdjęciu do góry nogami. Pismo ze strony prawej kończy się w środku zdania, ciąg dalszy z datą i zatwierdzeniem na skanie 40; ostatni wiersz to kustosz (początek następnej strony, „Michaelis”). Kart 72 i 73 na skanach nie widać; w głębi po lewej widać brzeg karty 70. Rok u góry strony to późniejszy dopisek ołówkiem, ostatnia cyfra niewyraźna (9 albo 4); w piśmie stoi 1749. Skrót po „M(aies)t(a)tis” przy Goedtkem czytam „Aul.” (Aulicus, radca nadworny), litera końcowa niepewna. Skrót „D. T. O. M.” rozwinięto domyślnie. Starszy numer karty 81 skreślony. Prawy brzeg karty zabrudzony, końcówki wierszy słabo widoczne."
+}

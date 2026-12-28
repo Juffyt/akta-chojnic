@@ -1,0 +1,59 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "56",
+   "tekst": [
+    "Lithvaniæ, tanqvam Capitaneæ Człuchoviensis, Dominæ nostræ gratiosissimæ, confirmare",
+    "approbare et ratificare velit, perobservanter rogamus, et felicissima qvævis animitus ap-",
+    "precamur. Dab(antur) Conicij, die 4. mensis Junij, Anno 1736.",
+    "Generosæ Suæ Dominationis,",
+    "Domini observandissim[...]",
+    "ad officia addictissimi,",
+    "Præconsules et Consules",
+    "Regiæ Civitatis Conicensis.",
+    "Electionem Sp(ecta)b(i)lis Magistratûs prærecensitam, mihi",
+    "taliter porrectam, autoritate officij mei Surrogatorialis",
+    "Capitaneatûs Człuchoviensis confirmo approbo et ratifico,",
+    "præsentibus, atq(ue) divina[...] benedictionem apprecor. Dat(u)m",
+    "in Arce Człuchovi[...] d(ie). [...]nij. Anno D(omi)ni 1736to",
+    "[...]rgius Henricus",
+    "[...]bnitz Swiniarski",
+    "[...]or Capitaneatûs",
+    "[...]hoviensis mpria [?]."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie pisma rady Chojnic z 4 czerwca 1736 r. (początek na skanie 29) i zatwierdzenie wybranej rady przez Swiniarskiego, surogatora starostwa człuchowskiego, na zamku w Człuchowie w 1736 r. (dzień zasłonięty). Skład rady jest na skanie 29.",
+ "osoby": [
+  [
+   "[...]rgius Henricus\n[...]bnitz Swiniarski",
+   "Georgius Henricus de Colbnitz Swiniarski",
+   "surogator starostwa człuchowskiego, zatwierdził wybór",
+   ""
+  ],
+  [
+   "Capitaneæ Człuchoviensis, Dominæ nostræ",
+   "Anna Radziwiłł",
+   "księżna, starościna człuchowska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1736-06-04",
+  "1736"
+ ],
+ "uwagi": "Pismo zaczyna się w środku zdania; początek i lista wybranych na skanie 29. Dzień i początek miesiąca zatwierdzenia oraz początki wierszy podpisu zasłania papier pieczęci; miesiąc zapewne „Junij”, podpis uzupełniono według skanów 27 i 29, gdzie jest cały. Imię starościny (Anna) według skanu 29. Końcówka „observandissimi” zasłonięta. Dopisek po podpisie („mpria”, manu propria) wpleciony w zakrętas. Prawa strona (karta 57) pusta, widać tylko przebicia i odciski pieczęci; starszy numer karty (63) skreślony."
+}

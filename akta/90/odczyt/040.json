@@ -1,0 +1,86 @@
+{
+ "skan": 40,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "76",
+   "tekst": [
+    "Michaelis Radziwiłł Sacri Romani Imperii Prin-",
+    "cipis, Ducis in Olik, Nieswiesz, Słucko Kopył etc. Pala",
+    "tini Vilnensis, Supremi Exercituum M(agni): D(ucatus) L(ithuaniæ) Præ",
+    "fecti, Capitanei Człuchovien(sis) etc. Domini nostri gra-",
+    "tiosissimi, confirmare, approbare et ratificare ve",
+    "lit perobservanter rogamus, et quævis felicissima ap",
+    "precamur. Dab. Conicii die 3. mensis Martii, Anno",
+    "Domini 1749.",
+    "Magnificentiæ Suæ",
+    "Domini benignissimi,",
+    "ad officia addictissimi",
+    "PræConsules et Consules",
+    "R(egi)æ Civitatis Conicensis"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "77",
+   "tekst": [
+    "Hanc Electionem Spectabilis Magistratus Civitatis S(a)cræ [?] R(e)giæ M(aies)t(a)tis ta[...]",
+    "ter mihi porrectam in Omnibus punctis et clausulis nomine Celsissim[...]",
+    "Principis Radziwiłł Palatini Vilnensis Supremi Ducis Magni Ducatu[...]",
+    "Lithvaniæ Capitanei Człuchoviensis etc. etc. Authoritate mea Surrogat[...]",
+    "ali qva fungor. Confirmo, appro[...]o, et rathifico, prosperima qvæq(ue)",
+    "cum Divina Benedictione app[...]r, in qvorum fidem manum",
+    "meam appono Dat(um) Coni[...] [...] mensis Martij A(nn)o D(omi)ni Mill[...]",
+    "simo Septingentesi[...]",
+    "[...]atius a Działowo Dzia[...]",
+    "[...]ki Ass(ess)or Jud(ic)ij T(er)r(estr)is Cul(mensis):",
+    "Cap(ita)neus Strzelecen(sis). Jude[...] [?]",
+    "[...]ratus [?] Cap(ita)neatus Człucho[...]",
+    "[...]sis",
+    "m(anu) p(ro)p(ria) [?]"
+   ]
+  }
+ ],
+ "streszczenie": "Strona lewa: dokończenie prośby burmistrzów i rajców Chojnic z 3 marca 1749 r. o zatwierdzenie wyboru rady (lista na skanie 39) w imieniu starosty człuchowskiego, księcia Michała Radziwiłła, wojewody wileńskiego. Strona prawa: Ignatius Działowski, urzędnik starostwa człuchowskiego, zatwierdza ten wybór w imieniu księcia w marcu 1749 r.",
+ "osoby": [
+  [
+   "Michaelis Radziwiłł",
+   "Michael Radziwiłł",
+   "książę, wojewoda wileński, hetman wielki litewski, starosta człuchowski, w jego imieniu zatwierdzono wybór",
+   ""
+  ],
+  [
+   "Principis Radziwiłł",
+   "Michael Radziwiłł",
+   "książę, wojewoda wileński, starosta człuchowski, w jego imieniu zatwierdzono wybór",
+   ""
+  ],
+  [
+   "[...]atius a Działowo Dzia[...]\n[...]ki",
+   "Ignatius Działowski",
+   "asesor sądu ziemskiego chełmińskiego, surogator człuchowski, zatwierdził wybór",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Ołyka",
+  "Nieśwież",
+  "Słuck",
+  "Kopyl",
+  "Wilno",
+  "Człuchów",
+  "Chojnice"
+ ],
+ "daty": [
+  "1749-03-03",
+  "1749-03"
+ ],
+ "uwagi": "Pismo zaczyna się na skanie 39 (karta 75) i tam jest lista wybranych. Na stronie prawej papierowa nakładka pieczęci zasłania dzień miesiąca, końcówkę roku i początki wierszy podpisu, a zabrudzony prawy brzeg końce wierszy („[...]”). Rok 1749 zatwierdzenia wynika z prośby na lewej stronie. Imię i nazwisko podpisanego uzupełniono w formie ujednoliconej według pełnego podpisu na skanie 38 (te same tytuły i ręka). Koniec trzeciego wiersza podpisu niepewny: „Jude...” (może „Judex”), dalej „...ratus” albo „...gatus” (może „Surrogatus”). Nie ustalono starostwa „Strzelecen(sis)” ani położenia Działowa. Pod podpisem parafa. Skrót „M. D. L.” rozwinięto domyślnie."
+}

@@ -1,0 +1,122 @@
+{
+ "skan": 38,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "70",
+   "tekst": [
+    "Confirmatio Electionis",
+    "Consularis.",
+    "1741.",
+    "No 224 [?]."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "71",
+   "tekst": [
+    "Notum facio præsentibus qvibus interest, qvod electionem infrascr(ipt)am Sp(ecta)bilis Magi:",
+    "stratus Civitatis Regiæ Conicensis, id est Spectabilem D(omi)num Isaacum Gottofredum Gœdtke in Præsidem,",
+    "D(omi)num Joannem Mathiam Lesse in Vice Præsidentem",
+    "D(omi)num Martinum Kohls in Præconsulem",
+    "D(omi)num Joannem Spielman in Camerarium",
+    "D(omi)num Michaelem Kupisch in Vice Camerarium",
+    "D(omi)num David Mozanski in Consulem",
+    "D(omi)num Friedr Wilchelm Hilley in Consulem.",
+    "D(omi)num Joanne(m) Albertum Klewert in Consulem",
+    "D(omi)num George Lesse in Judicem.",
+    "Qvam igitur Electionem rite et legitime factam Nomine Celsissimæ Principis Radziwiłowa Capita",
+    "neæ Człuchoviensis etc. D(omi)næ meæ Authoritateq(ue) mea Surrogatoriali, approbo confirmo et ratifico in Qvorum",
+    "fidem manu propria Subscribens Dat(um) in Walicz [?] d(ie) 14 Februarij A(nn)o D(omi)ni 1742.",
+    "Ignatius Działowski Ass(ess)or Jud(ic)ij T(er)r(estr)is Culmen(sis)",
+    "Cap(ita)neus Strzelecen(sis) Surrogator Człuchovien(sis) m(anu) p(ro)p(ria)",
+    "{[...] 1742}"
+   ]
+  }
+ ],
+ "streszczenie": "Strona lewa: notatka na odwrocie zatwierdzenia wyboru rady z 1741 r. (skan 36). Strona prawa: Ignatius Działowski, surogator człuchowski, zatwierdza 14 lutego 1742 r. w imieniu starościny księżnej Radziwiłłowej wybór władz Chojnic: prezydent Goedtke, wiceprezydent Lesse, burmistrz Kohls, kamlarz Spielman, wicekamlarz Kupisch, rajcy Mozanski, Hilley i Klewert, sędzia George Lesse.",
+ "osoby": [
+  [
+   "Isaacum Gottofredum Gœdtke",
+   "Isaac Gottfried Goedtke",
+   "prezydent (burmistrz), wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Joannem Mathiam Lesse",
+   "Joann Matthias Lesse",
+   "wiceprezydent (burmistrz), wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Martinum Kohls",
+   "Martin Kohlß",
+   "burmistrz, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Joannem Spielman",
+   "Johan Spielman",
+   "kamlarz, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Michaelem Kupisch",
+   "Michäel Kuppisch",
+   "wicekamlarz, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "David Mozanski",
+   "David Mozanski",
+   "rajca, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Friedr Wilchelm Hilley",
+   "Friedrich Wilhelm Hilley",
+   "rajca, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Joanne(m) Albertum Klewert",
+   "Joannes Albertus Klewert",
+   "rajca, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "George Lesse",
+   "George Lesse",
+   "sędzia, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Radziwiłowa",
+   "Anna Radziwiłł",
+   "księżna, starościna człuchowska, w jej imieniu zatwierdzono wybór",
+   ""
+  ],
+  [
+   "Ignatius Działowski",
+   "Ignatius Działowski",
+   "asesor sądu ziemskiego chełmińskiego, surogator człuchowski, zatwierdził wybór",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1741",
+  "1742-02-14"
+ ],
+ "uwagi": "Karta 71 wszyta bokiem, tekst obrócony o 90 stopni. Skan 37 pokazuje te same karty z podwiniętym brzegiem. Nazwa miejsca wystawienia poprawiana przez pisarza: „Walicz”, możliwe też „Wałicz” lub „Wałcz”; może to Wałcz albo Wałycz w ziemi chełmińskiej, dlatego nie wpisano jej do miejsc. Nie ustalono też starostwa „Strzelecen(sis)”. Ostatnia cyfra numeru na stronie lewej poprawiana (4 albo 7); następne pismo ma numer 225 (skan 39), więc raczej 224. „Radziwiłowa” z jednym „ł”; „Kohls” z końcówką podobną do „ts”. Dwa wiersze przed nim to podpis z parafą, obok pieczęć z herbem, napis w otoku nieczytelny. Ostatni wiersz to prawie starty dopisek ołówkiem obok pieczęci, czytelny tylko rok. Imię księżnej przyjęto według skanu 35."
+}
