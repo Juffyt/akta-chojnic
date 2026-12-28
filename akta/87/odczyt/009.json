@@ -1,0 +1,244 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "10",
+   "tekst": [
+    "| fl | gl",
+    "A(nn)o 1667 Burchardj die 16 fl",
+    "Interessen unter nachfolgende",
+    "ausgetheilet.",
+    "Herrn Predigern | 6 |",
+    "Hospital 3 Personen à 12 gl | 1 | 6",
+    "{Marten Klotzmanschen | | 18}",
+    "Jlausche | | 20",
+    "Hanß Kafsche | | 12",
+    "Nitzen Gard(en) Sohn | | 6",
+    "Hans Beÿerau | | 15",
+    "Paul Berendsche | | 15",
+    "Todten Gräbers Mutter | | 6",
+    "Alte Hans Semrausche | 1 |",
+    "Alte Martensche | | 9",
+    "Hanß Batterhawensche | | 12",
+    "Nickelsche | | 10",
+    "Lange Elße | | 9",
+    "Andreas Wolschlägers | | 12",
+    "Alte Wögenersche | | 20",
+    "Labentzsche | | 15",
+    "Noch zum andern mahl Klotzmansche",
+    "weil sie kranck ist | | 9",
+    "unterschiedlichen armen | | 12",
+    "Verbleibet p(ro) Cassa | 1 | 13.",
+    "Welche die krancke Predigir[?] frauw Kopperschmiedesche",
+    "tochter empfang(en)."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "A(nn)o 1668 Burchard(i) die 16 fl. | fl. | gl.",
+    "interessen unter nachfolgende ausgetheilet",
+    "Herren Predigern | 6 |",
+    "Hospital Armen à 12 gl | 1 | 6",
+    "Jlausche | | 24",
+    "Hanß Kafsche | | 12",
+    "Nitzen Garden Sohn | | 6",
+    "Hans Begerow[?] | | 15",
+    "Paul Berendtsche | | 15",
+    "Todtengräbers Mutter | | 6",
+    "Die Alte Hanß Semerowsche | 1 | 15",
+    "Alte Martensche | | 15[?]",
+    "Hans Batterhawen[?] | | 15",
+    "Nickelsche | | 10",
+    "Lange Else | |",
+    "x Alte Wägenersche | 1 | 15",
+    "Labentzsche | | 18",
+    "Marten Grünewalsche | | 6",
+    "Andreas Wolschlägersche | | 11",
+    "bleibet p(ro) Cassa 36 gl.",
+    "unterschiedlichen Armen | | 23",
+    "~~bleibet 13 gl[?]~~"
+   ]
+  }
+ ],
+ "streszczenie": "Listy rozdziału odsetek z legatu Burcharda Bucholtza w terminie św. Burcharda 1667 i 1668 r.: kaznodzieje, szpital i ubodzy. W 1667 r. chora Klotzmansche dostała zapomogę dwa razy, a resztę 1 floren 13 groszy dostała chora żona lub wdowa po kaznodziei, córka kotlarza. W 1668 r. w kasie zostało 36 groszy.",
+ "osoby": [
+  [
+   "Jlausche",
+   "Jlow",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Paul Berendsche",
+   "Behrendt",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Paul",
+   ""
+  ],
+  [
+   "Paul Berendtsche",
+   "Behrendt",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Paul",
+   ""
+  ],
+  [
+   "Nickelsche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hanß Kafsche",
+   "Kaff",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "Martensche",
+   "",
+   "stara uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lange Elße",
+   "",
+   "uboga, obdarowana z legatu (przydomek „długa”)",
+   ""
+  ],
+  [
+   "Lange Else",
+   "",
+   "uboga, obdarowana z legatu (przydomek „długa”)",
+   ""
+  ],
+  [
+   "Todten Gräbers Mutter",
+   "",
+   "uboga, obdarowana z legatu, matka grabarza",
+   ""
+  ],
+  [
+   "Todtengräbers Mutter",
+   "",
+   "uboga, obdarowana z legatu, matka grabarza",
+   ""
+  ],
+  [
+   "Nitzen Gard(en) Sohn",
+   "",
+   "ubogi, obdarowany z legatu, syn Gardy Nitz (tak według brzmienia wpisu)",
+   ""
+  ],
+  [
+   "Nitzen Garden Sohn",
+   "",
+   "ubogi, obdarowany z legatu, syn Gardy Nitz (tak według brzmienia wpisu)",
+   ""
+  ],
+  [
+   "Hans Semrausche",
+   "Semrau",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "Hanß Semerowsche",
+   "Semrau",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "Marten Grünewalsche",
+   "Grünwald",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Martin",
+   ""
+  ],
+  [
+   "Hans Beÿerau",
+   "Hans Begerow",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Hans Begerow",
+   "Hans Begerow",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Labentzsche",
+   "Labentz",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Andreas Wolschlägers",
+   "Wollschleger",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Andreas",
+   ""
+  ],
+  [
+   "Andreas Wolschlägersche",
+   "Wollschleger",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Andreas",
+   ""
+  ],
+  [
+   "Hanß Batterhawensche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "Hans Batterhawen",
+   "",
+   "ubogi, obdarowany z legatu; końcówka nazwiska niepewna",
+   ""
+  ],
+  [
+   "Wögenersche",
+   "Wegner",
+   "stara uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wägenersche",
+   "Wegner",
+   "stara uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Marten Klotzmanschen",
+   "Klotzman",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Marten",
+   ""
+  ],
+  [
+   "Klotzmansche",
+   "Klotzman",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Marten; chora",
+   ""
+  ],
+  [
+   "Kopperschmiedesche",
+   "",
+   "kotlarka albo nazwisko; jej córka, chora żona lub wdowa po kaznodziei, dostała resztę pieniędzy",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1667",
+  "1668"
+ ],
+ "uwagi": "Fundatora na tym skanie nie wymieniono. Znak florena oddano jako „fl”, znak grosza jako „gl”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot (także kreskę przed jednocyfrową liczbą groszy) pominięto. „Burchardi” to termin wypłaty, dzień św. Burcharda w połowie października; dnia nie podano, więc w datach jest sam rok. Karta 10: wydatki z resztą dają 16 fl 9 gl, czyli 16 fl i 9 gl z 1666 r. Wiersz o Marten Klotzmanschen dopisano między wierszami innym, dziś bladym atramentem; blade są też trzy ostatnie zapisy. Ostatnie dwa wiersze rozumiemy tak: resztę dostała chora „Predigir frauw”, córka Kopperschmiedesche; to może być Ursula ze skanu 13 (córka kotlarza, wdowa po duchownym), ale imienia tu nie podano. Karta 11: inna ręka, atrament bardzo wyblakły, przebija druga strona. Wydatki dają 15 fl 9 gl, z resztą 36 gl 16 fl 15 gl, o 15 gl za dużo. Kwota przy Martensche poprawiana (zapewne z 12 lub 13 na 15). Nazwiska Batterhawen, Nickelsche i Lange Else podkreślono, przy Lange Else nie ma kwoty; nie wiadomo, czy podkreślenie coś odwołuje. Ostatni wiersz grubo zamazany, liczba niepewna. Przy scalaniu jednostki: „Wögner” → „Wegner”."
+}

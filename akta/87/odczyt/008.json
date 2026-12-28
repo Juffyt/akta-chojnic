@@ -1,0 +1,281 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "8",
+   "tekst": [
+    "| fl | gl",
+    "Anno 1665 termin Burchardj",
+    "Unter folgende Armen ausgetheilet",
+    "Die von diesem Jahr völlige Interessen",
+    "16 fl item 1 fl so übrig blieben",
+    "Den H(erren) Predigern à 3 fl | 6 |",
+    "In daß Hospital ~~à~~ 3 Persohn à 12 gl | 1 | 6",
+    "Heßings Mütter | | 12",
+    "Martin Grünwalsche | | 6",
+    "Todten Gräbers Mutter | | 6",
+    "Hanß Beyierow | | 15",
+    "Lange Ellse | | 9",
+    "Barthol Wrögelsche | | 15",
+    "Nitzen Gard(en) Sohn | | 6",
+    "Hans Kafsche | | 12",
+    "Die Alte Jlausche | 1 |",
+    "Andreas Wolschlegers | | 12",
+    "Nickelsche | | 10",
+    "Paul Liedmansche | | 15",
+    "Peter Kleesche | | 15",
+    "Alte Semrausche | 1 |",
+    "Labentzsche | | 15",
+    "Einer frembd(en) frauen | | 4",
+    "Peter Laßersche | | 6",
+    "Paul Berendsche | | 15",
+    "Die alte Martensche | | 6",
+    "Christoph Damencksche | | 6",
+    "übrig blieben 1 fl 21[?] gl welche",
+    "vor dz Registerbuch gezahlet",
+    "word(en)."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "| fl | gl",
+    "A(nn)o 1666 Burchardj die interessen,",
+    "nehmlich 16 fl von uns Distributoren",
+    "ausgetheilet word(en).",
+    "H(erren) Predigern à 3 fl | 6 |",
+    "In das Hospitahl 4 Personen à 12 gl | 1 | 18",
+    "Jlausche | | 20",
+    "Lange Else | | 9",
+    "Hanß Kafsche | | 12",
+    "Nitzen Gard(en) Sohn | | 6",
+    "Hans Beyerau | | 15",
+    "Paul Berentsche | | 15",
+    "Alte Hans Semrausche | 1 |",
+    "Barthol Wrögelsche | | 15",
+    "Die alte Martensche | | 9",
+    "Hans Batterhafenschen | | 9",
+    "Todten Grabers Mutter | | 6",
+    "Georg Heßings Mutter | | 12",
+    "Nickelsche | | 10",
+    "Andreas Wolschleger | | 12",
+    "Marten Grünwoldsche | | 6",
+    "Alte Wögemersche[?] | | 15",
+    "Labentzsche | | 15",
+    "Marten Klotzmansche | | 12",
+    "Verbleiben 9 gl",
+    "~~Marten Klötzmanschen dt[?] | | 18 gl~~"
+   ]
+  }
+ ],
+ "streszczenie": "Listy rozdziału odsetek z legatu Burcharda Bucholtza w terminie św. Burcharda 1665 i 1666 r.: kaznodzieje, szpital (trzy, potem cztery osoby) i ubodzy. W 1665 r. do 16 florenów doszedł floren z poprzedniego roku, a resztę wydano na księgę rejestru. W 1666 r. rozdzielający („Distributoren”) zostawili 9 groszy.",
+ "osoby": [
+  [
+   "Jlausche",
+   "Jlow",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Paul Berendsche",
+   "Behrendt",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Paul",
+   ""
+  ],
+  [
+   "Paul Berentsche",
+   "Behrendt",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Paul",
+   ""
+  ],
+  [
+   "Nickelsche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Kafsche",
+   "Kaff",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "Hanß Kafsche",
+   "Kaff",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "Barthol Wrögelsche",
+   "Wrögel",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Barthol",
+   ""
+  ],
+  [
+   "Martensche",
+   "",
+   "stara uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lange Ellse",
+   "",
+   "uboga, obdarowana z legatu (przydomek „długa”)",
+   ""
+  ],
+  [
+   "Lange Else",
+   "",
+   "uboga, obdarowana z legatu (przydomek „długa”)",
+   ""
+  ],
+  [
+   "Todten Gräbers Mutter",
+   "",
+   "uboga, obdarowana z legatu, matka grabarza",
+   ""
+  ],
+  [
+   "Todten Grabers Mutter",
+   "",
+   "uboga, obdarowana z legatu, matka grabarza",
+   ""
+  ],
+  [
+   "Nitzen Gard(en) Sohn",
+   "",
+   "ubogi, obdarowany z legatu, syn Gardy Nitz (tak według brzmienia wpisu)",
+   ""
+  ],
+  [
+   "Hans Semrausche",
+   "Semrau",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "Semrausche",
+   "Semrau",
+   "stara uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Paul Liedmansche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Paul; brzmienie nazwiska się waha",
+   ""
+  ],
+  [
+   "Georg Heßings",
+   "Georg Heßing",
+   "jego matkę obdarowano z legatu",
+   ""
+  ],
+  [
+   "Heßings",
+   "Heßing",
+   "jego matkę obdarowano z legatu",
+   ""
+  ],
+  [
+   "Martin Grünwalsche",
+   "Grünwald",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Martin",
+   ""
+  ],
+  [
+   "Marten Grünwoldsche",
+   "Grünwald",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Martin",
+   ""
+  ],
+  [
+   "Hanß Beyierow",
+   "Hans Begerow",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Hans Beyerau",
+   "Hans Begerow",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Christoph Damencksche",
+   "Damencke",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Christopher",
+   ""
+  ],
+  [
+   "Peter Kleesche",
+   "Klee",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Peter",
+   ""
+  ],
+  [
+   "Peter Laßersche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Peter",
+   ""
+  ],
+  [
+   "Labentzsche",
+   "Labentz",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Andreas Wolschlegers",
+   "Wollschleger",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Andreas",
+   ""
+  ],
+  [
+   "Andreas Wolschleger",
+   "Wollschleger",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Andreas",
+   ""
+  ],
+  [
+   "Hans Batterhafenschen",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "Wögemersche",
+   "Wegner",
+   "stara uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Marten Klotzmansche",
+   "Klotzman",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Marten",
+   ""
+  ],
+  [
+   "Marten Klötzmanschen",
+   "Klotzman",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Marten",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1665",
+  "1666"
+ ],
+ "uwagi": "Fundatora na tym skanie nie wymieniono. Znak florena oddano jako „fl”, znak grosza jako „gl”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot (także kreskę przed jednocyfrową liczbą groszy) pominięto. „Burchardi” to termin wypłaty, dzień św. Burcharda w połowie października; dnia nie podano, więc w datach jest sam rok. Karta 8: wydatki dają 15 fl 11 gl, więc z 17 fl powinno zostać 1 fl 19 gl, a w tekście liczba groszy wygląda na 21 (druga cyfra niewyraźna). Karta 9: wydatki dają 15 fl 6 gl, do 16 fl brakuje 24 gl, a zapisano resztę 9 gl; różnicy 15 gl nie wyjaśniono (reszta 9 gl zgadza się jednak z rachunkiem na skanie 9). Ostatni wiersz karty 9 przekreślono cienką kreską; te 18 gl dopisano w liście z 1667 r. „dt” (może „dd”) to skrót, zapewne „dedit”. „Wögemersche” to pewnie „Wögenersche” ze skanu 9. Przy scalaniu jednostki: „Wögner” → „Wegner”."
+}

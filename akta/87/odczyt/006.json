@@ -1,0 +1,269 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "| fl | gl",
+    "A(nn)o 1661 termin Burchardi",
+    "Den H(erren) Predigern | 6 |",
+    "In das Hospital a 12 gl | 1 | 6",
+    "Item die ihnen aufgewarttet | | 6",
+    "Matthias Arendsche | | 20",
+    "Vogsche | | 15",
+    "Jlausche | | 18",
+    "Garde Schmeltersche | | 15",
+    "Jacob Bieberansche[?] | | 20",
+    "Georg Kafsche | | 12",
+    "Andreas Berentsche | 1 | 15",
+    "Nickelsche | | 10",
+    "Koiatsche | | 20",
+    "Hanß Kafsche | | 10",
+    "WiederMansche | | 9",
+    "Barthol Wrügelsche | | 10",
+    "Peter Nelcksche | | 6",
+    "alte Martensche | | 6",
+    "Georg Kofman[?] | 1 |",
+    "die Lang Elß | | 3",
+    "Todtengräbers Mütter | | 3",
+    "Dieses Jahr die gantze",
+    "Interessen 16 fl und die",
+    "vorm Jahr überbliebende",
+    "6 gl außgetheilet M. 12 gl"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "| fl | gl",
+    "A(nn)o 1662 termin Burchardj",
+    "H(erren) Predigern | 6 |",
+    "In daß Hospital à 12 gl | 1 | 6",
+    "Jlaüsche | | 20",
+    "Schmelters Garde | | 15",
+    "Georgen Kafsche | | 12",
+    "Andreas Berentsche | 1 | 15",
+    "Paul Berentsche | | 15",
+    "Nikelsche | | 10",
+    "Hans Kafsche | | 12",
+    "die alte Martensche | | 6",
+    "Nützen Gard(en) Sohn | | 3",
+    "Schnitzken Anna | | 12",
+    "die alte Hans Semrausche | | 20",
+    "WiederMansche | | 9",
+    "Paul LindMansche | | 15",
+    "Barthol Wrögelsche | | 10",
+    "Peter Nelcksche | | 6",
+    "Lange Elße | | 6",
+    "Todten Gräbers Mutter | | 6",
+    "Georg Anspachß Kinde | | 20",
+    "Unterschiedlich | | 9",
+    "Restiren 13 gl."
+   ]
+  }
+ ],
+ "streszczenie": "Listy rozdziału rocznych odsetek (16 florenów) z legatu Burcharda Bucholtza w terminie św. Burcharda 1661 i 1662 r. Co roku 6 florenów dostają kaznodzieje, po 12 groszy trzy osoby w szpitalu, a resztę ubodzy z imienia lub przydomku, głównie wdowy i żony. W 1662 r. zostało 13 groszy.",
+ "osoby": [
+  [
+   "Matthias Arendsche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Matthias",
+   ""
+  ],
+  [
+   "Vogsche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jlausche",
+   "Jlow",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jlaüsche",
+   "Jlow",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Garde Schmeltersche",
+   "",
+   "uboga, obdarowana z legatu (Garde, nazwana od Schmeltera)",
+   ""
+  ],
+  [
+   "Schmelters Garde",
+   "",
+   "uboga, obdarowana z legatu (Garde, nazwana od Schmeltera)",
+   ""
+  ],
+  [
+   "Jacob Bieberansche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Jacob",
+   ""
+  ],
+  [
+   "Georg Kafsche",
+   "Kaff",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Georg",
+   ""
+  ],
+  [
+   "Georgen Kafsche",
+   "Kaff",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Georg",
+   ""
+  ],
+  [
+   "Andreas Berentsche",
+   "Behrendt",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Andreas",
+   ""
+  ],
+  [
+   "Paul Berentsche",
+   "Behrendt",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Paul",
+   ""
+  ],
+  [
+   "Nickelsche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nikelsche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Koiatsche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hanß Kafsche",
+   "Kaff",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "Hans Kafsche",
+   "Kaff",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "WiederMansche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Barthol Wrügelsche",
+   "Wrögel",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Barthol",
+   ""
+  ],
+  [
+   "Barthol Wrögelsche",
+   "Wrögel",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Barthol",
+   ""
+  ],
+  [
+   "Peter Nelcksche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Peter",
+   ""
+  ],
+  [
+   "Martensche",
+   "",
+   "stara uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Georg Kofman",
+   "",
+   "ubogi, obdarowany z legatu; nazwisko niepewne",
+   ""
+  ],
+  [
+   "Lang Elß",
+   "",
+   "uboga, obdarowana z legatu (przydomek „długa”)",
+   ""
+  ],
+  [
+   "Lange Elße",
+   "",
+   "uboga, obdarowana z legatu (przydomek „długa”)",
+   ""
+  ],
+  [
+   "Todtengräbers Mütter",
+   "",
+   "uboga, obdarowana z legatu, matka grabarza",
+   ""
+  ],
+  [
+   "Todten Gräbers Mutter",
+   "",
+   "uboga, obdarowana z legatu, matka grabarza",
+   ""
+  ],
+  [
+   "Nützen Gard(en) Sohn",
+   "",
+   "ubogi, obdarowany z legatu, syn Gardy Nitz (tak według brzmienia wpisu)",
+   ""
+  ],
+  [
+   "Schnitzken Anna",
+   "Anna Schnitzke",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Semrausche",
+   "Semrau",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "Paul LindMansche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Paul; brzmienie nazwiska się waha",
+   ""
+  ],
+  [
+   "Georg Anspachß",
+   "Georg Anspach",
+   "jego dziecko obdarowano z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1661",
+  "1662"
+ ],
+ "uwagi": "Fundatora na tym skanie nie wymieniono. Znak florena oddano jako „fl”, znak grosza jako „gl”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot (także kreskę przed jednocyfrową liczbą groszy) pominięto. „Burchardi” to termin wypłaty, dzień św. Burcharda w połowie października; dnia nie podano, więc w datach jest sam rok. Karta 4: wydatki dają 15 fl 24 gl, czyli 16 fl i 6 gl z poprzedniego roku bez 12 gl, dlatego „M.” w ostatnim wierszu to zapewne „minus”. Karta 5: wydatki 15 fl 17 gl z resztą 13 gl dają dokładnie 16 fl; kwoty stoją niżej niż nazwiska, przypisano je po kolei. „Bieberansche”: środek nazwiska niepewny, może „Biebesansche”; na skanie 5 odczytano „Bieberausche”. „Kofman”: litera f poprawiana."
+}

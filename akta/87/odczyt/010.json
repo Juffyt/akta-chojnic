@@ -1,0 +1,259 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "12",
+   "tekst": [
+    "A(nn)o 1669 Burchardi tag die",
+    "gewönlichen 16 fl. interressen folgen„",
+    "den Armen {auß}getheilet.",
+    "Erstl(ich). Den H(erren) Predigern a 3 fl. | 6 |",
+    "Dem Hospital. darin 3 person(en) à 14 g. | 1 | 12",
+    "{Fr. Daniel Siebertschen | 1 | 15}",
+    "Hans Kaffsche | | 12",
+    "der Alten Wägnerschen[?] | 1 | 15",
+    "Hans Bejerau | | 18",
+    "Martin Grünwalldische | | 6",
+    "Alte Martnische | | 15",
+    "Todten gräbers Mutter | | 6",
+    "Nitzen garden Sohn | | 6",
+    "die Alte Hans Semerausche | 1 | 15",
+    "Paul Berendsche | | 15",
+    "Labendsche | | 18",
+    "der Alte Michel | | 6",
+    "Jacob Schwan | | 12",
+    "Dem Spitalweib | | 6",
+    "Noch einer Alten Magd ~~[...]~~ Anna | | 6",
+    "Pater Thomas Mutter | | 6",
+    "~~die Alte~~ Andreas Wollschlägersche | | 12",
+    "die Alte Jlausche | 1 |",
+    "bleibt pro resto | 1 | 9",
+    "Zu dieser außtheilung ist diesesmahl ein„",
+    "geschossen 3 fl. welche wegen diebstahls eines",
+    "Kerlß straffe genommen und hiezu Vorehrt[?] word(en).",
+    "Hans Baterhagensche zu ihres Mannes begreb„",
+    "nis | | 12",
+    "Alte Wegenersche | | 15",
+    "noch 2 Armen à 6 g | | 12"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "A(nn)o 1670 auf Burchardi die Ge„",
+    "wönlichen 16 fl interressen, unter folgende",
+    "armen außgetheilt",
+    "Erstl(ich) den Herren Predigern a 3 fl. | 6 |",
+    "dem Hospital Armen darinnen 3 Personen à 12 | 1 | 6",
+    "Fr. Daniel Siebertsche | 1 | 15",
+    "Hans Kaffsche | | 12",
+    "die Alte Wägnersche | 1 |",
+    "Hans Beierau | | 12",
+    "Martin Grünwalldische | | 6",
+    "Todten gräbers Mutter | | 6",
+    "Nitzen Garden Sohn | | 6",
+    "die Alte Hans Semerausche | 1 |",
+    "Paul Berendsche | | 12",
+    "Labentzsche | | 15",
+    "Der Alte Michel | |",
+    "Jacob Schwan | | 12",
+    "dem Spital weib | | 6",
+    "Noch Einer alten Magd Anna | | 6",
+    "Pater Thomas Mutter | |",
+    "Andreas Wollenschlägers | | 12",
+    "die Alte Jlausche | 1 |",
+    "Hans Batterhagensche | | 6",
+    "Eva Spurksche[?] | | 6",
+    "Der Alte Teche | | 15",
+    "Dieses jahr alles ausgetheilet, und ist nichts",
+    "übrig geblieben"
+   ]
+  }
+ ],
+ "streszczenie": "Listy rozdziału odsetek z legatu Burcharda Bucholtza w dniu św. Burcharda 1669 i 1670 r.: kaznodzieje, szpital, wdowa po Danielu Siebercie i ubodzy. W 1669 r. dołożono 3 floreny z kary nałożonej na złodzieja, a resztę rozdano dodatkowo, między innymi 12 groszy kobiecie zapisanej jako Hans Baterhagensche na pogrzeb męża. W 1670 r. rozdano wszystko.",
+ "osoby": [
+  [
+   "Jlausche",
+   "Jlow",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Paul Berendsche",
+   "Behrendt",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Paul",
+   ""
+  ],
+  [
+   "Hans Kaffsche",
+   "Kaff",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "Martnische",
+   "",
+   "stara uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Todten gräbers Mutter",
+   "",
+   "uboga, obdarowana z legatu, matka grabarza",
+   ""
+  ],
+  [
+   "Nitzen garden Sohn",
+   "",
+   "ubogi, obdarowany z legatu, syn Gardy Nitz (tak według brzmienia wpisu)",
+   ""
+  ],
+  [
+   "Nitzen Garden Sohn",
+   "",
+   "ubogi, obdarowany z legatu, syn Gardy Nitz (tak według brzmienia wpisu)",
+   ""
+  ],
+  [
+   "Hans Semerausche",
+   "Semrau",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "Martin Grünwalldische",
+   "Grünwald",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Martin",
+   ""
+  ],
+  [
+   "Hans Bejerau",
+   "Hans Begerow",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Hans Beierau",
+   "Hans Begerow",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Labendsche",
+   "Labentz",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Labentzsche",
+   "Labentz",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Andreas Wollschlägersche",
+   "Wollschleger",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Andreas",
+   ""
+  ],
+  [
+   "Andreas Wollenschlägers",
+   "Wollschleger",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Andreas",
+   ""
+  ],
+  [
+   "Hans Baterhagensche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "Hans Batterhagensche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "Wägnerschen",
+   "Wegner",
+   "stara uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wegenersche",
+   "Wegner",
+   "stara uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wägnersche",
+   "Wegner",
+   "stara uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Daniel Siebertschen",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym Danielu Siebercie",
+   ""
+  ],
+  [
+   "Daniel Siebertsche",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym Danielu Siebercie",
+   ""
+  ],
+  [
+   "Michel",
+   "",
+   "ubogi, obdarowany z legatu, stary",
+   ""
+  ],
+  [
+   "Jacob Schwan",
+   "Jacob Schwan",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Anna",
+   "",
+   "uboga, obdarowana z legatu, stara służąca",
+   ""
+  ],
+  [
+   "Pater Thomas",
+   "",
+   "duchowny; jego matkę obdarowano z legatu",
+   ""
+  ],
+  [
+   "Eva Spurksche",
+   "",
+   "uboga, obdarowana z legatu; nazwisko niepewne",
+   ""
+  ],
+  [
+   "Teche",
+   "Teche",
+   "ubogi, obdarowany z legatu, stary",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1669",
+  "1670"
+ ],
+ "uwagi": "Fundatora na tym skanie nie wymieniono. Znak florena oddano jako „fl”, znak grosza jako „g” lub „gl”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot (także kreskę przed jednocyfrową liczbą groszy) pominięto. „Burchardi” to termin wypłaty, dzień św. Burcharda w połowie października; dnia nie podano, więc w datach jest sam rok. Karta 12: wydatki 17 fl 21 gl z resztą 1 fl 9 gl dają 19 fl, czyli 16 fl i 3 fl z kary; trzy wpisy pod dopiskiem (12, 15 i 12 gl) wyczerpują tę resztę. Wiersz o Siebertschen wciśnięto między wiersze. Wiersz „Alte Martnische” podkreślono. Słowo przed „Anna” zamazane. Karta 13: wydatki dają 16 fl 3 gl, o 3 gl więcej niż odsetki; przy starym Michelu i matce Pater Thomas nie ma kwot. Znak „„” na końcu wiersza to znak przeniesienia wyrazu. Przy scalaniu jednostki: „Wögner” → „Wegner”; forma „Michel” usunięta (osoba znana tylko z imienia); forma „Anna” usunięta (osoba znana tylko z imienia); forma „Pater Thomas” usunięta (osoba znana tylko z imienia)."
+}

@@ -1,0 +1,260 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "| fl | gl",
+    "A(nn)o 1663 Burchardi.",
+    "H(erren) Predigern | 6 |",
+    "In das Hospital 3 Personen à 12 gl | 1 | 6",
+    "Die Alte Jlausche | | 20",
+    "Andreas Berentsche | 1 | 15",
+    "Paul Berentsche | | 15",
+    "Caspar Heßingsche Georg Heßings Mutter | | 9",
+    "Testis[?] Berendsche | | 6",
+    "Lange Ellße | | 9",
+    "Daß Hospittahl weib so ihnen dz brodt zu trägt | | 3",
+    "Martin Grünwalsche | | 6",
+    "Todten Gräbers Mutter | | 6",
+    "Hans Beyierau | | 12",
+    "Christopher Damencke | | 6",
+    "Barthol Wrögelsche | | 12",
+    "Nitzen gard(en) Sohn | | 3",
+    "Die Alte Martensche | | 6",
+    "Nickelsche | | 10",
+    "Hans Kafsche | | 12",
+    "Die Alte Hanß Semrausche | | 20",
+    "Paul Lindmansche[?] | | 15",
+    "Wiedermansche | | 9",
+    "Peter Klersche[?] | | 10",
+    "bleibet pro resto 1 fl"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "| fl | gl",
+    "Anno 1664 Termin Burchardi",
+    "Weg(en) des testaments die Interessen",
+    "ausgetheilet.",
+    "Den H(erren) Predigern à 3 fl | 6 |",
+    "In das Hospithal 3 persohn à 12 gl | 1 | 6",
+    "Andreas Berentsche | 2 |",
+    "Tens[?] Berentsche | | 9",
+    "Georg Heßings Mutter | | 9",
+    "Martin Grünwalsche | | 6",
+    "Todten Gräbers Mutter | | 6",
+    "Hans Beygeraw[?] | | 15",
+    "Lange Ellße | | 9",
+    "Barthol Wrögelsche | | 12",
+    "Nitzen Gard(en) Sohn | | 6",
+    "Hanß Kafsche | | 12",
+    "Die alte Jlausche | | 20",
+    "Peter Laßersche | | 6",
+    "Paul Berentsche | | 15",
+    "Die alte Hanß Semrausche | | 20",
+    "Die Alte Martensche | | 6",
+    "Paul Liedemansche | | 15",
+    "Nickelsche | | 10",
+    "Labentzsche | | 12",
+    "Christopher Damensche | | 6",
+    "Peter Klesche | | 10",
+    "Summa 16 fl",
+    "verbleibet beym Register 1 fl"
+   ]
+  }
+ ],
+ "streszczenie": "Listy rozdziału odsetek z legatu Burcharda Bucholtza w terminie św. Burcharda 1663 i 1664 r.: kaznodzieje (6 florenów), trzy osoby w szpitalu i około dwudziestu ubogich, głównie wdowy i żony. W 1663 r. rozdano 15 florenów i 1 został, w 1664 r. rozdano całe 16, a floren z poprzedniego roku pozostał przy rejestrze.",
+ "osoby": [
+  [
+   "Jlausche",
+   "Jlow",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Andreas Berentsche",
+   "Behrendt",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Andreas",
+   ""
+  ],
+  [
+   "Paul Berentsche",
+   "Behrendt",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Paul",
+   ""
+  ],
+  [
+   "Testis Berendsche",
+   "Behrendt",
+   "uboga, obdarowana z legatu (imię męża niepewne)",
+   ""
+  ],
+  [
+   "Tens Berentsche",
+   "Behrendt",
+   "uboga, obdarowana z legatu (imię męża niepewne)",
+   ""
+  ],
+  [
+   "Nickelsche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Kafsche",
+   "Kaff",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "Hanß Kafsche",
+   "Kaff",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "Wiedermansche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Barthol Wrögelsche",
+   "Wrögel",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Barthol",
+   ""
+  ],
+  [
+   "Martensche",
+   "",
+   "stara uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lange Ellße",
+   "",
+   "uboga, obdarowana z legatu (przydomek „długa”)",
+   ""
+  ],
+  [
+   "Todten Gräbers Mutter",
+   "",
+   "uboga, obdarowana z legatu, matka grabarza",
+   ""
+  ],
+  [
+   "Nitzen gard(en) Sohn",
+   "",
+   "ubogi, obdarowany z legatu, syn Gardy Nitz (tak według brzmienia wpisu)",
+   ""
+  ],
+  [
+   "Nitzen Gard(en) Sohn",
+   "",
+   "ubogi, obdarowany z legatu, syn Gardy Nitz (tak według brzmienia wpisu)",
+   ""
+  ],
+  [
+   "Hanß Semrausche",
+   "Semrau",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Hans",
+   ""
+  ],
+  [
+   "Paul Lindmansche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Paul; brzmienie nazwiska się waha",
+   ""
+  ],
+  [
+   "Paul Liedemansche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Paul; brzmienie nazwiska się waha",
+   ""
+  ],
+  [
+   "Caspar Heßingsche",
+   "Heßing",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Caspar; matka Georga",
+   ""
+  ],
+  [
+   "Georg Heßings",
+   "Georg Heßing",
+   "jego matkę obdarowano z legatu",
+   ""
+  ],
+  [
+   "Martin Grünwalsche",
+   "Grünwald",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Martin",
+   ""
+  ],
+  [
+   "Hans Beyierau",
+   "Hans Begerow",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Hans Beygeraw",
+   "Hans Begerow",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Christopher Damencke",
+   "Christopher Damencke",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Christopher Damensche",
+   "Damencke",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Christopher",
+   ""
+  ],
+  [
+   "Peter Klersche",
+   "Klee",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Peter",
+   ""
+  ],
+  [
+   "Peter Klesche",
+   "Klee",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Peter",
+   ""
+  ],
+  [
+   "Peter Laßersche",
+   "",
+   "uboga, obdarowana z legatu, żona lub wdowa, mąż: Peter",
+   ""
+  ],
+  [
+   "Labentzsche",
+   "Labentz",
+   "uboga, obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1663",
+  "1664"
+ ],
+ "uwagi": "Fundatora na tym skanie nie wymieniono z nazwiska. Znak florena oddano jako „fl”, znak grosza jako „gl”; 1 floren = 30 groszy. Kreski i kropki prowadzące do kwot (także kreskę przed jednocyfrową liczbą groszy) pominięto. „Burchardi” to termin wypłaty, dzień św. Burcharda w połowie października; dnia nie podano, więc w datach jest sam rok. Kwoty karty 6 dają 15 fl, z resztą 16 fl; kwoty karty 7 dają podane 16 fl. Imię przy nazwisku Berendsche/Berentsche wygląda na karcie 6 jak „Testis”, na karcie 7 jak „Tens”; może to jedno imię „Tewes/Tews” (w jednostce 83 w tych samych latach jest „Teves”), ale nie rozstrzygnięto. „Klersche” na karcie 6 to zapewne ta sama osoba co „Klesche” na karcie 7 i „Kleesche” na skanie 8. Nazwisko „Lindmansche” (karta 6) i „Liedemansche” (karta 7) dotyczy pewnie jednej osoby."
+}
