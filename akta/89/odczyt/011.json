@@ -1,0 +1,75 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, dopisek niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "15",
+   "tekst": [
+    "Sigismundus Augustus Dei gratia Rex Poloniæ magnus Dux",
+    "Lituaniæ, Russiæ, Prussiæ, Masouiæ Etc(etera) Dominus & hæres",
+    "Vniuersis & singulis cuiuscunq(ue) gradus, status, conditionis & pręeminentię hominibus subditis n(ost)ris in Regno et dominijs n(ost)ris præsertim",
+    "verò in terris Prussiæ commoran(tibus), syncere & fidelibus dilectis gratiam n(ost)ram Regia(m) Syncere & fideles dilecti. Conque-",
+    "sti sunt nobis famati Senatus & Scabini Oppidi n(ost)ri Choinicen(sis) per mandatarium suu(m), tametsi constitucionibus Diui paren-",
+    "tis n(ost)ri, in ditionibus n(ost)ris Prussiæ factis cautum sit, idq(ue) per totam eam regionem obseruetur, vt quisq(ue) cora(m) ordinario suo in-",
+    "feriori Iudice primu(m) conueniatur. & deinde gradatim ad nos appellatio fiat. Duobus casibus solummodo exceptis: tame(n) non-",
+    "nullos Ciues suos, medijs Magistratibus omissis, de ipsis recta ad nos querela(m) detulisse, eaq(ue) r(ati)one tenue ipsoru(m) ærariu(m), non ad",
+    "exiguos sumptus facie(n)dos induxisse. Supplicarunt itaq(ue) nobis, ne hoc in posteru(m) fieret, sed quo iure reliqua oppida in Prussia",
+    "n(ost)ra vterentur quod ha(n)c ad rem attinet, eo iure ipsos quoq(ue) vti permitteremus. Quæ quidem peticio cu(m) nobis æqua visa fuerit,",
+    "facile apud nos locu(m) habet. Cum itaq(ue) à Diuo parente n(ost)ro, summa cu(m) r(ati)one dictę constituciones pro omnibus istius regionis n(ost)rę",
+    "indigenis conditę sint: memoratum Senatum Scabinos & reliquos Ciues Choinicen(ses) eiusdem regionis indigenas ac Fideles",
+    "subditos n(ost)ros, iisdem constitutionibus quoq(ue) in perpetuu(m) gaudere, easq(ue) obseruare volumus ac statuimus. Sic vt si quis forte",
+    "contra aliquem ex illoru(m) numero actionem mouere voluerit, eam primu(m) cora(m) Magistratu eiusde(m) Oppidi intendat & si eius",
+    "Magistratus sentencia se grauatum senserit ad Capitaneu(m) loci & ab eo porro gradatim ad ter[...] Prussiæ[?] Consiliarios. Deinde",
+    "ad Regiu(m) n(ost)rum tribunal apellet. Si etiam forte vnus aut plures Ciues contra ipsum Senatum Choinicen(sem) sibi actione(m) competere",
+    "putauerint, eum quoq(ue) ordine(m) serue(n)t, vt primum coram dicto loci Capitaneo eam actione(m) exercea(n)t[?], cuius sentencia si se lęsos exi-",
+    "stimaueri(n)t, ab eo ordinarie appellatione(m) interpona(n)t. Si quis verò ordinariu(m) hu(n)c processu(m) violare ausus fuerit, quicquid is atten-",
+    "tauerit, id ipso iure nullum esse declaramus: simul nobis reseruata poena, huiusmodi temerario homini pro arbitrio n(ost)ro irrogan(da).",
+    "Harum testimonio l(itte)rarum quibus sigillum n(ost)rum est appressu(m). Datum Cracouię XX[?] Septembris. Anno dom(i)ni M.D.",
+    "Quinquagesimo tercio Regni verò n(ost)ri anno. XXiiii",
+    "Joannes Oc[...]eski",
+    "R. P. Canc[...]",
+    "R(ela)tio Mag(nifi)ci Joannis de Ocziessino R. Pol. Canc(ella)rij",
+    "Succ(ame)rarij Burg(ra)biiq(ue)[?] Cracouien(sis) ac Sandecen(sis) &",
+    "Olstinen(sis) Capitanei.",
+    "{Gerichts wesen[?]}",
+    "{Appellationen (1553)}"
+   ]
+  }
+ ],
+ "streszczenie": "Reskrypt króla Zygmunta Augusta dany w Krakowie we wrześniu 1553 r. na skargę rady i ławników Chojnic. Mieszczanie nie mogą pozywać władz miasta wprost przed króla: sprawa idzie najpierw przed magistrat, potem do starosty, dalej do rady ziem pruskich, a dopiero na końcu do króla. Skargi na samą radę zaczynają się u starosty; pominięcie tej drogi jest nieważne i grozi karą.",
+ "osoby": [
+  [
+   "Sigismundus Augustus",
+   "Sigismundus Augustus",
+   "król polski, wystawca",
+   ""
+  ],
+  [
+   "Joannis de Ocziessino",
+   "Joannes Oczieski",
+   "kanclerz koronny, podkomorzy i burgrabia[?] krakowski, starosta sądecki i olsztyński, referent sprawy",
+   ""
+  ],
+  [
+   "Joannes Oc[...]eski",
+   "",
+   "kanclerz koronny, podpis własny (zapewne Joannes de Ocziessino)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Kraków"
+ ],
+ "daty": [
+  "1553-09"
+ ],
+ "uwagi": "Dokument w całości na tym skanie, na rozłożonej karcie 15; wygląda na oryginał: pieczęć odciśnięta pod papierową nakładką i podpis kanclerza. Numer „14a” widoczny z lewej należy do karty pod spodem (skan 10). Dzień miesiąca zapisano ozdobnym zawijasem podobnym do „XX” w roku panowania poniżej, odczyt 20 września jest więc niepewny i w datach podano tylko miesiąc. Rok zgadza się z 24. rokiem panowania. Pismo jest starte wzdłuż zgięć: stąd luka przed „Prussiæ Consiliarios” i w środku nazwiska w podpisie. „Olstinen(sis)” to tytuł starosty; nie rozstrzygnięto, o który Olsztyn chodzi. Dwa ostatnie wiersze to późniejszy dopisek ołówkiem. Przy scalaniu jednostki: forma „Joannes Oczieski” jak na skanie 7 (ten sam Jan Ocieski, w 1551 podkanclerzy, w 1553 kanclerz; tu zapis „de Ocziessino”)."
+}

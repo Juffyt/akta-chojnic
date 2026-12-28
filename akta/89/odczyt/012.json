@@ -1,0 +1,73 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "Rescriptum S. R. M(ajes)t(a)tis",
+    "de modo appellandi in Prussia",
+    "de Anno 1553.",
+    "Civitatem Conicens(em) concernens.",
+    "Num. 11",
+    "Quomodo Appellationes ordinarie obserua[...][?]",
+    "debeant[?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "In dem Nahmen Gottes Amen. Zu Ewigem gedachtnüß die-",
+    "ser dienge, wier Sigismund(us) August(us)[?] Von Gottes gnaden",
+    "Königk in Pohlen Großfürst in Littauen, dann auch",
+    "der Lande Crackau, Sandomirß, Sieradß[?], Lenczicz[?], Cujauen,",
+    "Reußen, Preußen, Massauen, Culm, Elbing[?], Pommerellen,",
+    "V. Samayten Erbherr, thun kundt krafft diesem kegenwerti-",
+    "gen, dehnen daran geleg(en) ist, oder künfftigk solches ihnen",
+    "Zu wießen Vor kommen wirdt, das wier auß besuch Vnserer",
+    "Reichs Räthe, dann auch auß glaubwürdige etlicher Vnserer",
+    "Diehner, gezeügniß, den Erbahren Bürgermeistern Vnndt",
+    "Raht, sambt der gantzen Gemeine Vnserer Stadt Conitz,",
+    "das Privilegiu(m), wegen eines Verwüsteten Acker grundes",
+    "oder Guttes, Hülffe genandt, welches gutt sie, wie",
+    "man saget, ruhe sam Von Vndencklichen Zeiten hero, in ihrem",
+    "besietz gehabt, Vnndt zur zeit des krieges Verlohren word(en),",
+    "gnädigst zu renoviren Vns fürgenom(m)en, wie wier dann krafft",
+    "dieses renoviren, Vnndt so viel Von nöhten ist, das gedachte",
+    "Verdorbenes Gutt oder Ackergrundt, gedachter Vnser",
+    "Stadt geben, Schencken, Vorleyhen, Vnn[...] Zu eygenen, mit Al",
+    "len Ackern, wiesen, Holtzungen, Seehen, wäldern, Fließen, Bä-",
+    "chen, Vnndt Fischereyen, laut den gemeinen Freyheiten der",
+    "Lande Preußen, Zu letzt mit Allen Zu behörungen, wie sie",
+    "genennet werden, Vnndt Allen Nutzbahrkeiten[?], welche",
+    "itzt daselbsten Verhand(en), oder mit menschlichem fleiße",
+    "{20. X. 1567}"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa: odwrocie reskryptu z 1553 r. o apelacjach, z łacińskimi napisami o treści. Prawa: początek niemieckiego przekładu przywileju Zygmunta Augusta z 20 października 1567 r. Król odnawia Chojnicom utracony w czasie wojny przywilej na opustoszały folwark Hülffe i nadaje go miastu z rolami, łąkami, lasami, jeziorami i rybołówstwem.",
+ "osoby": [
+  [
+   "Sigismund(us) August(us)",
+   "Sigismundus Augustus",
+   "król polski, wystawca",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1553",
+  "1567-10-20"
+ ],
+ "uwagi": "Karta 16 to odwrocie dokumentu ze skanu 11; jest widoczna także na skanie 10. Pierwsze pięć wierszy zapisano pionowo, dwa następne poziomo starszą, bardzo bladą ręką, której koniec jest nieczytelny. Przywilej na karcie 17 urywa się w środku zdania, dalszy ciąg i data są na skanie 13. Data 1567-10-20 pochodzi ze współczesnego dopisku ołówkiem i zgadza się z końcem dokumentu. Atrament jest wyblakły: końcówka imienia króla i nazwy ziem „Sieradß” i „Lenczicz” są niepewne. Ziem z tytułu królewskiego nie wpisano do miejsc."
+}

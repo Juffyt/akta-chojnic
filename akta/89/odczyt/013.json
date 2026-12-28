@@ -1,0 +1,96 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "18",
+   "tekst": [
+    "Zu wege k[ö]nten[?] gebracht werd(en), Zu halten, Zu besietzen, Zu Verkauf-",
+    "fen, Zu Verschencken, Zu Veralieniren, oder in ihren besten Nutz Zu",
+    "nehmen Zu Ewigen Zeiten. Deßen Gräntze sich anfengt Von",
+    "der wiesen an, bieß Zur Mühlen Pusch Mühle genandt, durch",
+    "die Niedrigungk gehendt, bieß an ein Fließchen, darnach",
+    "Von da einem Andern Fließchen, denselben Fluß haltend[e]",
+    "bieß an den Sehe Lockmar[?], Vnndt also fortann an demsel-",
+    "ben Vfer des Sehes gehende, darinnen ein Hügel begriffen,",
+    "Burchwalt genandt, bieß an die Mühlen gräntze Pusch-",
+    "Mühle, woselbsten gedachtes Ackergrundes Grentze sich en-",
+    "diget. Deßen Zu mehrer Vhrkundt ist Vnser Reichs-",
+    "Insiegel hierunter angehang(en). Gegeben in Markow",
+    "den 20st[en] Monatstagk Octobris, Des Ein tausendt, Fünf-",
+    "hundert Sieben V. Sechzigsten, Vnseres Reichs aber Acht V.",
+    "Dreyßigsten Jahres.",
+    "Petr(us) Mir[?]kowskj. R. P.",
+    "ViceCancellari(us) mpp",
+    "Relat(io) R(everen)di Petri Mirz[?]-",
+    "kowskj R. P. ViceCancella[...]",
+    "Decani Cracovien(sis), Gnesnen(sis)",
+    "Plocen(sis), Lanciciens(is) Præposi[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "19",
+   "tekst": [
+    "Copia privilegii super prædiolum Hülffe,",
+    "{- 3 -[?]}",
+    "Kopia przywileju w sprawie folwarku Pomoc/Hülfe/,gdzie",
+    "wzmiankuje się las,zwany Lasem Grodowym/Burchwald/.",
+    "/Przekład z j.łacinskiego/",
+    "W imię Pańskie,amen.Ku wiecznej rzeczy pamiątce.My Zyg-",
+    "munt August potwierdzamy zgodnie z obecnymi,którym na tym",
+    "zależy,względnie kiedyś zalażeć będzie mogło,współczesnym",
+    "i przyszłym,ktorzy się o tym dowiedzą,że na interwencję pew-",
+    "nych doradców naszych oraz na wiarogodne świadectwo niekto-",
+    "rych sług naszych uznaliśmy za konieczne łaskawie odnowić",
+    "przywilej zagubiony wskutek niesprawiedliwości czasow,a na-",
+    "dany sławetnym burmistrzowi i rajcom a wreszcie całemu spo-",
+    "łeczeństwu miasta naszego Chojnice,rozciągający się na ziemi[ę]",
+    "względnie pewien opuszczony folwark,nazywany pospolicie Po-",
+    "moc/Hülfe/,w którego pokojowym posiadaniu/Chojnice/podobno",
+    "znajdują się od niepamiętnych czasow.I dlatego mocą niniej-",
+    "szego/potwierdzenia przywilej/odnawiamy i,o ile to konieczne,",
+    "opuszczony folwark lub ziemię miastu na nowo dajemy,darowu-",
+    "jemy,odstępujemy i przywłaszczamy razem ze wszystkimi jego",
+    "rolami,łąkami,lasami,jeziorami,gajami,rzekami,strugami i ry-",
+    "bołostwem,zgodnie z przywilejami Ziemiom Pruskim wspolnymi,",
+    "{Stadt besitz 1567}"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa: koniec niemieckiego przekładu przywileju Zygmunta Augusta na folwark Hülffe dla Chojnic, danego 20 października 1567 r. w Markowie, z opisem granic od młyna Pusch Mühle do jeziora Lockmar i wzgórza Burchwalt oraz podpisem podkanclerzego. Prawa: początek współczesnego polskiego przekładu tego samego przywileju, położony na łacińskim odpisie.",
+ "osoby": [
+  [
+   "Petr(us) Mir[?]kowskj",
+   "",
+   "podkanclerzy koronny, podpis",
+   ""
+  ],
+  [
+   "Petri Mirz[?]-\nkowskj",
+   "",
+   "podkanclerzy koronny, dziekan krakowski i gnieźnieński, prepozyt płocki i łęczycki, referent sprawy",
+   ""
+  ],
+  [
+   "Zyg-\nmunt August",
+   "Sigismundus Augustus",
+   "król polski, wystawca",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1567-10-20"
+ ],
+ "uwagi": "Tekst na karcie 18 zaczyna się w środku zdania, początek jest na skanie 12. Data słowna: 20 października 1567, w 38. roku panowania, co się zgadza. Nazwisko podkanclerzego jest niepewne: podpis przecina zgięcie, wygląda na „Mirkowskj” (tak czyta maszynopis ze skanu 14), a w relacji na „Mirz-kowskj”; może chodzić o Piotra Myszkowskiego, ówczesnego podkanclerzego, ale zapis tego nie potwierdza. Miejsca wystawienia „Markow” nie zidentyfikowano. Na karcie 19 leży kartka ze współczesnym maszynopisem (polski przekład, od wiersza „Kopia przywileju”), zasłaniająca rękopis, który przepisano ze skanu 14; dalszy ciąg maszynopisu też jest na skanie 14. „- 3 -” i „Stadt besitz 1567” to dopiski ołówkiem, pierwszy przekreślony. Nazwa jeziora ma różne zapisy: Lockmar, Lokman, Lockman."
+}

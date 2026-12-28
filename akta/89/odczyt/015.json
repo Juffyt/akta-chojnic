@@ -1,0 +1,31 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20",
+   "tekst": [
+    "Copia Privilegij Elphe[?] Prædioli[?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    ""
+   ]
+  }
+ ],
+ "streszczenie": "Odwrocie łacińskiego odpisu przywileju na folwark Hülffe, z jednym krótkim napisem o treści. Prawa strona, karta 21, jest pusta.",
+ "osoby": [],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": "Karta 20 to odwrocie karty 19 (skan 14). „Elphe” to zapewne zniekształcona nazwa folwarku Hülffe; koniec ostatniego słowa ginie w zgięciu. W szczelinie oprawy widać skrawek innej karty z kilkoma literami, których nie da się odczytać. Karta 21 jest poplamiona, pęknięta i podklejona, bez tekstu."
+}
