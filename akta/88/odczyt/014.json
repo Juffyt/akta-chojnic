@@ -1,0 +1,84 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20",
+   "tekst": [
+    "A(nn)o 1763. d(en) 21. Xbr. sind die Zinsen des",
+    "Testaments Seel. Fr. Cath: Schmidtin wie",
+    "gewöhnlich vertheilet word(en)",
+    "D(enen) H(erren) Predigern. U. A. C. | f 3 | –",
+    "D(enen) H(erren) Schul-Collegen | 1 | 15",
+    "denen Hospitals Leüten | \" | 15",
+    "denen Hauß-Armen nebst Glöckner | 1 | –",
+    "f | 6 | –",
+    "JGEwerbeck",
+    "Ch. Splitgarbe"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "A(nn)o 1765[?] {M. Mart} sind die Zinsen des Testaments",
+    "Seel. Fr. Cath. Schmidtin wie gewöhnl.",
+    "vertheilet worden",
+    "D(enen) H(erren) Predigern | f 3 | –",
+    "D(enen) H(erren) Schul-Collegen | 1 | 15",
+    "denen Hospitals-Leüten | \" | 15",
+    "denen Hauß-Armen und",
+    "Glöckner 3 gl. | 1 | –",
+    "f | 6 | –",
+    "JGEwerbeck",
+    "Ch Splitgarbe"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa podziały odsetek z legatu Cathariny Schmidt, po 6 florenów: z 21 grudnia 1763 r. i z marca, zapewne 1765 r. Kaznodzieje dostali po 3 floreny, nauczyciele szkolni po 1 florenie 15 groszy, ludzie ze szpitala po 15 groszy, a ubodzy domowi razem z dzwonnikiem po 1 florenie; w drugim podziale na dzwonnika przypadły 3 grosze. Podpisali Ewerbeck i Splitgarbe.",
+ "osoby": [
+  [
+   "Cath: Schmidtin",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Cath. Schmidtin",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Ch. Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Ch Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1763-12-21",
+  "1765-03"
+ ],
+ "uwagi": "Na prawej stronie ostatnia cyfra roku jest poprawiana: wygląda na 5 napisane na wcześniejszej cyfrze, za czym przemawia też kolejność wpisów (poprzedni z grudnia 1763, następny z 20 grudnia 1765 r. na skanie 15), a miesiąc „M. Mart” dopisano nad wierszem. „Xbr” to grudzień (December). Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Skrót przed „Predigern” i „Schul-Collegen” (D i splecione H z zawijasem) rozwinięto w nawiasie jako „Denen Herren”, a „U. A. C.” to „Unveränderter Augsburgischer Confession”. Kreski prowadzące do kwot pominięto, znak „\"” oznacza brak florenów. Obdarowanych nie wymieniono z nazwiska. Dzwonnik (Glöckner) bez nazwiska."
+}

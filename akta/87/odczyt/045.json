@@ -1,0 +1,291 @@
+{
+ "skan": 45,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "82",
+   "tekst": [
+    "Anno",
+    "1758",
+    "d. 8 Decembr",
+    "Sind die Intressen des Weyl. H. Burchard",
+    "Bucholtz Testament auff des H. Elias Korns",
+    "Hause stehende Capital 200 fl a 6 p C u. Zugleich",
+    "Seeligen Johan Michael Elerts Sohn von fl 50 a 3 p C",
+    "an folgende vertheilet worden | fl |",
+    "Beÿde H. Prediger | 6 | –",
+    "H. Schul Collegen | 3 | –",
+    "Unsere Hospital. Armen | 1 | 15",
+    "dem Glöckner | – | 12",
+    "Fr Schnasin | – | 15",
+    "Fr Domakowskin et Fr Börckin a 7 1/2 gl | – | 15",
+    "Fr Kliverin et Hoffman̄in a 7 1/2 gl | – | 15",
+    "Fr Nordin et Treidlerin a 7 1/2 gl | – | 15",
+    "Fr Dalckin et Dirringin | – | 12",
+    "Fr Hartwigin et Kliverts Sohn | – | 12",
+    "Krupatsch et Arendtin | – | 12",
+    "Prochs et Ertmuth | – | 6",
+    "Heedewich et Neümansche | – | 7 1/2",
+    "der Bettel Voigt | – | 6",
+    "einem Krancken Menschen | – | 7 1/2",
+    "Sum̄a fl. | 15 | –",
+    "Über die obstehende Vertheilung derer von dem legato Buchholtziano herrührenden",
+    "Zinsen werden die Herren Vorstehere der Hospital-Kirche zum H. Geist, alß exe-",
+    "cutores eiusdem legati perpetui, gebührend qvietiret. Conitz, d. 18. Januarii a. 1759.",
+    "J G Goedtke mppa.",
+    "Præses Judicii Pupillaris."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "83",
+   "tekst": [
+    "Ao. 1759",
+    "d. 12 Novbr",
+    "Sindt die Intressen des Weyl. Herrn Burchardt",
+    "Bucholtz Testament auff des H. Elias Korns Hause stehende Capital",
+    "200 fl â 6 pr: C: u. zugleich Erbhr:[?] Joh: Michael Elert v(on) 50 fl â 3 p: C: an",
+    "folgende vertheilet worden.",
+    "Beyde Herren Prediger fl. | 6 | –",
+    "Die Herren Schul-Collegen | 3 | –",
+    "Unsere Hospital-Armen | 1 | 15",
+    "dem Glöckner | – | 12",
+    "Titl. Frau Witw: Kohlsin | 1 | –",
+    "Frau Domakowskin | – | 6",
+    "Fr: Kliverlin[?] u. Hoffman̄in â 7 1/2 g. | – | 15",
+    "Fr. Nordin u. Dalckin â 6 g | – | 12",
+    "Fr: Dürringin[?] u. Hartwigin 6 gl. | – | 12",
+    "Krupatsche u. Kliverts Sohn | – | 9",
+    "~~Arentin~~ u. Prochsch u. Valentinsche a 3 g. | – | 6",
+    "Ermuth u. Hedewig â 3 g. | – | 6",
+    "Der Bettel Voigt | – | 6",
+    "Zittsche | – | 3",
+    "An die Kirche zum heil. Geist | – | 18",
+    "fl. | 15 | –",
+    "Gegenwärtige distribution der Zinsen des Buchholtzischen Vermächtnißes wird",
+    "hierdurch genehmiget, mit angefügter Qvietirung über dieselbe. Conitz,",
+    "d. 13. Novembr. a. 1759.",
+    "J G Goedtke mppa.",
+    "Præconsul & Vice-Præses."
+   ]
+  }
+ ],
+ "streszczenie": "Listy podziału po 15 florenów odsetek z legatu Burchardta Bucholtza za 1758 i 1759 r.: 6 procent od 200 florenów na domu Eliasa Korna i 3 floreny od 50 florenów Ehlerta. Pieniądze dostali kaznodzieje, nauczyciele, szpital, wdowy, ubodzy, a w 1759 r. także kościół św. Ducha. Obie listy zatwierdził Isaac Gottfried Goedtke, 18 stycznia i 13 listopada 1759 r.",
+ "osoby": [
+  [
+   "Burchard",
+   "Burchardt Bucholtz",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Burchardt",
+   "Burchardt Bucholtz",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korns",
+   "Elias Korn",
+   "dłużnik, na jego domu stoi kapitał 200 florenów",
+   ""
+  ],
+  [
+   "Johan Michael Elerts Sohn",
+   "Ehlert",
+   "syn zmarłego Johanna Michaela, płaci odsetki od 50 florenów",
+   ""
+  ],
+  [
+   "Schnasin",
+   "Schnase",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domakowskin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Börckin",
+   "Börck",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliverin",
+   "Kliewert",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Treidlerin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dalckin",
+   "Dalcke",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dirringin",
+   "Dirring",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwigin",
+   "Hartwig",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffman̄in",
+   "Hoffmann",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliverts Sohn",
+   "Kliewert",
+   "syn Kliewerta, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Arendtin",
+   "Arndt",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Prochs",
+   "",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Ertmuth",
+   "",
+   "obdarowana z legatu, zapewne samo imię",
+   ""
+  ],
+  [
+   "Heedewich",
+   "",
+   "obdarowana z legatu, zapewne samo imię (Hedwig)",
+   ""
+  ],
+  [
+   "Neümansche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "J G Goedtke",
+   "Isaac Gottfried Goedtke",
+   "przewodniczący sądu sierocego (kwit z 1759-01-18), potem Præconsul i wiceprzewodniczący (kwit z listopada 1759)",
+   "Chojnice"
+  ],
+  [
+   "Joh: Michael Elert",
+   "Johann Michael Ehlert",
+   "dłużnik, płaci odsetki od 50 florenów",
+   ""
+  ],
+  [
+   "Kohlsin",
+   "Kohlß",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliverlin[?]",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dürringin[?]",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsche",
+   "Krupatsch",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Arentin",
+   "Arndt",
+   "nazwisko skreślone na liście",
+   ""
+  ],
+  [
+   "Prochsch",
+   "",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ermuth",
+   "",
+   "obdarowana z legatu, zapewne samo imię",
+   ""
+  ],
+  [
+   "Hedewig",
+   "",
+   "obdarowana z legatu, zapewne samo imię (Hedwig)",
+   ""
+  ],
+  [
+   "Zittsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1758-12-08",
+  "1759-01-18",
+  "1759-11-12",
+  "1759-11-13"
+ ],
+ "uwagi": "Dopiski z lewego marginesu są na początku strony. Kolumny: komu, floreny, grosze (1 floren = 30 groszy), „–” to brak kwoty. Kreski, kropki i cudzysłowy prowadzące do kwot pominięto. Kwoty przy dwóch osobach są łączne, chyba że podano je przy nazwisku. „Bettel Voigt” to dozorca żebraków. Imię i nazwisko fundatora rozdziela na obu stronach koniec wiersza („Burchard / Bucholtz”, „Burchardt / Bucholtz”). „Börckin” to zapewne ta sama wdowa, którą inne listy piszą „Görkin”, stąd forma Görck. Kwoty 15 na karcie 82 poprawiano. Na karcie 83 słowo przed „Joh: Michael Elert” jest przemazane (zapewne skrót „Ehrb:”). „Kliverlin” to zapewne Kliverin z karty 82, a „Dürringin” (środek słowa niewyraźny) to Dirringin. Skreślona Arentin nie liczy się do sumy. Numer 83 jest bardzo blady. Obie sumy zgadzają się z pozycjami. Przy scalaniu jednostki: forma „Börck” zostaje według zapisu (wyraźne B); to zapewne ta sama wdowa co „Görkin” (Görck), ale to przypuszczenie. Niepewne odczyty „Kliverlin[?]” i „Dürringin[?]” bez formy ujednoliconej."
+}

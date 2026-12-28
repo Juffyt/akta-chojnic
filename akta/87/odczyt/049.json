@@ -1,0 +1,277 @@
+{
+ "skan": 49,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "90",
+   "tekst": [
+    "Anno 1766 d(en) 12 Decembr Sind die Intressen von Weÿl",
+    "Herrn Burchardt Buchholtzen Testament Capital 200 fl a 6 p[C]",
+    "so auf Titl H(errn) Elias Korns Hauß stehet Imgleichen auf Eh[r]",
+    "Mstr Elerts Hauß Capital 50 fl. 3 p C Vertheilet",
+    "Herren Prediger | 6 |",
+    "Schul Collegen | 3 |",
+    "Hospitalschen | 1 | 18",
+    "Glöckner | | 18",
+    "Fr Mundtin et Hartwichin | | 18",
+    "Fr Haaßckin et Riemannin | | 18",
+    "Fr Niederlags et Krupatsch | | 18",
+    "Blocks u Dreßlers | | 12",
+    "Ertmuth u Heedwich | | 12",
+    "Valentinsch u Zadacks | | 12",
+    "Göerck u der Lahme Man | | 9",
+    "Ißbanner mit der Frau | | 9",
+    "der Bettel Voigt | | 6",
+    "15 fl | |",
+    "Wegen der 10 Jährigen schuld Von Ehr",
+    "Mstr Elerts Hauß Stelle eingekom̄en 30 fl",
+    "ist folgends vertheilet",
+    "H(erren) Prediger | 10 |",
+    "Schul Collegen | 5 |",
+    "Hospitalschen | 2 | 15",
+    "Glöckner | 1 | 15",
+    "Fr Mundtin 12 gl Fr Hartwich 12 gl Fr Haßckin 12 gl | 1 | 6",
+    "Fr Riemannin 12 gl Niederlags 12 gl Kruppatz 12 gl | 1 | 6",
+    "Blocks 6 gl dreßlers 6 Ertmuth 6 Heedwich 6 g(l) | | 24",
+    "Vallentinsch 6 Zadacks 6 gl Göerck 6 gl Lahme Man 6 gl | | 24",
+    "Ißbanner mit der Fr 12 gl Pracher Voigt 12 gl | | 24",
+    "An die Kirche zum Heil Geist | 6 | 6",
+    "Sum̄a | 30 fl |",
+    "Wegen richtiger Vertheilung der Zinßen",
+    "werden die Hhn[?] executor: Testament:",
+    "gebührendt Qvietiret Conitz d(en) 8 Januar: 1767",
+    "SG Pahnke Præses Pupillar mppra"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "91",
+   "tekst": [
+    "Anno 1767 den 30 Novembr Sind die Intressen von Weyl:",
+    "Herrn Burchart Buchholtzen Test: cap: 200 fl a 6 p: c: so auf",
+    "Titl H(errn) Elias Korn Hauß stehet Imgleichen auf Ehrb: Mstr: Ehlerts",
+    "Hauß capital fl 50 a 3 procent Vertheilet.",
+    "Die Herrn Prediger f | 6 | –",
+    "die Herren Schul Collegen | 3 | –",
+    "Hospitalschen | 1 | 18",
+    "Glöckner | – | 18",
+    "H(err) Kohls | – | 9",
+    "Fr: Mundtin et Hartwichin | – | 18",
+    "Fr: Haaßckin et Riemañin | – | 18",
+    "Kruppatz | – | 9",
+    "Blocksch und Dreckslers | – | 12",
+    "Ertmuth und Heedwich | – | 12",
+    "Valentinsch und Zadacks | – | 12",
+    "Goercke und der Lahme Mañ | – | 9",
+    "Ißbarner mit seiner Frau | – | 9",
+    "Der Bettel Voigt | – | 6",
+    "fl | 15 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunki z podziału rocznych odsetek (15 fl) z legatu Burchardta Bucholtza za lata 1766 i 1767, od 200 fl na domu Eliasa Korna i 50 fl na domu mistrza Ehlerta. W 1766 r. rozdzielono też 30 fl zaległości za 10 lat, które wpłynęły z domu (parceli) Ehlerta. Rozdział z 1766 r. zatwierdził przewodniczący sądu sierocego Pahncke; pod rachunkiem z 1767 r. kwitu nie ma.",
+ "osoby": [
+  [
+   "Burchardt Buchholtzen",
+   "Burchardt Bucholtz",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Burchart Buchholtzen",
+   "Burchardt Bucholtz",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korns",
+   "Elias Korn",
+   "właściciel domu, na którym stoi kapitał legatu (200 fl)",
+   ""
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "właściciel domu, na którym stoi kapitał legatu (200 fl)",
+   ""
+  ],
+  [
+   "Mstr Elerts",
+   "Ehlert",
+   "mistrz, właściciel domu, na którym stoi 50 fl legatu na 3%; zaległe odsetki za 10 lat (30 fl)",
+   ""
+  ],
+  [
+   "Mstr: Ehlerts",
+   "Ehlert",
+   "mistrz, właściciel domu, na którym stoi 50 fl legatu na 3%",
+   ""
+  ],
+  [
+   "Mundtin",
+   "Mundt",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwich",
+   "Hartwig",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haaßckin",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haßckin",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Riemannin",
+   "Riemann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Riemañin",
+   "Riemann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Niederlags",
+   "Niederlag",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kruppatz",
+   "Krupatsch",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Blocks",
+   "Block",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Blocksch",
+   "Block",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dreßlers",
+   "",
+   "tokarzowa (określenie od zawodu), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dreckslers",
+   "",
+   "tokarzowa (określenie od zawodu), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ertmuth",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Heedwich",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Valentinsch",
+   "Valentin",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Vallentinsch",
+   "Valentin",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zadacks",
+   "Zaddak",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Göerck",
+   "Görck",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Goercke",
+   "Görck",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Ißbanner",
+   "Isberner",
+   "ubogi, obdarowany z legatu razem z żoną",
+   ""
+  ],
+  [
+   "Ißbarner",
+   "Isberner",
+   "ubogi, obdarowany z legatu razem z żoną",
+   ""
+  ],
+  [
+   "Kohls",
+   "Kohlß",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "SG Pahnke",
+   "Simon Gottfried Pahncke",
+   "przewodniczący sądu sierocego (Præses Judicii Pupillaris), kwituje podział",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1766-12-12",
+  "1767-01-08",
+  "1767-11-30"
+ ],
+ "uwagi": "Kolumny: komu | floreny | grosze (1 fl = 30 gr); kwoty przy dwóch osobach są łączne. Kreski i kropki prowadzące do kwot pominięto. Znak florena oddano jako „fl”. „Bettel Voigt” to dozorca żebraków. Końcówki „-in”, „-sche” przy nazwiskach oznaczają żonę lub wdowę. Wszystkie sumy (15, 30 i 15 fl) zgadzają się z pozycjami. 30 fl to dziesięcioletnie odsetki po 3 fl od 50 fl. „Pracher Voigt” znaczy to samo co „Bettel Voigt”. „Lahme Man” (chromy) nie ma nazwiska, a „Dreßlers” i „Dreckslers” to raczej określenie od zawodu niż nazwisko. „Niederlags” zapisano bez końcówki „-in”. Dzień w dacie kwitu (8) zalany atramentem; ten sam dzień ma kwit legatu Petera. Skrót „Hhn” niepewny. „H(err) Kohls”: zapewne ten sam, który gdzie indziej w tych rachunkach jest ubogim domowym. Końce wierszy nagłówka po lewej ucięte w grzbiecie."
+}

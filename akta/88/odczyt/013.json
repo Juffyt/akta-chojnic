@@ -1,0 +1,83 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "18",
+   "tekst": [
+    "A(nn)o 1761. M. Xbr. sind die Zinsen des",
+    "Testaments Seel. Frau Cath: Schmidtin wie",
+    "gewöhnlich vertheilet worden.",
+    "D(enen) H(erren) Prediger. U. A. C. | f 3 | –",
+    "D(enen) H(erren) Schul-Collegen. | 1 | 15",
+    "den Hospitals-Leüten | \" | 15",
+    "denen Hauß-Armen. | 1 | –",
+    "f | 6 | –",
+    "JGEwerbeck",
+    "Christoph Splitgarbe"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "19",
+   "tekst": [
+    "A(nn)o 1763. d(en) 2. Apr sind die Zinsen des Testaments",
+    "Seel. Fr. Cath. Schmidtin wie gewöhnlich ver-",
+    "theilet worden",
+    "D(enen) HErrn Predigern. | f 3 | –",
+    "D(enen) H(erren) Schul Collegen. | 1 | 15",
+    "den Hospitals-Leüten | \" | 15",
+    "denen Hauß-Armen | 1 | –",
+    "f | 6 |",
+    "JGEwerbeck",
+    "Ch. Splitgarbe"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa podziały odsetek z legatu Cathariny Schmidt, po 6 florenów: z grudnia 1761 r. i z 2 kwietnia 1763 r. Kaznodzieje dostali po 3 floreny, nauczyciele szkolni po 1 florenie 15 groszy, ludzie ze szpitala po 15 groszy, a ubodzy domowi po 1 florenie. Podpisali Ewerbeck i Splitgarbe.",
+ "osoby": [
+  [
+   "Cath: Schmidtin",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Cath. Schmidtin",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Christoph Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Ch. Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1761-12",
+  "1763-04-02"
+ ],
+ "uwagi": "Wpisu z datą 1762 nie ma; podział z 2 kwietnia 1763 r. dotyczy zapewne odsetek za rok 1762, ale tekst tego nie mówi (następny, z 21 grudnia 1763 r., jest na skanie 14). „Xbr” to grudzień (December). Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Skrót przed „Predigern” i „Schul-Collegen” (D i splecione H z zawijasem) rozwinięto w nawiasie jako „Denen Herren”, a „U. A. C.” to „Unveränderter Augsburgischer Confession”. Kreski prowadzące do kwot pominięto, znak „\"” oznacza brak florenów. Obdarowanych nie wymieniono z nazwiska. Końcówka podpisu Ewerbecka na prawej stronie zalana atramentem; koniec podpisu Splitgarbego na lewej zagina się przy grzbiecie."
+}

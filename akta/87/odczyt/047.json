@@ -1,0 +1,243 @@
+{
+ "skan": 47,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "86",
+   "tekst": [
+    "Anno 1762 | Sind die Intressen des Seligen Hern Burhardt Buch",
+    "d(en) 20 Decemb | holtzen Testament auf des Titl Herren Elias Korns",
+    "Hause stehendes Capital 200 fl a 6 p C imgleichen",
+    "Ehrbahren Mstr. Elerts Capital 50 fl p C 3 fl. an folgen",
+    "de vertheilet worden",
+    "Die Herren Prediger | 6 |",
+    "Herren Schul Collegen | 3 |",
+    "Hospital Armen | 1 | 15",
+    "Fr Wittwe Kohlsin | 1 |",
+    "der Glöckner | | 18",
+    "Fr Wittwe Schmittin | | 12",
+    "Fr Haßckin Fr Dalckin | | 15",
+    "Fr Hoffmannin Fr Nordin | | 15",
+    "Fr Hartwichin Fr Riemannin | | 12",
+    "Fr Haßmannin | | 9",
+    "Krupatz {6 gl} et Zadacks 3 gl | | 9",
+    "Hedewig u Ertmuth | | 6",
+    "Valentinsch u Bettel Voigt | | 9",
+    "15 fl | |",
+    "Vorstehende Rechnung und Eintheilung derer von",
+    "dem legato Buchholtziano herrührenden ein",
+    "jährigen Zinsen wird hiedurch genehmiget, die",
+    "perpetui executores præmemorati legati, nemlich",
+    "die Herren Vorsteher der Hospital Kirche zum",
+    "Heil. Geist werden darüber gebührend qvietiret.",
+    "So geschehen in Conitz den 18t. Xbr. A(nn)o 1762",
+    "J. A Klevert",
+    "Præconsul et Judicij",
+    "Pupillaris Præses mppria"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "87",
+   "tekst": [
+    "Anno 1763 | Sind die Intressen des Weÿlandt H(errn) Burchardt Buchholtz",
+    "d(en) 30 Novemb | Testament so auf Titl Herren Elias Korns Hause",
+    "stehendes Capital 200 fl a 6 p C imgleichen Ehrbahr",
+    "Mstr. Elerts Capital 50 fl a 3 p C an folgende Verthei",
+    "let worden | fl |",
+    "Die Herren Prediger | 6 |",
+    "Herren Schul Collegen | 3 |",
+    "Hospital Armen | 1 | 15 gl.",
+    "dito dieses mal ihnen Zugelegt | | 24",
+    "Fr Hartwichin et Dalckin | | 18",
+    "der Glöckner | | 18",
+    "Fr Haßckin et Riemannin a 7 1/2 gl | | 15",
+    "Fr Haaßmannin 7 1/2 gl et Krupatsch 7 1/2 gl | | 15",
+    "Ertmuth 3 Hedwig 3 gl | | 6",
+    "Valentinsche 3 gl Zadacks 3 gl | | 6",
+    "Michel Görck 3 gl der Lahme Man 3 gl | | 6",
+    "der Bettel Voigt | | 6",
+    "An die Kirche Zum Heil. Geist | | 21",
+    "fl | 15 |",
+    "Vorstehende Berechnung und Eintheilung derer von",
+    "dem Legato Buckholtziano herrührende",
+    "einjährige Zinßen wird gebilliget, und",
+    "die Herrn Vorsteher der Kirche zum Heil= Geist",
+    "als perpetuii executores darüber gebührendt",
+    "Qvitiret Conitz d(en) 6 Xbr. A(nn)o 1763.",
+    "SG Pahnke mppa",
+    "Jud: Pupill: Præses"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunki z podziału rocznych odsetek (15 fl) z legatu Burchardta Bucholtza za lata 1762 i 1763: od 200 fl na domu Eliasa Korna i 50 fl u mistrza Ehlerta. Obdarowano kaznodziejów, nauczycieli, ubogich szpitala, dzwonnika i ubogich, a w 1763 r. także kościół św. Ducha. Podział zatwierdzili przewodniczący sądu sierocego Klewert i Pahncke.",
+ "osoby": [
+  [
+   "Burhardt Buch",
+   "Burchardt Bucholtz",
+   "fundator legatu, zmarły (nazwisko podzielone między wiersze: „Buch | holtzen”)",
+   ""
+  ],
+  [
+   "Burchardt Buchholtz",
+   "Burchardt Bucholtz",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korns",
+   "Elias Korn",
+   "właściciel domu, na którym stoi kapitał legatu (200 fl)",
+   ""
+  ],
+  [
+   "Mstr. Elerts",
+   "Ehlert",
+   "mistrz, dłużnik legatu (50 fl na 3%)",
+   ""
+  ],
+  [
+   "Kohlsin",
+   "Kohlß",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schmittin",
+   "Schmitt",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haßckin",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dalckin",
+   "Dalcke",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffmannin",
+   "Hoffmann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Riemannin",
+   "Riemann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haßmannin",
+   "Haasemann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haaßmannin",
+   "Haasemann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatz",
+   "Krupatsch",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zadacks",
+   "Zaddak",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hedewig",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Hedwig",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Ertmuth",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Valentinsch",
+   "Valentin",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michel Görck",
+   "Michel Görck",
+   "ubogi, obdarowany z legatu",
+   ""
+  ],
+  [
+   "J. A Klevert",
+   "Joannes Albertus Klewert",
+   "burmistrz i przewodniczący sądu sierocego (Præses Judicii Pupillaris), kwituje podział",
+   "Chojnice"
+  ],
+  [
+   "SG Pahnke",
+   "Simon Gottfried Pahncke",
+   "przewodniczący sądu sierocego (Præses Judicii Pupillaris), kwituje podział",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1762-12-20",
+  "1762-12-18",
+  "1763-11-30",
+  "1763-12-06"
+ ],
+ "uwagi": "Kolumny: komu | floreny | grosze (1 fl = 30 gr); kwoty przy dwóch osobach są łączne. Kreski i kropki prowadzące do kwot pominięto. Znak florena oddano jako „fl”. „Bettel Voigt” to dozorca żebraków. Końcówki „-in”, „-sche” przy nazwiskach oznaczają żonę lub wdowę. Obie sumy (15 fl) zgadzają się z pozycjami. Kwit z 1762 r. nosi datę 18 grudnia, wcześniejszą niż nagłówek rachunku (20 grudnia); tak samo jest w rachunku legatu Petera z tego roku. Ósemka w dacie kwitu ma nietypowy kształt. W tym kwicie przy słowie „Vorsteher” są poprawki. Po prawej kwotę 15 przy „Haßckin et Riemannin” poprawiono, potwierdza ją suma. „Lahme Man” (chromy) nie ma nazwiska. Kwity pisały inne ręce niż rachunki."
+}

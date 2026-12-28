@@ -1,0 +1,80 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "A(nn)o 1759. d(en) 18. Xb(r)",
+    "Sind die Zinsen des Testaments Seel. Frau",
+    "Cath. Schmidtin wie gewöhnl. ver-",
+    "theilet worden",
+    "D(enen) H(erren) Predigern U. A. C. | f 3 | –",
+    "D(enen) H(erren) Schul-Collegen | 1 | 15",
+    "den Hospitals-Leüten | \" | 15",
+    "denen Hauß-Armen | 1 | –",
+    "f | 6 | –",
+    "JGEwerbeck",
+    "Ch. Splitgarbe"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "A(nn)o 1760. M. Xbr. solten vertheilet werden",
+    "es ist aber solches erst d(en) 15. Jan. 1761 erfolget",
+    "Die Zinsen des Legats Seel. Fr. Cath. Schmidtin",
+    "sind wie gewöhnl. vertheilet worden.",
+    "D(enen) H(erren) Predigern U. A. C. | f 3 | –",
+    "D(enen) H(erren) Schul-Collegen. | 1 | 15",
+    "den Hospitals-Leüten | \" | 15",
+    "den Hauß-Armen & Glöckner. | 1 | –",
+    "f | 6 | –",
+    "JGEwerbeck",
+    "Christoph Splitgarbe"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa podziały odsetek z legatu Cathariny Schmidt, po 6 florenów: z 18 grudnia 1759 r. oraz za rok 1760, wypłacony z opóźnieniem dopiero 15 stycznia 1761 r. Pieniądze dostali kaznodzieje (3 floreny), nauczyciele szkolni (1 floren 15 groszy), ludzie ze szpitala (15 groszy) i ubodzy domowi (1 floren), w drugim podziale razem z dzwonnikiem. Podpisali Ewerbeck i Splitgarbe.",
+ "osoby": [
+  [
+   "Cath. Schmidtin",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Ch. Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Christoph Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1759-12-18",
+  "1760-12",
+  "1761-01-15"
+ ],
+ "uwagi": "Nazwa miesiąca w dacie z 1759 r. poprawiana i zalana atramentem; pod datą kleks. „Xbr” to grudzień (December). Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Skrót przed „Predigern” i „Schul-Collegen” (D i splecione H z zawijasem) rozwinięto w nawiasie jako „Denen Herren”, a „U. A. C.” to „Unveränderter Augsburgischer Confession”. Kreski prowadzące do kwot pominięto, znak „\"” oznacza brak florenów. Obdarowanych nie wymieniono z nazwiska. Podpis Splitgarbego na prawej stronie zagina się w dół przy krawędzi karty. Dzwonnik (Glöckner) bez nazwiska."
+}

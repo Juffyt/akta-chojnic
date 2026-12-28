@@ -1,0 +1,367 @@
+{
+ "skan": 42,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "76",
+   "tekst": [
+    "Anno",
+    "1752",
+    "von 1743",
+    "Sind die Intressen des Weyl. H. Burhardt Buchcholtz",
+    "Testament auff H. Elias Korns Hause stehendes Capital",
+    "fl 200 Einjährige Intressen fl 12 und Seel. Johan",
+    "Michael Elerts Wittwe von Capital fl 50 Nehmlich",
+    "fl 3 Selbige sind an folgende Persohnen Vertheilet",
+    "d(en) 8 Decembr 1752 | fl | gl",
+    "Beÿde H. Prediger empfiengen | 6 | –",
+    "Die H. Schul Collegen | 3 | –",
+    "Unser Evangelische Hospital Armen | 1 | 15",
+    "Fr Wittwe Schnasin | – | 9",
+    "Fr Wittwe Nordin et Hogin | – | 9",
+    "Fr Wittwe Krafftin et Wigantin | – | 9",
+    "Fr Wittwe Schlunckin et Böerckin | – | 9",
+    "Fr Wittwe Schumannin et Domokowskin | – | 9",
+    "Fr Wittwe Kliverin et Treidlerin | – | 9",
+    "Fr Wittwe Tiedin | – | 6",
+    "Jfr Brom̄in et Simonin | – | 9",
+    "Catarina Elisabeth Schnitterin eine Blinde | – | 9",
+    "Ehr Ephraim Bornhauser | – | 6",
+    "Dem Glöckner | – | 9",
+    "Dem Gewesenen Hospital Beht Vater | – | 7 1/2",
+    "Dem Bettel Voigt | – | 6",
+    "Radsche Und Arendsche et Hacksche | – | 9",
+    "Krupasch und der Lahme Junge | – | 4 1/2",
+    "der Kirchen Cassa ist eingesendet | – | 15",
+    "Suma fl | 15 | –",
+    "Obige distribution derer einjährigen Zinsen von dem Capital der 250 fl",
+    "haben die Herren curatores legati Buchholtziani vor dieses 1752.te Jahr",
+    "richtig berechnet, worüber dieselben officiose gebührend qvietiret werden.",
+    "Conitz, d(en) 12. Decembr. an. 1752.",
+    "J G Goedtke mppa.",
+    "Præses Judicii Pupillaris."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "77",
+   "tekst": [
+    "Anno.",
+    "1753",
+    "v(on) 1744.",
+    "Seÿnd die Intressen des Weÿland H. Burchardt",
+    "Bucholtz Testament auf H. El: Korns Hause stehendes Ca„",
+    "pital fl 200. 1 jährige Intressen f: 12. u. seel. Johan Michael",
+    "Elerts Wittibe v(on) Capital f 50. macht fl 3. Selbige sind an fol„",
+    "gende verarmte Persohnen vertheilet. d(en) 21. Xbr: 1753. | fl | gl",
+    "Beÿden Herren Prediger empfingen a f: 3 | 6 | –",
+    "Beÿden Herrn Schul Collegen a f: 1 1/2 | 3 | –",
+    "Unsere Hospital-Armen | 1 | 15",
+    "Fr: Wittibe Schnaasin | – | 9",
+    "Fr: Wittibe Nordin et Hoogin | – | 9",
+    "–„ –„ Krafftin et Wigandtin | – | 9",
+    "–„ –„ Schlunkin et Görkin | – | 9",
+    "–„ –„ Schuman̄in & Domakoskin | – | 9",
+    "–„ –„ Kliwerin & Tredlerin | – | 9",
+    "–„ –„ Tiedin | – | 6",
+    "Jgfr: Brom̄in et Siemonin | – | 9",
+    "Catarina Elisabeth Schnitterin. so blind. | – | 9",
+    "Ehbr: Ephraim Bornhayser | – | 6",
+    "Dem Glöckner | – | 9",
+    "Bettins Tochter. eine Wittib eines gewesenen Beth-Vaters in unserem Hospital. | – | 7 1/2",
+    "Dem Bettel-Voigt | – | 6",
+    "Radin et: Arendtin. et Hakkin | – | 9",
+    "Krupatsch. und der lahme-Junge | – | 4 1/2",
+    "in die Kirch Cassa eingesandt | – | 15",
+    "Summa | 15 fl. | –",
+    "Wegen Richtiger Austheilung derer[?] Zinßens",
+    "von obigen benanten Testament, werden die",
+    "Herren Curatores Officiose gebührend Quitiret",
+    "Conitz d(en) 2 January Ao: 1754.",
+    "J M Lesse.",
+    "Præses Pupillare[?]",
+    "mppr"
+   ]
+  }
+ ],
+ "streszczenie": "Listy podziału po 15 florenów odsetek z legatu Burchardta Bucholtza za 1752 i 1753 r.: 12 florenów od Eliasa Korna i 3 floreny zaległości wdowy Ehlert za 1743 i 1744 r. Pieniądze dostali kaznodzieje, nauczyciele, szpital, wdowy, ubodzy i kasa kościelna. Kwity podpisali Isaac Gottfried Goedtke (12 grudnia 1752 r.) i Joann Matthias Lesse (2 stycznia 1754 r.).",
+ "osoby": [
+  [
+   "Burhardt Buchcholtz",
+   "Burchardt Bucholtz",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korns",
+   "Elias Korn",
+   "dłużnik, na jego domu stoi kapitał 200 florenów",
+   ""
+  ],
+  [
+   "Elerts Wittwe",
+   "Ehlert",
+   "wdowa po majstrze Johannie Michaelu, płaci odsetki od 50 florenów",
+   ""
+  ],
+  [
+   "Schnasin",
+   "Schnase",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hogin",
+   "Hoog",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krafftin",
+   "Krafft",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wigantin",
+   "Wiegandt",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlunckin",
+   "Schlunck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Böerckin",
+   "Börck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schumannin",
+   "Schuman",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domokowskin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliverin",
+   "Kliewert",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Treidlerin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tiedin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Brom̄in",
+   "Bromm",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Simonin",
+   "Siemon",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Catarina Elisabeth Schnitterin",
+   "",
+   "niewidoma, obdarowana z legatu (nazwisko albo zawód)",
+   ""
+  ],
+  [
+   "Ephraim Bornhauser",
+   "Ephraim Bornheyser",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Radsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Arendsche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hacksche",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupasch",
+   "Krupatsch",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "J G Goedtke",
+   "Isaac Gottfried Goedtke",
+   "przewodniczący sądu sierocego, podpisał kwit z 1752 r.",
+   "Chojnice"
+  ],
+  [
+   "El: Korns",
+   "Elias Korn",
+   "dłużnik, na jego domu stoi kapitał 200 florenów",
+   ""
+  ],
+  [
+   "Elerts Wittibe",
+   "Ehlert",
+   "wdowa po majstrze Johannie Michaelu, płaci odsetki od 50 florenów",
+   ""
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoogin",
+   "Hoog",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wigandtin",
+   "Wiegandt",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlunkin",
+   "Schlunck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Görkin",
+   "Görck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schuman̄in",
+   "Schuman",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domakoskin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwerin",
+   "Kliewert",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tredlerin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Siemonin",
+   "Siemon",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ephraim Bornhayser",
+   "Ephraim Bornheyser",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Bettins Tochter",
+   "Betthin",
+   "córka Betthina, wdowa po dawnym modlitewniku (Beth-Vater) szpitala, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Radin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Arendtin",
+   "Arndt",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hakkin",
+   "",
+   "żona lub wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "J M Lesse",
+   "Joann Matthias Lesse",
+   "przewodniczący sądu sierocego, podpisał kwit z 1754 r.",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1752-12-08",
+  "1752-12-12",
+  "1743",
+  "1753-12-21",
+  "1744",
+  "1754-01-02"
+ ],
+ "uwagi": "Dopiski z lewego marginesu są na początku strony. Kolumny: komu, floreny, grosze (1 floren = 30 groszy), „–” to brak kwoty. Kreski, kropki i cudzysłowy prowadzące do kwot pominięto. Kwoty przy dwóch osobach są łączne, chyba że podano je przy nazwisku. „Bettel Voigt” to dozorca żebraków. „Böerckin” ma wyraźne B, ale to zapewne ta sama wdowa, którą inne listy piszą „Görkin”, stąd forma Görck. Na karcie 77 kreski z cudzysłowem („–„”) zastępują powtórzone „Fr: Wittibe”; wpis o córce Bettina zajmuje w oryginale dwa wiersze („Beth- / Vaters”). Nazwa miesiąca (Xbr, grudzień) w nagłówku karty 77 jest przemazana. Numer 77 jest bardzo blady. Kwit Lessego jest pisany grubo i niewyraźnie, słowa z [?] są niepewne. Obie sumy zgadzają się z pozycjami. Przy scalaniu jednostki: forma „Börck” zostaje według zapisu (wyraźne B); to zapewne ta sama wdowa co „Görkin” (Görck), ale to przypuszczenie."
+}

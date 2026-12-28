@@ -1,0 +1,74 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "22",
+   "tekst": [
+    "A(nn)o 1765. d(en) 20. Xbr ist das Legat Seel. Frau",
+    "Catharina Schmidtin wie gewöhnl. ver-",
+    "theilet worden",
+    "D(enen) Herrn Predigern U. A. C. | f 3 | –",
+    "D(enen) H(er)rn Schul-Collegen | 1 | 15",
+    "den Hospitals-Leüten | \" | 15",
+    "denen Hauß-Armen nebst Glöckner",
+    "3 gl. | 1 | –",
+    "f | 6 | –",
+    "JGEwerbeck.",
+    "Ch. Splitgarbe"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "A(nn)o 1766. & 67. d(en) 26. Novemb(er)",
+    "Sind die Zinse des Testaments Seel. Frau",
+    "Catharina Schmidtin vor 2. Jahr richtig und",
+    "wie gewöhnlich vertheilet worden.",
+    "D(enen) Herrn Predigern U. A. C. | f. 6 | –",
+    "D(enen) Herrn Schul-Collegen. | 3 | –",
+    "den Hospital-Leuten | 1 | –",
+    "denen Hauß-Armen nebst Glöchnern[?] | 2 | –",
+    "f. | 12 | –",
+    "JGEwerbeck",
+    "Ch. Splitgarbe"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 6 florenów odsetek z legatu Cathariny Schmidt z 20 grudnia 1765 r. oraz podział 12 florenów za dwa lata, 1766 i 1767, z 26 listopada. W drugim podziale kaznodzieje dostali 6 florenów, nauczyciele szkolni 3, ludzie ze szpitala 1, a ubodzy domowi z dzwonnikiem 2 floreny. Podpisali Ewerbeck i Splitgarbe.",
+ "osoby": [
+  [
+   "Catharina Schmidtin",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Ch. Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1765-12-20",
+  "1766",
+  "1767-11-26"
+ ],
+ "uwagi": "Prawa strona ma w nagłówku „1766. & 67. d. 26. Novemb.”: podział za dwa lata, więc dzień 26 listopada odniesiono do roku 1767. „Xbr” to grudzień (December). Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Skrót przed „Predigern” i „Schul-Collegen” (D i splecione H z zawijasem) rozwinięto w nawiasie jako „Denen Herren”, a „U. A. C.” to „Unveränderter Augsburgischer Confession”. Kreski prowadzące do kwot pominięto, znak „\"” oznacza brak florenów. Obdarowanych nie wymieniono z nazwiska. Dzwonnik (Glöckner) bez nazwiska; na lewej stronie przypadają na niego 3 grosze wliczone w 1 floren. Na prawej stronie słowo zapisane przez „ch” („Glöchnern”), z niepewną końcówką."
+}

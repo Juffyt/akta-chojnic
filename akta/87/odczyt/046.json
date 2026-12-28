@@ -1,0 +1,248 @@
+{
+ "skan": 46,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "84",
+   "tekst": [
+    "A(nn)o 1760. | Sind die Intressen des Seel. Herrn Burchardt Buchholtz.",
+    "d(en) 2 Dec: | Testament auff des Titl. Herrn Elias Korn Hause",
+    "stehendes Capital 200 fl â 6 P.C. u zugleich Ehrb. Johan Mich: Elert",
+    "von 50 fl. â. 3 p.C. an folgende vertheilet worden.",
+    "Beÿde Herrn Prediger | 6 |",
+    "Die Herrn Schul Collegen | 3 |",
+    "Unsre Hospital Armen | 1 | 15",
+    "Titl. Frau Wittb. Kohlßin | 1 |",
+    "Der Glöckner | \" | 12",
+    "Frau Domakowskin | \" | 6",
+    "Fr. Kliwertin u Fr: Hoffmañ(in) â 7 1/2 g | \" | 15",
+    "Fr. Nordin u Fr. Dalckin â 6 g | \" | 12",
+    "Fr. Düringin u Hartwigin â 6 g. | \" | 12",
+    "Krupatsche u Kliwerts Sohn | \" | 15",
+    "Prochsche u Valentinsche â 3 g. | \" | 6",
+    "Erdmuth u Hedewig â. 3 g. | \" | 6",
+    "Der Bettel-Voigt | \" | 6",
+    "Zittsche | \" | 3",
+    "An die Kirche zum Heil. Geist | \" | 12.",
+    "Sum̄a fl. | 15. |",
+    "Obige Rechnung und Vertheilung derer von dem legato Buchholtziano",
+    "herrührenden einjährigen Zinsen wird hiedurch gebilliget, die perpetui",
+    "executores eiusdem legati aber, nemlich die Herren Vorstehere der Hospi-",
+    "tal-Kirche zum H. Geist, werden darüber gebührend qvietiret.",
+    "Conitz, d. 25. Februarii a. 1761.",
+    "J G Goedtke mppa",
+    "Præconsul et Vice-Præses"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "85",
+   "tekst": [
+    "Anno 1761. | Sind die Intressen des seeligen Herren Burchardt Buchholtz",
+    "d(en) 2 Decembr | Testament auf des Titl Herren Elias Korn Hause stehendes Capital",
+    "200 fl a 6 p.c. und zugleich Ehrb. Johan Michael Elert von 50 fl",
+    "a 3 p.c. an folgende vertheilet worden",
+    "Beyde Herren Prediger | 6 fl | \"",
+    "Beyde Herren Schul Collegen | 3 fl | \"",
+    "Titl Fr. Witwe Kohlsin | 1 fl | \"",
+    "Unsre Hospital Armen | 1 fl | 15 gl",
+    "Der Glöckner | \" | 12 gl",
+    "Fr. Haßckin et Dalckin a 6 gl | \" | 12 gl",
+    "Fr. Kliwertin Fr. Hoffmañin a 7 1/2 gl | \" | 15 gl",
+    "Fr Nordin Fr Dieringin a 6 gl | \" | 12 gl",
+    "Fr Hartwigin | \" | 6 gl",
+    "Krupatsche et Kliwers Sohn a 7 1/2 gl | \" | 15 gl",
+    "Prochsche et Valentinsche a 3 gl | \" | 6 gl",
+    "Erdmuth und Hedewig a 3 gl | \" | 6 gl",
+    "Zittsche und Zadacks a 3 gl | \" | 6 gl",
+    "Der Bettel Voigt | \" | 6 gl",
+    "An die Kirche zum Heil. Geist | \" | ~~12~~ 9 gl",
+    "Sum̄a | 15 fl |",
+    "Obige Rechnung und Vertheilung von dem legato",
+    "Buchholtziano herrührende einjährige Zinsen",
+    "wird hiedurch gebilliget, die perpetui executores",
+    "legati aber, nemlich die Herren Vorsteher der",
+    "Hospital Kirche zum Heil. Geist werden da-",
+    "rüber gebührend qvietiret. Conitz d 14 Xbr 1761",
+    "J A Klevert",
+    "Præses Judicij Pupill. mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunki z podziału rocznych odsetek (15 fl) z legatu Burchardta Bucholtza za lata 1760 i 1761: 12 fl od 200 fl na domu Eliasa Korna i 3 fl od 50 fl u Johanna Michaela Ehlerta. Pieniądze dostali kaznodzieje, nauczyciele, ubodzy szpitala, dzwonnik, ubogie kobiety i kościół św. Ducha. Pod każdym rachunkiem sąd sierocy kwituje prowizorów kościoła szpitalnego św. Ducha jako wykonawców legatu.",
+ "osoby": [
+  [
+   "Burchardt Buchholtz",
+   "Burchardt Bucholtz",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "właściciel domu, na którym stoi kapitał legatu (200 fl)",
+   ""
+  ],
+  [
+   "Johan Mich: Elert",
+   "Johann Michael Ehlert",
+   "dłużnik legatu (50 fl na 3%)",
+   ""
+  ],
+  [
+   "Johan Michael Elert",
+   "Johann Michael Ehlert",
+   "dłużnik legatu (50 fl na 3%)",
+   ""
+  ],
+  [
+   "Kohlßin",
+   "Kohlß",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kohlsin",
+   "Kohlß",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domakowskin",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwertin",
+   "Kliewert",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffmañ(in)",
+   "Hoffmann",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dalckin",
+   "Dalcke",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Düringin",
+   "Dirring",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dieringin",
+   "Dirring",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwigin",
+   "Hartwig",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haßckin",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsche",
+   "Krupatsch",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwerts Sohn",
+   "Kliewert",
+   "syn Kliewerta, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Kliwers Sohn",
+   "Kliewert",
+   "syn Kliewerta, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Prochsche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Erdmuth",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Hedewig",
+   "",
+   "uboga, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Zittsche",
+   "",
+   "uboga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zadacks",
+   "Zaddak",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "J G Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz i zastępca przewodniczącego sądu sierocego (Præconsul et Vice-Præses), kwituje podział",
+   "Chojnice"
+  ],
+  [
+   "J A Klevert",
+   "Joannes Albertus Klewert",
+   "przewodniczący sądu sierocego (Præses Judicii Pupillaris), kwituje podział",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1760-12-02",
+  "1761-02-25",
+  "1761-12-02",
+  "1761-12-14"
+ ],
+ "uwagi": "Kolumny: komu | floreny | grosze (1 fl = 30 gr); kwoty przy dwóch osobach są łączne. Kreski i kropki prowadzące do kwot pominięto. Znak florena oddano jako „fl”. „Bettel Voigt” to dozorca żebraków. Końcówki „-in”, „-sche” przy nazwiskach oznaczają żonę lub wdowę. Obie sumy (15 fl) zgadzają się z pozycjami. Po prawej kwotę dla kościoła poprawiono z 12 na 9 groszy; 9 potwierdza suma. Skrót „Hoffmañ(in)” po lewej rozwinięto według prawej strony. „Düringin” (1760) i „Dieringin” (1761) to zapewne ta sama kobieta; pierwsza litera drugiego zapisu przypomina też V. Kwity pisały inne ręce niż rachunki."
+}
