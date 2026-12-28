@@ -1,0 +1,609 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "42",
+   "tekst": [
+    "Dalsze Choynice",
+    "Dymy | Place Wolne, | Place Puste, | Place Zabudowa(ne) | Domeczki | Włoki Wolne | Włoki do Osepow. | Rzemiesnicy | [nazwisko] | [zawód] | Zboże Osepne: Zyto. Kor(ce). | Jęczmie(ń) Kor(ce) | Owies. Kor(ce)",
+    "Taż Ulica",
+    " | | 1 | | | | | | Jana Jerzego Ewerbeka | | | |",
+    " | | 2 | | | | | | Krzysztoffa Bibra Pisarza | | | |",
+    " | | 1 | | | | | | Pusty do Miasta | | | |",
+    "Zaułek po nad Murem. do Kollegium.",
+    "134 | | | 1 | 1 | | | | Krystyan Sztuff y Michał Woller. | Słudzy Mieyscy, | | |",
+    "135. | | | 1 | 1 | | | 2. | Domowstwo Cechu Szwieckiego dwoch Szewcow. | | | |",
+    "136. | | | 1 | 1. | | | | Jan Wolff | | | |",
+    "137. | | | 2 | 2 | | | | Potracowa Wdowa y Krzysztoff Potrac | | | |",
+    "138 | | | 1 | 1 | | | 1 | Dawid Grunwald, | Kominiarz | | |",
+    "139. | | | 1 | 1. | | | | Kruszynska Wdowa, | | | |",
+    "140. | | | 1 | 1 | | | | Michał Hildebrantt | | | |",
+    "Przy Studni.",
+    "141. | | | 1 | 1 | | | | Jerzy Zeelentrost | | | |",
+    "142 | | | 1 | 1 | | | | Michałowa Jakubowa Wdowa | | | |",
+    "143. | | | 1 | 1 | | | | Marcin Polk | | | |",
+    " | | | | | 56. | | | Na Lassy y Pastwiska Włok: 31. a do Miasta Włok: 25. wolnó nadanych | | | |",
+    "Przedmieście od Człuchowa",
+    "Vlica od Bramy Człuchowskiey.",
+    "144 | | | | 1 | | 2 | | Kosserawowa Wdowa | | 6 | 6 | 4.",
+    "145. | | | | 1 | | | | Jakuba Wernera | | | |",
+    "146. | | | | 1 | | | | Karola Fryderyka | | | |",
+    "147. | | | | 1. | | | | Jerzego Lesse Karczma z Gościncem | | | |",
+    "Druga Strona.",
+    " | | | | | | | | Kościoł y Szpital Luterski | | | |",
+    "Zaułek od Bramy Młynskiey,",
+    "148 | | | | 3 | | | | do Probostwa należące | | | |",
+    "149. | | | | 1 | | | | Marcina Lindy | | | |",
+    "150. | | | | 1 | | | | Karczma Jana Woyciecha Klewerta | | | |",
+    "Druga Strona.",
+    "151 | | | | 1 | | 1½ | | Michała Wernera | | 4½ | 4½ | 3.",
+    "152 | | | | 1 | | | | Andrzeia Punty | | | |",
+    "Vlica Gburska",
+    "153 | | | | 1. | | 2 | | Maciey Rywolt | | 6 | 6 | 4.",
+    "154. | | | | 1 | | 2 | | Michał Deryng | | 6 | 6 | 4",
+    "155 | | | | 1 | | | | Krystyan Lok | | | |",
+    "156. | | | | 1 | | 2 | | Jerzy Drahem | | 6 | 6 | 4",
+    "157. | | | | 1. | | 2½ | | Krystyan Zalinski | | 7½ | 7½ | 5.",
+    "158. | | | | 1 | | 2½ | | Jakub Halweg | | 7½ | 7½ | 5.",
+    "159 | | | | 1 | | 2½ | | Jan Renwanc | | 7½ | 7½ | 5.",
+    "160 | | | | 1 | | | | Bartłomeia Szmyta | | | |",
+    "161 | | | | 1 | | 1½ | | Krystyan Tymian | | 4½ | 4½ | 3.",
+    "162 | | | | 1 | | 2 | | Marcin Buze | | 6 | 6 | 4",
+    "163. | | | | 1 | | 1 | | Wawrzyniec Burkie | | 3 | 3 | 2.",
+    "164 | | | | 1 | | 2½ | | Jerzy Berntt | | 7½ | 7½ | 5.",
+    "165. | | | | 1 | | 3½ | | Michał Benwic | | 10½ | 10½ | 7.",
+    "166 | | | | 1 | | 2 | | Marcin Heyleyff | | 6 | 6 | 4.",
+    "167. | | | | 1 | | 2 | | Krystyan Reychau | | 6 | 6 | 4"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "Dalsze Choynice",
+    "Continuat(ur) Przedmieście",
+    "Dymy | Place Wolne. | Place Puste, | Place Zabudow(ane) | Domeczki, | Włoki Wolne | Włoki do osepu | Rzemiesnicy | [nazwisko] | [urząd] | Żyto Osepne: Zyto Korce | Jęczmi(eń) Korce | Owies Korce",
+    "168. | | | | 1 | | 3 | | Jerzy Renwanc | Sołtys. | 9 | 9 | 6.",
+    "169. | | | | 1 | | 3 | | Jakub Hakiert | | 9 | 9 | 6.",
+    "170. | | | | 1 | | 1½ | | Woyciech Zengier | | 4½ | 4½ | 3",
+    "171. | | | | 1 | | | | Maciey Jzbaner | | | |",
+    "172 | | | | 1 | | 1 | | Michel Berntt | | 3 | 3 | 2.",
+    "173. | | | | 1 | | 1 | | Michel Reyhau | | 3 | 3 | 2",
+    "174. | | | | 1 | | 1½ | | Franciszek Zengier | | 4½ | 4½ | 3",
+    "175. | | | | 1 | | | | Karczma Mieyska | | | |",
+    "176. | | | | 1 | | | | Jan Rohdy | | | |",
+    "177. | | | | 1 | | 2 | | Klawiterowa Wdowa | | 6 | 6 | 4.",
+    "178. | | | | 1 | | | | Krzysztoff Meller | | | |",
+    "179. | | | | 1 | | 2 | | Ertman Szteynka | | 6 | 6 | 4",
+    "180. | | | | 1 | | 1½ | | Michał Rywolt | | 4½ | 4½ | 3.",
+    "181. | | | | 1 | | 2 | | Jan. Berg | | 6 | 6 | 4",
+    "182 | | | | 1 | | | | Jerzego Bucholca | | | |",
+    "183. | | | | 1 | | | | Jerzego Grossa | | | |",
+    "184 | | | | 1 | | 1½ | | Marcina Gieze[?] | | 4½ | 4½ | 3.",
+    "185. | | | | 1 | | 1 | | Wawrzyniec Ott. | | 3 | 3 | 2",
+    "186 | | | | 1 | | 2 | | Krzysztoff Bernt | | 6 | 6 | 4.",
+    "187. | | | | 4. | | | | Do Probostwa | | | |",
+    "188. | | | | 1 | | | | Domostwo do Miasta | | | |",
+    "189. | | | | 1 | | 1½ | | Krystyan Gulgowski | | 4½ | 4½ | 3",
+    "190. | | | | 1 | | | | Macieia Jzbrenera | | | |",
+    " | | | | | | | | Mielcuchow 6. y Gorzalnia | | | |",
+    "191. | | | | 1 | | | | Kochowey Wdowy | | | |",
+    "192 | | | | 1 | | | | Eliasza Senfy Farbarza | | | |",
+    "193. | | | | 1 | | | | Michała Ryka | | | |",
+    "194 | | | | 1 | | | | Macieia Makolskiego | | | |",
+    "195 | | | | 1 | | | | Krystyana Sztuffy | | | |",
+    "196 | | | | 1 | | | | Krystyana. Meiera | | | |",
+    "197. | | | | 1 | | | | Marcina Jasnochy. | | | |",
+    "198 | | | | 1 | | | | Jerzego Benwica | | | |",
+    "199. | | | | 1 | | | | Macieia Lipki Sukcessorow | | | |",
+    "200. | | | | 1 | | | | Marcina Ryszki | | | |",
+    "201. | | | | 1 | | | | Hoffmana Sukcessorow | | | |",
+    "202 | | | | 1 | | | | Adama Rymby | | | |",
+    "203. | | | | 1 | | | | Jakuba Duchrawa | | | |",
+    "204 | | | | 1 | | | | Gabryela Pauli Sukcessorow | | | |",
+    "205 | | | | 1 | | | | Jana Jerzego Ewerbeka | | | |",
+    "206 | | | | 1. | | | | Ernesta Kleby | | | |",
+    "207. | | | | 1. | | | | Paula Senffy | | | |",
+    "208 | | | | 1 | | | | Adama Ryka | | | |",
+    "209 | | | | 1 | | | | Macieia Maszki | | | |",
+    "210 | | | | 1 | | | | Marcina | | | |",
+    "211 | | | | 1 | | | | Hoffmana Szewca | | | |",
+    "212 | | | | 1 | | | | Hylejowey Wdowy | | | |",
+    "213. | | | | 1 | | | | Dawida Henryka Mencla | | | |",
+    "214 | | | | 1 | | | | Jerzego Lesse | | | |",
+    "215. | | | | 1 | | | | Jerzego Abrahama Mozolffa, | | | |",
+    "Przedmieście Gdańskie",
+    "216. | | | | 1 | | | | Karczma Jzaaka Goetki | | | |"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec spisu domów wewnątrz Chojnic i przedmieścia w 1753 roku. Pod murem mieszkają słudzy miejscy, szewcy i kominiarz; miasto ma 56 wolnych włók na lasy i pastwiska. Za Bramą Człuchowską stoją karczmy, kościół i szpital luterski. Przy ulicy Gburskiej żyją gospodarze z sołtysem Jerzym Renwancem, płacący daninę w zbożu.",
+ "osoby": [
+  [
+   "Jana Jerzego Ewerbeka",
+   "Jan Jerzy Ewerbek",
+   "właściciel placu i domku",
+   "Chojnice"
+  ],
+  [
+   "Krzysztoffa Bibra",
+   "Krzysztof Biber",
+   "pisarz",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Sztuff",
+   "Krystian Sztuff",
+   "sługa miejski",
+   "Chojnice"
+  ],
+  [
+   "Michał Woller",
+   "Michał Woller",
+   "sługa miejski",
+   "Chojnice"
+  ],
+  [
+   "Jan Wolff",
+   "Jan Wolff",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Potracowa Wdowa",
+   "Potracowa",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Krzysztoff Potrac",
+   "Krzysztof Potrac",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Dawid Grunwald",
+   "Dawid Grunwald",
+   "kominiarz",
+   "Chojnice"
+  ],
+  [
+   "Kruszynska Wdowa",
+   "Kruszyńska",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Michał Hildebrantt",
+   "Michał Hildebrandt",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Zeelentrost",
+   "Jerzy Zeelentrost",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Michałowa Jakubowa Wdowa",
+   "Michałowa Jakubowa",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Marcin Polk",
+   "Marcin Polk",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Kosserawowa Wdowa",
+   "Kosserawowa",
+   "wdowa",
+   "Chojnice, Przedmieście Człuchowskie"
+  ],
+  [
+   "Jakuba Wernera",
+   "Jakub Werner",
+   "właściciel domku",
+   "Chojnice, Przedmieście Człuchowskie"
+  ],
+  [
+   "Karola Fryderyka",
+   "Karol Fryderyk",
+   "właściciel domku",
+   "Chojnice, Przedmieście Człuchowskie"
+  ],
+  [
+   "Jerzego Lesse",
+   "Jerzy Lesse",
+   "właściciel karczmy",
+   "Chojnice, Przedmieście Człuchowskie"
+  ],
+  [
+   "Marcina Lindy",
+   "Marcin Linda",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Jana Woyciecha Klewerta",
+   "Jan Wojciech Klewert",
+   "właściciel karczmy",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Michała Wernera",
+   "Michał Werner",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Andrzeia Punty",
+   "Andrzej Punt",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Maciey Rywolt",
+   "Maciej Rywolt",
+   "gospodarz",
+   "Chojnice, ulica Gburska"
+  ],
+  [
+   "Michał Deryng",
+   "Michał Deryng",
+   "gospodarz",
+   "Chojnice, ulica Gburska"
+  ],
+  [
+   "Krystyan Lok",
+   "Krystian Lok",
+   "mieszkaniec",
+   "Chojnice, ulica Gburska"
+  ],
+  [
+   "Jerzy Drahem",
+   "Jerzy Drahem",
+   "gospodarz",
+   "Chojnice, ulica Gburska"
+  ],
+  [
+   "Krystyan Zalinski",
+   "Krystian Zaliński",
+   "gospodarz",
+   "Chojnice, ulica Gburska"
+  ],
+  [
+   "Jakub Halweg",
+   "Jakub Halweg",
+   "gospodarz",
+   "Chojnice, ulica Gburska"
+  ],
+  [
+   "Jan Renwanc",
+   "Jan Renwanc",
+   "gospodarz",
+   "Chojnice, ulica Gburska"
+  ],
+  [
+   "Bartłomeia Szmyta",
+   "Bartłomiej Szmyt",
+   "właściciel domku",
+   "Chojnice, ulica Gburska"
+  ],
+  [
+   "Krystyan Tymian",
+   "Krystian Tymian",
+   "gospodarz",
+   "Chojnice, ulica Gburska"
+  ],
+  [
+   "Marcin Buze",
+   "Marcin Buze",
+   "gospodarz",
+   "Chojnice, ulica Gburska"
+  ],
+  [
+   "Wawrzyniec Burkie",
+   "Wawrzyniec Burke",
+   "gospodarz",
+   "Chojnice, ulica Gburska"
+  ],
+  [
+   "Jerzy Berntt",
+   "Jerzy Bernt",
+   "gospodarz",
+   "Chojnice, ulica Gburska"
+  ],
+  [
+   "Michał Benwic",
+   "Michał Benwic",
+   "gospodarz",
+   "Chojnice, ulica Gburska"
+  ],
+  [
+   "Marcin Heyleyff",
+   "Marcin Heyleyff",
+   "gospodarz",
+   "Chojnice, ulica Gburska"
+  ],
+  [
+   "Krystyan Reychau",
+   "Krystian Reychau",
+   "gospodarz",
+   "Chojnice, ulica Gburska"
+  ],
+  [
+   "Jerzy Renwanc",
+   "Jerzy Renwanc",
+   "sołtys",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Jakub Hakiert",
+   "Jakub Hakiert",
+   "gospodarz",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Woyciech Zengier",
+   "Wojciech Zengier",
+   "gospodarz",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Maciey Jzbaner",
+   "Maciej Izbaner",
+   "mieszkaniec",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Michel Berntt",
+   "Michał Bernt",
+   "gospodarz",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Michel Reyhau",
+   "Michał Reyhau",
+   "gospodarz",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Franciszek Zengier",
+   "Franciszek Zengier",
+   "gospodarz",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Jan Rohdy",
+   "Jan Rohdy",
+   "mieszkaniec",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Klawiterowa Wdowa",
+   "Klawiterowa",
+   "wdowa",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Krzysztoff Meller",
+   "Krzysztof Meller",
+   "mieszkaniec",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Ertman Szteynka",
+   "Ertman Szteynka",
+   "gospodarz",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Michał Rywolt",
+   "Michał Rywolt",
+   "gospodarz",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Jan. Berg",
+   "Jan Berg",
+   "gospodarz",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Jerzego Bucholca",
+   "Jerzy Bucholc",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Jerzego Grossa",
+   "Jerzy Gross",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Marcina Gieze",
+   "Marcin Gieze",
+   "gospodarz",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Wawrzyniec Ott",
+   "Wawrzyniec Ott",
+   "gospodarz",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Krzysztoff Bernt",
+   "Krzysztof Bernt",
+   "gospodarz",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Krystyan Gulgowski",
+   "Krystian Gulgowski",
+   "gospodarz",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Macieia Jzbrenera",
+   "Maciej Izbrener",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Kochowey Wdowy",
+   "Kochowa",
+   "wdowa",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Eliasza Senfy",
+   "Eliasz Senff",
+   "farbiarz",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Michała Ryka",
+   "Michał Ryk",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Macieia Makolskiego",
+   "Maciej Makolski",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Krystyana Sztuffy",
+   "Krystian Sztuff",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Krystyana. Meiera",
+   "Krystian Meier",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Marcina Jasnochy",
+   "Marcin Jasnoch",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Jerzego Benwica",
+   "Jerzy Benwic",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Macieia Lipki",
+   "Maciej Lipka",
+   "dawny właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Marcina Ryszki",
+   "Marcin Ryszka",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Hoffmana Szewca",
+   "Hoffman",
+   "szewc",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Adama Rymby",
+   "Adam Rymba",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Jakuba Duchrawa",
+   "Jakub Duchraw",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Gabryela Pauli",
+   "Gabriel Pauli",
+   "dawny właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Ernesta Kleby",
+   "Ernest Klebe",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Paula Senffy",
+   "Paweł Senff",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Adama Ryka",
+   "Adam Ryk",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Macieia Maszki",
+   "Maciej Maszka",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Hylejowey Wdowy",
+   "Hylejowa",
+   "wdowa",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Dawida Henryka Mencla",
+   "Dawid Henryk Mencel",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Jerzego Abrahama Mozolffa",
+   "Jerzy Abraham Mozolff",
+   "właściciel domku",
+   "Chojnice, przedmieście"
+  ],
+  [
+   "Jzaaka Goetki",
+   "Izaak Goedtke",
+   "właściciel karczmy",
+   "Chojnice, Przedmieście Gdańskie"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Chojnice, Przedmieście Człuchowskie",
+  "Chojnice, Przedmieście Gdańskie",
+  "Chojnice, ulica Gburska"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "WAŻNE dla Chojnic. Danina zbożowa zgadza się z włókami: od włoki 3 korce żyta, 3 jęczmienia i 2 owsa. Nagłówek „Żyto Osepne” na s. 43 zamiast „Zboże Osepne” – tak w źródle. Mielcuchy to słodownie i browary. Mieszczanie z rynku (Ewerbek, Klebe, Mencel, Lesse, Hylejowa) mają też domki na przedmieściu. „Gieze” poprawiane przez pisarza, niepewne. Końcówki nazwisk podanych w dopełniaczu (Lindy, Rymby, Maszki) odtworzone domyślnie."
+}

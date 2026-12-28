@@ -1,0 +1,356 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "52",
+   "tekst": [
+    "Dalszy Lichtenhagen",
+    "Dymy Jch własne | Dymy Skarbowe | Włoki Wolne: Koscielne | Wybranie(ckie) | Sołtyskie | Włoki Płatne: Przyiemn(e) | Kupne | Gburskie | w Łodzyniu Łączne. a g(roszy) 15: Morgi | Prę(ty) | Polne, wolne: Mor(gi) | [nazwisko] | [stan] | Owies Kor(ce) | Syny | Corki. | Sprzęzay Skarbow(y): Konie | Woły. | Krowy | Sprzężay Gburskie: Konie | Woły. | Krowy | Czynsz Zł(ote). | Gr(osze)",
+    "4 | | | | | 4½ | | | | | | Jergie Hast | | 3 | | | | | | | | | 33 |",
+    " | | | | | | | | 3 | 11 | | Tenże Hast | | | | | | | | | | | 1 | 20½",
+    "5. | | | | | 3. | | | | | | Andrys Zemrog drugi | | 2 | | | | | | | | | 22 |",
+    " | | | | | | | | | 19. | | Tenże Zemrog | | | | | | | | | | | | 9½",
+    " | 4 | | | | 1½ | | 3 | | | | Peter Rost | Gbur | 3 | 2 | | 2 | 4 | 1 | | | | 17. | 4⅔",
+    " | | | | | | | | 2 | 25. | | Tenze Rost | | | | | | | | | | | 1 | 12½",
+    " | 5. | | | | | | 3 | | | | Hanc Bonin | Gbur. | 2 | 2 | 2 | 2 | 4 | 1. | | | | 6 | 4⅔",
+    " | | | | | | | | 1 | 10. | | Tenze Bonin | | | | | | | | | | | | 20.",
+    "6. | | | | 2 | 3 | | | | | | Andrys Dydrych | Sołtys | 3⅓ | | | | | | | | | 22 |",
+    " | | | | | | | | 3 | 23 | | Tenze Dydrych | | | | | | | | | | | 1 | 26½",
+    " | 6 | | | | | 3 | | | | | Jakub Rymer | | 2 | | | | | | | | | 22. |",
+    " | | | | | | | | | 17. | | Tenze Rymer | | | | | | | | | | | | 8½",
+    " | | 4 | | | | | | | | | Do Kościoła wolne | | | | | | | | | | | |",
+    "7 | | | 2 | 5 | | | | 6 | 28 | | Martyn Zemrog | Sołtys | 4⅔ | | | | | | | | | 3. | 14.",
+    "Na Stratwie",
+    "8 | | | | | 4½ | | | | | | Michel. Rymer | Karczmarz | 3. | | | | | | | | | 33. |",
+    " | | | | | | | | | | | Tenże z Placu | | | | | | | | | | | 2 |",
+    " | | | | | | | | 3 | 24 | | Jtem tenże | | | | | | | | | | | 1 | 27.",
+    " | | | | | | | | 2 | 11 | 14 | Temuż do Karczmy przydano wolne bez Czynszu | | | | | | | | | | | |",
+    "9 | | | | | 3. | | | | | | Jan Jankowski | | 2 | | | | | | | | | 22 |",
+    " | | | | | | | | 1 | 2 | | Tenze Jankowski | | | | | | | | | | | | 16.",
+    " | | | | | | | | | | | Peter Szrywer Xięży Gbur za Las. | | 4 | | | | | | | | | |",
+    "10. | | | | | | | | | | | Węgielnego z Zamkowym | Kowal | | | | | | | | | | 3 |",
+    "11. | | | | | | | | | | | Lisowego z Miotłowym | Pastuch | | | | | | | | | | 1 | 21.",
+    " | | | | | | | | | | | Krawieckiego | Krawiec | | | | | | | | | | 1 |",
+    " | | | | | | | | | | | Dryfftowego Cała wies | | | | | | | | | | | 3. |",
+    " | | | | | | | | | | | Wisniowego | | | | | | | | | | | 2. | 20.",
+    " | | | | | | | | | | | Niciowego | | | | | | | | | | | 3. | 6.",
+    " | | | | | | | | | | | Za Siemie Lniane Korzec 1. | | | | | | | | | | | 3. |",
+    "11 | 6 | 4. | 2 | 10 | 27 | 6. | 15. | | | | | | 44 | 4 | 2 | 10 | 20 | 5. | 1 | | | 313. | 7⅓",
+    "Rozdział Gruntow.",
+    "4: Włok: Kościelne,",
+    "2: Włok. Wybranieckie,",
+    "10: Włok. Sołtyskich wolnych",
+    "27: Włok. Przyiemnych,",
+    "6: Włok. Kupnych,",
+    "15: Włok. Gburskich",
+    "37: Mor(gow) 24: Prę(tow): Sianożętnych w Łodzyniu Płatne",
+    "2: Mor(gi) 11: Prę(tow) Tamże wolnych,",
+    "14: Mor(gow) Polnych także wolnych",
+    "W tey Wsi.",
+    "4 Synow | Poddanych",
+    "2 Corki | Poddanych",
+    "10: Koni | Skarbowych",
+    "20: Wołow | Skarbowych",
+    "5 Krow. | Skarbowych",
+    "5: Dymow. | Skarbowych",
+    "1 Gburski",
+    "12 Jch własnych",
+    "Prowent Roczny z Lichtenhagen. | Zł(ote). | Gr(osze)",
+    "Czynszu podług Linij przed Kozdym wyrazonego o S. Marcinie | 313. | 7⅓.",
+    "Hyberny z Kwitowym o S. Michale | 123. |",
+    "Pogłownego na Dwie Raty | 97. |",
+    "Reyzowego od Sołtysow. | 18 |",
+    "Arędy Karczemney | 60 |",
+    "[razem] | 611. | 7⅓.",
+    "Do tego nalezy in natura",
+    "44. Kor(ce) Owsa z Sypnego.",
+    "Powinnosc Gburow. Czynszu małego z Gburstwa w ktore wchodzi Włok. 3. Zł(ote) 3.",
+    "Prę(tow) 10. za Gęś gr(oszy) 15. za Kapłuna gr(oszy) 15. Kur. 3. gr(oszy). 18. Jaiec 20. gr(oszy). 6⅔. Talek 6. Zł(oty). 1. Robocizna",
+    "do Folwarku Zamkowego zgodnie ze Wsią Damnicą pełnią y odbywaią. y Jnne powinności",
+    "tam opisane."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "53",
+   "tekst": [
+    "Wieś Rychnow.",
+    "Włok N(ume)ro 79½.",
+    "Dy(my) Jch własne. | Włoki wolne: Koscielne | Folwark(owe) | Sołtyskie | Włoki Płatne: Przyiem(ne): | Kontrak(towe). | Kupne. | Polne wolne, od płaty: Morg(i) | Prę(ty). | Łączne w Łodzyniu płatne a g(roszy) 20.: Mor(gi) | Pręty. | [nazwisko] | [stan] | Owies. Korce, | Sprzęzay Skarbow(y): Konie | Woły | Czynsz Zł(ote). | Gr(osze)",
+    "1 | | | 4 | | | | | | 5 | 3. | Adam. Renwanc | Sołtys | 4½ | | | 3. | 12.",
+    "2 | | | | | | 2 | | | | | Krystyan Szylkie | | | | | 20 |",
+    " | | | | | | | | | | 17. | Tenze. Szylkie | | | | | | 11⅓.",
+    "3. | | | | | | 2 | | | | | Martyn Rychter | | | | | 20 |",
+    " | | | | | | | | | 1 | 22 | Tenze Rychter | | | | | 1 | 4⅔",
+    " | | | | | | | | | | | Jtem tenże za Chałupę Zamkową. | | | | | 4 |",
+    "4 | | | | 2 | | | | | | | Hanc Ramlau | Karczmarz | 3 | | | 20. |",
+    " | | | | | | | | | 1. | 3. | Tenże Ramlau | | | | | | 22.",
+    " | | | | | | | | | | | Jtem Tenże za Szarwark y z Placu. | | | | | 5. | 4⅔",
+    " | | | | | | | 5. | 10 | | | Tegoż Fiszemberg nazwane w obie do Karczmy y Mor(ga): 1: Łąki | | | | | |",
+    "5. | | | | 2 | | | | | | | Peter Cander | | | | | 20 |",
+    " | | | | | | | | | 2 | 6. | Tenże Cander | | | | | 1 | 14.",
+    "6. | | | | | | 2 | | | | | Andrys Warnk | | | | | 20. |",
+    " | | | | | | | | | | 25. | Tenze Warnk | | | | | | 16⅔",
+    "7 | | | | | | 1 | | | | | Hanc Borss. | | | | | 10. |",
+    " | | | | | | | | | | 11 | Tenże Borss. | | | | | | 7⅓.",
+    "8 | | | | | | 1 | | | | | Daniel. Miller | | | | | 10. |",
+    " | | | | | | | | | | 11. | Tenże Miller. | | | | | | 7⅓.",
+    " | | | | | | | | | | | Jtem Tenże z Placu | | | | | | 24.",
+    "9. | | | | | 2 | | | | | | Lorenc Rost | | | | | 20 |",
+    " | | | | | | | | | 1 | 24 | Tenże Rost | | | | | 1. | 5⅓.",
+    "10. | | | | 1. | | | | | | | Martyn Kazyskie | | | | | 10. |",
+    " | | | | | | | | | | | Tenze z Placu | | | | | | 18.",
+    "11. | | | | | | | | | | | Jakub Rychter z Placu na Stratwie | | | | | 1. |",
+    "12 | | | | 1 | | | | | | | Jakub Witwok | | | | | 10. |",
+    " | | | | | | | | | | | Tenze Witwok | | | | | | 10.",
+    "13. | | | | | 2 | | | | | | Hanc Warnk | Gbur. | | 2 | 4 | 20. |",
+    " | | | | | | | | | | | Tenze za Szarwark podług Kontraktu | | | | | 43. | 9⅓.",
+    " | | | | | | | | | 1. | 12 | Jtem tenże | | | | | | 28.",
+    " | | | | | | | 9 | 10. | | | Tegoż ex quo Radzki wolnemu | | | | | |",
+    "14 | | | | | | 2 | | | | | Martyn Ramel. | | | | | 20 |",
+    " | | | | | | | | | | 27. | Tenze Ramel. | | | | | | 18.",
+    "15. | | | | 2 | | | | | | | Andrys. Fol. | | | | | 20 |",
+    " | | | | | | | | | | 25. | Tenże Fol. | | | | | | 16⅔.",
+    "16. | | | | 2 | | | | | | | Martyn Meyffertt | | | | | 20. |",
+    " | | | | | | | | | | 18. | Tenże Meyffertt. | | | | | | 12.",
+    "17. | | | 4. | | | | | | 3. | 22 | Hanc Szplett. | Sołtys. | 4½ | | | 2 | 14⅔.",
+    "18 | | | | 2 | | | | | | | Matys Warnk. | | | | | 20. |",
+    " | | | | | | | | | | 23. | Tenże Warnk | | | | | | 15⅓",
+    "19. | | | | 2 | | | | | | | Hanc Rychter. | | | | | 20 |",
+    " | | | | | | | | | 1. | 28½ | Tenze Rychter | | | | | 1 | 9.",
+    "20. | | | | | | 1 | | | | | Martyn Rahel. | | | | | 10. |",
+    " | | | | | | | | | | | Tenże za Domowstwo | | | | | 2 |",
+    " | | | | | | | | | | 10 | Jtem tenże | | | | | | 6⅔",
+    "21. | | | | | | 1 | | | | | Martyn Wecel. | | | | | 10. |",
+    " | | | | | | | | | | | Tenze za Domowstwo | | | | | 2 |",
+    " | | | | | | | | | | 10. | Jtem tenże | | | | | | 6⅔.",
+    " | | 6. | | | | | | | | | Pod Folwarkiem | | | | | |",
+    " | | 4 | | | | | | | | | Takoż Pod Folwarkiem teraz przydano y przyłączono | | | | | |",
+    " | 4 | | | | | | 6. | | | | Do Kościoła tey Wsi | | | | | |",
+    "22 | | | | | | | | | | | Lisowego z Miotłowym | | | | | 1 | 21.",
+    "23 | | | | | | | | | | | Węgielnego z Zamkowym | Kowal. | | | | 3 |",
+    " | | | | | | | | | | | Niciowego Wies. | | | | | 3 |",
+    " | | | | | | | | | | | Za Siemie Lniane Korzec ieden. | | | | | 3 |",
+    " | | | | | | | 10. | | | | Jan Trzebiatowski z Brzezna Prawem nadane ma wolne za miernictwo. | | | | | |",
+    "Aże ta Wieś podług przeszłych Jnwentarzow 18. Włoczek a",
+    "f. 1. opłacała, a Włok 13½ niewiedzieć gdzie zostawali iże",
+    "Wies ich Zapierała, zosobna zaś z Morgow Polnych",
+    "w Helkuli y Neysztykien Czynsz płaciła więc pod-"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie wsi Lichtenhagen (17 dymów, 64 włóki, dochód 611 zł 7⅓ gr) z rysunkiem chłopa niosącego łopatę i kosę oraz opisem powinności gburów. Dalej wieś Rychnów (79½ włóki): sołtysi Adam Renwanc i Hans Szplet, karczmarz Hans Ramlau i pozostali gospodarze z czynszami.",
+ "osoby": [
+  [
+   "Jergie Hast",
+   "Jerzy Hast",
+   "gospodarz",
+   "Lichtenhagen"
+  ],
+  [
+   "Andrys Zemrog drugi",
+   "Andrzej Zemrog drugi",
+   "gospodarz",
+   "Lichtenhagen"
+  ],
+  [
+   "Peter Rost",
+   "Piotr Rost",
+   "gbur",
+   "Lichtenhagen"
+  ],
+  [
+   "Hanc Bonin",
+   "Hans Bonin",
+   "gbur",
+   "Lichtenhagen"
+  ],
+  [
+   "Andrys Dydrych",
+   "Andrzej Dytrych",
+   "sołtys",
+   "Lichtenhagen"
+  ],
+  [
+   "Jakub Rymer",
+   "Jakub Rymer",
+   "gospodarz",
+   "Lichtenhagen"
+  ],
+  [
+   "Martyn Zemrog",
+   "Marcin Zemrog",
+   "sołtys",
+   "Lichtenhagen"
+  ],
+  [
+   "Michel. Rymer",
+   "Michał Rymer",
+   "karczmarz",
+   "Lichtenhagen"
+  ],
+  [
+   "Jan Jankowski",
+   "Jan Jankowski",
+   "gospodarz",
+   "Lichtenhagen"
+  ],
+  [
+   "Peter Szrywer",
+   "Piotr Szrywer",
+   "gbur księży",
+   "Lichtenhagen"
+  ],
+  [
+   "Adam. Renwanc",
+   "Adam Renwanc",
+   "sołtys",
+   "Rychnów"
+  ],
+  [
+   "Krystyan Szylkie",
+   "Krystian Szylke",
+   "gospodarz",
+   "Rychnów"
+  ],
+  [
+   "Martyn Rychter",
+   "Marcin Rychter",
+   "gospodarz",
+   "Rychnów"
+  ],
+  [
+   "Hanc Ramlau",
+   "Hans Ramlau",
+   "karczmarz",
+   "Rychnów"
+  ],
+  [
+   "Peter Cander",
+   "Piotr Cander",
+   "gospodarz",
+   "Rychnów"
+  ],
+  [
+   "Andrys Warnk",
+   "Andrzej Warnk",
+   "gospodarz",
+   "Rychnów"
+  ],
+  [
+   "Hanc Borss",
+   "Hans Borss",
+   "gospodarz",
+   "Rychnów"
+  ],
+  [
+   "Daniel. Miller",
+   "Daniel Miller",
+   "gospodarz",
+   "Rychnów"
+  ],
+  [
+   "Lorenc Rost",
+   "Wawrzyniec Rost",
+   "gospodarz",
+   "Rychnów"
+  ],
+  [
+   "Martyn Kazyskie",
+   "Marcin Kazyske",
+   "gospodarz",
+   "Rychnów"
+  ],
+  [
+   "Jakub Rychter",
+   "Jakub Rychter",
+   "gospodarz",
+   "Rychnów"
+  ],
+  [
+   "Jakub Witwok",
+   "Jakub Witwok",
+   "gospodarz",
+   "Rychnów"
+  ],
+  [
+   "Hanc Warnk",
+   "Hans Warnk",
+   "gbur",
+   "Rychnów"
+  ],
+  [
+   "Martyn Ramel",
+   "Marcin Ramel",
+   "gospodarz",
+   "Rychnów"
+  ],
+  [
+   "Andrys. Fol",
+   "Andrzej Fol",
+   "gospodarz",
+   "Rychnów"
+  ],
+  [
+   "Martyn Meyffertt",
+   "Marcin Meyffertt",
+   "gospodarz",
+   "Rychnów"
+  ],
+  [
+   "Hanc Szplett",
+   "Hans Szplet",
+   "sołtys",
+   "Rychnów"
+  ],
+  [
+   "Matys Warnk",
+   "Maciej Warnk",
+   "gospodarz",
+   "Rychnów"
+  ],
+  [
+   "Hanc Rychter",
+   "Hans Rychter",
+   "gospodarz",
+   "Rychnów"
+  ],
+  [
+   "Martyn Rahel",
+   "Marcin Rahel",
+   "gospodarz",
+   "Rychnów"
+  ],
+  [
+   "Martyn Wecel",
+   "Marcin Wecel",
+   "gospodarz",
+   "Rychnów"
+  ],
+  [
+   "Jan Trzebiatowski",
+   "Jan Trzebiatowski",
+   "mierniczy",
+   "Brzeźno"
+  ]
+ ],
+ "miejsca": [
+  "Lichtenhagen",
+  "Rychnów",
+  "Łodzyń",
+  "Brzeźno",
+  "Damnica"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "Na stronie 52 staranny rysunek chłopa z łopatą i kosą – bardzo ładna ilustracja z epoki. „Tenże” to dopłata tej samej osoby za łąki lub plac. „Xięży Gbur” – chłop należący do księdza. Dzisiejsza nazwa Lichtenhagen do ustalenia; Rychnów leży koło Człuchowa."
+}

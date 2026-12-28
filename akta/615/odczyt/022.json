@@ -1,0 +1,431 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "34",
+   "tekst": [
+    "Dalszy Człuchow",
+    "Taz Uliczka.",
+    "Dymy. | Skarbow(e) Domowstwa | Mieszkanie w nich | Place Wolne | Place Puste | Place Zabudowa(ne) | Włoki Wolne | Włoki Woytow(skie) | Włoki Czynszowe | Włoki do osepow | Morgi Przydatk(owe) | Ogrody Zamkowe | [nazwisko] | [urząd] | Osepy: Zyto Korc(e) | Jęczm(ień) Korc(e) | Owies Korc(e) | Czynsz Zł(ote) | Gr(osze)",
+    " | | | | 1 | | | | | | | | Pusty Michała Szmeta | | | | | |",
+    "Druga Strona.",
+    " | | | | | | | | | | 2½ | | Jergie Szmyt | | | | | |",
+    " | | | | 1 | | | | | | | | Michała Szmeta | | | | | |",
+    " | | | | 1 | | | | | | | | Lorenca Korzanka | | | | | |",
+    " | | | | 1 | | | | | | | | Pawła Ostrowickiego | | | | | |",
+    "52 | | | | | 1 | | | ½ | | 2½ | 1 | Jan Szulc | Raytar | | | | |",
+    "53. | | | | | 1 | | | ½ | ½ | 5. | 2 | Matys Szmet | Kapral. | 1½ | 1½ | 1½ | |",
+    "Uliczka od Jeziora.",
+    "54 | | | | | 1 | | | 1 | | 5. | | Marcin Szalinski | | | | | |",
+    " | | | | 1 | | | | | | | | Marcina Szmeta | | | | | |",
+    "55 | | | | | 1 | | | ½ | | 2½ | 1 | Michał Loc | Raytar | | | | |",
+    "56 | | | | | 1 | | ½ | ½ | | 2½ | | Jan Howalt | | | | | |",
+    "Druga strona",
+    "57. | | | | | 1 | | | | ½ | | | Michel Bucholc | | 1½ | 1½ | 1½ | 1½ |",
+    " | | | | 1 | | | | | | | | Jana Jerzego Domka | | | | | |",
+    " | | | | 1 | | | | | | | | Krzysztofa Szpora | | | | | |",
+    " | | | | 1 | | | | | | | | Adama Wurma | | | | | |",
+    " | | | | 2 | | | | | | | | Puste Zdawna | | | | | |",
+    "Uliczka wyzey od Uliczki Frydland(skiey)",
+    "58. | | | | | 1 | | ½ | 1 | | 5. | | Krzysztof Szpors | | | | | |",
+    "59. | | | | | 1 | | | 1 | | | | Matys Blazynski | | | | | |",
+    "60 | | | | | 1 | | 1 | | | 2½ | | Jakub Sznaza | | | | | |",
+    "Ulica tylna za Kwaterą Zachodnią",
+    "61 | | | | | 1 | | | 1 | 1½ | 5. | | Paweł Ostrowicki | | 4½ | 4½ | 4½ | |",
+    "62 | | | 1 | | | | | | | | | Michał Sztolpman | do Probostwa | | | | |",
+    "63. | | | 1 | | | | | | | | | Michał Nyc | do Probostwa | | | | |",
+    "64 | | | 1 | | | | | | | 2½ | | Locowa Wdowa | do Probostwa | | | | |",
+    "65 | | | 1 | | | | | | 1. | | | Paweł Kusz | do Probostwa | 3 | 3 | 3 | |",
+    " | | | | 1 | | | | | | | | Jana Hirsza | | | | | |",
+    "66 | | | | | 1 | | | 1 | | 2½ | 1 | Jan Jergie Domkie | Raytar | | | | |",
+    " | | | | 1 | | | | | | | | Pusty Woznego | | | | | |",
+    "67. | | | | | 1 | | | | | 2½ | | Martyn Koss, | Radny | | | | |",
+    "68 | | | | | 1 | | | 1 | 1 | | | Lorenc Korzank | | 3 | 3 | 3. | |",
+    "69 | | | 1 | | | 1½ | | | | | | Antoni Potęgowski | Organista | | | | |",
+    "Druga Strona.",
+    "70. | | | | | 1. | | | | | | 1 | Gotfrid Domk | Raytar | | | | |",
+    " | | | | 1 | | | | | | | | Pusty Zdawna | | | | | |",
+    "71 | | | | | 1 | | | ½ | | 2½ | | Jan Woyk Szwiec | | | | | |",
+    "Przedmieśćie alias Juryzdyka Zamkowa",
+    " | 1 | 1 | | | | | | | | | | Hirsz Falk | | | | | 33. |",
+    " | | 2 | | | | | | | | | | Kasper Lewin y Lewin Salmon | | | | | 30 |",
+    " | 2 | 1 | | | | | | | | | | Jzaak Arnt | | | | | 25. |",
+    " | | 2 | | | | | | | | | | Jakub Lewin | | | | | 25 |",
+    " | | | | | | | | | | | | Karczma Skarbowa | | | | | |",
+    "72 | | | | | | | | 2 | | | | Marcin Hass | | | | | 3 | 15.",
+    " | | | | | | | | ½ | | | | Jergie Loc Komornik | | | | | |",
+    " | | 1 | | | | | | | | | | Andryss Hass | | | | | 12. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "Dalszy Człuchow.",
+    "Przedmieście",
+    "Dymy | Skarbow(e) Domowstwa | Mieszkania w nich | Place Wolne | Place Puste | Place Zabudowa(ne) | Włoki Wolne | Włoki Woytowskie | Włoki Czynszowe | Włoki do Osepow | Ogrody Zamkowe | [nazwisko] | Czynsz Zł(ote). | Gr(osze)",
+    " | 3 | 2 | | | | | | | | | Wigdor Szmoyło | 18 |",
+    " | | 3 | | | | | | | | | Arnt Judas | 18 |",
+    " | | 4 | | | | | | | | | Lachman Jakob | 18 |",
+    " | | 5 | | | | | | | | | Samuel Alexander | 18 |",
+    " | | 6. | | | | 1 | | ½ | | 1 | Michał Szulc Wozny | |",
+    " | 4 | 1 | | | | | | | | | Jergie Haz Ciesla Zamkowy | |",
+    " | | 2 | | | | | | | | | Bednarz | |",
+    " | | 3. | | | | | | | | | Grzegorz Rybak Zamkowy | |",
+    " | | 4 | | | | | | | | | Marcin Dost Rybak Zamkowy | |",
+    " | 5. | 1 | | | | | | | | | Joachym Alexander | 21. |",
+    " | | 2 | | | | | | | | | Jakub Moyzesz | 21 |",
+    " | 6 | 1 | | | | | | | | | Markus. Samuel | 27. |",
+    " | 7. | 1 | | | | | | | | | Jozef Markus | 36. |",
+    " | | | | | | | | | | | Plac po Michelu Nicu | |",
+    " | 8. | | | | | | | | | | Kaszerowy | 3 |",
+    " | 9 | 1 | | | | | | | | | Szmoyło Jakub | 30 |",
+    " | 10 | 1 | | | | | | | | | Hirsz Abraham | 28. |",
+    " | | 2 | | | | | | | | | Michel Lewin | 25. |",
+    " | 11 | 1 | | | | | | | | | Jakub Salmon | 33 |",
+    " | | 2 | | | | | | | | | Hirsz Jzrael | 33 |",
+    " | 12 | 1 | | | | | | | | | Jzaak Hirsz Lewin | 33. |",
+    " | | 2 | | | | | | | | | Gasper Gierszon | 31. |",
+    " | | | | | | | | | | | Od Szkoły Zydowskiey | 8. |",
+    " | | | | | | | | | | | Szkolnik od Chazania | 6. |",
+    " | | | | | | | | | | | Od Rzeznikow za Szlachtowanie | 10. |",
+    " | | | | | | | | | | | Od mogiłek | 3 |",
+    " | | | | | | | | ¼ | | | Całe Miasto Ogułem | |",
+    " | | | | | | 10½ | | | | | Lasem miastu samemu nadanych | |",
+    " | | | | | | 1 | | | | | Temuż Miastu na Stodoły y Ogrody | |",
+    " | | | | | | | | | | 1. | Po Pisarzu Zamkowym kto uzywa płacić powinien | |",
+    "Summa Efficit. | 564. | 15.",
+    "Łąki w Łodzyniu.",
+    "Morg(ow). 4½ | Marcin Zalinski trzymał za Kartę Komissarską od",
+    "dawnego czasu nic zoney niepłacąc, ktora y do",
+    "Jnwentarza niebyła wpisana, zaczym teraz ma",
+    "uzywać tylko mor(gow) 1½ płacąc Czynszu | | 22½",
+    "Bartnik Krystyan Hass morg. 1. używać ma płacąc | | 15.",
+    "A do Karczmy Zamkowey przyłączono mor(gi) 2. bez Czynszu | |",
+    "Prę(tow): 15. | Jan. Jergie Meyfert | | 10.",
+    "Prę(tow): 26. | P. Sztregowa Wdowa | | 15",
+    "Prę(tow): 16. | Michiel. Szulc ex quo wożny wolno trzyma | |",
+    "Mor(gi) 2 prę. 2: | JX(iąd)z Proboszcz do pokazania Erekcyi | |",
+    "Mor(gi) 3: prę. 2: | Za Paszę do Folwarku Kałdowskiego | |",
+    "Mor(gow) 9. prę. 12: | na Wygon do Tegoż Folwarku | |",
+    "Mor(gi) 3. prę. 3. | Jezioro Zalewa | |",
+    "Mor(gi) 2. | Matys Szmyt Kapral. | 1. |",
+    "Summa Efficit | 3. | 2½"
+   ]
+  }
+ ],
+ "streszczenie": "Dalsze uliczki Człuchowa i przedmieście należące do zamku. Mieszka tu kilkanaście rodzin żydowskich, płacących po 18–36 złotych czynszu; osobno opłacają synagogę, śpiewanie kantora, ubój i cmentarz. W mieście żyją też rajtarzy, organista Antoni Potęgowski, zamkowy cieśla i rybacy. Na końcu łąki w Łodzyniu.",
+ "osoby": [
+  [
+   "Jergie Szmyt",
+   "Jerzy Szmyt",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Jan Szulc",
+   "Jan Szulc",
+   "rajtar",
+   "Człuchów"
+  ],
+  [
+   "Matys Szmet",
+   "Maciej Szmet",
+   "kapral",
+   "Człuchów"
+  ],
+  [
+   "Marcin Szalinski",
+   "Marcin Szaliński",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Michał Loc",
+   "Michał Loc",
+   "rajtar",
+   "Człuchów"
+  ],
+  [
+   "Jan Howalt",
+   "Jan Howalt",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Michel Bucholc",
+   "Michał Bucholc",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Krzysztof Szpors",
+   "Krzysztof Szpors",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Matys Blazynski",
+   "Maciej Błażyński",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Jakub Sznaza",
+   "Jakub Sznaza",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Paweł Ostrowicki",
+   "Paweł Ostrowicki",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Michał Sztolpman",
+   "Michał Sztolpman",
+   "mieszkaniec gruntu probostwa",
+   "Człuchów"
+  ],
+  [
+   "Michał Nyc",
+   "Michał Nyc",
+   "mieszkaniec gruntu probostwa",
+   "Człuchów"
+  ],
+  [
+   "Locowa Wdowa",
+   "Locowa",
+   "wdowa",
+   "Człuchów"
+  ],
+  [
+   "Paweł Kusz",
+   "Paweł Kusz",
+   "mieszkaniec gruntu probostwa",
+   "Człuchów"
+  ],
+  [
+   "Jan Jergie Domkie",
+   "Jan Jerzy Domke",
+   "rajtar",
+   "Człuchów"
+  ],
+  [
+   "Martyn Koss",
+   "Marcin Kos",
+   "radny",
+   "Człuchów"
+  ],
+  [
+   "Lorenc Korzank",
+   "Wawrzyniec Korzank",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Antoni Potęgowski",
+   "Antoni Potęgowski",
+   "organista",
+   "Człuchów"
+  ],
+  [
+   "Gotfrid Domk",
+   "Gotfryd Domke",
+   "rajtar",
+   "Człuchów"
+  ],
+  [
+   "Jan Woyk",
+   "Jan Woyk",
+   "szewc",
+   "Człuchów"
+  ],
+  [
+   "Hirsz Falk",
+   "Hirsz Falk",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Kasper Lewin",
+   "Kasper Lewin",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Lewin Salmon",
+   "Lewin Salmon",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Jzaak Arnt",
+   "Izaak Arnt",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Jakub Lewin",
+   "Jakub Lewin",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Marcin Hass",
+   "Marcin Has",
+   "mieszkaniec przedmieścia",
+   "Człuchów"
+  ],
+  [
+   "Jergie Loc",
+   "Jerzy Loc",
+   "komornik",
+   "Człuchów"
+  ],
+  [
+   "Andryss Hass",
+   "Andrzej Has",
+   "mieszkaniec przedmieścia",
+   "Człuchów"
+  ],
+  [
+   "Wigdor Szmoyło",
+   "Wigdor Szmojło",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Arnt Judas",
+   "Arnt Judas",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Lachman Jakob",
+   "Lachman Jakub",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Samuel Alexander",
+   "Samuel Aleksander",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Michał Szulc",
+   "Michał Szulc",
+   "woźny",
+   "Człuchów"
+  ],
+  [
+   "Jergie Haz",
+   "Jerzy Has",
+   "cieśla zamkowy",
+   "Człuchów"
+  ],
+  [
+   "Grzegorz",
+   "Grzegorz",
+   "rybak zamkowy",
+   "Człuchów"
+  ],
+  [
+   "Marcin Dost",
+   "Marcin Dost",
+   "rybak zamkowy",
+   "Człuchów"
+  ],
+  [
+   "Joachym Alexander",
+   "Joachim Aleksander",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Jakub Moyzesz",
+   "Jakub Mojżesz",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Markus. Samuel",
+   "Markus Samuel",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Jozef Markus",
+   "Józef Markus",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Szmoyło Jakub",
+   "Szmojło Jakub",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Hirsz Abraham",
+   "Hirsz Abraham",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Michel Lewin",
+   "Michał Lewin",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Jakub Salmon",
+   "Jakub Salmon",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Hirsz Jzrael",
+   "Hirsz Izrael",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Jzaak Hirsz Lewin",
+   "Izaak Hirsz Lewin",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Gasper Gierszon",
+   "Gasper Gierszon",
+   "Żyd, lokator domu skarbowego",
+   "Człuchów"
+  ],
+  [
+   "Marcin Zalinski",
+   "Marcin Szaliński",
+   "użytkownik łąki",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Łodzyń",
+  "Kałdowo"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "Suma czynszu z przedmieścia według pisarza 564 zł 15 gr, z dodania zapisanych kwot wychodzi 548 zł 15 gr (kwoty odczytane dwa razy). Określenie „Żyd” dodane z kontekstu (przedmieście żydowskie, imiona), w tekście go nie ma. „Marcin Zalinski” na łąkach to prawdopodobnie ten sam, co Marcin Szalinski z uliczki od jeziora."
+}

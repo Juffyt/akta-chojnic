@@ -1,0 +1,503 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "32",
+   "tekst": [
+    "Miasta Starostwa Człuchowskiego",
+    "Rynek Człuchow(ski).",
+    "Dymy. | Place Wolne | Place Puste | Place Zabudow(ane) | Włoki Wolne | Włoki Woytowsk(ie) | Włoki Czynszowe | Włoki do Osepu | Morgi przydatkowe do włok | Ogrody Zamkowe | [nazwisko] | [urząd] | Osepy: Zyto Korce | Jęczm(ień) Korce | Owies Korce",
+    "Ratusz w Rynku Pruski.",
+    "Kwatera od Zachodu.",
+    "1 | | | 1 | | 1 | 1 | | 2½ | | Krystyan Has Bartnik. | | | |",
+    "2 | | | 1 | | | ½ | | 2½ | | Krzysztoff Han Krawiec | | | |",
+    "3 | | | 1 | | | 1 | | 2½ | | Dawid Jonas Szwiec | | | |",
+    "4 | | | 1 | | | 1 | ½ | 5. | | Peter Renwanc | | 1½ | 1½ | 1½",
+    " | | 1 | | | | | | | | Tegoż bez zabudowania | | | |",
+    " | | 1 | | | | | | | | Menwar[?] po Adamie Kłotu | | | |",
+    "5. | | | 1 | | | 1. | ½ | 5 | | Michał Korzankie | | 1½ | 1½ | 1½",
+    " | | 1 | | | | | | 2½ | | Gotfrida Domki | | | |",
+    "Kwatera Pułnocna.",
+    " | | 1 | | | | | | | | Po Krystyanu Manckim | | | |",
+    " | | 1 | | | | | | 5. | | Po Krystyanu Mylku | | | |",
+    "6 | | | 1 | | | | 1 | 2½ | | Johan Jakub Szrywer | | 3 | 3 | 3.",
+    "Kwatera Wschodnia",
+    "7 | | | 1 | | 1 | ½ | | 2½ | | Janowa Sztregowa | | | |",
+    " | | 1 | | | | | | | | Tamze niezabudowany | | | |",
+    "8 | | | 1 | | | | ½ | 2½ | 1 | Marcin Sztreg | Raytar | 1½ | 1½ | 1½",
+    " | | 1 | | | | | | | | Jerzego Szmeta | | | |",
+    "9 | | | 1 | | | 1½ | | 5 | | Frydrych Manski | | | |",
+    "Kwatera Południowa",
+    "10 | | | 1 | | | 1 | 1 | 5 | | Jan Betyn | | 3 | 3 | 3",
+    " | | 1 | | | | | | | | Krzysztof Szporsa przez Uliczkę | | | |",
+    "11 | | | 1 | | | | | | | Krystyan Mylk | | | |",
+    "Ulica Frydlandska,",
+    " | | 1 | | | | | | | | Krystyana Rosta | | | |",
+    " | | 1 | | | | | | | | Marcina Ostrowickiego | | | |",
+    " | | 1 | | | | | | | | Matysa Szmeta | | | |",
+    "Tu Uliczka y Studnia idzie.",
+    "12 | | | 1 | | | ½ | | 5. | | Ląckowa Wdowa | | | |",
+    "13. | | | 1 | | | ½ | ½ | 2½ | | Antoni Szpors | | 1½ | 1½ | 1½",
+    "14 | | | 1 | | | ½ | ½ | 2½ | | Ernest Jonas Kowal | | 1½ | 1½ | 1½",
+    " | | 1 | | | | | | | | Andrysa Penynga | | | |",
+    "15. | | | 1 | | | 1 | ½ | 2½ | | Krzysztof Korzank | | 1½ | 1½ | 1½",
+    "16 | | | 1 | | 1 | 1½ | ½ | 2½ | | Peter Bucholc | | 1½ | 1½ | 1½",
+    "Cmentarz Luterski",
+    "Druga Strona",
+    "17 | | | 1 | | | 1 | 1 | 5. | | Andrys Pening | | 3 | 3 | 3.",
+    "18 | | | 1 | | ½ | 1 | ½ | 2½ | | Michel Blingkreg | | 1½ | 1½ | 1½",
+    "Tu Dolina niesposobna",
+    "19 | | | 1 | | | ½ | ½ | 2½ | | Jergie Zemrog | | 1½ | 1½ | 1½",
+    "20 | | | 1 | | | 1 | | 5. | | Matys Ratka | | | |",
+    "21 | | | 1 | | | | 1 | 2½ | | Jakub Blingkreg | | 3 | 3 | 3.",
+    " | | 1 | | | | | | | | Jana Woykie | | | |",
+    "22 | | | 1 | | ½ | 2 | ½ | 2½ | | Jan Szynk | | 1½ | 1½ | 1½",
+    " | | | | | | | | 2½ | | Wawrzyniec Korzankie | | | |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "33",
+   "tekst": [
+    "Dalszy Człuchow",
+    "Taż Ulica.",
+    "23 | | | 1 | | | | | 2½ | | Adam Ryk Krawiec, | | | |",
+    "24 | | | 1 | | ½ | 1½ | | 5. | | Krystyan Manckie Szwiec | Burmistrz | | |",
+    "25 | | | 1 | | | ½ | ½ | 2½ | | Adam Szalau Krawiec | Prezydent | 1½ | 1½ | 1½",
+    "26 | | | 1 | | | | | 5 | | Marcin Ostrowicki | | | |",
+    "27. | | | 1 | | 1 | 1½ | | 5. | | Jan Kremer | | | |",
+    "Ulica Choynicka.",
+    " | | | | 4 | | | | 10 | | Kosciol Farski | | | |",
+    " | | | | | | | | | | Probostwo | | | |",
+    " | | 1 | | | | | | | | Pawła Ostrowickiego | | | |",
+    "28 | | | 1 | | | | | | | Paul Roda Ciesla | | | |",
+    "29 | | | | | | | | | | Szpital Katolicki | | | |",
+    "30 | | | 1 | | | 1 | 1 | 5. | | Marcin Blingkreg. | | 3 | 3 | 3.",
+    "31 | | 1 | 1 | | | ½ | | 2½ | | Michał Went y co od Rosa | | | |",
+    " | | 1 | | | | | | | 1 | Jan Locc | Raytar | | |",
+    "Druga Strona.",
+    "32 | | | 2 | | | ½ | | 7½ | | Adam Wurm. | Radny | | |",
+    "33 | | | 1 | | | 1 | | 5. | | Krystyan Ros | Ławnik | | |",
+    "34. | | | 1 | | | ½ | | 5. | | Marcin Szmet Tkacz | Ławnik | | |",
+    "35. | | 1 | 1 | | | ½ | ½ | 5. | | Paweł Zych | | 1½ | 1½ | 1½",
+    " | | 1 | | | | | | | | Ląckiey Wdowey | | | |",
+    "Uliczka w końcu tych Placow 2giey Strony",
+    "36 | | | 1 | | | | | | | Ottenowa Wdowa | | | |",
+    " | | 1 | | | | | | | | Zychlinska Wdowa | | | |",
+    "37. | | | 1 | | | ½ | | 2½ | | Michał Szmet Tkacz | | | |",
+    "Uliczka z Rynku ku Zamkowi",
+    "38. | | | 1 | | | | | 2½ | | Jergie Rychter Krawiec | Woyt | | |",
+    " | | 1 | | | | | | | | Zychlinskiey | | | |",
+    "39. | | | 1. | | | ½ | | 2½ | | Michał Szyling. | | | |",
+    "40. | | | 2 | | | ½ | ½ | 7½ | | Jan Jergie Meyfert Kowal, | Ławnik | 1½ | 1½ | 1½",
+    "41. | | | 1 | | | | | 2½ | | Michel Renwanc | | | |",
+    " | | 1 | | | | | | | | Martyna Kosa | | | |",
+    "42 | | | 1 | | | ½ | | 2½ | 1 | Jan Jergie Giede Szwiec | | | |",
+    "43. | | | 1 | | 1 | | ½ | 2½ | | Krystyan Renwanc | | 1½ | 1½ | 1½",
+    "Przez Drogę Karczma Zamkowa,",
+    "Uliczka od Zamku",
+    " | | 1 | | | | | | | | Pusty Snaza | | | |",
+    "44 | | | 1 | | | | | 2½ | | Jan Hyrsz Szwiec | | | |",
+    "Z drugiey strony Spacium od Zamku",
+    "45 | | | 1 | | | | | | | Ertman Zemrog nad Jeziorem | | | |",
+    "46 | | | 1 | | | | | | | W Końcu Tegoż Budynek Owczarza Mieyskiego | | | |",
+    "Uliczka od Muru Zamkowego.",
+    " | | 2 | | | | | | | | Nad samym murem | | | |",
+    " | | 2 | | | | | | | | W Końcu tych na bok | | | |",
+    "47 | | | 1 | | ½ | 1 | | 5. | | Michel Howalt | Raytar: | | |",
+    "48. | | | 1 | | | | | 2½ | 1. | Jan Funk | Raytar. | | |",
+    "49 | | | 1 | | | ½ | | 2½ | | Krystyan Dolizen | Radny | | |",
+    "50 | | | 1 | | | ½ | | 2½ | | Michel Loc | Radny | | |",
+    "51 | | | 1 | | | ½ | | 2½ | | Adam Raclau | | | |",
+    " | | 1 | | | | | | | | Michała Karzanka | | | |",
+    " | | 1 | | | | | | | | Jana Loca | | | |"
+   ]
+  }
+ ],
+ "streszczenie": "Spis domów i mieszczan Człuchowa w 1753 roku, ulica po ulicy: rynek z ratuszem, ulica Frydlandzka, ulica Chojnicka z kościołem farnym i szpitalem, uliczki przy zamku. Przy każdym podano plac, włóki, morgi i daninę w zbożu, często też zawód i urząd. Prezydentem jest krawiec Adam Szalau, burmistrzem szewc Krystian Manckie, wójtem krawiec Jerzy Rychter.",
+ "osoby": [
+  [
+   "Krystyan Has",
+   "Krystian Has",
+   "bartnik",
+   "Człuchów"
+  ],
+  [
+   "Krzysztoff Han",
+   "Krzysztof Han",
+   "krawiec",
+   "Człuchów"
+  ],
+  [
+   "Dawid Jonas",
+   "Dawid Jonas",
+   "szewc",
+   "Człuchów"
+  ],
+  [
+   "Peter Renwanc",
+   "Piotr Renwanc",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Adamie Kłotu",
+   "Adam Kłot",
+   "dawny właściciel placu",
+   "Człuchów"
+  ],
+  [
+   "Michał Korzankie",
+   "Michał Korzank",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Gotfrida Domki",
+   "Gotfryd Domke",
+   "właściciel placu",
+   "Człuchów"
+  ],
+  [
+   "Johan Jakub Szrywer",
+   "Jan Jakub Szrywer",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Janowa Sztregowa",
+   "wdowa po Janie Sztregu",
+   "mieszczanka",
+   "Człuchów"
+  ],
+  [
+   "Marcin Sztreg",
+   "Marcin Sztreg",
+   "rajtar",
+   "Człuchów"
+  ],
+  [
+   "Jerzego Szmeta",
+   "Jerzy Szmet",
+   "właściciel placu",
+   "Człuchów"
+  ],
+  [
+   "Frydrych Manski",
+   "Fryderyk Manski",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Jan Betyn",
+   "Jan Betyn",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Krzysztof Szporsa",
+   "Krzysztof Szpors",
+   "właściciel placu",
+   "Człuchów"
+  ],
+  [
+   "Krystyan Mylk",
+   "Krystian Mylk",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Krystyana Rosta",
+   "Krystian Rost",
+   "właściciel placu",
+   "Człuchów"
+  ],
+  [
+   "Marcin Ostrowicki",
+   "Marcin Ostrowicki",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Matysa Szmeta",
+   "Maciej Szmet",
+   "właściciel placu",
+   "Człuchów"
+  ],
+  [
+   "Ląckowa Wdowa",
+   "Ląckowa",
+   "wdowa",
+   "Człuchów"
+  ],
+  [
+   "Antoni Szpors",
+   "Antoni Szpors",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Ernest Jonas",
+   "Ernest Jonas",
+   "kowal",
+   "Człuchów"
+  ],
+  [
+   "Krzysztof Korzank",
+   "Krzysztof Korzank",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Peter Bucholc",
+   "Piotr Bucholc",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Andrys Pening",
+   "Andrzej Pening",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Michel Blingkreg",
+   "Michał Blingkreg",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Jergie Zemrog",
+   "Jerzy Zemrog",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Matys Ratka",
+   "Maciej Ratka",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Jakub Blingkreg",
+   "Jakub Blingkreg",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Jana Woykie",
+   "Jan Woyk",
+   "właściciel placu",
+   "Człuchów"
+  ],
+  [
+   "Jan Szynk",
+   "Jan Szynk",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Wawrzyniec Korzankie",
+   "Wawrzyniec Korzank",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Adam Ryk",
+   "Adam Ryk",
+   "krawiec",
+   "Człuchów"
+  ],
+  [
+   "Krystyan Manckie",
+   "Krystian Manckie",
+   "szewc, burmistrz",
+   "Człuchów"
+  ],
+  [
+   "Adam Szalau",
+   "Adam Szalau",
+   "krawiec, prezydent",
+   "Człuchów"
+  ],
+  [
+   "Jan Kremer",
+   "Jan Kremer",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Pawła Ostrowickiego",
+   "Paweł Ostrowicki",
+   "właściciel placu",
+   "Człuchów"
+  ],
+  [
+   "Paul Roda",
+   "Paweł Roda",
+   "cieśla",
+   "Człuchów"
+  ],
+  [
+   "Marcin Blingkreg",
+   "Marcin Blingkreg",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Michał Went",
+   "Michał Went",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Jan Locc",
+   "Jan Loc",
+   "rajtar",
+   "Człuchów"
+  ],
+  [
+   "Adam Wurm",
+   "Adam Wurm",
+   "radny",
+   "Człuchów"
+  ],
+  [
+   "Krystyan Ros",
+   "Krystian Ros",
+   "ławnik",
+   "Człuchów"
+  ],
+  [
+   "Marcin Szmet",
+   "Marcin Szmet",
+   "tkacz, ławnik",
+   "Człuchów"
+  ],
+  [
+   "Paweł Zych",
+   "Paweł Zych",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Ottenowa Wdowa",
+   "Ottenowa",
+   "wdowa",
+   "Człuchów"
+  ],
+  [
+   "Zychlinska Wdowa",
+   "Zychlińska",
+   "wdowa",
+   "Człuchów"
+  ],
+  [
+   "Michał Szmet",
+   "Michał Szmet",
+   "tkacz",
+   "Człuchów"
+  ],
+  [
+   "Jergie Rychter",
+   "Jerzy Rychter",
+   "krawiec, wójt",
+   "Człuchów"
+  ],
+  [
+   "Michał Szyling",
+   "Michał Szyling",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Jan Jergie Meyfert",
+   "Jan Jerzy Meyfert",
+   "kowal, ławnik",
+   "Człuchów"
+  ],
+  [
+   "Michel Renwanc",
+   "Michał Renwanc",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Martyna Kosa",
+   "Marcin Kos",
+   "właściciel placu",
+   "Człuchów"
+  ],
+  [
+   "Jan Jergie Giede",
+   "Jan Jerzy Giede",
+   "szewc",
+   "Człuchów"
+  ],
+  [
+   "Krystyan Renwanc",
+   "Krystian Renwanc",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Jan Hyrsz",
+   "Jan Hirsz",
+   "szewc",
+   "Człuchów"
+  ],
+  [
+   "Ertman Zemrog",
+   "Ertman Zemrog",
+   "mieszczanin",
+   "Człuchów"
+  ],
+  [
+   "Michel Howalt",
+   "Michał Howalt",
+   "rajtar",
+   "Człuchów"
+  ],
+  [
+   "Jan Funk",
+   "Jan Funk",
+   "rajtar",
+   "Człuchów"
+  ],
+  [
+   "Krystyan Dolizen",
+   "Krystian Dolizen",
+   "radny",
+   "Człuchów"
+  ],
+  [
+   "Michel Loc",
+   "Michał Loc",
+   "radny",
+   "Człuchów"
+  ],
+  [
+   "Adam Raclau",
+   "Adam Raclau",
+   "mieszczanin",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Debrzno (ulica Frydlandska)",
+  "Chojnice (ulica Choynicka)"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "Człuchów ma ulicę Chojnicką, przy której stoją kościół farny, plebania i szpital katolicki. Danina zgadza się z włókami: od każdej włóki „do osepu” po 3 korce każdego zboża. „Menwar” niepewne. Nagłówek tabeli powtarza się na stronie 33. Nazwiska w dopełniaczu to dawni lub obecni właściciele pustych placów."
+}

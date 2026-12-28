@@ -1,0 +1,580 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "38",
+   "tekst": [
+    "Dalsze Choynice",
+    "Dymy. | Place Wolne, | Place Puste, | Place Zabudo(wane): | Kamienice, | Domki | Włoki Wolne | Włoki do Osepow | Rzemiesnicy | [nazwisko] | [zawód, urząd] | Zboże Osepne, Zyto. Kor(ce) | Jęczmi(eń) Kor(ce) | Owies, Kor(ce)",
+    "Taż Ulica.",
+    "39. | | | 1 | 1 | | | | 1 | Dawid Wilhelm Szoming Postrzygacz | Ławnik | | |",
+    "40 | | | 1 | | 1 | | | 1 | Jakub Bonin | Piekarz | | |",
+    "41 | | | 1 | | 1 | | | 1 | Krzysztof Francdorff | Piekarz | | |",
+    "42 | | | 1 | | 1 | | | 1 | Michał Gromansz | Kapelusznik | | |",
+    "Druga strona",
+    " | | 1 | | | | | | | Karola Gotfryda Rykierta Kredytorow | | | |",
+    " | | 1 | | | | | | | Samuela Jona Wdowy | | | |",
+    " | | 1 | | | | | | | Macieia Heyki | | | |",
+    " | | 1 | | | | | | | Michała Benwica Kredytorow | | | |",
+    " | | 1 | | | | | | | Jana Henryka Byszowa, | | | |",
+    " | | 1 | | | | | | | Mylerowa Wdowa | | | |",
+    "43. | | | 1 | 1 | | | 2 | 1 | Jakub Ohlbeter | Rzeznik. | 6 | 6 | 4",
+    "44 | | | 1 | 1 | | | | | Michał Kupisz | Rayca | | |",
+    "45 | | | 1 | 1 | | | | | Lemkowa Wdowa | | | |",
+    "46. | | | 1 | | 1 | | | 1 | Fryderyk Kaszkie | Krawiec | | |",
+    "47. | | | 1 | | 1 | | | 1 | Jan Dydrych Gaszman | Badarz | | |",
+    "48 | | | 1 | 1 | | | | 1 | Jan Szteynhauer | Sukienik | 3 | 3 | 2.",
+    "Vlica Gdańska",
+    "49 | | | 1 | 1 | | | 4 | 1 | Jeremias Lesse Kupiec | Ławnik | 12 | 12 | 8.",
+    "50 | | | 1 | 1 | | | | 1 | Jerzy Mozolf Szwiec, | Ławnik | | |",
+    "51 | | | 1 | 1 | | | | 1 | Karol. August Talk | Piekarz | | |",
+    "52 | | | 1 | 1 | | | | 1 | Brokiert | Siodlarz | | |",
+    "53. | | | 1 | 1 | | | | 1 | Baltazar Fix | Slosarrz | | |",
+    "54 | | | 1 | | 1 | | | 1 | Jan Fryderyk Heningier | Zdum | | |",
+    "55. | | | 1 | 1 | | | | 1 | Jerzy Haazman. | Krawiec | | |",
+    "56 | | | 1 | | 1 | | | | Mamonowa Wdowa | | | |",
+    "57. | | | 1 | 1 | | | | 1 | Paul Zenff | Postrzygacz | | |",
+    "58 | | | 1 | 1 | | | | 1 | Michał Hening. | Kowal. | | |",
+    "59 | | | 1 | | 1 | | | 1 | Krystyan Lybnau | Piekarz | | |",
+    "60. | | | 1 | | 1 | | | | Ehlertowa Wdowa | | | |",
+    "61 | | | 1 | | 1 | | | | Krystyan Szmytt. | Kowal. | | |",
+    "62 | | | 1 | | 1 | | | 1 | Joachim Stahlbusz | Slosarz | | |",
+    "63. | | | 1 | | 1 | | | 1 | Marcin Klat | Hekarz | | |",
+    "Druga Strona",
+    "64 | | | 1 | | 1 | | | 1 | Dawid Henrych Mencel | Powroźnik | | |",
+    "65. | | | 1 | 1 | | | | 1 | Dawid Engel. | Rymarz | | |",
+    "66 | | | 1 | 1 | | | | 1 | Ezaiasz Zenff | Farbarz | | |",
+    " | | 1 | | | | | | | Pusty Zdawna | | | |",
+    "67. | | | 1 | | 1 | | | | Jakuba Krystyana Heyki | | | |",
+    "68 | | | 1 | | 1 | | 1. | 1 | Krystyan Hutt | Rzeznik | 3 | 3 | 2",
+    "69 | | | 1 | | 1 | | | 1 | Ewerhard Hast | Szklarz | | |",
+    "70 | | | 1 | | 1 | | | 1 | Jodocus Brykner | Kapelmistrz | | |",
+    "71. | | | 1 | | 1 | | | 1 | Haazenan | Stolarz | | |",
+    "72 | | | 1 | | 1 | | | 1 | Maciey Heyszhawer | Jglarz | | |",
+    "73. | | | 1 | | 1 | | | 1 | Piotr Hehman. | Stolarz | | |",
+    "74 | | | 1 | | 1 | | | 1 | Samuel Cymmer | Kusznierz | | |",
+    "75. | | | 1 | | 1 | | | 1 | Jan Ferber. | Kowal. | | |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "39",
+   "tekst": [
+    "Dalsze Choynice",
+    "Vlica Młynska",
+    "76 | | | 1 | | 1 | | | | Jan Szpylman | Rayca | | |",
+    "77. | | | 1 | | 1 | | | 1 | Olosf Dolhsztrom | Szklarz | | |",
+    "78 | | | 1 | 1. | | | 1 | 1 | Krystyan Leynart | Sukiennik | 3 | 3 | 2",
+    "79. | | | 1 | 1 | | | | 1 | Eliasz Korn | Sukiennik | | |",
+    " | | 1 | | | | | | | Jana Jerzego Ewerbeka | | | |",
+    "80. | | 1 | 1 | 1 | | | | 1 | Graw | Garbarz | | |",
+    "81 | | | 1 | | 1 | | | 1 | Filip. Hoffman. | Szwiec | | |",
+    " | | 1 | | | | | | | Jana Jerzego Ewerbeka | | | |",
+    " | | 1 | | | | | | | Jana Szteynhawera. | | | |",
+    "82 | | | 1 | | 1 | | | 1 | Teychman | Sukiennik | | |",
+    "83. | | | 1 | | 1 | | | 1 | Jakub Fryderyk Mahlk | Sukiennik. | | |",
+    " | | 1 | | | | | | | Eliasza Korny. | | | |",
+    "Druga Strona",
+    " | | 2 | | | | | | | Marcina Kolsa Burmistrza | | | |",
+    " | | 1 | | | | | | | Krystyana Webera Sukcessorow | | | |",
+    " | | 1 | | | | | | | Krystyana Bogumiłego Teychmana Kredyt(orow) | | | |",
+    " | | 1 | | | | | | | Burcharda Charyciusza | | | |",
+    " | | 1 | | | | | | | Jana Jerzego Nordy | | | |",
+    " | | 1 | | | | | | | Adama Ryka | | | |",
+    "Vlica z Rynku do Kollegium",
+    "84 | | | 1 | 1 | | | 1 | 1 | Joachim Hut Rzeznik | Cechmistrz | 3 | 3 | 2",
+    " | | 2 | | | | | | | Puste Zdawna | | | |",
+    "85. | | | 1 | | 1 | | | 1 | Libenau | Piekarz | | |",
+    "86. | | | 2 | | 1 | | | | Cymmermanowa Wdowa | | | |",
+    "Druga Strona",
+    "87. | | | 1 | | 1 | | | 1 | Dawid Fetcer | Mularz | | |",
+    "88. | | | 1 | | 1. | | | | Piotra Albrechta Sukcessorow | | | |",
+    "Vlica Wegnerowska",
+    " | | 1 | | | | | | | Joachyma Huty | | | |",
+    " | | 1 | | | | | | | Marcina Kolsa | | | |",
+    " | | 1 | | | | | | | Jakuba Ohlbetra wiazd. | | | |",
+    " | | | | | | | | | Michała Kupisza y Lembekowey w Jazdy | | | |",
+    "Druga Strona",
+    " | | 1 | | | | | | | Jana Szteynhawera | | | |",
+    " | | 1 | | | | | | | Michała Kupisza | | | |",
+    " | | 1 | | | | | | | Jerzego Haaze | | | |",
+    " | | 1 | | | | | | | Pechbrenerowey Wdowy | | | |",
+    " | | 1 | | | | | | | Mundtowey Wdowy | | | |",
+    " | | 1 | | | | | | | Szumanowey Wdowy | | | |",
+    " | | 1 | | | | | | | Jerzego Palau | | | |",
+    " | | 1 | | | | | | | Fryderyka Lenca | | | |",
+    " | | 1 | | | | | | | Jana Kuchny | | | |",
+    " | | 1 | | | | | | | Jana Domachowskiego Sukcessorow | | | |",
+    "Ulica Kacza",
+    "89 | | | 1 | | 1 | | | | Jakuba Bonina | | | |",
+    "90. | | | 1 | | 1 | | | | Dawid Szonig. | | | |",
+    " | | 1 | | | | | | | Jana Wolermana Kredytorow | | | |"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy spis domów Chojnic w 1753 roku: reszta ulicy Człuchowskiej, ulice Gdańska, Młyńska, Wegnerowska i Kacza oraz ulica z rynku do kolegium. Przy ulicy Gdańskiej prawie każdy dom należy do rzemieślnika: piekarze, kowale, ślusarze, stolarze, powroźnik, rymarz, szklarz, kuśnierz, a nawet kapelmistrz Jodok Brykner. Na Wegnerowskiej wszystkie place stoją puste.",
+ "osoby": [
+  [
+   "Dawid Wilhelm Szoming",
+   "Dawid Wilhelm Szoming",
+   "postrzygacz, ławnik",
+   "Chojnice"
+  ],
+  [
+   "Jakub Bonin",
+   "Jakub Bonin",
+   "piekarz",
+   "Chojnice"
+  ],
+  [
+   "Krzysztof Francdorff",
+   "Krzysztof Francdorff",
+   "piekarz",
+   "Chojnice"
+  ],
+  [
+   "Michał Gromansz",
+   "Michał Gromansz",
+   "kapelusznik",
+   "Chojnice"
+  ],
+  [
+   "Karola Gotfryda Rykierta",
+   "Karol Gotfryd Rykiert",
+   "dawny właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Samuela Jona Wdowy",
+   "Samuel Jon",
+   "nie żyje, plac wdowy",
+   "Chojnice"
+  ],
+  [
+   "Macieia Heyki",
+   "Maciej Heyke",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Michała Benwica",
+   "Michał Benwic",
+   "dawny właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Jana Henryka Byszowa",
+   "Jan Henryk Byszow",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Mylerowa Wdowa",
+   "Mylerowa",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Jakub Ohlbeter",
+   "Jakub Ohlbeter",
+   "rzeźnik",
+   "Chojnice"
+  ],
+  [
+   "Michał Kupisz",
+   "Michał Kupisz",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Lemkowa Wdowa",
+   "Lemkowa",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Fryderyk Kaszkie",
+   "Fryderyk Kaszke",
+   "krawiec",
+   "Chojnice"
+  ],
+  [
+   "Jan Dydrych Gaszman",
+   "Jan Dytrych Gaszman",
+   "badarz",
+   "Chojnice"
+  ],
+  [
+   "Jan Szteynhauer",
+   "Jan Szteynhauer",
+   "sukiennik",
+   "Chojnice"
+  ],
+  [
+   "Jeremias Lesse",
+   "Jeremiasz Lesse",
+   "kupiec, ławnik",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Mozolf",
+   "Jerzy Mozolff",
+   "szewc, ławnik",
+   "Chojnice"
+  ],
+  [
+   "Karol. August Talk",
+   "Karol August Talk",
+   "piekarz",
+   "Chojnice"
+  ],
+  [
+   "Brokiert",
+   "Brokiert",
+   "siodlarz",
+   "Chojnice"
+  ],
+  [
+   "Baltazar Fix",
+   "Baltazar Fix",
+   "ślusarz",
+   "Chojnice"
+  ],
+  [
+   "Jan Fryderyk Heningier",
+   "Jan Fryderyk Heningier",
+   "zdun",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Haazman",
+   "Jerzy Haazman",
+   "krawiec",
+   "Chojnice"
+  ],
+  [
+   "Mamonowa Wdowa",
+   "Mamonowa",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Paul Zenff",
+   "Paweł Senff",
+   "postrzygacz",
+   "Chojnice"
+  ],
+  [
+   "Michał Hening",
+   "Michał Hening",
+   "kowal",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Lybnau",
+   "Krystian Lybnau",
+   "piekarz",
+   "Chojnice"
+  ],
+  [
+   "Ehlertowa Wdowa",
+   "Ehlertowa",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Szmytt",
+   "Krystian Szmyt",
+   "kowal",
+   "Chojnice"
+  ],
+  [
+   "Joachim Stahlbusz",
+   "Joachim Stahlbusz",
+   "ślusarz",
+   "Chojnice"
+  ],
+  [
+   "Marcin Klat",
+   "Marcin Klat",
+   "hekarz",
+   "Chojnice"
+  ],
+  [
+   "Dawid Henrych Mencel",
+   "Dawid Henryk Mencel",
+   "powroźnik",
+   "Chojnice"
+  ],
+  [
+   "Dawid Engel",
+   "Dawid Engel",
+   "rymarz",
+   "Chojnice"
+  ],
+  [
+   "Ezaiasz Zenff",
+   "Ezajasz Senff",
+   "farbiarz",
+   "Chojnice"
+  ],
+  [
+   "Jakuba Krystyana Heyki",
+   "Jakub Krystian Heyke",
+   "właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Hutt",
+   "Krystian Hut",
+   "rzeźnik",
+   "Chojnice"
+  ],
+  [
+   "Ewerhard Hast",
+   "Ewerhard Hast",
+   "szklarz",
+   "Chojnice"
+  ],
+  [
+   "Jodocus Brykner",
+   "Jodok Brykner",
+   "kapelmistrz",
+   "Chojnice"
+  ],
+  [
+   "Haazenan",
+   "Haazenan",
+   "stolarz",
+   "Chojnice"
+  ],
+  [
+   "Maciey Heyszhawer",
+   "Maciej Heyszhawer",
+   "iglarz",
+   "Chojnice"
+  ],
+  [
+   "Piotr Hehman",
+   "Piotr Hehman",
+   "stolarz",
+   "Chojnice"
+  ],
+  [
+   "Samuel Cymmer",
+   "Samuel Cymmer",
+   "kuśnierz",
+   "Chojnice"
+  ],
+  [
+   "Jan Ferber",
+   "Jan Ferber",
+   "kowal",
+   "Chojnice"
+  ],
+  [
+   "Jan Szpylman",
+   "Jan Szpilman",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Olosf Dolhsztrom",
+   "Olof Dolhsztrom",
+   "szklarz",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Leynart",
+   "Krystian Leynert",
+   "sukiennik",
+   "Chojnice"
+  ],
+  [
+   "Eliasz Korn",
+   "Eliasz Korn",
+   "sukiennik",
+   "Chojnice"
+  ],
+  [
+   "Jana Jerzego Ewerbeka",
+   "Jan Jerzy Ewerbek",
+   "właściciel placów",
+   "Chojnice"
+  ],
+  [
+   "Graw",
+   "Graw",
+   "garbarz",
+   "Chojnice"
+  ],
+  [
+   "Filip. Hoffman",
+   "Filip Hoffman",
+   "szewc",
+   "Chojnice"
+  ],
+  [
+   "Teychman",
+   "Teychman",
+   "sukiennik",
+   "Chojnice"
+  ],
+  [
+   "Jakub Fryderyk Mahlk",
+   "Jakub Fryderyk Mahlk",
+   "sukiennik",
+   "Chojnice"
+  ],
+  [
+   "Marcina Kolsa",
+   "Marcin Kols",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Krystyana Webera",
+   "Krystian Weber",
+   "dawny właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Krystyana Bogumiłego Teychmana",
+   "Krystian Bogumił Teychman",
+   "dawny właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Burcharda Charyciusza",
+   "Burchard Charycjusz",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Jana Jerzego Nordy",
+   "Jan Jerzy Nord",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Adama Ryka",
+   "Adam Ryk",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Joachim Hut",
+   "Joachim Hut",
+   "rzeźnik, cechmistrz",
+   "Chojnice"
+  ],
+  [
+   "Libenau",
+   "Libenau",
+   "piekarz",
+   "Chojnice"
+  ],
+  [
+   "Cymmermanowa Wdowa",
+   "Cymmermanowa",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Dawid Fetcer",
+   "Dawid Fetcer",
+   "murarz",
+   "Chojnice"
+  ],
+  [
+   "Piotra Albrechta",
+   "Piotr Albrecht",
+   "dawny właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "Lembekowey",
+   "Lembekowa",
+   "właścicielka wjazdu",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Haaze",
+   "Jerzy Haaze",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Pechbrenerowey Wdowy",
+   "Pechbrenerowa",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Mundtowey Wdowy",
+   "Mundtowa",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Szumanowey Wdowy",
+   "Szumanowa",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Palau",
+   "Jerzy Palau",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Fryderyka Lenca",
+   "Fryderyk Lenc",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Jana Kuchny",
+   "Jan Kuchna",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Jana Domachowskiego",
+   "Jan Domachowski",
+   "dawny właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Dawid Szonig",
+   "Dawid Szonig",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Jana Wolermana",
+   "Jan Worleman",
+   "dawny właściciel placu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Chojnice, ulica Gdańska",
+  "Chojnice, ulica Młyńska",
+  "Chojnice, ulica Kacza"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "WAŻNE dla Chojnic. Nagłówek tabeli powtarza się na stronie 39. „Hekarz” (Marcin Klat) to zapewne drobny handlarz, od niemieckiego Höker. „Badarz” to zapewne łaziebnik (od niem. Bader). „Jana Wolermana” to prawdopodobnie „Jan Worleman” ze skanu 23. Przy domu 48 (Szteynhauer) jest danina zbożowa bez wpisanej włoki."
+}

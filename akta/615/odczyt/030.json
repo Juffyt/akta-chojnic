@@ -1,0 +1,338 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "50",
+   "tekst": [
+    "Wsie Starostwa Człuchowskiego",
+    "Damnica",
+    "Włok N(ume)ro 62.",
+    "Dymy Jch własne, | Dymy Skarbowe. | Włoki Wolne: Wolne. | Wybranie(ckie) | Sołtyskie | Włoki Płatne: Przyiemne | Kupne. | Gburskie | Łączne w Łodzyniu a gr(oszy) 15: Mor(gi) | Prę(ty) | [nazwisko] | [stan] | Osep: Zyto Kor(ce) | Owies. Korce. | Poddani: Syny. | Corki. | Sprzęzay Skarbowy: Konie | Woły | Krowy | Sprzężay Gburski: Konie. | Woły. | Krowy. | Czynsz Zł(ote). | Gr(osze)",
+    "1 | | | 1 | | | | | | | Martyn Krygier | | | | | | | | | | | | |",
+    "2 | | | | | | 2 | | | | Hanc Rymer | | | | | | | | | | | | 20 |",
+    " | | | | | | | | 2 | 18 | Tenze Rymer. | | | | | | | | | | | | 1. | 9.",
+    " | | 1 | | | 1 | | | | | Hanc Kryzel | Młynarz | | | | | | | | | | | 10 |",
+    " | | | | | | | | | 20 | Tenze Kryzel | | | | | | | | | | | | | 10.",
+    "3. | | | | | | 2 | | | | Martyn Bartel. ex quo Grunt Gburski | | | | | | | | | | | | 26. |",
+    " | 2 | | | | | | 2 | | | Michiel Sztreg | Gbur | | | 2 | | 2 | | 4 | 1 | | | 4 | 22⅓",
+    " | | | | | | | | 1 | 17. | Tenże Sztreg | | | | | | | | | | | | | 23½",
+    "4. | | | | 2 | 1 | | | | | Jergie Zemrog | Sołtys. | | | | | | | | | | | 10 |",
+    " | | | | | | | | 4 | 14 | Tenże Zemrog | | | | | | | | | | | | 2 | 7.",
+    " | | | | | | | | | | Jtem tenże z Ogrodu | | | | | | | | | | | | 2 |",
+    "5. | | | | 2 | 1 | | | | | Martynow Boninowa Wdowa | Sołtys | | | | | | | | | | | 10 |",
+    " | | | | | | | | | 9 | Taż Wdowa | | | | | | | | | | | | | 4½",
+    " | 3. | | | | | | 2 | | | Andrys Rubart | Gbur. | | | 2 | | 2 | 4 | 1 | | | 1 | 4 | 22⅓",
+    " | | | | | | | | 1 | 4. | Tenze Rubart | | | | | | | | | | | | | 17.",
+    "6. | | | | | | 3 | | | | Martyn Kleps | | | | | | | | | | | | 20 |",
+    "7. | | | | | 1 | 2 | | | | Michieł Zemrog | | | | | | | | | | | | 30 |",
+    " | | | | | | | | | 18. | Tenze Zemrog | | | | | | | | | | | | | 9.",
+    "8. | | | | | | 1 | | | | Jakub Reyszkie | | | | | | | | | | | | 10 |",
+    " | | | | | | | | | 9 | Tenże Reyszka | | | | | | | | | | | | | 4½",
+    "9. | | | | | | 2 | | | | Jakub Matys ex quo Gruntt Gburski | | | | | | | | | | | | 26. |",
+    "10. | | | | | | 2 | | | | Hanc Rymer | | | | | | | | | | | | 30. |",
+    " | | | | | | | | 3 | 5 | Tenze. Rymer. | | | | | | | | | | | | 1. | 17½",
+    " | 4 | | | | | | 2 | | | Paul Sztolpman | Gbur. | | | 1 | 1 | 2 | 4 | 1 | | | | 4. | 22⅓",
+    " | | | | | | | | 3 | 19 | Tenże Sztolpman | | | | | | | | | | | | 1 | 24½",
+    " | 5. | | | | 1 | | 2 | | | Hanc Zych | Gbur | | | 1 | | 2 | 4 | 1 | 1 | 4 | 2. | 14. | 22⅓",
+    " | | | | | | | | 3 | 15. | Tenze Zych | | | | | | | | | | | | 1 | 22½",
+    "11. | | | | 2 | 1 | | | | | Matys Szyltkie | Sołtys | | | | | | | | | | | 10 |",
+    " | 6 | | | | | | 2 | | | Jergie Bon | Gbur. | | | 2 | 1 | 2 | 4 | 1 | | 1 | 1 | 4 | 22⅓",
+    " | | | | | | | | 3 | 18. | Tenże Bon. | | | | | | | | | | | | 1 | 24.",
+    " | | 4 | | | | | | | | Do Kościoła | | | | | | | | | | | | |",
+    " | 1. | | | | | | 2 | | | Krzysztoff Sztolpman | Gbur | | | 2 | 1 | 2 | 4 | 1 | | 2 | 1 | 4 | 22⅓",
+    " | | | | | | | | 1 | 16. | Tenże Sztolpman | | | | | | | | | | | | | 23.",
+    "12 | | | | | 2 | 2 | | | | Andrys Fetkier z Placowym | Karczmarz | | | | | | | | | | | 46 | 2⅓",
+    " | | | | | | | | 2 | 21. | Tenze Fetkier | | | | | | | | | | | | 1 | 10½",
+    "Na Stratwie",
+    "13. | | | | | | | | | | Martyn Matys z Gruntu | | | | | | | | | | | | 2 |",
+    "14 | | | | | | | | | | Lorencowa Zemrogowa wdowa z Placu | | | | | | | | | | | | 2 |",
+    " | | | | | | 1 | | | | Taż Wdowa | | | | | | | | | | | | 10 |",
+    " | | | | | | | | | 9. | Jtem taz | | | | | | | | | | | | | 4½",
+    "15. | | | | | 1 | | | | | Jakub Rychter | | | | | | | | | | | | 10 |",
+    " | | | | | | | | | | Tenże z Placu | | | | | | | | | | | | 2 | 12",
+    " | | | | | | | | 1 | 22 | Jtem Tenże | | | | | | | | | | | | | 26.",
+    "16 | | | | | 1 | | | | | Martyn Szarmer | | | | | | | | | | | | 10 |",
+    " | | | | | | | | | | Tenze z Placu | | | | | | | | | | | | 1 |",
+    " | | | | | | | | | 9. | Jtem tenże | | | | | | | | | | | | | 4½",
+    "17. | | | | | 1 | | | | | Andrys. Szarmer | | | | | | | | | | | | 10 |",
+    " | | | | | | | | | | Tenze z Placu | | | | | | | | | | | | 1 | 27.",
+    "18. | | | | | 1 | | | | | Hildebrant | Kowal. | | | | | | | | | | | 10 |",
+    " | | | | | | | | | | Tenze Kowal Węgielnego z Zamkowym | | | | | | | | | | | | 3 |",
+    "19 | | | | | | | | | | Lissowego z Miotłowym | | | | | | | | | | | | 1 | 21.",
+    " | | | | | 10 | | | | | Rozebranych między sobą z ktorych po Zł(otemu) 1. za Kozdą płacili, aże się podczas teraznieyszego Pomiaru więcey pokazało więc powinni płacić | | | | | | | | | | | | 36 |",
+    "19 | 6 | 5 | 1 | 6. | 22 | 16 | 12 | 32 | 3. | | | | | 10 | 3 | 12 | 24 | 6 | 1 | 7 | 5. | |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "51",
+   "tekst": [
+    "Dalsza Damnica",
+    "[opis] | [stan] | Osep: Zyto Kor(ce) | Owies Kor(ce) | Czynsz Zł(ote). | Gr(osze)",
+    "Dryfftowego Cała Wies | | | | 1. | 18.",
+    "Wiszniowego | | | | 2 | 20.",
+    "Niciowego | | | | 4. |",
+    "Za Siemie Lniane Korzec ieden. | | | | 3 |",
+    "Od Roli zbieżney | | | | 2 | 20.",
+    "Od Roli Wolszlegierowskiey, | | | | 8 |",
+    "Cała Wieś ogułem | | 37 | 40½ | |",
+    "Krawieckiego | Krawiec | | | 1. |",
+    "Efficit | | | | 427. | 15⅚",
+    "Rozdział Gruntow",
+    "4 Włok Kościelne,",
+    "1. Włok: Wybranieckie,",
+    "1. Włok. Młynarza Wolna,",
+    "6. Włok. Sołtyskich wolnych,",
+    "12. Włok. Pustych Przyiemnych,",
+    "16. Włok. Osiadłych Kupnych,",
+    "12 Włok. Gburskich Szarwarkowych",
+    "10. Włok: Małych rozebranych Mor(gow). 180.",
+    "32. Mor(gow) 3. Prę(ty) Sianożętnych w Łodziniu.",
+    "W tey Wsi.",
+    "10. Synow. | Poddanych,",
+    "3. Corki. | Poddanych,",
+    "12. Koni | Skarbowych,",
+    "24. Woły | Skarbowych,",
+    "6. Krow. | Skarbowych,",
+    "6. Dymow | Skarbowych,",
+    "1 Koń | Gburskich.",
+    "7. Wołow | Gburskich.",
+    "5 Krow. | Gburskich.",
+    "19. Dymow. ich własnych.",
+    "Prowent Roczny z Damnicy. | Zł(ote) | Gr(osze)",
+    "Czynszu podług Linij przed Kozdym zosobna wyrażonego o S. Marcinie | 427. | 15⅚",
+    "Hyberny o S(wię)tym Michale wraz z Kwitowym | 123 |",
+    "Pogłownego na 2 Rathy w Marcu y Septembrze | 136 |",
+    "Reyzowego od Sołtysow na 3. Krole | 9. |",
+    "Arędy Karczemney od Karczmarza 4 Ratami | 165. |",
+    "Za żyto macowe Kor(cy). 19. a Zł(ote) 2. gr(oszy) 6. | 41. | 24",
+    "Za Owies Czynszowy Kor(cy) 40½. a Zł(oty) 1. | 40. | 15.",
+    "Summa Efficitt. | 942 | 24⅚",
+    "Powinność Gburow Czynszu małego płacic powinni po Zł(otym) 1. gr(oszy) 20. z Całego Gburstwa, to iest",
+    "z Włok 2. do tego przedtym in natura dawali Gęś, teraz gr(oszy) 15. Kapłona 1. albo gr(oszy) 15. Kur 4. albo gr(oszy) 24.",
+    "Jaiec Sztuk 25. albo gr(oszy) 8⅓. Talek 6. albo Zł(oty) 1. Ktory Czynsz y Karczmarz oraz Martyn Bartel y",
+    "Jakub Matys dawac powinni, podług wyrazenia w tym Jnwentarzu. Robocizna zaś od Gburow",
+    "Szarwarkowych od Niedzieli do Niedzieli z Każdego Gburstwa, wedwoy na osob do Folwarku",
+    "Zamkowego odrabiana być powinna, to iest y Męszczyzna, y Białogłowa. Oraz Zboże wywo-",
+    "zić do przedania niedaley iak o mil 15. powinni",
+    "Wieś Lichtenhagen.",
+    "Włok N(ume)ro 64:",
+    "Dymy Jch własne, | Dymy Skarbowe. | Włoki Wolne: Koscieln(e) | Wybran(ieckie) | Sołtys(kie) | Włoki Płatne: Przyiem(ne) | Kupne | Gburskie | w Łodziniu Łączne, a gr(oszy) 15: Mor(gi) | Prę(ty) | [nazwisko] | [stan] | Owies Korce, | Poddane: Syny. | Corki | Sprzęzay Skarbowe: Konie | Woły | Krowy | Sprzężay Gburskie: Konie | Woły | Krowy | Czynsz Zł(ote) | Gr(osze)",
+    " | 1 | | | | | | 3. | | | Jergie Dobryntt | Gbur. | 2 | | | 2 | 4 | 1 | | | | 6. | 4⅓",
+    " | | | | | | | | 1 | 29 | Tenze Dobryntt | | | | | | | | | | | | 29½",
+    " | 2 | | | | | | 3 | | | Paul Zych | Gbur | 2 | | | 2 | 4 | 1 | | | | 6 | 4⅔",
+    " | | | | | | | | 1 | 27. | Tenże Zych | | | | | | | | | | | | 28½",
+    "1 | | | | | 3 | | | | | Jerzy Warner | | 2 | | | | | | | | | 24. |",
+    " | | | | | | | | 1 | 20 | Tenze Warner | | | | | | | | | | | | 25.",
+    "2 | | | | | 3. | | | | | Peter Zych | | 2 | | | | | | | | | 22 |",
+    " | | | | | | | | | 25. | Tenże Zych | | | | | | | | | | | | 12½",
+    "3. | | | | 3 | | 3 | | | | Andrys Zemrog. | Sołtys | 4 | | | | | | | | | 22 |",
+    " | | | | | | | | 3 | 19 | Tenże Zemrog | | | | | | | | | | | 1 | 24½",
+    " | | | | | | | | | 24 | Jtem tenze. z Łąki ktorą Domko Borowy kosił | | | | | | | | | | | | 12",
+    " | 3 | | | | 1½ | | 3 | | | Jergie Rymer | Gbur. | 3 | | | 2 | 4 | 1 | 1 | | | 17. | 4⅔",
+    " | | | | | | | | 2 | 21. | Tenże Rymer | | | | | | | | | | | 1 | 10½"
+   ]
+  }
+ ],
+ "streszczenie": "Zaczynają się wsie starostwa. Damnica (62 włóki, 25 dymów): spis gospodarzy, sołtysów, młynarza i karczmarza Andrzeja Fetkiera, z czynszem i inwentarzem. Opisano powinności gburów: małe daniny w ptactwie, jajach i przędzy oraz pracę dwóch osób z każdego gospodarstwa w folwarku. Roczny dochód ze wsi 942 zł 24⅚ gr. Na dole zaczyna się wieś Lichtenhagen (64 włóki).",
+ "osoby": [
+  [
+   "Martyn Krygier",
+   "Marcin Krygier",
+   "wybraniec",
+   "Damnica"
+  ],
+  [
+   "Hanc Rymer",
+   "Hans Rymer",
+   "gospodarz",
+   "Damnica"
+  ],
+  [
+   "Hanc Kryzel",
+   "Hans Kryzel",
+   "młynarz",
+   "Damnica"
+  ],
+  [
+   "Martyn Bartel",
+   "Marcin Bartel",
+   "gospodarz",
+   "Damnica"
+  ],
+  [
+   "Michiel Sztreg",
+   "Michał Sztreg",
+   "gbur",
+   "Damnica"
+  ],
+  [
+   "Jergie Zemrog",
+   "Jerzy Zemrog",
+   "sołtys",
+   "Damnica"
+  ],
+  [
+   "Martynow Boninowa",
+   "Boninowa",
+   "wdowa po Marcinie Boninie, sołtyska",
+   "Damnica"
+  ],
+  [
+   "Andrys Rubart",
+   "Andrzej Rubart",
+   "gbur",
+   "Damnica"
+  ],
+  [
+   "Martyn Kleps",
+   "Marcin Kleps",
+   "gospodarz",
+   "Damnica"
+  ],
+  [
+   "Michieł Zemrog",
+   "Michał Zemrog",
+   "gospodarz",
+   "Damnica"
+  ],
+  [
+   "Jakub Reyszkie",
+   "Jakub Reyszke",
+   "gospodarz",
+   "Damnica"
+  ],
+  [
+   "Jakub Matys",
+   "Jakub Matys",
+   "gospodarz",
+   "Damnica"
+  ],
+  [
+   "Paul Sztolpman",
+   "Paweł Sztolpman",
+   "gbur",
+   "Damnica"
+  ],
+  [
+   "Hanc Zych",
+   "Hans Zych",
+   "gbur",
+   "Damnica"
+  ],
+  [
+   "Matys Szyltkie",
+   "Maciej Szyltke",
+   "sołtys",
+   "Damnica"
+  ],
+  [
+   "Jergie Bon",
+   "Jerzy Bon",
+   "gbur",
+   "Damnica"
+  ],
+  [
+   "Krzysztoff Sztolpman",
+   "Krzysztof Sztolpman",
+   "gbur",
+   "Damnica"
+  ],
+  [
+   "Andrys Fetkier",
+   "Andrzej Fetkier",
+   "karczmarz",
+   "Damnica"
+  ],
+  [
+   "Martyn Matys",
+   "Marcin Matys",
+   "mieszkaniec",
+   "Damnica"
+  ],
+  [
+   "Lorencowa Zemrogowa",
+   "Zemrogowa",
+   "wdowa po Wawrzyńcu Zemrogu",
+   "Damnica"
+  ],
+  [
+   "Jakub Rychter",
+   "Jakub Rychter",
+   "gospodarz",
+   "Damnica"
+  ],
+  [
+   "Martyn Szarmer",
+   "Marcin Szarmer",
+   "gospodarz",
+   "Damnica"
+  ],
+  [
+   "Andrys. Szarmer",
+   "Andrzej Szarmer",
+   "gospodarz",
+   "Damnica"
+  ],
+  [
+   "Hildebrant",
+   "Hildebrant",
+   "kowal",
+   "Damnica"
+  ],
+  [
+   "Jergie Dobryntt",
+   "Jerzy Dobrynt",
+   "gbur",
+   "Lichtenhagen"
+  ],
+  [
+   "Paul Zych",
+   "Paweł Zych",
+   "gbur",
+   "Lichtenhagen"
+  ],
+  [
+   "Jerzy Warner",
+   "Jerzy Warner",
+   "gospodarz",
+   "Lichtenhagen"
+  ],
+  [
+   "Peter Zych",
+   "Piotr Zych",
+   "gospodarz",
+   "Lichtenhagen"
+  ],
+  [
+   "Andrys Zemrog",
+   "Andrzej Zemrog",
+   "sołtys",
+   "Lichtenhagen"
+  ],
+  [
+   "Jergie Rymer",
+   "Jerzy Rymer",
+   "gbur",
+   "Lichtenhagen"
+  ]
+ ],
+ "miejsca": [
+  "Damnica",
+  "Lichtenhagen",
+  "Łodzyń",
+  "Człuchów"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "„Gbur” to chłop mający własne gospodarstwo (od 2 włók), „szarwark” to przymusowa robota. „Hanc” to Hans (Jan). „Tenże” w wierszu niżej to dopłata tej samej osoby za łąki w Łodzyniu. „Lissowego z Miotłowym” – drobne opłaty (tzw. lisowe i miotłowe). Przy Martynie Klepsie cyfra włók poprawiana: wygląda na 3, ale z sumy i czynszu wychodzi 2. Morga ma tu 30 prętów. Przy Michielu Sztregu pisarz przesunął się o kolumnę: wpisał 4 krowy skarbowe i 1 konia gburskiego zamiast 4 wołów i 1 krowy (tak wychodzi z sumy). Dzisiejsza nazwa Lichtenhagen do ustalenia."
+}

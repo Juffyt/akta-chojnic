@@ -1,0 +1,556 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "40",
+   "tekst": [
+    "Dalsze Choynice",
+    "Dymy. | Place Wolne | Place Puste | Place Zabudow(ane) | Kamienice, | Domki; | Włoki Wolne, | Włoki do Osepow, | Rzemieśnicy | [nazwisko] | [zawód, urząd] | Zboże Osepne: Zyto. Kor(ce). | Jęczmi(eń) Kor(ce). | Owies Kor(ce).",
+    "Taż Ulica.",
+    "91. | | | 1 | | 1 | | | | Jan Rywalt | | | |",
+    " | | 2 | | | | | | | Puste Zdawna | | | |",
+    "Druga Strona.",
+    " | | 1 | | | | | | | Dawida Fetcera Mularza | | | |",
+    " | | 1 | | | | | | | Dawida Szöniga | | | |",
+    "92 | | | 1 | | 1 | | 2 | | Marcin Benwic, | Ławnik | 6 | 6 | 4.",
+    "93 | | | 1 | | 1 | | | | Domowstwo do Miasta | | | |",
+    " | | 1 | | | | | | | Wernerowey Wdowy | | | |",
+    "94 | | | 2 | | 2 | | | | Krystyana Szmyta | Podstrzygacz | | |",
+    "Ulica Szkolna",
+    " | | 2 | | | | | | | Jana Woyciecha Klewerta | | | |",
+    "95. | 1 | 1 | | | | | | | Szkoła Niemiecka | | | |",
+    " | | 2 | | | | | | | Michała Kupisza | | | |",
+    " | | 1 | | | | | | | Marcina Albrechta | | | |",
+    " | | 2 | | | | | | | Kraftowey Wdowy | | | |",
+    "96 | | | 1 | | 1 | | | 1 | Paweł Dohlk | Szwiec | | |",
+    "97. | | | 1 | | 1 | | | | Hoffmanowa Wdowa | | | |",
+    " | | 2 | | | | | | | Michała Heninga | | | |",
+    " | | 2 | | | | | | | Daniela Andrzeia Zelicha | | | |",
+    "98 | | | 1 | | 1 | | | 1 | Michał. Dalk | Szwiec | | |",
+    "Druga Strona.",
+    " | | 1 | | | | | | | Karola Lecera | | | |",
+    "Ulica Mnichowska",
+    " | | 1 | | | | | | | Hehmanowey Wdowy | | | |",
+    "99 | | | 1 | | 1 | | | 1 | Fryderych Wobermin | Tokarz | | |",
+    "100 | | | 1 | | 1 | | | 1 | Jan Fryderyk Paul | Stolarz | | |",
+    "101 | | | 1 | 1 | | | | 1 | Jan Krzysztof Went | Sukiennik | | |",
+    " | | | 1 | | | | | | Jeremiasza Lesse Szpichlerz | | | |",
+    "102 | | | 1 | | | | | | Klahny Tkacza Sukcessorow | Druga Strona | | |",
+    " | | 1 | | | | | | | Lucyndrowey Wdowy | | | |",
+    " | | | 1 | | | | | | Jerzego Lesse Staynia | | | |",
+    "Ulica Kowalska",
+    "103. | | | 1 | | 1 | | | 1 | Michał Szulc Slosarz | | | |",
+    "104 | | | 1 | | 1 | | 2 | 1 | Karol Lecer | Kowal | 6 | 6 | 4",
+    " | | 1 | | | | | | | Fryderyka Felsza | Druga Strona | | |",
+    " | | 1 | | | | | | | Andrzeia Piotra Punty. | Druga Strona | | |",
+    "Zaułek od Bramy Człuch(owskiey): do Forty",
+    "105 | | | 1 | | 1 | | | | Krystyan Szplet Mieyski Sługa | Sługa | | |",
+    "106 | | | 1 | | 1 | | | | Jerzy Knuter Mieyski | Sługa | | |",
+    "107. | | | 1 | | 1 | | | | Michał Sztoff | | | |",
+    "108 | | | 1 | | 1 | | | | Karola Gotfryda Rykierta | | | |",
+    "109 | | | 1 | | 1 | | | | Adama Glima | | | |",
+    "Zaułek koło Jana Szpilmana od Szynku,",
+    "Zaułek koło Jakuba Cwiekowskiego.",
+    " | | 2 | | | | | | | Puste Zdawna, | | | |",
+    "Zaułek od Gdanskiey Ulicy do Collegium",
+    " | | | | | | 6. | | | Kościoł Farski | | | |",
+    " | | | | | | | | | Probostwo z Jurysdykcyą | | | |",
+    "110 | | 3. | 1 | | | | | | Esaiasz Senff | Farbarz | | |",
+    "111 | | | 1 | | 1 | | | | Jgnacy Przybinski | | | |",
+    "Zaułek na nowe Miasta, Koscioł, Szkoła y Klasztor Jezuicki."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "41",
+   "tekst": [
+    "Dalsze Choynice",
+    "Dymy | Place wolne | Place Puste, | Place Zabudow(ane) | Domki, | Włoki wolne | Włoki do osepow | Rzemiesnicy | [nazwisko] | [zawód] | Zboże Osepne: Zyto. Kor(ce) | Jęczmie(ń) Kor(ce) | Owies Kor(ce)",
+    "Druga Strona",
+    "112 | | | 1 | 1 | | | | Krystyana Wangrowa | | | |",
+    " | | 1 | | | | | | bez Zabudowania | | | |",
+    "Nowe Miasto Choynickie",
+    "Pierzeia Pierwsza",
+    "113. | | | 1 | 1 | | | | Janowa Nakowa Wdowa | | | |",
+    "114 | | | 1 | 1 | | | | Sztucka Wdowa | | | |",
+    "115. | | | 1 | 1 | | | 1 | Daniel Szpylman | Sukiennik, | | |",
+    "116. | | | 1 | 1 | | | | Andrzey Kunde, | | | |",
+    " | | 2 | | | | | | Puste do miasta należące | | | |",
+    "117. | | | 1 | 1 | | | | Deryngowa Wdowa | | | |",
+    " | | 1 | | | | | | Jana Fryderyka Felsza Sukcessorow | | | |",
+    " | | 1 | | | | | | Piotra Wergina Sukcessorow | | | |",
+    "118. | | | 1 | 1 | | | | Jan Pechanek | | | |",
+    " | | 1 | | | | ½ | | Franciszek Heryng | Woźny | 1½ | 1½ | 1",
+    "119. | | | 1 | 1 | | | 1 | Michał Szplet | Ciesla, | | |",
+    " | | 1 | | | | | | Krzysztofa Marunde, | | | |",
+    "120 | | | 1 | 1 | | | | Henryk Gomsz | | | |",
+    " | | 1 | | | | | | Do miasta należący | | | |",
+    " | | 1 | | | | | | Jeremiasza Lesse | | | |",
+    "121. | | 1 | 1 | 1 | | | | Wilhelm Dolmheyi | | | |",
+    " | | 1 | | | | | | Do miasta należący | | | |",
+    "122 | | | 1 | 1 | | | 1 | Jan Grotowski | Zdum | | |",
+    " | | 1 | | | | | | Do miasta | | | |",
+    "Pierzeia Druga.",
+    "123 | | | 1 | 1 | | | | Jakubowa Ryszowa wdowa | | | |",
+    "124 | | | 1 | 1 | | | | Piotr Mozolff | | | |",
+    " | | 1 | | | | | | Do Szpitala | | | |",
+    "125 | | | 1 | 1 | | | | Adam Fangierow | | | |",
+    " | | 1 | | | | | | Krystyana Plessinga Sukcessorow | | | |",
+    "126. | | | 1 | 1 | | | | Dawida Fryderyka Chynawa Sukcessorow | | | |",
+    "127. | | | 1 | 1 | | | | Domowstwo Do Miasta | | | |",
+    " | | 2 | | | | | | Jzaaka Gotfryda Goedtkie Prezydenta | | | |",
+    "128 | | | | | | | | Krystyana Jakuba y Jerzego Zielinskiego | | | |",
+    "129. | | | 1 | 1 | | | | Mniczynkij Wdowy | | | |",
+    "130 | | 1 | 1 | 1 | | | | Domowstwo do Szpitala | | | |",
+    " | | 1 | | | | | | Wiweka na ktorym staynia | | | |",
+    "131. | | | 1 | 1 | | | | Paulowa Tytrlowa wdowa | | | |",
+    "132 | | | 1 | 1 | | | | Michał Halweg, | | | |",
+    "Ulica od Rynku",
+    "133 | | | 2 | 2 | | | | Szaaka Goedtki | | | |",
+    " | | 2 | | | | | | Do Miasta | | | |",
+    " | | 1 | | | | | | Do Tyszerowey Wdowy | | | |",
+    " | | 1 | | | | | | Po Wiweku | | | |",
+    " | | 1. | | | | | | Marcina Bettyna Tkacza | | | |",
+    " | | 4 | | | | | | Pechbrenerowey Wdowy | | | |",
+    " | | 2 | | | | | | Krzysztofa Szplitgarbe | | | |",
+    " | | 1 | | | | | | Adama Ryka Krawca | | | |",
+    " | | 1 | | | | | | Krystyana Leynerta | | | |",
+    " | | 1 | | | | | | Eliasza Korny Sukiennika | | | |"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy spis domów Chojnic w 1753 roku: ulice Szkolna, Mnichowska i Kowalska, zaułki przy Bramie Człuchowskiej i przy kolegium jezuitów, a potem Nowe Miasto z dwiema pierzejami. Wymieniono szkołę niemiecką, kościół farny z 6 wolnymi włókami oraz kościół, szkołę i klasztor jezuitów. Bardzo dużo placów stoi pustych.",
+ "osoby": [
+  [
+   "Jan Rywalt",
+   "Jan Rywalt",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Dawida Fetcera",
+   "Dawid Fetcer",
+   "murarz",
+   "Chojnice"
+  ],
+  [
+   "Dawida Szöniga",
+   "Dawid Szönig",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Marcin Benwic",
+   "Marcin Benwic",
+   "ławnik",
+   "Chojnice"
+  ],
+  [
+   "Wernerowey Wdowy",
+   "Wernerowa",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Krystyana Szmyta",
+   "Krystian Szmyt",
+   "postrzygacz",
+   "Chojnice"
+  ],
+  [
+   "Jana Woyciecha Klewerta",
+   "Jan Wojciech Klewert",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Michała Kupisza",
+   "Michał Kupisz",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Marcina Albrechta",
+   "Marcin Albrecht",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Kraftowey Wdowy",
+   "Kraftowa",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Paweł Dohlk",
+   "Paweł Dohlk",
+   "szewc",
+   "Chojnice"
+  ],
+  [
+   "Hoffmanowa Wdowa",
+   "Hoffmanowa",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Michała Heninga",
+   "Michał Hening",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Daniela Andrzeia Zelicha",
+   "Daniel Andrzej Zelich",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Michał. Dalk",
+   "Michał Dalk",
+   "szewc",
+   "Chojnice"
+  ],
+  [
+   "Karol Lecer",
+   "Karol Lecer",
+   "kowal",
+   "Chojnice"
+  ],
+  [
+   "Hehmanowey Wdowy",
+   "Hehmanowa",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Fryderych Wobermin",
+   "Fryderyk Wobermin",
+   "tokarz",
+   "Chojnice"
+  ],
+  [
+   "Jan Fryderyk Paul",
+   "Jan Fryderyk Paul",
+   "stolarz",
+   "Chojnice"
+  ],
+  [
+   "Jan Krzysztof Went",
+   "Jan Krzysztof Went",
+   "sukiennik",
+   "Chojnice"
+  ],
+  [
+   "Jeremiasza Lesse",
+   "Jeremiasz Lesse",
+   "właściciel spichlerza",
+   "Chojnice"
+  ],
+  [
+   "Klahny Tkacza",
+   "Klahn",
+   "tkacz, nie żyje",
+   "Chojnice"
+  ],
+  [
+   "Lucyndrowey Wdowy",
+   "Lucindrowa",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Lesse",
+   "Jerzy Lesse",
+   "właściciel stajni",
+   "Chojnice"
+  ],
+  [
+   "Michał Szulc",
+   "Michał Szulc",
+   "ślusarz",
+   "Chojnice"
+  ],
+  [
+   "Fryderyka Felsza",
+   "Fryderyk Felsz",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Andrzeia Piotra Punty",
+   "Andrzej Piotr Punt",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Szplet",
+   "Krystian Szplet",
+   "sługa miejski",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Knuter",
+   "Jerzy Knuter",
+   "sługa miejski",
+   "Chojnice"
+  ],
+  [
+   "Michał Sztoff",
+   "Michał Sztoff",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Karola Gotfryda Rykierta",
+   "Karol Gotfryd Rykiert",
+   "właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "Adama Glima",
+   "Adam Glim",
+   "właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "Jana Szpilmana",
+   "Jan Szpilman",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Jakuba Cwiekowskiego",
+   "Jakub Ćwiekowski",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Esaiasz Senff",
+   "Ezajasz Senff",
+   "farbiarz",
+   "Chojnice"
+  ],
+  [
+   "Jgnacy Przybinski",
+   "Ignacy Przybiński",
+   "mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Krystyana Wangrowa",
+   "Krystian Wangrow",
+   "właściciel domu",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Janowa Nakowa Wdowa",
+   "Janowa Nakowa",
+   "wdowa",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Sztucka Wdowa",
+   "Sztucka",
+   "wdowa",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Daniel Szpylman",
+   "Daniel Szpilman",
+   "sukiennik",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Andrzey Kunde",
+   "Andrzej Kunde",
+   "mieszczanin",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Deryngowa Wdowa",
+   "Deryngowa",
+   "wdowa",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Jana Fryderyka Felsza",
+   "Jan Fryderyk Felsz",
+   "dawny właściciel placu",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Piotra Wergina",
+   "Piotr Wergin",
+   "dawny właściciel placu",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Jan Pechanek",
+   "Jan Pechanek",
+   "mieszczanin",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Franciszek Heryng",
+   "Franciszek Heryng",
+   "woźny",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Michał Szplet",
+   "Michał Szplet",
+   "cieśla",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Krzysztofa Marunde",
+   "Krzysztof Marunde",
+   "właściciel placu",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Henryk Gomsz",
+   "Henryk Gomsz",
+   "mieszczanin",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Wilhelm Dolmheyi",
+   "Wilhelm Dolmheyi",
+   "mieszczanin",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Jan Grotowski",
+   "Jan Grotowski",
+   "zdun",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Jakubowa Ryszowa",
+   "Jakubowa Ryszowa",
+   "wdowa",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Piotr Mozolff",
+   "Piotr Mozolff",
+   "mieszczanin",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Adam Fangierow",
+   "Adam Fangierow",
+   "mieszczanin",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Krystyana Plessinga",
+   "Krystian Plessing",
+   "dawny właściciel placu",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Dawida Fryderyka Chynawa",
+   "Dawid Fryderyk Chynaw",
+   "dawny właściciel domu",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Jzaaka Gotfryda Goedtkie",
+   "Izaak Gotfryd Goedtke",
+   "prezydent miasta",
+   "Chojnice"
+  ],
+  [
+   "Krystyana Jakuba y Jerzego Zielinskiego",
+   "Krystian Jakub i Jerzy Zielińscy",
+   "właściciele domu",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Mniczynkij Wdowy",
+   "Mniczynka",
+   "wdowa",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Wiweka",
+   "Wiwek",
+   "właściciel placu",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Paulowa Tytrlowa",
+   "Paulowa Tytrlowa",
+   "wdowa",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Michał Halweg",
+   "Michał Halweg",
+   "mieszczanin",
+   "Chojnice, Nowe Miasto"
+  ],
+  [
+   "Tyszerowey Wdowy",
+   "Tyszerowa",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Marcina Bettyna",
+   "Marcin Bettyn",
+   "tkacz",
+   "Chojnice"
+  ],
+  [
+   "Pechbrenerowey Wdowy",
+   "Pechbrenerowa",
+   "wdowa",
+   "Chojnice"
+  ],
+  [
+   "Krzysztofa Szplitgarbe",
+   "Krzysztof Szplitgarbe",
+   "właściciel placów",
+   "Chojnice"
+  ],
+  [
+   "Adama Ryka",
+   "Adam Ryk",
+   "krawiec",
+   "Chojnice"
+  ],
+  [
+   "Krystyana Leynerta",
+   "Krystian Leynert",
+   "właściciel placu",
+   "Chojnice"
+  ],
+  [
+   "Eliasza Korny",
+   "Eliasz Korn",
+   "sukiennik",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Chojnice, Nowe Miasto",
+  "Chojnice, kolegium jezuitów"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "WAŻNE dla Chojnic. „Koscioł, Szkoła y Klasztor Jezuicki” to kolegium jezuitów. Wdowa Pechbrenerowa to zapewne ta sama, co na rynku „Pechbrehenowa” (skan 23). „Szaaka Goedtki” to prawdopodobnie prezydent Izaak Goedtke, zapis jak w źródle. Przy domu 128 pisarz nie wpisał żadnych liczb. Nazwiska w dopełniaczu to na ogół właściciele placów, stajni i spichlerzy."
+}

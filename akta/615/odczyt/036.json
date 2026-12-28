@@ -1,0 +1,426 @@
+{
+ "skan": 36,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "62",
+   "tekst": [
+    "Wieś Bucholc",
+    "Włok N(ume)ro 74.",
+    "Dymy Jch włas(ne) | Skarbo(we). | Włoki. Wolne. | wybranie(ckie) | Sołtyskie | Przyiem(ne). | Kontrak(towe) | Kupne | Gburskie | [nazwisko] | [stan] | Owies. Korce, | Syny. | Corki | Skarbowe Konie | Woły | Krowy | Gburskie Konie | Woły | Krowy | Czynsz, Zł(ote). | Gr(osze)",
+    " | 1 | | | | 1 | | | 2 | Andrys Templin. | | 1½ | 5 | 2 | 2 | 4 | 1. | | | | 14. | 4⅔",
+    " | 2 | | | | | | | 2 | Paul. Rubart | | 1 | 1 | | 1 | 3. | 1. | | | | 4. | 4⅔",
+    "1 | | | | | | | 2 | | Michiel. Barknecht | | 1 | | | | | | | | | | 20.",
+    " | | 4. | | | | | | | Do Kościoła wolne | | | | | | | | | | | |",
+    "2 | | | | | 2 | | 1. | | Jakub Halweg. | | 1½ | | | | | | | | | 30 |",
+    " | | | | | | | | | Tenże Ogrodowego | | | | | | | | | | | | 24",
+    "3. | | | | 3 | 1 | | ⅔ | | Michiel. Halweg. | Sołtys. | 3⅚ | | | | | | | | | 10 | 20.",
+    " | 3. | | | | 2 | | | 2 | Paul. Depka | | 2 | 2 | 2 | 2 | 4 | 1 | | 3 | 1 | 24 | 4⅔",
+    " | 4. | | | | 1 | | | 2 | Andrys Zych | | 1½ | | | 2 | 4 | 1. | | 2 | 1 | 14 | 4⅔",
+    " | 5. | | | | | | | 2. | Matys Bytner. | | 1 | 2 | 4 | 1 | 4 | 1 | | | | 4. | 4⅔",
+    "4. | | | | 2½ | 2 | | ⅔ | | Andrys Bonin | Sołtys | 4⅓ | | | | | | | | | 26. | 20.",
+    " | | | | | | | | | Tenze z Łąki | | | | | | | | | | | | 20.",
+    "5. | | | | 3½ | | | ⅔ | | Jan Bucholc | Sołtys | 3⅓ | | | | | | | | | 6 | 20.",
+    " | | | | | | | | | Tenże z Ogrodu | | | | | | | | | | | 2 |",
+    " | | 24 | | | | | | | Pod Folwarkiem | | | | | | | | | | | |",
+    " | | | 1. | | | | | | Takoż pod Folwarkiem | | | | | | | | | | | |",
+    "Na Stratwie",
+    "6 | | | | | 3 | | | | Peter Klawiter | Karczmarz | 1½ | | | | | | | | | 30. |",
+    " | | | | | | | | | Tenze od Ogroda | | | | | | | | | | | 2 |",
+    " | | | | | | | | | Jtem tenze z Placow 2. Karczemnego, y po Brysogu | | | | | | | | | | | 5. | 15.",
+    "7. | | | | | 2½ | | | | Jergie Pryba | | 1¼ | | | | | | | | | 25. |",
+    " | | | | | | | | | Tenże na Stratwię | | | | | | | | | | | 1. |",
+    " | 6. | | | | 1. | | | | Krystyan Barkienhagien | | ½ | | | | | | | | | 10. |",
+    " | | | | | | | | | Tenże od Chałupy | | | | | | | | | | | 3. |",
+    "8. | | | | | 1 | 2 | | | Michiel. Bonin | | 1½ | | | | | | | | | 30. |",
+    " | | | | | | | | | Tenze na Stratwie | | | | | | | | | | | 2 | 24.",
+    " | | | | | | | | | Jtem tenże z Ogrodu | | | | | | | | | | | 4. |",
+    "9. | | | | | | | | | Michałowa Janczynowa z Placu | | | | | | | | | | | | 15.",
+    "10. | | | | | 1½ | | | | Hanc Zand. | | ¾ | | | | | | | | | 15. |",
+    " | | | | | | | | | Tenże za Stratwę | | | | | | | | | | | 1. |",
+    "11. | | | | | 1 | | | | Paul. Bonin | | ½ | | | | | | | | | 10. |",
+    " | | | | | | | | | Tenże od Chałupy | | | | | | | | | | | | 24.",
+    "12. | | | | | | | | | Adam Firchiet z Chałupy | | | | | | | | | | | 1. |",
+    "13. | | | | | | | | | Węgielnego z Zamkowym Kowal. | | | | | | | | | | | 3. |",
+    "14. | | | | | | | | | Lissowego z Miotłowym | Pastuch | | | | | | | | | | 1. | 21.",
+    " | | | | | | | | | Krawieckiego | Krawiec | | | | | | | | | | 1 |",
+    " | 7. | | | | | | | | Hanc Templin Zagrodnik | | | | | | | | | | | 3. |",
+    " | | | | | | | | | Wisniowego Cała Wieś | | | | | | | | | | | 2 | 20.",
+    " | | | | | | | | | Niciowego | | | | | | | | | | | 3. |",
+    " | | | | | | | | | Za Siemie Lnianę Korzec ieden. | | | | | | | | | | | 3. |",
+    " | | | | | | | | | Od Stratwy | | | | | | | | | | | 3 |",
+    "14 | 7. | 28. | 1 | 9. | 19 | 2 | 5 | 10. | | | 27. | 10 | 8. | 8 | 19 | 5 | | 5. | 2 | 326. | 6⅓.",
+    "Rozdział Gruntow.",
+    "24: Włok. Pod Folwarkiem,",
+    "1: Włok. Takoż pod Folwarkiem Wybraniecka",
+    "9: Włok. Sołtyskich.",
+    "19: Włok. Przyiemnych,",
+    "2: Włok. Kontraktowych,",
+    "5: Włok. Kupnych.",
+    "10: Włok. Kupnych.",
+    "4: Włok. Koscielnych",
+    "W tey Wsi",
+    "10: Synow.",
+    "8: Corek.",
+    "8: Koni. | Skarbowych,",
+    "19. Wołow. | Skarbowych,",
+    "5: Krow. | Skarbowych,",
+    "7: Dymow. | Skarbowych,",
+    "5: Wołow. | Jch własnych",
+    "2: Krowy. | Jch własnych",
+    "14: Dymow. | Jch własnych"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "63",
+   "tekst": [
+    "Prowent roczny z Bucholca | Zł(ote). | Gr(osze)",
+    "Czynszu podług Linij przed Kozdym zosobna wyrazonego. | 326. | 6⅓",
+    "Hyberny z Kwitowym. | 123 |",
+    "Pogłownego na 2. Raty. | 139. | 8.",
+    "Arędy Karczemney na 4. Raty | 120 |",
+    "Reyzowego od Sołtysow | 9. |",
+    "Za Owies. Osepny Korcy 27. | 27: |",
+    "Summa Eff(icit). | 744 | 14⅓",
+    "Powinność Gburow Czynszu z Gburstwa Zł(oty) 1. gr(oszy). 10. za Gęś gr(oszy). 15. za Kapłuna Gr(oszy) 15. za Kur gr(oszy). 18.",
+    "za Jaiec 20. gr(oszy). 6⅔. Talek 6. Zł(oty). 1. Robociznę od Niedzieli do Niedzieli we dwoynasob z",
+    "uprzężą y pieszą, Podwoda gdzie się trafi za Szarwark odprawować powinni y do wywozu",
+    "zboż zwyczaiem Wsi Damnicy y innych nalezeć powinni.",
+    "Wieś Mossyn.",
+    "Włok N(ume)ro 74.",
+    "Dymy Jch własne | Skarbow(e) | Włoki. Wolne | Wybran(ieckie) | Sołtyskie | Przyiem(ne) | Kupne. | Gburskie | [nazwisko] | [stan] | Osep. Zyto. Kor(ce) | Jęczm(ień). Kor(ce) | Owies. Kor(ce) | Syny | Corki. | Skarbowe Konie | Woły | Krowy | Gburskie Konie | Woły | Krowy | Czynsz Zł(ote). | [Gr(osze), zapisane:] Pre",
+    "1 | | | ⅔ | 2⅓ | | 2 | | Matys Lawerenc | Sołtys. | 5 | 1½ | 3⅓ | | | | | | | | | |",
+    " | 1 | | | | | | 2 | Paul Fetkier | | 3 | ½ | 1 | | | 2 | 4. | 1 | | 4 | 1 | 4 | 14⅔",
+    " | 2 | | | | | | 2 | Martyn Haffman | | 3. | ½ | 1 | 3 | 1 | 2 | 4 | 1 | | 4 | 1 | 4 | 14⅔",
+    " | 3 | | | | | | 2 | Jergie Nyc | | 3 | ½ | 1 | 1 | | 2 | 4 | 1 | | 4 | 1 | 4. | 14⅔",
+    " | 4 | | | | | | 2 | Jergie Fetkier | | 3. | ½ | 1 | 3 | 1 | 2 | 4 | 1 | | 4 | 1 | 4 | 14⅔",
+    " | 5. | | | | | | 2 | Michiel. Labenc | | 3 | ½ | 1 | 3. | 2 | 2 | 4 | 1 | | 2 | | 4 | 14⅔",
+    " | 6. | | | | | | 2 | Hanc Fetkier | | 3. | ½ | 1 | 2 | 1 | 2 | 4 | 1 | 1 | 4 | 1 | 4 | 14⅔",
+    " | 7. | | | | | | 2 | Jakub Fetkier | | 2 | ½ | 1 | 2 | 1 | 2 | 4 | 1 | | | | 4 | 14⅔",
+    " | 8 | | | | | | 2 | Michiel Kremer | | 3 | ½ | 1 | 1 | | | 4 | 1 | 2 | 4 | 1 | 4. | 14⅔",
+    "2 | | | ⅔ | 3⅓ | | 1 | | Martyn Miller | Sołtys | 4 | 1½ | 3⅓ | | | | | | | | | |",
+    "3. | | | ⅔ | 2⅓ | | | | Andrys Haffman | Sołtys | 4 | 1½ | 3⅓ | | | | | | | | | |",
+    " | 9 | | | | | | 2 | Ertman Rost | | 3 | ½ | 1 | | 1 | 1 | 4 | 1 | 1 | 2 | 1 | 4. | 14⅔",
+    " | 10 | | | | | | 2 | Bartłomiey Fetkier | | 3. | ½ | 1 | 3 | 1 | 2 | 4 | 1 | | 4 | | 4 | 14⅔",
+    " | 11 | | | | | | 2 | Jakub Fetkier | | 3. | ½ | 1 | 1 | | 2 | 4 | 1 | | 4 | 1 | 4 | 14⅔",
+    " | 12 | | | | | | 2 | Martyn Kremer | | 2 | ½ | 1 | 2 | 2 | 2 | 4 | 1 | | | 1 | 4. | 14⅔",
+    " | 13. | | | | | | 2 | Paul Kremer | | 3 | ½ | 1 | 1 | 1 | 2 | 4 | 1 | | 3 | 1 | 4 | 14⅔",
+    " | 14 | | | | | | 2 | Jergie Fetkier | | 3 | ½ | 1 | 1 | 3 | 2 | 4 | 1 | | 3 | 1 | 4. | 14⅔",
+    " | 15 | | | | | | 2 | Paul. Fetkier | | 2 | ½ | 1 | 2 | | 2 | 4 | 1 | | | 1 | 4. | 14⅔",
+    " | 16 | | | | | | | Bartłomiey Fetkier drugi | | 3. | ½ | 1 | 1 | | 2 | 4 | 1 | | 2 | 1 | 4. | 14⅔",
+    " | 17. | | | | | | 2 | Hanc Szwanc | | 2 | ½ | 1 | 3 | 1 | 2 | 4 | 1 | | 1 | 1 | 4. | 14⅔",
+    " | 18 | | | | | | 2 | Michiel. Haffman | | 3 | ½ | 1 | | | 2 | 4 | 1 | | 2 | | 4 | 14⅔",
+    " | | 4 | | | | | | Do Kościoła wolne | | | | | | | | | | | | | |",
+    " | | 14 | | | | | | Folwarcznych z ktorych Arędę całą Wsią płacą | | | | | | | | | | | | | |",
+    "Na Stratwie",
+    "4 | | | | | | 2 | | Ertman Fetkier. z Włok do Arędy Folwarcz(ney): | Karczm(arz). | 3 | ½ | | | | | | | | | | |",
+    " | | | | | | | | Tenze z Placu | | | | | | | | | | | | | 1. |",
+    "5. | | | | | 1 | 2 | | Michiel. Wolszlegier Włok. do Aręd(y): Folw(arczney) płaci | Karcim(arz) | 4 | ½ | | | | | | | | | | |",
+    " | | | | | | | | Tenze Płacowego | | | | | | | | | | | | | 2. |",
+    "6. | | | | | | 2 | | Andrys Podol. takoz do Arędy się przykłada | | 2 | ½ | | | | | | | | | | |",
+    " | | | | | | | | Tenże Płacowego | | | | | | | | | | | | | 1. |",
+    "7. | | | | | | | | Jakub Denhoff | | | | | | | | | | | | | 1 | 15.",
+    "8 | | | | | | | | Michiel. Dehn Płacowego | | | | | | | | | | | | | | 12.",
+    "9. | | | | | | | | Węgielnego z Zamkowym. | Kowal. | | | | | | | | | | | | 3. |",
+    "10 | | | | | | | | Lissowego z miotłowym | Pastuch | | | | | | | | | | | | 1 | 21.",
+    " | | | | | | | | Krawieckiego. | Krawiec | | | | | | | | | | | | 1. |",
+    " | | | | | | | | Łącznego Cała Wieś | | | | | | | | | | | | | 6. |",
+    " | | | | | | | | Od Stratwy | | | | | | | | | | | | | 3. |",
+    " | | | | | | | | Wiszniowego | | | | | | | | | | | | | 2 | 20.",
+    " | | | | | | | | Niciowego | | | | | | | | | | | | | 3. | 18.",
+    " | | | | | | | | Za Siemie Lniane Korze ieden | | | | | | | | | | | | | 3. |",
+    " | | | | | | | | Martyn Miller. za Łąkę pod Borkiem | | | | | | | | | | | | | | 7½"
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Bucholc (74 włóki, 21 dymów, folwark na 24 włókach): sołtysi Michał Halweg, Andrzej Bonin i Jan Bucholc, karczmarz Piotr Klawiter; dochód 744 zł 14⅓ gr, codzienna pańszczyzna. Dalej wieś Mossyn (Mosiny, 74 włóki): sołtysi Maciej Lawerenc, Marcin Miller i Andrzej Haffman, 18 gburów – najczęściej z rodziny Fetkier, karczmarze.",
+ "osoby": [
+  [
+   "Andrys Templin",
+   "Andrzej Templin",
+   "gospodarz",
+   "Bucholc"
+  ],
+  [
+   "Paul. Rubart",
+   "Paweł Rubart",
+   "gospodarz",
+   "Bucholc"
+  ],
+  [
+   "Michiel. Barknecht",
+   "Michał Barknecht",
+   "gospodarz",
+   "Bucholc"
+  ],
+  [
+   "Jakub Halweg",
+   "Jakub Halweg",
+   "gospodarz",
+   "Bucholc"
+  ],
+  [
+   "Michiel. Halweg",
+   "Michał Halweg",
+   "sołtys",
+   "Bucholc"
+  ],
+  [
+   "Paul. Depka",
+   "Paweł Depka",
+   "gospodarz",
+   "Bucholc"
+  ],
+  [
+   "Andrys Zych",
+   "Andrzej Zych",
+   "gospodarz",
+   "Bucholc"
+  ],
+  [
+   "Matys Bytner",
+   "Maciej Bytner",
+   "gospodarz",
+   "Bucholc"
+  ],
+  [
+   "Andrys Bonin",
+   "Andrzej Bonin",
+   "sołtys",
+   "Bucholc"
+  ],
+  [
+   "Jan Bucholc",
+   "Jan Bucholc",
+   "sołtys",
+   "Bucholc"
+  ],
+  [
+   "Peter Klawiter",
+   "Piotr Klawiter",
+   "karczmarz",
+   "Bucholc"
+  ],
+  [
+   "Jergie Pryba",
+   "Jerzy Pryba",
+   "gospodarz",
+   "Bucholc"
+  ],
+  [
+   "Krystyan Barkienhagien",
+   "Krystian Barkenhagen",
+   "gospodarz",
+   "Bucholc"
+  ],
+  [
+   "Michiel. Bonin",
+   "Michał Bonin",
+   "gospodarz",
+   "Bucholc"
+  ],
+  [
+   "Michałowa Janczynowa",
+   "Janczynowa",
+   "wdowa po Michale",
+   "Bucholc"
+  ],
+  [
+   "Hanc Zand",
+   "Hans Zand",
+   "gospodarz",
+   "Bucholc"
+  ],
+  [
+   "Paul. Bonin",
+   "Paweł Bonin",
+   "gospodarz",
+   "Bucholc"
+  ],
+  [
+   "Adam Firchiet",
+   "Adam Firchiet",
+   "mieszkaniec",
+   "Bucholc"
+  ],
+  [
+   "Hanc Templin",
+   "Hans Templin",
+   "zagrodnik",
+   "Bucholc"
+  ],
+  [
+   "Matys Lawerenc",
+   "Maciej Lawerenc",
+   "sołtys",
+   "Mosiny"
+  ],
+  [
+   "Paul Fetkier",
+   "Paweł Fetkier",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Martyn Haffman",
+   "Marcin Haffman",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Jergie Nyc",
+   "Jerzy Nyc",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Jergie Fetkier",
+   "Jerzy Fetkier",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Michiel. Labenc",
+   "Michał Labenc",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Hanc Fetkier",
+   "Hans Fetkier",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Jakub Fetkier",
+   "Jakub Fetkier",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Michiel Kremer",
+   "Michał Kremer",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Martyn Miller",
+   "Marcin Miller",
+   "sołtys",
+   "Mosiny"
+  ],
+  [
+   "Andrys Haffman",
+   "Andrzej Haffman",
+   "sołtys",
+   "Mosiny"
+  ],
+  [
+   "Ertman Rost",
+   "Ertman Rost",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Bartłomiey Fetkier",
+   "Bartłomiej Fetkier",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Jakub Fetkier",
+   "Jakub Fetkier",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Martyn Kremer",
+   "Marcin Kremer",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Paul Kremer",
+   "Paweł Kremer",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Jergie Fetkier",
+   "Jerzy Fetkier",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Paul. Fetkier",
+   "Paweł Fetkier",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Bartłomiey Fetkier drugi",
+   "Bartłomiej Fetkier drugi",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Hanc Szwanc",
+   "Hans Szwanc",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Michiel. Haffman",
+   "Michał Haffman",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Ertman Fetkier",
+   "Ertman Fetkier",
+   "karczmarz",
+   "Mosiny"
+  ],
+  [
+   "Michiel. Wolszlegier",
+   "Michał Wolszlegier",
+   "karczmarz",
+   "Mosiny"
+  ],
+  [
+   "Andrys Podol",
+   "Andrzej Podol",
+   "gospodarz, gbur",
+   "Mosiny"
+  ],
+  [
+   "Jakub Denhoff",
+   "Jakub Denhoff",
+   "mieszkaniec",
+   "Mosiny"
+  ],
+  [
+   "Michiel. Dehn",
+   "Michał Dehn",
+   "mieszkaniec",
+   "Mosiny"
+  ]
+ ],
+ "miejsca": [
+  "Bucholc",
+  "Mosiny",
+  "Damnica"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "Nazwisko „Fetkier”: pisarz robi „k” podobne do „h”, więc możliwe też „Fethier”. W Bucholcu przy Michielu Barknechcie „20” stoi w kolumnie groszy, a powinno być 20 złotych; przy Michielu Halwegu jest 10 zł 20 gr, a z włók wychodzi 16 zł 20 gr – po tych poprawkach suma pisarza zgadza się co do grosza. W „Rozdziale gruntów” Bucholca pisarz wpisał „10 włók kupnych”, a z tabeli wynika, że to gburskie. Dzisiejsza nazwa Bucholca do ustalenia; Mossyn to dzisiejsze Mosiny koło Człuchowa."
+}

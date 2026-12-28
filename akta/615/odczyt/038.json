@@ -1,0 +1,416 @@
+{
+ "skan": 38,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "66",
+   "tekst": [
+    "Szarwarkować do Folwarku Bucholckiego powinni, to iest: po mor(gi). 3. na Jarzynę. a Po mor(gi).",
+    "Cztery na Oziminę zorać z Ząć y zwieść do Gumna; Kozdy puł morga na wozeń na-",
+    "wieść powinien y pewną Łąkę wespoł do Tegoż Folwarku skosić, zgrabić y zwieść",
+    "powinni; Do nakrywania Chlewow do tegoż Folwarku chodzić, y do Gdańska po dwie Fury",
+    "Zyta wywieść nalezy; Takze do ciesli Zamkowego ieden tylko z Siekierą kiedy tego po-",
+    "trzeba chodzić powinien, Lub przedtym dwoch chodziło tak iak z Mossyna; ale ze",
+    "w Mossynie Gburow 18. a w tey wsi tylko 9. Ktorych przedtym takze 18. było, więc tedy",
+    "tę iednę osobę im opuszczono. Takoż y do Niewodu chodzic maią.",
+    "Wieś Strzeczona",
+    "Włok N(ume)ro 59.",
+    "Dymy. Jch własne | Skarbow(e) | Włoki. wolne. | Sołtyskie | Przyiem(ne) | Kupne. | Gburskie | [nazwisko] | [stan] | Osep. Zyto Kor(ce). | Owies. Kor(ce). | Syny | Corki | Skarbowe Konie | Woły | Krowy | Gburskie Konie | Woły. | Krowy | Czynsz Zł(ote) | Gr(osze)",
+    " | 1 | | | | | 2 | Jakub Zych | | 3. | 1½ | | | 2 | 4 | 1 | | | | 4 | 4⅔",
+    "1. | | | 2 | | | | Michiel. Halweg z Łąki | Sołtys | 3 | 3 | | | | | | | | | | 10.",
+    "2. | | | 3 | | | | Michiel. Karnyc | Sołtys. | 4. | 3. | | | | | | | | | |",
+    " | 2 | | | 2 | | 2 | Martyn Panknin | | 3 | 3 | 3 | 3 | 2 | 4 | 1 | | 4 | 2 | 24 | 4⅔",
+    " | | 3 | | | | | Do Kościoła tey Wsi | | | | | | | | | | | | |",
+    " | 3 | | | 1 | | 2 | Martyn Gor | | 3. | 2¼ | 1 | | 2 | 4 | 1 | | 3 | 2 | 14 | 4⅔",
+    " | 4 | | | 1 | | 2 | Michiel. Panknin | | 3. | 2¼ | 1 | 1 | 2 | 4 | 1. | | 4 | 1 | 14 | 4⅔",
+    "3. | | | | | 4 | | Hanc Zemrog podług Prawa | | | 3. | | | | | | | | | 44 |",
+    " | 5. | | | | | 2 | Hanc Szyt | | 3 | 1½ | 1 | 1 | 2 | 4 | 1 | | 2 | 1 | 4 | 4⅔",
+    " | 6. | | | | | 2 | Krzysztoff Boń | | 3 | 1½ | | | | | | | | | 20 |",
+    "4. | | | 1 | 2 | | | Jakubowa Sołtysowa Renwancowa. | | 2. | 2 | | | | | | | | | 20 |",
+    " | | | | | | | Taż z Placu Karczemnego | | | | | | | | | | | | 1 | 6.",
+    " | | 4. | | | | | Do J(ego)m(ości) Xiędza Proboszcza Frydlanskiego | | | | | | | | | | | | |",
+    " | 7. | | | 1 | | 2 | Michiel. Beg | | 3. | 2¼ | | 2 | 2 | 4. | 1 | | 4 | 1 | 14 | 4⅔",
+    " | 8. | | | 1 | | 2 | Ertman Gor | | 4½ | 2¼ | | | 2 | 4 | 1 | | | | 14 | 4⅔",
+    "5 | | | | | 2 | | Jakub Szytt | | | 1½ | | | | | | | | | 20 |",
+    " | 9. | | | 1 | | 2 | Martyn Zych | | 3 | 2¼ | 1 | 4 | 2 | 4 | 1 | | 4 | 1. | 14 | 4⅔",
+    " | 10 | | | 1 | | 2 | Krystyan Wolter | | 3 | 2¼ | 2 | 1. | 2 | 4. | 1 | | 4. | 1 | 14 | 4⅔",
+    "6. | | | | | | | Hanc Zemrog z Placu y Ogrodu | | | | | | | | | | | | 4 | 6.",
+    "7. | | | | | 2 | | Paul. Zych | | | 1½ | | | | | | | | | 20 |",
+    " | | | | | | | Tenże z Placow y Ogrodow | | | | | | | | | | | | 5. |",
+    "8. | | | | | 2 | | Peter Leper | | | 1½ | | | | | | | | | 20 |",
+    " | | | | | | | Tenże z Ogrodu | | | | | | | | | | | | 2 |",
+    "9. | | | | 1 | | | Jergie Kinderman | | 1½ | ¾ | | | | | | | | | 10 |",
+    " | | | | | | | Tenże z Ogrodu | | | | | | | | | | | | 2 |",
+    "10 | | | | | | | Ertmanowa Golnikowa z Placu | | | | | | | | | | | | 3 |",
+    " | | | | | | | Taz z Ogrodu | | | | | | | | | | | | 1 | 6.",
+    " | | | | | | | Taz z Łąki | | | | | | | | | | | | 1 |",
+    "11. | | | | | 2 | | Jergie Wolszlegier | | | 1½ | | | | | | | | | 20. |",
+    " | | | | | | | Tenże z Placu | | | | | | | | | | | | 2 |",
+    "12 | | | | 1 | | | Peter Konycer | | | ¾ | | | | | | | | | 10. |",
+    " | | | | | | | Tenże z Placu | | | | | | | | | | | | 2 |",
+    "13. | | | | 2 | | | Ertman Szönrok | Karczmarz | | 1½ | | | | | | | | | 20 |",
+    " | | | | | | | Tenże z Placu Karczemnego | | | | | | | | | | | | 1 | 6.",
+    " | | | | | | | Tenże z Łąki mor(gow). 12½. | | | | | | | | | | | | 6. |",
+    "14. | | | | | | | Krawiec za uszycie Barwy | Krawiec | | | | | | | | | | | 1. |",
+    "15 | | | | | | | Michiel Cander. z Placu | Krawiec | | | | | | | | | | | | 15.",
+    " | | | | | | | Tenże Takoż Krawieckiego | | | | | | | | | | | | 1. |",
+    "16. | | | | | | | Węgielnego z Zamkowym | Kowal | | | | | | | | | | | 3. |",
+    "17. | | | | | | | Lissowego z Miotłowym | Pastuch | | | | | | | | | | | 1 | 21.",
+    " | | | | | | | Od Stratwy Cała wieś | | | | | | | | | | | | 3 |",
+    " | | | | | | | Wiszniowego | | | | | | | | | | | | 2 | 20.",
+    " | | | | | | | Niciowego | | | | | | | | | | | | 3. | 18.",
+    " | | | | | | | Za Siemie Lnianę Korzec ieden | | | | | | | | | | | | 3 |",
+    " | | | | | | | Cała Wieś z Kępy Buhajowey Mor(gow) 7. Prę(tow). 10⅙. | | | | | | | | | | | | 5. |",
+    "17. | 10 | 7. | 6. | 14 | 12 | 20. | | | 42 | 41. | 9 | 12 | 18 | 36 | 9 | | 25 | 9 | 377. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "67",
+   "tekst": [
+    "Rozdział Gruntuw",
+    "3: Włok. Koscielne.",
+    "4: Włok. J(ego)m(ości) Xiędza Proboszcz(a) Frydlan(skiego).",
+    "14: Włok. Przyiemnych.",
+    "12: Włok Kupnych",
+    "20: Włok. Gburskich,",
+    "7½. mor(gi) na Buhajowey Kęmpie",
+    "6: Włok. Sołtyskich.",
+    "W tey Wsi",
+    "9: Synow | Poddanych,",
+    "12: Corek, | Poddanych,",
+    "18: Koni. | Skarbowych,",
+    "36: Koni. | Skarbowych,",
+    "9: Krow. | Skarbowych,",
+    "10: Dymow | Skarbowych,",
+    "17: Dymow. | Jch własnych.",
+    "Konie | Jch własnych.",
+    "25. Wołow. | Jch własnych.",
+    "9: Krow. | Jch własnych.",
+    "Prowent roczny z Strzeczony | Zł(ote). | Gr(osze)",
+    "Czynszu podług Linij przed Kozdym zosobna wyrazonego. | 377 |",
+    "Hyberny z Kwitowym | 193 |",
+    "Pogłownego na 2. raty | 164 | 20.",
+    "Arędy Karczemney na 4 Raty | 150. |",
+    "Reyzowego od Sołtysow | 9 |",
+    "Za Zyto Macowe Kor(cy) 42: a f. 2 gr(oszy). 6. | 92 | 12.",
+    "Za Owies Osepny Kor(cy) 41: a Zł(oty). 1. | 41: |",
+    "Summa Efficitt. | 1027. | 2",
+    "Powinność Gburow Szarwarkowych. Czynszu małego Zł(oty) 1. gr(oszy). 10, za Gęś gr(oszy) 15. Kapłun",
+    "gr(oszy): 15. Kur 3. gr(oszy). 18. Jaiec 20. gr(oszy) 6⅔. Talek 6. Zł(oty). 1. Efficitt. Zł(ote). 4. gr(oszy): 4⅔. Szarwark do Folwarku",
+    "Strzeczońskiego y Jnne powinnośći zwyczaiem w powinnośći pod Wsią Damnicą wyrażoney odbywać",
+    "y pełnić powinni.",
+    "Lubo Hanc Zemrog dotąd się zaszczycał Prawem nabytym, ktore dane było Sempolskie-",
+    "mu z wolnościami w tym Prawie wyrażonemi, y Podatko(w) wieyskich przykładać się niechciał; Aże",
+    "w tym Prawie niedołożono, ze kto te dwa Gburstwa po Sempolskim nabędzie za taką wol-",
+    "nością siedział iak on, Więc tedy mianowany Zemrog powinien płacic Czynsz y Owies iak",
+    "wyzey w Linij przed nim połozono.",
+    "Wies Rozenfeld",
+    "Włok N(ume)ro 74.",
+    "Dymy Jch własne. | Skarbo(we) | Włoki. wolne | wybran(ieckie) | Sołtyskie | Przyiem(ne) | Kontrak(towe) | Kupne | Gburskie | [nazwisko] | [stan] | Osep. Zyto. Kor(ce) | Owies. Kor(ce) | Syny. | Corki. | Skarbowe Konie | Woły | Krowy | Gburskie Konie | Woły | Krowy | Czynsz Zł(ote). | Gr(osze)",
+    " | 1 | | | | | | | 2. | Hanc Halweg | | 2⅔ | 2⅙ | 3 | 3 | 2 | 4 | 1 | | 1 | 1. | 16. | 4⅔",
+    "1. | | | | 4 | | | | | Jakub Wruk | Sołtys. | 4⅓ | 5½ | | | | | | | | | |",
+    "2 | | | | 2 | | | 2 | | Hanc Zylc | Sołtys. | 5⅓ | 4¾ | | | | | | | | | 20. |",
+    " | 2 | | | | | | | 2 | Michiel. Halweg. | | 2⅔ | 2⅙ | 2 | | 2 | 4 | 1 | | 1 | 1. | 16 | 4⅔",
+    " | 3 | | | | | | | 2 | Krystyan Golnik | | 2⅔ | 2⅙ | | | 2 | 4 | 1 | | 2 | 1 | 16. | 4⅔",
+    " | 4. | | | | | | | 2 | Jergie Halweg. | | 2⅔ | 2⅙ | 2 | 6 | 2 | 3 | 1 | | | | 16 | 4⅔",
+    " | 5. | | | | | | | 2. | Martyn Halweg | | 2⅔ | 2⅙ | 1 | | 2 | 4 | 1 | | 2 | 1. | 16. | 4⅔",
+    "3. | | | 1 | 2 | | | | | Michiel. Radac | Sołtys | 2⅔ | 2¾ | | | | | | | | | |",
+    " | 6. | | | | | | | 2 | Jergie Golnik | | 2⅔ | 2⅙ | 2 | | 2. | 4 | 1. | | 2 | 1. | 16. | 4⅔",
+    " | 7. | | | | | | | 2. | Ertman Gor, z Puł Szarwarkiem | | 2⅔ | 2⅙ | 1 | 2 | 2 | 3 | 1 | | | 2 | 20. |",
+    " | 8 | | | | | | | 2 | Andrys Halweg. | | 2⅔ | 2⅙ | 2 | 1 | 2 | 4 | 1 | | 2 | | 16. | 4⅔",
+    " | 9 | | | | | | | 2 | Martyn Betyn z Puł Szarwarkiem | | 2⅔ | 2⅙ | | 2 | | | | 2 | 4. | 1 | 20. |",
+    " | 10 | | | | | | | 2 | Paul Halweg. | | 2⅔ | 2⅙ | 2 | 1 | 2 | 4 | 1 | | | 2 | 16 | 4⅔",
+    " | 11. | | | | 2 | | | 2 | Michiel. Dalk | | 5⅓ | 4⅙ | 4 | 2 | 2 | 4 | 1 | | 2 | 2 | 36 | 4⅔",
+    "4 | | | | | | | 2 | | Hanc Blek | | 2⅔ | 2 | | | | | | | | | 20. |",
+    " | | 4 | | | | | | | Do J(ego)m(ości) X(iędza). Plebana | | | | | | | | | | | | |",
+    " | 12 | | | | | | | 12 | Ertman Bęmk | | 2⅔ | 2⅙ | 5 | 2 | 2 | 4 | 1 | | 2 | | 16. | 4⅔.",
+    " | | | | | 21 | | | | Z włoczek małych między sobą rozebranych | | | | | | | | | | | | 22 |",
+    " | | | | | | | 2 | | Jan Jakob Bonin Młynarz Perswaldski | | 2⅔ | 2 | | | | | | | | | 20. |",
+    " | | | | | | | 2 | | Samuel Koplin Młynarz Rozenfeldski | | 2⅔ | 2 | | | | | | | | | 20 |"
+   ]
+  }
+ ],
+ "streszczenie": "Powinności wsi Szteynborn na rzecz folwarku w Bucholcu. Dalej wieś Strzeczona (59 włók, 27 dymów): sołtysi Michał Halweg i Michał Karnyc, wdowa po sołtysie Renwancowa, karczmarz Ertman Szönrok; dochód 1027 zł 2 gr oraz sprawa Hansa Zemroga, który powoływał się na dawne prawo „Sempolskiego”. Początek wsi Rozenfeld (74 włóki) – sołtysi, gburowie z rodziny Halweg, dwaj młynarze.",
+ "osoby": [
+  [
+   "Sempolskie-",
+   "Sempolski",
+   "dawny właściciel dwóch gburstw",
+   "Strzeczona"
+  ],
+  [
+   "Jakub Zych",
+   "Jakub Zych",
+   "gospodarz, gbur",
+   "Strzeczona"
+  ],
+  [
+   "Michiel. Halweg",
+   "Michał Halweg",
+   "sołtys",
+   "Strzeczona"
+  ],
+  [
+   "Michiel. Karnyc",
+   "Michał Karnyc",
+   "sołtys",
+   "Strzeczona"
+  ],
+  [
+   "Martyn Panknin",
+   "Marcin Panknin",
+   "gospodarz, gbur",
+   "Strzeczona"
+  ],
+  [
+   "Martyn Gor",
+   "Marcin Gor",
+   "gospodarz, gbur",
+   "Strzeczona"
+  ],
+  [
+   "Michiel. Panknin",
+   "Michał Panknin",
+   "gospodarz, gbur",
+   "Strzeczona"
+  ],
+  [
+   "Hanc Zemrog",
+   "Hans Zemrog",
+   "gospodarz, gbur",
+   "Strzeczona"
+  ],
+  [
+   "Hanc Szyt",
+   "Hans Szyt",
+   "gospodarz, gbur",
+   "Strzeczona"
+  ],
+  [
+   "Krzysztoff Boń",
+   "Krzysztof Boń",
+   "gospodarz, gbur",
+   "Strzeczona"
+  ],
+  [
+   "Jakubowa Sołtysowa Renwancowa",
+   "Renwancowa",
+   "sołtysowa, wdowa po Jakubie",
+   "Strzeczona"
+  ],
+  [
+   "Xiędza Proboszcza Frydlanskiego",
+   "proboszcz debrzneński",
+   "proboszcz",
+   "Debrzno"
+  ],
+  [
+   "Michiel. Beg",
+   "Michał Beg",
+   "gospodarz, gbur",
+   "Strzeczona"
+  ],
+  [
+   "Ertman Gor",
+   "Ertman Gor",
+   "gospodarz, gbur",
+   "Strzeczona"
+  ],
+  [
+   "Jakub Szytt",
+   "Jakub Szytt",
+   "gospodarz, gbur",
+   "Strzeczona"
+  ],
+  [
+   "Martyn Zych",
+   "Marcin Zych",
+   "gospodarz, gbur",
+   "Strzeczona"
+  ],
+  [
+   "Krystyan Wolter",
+   "Krystian Wolter",
+   "gospodarz, gbur",
+   "Strzeczona"
+  ],
+  [
+   "Paul. Zych",
+   "Paweł Zych",
+   "gospodarz, gbur",
+   "Strzeczona"
+  ],
+  [
+   "Peter Leper",
+   "Piotr Leper",
+   "gospodarz, gbur",
+   "Strzeczona"
+  ],
+  [
+   "Jergie Kinderman",
+   "Jerzy Kinderman",
+   "gospodarz, gbur",
+   "Strzeczona"
+  ],
+  [
+   "Ertmanowa Golnikowa",
+   "Golnikowa",
+   "wdowa po Ertmanie",
+   "Strzeczona"
+  ],
+  [
+   "Jergie Wolszlegier",
+   "Jerzy Wolszlegier",
+   "gospodarz, gbur",
+   "Strzeczona"
+  ],
+  [
+   "Peter Konycer",
+   "Piotr Konycer",
+   "gospodarz, gbur",
+   "Strzeczona"
+  ],
+  [
+   "Ertman Szönrok",
+   "Ertman Szönrok",
+   "karczmarz",
+   "Strzeczona"
+  ],
+  [
+   "Michiel Cander",
+   "Michał Cander",
+   "krawiec",
+   "Strzeczona"
+  ],
+  [
+   "Hanc Halweg",
+   "Hans Halweg",
+   "gbur",
+   "Rozenfeld"
+  ],
+  [
+   "Jakub Wruk",
+   "Jakub Wruk",
+   "sołtys",
+   "Rozenfeld"
+  ],
+  [
+   "Hanc Zylc",
+   "Hans Zylc",
+   "sołtys",
+   "Rozenfeld"
+  ],
+  [
+   "Michiel. Halweg",
+   "Michał Halweg",
+   "gbur",
+   "Rozenfeld"
+  ],
+  [
+   "Krystyan Golnik",
+   "Krystian Golnik",
+   "gbur",
+   "Rozenfeld"
+  ],
+  [
+   "Jergie Halweg",
+   "Jerzy Halweg",
+   "gbur",
+   "Rozenfeld"
+  ],
+  [
+   "Martyn Halweg",
+   "Marcin Halweg",
+   "gbur",
+   "Rozenfeld"
+  ],
+  [
+   "Michiel. Radac",
+   "Michał Radac",
+   "sołtys",
+   "Rozenfeld"
+  ],
+  [
+   "Jergie Golnik",
+   "Jerzy Golnik",
+   "gbur",
+   "Rozenfeld"
+  ],
+  [
+   "Ertman Gor",
+   "Ertman Gor",
+   "gbur",
+   "Rozenfeld"
+  ],
+  [
+   "Andrys Halweg",
+   "Andrzej Halweg",
+   "gbur",
+   "Rozenfeld"
+  ],
+  [
+   "Martyn Betyn",
+   "Marcin Betyn",
+   "gbur",
+   "Rozenfeld"
+  ],
+  [
+   "Paul Halweg",
+   "Paweł Halweg",
+   "gbur",
+   "Rozenfeld"
+  ],
+  [
+   "Michiel. Dalk",
+   "Michał Dalk",
+   "gbur",
+   "Rozenfeld"
+  ],
+  [
+   "Hanc Blek",
+   "Hans Blek",
+   "gbur",
+   "Rozenfeld"
+  ],
+  [
+   "Ertman Bęmk",
+   "Ertman Bemk",
+   "gbur",
+   "Rozenfeld"
+  ],
+  [
+   "Jan Jakob Bonin",
+   "Jan Jakub Bonin",
+   "młynarz",
+   "Perswałd (młyn)"
+  ],
+  [
+   "Samuel Koplin",
+   "Samuel Koplin",
+   "młynarz",
+   "Rozenfeld"
+  ]
+ ],
+ "miejsca": [
+  "Szteynborn",
+  "Strzeczona",
+  "Rozenfeld",
+  "Bucholc",
+  "Mosiny",
+  "Damnica",
+  "Debrzno",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "W wykazie „W tey Wsi” pisarz napisał „36 Koni”, a z tabeli wynika, że chodzi o 36 wołów. Przy Ertmanie Bęmku numer dymu „12” trafił też do kolumny włók gburskich (powinno być 2). Dzisiejsza nazwa Rozenfeldu (niem. Rosenfelde) do ustalenia."
+}

@@ -1,0 +1,441 @@
+{
+ "skan": 42,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "74",
+   "tekst": [
+    "Powinność Gburow. z Kozdego Gburstwa w ktorym po Włok 2. Czynszu małego Zł(oty). 1. za Gęś gr(oszy) 15",
+    "za Kapłuna gr(oszy) 15. Za Kur 3. gr(oszy) 18. za Jaiec 20. gr(oszy) 6⅔ Talek 6. Zł(oty). 1. Osobliwie zaś Szarwark Kozdy po-",
+    "Zł(otych) 20. opłacać powinien. do tego w Folwarku Bucholckim po Morgow 3. na Oziminę tylko zorać z",
+    "wlec, zebrać y do Gumna zwiesć powinni, w tymże Folwarku Kożdemu we dwoygu nawozeń raz",
+    "w lecie po Dni 3. nawieść należy. A w Folwarku Prycenwaldskim Łąkę Topną zkosić, zgrabic y",
+    "zwieść, powinni; do Czego y drudzy puste gburstwa trzymaiąc dopomoc maią; Zyta do Gdań-",
+    "ska lub gdzie będzie lepiey płaciło byle niedaley nad Gdańską Drogę Łasztow 4. wywieźć musieli,",
+    "iak ieszcze Zboże in natura do Zamku odbierano. Budynki Gburskie reparować y",
+    "role aby nieniszczeli należycie zarabiać.",
+    "Wies Henrychswald.",
+    "Włok N(ume)ro 114.",
+    "Dymy Jch własne | Skarbowe | Włoki wolne. | Wybranie(ckie) | Sołtyskie | Przyiemne | Kontrakto(we) | Kupne. | Gburskie, | [nazwisko] | [stan] | Osep. Zyto. Korce. | Owies. Korce | Syny. | Corski | Skarbowe Konie. | Woły | Krowy | Gburskie Konie. | Woły | Krowy | Czynsz Zł(ote). | Gr(osze)",
+    " | | 4. | | | | | | | Do Kościoła tey Wsi | | | | | | | | | | | | |",
+    " | | 2 | | | | | | | Jtem do Kościoła na reparacyą | | | | | | | | | | | | |",
+    "1 | | | ⅓ | 4 | | | | | Andrys Halweg | Sołtys | 3 | 4 | | | | | | | | | |",
+    "2 | | | | | | 2 | | | Jan. Zemrog | | | 1 | | | | | | | | | 20. |",
+    "3. | | | | | | 2 | | | Andrys Molcan | Karczmarz | | 1. | | | | | | | | | 20. |",
+    " | | | | | | | | | Tenże z Morgow Karczemnych | | | | | | | | | | | | 6. | 10.",
+    " | 1. | | | | | | | 2 | Michiel. Wil | | 3 | 1 | | 2 | 2 | 4 | 1 | | 1 | 1 | 16. | 4⅔",
+    "4. | | | | | | | 2 | | Andrys Buman | | | 1 | | | | | | | | | 20. |",
+    "5. | | | | | | | 4 | | Jan. Miller. | | | 2 | | | | | | | | | 40. |",
+    " | 2 | | | | 1 | | | 2 | Jergie Panknin | | 3. | 1½ | 1 | 1 | 2 | 3 | 1 | | | 1 | 26 | 4⅔",
+    " | | 6. | | | | | | | Andrys Bonin za Prawem | Leman. | | | | | | | | | | | |",
+    " | | 4. | | | | | | | Sztermer | Leman. | | | | | | | | | | | |",
+    "6. | | | | | | | 3. | | Jergie Peglau | | | 1½ | | | | | | | | | 30. |",
+    " | 3 | | | | | | | 2. | Michiel. Frygienwold. | | 3 | 1. | 2 | 2 | 2 | 4. | 1. | | | | 16. | 4⅔",
+    " | 4 | | | | 1. | | | 2. | Martyn Szmytt. | | 3. | 1½ | 4 | 1. | 2 | 4 | 1. | | 2 | 1. | 26 | 4⅔",
+    "7. | | | ⅓ | 2 | 2 | | | | Jakub Halweg | Sołtys. | 3 | 5. | | | | | | | | | 20. |",
+    "8. | | | | | 2 | | | | Hanc Szyt | | | 1. | | | | | | | | | 20. |",
+    " | 5 | | | | | 1 | | 2. | Michiel. Sztoyk | | 3 | 1½ | 1 | 2 | 2 | 4 | 1 | | 2 | 1 | 26 | 4⅔",
+    " | 6. | | | | 2 | | | 2. | Martyn Panknin | | 3 | 2 | 1 | 3 | 2 | 4 | 1 | | | | 36. | 4⅔",
+    "9. | | | | | 2 | | 2. | | Andrys Zylc | | | 2 | | | | | | | | | 40 |",
+    " | 7. | | | | 1. | | | 2 | Matys Egiertt. | | 3 | 1½ | 2 | 3 | 2 | 4 | 1 | | 2 | 1. | 26. | 4⅔",
+    " | 8 | | | | | | | 2 | Michiel Szmytt | | 3 | 1. | 2 | 1 | 2 | 4 | 1 | | | 1 | 16 | 4⅔",
+    "10. | | | | | | | 2 | | Michiel. Dalk | | | 1. | | | | | | | | | 20. |",
+    "11. | | | | | | | 4 | | Jergie Szmytt. | | | 2 | | | | | | | | | 40 |",
+    "12. | | | | | | | 3 | | Hanc Peglau | | | 1½ | | | | | | | | | 30. |",
+    "13. | | | | | 2 | | | | Hanc Szarmer | | | 1. | | | | | | | | | 20 |",
+    "14. | | | | | 2 | | | | Krzysztof Belter | | | 1. | | | | | | | | | 20. |",
+    " | 9 | | | | 2 | | | 2 | Matys Panknin | | 3 | 2 | 1 | 2 | 2 | 4 | 1 | | 2 | 1. | 36. | 4⅔",
+    " | 10 | | | | 1 | | | 2 | Jergie Frygienwold | | 3 | 1½ | | 1 | 2 | 4 | 1 | | 2 | | 26 | 4⅔",
+    " | 11 | | | | | | | 2 | Martyn Panknin | | 3 | 1 | 1 | 1 | 2. | 4 | 1 | 1 | 2 | 1 | 16. | 4⅔",
+    "15. | | | | | | 1 | 2 | | Matys Szyc | | | 1½ | | | | | | | | | 30. |",
+    " | | | | | | | 2 | | Matys Benkie | | | 1. | | | | | | | | | 20. |",
+    "16. | | | ⅓ | 2 | | | | | Matys Szmet | Sołtys | 3 | 4. | | | | | | | | | |",
+    " | | | | | 19 | | | | Cała wieś z Włoczek rozebranych | | | | | | | | | | | | 35 |",
+    "17. | | | | | | | | | Jan Miller z Placu Krawiec | Krawiec | | | | | | | | | | | 1 | 15.",
+    " | | | | | | | | | Tenze Krawiekiego | | | | | | | | | | | | 1 |",
+    "18 | | | | | | | | | Matys Penknin z Placu | | | | | | | | | | | | | 15.",
+    "19 | | | | | | | | | Węgielnego z Zamkowym | Kowal. | | | | | | | | | | | 3 |",
+    "20 | | | | | | | | | Lissowego z miotłowym Pastuch | | | | | | | | | | | | 1 | 21.",
+    " | | | | | | | | | Cała Wieś za Łąkę Wylkienwyz | | | | | | | | | | | | 7. | 15.",
+    " | | | | | | | | | Od Stratwy | | | | | | | | | | | | 2 |",
+    " | | | | | | | | | Wiszniowego Zł(ote) 2 gr(oszy). 20. Niciowego Zł(ote) 4. | | | | | | | | | | | | 6. | 20.",
+    " | | | | | | | | | Za Siemie Lnianę Korzec 1. | | | | | | | | | | | | 3. |",
+    "20 | 11 | 16 | 1. | 8. | 39 | 4 | 24 | 22. | | | 42. | 47 | 15. | 19 | 22 | 43 | 11 | 1 | 13. | 8. | 725. | 27⅓"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "75",
+   "tekst": [
+    "Rozdźiał Gruntow.",
+    "6: Włok. Kościelnych.",
+    "10: Włok. Lemanskich.",
+    "1: Włok. Wybraniecka,",
+    "8: Włok. Sołtyskich,",
+    "20: Włok. Przyiemnych.",
+    "19: Włok. Małych rozebranych.",
+    "4: Włok. Kontraktowych,",
+    "24: Włok. Kupnych,",
+    "22: Włok. Gburskich,",
+    "W tey Wsi",
+    "15: Synow. | Poddanych,",
+    "19: Corek. | Poddanych,",
+    "22: Koni | Skarbowych,",
+    "43: Wołow. | Skarbowych,",
+    "11: Krow. | Skarbowych,",
+    "11: Dymow. | Skarbowych,",
+    "20: Dymow. | Jch własnych",
+    "1: Koń, | Jch własnych",
+    "13: Wołow. | Jch własnych",
+    "8: Krow. | Jch własnych",
+    "Prowent roczny z Henrychswaldu | Zł(ote). | Gr(osze)",
+    "Czynszu podług linij przed Kozdym zosobna wyrażonego | 725 | 27⅓",
+    "Hyberny z Kwitowym | 153 |",
+    "Pogłownego na 2 Raty | 139 | 6.",
+    "Arędy Karczemney na 4. Raty | 135 |",
+    "Reyzowego od Sołtysow | 9 |",
+    "Za Zyto Macowe, Kor(cy). 42. a Zł(ote) 2 gr(oszy) 6. | 92 | 12",
+    "Za Owies Osepny Kor(cy) 47. a Zł(oty) 1. | 47. |",
+    "Summa Efficitt | 1301 | 15⅓.",
+    "Powinność Gburow Czynszu z Gburstwa w ktorym po Włok. 2. Zł(oty). 1. gr(oszy) 10. Za Gęś gr(oszy) 15.",
+    "za Kapłuna gr(oszy) 15. za Kur 3. gr(oszy) 18. Za Jaiec 20. gr(oszy) 6⅔. Za Talek 6. Zł(oty). 1. Osobliwie za Szar-",
+    "wark płacić powinni po Zł(otych) 12. Co wszystko wyżey przy Kożdego posadzie w linij wyrażono. Do",
+    "tego Szarwarkować powinni, do Folwarku Strzeczońskiego, to iest Kożdy po morgow 3. na Ozi-",
+    "minę a po morgow 3. na Jarzynę zorać, zebrać, y zwieść do Gumna. Także na Nasienie",
+    "Kożdy powinien po Korcy 10. Zyta zmłocić gnoy wozić y po 3. dni do Koszenia Łąki chodzić",
+    "zgrabić y zwieść, Do Gdańska po 2. Fury Zyta z tegoż Folwarku wywieść, Oraz Drze-",
+    "wo do Zamku Kożdy Dranicę, to iest Sązeń w szerz y wzwysz odwieść, y do Niewodu",
+    "według zwyczaiu chodzić, albo Zł(otych). 20. zato zapłacić Kontrahentom Niewodowym powinni.",
+    "Wieś Barkienffeld",
+    "Włok N(ume)rw 74.",
+    "Dymy Jch własne. | Skarbowe | Włoki Wolne | Wybranie(ckie) | Sołtyskie | Przyiemne | Kontrakto(we) | Kupne. | Gburskie | [nazwisko] | [stan] | Owies Kor(ce). | Syny. | Corski. | Skarbowe Konie | Woły | Krowy | Gburskie Konie | Woły | Krowy | Czynsz Zł(ote). | Gr(osze)",
+    " | 1 | | | | 1 | | | 2 | Andrys Bonin | | 1⅞ | | | 1 | 2 | 1 | 1 | 2 | | 26. | 4⅔",
+    " | 2 | | | | 1 | | | 2 | Michiel. Golnik | | 1⅞ | 1 | 1 | | 4 | 1 | 1 | 3 | 1. | 26 | 4⅔",
+    "1 | | | 1 | 4 | | 2 | | | Jergie Redesk | Sołys | 3¾ | | | | | | | | | 20 |",
+    "2 | | | 1 | 4 | | | | | Krystyan Hop. | Sołtys. | 2½ | | | | | | | | | |",
+    " | 3 | | | | 1 | | | 2 | Michiel. Dulcyan | | 1⅞ | 2 | 2 | 2 | 4 | 1 | | 2 | 1 | 26 | 4⅔",
+    " | 4 | | | | 1 | | | 2 | Hanc Redynsk | | 1⅞ | | | 2 | 4 | 1 | | 2 | 1 | 26 | 4⅔",
+    " | 5 | | | | 2 | | | 2 | Peter Bonin | | 2½ | 2 | | 2 | 4 | 1 | | 2 | 2 | 36 | 4⅔",
+    " | | 4 | | | | | | | Do Kościoła tey Wsi | | | | | | | | | | | |",
+    " | | 1 | | | | | | | Do Tegoż Kościoła na Reparacyą | | | | | | | | | | | |",
+    " | 6 | | | | | | | 2 | Krystyan Hop, Jnwentarz y Zasiew Jego własny | | 1¼ | | | | | | | | | 16 | 4⅔",
+    " | | | | | 1 | | | | Jergie Sztoyk | | ⅝ | | | | | | | | | 10. |",
+    " | 7. | | | | 1. | | | 2 | Michiel. Jarner | | 1⅞ | | 1 | 2 | 2 | | | 2 | 2 | 26 | 4⅔",
+    " | 8 | | | | 1 | | | 2 | Paul. Jarner | | 1⅞ | 1 | 2 | 2 | 4 | 1 | 1 | | | 26 | 4⅔",
+    " | | | | | | | 2 | | Jergie Bernt, z. z Szarwarkiem podług Przywil(eiu) | Młynarz | 1 2/8 | | | | | | | | | 30 |",
+    "3. | | | | | 3 | | | | Jergie Bucholc | | 1⅞ | | | | | | | | | 30 |",
+    " | 9 | | | | 1 | | | 2 | Hanc Hop. | | 1⅞ | 1 | 1 | 2 | 4 | | | | 1 | 26 | 4⅔",
+    "Na Stratwie.",
+    "4 | | | | | 2. | | | | Martyn Peplau | | 1¼ | | | | | | | | | 20. |",
+    " | | | | | | | | | Tenże Płacowego | | | | | | | | | | | 2. |",
+    " | | | | | | | | | Jtem tenże z Łąki Hopowey. | | 1 | | | | | | | | | |"
+   ]
+  }
+ ],
+ "streszczenie": "Powinności wsi Peterswald. Dalej Henrychswald (114 włók, 31 dymów) – sołtysi Andrzej i Jakub Halwegowie oraz Maciej Szmet, lemani Andrzej Bonin i Sztermer, karczmarz Andrzej Molcan; dochód 1301 zł 15⅓ gr, obowiązki gburów na folwarku strzeczońskim. Początek wsi Barkienffeld (Barkowo, 74 włóki): sołtysi Jerzy Redesk i Krystian Hop.",
+ "osoby": [
+  [
+   "Andrys Halweg",
+   "Andrzej Halweg",
+   "sołtys",
+   "Henrychswald"
+  ],
+  [
+   "Jan. Zemrog",
+   "Jan Zemrog",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Andrys Molcan",
+   "Andrzej Molcan",
+   "karczmarz",
+   "Henrychswald"
+  ],
+  [
+   "Michiel. Wil",
+   "Michał Wil",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Andrys Buman",
+   "Andrzej Buman",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Jan. Miller",
+   "Jan Miller",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Jergie Panknin",
+   "Jerzy Panknin",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Andrys Bonin",
+   "Andrzej Bonin",
+   "leman",
+   "Henrychswald"
+  ],
+  [
+   "Sztermer",
+   "Sztermer",
+   "leman",
+   "Henrychswald"
+  ],
+  [
+   "Jergie Peglau",
+   "Jerzy Peglau",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Michiel. Frygienwold",
+   "Michał Frygenwold",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Martyn Szmytt",
+   "Marcin Szmytt",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Jakub Halweg",
+   "Jakub Halweg",
+   "sołtys",
+   "Henrychswald"
+  ],
+  [
+   "Hanc Szyt",
+   "Hans Szyt",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Michiel. Sztoyk",
+   "Michał Sztoyk",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Martyn Panknin",
+   "Marcin Panknin",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Andrys Zylc",
+   "Andrzej Zylc",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Matys Egiertt",
+   "Maciej Egert",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Michiel Szmytt",
+   "Michał Szmytt",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Michiel. Dalk",
+   "Michał Dalk",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Jergie Szmytt",
+   "Jerzy Szmytt",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Hanc Peglau",
+   "Hans Peglau",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Hanc Szarmer",
+   "Hans Szarmer",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Krzysztof Belter",
+   "Krzysztof Belter",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Matys Panknin",
+   "Maciej Panknin",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Jergie Frygienwold",
+   "Jerzy Frygenwold",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Martyn Panknin",
+   "Marcin Panknin",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Matys Szyc",
+   "Maciej Szyc",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Matys Benkie",
+   "Maciej Benke",
+   "gospodarz, gbur",
+   "Henrychswald"
+  ],
+  [
+   "Matys Szmet",
+   "Maciej Szmet",
+   "sołtys",
+   "Henrychswald"
+  ],
+  [
+   "Jan Miller",
+   "Jan Miller",
+   "krawiec",
+   "Henrychswald"
+  ],
+  [
+   "Matys Penknin",
+   "Maciej Panknin",
+   "mieszkaniec",
+   "Henrychswald"
+  ],
+  [
+   "Andrys Bonin",
+   "Andrzej Bonin",
+   "gospodarz, gbur",
+   "Barkowo"
+  ],
+  [
+   "Michiel. Golnik",
+   "Michał Golnik",
+   "gospodarz, gbur",
+   "Barkowo"
+  ],
+  [
+   "Jergie Redesk",
+   "Jerzy Redesk",
+   "sołtys",
+   "Barkowo"
+  ],
+  [
+   "Krystyan Hop",
+   "Krystian Hop",
+   "sołtys",
+   "Barkowo"
+  ],
+  [
+   "Michiel. Dulcyan",
+   "Michał Dulcyan",
+   "gospodarz, gbur",
+   "Barkowo"
+  ],
+  [
+   "Hanc Redynsk",
+   "Hans Redynsk",
+   "gospodarz, gbur",
+   "Barkowo"
+  ],
+  [
+   "Peter Bonin",
+   "Piotr Bonin",
+   "gospodarz, gbur",
+   "Barkowo"
+  ],
+  [
+   "Krystyan Hop",
+   "Krystian Hop",
+   "gospodarz, gbur",
+   "Barkowo"
+  ],
+  [
+   "Jergie Sztoyk",
+   "Jerzy Sztoyk",
+   "gospodarz, gbur",
+   "Barkowo"
+  ],
+  [
+   "Michiel. Jarner",
+   "Michał Jarner",
+   "gospodarz, gbur",
+   "Barkowo"
+  ],
+  [
+   "Paul. Jarner",
+   "Paweł Jarner",
+   "gospodarz, gbur",
+   "Barkowo"
+  ],
+  [
+   "Jergie Bernt",
+   "Jerzy Bernt",
+   "młynarz",
+   "Barkowo"
+  ],
+  [
+   "Jergie Bucholc",
+   "Jerzy Bucholc",
+   "gospodarz, gbur",
+   "Barkowo"
+  ],
+  [
+   "Hanc Hop",
+   "Hans Hop",
+   "gospodarz, gbur",
+   "Barkowo"
+  ],
+  [
+   "Martyn Peplau",
+   "Marcin Peplau",
+   "gospodarz, gbur",
+   "Barkowo"
+  ]
+ ],
+ "miejsca": [
+  "Peterswald",
+  "Henrychswald",
+  "Barkowo",
+  "Bucholc",
+  "Strzeczona",
+  "Prycenwald",
+  "Gdańsk",
+  "Człuchów"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "Henrychswald to prawdopodobnie dzisiejszy Uniechów (niem. Heinrichswalde), a Barkienffeld – Barkowo (niem. Barkenfelde); do sprawdzenia. W ostatnim wierszu liczba „1” (łąka Hopowa) stoi w kolumnie owsa, zapewne chodzi o 1 zł. Karta na zdjęciu lekko ucięta u góry (numery stron częściowo widoczne)."
+}

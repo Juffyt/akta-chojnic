@@ -1,0 +1,258 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "28",
+   "tekst": [
+    "Opisanie Folwarku Bełskiego.",
+    "Ten Folwark nad Jeziorem Bełzk lezący mieni się Folwarkiem, ma tylko Smolarzow Sze:",
+    "sciu y Piec Smolarski Arędę Folwarczną płacących, a Siodmy Krystyan Hync osobliwie morgowe",
+    "z Gruntu swego płaci, nienależący do Kontraktu. Takoż y Andrys Lider; Te zaś Smolarze mieszkaią",
+    "Domostwami Skarbowemi Wieyską Strukturą budowanemi, z Bryla Pustkowia tara przy",
+    "ległego maią też część w tym Folwarku, y do Arędy przykładaią się. Domowstwa zaś tego Fol:",
+    "warku tak się opisuią 1mo. Jergie Zych, Jzba, Komora Sieni y Chlewki z boku z brusow tarcicami",
+    "nakryte, Gumno dobre y Chlewek, przy tym Gumno stare z Chlewem y drugim mnieyszym",
+    "z wiązania brusowego budowane reparacyi potrzebuiące, Sadek ieden wiszniowy, Podle Piec",
+    "Smolarski stoi, 2do. Michel Lic Jzba, Sieni, Komora bokowa, y Chlewek z boku z brusow budo:",
+    "wane pod iednym Dachem Tarcicznym. Budynek przy tym mieszkalny stary przy Sionkach Chlewek",
+    "z brusow, z boku Stodoła z dwoma Chlewami, pod Dachem Tarcicznym, przy nich Wołownik tarcicami pokry:",
+    "ty, Chlewek dla Swiń pod tarcicami, Na tyle tey Stodołki Stodoła druga z tokiem tarcicami pokryta,",
+    "3tio Jakub Szram, Jzba, Sieni Komora bokowa y Chlewek, Sieni z Brusow pod nakryciem tarcicznym",
+    "na drugiey Ulicy Budynek porządny stoi, Sadek z Pastewnikiem w tyle ogrodzony. 4to. Jakub",
+    "Lider z Synem. Jzba z Sionkami tarcicami pokryta, na tyle Staienka, Gumno dobre z brusow bu:",
+    "dowane pod Tarcicami, Chlewek dla Swiń y Wołownik z brusow dobre pod Tarcicami. 5to. Krystyan",
+    "Hync; Sionki Komora przepierzone, Jzdebka z boku y Chlewek pod Tarcicami, Gumno z brusow",
+    "tarcicami pokryte, 6to. Jergie Lic Sionki z Komorą y Jzba pod iednym Dachem tarcicznym",
+    "z dwoma z bokow Chlewkami, z przodu trzeci Chlewek niewielki z desczek przybudowany pod tar:",
+    "cicami, Gumno przy nim, Wołownik z brusow budowany, Także Chlewek z tyłu przybudowany 7mo.",
+    "Michiel Hync Sionki, Jzdebka, Komorka y Owczarnia z Konca, z drugiego Końca Staienka z",
+    "brusow budowana, pod iednym Dachem, Gumno z Dwoma Zapierzeniami pod tarcicami,",
+    "Chlew stary z brusow tarcicami pokryty, niedaleko Budynek stoi Chałupa z Sionkami",
+    "y Chlewkiem dla Pastucha",
+    "Osiadłość",
+    "Dymy Kupne | Dymy Skarb(owe) | Morgi Folwarczne z ktorych aręda Polne: Morg(i) | Prę(ty) | Łączne: Morg(i) | Prę(ty) | Kupne polne: Morg(i) | Prę(ty) | Kupne Łączne: Morg(i) | Prę(ty) | Morg(i) a zł. 1. | Place | Ogrodki Pręty | [nazwisko] | Czynsz Złot(e) | Czynsz Grosz(e)",
+    " | 1. | 86 | 21½ | 4 | | 9 | 15. | | | | | | Jergie Zych Smolarz | 2 | 11.⅙",
+    " | 2. | 86 | 21½ | 4 | | 55. | 23½ | 1 | | | | | Michiel Lic | 14 | 13⅓.",
+    " | 3. | 86. | 21½ | 4. | | 9 | 15. | | | | | | Jakub Szram | 2. | 11.⅙",
+    " | 4. | 29 | 12¼ | 3. | | 23 | 17½ | | | | | 7½ | Jakub Lider | 5. | 26⅚",
+    "1 | | | | | | 20 | 11¾ | | | 10 | | | Krystyan Hinc | 15. | 2⅔",
+    " | 5. | 29 | 12¼ | 3. | | 14 | 25½ | | | | | | Jergie Lic | 3. | 21⅓",
+    " | 6 | 86. | 21½ | 4 | | 9. | 15. | | | | | | Michiel Hync | 2 | 11.⅙",
+    " | 7. | | | | | | | | | | | | Chałupa dla Pastucha Folwarcznego | |",
+    "2 | | | | | | | 5⅛ | | | | 1 | 7¼ | Ertman Dera | 1 | 7.⅙",
+    "3. | | | | | | 11. | 18⅔ | | | | 1 | | Martyn Zych | 4 | 3.⅙",
+    "4 | | | | | | | | | | | 1 | | Andrys Lider | | 18.",
+    " | | | | | | 20 | | | | | | | Tenze z Morgow z ktorych Czynsz prima vice in A(nn)o 1754. | |",
+    " | | 29. | 12¼ | 3. | | | | | | | | | Michiel Lider z Bryla | |",
+    "4 | 7. | 435. | 3.¾ | 25. | | 174. | 27. | 1 | | 10. | 3 | 14¾ | |",
+    "Prowent roczny.",
+    "Czynszu podług Linij przed kozdym z osobna",
+    "wyrazonego Efficit | 52 | 6.",
+    "Hibernij z Kwitowym o S(anct)o Michale | 19. | 6.",
+    "Pogłownego na dwie Rathy | 16. |",
+    "Arędy Folwarczney z Piecem Smolanym",
+    "Dwoma Ratami wnoszą | 220. |",
+    "Przybędzie w Roku 1754. z Morg(ow) 20. Zł(otych) 5.",
+    "Summa | 307. | 12."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "29",
+   "tekst": [
+    "Opisanie Folwarku Jzerhamerskiego.",
+    "Ten Folwark takoż Smolarzami osadzony, ktorych iest Sześciu, Domami Strukturą",
+    "Wieyską budowanemi iuż przez nich okupionemi, dla czego iuż do Jnwentarza",
+    "opisanie ich Chałup mniey należy. Tamże iest y Piec smolany.",
+    "Osiadłość.",
+    "Dymy N(ume)ro | Polne a gr. 7.½. Morg(i) | Pręt(y) | Ogrody Pręty | [nazwisko] | Czynsz Złote | Czynsz Grosz(e)",
+    "1 | 10 | | | Ertman Komyska y Marcin Sznaz | 2 | 15.",
+    "2 | 33. | | | Tobiasz Zemerau, Jan Kieypkie. Jan y Andrzey Michałkowie | 8. | 7½",
+    "3. | 14 | | | Martyn Sznaza | 3 | 15.",
+    "4 | 12 | 4¼ | | Tenże Sznaza Andrzey y Hanc Michałkowie, Hanc y Ertman Kiepkie | 3 | 1",
+    " | 17. | | | Tenże z temiz samemi | 4 | 7.½",
+    "5 | 14 | | | Ertman Kamyszka | 3 | 15.",
+    " | 13 | 6¼ | | Martyn Sznaza | 3 | 9.",
+    "6. | | | | Chałupa po Matysowey Hatogowey[?] | |",
+    "7. | | | | Chałupa dla Pastucha | |",
+    "8. | | | | Chałupa Ogrodnicza | |",
+    " | 14 | | | Maciey Komyszka Czynsz prima vice in A(nn)o. 1756. Zł(otych) 3. Gr(oszy) 15. | |",
+    "9. | | | 15. | Ertman Wencel z Placu y Ogrodu ogulnie | 2 |",
+    " | 9. | | | Tenże z Morg: Czynsz prima vice in A(nn)o. 1756. Zł(otych) 2. Gr(oszy) ½. | |",
+    "Prowent roczny",
+    "Czynszu podług wyrażenia przed kozdym w Linij wynośi | 30 | 10.",
+    "Hyberny z Kwitowym | 6. |",
+    "Pogłownego na dwie Raty | 3. |",
+    "Arędy Folwarczney dwoma Ratami z Piecem Smolanym | 250 |",
+    "Przybędzie morgowego w Roku 1756. Zł(otych) 5. Gr(oszy) 22.½ | |",
+    "Summa Eff(icit). | 289. | 10.",
+    "Opisanie Częśći Puł Młynu we Wsi Borowym",
+    "Młynie, Folwarkiem mianuiącey się",
+    "Ten Folwark ufundowany, na Gruntach do puł młyna Borowego należących, áże przedany,",
+    "P. Janowi Słomskiemu Prawem wieczystym, y wszytkiemi Gruntami, Ogrodami, Zasiewami",
+    "y Budynkami, więc Opisanie tych Budynkow w Jnwentarzu iuż niepotrzebne.",
+    "Prowent roczny z tey Częśći.",
+    "[pozycja] | Zł(ote) | Gro(sze)",
+    "Czynszu z Gruntu y Reyzowym, Szarwarkowym y Wieprzowym | 24 |",
+    "Hyberny z Kwitowym | 10 | 12",
+    "Pogłownego na dwie Rathy | 6. |",
+    "Jtem z Morg(ow) 13. podług Prawa a Gr(oszy) 7.½. | 3. | 7½",
+    "Summa | 43. | 19.½",
+    "Opisanie Folwarku Przechlewskiego.",
+    "Z przyiazdu Brama na Czterech Słupach ponadgniwałych, z iedney strony tarcicami obita, Wro:",
+    "ta do niey podwoyne, y Drzwiczki na biegunie, na wierzchu Lamusik deskami opierzony",
+    "pod słomą, maiący Drzwiczki na biegunie z dwoma Zaszczepkami. Wszedszy na Podworze"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy osady smolarzy: Bełsk nad jeziorem (rodziny Zych, Lic, Szram, Lider, Hync), Izerhamer (rodziny Komyszka, Sznaza, Michałek, Kiepkie) i połowa Borowego Młyna, sprzedana wieczyście Janowi Słomskiemu. Przy nazwiskach podano ziemię i czynsz. Na końcu początek opisu folwarku w Przechlewie.",
+ "osoby": [
+  [
+   "Jergie Zych",
+   "Jerzy Zych",
+   "smolarz",
+   "Bełsk"
+  ],
+  [
+   "Michel Lic",
+   "Michał Lic",
+   "smolarz",
+   "Bełsk"
+  ],
+  [
+   "Jakub Szram",
+   "Jakub Szram",
+   "smolarz",
+   "Bełsk"
+  ],
+  [
+   "Jakub Lider",
+   "Jakub Lider",
+   "smolarz",
+   "Bełsk"
+  ],
+  [
+   "Krystyan Hinc",
+   "Krystian Hync",
+   "właściciel domu i gruntu",
+   "Bełsk"
+  ],
+  [
+   "Jergie Lic",
+   "Jerzy Lic",
+   "smolarz",
+   "Bełsk"
+  ],
+  [
+   "Michiel Hync",
+   "Michał Hync",
+   "smolarz",
+   "Bełsk"
+  ],
+  [
+   "Ertman Dera",
+   "Ertman Dera",
+   "właściciel domu",
+   "Bełsk"
+  ],
+  [
+   "Martyn Zych",
+   "Marcin Zych",
+   "właściciel domu",
+   "Bełsk"
+  ],
+  [
+   "Andrys Lider",
+   "Andrzej Lider",
+   "właściciel domu",
+   "Bełsk"
+  ],
+  [
+   "Michiel Lider",
+   "Michał Lider",
+   "smolarz z pustkowia Bryl",
+   "Bełsk"
+  ],
+  [
+   "Ertman Komyska",
+   "Ertman Komyszka",
+   "smolarz",
+   "Izerhamer"
+  ],
+  [
+   "Marcin Sznaz",
+   "Marcin Sznaza",
+   "smolarz",
+   "Izerhamer"
+  ],
+  [
+   "Tobiasz Zemerau",
+   "Tobiasz Zemerau",
+   "smolarz",
+   "Izerhamer"
+  ],
+  [
+   "Jan Kieypkie",
+   "Jan Kiepkie",
+   "smolarz",
+   "Izerhamer"
+  ],
+  [
+   "Jan y Andrzey Michałkowie",
+   "Jan i Andrzej Michałek",
+   "smolarze",
+   "Izerhamer"
+  ],
+  [
+   "Hanc y Ertman Kiepkie",
+   "Hans i Ertman Kiepkie",
+   "smolarze",
+   "Izerhamer"
+  ],
+  [
+   "Matysowey Hatogowey",
+   "żona lub wdowa po Macieju Hatogu",
+   "dawna mieszkanka chałupy",
+   "Izerhamer"
+  ],
+  [
+   "Maciey Komyszka",
+   "Maciej Komyszka",
+   "gospodarz",
+   "Izerhamer"
+  ],
+  [
+   "Ertman Wencel",
+   "Ertman Wencel",
+   "gospodarz",
+   "Izerhamer"
+  ],
+  [
+   "P. Janowi Słomskiemu",
+   "Jan Słomski",
+   "właściciel połowy młyna",
+   "Borowy Młyn"
+  ]
+ ],
+ "miejsca": [
+  "Bełsk",
+  "Bryl",
+  "Izerhamer",
+  "Borowy Młyn",
+  "Przechlewo"
+ ],
+ "daty": [
+  "1753;",
+  "1754;",
+  "1756"
+ ],
+ "uwagi": "Sumy czynszów i dochodów zgodne po przeliczeniu. W sumie prętów folwarcznych Bełska pisarz podał 3¾, z dodawania wychodzi 2¾. Przy Wenclu zapis „Gr. ½” – z rachunku powinno być 7½. „Hatogowey” niepewne."
+}

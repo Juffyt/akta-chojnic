@@ -1,0 +1,332 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "58",
+   "tekst": [
+    "Prowent roczny z Nowey cerkwi. | Zł(ote). | Gr(osze)",
+    "Czynszu podług Linij przed Kozdym zosobna wyrazonego. | 282 | 27½",
+    "Hyberny z Kwitowym | 103 |",
+    "Pogłownego na dwie Raty | 62 | 26.",
+    "Reyzowego od Sołtysow | 9 |",
+    "Arędy Karczemney do Roku | 70 |",
+    "Za Zyto Macowe Kor(cy). 2 a f 2 gr(oszy) 6. Eff(icit) | 4 | 12.",
+    "Za Owies osepny Kor(cy). 4 a f 1 | 4 |",
+    "Summa | 536 | 5½.",
+    "W tey Wsi zadnego Gbura Szarwarkowego niemasz ale wszyscy wolnicy, do zadnych zaś Powin-",
+    "ności y Podatkow Jnnych nienalezą, Excepto wyzey wyrazonego Prowentu, Ktorego punktualnie",
+    "do Zamku wnosić powinni.",
+    "Wieś Brzezno.",
+    "Włok N(ume)ro 55.",
+    "Dymy. Jch. | Skarbow(e) | Włoki: Koscielne | Sołtyskie | Przyiemn(e) | Kontrakt(owe) | Gburskie | nad Jeziorem Charzykowsk(im) y w Lodzyniu Łąki: a gr(oszy) 15. Mor(gi). | Prę(ty) | a gr(oszy) 20. Mor(gi). | Prę(ty) | [nazwisko] | [stan] | Owies. Korce. | Syny. | Corki | Skarbowe: Konie. | Woły | Krowy | Gburskie: Konie. | Woły | Krowy | Czynsz Zł(ote). | Gr(osze)",
+    " | 1 | | | | | 2 | | | | | Jergie Dytman | | 2 | 2 | 2 | 1 | 2 | 1 | 1 | 2 | 1 | 34 | 14⅔",
+    " | | | | | | | 1 | 25 | | | Tenże Dytman | | | | | | | | | | | | 27½",
+    "1 | | | | 2 | | | | | | | Michiel. Roz. | | 2 | | | | | | | | | 20 |",
+    " | | | | | | | 1 | 25. | | | Tenze Roz | | | | | | | | | | | | 27½",
+    " | 2 | | | ½ | | 2 | | | | | Andrys Berntt | | 2½ | 2 | | 1 | 2 | 1 | 1 | 2 | 1 | 39. | 14⅔",
+    " | | | | | | | | | 2 | 16½ | Andrys Tenże | | | | | | | | | | | 1 | 21.",
+    " | 3 | | | ½ | | 2 | | | | | Michiel Dytman | | 2½ | 1 | 1 | 1 | 2 | 1 | 1 | 2 | | 39 | 14⅔",
+    " | | | | | | | | | 1 | 10. | Tenże Dytman | | | | | | | | | | | | 26⅔",
+    "2 | | | 2 | | | | | | 2 | 19. | Martyn Renwanc | Sołtys. | 2 | | | | | | | | | 1 | 22⅔",
+    "3 | | | 2 | 1½ | | | | | | | Hanc Berntt | Sołtys | 3½ | | | | | | | | | 15. |",
+    " | | | | | | | | | 3 | 16 | Tenże Berntt | | | | | | | | | | | 2 | 10⅔",
+    "4 | | | | | 2 | | | | | | Peter Bartel | | 2 | | | | | | | | | 20 |",
+    " | | | | | | | 1 | 25 | | | Tenze Bartel | | | | | | | | | | | | 27½",
+    "5. | | | | 2 | 2 | | | | | | Jan Trzebiatowski | Karczmarz | 4 | | | | | | | | | 40 |",
+    " | | | | | | | | | | | Tenze Szarwarkowego y Placowego | | | | | | | | | | | 4 | 10.",
+    " | | | | | | | 1 | 25 | | 9 | Jtem Tenze | | | | | | | | | | | 1. | 3½",
+    " | 4 | | | | | 2 | | | | | Martyn Bartman | | 2 | | 1 | | 2 | | 2 | 2 | 2 | 34 | 14⅔",
+    " | | | | | | | 1 | 25 | | | Tenże Bartman | | | | | | | | | | | | 27½",
+    " | 5. | | | ½ | | 2 | | | | | Peter Dobryntt | | 2½ | 1 | 2 | 1 | 2 | 1 | 1 | 2 | 1 | 39. | 14⅔",
+    " | | | | | | | 1 | 25 | | 3 | Tenze Dobrynt | | | | | | | | | | | | 29½",
+    "6 | | | | 1½ | 2 | | | | | | Jakub Wolszlegier | Karczmarz | 3½ | | | | | | | | | 35 |",
+    " | | | | | | | | | | | Tenze Szarwarkowego y Placowego | | | | | | | | | | | 4 | 10.",
+    " | | | | | | | 1 | 25 | | 28 | Jtem tenze | | | | | | | | | | | 1 | 16⅙",
+    "7. | | | | | 2 | | | | | | Jakub Glezer | | 2 | | | | | | | | | 20. |",
+    " | | | | | | | 1 | 25 | | | Tenże Glezer | | | | | | | | | | | | 27½",
+    "8. | | | | ½ | 2 | | | | 1 | 2 | Jergie Brysog | | 2½ | | | | | | | | | 25. | 21⅓",
+    " | | 4 | | | | | | | | | Do Kościoła tey Wsi | | | | | | | | | | | |",
+    " | 6 | | | ½ | | 2 | | | | | Jakub Dobrynt | | 2½ | 2 | | 1 | 2 | 1 | 1 | 2 | 1 | 39 | 14⅔",
+    " | | | | | | | | | 2 | 16½ | Tenże Dobrynt | | | | | | | | | | | 1 | 21.",
+    " | 7 | | | | | 2 | | | | | Michiel Bartman | | 2 | 1 | | 1 | | | 1 | 2 | 1 | 34 | 14⅔",
+    " | | | | | | | 1 | 25 | | | Tenze Bartman | | | | | | | | | | | | 27½",
+    " | | | | ½ | | | | | | 5 | Martyn Renwanc | | ½ | | | | | | | | | 5. | 3⅓",
+    "9. | | | | | 2 | | | | | | Miechiel. Rychalski | | 2 | | | | | | | | | 20. |",
+    " | | | | | | | 1 | 25 | | | Tenze Rychalski | | | | | | | | | | | | 27½",
+    " | | | | 11 | | | | | | | Wieś Cała Włoczkowego | | | | | | | | | | | 11. |",
+    " | | | | | | | | 5 | | | Ciz rozpisane ogułem płacą | | | | | | | | | | | | 2½",
+    "10 | | | | | | | | | | | Węgielnego z Zamkowym. Kowal | | | | | | | | | | | 3. |",
+    "11 | | | | | | | | | | | Lissowego z miotłowym | Pastuch | | | | | | | | | | 1 | 21.",
+    " | | | | | | | | | | | Krawieckiego | Krawiec | | | | | | | | | | 1. |",
+    "12 | | | | | | | | | | | Paul Treywolt Płacowego | | | | | | | | | | | | 18.",
+    " | | | | | | | | | | | Dryfftowego Cała wieś od Dryffty teraz wymierzoney. Mor(gow). 8. w sobie maiąca | | | | | | | | | | | 2 |",
+    "12 | 7. | 4 | 4 | 21 | 12 | 14 | 18 | 15 | 15 | 5. | | | 40 | 9. | 6 | 6 | 12 | 5 | 8 | 14 | 7 | |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "59",
+   "tekst": [
+    "Dalsze Brzezno | Zł(ote). | Gr(osze)",
+    "Od Stratwy cała Wieś | 2 |",
+    "Wiszniowego | 2 | 20.",
+    "Niciowego | 3. | 18.",
+    "Za Siemie Lniane, | 3 |",
+    "Summa Effi(cit). | 520 | ½",
+    "Rozdział Gruntow",
+    "4: Włok. Koscielnych.",
+    "4: Włok. Sołtyskich.",
+    "10: Włok. Przyiemnych.",
+    "11: Włoczek rozebranych",
+    "12: Włok. Kontraktowych.",
+    "14: Włok. Gburskich.",
+    "18: Mor(gow) 15. Prę(tow): Łącznych nad Jeziorem Charzykowskim.",
+    "15. Mor(gow) 5. Prę(tow). Lodzyniu,",
+    "W tey Wsi.",
+    "9: Synow.",
+    "6: Corki.",
+    "6: Koni. | Skarbowe.",
+    "12: Wołow | Skarbowe.",
+    "5: Krow. | Skarbowe.",
+    "[7] Dymow. | Skarbowe.",
+    "8: Koni. | ich własne.",
+    "14: Wołow. | ich własne.",
+    "7: Krow. | ich własne.",
+    "12: Dymow. | ich własne.",
+    "Prowent roczny z Brzezna. | Zł(ote) | Gr(osze)",
+    "Czynszu podług Linij przed kozdym zosobna wyrażonego | 520 | ½",
+    "Hyberny z Kwitowym | 103 |",
+    "Pogłownego na dwie Raty | 85 | 26.",
+    "Reyzowego od Sołtysow | 9 |",
+    "Arędy Karczemney | 55. |",
+    "Summa Efficitt. | 772 | 26½",
+    "Do tego nalezy in natura.",
+    "40: Kor(cy) Owsa z Sypnego.",
+    "Powinność Gburow z Całego Gburstwa w ktorym Włok dwie Czynszu małego Zł(oty). 1. gr(oszy) 20: do tego",
+    "Gęś 1. albo gr(oszy) 15. Kapłun 1. albo gr(oszy). 15. Kur 3. albo gr(oszy). 18. Jaiec 20. albo gr(oszy). 6⅔. Talek 6. albo Zł(oty). 1.",
+    "Co uczyni Zł(ote). 4. gr(oszy). 14⅔. Za Szarwark zaś osobliwie Kozdy po Zł(otych). 30. płaci, osobliwie Kożdy Gbur po-",
+    "winien do Folwarku Zamkowego morg 1. na Zyto. a drugi na Jarzynę. zorać zebrać y zwieść do Gdań-",
+    "ska po dwie Fury z Zytem odprawić powinien. Do Niewodu od S. Marcina do Wielkiey nocy podług",
+    "dawnego zwyczaiu chodzić powinni, Wolnicy ktorzy Puste trzymaią Gburstwa, do wożenia Słodu do",
+    "Zamku nalezą. Takoż do wożenia Drzewa na reparacyą Budynkow Gburskich Zamkowych y mostu",
+    "Podwodami przykładać się y szarwarkowac powinni, Tudziesz y Owsa na Opał y Pastwisko po",
+    "dwa Korcy z całego Gburstwa zsypywac powinni, a więcey zadnych powinności nad te o-",
+    "pisanie y dawny zwyczay pełnić niemaią y niepowinni.",
+    "Wies Janczonki.",
+    "Włok N(ume)ro. 67.",
+    "Dymy Jch. | Skarbow(e) | Włoki: Koscieln(e) | Wybran(ieckie) | Sołtys(kie) | Przyiem(ne) | Kontrak(towe) | Gburskie | [nazwisko] | [stan] | Owies Korce. | Syny. | Corki. | Czynsz. Zł(ote). | [Gr(osze), zapisane:] Prę",
+    "1 | | | | 2 | 2 | | | Jergie Bartel. | Sołtys. | 2¼ | | | 20. |",
+    "2 | | | | 4 | 2 | | | Martyn Bonin | Sołtys. | 2¼ | | | 20. |",
+    " | | | | | | | | Ciż Sołtysi Łącznego. z 2. mor(gow). przy Rzece Deryngowskiey | | | | | 2 |",
+    " | | 4 | | | | | | Do Koscioła wolne | | | | | |",
+    "3 | | | | | 3 | | | Matys Pyk z Szarwarkowym | Karczmarz | 2¼ | | | 34 | 27⅙",
+    "4. | | | | | 6 | | | Martyn Bartel. z Szarwarkowym | Karczmarz | 4½ | | | 64. | 27⅙",
+    "5 | | | | | 4 | | | Matys Ostrowicki | | 3 | | | 40. |",
+    "6. | | | 1 | | 1 | | | Krystyan Jakub | | ¾ | | | 10. |",
+    "7. | | | | | | 2 | | Andrys Regienk ad vitæ tempore z Zoną z Szarwarkowym | | 1½ | | 2 | 30 |",
+    "8 | | | | | 2 | | | Jakub Jzbaner | | 1½ | | | 20. |",
+    " | 1 | | | | 3 | | 2 | Matys Gac z Szarwarkowym | | 3 | 1 | 3 | 54 | 27⅙",
+    "9 | | | | | 3 | | | Lorenc Jed. | | 2¼ | | | 30 |",
+    "10 | | | | | 5 | | | Hanc Begierog z Szarwarkowym | Karczmarz | 3¾ | | | 54 | 27⅙",
+    " | 2 | | | | 2 | | 2 | Hanc Regienk z Szarwarkowym | | 3 | 1 | 3 | 54 | 27⅙"
+   ]
+  }
+ ],
+ "streszczenie": "Dochód Nowej Cerkwi (536 zł 5½ gr) – wieś bez pańszczyzny, sami „wolnicy”. Dalej wieś Brzeźno: 55 włók, 19 dymów, łąki nad Jeziorem Charzykowskim, dochód 772 zł 26½ gr, obowiązki gburów (m.in. po dwie fury żyta do Gdańska). Początek wsi Janczonki (67 włók) z nazwiskami gospodarzy.",
+ "osoby": [
+  [
+   "Jergie Dytman",
+   "Jerzy Dytman",
+   "gospodarz",
+   "Brzeźno"
+  ],
+  [
+   "Michiel. Roz",
+   "Michał Roz",
+   "gospodarz",
+   "Brzeźno"
+  ],
+  [
+   "Andrys Berntt",
+   "Andrzej Bernt",
+   "gospodarz",
+   "Brzeźno"
+  ],
+  [
+   "Michiel Dytman",
+   "Michał Dytman",
+   "gospodarz",
+   "Brzeźno"
+  ],
+  [
+   "Martyn Renwanc",
+   "Marcin Renwanc",
+   "sołtys",
+   "Brzeźno"
+  ],
+  [
+   "Hanc Berntt",
+   "Hans Bernt",
+   "sołtys",
+   "Brzeźno"
+  ],
+  [
+   "Peter Bartel",
+   "Piotr Bartłomiej",
+   "gospodarz",
+   "Brzeźno"
+  ],
+  [
+   "Jan Trzebiatowski",
+   "Jan Trzebiatowski",
+   "karczmarz",
+   "Brzeźno"
+  ],
+  [
+   "Martyn Bartman",
+   "Marcin Bartman",
+   "gospodarz",
+   "Brzeźno"
+  ],
+  [
+   "Peter Dobryntt",
+   "Piotr Dobrynt",
+   "gospodarz",
+   "Brzeźno"
+  ],
+  [
+   "Jakub Wolszlegier",
+   "Jakub Wolszlegier",
+   "karczmarz",
+   "Brzeźno"
+  ],
+  [
+   "Jakub Glezer",
+   "Jakub Glezer",
+   "gospodarz",
+   "Brzeźno"
+  ],
+  [
+   "Jergie Brysog",
+   "Jerzy Brysog",
+   "gospodarz",
+   "Brzeźno"
+  ],
+  [
+   "Jakub Dobrynt",
+   "Jakub Dobrynt",
+   "gospodarz",
+   "Brzeźno"
+  ],
+  [
+   "Michiel Bartman",
+   "Michał Bartman",
+   "gospodarz",
+   "Brzeźno"
+  ],
+  [
+   "Miechiel. Rychalski",
+   "Michał Rychalski",
+   "gospodarz",
+   "Brzeźno"
+  ],
+  [
+   "Paul Treywolt",
+   "Paweł Treywolt",
+   "mieszkaniec",
+   "Brzeźno"
+  ],
+  [
+   "Jergie Bartel",
+   "Jerzy Bartłomiej",
+   "sołtys",
+   "Janczonki"
+  ],
+  [
+   "Martyn Bonin",
+   "Marcin Bonin",
+   "sołtys",
+   "Janczonki"
+  ],
+  [
+   "Matys Pyk",
+   "Maciej Pyk",
+   "karczmarz",
+   "Janczonki"
+  ],
+  [
+   "Martyn Bartel",
+   "Marcin Bartel",
+   "karczmarz",
+   "Janczonki"
+  ],
+  [
+   "Matys Ostrowicki",
+   "Maciej Ostrowicki",
+   "gospodarz",
+   "Janczonki"
+  ],
+  [
+   "Krystyan Jakub",
+   "Krystian Jakub",
+   "gospodarz",
+   "Janczonki"
+  ],
+  [
+   "Andrys Regienk",
+   "Andrzej Regienk",
+   "gospodarz",
+   "Janczonki"
+  ],
+  [
+   "Jakub Jzbaner",
+   "Jakub Izbaner",
+   "gospodarz",
+   "Janczonki"
+  ],
+  [
+   "Matys Gac",
+   "Maciej Gac",
+   "gospodarz",
+   "Janczonki"
+  ],
+  [
+   "Lorenc Jed",
+   "Wawrzyniec Jed",
+   "gospodarz",
+   "Janczonki"
+  ],
+  [
+   "Hanc Begierog",
+   "Hans Begierog",
+   "karczmarz",
+   "Janczonki"
+  ],
+  [
+   "Hanc Regienk",
+   "Hans Regienk",
+   "gospodarz",
+   "Janczonki"
+  ]
+ ],
+ "miejsca": [
+  "Nowa Cerkiew",
+  "Brzeźno",
+  "Janczonki",
+  "Jezioro Charzykowskie",
+  "Gdańsk",
+  "Łodzyń"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "Kolorowy rysunek zamku lub murów na wzgórzu zasłania liczbę skarbowych dymów w Brzeźnie; z tabeli wynika 7. Dzisiejsza nazwa Janczonek do ustalenia. Przy Matysie Gacu wpisano 54 zł, a z włók i z sumy wychodzi 64 zł. Nazwisko „Begierog” odczytane niepewnie."
+}

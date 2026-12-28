@@ -1,0 +1,324 @@
+{
+ "skan": 37,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "64",
+   "tekst": [
+    "Rozdział Gruntow",
+    "4: Włok. Koscielne.",
+    "2: Włok. Wybranieckie.",
+    "8: Włok. Sołtyskich,",
+    "1: Włok. Przyiemna,",
+    "9: Włok. Kupnych,",
+    "36: Włok. Gburskich",
+    "14: Włok. Folwarcznych,",
+    "2: Mor(gi) Folwarcz(ne): Podol. trzyma.",
+    "W tey Wśi.",
+    "29: Synow. | Poddanych",
+    "15: Corek | Poddanych",
+    "33: Konie. | Skarbowych.",
+    "72: Wołow. | Skarbowych.",
+    "18: Krow. | Skarbowych.",
+    "18: Dymow. | Skarbowych.",
+    "10: Dymow. | Jch własnych.",
+    "4: Konie, | Jch własnych.",
+    "47: Wołow. | Jch własnych.",
+    "14: Krow. | Jch własnych.",
+    "Prowent roczny z Mossyna | Zł(ote). | Gr(osze)",
+    "Czynszu podług Linij przed Kożdym zosobna wyrazonego | 110 | 27½",
+    "Hyberny z Kwitowym | 193. |",
+    "Pogłownego na 2. Raty | 159. | 14.",
+    "Arędy Karczemney na 4. Raty | 130. |",
+    "Reyzowego od Sołtysow | 9 |",
+    "Za Zyto Macowe Kor(cy). 72. a Zł(ote). 2 gr(oszy). 6. | 158. | 12.",
+    "Za Owies Osepny Kor(cy). 28. a f. 1. | 28 |",
+    "Do tego in natura nalezy Korcy 15. Jęczmienia",
+    "Summa Efficitt. | 788 | 23½",
+    "Powinność Gburow. Czynszu z Gburstwa w ktorym włok. 2. małego Zł(oty). 1 gr(oszy). 20: Za Gęś gr(oszy) 15.",
+    "Za Kapłuna gr(oszy). 15. za Kur 3. gr(oszy). 18. Za Jaiec 20. gr(oszy). 6⅔. Za Talki f. 1. Efficit f. 4. gr(oszy). 14⅔. Osobli-",
+    "wie zaś za Szarwark Zł(otych). 31. gr(oszy). 6. a z 2. Włok. Folwarcznych Zł(otych). 18. Kozdy do Arędy płacic powi-",
+    "nien. Takoż y z pustych y Kupnych Gburstw Arędę płacić powinni, Aby Summa Folwarczna wy-",
+    "chodziła. Osobliwie zaś do Folwarku Zamkowego Szarwark odprawić powinni, to iest. Ogulnie",
+    "Mor(gow). 30. na Zyto, a Mor(gow). 30. na Jarzynę, za orać, zebrać y zwieść, a więcey nic, Drogę do Gdańska",
+    "Kozdy zwyczaiem dawnym odprawić ma. Do Cieśli Zamkowego na pomoc Koleyno po dwoch w",
+    "lecie, y kiedy tego potrzeba chodzić powinni.",
+    "Wies Szteynborn.",
+    "Włok N(ume)ro 72.",
+    "Dymy Jch włas(ne). | Skarbow(e) | Włoki: Wolne | wybranie(ckie) | Sołtyskie | Przyiemne | Kontrakt(owe) | Kupne. | Gburskie | Przydatkowe | [nazwisko] | [stan] | Osep. Zyto. Kor(ce) | Owies. Kor(ce). | Syny. | Corki. | Skarbowe Konie. | Woły. | Krowy | Gburskie Konie. | Woły. | Krowy | Czynsz Zł(ote). | Gr(osze)",
+    "1 | | | ½ | 2 | | | | | | Michiel. Ott. | Sołtys. | 2 5/16 | 1 15/16 | | | | | | | | | |",
+    "2 | | | ½ | 2 | | | 2 | | 1 | Jergie Arntt. | Sołtys | 4 3/16 | 4 9/16 | | | | | | | | | 30. |",
+    " | 1 | | | | | | | 2 | 1. | Michiel. Panknin | | 1⅞ | 2⅝ | 2 | 3 | 2 | 4. | 1 | 1 | 3 | 1 | 16. | 24⅔",
+    " | 2 | | | | | | | 2 | 1 | Paul. Templin | | 1⅞ | 2⅝ | 2 | 2 | 1 | 2 | | | 3 | 1 | 16 | 24⅔",
+    "3 | | | | | | | 2 | | 1 | Peter Kunycer | | 1⅞ | 2⅝ | | | | | | | | | 30. |",
+    " | 3 | | | | 2 | | | | 1 | Hanc Szmet po zeyściu matki niegdy wolney | | 1⅞ | 2⅝ | | | | | | | | | 30. |",
+    " | 4. | | | | | | | 2 | 1 | Michiel. Ladwigh | | 1⅞ | 2⅝ | 1 | 4. | 2 | 2 | 1 | | | | 16 | 24⅔",
+    " | | 4 | | | | | | | | Jan Jakub Arntt za Prawem Lemanskim Leman. | | | | | | | | | | | | |",
+    " | | 2 | | | | | | | | Martyn Arntt za takimze Prawem Leman | | | | | | | | | | | | |",
+    "4. | | | | | | | 2 | | 1 | Jakub Dalk za nabytym Prawem od Andrzeia Kunicera bez Fundamentu, bo tylko Kunycerowi służyły do zycia, a Potomstwu teraz | | 1⅞ | 2⅝ | | | | | | | | | 20 |",
+    " | 5 | | | | | | | 2 | 1. | Pawel. Wolter | | 1⅞ | 2⅝ | 3. | | 2 | 4 | 1. | | | | 16 | 24⅔",
+    " | | 4 | | | | | | | | Do J(ego)mości Xiędza Proboszcza Frydlanskiego | | | | | | | | | | | | |",
+    " | | 2 | | | | | | | | Do Koscioła tey Wsi na reparacyą | | | | | | | | | | | | |",
+    " | 6. | | | | | | | 2 | 1. | Jakub Fetkier | | 1⅞ | 2⅝ | 2 | 1 | 2 | 2 | | | 2 | | 16. | 24⅔",
+    " | 7 | | | | | | | 2 | 1 | Andrzey Korzankie. | | 1⅞ | 2⅝ | 1 | 4. | 2 | 4 | 1 | | | 1. | 16. | 24⅔",
+    " | 8 | | | | | | | 2 | 1 | Peter Depka | | 1⅞ | 2⅝ | 3 | 1 | 2 | 4 | 1 | | | | 16 | 24⅔",
+    "5. | | | | | | | 2 | | 1. | Jan Konycer | | 1⅞ | 2⅝ | | | | | | | | | 30 |",
+    "6. | | | | | | | 2 | | 1. | Matess Paul. | | 1⅞ | 2⅝ | | | | | | | | | 30 |",
+    " | 9. | | | | | | | 2 | 1. | Andrys Dytman | | 1⅞ | 2⅝ | 1 | 1 | 2 | 3 | 1 | | | | 16. | 24⅔",
+    " | | | | | | | | | | U tegoż po Rubarcie | | | | | | | | 2 | | | | |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "65",
+   "tekst": [
+    "Dalsze Szteynborny",
+    "Dymy. Jch własne | Skarbow(e) | Włoki. Wolne | wybranie(ckie) | Sołtyskie | Przyiemne | Kontrakt(owe). | Kupne. | Gburskie | Przydatk(owe) | [nazwisko] | [stan] | Osep. Zyto. Kor(ce) | Owies. Kor(ce). | Syny | Corki | Skarbowe Konie. | Woły. | Krowy | Gburskie Konie. | Woły | Krowy | Czynsz Zł(ote) | Gr(osze)",
+    " | 10 | | | | | | | 2 | 1. | Michiel Cander. | | 1⅞ | 2⅝ | 2 | | 2 | 4 | 1 | | | | 16 | 24⅔",
+    "Na Stratwie",
+    "7. | | | | | | | 3 | | 1 | Michiel. Kunycer | Karczmarz | 2½ | 3½ | | | | | | | | | 41. |",
+    " | | | | | | | | | | Tenze za Stratwe | | | | | | | | | | | | 1. |",
+    "8. | | | | | 2 | | 2 | | 2 | Jergie Horst | Karczmarz | 3¾ | 5¼ | | | | | | | | | 62 |",
+    "9 | | | | | | | | | | Andrys Rymer z Placu | | | | | | | | | | | | | 18.",
+    "10. | | | | | | | | | | Ewa Kopysskowa | | | | | | | | | | | | 2 | 15.",
+    " | | | | | | | | | | Jergie Horst z Placu | | | | | | | | | | | | 1. |",
+    "11. | | | | | | | | | | Hanc Ertman Breyckien z Placu | | | | | | | | | | | | 1 | 12.",
+    "12 | | | | | | | | | | Hanc Matys. z Placu | | | | | | | | | | | | 2 | 18.",
+    "13. | | | | | | | | | | Michiel. Wolszlegier z Placu | | | | | | | | | | | | 2 |",
+    "14. | | | | | | | | | | Hanc Mackie z Placu | | | | | | | | | | | | 2 | 6.",
+    " | | | | | | | | | | Martyn Arntt z ogrodu | | | | | | | | | | | | | 9.",
+    " | | | | | | | | | | Jergie Arntt. z kupnych mor(gow). N(ume)ro 2½ | | | | | | | | | | | | 2. | 21.",
+    " | | | | | | | | | | Tenze z Michałem Ottą Łącznego | | | | | | | | | | | | | 28.",
+    " | | | | | | | | | | Peter Depka Łącznego | | | | | | | | | | | | | 12.",
+    " | | | | | | | | | | Hanc, Szmett Łącznego | | | | | | | | | | | | | 12.",
+    " | | | | | | | | | | Martyn Arntt Łącznego | Leman | | | | | | | | | | | 3 |",
+    " | | | | | | | | | | Jan Jakub Arntt Łącznego | Leman | | | | | | | | | | | 3 |",
+    " | | | | | | | | | | Hanc Matys. za Ogrod po Dorogu | | | | | | | | | | | | 1. |",
+    "15. | | | | | | | | | | Węgielnego z Zamkowym Kowal. | | | | | | | | | | | | 3 |",
+    "16. | | | | | | | | | | Lissowego z Miotłowym | Pastuch | | | | | | | | | | | 1. | 21.",
+    " | | | | | | | | | | Krawieckiego Krawiec | Krawiec | | | | | | | | | | | 1. |",
+    " | | | | | | | | | | Od Stratwy Cała Wieś. | | | | | | | | | | | | 3. |",
+    " | | | | | | | | | | Wiszniowego | | | | | | | | | | | | 2. | 20.",
+    " | | | | | | | | | | Niciowego | | | | | | | | | | | | 3. | 18.",
+    " | | | | | | | | | | Za Siemie Lniane Korzec ieden | | | | | | | | | | | | 3. |",
+    "Rozdźiał Gruntow.",
+    "4: Włok. J(ego)mości Xiędza Proboszcza Frydlanskie(g)o.",
+    "2: Włok. Do Reparacyi Kościoła tey Wsi.",
+    "6: Włok. Lemańskich",
+    "1: Włok. Wybraniecka",
+    "4: Włok. Sołtyskich.",
+    "4: Włok. Przyiemnych",
+    "2: Włok. Kontraktowych.",
+    "13: Włok. Kupnych.",
+    "18: Włok. Gburskich",
+    "18: Włok. Przydatkowych.",
+    "W tey Wsi.",
+    "17: Synow. | Poddanych",
+    "16: Corek. | Poddanych",
+    "17: Koni | Skarbowych.",
+    "29: Wołow | Skarbowych.",
+    "9: Krow. | Skarbowych.",
+    "10: Dymow. | Skarbowych.",
+    "16: Dymow. | Jch własnych.",
+    "1: Koń. | Jch własnych.",
+    "8: Wołow. | Jch własnych.",
+    "3: Krowy. | Jch własnych.",
+    "Prowent roczny. z Szteynborny | Zł(ote). | Gr(osze)",
+    "Czynszu podług Linij przed Kożdym zosobna wyrażonego. | 467. | 12.",
+    "Hyberny z Kwitowym | 193 |",
+    "Pogłownego na 2. Raty | 129. | 6.",
+    "Arędy Karczemney na 4. Raty | 140. |",
+    "Reyzowego od Sołtysow | 9 |",
+    "Za Zyto Macowe Kor(cy). 39. a Zł(ote). 2. gr(oszy). 6. | 85. | 24.",
+    "Za Owies osepny Kor(cy). Kor(cy). 52. a Zł(oty). 1. | 52 |",
+    "Summa Efficitt | 1076. | 12.",
+    "Powinność Gburow Szarwarkowych, Czynszu z całego Gburstwa, w ktore wchodzi Włok 3. za",
+    "Szarwark Zł(otych). 12. Czynszu małego po f. 2. do tego Gęś albo gr(oszy). 15. Kapłuna albo gr(oszy) 15.",
+    "Kur 3. albo gr(oszy). 18. Jaiec 20. albo gr(oszy) 6⅔. Talek 6. albo Zł(oty). 1. Efficitt Zł(ote) 4 gr(oszy) 24⅔."
+   ]
+  }
+ ],
+ "streszczenie": "Podsumowanie Mosin: 28 dymów, dochód 788 zł 23½ gr, obowiązki gburów na rzecz folwarku zamkowego, m.in. po dwóch ludzi do pomocy cieśli zamkowemu. Dalej wieś Szteynborn (72 włóki, 26 dymów): sołtysi Michał Ott i Jerzy Arnt, lemani Jan Jakub i Marcin Arntowie, karczmarze Michał Kunycer i Jerzy Horst; dochód 1076 zł 12 gr. Włóki kościelne należą do proboszcza debrzneńskiego.",
+ "osoby": [
+  [
+   "Michiel. Ott",
+   "Michał Ott",
+   "sołtys",
+   "Szteynborn"
+  ],
+  [
+   "Jergie Arntt",
+   "Jerzy Arnt",
+   "sołtys",
+   "Szteynborn"
+  ],
+  [
+   "Michiel. Panknin",
+   "Michał Panknin",
+   "gospodarz, gbur",
+   "Szteynborn"
+  ],
+  [
+   "Paul. Templin",
+   "Paweł Templin",
+   "gospodarz, gbur",
+   "Szteynborn"
+  ],
+  [
+   "Peter Kunycer",
+   "Piotr Kunycer",
+   "gospodarz, gbur",
+   "Szteynborn"
+  ],
+  [
+   "Hanc Szmet",
+   "Hans Szmet",
+   "gospodarz, gbur",
+   "Szteynborn"
+  ],
+  [
+   "Michiel. Ladwigh",
+   "Michał Ladwig",
+   "gospodarz, gbur",
+   "Szteynborn"
+  ],
+  [
+   "Jan Jakub Arntt",
+   "Jan Jakub Arnt",
+   "leman",
+   "Szteynborn"
+  ],
+  [
+   "Martyn Arntt",
+   "Marcin Arnt",
+   "leman",
+   "Szteynborn"
+  ],
+  [
+   "Jakub Dalk",
+   "Jakub Dalk",
+   "gospodarz, gbur",
+   "Szteynborn"
+  ],
+  [
+   "Pawel. Wolter",
+   "Paweł Wolter",
+   "gospodarz, gbur",
+   "Szteynborn"
+  ],
+  [
+   "Xiędza Proboszcza Frydlanskiego",
+   "proboszcz debrzneński",
+   "proboszcz",
+   "Debrzno"
+  ],
+  [
+   "Jakub Fetkier",
+   "Jakub Fetkier",
+   "gospodarz, gbur",
+   "Szteynborn"
+  ],
+  [
+   "Andrzey Korzankie",
+   "Andrzej Korzanke",
+   "gospodarz, gbur",
+   "Szteynborn"
+  ],
+  [
+   "Peter Depka",
+   "Piotr Depka",
+   "gospodarz, gbur",
+   "Szteynborn"
+  ],
+  [
+   "Jan Konycer",
+   "Jan Konycer",
+   "gospodarz, gbur",
+   "Szteynborn"
+  ],
+  [
+   "Matess Paul",
+   "Maciej Paul",
+   "gospodarz, gbur",
+   "Szteynborn"
+  ],
+  [
+   "Andrys Dytman",
+   "Andrzej Dytman",
+   "gospodarz, gbur",
+   "Szteynborn"
+  ],
+  [
+   "Michiel Cander",
+   "Michał Cander",
+   "gospodarz, gbur",
+   "Szteynborn"
+  ],
+  [
+   "Michiel. Kunycer",
+   "Michał Kunycer",
+   "karczmarz",
+   "Szteynborn"
+  ],
+  [
+   "Jergie Horst",
+   "Jerzy Horst",
+   "karczmarz",
+   "Szteynborn"
+  ],
+  [
+   "Andrys Rymer",
+   "Andrzej Rymer",
+   "mieszkaniec",
+   "Szteynborn"
+  ],
+  [
+   "Ewa Kopysskowa",
+   "Ewa Kopysskowa",
+   "mieszkanka",
+   "Szteynborn"
+  ],
+  [
+   "Hanc Ertman Breyckien",
+   "Hans Ertman Breycke",
+   "mieszkaniec",
+   "Szteynborn"
+  ],
+  [
+   "Hanc Matys",
+   "Hans Matys",
+   "mieszkaniec",
+   "Szteynborn"
+  ],
+  [
+   "Michiel. Wolszlegier",
+   "Michał Wolszlegier",
+   "mieszkaniec",
+   "Szteynborn"
+  ],
+  [
+   "Hanc Mackie",
+   "Hans Macke",
+   "mieszkaniec",
+   "Szteynborn"
+  ]
+ ],
+ "miejsca": [
+  "Mosiny",
+  "Szteynborn",
+  "Debrzno",
+  "Człuchów",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1753"
+ ],
+ "uwagi": "Dwie włóki Jakuba Dalka stoją w kolumnie kupnych, a w podsumowaniu pisarz liczy je jako kontraktowe. Nazwisko „Ladwigh” można czytać też „Zadwigh”. „Xiądz Proboszcz Frydlanski” – proboszcz z Debrzna (niem. Preussisch Friedland). „Po Dorogu” to wdowa lub gospodarstwo po kimś o nazwisku Dorog. Nazwisko Kunycer pisane różnie (Kunycer, Kunicer, Konycer). Dzisiejsza nazwa wsi Szteynborn (niem. Steinborn) do ustalenia."
+}
