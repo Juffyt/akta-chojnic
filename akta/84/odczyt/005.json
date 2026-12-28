@@ -1,0 +1,156 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "A(nn)o 1766. d(en) 25 Martii ist dieses Testament von E. E. Raht revidiret",
+    "und richtig befunden, auch die H(er)r(en) H(er)r(en) Joh. George Ewerbeck",
+    "RahtsV(er)W(an)dter und Chtph Splittgarbe Scabinus zu Executoribus",
+    "desselben bestättiget worden.",
+    "A(nn)o 1770 d(en) 6ten Martij sind von E. E. Raht S. T. H(er)rr J L.",
+    "Goede RahtsV(er)W(an)dter und H(er)rr J G Lesse GerichtsV(er)W(an)dter",
+    "zu Executoribus dieses Legati gesetzet worden."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "Pro A(nn)o 1742; Vom Capital f 150: so auff der Stadt stehet &.",
+    "f 150: oder[?] so auff dem Peglauschen hause stehet, Vom Seel(igen)",
+    "H(er)rn Adam Ißberner Legiret worden. seint die Interessen f 18. Von",
+    "unß Curatores, alß H(er)rn Burgerm(eiste)r Martin Kohlsen v. J M Lesse einge=",
+    "theilet worden",
+    "A(nn)o 1742 | Unseren beid(en) H(er)rn Evang(elisch) Luther: Predigern f | 6 | -",
+    "Term. Johan | beiden H(er)rn Schull Collögen | 3 | -",
+    " | Unserem Evang(elisch) Lutherschen Hospital(l) | 2 | -",
+    " | Fr. Wittibe Fritzeussin[?] | 1 | -",
+    " | Fr. Wittibe Banckin | 1 | .",
+    " | Fr. Wittibe Fundin[?] | 1 | -",
+    " | Fr Wittibe Dalckin {# vid(e)[?] Schlachting[?]} | 1 | -",
+    " | Fr Wittibe Vigantin | 1 | .",
+    " | \" Valentins Tochter | 1 | ~~[...]~~",
+    " | \" dem Alten Joachim | \" | 15",
+    " | \" dem Pracher Vogt | \" | 15",
+    " | Summ(a) | 18 | -"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej zapiski o wykonawcach testamentu: 25 marca 1766 r. rada zatwierdziła rajcę Ewerbecka i ławnika Splitgarbego, a 6 marca 1770 r. wyznaczyła rajcę Goedego i J. G. Lessego z sądu ławniczego. Po prawej podział 18 florenów odsetek za rok 1742 przez kuratorów, burmistrza Martina Kohlßa i J. M. Lessego: dwaj kaznodzieje ewangeliccy 6 florenów, nauczyciele 3, szpital 2, pięć wdów i córka Valentina po 1 florenie, stary Joachim i nadzorca żebraków po 15 groszy.",
+ "osoby": [
+  [
+   "Joh. George Ewerbeck",
+   "Joann George Ewerbeck",
+   "rajca, wykonawca testamentu",
+   "Chojnice"
+  ],
+  [
+   "Chtph Splittgarbe",
+   "Christoph Splitgarbe",
+   "ławnik, wykonawca testamentu",
+   "Chojnice"
+  ],
+  [
+   "J L.\nGoede",
+   "Joann Laurentius Goede",
+   "rajca, wykonawca testamentu",
+   "Chojnice"
+  ],
+  [
+   "J G Lesse",
+   "Joann George Lesse",
+   "członek sądu ławniczego, wykonawca testamentu",
+   "Chojnice"
+  ],
+  [
+   "Peglauschen",
+   "Peglau",
+   "od tego nazwiska nazwany dom, na którym stoi 150 florenów",
+   "Chojnice"
+  ],
+  [
+   "Adam Ißberner",
+   "Adam Iseberner",
+   "fundator legatu",
+   "Gdańsk"
+  ],
+  [
+   "Martin Kohlsen",
+   "Martin Kohlß",
+   "burmistrz, kurator legatu",
+   "Chojnice"
+  ],
+  [
+   "J M Lesse",
+   "Joann Matthias Lesse",
+   "kurator legatu",
+   "Chojnice"
+  ],
+  [
+   "Fritzeussin[?]",
+   "",
+   "wdowa, dostaje 1 floren",
+   ""
+  ],
+  [
+   "Banckin",
+   "Banck",
+   "wdowa, dostaje 1 floren",
+   ""
+  ],
+  [
+   "Fundin[?]",
+   "",
+   "wdowa, dostaje 1 floren",
+   ""
+  ],
+  [
+   "Dalckin",
+   "Dalcke",
+   "wdowa, dostaje 1 floren",
+   ""
+  ],
+  [
+   "Schlachting[?]",
+   "",
+   "dopisana ołówkiem przy wdowie Dalcke",
+   ""
+  ],
+  [
+   "Vigantin",
+   "Wiegandt",
+   "wdowa, dostaje 1 floren",
+   ""
+  ],
+  [
+   "Valentins",
+   "",
+   "jego córka dostaje 1 floren",
+   ""
+  ],
+  [
+   "Alten Joachim",
+   "",
+   "ubogi, dostaje 15 groszy",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1742",
+  "1766-03-25",
+  "1770-03-06"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (30 groszy = 1 floren); suma 18 florenów się zgadza. Przy pierwszej wdowie możliwe Fritziussin, czyli Fritzius (podobne zapisy na skanach 6 i 7). Pierwsza litera nazwiska trzeciej wdowy jest ozdobna: możliwe też Kundin lub Lundin. Dopisek przy wdowie Dalcke jest ołówkowy. Przy córce Valentina kolumnę groszy zamazano atramentem. Rozwinięcie imion J. M. Lessego według skanu 6, imion Goedego według innych jednostek. Numery kart dopisano później. Nazwa Chojnic nie pada, jest tylko „der Stadt”. Przy scalaniu jednostki forma ujednolicona wykonawcy legatu to „Joann George Lesse” (na skanie 5 tylko „J G Lesse”, na skanach 18–20 pełne imiona tego samego wykonawcy)."
+}

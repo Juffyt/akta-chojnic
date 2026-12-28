@@ -1,0 +1,72 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "Derjenige unglückseelige Brandt, welcher in diesem 1742t(en)",
+    "Jahre den 15t(en) des Monathß Apprilis fast den größten",
+    "Theil dieser Stadt zu einem betrübten Stein=",
+    "und Aschen=Hauffen gemacht, hatt mit demselben auch",
+    "zugleich dasjenige Buch, in welchem die richtige",
+    "Eintheilung des Adam Iseberners Testament",
+    "verzeichnet worden, aufgefreßen und verzehret.",
+    "Es ist selbiges von itzo gedachtem tit: H(er)rn Adam",
+    "Iseberner gewesenen vornehmen Kauff= und",
+    "Handelsmann in Dantzig A(nn)o: 1640 darzu",
+    "gestifftet und aufgerichtet worden, damit von",
+    "dem Capital 300 f pr(euß)[?]: davon 150 f auf un=",
+    "serer Stadt 150 f [...] aber auf dem Peglauschen",
+    "Hauß stehen, die Term: d(en) 12 Februarij gefällige In=",
+    "teressen, nemlich 6 p(ro) Cent: von denen Curatoribus",
+    "dieses Testaments so wohl an unsere H(er)rn Pre=",
+    "diger, H(er)rn Schul=Collegen, als auch an die Hospitahl=",
+    "und Hauß=Armen möchte gezahlet werden und",
+    "zwar an einen jeden derer H(er)rn Prediger f 3.",
+    "an einen jeden derer H(erren) Schul=Bedienten f 1 gl. 15.",
+    "das übrige an die Hospitahl und Hauß=Armen.",
+    "{A(nn)o 1743} Ist Obiges Capitahl Von f 300. gantz auf Unsere Stadt",
+    "{Ter(min) Johan} geleget worden, und davon die Jährliche Zinsen gezahlt Werd(en)."
+   ]
+  }
+ ],
+ "streszczenie": "Wstęp do nowej księgi legatu. Pożar z 15 kwietnia 1742 r., który zniszczył większą część miasta, strawił też księgę z podziałem pieniędzy z testamentu Adama Isebernera, kupca z Gdańska. Fundacja z 1640 r. wynosi 300 florenów: 150 na mieście i 150 na domu Peglaua. Z odsetek (6 procent, płatnych 12 lutego) każdy kaznodzieja dostaje 3 floreny, każdy nauczyciel 1 floren 15 groszy, a resztę ubodzy ze szpitala i ubodzy domowi. Dopisek: od 1743 r. całe 300 florenów stoi na mieście.",
+ "osoby": [
+  [
+   "Adam Iseberners",
+   "Adam Iseberner",
+   "fundator legatu, kupiec",
+   "Gdańsk"
+  ],
+  [
+   "Adam\nIseberner",
+   "Adam Iseberner",
+   "fundator legatu, kupiec",
+   "Gdańsk"
+  ],
+  [
+   "Peglauschen",
+   "Peglau",
+   "od tego nazwiska nazwany dom, na którym stoi 150 florenów",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1640",
+  "1742-04-15",
+  "1743"
+ ],
+ "uwagi": "Lewa strona pusta, tylko nieczytelna okrągła pieczęć. Karta 1 numerowana później. Słowa „dem Peglauschen” i „12 Februarij” wpisano ciemniejszym atramentem w miejscu wytartym lub przerobionym. Krótkiego skrótu po „150 f” w wierszu 13 nie udało się odczytać; niepewny jest też skrót po „300 f”. Dwa ostatnie wiersze z dopiskiem na marginesie to późniejsza notatka inną ręką. Nazwa Chojnic nie pada, jest tylko „dieser Stadt”."
+}

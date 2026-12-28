@@ -1,0 +1,177 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "26",
+   "tekst": [
+    "Von deß Seel. Herrn Adam Isbrenners Testament",
+    "Capitl 300 fl. so auff unßerer Stadt stehet, sind 1769",
+    "d 10 Febr[?] bezahlt, und auß getheilet",
+    "{Pro An̅o 1768}",
+    "D H= Prediger fl | 6 |",
+    "\" Rectoris | 3 |",
+    "Hoßpital vermehrt | 4 |",
+    "Mosolffin | 1 |",
+    "Dahlstrom | \" | 15",
+    "Riemansche | \" | 15",
+    "Krupatsche | \" | 15",
+    "Jankin | \" | 15",
+    "Klatin | \" | 15",
+    "Bettel Voÿgt | \" | 15",
+    "Hassin | \" | 15",
+    "Einer armen Frau, so von dreÿ",
+    "Töchtern entbunden | \" | 15",
+    "GLesse Sum̅a fl | 18 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": [
+    "Von Seel. H: Adam Isberners Testament an Capital",
+    "fl 300, welches auf der Stadt stehet sind die Interessen fl 18",
+    "1770 d. 16 Febr. bezahlt und an folgende eingetheilet.",
+    "{Pro Ao. 1770}",
+    "An D H: Prediger U. A. C fl | 6 | –",
+    "\" \" Rectores | 3 | –",
+    "\" evangel. Hospital | 3 | 6",
+    "\" Wittibe Mosolffin | 1 | –",
+    "\" Mstr Dahlstrohm | | 15",
+    "\" Wittibe Letzerin | \" | 24",
+    "\" \" Woberminin | \" | 24",
+    "\" Klattin | | 18",
+    "\" Haasin | | 18",
+    "\" Jankin | | 21",
+    "\" Riemanin | | 15",
+    "\" Kirchen. Knecht | | 9",
+    "Geo. Lesse fl | 18 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek (po 18 zł) z legatu Adama Isebernera, którego kapitał 300 zł ulokowany był na mieście Chojnice. Lewa strona to wypłata z 1769 r. za rok 1768, prawa z 16 lutego 1770 r. Oprócz kaznodziejów, rektorów i szpitala obdarowano ubogie wdowy, dozorcę żebraków, sługę kościelnego oraz ubogą kobietę, która urodziła trzy córki.",
+ "osoby": [
+  [
+   "Adam Isbrenners",
+   "Adam Iseberner",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Adam Isberners",
+   "Adam Iseberner",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Mosolffin",
+   "Mosolff",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wittibe Mosolffin",
+   "Mosolff",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dahlstrom",
+   "Olof Dahlstrom",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Mstr Dahlstrohm",
+   "Olof Dahlstrom",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Riemansche",
+   "Riemann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Riemanin",
+   "Riemann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsche",
+   "Krupatsch",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jankin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klatin",
+   "Klatt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klattin",
+   "Klatt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hassin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haasin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wittibe Letzerin",
+   "Letzer",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woberminin",
+   "Wobermin",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "GLesse",
+   "George Lesse",
+   "podpisany pod rozliczeniem",
+   ""
+  ],
+  [
+   "Geo. Lesse",
+   "George Lesse",
+   "podpisany pod rozliczeniem",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1770-02-16"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl” (1 fl = 30 gl), „|” dzieli tekst od kolumn złotych i groszy; kropki i kreski prowadzące pominięto. Kwoty na obu stronach dają zapisaną sumę 18 fl. Na karcie 26 nazwa miesiąca po „d 10” jest poprawiana i zamazana; „Febr” to domysł, dlatego daty dziennej z 1769 r. nie podano w polu daty. Kwota szpitala poprawiana na 4 (stąd „vermehrt”, powiększono), suma to potwierdza. „Bettel Voÿgt” to dozorca żebraków. Fundatora pisano tu inaczej niż w tytule jednostki (Iseberner); formę ujednolicono. Końcówki „-in” i „-sche” oznaczają żonę lub wdowę. Dahlstrom jest tu bez imienia; imię Olof przyjęto z odczytu jednostki 83, gdzie jest dzwonnikiem. „Hassin” i „Haasin” to zapewne ta sama kobieta. Znaki powtórzenia przy nazwiskach od „Klattin” do „Riemanin” na karcie 27 stoją pod słowem „Wittibe”, więc mogą też oznaczać wdowy. Skrócone imię w podpisie na karcie 27 wygląda jak „Geo.” z przedłużoną ostatnią literą. Dopiski „Pro An̅o” stoją na marginesie."
+}

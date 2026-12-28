@@ -1,0 +1,41 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Akta m. Chojnic",
+    "Legat na kwotę 300 florenów",
+    "Adama Isberner z 1640 roku",
+    "1743 - 27.VI.1801",
+    "84."
+   ]
+  }
+ ],
+ "streszczenie": "Oprawa księgi legatu Adama Isebernera: obie okładziny i grzbiet. Na przedniej okładzinie współczesna kartka archiwum z tytułem: legat 300 florenów z 1640 r., akta od 1743 do 27 czerwca 1801.",
+ "osoby": [
+  [
+   "Adama Isberner",
+   "Adam Iseberner",
+   "fundator legatu",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1640",
+  "1743",
+  "1801-06-27"
+ ],
+ "uwagi": "Cały tekst pochodzi ze współczesnej kartki archiwum: pierwszy wiersz to odcisk pieczątki, dalej maszynopis, „84.” to ołówkowa sygnatura w kółku. Na grzbiecie resztki naklejki z dawnym numerem, może „32” [?]. Oprawa z papieru marmurkowego. Miejscowość fundatora według skanu 4."
+}

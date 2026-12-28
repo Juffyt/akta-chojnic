@@ -1,0 +1,176 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "24",
+   "tekst": [
+    "Von deß Seel. Hr= Adam Isbren̅ers Testament Von Capitl.",
+    "300 fl. so auff Unßerer Stadt stehet, sind 1767 d 27 Jan",
+    "vor 2 Jahr bezahlt 1765. v 1766. und An folgende Vertheilet",
+    "{Pro Ao. 1765 et 1766.}",
+    "D. H. Prediger U. A. C. fl | 12 | –",
+    "\" Rectores | 6 | –",
+    "\" Hospitahl | 3 | 15",
+    "Mstr Dahlstrohm | 1 | 15",
+    "Fr: Mosolffin | 2 | –",
+    "\" Riemanin | 1 | –",
+    "\" Hartwichin | 1 | –",
+    "\" Mundin | 1 | –",
+    "\" Krupatschin | 1 | –",
+    "\" Fr: Wittibe Bieberin et Kohls | 3 | –",
+    "\" Haasin | 1 | –",
+    "1ne Arme Frau | \" | 15",
+    "\" Die evangelische Kirch | 1 | 15",
+    "\" der Kirchen Knecht | 1 | –",
+    "Sum̅a fl | 36 | –",
+    "GLesse"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "Die Interessen von Seel. Adam Isberners Testa-",
+    "ment an Capitahl fl 300 sind von der Stadt pro 1767 Ao",
+    "bezahlet und d. 8 Martii 1768 eingetheilet als:",
+    "{Pro Ao. 1767.}",
+    "D H. Prediger U. A. C. fl | 6 | –",
+    "\" Rectores | 3 | –",
+    "evangel. Hospital | 3 |",
+    "Fr. Wittibe Biberin | 1 | –",
+    "do – Mosolffin | 1 | –",
+    "Riemanin | | 15",
+    "Hartwichin | | 15",
+    "~~Haasemanin~~ Arme Weise | | 15",
+    "Mstr Dahlstrohm | | 15",
+    "Krupatsche(n) | | 15",
+    "Janckin | | 15",
+    "Fangerau in der Kranckheit | | 15",
+    "Bettel. Vogt | | 15",
+    "fl | 18 | –",
+    "GLesse"
+   ]
+  }
+ ],
+ "streszczenie": "Rozliczenie odsetek z legatu Adama Isebernera: kapitał 300 zł ulokowany był na mieście Chojnice. 27 stycznia 1767 r. miasto zapłaciło za lata 1765 i 1766 (36 zł), a 8 marca 1768 r. podzielono 18 zł za rok 1767. Pieniądze dostali kaznodzieje, rektorzy, szpital ewangelicki, kościół i jego sługa oraz ubodzy, głównie wdowy.",
+ "osoby": [
+  [
+   "Adam Isbren̅ers",
+   "Adam Iseberner",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Adam Isberners",
+   "Adam Iseberner",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Mstr Dahlstrohm",
+   "Olof Dahlstrom",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Fr: Mosolffin",
+   "Mosolff",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Riemanin",
+   "Riemann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mundin",
+   "Mundt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatschin",
+   "Krupatsch",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsche(n)",
+   "Krupatsch",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr: Wittibe Bieberin",
+   "Bieber",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr. Wittibe Biberin",
+   "Bieber",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kohls",
+   "Kohlß",
+   "osoba obdarowana z legatu razem z wdową Bieber",
+   ""
+  ],
+  [
+   "Haasin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haasemanin",
+   "Haasemann",
+   "wpisana na listę i skreślona",
+   ""
+  ],
+  [
+   "Janckin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fangerau",
+   "Fangerau",
+   "osoba chora, obdarowana z legatu",
+   ""
+  ],
+  [
+   "GLesse",
+   "George Lesse",
+   "podpisany pod rozliczeniem",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1767-01-27",
+  "1768-03-08"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl” (1 fl = 30 gl), „|” dzieli tekst od kolumn złotych i groszy; kropki i kreski prowadzące pominięto. Kwoty dają zapisane sumy: 36 fl za dwa lata i 18 fl za rok 1767 (6% od 300 fl). „U. A. C.” to Unveränderte Augsburgische Confession (niezmienione wyznanie augsburskie). Fundatora pisano tu inaczej niż w tytule jednostki (Iseberner); formę ujednolicono. Końcówki „-in” i „-sche” oznaczają żonę lub wdowę. Dahlstrom jest tu bez imienia; imię Olof przyjęto z odczytu jednostki 83, gdzie jest dzwonnikiem. Pozioma kreska przez „Mstr” (Meister) to zapewne znak skrótu, nie skreślenie. Na karcie 25 nazwisko „Haasemanin” skreślono i innym pismem dopisano „Arme Weise” (uboga sierota); H w „Hartwichin” zakleksowane, a ostatnia cyfra roku 1767 poprawiana. „Krupatsche(n)” ma na końcu zawijas. Nazwiska Hartwig i Mundt odtworzono z form żeńskich. Dopiski „Pro Ao.” stoją na marginesie. Podpis „GLesse” to zapewne George Lesse."
+}

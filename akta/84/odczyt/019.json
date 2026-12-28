@@ -1,0 +1,94 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "30",
+   "tekst": [
+    "Von Seel(igen) Herrn Adam Isberners Testament",
+    "Capital fl 300. welches auf unserer Stadt stehet.",
+    "sind die Intressen von fl 18. d 18 Marty 1773.",
+    "ausgetheilet worden.",
+    "Denen Herrn Predigern U A. C. | fl 6 | –",
+    "denen \" Schul Collegen | 3 | –",
+    "dem Evangel. Hospital | 3 | 6 gl",
+    "dem Glöckner Dalstrom | | 15",
+    "denen Hauß Armen u Kirch(en) Knecht. | 5 | 9",
+    "| fl 18 | –",
+    "Joh. Laur Goede",
+    "Johan̅ George Lesse."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "Von Seel(igen) Hrn Adam̅ Isberners Testament Cap. fl 300.",
+    "welches auf der Stadt stehet sind die Intressen von",
+    "fl 18 ausgetheilet worden Ao 1774. d. 22 Marty.",
+    "Denen Hrn Predigern | fl 6 | –",
+    "\" Schul Collegen | 3 | –",
+    "\" Hospital | 3 | 6",
+    "\" Glöckner Dalstrom | | 15",
+    "denen Hauß Armen u Kirch Knecht. | 5 | 9",
+    "| fl 18 | –",
+    "Joh. Laur. Goede",
+    "Johan̅ George Lesse"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek (po 18 zł) z legatu Adama Isebernera, którego kapitał 300 zł ulokowany był na mieście Chojnice, z 18 marca 1773 r. i 22 marca 1774 r. Obdarowano kaznodziejów, nauczycieli, szpital ewangelicki, dzwonnika Dahlstroma oraz ubogich domowych i sługę kościelnego. Rozliczenia podpisali Goede i Lesse.",
+ "osoby": [
+  [
+   "Adam Isberners",
+   "Adam Iseberner",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Adam̅ Isberners",
+   "Adam Iseberner",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Glöckner Dalstrom",
+   "Olof Dahlstrom",
+   "dzwonnik, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Joh. Laur Goede",
+   "Joann Laurentius Goede",
+   "podpisany pod rozliczeniem",
+   ""
+  ],
+  [
+   "Joh. Laur. Goede",
+   "Joann Laurentius Goede",
+   "podpisany pod rozliczeniem",
+   ""
+  ],
+  [
+   "Johan̅ George Lesse",
+   "Joann George Lesse",
+   "podpisany pod rozliczeniem",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1773-03-18",
+  "1774-03-22"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl” (1 fl = 30 gl), „|” dzieli tekst od kolumn złotych i groszy; kropki i kreski prowadzące pominięto. Na tych stronach nie ma narysowanych kolumn, podział „|” dodano dla czytelności. Kwoty na obu stronach dają zapisaną sumę 18 fl. Ósemka w „fl 18” w nagłówku karty 30 poprawiana. Dzień w dacie z 1774 r. pisany dwiema jednakowymi, nietypowymi dwójkami. Fundatora pisano tu inaczej niż w tytule jednostki (Iseberner); formę ujednolicono. Dahlstrom jest tu bez imienia; imię Olof przyjęto z odczytu jednostki 83, gdzie jest dzwonnikiem. Podpis George'a Lesse z imieniem Johann oddano osobno; nie rozstrzygnięto, czy to ta sama osoba co „G. Lesse” na skanach 16 i 17. Przy scalaniu jednostki forma ujednolicona wykonawcy legatu to „Joann George Lesse” (na skanie 5 tylko „J G Lesse”, na skanach 18–20 pełne imiona tego samego wykonawcy)."
+}
