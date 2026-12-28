@@ -1,0 +1,69 @@
+{
+ "skan": 40,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "62",
+   "tekst": [
+    "Schnaase nach Dantzig remittiret worden:",
+    "Wünschen im übrigen daß der Barmhertzige",
+    "Gott E. E. N. W. und der Sämtl(ichen) Bürgerschaft",
+    "den erlittenen Schaden durch reichen Seege[...]",
+    "wieder ersetzen wolle: gestalt wir denn Deß[...]",
+    "getreuer Vorsorge E. E. N. W. hertzlich empfeh",
+    "lende, zu allen angenehmen Dienstgefällig",
+    "keiten jederzeit beharren,",
+    "E. E. N. W.",
+    "Marienburg.",
+    "den 7. Septemb(ris) 1742.",
+    "Dienstwilligste",
+    "Bürgermeistere u. Rath",
+    "Königl(iche)r Stadt Marienbur[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "63",
+   "tekst": [
+    "List m.Malborka donoszący o przeprowadzeniu kolekty w Mal-",
+    "borku na rzecz odbudowy/spalonego ?/oratorium ewangelickiego",
+    "w Chojnicach.Kolekta ta dała w wyniku 200,-florenów i zosta-",
+    "ła przekazana na zapodany adres deputowanego chojnickiego,",
+    "p.Pawła Schnaase,do Gdańska.",
+    "Malbork,dnia 7 września 1742 r.",
+    "Burmistrz i rada m. Malborka."
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie listu burmistrzów i rady Malborka do rady Chojnic z 7 września 1742 r.: zebrane pieniądze (200 złotych) przesłano do Gdańska na ręce Paula Schnaase; Malbork życzy radzie i mieszczanom, by Bóg wynagrodził im poniesioną szkodę. Po prawej współczesne streszczenie listu na kartce archiwum.",
+ "osoby": [
+  [
+   "Schnaase",
+   "Paul Schnaase",
+   "odbiorca pieniędzy zebranych dla Chojnic",
+   "Gdańsk"
+  ],
+  [
+   "Pawła Schnaase",
+   "Paul Schnaase",
+   "odbiorca pieniędzy (według współczesnej kartki archiwum)",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Malbork",
+  "Chojnice"
+ ],
+ "daty": [
+  "1742-09-07"
+ ],
+ "uwagi": "Początek listu na skanie 39 (karta 61), tam też imię Paul i kwota 200 fl. Końce niektórych wierszy lewej strony giną w oprawie; „[...]” na końcu wiersza oznacza brakujące litery. Data stoi po lewej, podpis po prawej; przepisano je kolejno. Na karcie 63 leży maszynopisowa kartka archiwum, poza nią na tej stronie nie widać rękopisu. Kartka jest nieścisła: list nie wspomina o oratorium ewangelickim, tylko o nieszczęściu miasta i szkodzie całego mieszczaństwa, a Schnaase to odbiorca pieniędzy pod adresem, który podał wysłannik Chojnic, niekoniecznie sam wysłannik. Skrótu tytułu adresatów „E. E. N. W.” nie rozwinięto."
+}
