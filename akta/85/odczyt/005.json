@@ -1,0 +1,142 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "Verzeichniß derer Executorum Legati Georgiani.",
+    "H. Christian Henrich Poltzin } Gerichtsverwandte, von A(nn)o 1729.",
+    "H. Stephan Seelig }",
+    "Nach absterben obiger H: {[...]} Executoren",
+    "H. Jacob Tietz",
+    "H. Georgen Werener",
+    "H(er)r David Wilhelm Schönig[?] } A(nn)o 1746.",
+    "H(er)r Peter Zachert. }",
+    "H. Joann Friderich Felsch."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "2",
+   "tekst": [
+    "Actum Conicij coram Spectabili Magistratu Consulari,",
+    "die 22. mensis Novembris, Anno Domini 1729.",
+    "Nachdem dasjenige testamentum cum legato ad pias causas, so der",
+    "weÿland Ehrengeachtete Jacob Georgis ehemahlig A(nn)o 1657. d(en) 4. und",
+    "5. Julij gemachet, /: davon in Actis Consularibus von A(nn)o 1658. d(en) 2. Octobr.",
+    "einige Nachricht, daß es nemlich auf des weÿland H(er)rn Martin Isebernern",
+    "Baum-Garten vor dem Dantziger-Thore an der Ecke der hohen Höffte[?]",
+    "geleget worden, vorhanden :/ gantz und gar in die Unrichtigkeit ja gar",
+    "ins Stecken gerathen, so daß des gottseeligen testatoris Wille biß",
+    "hieher nicht erfüllet, und weder der Kirche und Schule, noch denen Armen",
+    "davon etwas gereichet worden; alß hat E. E. W. Raht dieses im dunckelen",
+    "versteckete legatum nunmehro wiederum an das Licht gebracht. Und da laut",
+    "denen Rahts-Büchern von A(nn)o 1693. d(en) 17. Febr. solches legatum in 200 f",
+    "bestanden, obiger Garten aber jetzund von so hohem Werth nicht ist, son-",
+    "dern nur auf 150 f taxiret, und des Herrn Pastoris Joann Valentin Vieweg",
+    "WohlEhrwürden in solchem Preise zum Nutzen und Gebrauch übergeben",
+    "worden, dergestalt, daß selbiger diesen Garten in seinen Besitz nim(m)t,",
+    "ihn in guten Standt bringen, und den Zaun /: dazu er dieses Jahr die Miethe,",
+    "nemlich 9 f, von tit./ H(er)rn Joann Andreas Voigt bekommen :/ künfftig auf",
+    "eigene Kosten im Bau erhalten, wie auch jährlich am Tage Jacobi",
+    "die provision davon mit 9 f abtragen wird: alß sollen die von dem",
+    "auf"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej spis wykonawców legatu: od 1729 r. ławnicy Christian Henrich Poltzin i Stephan Seelig, po ich śmierci Jacob Tietz i George Werner, w 1746 r. David Wilhelm Schöning i Peter Zachert, dalej Joann Friderich Felsch. Po prawej początek uchwały rady Chojnic z 22 listopada 1729 r.: testament Jacoba Georgisa z 4 i 5 lipca 1657 r., zabezpieczony na sadzie Martina Isebernera przed Bramą Gdańską, nie był dotąd wykonywany. Rada przywraca legat; ogród, wyceniony już tylko na 150 florenów zamiast dawnych 200, przejmuje pastor Joann Valentin Vieweg i będzie co roku w dniu św. Jakuba płacić 9 florenów odsetek.",
+ "osoby": [
+  [
+   "Georgiani",
+   "Jacob Georgis",
+   "fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Christian Henrich Poltzin",
+   "Christian Henrich Poltzin",
+   "ławnik, wykonawca legatu od 1729 r.",
+   "Chojnice"
+  ],
+  [
+   "Stephan Seelig",
+   "Stephan Seelig",
+   "ławnik, wykonawca legatu od 1729 r.",
+   "Chojnice"
+  ],
+  [
+   "Jacob Tietz",
+   "Jacob Tietz",
+   "wykonawca legatu",
+   "Chojnice"
+  ],
+  [
+   "Georgen Werener",
+   "George Werner",
+   "wykonawca legatu",
+   "Chojnice"
+  ],
+  [
+   "David Wilhelm Schönig",
+   "David Vilhelm Schoening",
+   "wykonawca legatu od 1746 r.",
+   "Chojnice"
+  ],
+  [
+   "Peter Zachert",
+   "Peter Zachert",
+   "wykonawca legatu od 1746 r.",
+   "Chojnice"
+  ],
+  [
+   "Joann Friderich Felsch",
+   "Joann Friderich Felsch",
+   "wykonawca legatu",
+   "Chojnice"
+  ],
+  [
+   "Jacob Georgis",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Martin Isebernern",
+   "Martin Iseberner",
+   "dawny właściciel sadu, na którym zabezpieczono legat, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Joann Valentin Vieweg",
+   "Valentin Viveg",
+   "pastor, przejął ogród obciążony legatem",
+   "Chojnice"
+  ],
+  [
+   "Joann Andreas Voigt",
+   "Joann Andreas Voigt",
+   "zapłacił 9 florenów czynszu za ogród w 1729 r.",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1657-07-04",
+  "1657-07-05",
+  "1658-10-02",
+  "1693-02-17",
+  "1729-11-22",
+  "1746"
+ ],
+ "uwagi": "Znak florena oddano jako „f”. Znaki „/:” i „:/” to nawiasy pisarza. Klamra „}” łączy w rękopisie po dwa nazwiska z jednym dopiskiem. Prawa strona ma dwa numery: starszy „3” (numer strony) i późniejszy „2” (numer karty); „2” na lewej stronie to numer strony ze starszego liczenia. Lista po lewej była uzupełniana różnymi rękami; nad słowem „Executoren” jest krótki dopisek, którego nie odczytano, a początek tego słowa poprawiano. W nazwisku „Schönig” końcówka jest niewyraźna (może „Schöning”). Nad „Octobr.” w dacie z 1658 r. jest zamazany znak, zapewne poprawka. „Höffte” niepewne. Ostatnie słowo „auf” to kustosz: zdanie biegnie dalej na skanie 6. Na lewej stronie okrągła pieczęć archiwum."
+}

@@ -1,0 +1,41 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Akta m. Chojnic",
+    "Legat na kwotę 200 florenów",
+    "Jakuba George z 1657 roku.",
+    "1729.22.XI.-27.VI.1801",
+    "85."
+   ]
+  }
+ ],
+ "streszczenie": "Oprawa księgi legatu Jacoba Georgisa: obie okładziny i grzbiet. Na przedniej okładzinie współczesna kartka archiwum z tytułem: legat 200 florenów z 1657 r., akta od 22 listopada 1729 do 27 czerwca 1801.",
+ "osoby": [
+  [
+   "Jakuba George",
+   "Jacob Georgis",
+   "fundator legatu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1657",
+  "1729-11-22",
+  "1801-06-27"
+ ],
+ "uwagi": "Cały tekst pochodzi ze współczesnej kartki archiwum: pierwszy wiersz to odcisk pieczątki, dalej maszynopis, „85.” to ołówkowa sygnatura w kółku. Kartka zasłania starszą ośmiokątną nalepkę; widać na niej tylko górę napisu, zapewne „N” (numer) i cyfrę „5” [?]. Imię i nazwisko fundatora archiwum spolszczyło; w rękopisie (skany 4 i 5) jest „Jacob Georgis”. Oprawa z papieru marmurkowego, przetarta i naddarta."
+}
