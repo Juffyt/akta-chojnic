@@ -1,0 +1,394 @@
+{
+ "skan": 48,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "88",
+   "tekst": [
+    "Anno 1732 Term. S Thomæ Seindt die Intressen Eingelauff(en)",
+    "Von. Herrn. georg Martin. Nitzen. fl 9",
+    "Von. Ehrb. Peter. Schmiten. fl 9",
+    "Von. Ehrbarn. Christian Straußen fl. 3",
+    "Wie nach folget Vertheilet Seindt | Facit 21 fl.",
+    "| fl | gl",
+    "An. Die beÿden Herrn. Prediger | 7 | –",
+    "An Die Herrn. Schul Collegen | 4 | –",
+    "Hern. Nitzen | 2 | 24",
+    "An. Die Spitahl. Armen | 1 | –",
+    "Kündschen | 1 | –",
+    "Zertnersche | – | 12",
+    "Alte Pichnersche | – | 12",
+    "Die Alte Dirinsche | – | 6",
+    "Die alte Eve | – | 6",
+    "Alte Maria Polnickin | – | 4",
+    "Ambros Buchholsche | – | 6",
+    "Die Alte Dorte beÿ Herrn. Gädcken | – | 6",
+    "Ein. Lahmes. mensch. mit nahmen. Rosinsche | – | 6",
+    "Betel. Vogsche | – | 6",
+    "Anna. Sohia. Heidmanin | – | 6",
+    "Ginausche | – | 6",
+    "{Die alte} Otsche | – | 6",
+    "Gesche | – | 6",
+    "Die alte Grosmansche | – | 9",
+    "Die alte Grätsche | – | 18",
+    "Deß. Seeligen Kirbachs. Weise Beÿ Fünckschen | – | 18",
+    "Die Alte Stelmachersche | – | 4",
+    "Die Alte Kühirtin | – | 4",
+    "Die Alte Valentinsche | – | 3",
+    "Den Diener. Lauff geldt | – | 6",
+    "Den gasen. armen | – | 6",
+    "Tÿlsche. | – | 0",
+    "Facit | 21 fl. | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "89",
+   "tekst": [
+    "Anno 1733 Termino S Thomä Seind die Entressen Eingekom(en)",
+    "Von. H. George. Martin Nitzen Von Kapitahl | 9 fl.",
+    "150 fl. – –",
+    "Von Ehrbahr. Peter. Schmiten. Von Kapitahl. 150 – tuht | 9",
+    "Von Ehrbahr. Christian. Straußen Kapitahl. – 50 – – | 3",
+    "Suma | 21 fl.",
+    "Seindt hie Beÿ. Laut adrinant [?] auß getheilt worden | fl. | gl.",
+    "An die Beÿden H. Prädiger | 7 | –",
+    "An die beÿden H. Schul. Kolegen | 4 | –",
+    "H. Nitzen | 1 | –",
+    "An die Spitahl. armen | 1 | 5",
+    "Künschen | 1 | –",
+    "Die alte Grätsche | – | 18",
+    "Die Alte Pichnersche | – | 12",
+    "Frau Zertnersche | 1 | 6",
+    "Die alte Grosmansche | – | 9",
+    "Ambroß Buchholsche | – | 6",
+    "Bettel. Vogsche | – | 6",
+    "Deß Seeligen Kirbachs. Weise beÿ Fünschen | – | 18 [?]",
+    "Die alte Otsche | – | 6",
+    "Gesche | – | 6",
+    "Die alte Blinde Hasche | – | 9",
+    "Die alte Dohrte. beÿ H. Gädken | – | 6",
+    "Anna Sofia Heidmanin | – | 6",
+    "Tihlsche | – | 6",
+    "Die alte Dirnsche | – | 6",
+    "Die alte Kuhirtin | – | 6",
+    "Die alte Falentinsche | – | 3",
+    "Die alte Ehve | – | 4",
+    "Tohmsche | – | 3",
+    "Den ~~Dinern~~ Stadt Dinern Lauff geldt | – | 6",
+    "An die gaß(en). armen | – | 18",
+    "Ester Nowerckin | – | 6",
+    "Daß alte mensch. beÿ Drahemin | – | 6",
+    "Die alte Engel | – | 6",
+    "noch Einen Lamen menschen | – | 7",
+    "Summa | 21 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 21 fl odsetek z legatu Thomasa Klattego w dniu św. Tomasza 1732 i 1733 r. Odsetki wpłacili George Martin Nitz (9 fl), Peter Schmitt (9 fl) i Christian Strauß (3 fl). Pieniądze dostali kaznodzieje, nauczyciele, szpital, słudzy miejscy, wdowy i ubodzy.",
+ "osoby": [
+  [
+   "georg Martin. Nitzen",
+   "George Martin Nitz",
+   "dłużnik fundacji, 150 fl kapitału",
+   ""
+  ],
+  [
+   "Peter. Schmiten",
+   "Peter Schmitt",
+   "dłużnik fundacji, 150 fl kapitału",
+   ""
+  ],
+  [
+   "Christian Straußen",
+   "Christian Strauß",
+   "dłużnik fundacji, 50 fl kapitału (na domu)",
+   ""
+  ],
+  [
+   "Hern. Nitzen",
+   "Nitz",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Kündschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zertnersche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dirinsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Eve",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Maria Polnickin",
+   "Maria Polnick",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambros Buchholsche",
+   "Bucholtz",
+   "obdarowana z legatu, żona lub wdowa po Ambrosie Buchholtzu",
+   ""
+  ],
+  [
+   "Die Alte Dorte beÿ Herrn. Gädcken",
+   "",
+   "obdarowana z legatu, znana z imienia, mieszkająca lub służąca u Goedtkego",
+   ""
+  ],
+  [
+   "Herrn. Gädcken",
+   "",
+   "u niego mieszka lub służy obdarowana Dorothea (zapewne Goedtke)",
+   ""
+  ],
+  [
+   "Rosinsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Betel. Vogsche",
+   "",
+   "obdarowana z legatu, żona lub wdowa po żebraczym wójcie (Bettelvogt)",
+   ""
+  ],
+  [
+   "Anna. Sohia. Heidmanin",
+   "Anna Sophia Heidmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ginausche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Otsche",
+   "Ott",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gesche",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Grosmansche",
+   "Großmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Grätsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Deß. Seeligen Kirbachs",
+   "Kirbach",
+   "zmarły, z legatu obdarowano jego sierotę",
+   ""
+  ],
+  [
+   "Fünckschen",
+   "Funck",
+   "kobieta, u której przebywa sierota po Kirbachu",
+   ""
+  ],
+  [
+   "Stelmachersche",
+   "",
+   "obdarowana z legatu, żona lub wdowa po kołodzieju (Stellmacher)",
+   ""
+  ],
+  [
+   "Kühirtin",
+   "",
+   "obdarowana z legatu, żona lub wdowa po pasterzu krów",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tÿlsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "George. Martin Nitzen",
+   "George Martin Nitz",
+   "dłużnik fundacji, 150 fl kapitału",
+   ""
+  ],
+  [
+   "Christian. Straußen",
+   "Christian Strauß",
+   "dłużnik fundacji, 50 fl kapitału (na domu)",
+   ""
+  ],
+  [
+   "H. Nitzen",
+   "Nitz",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Künschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambroß Buchholsche",
+   "Bucholtz",
+   "obdarowana z legatu, żona lub wdowa po Ambrosie Buchholtzu",
+   ""
+  ],
+  [
+   "Bettel. Vogsche",
+   "",
+   "obdarowana z legatu, żona lub wdowa po żebraczym wójcie (Bettelvogt)",
+   ""
+  ],
+  [
+   "Deß Seeligen Kirbachs",
+   "Kirbach",
+   "zmarły, z legatu obdarowano jego sierotę",
+   ""
+  ],
+  [
+   "Fünschen",
+   "Funck",
+   "kobieta, u której przebywa sierota po Kirbachu",
+   ""
+  ],
+  [
+   "Blinde Hasche",
+   "",
+   "obdarowana z legatu, niewidoma",
+   ""
+  ],
+  [
+   "Die alte Dohrte. beÿ H. Gädken",
+   "",
+   "obdarowana z legatu, znana z imienia, mieszkająca lub służąca u Goedtkego",
+   ""
+  ],
+  [
+   "H. Gädken",
+   "",
+   "u niego mieszka lub służy obdarowana Dorothea (zapewne Goedtke)",
+   ""
+  ],
+  [
+   "Anna Sofia Heidmanin",
+   "Anna Sophia Heidmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tihlsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dirnsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kuhirtin",
+   "",
+   "obdarowana z legatu, żona lub wdowa po pasterzu krów",
+   ""
+  ],
+  [
+   "Falentinsche",
+   "Valentin",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ehve",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Tohmsche",
+   "Thom",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ester Nowerckin",
+   "Ester Nowerck",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Drahemin",
+   "",
+   "u niego mieszka stara obdarowana (Draheim albo nazwa miejsca)",
+   ""
+  ],
+  [
+   "Die alte Engel",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1732-12-21",
+  "1733-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy, „–” oznacza puste pole. Końcówka „-sche(n)” oznacza żonę lub wdowę. Kwoty z 1732 r. dają zapisaną sumę 21 fl. Kwoty z 1733 r. w tym odczycie dają 21 fl 10 gl, o 10 gl więcej niż zapisana suma: albo pomyłka pisarza, albo jedna z kwot 18 to 8 (najbardziej niepewna jest poprawiana kwota przy sierocie Kirbacha). „Sohia” tak w rękopisie. Przy „Tÿlsche” w 1732 r. zapisano 0. Na karcie 89 starszy numer 109. Przy scalaniu jednostki formy ujednolicone zmieniono na „Holzitter” (jak w tekście) i „Bucholtz” (jak na skanach 36–45)."
+}

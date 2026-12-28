@@ -1,0 +1,346 @@
+{
+ "skan": 46,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "84",
+   "tekst": [
+    "Anno 1729 d(en) 22 November bin ich Jacob Tietz",
+    "und H(err) Ja: Mahlcke an Stelle Seelig(en) Herrn Daniel Mosolff",
+    "adjungiret und zur Executores des Seel(igen) Herrn Tomas Klaten",
+    "Testament Vor [?] dem Popillen ampt Seind constituiret",
+    "worden. und nach dem die Entressen. folgen",
+    "Von Herrn georg Martin Nÿtz. Von Kapital 150 fl",
+    "zu procento. 6 Von Ehrb: Peter Schmit. Capital",
+    "150 fl. zu 6 procento, Von Ehrb: {Dani(el)} Wobermin –",
+    "Von Capital 25 fl. procento 1 fl 15 gl. Von der",
+    "Stadt. Von Capital. 25 fl procento. 1 fl 15 gl",
+    "Facit Capital. 350 fl Mast [?] procento 21 fl",
+    "NB. Das Capital der 25 fl so beÿ dem Ehrbaren Daniel Wobermin, imgleichen das",
+    "andere Capital der 25 fl so auf dieser Stadt stehet, und 50 fl zusamen machet,",
+    "ist nunmehro auf des Ehrbaren Christian Strauß Hause geleget worden, von",
+    "deme die Herren Executores testamenti Klattiani auf zukünfftigen S. Thoma",
+    "Tag die provision der 3 fl, und also künfftighin werden abzunehmen haben.",
+    "Conitz, d. 9. Novembr. A(nn)o 1731."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "85",
+   "tekst": [
+    "Anno 1729 Term: S: Thomæ sind die In= | fl | gl",
+    "tressen Von Herren Georg Marthin Nitz Ehrb:",
+    "Peter Schmidt, und Wobermin Wie auch Von der",
+    "Stadt entrichtet.",
+    "Den Beÿden Herren Predigern | 6 | –",
+    "Schul Collegen | 4 | –",
+    "Hospithal Armen | 1 | –",
+    "{Fr:} Waschetten Eine Priester Witowe | 1 | –",
+    "Künschen | 1 | 15",
+    "Drechslersche | – | 6",
+    "Zimmermans Barben | – | 6",
+    "Gretschen | – | 15",
+    "Bartelschen | – | 15",
+    "Prillschen | – | 6",
+    "Bettel Vogt | – | 6",
+    "Die Dorthe beÿ H. Jädken | – | 6",
+    "Die Alte Annüsch auff der neüstadt | – | 6",
+    "Die Ambrosche Buchholtsche | – | 6",
+    "Dem Krancken Lein Weber Vor dem Mühlen Tohr | – | 18 [?]",
+    "BenKische [?] | – | 6 [?]",
+    "Mariæ | – | 6",
+    "Den Dienern Lauff Geld | – | 7½",
+    "Ottschen | – | 6",
+    "Düriengsche | – | 6",
+    "Eve | – | 6",
+    "Pichnersche | – | 15",
+    "Gesche | – | 6",
+    "Tÿlsche | – | 6",
+    "Schwansche | – | 6",
+    "Kühirtin | – | 3",
+    "Die Lahme Altflickersche | – | 6",
+    "Anna Sophia Heÿdmannin | – | 6",
+    "Gienausche | – | 6",
+    "Gaßen Arme | – | 6",
+    "Tohmsche | – | 3",
+    "Das Alte Mensch beÿ Draheimen | – | 4½",
+    "an H. Holziter – Ein Groß Enckel Von dehm Testatore | 1 | –",
+    "Summa | 21 | –",
+    "1729. T. S. Thomæ haben D(ie) H(erren) Distributores Seel. H(errn)",
+    "Bmstr: Thome. Klatten Testament. die Interessen wie Vorstehend",
+    "zu Ersehen ausgetheilet, worüber selbige Von E E W Waÿsen {hauß [?]} Ampt quittiret",
+    "word(en). JWolff.",
+    "Præs: des Waÿsen Ampts. mpp [?]",
+    "P.S. D(ie) H(erren) Distributores werden hierbeÿ Erinnert wils Gott",
+    "Künfftiges Jahr und zu Jedem Mahle, die Interessen So zu Reichen, nach dem",
+    "Sinn und Meinung des Testatores, dß Jeden H. Prediger 4 fl und solchen Leütten die der Augspurg[...]",
+    "Confes[...] zu gethan [...]"
+   ]
+  }
+ ],
+ "streszczenie": "Zapis z 22 listopada 1729 r. o wyznaczeniu Jacoba Tietza i Jacoba Malkego na wykonawców testamentu Thomasa Klattego w miejsce zmarłego Daniela Mosolffa, z wykazem kapitału 350 fl i odsetek 21 fl. Dopisek z 9 listopada 1731 r. mówi o przeniesieniu 50 fl na dom Christiana Straußa. Obok podział 21 fl w dniu św. Tomasza 1729 r. oraz poświadczenie urzędu sierocego z uwagą, jak dzielić odsetki w przyszłości.",
+ "osoby": [
+  [
+   "Jacob Tietz",
+   "Jacob Tietz",
+   "wykonawca testamentu Thomasa Klattego od 1729, autor zapisu",
+   ""
+  ],
+  [
+   "Ja: Mahlcke",
+   "Jacob Malke",
+   "wykonawca testamentu Thomasa Klattego od 1729",
+   ""
+  ],
+  [
+   "Daniel Mosolff",
+   "Daniel Mosolff",
+   "zmarły wykonawca testamentu Thomasa Klattego",
+   ""
+  ],
+  [
+   "Tomas Klaten",
+   "Thomas Klatte",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "georg Martin Nÿtz",
+   "George Martin Nitz",
+   "dłużnik fundacji, 150 fl kapitału",
+   ""
+  ],
+  [
+   "Peter Schmit",
+   "Peter Schmitt",
+   "dłużnik fundacji, 150 fl kapitału",
+   ""
+  ],
+  [
+   "{Dani(el)} Wobermin",
+   "Daniel Wobermin",
+   "dłużnik fundacji, 25 fl kapitału",
+   ""
+  ],
+  [
+   "Wobermin",
+   "Daniel Wobermin",
+   "dłużnik fundacji, 25 fl kapitału",
+   ""
+  ],
+  [
+   "Daniel Wobermin",
+   "Daniel Wobermin",
+   "dłużnik fundacji, 25 fl kapitału",
+   ""
+  ],
+  [
+   "Christian Strauß",
+   "Christian Strauß",
+   "dłużnik fundacji, 50 fl kapitału (na domu)",
+   ""
+  ],
+  [
+   "Georg Marthin Nitz",
+   "George Martin Nitz",
+   "dłużnik fundacji, 150 fl kapitału",
+   ""
+  ],
+  [
+   "Peter Schmidt",
+   "Peter Schmitt",
+   "dłużnik fundacji, 150 fl kapitału",
+   ""
+  ],
+  [
+   "Waschetten Eine Priester Witowe",
+   "",
+   "obdarowana z legatu, wdowa po duchownym",
+   ""
+  ],
+  [
+   "Künschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Drechslersche",
+   "",
+   "obdarowana z legatu, wdowa lub żona tokarza",
+   ""
+  ],
+  [
+   "Zimmermans Barben",
+   "",
+   "obdarowana z legatu, Barbara, córka lub domownica Zimmermanna (nazwisko albo zawód: cieśla)",
+   ""
+  ],
+  [
+   "Gretschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bartelschen",
+   "Bartel",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Prillschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Die Dorthe beÿ H. Jädken",
+   "",
+   "obdarowana z legatu, znana z imienia, mieszkająca lub służąca u Goedtkego",
+   ""
+  ],
+  [
+   "H. Jädken",
+   "",
+   "u niego mieszka lub służy obdarowana Dorothea (zapewne Goedtke)",
+   ""
+  ],
+  [
+   "Die Alte Annüsch",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambrosche Buchholtsche",
+   "Bucholtz",
+   "obdarowana z legatu, żona lub wdowa po Ambrosie Buchholtzu",
+   ""
+  ],
+  [
+   "BenKische [?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mariæ",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ottschen",
+   "Ott",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Düriengsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Eve",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gesche",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Tÿlsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schwansche",
+   "Schwan",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kühirtin",
+   "",
+   "obdarowana z legatu, żona lub wdowa po pasterzu krów",
+   ""
+  ],
+  [
+   "Altflickersche",
+   "",
+   "obdarowana z legatu, kulawa, żona lub wdowa po łataczu (Altflicker)",
+   ""
+  ],
+  [
+   "Anna Sophia Heÿdmannin",
+   "Anna Sophia Heidmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gienausche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tohmsche",
+   "Thom",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Draheimen",
+   "",
+   "u niego mieszka stara obdarowana (Draheim albo nazwa miejsca)",
+   ""
+  ],
+  [
+   "H. Holziter",
+   "Holzitter",
+   "obdarowany z legatu, wnuk (Groß Enckel) fundatora",
+   ""
+  ],
+  [
+   "Thome. Klatten",
+   "Thomas Klatte",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "JWolff",
+   "Wolff",
+   "podpisał poświadczenie rozdziału w imieniu urzędu sierocego",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1729-11-22",
+  "1731-11-09",
+  "1729-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy, „–” oznacza puste pole. Końcówka „-sche(n)” oznacza żonę lub wdowę. Dopisek „NB.” na karcie 84 oraz uwagi pod sumą na karcie 85 są innymi rękami. „Mast” zapewne zamiast „Macht”. Imię Wobermina wpisane w poprawianym miejscu, „Vor” zamazane. Kwoty przy chorym tkaczu (18) i przy „BenKische” (6) zamazane; z tymi odczytami kwoty dają zapisaną sumę 21 fl. „Mühlen Tohr” to Brama Młyńska, „neüstadt” to Nowe Miasto w Chojnicach. „Conitz” to Chojnice. Ostatni wiersz ucięty przy brzegu karty. Na karcie 85 blady starszy numer, zapewne 105. Zwrot „beÿ Draheimen” to nazwisko albo nazwa miejsca. Przy scalaniu jednostki formy ujednolicone zmieniono na „Holzitter” (jak w tekście) i „Bucholtz” (jak na skanach 36–45)."
+}

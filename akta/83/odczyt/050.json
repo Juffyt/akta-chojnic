@@ -1,0 +1,462 @@
+{
+ "skan": 50,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "92",
+   "tekst": [
+    "Anno 1736 Term. S Thome Seindt die Interessen | fl. | gl:",
+    "Richtig auß getheilet Von H. george Martin Nitzen | 9",
+    "Von Ehrbahr Peter Schmiten | 9",
+    "Von Ehrbahr Christan Strassen | 3",
+    "Denn beÿden H. Prediger | 7 | –",
+    "Schul Colegen | 4 | –",
+    "Hospital armen 4 Perschonen jeden 6 gl | – | 24",
+    "Herren. Nitzen | 1 | –",
+    "Kundschen | – | 24",
+    "Frau Schnasin [?] | – | 21",
+    "Frau Zertnerin | – | 21",
+    "Meist: Puschman̄ | – | 9",
+    "Pichnersche | – | 12",
+    "Ambros. Buchholtze | – | 6",
+    "Die alte Düringsche | – | 6",
+    "Die alte Eve | – | 6",
+    "Ester Nauwerkin | – | 6",
+    "Beÿ Meister Wenten die alte Mosolfsche | – | 3",
+    "Die alte Uhrban̄sche | – | 12",
+    "Die alte Görgensche | – | 9",
+    "Den Stadt Dienern Lauf Geld | – | 6",
+    "Die Schlichtinsche auf der Neustadt | – | 6",
+    "Einer Weisen mit Nahmen Johan̄ Hop | – | 3",
+    "Die alte Blinde Hasche | – | 6",
+    "An̄a Sophia Heidman̄in | – | 6",
+    "Die alte Bettel Vogsche | – | 6",
+    "Mülehn Tomsche | – | 6",
+    "Der Itzige Bettel Vogt | – | 6",
+    "Die alte Dorthe | – | 6",
+    "Des seeligen Kirbachs weise – beÿ Fundschen [?] | – | 15",
+    "Einer alten Mariæ | – | 6",
+    "Thilsche | – | 6",
+    "Den alten Jochem | – | 3",
+    "Eine alte Margan̄e | – | 3",
+    "Die alte Schlundsche [?] | – | 3",
+    "Der alten Trin̄ | – | 6",
+    "Sichsche | – | 3",
+    "An die Hauß Armen | – | 15",
+    "Suma | 21 | –",
+    "1736 Term S. Thom haben d(ie) H(erren) Executor des woll Seel. H(errn)",
+    "Thom Klatten. ~~Auff Vorgesetzten~~ [?] Testam: auff [?] Vorgesetzten Term",
+    "Richtig distribuiret. wie Vorstehendt Zu ersehen [?]. worüber d(ie) H(erren)",
+    "Curator. gebehret [?] officiose [?] quittiret. Dat ut Supra. JWolff mpp [?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "93",
+   "tekst": [
+    "Anno 1737 Term: S. Thome die benante Intressen richtig ausgetheilet",
+    "Von H George Martin Nitzen fl 9 Von Ehrb Pet: Schmitten fl 9 | fl | gl",
+    "Von Ehrb Christian Straussen fl 3",
+    "Denn beÿden H Predigern | 7 | –",
+    "Denn H Schul Collegen | 4 | –",
+    "An die Hospital Armen | 1 | –",
+    "Fr: Nitzin | – | 21",
+    "Kundsche | 1 | –",
+    "Fr: Schnaasin 21 gl Fr: Zertnerin 21 gl | 1 | 12",
+    "Meister Puschmann 9 gl Pichnerschin 12 gl | – | 21",
+    "Adam Beÿersche [?] 6 gl die alte Dÿrÿngsche 6 gl | – | 12",
+    "Ambros Buchholtsche 6 gl Viegandsche [?] 9 gl | – | 15",
+    "Die alte Eva 6 gl Beÿ Meister Wenten Mosollfsche 4½ gl | – | 10½",
+    "Die alte Marjanne 3 gl die alte Gürgensche 9 gl | – | 12",
+    "Der Stadtdiener Lauffgeld 6 | – | 6",
+    "Schlichtinsche 9 gl Dem Glöckner 6 gl | – | 15",
+    "Eine Weiße Joan Hop 9 gl Anna Heÿdman̄in 6 gl | – | 15",
+    "Die alte Bettel Voigtsche 4½ gl der jtzige Bettel Voigt 6 gl | – | 10½",
+    "Muhlen Thomsche 6 gl Schlundsche 6 gl | – | 12",
+    "Die alte Dorthe 6 gl Der alte Jochum 3 gl | – | 9",
+    "Tieltsche [?] 6 gl Seelgen Kÿrbachs Weiße Simon Peter 15 gl | – | 21",
+    "Sichsche | – | 3",
+    "Hauß Armen | – | 15",
+    "Suma = | 21 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 21 fl odsetek z legatu Thomasa Klattego w dniu św. Tomasza 1736 i 1737 r., wpłaconych przez George'a Martina Nitza, Petera Schmitta i Christiana Straußa. W 1736 r. rozdział poświadczył podpisem Wolff. W 1737 r. podano imiona sieroty po Kirbachu: Simon Peter.",
+ "osoby": [
+  [
+   "george Martin Nitzen",
+   "George Martin Nitz",
+   "dłużnik fundacji, 150 fl kapitału",
+   ""
+  ],
+  [
+   "Peter Schmiten",
+   "Peter Schmitt",
+   "dłużnik fundacji, 150 fl kapitału",
+   ""
+  ],
+  [
+   "Christan Strassen",
+   "Christian Strauß",
+   "dłużnik fundacji, 50 fl kapitału (na domu)",
+   ""
+  ],
+  [
+   "Herren. Nitzen",
+   "Nitz",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kundsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schnasin [?]",
+   "Schnase",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zertnerin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Puschman̄",
+   "Puschmann",
+   "mistrz rzemieślniczy, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambros. Buchholtze",
+   "Bucholtz",
+   "obdarowana z legatu, żona lub wdowa po Ambrosie Buchholtzu",
+   ""
+  ],
+  [
+   "Düringsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Eve",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Ester Nauwerkin",
+   "Ester Nowerck",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wenten",
+   "Wente",
+   "mistrz rzemieślniczy, u niego mieszka obdarowana Mosolffowa",
+   ""
+  ],
+  [
+   "Mosolfsche",
+   "Mosolff",
+   "obdarowana z legatu, mieszka u mistrza Wentego",
+   ""
+  ],
+  [
+   "Uhrban̄sche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Görgensche",
+   "Gürgen",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlichtinsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Johan̄ Hop",
+   "Johan Hop",
+   "obdarowany z legatu, sierota",
+   ""
+  ],
+  [
+   "Blinde Hasche",
+   "",
+   "obdarowana z legatu, niewidoma",
+   ""
+  ],
+  [
+   "An̄a Sophia Heidman̄in",
+   "Anna Sophia Heidmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bettel Vogsche",
+   "",
+   "obdarowana z legatu, żona lub wdowa po żebraczym wójcie (Bettelvogt)",
+   ""
+  ],
+  [
+   "Mülehn Tomsche",
+   "Thom",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Die alte Dorthe",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "seeligen Kirbachs",
+   "Kirbach",
+   "zmarły, z legatu obdarowano jego sierotę",
+   ""
+  ],
+  [
+   "Fundschen [?]",
+   "Funck",
+   "kobieta, u której przebywa sierota po Kirbachu",
+   ""
+  ],
+  [
+   "Mariæ",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Thilsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jochem",
+   "",
+   "obdarowany z legatu, stary, znany z imienia",
+   ""
+  ],
+  [
+   "Margan̄e",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlundsche [?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlundsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Trin̄",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sichsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Thom Klatten",
+   "Thomas Klatte",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "JWolff",
+   "Wolff",
+   "podpisał poświadczenie rozdziału w imieniu urzędu sierocego",
+   ""
+  ],
+  [
+   "George Martin Nitzen",
+   "George Martin Nitz",
+   "dłużnik fundacji, 150 fl kapitału",
+   ""
+  ],
+  [
+   "Pet: Schmitten",
+   "Peter Schmitt",
+   "dłużnik fundacji, 150 fl kapitału",
+   ""
+  ],
+  [
+   "Christian Straussen",
+   "Christian Strauß",
+   "dłużnik fundacji, 50 fl kapitału (na domu)",
+   ""
+  ],
+  [
+   "Fr: Nitzin",
+   "Nitz",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Puschmann",
+   "Puschmann",
+   "mistrz rzemieślniczy, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Pichnerschin",
+   "Pichner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Adam Beÿersche [?]",
+   "",
+   "obdarowana z legatu, żona lub wdowa po Adamie, nazwisko niepewne",
+   ""
+  ],
+  [
+   "Dÿrÿngsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambros Buchholtsche",
+   "Bucholtz",
+   "obdarowana z legatu, żona lub wdowa po Ambrosie Buchholtzu",
+   ""
+  ],
+  [
+   "Viegandsche [?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Eva",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Mosollfsche",
+   "Mosolff",
+   "obdarowana z legatu, mieszka u mistrza Wentego",
+   ""
+  ],
+  [
+   "Marjanne",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gürgensche",
+   "Gürgen",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Joan Hop",
+   "Johan Hop",
+   "obdarowany z legatu, sierota",
+   ""
+  ],
+  [
+   "Anna Heÿdman̄in",
+   "Anna Heidmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bettel Voigtsche",
+   "",
+   "obdarowana z legatu, żona lub wdowa po żebraczym wójcie (Bettelvogt)",
+   ""
+  ],
+  [
+   "Muhlen Thomsche",
+   "Thom",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jochum",
+   "",
+   "obdarowany z legatu, stary, znany z imienia",
+   ""
+  ],
+  [
+   "Tieltsche [?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Seelgen Kÿrbachs",
+   "Kirbach",
+   "zmarły, z legatu obdarowano jego sierotę",
+   ""
+  ],
+  [
+   "Simon Peter",
+   "Simon Peter Kirbach",
+   "obdarowany z legatu, sierota po zmarłym Kirbachu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1736-12-21",
+  "1737-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy, „–” oznacza puste pole. Końcówka „-sche(n)” oznacza żonę lub wdowę. Kwoty z obu lat dają zapisaną sumę 21 fl. W 1737 r. w wielu wierszach zapisano po dwie osoby, a w kolumnie ich łączną kwotę. Poświadczenie pod wykazem z 1736 r. jest inną ręką, z poprawkami i skreśleniami, odczyt częściowo niepewny. „Fundschen” to zapewne „Funckschen” z 1735 r. „Beÿersche” może też brzmieć „Beuersche”, „Viegandsche” – „Wiegandsche”, „Schlundsche” – „Schluncksche”, „Tieltsche” – „Thielsche”. „Neustadt” to Nowe Miasto w Chojnicach. Na karcie 93 starszy numer 113. Przy scalaniu jednostki formy ujednolicone zmieniono na „Holzitter” (jak w tekście) i „Bucholtz” (jak na skanach 36–45)."
+}

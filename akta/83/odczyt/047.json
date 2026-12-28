@@ -1,0 +1,413 @@
+{
+ "skan": 47,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "86",
+   "tekst": [
+    "Anno 1730 Term: S. Thomæ sein die",
+    "Intreßen Von Herren Georg Martin Nitz",
+    "Ehrb: Peter Schmidt und Wobermin Wie",
+    "auch Von der Stadt entrichtet. und nach",
+    "folgende Vertheilet Worden: | fl | gl",
+    "Den beÿden Herren Predigern | 7 | –",
+    "Schul Collegen | 4 | –",
+    "Hospital Armen | 1 | –",
+    "Künschen | 1 | 15",
+    "H(err) Nitzen | 1 | –",
+    "An H. Holzitter aus Gr: Ballenburg | 1 | –",
+    "Pichnersche | – | 15",
+    "Die alte Mariæ | – | 4½",
+    "Zielken [?] | – | 3",
+    "Bettel Vogtsch | – | 4½",
+    "Den Dienern Lauff geld | – | 12",
+    "Tohmsche | – | 3",
+    "Die Alte Grätsche | – | 12",
+    "Die Dorthe beÿ H. Gädken | – | 6",
+    "Die alte Vallentiensche | – | 6",
+    "Zimmermans Barben | – | 6",
+    "Prillschen | – | 4½",
+    "Ein altes Mensch beÿ Spielmann auff der Neustadt | – | 9",
+    "Gesche | – | 6",
+    "Ottsche | – | 6",
+    "die Kuhirtin | – | 3",
+    "Eve | – | 6",
+    "Das alte Mensch beÿ Draheimen | – | 6",
+    "Schwansche | – | 4½",
+    "Düringsche | – | 6",
+    "An die Gaßen Armen | – | 6",
+    "Anna Sophia Heÿdman̄in | – | 6",
+    "Tÿlsche | – | 6",
+    "Die alte Großmansche | – | 6",
+    "Die alte [...] [?] Gürgens | – | 3",
+    "Die alte Anüsche | – | 6",
+    "Ginausche | – | 3",
+    "Einem Armen Menschen Von der Neüstadt | – | 6",
+    "Facit | 21 fl. | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "87",
+   "tekst": [
+    "Anno 1731 Term: S. Thomæ sein die In=",
+    "tressen Von Herren Georg Martin Nitz",
+    "Ehrb: Peter Schmidt und Wobermin Wie",
+    "auch Von der Stadt entrichtet und nachfol=",
+    "gende Vertheilet Worden: | fl | gl",
+    "Den Beÿden H: Prædigern | 7 | –",
+    "Schul Collegen | 4 | –",
+    "H: Nitzen | 2 | –",
+    "Hospitahl Armen | – | 24",
+    "Künschen | 1 | –",
+    "Die Alte Marie | – | 4",
+    "Tielsche | – | 6",
+    "Die Alte Valentinsche | – | 4½",
+    "Den Gaßen Armen | – | 6",
+    "Die Alte frau Grätsche | – | 12",
+    "Die Bettel Vogtsche | – | 4",
+    "Schwansche | – | 4",
+    "Ambros Bucholsche | – | 6",
+    "Zimermans Barben | – | 6",
+    "noch eine alte Marie | – | 4",
+    "Die Kühirtin | – | 4",
+    "Gienausche | – | 6",
+    "Anna Sophia Heÿdman̄in | – | 6",
+    "Eve | – | 6",
+    "Die Alte Stellmachersche | – | 3",
+    "Die Alte Dürnsche [?] | – | 6",
+    "Engel: | – | 3",
+    "Frau Pichnersche | – | 12",
+    "Den Dienern Lauffgeldt | – | 9",
+    "Otsche | – | 6",
+    "Die Dorte beÿ H. Gädken | – | 6",
+    "noch an Die gassen armen | – | 6",
+    "Gesche | – | 6",
+    "{[...] Kirbachs [?] [...]}",
+    "Seeligen Kirbachs Weise daß Fünsche hat | – | 18 [?]",
+    "Die alte großmansche | – | 9",
+    "Frau Zertnersche | – | 18",
+    "noch Einen Lahmen menschen | – | 5 [?]",
+    "Facit | 21 fl. | –"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 21 fl odsetek z legatu Thomasa Klattego w dniu św. Tomasza 1730 i 1731 r. Pieniądze dostali kaznodzieje, nauczyciele, szpital, słudzy miejscy, wdowy, ubodzy i sierota po Kirbachu, a w 1730 r. także Holtzitter z „Gr: Ballenburg”.",
+ "osoby": [
+  [
+   "Georg Martin Nitz",
+   "George Martin Nitz",
+   "dłużnik fundacji, 150 fl kapitału",
+   ""
+  ],
+  [
+   "Peter Schmidt",
+   "Peter Schmitt",
+   "dłużnik fundacji, 150 fl kapitału",
+   ""
+  ],
+  [
+   "Wobermin",
+   "Daniel Wobermin",
+   "dłużnik fundacji, 25 fl kapitału",
+   ""
+  ],
+  [
+   "Künschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "H(err) Nitzen",
+   "Nitz",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "H. Holzitter",
+   "Holzitter",
+   "obdarowany z legatu, wnuk (Groß Enckel) fundatora",
+   ""
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mariæ",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zielken [?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bettel Vogtsch",
+   "",
+   "obdarowana z legatu, żona lub wdowa po żebraczym wójcie (Bettelvogt)",
+   ""
+  ],
+  [
+   "Tohmsche",
+   "Thom",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Grätsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Die Dorthe beÿ H. Gädken",
+   "",
+   "obdarowana z legatu, znana z imienia, mieszkająca lub służąca u Goedtkego",
+   ""
+  ],
+  [
+   "H. Gädken",
+   "",
+   "u niego mieszka lub służy obdarowana Dorothea (zapewne Goedtke)",
+   ""
+  ],
+  [
+   "Vallentiensche",
+   "Valentin",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zimmermans Barben",
+   "",
+   "obdarowana z legatu, Barbara, córka lub domownica Zimmermanna (nazwisko albo zawód: cieśla)",
+   ""
+  ],
+  [
+   "Prillschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Spielmann",
+   "Spielman",
+   "u niego na Nowym Mieście mieszka stara obdarowana",
+   ""
+  ],
+  [
+   "Gesche",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Ottsche",
+   "Ott",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kuhirtin",
+   "",
+   "obdarowana z legatu, żona lub wdowa po pasterzu krów",
+   ""
+  ],
+  [
+   "Eve",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Draheimen",
+   "",
+   "u niego mieszka stara obdarowana (Draheim albo nazwa miejsca)",
+   ""
+  ],
+  [
+   "Schwansche",
+   "Schwan",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Düringsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Sophia Heÿdman̄in",
+   "Anna Sophia Heidmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tÿlsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Großmansche",
+   "Großmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "[...] [?] Gürgens",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Die alte Anüsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ginausche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "H: Nitzen",
+   "Nitz",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Die Alte Marie",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tielsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bettel Vogtsche",
+   "",
+   "obdarowana z legatu, żona lub wdowa po żebraczym wójcie (Bettelvogt)",
+   ""
+  ],
+  [
+   "Ambros Bucholsche",
+   "Bucholtz",
+   "obdarowana z legatu, żona lub wdowa po Ambrosie Buchholtzu",
+   ""
+  ],
+  [
+   "Zimermans Barben",
+   "",
+   "obdarowana z legatu, Barbara, córka lub domownica Zimmermanna (nazwisko albo zawód: cieśla)",
+   ""
+  ],
+  [
+   "alte Marie",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kühirtin",
+   "",
+   "obdarowana z legatu, żona lub wdowa po pasterzu krów",
+   ""
+  ],
+  [
+   "Gienausche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Stellmachersche",
+   "",
+   "obdarowana z legatu, żona lub wdowa po kołodzieju (Stellmacher)",
+   ""
+  ],
+  [
+   "Dürnsche [?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Engel:",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Otsche",
+   "Ott",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Die Dorte beÿ H. Gädken",
+   "",
+   "obdarowana z legatu, znana z imienia, mieszkająca lub służąca u Goedtkego",
+   ""
+  ],
+  [
+   "Seeligen Kirbachs",
+   "Kirbach",
+   "zmarły, z legatu obdarowano jego sierotę",
+   ""
+  ],
+  [
+   "Fünsche",
+   "Funck",
+   "kobieta, u której przebywa sierota po Kirbachu",
+   ""
+  ],
+  [
+   "großmansche",
+   "Großmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zertnersche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1730-12-21",
+  "1731-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy, „–” oznacza puste pole. Końcówka „-sche(n)” oznacza żonę lub wdowę. Kwoty z 1730 r. dają zapisaną sumę 21 fl. W 1731 r. ostatnia kwota stoi przy uszkodzonym brzegu: widać 5, a do sumy 21 fl potrzeba 5½. Kwota przy sierocie Kirbacha częściowo pod kleksem. „Gr: Ballenburg” to być może Biały Bór (Baldenburg), niepewne. „Neustadt” to Nowe Miasto w Chojnicach. Słowo przed „Gürgens” zamazane i poprawiane. „Zielken” może brzmieć „Zülken”. Blady dopisek na lewym marginesie karty 87 przy „Gesche” prawie nieczytelny. Na karcie 87 starszy numer 107. Przy scalaniu jednostki formy ujednolicone zmieniono na „Holzitter” (jak w tekście) i „Bucholtz” (jak na skanach 36–45)."
+}
