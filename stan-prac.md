@@ -12,19 +12,14 @@ Notatka dla Claude Code na innym komputerze. Stan z 28 grudnia 2026. Liczby bie�
 
 - Jednostka 32a, listy z Gdańska i prośba z Gorzowa.
 - [Uppenkamp, historia Chojnic, 1873](ksiazki/uppenkamp-1873/README.md): przepisana, bez tłumaczenia (taka była decyzja).
-- Dwa listy z dawnych gazet: [1769](gazety/1769-11-21-reichs-post-reuter.md) i [1807](gazety/1807-02-12-berlinische-nachrichten.md).
+- Teksty z dawnych gazet: [1759](gazety/1759-02-28-wienerisches-diarium.md), [styczeń 1769](gazety/1769-01-11-wienerisches-diarium.md), [1774](gazety/1774-05-17-reichspostreuter.md), [listopad 1769](gazety/1769-11-21-reichs-post-reuter.md) i [1807](gazety/1807-02-12-berlinische-nachrichten.md).
 - Dziesięć tur szukania źródeł i audyt: [na-pozniej.md](na-pozniej.md), wybór w [co-warto.md](co-warto.md), rzeczy bez skanów w [bez-skanow.md](bez-skanow.md).
 - [do-zdobycia.md](do-zdobycia.md): zbiór rzeczy do samodzielnego zdobycia, z numerami i kolejnością.
 - Kontrola prac Kuby 28 grudnia: cztery fragmenty porównane ze skanami, bez błędów. Najmniej pewna jest jednostka 82. Żadnego jego odczytu nie sprawdził jeszcze człowiek.
 
 ## Do zrobienia
 
-1. **Gazety wiedeńskie (ANNO).** Strona sprawdza, czy to człowiek: test przechodzi właściciel w swojej przeglądarce. Numery z „Conitz”:
-
-- gazeta `wrz`: [08.09.1706](https://anno.onb.ac.at/cgi-content/anno?aid=wrz&datum=17060908&query=%22Conitz%22&ref=anno-search), [28.02.1759](https://anno.onb.ac.at/cgi-content/anno?aid=wrz&datum=17590228&query=%22Conitz%22&ref=anno-search), [02.05.1759](https://anno.onb.ac.at/cgi-content/anno?aid=wrz&datum=17590502&query=%22Conitz%22&ref=anno-search), [13.06.1759](https://anno.onb.ac.at/cgi-content/anno?aid=wrz&datum=17590613&query=%22Conitz%22&ref=anno-search), [31.12.1768](https://anno.onb.ac.at/cgi-content/anno?aid=wrz&datum=17681231&query=%22Conitz%22&ref=anno-search), [11.01.1769](https://anno.onb.ac.at/cgi-content/anno?aid=wrz&datum=17690111&query=%22Conitz%22&ref=anno-search), [01.11.1794](https://anno.onb.ac.at/cgi-content/anno?aid=wrz&datum=17941101&query=%22Conitz%22&ref=anno-search)
-- gazeta `gdv`: [08.03.1760](https://anno.onb.ac.at/cgi-content/anno?aid=gdv&datum=17600308&query=%22Conitz%22&ref=anno-search)
-- gazeta `rpr`: [28.07.1767](https://anno.onb.ac.at/cgi-content/anno?aid=rpr&datum=17670728&query=%22Conitz%22&ref=anno-search), [29.11.1770](https://anno.onb.ac.at/cgi-content/anno?aid=rpr&datum=17701129&query=%22Conitz%22&ref=anno-search), [17.05.1774](https://anno.onb.ac.at/cgi-content/anno?aid=rpr&datum=17740517&query=%22Conitz%22&ref=anno-search), [12.07.1774](https://anno.onb.ac.at/cgi-content/anno?aid=rpr&datum=17740712&query=%22Conitz%22&ref=anno-search)
-
+1. **Gazety wiedeńskie (ANNO), wiek XIX i XX:** ok. 270 trafień „Conitz”, nieprzejrzane. Dwanaście numerów sprzed 1800 [jest gotowych](na-pozniej.md#gazety-wiedeńskie-anno).
 2. **[Katalog dawnych ksiąg miejskich](https://www.stadtbuecher.de/de/stadtbuecher/polen/woiwodschaft-pommern/konitz/)**: zamknięty dla gości do 6 stycznia 2027, sprawdzić zaraz potem.
 3. **Muzeum w Wejherowie:** zapytać o egzemplarz „Historii Chojnic” Goedtkego i jego kronikę 1742–1748. Mail odłożony, wysyła go właściciel.
 4. **Archiwa, które nie odpowiadały:** brytyjskie (Kew) i duńskie. Gazety amerykańskie w Library of Congress: test robota przechodzi właściciel.
@@ -35,6 +30,8 @@ Notatka dla Claude Code na innym komputerze. Stan z 28 grudnia 2026. Liczby bie�
 
 ## Ustalenia
 
+- Kolejność według wagi: do czytania w `kolejnosc.txt`, do zdobycia w [do-zdobycia.md](do-zdobycia.md#od-czego-zacząć).
+- Planów miasta nie zamawiamy, bo [są w atlasie UMK](do-zdobycia.md#plany-miasta-są-już-w-sieci). Tylko linkujemy.
 - Metryk i akt USC z Chojnic nie przepisujemy, bo zindeksowało je PTG. Jego bazy nie kopiujemy: [szczegóły](do-zdobycia.md#metryki-i-akta-stanu-cywilnego-już-spisane).
 - Baza ma być jak najobszerniejsza, ale bez powtórzeń: przed dopisaniem źródła przeszukaj `na-pozniej.md`, `co-warto.md` i `bez-skanow.md`.
 - Teksty chronione prawem autorskim tylko linkujemy.

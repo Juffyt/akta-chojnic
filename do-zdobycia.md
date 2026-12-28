@@ -9,12 +9,51 @@ Zanim zamówisz skan, zapytaj, czy archiwum nie ma już kopii cyfrowej albo mikr
 
 ## Od czego zacząć
 
-1. **Gdańsk:** listy Chojnic z Gdańskiem od XIV wieku do 1520, 300,D/60 nr 18–135. Najcenniejsze z nowych znalezisk.
-2. **Bydgoszcz:** księgi rady 34–45 i pergaminy, własne zdjęcia za darmo.
-3. **Pelplin:** wizytacja z 1695, inwentarz fary z 1737 i konwersje (Chojnice K2 i K3), wizytacje biskupie (Brusy K10). Same metryki są już [zindeksowane](#metryki-i-akta-stanu-cywilnego-już-spisane).
-4. **Chojnice na miejscu:** muzeum, parafia, urząd miejski. Bez dojazdu. Potem [parafie w okolicy](#parafie-w-okolicy).
-5. **Wejherowo:** kronika i egzemplarz „Historii Chojnic” burmistrza Goedtkego.
-6. **Warszawa (AGAD):** inwentarze starostwa człuchowskiego. Najpierw przeczytać te, które mają już skany.
+**Szybka ścieżka: pojedyncze dokumenty, wystarczy mail.** Pytać o treść, liczbę stron, gotowy skan, cenę i zgodę na publikację.
+
+1. **Toruń:** [26 dokumentów](bez-skanow.md#ap-toruń), m.in. bunt przeciw radzie z 1454. Ok. 104 zł.
+2. **Kraków:** [list trzech mieszczan do Augusta II](bez-skanow.md#archiwum-narodowe-w-krakowie).
+3. **Gdańsk PAN:** [pisma z lat 1673–1681](#gdańsk-biblioteka-gdańska-pan).
+4. **Tallinn i Lubeka:** na razie samo pytanie o treść. Nie wiadomo, czy „Konitz” z 1420 to Chojnice, a prośba o pomoc prawną z 1652 to pewnie sprawa jednego mieszczanina.
+
+**Waga 1, najcenniejsze:**
+
+1. **Bydgoszcz:** księgi rady 34–45, 3737 stron, i 31 pergaminów. Własne zdjęcia za darmo. Najważniejsza rzecz na całej liście.
+2. **Gdańsk:** listy Chojnic z Gdańskiem od XIV wieku do 1520, 300,D/60 nr 18–135.
+3. **Chojnice na miejscu:** muzeum, parafia, urząd miejski. Bez dojazdu.
+
+**Waga 2:**
+
+1. **Wejherowo:** kronika i egzemplarz „Historii Chojnic” burmistrza Goedtkego.
+2. **Pelplin:** wizytacja z 1695, inwentarz fary z 1737 i konwersje (Chojnice K2 i K3), wizytacje biskupie (Brusy K10). Same metryki są już [zindeksowane](#metryki-i-akta-stanu-cywilnego-już-spisane).
+3. **Gdańsk:** akta z lat 1528–1790, 750 stron. Najpierw zapytać o gotową kopię z mikrofilmu.
+4. **Berlin:** 34 listy z lat 1410–1457. Najpierw zapytać, czy wystarczy zwykły skaner.
+5. **Kraków:** augustianie. **Bydgoszcz:** jednostki 118–140 z mikrofilmu.
+
+**Waga 3:** [parafie w okolicy](#parafie-w-okolicy), Warszawa (AGAD, najpierw przeczytać to, co ma już skany), teczki w Berlinie, Rzym, [XX wiek](#xx-wiek-wojna-i-okupacja).
+
+## Plany miasta: są już w sieci
+
+[Atlas historyczny miast polskich: Chojnice](https://atlasmiast.umk.pl/atlasy/chojnice/), UMK, Toruń 2013, ma je w dużych plikach. Nie trzeba ich zamawiać.
+Licencji nie znaleziono, więc **linkujemy, nie kopiujemy**. O zgodę na publikację pytać UMK albo archiwum.
+
+| Plan | Oryginał | W atlasie |
+|---|---|---|
+| ok. 1656, z legendą | Sztokholm, SE/RA/754/2/XV/~/0007:00001 | [mapa 6](https://atlasmiast.umk.pl/pliki/chojnice/AHMP_Chojnice_II_6-7.jpg) |
+| 1724, plan i widok, z książki Goedtkego | druk | [mapa 7](https://atlasmiast.umk.pl/pliki/chojnice/AHMP_Chojnice_II_6-7.jpg) |
+| 1796–1802, okolice, Schroetter | Berlin, Staatsbibliothek, N 9798 | [mapa 3](https://atlasmiast.umk.pl/pliki/chojnice/AHMP_Chojnice_II_3.jpg) |
+| 1810, Spiller | Berlin, GStA, XI. HA, E 51113 | [mapa 8](https://atlasmiast.umk.pl/pliki/chojnice/AHMP_Chojnice_II_8.jpg) |
+| 1822, Saltzmann, kopia z 1833 | Berlin, GStA, XI. HA, E 51114 | [mapa 9](https://atlasmiast.umk.pl/pliki/chojnice/AHMP_Chojnice_II_9.jpg) |
+| 1822, Orthmann, kopia z 1827 | Bydgoszcz, 6/2255, nr 249 | [mapa 10](https://atlasmiast.umk.pl/pliki/chojnice/AHMP_Chojnice_II_10.jpg), tylko fragment |
+| 1896, Jahn | Bydgoszcz, 6/2263/0/2/9 | [mapa 11](https://atlasmiast.umk.pl/pliki/chojnice/AHMP_Chojnice_II_11.jpg), tylko fragment |
+| 1908, z książki adresowej | druk | [mapa 12](https://atlasmiast.umk.pl/pliki/chojnice/AHMP_Chojnice_II_12.jpg) |
+| 1923–1926, okolice | UMK i Bydgoszcz | [mapa 4](https://atlasmiast.umk.pl/pliki/chojnice/AHMP_Chojnice_II_4.jpg) |
+| 1933, Ptaszyński, wodociągi | Bydgoszcz, Urząd Wojewódzki Pomorski, 1507 | [mapa 13](https://atlasmiast.umk.pl/pliki/chojnice/AHMP_Chojnice_II_13.jpg) |
+| Chronologia zabudowy | Urząd Miejski w Chojnicach | [mapa 14](https://atlasmiast.umk.pl/pliki/chojnice/AHMP_Chojnice_II_14.jpg) |
+
+- [Część opisowa](https://atlasmiast.umk.pl/pliki/chojnice/AHMP_Chojnice_intro.pdf): historia miasta z przypisami, które podają strony ksiąg 33 i 34.
+- Mapa 1 (kataster 1896–1916) to współczesne opracowanie. O oryginały pytać Starostwo.
+- Całe plany z 1822 (Orthmann) i 1896 są tylko w Bydgoszczy. Archiwum już je skanowało, więc prosić o gotowe kopie.
 
 ## Metryki i akta stanu cywilnego: już spisane
 
@@ -176,14 +215,7 @@ Mapa okolic, arkusz 2371 „Konitz”, 1923–1926, jest w Zbiorach Kartograficz
 
 - Księgi rady 34–45 i 157a, dokumenty pergaminowe, księgi ławnicze: [spis z sygnaturami](bez-skanow.md#ap-bydgoszcz-akta-miasta-chojnic).
 - Klasztor augustianów, cechy, gimnazjum, starostwo: [inne zespoły](bez-skanow.md#ap-bydgoszcz-inne-zespoły).
-- Plany miasta. Według atlasu historycznego Chojnic te trzy archiwum już skanowało, więc **poprosić o gotowe kopie**:
-
-| Plan | Rok | Sygnatura |
-|---|---|---|
-| Orthmann, kopia Heinrichsa z 1827, 173 × 101 cm | 1822 | 6/2255, nr 249 |
-| Plan miasta, 138 × 116 cm | 1896 | 6/2263/0/2/9 |
-| Ptaszyński, wodociągi | 1933 | Urząd Wojewódzki Pomorski, 1507 |
-
+- Plany miasta: [są już w sieci](#plany-miasta-są-już-w-sieci).
 - **Nowe**, okupacja, zespoły: [więzienie w Chojnicach 1944–1945](https://portal.ehri-project.eu/units/pl-003053-2441) (2441, 1 jednostka) i [Reichsland, zarząd gospodarstw 1939–1945](https://portal.ehri-project.eu/units/pl-003053-2451) (2451, 634 jednostki).
 - **Nowe**, XX wiek, ten sam Urząd Wojewódzki: pomnik Matki Boskiej 1933–1934 (4984), straże pożarne (5625); Wydział Powiatowy: straże pożarne (1502, 1503).
 
@@ -196,9 +228,8 @@ Mapa okolic, arkusz 2371 „Konitz”, 1923–1926, jest w Zbiorach Kartograficz
 
 ## Zagranica
 
-- **Berlin, GStA**, listy, teczki i plany miasta z 1810 i 1822: [spis](na-pozniej.md#niemcy-tajne-archiwum-państwowe-w-berlinie-gsta-pk) i [ceny](co-warto.md).
+- **Berlin, GStA**, listy i teczki: [spis](na-pozniej.md#niemcy-tajne-archiwum-państwowe-w-berlinie-gsta-pk) i [ceny](co-warto.md).
   **Nowe:** spis czynszów z okręgu tucholskiego, ok. 1450, XX. HA, OBA nr 28267 (L). Obejmuje wsie koło Chojnic, m.in. Silno, Lichnowy i Ostrowite.
-- **Berlin, Staatsbibliothek**, **nowe:** rękopiśmienna mapa Schroettera 1 : 50 000, 1796–1802, N 9798 (L).
 - **Lubeka, Sztokholm, Tallinn, Drezno, Marburg:** [spis z sygnaturami](na-pozniej.md#niemcy-pozostałe) i dalsze rozdziały tej samej strony.
 - **Rzym, archiwum jezuitów (ARSI)**, **nowe:** kronika rezydencji w Chojnicach, Hist. Pol. 58 (m.in. 1718 i 1719), 59 (1730, 1737) i 60 (1744) (L).
   Numery podaje P. P. Rogólski w [artykule o kościele jezuitów w Chojnicach](https://ojs.tnkul.pl/index.php/rh/article/view/4742). Według niego kronika obejmuje lata 1620–1773.
@@ -210,7 +241,8 @@ Mapa okolic, arkusz 2371 „Konitz”, 1923–1926, jest w Zbiorach Kartograficz
 Pomagają trafić do źródeł. Nie wrzucamy ich do repozytorium, bo zwykle chronią je prawa autorskie.
 
 - **Nowe.** „Feuerordnung Königlicher Stadt Conitz”, przepisy przeciwpożarowe z 1748: [artykuł w Krakowskich Studiach z Historii Państwa i Prawa](https://ejournals.eu/czasopismo/kshpp/artykul/feuerordnung-koniglicher-stadt-conitz-ordynacja-przeciwpozarowa-krolewskiego-miasta-chojnice-z-1748-r). Sprawdzić w nim, gdzie leży oryginał.
-- **Nowe.** Książka adresowa Chojnic i powiatu, Schmolke, 1908, z planem miasta.
+- **Nowe.** Książka adresowa Chojnic i powiatu, Schmolke, 1908. Sam plan miasta [jest w sieci](#plany-miasta-są-już-w-sieci).
+- **Nowe.** Artykuł o rejestrze pogłównego z 1662 dla Chojnic, Zeszyty Chojnickie 20, 2005, s. 116–129.
 - **Nowe.** P. P. Mynarczyk, „Zarys dziejów klasztoru oo. Augustianów Eremitów w Chojnicach”, 2011, oraz „Procesy sądowe…”, Zeszyty Chojnickie 18, 2003, s. 7–24.
 - Z. Kratochwil, „Inwentarz regestrów – streszczeń akt chojnickich”, Gdańsk 1991.
 - P. Panske, [„Documenta capitaneatus Slochoviensis”](https://kpbc.umk.pl/dlibra/publication/12214/edition/24281), 1935, skan w domenie publicznej: wydane dokumenty starostwa człuchowskiego z lat 1471–1770. Sprawdzić przed zamawianiem skanów z Warszawy.

@@ -200,7 +200,7 @@ Uwaga przy szukaniu: „Konitz” z wiosny i lata 1758 to często Konice na Mora
 
 Co jeszcze sprawdzono 27 grudnia 2026:
 
-- Wiedeń, [ANNO](https://anno.onb.ac.at/anno-suche/simple?query=Conitz&from=1&sort=date%20asc): 282 trafienia, najstarsze z 1706. Kilkanaście sprzed 1800, m.in. Wiener Zeitung 31 grudnia 1768 i 11 stycznia 1769. Treści nie czytano.
+- Wiedeń, [ANNO](https://anno.onb.ac.at/anno-suche/simple?query=Conitz&from=1&sort=date%20asc): 282 trafienia, najstarsze z 1706. Numery sprzed 1800 [przejrzane 28 grudnia](#gazety-wiedeńskie-anno), późniejszych ok. 270 trafień nie czytano.
 - Berlin, [Staatsbibliothek](https://digital.staatsbibliothek-berlin.de/suche?queryString=Conitz): 309 trafień, głównie kalendarze i książki prawnicze. Przejrzano tylko początek listy.
 - Szwecja, Alvin (rękopisy i mapy bibliotek): nic pod „Conitz” ani „Konitz”.
 - Szwedzkie gazety z lat 1656–1657: wyszukiwarka nic nie pokazuje, ale stary druk czyta słabo. Można je kiedyś przejrzeć numer po numerze.
@@ -227,7 +227,22 @@ Inną drogą sprawdzono:
 - zbiory francuskiej biblioteki w Europeanie: „Conitz”, „Konitz” i „Chojnice” dają tylko 8 płyt jazzowych Lee Konitza;
 - „Gazette de France” z lat 1765–1768 i spis jej treści z lat 1631–1765 w archive.org: w odczycie maszynowym nie ma ani jednego trafienia. Roczników 1772 i 1774 nie udało się otworzyć.
 
-Gazety wiedeńskie w ANNO też wymagają testu „nie jestem robotem” przy otwieraniu numeru. Musi go przejść człowiek.
+### Gazety wiedeńskie (ANNO)
+
+Przejrzano na skanach 12 numerów z „Conitz” z lat 1706–1794. Jedenaście dotyczy Chojnic; w numerze z 8 września 1706 to nazwisko hrabiego, który przyjechał do Wiednia.
+Przy otwieraniu numeru strona sprawdza, czy to człowiek. Jeśli pokaże test, przechodzi go właściciel.
+
+| Data gazety | Gazeta | O czym |
+|---|---|---|
+| 28 lutego 1759 | [Wienerisches Diarium](https://anno.onb.ac.at/cgi-content/anno?aid=wrz&datum=17590228&seite=2&zoom=33) | **pruscy huzarzy zaskoczyli w Chojnicach chorego rosyjskiego generała von Essena**, [przepisane](gazety/1759-02-28-wienerisches-diarium.md) |
+| 2 maja i 13 czerwca 1759 | [2 maja](https://anno.onb.ac.at/cgi-content/anno?aid=wrz&datum=17590502&seite=4&zoom=33), [13 czerwca](https://anno.onb.ac.at/cgi-content/anno?aid=wrz&datum=17590613&seite=4&zoom=33) | liczne posterunki Kozaków od Chojnic i Debrzna aż po Gdańsk |
+| 8 marca 1760 | [Gazette de Vienne](https://anno.onb.ac.at/cgi-content/anno?aid=gdv&datum=17600308&seite=5&zoom=33), s. 5–6 | manifest generała Tottlebena, Chojnice 3 lutego, po francusku; znany też z innych gazet |
+| 28 lipca 1767 | [Reichspostreuter](https://anno.onb.ac.at/cgi-content/anno?aid=rpr&datum=17670728&seite=2&zoom=33), s. 2–3 | zakończenie aktu przystąpienia małych miast Prus do konfederacji, Gniew 26 maja 1767, z listą pieczęci, także chojnickiej; początek w numerze z 24 lipca |
+| 31 grudnia 1768 | [Wienerisches Diarium](https://anno.onb.ac.at/cgi-content/anno?aid=wrz&datum=17681231&seite=5&zoom=33) | Prusacy schwytali pod Chojnicami oddział konfederatów, który plądrował w Marchii |
+| 11 stycznia 1769 | [Wienerisches Diarium](https://anno.onb.ac.at/cgi-content/anno?aid=wrz&datum=17690111&seite=3&zoom=33), s. 3–4 | **konfederaci żądają 3000 dukatów, huzarzy Bellinga zajmują miasto**, [przepisane](gazety/1769-01-11-wienerisches-diarium.md) |
+| 29 listopada 1770 | [Reichspostreuter](https://anno.onb.ac.at/cgi-content/anno?aid=rpr&datum=17701129&seite=1&zoom=33) | pruski kordon od Kwidzyna przez Nowe i Chojnice do pomorskiego „Ratzebur”; kwarantanna |
+| 17 maja i 12 lipca 1774 | [17 maja](https://anno.onb.ac.at/cgi-content/anno?aid=rpr&datum=17740517&seite=4&zoom=33), [12 lipca](https://anno.onb.ac.at/cgi-content/anno?aid=rpr&datum=17740712&seite=4&zoom=33) | ogłoszenie rady Chojnic o zaginionym Johannie Matthiasie Riewoldcie, [przepisane](gazety/1774-05-17-reichspostreuter.md) |
+| 1 listopada 1794 | [Wiener Zeitung](https://anno.onb.ac.at/cgi-content/anno?aid=wrz&datum=17941101&seite=8&zoom=33) | list z Gdańska z 7 października: po wieści o Polakach w Chojnicach miasto szykuje obronę |
 
 ### Szóste szukanie: druki XVII wieku z Halle
 
@@ -361,7 +376,7 @@ Katalog: [Archivportal-D, hasło „Konitz”](https://www.archivportal-d.de/obj
 Ze skanami: urząd budowlany (Hochbauamt) w Chojnicach 1907–1920 (I. HA Rep. 93 B, Nr. 75 i 76), tabela Żydów 1806–1807
 (I. HA Rep. 104, IV C Nr. 045) i spisy podatkowe okręgów człuchowskiego i tucholskiego 1772–1773 ([co-warto.md](co-warto.md)).
 
-Plany miasta: 1810 (XI. HA, E 51113) i 1822 (E 51114). Wiadomości o miastach powiatu z 1792: XX. HA Rep. 1 Nr. 228.
+Plany miasta: 1810 (XI. HA, E 51113) i 1822 (E 51114), oba są [w sieci](do-zdobycia.md#plany-miasta-są-już-w-sieci). Wiadomości o miastach powiatu z 1792: XX. HA Rep. 1 Nr. 228.
 Dochody jezuitów i augustianów 1772–1773: II. HA Abt. 9, Tit. 84 Nr. 43.
 
 ## Niemcy: pozostałe
@@ -389,7 +404,7 @@ Poza GStA (883) i Bundesarchiv (171) to głównie akta osobowe z XX wieku. Cieka
 ## Szwecja (Riksarkivet, Sztokholm)
 
 - **Rysunek walki pod Chojnicami**, 25.12.1656, „Einfall bei Cuniz in Pomerellen”, [ze skanem](https://sok.riksarkivet.se/arkiv/VomnHZml6qzQ1k6jRntGP1), SE/KrA/0437/8 2.
-- **Plan Chojnic**, ok. 1656, 31,5 × 38,5 cm, [bez skanu](https://sok.riksarkivet.se/arkiv/bpGWRxuzkoVK31o8QNBOQ6), SE/RA/754/2/XV/~/0007:00001.
+- **Plan Chojnic**, ok. 1656, 31,5 × 38,5 cm, [bez skanu](https://sok.riksarkivet.se/arkiv/bpGWRxuzkoVK31o8QNBOQ6), SE/RA/754/2/XV/~/0007:00001. Cały plan jest już w sieci: [atlas UMK, mapa 6](do-zdobycia.md#plany-miasta-są-już-w-sieci).
 - **Plan Człuchowa**, [bez skanu](https://sok.riksarkivet.se/arkiv/C1jMaIXbS4MpLwYLyFGkl3), …/0011:00001.
 - **Wywiezione polskie archiwa** (Extranea IX, SE/RA/2415/IX): głównie papiery króla i kancelarii. W opisie nie ma Chojnic.
   Są w nim listy miast pruskich z 1609 (tomy 89 i 90), których opis nie wymienia miast z nazwy.

@@ -81,5 +81,8 @@ Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md). Co zd
 
 ## Dawne gazety
 
+[Rosyjski generał zaskoczony w Chojnicach, 1759](gazety/1759-02-28-wienerisches-diarium.md): wiadomość z gazety wiedeńskiej.
+[Konfederaci i pruscy huzarzy w Chojnicach, grudzień 1768](gazety/1769-01-11-wienerisches-diarium.md): wiadomość z gazety wiedeńskiej.
+[Rada szuka zaginionego Riewoldta, 1774](gazety/1774-05-17-reichspostreuter.md): ogłoszenie burmistrzów i rady.
 [List kupca o konfederatach w Chojnicach, 1769](gazety/1769-11-21-reichs-post-reuter.md): druk z domeny publicznej, przepisany w całości.
 [List generała Kosińskiego z Chojnic, 1807](gazety/1807-02-12-berlinische-nachrichten.md): wojsko Dąbrowskiego w mieście w drodze na Gdańsk, druk z domeny publicznej.

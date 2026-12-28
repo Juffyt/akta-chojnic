@@ -73,10 +73,9 @@ Skany z GStA wolno publikować z podpisem „GStA PK” i sygnaturą.
 | Toruń | 26 dokumentów z lat 1400–1850, m.in. bunt przeciw radzie z 15.02.1454 | ok. 104 zł (po 2 skany) |
 | Berlin | 34 listy rady, sądu, plebana i mieszczan Chojnic oraz listy do miasta, 1410–1457 | ok. 34 € (151 zł) skanerem; ok. 1020 € (4530 zł), jeśli archiwum uzna, że trzeba je fotografować |
 | Tallinn | dokument „Konitz” z 1420 | ok. 9 € (40 zł) za 2 strony |
-| Sztokholm | plan Chojnic z ok. 1656 | cena nieznana, zapytać |
 | Chojnice, muzeum | kronika z Zamartego 1747; księga fary 1738 jest już wydana i dostępna w internecie | zapytać o własne zdjęcia kroniki |
 
-**Razem ok. 300 zł** plus dojazd do Bydgoszczy i plan ze Sztokholmu. Warunek: Berlin zgodzi się na zwykły skaner.
+**Razem ok. 300 zł** plus dojazd do Bydgoszczy. Planów miasta nie zamawiać, [są w sieci](do-zdobycia.md#plany-miasta-są-już-w-sieci). Warunek: Berlin zgodzi się na zwykły skaner.
 Dokumentów z pieczęciami tam nie skanują, tylko fotografują (15 lub 30 € za zdjęcie), więc przed zamówieniem trzeba zapytać.
 
 ## 3. Potem: warto, ale drożej
@@ -86,10 +85,9 @@ Dokumentów z pieczęciami tam nie skanują, tylko fotografują (15 lub 30 € z
 | Gdańsk | akta o Chojnicach 1528–1790, 750 stron, są na mikrofilmie | 1500 zł; 0 zł, jeśli archiwum ma gotową kopię |
 | Kraków | inwentarz i akta augustianów, list do Augusta II | ok. 200 zł |
 | Berlin | 8 teczek o mieście i klasztorze, 1772–1899 (spis niżej) | ok. 400 € (1776 zł) przy 100 ujęciach na teczkę |
-| Berlin | plany miasta 1810 i 1822 | ok. 30 € (133 zł); zamówienia map są teraz ograniczone |
 | Lubeka | prośba Chojnic o pomoc prawną, 1652 | ok. 39 € (173 zł) przy 30 skanach |
 
-**Razem ok. 3800 zł.**
+**Razem ok. 3650 zł.**
 
 Teczki w Berlinie: miasta powiatu 1792 (XX. HA Rep. 1 Nr. 228), dochody jezuitów i augustianów 1772–1773 (II. HA GD, Abt. 9, Tit. 84 Nr. 43),
 liczby ślubów, urodzeń i zgonów 1773–1774 (Tit. 84 Nr. 146), odbudowa klasztoru 1781–1782 (Tit. 162 Nr. 32), kasa i lasy miejskie 1803–1806 (Etatsachen Tit. 3 Nr. 86),
