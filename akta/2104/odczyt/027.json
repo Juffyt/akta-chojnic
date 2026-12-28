@@ -1,0 +1,90 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "25",
+   "tekst": [
+    "{AR, dz. V}",
+    "Celsissima Princeps,",
+    "Princeps ac Domina clementissima.",
+    "Tentavimus concordiam cum RR. PP. Societatis Jesu Residentiæ Coni-",
+    "censis ratione controversiæ de communibus pascuis hactenus agitatæ, ad",
+    "qvam opera Ill(ust)r(issi)mi Czapski Castellani Gedanensis in præsentia A. R. P. Pro-",
+    "vincialis nos perventuros sperabamus, verum irriti reddebantur cona-",
+    "tus nostri, et sumtus erant plane frustranei. Qvapropter Patrono nostro",
+    "G. Czeszkiewicz Decreta Commissionis una cum sufficienti informatione",
+    "Varsaviam transmisimus, Celsitudinem Suam humillime rogantes, dignetur",
+    "eandem causam Patrono suo de meliori commendare, et ut mutuam cointelli-",
+    "gentiam cum Patrono nostro habeat, adhortari. Qvoniam autem subditi",
+    "Bonorum Niedzwięcz, ut et Possessores Villa Czarnice, non solum pascuis",
+    "in Sylva nostra Freiheit dicta continuo utuntur, verum etiam ligna aufe-",
+    "runt atq(ue) varias violentias perpetrant; proinde Celsitudinem Suam obse-",
+    "qviosissime petimus, velit pro gratia sua Sp(ecta)b(i)li Administratori Człucho-"
+   ]
+  }
+ ],
+ "streszczenie": "Rada Chojnic donosi księżnej, że próba ugody z miejscowymi jezuitami o wspólne pastwiska, podjęta za pośrednictwem kasztelana gdańskiego Czapskiego i w obecności prowincjała, nie udała się. Dekrety komisji wysłano do Warszawy adwokatowi Czeszkiewiczowi; miasto prosi, by adwokat księżnej z nim współdziałał. Skarży się też, że poddani z dóbr „Niedzwięcz” i posiadacze Czarnicy pasą bydło w miejskim lesie Freiheit, wywożą drewno i dopuszczają się gwałtów.",
+ "osoby": [
+  [
+   "Celsissima Princeps",
+   "",
+   "księżna, adresatka",
+   ""
+  ],
+  [
+   "RR. PP. Societatis Jesu",
+   "",
+   "jezuici, strona sporu z miastem",
+   "Chojnice"
+  ],
+  [
+   "Czapski",
+   "Czapski",
+   "kasztelan gdański, pośrednik w próbie ugody",
+   ""
+  ],
+  [
+   "Pro-\nvincialis",
+   "",
+   "prowincjał jezuitów, obecny przy próbie ugody",
+   ""
+  ],
+  [
+   "Czeszkiewicz",
+   "Czeszkiewicz",
+   "adwokat miasta w Warszawie",
+   "Warszawa"
+  ],
+  [
+   "Patrono suo",
+   "",
+   "adwokat księżnej, bez nazwiska",
+   ""
+  ],
+  [
+   "Administratori Człucho-",
+   "",
+   "administrator starostwa człuchowskiego, bez nazwiska",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Warszawa",
+  "Czarnica",
+  "Człuchów"
+ ],
+ "daty": [
+  "1728"
+ ],
+ "uwagi": "Początek listu z 4 czerwca 1728 r.; dalszy ciąg, data i podpisy na skanie 28. Adresatka tylko z tytułu, bez imienia. „G.” przed nazwiskiem Czeszkiewicz to zapewne skrót tytułu (Generosus), zostawiony bez rozwinięcia; imienia list nie podaje (w jednostce 155, skan 36, występuje pełnomocnik Antonius Czeszkiewicz, może ta sama osoba). „Niedzwięcz” to dobra, dla których nie wpisano dzisiejszej nazwy; w jednostce 154, skan 138, podobnie zapisana jest wieś jezuitów „Nesewantz oder Niedzwięc”. „Villa” tak w rękopisie, należałoby się „Villæ”. „Freiheit” to las miejski. Numer karty 25 ołówkiem."
+}

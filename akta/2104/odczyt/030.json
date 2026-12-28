@@ -1,0 +1,80 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "28",
+   "tekst": [
+    "czysz, a my z Sierotami tymi do Nożek pań-",
+    "skich pokornie upadszy ich y Siebie samych",
+    "w łaskę y klemencyą Panską nay pokorniey",
+    "się zalecamy.",
+    "Jáśnie Oswieconey Waszey Xiązęncy Mosci",
+    "Pani. Pani Starosciny nászey Miłosciwey.",
+    "Náyniszi[?] podnoszkowie.",
+    "Esaias Senffa.",
+    "Jan Mat Lessa.",
+    "Gottlieb Mixius[?]",
+    "Jacob Tischer.",
+    "Opiekuni Sierot Plesingow",
+    "mp",
+    "{Chojnic Miasto}",
+    "w Choynicach d. 17 Novemb",
+    "1730."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie listu do księżnej starościny, datowanego w Chojnicach 17 listopada 1730 r. Opiekunowie sierot Plesingów polecają siebie i sieroty jej łasce. Podpisani: Esaias Senff, Jan Mat(thias) Lesse, Gottlieb Mixius[?] i Jacob Tischer.",
+ "osoby": [
+  [
+   "Pani Starosciny",
+   "",
+   "księżna, starościna, adresatka",
+   ""
+  ],
+  [
+   "Esaias Senffa",
+   "Esaias Senff",
+   "opiekun sierot Plesingów, podpisany",
+   "Chojnice"
+  ],
+  [
+   "Jan Mat Lessa",
+   "Joann Matthias Lesse",
+   "opiekun sierot Plesingów, podpisany",
+   "Chojnice"
+  ],
+  [
+   "Gottlieb Mixius[?]",
+   "",
+   "opiekun sierot Plesingów, podpisany",
+   "Chojnice"
+  ],
+  [
+   "Jacob Tischer",
+   "Jacob Tischer",
+   "opiekun sierot Plesingów, podpisany",
+   "Chojnice"
+  ],
+  [
+   "Plesingow",
+   "Plessing",
+   "sieroty pod opieką podpisanych",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1730-11-17"
+ ],
+ "uwagi": "Ciąg dalszy i zakończenie listu ze skanu 29 („wyswiad-czysz”). Podpisy Senffa i Lessego kończą się na „-a”; zapis zostawiono, a forma ujednolicona jest taka jak w innych jednostkach. Nazwisko Gottlieba jest częściowo pod kleksem: „Mixius” prawdopodobne (kupiec Christian Gottlieb Mixius jest w jednostce 32, skan 87), ale niepewne, dlatego forma jest pusta. Tischer podpisał się jednym imieniem Jacob; utożsamiono go z Philippem Jacobem Tischerem, w tym samym roku delegatem miasta (jednostka 81). Pierwsza cyfra dnia „17” poprawiana przez pisarza. „mp” to skrót z zakrętasem pod podpisami. „Chojnic Miasto” dopisane ołówkiem inną ręką. Numer karty 28 ołówkiem. Data stoi w lewym dolnym rogu, podpisy w prawym. Przy scalaniu jednostki: forma „Jacob Tischer” jak w podpisie; drugie imię (Philipp) z jednostek 32 i 81 nie zostało dopisane, bo tożsamość jest tylko prawdopodobna."
+}

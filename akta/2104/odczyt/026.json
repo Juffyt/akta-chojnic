@@ -1,0 +1,76 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "24",
+   "tekst": [
+    "{AR, dz. V}",
+    "Celsissima Illustrissima Princeps,",
+    "Princeps ac Domina gratiosissima.",
+    "Nupero tempore statum causæ ratione granicierum et pascuorum",
+    "cum RR. PP. Soc. Jesu agitatæ satis prolixe descriptum, pro in-",
+    "formatione Patroni transmisimus Celsitudini Suæ. Modo circa",
+    "reassumtionem Judiciorum S. R. M(aies)t(a)tis Assessorialium Suam",
+    "Celsitudinem obseqviosissime rogamus, dignetur pro summa gra-",
+    "tia sua causam istam in memoratis Judicÿs promovere atq(ue) de-",
+    "fendere, ut in primis punctum illud qvoad pascua qvanto citius",
+    "terminari possit. Cæterum omnia Dei fortunæq(ue) beneficia devo-",
+    "tissime apprecamur. Dat(um) Conicÿ, die 10. Julÿ, Anno 1727.",
+    "Celsitudinis Suæ,",
+    "Dominæ gratiosissimæ,",
+    "humillimi servi,",
+    "PræConsules et Consules",
+    "Civitatis Regiæ Conicensis.",
+    "{N(ume)ro 114[?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Burmistrzowie i rada Chojnic piszą do księżnej 10 lipca 1727 r. Przypominają, że niedawno przesłali opis sporu z jezuitami o granice i pastwiska dla jej adwokata. Proszą, by przy wznowieniu królewskich sądów asesorskich poparła sprawę, zwłaszcza szybkie zakończenie punktu o pastwiskach.",
+ "osoby": [
+  [
+   "Celsissima Illustrissima Princeps",
+   "",
+   "księżna, adresatka",
+   ""
+  ],
+  [
+   "Patroni",
+   "",
+   "adwokat w procesie, bez nazwiska",
+   ""
+  ],
+  [
+   "RR. PP. Soc. Jesu",
+   "",
+   "jezuici, strona sporu z miastem",
+   "Chojnice"
+  ],
+  [
+   "PræConsules",
+   "",
+   "burmistrzowie, podpisani tylko urzędem",
+   "Chojnice"
+  ],
+  [
+   "Consules\nCivitatis Regiæ Conicensis",
+   "",
+   "rajcy, podpisani tylko urzędem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1727-07-10"
+ ],
+ "uwagi": "Cały list na jednej stronie. Adresatka tylko z tytułu, bez imienia. Numer karty 24 ołówkiem; pieczątka archiwum w lewym górnym rogu jest częściowo starta, uzupełniona według skanu 27. Numer na dole inną ręką: ostatnia cyfra zamazana, może 114 lub 118. Górny brzeg karty ciemny i załamany."
+}

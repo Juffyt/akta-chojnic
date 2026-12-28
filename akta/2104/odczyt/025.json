@@ -1,0 +1,68 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "23",
+   "tekst": [
+    "impendimus, summam mille imperialium longe superant: nobis solis",
+    "imponitur onus gravissimum ferendi expensas, RR. vero Patres evadunt li-",
+    "beri. Ad eum certo certius statum redigemur, ut neq(ue) onera Reipublicæ et Ar-",
+    "cis Człuchoviensis ferre, neq(ue) summas originales, qvas in necessitatem Civitatis",
+    "publicam contraximus, aut provisionales exolvere amplius poterimus. Qvo",
+    "igitur magis sumus afflicti, eo majorem nobis opem Sua Celsitudo benignis-",
+    "sime præstare dignabitur. Nos de cætero Summum Numen pro incolumi-",
+    "tate Celsissimæ Principis indesinenter adorabimus, et obseqvia nostra humil-",
+    "lima testari nunqvam intermittemus. Datum Conicÿ, die 9. mensis Junÿ,",
+    "Anno Domini 1727.",
+    "Celsissimæ et Illustrissimæ Principis,",
+    "Principis ac Dominæ gratiosissimæ,",
+    "obseqventissimi servi,",
+    "PræConsules et Consules",
+    "Civitatis Regiæ Conicensis."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie listu burmistrzów i rady Chojnic do księżnej z 9 czerwca 1727 r. Wydatki miasta na proces z jezuitami przekroczyły już tysiąc talarów („mille imperialium”) i obciążają samo miasto. Rada ostrzega, że nie zdoła ponosić ciężarów na rzecz Rzeczypospolitej i zamku człuchowskiego ani spłacać długów i odsetek, i prosi księżną o pomoc.",
+ "osoby": [
+  [
+   "Celsissimæ Principis",
+   "",
+   "księżna, adresatka",
+   ""
+  ],
+  [
+   "RR. vero Patres",
+   "",
+   "ojcowie jezuici, strona sporu z miastem",
+   "Chojnice"
+  ],
+  [
+   "PræConsules",
+   "",
+   "burmistrzowie, podpisani tylko urzędem",
+   "Chojnice"
+  ],
+  [
+   "Consules\nCivitatis Regiæ Conicensis",
+   "",
+   "rajcy, podpisani tylko urzędem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1727-06-09"
+ ],
+ "uwagi": "Ciąg dalszy i zakończenie listu ze skanu 24; zdanie zaczyna się tam („Sumtus enim, qvos hactenus in causam istam judiciariam magno nostro incommodo”), a jezuici są tam nazwani „RR. PP. Societatis Jesu”. Adresatka tylko z tytułu, bez imienia. Numer karty 23 ołówkiem. Górna część strony pusta, z prawej widać pustą sąsiednią stronę arkusza. Na papierze kleks i przebijające pismo z drugiej strony."
+}
