@@ -1,0 +1,163 @@
+{
+ "skan": 77,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "147",
+   "tekst": [
+    "yhn schadlos czu halte(n) fast gelaubet vnd czugeßaget",
+    "habe(n) /. Vnd wyd(er) ßolchen vortragk nom(m)er czu thue(n)",
+    "noch czu kom(m)e(n) wid(er) von ßich noch vo(n) ßeynet",
+    "weghe(n) durch yrkeyn andere p(er)son Iczundt vnd yn",
+    "allen czukomfftige(n) czeythe(n) Hyruber vnd an",
+    "euch gewest ßey(n) p(er)sonlich kege(n)wertick d(er) wyrdige",
+    "her Greger hoppe pfarrer /. vnd d(er) Erßame",
+    "her ~~greg(er)~~ {Cristoff} Reynke Stadt kemerer d(er) Stadt konicz",
+    "Ambrosi(us) hard(er) [?] Czu Thorn vnd(er)schreyb(er) czu ßolcher",
+    "ßache gebethe(n) vnde gefordert.",
+    "{burgschafft Nota . Nota Gleser}",
+    "Anno 1534 ysth Burge worde(n) paul kalau",
+    "Michel Newast [?] Lorencz Nicze vnd globet vor",
+    "hans gleßer vnd Michel haße",
+    "dy czu gestelle(n)",
+    "wo ßy gefordert werde(n) Am Su(n)tage noch Eliza(be)t"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "148",
+   "tekst": [
+    "{Zcygel} {Michel haße}",
+    "Wissentlich ysth B: vnde R: ko(nigliche)r Stadt konicz wy",
+    "daß der vorsichtige michel haße hoth ij taußent Zcygel auff",
+    "Sein hauß genomen Jerlich myth eyner ½ m(a)rk czu vor",
+    "Zcynssen Actu(m) anno 1537 dt anno 1538 It(em) dit",
+    "Anno 1539 [...] dt Anno 1540 j margk dt anno 1541",
+    "dt anno 1542 ~~Jorgenn [...]ßky~~ dt anno 1543 dt anno",
+    "1544 dt Anno 1545 {paske aber boze pawell}",
+    "It(em) ~~Jorge [...]ßky~~ hoth genomen auff Sein hauß",
+    "gelegen auff dem orthe neben dem vorspreche(r) vj m(a)rk",
+    "Jor Jerlich czu vor Zcinssen auff martini dt vsq(ue) ad",
+    "annu(m) 1537 dt anno 1538 dt anno 1539 dt anno",
+    "1540 dt Anno 1541 Anno 1542 dt Anno 1543 dt",
+    "ano 1544 {Greger Judas} dt Anno 1545 dt Ano",
+    "1546 dt ano 1547",
+    "{aber dt ano 1548 dt an(no) 1549}",
+    "It(em) Greger Judas t(enetu)r xxiij m(a)rk vor Zcigel",
+    "vnde myth aller alden schult abe gerechent Anno",
+    "1538 Dedit totu(m) 1550 [?]",
+    "{Vrban Hübener}",
+    "It(em) vrban hübener t(enetu)r j m(a)rk Zcynß welchs auff Sein",
+    "hauß genommen gelegen hinder michel Szellen actu(m)",
+    "Deß montags noch lucie Anno 1539 Jerlich auff",
+    "martini noch Dissem Dato Czu vor Zcinsse(n) dt Anno",
+    "1540 dt anno 1541 dt ano 1542 dt Ano",
+    "1543 dt Anno 1544 dt Ano 1545 dt",
+    "Ano 1546 dt ano 1547 dt ano 1548",
+    "Anno (15)52 den 8 Octobris ist der hauptstuel",
+    "sampt den Zcinseren abgelegen [?]"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: koniec ugody zaczętej na poprzednim skanie (przyrzeczenie, że strona zostanie zachowana od szkody), przy świadkach: proboszczu Gregerze Hoppe i kamlarzu miejskim Cristoffie Reynicke. Niżej poręczenie z 1534 r.: trzej mieszczanie ręczą za stawienie się Hansa Gleszera i Michela Hasze. Prawa strona: Michel Hasze bierze od miasta 2000 cegieł na swój dom za czynsz pół grzywny rocznie; dłużnik o skreślonym nazwisku płaci czynsz od 6 grzywien z domu na rogu obok rzecznika (vorsprecher); Greger Judas jest winien 23 grzywny za cegłę; Vrban Hübener płaci grzywnę czynszu z domu za Michelem Selle, spłaconego 8 października 1552 r.",
+ "osoby": [
+  [
+   "Greger hoppe",
+   "Greger Hoppe",
+   "proboszcz, świadek ugody",
+   "Chojnice"
+  ],
+  [
+   "{Cristoff} Reynke",
+   "Cristoff Reynicke",
+   "kamlarz miejski, świadek ugody",
+   "Chojnice"
+  ],
+  [
+   "Ambrosi(us) hard(er) [?]",
+   "",
+   "podpisek w Toruniu, świadek ugody (nazwisko niepewne)",
+   "Toruń"
+  ],
+  [
+   "paul kalau",
+   "Paul Kalau",
+   "poręczyciel",
+   ""
+  ],
+  [
+   "Michel Newast [?]",
+   "",
+   "poręczyciel (nazwisko niepewne)",
+   ""
+  ],
+  [
+   "Lorencz Nicze",
+   "Lorencz Nicze",
+   "poręczyciel",
+   ""
+  ],
+  [
+   "hans gleßer",
+   "Hans Gleszer",
+   "osoba, za którą poręczono",
+   ""
+  ],
+  [
+   "Michel haße",
+   "Michel Hasze",
+   "osoba, za którą poręczono; dłużnik miasta za cegłę",
+   "Chojnice"
+  ],
+  [
+   "Jorge [...]ßky",
+   "",
+   "dłużnik miasta, nazwisko skreślone",
+   "Chojnice"
+  ],
+  [
+   "paske aber boze pawell",
+   "",
+   "dopisek nad ratami, znaczenie niejasne",
+   ""
+  ],
+  [
+   "Greger Judas",
+   "Greger Judas",
+   "dłużnik miasta za cegłę",
+   "Chojnice"
+  ],
+  [
+   "vrban hübener",
+   "Vrban Hübener",
+   "dłużnik miasta, właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "michel Szellen",
+   "Michel Selle",
+   "sąsiad",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Toruń"
+ ],
+ "daty": [
+  "1534-11-22",
+  "1537",
+  "1538",
+  "1539-12-15",
+  "1550",
+  "1552-10-08"
+ ],
+ "uwagi": "Karty stemplem 147 i 148; ołówkiem 146 oraz 147 (obok skreślone 149). Lewa strona to ciąg dalszy wpisu ze skanu 76. Krzyżyk na lewym marginesie. Poręczenie na lewej stronie i wszystkie wpisy na prawej są przekreślone. „Am Su(n)tage noch Eliza(be)t” 1534 = 22 listopada 1534 (niedziela po św. Elżbiecie, 19 XI). „Deß montags noch lucie Anno 1539” = 15 grudnia 1539. Skrót dt, dit = dedit (zapłacił); raty z lat 1537–1549. Nazwisko Jorge zamazane w obu miejscach, czytelna tylko końcówka -ßky. Słowa „paske aber boze pawell” to dopisek przy ratach, nie wiadomo na pewno, czy to nazwisko nowego płatnika. Niepewne: harder, Newast, rok 1550, abgelegen."
+}
