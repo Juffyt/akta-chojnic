@@ -1,0 +1,49 @@
+{
+ "skan": 70,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "68",
+   "tekst": [
+    "tosissimis contracta, et Summam ingentem Nonaginta Mil„",
+    "lium flor. /: 90000 :/ eiusdem bon. mon. realiter efficientia, de",
+    "quibus Cives paucissimo numero existentes ac magna pau„",
+    "pertate laborantes vix et ne vix quidem provisiones",
+    "pendere possunt. Dab(antur) Conicii die 8. Men(sis) Janu-",
+    "arii Anno 1759.",
+    "PræConsules et Consules",
+    "Regiæ Civitatis Coni-",
+    "censis."
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie pisma Chojnic o zmniejszenie hiberny, 8 stycznia 1759 r. Długi miasta z dawnych ciężkich czasów wynoszą 90000 florenów, a nieliczni i ubodzy mieszczanie ledwo mogą płacić od nich odsetki. Podpisali burmistrzowie i rajcy.",
+ "osoby": [
+  [
+   "PræConsules",
+   "",
+   "burmistrzowie, podpisani tylko urzędem",
+   "Chojnice"
+  ],
+  [
+   "Consules\nRegiæ Civitatis Coni-\ncensis",
+   "",
+   "rajcy, podpisani tylko urzędem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1759-01-08"
+ ],
+ "uwagi": "Dokończenie pisma ze skanów 68 i 69. Pod datą pieczęć opłatkowa pod papierem wyciętym w gwiazdę, odcisk nieczytelny; obok po prawej słabe odbicie plamy. Dolna połowa strony pusta. Z lewej widać brzeg karty ze skanu 69, nieprzepisany. Numer karty 68 ołówkiem."
+}
