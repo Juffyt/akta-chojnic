@@ -1,0 +1,88 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "48",
+   "tekst": [
+    "{Prot(es)ta(ti)o [?] Sp(ecta)b(i)lis Magistratus}",
+    "{Totaq(ue) Communitas}",
+    "{Ciuitatis Conicens(is)}",
+    "{Con(tra) N(o)b(i)lem Andream}",
+    "{Schroderski. Ill(ust)r(issi)mi Pala}",
+    "{tini Syradens(is) Capitan(eum)}",
+    "{1676}",
+    "{Num. 103.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "49",
+   "tekst": [
+    "{Zeznanie o zwerbowaniu za radą prezydenta miasta}",
+    "{dwóch wagabundów na konwojentów.}",
+    "{Konwojenci ci,nazwiskiem Wojtalowie,zwerbowani zostali}",
+    "{na przedmieściu Chojnic.Jeden z Wojtali został wydalony}",
+    "{ze szkół jezuickich dla różnych ekscesów niecnotliwych,dru-}",
+    "{gi był również włóczęgą.}",
+    "{Obu odesłano na regiment p.starosty winickiego.}",
+    "{Gronowo,dnia 14 maja 1696 r.}",
+    "{(-)Bogisław Gultz KJKM}"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: odwrót pisma z 1676 r. z łacińskim streszczeniem kancelarii: protestacja rady i całej społeczności Chojnic przeciw szlachcicowi Andreasowi Schroderskiemu, kapitanowi wojewody sieradzkiego. Prawa strona: współczesna kartka archiwum ze streszczeniem zeznania Bogislausa Gultza z 14 maja 1696 r. o zwerbowaniu w Chojnicach dwóch włóczęgów; samo zeznanie jest na skanie 32.",
+ "osoby": [
+  [
+   "Andream}\n{Schroderski",
+   "Andreas Schroderski",
+   "kapitan wojewody sieradzkiego, przeciw niemu protestuje miasto",
+   ""
+  ],
+  [
+   "Pala}\n{tini Syradens(is)",
+   "",
+   "wojewoda sieradzki, zwierzchnik kapitana Schroderskiego",
+   ""
+  ],
+  [
+   "prezydenta miasta",
+   "",
+   "prezydent miasta, za jego radą zwerbowano dwóch włóczęgów",
+   "Chojnice"
+  ],
+  [
+   "Wojtalowie",
+   "",
+   "nazwisko dwóch zwerbowanych według kartki archiwum",
+   "Chojnice"
+  ],
+  [
+   "starosty winickiego",
+   "",
+   "starosta winicki, do jego regimentu odesłano zwerbowanych",
+   ""
+  ],
+  [
+   "Bogisław Gultz",
+   "Bogislaus Gultz",
+   "wystawca zeznania, werbował żołnierzy do swojej kompanii",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1676",
+  "1696-05-14"
+ ],
+ "uwagi": "Lewa strona to odwrót pisma, którego koniec jest na skanie 30; górna połowa pusta, streszczenie kancelarii w klamrach, przez papier przebija ślad pieczęci. Skrót pierwszego słowa streszczenia („Prottaz” lub „Prottao” ze znakiem skrócenia) rozwinięto z sensu. „Totaq(ue) Communitas” stoi w mianowniku, choć z sensu oczekiwałoby się dopełniacza. „Syradens(is)” to Sieradz; zgadza się to z kartką archiwum na skanie 30 (wojewoda sieradzki). U góry ołówkiem dwa numery: 46 i 48; przyjęto 48 według kolejności. Prawa strona: maszynopisowa kartka archiwum (w klamrach) zakrywa górną część zeznania; widoczny spod niej tekst, podpis i pieczęć to samo co na skanie 32, gdzie zeznanie przepisano w całości. Kartka mówi o dwóch „Wojtalach”, ale w rękopisie nazwisko („woitałowic”) odnosi się wyraźnie tylko do pierwszego z nich. Miejscowości Gronowo nie rozpoznano na pewno."
+}

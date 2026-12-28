@@ -1,0 +1,83 @@
+{
+ "skan": 35,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "52",
+   "tekst": [
+    "{(-)Kleist}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "53",
+   "tekst": [
+    "{~~23~~}",
+    "interposuit Appella(tio)nem eand(em)q(ue) sibi defferri et admitti petijt cui Judici",
+    "um p(ræ)sens Vice Pal. Pom. eandem non detulit neq(ue) admisit protestante",
+    "ead(em) parte Citata de prosequenda ead(em) sua appella(tio)ne et gravamine",
+    "reprotestante Judicio Se nullu(m) grauamen intulisse. Tandem post teme",
+    "rarium recessum et post arrestum Pars Supra scripta Actorea partem",
+    "Citatam Superius nominatam in Judiciu(m) præsens Vice Pal. Pom. tribus",
+    "et ultra Juris formam ac obseruantiam vicibus qvatuor per M(inis)t(eria)lem",
+    "R(eg)ni G(ene)ralem Prouidu(m) Albertum Wroblewski Judicio præsenti adstan",
+    "tem et ad id Deputatum acclamare fecit ad quam quid(em) M(inis)t(eria)lis præ",
+    "fati modo Suprascripto factam acclama(tio)nem ex quo ead(em) citata",
+    "Pars nec per se nec per suum quemvis legitimum Plenipotentem",
+    "Juri et T(e)r(mi)no p(ræ)senti paruit imo vero prout ex prædicti M(inis)t(eria)lis rela(tio)ne",
+    "patet Contumax exstitit seseq(ue) totaliter absentauit exinde Pars acto",
+    "rea eand(em) citatam partem in Lucro Negotij sui principalis pro toto id",
+    "Judicio p(ræ)senti Vice Pal. Pom. juxta præinsertam Cita(tio)nis Copiæ essen",
+    "tiam Judicialiter et Officiose condemnauit In vim cujus quid(em) Lucri",
+    "Judiciu(m) p(ræ)sens Vice Pal. Pom. attenta Contumacia et temeritate Supra scr(ipt)æ",
+    "Partis citatæ ad Juridicam Partis Actoreæ affecta(tio)nem Juriq(ue) communi inhæ",
+    "rendo in Contumaciam ejusd(em) citatæ partis decreuit præsentibusq(ue) decer",
+    "nit Quatenus ead(em) citata Pars excessiuos juxta cautionem no(n)nulloru(m) Civi",
+    "um Statuat in instanti Idq(ue) factura est ead(em) Pars citata Sub pæna Ba",
+    "nitionis perpetuæ quæ iam ex nunc Sup(er) ead(em) parte citata ac bonis ejus",
+    "omnibus decernit(ur) M(inis)t(eria)lisq(ue) R(eg)ni G(ene)ralis quivis competens ad publican",
+    "dam eand(em) Banitionis perpetuæ pænam addit(ur) et deputat(ur). Causaq(ue)",
+    "p(ræ)sens Suo cum toto effectu ac partibus ipsis ad Palatinu(m) loci Offici",
+    "umq(ue) illius competens Sub cujus videlicet Jurisdictione Pars ead(em) citata",
+    "cu(m) Bonis Suis consistit pro ulteriori et Finali causæ istius de brachio",
+    "Regali debito Juris ordine facienda et determinanda Execu(tio)ne remisit re",
+    "mittitq(ue) præsentibus. Super vero Statuendis hocce Judiciu(m) Vice Pal. Pom. decreuit",
+    "pænam Infamiæ et colli M(inis)t(eria)lemq(ue) R(eg)ni G(ene)ralem quemuis competentem [...]",
+    "candam eand(em) Infamiæ et Colli pænam addidit et deputauit Causamq[...]",
+    "Suo cu(m) toto effectu ac Partibus ipsis ad Palatinu(m) loci Officiu(m)q[...]",
+    "tens Sub cujus Jurisdictione ijd(em) Statuendi cu(m) Bonis Su[...]",
+    "ulteri et finali causæ istius de brachio Regali debito Juri[...]",
+    "et determinanda Execu(tio)ne remisit. Ra(tio)ne vero famosi l[...]",
+    "pti Honoris indebito progressu itid(em) hocce Judicium Vice P[...]",
+    "uit Pænam Infamiæ et Colli M(inis)t(eria)lemq(ue) R(eg)ni G(ene)rale(m) quemvis [...]"
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy wyciągu z akt skarszewskich z 1700 r. Sąd ponownie odrzucił apelację pozwanych z Chojnic, a gdy mimo czterokrotnego wywołania przez woźnego Albertusa Wroblewskiego nie stawili się, wydał wyrok zaoczny. Mają natychmiast stawić sprawców napaści pod karą wieczystej banicji, a na samych sprawców nałożono karę infamii i gardła. Wykonanie wyroku przekazano wojewodzie i właściwemu urzędowi.",
+ "osoby": [
+  [
+   "Kleist",
+   "Kleist",
+   "wydał wyciąg z akt skarszewskich",
+   "Skarszewy"
+  ],
+  [
+   "Albertum Wroblewski",
+   "Albertus Wroblewski",
+   "woźny generalny Królestwa, wywoływał pozwanych",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1700"
+ ],
+ "uwagi": "Lewa strona: ta sama karta 52 co na skanie 34 (tam przepisana), w górnej części zakryta drugą częścią maszynopisowej kartki archiwum, na której jest tylko podpis „(-)Kleist” (w klamrach); kartka przebija tekstem ze skanu 34. Prawa strona: ciąg dalszy wyciągu ze skanu 34, zakończenie na skanie 36. Prawy dolny róg karty oddarty, w ostatnich ośmiu wierszach brakuje końców; zaznaczono to [...] i nie uzupełniano. Rok 1700 z początku wyciągu na skanie 33, na tej stronie daty nie ma. Skróty „Vice Pal. Pom.” zostawiono bez rozwinięcia. „M(inis)t(eria)lis R(eg)ni G(ene)ralis” to woźny generalny. Liczba 23 u góry ołówkiem, przekreślona."
+}

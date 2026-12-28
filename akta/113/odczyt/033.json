@@ -1,0 +1,197 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "50",
+   "tekst": [
+    "{Bescheinig. über}",
+    "{Anwerbung v Soldaten}",
+    "{in Konitz für d Reg.}",
+    "{d. Starosten [?] Winicki}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "51",
+   "tekst": [
+    "{1700}",
+    "{# ~~21~~}",
+    "Actum in Castro Skarsze",
+    "viensi in Judicijs Pala",
+    "tinalibus Pomeraniensi",
+    "bus Causarum Officij die",
+    "decima quarta Mensis Ju",
+    "nij Anno Domini Mille",
+    "simo Septingentesimo",
+    "Proposuit Judicialiter et Officiose coram Judicio p(ræ)senti Vice Pal. Pom.",
+    "Pars infra scripta Actorea contra Partem citatam inferius nominatam ex",
+    "Copia Cita(tio)nis suæ literalis tenoris sequentis. Joannes in Gnino Gnin",
+    "ski Pal(ati)nus Pom. Skar. Knyszynen(sis) Grodecens(is) & [?] Cap(ita)neus. Vobis Spectabilibus",
+    "Petro Salamon Præconsuli Ciuitatis Conicen(sis) atq(ue) Georgio Bruna, Georgio",
+    "Nitz, Petro Janka, Simoni Polcyn, Consulibus Totiq(ue) Magistratui Ciuitatis",
+    "Conicen(sis) atq(ue) Davidi Anjołek, Danieli Hanka, Christiano Holciter [?], Andreæ",
+    "Pachallus, Andreæ Pryba, Georgio Pryba, alteri Georgio Pryba, Adamo Her",
+    "man uti cautoribus et Euictoribus Spectabiliu(m) Andreæ Klat et Coniugis",
+    "Ejus infra scr(ipt)arum Violentiarum motoru(m) et executorum de personis bonis",
+    "V(est)ris omnibus Vigore Regio et n(ost)ro ex Officio mandamus ut in T(e)r(mi)nis que",
+    "relaru(m) Causarumq(ue) Officij prius et proximius abhinc in C(ast)ro Skars. cele",
+    "brandis personaliter et peremptorie compareatis. Ad Instantiam In(sti)g(ato)ri(s) [?]",
+    "Judicij n(ost)ri et Ill(ust)ris ac M(a)g(nifi)ci Joannis Czapski Castellani Elbingen(sis) tum",
+    "G(e)n(er)osi Barcz V: Colonelli S. Regiæ M(ajes)t(a)tis Poloniæ Actoru(m) qui vos inhærend(o)",
+    "Protesta(tio)ni suæ citant Quatenus Vos Spectabiles Klati Conjuges Homi",
+    "nes excessiuos et licentiosos præsenti Cita(tio)ne apud vos arrestatos qui",
+    "quid(em) præfati Conjuges Klaty immemores pænaru(m) Legum ac Conditionis",
+    "suæ ausi sunt et præsumpserunt tempore die modo et loco in ead(em) Pro",
+    "testa(tio)ne expressis primo in altu(m) noctis in Ciuitate Conicen(si) præmeditato A,,",
+    "nimo nescit(ur) quo ducti spiritu tumultu(m) et gverram concitare eod(em) conci",
+    "tato tumultu ac inducta gverra præfatu(m) G(e)n(er)osu(m) Barcz Vice Colonellum",
+    "Sacræ Regiæ M(ajes)t(a)tis Cohortis vero ejusd(em) Ill(ust)ris et M(a)g(nifi)ci Castellani Elbingen(sis)",
+    "protunc in Ciuitate Conicens(i) ad Literas Universales Serenissimæ Regiæ M(ajes)t(a)tis D(omi)ni",
+    "sui Clementissimi ho(mi)nes pro seruitijs militaribus Reip(ubli)cæ conducentem",
+    "{Gewalttätigkeiten der Konitzer gegen einen Werbeoffizier}",
+    "{1)}"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: odwrót zeznania Gultza z 1696 r. z niemieckim dopiskiem ołówkiem. Prawa strona: początek wyciągu z akt sądu wojewodzińskiego pomorskiego w Skarszewach z 14 czerwca 1700 r. z pozwem wojewody pomorskiego Joannesa Gninskiego przeciw burmistrzowi, rajcom i całej radzie Chojnic oraz ośmiu mieszczanom jako poręczycielom małżonków Klat. Na wniosek Joannesa Czapskiego, kasztelana elbląskiego, i podpułkownika Barcza oskarżono Klatów o wywołanie nocą tumultu w Chojnicach i napaść na Barcza, który werbował tam żołnierzy.",
+ "osoby": [
+  [
+   "Starosten [?] Winicki",
+   "",
+   "starosta winicki z zeznania Gultza (dopisek traktuje to jak nazwisko)",
+   ""
+  ],
+  [
+   "Joannes in Gnino Gnin\nski",
+   "Joannes Gninski",
+   "wojewoda pomorski, starosta, wystawca pozwu",
+   ""
+  ],
+  [
+   "Petro Salamon",
+   "Petrus Salamon",
+   "burmistrz, pozwany",
+   "Chojnice"
+  ],
+  [
+   "Georgio Bruna",
+   "Georgius Bruna",
+   "rajca, pozwany",
+   "Chojnice"
+  ],
+  [
+   "Georgio\nNitz",
+   "Georgius Nitz",
+   "rajca, pozwany",
+   "Chojnice"
+  ],
+  [
+   "Petro Janka",
+   "Petrus Janka",
+   "rajca, pozwany",
+   "Chojnice"
+  ],
+  [
+   "Simoni Polcyn",
+   "Simon Polcyn",
+   "rajca, pozwany",
+   "Chojnice"
+  ],
+  [
+   "Davidi Anjołek",
+   "David Anjołek",
+   "poręczyciel małżonków Klat, pozwany",
+   "Chojnice"
+  ],
+  [
+   "Danieli Hanka",
+   "Daniel Hanka",
+   "poręczyciel małżonków Klat, pozwany",
+   "Chojnice"
+  ],
+  [
+   "Christiano Holciter [?]",
+   "",
+   "poręczyciel małżonków Klat, pozwany",
+   "Chojnice"
+  ],
+  [
+   "Andreæ\nPachallus",
+   "Andreas Pachallus",
+   "poręczyciel małżonków Klat, pozwany",
+   "Chojnice"
+  ],
+  [
+   "Andreæ Pryba",
+   "Andreas Pryba",
+   "poręczyciel małżonków Klat, pozwany",
+   "Chojnice"
+  ],
+  [
+   "Georgio Pryba",
+   "Georgius Pryba",
+   "poręczyciel małżonków Klat, pozwany",
+   "Chojnice"
+  ],
+  [
+   "alteri Georgio Pryba",
+   "Georgius Pryba",
+   "drugi o tym imieniu i nazwisku, poręczyciel małżonków Klat, pozwany",
+   "Chojnice"
+  ],
+  [
+   "Adamo Her\nman",
+   "Adamus Herman",
+   "poręczyciel małżonków Klat, pozwany",
+   "Chojnice"
+  ],
+  [
+   "Andreæ Klat",
+   "Andreas Klat",
+   "oskarżony o tumult i napaść na Barcza",
+   "Chojnice"
+  ],
+  [
+   "Coniugis\nEjus",
+   "",
+   "żona Andreasa Klata, współoskarżona",
+   "Chojnice"
+  ],
+  [
+   "Joannis Czapski",
+   "Joannes Czapski",
+   "kasztelan elbląski, powód",
+   ""
+  ],
+  [
+   "Barcz",
+   "Barcz",
+   "podpułkownik, werbował żołnierzy w Chojnicach, powód",
+   ""
+  ],
+  [
+   "Serenissimæ Regiæ M(ajes)t(a)tis",
+   "",
+   "król polski, z jego uniwersałów prowadzono werbunek",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Skarszewy",
+  "Knyszyn",
+  "Elbląg"
+ ],
+ "daty": [
+  "1700-06-14"
+ ],
+ "uwagi": "Lewa strona to pusty odwrót pisma ze skanu 32, na nim tylko niemiecki dopisek ołówkiem. Prawa strona: początek wyciągu, ciąg dalszy na skanach 34, 35 i 36. „Actum”: początek słowa tworzy wielki ozdobny inicjał. Skróty nazw sądu i tytułów „Vice Pal. Pom.”, „Skar.”, „Skars.” zostawiono bez rozwinięcia (w rękopisie znaki skrócenia zamiast kropek). Znak przed „Cap(ita)neus” niepewny (& albo „etc.”). „Bruna”: środek nazwiska poprawiany i zalany atramentem; kartka archiwum na skanie 34 czyta tak samo („Brunie”). „Holciter”: możliwe też „Holeiter”, jak ma kartka archiwum. „Janka” ma wielką literę podobną do T, kartka archiwum też czyta Janka. „In(sti)g(ato)ri(s)”: koniec wiersza przy brzegu karty, rozwinięcie z sensu. Georgius Nitz to może burmistrz George Nitz zmarły w 1709 r. (jednostka 155), Daniel Hanka to może burmistrz Daniel Hancke (jednostki 154, 155), a Joannes Gninski to może Joannes Trach Gninski, podkomorzy pomorski ze skanów 23 i 24; z pisma to nie wynika, więc zostawiono pisownię źródła. Liczba 21 u góry ołówkiem, przekreślona. „1)” na dole i „1700” u góry ołówkiem."
+}
