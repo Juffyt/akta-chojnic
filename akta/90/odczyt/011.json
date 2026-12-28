@@ -1,0 +1,115 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "14",
+   "tekst": [
+    "Electio Senatus Conicensis confir-",
+    "mata a Surrogatore Człuchoviensi",
+    "ab Anno 1668.",
+    "Num. 94."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "{1674}",
+    "Im Nahmen der unzertrenten Dreÿeinigkeit ist",
+    "dießes Jahr Anno 1674 die gewöhnliche ordent=",
+    "liche Kühr d(en) 26 Aprilis alhier zu Conitz",
+    "gehalt(en) worden Vndt zum Regirend(en) H(er)rn Bürger=",
+    "meister erkohren",
+    "Herr Joan Worlemann.",
+    "deß(en) Collegen",
+    "Herr Daniel Bucholtz",
+    "Herr M. C. Hopp.",
+    "Rahts Cämmerern.",
+    "Herr Georg Bursche",
+    "Herr Joan Erdtmann.",
+    "Rahts herrn.",
+    "Herr Abraham Hanke",
+    "Herr Isaac Willke.",
+    "zum Richterlich(en) Ambte",
+    "Herr Lorentz Worlemann.",
+    "M. Christoph. Hopp. mpp",
+    "Vniuersis et Singulis [...]erest. ad notitiam deduco. Quia",
+    "Electionem præsentem Proconsulum et Consulum et Aduocati Ciuitatis"
+   ]
+  }
+ ],
+ "streszczenie": "Wybór władz Chojnic z 26 kwietnia 1674 r.: burmistrzem urzędującym został Joan Worlemann, a jego kolegami Daniel Bucholtz i magister Christoph Hopp. Kamlarzami wybrano Georga Bursche i Joana Erdtmanna, rajcami Abrahama Hanke i Isaaca Willke, sędzią Lorentza Worlemanna. Pod spodem zaczyna się łacińskie zatwierdzenie wyboru. Na lewej stronie późniejszy opis innego pisma: wybór rady zatwierdzony przez surogatora człuchowskiego w 1668 r.",
+ "osoby": [
+  [
+   "Joan Worlemann",
+   "Johannes Worleman",
+   "burmistrz urzędujący, wybrany w 1674 r.",
+   "Chojnice"
+  ],
+  [
+   "Daniel Bucholtz",
+   "Daniel Bucholtz",
+   "burmistrz, wybrany w 1674 r.",
+   "Chojnice"
+  ],
+  [
+   "M. C. Hopp",
+   "Christoph Hoppius",
+   "magister, burmistrz, wybrany w 1674 r.",
+   "Chojnice"
+  ],
+  [
+   "Georg Bursche",
+   "Georg Bursch",
+   "kamlarz, wybrany w 1674 r.",
+   "Chojnice"
+  ],
+  [
+   "Joan Erdtmann",
+   "Johan Erdtman",
+   "kamlarz, wybrany w 1674 r.",
+   "Chojnice"
+  ],
+  [
+   "Abraham Hanke",
+   "Abraham Hankie",
+   "rajca, wybrany w 1674 r.",
+   "Chojnice"
+  ],
+  [
+   "Isaac Willke",
+   "Isaac Wilcken",
+   "rajca, wybrany w 1674 r.",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Worlemann",
+   "Lorentz Worleman",
+   "sędzia miejski, wybrany w 1674 r.",
+   "Chojnice"
+  ],
+  [
+   "M. Christoph. Hopp.",
+   "Christoph Hoppius",
+   "magister, burmistrz, podpisał akt wyboru",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1668",
+  "1674-04-26"
+ ],
+ "uwagi": "Zatwierdzenie u dołu prawej strony urywa się, a ciąg dalszy z datą i podpisem jest na skanie 12. Regest na lewej stronie (odwrót karty) dotyczy pisma ze skanu 10. Papierowa nakładka pieczęci zasłania słowa po „Singulis”; z ostatniego widać tylko końcówkę „erest”. Podpis Hoppa stoi z prawej strony pieczęci, bledszym atramentem. Rok 1674 u góry i numer karty to późniejsze dopiski ołówkiem. Ołówkiem dopisano też na marginesie litery przy nazwiskach: S (Joan Worlemann, Bucholtz, Hopp, Bursche, Hanke, Lorentz Worlemann) i K (Erdtmann, Willke); ich znaczenia tekst nie podaje. Przy prawej krawędzi widać końce wierszy karty ze skanu 15."
+}

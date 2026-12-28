@@ -1,0 +1,52 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20",
+   "tekst": [
+    "Ego infrasubscriptus Ex officio meo Surrogatoriali C[...]",
+    "nicen(si), tam autoritate Serenissimi D(omi)ni Clementissimi",
+    "quam et Ill(ust)r(issi)mi Principis Loci Cap(ita)nei, exhibitam mihi",
+    "a Sp(ecta)b(i)lib(us) DD. Pro Consulib(us) et Consulib(us) R(eg)iæ Ciuitat[...]",
+    "Conicen(sis) Electionem, Cum omnib(us) personis in ea Content[...]",
+    "approbo Confirmo et ratifico manuq(ue) mea propria Subs[...]",
+    "et sigillo pro maiori firmitate sua[?] roboro. Dat(um) Gedani d[...]",
+    "24 February 1677.",
+    "Albert(us) Joan(nes) Braunsky[?] Pal(atina)t(us)[?] Po-",
+    "mera(niæ)[?] Burgrabi(us) Judex Surrogat(us) Cluchov(iensis)",
+    "mpp"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": []
+  }
+ ],
+ "streszczenie": "Albertus Joannes Braunsky (nazwisko niepewne), burgrabia i sędzia surogator człuchowski, zatwierdza w Gdańsku 24 lutego 1677 r. wybór przedstawiony przez burmistrzów i rajców Chojnic, ze wszystkimi wymienionymi w nim osobami. Działa z powagi króla i księcia starosty, których pismo nie wymienia z nazwiska.",
+ "osoby": [
+  [
+   "Albert(us) Joan(nes) Braunsky[?]",
+   "",
+   "burgrabia, sędzia surogator człuchowski, zatwierdza wybór",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1677-02-24"
+ ],
+ "uwagi": "Pismo dotyczy wyboru ze skanu 13, tam jest lista wybranych. Końce wierszy giną w oprawie. Nazwisko sędziego niepewne: możliwe też „Brunsky” albo „Brzuvsky”, dlatego nie podano formy ujednoliconej. Skróty po nazwisku rozwinięto domyślnie jako „Palatinatus Pomeraniæ” (województwo pomorskie). Pod podpisem pieczęć lakowa i współczesna pieczątka archiwum. Karta 21 jest pusta, z prawej widać ślad pieczęci."
+}

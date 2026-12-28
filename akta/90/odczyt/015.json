@@ -1,0 +1,77 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "22",
+   "tekst": [
+    "Electionis Senatus Coni-",
+    "censis Confirmatio a Ju-",
+    "dice Surrogate[?] Człuchov(iensi)",
+    "facta, de A(nn)o 1677.",
+    "Num. 108."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "{1712}",
+    "Magnifice ac Generose Domine Surrogate",
+    "Judex.",
+    "Domine ac Patrone colendissime.",
+    "Cum jam aliquot per annos tertius locus Pro„",
+    "Consularis nostra in Civitate vacuerit",
+    "et Spectabilis Dominus Daniel Hancke",
+    "hucusq(ue) ProConsul, onus hocce ponderosum",
+    "gravissimumq(ue) præprimis anxijs hisce tem„",
+    "poribus, jamjam ultra consuetudinariam",
+    "tempus tenens, aliam in personam bene",
+    "meritam transferre petijt, in Nomine",
+    "S. S. Trinitatis electionem suscepimus",
+    "unanimiterq(ue) denovimus {mina}",
+    "Sp(ectabi)lem D(omi)num Simonem Andream Polcin ProConsulem.",
+    "Quam electionem ut vestra Magnificentia",
+    "nomine Serenissimi Principis de Radziwil",
+    "Domini Nostri Clementissimi confirmare"
+   ]
+  }
+ ],
+ "streszczenie": "Rada Chojnic pisze w 1712 r. do sędziego surogatora: trzecie miejsce burmistrza od kilku lat jest puste, a dotychczasowy burmistrz Daniel Hancke, urzędujący dłużej niż zwykle, prosi o przekazanie ciężaru urzędu komu innemu. Jednomyślnie wybrano burmistrzem Simona Andreasa Polcina i rada prosi o zatwierdzenie w imieniu księcia Radziwiłła. Na lewej stronie opis zatwierdzenia wyboru rady z 1677 r.",
+ "osoby": [
+  [
+   "Daniel Hancke",
+   "Daniel Hancke",
+   "dotychczasowy burmistrz, prosi o zwolnienie z ciężaru urzędu",
+   "Chojnice"
+  ],
+  [
+   "Simonem Andream Polcin",
+   "Simon Andreas Poltzin",
+   "wybrany burmistrzem",
+   "Chojnice"
+  ],
+  [
+   "Principis de Radziwil",
+   "Radziwiłł",
+   "książę, w jego imieniu ma być zatwierdzony wybór",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1677",
+  "1712"
+ ],
+ "uwagi": "Pismo urywa się na słowie „confirmare”; zakończenie, podpis rady i zatwierdzenie z datą są na skanie 16. Regest na lewej stronie (odwrót karty) dotyczy aktu ze skanów 13-14. W „denovimus” nad literami „ov” dopisano „mina”, czyli poprawiono na „denominavimus” (mianowaliśmy). Końcówka słowa „Surrogate” w regeście niepewna, nazwa Człuchowa jest skrócona. Końcowe „m” w wielu wyrazach pisane jest nad wierszem. Tekst nie podaje imienia księcia Radziwiłła. Rok 1712 u góry i numer karty to późniejsze dopiski."
+}

@@ -1,0 +1,109 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "18",
+   "tekst": [
+    "Electio de ann(o)",
+    "1674.",
+    "Confirmatio Electionis Magistratus",
+    "Civilis Conicensis de A(nn)o 1674.",
+    "Num. 100."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "19",
+   "tekst": [
+    "{1677}",
+    "In dem Nahman der Heiligen unzertren„",
+    "neten dreÿ„Einigkeit, ist dieß Jahr auff",
+    "Esto mihi die Ordentliche Kühr von E. E.",
+    "Raht gehalten und erkohren worden",
+    "zum Præsidirenden Bürgermeister",
+    "H(er)r Isaak Wilke.",
+    "zu dessen Collegen",
+    "H(er)r M Christoph. Hoppius.",
+    "H(er)r Joan Worleman.",
+    "zu Cämrern.",
+    "H(er)r Georg Bursch",
+    "H(er)r Joan Ertman.",
+    "zu Raths„Herren",
+    "H(er)r Abraham Hanke,",
+    "H(er)r Peter Salomon.",
+    "zum Richter",
+    "H(er)r Greger Woyke.",
+    "Actum Conicÿ in Sessione Consulari",
+    "die decima nona Februarÿ, A(nn)o mill(esi)mo",
+    "Sexcent(esi)mo Septuagesimo Septimo."
+   ]
+  }
+ ],
+ "streszczenie": "Wybór władz Chojnic zapisany na posiedzeniu rady 19 lutego 1677 r.: burmistrzem prezydującym został Isaak Wilke, a jego kolegami magister Christoph Hoppius i Joan Worleman. Kamlarzami wybrano Georga Burscha i Joana Ertmana, rajcami Abrahama Hanke i Petera Salomona, sędzią Gregera Woyke. Na lewej stronie dwa krótkie opisy aktu wyboru z 1674 r.",
+ "osoby": [
+  [
+   "Isaak Wilke",
+   "Isaac Wilcken",
+   "burmistrz prezydujący, wybrany w 1677 r.",
+   "Chojnice"
+  ],
+  [
+   "M Christoph. Hoppius",
+   "Christoph Hoppius",
+   "magister, burmistrz, wybrany w 1677 r.",
+   "Chojnice"
+  ],
+  [
+   "Joan Worleman",
+   "Johannes Worleman",
+   "burmistrz, wybrany w 1677 r.",
+   "Chojnice"
+  ],
+  [
+   "Georg Bursch",
+   "Georg Bursch",
+   "kamlarz, wybrany w 1677 r.",
+   "Chojnice"
+  ],
+  [
+   "Joan Ertman",
+   "Johan Erdtman",
+   "kamlarz, wybrany w 1677 r.",
+   "Chojnice"
+  ],
+  [
+   "Abraham Hanke",
+   "Abraham Hankie",
+   "rajca, wybrany w 1677 r.",
+   "Chojnice"
+  ],
+  [
+   "Peter Salomon",
+   "Petrus Salomon",
+   "rajca, wybrany w 1677 r.",
+   "Chojnice"
+  ],
+  [
+   "Greger Woyke",
+   "Greger Woyke",
+   "sędzia miejski, wybrany w 1677 r.",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1674",
+  "1677-02-19"
+ ],
+ "uwagi": "Zatwierdzenie tego wyboru jest na skanie 14. Lewa strona to odwrót aktu ze skanów 11-12; dwa pierwsze wiersze są zapisane do góry nogami, inną ręką niż regest pod nimi. Tekst mówi o wyborze w niedzielę Esto mihi, która w 1677 r. według kalendarza gregoriańskiego wypadała 28 lutego, a akt ma słownie datę 19 lutego; w datach przyjęto datę aktu. W nazwisku Worleman litera W jest poprawiana, a kreski nad nim należą raczej do niej i do wiersza wyżej, dlatego nie zapisano „Wörleman”. Rok 1677 u góry i numer karty to późniejsze dopiski ołówkiem."
+}

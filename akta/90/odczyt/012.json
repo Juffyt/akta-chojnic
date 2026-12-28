@@ -1,0 +1,56 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "S R M(aies)t(a)tis Conice uti iuxta Antiquas illorum Ordinationes Kerd[?] et Jura",
+    "ritè et legittimè expeditam (mea qua hâc in parte ab Ill(ust)r(issi)mo Duce Radziuiło",
+    "Procancellario et Campiductore Mag(n)i. Ducatus Litth: Cap(ita)neo Czluchouiensi fung[...]",
+    "Judiciali Authoritate) approbo. et Electos D(omi)nos Specificatos uti dignos",
+    "et idoneos Officiorum nomine eiusdem Ill(ust)r(issi)mi Ducis uti Capitanei Confirmo pro",
+    "rato et grato Ill(ust)r(issi)mu(m) Ducem Cap(ita)neu(m) p(ræ)missa habiturum declarando et Offerendo",
+    "In Cuius rei fidem p(ræ)sentes manu mea subscripsi cu(m) appositione sigilli Datt(um)",
+    "ex Residentia mea Nowodwor die 28. Aprillis. 1674",
+    "Jacobus Nieborski Judex",
+    "Surrogat(us) Czluchouien(sis) mpp[?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": []
+  }
+ ],
+ "streszczenie": "Jacobus Nieborski, sędzia surogator człuchowski, zatwierdza 28 kwietnia 1674 r. wybór władz Chojnic w imieniu księcia Radziwiłła, podkanclerzego i hetmana polnego litewskiego, starosty człuchowskiego. Uznaje wybór za zgodny z dawnymi zwyczajami i prawami miasta, a wybranych za godnych urzędów.",
+ "osoby": [
+  [
+   "Radziuiło",
+   "Radziwiłł",
+   "książę, podkanclerzy i hetman polny litewski, starosta człuchowski; w jego imieniu zatwierdzono wybór",
+   "Człuchów"
+  ],
+  [
+   "Jacobus Nieborski",
+   "Jacobus Nieborski",
+   "sędzia surogator człuchowski, zatwierdza wybór",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1674-04-28"
+ ],
+ "uwagi": "Początek pisma i lista wybranych są na skanie 11. Tekst nie podaje imienia księcia Radziwiłła. Słowo „Kerd” niepewne: litery są dość wyraźne, ale znaczenie niejasne (może „Kera”, czyli niemieckie Kühr, wybór). Koniec słowa „fung[...]” ginie w oprawie. Zakończenie podpisu częściowo zakrywa pieczęć lakowa. „Nowodwor” to siedziba sędziego; nie ustalono, o którą miejscowość chodzi, dlatego nie ma jej w miejscach. „Campiductor” oddano jako hetman polny. Karta 17 jest pusta, widać na niej tylko przebicia i plamy."
+}
