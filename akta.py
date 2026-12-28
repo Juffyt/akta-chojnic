@@ -23,13 +23,18 @@ POLA = {"rodzaj", "jezyk", "strony", "streszczenie", "osoby", "miejsca", "daty",
 def jednostki():
     with (KATALOG / "jednostki.tsv").open(encoding="utf-8", newline="") as plik:
         wiersze = list(csv.DictReader(plik, delimiter="\t", quoting=csv.QUOTE_NONE))
-    return {w["sygnatura"].rsplit("/", 1)[1]: w for w in wiersze}
+    spis = {}
+    for w in wiersze:
+        czesci = w["sygnatura"].split("/")
+        # numer zajęty już przez inny zbiór dostaje z przodu numer zespołu, np. 354-206
+        spis[f"{czesci[1]}-{czesci[-1]}" if czesci[-1] in spis else czesci[-1]] = w
+    return spis
 
 
 def jednostka(nr):
     spis = jednostki()
     if nr not in spis:
-        raise SystemExit(f"Nie ma jednostki {nr}. Numer to ostatnia część sygnatury, np. 80 albo 32a.")
+        raise SystemExit(f"Nie ma jednostki {nr}. Numer to ostatnia część sygnatury, np. 80 albo 32a, a gdy się powtarza, z numerem zespołu, np. 354-206.")
     return spis[nr]
 
 

@@ -11,7 +11,7 @@ Co nie ma skanów, ile tego jest i ile kosztuje zeskanowanie: [bez-skanow.md](be
 |---|---|---|---|
 | [Chojnice miasto, Archiwum Główne Akt Dawnych](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/28271880) | 1707–1771 | 86 | 1/354/0/5/2104 |
 | [Gazetka z 1705, Archiwum Główne Akt Dawnych](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17910780) | 1705 | 5 | 1/354/0/34/206 |
-| Przywilej króla Michała dla piekarzy, AP Poznań | 1671 | 4 | 53/938/0/5.1/4203 |
+| [Przywilej króla Michała dla piekarzy, AP Poznań](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1228785) | 1671 | 4 | 53/938/0/5.1/4203 |
 | Sprawa dyscyplinarna burmistrza Hanuli, AP Bydgoszcz | 1935 | 30 | 6/4/0/1.1.3.8/1165 |
 | Zdjęcia, Narodowe Archiwum Cyfrowe | XX w. | są | 3/1/0/9/575–586 |
 | [Powiatowa Rada Ludowa i delegat w Chojnicach](https://www.szukajwarchiwach.gov.pl/seria?p_p_id=Seria&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_Seria_nameofjsp=jednostki&_Seria_id_serii=662277) | 1909–1920 | 744 | 6/3/0/2.3 |

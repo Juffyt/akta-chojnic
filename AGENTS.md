@@ -32,6 +32,11 @@ Prawo zapisu sprawdzisz przez `gh repo view Juffyt/akta-chojnic --json viewerPer
 Każdy skan to osobny plik, więc dwie osoby przy różnych jednostkach nie wchodzą sobie w drogę.
 Nie ustawiaj `--sprawdzil`: to pole wpisuje człowiek, który sam porównał tekst ze skanem.
 
+## Co się dzieje w projekcie
+
+Gdy pracujesz z właścicielem repozytorium, przeczytaj najpierw [stan-prac.md](stan-prac.md): co zrobione, co odłożone, jakie są ustalenia.
+Po większej pracy popraw ten plik. Repozytorium jest publiczne: bez prywatnych danych.
+
 ## Nowa jednostka
 
 Strona Szukaj w Archiwach blokuje programy, więc listę skanów bierze się z przeglądarki, po jednej jednostce,

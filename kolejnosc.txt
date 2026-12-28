@@ -1,4 +1,4 @@
-# Kolejność czytania akt z Bydgoszczy. Najpierw dokończ to, co już zajęte, potem bierz od góry.
+# Kolejność czytania. Najpierw dokończ to, co już zajęte, potem bierz od góry.
 # Po znaku # jest komentarz. Program podpowiada z tej listy następne wolne jednostki: python akta.py stan
 
 # 1. Najciekawsze
@@ -8,6 +8,12 @@
 113                # zakwaterowania wojska i wojny
 101 100 106        # zbór ewangelicki, mowy szkolne, spór z wicewojewodą
 51                 # księga rezygnacji i spraw opiekuńczych 1545-1623
+
+# 1a. Nowości z innych archiwów
+2104               # Warszawa: Chojnice miasto 1707-1771
+354-206            # Warszawa: gazetka z 1705
+4203               # Poznań: przywilej dla piekarzy 1671
+9-188              # Szczecin: dostawy dla Rosjan i zakładnicy 1760-1761, o Chojnicach tylko częściowo
 
 # 2. Spory, handel, urzędy
 96 98 99 102 103 104 105 107 108 109 110 111 112 114 115 116 117 157 53
