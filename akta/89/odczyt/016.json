@@ -1,0 +1,47 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "22",
+   "tekst": [
+    "Deütsche Copia des Privi",
+    "legij der Stadt Conitz wegen",
+    "des Guttes Hülffe genand, de A(nn)o 1567.",
+    "Num. 26.",
+    "3",
+    "{Stadt besitz 1567}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "Protokoł komisji krolewskiej w sprawie młyna Tunckel",
+    "będącego w posiadaniu miasta Chojnice,z roku 1570 r.",
+    "Knyszyn,dnia 27 listopada 1569 r.",
+    "Z protokolarza komisji",
+    "4 pięczęcie herbowe."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej napis z odwrocia niemieckiego odpisu przywileju dla Chojnic z 1567 r. na dobra Hülffe. Po prawej współczesna notatka archiwalna do protokołu komisji królewskiej w sprawie młyna Tunckel, będącego w posiadaniu miasta (1569-1570).",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Knyszyn"
+ ],
+ "daty": [
+  "1567",
+  "1569-11-27",
+  "1570"
+ ],
+ "uwagi": "Karta 22 to odwrocie; pod górną częścią jest podklejony złożony arkusz z napisem. „Stadt besitz 1567” to późniejszy dopisek ołówkiem. Tekst prawej strony pochodzi z kartki maszynopisowej archiwum, położonej na górze karty 23. Widoczny pod nią rękopis (końce wierszy i dolna część strony) to ta sama strona co na skanie 17 i tam jest przepisany w całości. Data 27 listopada 1569 to data komisji królewskiej; samo pismo komisarzy jest z 9 stycznia 1570 (skan 18). Pisownia maszynopisu bez zmian."
+}

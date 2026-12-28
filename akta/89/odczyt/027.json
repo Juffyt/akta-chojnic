@@ -1,0 +1,110 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "42",
+   "tekst": [
+    "Poloniæ Cancellarii subscriptas, continen-",
+    "tes in se confirmationem certarum li-",
+    "terarum seu Privilegiorum Civibus",
+    "et Civitati Conicensi à Cruciferorum",
+    "Magistris concessarum et melio-",
+    "rationem unius privilegii in certo",
+    "puncto, jam aliàs per Serenissimos",
+    "Reges Stephanum, Sigismundum III.",
+    "Vladislaum IV. Joannem Casimi-",
+    "rum Prædecessores Nostros seor-",
+    "sivis Privilegiis confirmatas,",
+    "quas confirmationes Regias per",
+    "violentam Civitatis ejusdem",
+    "Conicensis a Svecis pro tunc h[...]",
+    "stibus Regni occupationem, cir-",
+    "ca diuturnam obsessionem et à",
+    "Civibus Conicensibus subditis",
+    "Nostris fidelibus longo tempore",
+    "pro fide et juramento suo Se-",
+    "renissimo Antecessori Nostro da-",
+    "to, licitam et possibilem defen-",
+    "sionem in Anno 1658. raptas, lac[...]",
+    "ratas"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "ratas et deperditas, prout et ab Originali",
+    "supra specificato Divi Sigismundi Augu-",
+    "sti Privilegio Sigillum tempore ejusdem",
+    "violentæ occupationis avulsum esse",
+    "liquido coram Nobis deductum est.",
+    "Supplicatumq(ue) Nobis esse humillimè",
+    "per certos Consiliarios Nostros, no-",
+    "mine et pro parte Spectabilium et",
+    "Famatorum Præ-Consulum, Consu-",
+    "lum, Judicis, Scabinorum aliorumq(ue) [?]",
+    "virorum juratorum, adeoq(ue) totius",
+    "Communitatis dictæ Civitatis No-",
+    "stræ Conicensis, quatenus eadem",
+    "ipsorum Originalia et fundamen-",
+    "talia Jura et Privilegia a Cruci-",
+    "geris primitus data, et per Se-",
+    "renissimos Antecessores Nostros le-",
+    "gitimè approbata et confirma-",
+    "ta Nos quoq(ue) autoritate Nostrâ",
+    "Regia confirmare, restaurare,",
+    "redintegrare et innovare digna-",
+    "remur; quarum literam tenor",
+    "sequitur"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg potwierdzenia przywilejów Chojnic przez króla Michała (1671). Król opisuje dokument Zygmunta Augusta potwierdzający nadania mistrzów krzyżackich; późniejsze potwierdzenia królów od Stefana po Jana Kazimierza zrabowano, podarto i zgubiono w 1658 r., gdy po długim oblężeniu miasto zajęli Szwedzi, a od przywileju Zygmunta Augusta oderwano wtedy pieczęć. Burmistrzowie, rajcy, sędzia, ławnicy i cała gmina proszą o zatwierdzenie i odnowienie praw.",
+ "osoby": [
+  [
+   "Stephanum",
+   "Stephanus",
+   "król polski, potwierdził przywileje",
+   ""
+  ],
+  [
+   "Sigismundum III",
+   "Sigismundus Tertius",
+   "król polski, potwierdził przywileje",
+   ""
+  ],
+  [
+   "Vladislaum IV",
+   "Vladislaus IV",
+   "król polski, potwierdził przywileje",
+   ""
+  ],
+  [
+   "Joannem Casimi-\nrum",
+   "Joannes Casimirus",
+   "król polski, potwierdził przywileje",
+   ""
+  ],
+  [
+   "Sigismundi Augu-\nsti",
+   "Sigismundus Augustus",
+   "król polski, wystawca potwierdzonego przywileju",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1658"
+ ],
+ "uwagi": "Skan zaczyna się i kończy w środku potwierdzenia króla Michała (początek na skanie 26, koniec z datą, Warszawa, maj 1671, na skanie 34); samego imienia tego króla na tym skanie nie ma. Rok 1658 to data utraty potwierdzeń podana w tekście. Końce dwóch wierszy lewej strony giną w oprawie: „h[...]stibus” to zapewne „hostibus”, „lac[...]ratas” „laceratas”. Słowo „aliorum” kończy się zakrętasem schodzącym na niższy wiersz; „q(ue)” to odczyt niepewny. „literam” (zamiast oczekiwanego „literarum”) zostawiono tak, jak wyraźnie stoi w rękopisie. Podwójną kreskę na końcu wiersza oddano jako „-”. Ostatnie słowo każdej strony to kustosz (zapowiedź następnej strony). Numery stron ołówkiem; na prawej stronie starsze numery 33 i 45 skreślone, obowiązuje 43. Przy scalaniu jednostki: formy ujednolicone wyrównane między dwoma odpisami tych samych przywilejów (skany 19-20 i 26-30): „Sigismundus Tertius”; zapis w tekście zostaje jak w rękopisie."
+}

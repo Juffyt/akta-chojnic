@@ -1,0 +1,102 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "26",
+   "tekst": [
+    "Honos et Gloria",
+    "sequentur[?] te in æ=",
+    "ternum",
+    "Honos et Glor",
+    "[...] Sabbato ante Dominica(m)",
+    "Septuagesima[?]",
+    "Literæ innotescentiales futuræ",
+    "Commissionis S. R. M(aies)t(a)tis ratione molendini",
+    "Tunckel a Civitate Conicensi poss=",
+    "essi, de A(nn)o 1570.",
+    "Num. 31."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": [
+    "{1613}",
+    "SIgismundus Tertius Dei gratia Rex Poloniæ Magnus Dux Littuaniæ Rus:",
+    "siæ Prussiæ Masouiæ Samogitiæ Liuoniæq(ue) etc Necnon Suec(orum) Gott(orum) Vandaloru(m)q(ue)",
+    "hæreditarius REX.",
+    "SIgnificamus præsentibus l(itte)ris n(ost)ris quorum interest vniuersis et singulis. Oblatas esse ad Acta",
+    "Cancellariæ nostræ Minoris l(itte)ras pergameneas infra(scri)ptas Ser(enissi)mi olim Principis D(omi)ni Sigis:",
+    "mundi Augusti Regis Poloniæ Auunculi et Prædecessoris nostri Sigillo Regni maio:",
+    "ri obsignatas et manu Mag(nifi)ci olim Joannis Ocieski R. P. Cancellarij subscriptas sanas",
+    "et illæsas omniq(ue) suspicione carentes Supplicatumq(ue) nobis esse, vt eas in eadem Acta n(ost)ra",
+    "suscipi ac ex eis authentice extradi mandaremus, quarum tenor est talis. SIgismun:",
+    "dus AVgustus Dei gratia Rex Poloniæ. Magnus Dux Littuaniæ Russiæ Prus:",
+    "siæ Masouiæ Samogitiæ etc D(omi)nus et hæres. Significamus tenore præsentium quor(um)",
+    "interest, vniuersis præsen(tibus) et futuris earum noticiam habituris. Exhibitas esse coram no:",
+    "bis nomine Ciuium et Incolarum Choinicien(sium) quaternas l(itte)ras Germanico idiomate scri:",
+    "ptas Ciuibus et Ciuitati Choinicien(si) à Cruciferorum Magistris, et contore infra(scri)ptis conces:",
+    "sas Sigillis appensis ipsorum Magistrorum et contoris communitas. Supplicatumq(ue) no:",
+    "bis fuisse quo in percipiendis ab eisdem Incolis Choinicen(sibus) duodecim libris piperis, tum et qua:",
+    "tuor tunnis seui quas nobis singulis annis vigore Priuilegij quod hic inferius priore in",
+    "loco describitur dare tenentur gratiam aliquam ostendere in eoq(ue) Priuilegio quo id no:",
+    "bis dare obligantur si quam gratiam erga illos exhibere vellemus corrigere et pensionem pi:",
+    "peris et seui p(rae)scripti minuere, tum correctum Priuilegium de Germanico sermone in",
+    "latinam linguam vna cum aliis infra(scri)ptis translatum autoritate n(ost)ra approbare confir:",
+    "mare et ratificare dignaremur. QVorum Priuilegiorum quatuor ex Germanico ser:",
+    "mone in latinam linguam translatorum tenores hii sequuntur. Inprimis autem huius",
+    "per nos correcti tenoris. Winricus de Kinprode PRinceps Ordinis fratrum hospitalis",
+    "diuæ Mariæ"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie pisma komisarzy królewskich z 1570 r. w sprawie młyna Tunckel, z napisem kancelaryjnym i próbami pióra. Po prawej początek dokumentu Zygmunta III (1613 r.), który potwierdza wpis przywileju Zygmunta Augusta: ten na prośbę mieszczan Chojnic potwierdził cztery przywileje krzyżackie przełożone z niemieckiego na łacinę i rozpatrywał obniżenie rocznej daniny 12 funtów pieprzu i 4 beczek łoju.",
+ "osoby": [
+  [
+   "SIgismundus Tertius",
+   "Sigismundus Tertius",
+   "król polski, wystawca",
+   ""
+  ],
+  [
+   "Sigis:\nmundi Augusti",
+   "Sigismundus Augustus",
+   "król polski, wystawca potwierdzanego przywileju",
+   ""
+  ],
+  [
+   "SIgismun:\ndus AVgustus",
+   "Sigismundus Augustus",
+   "król polski, wystawca potwierdzanego przywileju",
+   ""
+  ],
+  [
+   "Joannis Ocieski",
+   "Joannes Oczieski",
+   "kanclerz koronny, podpisany na przywileju Zygmunta Augusta",
+   ""
+  ],
+  [
+   "Winricus de Kinprode",
+   "Winricus de Kniprode",
+   "wielki mistrz krzyżacki, wystawca pierwszego przywileju",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1570",
+  "1613"
+ ],
+ "uwagi": "Pierwsze sześć wierszy na karcie 26 zapisano do góry nogami: próby pióra i zapis „[...] Sabbato ante Dominicam Septuagesima” bez roku (pierwsze słowo nieczytelne; w 1570 r. byłaby to sobota 21 stycznia, ale związek z tym rokiem jest niepewny). Karta 26 to odwrocie dokumentu ze skanów 17-18. Rok „1613” na karcie 27 dopisano ołówkiem. Dokument urywa się na początku pierwszego przywileju; ostatni wiersz to kustosz, dalszy ciąg jest na skanach 20-22. Według skanu 22 Zygmunt August wystawił przywilej w Gdańsku w 1552 r., a Zygmunt III potwierdzenie w Warszawie 4 września 1613 r. Przy scalaniu jednostki: formy ujednolicone wyrównane między dwoma odpisami tych samych przywilejów (skany 19-20 i 26-30): „Joannes Oczieski”, „Winricus de Kniprode”; zapis w tekście zostaje jak w rękopisie."
+}

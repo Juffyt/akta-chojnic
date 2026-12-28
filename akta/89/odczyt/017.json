@@ -1,0 +1,101 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "{1570}",
+    "Nos a Sacra M(aies)t(a)te Regia. d(omi)no n(ost)ro clementissimo.",
+    "in infrascripta eius M(aies)t(a)tis Regię Com(m)issione. dati",
+    "nominati. designati. et deputati. Com(m)issarii. Noc",
+    "tum facimus et recognoscimus presentibus, vobis",
+    "famatis proco(n)sulibus. Consulibus et totę Com(m)u:",
+    "nitati Ciuitatis Sacrę M(aies)t(a)tis Regię Choinicen(sis).",
+    "nos per nobilem Albertu(m) Goczkowskj. Aut eius",
+    "plenipotente(m) Nobilem Franciscu(m) Goczkowskj",
+    "fratrem eius Germanu(m) requisitos esse. Com(m)issio",
+    "ne(m)q(ue) Sacrę M(aies)t(a)tis Regię. Salua(m). Sana(m). integra(m)",
+    "om(n)iq(ue) suspitionis nota Carente(m), ea qua decuit",
+    "reuerentia accepisse. Cuius Com(m)issionis. tenor",
+    "de verbo ad verbu(m) Sequitur et est talis",
+    "Sigismu(n)dus Augustus. Dei gratia Rex Polo:",
+    "nię Magnus Dux. Lithuanię. Russię. Prussię.",
+    "Masouię Samogitięq(ue) etc[?] D(omi)nus et hęres.",
+    "Generosis Georgio Zalinskj Succamerario Pome:",
+    "ranię, Adamo Zalinskj Judici Tucholien(si): Mi=",
+    "chaelli Vvulkowskj. Vexillifero Pomeranię. Mi:",
+    "chaelli Conarskj Judici Czluchomen(si) fidelibus",
+    "nobis dilectis, Gratia(m) nostra(m) Regia(m). Generosi",
+    "fideles dilecti, manifestu(m) facimus vobis, quia",
+    "nos innitentes Com(m)uni Statutoru(m) Regni nostri",
+    "pręscripto, de non possidendis, et occupandis",
+    "bonis Nobiliu(m), ab hominibus, et personis ple:",
+    "beis ædito, bona quęda(m) v(idelice)t tres mansos agri",
+    "vna cu(m) molendino dicto Tǫkiel[?], de manibus",
+    "oppidanoru(m). oppidi Choinicza. quoru(m) nomina"
+   ]
+  }
+ ],
+ "streszczenie": "Początek pisma czterech komisarzy królewskich do burmistrzów, rady i gminy Chojnic (9 stycznia 1570 r., data na skanie 18). Na żądanie Alberta Goczkowskiego lub jego brata Franciszka przyjęli komisję Zygmunta Augusta, którą włączyli do pisma: dotyczy ona trzech łanów i młyna Tunckel w rękach mieszczan chojnickich, wbrew statutowi zakazującemu plebejuszom posiadania dóbr szlacheckich.",
+ "osoby": [
+  [
+   "Sigismu(n)dus Augustus",
+   "Sigismundus Augustus",
+   "król polski, wystawca komisji",
+   ""
+  ],
+  [
+   "Georgio Zalinskj",
+   "Georgius Zalinskj",
+   "podkomorzy pomorski, komisarz królewski",
+   ""
+  ],
+  [
+   "Adamo Zalinskj",
+   "Adamus Zalinskj",
+   "sędzia tucholski, komisarz królewski",
+   ""
+  ],
+  [
+   "Mi=\nchaelli Vvulkowskj",
+   "Michael Vvulkowskj",
+   "chorąży pomorski, komisarz królewski",
+   ""
+  ],
+  [
+   "Mi:\nchaelli Conarskj",
+   "Michael Conarskj",
+   "sędzia człuchowski, komisarz królewski",
+   ""
+  ],
+  [
+   "Albertu(m) Goczkowskj",
+   "Albertus Goczkowskj",
+   "szlachcic, ubiega się o wykup trzech łanów i młyna",
+   ""
+  ],
+  [
+   "Franciscu(m) Goczkowskj",
+   "Franciscus Goczkowskj",
+   "rodzony brat i pełnomocnik Alberta Goczkowskiego",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Tuchola",
+  "Człuchów"
+ ],
+ "daty": [
+  "1570"
+ ],
+ "uwagi": "Lewa strona (karta 22) jest identyczna ze skanem 16 i tam jest przepisana; jej górę zasłania odwrócona kartka maszynopisowa. Rok „1570” dopisano ołówkiem. Dokument urywa się w środku zdania, dalszy ciąg i data są na skanie 18. Nazwa młyna jest zamazana; na skanie 18 czytelniej „Tǫkiel” (ǫ to nosowe „on”), w innych zapisach Tunckel. Słowo przed „D(omi)nus” wyblakłe. „Noc-tum”, „Czluchomen(si)” i „Michaelli” zapisano tak w rękopisie."
+}

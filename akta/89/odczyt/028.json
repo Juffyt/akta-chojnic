@@ -1,0 +1,91 @@
+{
+ "skan": 28,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "44",
+   "tekst": [
+    "sequitur ejusmodi: Sigismundus Au-",
+    "gustus Dei Gratiâ Rex Poloniæ, Magnus Dux",
+    "Lithvaniæ, Russiæ, Prussiæ, Masoviæ",
+    "Samogitiæ pp. Dominus et Hæres. Si-",
+    "gnificamus tenore præsentium, quorum",
+    "interest, universis præsentibus et",
+    "futuris earum notitiam habituris,",
+    "exhibitas esse coram Nobis nomi-",
+    "ne Civium et incolarum Conicen-",
+    "sium quaternas literas germanico",
+    "idiomate scriptas, Civibus et Civita-",
+    "ti Conicensi à Cruciferorum Ma-",
+    "gistris et Contore infra scriptis",
+    "concessas, sigillis appensis ipsorum",
+    "Magistrorum et Contoris commu-",
+    "nitas, supplicatumq(ue) Nobis fuisse,",
+    "quo in percipiendis ab eisdem",
+    "incolis Conicensibus duodecim",
+    "libris piperis, et quatuor tonnis",
+    "sevi, quas Nobis singulis annis",
+    "vigore Privilegii quod hic inferi[...]",
+    "priore in loco describitur, dar[...]",
+    "tenentur"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "45",
+   "tekst": [
+    "tenentur, gratiam aliquam ostendere, in",
+    "eoq(ue) Privilegio, quo id Nobis dare obligan-",
+    "tur, siquam gratiam erga illos exhibe-",
+    "re vellemus, corrigere, et pensionem",
+    "piperis et sevi præscripti imminuere",
+    "tum correctum Privilegium de Ger-",
+    "manico sermone in Latinam lingvam",
+    "translatum unà cum aliis infra scri-",
+    "ptis autoritate Nostrâ approbare,",
+    "confirmare et ratificare digna-",
+    "remur; quorum Privilegiorum",
+    "quatuor ex Germanico Sermone",
+    "in Latinam lingvam translato-",
+    "rum tenores hi sequuntur. Inprimis",
+    "autem hujus per Nos correcti tenor is.",
+    "Vinricus de Kniprode Princeps Or-",
+    "dinis fratrum Hospitalis Divæ Mariæ",
+    "in Hierusalem, universis et singu-",
+    "lis harum notitiam habituris,",
+    "innotescimus, quod certis moti ra-",
+    "tionibus Privilegium Civium et in-",
+    "colarum oppidi Coniz consiliô et",
+    "consensu Fratrum corregnantium",
+    "renovavimus."
+   ]
+  }
+ ],
+ "streszczenie": "Początek dokumentu króla Zygmunta Augusta (Gdańsk 1552), włączonego do potwierdzenia króla Michała. Mieszczanie chojniccy okazali cztery niemieckie przywileje mistrzów i komtura krzyżackiego i prosili o zmniejszenie rocznej daniny dwunastu funtów pieprzu i czterech beczek łoju oraz o zatwierdzenie przywilejów w przekładzie łacińskim. Na końcu zaczyna się pierwszy z nich: odnowienie przywileju miasta przez wielkiego mistrza Winrycha z Kniprode (1360).",
+ "osoby": [
+  [
+   "Sigismundus Au-\ngustus",
+   "Sigismundus Augustus",
+   "król polski, wystawca",
+   ""
+  ],
+  [
+   "Vinricus de Kniprode",
+   "Winricus de Kniprode",
+   "wielki mistrz zakonu krzyżackiego, wystawca",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Skan zaczyna się w środku zdania w potwierdzeniu króla Michała (od skanu 26) i kończy zaraz na początku przywileju Vinricusa de Kniprode, dokończonego na skanach 29-30. Daty dokumentów są na innych skanach, dlatego pole „daty” jest puste: Zygmunt August we wtorek przed św. Wawrzyńcem 1552 (skan 33), przywilej Kniprodego 1360 (skan 30). Końce dwóch wierszy lewej strony giną w oprawie: „inferi[...]” to zapewne „inferius”, „dar[...]” „dare”. „pp.” to znak „itd.” w tytulaturze. „Contor” to komtur. Forma „Winricus” za skanem 30, tu pisane przez V. Podwójną kreskę na końcu wiersza oddano jako „-”. Ostatnie słowo każdej strony to kustosz (zapowiedź następnej strony). Numery stron ołówkiem; na prawej stronie starsze numery 35 i 47 skreślone, obowiązuje 45."
+}
