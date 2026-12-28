@@ -1,0 +1,79 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łaciński, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20",
+   "tekst": [
+    "Copia rescripti S. R. M(aies)t(at)is Sve-",
+    "ciae ad Praefectum Svecicum",
+    "ratione C(ivita)tis Conicens(is) de A(nn)o 1655.",
+    "Num. 77."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "{Korzystając z obecności w Bydgoszczy króla Jana Kazimierza,delegacja Choj-}",
+    "{nic wniosła skargę na gwałty dokonywane przez wojsko oraz prośbę o glejt}",
+    "{i salwikondukt/ = salviconductus = kondukt ochronny,załogę ochronną ?/.}",
+    "{Król uznając zasadność prośby daje delegacji glejt,biorący w obronę miasto}",
+    "{Chojnice wraz ze społeczeństwem i jego majątkiem,ażeby Chojniczanie mogli}",
+    "{odtąd korzystać z bezpieczeństwa ,wolności i swobody obywatelskiej pod warun-}",
+    "{kiem jednak,że będą prowadzić się skromnie i spokojnie/ut se modeste et paca-}",
+    "{te gerant/i nie będą wykorzystywali glejtu do waśni i sporów/neque rixarum}",
+    "{aut contentionum occasionem dent/i nie będą nadużywali królewskiego dobro-}",
+    "{dziejstwa/neque beneficio hoc nostro abutantur/.}",
+    "{W Bydgoszczy,dnia 26 października r.P.1657.}",
+    "{/-/Jan Kazimierz król}",
+    "{/śliczny odcisk w.pieczęci/}",
+    "{/-/Jerzy Januszowicz}",
+    "{sekr.JKM}"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: odwrocie listu ze skanu 16 z łacińskim napisem kancelarii: odpis reskryptu króla szwedzkiego do szwedzkiego dowódcy w sprawie miasta Chojnic, 1655 r., nr 77. Prawa strona: współczesne streszczenie glejtu króla Jana Kazimierza dla Chojnic z 26 października 1657 r.; kartka leży na samym glejcie.",
+ "osoby": [
+  [
+   "S. R. M(aies)t(at)is Sve-\nciae",
+   "",
+   "król szwedzki, autor reskryptu",
+   ""
+  ],
+  [
+   "Praefectum Svecicum",
+   "",
+   "dowódca szwedzki, adresat reskryptu",
+   ""
+  ],
+  [
+   "Jana Kazimierza",
+   "Joannes Casimirus",
+   "król polski, wystawca glejtu",
+   ""
+  ],
+  [
+   "Jerzy Januszowicz",
+   "Georgius Januszowicz",
+   "sekretarz królewski, podpisany na glejcie",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Bydgoszcz",
+  "Chojnice"
+ ],
+ "daty": [
+  "1655",
+  "1657-10-26"
+ ],
+ "uwagi": "Słowa „Praefectum Svecicum” podkreślone. Tekst w klamrach na prawej stronie to współczesna maszynopisowa kartka archiwum; cyfrę „5” w roku 1657 poprawiono na niej ręcznie. Kartka zasłania część łacińskiego glejtu, który w całości widać na skanie 18 i tam jest przepisany."
+}

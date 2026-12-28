@@ -1,0 +1,77 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łaciński, niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "24",
+   "tekst": [
+    "Salvus Cond(uctus) S. R. M. Civit(ati) Con(icensi) Dat(us)[?]",
+    "de A(nn)o 1657.",
+    "Num. 78.",
+    "{26. X 1657 - Bydgoszcz.}",
+    "{[...] Hertz[?] [...] Stets[?] Vergenug[...]}",
+    "{Wenn auch daß Glük mir Scharffe}",
+    "{dornen Streut, [...] und[?] ergötzen[?]}",
+    "{[...] blaßer[?] Kum(m)er hegt[?]}",
+    "{Ein trauren Sterbet[?] daß Hertz}",
+    "{und frist[?] sein eigen[?] leid[?]}",
+    "{Allein Vergnügung[?] kan auß}",
+    "{Galle Honig [...]}",
+    "{Cÿpressen werden ihr zu lauter[?]}",
+    "{Palmen Bäumen}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "{Pismo odręczne Bogusława,hrabiego na Lesznie Leszczyń-}",
+    "{skiego,podskarbiego w.koronnego,generała wielkopolskiego,}",
+    "{starosty międzyrzeckiego,osieckiego,okrzskiego,człuchow-}",
+    "{skiego i borzechowskiego.}",
+    "{Mimo wiarołomstwa popełnionego przez m.Chojnice w czasie}",
+    "{wojny szwedzkiej przeciwko Rzeczypospolitej,Leszczyński ja-}",
+    "{ko starosta udziela Chojnicom gwarancji,że będzie bronił}",
+    "{mieszczan i miasta Chojnice od wszelkiego zagrożenia i krzy}",
+    "{wdy.}",
+    "{Człuchów,dnia 28 czerwca 1658 r.}",
+    "{(-)Bogusław na Lesznie}",
+    "{polskim}",
+    "{(-)pieczęć}",
+    "{1658}"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: odwrocie glejtu Jana Kazimierza z 1657 r. z napisem kancelarii i numerem 78 oraz niemieckim wierszem o szczęściu, troskach i zadowoleniu, dopisanym inną ręką i niezwiązanym z glejtem. Prawa strona: współczesne streszczenie pisma Bogusława Leszczyńskiego z 28 czerwca 1658 r., w którym starosta zapewnia Chojnicom ochronę.",
+ "osoby": [
+  [
+   "S. R. M.",
+   "",
+   "król polski, wystawca glejtu",
+   ""
+  ],
+  [
+   "Bogusława,hrabiego na Lesznie Leszczyń-}\n{skiego",
+   "Bogusław Leszczynski",
+   "podskarbi wielki koronny, starosta człuchowski, autor pisma",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Bydgoszcz",
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1657-10-26",
+  "1658-06-28"
+ ],
+ "uwagi": "Lewa strona to odwrocie glejtu ze skanu 18; spod niej wystaje karta 20. Numer karty „24” wygląda niewyraźnie. Napis kancelarii jest do góry nogami, wiersz w poprzek karty. Wiersz w klamrach pisała inna ręka, pismo trudne, pierwszy wiersz częściowo pod taśmą. Data z miejscem i „1658” ołówkiem. Widać odcisk pieczęci z drugiej strony, paski taśmy i pieczątkę „ARCHIWUM PAŃSTWOWE W BYDGOSZCZY 6”. Tekst w klamrach na prawej stronie to współczesna maszynopisowa kartka archiwum; leży na polskim piśmie Leszczyńskiego, które w całości widać na skanie 20 i tam jest przepisane. Podpis na kartce („na Lesznie polskim”) odbiega od rękopisu: tam drugi wiersz podpisu to skrót urzędu."
+}
