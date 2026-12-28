@@ -1,0 +1,56 @@
+{
+ "skan": 45,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "43",
+   "tekst": [
+    "[Nro] 40. Konie na Folwarkach Znaÿduiącie się.",
+    "[folwark] | Latosie: Konj | Klacze | Konie roczne: 1. | 2. | 3. | 4. | Klacze Roczne: 1. | 2. | 3. | 4. | Nad 4. Lata Stare: Konj | Klacze | Summa.",
+    "w Kałdowie | 1 |  |  |  |  |  |  |  |  |  | 4 | 2",
+    "w Buchholcu |  |  |  |  |  |  | 1 | 1 |  |  | 1 | 3",
+    "w Przechlewie | 1 |  |  |  |  |  | 2 |  | 1 | 1 |  | 2",
+    "w Prÿcenwaldzie |  |  |  |  |  |  | 2",
+    "Summa | 2 |  |  |  |  |  | 5 | 1 | 1 | 1 | 5 | 7",
+    "Summa 22",
+    "Bÿdla we Folwarkach.",
+    "[folwark] | Latosÿch Cie(ląt): Wolki. | Jalowiczki | Junce Roczne: 1. | 2. | 3. | 4. | Jalowice Roczne: 1. | 2. | 3. | 4 | Bicÿ. | Woli Rataÿ(skich) | Krowi. | Summa sztuk.",
+    "Z tego Bÿdla ~~to~~ {ktore} po Smier-",
+    "ci Xięzneÿ J(ej)m(oś)ci z Mie-",
+    "dzÿrzÿcza przÿgnano",
+    "wedlug rachunku iest |  |  | 7 | 3 |  |  | 12 | 11 |  | 1 | 1 | 13 | 20 | 68",
+    "Tutecznego przÿ Zamku | 4 | 2 |  |  |  |  |  |  | 1 |  | 1 |  | 8 | 16",
+    "w Kaldowie | 5 | 6 |  | 1 | 11 |  | 3 | 1 | 2 |  | 1 | 29 | 21 | 80",
+    "Buchholc | 2 | 2 | 2 |  |  |  | 3 |  | 1 |  | 1 | 16 | 11 | 38",
+    "Moszÿn | 3 | 2 | 2 | 1 |  |  | 1 | 1 | 2 |  |  |  | 7 | 19",
+    "Strzeczÿn | 5 | 6 | 4 | 4 |  |  | 4 | 3 | 1 |  | 1 | 16 | 23 | 67",
+    "Prÿcenwald | 5 | 1 | 6 | 2 |  |  | 3 | 4 |  |  | 1 |  | 12 | 34",
+    "Kristfelt | 5 | 1 | 2 |  | 1 | 2 | 3 |  | 2 |  | 1 | 7 | 7 | 31",
+    "Hamer | 3 | 3 | 1 |  |  |  | 3 | 1 |  |  | 1 | 6 | 10 | 28",
+    "Przechlewo | 1 | 4 | 1 | 1 |  |  |  | 4 |  |  |  | 16 | 9 | 36",
+    "Summa | 33 | 27 | 25 | 12 | 12 | 2 | 32 | 25 | 9 | 1 | 8 | 103 | 128 | 417"
+   ]
+  }
+ ],
+ "streszczenie": "Spis koni (22) i bydła (417 sztuk) na folwarkach zamkowych w 1665 roku, z podziałem na wiek. Część bydła, 68 sztuk, przygnano z Międzyrzecza po śmierci księżnej Leszczyńskiej.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Mosiny",
+  "Strzeczona",
+  "Przechlewo",
+  "Chrząstowo",
+  "Międzyrzecz"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Wszystkie sumy się zgadzają. „Miedzÿrzÿcz” – zapewne Międzyrzecz; który, do ustalenia."
+}

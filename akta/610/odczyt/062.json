@@ -1,0 +1,170 @@
+{
+ "skan": 62,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "61",
+   "tekst": [
+    "[Nro] 7. | Włoki | Dac Powinnÿ: f. | gr | Zÿta | Owsa | Maią Bÿdła: Konie | Woli | Krowi | Wÿszieli: Zÿta | Jęczm(ienia) | Owsa",
+    "Richnowi maią 8 włok Szołtÿskich, a do",
+    "18 gburstw 36 włok. Karczma. Teras 1.",
+    "Szołtÿs, a 3 gburzÿ; Karczmarz",
+    "Xięzna Jm(ość) P. Benedictowi za Przÿwileiem",
+    "Krola Jm(ości) 4 włoki szołtÿskie ÿ 4 gburskie",
+    "puste spuscieła, od ktorÿch nic do Regestru",
+    "wpisuie się.",
+    "Szołtÿs Jan Reniuana[?] Łącznego 40 gr",
+    "Borowe(go) 15 gr. | 4 | 1 | 25 |  | 4 2/4",
+    "Karczmarz czÿnzu daie |  | 1",
+    "Gburstwa. Jerzÿ Timmi bud(ynki) mr.",
+    "Łącznego 7 2/4 gr, czÿnzu 3 f. 10 gr | 2 | 3 | 17 2/4 |  | 3 | 2 | 8 | 4 | 20 | 7 | 9",
+    "3. Greger Timmi bez bud(ynków) pusta rolia | 2",
+    "4 Matth(is). Arrenti bez bud(ynków) puste | 2",
+    "5. Tews Maiek bez budinku puste | 2",
+    "6. Greger Rosti bez bud(ynków) pustki, tu kilka",
+    "morgow siał Zamkowi Kucharz | 2",
+    "7. Andres Arent Nowo osadzionÿ nic niedaie | 2 |  |  |  |  | 2 | 6 | 1 | 12 | 5 | 5",
+    "8 Jakub Milk od gburstwa ÿ 16 gr Łączne(go) | 2 | 16 | 16",
+    "[obok:] niepoddanÿ",
+    "9. Jan Ramel od pustego gburstwa | 2 | 20",
+    "10. Jerzÿ Pawła budinek dobrÿ bez dachu,",
+    "tu siał kilka morgow Zamkowi Krawiec | 2",
+    "11. Piotr Schultki budinek dobrÿ | 2 | 3 | 10 |  | 3 | 2 |  | 1 | 12 | 4 | 5",
+    "12. Jan Warneki budinek dobrÿ czÿnzu",
+    "3 f. 10 gr. Łącznego 16 gr. | 2 | 3 | 26 |  | 3 |  | 2 |  | 12 | 3 | 3",
+    "13 Jan Rosti Rolia pusta od izbÿ ieno",
+    "Srąb dobrÿ stoi | 2",
+    "14 Arenti pustki, izba nakrÿcia godna | 2",
+    "15 Drews Hoppÿ bez budinku pustki | 2",
+    "16. Drews Arenti Nowo osadzonego Stodola",
+    "mierna, nakrÿcia potrzebuie | 2",
+    "17 Karczmarz Schultki naiął włoki",
+    "bez budinku, od tÿch 20 f. Łącznego",
+    "17 gr. | 2 | 20 | 17",
+    "Kowal węgielnego |  | 1 | 6",
+    "Gęsÿ, Kapłunÿ. Kurÿ, ÿ Jaÿca, pag.",
+    "Lniane Siemię pag.",
+    "Summa |  | 71 | 27 2/4 |  | 13 2/4 | 6 | 16 | 6 | 56 | 19 | 22"
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Richnowi (prawdopodobnie Rychnowy): jeden sołtys i trzech płacących gburów na 18 gburstw. Księżna oddała panu Benedyktowi za przywilejem królewskim 4 włóki sołtysie i 4 gburskie. Na pustych polach siali zamkowy kucharz i krawiec.",
+ "osoby": [
+  [
+   "P. Benedictowi",
+   "Benedykt",
+   "pan, dostał 8 włók od księżnej",
+   "Rychnowy"
+  ],
+  [
+   "Jan Reniuana",
+   "Jan Reniuana",
+   "sołtys",
+   "Rychnowy"
+  ],
+  [
+   "Jerzÿ Timmi",
+   "Jerzy Timm",
+   "gbur",
+   "Rychnowy"
+  ],
+  [
+   "Greger Timmi",
+   "Greger Timm",
+   "dawny gbur, pustka",
+   "Rychnowy"
+  ],
+  [
+   "Matth(is). Arrenti",
+   "Maciej Arent",
+   "dawny gbur, pustka",
+   "Rychnowy"
+  ],
+  [
+   "Tews Maiek",
+   "Tews Maiek",
+   "dawny gbur, pustka",
+   "Rychnowy"
+  ],
+  [
+   "Greger Rosti",
+   "Greger Rost",
+   "dawny gbur, pustka",
+   "Rychnowy"
+  ],
+  [
+   "Andres Arent",
+   "Andrzej Arent",
+   "gbur nowo osadzony",
+   "Rychnowy"
+  ],
+  [
+   "Jakub Milk",
+   "Jakub Milk",
+   "niepoddany, trzyma gburstwo",
+   "Rychnowy"
+  ],
+  [
+   "Jan Ramel",
+   "Jan Ramel",
+   "trzyma puste gburstwo",
+   "Rychnowy"
+  ],
+  [
+   "Jerzÿ Pawła",
+   "Jerzy Pawła",
+   "dawny gbur",
+   "Rychnowy"
+  ],
+  [
+   "Piotr Schultki",
+   "Piotr Schultk",
+   "gbur",
+   "Rychnowy"
+  ],
+  [
+   "Jan Warneki",
+   "Jan Warnek",
+   "gbur",
+   "Rychnowy"
+  ],
+  [
+   "Jan Rosti",
+   "Jan Rost",
+   "dawny gbur, pustka",
+   "Rychnowy"
+  ],
+  [
+   "Drews Hoppÿ",
+   "Drews Hopp",
+   "dawny gbur, pustka",
+   "Rychnowy"
+  ],
+  [
+   "Drews Arenti",
+   "Drews Arent",
+   "gbur nowo osadzony",
+   "Rychnowy"
+  ],
+  [
+   "Schultki",
+   "Schultk",
+   "karczmarz",
+   "Rychnowy"
+  ]
+ ],
+ "miejsca": [
+  "Rychnowy"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Ten arkusz należy do drugiego egzemplarza tego samego spisu z 1665 roku (pierwszy egzemplarz: początek jednostki). Sumy się zgadzają. Numeracja gburstw w oryginale przeskakuje z pierwszego od razu na 3. Nazwisko sołtysa odczytane niepewnie. W wierszu 12 liczba krów skreślona."
+}

@@ -1,0 +1,45 @@
+{
+ "skan": 28,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "26",
+   "tekst": [
+    "Suk(no) | 5",
+    "Baia | 1 | 2",
+    "Kitaÿ | 9 | 2",
+    "Báia | 1 | 1 | 10",
+    "Potrzeb(y) | 1 | 5",
+    "Płotno | 1",
+    "Krawiec | 20 | 10 | 10",
+    "botÿ nie kuśnuię[?]",
+    "szable nie",
+    "od naprawÿ botÿ",
+    "21",
+    "~~17 20~~",
+    "~~6 53~~",
+    "~~78~~",
+    "20",
+    "21",
+    "12",
+    "12",
+    "2[?]",
+    "67"
+   ]
+  }
+ ],
+ "streszczenie": "Odwrocie luźnej karteczki wpiętej w inwentarz: prywatny rachunek za ubranie (sukno, baja, kitaj, płótno, robota krawca) z dopiskiem o butach i szabli oraz luźne dodawania.",
+ "osoby": [],
+ "miejsca": [
+  ""
+ ],
+ "daty": [],
+ "uwagi": "Tekst napisany w poprzek karty. Dwie kolumny liczb stoją obok siebie; przypisanie drugiej kolumny do wierszy jest przybliżone. Pierwszy z dopisków („botÿ nie…”) odczytany niepewnie. Trzy wiersze liczb przekreślone."
+}

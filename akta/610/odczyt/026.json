@@ -1,0 +1,220 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "24",
+   "tekst": [
+    "[Nro] 22. | Włoki. | Dac Powinnÿ: f. | gr. | Owsa | Maią Bÿdła: Kon(i) | Woł(ów) | Krow | Wÿsieli: Zÿta | Jęcz(mienia) | Ows(a)",
+    "Biskubnica. Ma do 2 Szołtÿstw 4",
+    "Włok. Do 22. gburstw. 44 włok. Do 3 Karczem",
+    "9 morgow. 1 Wÿbranieckiá włoká",
+    "Szołtÿs Michał Templin | 2 |  |  | 4",
+    "Michał Haueman Szołtÿs | 2 |  |  | 4",
+    "Karczmarzé Jan Sÿmpol ÿ Jakub Gers czÿnzu |  | 1 | 10",
+    "Wÿbranieckieÿ włoki czÿnz. |  |  | 20",
+    "Gb(u)r(zy). Jerzÿ Cander Karczmarz ÿ gbura bud(ynki) dobr(e). szar-",
+    "warkowego | 2 | 19 | 10 | 4 | 2 | 4 | 6 | 20 | 8 | 10",
+    "2. Greger Flatowi izbÿ srąb, Nienakrÿt, Ten ÿ Stodo-",
+    "ła god(na) prętkieÿ poprawi, rolia pustá | 2",
+    "3. Jan Canderá bud(ynki) dobrÿ | 2 | 1 | 10 | 4 | 2 | 4 | 3 | 18 | 6 | 8",
+    "4. Michał Semerowi bud(ynki) dobr(e). | 2 | 1 | 10 | 4 | 2 | 8 | 4 | 20 | 8 | 10",
+    "5. Jerzÿ Mansolphi pustki, nie Naięte | 2",
+    "6. Tews Canderá calie puste od ogrodu Brun | 2 | 2",
+    "7. Marcin Templinÿ bud(ynki) mr. | 2 | 1 | 10 | 4 |  | 6 | 3 | 15 | 3 | 2 2/4",
+    "8 Vrban Wolterá domek dobrÿ, bez stodoli Pustki | 2",
+    "9. Jan Tÿdde bud(ynki) mr Pusti | 2",
+    "10. Jakub Mansolphi radskie(go) bud(ynki) mr. | 2 | 1 | 10 | 4 |  | 2 | 2 | 15 | 3 | 2 2/4",
+    "11. Andres Philiphi stodoła nie Nakr(yta) dom drzewá",
+    "dobrego ÿ mocnego godz(ien): poprawi puste | 2",
+    "12. Andres Bartmaná niemasz bud(ynków), ieno szopká | 2",
+    "13 Thoms Kadowi bud(ynki) dobr(e). | 2 | 1 | 10 | 4 | 2 | 6 | 3 | 20 | 8 | 12",
+    "14 Tews Templiná izba Srębistá bez kozłow",
+    "dom bez dachu, oboie godne poprawi | 2",
+    "15. Michał Helwlinki Pustki | 2",
+    "16 Marcin Koki[?] b(udynki) mr ubogi | 2 |  |  |  |  | 2 | 2 | 6 | 1 | 1",
+    "17. Karczmarz Jakub Gers czÿnzu 40 gr. Szar-",
+    "warkowego 18 f. | 2 | 19 | 10 | 4",
+    "18 Boninÿ bÿ dom godzien poprawi Haueman-",
+    "ka daie | 2 | 20",
+    "19 Dauid Canderá bud(ynki) dobr(e). | 2 | 1 | 10 | 4 | 2 | 10 | 6 | 20 | 10 | 15",
+    "20. Karczmarz Jan Sÿmpel od pustego gb(u)r(stwa). | 2 | 1 | 10 | 4 | 2 | 6 | 5 | 20 | 8 | 10",
+    "21. Jan Swancÿ bud(ynki) dobrÿ | 2 | 1 | 10 | 4 | 2 | 7 | 3 | 20 | 8 | 8",
+    "22. Jakub Tÿdde bud(ynku) niemasz puste | 2",
+    "Kowal węgielnego na rok |  |  | 15",
+    "W Regestrach znaÿduie się 19 włok pustÿch",
+    "ktore się niemianuią włokami, ieno na każdą",
+    "we wszÿstkie polia taxuią, błota, łąki ÿ",
+    "rolią za 3. morgi. Teras ich 9 gburow",
+    "Zazÿwa kazdÿ po 1 f. |  | 9",
+    "Łącznego Szołtÿs Michał Haueman |  | 2",
+    "Jakub Gers Karczmarz. |  | 1",
+    "Bednarz od chałupki |  | 5",
+    "Wiszniowego Cała wies daie 80 gr",
+    "tego roku dali Wisznie",
+    "Summa | 48 | 90 | 25 | 48 | 14 | 55 | 37 | 174 | 63 | 79"
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Biskupnica w 1665 roku: dwóch sołtysów, dwóch karczmarzy, kowal, bednarz i 22 gburstwa, z których około połowa stoi pusta. Wieś dawała też 80 groszy albo owoce „za wiśnie”.",
+ "osoby": [
+  [
+   "Michał Templin",
+   "Michał Templin",
+   "sołtys",
+   "Biskupnica"
+  ],
+  [
+   "Michał Haueman",
+   "Michał Haueman",
+   "sołtys",
+   "Biskupnica"
+  ],
+  [
+   "Jan Sÿmpol",
+   "Jan Sympel",
+   "karczmarz",
+   "Biskupnica"
+  ],
+  [
+   "Jakub Gers",
+   "Jakub Gers",
+   "karczmarz",
+   "Biskupnica"
+  ],
+  [
+   "Jerzÿ Cander",
+   "Jerzy Cander",
+   "karczmarz i gbur",
+   "Biskupnica"
+  ],
+  [
+   "Greger Flatowi",
+   "Greger Flatow",
+   "dawny gbur, pustka",
+   "Biskupnica"
+  ],
+  [
+   "Jan Canderá",
+   "Jan Cander",
+   "gbur",
+   "Biskupnica"
+  ],
+  [
+   "Michał Semerowi",
+   "Michał Semerow",
+   "gbur",
+   "Biskupnica"
+  ],
+  [
+   "Jerzÿ Mansolphi",
+   "Jerzy Mansolph",
+   "dawny gbur, pustka",
+   "Biskupnica"
+  ],
+  [
+   "Tews Canderá",
+   "Tews Cander",
+   "dawny gbur, pustka",
+   "Biskupnica"
+  ],
+  [
+   "Marcin Templinÿ",
+   "Marcin Templin",
+   "gbur",
+   "Biskupnica"
+  ],
+  [
+   "Vrban Wolterá",
+   "Urban Wolter",
+   "dawny gbur, pustka",
+   "Biskupnica"
+  ],
+  [
+   "Jan Tÿdde",
+   "Jan Tydde",
+   "dawny gbur, pustka",
+   "Biskupnica"
+  ],
+  [
+   "Jakub Mansolphi",
+   "Jakub Mansolph",
+   "radny wsi, gbur",
+   "Biskupnica"
+  ],
+  [
+   "Andres Philiphi",
+   "Andrzej Philiphi",
+   "dawny gbur, pustka",
+   "Biskupnica"
+  ],
+  [
+   "Andres Bartmaná",
+   "Andrzej Bartman",
+   "dawny gbur, pustka",
+   "Biskupnica"
+  ],
+  [
+   "Thoms Kadowi",
+   "Tomasz Kadow",
+   "gbur",
+   "Biskupnica"
+  ],
+  [
+   "Tews Templiná",
+   "Tews Templin",
+   "dawny gbur",
+   "Biskupnica"
+  ],
+  [
+   "Michał Helwlinki",
+   "Michał Helwlinki",
+   "dawny gbur, pustka",
+   "Biskupnica"
+  ],
+  [
+   "Marcin Koki",
+   "Marcin Koki",
+   "gbur",
+   "Biskupnica"
+  ],
+  [
+   "Haueman-",
+   "Hauemanka",
+   "trzyma puste gburstwo",
+   "Biskupnica"
+  ],
+  [
+   "Dauid Canderá",
+   "Dawid Cander",
+   "gbur",
+   "Biskupnica"
+  ],
+  [
+   "Jan Swancÿ",
+   "Jan Swanc",
+   "gbur",
+   "Biskupnica"
+  ],
+  [
+   "Jakub Tÿdde",
+   "Jakub Tydde",
+   "dawny gbur, pustka",
+   "Biskupnica"
+  ]
+ ],
+ "miejsca": [
+  "Biskupnica"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Wszystkie sumy się zgadzają. Opłata „za wisznie” to najpewniej zapłata zamiast oddawania wiśni („tego roku dali wisznie”). Skrót „mr.” to zapewne „mierne”. Drugi egzemplarz tej samej strony: skan 77."
+}

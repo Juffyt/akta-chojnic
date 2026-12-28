@@ -1,0 +1,57 @@
+{
+ "skan": 41,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "39",
+   "tekst": [
+    "[Nro] 35. | Debet. f. | gr(osze)",
+    "Zÿchce. Slachecká Wies iest, w teÿ mieszká Karczmarz",
+    "Szÿnkowne daie iako miedzÿ Karczmarzámi znaÿduie się.",
+    "Z Rÿbitwi. tego Roku P. Peter Berent. Kleist. z pod",
+    "Peterswaldem z Jesiorá | | 6",
+    "Z Glistná Grzegorz Hamer Gliszczÿnski od Jesiorá Kaminczná | 10 |",
+    "Z Debrská Jesiorá wÿnaięciá Tego Roku na Wiosnę | 6 |",
+    "Jesiorá w tÿm Starostwie, kiedÿ się rok Szczęśliwego połowu",
+    "Zÿmie z Niewodami trafi, wielki pozÿtek ÿ Jntratę czÿnic mogą;",
+    "Niektoreÿ tez zÿmi małą, ze się ledwo Siecie ÿ Niewodÿ sprawione",
+    "zapłacą; Takową Jntratę mutabilem rachuiąc iednak rocznie",
+    "do pozÿtku plus vel minus bez Niewodow sprawienia Ná | 200. |",
+    "Od Pastwiská z Karpná 3. Mieszkaiącÿch po 1 2/4 f. | 4 | 15",
+    "Z Młÿna Nadolniká | 2 | 20",
+    "Z Młÿna Wrzeczÿnskiego | 1 | 10"
+   ]
+  }
+ ],
+ "streszczenie": "Drobne dochody starostwa w 1665 roku. Zychce to wieś szlachecka z karczmarzem. Opłaty za dzierżawę jezior i uwaga, że zimowe połowy niewodami raz dają wielki zysk, a raz ledwie zwracają koszt sieci; przyjęto 200 zł rocznie. Na końcu opłaty za pastwiska.",
+ "osoby": [
+  [
+   "Peter Berent. Kleist",
+   "Piotr Berent Kleist",
+   "pan, dzierżawca jeziora",
+   "okolice Peterswaldu"
+  ],
+  [
+   "Grzegorz Hamer Gliszczÿnski",
+   "Grzegorz Hamer Gliszczyński",
+   "dzierżawca jeziora Kamienicznego",
+   "Glisno"
+  ]
+ ],
+ "miejsca": [
+  "Zychce",
+  "Glisno",
+  "Karpno"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "W pierwszym wierszu „6” stoi w kolumnie groszy. „Wrzeczÿnskiego” – nazwa młyna, położenie do ustalenia. Dzisiejsze nazwy jezior do ustalenia."
+}

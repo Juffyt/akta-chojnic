@@ -1,0 +1,181 @@
+{
+ "skan": 61,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "60",
+   "tekst": [
+    "[Nro] 6 | Włoki | Dac Powinnÿ: f. | gr. | Zÿta | Owsa | Maią Bÿdla: Konie | Woli | Krowi | Wÿszieli: Zÿta | Jęczm(ienia) | Owsa",
+    "Nowa Cierkiew. ma do 2 Szołtÿstw",
+    "6 włok. Do 13 gburstw 26 włok. Do 2.",
+    "Karczem 1 włoka. Teras są 2 Szołtÿsÿ",
+    "ÿ 3 gburzÿ mieszkaiącÿ. Cÿ trzeÿ gburzÿ",
+    "arrendowali wszÿstkie puste włoki, od kto-",
+    "rÿch ÿ wszÿstkÿch teÿ wsÿ przÿnalezÿtosci",
+    "rocznie daią |  | 300",
+    "Gburzÿ. Greger Packi bud(ynki) dobrÿ |  |  |  |  |  | 2 | 4 | 2",
+    "Marcin Hassÿ |  |  |  |  |  | 3 | 6 | 2",
+    "Jakub Strege |  |  |  |  |  | 3 | 6 | 2",
+    "[obok, przy zasiewach:] sieli według mozno-",
+    "sci na wszÿstkÿch",
+    "Arrendowanÿch wło-",
+    "kach",
+    "Brzezno. ma do 2 Szołtÿstw.",
+    "5 włok. Do 18 gburstw 36 włok.",
+    "2 Karczmÿ bez roli. Teras iest 2. szoł-",
+    "tÿsow. 5 gburow, Karczmarz",
+    "Szołtÿsÿ czÿnzu niedaią ieno owsa od | 5 |  |  |  | 9",
+    "Karczmarz od 2 Karczem czÿnzu |  | 1 | 10",
+    "gburow 5 od włok czÿnzu po 50 gr.",
+    "Szarwarkowe(go) po 11 f. Łącznego po 50 gr",
+    "Gburstwa. Marcin Kadowi bez bud(ynków). Te",
+    "ma Schreder włoki | 2 | 20",
+    "2. Kowal daie od Bellachi pusteÿ włoki. | 1 | 10",
+    "bez budinku. Druga włoka pusta. | 1",
+    "Jeszcze gburskich włok calie pustÿch",
+    "bez budinku naięto | 10 | 100",
+    "3 Michał Schredera bud(ynki) dobrÿ daie czÿn-",
+    "zu, iako wÿzeÿ | 2 | 14 | 10 |  | 4 2/4 | 3 | 8 | 4 | 27 | 12 | 24",
+    "4. Benedict Kado bud(ynki) dobrÿ Karczm(arz) ÿ",
+    "gbur | 2 | 14 | 10 |  | 4 2/4 | 3 | 4 | 1 | 20 | 7 | 10",
+    "5. Jan Bartmana budinek miernÿ | 2 | 14 | 10 |  | 4 2/4 | 3 | 5 | 4 | 28 | 14 | 25",
+    "6. Michał Bartmana bud(ynki) dobrÿ | 2 | 14 | 10 |  | 4 2/4 | 3 | 8 | 6 | 28 | 30 | 26",
+    "7. Jan Rodenwoltÿ bud(ynki) dachu liche(go) odart(e) | 2 | 14 | 10 |  | 4 2/4 |  | 2 | 2 | 11 | 1 | 1 2/4",
+    "8. Drews Berenti dom mr. Stodola dobr(a) pust(y) | 2",
+    "9. Jakub Bartmana bud(ynki) dobrÿ pustki | 2",
+    "[przy 8 i 9, klamra:] Z tÿch dwu gburstw niedawno Chłopi uciekli.",
+    "10. Greger Francÿ ieno Stodola dobr(a), puste | 2",
+    "11. Piotr Bartmana dom nakricia godzien",
+    "12. Ertman Cenki bud(ynki) mr. rolia pusta | 2",
+    "13 Thoms Bellachi bud(ynki) godzien poprawi ÿ nakri- | 2",
+    "14. Marcin Bartmana bud(ynki) Srębistÿ, popr(awi)",
+    "ÿ Nakricia godzien | 2",
+    "Cała wies od Driwtu daie |  |  | 16",
+    "Kowal węgielnego |  | 2",
+    "Gęsÿ, Kaplunÿ, Kurÿ, ÿ Jaÿca pag.",
+    "Kiedÿ Wÿsznÿ nie odwozą daią 1 f.",
+    "Summa |  | 205 | 16 |  | 31 2/4 | 12 | 27 | 17 | 114 | 64 | 86 2/4"
+   ]
+  }
+ ],
+ "streszczenie": "Nowa Cerkiew i Brzeźno. W Nowej Cerkwi zostało tylko trzech gburów, którzy za 300 zł rocznie wydzierżawili całą wieś z pustymi włókami. W Brzeźnie jest pięciu gburów, a z dwóch gospodarstw chłopi niedawno uciekli.",
+ "osoby": [
+  [
+   "Greger Packi",
+   "Greger Packi",
+   "gbur",
+   "Nowa Cerkiew"
+  ],
+  [
+   "Marcin Hassÿ",
+   "Marcin Hass",
+   "gbur",
+   "Nowa Cerkiew"
+  ],
+  [
+   "Jakub Strege",
+   "Jakub Strege",
+   "gbur",
+   "Nowa Cerkiew"
+  ],
+  [
+   "Marcin Kadowi",
+   "Marcin Kadow",
+   "dawny gbur",
+   "Brzeźno"
+  ],
+  [
+   "Bellachi",
+   "Bellach",
+   "dawny gbur",
+   "Brzeźno"
+  ],
+  [
+   "Michał Schredera",
+   "Michał Schreder",
+   "gbur",
+   "Brzeźno"
+  ],
+  [
+   "Benedict Kado",
+   "Benedykt Kado",
+   "karczmarz i gbur",
+   "Brzeźno"
+  ],
+  [
+   "Jan Bartmana",
+   "Jan Bartman",
+   "gbur",
+   "Brzeźno"
+  ],
+  [
+   "Michał Bartmana",
+   "Michał Bartman",
+   "gbur",
+   "Brzeźno"
+  ],
+  [
+   "Jan Rodenwoltÿ",
+   "Jan Rodenwolt",
+   "gbur",
+   "Brzeźno"
+  ],
+  [
+   "Drews Berenti",
+   "Drews Berent",
+   "gbur, uciekł",
+   "Brzeźno"
+  ],
+  [
+   "Jakub Bartmana",
+   "Jakub Bartman",
+   "gbur, uciekł",
+   "Brzeźno"
+  ],
+  [
+   "Greger Francÿ",
+   "Greger Francÿ",
+   "dawny gbur, pustka",
+   "Brzeźno"
+  ],
+  [
+   "Piotr Bartmana",
+   "Piotr Bartman",
+   "dawny gbur",
+   "Brzeźno"
+  ],
+  [
+   "Ertman Cenki",
+   "Ertman Cenki",
+   "dawny gbur",
+   "Brzeźno"
+  ],
+  [
+   "Thoms Bellachi",
+   "Tomasz Bellach",
+   "dawny gbur",
+   "Brzeźno"
+  ],
+  [
+   "Marcin Bartmana",
+   "Marcin Bartman",
+   "dawny gbur",
+   "Brzeźno"
+  ]
+ ],
+ "miejsca": [
+  "Nowa Cerkiew",
+  "Brzeźno"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Ten arkusz należy do drugiego egzemplarza tego samego spisu z 1665 roku (pierwszy egzemplarz: początek jednostki). Suma na dole dotyczy samego Brzeźna i zgadza się z wierszami. Skrót „mr.” to „mierne”: przy numerze 5 słowo wypisane w całości. „Od Driwtu” – zapewne opłata za popas lub przepęd bydła (niem. Trift), do potwierdzenia."
+}

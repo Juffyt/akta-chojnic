@@ -1,0 +1,196 @@
+{
+ "skan": 79,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "78",
+   "tekst": [
+    "[wieś] | Włoki. | Dac Powinno. f. | gr | Zÿta | Ows(a) | Maią Bÿdla: Kon(i) | Woł(ow) | Krow(y) | Wÿsieli: Zÿta | Jęcz(mienia) | Ows(a).",
+    "Krambsk, ma do 2 Szołtÿstw 7 włok Do 22",
+    "gburstw 44 włok. 1 Wÿbraniecka. 2 Młÿnarskie.",
+    "5 Zdawna pustÿch włok znaÿduie się. Do 3 Kar-",
+    "czem kilka morgow roli. Teraz są 2 Szołtÿsj",
+    "a 12 gbur(ow).",
+    "Szołtÿs Paweł Korzank czÿnzu niedaie od | 3 2/4 |  |  |  | 4 2/4",
+    "Jan Korzank | 3 2/4 |  |  |  | 4 2/4",
+    "Karczemne 3 grunti czÿnzu |  | 2",
+    "od Wÿbranieckiej włoki |  |  | 20",
+    "Cała Wies od pustÿch 5 włok po 2 f. |  | 10",
+    "Gburzj. Pawel Semerowi bud(ynki) dobr(e) iest ÿ Karczmarzem.",
+    "daie Łącznego 3 f. Szarwarkowe(go) 20 f. | 2 | 23 |  |  | 3 | 3 | 6 | 4 | 20 | 8 | 5",
+    "2. Jakub Stolpmana bud(ynki) dobr(e), da z ribitwi f. 1.",
+    "czÿnzu 40 gr. | 2 | 2 | 10 |  | 3 | 2 | 4 | 2 | 18 | 5 | 3",
+    "3. Drews Katki bud(ynki) słabo mr. Rÿbitne(go) 1 f. | 2 | 2 | 10 |  | 3 | 2 | 3 | 2 | 14 | 4 | 3",
+    "4. Tews Boninÿ bud(ynki) dobrÿ | 2 | 1 | 10 |  | 3 | 1 | 4 | 1 | 15 | 2 | 1 2/4",
+    "5. Marcin Semerowi bud(ynki) mr. | 2 | 1 | 10 |  | 3 | 1 | 4 | 1 | 10 | 2 | 2",
+    "6. Jan Wegenera bud(ynki) mr. | 2 | 1 | 10 |  | 3 |  | 2 |  | 8 | 1 | 1",
+    "7. Lorenc Katki bud(ynki) dobr(e). | 2 | 1 | 10 |  | 3 | 1 | 4 | 1 | 10 | 2 2/4 | 1 2/4",
+    "8. Jakub Sÿchj bud(ynki) Srębistj dobr(e), bez dachu Pogorz(ał). | 2 |  |  |  |  |  | 2 |  | 10 | 3/4 | 2",
+    "9. Jan Sÿchj bud(ynki) mr. w drugim domu Pogorzał. | 2 |  |  |  |  | 2 | 4 | 1 | 15 | 1 | 1",
+    "10. Jerzÿ Henki bud(ynki) miernj, dachu Lichego,",
+    "Łącznego 9 gr. | 2 | 1 | 19 |  | 3 | 2 | 4 | 2 | 18 | 5 | 5",
+    "11. Thoms Korzanki bez Stodoli dom mr. | 2 | 1 | 10 |  | 3 | 2 | 4 | 1 | 15 | 2 2/4 | 3 2/4",
+    "12. Jerzÿ Broze ieno dom, dachu Lichego, | 2 | 1 | 10 |  | 3 | 2 | 4 | 1 | 15 | 2 | 2",
+    "13. Lorenc Korzanki ieno dom ledaiaki | 2 | 1 | 10 |  | 3 |  | 4 | 1 | 8 | 2 | 2",
+    "14. Jan Sÿchÿ ieno Stodoła dobr(a). rolia pusta | 2",
+    "15. Tecki włoki są bez bud(ynków), te trzÿma Szołtÿs",
+    "za | 2 | 20",
+    "16. Wegenera ieno Stodola mr.; rolią ma Młÿ-",
+    "narz | 2 | 20",
+    "17. Stoffer Korzanki nic bud(ynków). rolią ma",
+    "Xięzÿ gbur. | 2 | 20",
+    "18. Lorenc Katki bez bud(ynków) rolia pusta | 2",
+    "19. Jakub Sÿchÿ bez bud(ynków) rolia pusta | 2",
+    "20. Mac(iey) Wangerowi bez bud(ynków), rolią ma",
+    "Xięzÿ gbur. | 2 | 20",
+    "21. Nÿburi bez bud(ynków), ma Szołtÿs Pawel | 2 | 20",
+    "22. Rodenwolti bez bud(ynków) nikt nie trzÿma | 2",
+    "Borowi ma chałupkę mr. Kilka",
+    "morgow roli. Służąc Nic niedaie.",
+    "Krawiec od chałupi okupneÿ czÿnzu |  | 2",
+    "Kowal tego roku pogorzał, dawał więc",
+    "3 f. czÿnzu.",
+    "Kazdÿ gbur. gęs, Kapłuna, 3 Kurow",
+    "20 Jaiec F. pag. dac powinien.",
+    "Summa | 51 | 153 | 9 |  | 42 | 18 | 49 | 17 | 176 | 37 2/4 | 32 2/4"
+   ]
+  }
+ ],
+ "streszczenie": "Drugi egzemplarz spisu wsi Krambsk (prawdopodobnie Krępsk) z 1665 roku, jak skan 30: dwóch sołtysów Korzanków, dwunastu gburów, pożar u dwóch gburów i kowala.",
+ "osoby": [
+  [
+   "Paweł Korzank",
+   "Paweł Korzank",
+   "sołtys",
+   "Krępsk"
+  ],
+  [
+   "Jan Korzank",
+   "Jan Korzank",
+   "sołtys",
+   "Krępsk"
+  ],
+  [
+   "Pawel Semerowi",
+   "Paweł Semerow",
+   "gbur i karczmarz",
+   "Krępsk"
+  ],
+  [
+   "Jakub Stolpmana",
+   "Jakub Stolpman",
+   "gbur",
+   "Krępsk"
+  ],
+  [
+   "Drews Katki",
+   "Drews Katki",
+   "gbur",
+   "Krępsk"
+  ],
+  [
+   "Tews Boninÿ",
+   "Tews Bonin",
+   "gbur",
+   "Krępsk"
+  ],
+  [
+   "Marcin Semerowi",
+   "Marcin Semerow",
+   "gbur",
+   "Krępsk"
+  ],
+  [
+   "Jan Wegenera",
+   "Jan Wegener",
+   "gbur",
+   "Krępsk"
+  ],
+  [
+   "Lorenc Katki",
+   "Wawrzyniec Katki",
+   "gbur",
+   "Krępsk"
+  ],
+  [
+   "Jakub Sÿchj",
+   "Jakub Sychy",
+   "gbur, pogorzelec",
+   "Krępsk"
+  ],
+  [
+   "Jan Sÿchj",
+   "Jan Sychy",
+   "gbur, pogorzelec",
+   "Krępsk"
+  ],
+  [
+   "Jerzÿ Henki",
+   "Jerzy Henki",
+   "gbur",
+   "Krępsk"
+  ],
+  [
+   "Thoms Korzanki",
+   "Tomasz Korzank",
+   "gbur",
+   "Krępsk"
+  ],
+  [
+   "Jerzÿ Broze",
+   "Jerzy Broze",
+   "gbur",
+   "Krępsk"
+  ],
+  [
+   "Lorenc Korzanki",
+   "Wawrzyniec Korzank",
+   "gbur",
+   "Krępsk"
+  ],
+  [
+   "Tecki",
+   "Tecki",
+   "dawny gbur",
+   "Krępsk"
+  ],
+  [
+   "Stoffer Korzanki",
+   "Krzysztof Korzank",
+   "dawny gbur",
+   "Krępsk"
+  ],
+  [
+   "Mac(iey) Wangerowi",
+   "Maciej Wangerow",
+   "dawny gbur",
+   "Krępsk"
+  ],
+  [
+   "Nÿburi",
+   "Nybur",
+   "dawny gbur",
+   "Krępsk"
+  ],
+  [
+   "Rodenwolti",
+   "Rodenwolt",
+   "dawny gbur, pustka",
+   "Krępsk"
+  ]
+ ],
+ "miejsca": [
+  "Krępsk"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Jęczmień u pisarza 37½, z wierszy 37¾; pozostałe sumy się zgadzają. Kwota przy kowalu niewyraźna (3 lub 8). „Ledaiaki” – byle jaki, lichy. „Xięzÿ gbur” – chłop należący do księdza."
+}

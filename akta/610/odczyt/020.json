@@ -1,0 +1,234 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "18",
+   "tekst": [
+    "[Nro] 16. | Włoki | Dac Powinnÿ: f. | gr. | Zÿta | Ows(a) | Maią Bÿdła: Kon(i) | Woł(ów) | Krow | Wÿsieli: Zÿta | Jęcz(mienia) | Owsa",
+    "Rosenfelt Ma do 3 Szołtÿstw 8",
+    "włok. Do 20 gburstw. 40 włok. 3 Karcz-",
+    "marzow. Do 9 ogrodnictw Połwłoki rolÿ",
+    "Teras są 3 Szołtÿsÿ. 13 gburow",
+    "Szołtÿs Stenphen Halweg | 4 |  |  | 3 | 5",
+    "Ertman Golnik Łącznego 6 1/2 gr | 2 |  | 6 2/4 | 3 | 3",
+    "Stofer Golnik Łączn(ego) 6 1/2 gr | 2 |  | 6 2/4 | 3 | 3",
+    "Karczmarze 2 od 3 Karczem czÿnzu |  | 3",
+    "1. Gburstwá Marcin Golniki bud(ynki) mr. | 2 | 1 | 10 | 3 | 3 | 1 | 2 | 1 | 9 | 1 2/4 | 1 2/4",
+    "2. Chrÿstian Helwlinki[?] bud(ynki) dobr(e) | 2 | 1 | 10 | 3 | 3 |  | 4 | 3 | 20 | 4 | 6",
+    "3. Marcin Dalki bud(ynki) słabÿ | 2 | 1 | 10 | 3 | 3 | 1 | 3 | 2 | 8 | 2 | 4",
+    "4. Michał Ramel iest w Kałdowie Rataiem.",
+    "dom dobr(y). Stodoła podpartá pustki | 2",
+    "5. Karczmarz od Pustego gburstwa 20 f.",
+    "ma dac | 2",
+    "6. Marcin Bettini[?] bud(ynki) słabo mr. | 2 | 1 | 10 | 3 | 3 | 1 | 2 | 1 | 9 | 3 | 2",
+    "7. Marcin Stoÿki bud(ynki) dobr(e). | 2 | 1 | 10 | 3 | 3 | 2 | 3 | 3 | 10 | 3 2/4 | 5",
+    "8. Michał Redingi dom dobr(y), Pustÿ | 2 |  |  |  |  |  |  | 1",
+    "9. Michał Golniki b(udynki) Nowi dobr(e). | 2 | 1 | 10 | 3 | 3 | 2 | 6 | 3 | 11 | 4 | 8",
+    "10. Jerzÿ Golniki bud(ynki) dobrÿ | 2 | 1 | 10 | 3 | 3 |  | 2 | 1 | 6 | 1 2/4 | 2",
+    "11. Marcin Smetti b(udynki) dobr(e) | 2 | 1 | 10 |  | 3 | 1 | 1 | 1 | 5 | 1 | 2",
+    "12. Marcin Templini dom Nakrÿcia godz(ien) | 2 | 1 | 10 |  |  |  | 2 | 1 | 4 | 1 | 1",
+    "13. Jakub Halweg Karczmarza ÿ gb(u)r(stwo)",
+    "bud(ynki) dobrÿ | 2 | 1 | 10 | 3 | 3 | 1 | 2 | 1 | 9 | 1 | 1 2/4",
+    "14. Jan Mansolph radskiego bud(ynki) dobr(e) | 2 | 1 | 10 | 3 | 3 | 1 | 4 | 2 | 12 | 5 | 6",
+    "15. Jerzÿ Halwegi b(udynki) dobrÿ | 2 | 1 | 10 | 3 | 3 | 2 | 4 | 2 | 12 | 4 | 6",
+    "16. Michał Mansolphi bud(ynki) dobr(e). | 2 | 1 | 10",
+    "17. Piotr Golniki bud(ynki) mr. ubogi | 2 | 1 | 10 |  |  |  |  | 1",
+    "18. Greger Golniki b(udynki) dobr(e). | 2 | 1 | 10 | 3 | 3 |  | 2 | 1 | 6 | 1 | 4",
+    "19. Pawel Stoÿki b(udynki) mr ubogi | 2 |  |  |  |  |  | 2 | 1 | 1 |  | 1",
+    "20. Stephen Halwegi b(udynki) mr ubogi | 2",
+    "Ogrodnictwa. Pawel Betkie má 1 1/2 morgu. |  | 6",
+    "2. 3. Jochim Bohm od 2 ogrodnictw |  | 9 | 7",
+    "4. Stephen Bahr zdun od chałupi. |  | 6",
+    "5. Marcin Stuck Szarwarkowe |  |  | 7",
+    "6. Marcin Golniki pusti, z tego 6 f.",
+    "9. Ertman Dalkie |  | 9 | 28",
+    "Kowal Węgielnego |  | 2",
+    "Cała Wies Łączne(go) 23 gr. za Pokow",
+    "miodu 10. f. |  | 10 | 23",
+    "Od Łowienia Rÿb. |  |  | 8",
+    "Za Wisznie więc daią 80 gr.",
+    "Summa | 48 | 67 | 26 | 42 | 47 | 12 | 39 | 25 | 122 | 32 2/4 | 50"
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Rosenfelt w 1665 roku: trzech sołtysów z rodzin Halweg i Golnik, trzynastu gburów na dawnych dwadzieścia, karczmarze, ogrodnicy, zdun i kowal. Cała wieś płaci za łąki, miód i łowienie ryb.",
+ "osoby": [
+  [
+   "Stenphen Halweg",
+   "Stefan Halweg",
+   "sołtys",
+   "Rosenfelt"
+  ],
+  [
+   "Ertman Golnik",
+   "Ertman Golnik",
+   "sołtys",
+   "Rosenfelt"
+  ],
+  [
+   "Stofer Golnik",
+   "Krzysztof Golnik",
+   "sołtys",
+   "Rosenfelt"
+  ],
+  [
+   "Marcin Golniki",
+   "Marcin Golnik",
+   "gbur",
+   "Rosenfelt"
+  ],
+  [
+   "Chrÿstian Helwlinki",
+   "Krystian Helwlinki",
+   "gbur",
+   "Rosenfelt"
+  ],
+  [
+   "Marcin Dalki",
+   "Marcin Dalki",
+   "gbur",
+   "Rosenfelt"
+  ],
+  [
+   "Michał Ramel",
+   "Michał Ramel",
+   "dawny gbur, rataj w Kałdowie",
+   "Rosenfelt"
+  ],
+  [
+   "Marcin Bettini",
+   "Marcin Bettini",
+   "gbur",
+   "Rosenfelt"
+  ],
+  [
+   "Marcin Stoÿki",
+   "Marcin Stoyki",
+   "gbur",
+   "Rosenfelt"
+  ],
+  [
+   "Michał Redingi",
+   "Michał Redingi",
+   "dawny gbur, pustka",
+   "Rosenfelt"
+  ],
+  [
+   "Michał Golniki",
+   "Michał Golnik",
+   "gbur",
+   "Rosenfelt"
+  ],
+  [
+   "Jerzÿ Golniki",
+   "Jerzy Golnik",
+   "gbur",
+   "Rosenfelt"
+  ],
+  [
+   "Marcin Smetti",
+   "Marcin Smetti",
+   "gbur",
+   "Rosenfelt"
+  ],
+  [
+   "Marcin Templini",
+   "Marcin Templini",
+   "gbur",
+   "Rosenfelt"
+  ],
+  [
+   "Jakub Halweg",
+   "Jakub Halweg",
+   "karczmarz i gbur",
+   "Rosenfelt"
+  ],
+  [
+   "Jan Mansolph",
+   "Jan Mansolph",
+   "radny wsi, gbur",
+   "Rosenfelt"
+  ],
+  [
+   "Jerzÿ Halwegi",
+   "Jerzy Halweg",
+   "gbur",
+   "Rosenfelt"
+  ],
+  [
+   "Michał Mansolphi",
+   "Michał Mansolph",
+   "gbur",
+   "Rosenfelt"
+  ],
+  [
+   "Piotr Golniki",
+   "Piotr Golnik",
+   "gbur",
+   "Rosenfelt"
+  ],
+  [
+   "Greger Golniki",
+   "Greger Golnik",
+   "gbur",
+   "Rosenfelt"
+  ],
+  [
+   "Pawel Stoÿki",
+   "Paweł Stoyki",
+   "gbur",
+   "Rosenfelt"
+  ],
+  [
+   "Stephen Halwegi",
+   "Stefan Halweg",
+   "gbur",
+   "Rosenfelt"
+  ],
+  [
+   "Pawel Betkie",
+   "Paweł Betkie",
+   "ogrodnik",
+   "Rosenfelt"
+  ],
+  [
+   "Jochim Bohm",
+   "Jochim Bohm",
+   "ogrodnik",
+   "Rosenfelt"
+  ],
+  [
+   "Stephen Bahr",
+   "Stefan Bahr",
+   "zdun",
+   "Rosenfelt"
+  ],
+  [
+   "Marcin Stuck",
+   "Marcin Stuck",
+   "ogrodnik",
+   "Rosenfelt"
+  ],
+  [
+   "Ertman Dalkie",
+   "Ertman Dalkie",
+   "ogrodnik",
+   "Rosenfelt"
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Wszystkie sumy się zgadzają. Kwota 20 zł przy pustym gburstwie nr 5 wpisana i starta lub skreślona; pisarz jej nie liczy. „Radskiego” to radny wsi. Skrót „mr.” to zapewne „mierne” (tak wypisane na skanie 24). Dzisiejsza nazwa wsi do ustalenia."
+}

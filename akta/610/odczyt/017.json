@@ -1,0 +1,212 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "15",
+   "tekst": [
+    "[Nro] 13. | Włoki. | Dac Powinnÿ: f. | gr. | Zÿta | Ows(a) | Maią Bÿd(ła): Kon(i) | Woł(ów) | Krow | Wÿsieli: Zÿta | Jęcz(mienia) | Ows(a)",
+    "Moszÿn Ma do 3. Szołtÿstw 7.",
+    "Włok. Do 21 gburstw 42 z tÿch na Folwark",
+    "obrocono 18 włok. dwie Wÿbranieckie włoki",
+    "3 Karczmÿ. Teras są 3 Szołtÿsÿ. 2 Karcz-",
+    "mie. 12 gburow.",
+    "Szołtÿs Jan Halweg Łącznego 15 gr | 3 |  | 15 | 3 | 1",
+    "Simon Hoppá. | 2 |  |  | 3 | 1",
+    "Jan Haueman | 2 |  |  | 3 | 1",
+    "Karczmarzé Jan Sÿring czÿnzu |  | 1",
+    "Jakub Belkie |  | 1",
+    "Wÿbranieckÿch włok dwie wolnÿch |  | 1 | 20",
+    "1. Gburstwá. Marcin Fetkenhogera bud(ynki) mr. | 2 | 1 | 20 | 3 | 1 | 2 | 2 | 2 | 12 | 5 | 7",
+    "2. Jakub Pokranti budinek dobrÿ | 2 | 1 | 20 | 3 | 1 | 2 | 2 | 2 | 12 | 6 | 6",
+    "3. Pawel Luksÿ bud(ynki) mr. | 2 | 1 | 20 | 3 | 1 | 1 | 2 | 2 | 9 | 3 | 3",
+    "4. Macieÿ Fetkenhogerá bud(ynki) dachu potrzeb(uie) | 2 | 1 | 20 | 3 | 1 | 2 | 4 | 3 | 15 | 7 | 9",
+    "5. Pawel Rosti bud(ynki) mr. dachu potrzebuie | 2 | 1 | 20 | 3 | 1 | 2 | 2 | 1 | 10 | 2 | 3",
+    "6. Jerzÿ Millera bud(ynki) mr. gb(u)r(stwo) puste | 2",
+    "7. Michal Fetkenhogera dom mr. bez",
+    "stodoł | 2 | 1 | 27 2/4 | 3 | 1 |  | 4 |  | 11 | 2 | 3",
+    "8. Szoltÿs od Fossÿ[?] włok bez bud(ynków) | 2 | 20",
+    "9. Karczmarz Hink od Rosti bez bud(ynków)",
+    "włok | 2 | 20",
+    "10. Michal Swaneÿ bud(ynki) mr. Łączn(ego) 7 2/4 gr. | 2 | 1 | 27 2/4 | 3 | 1 | 2 | 2 | 1 | 12 | 5 | 7",
+    "11. Marcin Hauemani bud(ynki) mr Łączn(ego) 7 1/2 gr. | 2 | 1 | 27 2/4 | 3 | 1 | 2 | 6 | 3 | 15 | 9 | 12",
+    "12. Jakub. Kruzÿ bud(ynki) godzien poprawi",
+    "pustki | 2",
+    "13. Ertman Labeneÿ bud(ynki) słabÿ god(ne) popr(awy) | 2 | 1 | 20 | 3 | 1 | 2 | 4 | 2 | 12 | 5 | 7",
+    "14. Jan Hauemana bud(ynki) lichÿ starÿ",
+    "Łącznego 7 2/4 gr. | 2 | 1 | 27 2/4 | 3 | 1 | 2 | 2 | 2 | 12 | 5 | 8",
+    "15. Jerzÿ Fetkenhogerá bud(ynki) mr. | 2 | 1 | 20 | 3 | 1 | 2 | 4 | 2 | 14 | 7 | 10",
+    "16. Simon Rosti bud(ynki) mr dom popra-",
+    "wi potrzebuie są pustki. | 2",
+    "17. Jakub Hauemana bud(ynki) mr dom",
+    "poprawi potrzebuie | 2 | 1 | 20 | 3 | 1 | 2 | 4 | 3 | 15 | 9 | 11",
+    "18. Adam Fetkenhogera dom mr. pustkÿ | 2",
+    "19. Karczmarz od Dominiki włok",
+    "bez bud(ynków) | 2 | 20",
+    "20. Jakub Candera bud(ynki) dobrÿ | 2 | 1 | 20 | 3 | 1 | 2 | 6 | 3 | 15 | 9 | 12",
+    "21. Szołtÿs od Labeneÿ włok bez bu-",
+    "dinku. | 1 | 10",
+    "Kowal od drugieÿ | 1 | 10",
+    "Morgowego Cała Wies |  | 3 | 18",
+    "Kowal Węgielnego |  | 2",
+    "Za Wisznie więc dawaią 80 gr.",
+    "Summa | 49 | 112 | 13 | 48 | 16 | 23 | 44 | 26 | 164 | 74 | 98"
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Mosiny w 1665 roku: trzech sołtysów, dwóch karczmarzy, kowal i dwanaście czynnych gospodarstw gburskich na dawnych dwadzieścia jeden. Spisani z nazwiska gburzy, stan budynków, bydło i zasiewy.",
+ "osoby": [
+  [
+   "Jan Halweg",
+   "Jan Halweg",
+   "sołtys",
+   "Mosiny"
+  ],
+  [
+   "Simon Hoppá",
+   "Szymon Hoppa",
+   "sołtys",
+   "Mosiny"
+  ],
+  [
+   "Jan Haueman",
+   "Jan Haueman",
+   "sołtys",
+   "Mosiny"
+  ],
+  [
+   "Jan Sÿring",
+   "Jan Syring",
+   "karczmarz",
+   "Mosiny"
+  ],
+  [
+   "Jakub Belkie",
+   "Jakub Belkie",
+   "karczmarz",
+   "Mosiny"
+  ],
+  [
+   "Marcin Fetkenhogera",
+   "Marcin Fetkenhogera",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Jakub Pokranti",
+   "Jakub Pokranti",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Pawel Luksÿ",
+   "Paweł Luksy",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Macieÿ Fetkenhogerá",
+   "Maciej Fetkenhogera",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Pawel Rosti",
+   "Paweł Rosti",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Jerzÿ Millera",
+   "Jerzy Millera",
+   "dawny gbur, pustka",
+   "Mosiny"
+  ],
+  [
+   "Michal Fetkenhogera",
+   "Michał Fetkenhogera",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Hink",
+   "Hink",
+   "karczmarz",
+   "Mosiny"
+  ],
+  [
+   "Michal Swaneÿ",
+   "Michał Swaney",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Marcin Hauemani",
+   "Marcin Hauemani",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Jakub. Kruzÿ",
+   "Jakub Kruzy",
+   "dawny gbur, pustka",
+   "Mosiny"
+  ],
+  [
+   "Ertman Labeneÿ",
+   "Ertman Labeney",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Jan Hauemana",
+   "Jan Hauemana",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Jerzÿ Fetkenhogerá",
+   "Jerzy Fetkenhogera",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Simon Rosti",
+   "Szymon Rosti",
+   "dawny gbur, pustka",
+   "Mosiny"
+  ],
+  [
+   "Jakub Hauemana",
+   "Jakub Hauemana",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Adam Fetkenhogera",
+   "Adam Fetkenhogera",
+   "dawny gbur, pustka",
+   "Mosiny"
+  ],
+  [
+   "Jakub Candera",
+   "Jakub Candera",
+   "gbur",
+   "Mosiny"
+  ]
+ ],
+ "miejsca": [
+  "Mosiny"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Wszystkie sumy się zgadzają. Skrót „mr.” przy budynkach to zapewne „mierne” (tak wypisane na skanie 24). Nazwiska często zapisane w dopełniaczu (Fetkenhogera, Hauemana)."
+}

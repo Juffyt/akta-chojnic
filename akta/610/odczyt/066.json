@@ -1,0 +1,146 @@
+{
+ "skan": 66,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "65",
+   "tekst": [
+    "[Nro] 11. | Włoki. | Dac Powinnÿ: f. | gr | Owsa Kor(cy). | Maią Bÿdla: Kon(i) | Woli | Krow(y) | Wÿsieli: Zÿta Kor(cy) | Jęcz(mienia) Kor(cy). | Ows(a) Kor(cy).",
+    "Firchowo. ma do 2. Szołtÿstw 6 włok",
+    "Do 23 gburstw 46 włok. 1. Wÿbranieckiá",
+    "włoká. Teras są 2. Szołtÿsÿ. a 3 gburzÿ.",
+    "Szołtÿs Jan Scharmer. od włok | 2 |  |  | 3",
+    "Jerzÿ Dumk | 4 |  |  | 6",
+    "Karczmarz czÿnzu od 2. gruntow |  | 1 | 10",
+    "Gburstwa, Chłopom iedno rozdzielono | 2",
+    "Dwa gburstwa trzÿma Młÿnarz według",
+    "pisania. Zá | 4 | 32",
+    "Marcin Smetti pustki, ogrod trzÿma",
+    "Młÿnarz. czÿnzu 2 f. |  | 2",
+    "Jerzÿ Grabowski czÿnzu od | 2 | 1 | 20 | 3 | 1 | 2 | 2 | 7 | 2 | 8",
+    "Freienwolti włoki puste | 2",
+    "Młÿnarz Nadolnÿ ma 2 włocie do Młÿná | 2",
+    "Szołtÿs od Breicki włok | 2 | 20",
+    "Jerzÿ Arenti puste włoki | 2",
+    "Paweł Freienwolt od puste(go) | 2 | 20",
+    "Thoms Olwichi[?] bud(ynki) miernÿ | 2 | 1 | 20 | 3 | 2 | 4 | 2 | 7 | 2 | 4",
+    "Jan Freienwolti bud(ynki) dobrÿ | 2 | 1 | 20 | 3 | 2 | 4 | 3 | 10 | 6 | 12",
+    "Szołtÿs od naięteÿ włoki pusteÿ | 1 | 6 |  | 1 2/4",
+    "Do Buchholcu nalezÿ wÿbranieckiá | 1",
+    "Karsten Kungi włoki puste bez bud(ynków) | 2",
+    "Baucki włoki puste bez bud(ynków). | 2",
+    "Jan Freienwolt od pustÿch włok | 2 | 20",
+    "Stanislaw Grabowskie(go) bud(ynki) starÿ ledaco | 2",
+    "Jerzÿ Arenti dom. poł Stodoli ÿ",
+    "chlewi godne poprawi",
+    "Lorenc Kopÿ mieszkanie mr. Stodoła",
+    "dobrá",
+    "Piotr Cegenhogi mieszkanie godne",
+    "poprawi. Te ÿ inszÿch gburstw",
+    "rolie niesiane.",
+    "Summa |  | 106 | 10 | 19 2/4 | 5 | 10 | 7 | 24 | 10 | 24"
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Firchowo (Wierzchowo koło Człuchowa): dwóch sołtysów i tylko trzech gburów na 23 gburstwa. Reszta stoi pusta, a role są nieobsiane; część ziemi trzymają młynarze i sołtys.",
+ "osoby": [
+  [
+   "Jan Scharmer",
+   "Jan Scharmer",
+   "sołtys",
+   "Wierzchowo"
+  ],
+  [
+   "Jerzÿ Dumk",
+   "Jerzy Dumk",
+   "sołtys",
+   "Wierzchowo"
+  ],
+  [
+   "Marcin Smetti",
+   "Marcin Smetti",
+   "dawny gbur, pustka",
+   "Wierzchowo"
+  ],
+  [
+   "Jerzÿ Grabowski",
+   "Jerzy Grabowski",
+   "gbur",
+   "Wierzchowo"
+  ],
+  [
+   "Breicki",
+   "Breicki",
+   "dawny gbur",
+   "Wierzchowo"
+  ],
+  [
+   "Jerzÿ Arenti",
+   "Jerzy Arent",
+   "dawny gbur, pustka",
+   "Wierzchowo"
+  ],
+  [
+   "Paweł Freienwolt",
+   "Paweł Freienwolt",
+   "trzyma puste gburstwo",
+   "Wierzchowo"
+  ],
+  [
+   "Thoms Olwichi",
+   "Tomasz Olwich",
+   "gbur",
+   "Wierzchowo"
+  ],
+  [
+   "Jan Freienwolti",
+   "Jan Freienwolt",
+   "gbur",
+   "Wierzchowo"
+  ],
+  [
+   "Karsten Kungi",
+   "Karsten Kungi",
+   "dawny gbur, pustka",
+   "Wierzchowo"
+  ],
+  [
+   "Baucki",
+   "Baucki",
+   "dawny gbur, pustka",
+   "Wierzchowo"
+  ],
+  [
+   "Stanislaw Grabowskie(go)",
+   "Stanisław Grabowski",
+   "dawny gbur",
+   "Wierzchowo"
+  ],
+  [
+   "Lorenc Kopÿ",
+   "Wawrzyniec Kopp",
+   "dawny gbur",
+   "Wierzchowo"
+  ],
+  [
+   "Piotr Cegenhogi",
+   "Piotr Cegenhagen",
+   "dawny gbur",
+   "Wierzchowo"
+  ]
+ ],
+ "miejsca": [
+  "Wierzchowo"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Ten arkusz należy do drugiego egzemplarza tego samego spisu z 1665 roku (pierwszy egzemplarz: początek jednostki). Sumy się zgadzają. Włók pisarz nie zsumował. Skrót „mr.” to „mierne”."
+}

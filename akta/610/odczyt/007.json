@@ -1,0 +1,120 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "5",
+   "tekst": [
+    "Owsa za Pasią ÿ Drwa lezące",
+    "w borach dawano",
+    "zdawna, ÿ co teraz.",
+    "[miejscowość] | Dawano Kor(cy) | Teraz daią, Kor(cy)",
+    "Platendinst. | 20 |",
+    "w Barkneÿ Borná[?] | 30 |",
+    "Hinrichswaltski borek | 30 |",
+    "Krumzá | 30 | 30",
+    "Szenwerder Młÿn | 4 | 4",
+    "Objesierzé | 27 | 9",
+    "Gochowo[?] | 8 |",
+    "Schonfelt | 90 |",
+    "Buchwalt[?] | 12 |",
+    "Darzno | 30 |",
+    "Prądzioná | 50 | 50",
+    "Glistno | 15 | 15",
+    "Borzÿszkowi | 35 | 35",
+    "Ostrowite | 40 | 40",
+    "Lipienice | 35 | 35",
+    "Kiedrowice | 60 | 60",
+    "Nowa Wies | 20 |",
+    "Dąbrowá | 40 | 40",
+    "Wÿsoká | 22 |",
+    "Hamer Tucholski | 15 | 8",
+    "Racząsz | 30 | 12",
+    "Mosznicá | 30 |",
+    "Krajenká | 16 | 16",
+    "Zawada | 7 |",
+    "Ciecholewo | 24 |",
+    "Płaszczÿcie | 20 |",
+    "Lÿssowo[?] | 56 |",
+    "Pawłowko | 42 | 30",
+    "Sÿlno Młÿnarz | 3 |",
+    "Zukowo | 11 |",
+    "Sampolna | 60 |",
+    "Katelwicz[?] | 6 | 6",
+    "Henningowice | 30 |",
+    "Biedenfelt[?] | 30 | 30",
+    "Stoltenfelt | 45 | 45",
+    "Grochowo | 9 | 9",
+    "Frankenhogen | 2 | 2",
+    "Summa | 1064 | 476",
+    "Za lezące drwa.",
+    "[kto] | f. | gr.",
+    "Sztegrÿ z Smolnicÿ | 20 |",
+    "Zÿchce Kołodzieie z od drze-",
+    "wa do Kół Lezącego | 8 |",
+    "Borowi Młÿn. z Smolnicÿ | 22 |",
+    "Kiedrowice Kołodzieÿ | 6 |",
+    "z Kiełpinka Smolnik | 10 |",
+    "Steinfort z Smolnicÿ | 20 |",
+    "Lustingart. z Smolnicÿ | 48 |",
+    "Nierzostowo | 22 |",
+    "Plastermÿl | 10 |",
+    "Woÿsko Kołodzieÿ | 4 |",
+    "z Jesiork Szuszká | 10 |",
+    "Stoltenfelt P. Castrowá",
+    "na Opał | 7 |",
+    "P. Jerzÿ Maruing[?] | 10 |",
+    "P. Piotr Wedelstedá | 10. |",
+    "Summa | 207 |"
+   ]
+  }
+ ],
+ "streszczenie": "Wykaz wsi, które dawały zamkowi człuchowskiemu owies za wypas i leżące drewno w borach: ile dawniej (1064 korce) i ile w 1665 roku (476 korców). Obok opłaty w złotych za drewno od smolarzy, kołodziejów i szlachty, razem 207 zł. Wśród wsi są Pawłowo, Silno i Raciąż spod Chojnic.",
+ "osoby": [
+  [
+   "Castrowá",
+   "Castrowa",
+   "pan(i), opłaca drewno na opał",
+   "Stoltenfelt"
+  ],
+  [
+   "Jerzÿ Maruing",
+   "Jerzy Maruing",
+   "pan, płaci za leżące drewno",
+   ""
+  ],
+  [
+   "Piotr Wedelstedá",
+   "Piotr Wedelstedt",
+   "pan, płaci za leżące drewno",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Raciąż",
+  "Silno",
+  "Pawłowo",
+  "Lipienice",
+  "Borzyszkowy",
+  "Ostrowite",
+  "Kiedrowice",
+  "Rzeczenica",
+  "Borowy Młyn",
+  "Krajenka",
+  "Płaszczyca",
+  "Prądzona",
+  "Objezierze",
+  "Ciecholewy"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Suma „dawano” z wierszy wynosi 1034, u pisarza 1064 (o 30 więcej; być może przy Żukowie miało być 41 zamiast 11). Pozostałe dwie sumy się zgadzają. Przy „40” obok Dąbrowy litera „B.” z kreską. Dzisiejsze nazwy części miejscowości do ustalenia; „Sampolna” to może Sępólno. „Smolnica” to smolarnia."
+}

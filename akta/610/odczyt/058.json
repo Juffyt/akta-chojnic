@@ -1,0 +1,120 @@
+{
+ "skan": 58,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "57",
+   "tekst": [
+    "[Nro] 3. Owsa za Pasią ÿ Drwa Lezące w Borach. dawano.",
+    "zdawna ÿ Co Teraz daią.",
+    "[miejsce] | Dawano Korcow | Teraz daią Korcow wer(teli).",
+    "Platendinst | 20",
+    "w Barkrieÿ Borna | 30",
+    "Hinrichswaltski Borek | 30",
+    "Krumzá | 30 | 30",
+    "Schenwerder Młÿn | 4 | 4",
+    "Ob Jesierzé | 27 | 9",
+    "Gockowo | 8",
+    "Schonfelt. | 90",
+    "Richwalt | 12",
+    "Darzno | 30",
+    "Prądziona | 50 | 50",
+    "Glistno | 15 | 15",
+    "Borzÿszkowi | 35 | 35",
+    "Ostrowite | 40 | 40",
+    "Lipienice | 35 | 35",
+    "N3. Kiedrowice | 60 | 60",
+    "Nowa Wies | 20",
+    "Dąbrowa | 40 | 40",
+    "Wÿsoká | 22",
+    "Hamer Tucholski | 15 | 8",
+    "Racząsz | 30 | 12",
+    "Mosznica | 30",
+    "Krajenka | 16 | 16",
+    "Zawadá | 7",
+    "Ciecholewo | 24",
+    "Płaszczÿce | 20",
+    "Lÿssowo | 56",
+    "Pawłowko | 42 | 30",
+    "Sÿlno[?] Młÿnarz | 3",
+    "Zukowo | 11",
+    "Sampolnę ma Jm(ć) P. Tucholká | 60",
+    "Ratelwicz | 6 | 6",
+    "Henningowice | 30",
+    "Bredenfelt | 30 | 30",
+    "Stoltenfelt | 45 | 45",
+    "Grochowo | 9 | 9",
+    "Frankenhagen | 2 | 2",
+    "Summa | 1064 | 476",
+    "Za Drwa Lezące. | f. | gr.",
+    "Sztegrÿ. 2. Smolnicÿ | 20",
+    "Zÿchce Kolodzieie dwaÿ",
+    "od Drzewa do Koł Lezące(go) | 8",
+    "Borowi Mlin 2. Smolnicÿ | 22",
+    "Kiedrowice Kolodzieÿ | 6",
+    "Z Kiełpinká Smolnik | 10",
+    "Steinfort. 2 Smolnicÿ | 20",
+    "Lustingart 4 Smolnicÿ | 48",
+    "Kierzostowo | 22",
+    "Plastermÿl | 10",
+    "Woÿsko Kołodzÿ | 4",
+    "Z Jesiork Suszká | 10",
+    "Stoltenfelt P. Castrowa",
+    "Na Opał | 7",
+    "P. Jerzÿ Marung | 10",
+    "P. Piotr Wedelstedá | 10",
+    "Summa | 207"
+   ]
+  }
+ ],
+ "streszczenie": "Opłaty wsi, także spoza starostwa, za wypas i zbieranie leżącego drewna w borach zamkowych: dawniej 1064 korce owsa, teraz 476. Osobno płacą smolarze (smolnicy) i kołodzieje. Na liście są też wsie spod Chojnic, m.in. Ciecholewy i Pawłówko.",
+ "osoby": [
+  [
+   "P. Tucholká",
+   "Tuchołka",
+   "pan, trzyma Sępólno",
+   ""
+  ],
+  [
+   "P. Castrowa",
+   "Castrowa",
+   "pani, płaci za drewno na opał",
+   ""
+  ],
+  [
+   "P. Jerzÿ Marung",
+   "Jerzy Marung",
+   "pan, płaci za drewno",
+   ""
+  ],
+  [
+   "P. Piotr Wedelstedá",
+   "Piotr Wedelstedt",
+   "pan, płaci za drewno",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Pawłówko",
+  "Ciecholewy",
+  "Ostrowite",
+  "Borzyszkowy",
+  "Lipienice",
+  "Kiedrowice",
+  "Raciąż",
+  "Krajenka",
+  "Prądzona",
+  "Frankenhagen"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Suma „dawano” u pisarza 1064, z wierszy wychodzi 1034 (liczba przy Pawłówku niewyraźna, może 72); pozostałe się zgadzają. Dzisiejsze nazwy części miejsc do ustalenia. „Racząsz” – zapewne Raciąż. „Frankenhagen” to zapewne dzisiejsze Silno. „Za Pasią” – za wypas."
+}

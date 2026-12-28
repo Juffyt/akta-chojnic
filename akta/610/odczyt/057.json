@@ -1,0 +1,46 @@
+{
+ "skan": 57,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "56",
+   "tekst": [
+    "[Debrzno] | Dac Powinno: f. | gr. | Zÿta Kor(cy). | Pszenicÿ Kor(cy). | Jęczm(ienia). Kor(cy). | Owsa Kor(cy). | Slodu Kor(cy).",
+    "Fridlant. Miasto.",
+    "Czÿnzu od 82 włok po 40 gr. | 109 | 10",
+    "Jarmarkowego mutabile na S. Michał",
+    "dawano 20 gr.",
+    "Na Boze Narodzenie 1 f. 15 gr. | 1 | 15",
+    "Od 93 Placow po 8 2/3 gr. | 26 | 26",
+    "Od 8 Bud koło Ratuszá | 2 | 20",
+    "Od Placu Łazebnego |  | 5",
+    "Kur. 164. Sztuk pag. 37.",
+    "Łoiu 2. Kam(ienie).",
+    "Od Wÿgonu ÿ Pastwiska daią |  |  |  |  |  | 60",
+    "Z Młÿna macowe(go) na rok przÿchodzi |  |  | 120 |  |  |  | 70",
+    "Od 82 włok według Przÿwileiu",
+    "Krolewskie(go) Anni 1354. powin-",
+    "nÿ 246. Kor(cy) Zÿta 164 Psze-",
+    "nicÿ. 246. Jęczmienia. 164.",
+    "Owsa Tego zdawnÿch Lat niedali",
+    "Summa | 140 | 16 | 120 |  |  | 60 | 70"
+   ]
+  }
+ ],
+ "streszczenie": "Powinności miasta Debrzna (Fridlantu) wobec zamku: czynsz od 82 włók, opłaty od 93 placów, 8 bud przy ratuszu i łaźni, kury, łój, owies i zboże z młyna. Według przywileju z 1354 roku należy się też zboże, ale miasto od dawna go nie oddaje.",
+ "osoby": [],
+ "miejsca": [
+  "Debrzno"
+ ],
+ "daty": [
+  "1354"
+ ],
+ "uwagi": "Wszystkie sumy się zgadzają. Data 1354 to rok przywołanego przywileju, a nie tej strony. Arkusz należy zapewne do drugiego egzemplarza spisu z 1665 roku."
+}

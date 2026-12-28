@@ -1,0 +1,98 @@
+{
+ "skan": 54,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "52",
+   "tekst": [
+    "Starostwa całego dawna ÿ Teraznieÿsza Osiada.",
+    "[wieś] | Zdawna bÿlo: Szoltÿsow | Młÿnarzow | Karczmar(zy) | Gburow. | Ogrodnikow | Teraz mieszka: Szołtÿsow. | Młÿnarzow | Karczmar(zy) | Gburow 2. zaprzę(gi) | Gbur(ow) 1 Zaprzę(g) | Gbur(ow) bez Zaprzę(gu) | Ogrodnikow",
+    "w Choÿnicach ÿ we Fridlandzie",
+    "Zamkowi Młÿnarzé |  | 2 |  |  |  |  | 2",
+    "w Krÿstfeldzie | 2 | 1 | 3 | 23 |  | 2 | 1 | 2 | 7 | 2",
+    "Charzÿkowi | 1 | 1 | 1 |  | 16 | 1 | 1 | 1 |  |  |  | 8",
+    "Choÿniczki | 2 |  | 3 | 17 |  | 2 |  | 2 |  | 3",
+    "Nowa Cerkiew | 2 | 1 | 2 | 13 |  | 2 | 1 |  | 3",
+    "Brzezno | 2 |  | 2 | 18 |  | 2 |  | 1 | 4 | 1",
+    "Richnowi | 2 |  | 2 | 18 |  | 1 |  | 1 | 2 | 2",
+    "Lichtenhagen | 3 |  | 2 | 17 |  | 3 |  | 1 | 7 | 4",
+    "Damnica | 2 | 1 | 3 | 20 |  | 2 | 1 | 1 | 7 | 1 | 1",
+    "Gencznik | 2 | 1 | 3 | 27 |  | 2 | 1 | 1 | 2",
+    "Firchowo | 2 | 2 | 3 | 23 |  | 2 | 2 | 1 | 2 | 1",
+    "Buchholc | 3 | 1 | 3 | 18 |  | 2 | 1 | 1 | 3 | 4 | 1",
+    "Moszÿn | 3 |  | 2 | 30 |  | 3 |  | 2 | 12 | 1",
+    "Steinborn | 1 |  | 2 | 19 |  | 1 |  | 2 | 12 | 4 | 1",
+    "Strzeczin | 2 | 1 | 3 | 23 | 9 | 2 | 1 | 2 | 8 | 5 |  | 6",
+    "Rosenfelt | 3 | 1 | 3 | 20 |  | 3 | 1 | 2 | 5 | 8 | 2",
+    "Prycenwalt | 3 |  | 3 | 14 | 5 | 3 |  | 2 | 3 | 3 | 1 | 3",
+    "Landek ÿ Egbert Młÿn | 1 | 2 | 3 |  | 19 | 1 | 2 | 3 |  |  |  | 19",
+    "Peterswalt | 3 | 1 | 2 | 20 | 3 | 3 | 1 | 1 | 15 | 2 |  | 2",
+    "Hinrichswalt | 3 |  | 3 | 35 |  | 3 |  | 1 | 9 | 8 | 1",
+    "Barkenfelt | 2 | 1 | 3 | 30 | 8 | 2 | 1 | 1 | 6 | 7",
+    "Biskubnicá | 2 |  | 3 | 22 |  | 2 |  | 1 | 8 | 2",
+    "Krambsk | 2 | 1 | 3 | 22 |  | 2 | 1 | 1 | 11 | 2",
+    "Przechlewo | 2 | 1 | 3 | 20 |  | 2 | 1 | 1 | 4 | 1",
+    "Ferstnowo | 2 |  | 2 | 20 | 2 | 2 |  | 1 | 5 | 6",
+    "Stegrÿ | 3 | 1 | 3 | 27 | 1 | 3 | 1 | 2 | 3 | 7 | 3 | 1",
+    "Pienięznicá | 2 |  | 3 | 17 | 3 | 2 |  | 3 | 4 | 6 | 1 | 3",
+    "Equier ÿ Puluermÿl | 2 | 1 | 3 | 24 |  | 2 | 1 | 3 | 5 | 6 | 3",
+    "Lanken | 2 |  | 3 | 12 |  | 1 |  | 2 | 3 | 2 | 1",
+    "Hamer |  | 1 | 1 |  |  |  | 1 | 1 |  |  |  | 2",
+    "Koczialia | 2 | 1 | 3 | 26 |  | 2 | 1 | 3 | 10 | 1",
+    "Starzno | 1 |  | 1 | 7 |  | 1 |  | 1 | 3 | 4",
+    "Steinfort | 2 |  |  | 8 |  | 2 |  |  | 3 | 3 | 1",
+    "Dbrá |  | 1 |  |  |  |  | 1",
+    "Borowi Młÿn | 2 | 1 | 1 | 7 |  | 2 | 1 | 1 | 5 | 2",
+    "Zwoÿsko | 2 |  | 1 | 4 |  | 2 |  | 1 | 4",
+    "Ostrowite |  |  | 1 |  |  |  |  | 1",
+    "Ossusznicá |  | 1 |  |  |  |  | 1",
+    "Mielno ÿ Lubonia 4 Lemanÿ",
+    "Chocina ÿ Zÿchce |  |  | 2 |  |  |  |  | 2",
+    "Summa | 70 | 25 | 84 | 601 | 66 | 67 | 25 | 52 | 175 | 98 | 16 | 44",
+    "Balcer Borengowsky[?] Sędzia Ziemskj Powiatu Człuchowskie(go) mp.",
+    "Melchior Kalsztÿn stolinski[?] Sz[...] mp.",
+    "Macieÿ Słąskowskj[?] mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Porównanie, ilu ludzi mieszkało w starostwie dawniej, a ilu w 1665 roku, po wojnie ze Szwedami. Z 601 gburów zostało 289, z tego 16 bez zaprzęgu. Są też wsie spod Chojnic: Charzykowy, Chojniczki, Nowa Cerkiew. Na dole podpisy sędziego ziemskiego człuchowskiego i dwóch innych osób.",
+ "osoby": [
+  [
+   "Balcer Borengowsky",
+   "Baltazar Borengowski",
+   "sędzia ziemski człuchowski, podpisany",
+   "powiat człuchowski"
+  ],
+  [
+   "Melchior Kalsztÿn stolinski",
+   "Melchior Kalsztyn Stoliński",
+   "podpisany",
+   ""
+  ],
+  [
+   "Macieÿ Słąskowskj",
+   "Maciej Słąskowski",
+   "podpisany",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Charzykowy",
+  "Chojniczki",
+  "Nowa Cerkiew",
+  "Człuchów"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Wszystkie sumy się zgadzają. Podpisy odczytane niepewnie. „Fridland” to Debrzno."
+}

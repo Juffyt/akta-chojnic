@@ -1,0 +1,68 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "3",
+   "tekst": [
+    "Miasto Choÿnice | Dac Powinno.",
+    "[tytuł] | f. | gr. | Zÿta. | Pszeni(cy) | Jęczm(ienia) | Owsa | Słodu",
+    "Dac powinno od 100 włok 300 Kor(cy)",
+    "zÿta 300 Jęczmienia, Pszenicÿ 200, Owsa 200,",
+    "Kor(cy). Tego roku sianÿch włok według specificacieÿ",
+    "znaÿduie się 77. włok, od ktorÿch | | | 231 | 154 | 231. | 154 |",
+    "Z Młinow zdawno dawano 360 kor(cy) Zÿta, ÿ 360",
+    "korcow Słodu, Burmistrze excipuią, Ze od dwuch",
+    "Wiatrakow, ÿ Młÿna przÿ Miescie Słodowego,",
+    "tilie dawano. Teraz wiatraki przez Zołnierza",
+    "Czasu Woÿni spalone, ze wÿdac niemogą po-",
+    "stępuią połowę | | | 180 | | | | 180",
+    "Od Boru z ktorego ieno suche abo lezące drwa",
+    "Wÿwozic maią, na swą potrzebę. Owsa 100,",
+    "kor(cy). Za Ten co rok 100 grzÿwien daią | 66 | 20 | | | | |",
+    "Za 10. Schif(funtów) Mięsa | 26 | 20 | | | | |",
+    "Z Pastwiska | 20. | | | | | |",
+    "Jarmarkowe iest mutabile, antiquitus",
+    "bÿwało 3 f. 9 gr. Łącznego a(nn)o 99 dawano",
+    "1 f. 25 gr. teraz niedawano | | | | | | |",
+    "Od Wiatrakow czÿnzu. 1 f. 10 gr. dawano",
+    "Te są spalone. Od 250. Placow po 6.",
+    "denar(ów) | 2 | 23 1/3 | | | | |",
+    "Pieprzu. 10 fun(tów) | | | | | | |",
+    "Łoiu 10 Kam(ieni). | | | | | | |",
+    "Gęsÿ 100. ze dawano w Regestrach",
+    "dawnÿch ÿ w Lustracieÿ Anni 1664.",
+    "znaÿduie się, O tÿch mowią, ze niewie-",
+    "dzą. | | | | | | |",
+    "Ratione recognitionis Dominii Zamkowi",
+    "Człuchows(kiemu) | 1 | 4 1/6 | | | | |",
+    "Od Buszmelu 3 f. 10 gr. | 3 | 10 | | | | |",
+    "Od Folowania dawano 41 f. 14 gr.",
+    "Teraz dla spustoszenia Miasta daie. | 30 | | | | | |",
+    "Od Walkmelu 24 f. 20 gr dawano.",
+    "Jn Lustra(ti)one a(nn)o. 64. mianuie się",
+    "ze ordinowano do Czasu | 16 | | | | | |",
+    "Summa | 166 | 17 2/4 | 411 | 154 | 231 | 154 | 180"
+   ]
+  }
+ ],
+ "streszczenie": "Powinności miasta Chojnic wobec zamku człuchowskiego w sierpniu 1665 roku, po potopie. Ze 100 włok obsiano tylko 77. Oba wiatraki spalili żołnierze w czasie wojny, więc miasto oddaje połowę zboża młyńskiego, a opłatę za foluszowanie obniżono „dla spustoszenia Miasta”. Razem 166 zł 17½ gr oraz zboże i słód; do tego pieprz i łój.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1599",
+  "1664",
+  "1665"
+ ],
+ "uwagi": "WAŻNE dla Chojnic: stan miasta po wojnie ze Szwecją. Wszystkie sumy się zgadzają. „Ao 99” to zapewne rok 1599. Buszmel i Walkmel to folusze lub młyny miejskie, znane też z inwentarza z 1753 roku (jednostka 615, skan 27)."
+}

@@ -1,0 +1,217 @@
+{
+ "skan": 68,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "67",
+   "tekst": [
+    "[Nro] 13 | Włoki | Dac Powinnÿ: f. | gr. | Zÿta | Owsa | Maią Bÿdła: Konie | Woli | Krowi | Wÿsieli: Zÿta | Jęczm(ienia) | Owsa",
+    "Moszin. ma do 3 Szołtÿstw 7 włok. Do 21",
+    "Gburstw 42 włok. Z tÿch na Folwark",
+    "obrocono 18 włok. 2. wÿbranieckie włoki",
+    "3 Karczmÿ. Teras są 3. Szołtÿsÿ. 2 Karcz-",
+    "marze, 12 gburow",
+    "Szołtÿs Jan Halweg Łącznego 15 gr. | 3 |  | 15 | 3 | 1",
+    "Simon Hoppa | 2 |  |  | 3 | 1",
+    "Jan Haueman | 2 |  |  | 3 | 1",
+    "Karczmarze. Jan Sÿring czÿnzu |  | 1",
+    "Jakub Beilkie |  | 1",
+    "Wÿbranieckÿch włok 2. wolnÿch |  | 1 | 20",
+    "Gburstwa. Marcin Fetkenhogera bud(ynki) mr. | 2 | 1 | 20 | 3 | 1 | 2 | 2 | 2 | 12 | 5 | 7",
+    "2 Jakub Sokranti bud(ynki) dobr(e). | 2 | 1 | 20 | 3 | 1 | 2 | 2 | 2 | 12 | 6 | 6",
+    "3 Paweł Lusk(i)[?] budinek mr. | 2 | 1 | 20 | 3 | 1 | 1 | 2 | 2 | 9 | 3 | 3",
+    "4 Mac(iey) Fetkenhogera bud(ynki) dachu potrzebuie | 2 | 1 | 20 | 3 | 1 | 2 | 4 | 3 | 15 | 7 | 9",
+    "5 Paweł Rosti bud(ynki) mr. popr(awi) potrzebuie | 2 | 1 | 20 | 3 | 1 | 2 | 2 | 1 | 10 | 2 | 3",
+    "6. Jerzÿ Mellera bud(ynki) mr. gburstwo puste | 2",
+    "7 Michał Fetkenhogera dom mr. bez stodoli | 2 | 1 | 27 1/2 | 3 | 1 |  | 4 |  | 11 | 2 | 3",
+    "8 Szołtÿs od Fossÿ włok bez budinku | 2 | 20",
+    "9 Karczmarz Hink od Rosti bez bud(ynków) włok | 2 | 20",
+    "10. Michał Swancÿ bud(ynki) mr. Łącznego 7 2/4 gr | 2 | 1 | 27 1/2 | 3 | 1 | 2 | 2 | 1 | 12 | 5 | 7",
+    "11. Marcin Hauemani bud(ynki) miernÿ Łączne(go) 7 2/4 gr | 2 | 1 | 27 1/2 | 3 | 1 | 2 | 6 | 3 | 15 | 9 | 12",
+    "12 Jakub Kruzÿ bud(ynki) godzien popr(awi), pustki | 2",
+    "13 Ertman Labencÿ bud(ynki) słabÿ godzien popr(awi) | 2 | 1 | 20 | 3 | 1 | 2 | 4 | 2 | 12 | 5 | 7",
+    "14 Jan Hauemana bud(ynki) lichÿ starÿ. Łącz(nego): 7 2/4 | 2 | 1 | 27 1/2 | 3 | 1 | 2 | 2 | 2 | 12 | 5 | 8",
+    "15 Jerzÿ Fetkenhogera bud(ynki) miernÿ | 2 | 1 | 20 | 3 | 1 | 2 | 4 | 2 | 14 | 7 | 10",
+    "16 Simon Rosti bud(ynki) mr. dom popr(awi) potrzeb(uie) są",
+    "pustki | 2",
+    "17 Jakub Hauemana b(udynki). mr. poprawi potrzeb(uie) | 2 | 1 | 20 | 3 | 1 | 2 | 4 | 3 | 15 | 9 | 11",
+    "18 Adam Fetkenhogera dom mr. pustÿ | 2",
+    "19 Karczmarz od Dominiki włok bez bud(ynków) | 2 | 20",
+    "20 Jakub Candera budinek dobrÿ | 2 | 1 | 20 | 3 | 1 | 2 | 6 | 3 | 15 | 9 | 12",
+    "21. Szołtÿs od Łabencÿ włok bez bud(ynków). | 1 | 10",
+    "Kowal od drugieÿ włoki | 1 | 10",
+    "Morgowego cała wies |  | 3 | 18",
+    "Kowal Węgielnego |  | 2",
+    "Za wisznie więc dawano 80 gr",
+    "Summa | 49 | 112 | 13 | 48 | 16 | 23 | 44 | 26 | 164 | 74 | 98"
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Moszin (Mosiny) w 1665 roku: trzech sołtysów, dwóch karczmarzy i dwunastu płacących gburów na 21 gburstw; 18 włók włączono do folwarku. Częste nazwiska Fetkenhoger, Haueman i Rost.",
+ "osoby": [
+  [
+   "Jan Halweg",
+   "Jan Halweg",
+   "sołtys",
+   "Mosiny"
+  ],
+  [
+   "Simon Hoppa",
+   "Szymon Hopp",
+   "sołtys",
+   "Mosiny"
+  ],
+  [
+   "Jan Haueman",
+   "Jan Haueman",
+   "sołtys",
+   "Mosiny"
+  ],
+  [
+   "Jan Sÿring",
+   "Jan Syring",
+   "karczmarz",
+   "Mosiny"
+  ],
+  [
+   "Jakub Beilkie",
+   "Jakub Beilke",
+   "karczmarz",
+   "Mosiny"
+  ],
+  [
+   "Marcin Fetkenhogera",
+   "Marcin Fetkenhoger",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Jakub Sokranti",
+   "Jakub Sokrant",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Paweł Lusk",
+   "Paweł Lusk",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Mac(iey) Fetkenhogera",
+   "Maciej Fetkenhoger",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Paweł Rosti",
+   "Paweł Rost",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Jerzÿ Mellera",
+   "Jerzy Meller",
+   "dawny gbur, pustka",
+   "Mosiny"
+  ],
+  [
+   "Michał Fetkenhogera",
+   "Michał Fetkenhoger",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Fossÿ",
+   "Foss",
+   "dawny gbur",
+   "Mosiny"
+  ],
+  [
+   "Hink",
+   "Hink",
+   "karczmarz",
+   "Mosiny"
+  ],
+  [
+   "Michał Swancÿ",
+   "Michał Swanc",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Marcin Hauemani",
+   "Marcin Haueman",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Jakub Kruzÿ",
+   "Jakub Kruse",
+   "dawny gbur, pustka",
+   "Mosiny"
+  ],
+  [
+   "Ertman Labencÿ",
+   "Ertman Labenz",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Jan Hauemana",
+   "Jan Haueman",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Jerzÿ Fetkenhogera",
+   "Jerzy Fetkenhoger",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Simon Rosti",
+   "Szymon Rost",
+   "dawny gbur, pustka",
+   "Mosiny"
+  ],
+  [
+   "Jakub Hauemana",
+   "Jakub Haueman",
+   "gbur",
+   "Mosiny"
+  ],
+  [
+   "Adam Fetkenhogera",
+   "Adam Fetkenhoger",
+   "dawny gbur, pustka",
+   "Mosiny"
+  ],
+  [
+   "Dominiki",
+   "Dominik",
+   "dawny gbur",
+   "Mosiny"
+  ],
+  [
+   "Jakub Candera",
+   "Jakub Cander",
+   "gbur",
+   "Mosiny"
+  ]
+ ],
+ "miejsca": [
+  "Mosiny"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Ten arkusz należy do drugiego egzemplarza tego samego spisu z 1665 roku (pierwszy egzemplarz: początek jednostki). Wszystkie sumy się zgadzają. Skrót „mr.” to „mierny”. Liczba włók przy numerze 21 zamazana, odczytana z sumy."
+}

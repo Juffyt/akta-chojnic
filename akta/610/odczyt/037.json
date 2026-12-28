@@ -1,0 +1,181 @@
+{
+ "skan": 37,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "35",
+   "tekst": [
+    "[Nro] 31. | Włoki. | Dac Powinnÿ: f. | gr. | Ows(a) | Maią Bÿdł(a): Kon(i) | Woł(ów) | Krow | Wÿ[sieli]: Zÿt(a) | [Jęczmienia] | [Owsa]",
+    "Starzno Ma do Szołtÿstwa 4 włok",
+    "Szołtÿskie. Do 7 gburstw. 14 włok. Do Karczmÿ",
+    "koło 4 morgow.",
+    "Szołtÿs Matthis Stenk Łącznego 1 2/4 f. | 4 | 1 | 15",
+    "Karczemnego czÿnzu |  |  | 20",
+    "Gburzÿ, zdawna dawali, kazdÿ czÿnzu 1 f. 10 gr",
+    "gęs, Kapłuna, 3. Kurow 20 Jaiec. Teras wszÿst-",
+    "kie gburstwa maią ieszcze do dwu Lat arrendo-",
+    "wane rocznie daią za wszÿstkie czÿnze ÿ Szar-",
+    "warki |  | 240",
+    "Morgowego Pawel Konesk[?] daie |  | 8",
+    "Gburzÿ. Pawel Nÿburi b(udynki) dobrÿ | 2 |  |  |  | 2 | 8 | 4 | 18 | 3 | 10",
+    "2. Adam Niburi Stodola dobra, innego Nic | 2 |  |  |  | 1 | 4 | 1 | 12 | 1 | 4",
+    "3. Andres Sznasz bud(ynki) dobrÿ | 2 |  |  |  |  | 2 | 1 | 12 | 1 | 6",
+    "4. Marcin Liecie[?] bud(ynki) mr. bez domu | 2 |  |  |  | 2 | 2 | 1 | 10 | 1 | 4",
+    "5. Matthis Sznazÿ. b(udynki) dobrÿ | 2 |  |  |  | 1 | 3 | 2 | 15 | 3 | 5",
+    "6. Jan Sznazÿ dom mr. Nic więceÿ | 2 |  |  |  | 1 | 3 | 2 | 15 | 2 | 6",
+    "7. Andres Niburÿ Jzbá mr. Nic więceÿ | 2 |  |  |  |  | 2 | 1 | 6 | 1",
+    "Summa | 18 | 250 | 5 |  | 7 | 24 | 12 | 88 | 12",
+    "Steinfort. Ma na 2 Szołtÿstwá 4 włoki,",
+    "Na 8 gburstw. 16 Włok.",
+    "Szołtÿs Marcin Meÿer. Łącznego 2 f. Ze z insze-",
+    "mi Szołtÿsami drog nie odprawuią 10 f. | 2 | 12 |  | 3",
+    "Balcer Tandiszk[?] reizowe 10 f. | 2 | 10 |  | 3",
+    "Gburzÿ: Piotr Misznik Szarwarkowego od | 2 | 21 |  | 3 |  | 2",
+    "2. Marcin Berent. | 2 | 21 |  | 3 |  | 1 | 1",
+    "3. Michał Meÿer Nowo Osadzionÿ | 2 |  |  |  |  | 6 | 3",
+    "4. Dauid Meÿer. | 2 | 21 |  | 3 | 3 | 5 | 3",
+    "5. Stoffer Rudnik | 2 | 21 |  | 3 |  | 4 | 3",
+    "6. Jerzÿ Rudnik | 2 | 21 |  | 3 |  |  | 1",
+    "7. Samuel Trojan | 2 | 21 |  | 3 | 1 | 2 | 1",
+    "8. Piotr Olkie | 2 | 21 |  | 3 | 1 | 2",
+    "Łącznego Cała wies daie |  | 6",
+    "Wiszni niedaią, nieprzędą. ani Lnianego",
+    "Siemienia niedaią.",
+    "Gęsÿ, Kapłunÿ. Kurÿ, ÿ Jaÿca są w in-",
+    "nÿch wsiach mianowane",
+    "Summa | 20 | 175 |  | 27 | 5 | 22 | 12"
+   ]
+  }
+ ],
+ "streszczenie": "Dwie wsie w 1665 roku. Starzno: siedem gburstw wydzierżawionych jeszcze na dwa lata za 240 zł rocznie. Steinfort: dwóch sołtysów, którzy zamiast jeździć w drogi płacą po 10 zł, i ośmiu gburów płacących po 21 zł.",
+ "osoby": [
+  [
+   "Matthis Stenk",
+   "Maciej Stenk",
+   "sołtys",
+   "Starzno"
+  ],
+  [
+   "Pawel Konesk",
+   "Paweł Konesk",
+   "płaci morgowe",
+   "Starzno"
+  ],
+  [
+   "Pawel Nÿburi",
+   "Paweł Nybur",
+   "gbur",
+   "Starzno"
+  ],
+  [
+   "Adam Niburi",
+   "Adam Nybur",
+   "gbur",
+   "Starzno"
+  ],
+  [
+   "Andres Sznasz",
+   "Andrzej Sznasz",
+   "gbur",
+   "Starzno"
+  ],
+  [
+   "Marcin Liecie",
+   "Marcin Liecie",
+   "gbur",
+   "Starzno"
+  ],
+  [
+   "Matthis Sznazÿ",
+   "Maciej Sznasz",
+   "gbur",
+   "Starzno"
+  ],
+  [
+   "Jan Sznazÿ",
+   "Jan Sznasz",
+   "gbur",
+   "Starzno"
+  ],
+  [
+   "Andres Niburÿ",
+   "Andrzej Nybur",
+   "gbur",
+   "Starzno"
+  ],
+  [
+   "Marcin Meÿer",
+   "Marcin Meyer",
+   "sołtys",
+   "Steinfort"
+  ],
+  [
+   "Balcer Tandiszk",
+   "Balcer Tandiszk",
+   "sołtys",
+   "Steinfort"
+  ],
+  [
+   "Piotr Misznik",
+   "Piotr Misznik",
+   "gbur",
+   "Steinfort"
+  ],
+  [
+   "Marcin Berent",
+   "Marcin Berent",
+   "gbur",
+   "Steinfort"
+  ],
+  [
+   "Michał Meÿer",
+   "Michał Meyer",
+   "gbur nowo osadzony",
+   "Steinfort"
+  ],
+  [
+   "Dauid Meÿer",
+   "Dawid Meyer",
+   "gbur",
+   "Steinfort"
+  ],
+  [
+   "Stoffer Rudnik",
+   "Krzysztof Rudnik",
+   "gbur",
+   "Steinfort"
+  ],
+  [
+   "Jerzÿ Rudnik",
+   "Jerzy Rudnik",
+   "gbur",
+   "Steinfort"
+  ],
+  [
+   "Samuel Trojan",
+   "Samuel Trojan",
+   "gbur",
+   "Steinfort"
+  ],
+  [
+   "Piotr Olkie",
+   "Piotr Olkie",
+   "gbur",
+   "Steinfort"
+  ]
+ ],
+ "miejsca": [
+  "Starzno"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Zachowane sumy się zgadzają. Prawy górny róg karty wydarty: brak nagłówka zasiewów i sumy owsa. Dzisiejsza nazwa Steinfortu do ustalenia. „Reizowe” – opłata zamiast jazdy w posłudze zamkowej."
+}

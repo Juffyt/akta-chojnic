@@ -1,0 +1,283 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "22",
+   "tekst": [
+    "[Nro] 20 | Włoki. | Dac Powinnÿ: f. | gr. | Zÿta | Ows(a) | Maią Bÿdła: Kon(i) | Woł(ów) | Krow | Wÿsieli: Zÿta | Jęcz(mienia) | Owsa",
+    "Hinrichswalt Ma do 3 Szołtÿst(w)",
+    "8 włok. Do 35 gb(u)r(stw) 70 włok. 17 włok",
+    "się w dawnÿch Regestrach znaÿduie pu-",
+    "stÿch, ktore niemaią bÿdz zupełne, gbu-",
+    "rom kazdemu po poł rozdzielono. 3 bÿwa-",
+    "ło Karczmarzow.",
+    "Szołtÿs Jerzÿ Smet | 2 |  |  | 3 | 3",
+    "Jacub Teclaw | 4 |  |  | 3 | 6",
+    "Michel Dalkie | 2 |  |  | 3 | 3",
+    "Karczmarz Jerzÿ Panknin od 3 Karczem |  | 4",
+    "Od włoki do Karczmÿ Nalezącÿ |  | 2 | 10 |  | 2/4",
+    "Gbur(zy). Tews Panknin od Templinÿ izbÿ",
+    "dobreÿ Stodoła poprawi godna | 2 | 20",
+    "2. Greger Eggerti dom dobr(y). Stodoła mr.",
+    "podparta | 2 | 2 |  |  |  |  | 2 | 2 | 8 |  | 1",
+    "3. Vrban Dalki bud(ynki) mr. Ten trzÿmał",
+    "Janic | 2",
+    "4. Michał Panknina b(udynki) dobr(e). | 2 | 2 |  | 3 | 3 2/4 | 2 | 6 | 2 | 15 | 6 | 9",
+    "5. Tews Panknina bud(ynki) dobrÿ | 2 | 2 |  | 3 | 3 2/4 | 2 | 8 | 4 | 15 | 6 | 12",
+    "6. Stofer Smetti bud(ynki) dobrÿ | 2 | 2 |  | 3 | 3 2/4 | 2 | 4 | 2 | 15 | 3 | 5",
+    "7. Karczmarz od Jan Kriwali[?], b(udynki) Nakr(ycia) god(ne). | 2 | 20",
+    "8. Wolschi[?] dom nakrÿcia godzien, z teÿ",
+    "ma Dalk. | 1 | 10",
+    "Jerzÿ Smet trzÿmał drugą | 1",
+    "9. Pegelowa izba Srębistá, Nakr(ycia) god(na). rolia pust(a) | 2",
+    "10 Michał Kriwalli[?] bud(ynki) mr. | 2 | 2 |  | 3 | 3 2/4 | 1 | 2 | 1 | 8 | 3 | 4",
+    "11. Krakowi calie puste, ma Michał Kruzá | 2 | 20",
+    "12. Michał Didericha bud(ynki) mr. | 2 | 2 |  | 3 | 3 2/4 | 2 | 4 | 1 | 10 | 3 | 6",
+    "13. Tews Dalki Srębá, dom má Szołtÿs | 2 | 20",
+    "14. Marcin Smetti bud(ynki) mr. | 2 | 2 |  | 3 |  | 1 | 2 | 1 | 8 | 1 | 1",
+    "15. Michał Pegelowi bud(ynki). mr. | 2 | 2 |  |  |  | 2 |  |  | 5 |  | 2",
+    "16. Michał Kruzÿ bud(ynki) dobrÿ | 2 | 2 |  | 3 | 3 2/4 | 1 | 4 |  | 10 | 4 | 6",
+    "17. Michał Dalkie bud(ynki) starego dachu | 2 | 2 |  | 3 |  | 1 | 2 | 1 | 7 |  | 2",
+    "18. Smetti srąb od izbÿ, rolią ma Panknin | 2 | 20",
+    "19. Jerzÿ Smetti Pustki, dom mr. | 2",
+    "20. Jerzÿ Dalki bud(ynki) mr. | 2 | 2 |  | 3 | 3 2/4 | 1 | 2 | 1 | 7 | 2 | 1 2/4",
+    "21. Jan: Dalki Pustki, ma Ertm(an). Smet. | 2 | 20",
+    "22. Tews Warnera bud(ynki) dobrÿ | 2 | 2 |  | 3 | 3 2/4 | 3 | 4 | 2 | 8 | 1 | 4",
+    "23. Lorenc Candera bud(ynki) mr. | 2 | 2 |  | 3 | 3 2/4 | 3 | 4 | 2 | 10 | 4 | 6",
+    "24. Wilki włoki bez bud(ynków). ma Szołtÿs | 2 | 20",
+    "25. Michał Smetti bez bud(ynków) ma Szink",
+    "Grodzian | 2",
+    "26. Jan Dalki bez bud(ynków) má Panknin | 2 | 20",
+    "27. Stofer Rosenow bud(ynki) mier(ne), ma Cand(er) | 2 | 20",
+    "28 29 Piotr Wolterá ÿ Pawel Panknini b(udynki) mr. | 4 | 4 |  | 6 | 7 | 1 | 3 | 1 | 7 | 1 | 2",
+    "[drugi wiersz bydła i zasiewu przy nr 28 29] |  |  |  |  |  | 3 | 4 | 2 | 12 | 4 | 6",
+    "30 Dauid Biggi b(udynki) dobr(e). | 2 | 2",
+    "31. Mac(iey) Golniki bud(ynki) godz(ien) popr(awy). Má Bigge | 2 | 20",
+    "32. Marcin Smetti bud(ynki) mr. | 2 | 2 |  | 3 | 3 2/4 |  | 2 |  | 8 | 1 2/4 | 2",
+    "33. Ertman Smetti Radski b(udynki) dobrÿ | 2 | 2 |  | 3 | 3 2/4 | 3 | 5 | 3 | 12 | 6 | 8",
+    "34. Jan Smetti srąb mr Pustki | 2",
+    "35. Michał Golniki dom dobr(y). bez Stodoł | 2 |  |  |  |  | 1 |  |  | 4",
+    "Kowal Węgielnego |  | 2",
+    "Za Wisznie więc daią 80 gr. Tego",
+    "Roku oddano Wÿsznie",
+    "Summa | 78 | 254 | 10 | 54 | 61 2/4 | 29 | 58 | 25 | 169 | 45 2/4 | 77 2/4"
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Hinrichswalt (niem. Heinrichswalde, prawdopodobnie dzisiejszy Uniechów) w 1665 roku: trzech sołtysów, karczmarz trzymający trzy karczmy i 35 gburstw, z których wiele pustych lub wynajętych sąsiadom. Powtarzają się rodziny Smet, Dalki i Panknin.",
+ "osoby": [
+  [
+   "Jerzÿ Smet",
+   "Jerzy Smet",
+   "sołtys",
+   "Uniechów"
+  ],
+  [
+   "Jacub Teclaw",
+   "Jakub Teclaw",
+   "sołtys",
+   "Uniechów"
+  ],
+  [
+   "Michel Dalkie",
+   "Michał Dalkie",
+   "sołtys",
+   "Uniechów"
+  ],
+  [
+   "Jerzÿ Panknin",
+   "Jerzy Panknin",
+   "karczmarz",
+   "Uniechów"
+  ],
+  [
+   "Tews Panknin",
+   "Tews Panknin",
+   "gbur",
+   "Uniechów"
+  ],
+  [
+   "Greger Eggerti",
+   "Greger Eggerti",
+   "gbur",
+   "Uniechów"
+  ],
+  [
+   "Vrban Dalki",
+   "Urban Dalki",
+   "gbur",
+   "Uniechów"
+  ],
+  [
+   "Michał Panknina",
+   "Michał Panknin",
+   "gbur",
+   "Uniechów"
+  ],
+  [
+   "Stofer Smetti",
+   "Krzysztof Smetti",
+   "gbur",
+   "Uniechów"
+  ],
+  [
+   "Jan Kriwali",
+   "Jan Kriwali",
+   "dawny gbur",
+   "Uniechów"
+  ],
+  [
+   "Pegelowa",
+   "Pegelowa",
+   "gburka, pustka",
+   "Uniechów"
+  ],
+  [
+   "Michał Kriwalli",
+   "Michał Kriwalli",
+   "gbur",
+   "Uniechów"
+  ],
+  [
+   "Michał Kruzá",
+   "Michał Kruza",
+   "trzyma puste gburstwo",
+   "Uniechów"
+  ],
+  [
+   "Michał Didericha",
+   "Michał Didericha",
+   "gbur",
+   "Uniechów"
+  ],
+  [
+   "Tews Dalki",
+   "Tews Dalki",
+   "dawny gbur",
+   "Uniechów"
+  ],
+  [
+   "Marcin Smetti",
+   "Marcin Smetti",
+   "gbur",
+   "Uniechów"
+  ],
+  [
+   "Michał Pegelowi",
+   "Michał Pegel",
+   "gbur",
+   "Uniechów"
+  ],
+  [
+   "Michał Kruzÿ",
+   "Michał Kruza",
+   "gbur",
+   "Uniechów"
+  ],
+  [
+   "Michał Dalkie",
+   "Michał Dalkie",
+   "gbur",
+   "Uniechów"
+  ],
+  [
+   "Jerzÿ Smetti",
+   "Jerzy Smetti",
+   "dawny gbur, pustka",
+   "Uniechów"
+  ],
+  [
+   "Jerzÿ Dalki",
+   "Jerzy Dalki",
+   "gbur",
+   "Uniechów"
+  ],
+  [
+   "Jan: Dalki",
+   "Jan Dalki",
+   "dawny gbur, pustka",
+   "Uniechów"
+  ],
+  [
+   "Tews Warnera",
+   "Tews Warnera",
+   "gbur",
+   "Uniechów"
+  ],
+  [
+   "Lorenc Candera",
+   "Wawrzyniec Candera",
+   "gbur",
+   "Uniechów"
+  ],
+  [
+   "Michał Smetti",
+   "Michał Smetti",
+   "dawny gbur",
+   "Uniechów"
+  ],
+  [
+   "Stofer Rosenow",
+   "Krzysztof Rosenow",
+   "dawny gbur",
+   "Uniechów"
+  ],
+  [
+   "Piotr Wolterá",
+   "Piotr Wolterá",
+   "gbur",
+   "Uniechów"
+  ],
+  [
+   "Pawel Panknini",
+   "Paweł Panknin",
+   "gbur",
+   "Uniechów"
+  ],
+  [
+   "Dauid Biggi",
+   "Dawid Biggi",
+   "gbur",
+   "Uniechów"
+  ],
+  [
+   "Mac(iey) Golniki",
+   "Maciej Golnik",
+   "dawny gbur",
+   "Uniechów"
+  ],
+  [
+   "Ertman Smetti",
+   "Ertman Smetti",
+   "radny wsi, gbur",
+   "Uniechów"
+  ],
+  [
+   "Jan Smetti",
+   "Jan Smetti",
+   "dawny gbur, pustka",
+   "Uniechów"
+  ],
+  [
+   "Michał Golniki",
+   "Michał Golnik",
+   "gbur",
+   "Uniechów"
+  ]
+ ],
+ "miejsca": [
+  "Uniechów"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Wszystkie sumy się zgadzają oprócz owsa: 61½ u pisarza, 58 z wierszy (brakuje 3½ korca, zapewne przy nr 14 lub 17). Budynki „mier.” przy nr 27 wskazują, że skrót „mr.” znaczy „mierne”. Przy numerach 28 i 29 pisarz dał dwa wiersze bydła i zasiewów, po jednym na gospodarza. Dzisiejsza nazwa wsi do potwierdzenia."
+}

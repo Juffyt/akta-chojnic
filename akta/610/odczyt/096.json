@@ -1,0 +1,45 @@
+{
+ "skan": 96,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "95",
+   "tekst": [
+    "[Nro] 42",
+    "Gęsÿ. od gburow pag. 37. przÿchodzÿ Na rok 243. A z kazde(go)",
+    "Dworu To iest Folwarku Dworki po 60 Summa. 480. Z Choÿnic",
+    "zdawna według Regestrow dawano 100. Ktore się teraz nierachu-",
+    "ią, poniewasz Mieszczanie Negant — Z teÿ Summÿ na Deputat",
+    "iako pag. 46. Lÿcząc 53 zostanie 670 sztuk po 15 gr. pag. 38",
+    "Namienione.",
+    "Kapłunow. od gburow rachuiąc pag 37 – 232 sztuk.",
+    "A od Dworek z Folwarkow po 30 sztuk. 240 Summa facit 472",
+    "Z Ktorÿch na Deputati, po 10 gr. sztukę przedawszÿ, bÿłobÿ pag 38",
+    "157 f. 10 gr.",
+    "Jndikow z Folwarkow przedac bÿ się mogło plus vel min(us) za 30 f.",
+    "Kurow pag. computowano 991; A z Folwarkow Dworki",
+    "daią po 30 sztuk 240 Summa 1231 Z teÿ Summÿ na Deputat",
+    "Tutecznÿch Zamkowi słuzącÿch rachuiąc 75 sztuk, Zostałobÿ do",
+    "Panskiego Stołu abo na przedaÿ. 1156 Sztuk. przedawszÿ",
+    "po 4 1/2 gr. facit.",
+    "Jaiec 5275. po Szelągu facit 58 f. 18 1/3 gr"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek drobiu i jaj w starostwie na 1665 rok. Ciekawostka o Chojnicach: według dawnych rejestrów miasto dawało zamkowi 100 gęsi rocznie, ale teraz się ich nie liczy, bo mieszczanie zaprzeczają, że mają taki obowiązek.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1665"
+ ],
+ "uwagi": "Ten arkusz należy do drugiego egzemplarza spisu. Rachunki się zgadzają (243 + 480 − 53 = 670). „Negant” – łac. „zaprzeczają”. „Dworki” – kobiety zarządzające folwarkami."
+}
