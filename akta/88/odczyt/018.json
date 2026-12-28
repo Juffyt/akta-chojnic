@@ -1,0 +1,84 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "28",
+   "tekst": [
+    "A: 1773/. d(en) 18[?] Martij Sind die Interessen von dem",
+    "Testament der Seel Fr Cat. Schmidtin vertheilet",
+    "worden",
+    "Denen H(er)rn Predigern | f 3 | –",
+    "denen H(errn) Schul Collegen | 1 | 15",
+    "dem Hospitahl | | 15",
+    "dem Glöckner Dalstrom | | 6",
+    "denen Hauß Armen u(nd) Bettel Vogt | | 24",
+    "f | 6 | –",
+    "Joh. Laur. Goede",
+    "Johann George Lesse."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "29",
+   "tekst": [
+    "A(nn)o 1774/. d(en). 22 Martij Sind die Intressen von dem Testament",
+    "der Seel. Fr Cathr. Schmidtin vertheilet worden",
+    "denen H(er)ren Predigern | f 3 | –",
+    "denen Schul Collegen | 1 | 15",
+    "dem Hospitahl | \" | 15",
+    "dem Glöckner Dalstrom | – | 6",
+    "denen Hauß Armen u(nd) Bettel Vogt | | 24",
+    "f | 6 | –",
+    "Joh. Laur. Goede.",
+    "Johann George Lesse."
+   ]
+  }
+ ],
+ "streszczenie": "Dwa podziały odsetek z legatu Cathariny Schmidt, po 6 florenów: z 18 marca 1773 r. i z 22 marca 1774 r. Kaznodzieje dostali po 3 floreny, nauczyciele szkolni po 1 florenie 15 groszy, szpital po 15 groszy, dzwonnik Dalstrom po 6 groszy, a ubodzy domowi razem z dozorcą żebraków po 24 grosze. Podpisali Goede i Lesse.",
+ "osoby": [
+  [
+   "Cat. Schmidtin",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Cathr. Schmidtin",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Dalstrom",
+   "Dahlstrom",
+   "dzwonnik, dostał 6 groszy",
+   "Chojnice"
+  ],
+  [
+   "Joh. Laur. Goede",
+   "Joann Laurentius Goede",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Johann George Lesse",
+   "Joann George Lesse",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1773-03-18",
+  "1774-03-22"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Kreski i kropki prowadzące do kwot pominięto. Znak „\"” oznacza brak florenów. Podwojone „n” w „Johann” zaznaczono kreską nad literą. „Bettel Vogt” to dozorca żebraków, bez nazwiska. Dzień „18” w dacie z 1773 r.: druga cyfra jest zalana atramentem, najpewniej 8, ale możliwe też 0."
+}

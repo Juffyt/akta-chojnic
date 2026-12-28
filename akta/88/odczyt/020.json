@@ -1,0 +1,80 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "32",
+   "tekst": [
+    "1776 im 9br. Sind auß der. Cathar. Schmidtin Legat",
+    "so auf des H. Felsch Hause von 100 f Cap: stehet, a 6 p C.",
+    "die Interessen mit 6 f Eingekommen und. d. 30. Xbr. ist an",
+    "Nachstehende Vertheilet worden.",
+    "| f | gl",
+    "Den Herrn Predigern | 3 | –",
+    "- Herrn Schull Collegen. | 1 | 15",
+    "dem Hospitahl | – | 15",
+    "- Glökner | – | 6",
+    "den Hauß Armen u(nd) Bettel Vogt | – | 24",
+    "| 6 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "33",
+   "tekst": [
+    "1777. im Nov. Sind auß der. Catharin Schmidtin Leg.",
+    "so auf des H. Felschs Hause von Cap: 100 f stehet, a 6 p. C.",
+    "die Interessen mit 6 f Eingekommen u(nd). d. 22 Apr. Vertheilet",
+    "worden",
+    "| f | gl",
+    "den Herrn Predigern | 3 | –",
+    "- Herrn Schull Collegen | 1 | 15",
+    "dem Hospitahl | – | 15",
+    "- Glökner | – | 6",
+    "den Hauß Armen u(nd) Bettel Vogt | – | 24",
+    "| 6 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa podziały odsetek z legatu Cathariny Schmidt, po 6 florenów (6% od 100 florenów zabezpieczonych na domu pana Felscha). Odsetki wpłynęły w listopadzie 1776 r. i zostały rozdane 30 grudnia; następne wpłynęły w listopadzie 1777 r., a rozdano je 22 kwietnia, zapewne 1778 r. Kaznodzieje dostali po 3 floreny, nauczyciele szkolni po 1 florenie 15 groszy, szpital po 15 groszy, dzwonnik po 6 groszy, a ubodzy domowi razem z dozorcą żebraków po 24 grosze.",
+ "osoby": [
+  [
+   "Cathar. Schmidtin",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Catharin Schmidtin",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Felsch",
+   "Felsch",
+   "właściciel domu, na którym zabezpieczono kapitał legatu",
+   "Chojnice"
+  ],
+  [
+   "Felschs",
+   "Felsch",
+   "właściciel domu, na którym zabezpieczono kapitał legatu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1776-11",
+  "1776-12-30",
+  "1777-11"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Kreski i kropki prowadzące do kwot pominięto. „9br.” to listopad, „Xbr.” grudzień. Na prawej stronie wpływ odsetek jest z listopada 1777 r., a podział z „22 Apr.” bez roku: zapewne 1778, dlatego tej daty nie wpisano do pola dat. Obie strony bez podpisów. „Bettel Vogt” to dozorca żebraków; ani on, ani dzwonnik nie są wymienieni z nazwiska."
+}

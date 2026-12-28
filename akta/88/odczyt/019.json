@@ -1,0 +1,98 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "30",
+   "tekst": [
+    "A° 1775/. d(en). 21. Martij. Sind die Intressen von dem Tes-",
+    "tament der Seel Fr Chatarina Schmidtin an",
+    "folgende ausgetheilet word(en). Cap f 100. a 6 proC(ent)",
+    "Denen H(er)rn Predigern | f 3 | –",
+    "denen H(errn) Schul Collegen | f 1 | 15",
+    "dem Hospitahl | | 15",
+    "dem Glöckner Dalstrom | – | 6",
+    "dem Hauß Armen u(nd) Bettel Vogt. | – | 24",
+    "f | 6 | –",
+    "Joh. Laur. Goede",
+    "Johann George Lesse"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "1776 im Febr. Sind auß der ~~Anna Land Meßerin[?]~~ {Catar. Schmidtin.} Legat",
+    "so auf des Herrn Felsch Hause stehet, von 100 f Capit",
+    "a 6 p. C. die Interessen mit 6 f Eingekommen, u(nd) den 13 Febr",
+    "vertheilet worden",
+    "| f | gl",
+    "Den Herrn Predigern | 3 | –",
+    "- Herrn Schull Collegen | 1 | 15",
+    "dem Hospitahl | – | 15",
+    "Glökner | – | 6",
+    "den Hauß Armen u(nd) Bettel Vogt | – | 24",
+    "f | 6 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa podziały odsetek z legatu Cathariny Schmidt, po 6 florenów (6% od kapitału 100 florenów): z 21 marca 1775 r. i z 13 lutego 1776 r. Kapitał stoi na domu pana Felscha. Kaznodzieje dostali po 3 floreny, nauczyciele szkolni po 1 florenie 15 groszy, szpital po 15 groszy, dzwonnik po 6 groszy (w 1775 r. Dalstrom), a ubodzy domowi razem z dozorcą żebraków po 24 grosze. Pierwszy podział podpisali Goede i Lesse, drugi jest bez podpisów.",
+ "osoby": [
+  [
+   "Chatarina Schmidtin",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Catar. Schmidtin",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Dalstrom",
+   "Dahlstrom",
+   "dzwonnik, dostał 6 groszy",
+   "Chojnice"
+  ],
+  [
+   "Joh. Laur. Goede",
+   "Joann Laurentius Goede",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Johann George Lesse",
+   "Joann George Lesse",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Anna Land Meßerin[?]",
+   "",
+   "imię i nazwisko wpisane omyłkowo i skreślone, poprawione na Catharinę Schmidt",
+   ""
+  ],
+  [
+   "Felsch",
+   "Felsch",
+   "właściciel domu, na którym zabezpieczono kapitał legatu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1775-03-21",
+  "1776-02",
+  "1776-02-13"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Kreski i kropki prowadzące do kwot pominięto. Podwojone „n” w „Johann” zaznaczono kreską nad literą. „Bettel Vogt” to dozorca żebraków, bez nazwiska. Prawą stronę pisała inna ręka i nie ma na niej podpisów. W nagłówku skreślono imię i nazwisko, a nad nim dopisano „Catar. Schmidtin.”. „Anna” jest czytelne, dalszy ciąg („Land Meßerin”) pod kreską niepewny; może to też być jedno słowo „Landmeßerin”, czyli żona lub wdowa po mierniczym. Cyfry „6” w nagłówku oraz „3” i „1” w kolumnie florenów są na prawej stronie poprawiane, ale zgadzają się z sumą 6 florenów. Końce wierszy prawej strony dochodzą do krawędzi karty („Capit”, „Febr”)."
+}

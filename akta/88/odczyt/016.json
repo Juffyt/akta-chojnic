@@ -1,0 +1,85 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "24",
+   "tekst": [
+    "Anno 1769 d(en). 18. Jan: Sind die Zinse des Testam.",
+    "Seel. Frau Catharina Schmidtin wie ge-",
+    "wöhnlich vertheilet vor Anno 1768",
+    "Den Herrn Predigern U. A. C. | f 3 | –",
+    "den Herrn Schul Collegen | 1 | 15",
+    "denen Hospitals Leüten | \" | 15",
+    "denen Hauß-Armen nebst Glöckner | 1 | –",
+    "f. | 6 | –",
+    "JGEwerbeck",
+    "Christoph Splitt-",
+    "garbe"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "Anno 1770. d(en). 18 Jan. Sind die Zinsen des Testaments",
+    "Seel. Frau Cath. Schmidtin wie gewohnlich ver",
+    "theilet",
+    "Den Herrn Predigern U. A. C. | f 3 | –",
+    "Denen Herrn Schul Collegen | 1 | 15 gl",
+    "den Hospitals Leüten | | 15",
+    "d(en) Hauß-Armen nebst Glöckner | f 1 | –",
+    "f | 6 | –",
+    "JGEwerbeck",
+    "Christoph Splitgarbe"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa podziały odsetek z legatu Cathariny Schmidt, po 6 florenów: z 18 stycznia 1769 r. (za rok 1768) i z 18 stycznia 1770 r. Kaznodzieje dostali po 3 floreny, nauczyciele szkolni po 1 florenie 15 groszy, ludzie ze szpitala po 15 groszy, a ubodzy domowi razem z dzwonnikiem po 1 florenie. Podpisali Ewerbeck i Splitgarbe.",
+ "osoby": [
+  [
+   "Catharina Schmidtin",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Cath. Schmidtin",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Christoph Splitt-\ngarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Christoph Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1768",
+  "1769-01-18",
+  "1770-01-18"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Kreski i kropki prowadzące do kwot pominięto. „U. A. C.” to „Unveränderter Augsburgischer Confession”. Znak „\"” oznacza brak florenów. Obdarowanych, także dzwonnika (Glöckner), nie wymieniono z nazwiska. Podpis Splitgarbego na lewej stronie jest rozbity na dwa wiersze; na prawej jego końcówka ginie przy krawędzi karty. Na prawej stronie „gewohnlich” bez widocznego przegłosu."
+}
