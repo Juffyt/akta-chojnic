@@ -1,0 +1,202 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "8",
+   "tekst": [
+    "Von Capitahl f 300 des Seel. Hhr Adam Jsberner",
+    "Testament, hat die Stadt Conitz Verfloßene Zinsen",
+    "pr. term: 1749 mit f 18 richtig gezahlt",
+    "und an folgende eingetheilet.",
+    "[na marginesie:] Pr. A(nn)o 1749",
+    "[na marginesie:] d(en) 29 Maij",
+    "Beÿden HHhr. Prädiger Luthr. Gemeine, a f 3 | 6 | –",
+    "Beÿden HHhr Schuel Collegen a f 1½ | 3 | –",
+    "Unserem Evangelischen Lutherischen Hospithl | 2 | –",
+    "Denen Abgelebten Malcken als Freunden | 2 |",
+    "Frau Wittibt: Fritziussin | – | 24",
+    "Frau Witt: Wÿgantschen | – | 24",
+    "Fr. Görckschen | – | 18",
+    "Frau Schumanschen | – | 18",
+    "Jungfr Brom̄in | – | 12",
+    "Frau Schlachtingschen | 1 | –",
+    "Frau Wittwe Müllerin | – | 18",
+    "dem Pracher Vogt | | 6",
+    "Summa f | 18 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "9",
+   "tekst": [
+    "Seel H(err)n Adam Jsberners Testament vom Capital",
+    "f 300. so auff d(er) Stadt stehen haben, seint[?] pro termin(o)",
+    "A(nn)o 1750. d(en) 12 Febr bezahlet mit f 18 „ und an unten",
+    "benandte eingetheilet word(en).",
+    "[na marginesie:] Conit(z)",
+    "[na marginesie:] A(nn)o 1750.",
+    "[na marginesie:] Martz 27",
+    "unsern beiden H(err)n Predigern f | 6 |",
+    "unsern H(err)n Schul Collegen | 3 |",
+    "unsern Hospital | 2 |",
+    "beiden abgelebten Eheleuten Malcken[?] | 1 |",
+    "Fr Wittibe Mullerin | 1 |",
+    "Fr Wit Fritziussin | – | 21",
+    "Fr Wit. Vigantin | – | 15",
+    "Fr. Goerkin | – | 15",
+    "Fr. Wit. Schumanin | – | 12",
+    "Fr. Wit Schligtingin | – | 18",
+    "Erb. Bornheuser | – | 18",
+    "Erb. Marks[?] | – | 12",
+    "Fr. Wit Kliwertin | – | 6",
+    "Fr Wit. Hogin | – | 6",
+    "dem glöckner | – | 12",
+    "dem Pracher Vogt | – | 3",
+    "Jungfr Brom̄in | – | 12",
+    "Summa f. | 18 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 fl rocznych odsetek od 300 fl z testamentu Adama Isebernera, ulokowanych u miasta Chojnic: 29 maja 1749 r. i 27 marca 1750 r. Stałe kwoty dostali pastorzy, nauczyciele i szpital ewangelicki, resztę zgrzybiali małżonkowie Malke, wdowy, panna Bromm i dozorca żebraków. W 1750 r. doszli Bornheuser, Marks (zapis niepewny), wdowy Kliewert i Hoog oraz dzwonnik.",
+ "osoby": [
+  [
+   "Adam Jsberner",
+   "Adam Iseberner",
+   "fundator testamentu (zmarły)",
+   ""
+  ],
+  [
+   "Abgelebten Malcken",
+   "Malke",
+   "zgrzybiali staruszkowie, obdarowani z testamentu",
+   ""
+  ],
+  [
+   "abgelebten Eheleuten Malcken",
+   "Malke",
+   "zgrzybiali małżonkowie, obdarowani z testamentu",
+   ""
+  ],
+  [
+   "Frau Wittibt: Fritziussin",
+   "Fritzius",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr Wit Fritziussin",
+   "Fritzius",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Frau Witt: Wÿgantschen",
+   "Wiegandt",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr Wit. Vigantin",
+   "Wiegandt",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Görckschen",
+   "Görck",
+   "obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Goerkin",
+   "Görck",
+   "obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Frau Schumanschen",
+   "Schuman",
+   "obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Wit. Schumanin",
+   "Schuman",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Jungfr Brom̄in",
+   "Bromm",
+   "panna, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Frau Schlachtingschen",
+   "Schlachting",
+   "obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Wit Schligtingin",
+   "Schlachting",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Frau Wittwe Müllerin",
+   "Miller",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr Wittibe Mullerin",
+   "Miller",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Erb. Bornheuser",
+   "Bornheyser",
+   "obdarowany z testamentu",
+   ""
+  ],
+  [
+   "Erb. Marks",
+   "",
+   "obdarowany z testamentu, zapis niepewny",
+   ""
+  ],
+  [
+   "Fr. Wit Kliwertin",
+   "Kliewert",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr Wit. Hogin",
+   "Hoog",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1749",
+  "1749-05-29",
+  "1750",
+  "1750-02-12",
+  "1750-03-27"
+ ],
+ "uwagi": "Znak złotego oddano jako „f”, w sumach czasem „frl”, grosza jako „ghr” tam, gdzie jest zapisany; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), a „–” lub „\"” w kolumnie oznacza brak kwoty. Kropki i kreski prowadzące do kwot pominięto. Końcówki „-in” i „-sche(n)” oznaczają żonę lub wdowę, w formie ujednoliconej podano samo nazwisko. „Pracher Vogt” i „Bettel Voigt” to dozorca żebraków (urząd). Obie sumy 18 fl zgadzają się z pozycjami, także kwoty poprawiane 12 i 3 gl dla dzwonnika i dozorcy żebraków w 1750 r. Nazwisko „Malcken” na karcie 9 jest grubo przerobione, przyjęto je według wcześniejszych lat. „Marks” może brzmieć „Marx” lub „Marcks”. „Schligtingin” to zapewne ta sama wdowa co „Schlachtingschen”. „Erb.” to „Ehrbar”, tytuł mieszczanina lub rzemieślnika. Słowo „seint” (są) w nagłówku karty 9 jest niepewne. 12 lutego 1750 r. to termin odsetek, 27 marca zapisano przy podziale."
+}

@@ -1,0 +1,179 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "22",
+   "tekst": [
+    "Von des Seel: H: Adam Isberners Testament an",
+    "Capital f 300, so auf unsrer Stadt stehet, sind pro A° 176[...]",
+    "die Interessen d. 13 Jan 1764 bezahlt u(n)d an nachfolgende",
+    "d. 8 Febr eingetheilt worden.",
+    "Pr. Anno 1763.",
+    "An beÿde H: Prediger | f 6. |",
+    "„ „ H: Schul=Collegen | „ 3„ |",
+    "„ das evangel: Hospitahl | „ 3. | 15",
+    "„ H. [?] Dahlstrohm | „ 1„ | –",
+    "„ Fr. Witt Dahlckin | „ | 18",
+    "„ „ Hartwichin | „ | 18",
+    "„ „ Riemannin | „ | 18",
+    "„ „ Krupatschin | „ | 18",
+    "„ „ Haasemanin | „ | 18",
+    "Der [?] Bettel= Vogt | „ | 18",
+    "Den Rest annoch ins Hospitahl. | „ | 27.",
+    "Summa | f 18„ | –",
+    "GLesse"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "Die Zinsen von des Seel H. Ad: Isbrenners",
+    "Testament von Cap. f 300. à 6 p(ro) Cent. so auf",
+    "der Stadt steh(en) pro A(nn)o 1764. vertheilet",
+    "d(en) HH. Predigern U. A. C. | f 6. | –",
+    "d(en) HH. Schul-Collegen | 3. | –",
+    "Den Hospitals-Armen | 1. | –",
+    "Frau Vivegin | 2: | –",
+    "Kohlsin | 1: | 9",
+    "Pechbrennerin | 1. | –",
+    "Mosolffin | 1: | –",
+    "Hartwichsch, Riemansch, Haasemansch",
+    "Krupatsch à 15 gl. | 2. | –",
+    "Dem Glöckner | „ | 18",
+    "Dem Kirch Knecht | „ | 3",
+    "f. | 18. |",
+    "JGEwerbeck"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 fl odsetek z legatu Adama Isebernera za rok 1763 (wypłacone 13 stycznia, rozdane 8 lutego 1764 r.) i za rok 1764. Dostali je kaznodzieje, nauczyciele, szpital ewangelicki, Dahlstrom, wdowy, dzwonnik, sługa kościelny i dozorca żebraków. Pierwsze rozliczenie podpisał George Lesse, drugie J. G. Ewerbeck.",
+ "osoby": [
+  [
+   "Adam Isberners",
+   "Adam Iseberner",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Ad: Isbrenners",
+   "Adam Iseberner",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Dahlstrohm",
+   "Dahlstrom",
+   "kościelny (Küster), obdarowany z legatu",
+   ""
+  ],
+  [
+   "Dahlckin",
+   "Dalcke",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichsch",
+   "Hartwig",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Riemannin",
+   "Riemann",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Riemansch",
+   "Riemann",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatschin",
+   "Krupatsch",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haasemanin",
+   "Haasemann",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haasemansch",
+   "Haasemann",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Vivegin",
+   "Viveg",
+   "obdarowana z legatu (zapewne wdowa po pastorze)",
+   ""
+  ],
+  [
+   "Kohlsin",
+   "Kohlß",
+   "wdowa po burmistrzu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pechbrennerin",
+   "Pechbrenner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mosolffin",
+   "Mosolff",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "GLesse",
+   "George Lesse",
+   "podpisał rozliczenie",
+   ""
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "podpisał rozliczenie",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1763",
+  "1764-01-13",
+  "1764-02-08",
+  "1764"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl” lub „f”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy. Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę. Rok z lewego marginesu wpisano przed listą. Sumy obu stron zgadzają się z pozycjami. Karta 22 ma wyblakły atrament; ostatnia cyfra roku w nagłówku ginie w oprawie, margines podaje 1763. Kwoty dla szpitala (3 i 27) poprawiano, suma je potwierdza. Kartę 23 pisała inna ręka: nazwisko fundatora ma tam przestawione litery („Isbrenners”), a kreski nad „n” rozwinięto (Isbrenners, Pechbrennerin). „U. A. C.” to zapewne „Ungeänderter Augsburgischer Confession” (wyznanie luterańskie). Przydomek „wdowa” dla Hartwichsch, Riemansch, Haasemansch i Krupatsch wzięto z karty 22."
+}

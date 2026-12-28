@@ -1,0 +1,222 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "Von Weÿhlandt Seel: Adam Ißberners Testamen[...]",
+    "auf unsrer Stadt stehende Pro A. 1756 et 1757 die Intresse ge„",
+    "zahlet, 36 fl so an folgende vertheilet d(en) 12ten Febr: 1758",
+    "Anno 1756 et 1757",
+    "An beÿde Herren Prädiger | fl 12 |",
+    "an beÿde Herren Schul Collegen | fl 6 |",
+    "an unser Evangelisches Hospital | fl 4 |",
+    "Dem Küster Dahlstrom | fl 1 |",
+    "Fr Wittwe Fritziusche | fl 1 | gr 15",
+    "Fr. Wittwe Kliwertsche | fl 1 | gr 15",
+    "Fr Goerksche | fl 1 | gr 15",
+    "Fr Wittwe Troedlers | fl 1 |",
+    "Fr Wittwe Nordsche | fl 1 |",
+    "Fr. Wittwe Hoffmanin | fl 1 |",
+    "Ehrb. Bornhaeuser | fl 1 |",
+    "~~Ehrb:~~ Krupatsch | | gr 15",
+    "Fr. Wittwe Hartwichsche | fl 1 | gr 15",
+    "Fr. Betinsche | | gr 15",
+    "Dem Bettel Vogt Valentin | | gr 15",
+    "Der alten Neumansche | | gr 15",
+    "Der alten Wolff Hanschen | | „ 15",
+    "Der armen Waÿse | | „ 15",
+    "Summa | f 36 | „",
+    "Geo: Lesse",
+    "SGPahnke"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "Von Weÿlandt Seel: Adam Isberners Testament",
+    "auf unserer Stadt stehende pro Anno. 1758. die",
+    "Intresse gezahlt mit f 18„ und an folgende",
+    "vertheilt den 12 Febr: 1759.",
+    "Anno. 1758.",
+    "An beÿde Hhr: Prediger | f„ 6 |",
+    "– beÿde Hhr: Schul: Collegen | „ 3 |",
+    "– unser Evangelische Hospitahl | „ 2 |",
+    "Dem Küster Dahlstrom | „ | 15",
+    "Fr: Wittibe Klieverin et Sohn | „ 1 |",
+    "– Wittibe Nordin | „ | 15",
+    "– Wittibe Hoffmanin | „ 1 |",
+    "– Wittibe Harttwichin | „ | 24",
+    "– Wittibe Dahlkin Senior. | „ | 18",
+    "– Wittibe Dahlkin junior | „ 1 |",
+    "Dem Bettel Vogt | „ | 12",
+    "2 Armen Weÿsen | „ | 12",
+    "An unterschiedene Arme | „ | 24",
+    "Summa | f„ 18 | „",
+    "Geo: Lesse",
+    "SGPahnke."
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu Adama Isebernera: 36 fl za lata 1756 i 1757, rozdane 12 lutego 1758 r., oraz 18 fl za rok 1758, rozdane 12 lutego 1759 r. Dostali je kaznodzieje, nauczyciele, szpital ewangelicki, kościelny Dahlstrom, wdowy, sieroty, dozorca żebraków i ubodzy. Oba rozliczenia podpisali George Lesse i S. G. Pahnke.",
+ "osoby": [
+  [
+   "Adam Ißberners",
+   "Adam Iseberner",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Adam Isberners",
+   "Adam Iseberner",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Dahlstrom",
+   "Dahlstrom",
+   "kościelny (Küster), obdarowany z legatu",
+   ""
+  ],
+  [
+   "Fritziusche",
+   "Fritzius",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwertsche",
+   "Kliewert",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klieverin",
+   "Kliewert",
+   "wdowa, obdarowana z legatu razem z synem",
+   ""
+  ],
+  [
+   "Goerksche",
+   "Görck",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Troedlers",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordsche",
+   "Nord",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffmanin",
+   "Hoffmann",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bornhaeuser",
+   "Bornheyser",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Hartwichsche",
+   "Hartwig",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Harttwichin",
+   "Hartwig",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Betinsche",
+   "Betthin",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Valentin",
+   "Valentin",
+   "dozorca żebraków (Bettelvogt), obdarowany z legatu",
+   ""
+  ],
+  [
+   "Neumansche",
+   "Neumann",
+   "stara kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wolff Hanschen",
+   "",
+   "stara kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dahlkin Senior",
+   "Dalcke",
+   "wdowa (starsza), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dahlkin junior",
+   "Dalcke",
+   "wdowa (młodsza), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Geo: Lesse",
+   "George Lesse",
+   "podpisał rozliczenie",
+   ""
+  ],
+  [
+   "SGPahnke",
+   "Simon Gottfried Pahncke",
+   "podpisał rozliczenie",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1756",
+  "1757",
+  "1758-02-12",
+  "1758",
+  "1759-02-12"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl” lub „f”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy. Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę. Rok z lewego marginesu wpisano przed listą. Sumy obu stron zgadzają się z pozycjami; niektóre „15” na karcie 16 wyglądają jak „13”, ale suma potwierdza 15. Koniec słowa „Testament” na karcie 16 zasłania oprawa. „Wolff Hanschen” to może wdowa po Hansie Wolffie lub samo przezwisko, zapis bez formy ujednoliconej. „Troedlers” może być zawodem męża."
+}

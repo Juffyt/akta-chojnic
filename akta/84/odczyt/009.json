@@ -1,0 +1,243 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "10",
+   "tekst": [
+    "Weÿland Seel: Adam Jßberners Testament",
+    "So auf Unserer Stadt stehet Capitahl f 300",
+    "dieses A(nn)o 1751 Jahr, die Intressen bezahlt f: 18",
+    "und an Nachfolgende eingetheilet Worden.",
+    "Beÿden HHhr: Prädigern à f 3 „ Empfang(en) f: | 6 | –",
+    "Beÿde Hhr. Schuel Collegen à f 1½ „ mit | 3 | –",
+    "Unserem Evanjelischen Luthris: Hospitahl: | 2 | –",
+    "dem Abgelebten Mahlcken | 1 | –",
+    "Fr: Wittibten Fritziußin | | 24",
+    "dem Küster | – | 15",
+    "Fr: Wittib. Wÿgantschen | – | 24",
+    "Frau Schumanschen | – | 15",
+    "der Blinden Frauen Schlachtingschen | – | 18",
+    "Frau Görckschen | | 15",
+    "Ehrb: Born Heuser | | 12",
+    "Frau Wittib Kliwertschen | – | 6",
+    "Jungfr: Brom̄in | – | 9",
+    "Frau Wittibten Krafftschen | – | 18",
+    "Frau Wittib Schlunckschen 6 ghr Noch Frau W. Hochschen 6 gh. | | 12",
+    "dem Pracher Voigt | | 6",
+    "Frau Wittib: Pauelschen[?] | | 6",
+    "Summa f | 18 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "Des Weÿ Land Seel: Adam Jsberner Testament",
+    "Capitahl f: 300, so auf Unserer Stadt stehet, dieses",
+    "pr: A(nn)o 1752 gefällige Intressen gezahlt Worden",
+    "frl 18 so an Nachfolgende eingetheilet",
+    "[nagłówek kolumn:] | frl | ghr",
+    "Beÿden HHhr Prädigern Lutherisch Gemein",
+    "à frl 3. mitt | 6 |",
+    "Beÿden HHhr: Schuel Collögen à f 1½ | 3 |",
+    "Unseren Evanjelischen Lutherischen Hospithal | 2 |",
+    "Fr. Wittibten Fritziussin | – | 24",
+    "Fr. Witt: Vigantschen | – | 24",
+    "Frau Schumanschen | – | 18",
+    "Fr: Görckschen | – | 15",
+    "Fr. Witt: Kliwert=schen | – | 9",
+    "Fr Wittibten Krafftschen | – | 18",
+    "der Blinden Fr: Schlachtingschen | – | 18",
+    "Fr. Wittib Hogschen | – | 9",
+    "dem Kister | – | 15",
+    "Frau Witten Pauelschen | – | 15",
+    "Daniel Reiman[?] gewesene Beth Vater | – | 12",
+    "Fr Schlunckschen 9 ghr Witt: Born Heuser 12 ghr | – | 21",
+    "Jungfer Brom̄in | – | 6",
+    "dem Bettel Voigt | – | 6",
+    "Summa f | 18 |"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 fl rocznych odsetek od 300 fl z testamentu Adama Isebernera, ulokowanych u miasta Chojnic, za lata 1751 i 1752. Oprócz pastorów, nauczycieli i szpitala ewangelickiego pieniądze dostali kościelny, wdowy, niewidoma Schlachting, panna Bromm i dozorca żebraków. W 1752 r. obdarowano też Daniela Reimana (zapis niepewny), byłego „Beth Vater”.",
+ "osoby": [
+  [
+   "Adam Jßberners",
+   "Adam Iseberner",
+   "fundator testamentu (zmarły)",
+   ""
+  ],
+  [
+   "Adam Jsberner",
+   "Adam Iseberner",
+   "fundator testamentu (zmarły)",
+   ""
+  ],
+  [
+   "Abgelebten Mahlcken",
+   "Malke",
+   "zgrzybiały starzec, obdarowany z testamentu",
+   ""
+  ],
+  [
+   "Fr: Wittibten Fritziußin",
+   "Fritzius",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Wittibten Fritziussin",
+   "Fritzius",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr: Wittib. Wÿgantschen",
+   "Wiegandt",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Witt: Vigantschen",
+   "Wiegandt",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Frau Schumanschen",
+   "Schuman",
+   "obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Blinden Frauen Schlachtingschen",
+   "Schlachting",
+   "niewidoma kobieta, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Blinden Fr: Schlachtingschen",
+   "Schlachting",
+   "niewidoma kobieta, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Frau Görckschen",
+   "Görck",
+   "obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr: Görckschen",
+   "Görck",
+   "obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Ehrb: Born Heuser",
+   "Bornheyser",
+   "obdarowany z testamentu",
+   ""
+  ],
+  [
+   "Witt: Born Heuser",
+   "Bornheyser",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Frau Wittib Kliwertschen",
+   "Kliewert",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Witt: Kliwert=schen",
+   "Kliewert",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Jungfr: Brom̄in",
+   "Bromm",
+   "panna, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Jungfer Brom̄in",
+   "Bromm",
+   "panna, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Frau Wittibten Krafftschen",
+   "Krafft",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr Wittibten Krafftschen",
+   "Krafft",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Frau Wittib Schlunckschen",
+   "Schlunck",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr Schlunckschen",
+   "Schlunck",
+   "obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Frau W. Hochschen",
+   "Hoog",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Wittib Hogschen",
+   "Hoog",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Frau Wittib: Pauelschen",
+   "Paul",
+   "wdowa, obdarowana z testamentu, zapis niepewny",
+   ""
+  ],
+  [
+   "Frau Witten Pauelschen",
+   "Paul",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Daniel Reiman",
+   "",
+   "były „Beth Vater”, obdarowany z testamentu, nazwisko niepewne",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1751",
+  "1752"
+ ],
+ "uwagi": "Znak złotego oddano jako „f”, w sumach czasem „frl”, grosza jako „ghr” tam, gdzie jest zapisany; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), a „–” lub „\"” w kolumnie oznacza brak kwoty. Kropki i kreski prowadzące do kwot pominięto. Końcówki „-in” i „-sche(n)” oznaczają żonę lub wdowę, w formie ujednoliconej podano samo nazwisko. „Pracher Vogt” i „Bettel Voigt” to dozorca żebraków (urząd). Obie sumy 18 fl zgadzają się z pozycjami i potwierdzają kwoty poprawiane: na karcie 10 „9” przy pannie Bromm i „12” przy Schlunck i Hoog, na karcie 11 „18” przy Schuman, „21” przy Schlunck i Bornheuser oraz „6” przy pannie Bromm. Nazwisko „Pauelschen” na karcie 10 jest grubo przerobione, przyjęto je według karty 11. Imię i nazwisko „Daniel Reiman” też są przerobione i rozmazane. „Beth Vater” może oznaczać przewodnika modlitw, na przykład w szpitalu. Przy „Born Heuser” na karcie 11 stoi „Witt:”, więc zapewne chodzi o wdowę. „Hochschen” i „Hogschen” to zapewne ta sama wdowa. „Witten” to zapewne skrócone „Wittwen”."
+}

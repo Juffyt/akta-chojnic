@@ -1,0 +1,165 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "Des Weÿland Seel. H(err)n Adam Jsberners Testament Vom Ca-",
+    "pital f 300: so auff der Stadt stehet, seit von A(nn)o 1743 [kleks]",
+    "1744: 1745. die 3 Jährig Verfloßene Interessen a 6 pcto von",
+    "unß Curatores Testamenti an Untenbenandte Richtig einge",
+    "theilet worden",
+    "[na marginesie:] pro A(nn)o",
+    "[na marginesie:] 1743",
+    "[na marginesie:] 1744",
+    "[na marginesie:] 1745.",
+    "A(nn)o 1745: d(en) 29 July die 3 Jährig(e)",
+    "Provision an Nachfolgende eingetheilet",
+    "beiden H(err)n Predigern Evangl Lutherischer Gemein f. | 18 | –",
+    "beid(en) H(err)n Schull Collögen d(er)[?] Lutherischen Schullen | 9 | –",
+    "Unserm Evangl Lutherischen Hospital | 8 | –",
+    "Fr. Wittibe Fritiussin Junior | 3 | –",
+    "Fr. Wittibe Bankin | 3 |",
+    "Fr Wittibe Schlachtingin | 3 |",
+    "Fr Wittibe Vigantin | 2 |",
+    "dem Alten Joachim | 3 |",
+    "der Wittibe Pracher Vögtin Ihrem Sohn | 3 |",
+    "dem Pracher Vogt | 2 |",
+    "3 Jähriger Summa | 54. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "Vom Capital f 300 „ deß Seel H(err)n Adam Jsberners Tes-",
+    "tament hat die Stadt Conitz die Verfloßene Zinsen pro.",
+    "Termino. 1746. mit f 18. richtig bezahlet, und von unß",
+    "Executores Testamenti: H(er)r Præsident Martin Kohlsen, u. Johan",
+    "Matthias Lesse. an folgende eingetheilet.",
+    "[na marginesie:] A(nn)o 1746",
+    "[na marginesie:] Monat. July",
+    "beiden H(err)n Predigern Luthr: gemeinde f. | 6 | –",
+    "beiden H(err)n Schull Collögen | 3 | –",
+    "Unserem Hospital | 2 | –",
+    "Fr. Wittibe Fritiussin | 1 |",
+    "Fr. Wittibe Bankin | 1 | –",
+    "Fr. Wittibe Görkin | 1 |",
+    "Fr. Wittibe Vigantin | \" | 24",
+    "Fr Wittibe Schlagtingin | \" | 24",
+    "Jungfr Brom̄in | \" | 18",
+    "dem Alten Jochim | 1 | –",
+    "der Alten Pracher Vögtin | \" | 12",
+    "dem Pracher Vogt | \" | 12",
+    "Summa | 18 | –"
+   ]
+  }
+ ],
+ "streszczenie": "W lipcu 1745 r. kuratorzy testamentu Adama Isebernera rozdali 54 fl odsetek za trzy lata (1743–1745) od 300 fl ulokowanych u miasta Chojnic, a w lipcu 1746 r. dalsze 18 fl za jeden rok. Pieniądze dostali dwaj pastorzy luterańscy, nauczyciele, szpital ewangelicki, wdowy, stary Jochim i dozorca żebraków. Jako wykonawcy testamentu wymienieni są prezydent Martin Kohlß i Johann Matthias Lesse.",
+ "osoby": [
+  [
+   "Adam Jsberners",
+   "Adam Iseberner",
+   "fundator testamentu (zmarły)",
+   ""
+  ],
+  [
+   "Martin Kohlsen",
+   "Martin Kohlß",
+   "prezydent miasta, wykonawca testamentu",
+   "Chojnice"
+  ],
+  [
+   "Johan Matthias Lesse",
+   "Joann Matthias Lesse",
+   "wykonawca testamentu",
+   ""
+  ],
+  [
+   "Fr. Wittibe Fritiussin Junior",
+   "Fritzius",
+   "młodsza wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Wittibe Fritiussin",
+   "Fritzius",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Wittibe Bankin",
+   "Banck",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr Wittibe Schlachtingin",
+   "Schlachting",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr Wittibe Schlagtingin",
+   "Schlachting",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr Wittibe Vigantin",
+   "Wiegandt",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Wittibe Vigantin",
+   "Wiegandt",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Wittibe Görkin",
+   "Görck",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Jungfr Brom̄in",
+   "Bromm",
+   "panna, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Alten Joachim",
+   "",
+   "starzec, obdarowany z testamentu",
+   ""
+  ],
+  [
+   "Alten Jochim",
+   "",
+   "starzec, obdarowany z testamentu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1743",
+  "1744",
+  "1745",
+  "1745-07-29",
+  "1746",
+  "1746-07"
+ ],
+ "uwagi": "Znak złotego oddano jako „f”, w sumach czasem „frl”, grosza jako „ghr” tam, gdzie jest zapisany; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), a „–” lub „\"” w kolumnie oznacza brak kwoty. Kropki i kreski prowadzące do kwot pominięto. Końcówki „-in” i „-sche(n)” oznaczają żonę lub wdowę, w formie ujednoliconej podano samo nazwisko. „Pracher Vogt” i „Bettel Voigt” to dozorca żebraków (urząd). Sumy 54 fl i 18 fl zgadzają się z pozycjami. Na lewej stronie po roku 1743 jest kleks. Skrót przed „Lutherischen Schullen” jest zlany z sąsiednimi literami. Nie wiadomo, czy „Joachim/Jochim” to imię, czy nazwisko, dlatego nie podano formy ujednoliconej. „Pracher Vögtin” to zapewne wdowa po dozorcy żebraków. W „Brom̄in” kreska nad „m” oznacza podwojenie."
+}

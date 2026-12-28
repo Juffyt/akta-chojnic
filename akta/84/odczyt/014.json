@@ -1,0 +1,178 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20",
+   "tekst": [
+    "Von des Seel. Hn Adam Isberners Testament von Capitahl.",
+    "f 300, so auf unsrer Stadt stehet, sind pro Anno 1761 die Inte",
+    "resse A° 1762 d: 6 Febr bezahlt u(n)d an folgende eingetheilet",
+    "worden.",
+    "Pro A° 1761",
+    "An beÿde Hn Prediger | f 6 | –",
+    "„ „ Hn Schul Collegen | „ 3 | –",
+    "„ das evangel: Hospitahl | „ 2 | –",
+    "„ Mstr Dahlstrom | „ 1 | –",
+    "„ Fr: Bmstr Kohlsin | „ 2 | –",
+    "„ Fr: Witt: Nordin | „ | 15 gl.",
+    "„ „ „ Dalckin | „ | 15 gl.",
+    "„ „ „ Hoffmanin | „ | 15",
+    "„ „ „ Hartwichin | „ | 15",
+    "„ „ „ Kliwertin | „ | 15 gl.",
+    "„ „ „ Krupatschin | „ | 15 gl.",
+    "Dem Bettel: Vogt | „ | 15",
+    "Dem alten Sieverten | „ | 15 gl.",
+    "Summa | f 18 | –",
+    "GL."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "Von des Seel. Herrn Adam Isberners Testament von",
+    "Capital f 300. so auf unserer Stadt stehet, sind pr A° 1762.",
+    "die Interesse völlig.",
+    "Ist A° 1763. d(en) 3 Jann anfolgende ausgetheilet worden",
+    "Pro A° 1762",
+    "An beyde Herrn Prediger | f 6 | –",
+    "D° Hrn Schul Collegen | 3 | –",
+    "Das evangelische Hospithal | „ 2 | –",
+    "Dem Küster Dahlstromm | „ 1 | 6",
+    "Frau Bürg Kohlsin | „ 2 | –",
+    "Fr Witt. Nordin | „ – | 18",
+    "D° Dahlckin | „ | 18",
+    "D° Riemanin | „ | 18",
+    "D° Hoffmannin | „ | 18",
+    "D° Hartwichin | „ | 18",
+    "D° Kruppatschin | | 12",
+    "Dem Bettel Vogt | „ | 12",
+    "Summa | fl 18 | –",
+    "GLesse"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 fl odsetek z legatu Adama Isebernera: za rok 1761 (wypłacone 6 lutego 1762 r.) i za rok 1762 (rozdane 3 stycznia 1763 r.). Dostali je kaznodzieje, nauczyciele, szpital ewangelicki, kościelny Dahlstrom, wdowa po burmistrzu Kohlsin, inne wdowy, dozorca żebraków i stary Sievert. Rozliczenia podpisał George Lesse.",
+ "osoby": [
+  [
+   "Adam Isberners",
+   "Adam Iseberner",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Dahlstrom",
+   "Dahlstrom",
+   "kościelny (Küster), obdarowany z legatu",
+   ""
+  ],
+  [
+   "Dahlstromm",
+   "Dahlstrom",
+   "kościelny (Küster), obdarowany z legatu",
+   ""
+  ],
+  [
+   "Kohlsin",
+   "Kohlß",
+   "wdowa po burmistrzu, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dalckin",
+   "Dalcke",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dahlckin",
+   "Dalcke",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffmanin",
+   "Hoffmann",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffmannin",
+   "Hoffmann",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwertin",
+   "Kliewert",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatschin",
+   "Krupatsch",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kruppatschin",
+   "Krupatsch",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Riemanin",
+   "Riemann",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sieverten",
+   "",
+   "stary człowiek, obdarowany z legatu",
+   ""
+  ],
+  [
+   "GL.",
+   "George Lesse",
+   "podpisał rozliczenie (inicjały)",
+   ""
+  ],
+  [
+   "GLesse",
+   "George Lesse",
+   "podpisał rozliczenie",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1761",
+  "1762-02-06",
+  "1762",
+  "1763-01-03"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl” lub „f”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy. Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę. Rok z lewego marginesu wpisano przed listą. Sumy obu stron zgadzają się z pozycjami. Kreskę nad „n” i „m” (Anno, Jann, Summa, Hoffmannin, Dahlstromm) rozwinięto. Nazwiska Krupatschin (karta 20) i Nordin (karta 21) poprawiano; przed Hoffmannin na karcie 21 jest przekreślona, zaczęta litera, zapewne D. „Bmstr” i „Bürg” przy Kohlsin oznaczają burmistrzową. Formy nazwiska Sieverten nie ustalono (Sievert lub Siebert). Na karcie 20 pieczątka archiwum w Bydgoszczy."
+}

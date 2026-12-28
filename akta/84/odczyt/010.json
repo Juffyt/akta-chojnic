@@ -1,0 +1,263 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "12",
+   "tekst": [
+    "Die Von Weÿland Seel. Adam Jßberner Testa-",
+    "ment, Capithal f: 300 so auf Unserer Stadt stehen",
+    "sind dieses A(nn)o 1753 Jahr gefällige Zinsen mit f 18",
+    "gezahlt Worden, und an nachfolgende eingetheilet",
+    "[na marginesie:] A(nn)o. 1753",
+    "[na marginesie:] d(en) 21 Xbr:",
+    "[na marginesie:] eingetheilet",
+    "Beÿden HHhr. Prädigern Jeden à f 3 mit[?] f | 6 | –",
+    "Beÿden HHhr: Schuel Collegen à frl 1½ | 3 | –",
+    "Unserem Evanjelischen Hospitahl | 2 | –",
+    "Frau Wittwen Fritziuschen | – | 18",
+    "Fr. Witt: Wÿgantschen | – | 18",
+    "Frau Schumanschen | – | 18",
+    "Fr: Witt: Krafftschen | – | 18",
+    "Fr: Wittwen Kliwertschen | | 12",
+    "Fr. Witt: Hochschen | – | 12",
+    "der Blinden Fr: Schlachtingschen | – | 21",
+    "Born Heuser | – | 12",
+    "dem Küster | – | 15",
+    "Wittwen Treÿdlern | – | 12",
+    "Frau Görckschen | – | 12",
+    "Jungfer Brom̄in | – | 12",
+    "Fr. Wittwen Schlunckschen | – | 12",
+    "dem Bettel Voigt | – | 6",
+    "{Frau Wittwen Thiedschen 3} | – | 3",
+    "Wittwen Bechtschen[?] | – | 9",
+    "Summa frl: | 18 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "Des Weÿ Land Seel: Adam Jsberner Testament",
+    "Von Capitahl f: 300, auf Unserer Stadt stehen",
+    "sind dieses A(nn)o 1754 gefällige Zinsen gezahlt",
+    "und nachfolgenden eingetheilet Worden",
+    "[na marginesie:] A(nn)o 1754",
+    "[na marginesie:] d(en) 23 Xbr:",
+    "[na marginesie:] eingetheilt",
+    "Beÿden HHhr. Prädiger Jeden à f: 3 f: | 6 | ghr:",
+    "Beÿden HHhr. Schuel Collegen à f: 1½ | 3 | –",
+    "Unsern Evanjelischen Hospithal | 2 | –",
+    "Fr: Wittwen Fritziussin | – | 21",
+    "Fr. Schlachtingsche die Blinde Fr: auf der Neu[...] | 1 | –",
+    "Fr: Schumansche | – | 18",
+    "Fr: Krafftsche | – | 18",
+    "Fr. Witt: Kliwertsche | – | 12",
+    "Fr. Hogsche | – | 15",
+    "Ehrb. Born Heiser | – | 15",
+    "Fr. Treidlersche | – | 12",
+    "Frau Görcksche | – | 15",
+    "Fr. Wittwe Schluncksche | – | 15",
+    "Fr. Thiedsche | – | 12",
+    "Wittibt Bechtsche[?] | | 6",
+    "dem Kister Mstr[?]. Pahlstrom[?] | – | 15",
+    "dem Bettel Voigt | | 6",
+    "Summa f. | 18 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 fl rocznych odsetek od 300 fl z testamentu Adama Isebernera, ulokowanych u miasta Chojnic: 21 grudnia 1753 r. i 23 grudnia 1754 r. Pieniądze dostali pastorzy, nauczyciele, szpital ewangelicki, kościelny, Bornheuser, kilkanaście kobiet, głównie wdów, i dozorca żebraków. W 1754 r. niewidoma Schlachting dostała 1 fl, najwięcej z ubogich.",
+ "osoby": [
+  [
+   "Adam Jßberner",
+   "Adam Iseberner",
+   "fundator testamentu (zmarły)",
+   ""
+  ],
+  [
+   "Adam Jsberner",
+   "Adam Iseberner",
+   "fundator testamentu (zmarły)",
+   ""
+  ],
+  [
+   "Frau Wittwen Fritziuschen",
+   "Fritzius",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr: Wittwen Fritziussin",
+   "Fritzius",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Witt: Wÿgantschen",
+   "Wiegandt",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Frau Schumanschen",
+   "Schuman",
+   "obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr: Schumansche",
+   "Schuman",
+   "obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr: Witt: Krafftschen",
+   "Krafft",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr: Krafftsche",
+   "Krafft",
+   "obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr: Wittwen Kliwertschen",
+   "Kliewert",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Witt: Kliwertsche",
+   "Kliewert",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Witt: Hochschen",
+   "Hoog",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Hogsche",
+   "Hoog",
+   "obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Blinden Fr: Schlachtingschen",
+   "Schlachting",
+   "niewidoma kobieta, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Schlachtingsche",
+   "Schlachting",
+   "niewidoma kobieta, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Born Heuser",
+   "Bornheyser",
+   "obdarowany z testamentu",
+   ""
+  ],
+  [
+   "Ehrb. Born Heiser",
+   "Bornheyser",
+   "obdarowany z testamentu",
+   ""
+  ],
+  [
+   "Wittwen Treÿdlern",
+   "",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Treidlersche",
+   "",
+   "obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Frau Görckschen",
+   "Görck",
+   "obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Frau Görcksche",
+   "Görck",
+   "obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Jungfer Brom̄in",
+   "Bromm",
+   "panna, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Wittwen Schlunckschen",
+   "Schlunck",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Wittwe Schluncksche",
+   "Schlunck",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Frau Wittwen Thiedschen",
+   "",
+   "wdowa, obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Fr. Thiedsche",
+   "",
+   "obdarowana z testamentu",
+   ""
+  ],
+  [
+   "Wittwen Bechtschen",
+   "",
+   "wdowa, obdarowana z testamentu, zapis niepewny",
+   ""
+  ],
+  [
+   "Wittibt Bechtsche",
+   "",
+   "wdowa, obdarowana z testamentu, zapis niepewny",
+   ""
+  ],
+  [
+   "Pahlstrom",
+   "",
+   "kościelny, obdarowany z testamentu, nazwisko niepewne",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1753",
+  "1753-12-21",
+  "1754",
+  "1754-12-23"
+ ],
+ "uwagi": "Znak złotego oddano jako „f”, w sumach czasem „frl”, grosza jako „ghr” tam, gdzie jest zapisany; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), a „–” lub „\"” w kolumnie oznacza brak kwoty. Kropki i kreski prowadzące do kwot pominięto. Końcówki „-in” i „-sche(n)” oznaczają żonę lub wdowę, w formie ujednoliconej podano samo nazwisko. „Pracher Vogt” i „Bettel Voigt” to dozorca żebraków (urząd). Obie sumy 18 fl zgadzają się z pozycjami i potwierdzają dwie poprawiane kwoty 18 gl na karcie 13. Wiersz z wdową Thied dopisano między wierszami. Skrót „Xbr” to grudzień. „Fritziuschen” można też czytać „Fritzinschen”. Nazwisko kościelnego zaczyna się literą podobną do „P”, ale to zapewne „Dahlstrom”: Olof Dahlstrom był później dzwonnikiem (jednostka 83); skrót przed nazwiskiem to może „Meister”. „Treidlersche” może oznaczać handlarkę starzyzną albo nazwisko. Koniec słowa po „auf der Neu” jest ucięty przy linii kolumny; to zapewne nazwa miejsca, gdzie mieszkała niewidoma."
+}

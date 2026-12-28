@@ -1,0 +1,167 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "14",
+   "tekst": [
+    "Von Capitahl f 300 des Weÿlandt",
+    "Seel. Adam Isberner Testament, so auf",
+    "Unser Stadt stehet, sind pr. A° 1755 die",
+    "Intressen mit f 18 gezahlt Worden und",
+    "folgenden ein getheilet.",
+    "pr: A° 1755",
+    "Ter: [?] Johan",
+    "Beÿden HHer: Prädigern à f 3. | frh: 6 |",
+    "Beÿden HHr Schuel Collegen | 3 |",
+    "Unserem Evangelischen Hospithal | 2 |",
+    "Frh. Wittwibten Fritziuschen | – | 27",
+    "Fr: Schumanschen 24 / Frh. Hogschen f 1 | 1 | 24",
+    "Frau Görckschen 27. / Frh. Schlunckschen | 1 | 27",
+    "Fr: Witt: Kliwertschen. Frh: Treüdlerschen | | 27",
+    "Ehrb. Bornheüser | – | 15",
+    "Dem Kister Dahlstrom | – | 15",
+    "Fr. Witt. Behtschen | – | 6",
+    "Michael Kruppatz [?] | | 6",
+    "Dem Bettel Voigt | – | 3",
+    "frh. | 18 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "Von Weÿlandt Seel: Adam Ißberner",
+    "Testament, auf Unserer Stadt stehend Pro. A° 1755",
+    "die Intressen gezahlt Worden mit f: 18, so an",
+    "folgende ein Getheilet.",
+    "Pr: A° 1756.",
+    "S. Johne.",
+    "Beÿden HHer: Prädiger | frh: 6 |",
+    "Beÿden HH Schuel Collegen sind [?] | 3 |",
+    "Unseren Evangelischen Hospithal | 2 |",
+    "Fr Wittwen Fritziuschen [?] | – | 27",
+    "Fr. Witt. Schumanschen | – | 24",
+    "Fr Görckschen | |",
+    "Ehrb: Bornheüser | |",
+    "Fr. Witt Kliwertschen | | 15",
+    "Dem Kister Dahlstrom seiner Bemüh[...] | – | 15",
+    "Fr: Kliwertschen | | 15",
+    "Frau | |",
+    "Fr Wittwen Bethschen | | 6",
+    "Michael Kruppatsch | | 6",
+    "Dem Bettel Voigt | | 3",
+    "Fr: Wittwen Schlunckschen | | 15",
+    "Summa frh | 18 |"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 fl odsetek od 300 fl legatu Adama Isebernera, zapisanych na mieście, za rok 1755 (termin św. Jana). Pieniądze dostali kaznodzieje, nauczyciele, szpital ewangelicki, wdowy, kościelny i ubodzy. Druga strona to niedokończone rozliczenie za 1756 r.",
+ "osoby": [
+  [
+   "Adam Isberner",
+   "Adam Iseberner",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Adam Ißberner",
+   "Adam Iseberner",
+   "fundator legatu, zmarły",
+   ""
+  ],
+  [
+   "Fritziuschen",
+   "Fritzius",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schumanschen",
+   "Schuman",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hogschen",
+   "Hoog",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Görckschen",
+   "Görck",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlunckschen",
+   "Schlunck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwertschen",
+   "Kliewert",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Treüdlerschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bornheüser",
+   "Bornheyser",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Dahlstrom",
+   "Dahlstrom",
+   "kościelny (Küster), obdarowany z legatu",
+   ""
+  ],
+  [
+   "Behtschen",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bethschen",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michael Kruppatz",
+   "Michael Krupatsch",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Michael Kruppatsch",
+   "Michael Krupatsch",
+   "obdarowany z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1755",
+  "1756"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl” lub „f”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy. Końcówki „-sche(n)” i „-in” oznaczają żonę lub wdowę. Rok z lewego marginesu wpisano przed listą. Znak „frh:” przy kwotach to zapewne skrót florena, przy nazwiskach kobiet skrót „Frau”. Suma na karcie 14 zgadza się z pozycjami. Na karcie 15 nagłówek ma rok 1755, a margines 1756; przy Görckschen i Bornheüser brak kwot, w wierszu „Frau” brak nazwiska, a pozycje dają tylko 15 fl 6 gl zamiast 18 fl. Rozliczenie za 1756 r. zapisano ponownie na karcie 16. „S. Johne” i „Ter: Johan” to termin św. Jana. Nazwisko Treüdlerschen (na karcie 16 „Troedlers”) może być zawodem (handlarz starzyzną); Behtschen/Bethschen jest niepewne, może to Betinsche z karty 16. Słowo po „seiner” na karcie 15 ginie na linii kolumny."
+}
