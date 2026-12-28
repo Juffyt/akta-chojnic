@@ -1,0 +1,270 @@
+{
+ "skan": 60,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "112",
+   "tekst": [
+    "Anno 1761 Sind die Intressen Von Weyland Thomas Klatten Testa",
+    "ment So auff Ehrbahren Gabriel Schmits Hauß gestanden Capital",
+    "150 fl a 6 pC von 2 Jahren Noch von 50 fl Capital 2½ fl pC so auf",
+    "der Stadt stehet von 2 Jahren richtig ausgetheilet | fl | gl",
+    "[na marginesie:] d(en)",
+    "H(erren) Prediger | 8 |",
+    "H(erren) Schul Collegen | 4 |",
+    "Hospitalschen | 2 | 15",
+    "dem Glöckner | 1 | 6",
+    "Fr Wittwe Kohlsin | 1 | 9",
+    "Fr Nordin et Hoffmannin | | 18",
+    "Fr Hartwichin et Dalckin | | 18",
+    "Fr Klivertin u Sohn | | 18",
+    "Fr Dirringin et Haßlin | | 18",
+    "{der} ~~[...]~~ Hoffman 6 gl Krupatzsche 9 gl | | 15",
+    "der Bettel Voigt 9 gl Valentinsche 6 gl | | 15",
+    "Fr Haßlin | | 9",
+    "Hedewig u Zitsche | | 12",
+    "Zadacks u Ertmuth | | 12",
+    "Müller Staffers | | 6",
+    "An die Kirche zum Heil Geist | 1 | 18",
+    "fl | 23 |",
+    "[inną ręką:]",
+    "Obige Berechnung und Vertheilung derer Von",
+    "dem legato Klattiano herrührenden und auf",
+    "des Ehrb Salamon Giltczewski[?] Bürgers und",
+    "Fleischauern hieselbst ~~stehenden Capital~~ {Hauße} von",
+    "150 fl Capital wird ratihabiret und die Her",
+    "ren Vorsteher der Kirche zum Heil. Geist alß per",
+    "petui executores prærecensiti legati hierü-",
+    "ber gebührend quietiret. Conitz d(en) 14[?] Xbr",
+    "Ao 1761.",
+    "J A. Klevert",
+    "Jud. Pupill. Præses mppria"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "113",
+   "tekst": [
+    "Anno 1762 Sind die Intressen Von Weÿlandt Thomas Klatten Testament",
+    "So auff Ehrbahren Mstr Gilscheffski[?] Hauße stehet Capital 150 fl",
+    "a 6 pC Noch von 50 fl Capital 2½ fl pC so auff der Stadt stehet",
+    "an folgende vertheilet worden",
+    "Herren Prediger | 4 |",
+    "Herren Schul Collegen | 2 |",
+    "Hospitalschen | 1 | 7½",
+    "Fr Witwe Kohlsin | | 18",
+    "Fr Witwe Schmittin | | 9",
+    "der Glöckner | | 18",
+    "Fr Nordin et Hoffmannin | | 9",
+    "Fr Hartwichin et Dalckin | | 9",
+    "Fr Niemannin[?] et Haßlin | | 9",
+    "Krupatz et Hedewig | | 9",
+    "Zadacks et Ertmuth | | 6",
+    "Michel Görck et Valentinsche | | 6",
+    "der Bettel Voigt | | 6",
+    "An die Kirche zum Heil. Geist | | 28½",
+    "fl | 11 | 15 gl",
+    "[inną ręką:]",
+    "Vorstehende Berechnung und Eintheilung derer",
+    "von dem legato Klattiano herrührende Zin-",
+    "sen von dem capital einer Summe von 150 fl",
+    "pr[?] wird hiedurch ratihabiret und die Her-",
+    "ren Vorsteher der Kirche zum Heil. Geist alß",
+    "perpetui distributores prædicti legati hierü-",
+    "ber gebührend quietiret. so geschehen in Conitz",
+    "d(en) 18 December Ao 1762.",
+    "J A Klevert.",
+    "Præconsul et Judicii",
+    "Pupillaris Præses mppria"
+   ]
+  }
+ ],
+ "streszczenie": "W 1761 r. rozdano 23 fl odsetek z legatu Klattego za dwa lata, a w 1762 r. 11 fl 15 gl za jeden rok. Kapitał 150 fl, dotąd na domu Gabriela Schmitta, stoi już na domu Gilczewskiego, chojnickiego obywatela i rzeźnika, a 50 fl na mieście. Oba rachunki zatwierdził Klevert, przewodniczący sądu sierocego, w grudniu 1761 i 18 grudnia 1762 r.",
+ "osoby": [
+  [
+   "Thomas Klatten",
+   "Thomas Klatte",
+   "zmarły fundator legatu",
+   ""
+  ],
+  [
+   "Gabriel Schmits",
+   "Gabriel Schmitt",
+   "dawny dłużnik legatu, na jego domu stało 150 fl",
+   ""
+  ],
+  [
+   "Salamon Giltczewski",
+   "P. S. Gilczewski",
+   "obywatel i rzeźnik, właściciel domu obciążonego 150 fl, zapis niepewny",
+   ""
+  ],
+  [
+   "Mstr Gilscheffski",
+   "P. S. Gilczewski",
+   "mistrz, właściciel domu obciążonego 150 fl, zapis niepewny",
+   ""
+  ],
+  [
+   "J A. Klevert",
+   "Joannes Albertus Klewert",
+   "przewodniczący sądu sierocego, zatwierdza rachunek z 1761 r.",
+   ""
+  ],
+  [
+   "J A Klevert",
+   "Joannes Albertus Klewert",
+   "burmistrz i przewodniczący sądu sierocego, zatwierdza rachunek z 1762 r.",
+   ""
+  ],
+  [
+   "Fr Wittwe Kohlsin",
+   "Kohlß",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Witwe Kohlsin",
+   "Kohlß",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Witwe Schmittin",
+   "Schmitt",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Nordin",
+   "Nord",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffmannin",
+   "Hoffmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffman 6 gl",
+   "Hoffmann",
+   "mężczyzna obdarowany z legatu",
+   ""
+  ],
+  [
+   "Fr Hartwichin",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dalckin",
+   "Dalcke",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Klivertin",
+   "Kliewert",
+   "obdarowana z legatu razem z synem",
+   ""
+  ],
+  [
+   "Fr Dirringin",
+   "Dirring",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haßlin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Haßlin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatzsche",
+   "Krupatsch",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatz",
+   "Krupatsch",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hedewig",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Zitsche",
+   "",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zadacks",
+   "Zadack",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ertmuth",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Müller Staffers",
+   "",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Niemannin",
+   "",
+   "obdarowana z legatu, zapis niepewny",
+   ""
+  ],
+  [
+   "Michel Görck",
+   "Michel Görck",
+   "obdarowany z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1761",
+  "1761-12-14",
+  "1762",
+  "1762-12-18"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), znak „\"” lub „–” w kolumnie złotych oznacza brak złotych. Końcówki „-in” i „-sche” oznaczają żonę lub wdowę (czasem córkę). Na karcie 113 obok jest starszy, wyblakły numer 133. Na lewej stronie pozycje dają 23 fl 9 gl, a zapisano 23 fl; kwoty są czytelne, więc to zapewne błąd rachunku (Haßlin występuje dwa razy, a jej osobna kwota to właśnie 9 gl). Na prawej stronie suma 11 fl 15 gl zgadza się z pozycjami i potwierdza poprawiane kwoty 4, 2 i 1 fl. Nazwisko właściciela domu brzmi po lewej „Giltczewski”, po prawej „Gilscheffski”; oba zapisy są niepewne. Utożsamiono go z „Pet. Sal. Gilczewski” ze skanu 8 tej jednostki (1766 r., te same 150 fl na domu). Dzień zatwierdzenia w grudniu 1761 r. czyta się 14, możliwe też 17. Słowo przed „Hoffman” zamazano, a „der” dopisano na marginesie. Początek nazwiska „Niemannin” jest przerobiony. Dnia rozdziału w 1761 r. nie wpisano, na marginesie zostało samo „d(en)”. Skrót „pr” po kwocie 150 fl jest niejasny (może „preußisch”)."
+}

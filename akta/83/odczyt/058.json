@@ -1,0 +1,184 @@
+{
+ "skan": 58,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "108",
+   "tekst": [
+    "[na marginesie:] Anno. 1756 d(en) 14. Xbr:",
+    "Ist die Provision von des sel. Thomas",
+    "Klatten Capital. 50 fl. nemlich 2½ p(ro) C: an folgende",
+    "vertheilet word(en). | fl | gl",
+    "Beÿde Herren Prediger | 1 |",
+    "— \" — \" Rectores | – | 15",
+    "unsern Hospital Armen | – | 6",
+    "dem Glöckner | – | 6",
+    "der Kirch(en) zum S: Geist | – | 6",
+    "{Wittibe} Schnaasin | – | 3",
+    "Görkin 1 gl. et Schlunkin. 1 gl. | – | 2",
+    "Schumanin 1 gl et Kliwerin. 1 gl. | – | 2",
+    "Kliwerin Sohn 1 gl. Hoffmanin . | – | 2",
+    "Bettins=Tochtr. 1 gl. Trederin . 1 gl | – | 2",
+    "Nordin 1 gl. | – | 1",
+    "Summa. 2 fl. 15 gl.",
+    "[inną ręką:]",
+    "Die Berechnung und Vertheilung derer von dem legato Klattiano herrüh-",
+    "renden Zinsen, in so ferne selbiges auf dem hiesigen Rathhause mit 50 fl Ca-",
+    "pital stehet, ist richtig geschehen, und werden die Herren Curatores præfati le-",
+    "gati darüber gebührend quietiret. Conitz, d. 15. Decembr. an. 1756.",
+    "Goedtke mppa."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "109",
+   "tekst": [
+    "[na marginesie:] Anno. 1757. d(en) 5. Xbr.",
+    "Ist die Provision von des sel. Thomas Klatten legirte",
+    "Capital von 50 fl. a 2½ p(ro) cento von der Stadt verintressirt",
+    "v. an folgende vertheilt word(en). | fl | gl",
+    "Beÿde H(erren) Prediger | 1 |",
+    "— \" — \" Rectores: | – | 15",
+    "Evangel. Hosp: Armen | – | 6",
+    "der Glöckner | – | 6",
+    "{Wittibe} Schnaasin | – | 3",
+    "Gorkin 1 gl. Kliwerin 1 gl. Kliwerin Sohn. 1 gl. | – | 3",
+    "Hoffmanin 1 gl Tredlerin 1 gl. Hartwigin 3 gl. | – | 5",
+    "Nordin 1 gl. Bettins Tochtr. 1 gl. | – | 2",
+    "~~der Kirch zum S: Geist.~~ | |",
+    "Bornheiser : 3 gl | – | 3",
+    "der Bettel Voigt | – | 2",
+    "Summa 2½ fl.",
+    "[inną ręką:]",
+    "Obige Berechnung und Eintheilung derer von dem legato Klattiano herkommenden",
+    "und auf dem Rathhause locirten Zinsen ist richtig, worüber die Herren Provisores",
+    "ecclesiæ ad Spiritum Sanctum, alß perpetui executores eiusdem legati, von Ammts-",
+    "wegen quietiret werden. Conitz, d. 11. Januarii an. 1758.",
+    "J G Goedtke mppa",
+    "Præses Judicii Pupillaris."
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek 2 fl 15 gl od 50 fl legatu Thomasa Klattego, które stoją na mieście: 14 grudnia 1756 r. i 5 grudnia 1757 r. Dostali je predykanci, rektorzy szkoły, ubodzy szpitalni, dzwonnik i wdowy. Oba rachunki zatwierdził Goedtke (15 grudnia 1756 r. i 11 stycznia 1758 r.), w drugim jako przewodniczący sądu sierocego.",
+ "osoby": [
+  [
+   "Thomas Klatten",
+   "Thomas Klatte",
+   "zmarły fundator legatu",
+   ""
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "zatwierdza rachunek z 1756 r.",
+   ""
+  ],
+  [
+   "J G Goedtke",
+   "Isaac Gottfried Goedtke",
+   "przewodniczący sądu sierocego, zatwierdza rachunek z 1757 r.",
+   ""
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Görkin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gorkin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlunkin",
+   "Schlunck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schumanin",
+   "Schuman",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwerin",
+   "Kliewert",
+   "obdarowana z legatu, osobno jej syn",
+   ""
+  ],
+  [
+   "Hoffmanin",
+   "Hoffmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bettins=Tochtr.",
+   "Betthin",
+   "córka, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bettins Tochtr.",
+   "Betthin",
+   "córka, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Trederin",
+   "",
+   "żona lub wdowa (zawód lub nazwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tredlerin",
+   "",
+   "żona lub wdowa (zawód lub nazwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwigin",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bornheiser",
+   "Bornheyser",
+   "osoba obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1756-12-14",
+  "1756-12-15",
+  "1757-12-05",
+  "1758-01-11"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), znak „\"” lub „–” w kolumnie złotych oznacza brak złotych. Końcówki „-in” i „-sche” oznaczają żonę lub wdowę (czasem córkę). Na karcie 109 obok jest starszy, wyblakły numer 129. Obie sumy (2 fl 15 gl = 2½ fl) zgadzają się z pozycjami. Skrót „Xbr” to grudzień. Przy „Hoffmanin” z 1756 r. nie wpisano kwoty (wynika 1 gl). „Trederin” to zapewne ta sama osoba co „Tredlerin”. Wiersz o kościele św. Ducha z 1757 r. jest skreślony i bez kwoty. Skrót „v.” oznacza „und”."
+}

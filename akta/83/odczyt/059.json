@@ -1,0 +1,305 @@
+{
+ "skan": 59,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "110",
+   "tekst": [
+    "[na marginesie:] Anno. 1758. d(en) 9. Jan:",
+    "Hat der Ehrb: Gabriel Schmidt die Intressen so auf seinem Hause steh(en)",
+    "von Capital 150 fl. pro an(n)o. 1756. et 1757. a 6 pro Cento eingeschickt, welche",
+    "am heutigen Tage von uns Provisoribus der Kirch zum S: Geist an folgende vertheilt word(en).",
+    "Beÿde H(erren) Prediger der Augspurgisch(en) Confession empfing(en) | fl 6 |",
+    "— \" — \" Schull=Collegen | 3 |",
+    "die Hospital=Armen | 2 | 3",
+    "der Glöckner | – | 24",
+    "{Wittibe} Schnaasin | – | 12",
+    "Nordin 6 gl. Hoffman(n)in 6 gl. Kliwerin 6 gl. | – | 18",
+    "Görkin 6 gl. Tredlerin 6 gl. Krupatsch 6 gl. | – | 18",
+    "Hartwigin ~~6 gl.~~ 12 gl Wolffin 6 gl. Bornheyser 6 gl. | – | 24",
+    "2 lahme Jungens a 3 gl. Kliwerts=Sohn. 6 gl. | – | 12",
+    "Michel Jacobin. 6 gl. Kopp. Martin. 6 gl. | – | 12",
+    "{Bettins=Tochter} ~~Bettel=Voigt~~ 6 gl. Jochim 6 gl. Arndtin. 6 gl | – | 18",
+    "{der armen Magd. 6 gl.} Bartelin. 3 gl. Domanoskin. 3 gl. Bettel Voig(t) 6 gl. | – | 18",
+    "an die Kirch(e) zum S: Geist. | 1 | 21",
+    "Summa. 18 fl.",
+    "[inną ręką:]",
+    "Obstehende calculation und distribution derer Zinsen, so von dem auf des E.",
+    "Gabriel Schmidt Hause stehendem Capital von 150 fl des legati Klattiani gefällig",
+    "gewesen, wird genehm gehalten, und die Herren Vorstehere der Hospital=Kirche zum",
+    "Heiligen Geist, alß beständige executores prærecensiti legati, werden von Ammts",
+    "wegen darüber gehörig quietiret. Conitz, d. 11. Januarii an. 1758.",
+    "J G Goedtke mppa",
+    "Præses Judicii Pupillaris."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "111",
+   "tekst": [
+    "[na marginesie:] Anno 1759 d(en) 21 Decemb(ris)",
+    "Hat der Ehrb Gabriel Schmit die Intressen so auff seinem Hause",
+    "stehen von Capital 150 fl a 6 pC pro An(n)o 1758 et 1759 abgegeben imglei",
+    "chen von Thomas Klatten Capital 50 fl a 2½ fl pC von 2 Jahren",
+    "von uns Provisoribus an folgende vertheilet worden",
+    "Beÿde H(erren) Prediger | 8 |",
+    "H(erren) Schul Collegen | 4 |",
+    "die Hospital Armen | 2 | 15",
+    "der Glöckner | 1 | 6",
+    "Fr Wittwe Kohlsin | 1 |",
+    "Fr Nordin 9 gl Hoffman 9 gl | | 18",
+    "Fr Hartwichin Fr Domanowskin | | 18",
+    "Fr Klivertin Fr Dirringin | | 18",
+    "Fr Krupatzin et Kliverts Sohn | | 18",
+    "{Fr Dalckin} | | 9",
+    "Hedewig u Zitsche | | 12",
+    "der lahme Junge et Valentinsche | | 12",
+    "der Bettel=Voigt | | 9",
+    "An die Kirche zum Heil. Geist | 2 | 15",
+    "Sum(m)a 23 fl",
+    "[inną ręką:]",
+    "Obige Berechnung und Vertheilung derer von dem legato Klattiano herrührenden",
+    "und auf des E. Gabriel Schmitt locirten Geldern, und deroselben zweÿjährigen",
+    "Zinsen wird richtig befunden, wie denn auch die Herren Vorstehere zum H. Geist,",
+    "alß perpetui executores præmemorati legati, darüber gebührend quietiret werden.",
+    "Conitz, d. 25. Februarii an. 1761.",
+    "J G Goedtke mppa",
+    "Præconsul & Vice-Præses."
+   ]
+  }
+ ],
+ "streszczenie": "9 stycznia 1758 r. rozdano 18 fl odsetek za lata 1756 i 1757 od 150 fl na domu Gabriela Schmidta. 21 grudnia 1759 r. rozdano 23 fl za lata 1758 i 1759, w tym odsetki od 50 fl na mieście. Dostali je predykanci, nauczyciele, ubodzy szpitalni, dzwonnik, wdowy i kościół Św. Ducha; rachunki zatwierdził Goedtke 11 stycznia 1758 r. i 25 lutego 1761 r.",
+ "osoby": [
+  [
+   "Gabriel Schmidt",
+   "Gabriel Schmitt",
+   "dłużnik legatu, płaci odsetki za 1756 i 1757 r.",
+   ""
+  ],
+  [
+   "Gabriel Schmit",
+   "Gabriel Schmitt",
+   "dłużnik legatu, płaci odsetki za 1758 i 1759 r.",
+   ""
+  ],
+  [
+   "Gabriel Schmitt",
+   "Gabriel Schmitt",
+   "dłużnik legatu, wymieniony w zatwierdzeniu",
+   ""
+  ],
+  [
+   "Thomas Klatten",
+   "Thomas Klatte",
+   "fundator legatu",
+   ""
+  ],
+  [
+   "J G Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, przewodniczący sądu sierocego (1758), wiceprzewodniczący (1761)",
+   ""
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffman(n)in",
+   "Hoffmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffman 9 gl",
+   "Hoffmann",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwerin",
+   "Kliewert",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Klivertin",
+   "Kliewert",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwerts=Sohn",
+   "Kliewert",
+   "syn, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Kliverts Sohn",
+   "Kliewert",
+   "syn, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Görkin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tredlerin",
+   "",
+   "żona lub wdowa (zawód lub nazwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Krupatzin",
+   "Krupatsch",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwigin",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Hartwichin",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wolffin",
+   "Wolff",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bornheyser",
+   "Bornheyser",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michel Jacobin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kopp. Martin",
+   "",
+   "osoba obdarowana z legatu, zapis niepewny",
+   ""
+  ],
+  [
+   "Bettins=Tochter",
+   "Betthin",
+   "córka, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jochim",
+   "",
+   "osoba obdarowana z legatu (imię lub nazwisko)",
+   ""
+  ],
+  [
+   "Arndtin",
+   "Arndt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bartelin",
+   "Bartel",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domanoskin",
+   "Domanowski",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Domanowskin",
+   "Domanowski",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Wittwe Kohlsin",
+   "Kohlß",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Dirringin",
+   "Dirring",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Dalckin",
+   "Dalcke",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hedewig",
+   "",
+   "obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Zitsche",
+   "",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1758-01-09",
+  "1758-01-11",
+  "1756",
+  "1757",
+  "1759-12-21",
+  "1758",
+  "1759",
+  "1761-02-25"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), znak „\"” lub „–” w kolumnie złotych oznacza brak złotych. Końcówki „-in” i „-sche” oznaczają żonę lub wdowę (czasem córkę). Na karcie 111 obok jest starszy, wyblakły numer 131. Sumy 18 fl i 23 fl zgadzają się z pozycjami. Na lewej stronie „Bettel Voigt” skreślono i nadpisano „Bettins=Tochter”; kwoty 3 gl przy Bartelin i Domanoskin są przerobione z 6 gl, a „der armen Magd 6 gl” dopisano na marginesie. Na prawej stronie „Fr Dalckin” z kwotą 9 gl dopisano nad wierszem Hedewig i Zitsche, tu podano ją w osobnym wierszu. Rachunek z grudnia 1759 r. zatwierdzono dopiero 25 lutego 1761 r.; rok jest czytelny."
+}

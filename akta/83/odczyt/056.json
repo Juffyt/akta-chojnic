@@ -1,0 +1,248 @@
+{
+ "skan": 56,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "104",
+   "tekst": [
+    "Anno 1753 d(en) 28 Decembris Hat",
+    "Ehrbahrer Gabriel Schmit daß auff sei=",
+    "nem Hause stehende Testament Capital",
+    "150 fl die Intressen entrichtet mit fl 9 | fl | gl",
+    "die H(erren) Prediger empfiengen | 3 |",
+    "die H(erren) Schul Colegen | 1 | 15",
+    "denen Hospital Armen | | 27",
+    "der Glöckner | | 12",
+    "Fr Witwe Schnaasin | | 6",
+    "Fr – – Nordin | | 4½",
+    "Fr Kliverin et Sohn | | 6",
+    "Fr Görckin | | 4½",
+    "Jfr Bromin | | 4½",
+    "Ehr. Bornhäuser | | 4½",
+    "Fr Schumannin | | 3",
+    "Fr Schlunckin | | 3",
+    "blinde Elisabeth | | 4½",
+    "Simonin | | 4½",
+    "Fr Wigantin | | 4½",
+    "Fr Treidlerin | | 4½",
+    "Krupatsch | | 3",
+    "Radsche et Hacksche | | 6",
+    "Hans Georgschen | | 3",
+    "Lahme Junge | | 1½",
+    "das Mensch so vom Schlage gerühret | | 3",
+    "Fr Hogen | | 4½",
+    "Fr Tiedin | | 4½",
+    "der Bettel Voigt | | 3",
+    "An die Hospital Kirche kam heute | | 13½",
+    "| 9 fl |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "105",
+   "tekst": [
+    "Anno 1754 Hat Ehrbahrer Gabriel Schmitt",
+    "daß auff seinem Hauße stehende Testament",
+    "Capital 150 fl die Intressen entrichtet mit 9 fl.",
+    "Die H(erren) Prediger empfingen | 3 |",
+    "die H(erren) Schul Collegen | 1 | 15",
+    "denen Hospital Armen | 1 | 1½",
+    "dem Glöckner | | 12",
+    "Fr Wittwe Schnaasin | | 6",
+    "Fr – – Nordin | | 4½",
+    "Fr Kliverin et Sohn | | 6",
+    "Fr Göerckin | | 4½",
+    "Ehr: Bornhäuser | | 4½",
+    "Fr Schumannin | | 4½",
+    "Fr Schlunckin | | 4½",
+    "blinde Elisabeth | | 6",
+    "Simonin | | 4½",
+    "Fr Trödlerin | | 4½",
+    "Fr Hogin | | 4½",
+    "Fr Tiedin | | 4½",
+    "Kruppatsch | | 4½",
+    "Radsche et Hacksche | | 6",
+    "Lahme Junge | | 1½",
+    "Hans Georgschen | | 3",
+    "der Bettel Voigt | | 3[?]",
+    "An die Hospital Kirche kam | | 10½",
+    "Betthinin | | 4½",
+    "| 9 fl |"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa roczne rozdziały odsetek z legatu Klattego: 28 grudnia 1753 r. i w 1754 r. Gabriel Schmitt zapłacił po 9 fl od kapitału 150 fl stojącego na jego domu. Pieniądze dostali predykanci, nauczyciele, ubodzy w szpitalu, dzwonnik, wdowy i chorzy, a resztę kościół szpitalny.",
+ "osoby": [
+  [
+   "Gabriel Schmit",
+   "Gabriel Schmitt",
+   "dłużnik legatu, płaci odsetki 9 fl",
+   ""
+  ],
+  [
+   "Gabriel Schmitt",
+   "Gabriel Schmitt",
+   "dłużnik legatu, płaci odsetki 9 fl",
+   ""
+  ],
+  [
+   "Fr Witwe Schnaasin",
+   "Schnase",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Wittwe Schnaasin",
+   "Schnase",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Kliverin",
+   "Kliewert",
+   "obdarowana z legatu razem z synem",
+   ""
+  ],
+  [
+   "Fr Görckin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Göerckin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jfr Bromin",
+   "Bromm",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bornhäuser",
+   "Bornheyser",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Schumannin",
+   "Schuman",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Schlunckin",
+   "Schlunck",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Elisabeth",
+   "",
+   "niewidoma, obdarowana z legatu (samo imię)",
+   ""
+  ],
+  [
+   "Simonin",
+   "Siemon",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Wigantin",
+   "Wiegandt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Treidlerin",
+   "",
+   "żona lub wdowa (zawód lub nazwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Trödlerin",
+   "",
+   "żona lub wdowa (zawód lub nazwisko), obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kruppatsch",
+   "Krupatsch",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "Radsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hacksche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Georgschen",
+   "",
+   "żona lub wdowa Hansa Georga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Hogen",
+   "Hoog",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Hogin",
+   "Hoog",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Tiedin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Betthinin",
+   "Betthin",
+   "obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1753-12-28",
+  "1754"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy (1 fl = 30 gl), znak „\"” lub „–” w kolumnie złotych oznacza brak złotych. Końcówki „-in” i „-sche” oznaczają żonę lub wdowę (czasem córkę). Na karcie 105 obok jest starszy, wyblakły numer, zapewne 125. Obie sumy po 9 fl zgadzają się z pozycjami. Kwota przy „Bettel Voigt” na prawej stronie jest uszkodzona; 3 gl wynika z sumy. „Bettel Voigt” to dozorca żebraków (urząd). „Göerckin” z 1754 r. i „Görckin” z 1753 r. to zapewne ta sama osoba. „Treidlerin/Trödlerin” może oznaczać handlarkę starzyzną albo nazwisko."
+}
