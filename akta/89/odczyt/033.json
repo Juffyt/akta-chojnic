@@ -1,0 +1,154 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "54",
+   "tekst": [
+    "Honesti et Spirituales Dilecti in Christo Fra-",
+    "tres Joannes à Remchingen Supremus",
+    "Commendator, Hermannus Hugk ab Heili-",
+    "genberge Commendator Schlochoviensis,",
+    "Henricus à Rabenstein Commendator in",
+    "Tuchel, Dominus Sylvester Sacellanus No-",
+    "ster, Christophorus Elingk Rosenbergen-",
+    "sis Noster Collega, Joannes Nicolaus",
+    "Scriba Noster, cum aliis multis fide",
+    "dignis. Nos itaq(ue) Sigismundus",
+    "Augustus Rex præscriptus suppli-",
+    "cationi præfatæ benignè annuendo, gratiam",
+    "erga ipsos Cives et incolas Conicen(ses) exhibu-",
+    "imus, correximusq(ue) in Privilegio priori",
+    "in Ordine suprascripto, ita ut deinceps",
+    "non nisi decem libras piperis et decem",
+    "lapides sevi Nobis et Nostris Successoribus",
+    "dare teneantur perpetuis temporibus.",
+    "Correctum autem Privilegium, quemad-",
+    "modum una cum tribus præscriptis est",
+    "scriptum, autoritate Nostrâ approba-",
+    "mus, confirmamus et ratificamus,",
+    "decernentes, illud et tria sequentia Pri-",
+    "vilegia in omnibus punctis, clausulis",
+    "et conditionibus, quarum usus hucusq(ue)",
+    "habetur, robur debitæ et perpetuæ fir-",
+    "mitatis obtinere, harum quibus Sigillum",
+    "nostrum"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "55",
+   "tekst": [
+    "Nostrum est appensum testimoniô literarum.",
+    "Datæ in Civitate Nostra Gedanensi feria",
+    "tertia ante festum S. Laurentii, Anno Do-",
+    "mini Millesimo quingentesimo quinqua-",
+    "{1552}",
+    "gesimo secundo, Regni Nostri vigesimo ter-",
+    "tio. Joannes Osieski R(egni) P(oloniæ) Cancell(arius)",
+    "Relatio Magnifici Joannis de Ocieszyno R(egni)",
+    "P(oloniæ) Cancellarii, Succamerarii et Burg-",
+    "grabii Crac(oviensis) Sandecen(sis) et Olstinen(sis) Ca-",
+    "pitanei. Nos itaq(ue) Michael Rex,",
+    "qui nihil magis in votis habemus, quam",
+    "ut Subditorum Nostrorum, præsertim",
+    "verò eorum, quorum fidem in adversis",
+    "casibus et turbulentis temporibus pro-",
+    "batam habemus, Jura, Privilegia, liber-",
+    "tates, immunitates et indulta à Majo-",
+    "ribus Nostris collata, sarta tectaq(ue) con-",
+    "serventur, prædictæ supplicationi be-",
+    "nignè annuentes, præinsertas Privi-",
+    "legii Regii literas et omnia in eis",
+    "contenta, nec non alia Jura, Privile-",
+    "gia, usus et consvetudines hucusq(ue)",
+    "in eadem Civitate observatas, de",
+    "plenitudine potestatis Nostræ Regiæ",
+    "approban(da) confirman(da) et redintegran(da)",
+    "esse duximus, prout approbamus,",
+    "confirmamus, ratificamus et redin-",
+    "tegramus"
+   ]
+  }
+ ],
+ "streszczenie": "Świadkowie przywileju Konrada von Erlichshausen z 1446 roku i koniec potwierdzenia Zygmunta Augusta, Gdańsk, wtorek przed św. Wawrzyńcem 1552: król ogranicza daninę Chojnic do dziesięciu funtów pieprzu i dziesięciu kamieni łoju i zatwierdza cztery przywileje. Dalej formuła potwierdzenia praw miasta przez króla Michała (data na skanie 34).",
+ "osoby": [
+  [
+   "Joannes à Remchingen",
+   "Joannes à Remchingen",
+   "wielki komtur (Supremus Commendator), świadek",
+   ""
+  ],
+  [
+   "Hermannus Hugk ab Heili-\ngenberge",
+   "Hermannus Hugk ab Heiligenberge",
+   "komtur człuchowski, świadek",
+   "Człuchów"
+  ],
+  [
+   "Henricus à Rabenstein",
+   "Henricus à Rabenstein",
+   "komtur tucholski, świadek",
+   "Tuchola"
+  ],
+  [
+   "Sylvester",
+   "",
+   "kapelan wielkiego mistrza, świadek",
+   ""
+  ],
+  [
+   "Christophorus Elingk Rosenbergen-\nsis",
+   "Christophorus Elingk",
+   "towarzysz wielkiego mistrza (Noster Collega), świadek",
+   ""
+  ],
+  [
+   "Joannes Nicolaus",
+   "Joannes Nicolaus",
+   "pisarz wielkiego mistrza, świadek",
+   ""
+  ],
+  [
+   "Sigismundus\nAugustus",
+   "Sigismundus Augustus",
+   "król polski, wystawca potwierdzenia",
+   ""
+  ],
+  [
+   "Joannes Osieski",
+   "Joannes Oczieski",
+   "kanclerz koronny",
+   ""
+  ],
+  [
+   "Joannis de Ocieszyno",
+   "Joannes Oczieski",
+   "kanclerz koronny, podkomorzy i burgrabia krakowski, starosta sądecki i „Olstinensis”",
+   ""
+  ],
+  [
+   "Michael",
+   "Michael",
+   "król polski, wystawca potwierdzenia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Tuchola",
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1552-08-09"
+ ],
+ "uwagi": "Skan zaczyna się listą świadków czwartego przywileju (dokument na skanach 31–32) i kończy w środku potwierdzenia króla Michała (początek na skanie 26, koniec na 34). 10 sierpnia 1552 był środą, więc wtorek przed świętem to 9 sierpnia. „Joannes Osieski” i „Joannes de Ocieszyno” to ta sama osoba, Jan Ocieski; początek nazwiska „Osieski” jest poprawiany i zalany atramentem. „Joannes Nicolaus”: nie wiadomo, czy „Nicolaus” to nazwisko, czy drugie imię. Miejsc „Rosenbergensis” i „Olstinensis” nie utożsamiano. Inny odpis (skan 21) ma „Christopherus Flingk” i osobno „Egenolphus Rosenbergen”; tu wyraźnie „Elingk Rosenbergensis”. Nad „perpetuis” mały znak podobny do „2”. Dopisek 1552 ołówkiem na marginesie, bardzo blady. Na karcie 55 skreślone starsze numery 45 i 57."
+}

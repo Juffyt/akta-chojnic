@@ -1,0 +1,89 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "52",
+   "tekst": [
+    "torum officiorum et auxiliorum memores,",
+    "item respectu eorum, quæ futuris tempori-",
+    "bus Ordini Nostro exhibere vellent debe-",
+    "rentq(ue), Nos ipsos favore prosequendos, in usum",
+    "ac commodum Nostræ Civitatis Curiam",
+    "illam in prædicta Nostra Civitate post",
+    "domum Parochialem sitam, olim ad",
+    "Arcem Nostram Schlochoviensem perti-",
+    "nentem, donaremus et clementer re-",
+    "muneraremus. Quandoquidem igitur",
+    "prædictorum fidelium Nostrorum di-",
+    "lectorum Præ-Consulum, Consulum",
+    "et totius vulgi prænominatæ Civi-",
+    "tatis Nostræ Coniz obsequia et officia,",
+    "quæ Nobis Nostroq(ue) Ordini exhibue-",
+    "runt et inposterum etiam exhibitu-",
+    "ri sunt, præcipuè verò assiduam et sin-",
+    "gularem constantiam, quam præteri-",
+    "tis temporibus Nobis Nostroq(ue) Ordini",
+    "confidenter et strenuè præstiterunt,",
+    "pensavimus, ac animo revolvimus, ut",
+    "inde fructum aliquem habeant, prædi-",
+    "cti fideles dilecti, et ipsa etiam Civi-",
+    "tas Conitz emolumentum percipiat,",
+    "adhibitâ deliberatione, maturô judicio",
+    "et consiliô, voluntate et plenariô con-",
+    "sensu"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "53",
+   "tekst": [
+    "sensu nostrorum Collegarum, nominatis",
+    "fidelibus dilectis PræConsulibus et Con-",
+    "sulibus toti deniq(ue) vulgo et inhabita-",
+    "toribus prædictæ Nostræ Civitatis ipso-",
+    "rum quoq(ue) hæredibus et posteris, præ-",
+    "nominatum locum, illum, Curiam",
+    "Civitatis, alias Stadthoff dictum, in ea-",
+    "dem Civitate Coniz circa domum Pa-",
+    "rochialem situm, longitudine et lati-",
+    "tudine eâdem manente, in summa,",
+    "non secus quam Nos Nosterq(ue) Ordo",
+    "eum hactenus possedit, damus et tra-",
+    "dimus, eumq(ue) virtute harum litera-",
+    "rum liberum à pensionibus et",
+    "reditibus dandis, et eô modô, quô",
+    "reliquos fundos suos et bona in-",
+    "tra Civitatis muros sita possident,",
+    "secundum Jus Culmense hæreditariè",
+    "possidendum. In cujus rei evidens",
+    "testimonium Sigillum Nostrum",
+    "his literis ~~sub~~appensum est, quæ",
+    "datæ sunt in Arce Schlochoviæ",
+    "Feria sexta post diem Conceptionis",
+    "Mariæ, Annô Domini Millesi-",
+    "mo quadringentesimo quadragesimo",
+    "{1446}",
+    "sexto. Testes harum rerum sunt",
+    "Honesti et"
+   ]
+  }
+ ],
+ "streszczenie": "Główna część przywileju wielkiego mistrza Konrada von Erlichshausen dla Chojnic, zamek w Człuchowie, piątek po Niepokalanym Poczęciu NMP 1446. Nadaje miastu na prawie chełmińskim, dziedzicznie i bez czynszów, dwór zwany Stadthoff koło domu parafialnego, dawniej należący do zamku człuchowskiego.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1446-12-09"
+ ],
+ "uwagi": "Skan zaczyna się w środku czwartego przywileju (początek na skanie 31, tam też nazwisko wystawcy) i kończy na początku listy świadków (nazwiska na skanie 33). 8 grudnia 1446 był czwartkiem, więc piątek po święcie to 9 grudnia. Dopisek 1446 ołówkiem na marginesie. Drobne litery widoczne przy prawym brzegu należą do następnych kart. Na karcie 53 skreślone starsze numery 43 i 55."
+}

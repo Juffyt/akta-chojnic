@@ -1,0 +1,109 @@
+{
+ "skan": 35,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "58",
+   "tekst": [
+    "nia habere debent pascua in bonis supra",
+    "dictis, de prædictis verò mansis Cives",
+    "Civitatis ejusdem unum mansum pro",
+    "via pecorum suorum obtinebunt, a grani-",
+    "tiebus libertatis suæ circa granicies bo-",
+    "norum Nizwanz deorsum, usq(ue) ad bona",
+    "supra dicta. In quorum testimo-",
+    "nium et robur perpetuæ firmita-",
+    "tis præsentes dedimus appensione",
+    "Nostri Sigilli roboratas. Datum et",
+    "Actum Schlochow Anno D(omi)ni Mil-",
+    "{1346}",
+    "lesimo trecentesimo quadragesimo",
+    "sexto, post Pascha Dominica Cantate",
+    "Ex Archivo Arcensi Schlochowiensi",
+    "legitime extraditum. Casimirus de",
+    "Zlotki Zlotkowski Pincerna Sira-",
+    "dien(sis) Commissarius protunc mppria",
+    "/: Locus Sigilli Castri Schlochovien(sis) :/",
+    "Supplicatumq(ue) Nobis est, per certos Con-",
+    "siliarios Nostros, nomine et pro parte",
+    "ejusdem Civitatis Nostræ Conicensis,",
+    "ut præinserta Privilegia omnia, nec",
+    "non Privilegium aliud Divi Sigis-",
+    "mundi Augusti Regis in Anno",
+    "{1576}",
+    "1576. super prædiolum Hulffe datum",
+    "et"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "59",
+   "tekst": [
+    "et innovatum, ut et reliqua Jura Decre-",
+    "ta, Privilegia, Libertates, immunitates,",
+    "ordinationes, literas, articulos, constitu-",
+    "tiones, statuta, lauda, plebiscita, con-",
+    "cordias, prærogativas, exemptiones",
+    "laudabilesq(ue) consvetudines et usum",
+    "exercitii Religionis Augustanæ in",
+    "Legibus et Constitutionibus Regni",
+    "fundatum et a Serenissimis olim",
+    "Prædecessoribus Nostris Regibus",
+    "Poloniæ benignè concessum, au-",
+    "toritate Nostra Regia confirmare ap-",
+    "probare innovare et circa eadem o-",
+    "mnia Civitatem Conicensem conserva-",
+    "re dignaremur. Nos itaq(ue) Augu-",
+    "stus IIdus Rex certis moti ratio-",
+    "nibus, inprimis quod Cives dictæ Civi-",
+    "tatis Conicensis Nostræ tempore po-",
+    "stremi belli Svetici multa damna",
+    "et varias calamitates passi fidem",
+    "et constantiam suam Nobis pro-",
+    "barunt, nec non in direptione",
+    "atq(ue) expilatione a militibus Mosco-",
+    "{1707}",
+    "viticis in Anno 1707mo facta gra-",
+    "vissimam fortunæ ac bonorum suo-",
+    "rum,"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec przywileju wielkiego mistrza Henryka Dusmera na wolność Freyheit, Człuchów, niedziela Cantate 1346: jedna włóka ma służyć za drogę dla bydła mieszczan. Dalej ciąg potwierdzenia króla Augusta II (z 1724 roku, data na skanie 36): prośba Chojnic o zatwierdzenie praw, w tym wyznania augsburskiego, oraz wzmianka o stratach w wojnie szwedzkiej i o złupieniu miasta przez wojska moskiewskie w 1707 roku.",
+ "osoby": [
+  [
+   "Casimirus de\nZlotki Zlotkowski",
+   "Casimirus de Zlotki Zlotkowski",
+   "cześnik sieradzki, komisarz, poświadczył wypis z archiwum zamku w Człuchowie",
+   ""
+  ],
+  [
+   "Sigis-\nmundi Augusti",
+   "Sigismundus Augustus",
+   "król polski, wystawca dawnego przywileju",
+   ""
+  ],
+  [
+   "Augu-\nstus IIdus",
+   "Augustus Secundus",
+   "król polski, wystawca potwierdzenia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Chojnice"
+ ],
+ "daty": [
+  "1346-05-14",
+  "1707"
+ ],
+ "uwagi": "Skan zaczyna się w środku piątego przywileju (początek na skanie 34) i kończy w środku potwierdzenia Augusta II (początek na skanie 25, dalszy ciąg na 36). Niedziela Cantate to czwarta niedziela po Wielkanocy; w 1346 roku Wielkanoc 16 kwietnia, więc 14 maja. Rok 1576 przy przywileju Zygmunta Augusta na folwark Hulffe tak w rękopisie; król zmarł w 1572, a przywilej na ten folwark na skanach 12–14 ma rok 1567, więc to zapewne przestawione cyfry. W „direptione” trzecia litera przypomina „s”. Nazw „Nizwanz” i „Hulffe” nie utożsamiano. Lata na marginesach dopisane ołówkiem, przy wierszach o wyznaniu augsburskim i o 1707 roku pionowe kreski ołówkiem. Na karcie 59 skreślone starsze numery 49 i 61."
+}

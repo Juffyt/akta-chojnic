@@ -1,0 +1,109 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "56",
+   "tekst": [
+    "tegramus præsentibus literis nostris, decernen-",
+    "tes, ea omnia, in quantum Juris est, vim et ro-",
+    "bur debitæ firmitatis obtinere debere. In",
+    "cujus rei fidem præsentes manu Nostra",
+    "subscripsimus, et Sigillô Regni com-",
+    "muniri mandavimus. Datæ Varsaviæ",
+    "die XVI. Mensis Maji, Annô Domini",
+    "{1671}",
+    "MDCLXXI. Regni vero Nostri secun-",
+    "do anno. Michael Rex. Stephanus",
+    "Hankiewic Reg(iæ) Majest(atis) Secretari(us) mppria",
+    "Locus Sigilli Regni pensilis. Confir-",
+    "matio Jurium Civitati Conicensi et in-",
+    "colis servientium. Quinti verò",
+    "Privilegii super libertatem Freyheit",
+    "dictam per Crucigeros concessi,",
+    "ex Actis Arcensibus Schochoviensi-",
+    "bus authenticè sub Sigillo Capitanea-",
+    "li extracti, tenor sequitur ejusmodi:",
+    "In Nomine Domini Amen! Nam",
+    "omnia quæ fiunt in tempore è memo-",
+    "ria hominum elabuntur cum tem-",
+    "pore, si non testium literarumq(ue) te-",
+    "stimoniiq(ue) laude fuerint perenna-",
+    "ta. Undè noverint Universi præ-",
+    "sens scriptum audituri seu visu-",
+    "ri, quod Nos Frater Henricus Dus-",
+    "mer"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "57",
+   "tekst": [
+    "mer Ordinis Fratrum Hospitalis B. Mariæ Domus",
+    "Theutonicæ idem Magister Generalis, de ma-",
+    "turo Fratrum Nostrorum consilio, volun-",
+    "tate et consensu damus et conferimus",
+    "liberaliter et donamus fidelibus no-",
+    "stris Civibus e Civitate Coniz pro-",
+    "pter eorum fidelia servitia, nobis et",
+    "Ordini Nostro multoties exhibita et ad-",
+    "huc exhibenda, eorumq(ue) veris hæredi-",
+    "bus, et successoribus triginta mansos",
+    "et unum mansum nemorum, circa Bo-",
+    "na Duysenhoff dicta, sicut eis per",
+    "Fratres Nostros assignati sunt et de-",
+    "monstrati. Quos quidem mansos ad",
+    "agriculturam exponere non debent,",
+    "sed tantum ad usum lignorum",
+    "et pascuorum cives reservare,",
+    "Jure perpetuo liberè et hæredita-",
+    "riè possidendos, dimittentes etiam",
+    "ipsos Cives a solutione quatuor",
+    "marcarum, quas de iisdem man-",
+    "sis annis singulis dedisse debu-",
+    "issent, penitus liberos et solutos.",
+    "Adjicimus tamen et volumus, quod",
+    "Fratrum Nostrorum pecora et pecu-",
+    "des cum pecoribus Civium commu-",
+    "nia"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec potwierdzenia przywilejów Chojnic przez króla Michała, Warszawa, 16 maja 1671. Dalej piąty przywilej, na wolność zwaną Freyheit: wielki mistrz Henryk Dusmer daje mieszczanom chojnickim 31 włók lasu koło dóbr Duysenhoff, tylko na drewno i pastwisko, i zwalnia ich z opłaty czterech grzywien rocznie (z 1346 roku, data na skanie 35).",
+ "osoby": [
+  [
+   "Michael",
+   "Michael",
+   "król polski, wystawca potwierdzenia",
+   ""
+  ],
+  [
+   "Stephanus\nHankiewic",
+   "Stephanus Hankiewic",
+   "sekretarz królewski",
+   ""
+  ],
+  [
+   "Henricus Dus-\nmer",
+   "Henricus Dusmer",
+   "wielki mistrz zakonu krzyżackiego, wystawca przywileju",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Warszawa",
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1671-05-16"
+ ],
+ "uwagi": "Skan zaczyna się w środku potwierdzenia króla Michała (początek na skanie 26) i kończy w środku piątego przywileju (koniec i data na skanie 35). „Schochoviensibus” bez „l” tak w rękopisie, chodzi o akta zamku w Człuchowie. Miejsca „Duysenhoff” nie utożsamiano. Dopisek 1671 ołówkiem na marginesie. Na karcie 57 skreślone starsze numery 47 i 59."
+}
