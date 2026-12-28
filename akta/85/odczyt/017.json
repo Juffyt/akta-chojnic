@@ -1,0 +1,241 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "26",
+   "tekst": [
+    "[na marginesie:] Anno. 1.7.56.",
+    "[na marginesie:] d. 7. Febr:",
+    "Das im vergangenen Jahre schon auf S: Jacobi=Tag fälliges Testa-",
+    "ment, ist erstlich heute /: bald ein halb Jahr zu späte :/ a 6 procento ver-",
+    "intressirt und an folgende vertheilet. NB. es ist das[?] von Weÿl:",
+    "Herrn. Jacob Georgiis Capital: So auf der Stadt Conitz steht[?]. | f | gl",
+    "Beÿde Herren Prediger | 4 |",
+    "— — Schul=Collegen. | 2 |",
+    "die Hospit: =Armen. | 1 |",
+    "der Glöckner. | – | 6",
+    "[na marginesie:] Wittibe",
+    "Schnaasin et Schlunkin a 3 gl | – | 6",
+    "Görkin 3 gl et Domakoskin 3 gl | – | 6",
+    "Nordin 3 gl. et Kliwertin 3 gl | – | 6",
+    "Schuman̄in 3 gl. et Tredlerin 3 gl | – | 6",
+    "Simonin 3 gl. et Hans=Georgin 3 gl | – | 6",
+    "Bornheyser 3 gl. et Krupatsch 3 gl. | – | 6",
+    "Kliwerts=Sohn 3 gl Fuhrmans=Hed. 3 gl | – | 6",
+    "Kilianin 3 gl. et Hoffman̄in 3 gl | – | 6",
+    "eine krancke Frau auf der Vorstadt. | – | 3",
+    "der Bettel=Voigt. | – | 3",
+    "Summa. 9 f.",
+    "Die Herren executores legati Georgiani werden über die geschehene Vertheilung der Zinsen",
+    "pro anno 1755. gebührend qvietiret. Conitz, d. 10. Februarii an. 1756.",
+    "JGGoedtke mppa."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "14",
+   "tekst": [
+    "[na marginesie:] An̄o: 1.7.56.",
+    "[na marginesie:] d. 14. Decemb.",
+    "Das am Tage S. Jacobi fällige Testament ist heute a",
+    "6 p C: verintressiret, und an folgende vertheilet",
+    "word(en), solches ist legirt von seel: H. Jacob Georgii. u. stehet",
+    "auf der Stadt Conitz. | f | gl",
+    "Beÿde Herren Prediger | 4 |",
+    "— — Schul Collegen. | 2 |",
+    "die Hospital=Armen | 1 |",
+    "der Glöckner | – | 18",
+    "[na marginesie:] Wittibe",
+    "Schnaasin et Schlunkin a 3 gl. | – | 6",
+    "Görkin 3 gl. Schumanin 3 gl. Kliwerin 3 gl. | – | 9",
+    "Kliwerin Sohn 3 gl. Hoffman̄in. 3 gl. | – | 6",
+    "Bettins Tochtr. 3 gl. Trederin 3 gl. | – | 6",
+    "Nordin 3 gl. Krupatsch 3 gl. | – | 6",
+    "Bornheiser. 3 gl Domakoskin 3 gl. | – | 6",
+    "der Bettel Voigt 3 gl | – | 3",
+    "Summa. 9 f",
+    "Die Vertheilung derer Zinsen von dem legato Georgiano herkommende ist",
+    "richtig befunden worden, worüber die Herren Kuratores eiusdem legati die ge-",
+    "hörige qvietation erhalten haben. Conitz, d. 15. Decembr. an. 1756.",
+    "Goedtke mppa"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa rozdziały odsetek (po 9 fl) od kapitału legatu Jacoba Georgisa zapisanego na mieście Chojnice: spóźniony o pół roku za 1755 rok (luty 1756) i za 1756 rok (grudzień 1756). Obok pastorów, nauczycieli i ubogich ze szpitala dostały po 3 grosze wdowy i inni ubodzy. Oba rozliczenia pokwitował Goedtke.",
+ "osoby": [
+  [
+   "Jacob Georgiis",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlunkin",
+   "Schlunck",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Görkin",
+   "Görck",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domakoskin",
+   "",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwertin",
+   "Kliewert",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schuman̄in",
+   "Schuman",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tredlerin",
+   "",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Simonin",
+   "Siemon",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans=Georgin",
+   "",
+   "żona lub wdowa Hansa Georga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bornheyser",
+   "Bornheyser",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Kliwerts=Sohn",
+   "Kliewert",
+   "syn wdowy Kliewert, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Fuhrmans=Hed.",
+   "",
+   "obdarowana z legatu (Fuhrman to zawód albo nazwisko)",
+   ""
+  ],
+  [
+   "Kilianin",
+   "Kilian",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffman̄in",
+   "Hoffmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "JGGoedtke",
+   "Isaac Gottfried Goedtke",
+   "kwituje wykonawców legatu",
+   "Chojnice"
+  ],
+  [
+   "Jacob Georgii",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Schumanin",
+   "Schuman",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwerin",
+   "Kliewert",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwerin Sohn",
+   "Kliewert",
+   "syn wdowy Kliewert, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Bettins Tochtr.",
+   "Betthin",
+   "córka Betthina lub Betthinowej, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Trederin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bornheiser",
+   "Bornheyser",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Goedtke mppa",
+   "Isaac Gottfried Goedtke",
+   "kwituje wykonawców legatu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1756-02-07",
+  "1756-02-10",
+  "1756-12-14",
+  "1756-12-15"
+ ],
+ "uwagi": "Strona lewa ma numer 26, prawa numer 27 i numer karty 14. Kropki i kreski prowadzące do kwot pominięto; „–” w kolumnie florenów to kreska z rękopisu (brak pełnych florenów). Suma wypłat na każdej stronie zgadza się z 9 fl (1 fl = 30 gl). Numery stron u góry dopisano ołówkiem. Drugą cyfrę dnia „14. Decemb.” poprawiano piórem. Znaki /: :/ to nawias z rękopisu. „Trederin” na prawej stronie to zapewne ta sama kobieta co „Tredlerin” na lewej. Nazwisko Domakoskin/Domakowskin zostawiono bez formy ujednoliconej: w rękopisie jest „k”, więc nie wiadomo, czy to Domachowski, czy Domanowski. Przy scalaniu jednostki: „Görkin/Görckin” dostało formę „Görck”, jak na sąsiednich skanach."
+}

@@ -1,0 +1,202 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "32",
+   "tekst": [
+    "[na marginesie:] Anno 1761",
+    "[na marginesie:] d. 2 Decembr",
+    "Ist das von Weÿland Jacobi Georgis Testament Capital",
+    "150 f a 6 procent so auf der Stadt stehet an folgende",
+    "vertheilet worden",
+    "Die Herren Prediger | 4 f |",
+    "Die H SchulCollegen | 2 f |",
+    "Hospital Armen | 1 f |",
+    "Titl Fr Kohlsin | „ | 12 gl",
+    "der Glöckner | „ | 15 gl",
+    "Fr Hoffman̄in Fr Nordin a 3 gl | „ | 6 gl",
+    "Fr Dahlckin Fr Kliverin a 3 gl | „ | 6 gl",
+    "Fr Haßckin[?] Fr Hartwigin Fr Dirringin a 3 gl | „ | 9 gl",
+    "Krupatsche und Klivers Sohn a 3 gl | „ | 6 gl",
+    "der BettelVoigt et Valentinsche a 3 gl | „ | 6 gl",
+    "Sum̄a | 9 f |",
+    "Vorstehende Eintheilung derer von dem legato",
+    "Georgiano herrührenden Zinsen ~~geschehene Ein-~~",
+    "~~theilung~~ wird genehmiget und die Herren",
+    "Vorsteher der Kirche zum Heil. Geist als per-",
+    "petui executores vorgedachten Testaments hie-",
+    "mit gebührend qvietiret Conitz den 14 Xbr",
+    "Ao 1761.",
+    "JAKlevert",
+    "Jud. Pupill. Præses mpp"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "33",
+   "tekst": [
+    "[na marginesie:] Anno",
+    "[na marginesie:] 1762",
+    "[na marginesie:] d 20 Decembr",
+    "Ist das von Weÿland Jacobi Georgis Testament",
+    "Capital a 6 procent so auf der Stadt stehet an",
+    "folgende vertheilet",
+    "die Herren Prediger | 4 |",
+    "Herren Schul Collegen | 2 |",
+    "Hospital Armen | 1 |",
+    "Titl Fr Kohlsin | | 15",
+    "Fr. Schmittin | | 6",
+    "der Glöckner | | 15",
+    "Fr. Hoffmannin et Nordin | | 6",
+    "Fr Dalckin et Hartwichin | | 6",
+    "Fr Haßckin[?] et Riemannin | | 6",
+    "Krupatz 3 gl. Bettel Voigt 3 gl. | | 6",
+    "| 9 f |",
+    "Vorstehende Eintheilung derer von dem legato",
+    "Georgiano herrührende Zinsen wird vor ge-",
+    "nehm gehalten und die Herren Vorsteher der",
+    "Kirche zum Heil. Geist als perpetui distri-",
+    "butores vorgedachten Testaments hiemit gebüh-",
+    "rend qvietiret. Conitz den 18[?] Decembr 1762.",
+    "JAKlevert",
+    "Præconsul et Judicij",
+    "Pupillaris Præses mppria"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział rocznych odsetek (po 9 fl) od kapitału legatu Jacoba Georgisa, zapisanego na mieście Chojnice, za 1761 i 1762 rok. Wdowa Kohlß dostała 12, a potem 15 groszy, dzwonnik po 15 groszy, pozostali ubodzy przeważnie po 3 grosze. Oba rozliczenia zatwierdził Klewert jako przewodniczący sądu sierocego.",
+ "osoby": [
+  [
+   "Jacobi Georgis",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Fr Kohlsin",
+   "Kohlß",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffman̄in",
+   "Hoffmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dahlckin",
+   "Dalcke",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliverin",
+   "Kliewert",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haßckin[?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwigin",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dirringin",
+   "Dirring",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsche",
+   "Krupatsch",
+   "obdarowana osoba z legatu (Krupatsch lub jego żona)",
+   ""
+  ],
+  [
+   "Klivers Sohn",
+   "Kliewert",
+   "syn Kliewerta lub wdowy Kliewert, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "JAKlevert",
+   "Joannes Albertus Klewert",
+   "burmistrz i przewodniczący sądu sierocego, zatwierdza rozliczenia",
+   "Chojnice"
+  ],
+  [
+   "Schmittin",
+   "Schmitt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffmannin",
+   "Hoffmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dalckin",
+   "Dalcke",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Riemannin",
+   "Riemann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatz",
+   "Krupatsch",
+   "obdarowany z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1761-12-02",
+  "1761-12-14",
+  "1762-12-20",
+  "1762-12-18"
+ ],
+ "uwagi": "Strona lewa ma numer 32, prawa numer 33; numer karty na prawej stronie jest prawie niewidoczny (zapewne 17). Kropki i kreski prowadzące do kwot pominięto; „–” w kolumnie florenów to kreska z rękopisu (brak pełnych florenów). Suma wypłat na każdej stronie zgadza się z 9 fl (1 fl = 30 gl). Numery stron u góry dopisano ołówkiem. Daty na prawej stronie są niezgodne: nagłówek listy ma 20 grudnia 1762, a kwit pod nią wygląda na 18 grudnia. Kwoty 15 gl (dzwonnik, 1761) i 6 gl (Schmittin, 1762) są poprawiane, sumy je potwierdzają. Nazwisko Haßckin można też czytać Haßlin."
+}

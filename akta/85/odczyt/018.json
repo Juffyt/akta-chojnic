@@ -1,0 +1,227 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "28",
+   "tekst": [
+    "[na marginesie:] An̄o. 1.7.57.",
+    "[na marginesie:] d. 5. Decembr:",
+    "Ist das von seel: H. Jacob Georgii. auf die Stadt Conitz. legirte Testa-",
+    "ment. a 6 p c: verintressirt, u. an folgende vertheilt word(en): | f | gl",
+    "Beÿde H Prediger | 4 |",
+    "— — Schul Collegen | 2 |",
+    "die Hospital Armen. | 1 |",
+    "der Glöckner | – | 18",
+    "[na marginesie:] Wittibe",
+    "Schnaasin. 3 gl. Görkin 3 gl. Kliwerin. 3 gl. | – | 9",
+    "Hoffman̄in 3 gl. Tredlerin. 3 gl. Nordin. 3 gl. | – | 9",
+    "Kliwerin Sohn 3 gl. Bettins Tochtr 3 gl. Krupatsch 3 gl. | – | 9",
+    "Bornheiser 3 gl. Domakoskin 3 gl. | – | 6",
+    "~~der Bettel Voigt. 3 gl.~~",
+    "Hartwichin 6 gl. | – | 6",
+    "der Bettel Voigt. 3 gl. | – | 3",
+    "Summa f. 9.",
+    "Die Herren Provisores ecclesiæ ad S. Spiritum, alß executores perpetui des",
+    "legati Georgiani, werden über die Verrechnung und Vertheilung derer von dem",
+    "auf dem Rahthause hafftenden Capital von 150 f desselben legati herflüßenden",
+    "einjährigen Zinsen gebührend von Ambtswegen qvietiret. Conitz, d. 11. Januarii 1758.",
+    "JGGoedtke mppa.",
+    "Præses Judicii Pupill[...]."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "[na marginesie:] Anno 1758",
+    "[na marginesie:] [...] 8[?] Decembr",
+    "Ist das von Seeligen Jacobi Georgi Testament Capital",
+    "f 150 a 6 p C so auff der Stadt stehet an",
+    "folgende vertheilet worden | f | gl",
+    "Beÿde H. Prediger | 4 |",
+    "H. Schul Collegen | 2 |",
+    "Unsere Hospital Armen | 1 |",
+    "der Glöckner | | 18",
+    "Fr Schnaasin 3 gl. et Görckin 3 gl. | | 6",
+    "Fr Hoffman̄in 3 gl. et Treudlerin 3 gl. | | 6",
+    "Fr Kliverin 3 gl. et Nordin 3 gl | | 6",
+    "Fr Domokowskin 3 gl et Dalckin 3 gl | | 6",
+    "Fr Hartwigin 6 gl. et Dirringin 3 gl | | 9",
+    "Kruppatsch 3 gl. et Klivern Sohn 3 gl | | 6",
+    "der Bettel Voigt | | 3",
+    "Sum̄a f 9",
+    "Über die Eintheilung derer von dem legato Georgiano herrührenden einjährigen",
+    "Zinsen werden die Herren Vorstehere der Hospital Kirche zum H. Geist,",
+    "alß perpetui executores eiusdem legati officiose qvietiret. Conitz, d. 18.",
+    "Januarii a. 1759.",
+    "JGGoedtke mppa.",
+    "Judicii Pupillaris Præses."
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział rocznych odsetek (po 9 fl) od kapitału 150 fl z legatu Jacoba Georgisa, zapisanego na mieście Chojnice, za 1757 i 1758 rok. Kwity z 1758 i 1759 roku nazywają przełożonych kościoła szpitalnego Świętego Ducha wieczystymi wykonawcami legatu. Podpisał je Goedtke jako przewodniczący sądu sierocego.",
+ "osoby": [
+  [
+   "Jacob Georgii",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Görkin",
+   "Görck",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwerin",
+   "Kliewert",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffman̄in",
+   "Hoffmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tredlerin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwerin Sohn",
+   "Kliewert",
+   "syn wdowy Kliewert, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Bettins Tochtr",
+   "Betthin",
+   "córka Betthina lub Betthinowej, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Bornheiser",
+   "Bornheyser",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Domakoskin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "JGGoedtke",
+   "Isaac Gottfried Goedtke",
+   "przewodniczący sądu sierocego, kwituje rozliczenia",
+   "Chojnice"
+  ],
+  [
+   "Jacobi Georgi",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Görckin",
+   "Görck",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Treudlerin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliverin",
+   "Kliewert",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domokowskin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dalckin",
+   "Dalcke",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwigin",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dirringin",
+   "Dirring",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kruppatsch",
+   "Krupatsch",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Klivern Sohn",
+   "Kliewert",
+   "syn wdowy Kliewert, obdarowany z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1757-12-05",
+  "1758-01-11",
+  "1758-12",
+  "1759-01-18"
+ ],
+ "uwagi": "Strona lewa ma numer 28, prawa numer 29 i numer karty 15. Kropki i kreski prowadzące do kwot pominięto; „–” w kolumnie florenów to kreska z rękopisu (brak pełnych florenów). Suma wypłat na każdej stronie zgadza się z 9 fl (1 fl = 30 gl). Numery stron u góry dopisano ołówkiem. Na prawej stronie początek daty z grudnia 1758 (dzień 8, może 18 albo 28) ginie w zgięciu księgi, więc przed ósemką mogła stać jeszcze jedna cyfra. Koniec podpisu na lewej stronie („Pupill...”) zamazany atramentem. Wpis o dozorcy żebraków (Bettel Voigt) na lewej stronie skreślono i powtórzono niżej. Kwota 9 przy Hartwigin i Dirringin jest poprawiana. Nazwisko Domakoskin/Domakowskin zostawiono bez formy ujednoliconej: w rękopisie jest „k”, więc nie wiadomo, czy to Domachowski, czy Domanowski. Przy scalaniu jednostki: „Görkin/Görckin” dostało formę „Görck”, jak na sąsiednich skanach."
+}

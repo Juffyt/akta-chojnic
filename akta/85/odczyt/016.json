@@ -1,0 +1,258 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "24",
+   "tekst": [
+    "[na marginesie:] Anno.",
+    "[na marginesie:] 1.7.53.",
+    "Das am Tage, S: Jacobi fällige Testament des Weÿland",
+    "Jacobi Georgÿs f. 150. Capital so auf der Stadt Conitz stehen-",
+    "de; Einjährige Provision f 9. sind vertheilet worden.",
+    "d. 21. Xbr: 1.7.53. | f | gl",
+    "Beÿde Herrn Prediger empfingen | 4 |",
+    "Die Herren Schul-Collegen. | 2 |",
+    "Unsere Hospital=Armen | 1 |",
+    "Fr: Wittibe Schnaasin et ~~Wigandtin~~ | – | 6",
+    "— — Hoogin. et Schuman̄in | – | 6",
+    "— — Görkin et Domokoskin | – | 6",
+    "— — Schlunkin et Krafftin | – | 6",
+    "— — Tiedin. et Tredlerin | – | 6",
+    "~~Jgfr Brom̄in~~ et Simonin | – | 6",
+    "Catarina Elisabeth Schnitterin so blind. | – | 3",
+    "dem Glöckner. | – | 6",
+    "Bornhayser. | – | 3",
+    "dem Bettel=Voigt. | – | 3",
+    "Krupatsch et Fuhrmans Hedewig. | – | 4½",
+    "Hans Georgin | – | 3",
+    "Kliwertin Soh(n). | – | 1½",
+    "Summa 9 f",
+    "Wegen richtiger Außtheillung der Ver-",
+    "floßenen Zinsen pro termin 1753 von obig be-",
+    "nanten Georgiischen Testament werd(en) d(ie) Herren",
+    "Curatores Officiose gebührend Quitiret",
+    "Conitz d. 2 Januarÿ Ao 1754. JoMLesse",
+    "Præses Pupillar(is)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "[na marginesie:] Anno",
+    "[na marginesie:] 1.7.54.",
+    "[na marginesie:] d. 21. Decembr:",
+    "Das auf den Tag S: Jacobi, fällige Testament des Weÿland",
+    "Jacob Georgiis Capital von f 150. welches auf der Stadt Conitz",
+    "stehet, ist heute a 6 procen: verintressiret und an folgen-",
+    "de vertheilet word(en). | f | gl",
+    "Beÿde Herren Prediger empfing(en) | 4 |",
+    "— — — Schul=Collegen. | 2 |",
+    "unsern Evangel: Hospital=Armen | 1 |",
+    "der Glöckner | – | 6",
+    "Fr: Wittibe Schnaasin | – | 3",
+    "Bornheyser. | – | 3",
+    "Fr: Wittibe. Krafftin et Schlunkin | – | 6",
+    "— — Görkin et Domakowskin | – | 6",
+    "Tidin et Nordin. a 3 gl | – | 6",
+    "— — Hoogin et Kliwerin a 3 gl | – | 6",
+    "Kliwertin Sohn. | – | 1½",
+    "Schuman̄in. 3 gl. et Tredlerin. 3 gl | – | 6",
+    "Catharina Schnitterin so blind. | – | 3",
+    "Krupatsch 3 gl et Fuhrm: Hedwig | – | 4½",
+    "Hans Geogin | – | 3",
+    "Simonin. und der Bettel Voigt | – | 6",
+    "Sum̄a 9 f",
+    "über die Richtige Vertheillung der",
+    "Pa. Termin 1754 Verfloßenen Zinßen",
+    "Werden die Herren Curatores Officiose",
+    "Gebührend Quitiret Conitz d 20[?] Januarÿ",
+    "Ao 1755. JoMLesse",
+    "Præses Pupillar(is) mpp"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział rocznych odsetek (9 fl) od kapitału 150 fl z legatu Jacoba Georgisa, zapisanego na mieście Chojnice, za 1753 i 1754 rok. Pieniądze dostali pastorzy, nauczyciele, ubodzy ze szpitala, dzwonnik, dozorca żebraków i ubogie wdowy. Oba rozliczenia pokwitował na początku następnego roku przewodniczący sądu sierocego Lesse.",
+ "osoby": [
+  [
+   "Jacobi Georgÿs",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wigandtin",
+   "Wiegandt",
+   "wdowa, wpis skreślony",
+   ""
+  ],
+  [
+   "Hoogin",
+   "Hoog",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schuman̄in",
+   "Schuman",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Görkin",
+   "Görck",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domokoskin",
+   "",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlunkin",
+   "Schlunck",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krafftin",
+   "Krafft",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tiedin",
+   "",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tredlerin",
+   "",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jgfr Brom̄in",
+   "Bromm",
+   "panna, wpis skreślony",
+   ""
+  ],
+  [
+   "Simonin",
+   "Siemon",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Catarina Elisabeth Schnitterin",
+   "",
+   "niewidoma obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bornhayser",
+   "Bornheyser",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Krupatsch",
+   "Krupatsch",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Fuhrmans Hedewig",
+   "",
+   "obdarowana z legatu (Fuhrman to zawód albo nazwisko)",
+   ""
+  ],
+  [
+   "Hans Georgin",
+   "",
+   "żona lub wdowa Hansa Georga, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwertin Soh(n)",
+   "Kliewert",
+   "syn wdowy Kliewert, obdarowany z legatu",
+   ""
+  ],
+  [
+   "JoMLesse",
+   "Joann Matthias Lesse",
+   "przewodniczący sądu sierocego, kwituje rozliczenia",
+   "Chojnice"
+  ],
+  [
+   "Jacob Georgiis",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Bornheyser",
+   "Bornheyser",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Domakowskin",
+   "",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tidin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwerin",
+   "Kliewert",
+   "wdowa obdarowana z legatu",
+   ""
+  ],
+  [
+   "Catharina Schnitterin",
+   "",
+   "niewidoma obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1753-12-21",
+  "1754-01-02",
+  "1754-12-21",
+  "1755-01"
+ ],
+ "uwagi": "Strona lewa ma numer 24, prawa numer 25 i numer karty 13. Kropki i kreski prowadzące do kwot pominięto; „–” w kolumnie florenów to kreska z rękopisu (brak pełnych florenów). Suma wypłat na każdej stronie zgadza się z 9 fl (1 fl = 30 gl). Numery stron u góry dopisano ołówkiem. Kwity pod listami pisał sam Lesse, bardzo niewyraźnie. Dzień kwitu z 1755 r. (20 albo 28) zasłania ogonek litery z wiersza wyżej. Na lewej stronie skreślono Wigandtin i pannę Bromin, ale kwot w tych wierszach nie zmieniono. W wierszu „Hans Geogin” brak litery „r” w rękopisie. Przy wierszu Tidin i Nordin cyfra 6 jest poprawiana. Nazwisko Domakoskin/Domakowskin zostawiono bez formy ujednoliconej: w rękopisie jest „k”, więc nie wiadomo, czy to Domachowski, czy Domanowski. Przy scalaniu jednostki: „Görkin/Görckin” dostało formę „Görck”, jak na sąsiednich skanach."
+}

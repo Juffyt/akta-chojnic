@@ -1,0 +1,202 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "30",
+   "tekst": [
+    "[na marginesie:] Anno. 1759",
+    "[na marginesie:] d. 12 Novembr",
+    "Ist das von Weÿl. Jacobi Georgis Testament Capital",
+    "150 f a 6 p C so auff der Stadt stehet",
+    "an folgende vertheilet worden | f | gl",
+    "Die H. Prediger | 4 |",
+    "H. Schul Collegen. | 2 |",
+    "die Hospital Armen | 1 |",
+    "der Glöckner | | 18",
+    "Titl. Verwittwete Fr. Kohlsin | | 9",
+    "Fr Hoffmannin et Nordin a 3 gl | | 6",
+    "Fr Kliverin et Dalckin a 3 gl. | | 6",
+    "Fr Domakowskin et Hartwichin a 3 gl | | 6",
+    "Fr Dirringin | | 3",
+    "Kruppatsch et Kliverts Sohn a 3 gl | | 6",
+    "der Bettel Voigt et Valentinsche | | 6",
+    "Sum̄a 9 f",
+    "Die Herren Vorstehere der evangelischen Hospital-Kirche zum H. Geist",
+    "werden über die richtige Vertheilung derer von dem Georgischen Ver-",
+    "mächtniße herkommenden Zinsen hierdurch gebührend qvietiret.",
+    "Conitz, d. 13. Novembr. a. 1759.",
+    "JGGoedtke mppa.",
+    "Præconsul et Vice-Præses."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "16",
+   "tekst": [
+    "[na marginesie:] Ao. 1760",
+    "[na marginesie:] d. 2 Xbr.",
+    "Ist das von Weÿl. Jacobi Georgis. Testament Capital 150 f. a. 6. P. C. so auff",
+    "der Stadt stehet an folgende vertheilet.",
+    "Die Herrn. Prediger f. | 4 |",
+    "beÿde Herren Schul Collegen. | 2 |",
+    "{dem Glöckner} | „ | 18",
+    "Die Hospital Armen. | 1 |",
+    "Titl. Frau Wittb. Kohlsin | „ | 9",
+    "Frau Hoffmanin u. Nordin â 3 g. | „ | 6",
+    "Fr. Dalckin Fr. Kliwerin â 3 g. | „ | 6",
+    "Fr. Domakowskin et. Hartwigin â 3 g. | „ | 6",
+    "Fr. Düringin | „ | 3",
+    "Krupatsche u. Kliverts. Sohn. â. 3 g. | „ | 6",
+    "der Bettel Voigt u. Valentinsche â 3 g. | „ | 6",
+    "f. 9.",
+    "Über die geschehene Berechnung und Vertheilung derer von dem legato Georgiano",
+    "herrührenden einjährigen auf der Stadt stehenden Zinsen werden die Herren",
+    "Vorstehere der Hospital-Kirche zum H. Geist, alß perpetui executores",
+    "prælibati legati, gebührend qvietiret. Conitz, d. 25. Februarii a. 1761.",
+    "JGGoedtke mppa",
+    "Præconsul & Vice-Præses."
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział rocznych odsetek (po 9 fl) od kapitału 150 fl z legatu Jacoba Georgisa za 1759 i 1760 rok. Wśród obdarowanych pojawia się wdowa Kohlß z tytułem grzecznościowym, która dostaje 9 groszy. Kwity dla przełożonych kościoła szpitalnego Świętego Ducha podpisał Goedtke jako burmistrz i wiceprzewodniczący.",
+ "osoby": [
+  [
+   "Jacobi Georgis",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Verwittwete Fr. Kohlsin",
+   "Kohlß",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffmannin",
+   "Hoffmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nordin",
+   "Nord",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliverin",
+   "Kliewert",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dalckin",
+   "Dalcke",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Domakowskin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dirringin",
+   "Dirring",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kruppatsch",
+   "Krupatsch",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Kliverts Sohn",
+   "Kliewert",
+   "syn Kliewerta lub wdowy Kliewert, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "JGGoedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz i wiceprzewodniczący (sądu sierocego), kwituje rozliczenia",
+   "Chojnice"
+  ],
+  [
+   "Frau Wittb. Kohlsin",
+   "Kohlß",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hoffmanin",
+   "Hoffmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kliwerin",
+   "Kliewert",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartwigin",
+   "Hartwig",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Düringin",
+   "Dirring",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Krupatsche",
+   "Krupatsch",
+   "obdarowana osoba z legatu (Krupatsch lub jego żona)",
+   ""
+  ],
+  [
+   "Kliverts. Sohn",
+   "Kliewert",
+   "syn Kliewerta lub wdowy Kliewert, obdarowany z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1759-11-12",
+  "1759-11-13",
+  "1760-12-02",
+  "1761-02-25"
+ ],
+ "uwagi": "Strona lewa ma numer 30, prawa numer 31 i numer karty 16. Kropki i kreski prowadzące do kwot pominięto; „–” w kolumnie florenów to kreska z rękopisu (brak pełnych florenów). Suma wypłat na każdej stronie zgadza się z 9 fl (1 fl = 30 gl). Numery stron u góry dopisano ołówkiem. Na prawej stronie w kolumnie florenów są znaki „ zamiast kreski, a wiersz „dem Glöckner” dopisano między wierszami. Cyfra 9 przy wdowie Kohlß na prawej stronie jest poprawiana, sumę potwierdza rachunek. Nazwisko Domakoskin/Domakowskin zostawiono bez formy ujednoliconej: w rękopisie jest „k”, więc nie wiadomo, czy to Domachowski, czy Domanowski."
+}
