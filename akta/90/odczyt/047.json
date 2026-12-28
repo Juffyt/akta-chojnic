@@ -1,0 +1,71 @@
+{
+ "skan": 47,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "90",
+   "tekst": [
+    "Ill(ust)ris Mag(nifi)ci D(omi)ni",
+    "Melchioris de Kalksteyn",
+    "Stolinski",
+    "Corroboratio",
+    "Electionis, Magistra-",
+    "tus Consularis Conicen(sis)",
+    "Factæ",
+    "Ed.. [?]",
+    "1761.",
+    "No 272."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "PREZYDIUM",
+    "Powiatowej Rady Narodowej",
+    "w Tucholi",
+    "Powiatowa Komisja Planowania Gospodarczego",
+    "PREZYDIUM",
+    "Powiatowej Rady Narodowej",
+    "w Tucholi",
+    "Powiatowa Kom[...]nia Gospodarczego",
+    "16.IV/53 [?]",
+    "OKŁADKA DO AKT",
+    "Różne",
+    "1953",
+    "Jednostka inwentarzowa",
+    "90",
+    "Chojnice dnia 6.04.1974 r.",
+    "Sprawdzono dnia 27. X. 2003 r.",
+    "nie/stwierdzono brak(u) stron nr"
+   ]
+  }
+ ],
+ "streszczenie": "Strona lewa: notatka na odwrocie zatwierdzenia wyboru rady miejskiej Chojnic z 1761 r. przez Melchiora de Kalksteyn Stolinskiego (skan 46), numer 272. Strona prawa: tylna okładka teczki, zrobiona z używanej okładki do akt Prezydium Powiatowej Rady Narodowej w Tucholi z 1953 r., z pieczątkami archiwum z 1974 i 2003 r.",
+ "osoby": [
+  [
+   "Melchioris de Kalksteyn\nStolinski",
+   "Melchior Kalksteyn Stolinski",
+   "sędzia surogator starostwa człuchowskiego, zatwierdził wybór",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Tuchola"
+ ],
+ "daty": [
+  "1761",
+  "1953",
+  "1974-04-06",
+  "2003-10-27"
+ ],
+ "uwagi": "Znak nad rokiem, czytany „Ed..”, niejasny; może to skrót „A(nn)o”. Pod pieczątką archiwum ołówkiem cyfra 9. Obok notatki pieczątka „Archiwum Państwowe w Bydgoszczy 6”, starszy numer karty 96. Prawa strona to współczesna okładka, nie dokument z epoki; nazwiska pracowników archiwum pominięto."
+}
