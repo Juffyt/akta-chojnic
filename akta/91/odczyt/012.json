@@ -1,0 +1,64 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "12",
+   "tekst": [
+    "Spectabilibus & Famatis Do=",
+    "minis, PræConsulibus, Consuli=",
+    "bus, Totiq(ue) Magistratui Civi=",
+    "tatis Regiæ Choynic(ensis)[?], Amicis",
+    "Obser(vandissi)mis",
+    "Joannis[?] Christophori[?] Szembek, Episcopi Varmiensis & Præsidis Terrarum",
+    "Prussiæ, Invitatoriæ ad Magistratum Conicensem pro Conventu Generali",
+    "Mariæburgi A(nn)o 1733. tempore Interregni celebrando.",
+    "Num. 195."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "List zapraszający magistrat m. Chojnice do udziału w sejmiku genera",
+    "lnym pokonwokacyjnym i przedelekcyjnym w Grudziądzu skierowa-",
+    "ny do miasta dnia 25 czerwca 1733 r. przez J. Chr. Szembeka.",
+    "Smolany, dnia 25 czerwca 1733 r.",
+    "(-) Chryzostom Jan Szembek bp warm.",
+    "i prez. ziem pruskich"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres listu biskupa warmińskiego Szembeka do burmistrzów, rajców i całego magistratu królewskiego miasta Chojnice oraz nota kancelaryjna: zaproszenie na zjazd generalny w Malborku w 1733 r., w czasie bezkrólewia (list na skanach 10 i 11). Po prawej początek następnego listu Szembeka, z 25 czerwca 1733 r., przykryty kartką archiwum ze streszczeniem: zaproszenie na sejmik generalny pokonwokacyjny i przedelekcyjny w Grudziądzu.",
+ "osoby": [
+  [
+   "Szembek",
+   "Christophorus Joannes Szembek",
+   "biskup warmiński, prezes ziem pruskich",
+   ""
+  ],
+  [
+   "Chryzostom Jan Szembek",
+   "Christophorus Joannes Szembek",
+   "biskup warmiński, prezes ziem pruskich",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Malbork",
+  "Grudziądz"
+ ],
+ "daty": [
+  "1733",
+  "1733-06-25"
+ ],
+ "uwagi": "Karta 12 jest wszyta do góry nogami; między adresem a notą ślad pieczęci. Imiona w nocie są prawie całkiem wyblakłe. Końcówka nazwy miasta w adresie niepewna (Choynic albo Choynice). Na karcie 13 leży współczesna kartka archiwum pisana ołówkiem, przepisana tutaj; ma „Chryzostom”, choć w podpisie listu jest Christophorus, i „Smolany”, choć w liście jest Smolayny. Pełny tekst listu z karty 13 jest na skanie 13 i nie został tu powtórzony."
+}

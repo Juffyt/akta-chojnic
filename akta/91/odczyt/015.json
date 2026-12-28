@@ -1,0 +1,92 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "Oddział*) | Nr kolejny Księgi Ewidencyjnej",
+    "Nazwa zespołu",
+    "Sygnatura akt",
+    "Nazwisko",
+    "Data zamówienia",
+    "Data zwrotu*)",
+    "Oddział*) | Nr kolejny Księgi Ewidencyjnej",
+    "Nazwa zespołu",
+    "Sygnatura akt",
+    "Nazwisko",
+    "Data zamówienia",
+    "Uwagi: Pozycje oznaczone gwiazdką wypełnia",
+    "dyżurny, pozostałe — zamawiający.",
+    "NDAPO-15 zam. nr 4668/S PWH/On/CWD",
+    "WSP B-stok zlec. 333/69 szt. 20.400 A-6"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "Augustus Tertius Dei Gratiæ Rex Poloniæ, Magnus Dux Lithva=",
+    "niæ, Russiæ, Prussiæ, Masoviæ, Samogitiæ Kijoviæ, Vołhyniæ, Podo-",
+    "liæ, Podlachiæ, Livoniæ, Smolensciæ, Severiæ, Czerniechoviæq(ue) nec",
+    "non Hæreditarius Dux Saxoniæ et Princeps Elector etc",
+    "Spectabiles Famati Fideliter Nobis Dilecti. Pro Paterna N(ost)ra erga",
+    "Bonum Publicum Sollicitudine, cupientes, ut qvantociùs et eò firmiùs",
+    "Divisa Civium hujus Patriæ Corda inter se et Nobiscum coalescere va",
+    "leant, Paxq(ue) plenaria et Justitia amotis cunctis Calamitatibus in hac",
+    "Rep(ubli)ca restabiliant(ur), de Unanimi Sensu et assensu p(ræ)sen(tis) ad latus",
+    "N(ost)rum Consilij determinavimus et designavimus Comitia Pacifi-",
+    "cationis Sex Septimanarum hic Varsaviæ Die XXVII. Septemb(r)is men(sis)",
+    "Anno nunc Currenti celebranda. Conventum v(er)ò G(e)n(er)alem AnteComi-",
+    "tialem Statibus et Ordinibus Terrarum Prussiæ in Diem publi[...] 13[?] mensis",
+    "Augusti Anni ejusd(em) ex alterna Vice Mariæburgi p(ræ)fiximus Uni-",
+    "versalibus L(itte)ris N(ost)ris. Pro qvo G(e)n(er)alis Conventus Termino, ut Fidelita-",
+    "tes V(est)ræ prius officijs suis perfunctæ, in Particularibus Conventibus",
+    "per Viros Probos, Prudentes, Boniq(ue) Publici amantes è medio sui de-",
+    "deputatos, qvi Salutem et Tranqvillitatem publicam, Commodaq(ue) Pro-",
+    "vinciæ promovere[?] conentur, compareant; Easd(em) compellamus. De",
+    "Cætero Fidelitates V(est)ras bene valere jubemus. Dat(um)[?] Varsaviæ Die",
+    "XXVIII. mensis Junij A(n)no D(omi)ni MDCCXXXVo R(eg)ni v(er)ò N(ost)ri II.",
+    "Anno.",
+    "Ad Mandatum S(acr)æ R(egi)æ M(aies)t(a)tis",
+    "D(omini) N(ost)ri Clemen(tissimi) proprium",
+    "Berufung zum Städtetage 1735",
+    "Josephus Franciscus Klonowski,",
+    "Kielcensis Scholasticus, Varsavien(sis)",
+    "Canonicus, S(acr)æ R(egi)æ M(aie)st(at)is Secretari(us)."
+   ]
+  }
+ ],
+ "streszczenie": "Pismo króla Augusta III do władz miasta, dane w Warszawie 28 czerwca 1735 r. Król zawiadamia, że na 27 września 1735 r. zwołał do Warszawy sześciotygodniowy sejm pacyfikacyjny, a przedsejmowy zjazd generalny stanów pruskich ma się odbyć w sierpniu (prawdopodobnie 13 sierpnia) 1735 r. w Malborku. Wzywa miasto, aby po sejmikach partykularnych wysłało na zjazd prawych i rozsądnych posłów. Z rozkazu króla podpisał sekretarz Josephus Franciscus Klonowski.",
+ "osoby": [
+  [
+   "Augustus Tertius",
+   "Augustus Tertius",
+   "król polski, elektor saski",
+   ""
+  ],
+  [
+   "Josephus Franciscus Klonowski",
+   "Josephus Franciscus Klonowski",
+   "scholastyk kielecki, kanonik warszawski, sekretarz królewski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Warszawa",
+  "Malbork"
+ ],
+ "daty": [
+  "1735-06-28",
+  "1735-08",
+  "1735-09-27"
+ ],
+ "uwagi": "Karta 16 (lewa) to ta sama strona co na skanie 14, przykryta niewypełnionym drukiem zamówienia akt z archiwum; przepisano tylko druk. Dzień zjazdu w Malborku jest wpisany ciasno i poprawiany: po „publi” zamazane litery ze znakiem skrótu, na końcu chyba 13 (tak też czyta kartka archiwum na skanie 14). Słowo „promovere” poprawiane i zamazane, „Dat(um)” poprawiane. Pisarz napisał „Gratiæ” zamiast „Gratia” oraz dwa razy „de-” w „de-deputatos”. „Berufung zum Städtetage 1735” to późniejszy dopisek ołówkiem. Adres i nota do tego pisma są na skanie 16 (karta 20)."
+}

@@ -1,0 +1,73 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "Spectabilibus & Famatis Do=",
+    "minis ProConsulibus Consuli=",
+    "bus, Totiq(ue) Magistratui Ci=",
+    "vitatis Regiæ Conicen(sis) Ami=",
+    "cis Obser(vandissi)mis.",
+    "N(umer)o 196.",
+    "Cel(sissi)mi Principis Episcopi Varmiensis Szembek Invitatoriæ ad Magistratum",
+    "C(iv)it(a)tis Conicen(sis), ut ipse intersit Conventui G(e)n(er)ali Post-Convocationis et Ante-",
+    "Electionis Graudenti celebrando. A(nn)o 1733."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "Wezwanie Augusta III, Króla pol. skierowane do m. Chojnice",
+    "zapraszające do wzięcia udziału w konwencie generalnym miast,",
+    "który odbędzie się w Malborku, dnia 13 sierpnia 1735 r.",
+    "Warszawa, dnia 28 czerwca 1735 r.",
+    "na pol. król.",
+    "(-) Józef Franciszek Klonowski",
+    "{scholastyk} ~~kanonik~~ kielecki, kanonik warszawski",
+    "i sekr. JKM."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres listu biskupa warmińskiego Szembeka do władz królewskiego miasta Chojnice i nota kancelaryjna: zaproszenie na zjazd generalny pokonwokacyjny i przedelekcyjny w Grudziądzu, 1733 r. (list na skanie 13). Po prawej pismo króla Augusta III z 28 czerwca 1735 r., przykryte kartką archiwum ze streszczeniem: wezwanie na zjazd generalny w Malborku, według kartki 13 sierpnia 1735 r.",
+ "osoby": [
+  [
+   "Szembek",
+   "Christophorus Joannes Szembek",
+   "biskup warmiński",
+   ""
+  ],
+  [
+   "Augusta III",
+   "Augustus Tertius",
+   "król polski",
+   ""
+  ],
+  [
+   "Józef Franciszek Klonowski",
+   "Josephus Franciscus Klonowski",
+   "scholastyk kielecki, kanonik warszawski, sekretarz królewski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Grudziądz",
+  "Malbork",
+  "Warszawa"
+ ],
+ "daty": [
+  "1733",
+  "1735-06-28"
+ ],
+ "uwagi": "Na karcie 16 między adresem a notą odcisk pieczęci. Na karcie 17 leży współczesna kartka archiwum pisana ołówkiem, przepisana tutaj. Pełny tekst pisma z karty 17 jest na skanie 15 i nie został tu powtórzony. Dzień zjazdu (13 sierpnia) podaje kartka; w samym piśmie liczba jest niepewna. Kart 14 i 15 nie ma na skanach 13 i 14."
+}

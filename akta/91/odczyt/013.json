@@ -1,0 +1,94 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "12",
+   "tekst": [
+    "Oddział*) | Nr kolejny Księgi Ewidencyjnej",
+    "Nazwa zespołu",
+    "Sygnatura akt",
+    "Nazwisko",
+    "Data zamówienia",
+    "Data zwrotu*)",
+    "Oddział*) | Nr kolejny Księgi Ewidencyjnej",
+    "Nazwa zespołu",
+    "Sygnatura akt",
+    "Nazwisko",
+    "Data zamówienia",
+    "Uwagi: Pozycje oznaczone gwiazdką wypełnia",
+    "dyżurny, pozostałe — zamawiający.",
+    "NDAPO-15 zam. nr 4668/S PWH/On/CWD",
+    "WSP B-stok zlec. 333/69 szt. 20.400 A-6"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "~~21[?]~~",
+    "Spectabiles & Famati Domini",
+    "Amici Obser(vandissi)mi.",
+    "Qùod hucusq(ue) tranquillô Interregnô, et",
+    "almæ pacis dulcedine perfruamur, exaltan=",
+    "dâ certè â Nobis est DEI Com(m)iserentis Boni=",
+    "tas, quæ, in ultimario non solùm Congressu",
+    "Mariæburgi inclÿtæ Provinciæ Prussiæ sin=",
+    "ceram instauravit harmoniam, verùm etiam",
+    "in Convocatione G(e)n(er)ali Varsawiæ concordi ani=",
+    "morum vinculô, adunavit S(e)r(enissi)mæ Reipub(licæ) Ordines.",
+    "Terminatis itaq(ue) felici omine ejusmodi Regni",
+    "Comitijs Convocationis, imminet iterùm post=",
+    "Comitialis unà et Ante=Electionalis Co(n)ventus",
+    "Terrarum celebrandus, quem pro munere meo",
+    "Præsidentali, die 20ma Julij Mensis proximè",
+    "subsequentis Graudenti futurum Sp(ecta)b(i)libus, et",
+    "Famatis D(omi)na(ti)onibus V(est)ris significo. In hac",
+    "autem statione Provinciali, cùm inter alia,",
+    "ex re boni publici gerenda, etiam quòàd Con=",
+    "tributiones laudandas, Summasq(ue), duplicibusq(ue)",
+    "Laudis assecuratas, et alias debitas, consultandum",
+    "erit, desiderijs quoq(ue) Sp(ecta)b(i)lium et Famatarum",
+    "D(omi)na(ti)onum V(est)rarum /: si quæ evacuata nondùm",
+    "sunt :/ opportunè afferendis, locus et tempus",
+    "aperietur. Intereà prospera quæq(ue) appre=",
+    "catus maneo.",
+    "V(est)rarum Sp(ecta)b(i)lium et Famatarum D(omi)na(ti)onum",
+    "ad officia paratus",
+    "Smolayny",
+    "d(ie) 25ta Junij",
+    "1733.",
+    "Christophorus Joan(nes) Szembek",
+    "E(pisco)pus Varmien(sis) et Sambien(sis)",
+    "Terrarum Prussiæ Præses"
+   ]
+  }
+ ],
+ "streszczenie": "List biskupa warmińskiego Christophorusa Joannesa Szembeka, prezesa ziem pruskich, z Smolajn, 25 czerwca 1733 r. Po szczęśliwie zakończonym sejmie konwokacyjnym w Warszawie zawiadamia władze miasta, że posejmowy i przedelekcyjny zjazd ziem pruskich odbędzie się 20 lipca 1733 r. w Grudziądzu. Mowa tam będzie między innymi o podatkach i zaległych sumach, a miasto będzie mogło przedstawić swoje życzenia.",
+ "osoby": [
+  [
+   "Christophorus Joan(nes) Szembek",
+   "Christophorus Joannes Szembek",
+   "biskup warmiński i sambijski, prezes ziem pruskich",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Warszawa",
+  "Grudziądz",
+  "Smolajny"
+ ],
+ "daty": [
+  "1733-06-25",
+  "1733-07-20"
+ ],
+ "uwagi": "Karta 12 (lewa) to ta sama strona co na skanie 12, przykryta niewypełnionym drukiem zamówienia akt z archiwum; przepisano tylko druk. Miejsce i data stoją po lewej stronie obok podpisu. U góry karty 13 ołówkiem dawny numer, przekreślony, chyba 21. Pod podpisem parafa. Adres i nota kancelaryjna do tego listu są na skanie 14 (karta 16)."
+}
