@@ -1,0 +1,100 @@
+{
+ "skan": 36,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "60",
+   "tekst": [
+    "rum, quin et nonnullorum Privilegiorum",
+    "prout Nobis luculenter demonstratum fu-",
+    "it, jacturam fecerunt, supplicationi",
+    "eidem, uti justæ clementer annuentes,",
+    "omnia et singula dictæ Civitatis Ju-",
+    "ra, nec non Privilegium illud Divi",
+    "Sigismundi Augusti Regis super",
+    "prædiolum Hülffe in Anno 1576.",
+    "{1576}",
+    "datum et innovatum, quin et Pri-",
+    "vilegia alia publica et privata, di-",
+    "plomata, Rescripta, mandata, ordina-",
+    "tiones, articulos, constitutiones, li-",
+    "teras, Lauda, statuta, plebiscita, con-",
+    "cordias, prærogativas, exemptiones,",
+    "laudabilesq(ue) consvetudines et usum",
+    "Exercitii Religionis Augustanæ se-",
+    "cundum Leges et Constitutiones Re-",
+    "gni ac morem aliarum Civitatum",
+    "Prussiæ, intra et extra Civitatem",
+    "Conicensem in hoc usq(ue) tempus habi-",
+    "tum et observatum, aliaq(ue) omnia ge-",
+    "neraliter et specialiter, uti præmis-",
+    "sum est, Jura et Privilegia ab ipsa",
+    "fundatione ejusdem Civitatis emanata",
+    "et post"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "61",
+   "tekst": [
+    "et post à Serenissimis Regibus Poloniæ indul-",
+    "ta, et confirmata, in quorum perpetuo et con-",
+    "stanti usu prædicta Civitas hactenus",
+    "extitit, quæ omnia et singula pro sic ex-",
+    "pressis et in suo tenore insertis haberi",
+    "volumus, in omnibus eorum punctis,",
+    "clausulis, articulis, nexibus et con-",
+    "ditionibus /: in quantum Juris est :/",
+    "approbamus, confirmamus ratifica-",
+    "mus, innovamus, restauramus, redin-",
+    "tegramus, et circa eadem omnia et",
+    "singula eandem Civitatem conser-",
+    "vamus ac manutenemus, præsenti-",
+    "bus literis nostris, declarantes ea",
+    "omnia debitæ et perpetuæ firmitatis",
+    "vim atq(ue) robur obtinere debere. In",
+    "cujus rei fidem præsentes manu No-",
+    "strâ subscriptas sigillo Regni Ma-",
+    "jori communiri mandavimus. Da-",
+    "tum Varsaviæ die X. Mensis Junii,",
+    "Anno Domini MDCCXXIVto Re-",
+    "{1724}",
+    "gni vero Nostri XXVII. Annô. Augu-",
+    "stus Rex. Confirmatio Jurium et",
+    "Privilegiorum Civitati Conicensi ser-",
+    "vientium"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg i zakończenie dokumentu, w którym król August II zatwierdza i odnawia wszystkie prawa i przywileje Chojnic: przywilej Zygmunta Augusta na folwark Hülffe, dawne przywileje, statuty i zwyczaje oraz swobodę wyznania augsburskiego według praw Królestwa i zwyczaju innych miast pruskich. Dano w Warszawie 10 czerwca 1724 r., w 27. roku panowania.",
+ "osoby": [
+  [
+   "Sigismundi Augusti",
+   "Sigismundus Augustus",
+   "król polski, dawny wystawca przywileju na folwark Hülffe",
+   ""
+  ],
+  [
+   "Augustus",
+   "Augustus Secundus",
+   "król polski, wystawca potwierdzenia",
+   "Warszawa"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Warszawa"
+ ],
+ "daty": [
+  "1576",
+  "1724-06-10"
+ ],
+ "uwagi": "Wiersze przeniesione podwójną kreską oddano jednym łącznikiem. Początek dokumentu jest na wcześniejszych skanach, ciąg dalszy na skanie 37; ostatnie wiersze stron („et post”, „vientium”) są powtórzone lub dokończone na następnej stronie. Numeracja: lewa 60; prawa 61 obowiązuje, stare 51 i 63 są skreślone. Lata 1576 i 1724 na marginesach dopisano ołówkiem później. Rok przywileju na Hülffe jest w tekście wyraźnie 1576, ale Zygmunt August wtedy już nie żył, a przywilej na Hülffe w tej jednostce ma datę 20 X 1567; możliwe przestawienie cyfr w odpisie. Król podpisany tylko „Augustus Rex”; numer II podają skany 35 i 38. Folwarku Hülffe nie utożsamiono z dzisiejszą nazwą. Przy scalaniu jednostki: forma ujednolicona „Augustus Secundus” jak na pozostałych skanach; zapis w tekście bez zmian."
+}

@@ -1,0 +1,64 @@
+{
+ "skan": 37,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "62",
+   "tekst": [
+    "vientium. Andreas Franciscus Cichocki S(ac)ræ",
+    "R(egi)æ M(ajes)t(a)tis Secretarius mpp. Ad Acta Metri-",
+    "ces Regni Cancellariæ Majoris sub Actu Var-",
+    "saviæ Sabbatho pridie Dominicæ Sanctis-",
+    "simæ et Individuæ Trinitatis, die scilicet",
+    "Mensis Junii 17. A(nn)o D(omi)ni 1724. inscri-",
+    "psit et ingrossavit Andreas Franciscus",
+    "Cichocki S(acr)æ R(egi)æ M(ajes)t(a)tis Secretarius mpp",
+    "Actum ut supra.",
+    "Prout igitur supra insertus Actus legi-",
+    "timè et testatò nobis oblatus est,",
+    "ita eundem porro attestamur. In cu-",
+    "jus rei fidem Sigillum Civitatis",
+    "præsentibus subappressum est. Actum",
+    "et Datum Mariæburgi in Præto-",
+    "rio Die 1m[...] [...]nsis Augusti, An-",
+    "no Domini [...]CXXIVtô",
+    "{Privilegien der Stadt",
+    "bestätigt 1724}",
+    "Joannes Wilhelmus Weinreich",
+    "Secr(etari)us mpp",
+    "priâ."
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie odpisu potwierdzenia Augusta II: adnotacja sekretarza królewskiego Cichockiego o wpisaniu do Metryki Koronnej kancelarii większej w Warszawie w czerwcu 1724 r. oraz poświadczenie miasta Malborka z sierpnia 1724 r., z pieczęcią miejską i podpisem sekretarza Weinreicha.",
+ "osoby": [
+  [
+   "Andreas Franciscus Cichocki",
+   "Andreas Franciscus Cichocki",
+   "sekretarz królewski, wpisał dokument do Metryki Koronnej",
+   "Warszawa"
+  ],
+  [
+   "Joannes Wilhelmus Weinreich",
+   "Joannes Wilhelmus Weinreich",
+   "sekretarz miejski, poświadczył odpis",
+   "Malbork"
+  ]
+ ],
+ "miejsca": [
+  "Warszawa",
+  "Malbork"
+ ],
+ "daty": [
+  "1724-06",
+  "1724-08-01"
+ ],
+ "uwagi": "Wiersze przeniesione podwójną kreską oddano jednym łącznikiem. Ciąg dalszy skanu 36. Prawa strona pusta, karta 63 (stare 53 i 65 skreślone). Pieczęć opłatkowa Malborka (trzy wieże, napis w otoku) zakrywa część daty poświadczenia; pierwszy dzień miesiąca przyjęto z widocznego „1m” i z ołówkowego dopisku „1. 8. 1724” na skanie 38. Dzień wpisu do Metryki jest wyraźnie „17.” czerwca, ale sobota przed Trójcą Świętą w 1724 r. wypadała 10 czerwca, dlatego w datach podano tylko miesiąc. Ostatnie słowo „priâ.” (manu propria) stoi pod podpisem. Niemiecki dopisek o potwierdzeniu przywilejów jest późniejszy."
+}
