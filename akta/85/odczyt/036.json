@@ -1,0 +1,118 @@
+{
+ "skan": 36,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "64",
+   "tekst": [
+    "Pro. 1796.",
+    "Wurden die Zinßen von dem Jacob Georgi=",
+    "schen Legat ad 150. fl. so auf der Co=",
+    "nitzschen Cäm̄ereÿ Casse steht, mit 9. fl.",
+    "folgendermaßen ausgegeben als;",
+    "Denen Herrn Predigern | 4. fl. | –",
+    "„ „ Schul Lehrern | 2. „ | –",
+    "„ Hospital Armen | 1. „ | –",
+    "zur Armen Casse | 1. „ | 21. „",
+    "dem Glöckner Michaelis | – | 9. „",
+    "thut. | 9. fl. | –",
+    "[inną ręką:] Richtig erhalten d. 23t Januar 1797.",
+    "Orthmann.",
+    "[inną ręką:] Mützell.",
+    "[inną ręką:] Lorek.",
+    "[inną ręką:] Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "33",
+   "tekst": [
+    "Pro. 1797.",
+    "Wurden die Zinßen von dem Georgÿschen",
+    "Legat von 150. fl. Capital mit 9. fl. nach=",
+    "stehend ausgezahlt, als;",
+    "An die Herrn Prediger | 4. fl. |",
+    "„ „ „ Schul Lehrer | 2. „ |",
+    "„ Hospital Armen | 1. „ |",
+    "„ Armen Casse | 1. „ | 21. gl",
+    "dem Michaelis | – | 9 „",
+    "thut | 9. fl. | –",
+    "[inną ręką:] Unser Antheil richtig erhalten zu",
+    "haben, bescheinigen wir hiemit d. 9t Novbr 1797.",
+    "Orthmann.",
+    "[inną ręką:] Mützell. et Lorek[?]",
+    "[inną ręką:] dato d 11t(en) Nov: 97[?] 1 fl ad rat: erhalten zu haben quittirt Rostkovius.",
+    "[inną ręką:] Pro 1798. {mit 2 fl}",
+    "Unsern Antheil richtig erhalten zu haben bescheinigen",
+    "wir hiemit quittirend d 18t(en) Octobr 1798",
+    "Lorek.",
+    "[inną ręką:] Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 9 florenów odsetek od 150 florenów legatu Jacoba Georgisa, ulokowanych w kasie kamlarii chojnickiej, za lata 1796 i 1797. Dostają je kaznodzieje (4 fl), nauczyciele (2 fl), ubodzy w szpitalu (1 fl), kasa ubogich (1 fl 21 gl) i dzwonnik Michaelis (9 gl). Odbiór kwitują Orthmann, Mützell, Lorek i Rostkovius; dwaj ostatni potwierdzają też 18 października 1798 r. swoje 2 fl za rok 1798.",
+ "osoby": [
+  [
+   "Jacob Georgi=\nschen",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Georgÿschen",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Mützell",
+   "Mützell",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "rektor, nauczyciel, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "konrektor, nauczyciel, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik, odbiorca 9 gl",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1796",
+  "1797-01-23",
+  "1797",
+  "1797-11-09",
+  "1797-11-11",
+  "1798",
+  "1798-10-18"
+ ],
+ "uwagi": "Znak florena oddano jako „fl”, grosza jako „gl”; kropki i kreski prowadzące pominięto, znaki powtórzenia oddano jako „. Numer 64 po lewej i 65 po prawej to numery stron, późniejszy ołówkowy 33 po prawej to numer karty. Obie sumy się zgadzają (9 fl, 1 fl = 30 gl). W nagłówku „1797” cyfry są niewyraźne, rok potwierdzają kwity. Podpis Lorka z 1797 r. ma nietypowe, zagięte zakończenie (wygląda jak „Loren” lub „Lorenz”), ale to ten sam nauczyciel co w sąsiednich kwitach. W dopisku Rostkoviusa znak po „Nov:” (z kreską u góry) jest niejasny, zapewne „97”; „ad rat:” to skrót, zapewne „ad rationem”. „mit 2 fl” dopisano jaśniejszym atramentem. Funkcje rektora i konrektora według jednostki 83. Ciąg dalszy kwitów za 1798 r. na skanie 37."
+}
