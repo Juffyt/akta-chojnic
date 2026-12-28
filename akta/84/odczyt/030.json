@@ -1,0 +1,118 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "52",
+   "tekst": [
+    "Pro 1798",
+    "Von den Zinsen des Isbernerschen Legats",
+    "für mich 3 fl. erhalten zu haben, beschei=",
+    "nige ich hiemit quittirend d. 19t Octobr 1798",
+    "Orthmann.",
+    "[inną ręką:] 3 fl habe ich von diesen Legat= Zinsen erhalten.",
+    "d(en) 19t(en) October 1798. Mützell.",
+    "[inną ręką:] An die Hospitaliten | 3. fl | 6 gl",
+    "„ „ Armen Casse | 5 | 9",
+    "„ Michaelis | – | 15",
+    "d. 19. Novbr. 1798. baar ausgezahlt",
+    "Rotzoll[?].",
+    "Pro. 1799.",
+    "[inną ręką:] d 24t(en) Jun: 1 fl 15 gl richtig erhalten Rostkovius",
+    "[inną ręką:] d 24t(en) Junii 1 fl 15 gl habe ich vom obigen Legat dato richtig",
+    "erhalten Loreck.",
+    "[inną ręką:] Mein Antheil mit 3 fl. richtig erhalten d. 31t Aug(ust)",
+    "1799 Orthmann",
+    "[inną ręką:] Den Empfang von 3 fl bescheiniget d. 31 August 1799",
+    "Mützell"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "53",
+   "tekst": [
+    "Pro. 1800.",
+    "d 23t(en) Jun: 1 fl 15 gl erhalten Rostkovius",
+    "[inną ręką:] An demselben Tage habe ich ebensoviel erhalten Loreck.",
+    "[inną ręką:] d 21t Aug(ust) 3 fl. richtig empfangen zu haben, beschei=",
+    "nige d. 21t Aug(ust) 1800 Orthmann.",
+    "[inną ręką:] Den richtigen Empfang von 3 fl bescheiniget Mützell",
+    "d. 21 August 1800.",
+    "Pro. 1801.",
+    "[inną ręką:] 1 fl 15 gl richtig erhalten d 27t(en)[?] Jun. 1801. Rostkovius",
+    "[inną ręką:] 1 fl 15 gl d 27t(en)[?] Jun: 1801. richtig erhalten Loreck.",
+    "[dopisek współczesny:] akt zawiera",
+    "– 54 stron"
+   ]
+  }
+ ],
+ "streszczenie": "Kwity odbioru odsetek z legatu Isebernera za lata 1798-1801: kaznodzieje Orthmann i Mützell biorą po 3 zł, nauczyciele Rostkovius i Lorek po 1 zł 15 gr. Pod datą 19 listopada 1798 r. zapisano wypłatę dla szpitala, kasy ubogich i Michaelisa. To ostatnia zapisana strona księgi.",
+ "osoby": [
+  [
+   "Isbernerschen",
+   "Adam Iseberner",
+   "fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Mützell",
+   "Mützell",
+   "kaznodzieja; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "konrektor, nauczyciel; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Loreck",
+   "Lorek",
+   "rektor, nauczyciel; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik; odbiorca 15 gr",
+   "Chojnice"
+  ],
+  [
+   "Rotzoll",
+   "",
+   "podpis pod wypłatą z 19 listopada 1798 r., odczyt niepewny",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1798",
+  "1798-10-19",
+  "1798-11-19",
+  "1799",
+  "1799-06-24",
+  "1799-08-31",
+  "1800",
+  "1800-06-23",
+  "1800-08-21",
+  "1801",
+  "1801-06-27"
+ ],
+ "uwagi": "Na karcie 53 skreślony starszy numer 51, niżej blady numer ołówkiem, może 27. Podpis „Rotzoll” niepewny, ten sam co w jednostce 83 na skanie 71. Dzień obu kwitów z czerwca 1801 r. to 27, mniej prawdopodobnie 24. Za 1801 r. brak kwitów kaznodziejów. Kwoty za 1798 r. razem z 3 zł nauczycieli z karty 51 dają 18 zł. Współczesny dopisek o liczbie stron ma parafę, której nie przepisano."
+}

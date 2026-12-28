@@ -1,0 +1,118 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "50",
+   "tekst": [
+    "Pro. 1796.",
+    "Wurden die Zinßen von dem Adam Isber=",
+    "nerschen Legat ad 300. fl. mit 18. fl. der",
+    "Bestim̄ung gemäs folgendermaßen aus=",
+    "gezahlt, als;",
+    "An die Herrn Prediger | 6. fl. |",
+    "„ „ „ Schul Lehrer | 3 |",
+    "„ „ Hospital Armen | 3 | 6 gl",
+    "„ „ Armen Casse | 5 | 9",
+    "„ den Glöckner Michaelis | – | 15",
+    "Thut. | 18. fl. | –",
+    "[inną ręką:] Richtig erhalten den 23t Januar 1797.",
+    "Orthmann",
+    "[inną ręką:] Mützell.",
+    "[inną ręką:] Lorek.",
+    "[inną ręką:] Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "51",
+   "tekst": [
+    "Pro. 1797.",
+    "Wurden von dem Adam Isbernerschen Le=",
+    "gat von 300. fl. Capital die Zinßen",
+    "mit 18. fl. nachstehend ausgezahlt, als;",
+    "An die Herrn Prediger | 6. fl. |",
+    "„ „ „ Schul Lehrer | 3 |",
+    "„ „ Hospital Armen | 3 | 6 gl",
+    "„ „ Armen Casse | 5 | 9",
+    "„ den Michaelis | – | 15",
+    "Thut. | 18. fl. | –",
+    "[inną ręką:] Unser Antheil richtig erhalten zu",
+    "haben bescheinigen wir quittirend d 9t Novbr 1797.",
+    "Orthmann.",
+    "Mützell. et Lorek",
+    "[inną ręką:] 1 fl 15 gl ad rat: obig(en) Leg: Z. dato erhalten zu haben quittirt Rostkovius d 11 9br 97.",
+    "pro 1798. mit 3 fl",
+    "[inną ręką:] Unsern Antheil richtig erhalten zu haben bescheinigen",
+    "u(nd) quittiren wir hiemit d 18t(en) Octbr 1798",
+    "Lorek.",
+    "[inną ręką:] Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Wypłata 18 zł odsetek od kapitału 300 zł z legatu Adama Isebernera za lata 1796 i 1797. Pieniądze dostali kaznodzieje, nauczyciele, ubodzy w szpitalu, kasa ubogich i dzwonnik Michaelis. Na dole karty 51 Lorek i Rostkovius kwitują 18 października 1798 r. swoje 3 zł za rok 1798.",
+ "osoby": [
+  [
+   "Adam Isber=\nnerschen",
+   "Adam Iseberner",
+   "fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Adam Isbernerschen",
+   "Adam Iseberner",
+   "fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Mützell",
+   "Mützell",
+   "kaznodzieja; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "rektor, nauczyciel; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "konrektor, nauczyciel; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik; odbiorca 15 gr",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1796",
+  "1797-01-23",
+  "1797",
+  "1797-11-09",
+  "1797-11-11",
+  "1798",
+  "1798-10-18"
+ ],
+ "uwagi": "Na karcie 51 skreślony starszy numer 49. Kreski prowadzące pominięto, znaki powtórzenia słowa „An die” oddano jako „. Sumy zgadzają się (18 zł w obu latach). Michaelis nazwany tu wprost dzwonnikiem (Glöckner). „mit 3 fl” przy 1798 r. dopisane jaśniejszym atramentem. Dopisek Rostkoviusa z 11 listopada 1797 r. drobnym pismem, „Leg: Z.” to zapewne „Legaten-Zinsen”."
+}

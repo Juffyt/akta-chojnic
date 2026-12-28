@@ -1,0 +1,128 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "44",
+   "tekst": [
+    "Pro 1789 sind 18 f Interessen von Isbernsch(en)",
+    "Legat den 9 Febr 1790 vertheilet",
+    "HH Prediger f | 6 | –",
+    "Schull Lehrer | 3 | –",
+    "Hospitalitten | 3 | 6",
+    "Armen Casse | 5 | –",
+    "Michelis | – | 15",
+    "Giehse | – | 9",
+    "f | 18 | –",
+    "[inną ręką:] Obiges Legat haben richtig erhalten",
+    "d. 9t(en) Febr. 1790.",
+    "Orthmann",
+    "[inną ręką:] Richardi.",
+    "[inną ręką:] Meinen Antheil habe ich richtig erhal=",
+    "ten d 9t(en) Febr 1790 Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "45",
+   "tekst": [
+    "Ao 91. d(en) 11 Julii sind 18 f Interessen, vom",
+    "Isbernsche Legat, pro 1790 vertheilet",
+    "Die HH Prediger f | 6 | –",
+    "H Schull= Lehrer | 3 | –",
+    "Hospitalitten | 3 | 6",
+    "Armen= Casse | 5 | –",
+    "Michaelis | – | 15",
+    "Puschmann | – | 9",
+    "f | 18 | –",
+    "[inną ręką:] Obiges Legat haben richtig erhalten",
+    "d. 11t Jul. 1791.",
+    "Orthmann.",
+    "[inną ręką:] Richardi.",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 zł odsetek z legatu Adama Isebernera za rok 1789 (wypłata 9 lutego 1790 r.) i za rok 1790 (wypłata 11 lipca 1791 r.). Pieniądze dostali kaznodzieje, nauczyciele, ubodzy w szpitalu, kasa ubogich, dzwonnik Michaelis oraz Giehse, a za 1790 r. w jego miejscu Puschmann. Odbiór kwitują Orthmann, Richardi, Lorek i Rostkovius.",
+ "osoby": [
+  [
+   "Isbernsch(en)",
+   "Adam Iseberner",
+   "fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Isbernsche",
+   "Adam Iseberner",
+   "fundator legatu",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Richardi",
+   "Richardi",
+   "kaznodzieja; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "rektor, nauczyciel; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "konrektor, nauczyciel; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Michelis",
+   "Michaelis",
+   "dzwonnik; odbiorca 15 gr",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik; odbiorca 15 gr",
+   "Chojnice"
+  ],
+  [
+   "Giehse",
+   "",
+   "odbiorca 9 gr (zapewne sługa kościelny)",
+   "Chojnice"
+  ],
+  [
+   "Puschmann",
+   "Puschmann",
+   "odbiorca 9 gr (zapewne sługa kościelny)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1789",
+  "1790-02-09",
+  "1790",
+  "1791-07-11"
+ ],
+ "uwagi": "Na karcie 45 skreślony starszy numer 43. Kreski prowadzące i znaki powtórzenia pominięto. Sumy zgadzają się (18 zł w obu latach). Poprawiane cyfry: 15 gr Michaelisa na karcie 44, 6 zł kaznodziejów i ostatnia cyfra roku w kwicie na karcie 45. „Isbernsch(en)” zapisane skrótem z zawijasem na końcu. Giehse i Puschmann bez podanego urzędu, zapewne słudzy kościelni."
+}

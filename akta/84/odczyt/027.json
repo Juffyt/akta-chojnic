@@ -1,0 +1,121 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "46",
+   "tekst": [
+    "Pro 91. kahmen die Interessen mit 18 f ein und",
+    "wurden den 21 Junii 1792 vertheilet",
+    "Die HH Prediger f | 6 | –",
+    "H Schull= Lehrer | 3 | –",
+    "Hospitalitten | 3 | 6",
+    "Micheles | – | 15",
+    "Armen= Casse | 5 | 9",
+    "f | 18 | –",
+    "[inną ręką:] Obiges Legat richtig erhalten zu haben,",
+    "bescheinigen. Conitz d. 21t Junij 1792.",
+    "Orthmann.",
+    "[inną ręką:] Richardi.",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "47",
+   "tekst": [
+    "Pro 92. hat die Cäm̄ereÿ 18 f Interessen",
+    "entrichtet, sind vertheilet wie folget den 11 7br",
+    "1793.",
+    "Die Herren Prediger f | 6 | –",
+    "H Schull= Lehrer | 3 | –",
+    "Hospitalitten | 3 | 6",
+    "Micheles | – | 15",
+    "Armen= Casse | 5 | 9",
+    "f | 18 | –",
+    "[inną ręką:] Obiges Legat richtig erhalten",
+    "zu haben bescheinigen. Conitz",
+    "den 11t(en) Septbr 1793.",
+    "Orthmann.",
+    "[inną ręką:] Richardi.",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius",
+    "Pro 1793.",
+    "Von der Cäm̄ereÿ 18 f Interessen",
+    "eingegangen, und auch vertheilet",
+    "Die H Prediger f | 6 | –",
+    "H Schull= Lehrer | 3 | –",
+    "Hospitalitten | 3 | 6",
+    "Michaelis | – | 15",
+    "Armen= Casse | 5 | 9",
+    "f | 18 | –",
+    "den 29 Julii 1794",
+    "{Haben richtig",
+    "erhalten.",
+    "Orthmann.",
+    "Richardi.",
+    "Lorek",
+    "Rostkovius}"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 zł odsetek z legatu Isebernera, wpłaconych przez kamlarię miejską, za lata 1791, 1792 i 1793 (wypłaty 21 czerwca 1792, 11 września 1793 i 29 lipca 1794 r.). Kasa ubogich dostaje teraz 5 zł 9 gr, bo 9 gr nie idzie już do osobnego odbiorcy. Odbiór kwitują kaznodzieje Orthmann i Richardi oraz nauczyciele Lorek i Rostkovius.",
+ "osoby": [
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Richardi",
+   "Richardi",
+   "kaznodzieja; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "rektor, nauczyciel; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "konrektor, nauczyciel; odbiorca",
+   "Chojnice"
+  ],
+  [
+   "Micheles",
+   "Michaelis",
+   "dzwonnik; odbiorca 15 gr",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik; odbiorca 15 gr",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1791",
+  "1792-06-21",
+  "1792",
+  "1793-09-11",
+  "1793",
+  "1794-07-29"
+ ],
+ "uwagi": "Na karcie 47 skreślony starszy numer 45. Kreski prowadzące i znaki powtórzenia pominięto. Sumy zgadzają się (18 zł w każdym z trzech lat). Nazwa legatu nie pada na tej stronie, wynika z ciągu rachunków. Kwit za 1793 r. (w nawiasie klamrowym) dopisano innymi rękami na lewym marginesie karty 47. Dzień „11 7br” zapisany grubo, potwierdza go kwit z 11 września. Ostatnia cyfra roku 1794 i 15 gr Michaelisa na karcie 46 poprawiane."
+}
