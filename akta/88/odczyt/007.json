@@ -1,0 +1,111 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "A(nn)o 1749. d. 7. Xbr.",
+    "Sind die Interesse des Testaments Seel Frau Catharin(a)",
+    "Schmidtin Capital f 100. für dieses Jahr entrichtet",
+    "und folgender gestalt vertheilet",
+    "D(enen) HHren Predigern. | f 3 | –",
+    "Den H(erren) Rect(or). & Conr(ector). | 1 | 15",
+    "Den Hospitals Leüten | \" | 9",
+    "Der Fr. Schnaasin | \" | 9",
+    "Der Fr Görckin | \" | 9",
+    "– Schuman̄in | \" | 6",
+    "H(err) Mahlcke | \" | 9",
+    "Dem Kirch Knecht. | – | 3",
+    "f. 6 | –",
+    "JGEwerbeck",
+    "C. Splitgarbe."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "A(nn)o 1750. d. 8 Xb(r)",
+    "Sind die Interesse des Testaments Seel. Frau",
+    "Catharina Schmidtin Capital. f. 100. für dieses Jahr",
+    "entrichtet und folgender gestalt vertheilet.",
+    "D(enen) HH(erren) Predigern. | f. 3 | –",
+    "D(enen) HH(erren) Schul Collegen | 1 | 15",
+    "Den Hospitals Leüten | \" | 10½",
+    "Der Fr. Schnaasin | \" | 9",
+    "Fr Görckin | \" | 9",
+    "Schuman̄in | \" | 6",
+    "H(err) Mahlcke | \" | 9",
+    "Dem Kirch Knecht. | \" | 1½",
+    "f. 6 | –",
+    "JGEwerbeck",
+    "C. Splitgarbe"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 6 florenów rocznych odsetek od 100 florenów legatu Cathariny Schmidt, 7 grudnia 1749 i 8 grudnia 1750 r. Kaznodzieje dostają 3 floreny, nauczyciele (rektor i konrektor) 1 floren 15 groszy, resztę ubodzy ze szpitala, trzy kobiety, Mahlcke i sługa kościelny.",
+ "osoby": [
+  [
+   "Catharin(a)\nSchmidtin",
+   "Catharina Schmidt",
+   "zmarła fundatorka legatu",
+   ""
+  ],
+  [
+   "Catharina Schmidtin",
+   "Catharina Schmidt",
+   "zmarła fundatorka legatu",
+   ""
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "kobieta obdarowana z legatu, po 9 groszy w 1749 i 1750 r.",
+   ""
+  ],
+  [
+   "Görckin",
+   "Görck",
+   "kobieta obdarowana z legatu, po 9 groszy w 1749 i 1750 r.",
+   ""
+  ],
+  [
+   "Schuman̄in",
+   "Schuman",
+   "kobieta obdarowana z legatu, po 6 groszy w 1749 i 1750 r.",
+   ""
+  ],
+  [
+   "Mahlcke",
+   "Malke",
+   "mężczyzna obdarowany z legatu, po 9 groszy w 1749 i 1750 r.",
+   ""
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "opiekun legatu, podpis pod podziałem",
+   ""
+  ],
+  [
+   "C. Splitgarbe",
+   "Christoph Splitgarbe",
+   "opiekun legatu, podpis pod podziałem",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1749-12-07",
+  "1750-12-08"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje dają na każdej stronie dokładnie 6 florenów. Znak „\"” oznacza brak florenów, kreski prowadzące do kwot pominięto. Kreska lub haczyk nad „m” i „n” oznacza podwojenie. Kwota 9 groszy Mahlckego z 1749 r. jest przerobiona, zapewne z 6; zgadza się z sumą. Końcówka nazwiska „Mahlcke” przechodzi w kreskę, więc możliwa jest też odmieniona forma „Mahlcken”; imienia brak. Końcówka „Catharina” na lewej stronie jest skrócona przy brzegu. „Xbr” to grudzień. Nazwa miejscowości nie pada."
+}

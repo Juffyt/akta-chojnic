@@ -1,0 +1,62 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "12",
+   "tekst": [
+    "A(nn)o 1755. d(en). 2. Xb(r)",
+    "Sind die Zinsen des Testaments Seel. Frau",
+    "Cath. Schmidtin wie gewöhnlich ver-",
+    "theilet worden.",
+    "JGEwerbeck",
+    "Ch. Splitgarbe"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "A(nn)o 1756. d(en). 2. Dec.",
+    "Sind die Zinß(en) des Testaments Seel. Fr. Cath. Schmidtin",
+    "wie gewöhnlich vertheilet worden.",
+    "JGEwerbeck",
+    "Ch. Splitgarbe."
+   ]
+  }
+ ],
+ "streszczenie": "Dwa krótkie poświadczenia opiekunów legatu Cathariny Schmidt: 2 grudnia 1755 i 2 grudnia 1756 r. odsetki rozdzielono „jak zwykle”. Kwot ani obdarowanych nie wymieniono.",
+ "osoby": [
+  [
+   "Cath. Schmidtin",
+   "Catharina Schmidt",
+   "zmarła fundatorka legatu",
+   ""
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "opiekun legatu, podpis pod podziałem",
+   ""
+  ],
+  [
+   "Ch. Splitgarbe",
+   "Christoph Splitgarbe",
+   "opiekun legatu, podpis pod podziałem",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1755-12-02",
+  "1756-12-02"
+ ],
+ "uwagi": "„Xbr” to grudzień. Podpisali Ewerbeck i Splitgarbe. Nazwa miejscowości nie pada."
+}

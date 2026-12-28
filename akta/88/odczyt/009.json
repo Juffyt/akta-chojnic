@@ -1,0 +1,122 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "10",
+   "tekst": [
+    "A(nn)o 1753. d(en) 26. Nov.",
+    "Sind die Interessen des Legats weÿl(and) Fr. Cath. Schmidtin",
+    "richtig gemacht u. folgender gestalt vertheilet",
+    "D(enen) HH(erren) Predigern U. A. C. | f. 3 | –",
+    "D(enen) HH(erren) Schul-Collegen. | 1 | 15",
+    "Den Hospitals Leüten | \" | 13½",
+    "Fr. Schnaasin | \" | 6",
+    "Fr. Görckin | \" | 6",
+    "– Schum̄anin | \" | 3",
+    "Wygandtsche. | \" | 3",
+    "Hopsche[?]. | \" | 3",
+    "J(ungfer). Brum̄in | \" | 3",
+    "Bornheiser. | \" | 3",
+    "Glöckner | \" | 3",
+    "Kirch Knecht. | \" | 1½",
+    "f. 6 | –",
+    "JGEwerbeck",
+    "Ch. Splitgarbe"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "A(nn)o 1754. d(en) 20. Xb(r).",
+    "Sind die Interessen des legats weÿl(and) Fr. Cath. Schmidtin",
+    "richtig gemacht und folgender gestalt vertheilet",
+    "D(enen) HH(erren). Predigern U. A. C. | f. 3 | –",
+    "D(enen) HH(erren) Schul-Collegen. | 1 | 15",
+    "Den Hospitals Armen | \" | 15",
+    "andern armen Leüten wie auch",
+    "den Glöckner u. Kirch Knecht. | 1 | –",
+    "f. 6 | –",
+    "JGEwerbeck",
+    "Ch. Splitgarbe"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 6 florenów rocznych odsetek legatu Cathariny Schmidt, 26 listopada 1753 i 20 grudnia 1754 r. Kaznodzieje dostają 3 floreny, nauczyciele 1 floren 15 groszy. W 1753 r. resztę rozpisano na ubogich ze szpitala, osoby z nazwiska, dzwonnika i sługę kościelnego; w 1754 r. podano już tylko kwoty zbiorcze, bez nazwisk ubogich.",
+ "osoby": [
+  [
+   "Cath. Schmidtin",
+   "Catharina Schmidt",
+   "zmarła fundatorka legatu",
+   ""
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "kobieta obdarowana z legatu, 6 groszy w 1753 r.",
+   ""
+  ],
+  [
+   "Görckin",
+   "Görck",
+   "kobieta obdarowana z legatu, 6 groszy w 1753 r.",
+   ""
+  ],
+  [
+   "Schum̄anin",
+   "Schuman",
+   "kobieta obdarowana z legatu, 3 grosze w 1753 r.",
+   ""
+  ],
+  [
+   "Wygandtsche",
+   "Wiegandt",
+   "kobieta obdarowana z legatu, 3 grosze w 1753 r.",
+   ""
+  ],
+  [
+   "Hopsche",
+   "",
+   "kobieta obdarowana z legatu, 3 grosze w 1753 r.; odczyt niepewny",
+   ""
+  ],
+  [
+   "Brum̄in",
+   "Bromm",
+   "panna obdarowana z legatu, 3 grosze w 1753 r.",
+   ""
+  ],
+  [
+   "Bornheiser",
+   "Bornheyser",
+   "osoba obdarowana z legatu, 3 grosze w 1753 r.",
+   ""
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "opiekun legatu, podpis pod podziałem",
+   ""
+  ],
+  [
+   "Ch. Splitgarbe",
+   "Christoph Splitgarbe",
+   "opiekun legatu, podpis pod podziałem",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1753-11-26",
+  "1754-12-20"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje dają na każdej stronie dokładnie 6 florenów. Znak „\"” oznacza brak florenów, kreski prowadzące do kwot pominięto. Kreska lub haczyk nad „m” i „n” oznacza podwojenie. „Hopsche”: pierwsza litera ginie pod ogonkami wiersza powyżej, możliwe też „Totzsche”; na liście z 1752 r. (skan 8) w tym samym miejscu stoi „Hopsche”, ale formy ujednoliconej nie wpisano. Jedynka w „13½” zalana, kwota zgadza się z sumą. Miesiąc w dacie 1754 r. poprawiany i zalany, odczyt „Xb(r)”, czyli grudzień. „U. A. C.” to zapewne „Ungeänderter Augsburgischer Confession” (niezmienionego wyznania augsburskiego). „Brum̄in” to zapewne ta sama panna, którą inne legaty zapisują „Brom̄in”. Nazwa miejscowości nie pada."
+}
