@@ -1,0 +1,91 @@
+{
+ "skan": 165,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "V. | pag.",
+    "Versetzung des præsidii und Ämmter in dem Rahts-Collegio | 87",
+    "Viehe-Seüche, ob diese Gegend davon befreÿet? | 15",
+    "Viehe-Seüche hieselbst zu verhüten | 39",
+    "Viehe-Seüche in Conitz äußert sich | 45",
+    "Viehe-Seüche alhier wird verhütet | 70",
+    "Vieweg, der alte Prediger, stirbet | 81",
+    "Visitationes in der Schule anzustellen | 29",
+    "Vorsteher der Pfarr-Kirche zu S. Joann | 7",
+    "Vorsteher-Stuhl in der Kirche soll nicht Pfolster haben | 12",
+    "Vorsteher-Stuhl in der Kirche soll nicht Pfolster haben | 32",
+    "W.",
+    "Wahl des Rahts wird nicht gehalten | 86",
+    "Weÿhenachts-Gesang lateinischer wird verteütschet zu singen eingeführet | 39",
+    "Wigandts Kinder-Gelder werden berechnet | 88",
+    "{Wolff wird hieselbst Stadt-Physicus | 86}",
+    "Z.",
+    "Zinß am Getreÿde von 100 Huffen beÿ der Stadt. Siehe Korn nach dem Schloß. | 71",
+    "Zintzendorffische Secte äußert sich in der Stadt Friedland | 60",
+    "Ende."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Gedenck-Buch,",
+    "welches",
+    "die hauptsächlichsten Umstände,",
+    "so sich in der Stadt Conitz ergeben haben,",
+    "in sich faßet,",
+    "aufgezeichnet",
+    "von",
+    "Isaac Gottfried Goedtke,",
+    "Conic. Boruss.",
+    "anno 1755.",
+    "Wobeÿ ein Register derer merck-",
+    "würdigsten Sachen zu finden."
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: koniec rejestru rzeczowego do drugiej części księgi, hasła od V (Versetzung, zmiana urzędów w radzie) do Z (sekta Zinzendorfa w Debrznie), między innymi zaraza bydła, śmierć starego kaznodziei Viewega i lekarz miejski Wolff. Prawa strona: karta tytułowa następnej części księgi pamiątkowej Isaaca Gottfrieda Goedtkego, zaczętej w 1755 r.",
+ "osoby": [
+  [
+   "Vieweg",
+   "Joann Valentin Vieweg",
+   "emerytowany kaznodzieja, zmarł w 1753 r.",
+   "Chojnice"
+  ],
+  [
+   "Wigandts",
+   "Matthias Wigand",
+   "zmarły mieszczanin i kapelusznik; rozliczono pieniądze jego dzieci",
+   "Chojnice"
+  ],
+  [
+   "Wolff",
+   "Nathanäel Matthæus Wolff",
+   "doktor medycyny, lekarz miejski",
+   "Chojnice"
+  ],
+  [
+   "Isaac Gottfried Goedtke",
+   "Isaac Gottfried Goedtke",
+   "autor księgi, burmistrz",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno"
+ ],
+ "daty": [
+  "1755"
+ ],
+ "uwagi": "Lewa strona kończy rejestr do drugiej części księgi (1751-1754); liczby to atramentowe numery stron tej części. Prawa strona to karta tytułowa trzeciej części, od 1755 r.; tekst jest wyśrodkowany. Ołówkowy numer karty: 163 (prawa strona). Strony rejestru nie mają dawnych numerów, więc pole karta jest puste. Wiersze w klamrach autor dopisał później, drobniej, między gotowymi hasłami. Znaki wypełniające między hasłem a liczbą pominięto. Imiona i formy nazwisk uzupełniono według wskazanych stron i innych skanów tej księgi. „Friedland” to Debrzno. „Conic. Boruss.” to skrót łaciński: chojniczanin z Prus. Imię i zawód Wiganda ze strony 88 (skan 154), gdzie zapis waha się: Wigand, Wigandt, na marginesie Wiegandts."
+}
