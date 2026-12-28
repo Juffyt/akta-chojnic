@@ -1,0 +1,95 @@
+{
+ "skan": 142,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "277",
+   "tekst": [
+    "Georgen Ludike",
+    "George fentzke",
+    "Welche dancksagung sso George fentzke",
+    "{eines garthen halben} Georgen Ludiken gethann findestu bey",
+    "den zinsen hinden geschriben, welche danck",
+    "sagung geschehen ist 1543 am tage",
+    "andrei etc"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "278",
+   "tekst": [
+    "Caspar Stengel.",
+    "~~Anno~~ Es hatt ein Erbar Rath Valtin dem",
+    "Sattler .6. m(a)r(k) auff sein haws geben",
+    "dieselbe jerlichen mit 10 g(roschen) zuuorzin",
+    "sen. Demnach aber er mittler zeit",
+    "abgstorben, vnd Caspar Stengel In",
+    "das haws getreten, soll er solchen",
+    "Zins auch ferner einem E(rbaren) Rath",
+    "zu geben schuldig sein.",
+    "Auff diese Summa seind 2 m(a)r(k)",
+    "abgegeb(en).",
+    "Anno 1556. gebe(n) vo(n) 4 m(a)r(k) Zins",
+    "Caspar Stengel. 8 scot",
+    "Anno 1557 d(edi)t 8 scot",
+    "Anno 1558 d(edi)t 8 scot",
+    "Anno 1559 d(edi)t 8 scot",
+    "Anno 1560 d(edi)t 8 scot",
+    "A(nn)o 1561 d(edi)t 8 scot",
+    "Anno 1562 d(edi)t 8 scot",
+    "Anno 1563 d(edi)t 8 scot",
+    "Das findestu Ihm newen buch Im 74 [?] blat",
+    "verzeichnet."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odsyłacz: podziękowanie (kwit), które Jorgen Fentzky złożył Jorge Ludickemu w sprawie ogrodu w dzień św. Andrzeja 1543 r., zapisano dalej, przy czynszach. Po prawej dług na domie: rada dała siodlarzowi Valtinowi 6 grzywien na jego dom za 10 groszy czynszu rocznie; po jego śmierci dom i czynsz przejął Casper Stengel. Po spłacie 2 grzywien płacił od pozostałych 4 po 8 skojców rocznie w latach 1556–1563, a dalszy ciąg zapisano w nowej księdze.",
+ "osoby": [
+  [
+   "George fentzke",
+   "Jorgen Fentzky",
+   "kwituje w sprawie ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Georgen Ludike",
+   "Jorge Ludicke",
+   "kwitowany w sprawie ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Caspar Stengel",
+   "Casper Stengel",
+   "przejmuje dom i dług wobec rady, płaci czynsz",
+   "Chojnice"
+  ],
+  [
+   "Valtin dem",
+   "",
+   "siodlarz („Sattler”), dłużnik rady, zmarły",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1543-11-30",
+  "1556",
+  "1557",
+  "1558",
+  "1559",
+  "1560",
+  "1561",
+  "1562",
+  "1563"
+ ],
+ "uwagi": "Karty stemplem 277 i 278; ołówkiem na lewej 276, na prawej skreślone 279 i 277, wyżej pojedyncza cyfra 8. Dzień Andrzeja 1543 = 30 listopada. Słowa „eines garthen halben” dopisano na marginesie ze znakiem wstawki; sam znak wstawki stoi po „gethann”. Reszta lewej strony jest pusta, widać tylko przebijające pismo. Wpis o domu po prawej jest w całości przekreślony na krzyż. Sprzedaż ogrodu przez Jorgena Fentzky’ego jest zapisana na skanie 94, stąd formy nazwisk. Niepewne: numer karty nowej księgi (74)."
+}

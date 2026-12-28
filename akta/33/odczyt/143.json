@@ -1,0 +1,75 @@
+{
+ "skan": 143,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "279",
+   "tekst": [
+    "Vota auf die prediger.",
+    "Anno 1568 dinstages nach Letare hatt ein Erbar Rath",
+    "semptlichen geschlossen, Das die prediger die vorgegebene",
+    "ordenung halten sollen, vnd her peter soll das opfer",
+    "{oder beicht} gelt von den burgeren {ein}forderen, ~~den es nie ein gewon,~~",
+    "{~~das sein~~ ~~[...]~~} ~~heit gewesen das man dem pfarhern vom Rathaus~~",
+    "~~besoldung geben hatt. sunder zwantzick marck zur Can,~~",
+    "~~zell, Sol derwegen das opfergelt sein solarium sein~~",
+    "{Das sol sein solarium sein vnd darf} ~~vnd~~ vom Rathaus kein besoldung erwarten, den vorhin",
+    "der pfar von ~~opf~~ demselben vnd von den huben sich reich",
+    "lich erhalten vnd auch seinen Commendarium besoldet",
+    "vnd erhalten, ~~welche~~ vom Rathause hatt man der Can,",
+    "zell oder predigern zu hulfe 20 m(a)r(k) geben, welche 20 m(a)r(k)",
+    "ein Erbar Rath ~~dem stadt~~ teilen ~~vnd~~ dem Com(m)endario",
+    "10 m(a)r(k) {vo(m) beicht geld zu hulfe} vnd dem stadt prediger die {andern} 10 m(a)r(k) ahn sein lon {der 10 [?] m(a)r(k) abrechne(n)} ~~geben~~",
+    "willen, Mit dem bescheide das sie vmbzechig eine(n) Sontag",
+    "vmb den andere(n) predigen sollen, wo nicht ~~will ein Erbar~~",
+    "~~Rath dem~~ {sol der} Com(m)endarius die 10 m(a)r(k) emberen, Die acci,",
+    "dentien mag der Com(m)endarius behalten, doch mit",
+    "dem bescheide, weil in den ~~Artik~~ gegebene(n) articule(n)",
+    "die beicht {vo(n) ider person} {in} sunderheit zu horen begeret wirdt ~~das ein~~",
+    "~~ider so beichte(n) will~~ das sie beide {der co(m)me(n)da: vnd prediger} beicht sitzen vnd",
+    "horen sollen, vnd ein Ider sein geschenck was im",
+    "geben wirdt vngehindert behalten,",
+    "Den schulmeister belangende saget ein Erbar Rath",
+    "das ma(n) ~~Zu der~~ nicht mher als 5 virdung das quartael",
+    "geben hatt, ~~weil~~ danno(ch) ehr dye geholfen der schulen"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "280",
+   "tekst": [
+    "gehalten, Weil aber itzund alles mit thewrung [?]",
+    "aufgestigen, soll sein solarium alle quartael 4 [?] fl [?]",
+    "sein, Den weil die volle rechnung gemacht die ein",
+    "Erbar Rath auf der gemeine dringen den Com(m)is,",
+    "sarien thun sollen, befindet sichs das ma(n) dem",
+    "schulmeister vnd predigern vo(m) Rathause nicht",
+    "mher geben khan, es mus den mit stadt grosem [?]",
+    "vorterb geschehen,"
+   ]
+  }
+ ],
+ "streszczenie": "Uchwała rady z 1568 r. o wynagrodzeniu kaznodziejów. Ksiądz Peter ma sam pobierać od mieszczan pieniądze ofiarne i za spowiedź; to jest jego płaca i z ratusza nic nie dostanie. Dawne 20 grzywien z ratusza na kazalnicę rada dzieli po 10 między komendariusza i kaznodzieję miejskiego, pod warunkiem że głoszą kazania na zmianę co niedzielę; obaj mają też słuchać spowiedzi i zatrzymywać to, co im kto da. Nauczyciel szkolny dostawał dotąd 5 wiardunków na kwartał; z powodu drożyzny jego płaca wzrasta, ale więcej ratusz dać nie może bez wielkiej szkody dla miasta.",
+ "osoby": [
+  [
+   "her peter",
+   "",
+   "duchowny, ma pobierać pieniądze ofiarne i za spowiedź",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1568-03-30"
+ ],
+ "uwagi": "Karty stemplem 279 i 280; ołówkiem 278 i 279, na prawej obok numer skreślony, nieczytelny. Wtorek po Letare (28 III) 1568 = 30 marca. Tekst jest brudnopisem z wieloma skreśleniami i dopiskami nad wierszem i na marginesie; wstawki umieszczono tam, gdzie wskazują znaki. „Can,zell” to kazalnica (Kanzel). Reszta prawej strony jest pusta. Kwota płacy nauczyciela jest nadpisana: najpewniej 4, skrót jednostki (fl albo fr) niejasny. Niepewne też: thewrung, grosem i liczba 10 w dopisku o odliczeniu."
+}

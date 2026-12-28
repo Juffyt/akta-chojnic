@@ -1,0 +1,105 @@
+{
+ "skan": 146,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "286",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "285",
+   "tekst": [
+    "[...]ocob Kutlaw [?] [...]",
+    "It(em) Jacob kudlaw [?] ist eine(m) erbarn Rodt schuldigk xxx [?] m(a)r(c)k",
+    "dy [?] ehr Jerlich mit iij m(a)r(c)k ablegen vndt zalen soll",
+    "Actum den 9 augusti Im 41 Jar",
+    "Anno 154[...] d(edi)t iij m(a)r(c)k Anno 154[...] d(edi)t iij m(a)r(c)k",
+    "Anno 53 entpf(angen) vff diese summen vo(n) Bartholomeus",
+    "Baltz 10 m(a)r(k). in Vigilia decollationis Joa(n)nis.",
+    "Anno 54 dedit Bartholomeus Baltz .5. m(a)r(k). ist gantz bezalet",
+    "Hans Lullaw",
+    "It(em) Am ersten ist Hans Lullaw eine(m) Rodt ~~schuldigk~~",
+    "Schuldigk l m(a)r(c)k sso ehr solde Jerlich vorzinsen",
+    "It(em) aber x m(a)r(c)k vorsessen Zins",
+    "It(em) xij m(a)r(c)k vor zcigel",
+    "It(em) viij gr(oschen) [?] vor stroe",
+    "It(em) viij gr(oschen) [?] vor delenn",
+    "It(em) viij m(a)r(c)k sso dy Grasseynn [?] # {entsphange(n) #} It(em) Noch ij m(a)r(c)k",
+    "It(em) wesen zins iij m(a)r(c)k iij sc(ot) [?]",
+    "It(em) iij {m(a)r(c)k} einer Magt lohen geben",
+    "It(em) ij [?] m(a)r(c)k aber einer Magt gebenn",
+    "It(em) ij m(a)r(c)k von kindebarz [?] vndt v g(roschen) [?]",
+    "It(em) aber 25 m(a)r(c)k geben des Cantors thochter",
+    "It(em) aber xvij m(a)r(c)k olschlegernn geben dy ma(n) vff Lullau[...] haus [...]",
+    "~~Dedierehe [?]~~ {viij} ~~[...] m(a)r(c)k vff~~",
+    "~~1 Jor geben dy ein~~",
+    "~~rodt widderum(m)e [...]~~",
+    "~~Im xlviij Jor [...]~~",
+    "Hierauff xxx m(a)r(c)k Im Jor 1542 entsphangen",
+    "von dem ersten erbe gelde welchs sein l m(a)r(c)k gewe[...]",
+    "It(em) aber vff weinachten In selben Jor entsphangen xxx [?] m(a)r(c)k",
+    "von den funfftzigk m(a)r(c)ken sso gelegt seint wurdenn",
+    "It(em) aber Im xlv Jor vff Johann(is) 9 m(a)r(k)",
+    "entsphang(en)",
+    "It(em) Im xlvij Jor entsphang(en) xx m(a)r(c)k vff",
+    "weinachtenn",
+    "It(em) Im xlviij(ten) Jor ein rodt entsphang(en) xij m(a)r(c)k",
+    "Ist bezalet [?]"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa rachunki dłużników rady. Jacob (nazwisko niepewne) był w 1541 r. winien prawdopodobnie 30 grzywien, spłacanych po 3 rocznie; resztę oddał w latach 1553–1554 Bartholomeus Baltz. Hans Lollaw był winien 50 grzywien oraz zaległy czynsz, należność za cegłę, słomę i deski, czynsz z łąki, zapłatę dla służących, 25 grzywien wypłacone córce kantora i 17 grzywien dla olejarzy. Niżej wpłaty z lat 1542–1548, po których dług uznano za spłacony. Lewa strona jest pusta.",
+ "osoby": [
+  [
+   "Jacob kudlaw [?]",
+   "",
+   "dłużnik rady, nazwisko niepewne",
+   "Chojnice"
+  ],
+  [
+   "Bartholomeus Baltz",
+   "Bartholomeus Baltz",
+   "spłaca resztę długu Jacoba",
+   "Chojnice"
+  ],
+  [
+   "Hans Lullaw",
+   "Hans Lollaw",
+   "dłużnik rady",
+   "Chojnice"
+  ],
+  [
+   "Grasseynn [?]",
+   "",
+   "kobieta, która otrzymała 8 grzywien, zapis niepewny",
+   "Chojnice"
+  ],
+  [
+   "Cantors thochter",
+   "",
+   "córka kantora, otrzymała 25 grzywien",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1541-08-09",
+  "1542",
+  "1545",
+  "1547",
+  "1548",
+  "1553-08-28",
+  "1554"
+ ],
+ "uwagi": "Lewa strona pusta, z przebijającym pismem z odwrotu; ołówkiem 286. Na prawej numer stemplem słabo czytelny (najpewniej 285), pod nim numer skreślony, u góry atramentem 281. Oba wpisy są przekreślone na znak spłaty. Pierwszą literę nagłówka pierwszego wpisu zabrał uszkodzony brzeg. Nazwisko Jacoba: w nagłówku raczej „Kutlaw”, w tekście „kudlaw” lub „kulaw”; to być może Jacob Kartlaw ze skanu 89, także dłużnik rady z 1541 r., ale zapis nie pozwala tego rozstrzygnąć. Ostatnie cyfry dwóch lat przy ratach po 3 grzywny są zalane atramentem. Wigilia Ścięcia św. Jana (29 VIII) 1553 = 28 sierpnia. „vff weinachten In selben Jor” to Boże Narodzenie 1542, kwota niepewna; „vff Johannis” 1545 to zapewne 24 czerwca. Skreślona notatka stoi na prawo od wierszy o wpłatach. Forma Hans Lollaw jak na skanach 99 i 105 (zapis lullaw). Niepewne też: kwota 30 grzywien, Grasseynn, kindebarz, skróty groszy i skojców przy małych kwotach."
+}

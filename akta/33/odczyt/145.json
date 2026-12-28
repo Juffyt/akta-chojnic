@@ -1,0 +1,99 @@
+{
+ "skan": 145,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "283",
+   "tekst": [
+    "{Hans tengell}",
+    "Hans tengel hat zugesagt In sein garthenn",
+    "do ehr ein gebeude gesetzt keyne bude stube [?]",
+    "zu bawen by einer pena x hunge(rische)",
+    "flor(en) [?] [...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "284",
+   "tekst": [
+    "George ludiken koff vmb [?]",
+    "das haus George lenken",
+    "Es hat George ludike gekofft das haus",
+    "sso George lenken gewest hinder Hans k[...] [?]",
+    "In der mohel gasse belegen von eine(m) Erbar[...]",
+    "rodt vor xxx m(a)r(c)k vndt baldt alredt Zur",
+    "ausweisung geben hat vj m(a)r(c)k sso ein rodt",
+    "entphangen vndt auff Michael(is) Im xlvij Jor",
+    "geben sol v m(a)r(c)k vndt dor Jerlich vff",
+    "Michael(is) geben sol v m(a)r(c)k bis zu entlicher",
+    "betzalung der xxx m(a)r(c)k Genanter ssoll [?]",
+    "Actum Sontages vor Elizabet Im Jor 15",
+    "vndt Im xlvj(ten) vndt ein m(a)r(c)k Zins",
+    "Szo dem heiligen geist zukompt beheldt ehr",
+    "bey sich",
+    "Ao 1552 dedit 10 m(a)r(k) welche die",
+    "heilig geist veter vff den haupt stuel",
+    "entpf(angen).",
+    "Anno 1553 in Vigilia Martini",
+    "hatt Jorg Ludicke geb(en) 5. m(a)r(k)",
+    "Das hinterstellige soll von den 30 m(a)r(k)",
+    "ein Erbar Rath entpfang(en), Dan auch",
+    "ein Erbar Rath des Lencken kynder",
+    "zur gnuge zehen m(a)r(k) entrichtett vnd beza",
+    "lett hatt.",
+    "Anno 1554 dedit george Ludicke",
+    "5 m(a)r(k) postridie conceptionis Mariae",
+    "Anno 1555 dedit gorge Ludicke 4 m(a)r(k)",
+    "das letzte gelt. hiemit gentzlich ein",
+    "Erbar Rath des hauses halb(en) entscheiden",
+    "ist."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej Hans Tengel przyrzeka, że w swoim ogrodzie, gdzie postawił budynek, nie zbuduje budy ani izby, pod karą 10 węgierskich florenów. Po prawej Jorge Ludicke kupuje w 1546 r. od rady za 30 grzywien dom po Jorge Lencke przy ulicy Młyńskiej („mohel gasse”); 6 grzywien dał od razu, resztę miał spłacać po 5 rocznie na św. Michała, a grzywna czynszu należnego Świętemu Duchowi zostaje przy nim. Dalej wpłaty z lat 1552–1555 (10 grzywien wzięli przełożeni Świętego Ducha) i wiadomość, że rada wypłaciła dzieciom Lenckego 10 grzywien. Ostatnią ratę oddano w 1555 r.",
+ "osoby": [
+  [
+   "Hans tengel",
+   "Hans Tengel",
+   "zobowiązuje się nie budować w ogrodzie",
+   "Chojnice"
+  ],
+  [
+   "George ludike",
+   "Jorge Ludicke",
+   "kupujący dom od rady",
+   "Chojnice"
+  ],
+  [
+   "George lenken",
+   "Jorge Lencke",
+   "dawny właściciel domu; w tekście także jego dzieci",
+   "Chojnice"
+  ],
+  [
+   "Hans k[...] [?]",
+   "",
+   "sąsiad domu, nazwisko nieczytelne",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1546-11-14",
+  "1547",
+  "1552",
+  "1553-11-10",
+  "1554-12-09",
+  "1555"
+ ],
+ "uwagi": "Karta lewa stemplem 283, ołówkiem 284; na prawej 284 (przekreślone, słabo czytelne), ołówkiem 285 i starsze 287. Oba wpisy są przekreślone na znak nieważności lub spłaty; reszta lewej strony jest pusta, przebija pismo z odwrotu. Niedziela przed Elżbietą (19 XI, piątek) 1546 = 14 listopada; wigilia Marcina 1553 = 10 listopada; dzień po Poczęciu Marii (8 XII) 1554 = 9 grudnia. Rok 1547 to termin pierwszej raty. Raty 6 + 10 + 5 + 5 + 4 dają 30 grzywien, co potwierdza odczyt kwot. Wpis z lewej strony nie ma daty. Koniec „hunge(rische) / flor(en)” jest zamazany. Nazwisko sąsiada Hansa ginie przy wyblakłym prawym brzegu. Niepewne też: stube, vmb, ssoll."
+}
