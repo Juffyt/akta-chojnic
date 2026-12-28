@@ -1,0 +1,62 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "19",
+   "tekst": [
+    "{AR, dz. V}",
+    "Celsissima et Illustrissima Princeps,",
+    "Princeps ac Domina gratiosissima.",
+    "In itinere ad Celsissimum Principem Regni Primatem constitutis",
+    "nobis transmisit Magistratus Civitatis Conicensis copiam mandati per",
+    "Mag(nifi)cos Suæ Celsitudinis Commissarios ad dictam Civitatem die 20. mensis",
+    "Decembris anni præteriti exportati, mediante qvo frumentum atq(ue) polentum,",
+    "qvod de molendinis eadem Civitas qvolibet anno Celsitudini Suæ pendere",
+    "solet, proprijs suis curribus ad Arcem Człuchoviensem devehere sub executi-",
+    "one militari Arcensi, septem viris totidemq(ue) eqvis constante, sæpe memorata Ci-",
+    "vitas obligatur : idem proinde Magistratus negotium deferendi illa omnia ad",
+    "Celsitudinem Suam nobis commisit. Attentatum certe illud non solum",
+    "antiqvissimæ atq(ue) continuæ consvetudini adversatur, verum etiam privilegio fun-",
+    "dationis per Crucigeros Civitati Conicensi concesso repugnat, qvo expressis cau-",
+    "tum est verbis, ut frumentum illud ac polentum qvibusvis qvatuor anni temporibus"
+   ]
+  }
+ ],
+ "streszczenie": "Początek listu wysłanników Chojnic do księżnej. Komisarze księżnej nakazem z 20 grudnia kazali miastu zwozić własnymi wozami zboże i słód z młynów na zamek w Człuchowie pod groźbą egzekucji wojskowej (siedmiu ludzi i siedem koni). Miasto odpowiada, że to wbrew zwyczajowi i krzyżackiemu przywilejowi lokacyjnemu.",
+ "osoby": [
+  [
+   "Celsissima et Illustrissima Princeps",
+   "",
+   "księżna, adresatka listu",
+   ""
+  ],
+  [
+   "Celsissimum Principem Regni Primatem",
+   "",
+   "prymas, do którego jechali wysłannicy miasta",
+   ""
+  ],
+  [
+   "Mag(nifi)cos Suæ Celsitudinis Commissarios",
+   "",
+   "komisarze księżnej, wystawili nakaz",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1726-12-20"
+ ],
+ "uwagi": "Dalszy ciąg na skanach 22 i 23; tam data listu (Warszawa, 2 stycznia 1727) i podpisy. Przy dacie nakazu jest tylko „20 grudnia roku minionego”, rok 1726 wynika z daty listu. „Polentum” oddano w streszczeniu jako słód. Przebija tekst z odwrocia. Cyfra V w pieczątce słabo odbita."
+}

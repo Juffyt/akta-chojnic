@@ -1,0 +1,71 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "21",
+   "tekst": [
+    "tudo omnium optime habet cognitam, contra privilegia olim a Crucigeris propter",
+    "merita sua et fidelia servitia obtenta, a Potentissimis vero Poloniæ Regibus, imo Sere-",
+    "nissimo etiam Rege Augusto feliciter hodie regnante, roborata confirmata et appro-",
+    "bata, vexetur continuo, aut pereat in totum atq(ue) redigatur ad incitas. Persvasum sane",
+    "est Magistratui Conicensi de insigni Celsitudinis Suæ gratia et animo justitiæ æqvi-",
+    "tatisq(ue) tenacissimo, bene ergo de benevolentissima precum suarum exauditione sperat,",
+    "et benignissimum hac in causa Rescriptum pro parte sua exoptat. Nos autem",
+    "infimi Suæ Celsitudinis clientes omni omnino, qvæ excogitari demum potest, mentis",
+    "nostræ devotione ac submissione, religiosissimaq(ue) circa auspicium novi anni bonorum",
+    "omnium apprecatione, permanemus,",
+    "Celsitudinis Suæ,",
+    "Principis ac Dominæ nostræ gratiosissimæ,",
+    "Varsaviæ, die 2. Januarij,",
+    "Anno D(omi)ni 1727.",
+    "humillimi et obseqventissimi servi,",
+    "JAVoigt. Cam(m)erari(us) et Consul.",
+    "JGGoedtke Notarius Civita-",
+    "tis Conicensis."
+   ]
+  }
+ ],
+ "streszczenie": "Koniec listu do księżnej, dany w Warszawie 2 stycznia 1727 r. Wysłannicy Chojnic, Voigt (kamlarz i rajca) i Goedtke (notariusz miejski), proszą o przychylny reskrypt w obronie przywilejów miasta i składają życzenia noworoczne.",
+ "osoby": [
+  [
+   "JAVoigt",
+   "Joann Andreas Voigt",
+   "kamlarz i rajca, wysłannik miasta, podpisany",
+   "Chojnice"
+  ],
+  [
+   "JGGoedtke",
+   "Isaac Gottfried Goedtke",
+   "notariusz miejski, wysłannik miasta, podpisany",
+   "Chojnice"
+  ],
+  [
+   "Rege Augusto",
+   "",
+   "król August, panujący w chwili pisania listu",
+   ""
+  ],
+  [
+   "Celsitudinis Suæ",
+   "",
+   "księżna, adresatka listu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Warszawa",
+  "Chojnice"
+ ],
+ "daty": [
+  "1727-01-02"
+ ],
+ "uwagi": "Koniec listu ze skanów 21-22. W podpisach inicjały imion są splecione z nazwiskiem; pełne imiona Voigta i Goedtkego podano według innych jednostek akt Chojnic. Z lewej widać brzeg strony ze skanu 22, nieprzepisany tutaj."
+}

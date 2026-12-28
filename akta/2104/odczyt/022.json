@@ -1,0 +1,68 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "20",
+   "tekst": [
+    "in ipsa Civitate Commendatori Człuchoviensi detur. Norunt ipsimet Mag(nifi)ci",
+    "Commissarij tenorem istius privilegij, bene qvoq(ue) illis constat ex relatione seniorum",
+    "Scultetorum aliorumq(ue) hominum de praxi ab immemorabili tempore observata, qva",
+    "frumentum una cum polento ad primam Administratoris Człuchoviensis reqvisitionem",
+    "per Incolas Capitaneatus ejusdem ad Arcem fuit deductum atq(ue) divectum ; nihilominus",
+    "ijdem Mag(nifi)ci Commissarij tam inveteratæ huic consvetudini qvam originali Crucige-",
+    "rorum privilegio contraveniendo, executionem Arcensem ad Civitatem Conicensem,",
+    "et qvod neq(ue) tempore belli auditum, neq(ue) ab hostibus Regni infensissimis unqvam per-",
+    "petratum, ad ipsum Civitatis Præsidem demandarunt, prouti ex copia ejusdem Mandati",
+    "patebit prolixius. Cum autem littera privilegij clarissima, simulac consvetudo lauda-",
+    "bilis a Serenissimis Poloniæ Regibus clementissime confirmata pro nobis militet, nomi-",
+    "ne itaq(ue) Magistratus sæpe dictæ Civitatis Conicensis Celsitudinem Suam Dominam nostram",
+    "gratiosissimam humillime rogamus, dignetur eandem Civitatem contra attentatum in-",
+    "justum supra expressum benignissime tueri, mandatum illud Mag(nifi)corum Commissariorum",
+    "tollere et cassare, atq(ue) ab intolerabili ejusmodi præjudicato eliberare gratiosissime, pri-",
+    "vilegium qvoq(ue) necnon pristinam illam consvetudinem manutenere ac reddere inviolabi-",
+    "lem, ne Civitas illa, cujus summam pauperiem atq(ue) miserandam faciem Sua Celsi-"
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy listu. Według przywileju zboże i słód wydaje się na miejscu, w mieście, a na zamek odwozili je od niepamiętnych czasów mieszkańcy starostwa człuchowskiego. Komisarze mimo to nasłali egzekucję zamkową na miasto, i to na samego prezydenta. Wysłannicy proszą księżną o uchylenie nakazu.",
+ "osoby": [
+  [
+   "Mag(nifi)ci\nCommissarij",
+   "",
+   "komisarze księżnej, wystawili nakaz",
+   ""
+  ],
+  [
+   "Administratoris Człuchoviensis",
+   "",
+   "administrator człuchowski",
+   "Człuchów"
+  ],
+  [
+   "Civitatis Præsidem",
+   "",
+   "prezydent miasta, do którego skierowano egzekucję",
+   "Chojnice"
+  ],
+  [
+   "Celsitudinem Suam",
+   "",
+   "księżna, adresatka listu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [],
+ "uwagi": "Ciąg dalszy ze skanu 21, koniec na skanie 23. Z prawej widać brzeg sąsiedniej strony (skan 23), nieprzepisany tutaj."
+}

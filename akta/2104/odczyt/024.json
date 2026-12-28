@@ -1,0 +1,61 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "22",
+   "tekst": [
+    "{AR, dz. V}",
+    "Celsissima et Illustrissima Princeps,",
+    "Princeps ac Domina gratiosissima.",
+    "In posterioribus litteris nostris, Celsitudini Suæ per Mag(nifi)cum",
+    "Jesziernicki sine dubio redditis, totum Commissionis Regiæ",
+    "negotium exposueramus. Cum itaq(ue) mediante Decreto in eadem",
+    "Commissione lato causa nostra cum RR. PP. Societatis Jesu",
+    "ad Judicia S. R. M(ajes)t(a)tis Assessorialia fuerit remissa, statum causæ",
+    "lucide et prolixe confectum pro informatione G(e)n(er)osi Patroni, qvem",
+    "Celsitudo Sua elegit in ista actione, præsentibus transmittimus,",
+    "humillime rogantes Suam Celsitudinem, dignetur nobis miseris",
+    "et ad summam paupertatem egestatemq(ue) deplorandam redactis",
+    "assistere, ut tandem aliqvando sub tutamine Gratiosissimæ Principis",
+    "infortunium illud eluctari feliciter valeamus. Sumtus enim, qvos",
+    "hactenus in causam istam judiciariam magno nostro incommodo"
+   ]
+  }
+ ],
+ "streszczenie": "Początek listu Chojnic do księżnej z 9 czerwca 1727 r. (data na skanie 25). Komisja królewska odesłała sprawę miasta z jezuitami do sądu asesorskiego; miasto przesyła opis sprawy dla adwokata wybranego przez księżną i prosi o pomoc.",
+ "osoby": [
+  [
+   "Celsissima et Illustrissima Princeps",
+   "",
+   "księżna, adresatka listu",
+   ""
+  ],
+  [
+   "Jesziernicki",
+   "Jesziernicki",
+   "doręczyciel poprzedniego listu miasta do księżnej",
+   ""
+  ],
+  [
+   "G(e)n(er)osi Patroni",
+   "",
+   "adwokat wybrany przez księżną do tej sprawy",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1727-06-09"
+ ],
+ "uwagi": "Data listu, zakończenie i podpis są na skanie 25; Chojnice wynikają z kontekstu, na tej stronie nazwy miasta nie ma. Plama lub ubytek przy „Princeps”, prawy dolny róg zagięty, przebija tekst z odwrocia. Cyfra V w pieczątce słabo odbita."
+}
