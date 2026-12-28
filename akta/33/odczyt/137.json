@@ -1,0 +1,167 @@
+{
+ "skan": 137,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "267",
+   "tekst": [
+    "Och mit keine(r) betrugk szo menschen list erdenke(n)",
+    "kan Getreulich vndt vngeferch Act(um) anno et",
+    "die vt supra",
+    "Nickel Fenczky George fenczky",
+    "Jacob Thonnema(n)",
+    "Anno 1543 den andern Sontag trinitat(is) ist",
+    "vor eine(n) Ersamen Rodt der Stadt Chonicz gestand(en)",
+    "Nickel fenczky mit Jn wort Georgen fenczke(n)",
+    "seines sones hat vffentlich bekant das ehr Jacob",
+    "thonnema(n)ne eine(n) garten vff thunkershagen Nebe(n)",
+    "Simo(n) Gerken garthen belegen vorkoff hat den",
+    "ehr Jm zu gutten danck vndt genuge entricht",
+    "vndt beczaldt hat danck Jm derhalben gutter",
+    "beczalung / hat Jm derhalben vor vns mit hant",
+    "vndt mu(n)dt zugesagt gena(n)ten Jacob thonnema(n) noch",
+    "seine erben verner nicht anczuspreche(n) nu vndt",
+    "Jn zukomende(n) zceite(n) och mit keine(n) rech Geist",
+    "lich noch wertlich begneben [?] mit keine(r) betrugk szo",
+    "menschen list erdenken kande getreulich vndt vnge",
+    "ferlich Act(um) Anno et die vt sup(ra)",
+    "Peter loseman George ludike",
+    "Anno 1543 den 14 Juny vor ersamen Rodt",
+    "der Stadt Chonicz gestand(en) ist der Ersame",
+    "wolweise peter losema(n) vndt hat vffentlich",
+    "bekant vndt ausgesagt das George(n) Ludike(n)",
+    "eine(n) garten Nest der zcygelscheune am ecke",
+    "belegen vorkoff hat den ehr Jm zu gutten",
+    "danck vndt voller genuge entrich vndt",
+    "beczaldt hat danck Jm derhalben gutter becza"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "268",
+   "tekst": [
+    "lung vndt hat mit hant vndt mu(n)dt gelobt",
+    "vndt zugesagt gena(n)ten Ludiken noch sein erben",
+    "vmb solchen garten nicht anczuspreche(n) Jn vndt",
+    "mit keine(n) recht geistlich noch wertlich och mit",
+    "keine(r) betrug erdenken kande Getreulich vndt vn",
+    "geferlich Act(um) Anno et die vt sup(ra)",
+    "Thewes Thyme Merten thucholke",
+    "Anno 1543 den 6 Sontagk noch trinitat(is)",
+    "vor eine(n) Ersamen Rodt der Stadt Chonicz g(e)",
+    "stand(en) ist der Erbar Merten Thucholke vndt",
+    "hat vffentlich bekant vndt ausgesagt das ehr",
+    "~~dem Ersamen Thewes thymen~~ Demenoch sein",
+    "selige Mutter durch den wirdigen vndt Ersame(n)",
+    "hern Gregori(us) zcappen vndt Cristoffern renicke(n)",
+    "dem Ersame(n) Thewes thyme ein haus Jn",
+    "der Schlauchawsse(n) [?] gasse zwissen Thomas",
+    "Gerken vndt burkart freimark belegen vor",
+    "kofft welchs haus Jm gena(n)ter Thewes",
+    "Thyme noch tode seiner seligen Mutter zu gutte(n)",
+    "danke beczaldt vndt zu voller genuge entricht",
+    "hat dancke Jm derhalben vor sich vndt dy",
+    "seine(n) gutter beczalung vndt sagt der halbe(n)",
+    "mit hant vndt mu(n)dt zu gena(n)ten thewes",
+    "thymen {noch sein erben} verner nicht anczusprechen nu vndt",
+    "zu ewigen goczeiten [?] Jn vndt mit keinen",
+    "recht Geistlich noch wertlich Och mit kein[...]",
+    "betrug szo menschen list erdenken kande Getreu",
+    "~~demenoch Jn sein~~",
+    "~~selige Mutter~~",
+    "~~durch den wirdigen~~"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie wpisu ze skanu 136. Nickel Fenczke w porozumieniu z synem Jorgenem sprzedaje Jacobowi Tonnemanowi ogród na „thunkershagen” obok ogrodu Simona Gericke i kwituje zapłatę (1543). Peter Loseman sprzedaje Jorgemu Ludicke ogród przy szopie cegielni na rogu (14 czerwca 1543). Merten Tucholke kwituje Thewesa Thyme z zapłaty za dom przy ulicy zapewne Człuchowskiej, między Thomasem Gericke a Burckhartem Fremarkiem, sprzedany przez jego zmarłą matkę za pośrednictwem Gregora Zappe i Cristoffa Reynicke (1543; koniec na skanie 138).",
+ "osoby": [
+  [
+   "Nickel fenczky",
+   "Nickel Fenczke",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "Georgen fenczke(n)",
+   "Jorgen Fenczky",
+   "syn Nickla, zgadza się na sprzedaż",
+   "Chojnice"
+  ],
+  [
+   "Jacob Thonnema(n)",
+   "Jacob Tonneman",
+   "nabywca ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Simo(n) Gerken",
+   "Simon Gericke",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "peter losema(n)",
+   "Peter Loseman",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "George(n) Ludike(n)",
+   "Jorge Ludicke",
+   "nabywca ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Merten Thucholke",
+   "Merten Tucholke",
+   "kwituje zapłatę za dom po matce",
+   "Chojnice"
+  ],
+  [
+   "Gregori(us) zcappen",
+   "Gregor Zappe",
+   "ksiądz („wirdiger herr”), pośrednik przy sprzedaży domu",
+   "Chojnice"
+  ],
+  [
+   "Cristoffern renicke(n)",
+   "Cristoff Reynicke",
+   "pośrednik przy sprzedaży domu",
+   "Chojnice"
+  ],
+  [
+   "Thewes Thyme",
+   "Thewes Thyme",
+   "nabywca domu",
+   "Chojnice"
+  ],
+  [
+   "Thomas",
+   "Thomas Gericke",
+   "sąsiad domu (nazwisko w następnym wierszu)",
+   "Chojnice"
+  ],
+  [
+   "burkart freimark",
+   "Burckhart Fremark",
+   "sąsiad domu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1543-06-03",
+  "1543-06-14",
+  "1543-07-01"
+ ],
+ "uwagi": "Karty stemplem 267 i 268; ołówkiem 266 i 267. „den andern Sontag trinitat(is)” rozumiane jako 2. niedziela po Trójcy Świętej = 3 czerwca 1543 (Trójcy 20 maja); 6. niedziela po Trójcy = 1 lipca 1543, cyfra 6 z kreską u góry, dość pewna. Nagłówki z nazwiskami wyraźniejszym pismem, zapewne tej samej ręki. Trzy przekreślone wiersze na końcu to dopisek z lewego marginesu prawej strony przy wierszu „Demenoch sein selige Mutter”. Nazwa ulicy niepewna w środku wyrazu, zapewne Schlochauer Gasse (Człuchowska). „begneben”, „goczeiten” niepewne. „vngeferch”, „rech”, „entrich” tak w tekście. Na prawym brzegu widać litery z innej karty. Skrót przed „die vt supra” (znak podobny do 7) oddano jako „et”."
+}

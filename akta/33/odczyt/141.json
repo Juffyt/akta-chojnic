@@ -1,0 +1,147 @@
+{
+ "skan": 141,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "275",
+   "tekst": [
+    "domini vor eine(n) Ersame(n) rodt der Stadt Chonicz",
+    "gestand(en) ist Hans Hafenicht vndt hat",
+    "vffentlich bekant vndt ausgesagt das ehr",
+    "Merten korsnern eine(n) garten zwissen hans",
+    "gers garten am hegelhoff [?] belegen vor",
+    "kofft hat den ehr Jm zu gutten danck",
+    "vorgenugt entricht hat danckt Jm derhalben",
+    "gutter beczalung vndt sagt hiemit mit hant",
+    "vndt mu(n)dt zu gena(n)ten merten korsner",
+    "noch sein erben vmb solchen garten nicht",
+    "anczusprechen Jn vndt mit keine(n) recht geistlich",
+    "noch wertlich och mit keine(r) betrug szo men",
+    "schen list erdenken kan getreulich vndt vngefer",
+    "lich Act(um) anno et die vt sup(ra)",
+    "Seruaci(us) Grabo",
+    "Nickel graba",
+    "Anno 1544 montag noch dem",
+    "Sontag Jubilate ist vor eine(n) Ersamen",
+    "rodt der Stadt Chonicz ~~der Stadt~~ gestand(en)",
+    "Nickel grabo vndt vffentlich bekant",
+    "vndt ausgesagt das Jm Seruaci(us) grabo",
+    "Scholcz zu Gersdorff von dem scholcz",
+    "ampt aldoselbst zu Gersdorff gelegen",
+    "welchs seines vatern gewest von seine(n)",
+    "veterlichen rechten genugsame vndt gutte",
+    "beczalung gethan hat hat Jm derhalben"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "276",
+   "tekst": [
+    "mit hant vndt mu(n)dt gedanckt gutter volle(r)",
+    "vndt genugsamer beczalung sagt hiemit zu",
+    "gena(n)ten Seruaciu(m) grabo noch seine ehe",
+    "liche nochkomen vmb solch scholcz ampt",
+    "verner nicht anczusprechen Jn vndt mit",
+    "{keine(n) rech} Geistlich noch wertlich Och mit keine(r) betrug",
+    "Szo menschen list erdenken kan Getreulich",
+    "vndt vngeferlich Act(um) anno et die vt supra",
+    "Greger Judas burkart",
+    "freimark",
+    "Anno 1544 montag noch szphingsten vor",
+    "eine(n) Ersamen rodt gestand(en) ist der Ersame",
+    "weise Her Greger Judas burgermeist(er) vndt",
+    "hat vffentlich bekant vndt ausgesagt das ehr",
+    "dem vorsichtigen Burckharde freimark eine(n)",
+    "remen [?] zwissen Matis thechen vndt Jorgenn {marc(us) [?]}",
+    "{Jszborner [?]} ~~gerken~~ {reme(n) [?]} vff der maur belegen {vorkoff hat} den ehr Jm",
+    "zu gutten danck vorgenugt vndt beczaldt",
+    "vndt sagt hiemit hant mundt zu gena(n)tenn",
+    "burckart freimark noch seine erben vmb solchenn",
+    "reme(n) [?] ferner nicht anczusprechen Jn vndt mit",
+    "keine(n) recht Geistlich noch wertlich och mit",
+    "keine(r) betrugk szo menschen list erdenken kan",
+    "Getreulich vndt vngeferlich Act(um) anno",
+    "et die vt supra"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie wpisu ze skanu 140: Hans Hafenicht sprzedaje Mertenowi Korsnerowi ogród „am hegelhoff” przy ogrodzie Hansa Gersza (28 kwietnia 1544). Nickel Grabo kwituje Servaciusa Grabo, sołtysa w Gersdorff, ze spłaty swojej części po ojcu z tamtejszego sołectwa (5 maja 1544). Burmistrz Greger Judas sprzedaje Burckhartowi Fremarkowi kawałek gruntu (zapewne „remen”, pas ziemi) przy murze, między Mathesem Theche a Marxem Isbarnerem; pierwotne nazwisko sąsiada, Jorgen Gericke, poprawiono (2 czerwca 1544).",
+ "osoby": [
+  [
+   "Hans Hafenicht",
+   "Hans Hafenicht",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "merten korsner",
+   "Merten Korsner",
+   "nabywca ogrodu",
+   "Chojnice"
+  ],
+  [
+   "hans",
+   "Hans Gersz",
+   "sąsiad ogrodu (nazwisko w następnym wierszu)",
+   "Chojnice"
+  ],
+  [
+   "Seruaci(us) grabo",
+   "Servacius Grabo",
+   "sołtys w Gersdorff, spłaca Nickela Grabo",
+   "Gersdorff"
+  ],
+  [
+   "Nickel grabo",
+   "Nickel Grabo",
+   "kwituje spłatę z ojcowskiego sołectwa",
+   ""
+  ],
+  [
+   "Greger Judas",
+   "Greger Judas",
+   "burmistrz, sprzedający grunt przy murze",
+   "Chojnice"
+  ],
+  [
+   "Burckharde freimark",
+   "Burckhart Fremark",
+   "nabywca gruntu",
+   "Chojnice"
+  ],
+  [
+   "Matis thechen",
+   "Mathes Theche",
+   "sąsiad gruntu",
+   "Chojnice"
+  ],
+  [
+   "marc(us) [?]",
+   "",
+   "sąsiad gruntu, dopisany w miejsce Jorgena Gericke",
+   "Chojnice"
+  ],
+  [
+   "Jorgenn",
+   "Jorgen Gericke",
+   "sąsiad gruntu, nazwisko skreślone i zastąpione innym",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1544-04-28",
+  "1544-05-05",
+  "1544-06-02"
+ ],
+ "uwagi": "Karty stemplem 275 i 276; ołówkiem 274 i 275 (na prawej także skreślone 277). Poniedziałek po niedzieli Jubilate = 5 maja 1544; poniedziałek po Zielonych Świątkach rozumiany jako drugi dzień świąt = 2 czerwca 1544 (Zielone Świątki 1 czerwca). Pierwszy wpis z datą na skanie 140. W nagłówku „graba”, w tekście „grabo”. Gersdorff to zapewne Ogorzeliny (niem. Görsdorf) pod Chojnicami, ale dokument tego nie rozstrzyga. Dopiski „keine(n) rech” i „Jszborner” stoją na lewym marginesie, „marc(us)”, „reme(n)” i „vorkoff hat” nad wierszem; imienia Jorgenn pisarz nie skreślił. Odczyt „Jszborner” wsparty zapisem Iseborner ze skanów 123 i 124. „remen”: możliwe też „reinen”. „hegelhoff” niepewne. Skrót przed „die vt supra” (znak podobny do 7) oddano jako „et”. Przy scalaniu jednostki: przy niepewnym zapisie forma zostaje pusta (było: marc(us) [?] → Marx Isbarner)."
+}

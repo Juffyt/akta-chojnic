@@ -1,0 +1,152 @@
+{
+ "skan": 139,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "271",
+   "tekst": [
+    "mit hant vndt mu(n)dt gutter genugsamer",
+    "vndt volkomner beczalung sagt hiemit zu",
+    "gena(n)ten Georgen koppen Noch seine erben",
+    "vmb solch haus werner nicht anczuspreche(n)",
+    "Jn vndt mit keine(n) recht Geistlich noch",
+    "wertlich Och mit keine(r) betrugk szo mensche(n)",
+    "List erdenken kan Getreuch vndt vngeferch",
+    "Act(um) anno et die vt supra",
+    "Paul Zcyrot Blasien",
+    "Schreiber",
+    "Anno 1544 den tag Mathei [?] vor eine(n)",
+    "Ersame(n) rodt der Stadt Chonicz ge",
+    "standen ist paul Zcyrot vndt hat vffent",
+    "lich bekant vndt ausgesagt wy blasie(n)",
+    "schreiber ein haus von seine(n) vater",
+    "gekoff szo zwissen der goldtschmidsschin",
+    "vndt buliken belegen welchs haus ehr",
+    "Jm zu gutten danck vorgenuget vndt",
+    "beczaldt danck Jm derhalben gutter beczalu(n)g",
+    "vndt sagt hiemit mit handt vndt mundt",
+    "zu gena(n)ten blasien schreiber vmb solch",
+    "haus verner nicht anczuspreche(n) Jn vndt",
+    "mit keine(n) recht Geistlich noch wertlich",
+    "~~Och mit keine(n) recht Geistlich noch~~ wertlich",
+    "Och mit keine(r) betrug szo menschen list",
+    "erdenken kan Getreulich vndt vngeferlich",
+    "act(um) anno et die vt supra",
+    "George ludike",
+    "George fenczke",
+    "dyse dancksagung findestu bey den czinsern",
+    "geschriben(n) Jm Newen buch do dy",
+    "czinser vorschriben(n)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "272",
+   "tekst": [
+    "Jocob bonin Hans bonin",
+    "Marcus bonin",
+    "Anno 1544 den ij [?] tag aprilis vor eine(n)",
+    "Ersame(n) rodt der Stat Chonicz gestanden sein",
+    "Hans vndt Marcus bonin gebruder vndt",
+    "haben vffentlich bekant vndt ausgesagt das",
+    "Jn Jocob bonyn Jhr vater Jhr mutterlich",
+    "verbst [?] zu guttem danck vorgenugt vndt",
+    "beczaldt hat dancken Jm derhalbenn",
+    "gutter beczalung haben hiemit mit ha(n)t",
+    "vndt mu(n)dt gelobt vndt zugesagt genante(n)",
+    "Jren vater verner vmb Jhr mutterlich",
+    "nicht anczusprechen Jn vndt mit keynem",
+    "recht geistlich noch wertlich Och mit keinem",
+    "betrug szo menschen list erdenken kan getreu",
+    "lich vndt vngeferlich Act(um) anno et die",
+    "vt supra",
+    "Jocob bonin vndt dy kirchen",
+    "veter des heiligen geistis",
+    "Anno 1544 den ij [?] aprilis vor eine(n) ersame(n)",
+    "rodt der Stadt Chonicz ~~ist gestand(en) Jocob~~ {gestand(en) sein dy heiligen geistis veter}",
+    "bonin vndt habe(n) vffentlich bekant vndt",
+    "ausgesagt das Jn Jocob bonyn den",
+    "garten hinden den hirt heusern belegenn",
+    "zu guttem danck vorgenugt vndt beczaldt"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec wpisu Simona Koppelina ze skanu 138. Paul Zcirotte kwituje Blasiusa Schreibera z zapłaty za dom kupiony od jego ojca, między złotniczką a Bolickem (1544). Wzmianka, że podziękowanie Jorgego Ludicke i Jorgena Fenczkego zapisano w nowej księdze przy czynszach. Bracia Hans i Marcus Bonyen kwitują ojca Jacoba z zapłaty należności po matce (kwiecień 1544). Witrycy kościoła Świętego Ducha kwitują Jacoba Bonyena z zapłaty za ogród za domami pasterzy (kwiecień 1544; koniec na skanie 140).",
+ "osoby": [
+  [
+   "Georgen koppen",
+   "Jorgen Köppe",
+   "nabywca domu",
+   "Chojnice"
+  ],
+  [
+   "paul Zcyrot",
+   "Pawel Zcirotte",
+   "kwituje zapłatę za dom",
+   "Chojnice"
+  ],
+  [
+   "blasien schreiber",
+   "Blasius Schreiber",
+   "nabywca domu",
+   "Chojnice"
+  ],
+  [
+   "goldtschmidsschin",
+   "",
+   "złotniczka lub żona złotnika, sąsiadka domu",
+   "Chojnice"
+  ],
+  [
+   "buliken",
+   "Bolicke",
+   "sąsiad domu, bez imienia",
+   "Chojnice"
+  ],
+  [
+   "George ludike",
+   "Jorge Ludicke",
+   "wymieniony we wzmiance o wpisie w nowej księdze",
+   "Chojnice"
+  ],
+  [
+   "George fenczke",
+   "Jorgen Fenczky",
+   "wymieniony we wzmiance o wpisie w nowej księdze",
+   "Chojnice"
+  ],
+  [
+   "Jocob bonyn",
+   "Jacob Bonyen",
+   "ojciec, spłaca synów; nabywca ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Hans bonin",
+   "Hans Bonyen",
+   "syn Jacoba, kwituje ojca",
+   "Chojnice"
+  ],
+  [
+   "Marcus bonin",
+   "Marcus Bonyen",
+   "syn Jacoba, kwituje ojca",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1544",
+  "1544-04"
+ ],
+ "uwagi": "Karty stemplem 271 i 272; ołówkiem 270 i 271 (obok skreślone 273). Dzień świętego niepewny: czytane „Mathei” (Mateusza, 21 września), ale wpis stoi przed kwietniem, więc możliwe „Mathie” (Macieja, luty). Dzień kwietnia w obu wpisach zapisany tak samo: „ij” (2) albo „21” z długą jedynką; 21 kwietnia 1544 był poniedziałkiem. Wyraz po „Jhr mutterlich” niepewny, zapewne chodzi o spadek po matce. „gestand(en) sein dy heiligen geistis veter” to dopisek z lewego marginesu; pozostawione „bonin” pisarz zapomniał skreślić. Drugie „wertlich” przy skreślonym wierszu wygląda na nieskreślone. Zapis bonin/bonyn odpowiada formie Bonyen z wcześniejszych skanów. „werner” = verner, „Getreuch”, „vngeferch” tak w tekście. Przy ostatnim wpisie krzyżyk na marginesie. Skrót przed „die vt supra” (znak podobny do 7) oddano jako „et”."
+}

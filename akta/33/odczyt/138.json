@@ -1,0 +1,179 @@
+{
+ "skan": 138,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "269",
+   "tekst": [
+    "lich vndt vngeferlich Act(um) Anno et die [...]",
+    "supra",
+    "Hans Jeske Gregoriu(s) hoppe vn(d) frater sei[n]",
+    "Cristofara sint bey der vben geschreben(n) [...]",
+    "gewest",
+    "Simon Gerck Thomas Lin[...]",
+    "Kirchen veter vndt ~~Mi[...]~~",
+    "Geronimos der topper",
+    "Anno 1543 den viij [?] Sontag noch trinita[...]",
+    "vor eine(n) Ersamen Rodt der Stadt Chon[...]",
+    "gestand(en) seint dy Ersamen Simo(n) Gerck[...]",
+    "vndt thomas Lindaw der kerchen sanc[...]",
+    "Johannis diser Stadt Chonicz kirchen veter v[...]",
+    "haben vffentlich bekant vndt aus gesagt das",
+    "se ~~Michele~~ Geronimo dem topper adder",
+    "fideler genant ein haus Nest dem Stad[...]",
+    "hoff vndt haniken belegen vorkof[...]",
+    "habe welchs haus ehr Jn zu guttenn",
+    "danck vndt voller genuge entricht vndt b[e]",
+    "czaldt hat dancken Jm derhalben gutt[...]",
+    "beczalung vndt Sagen hiemit zu mit",
+    "hant vndt Mundt gena(n)ten Jeronimu(m) fide",
+    "lernn Noch seine erben verner nicht anczu",
+    "sprechen Jn vndt mit keine(n) recht Geistlich",
+    "noch wertlich Och mit keine(r) betrug Get[...]",
+    "Getreulich vndt vngeferlich"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "270",
+   "tekst": [
+    "Hans tengell Jocob fricz",
+    "Anno 1543 am tage Elisabet vor Eine(n) Ersame(n)",
+    "Rodt der Stadt Chonicz gestand(en) ~~seint~~ {ist} der",
+    "Ersame ~~Hans tengel vndt~~ Jacob fricz vndt",
+    "hat vffentlich bekant vndt außgesagt das ehr",
+    "dem vorsichtigen Hans tengel eine(n) garthen",
+    "zwisschen Linken vndt Casp(er) thesken vorm",
+    "pauloisschen thore belegen gekofft ~~hatt~~ .",
+    "welchen ehr Jm zu gutten danck vndt",
+    "voller genuge entricht vndt beczaldt hat",
+    "dancke Jm derhalben gutter beczalung vndt",
+    "hat mit hant vndt mundt gelobt vndt",
+    "zugesagt gena(n)ten hansen {tengel} vmb solchen garten",
+    "verner nicht anczusprechen Jn vndt mit keyne(n)",
+    "recht Geistlich noch wertlich Getreulich",
+    "vndt vngeferlich",
+    "Simon koppelin Georgen",
+    "koppe",
+    "Anno 1543 dinstag noch Elizabet vor eine(n)",
+    "Erbaren Rodt der Stadt Chonicz gestanden ist",
+    "Simo(n) kopplin vndt hat vffentlich bekant",
+    "vndt ausgesagt das ehr Georgen koppen",
+    "das haus zwissen Georgen Emermacherinn",
+    "vndt barthusschen bernt Jn der wegner",
+    "gasse belegen vorkofft hat welchs ehr",
+    "Jm zu guttem {danck} vorgenugt ~~vorgenugt~~",
+    "vndt beczaldt hat danck Jm derhalben"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec wpisu Mertena Tucholke ze skanu 137 z dopisaną listą świadków. Simon Gericke i Thomas Lindow, witrycy kościoła św. Jana, sprzedają Geronimusowi garncarzowi, zwanemu Fideler, dom obok dworu miejskiego i Hanickego i kwitują zapłatę (lipiec 1543). Jacob Fritze sprzedaje Hansowi Tengelowi ogród przed bramą „pauloisschen”, między Linckiem a Casparem Teszke (19 listopada 1543). Simon Koppelin sprzedaje Jorgenowi Köppe dom przy ulicy „wegner gasse”, między wdową lub żoną Jorgena Emmermachera a Bartholomeusem Berntem (20 listopada 1543; koniec na skanie 139).",
+ "osoby": [
+  [
+   "Hans Jeske",
+   "Hans Jesky",
+   "świadek wpisu",
+   "Chojnice"
+  ],
+  [
+   "Gregoriu(s) hoppe",
+   "Greger Hoppe",
+   "świadek wpisu",
+   "Chojnice"
+  ],
+  [
+   "Cristofara",
+   "Cristoff Hoppe",
+   "brat Gregera, świadek wpisu",
+   "Chojnice"
+  ],
+  [
+   "Simon Gerck",
+   "Simon Gericke",
+   "witryk kościoła św. Jana, sprzedający dom",
+   "Chojnice"
+  ],
+  [
+   "thomas Lindaw",
+   "Thomas Lindow",
+   "witryk kościoła św. Jana, sprzedający dom",
+   "Chojnice"
+  ],
+  [
+   "Jeronimu(m)",
+   "Geronimus Fideler",
+   "garncarz, nabywca domu (przezwisko lub nazwisko „fideler”)",
+   "Chojnice"
+  ],
+  [
+   "haniken",
+   "Hanicke",
+   "sąsiad domu, bez imienia",
+   "Chojnice"
+  ],
+  [
+   "Jacob fricz",
+   "Jacob Fritze",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "Hans tengel",
+   "Hans Tengel",
+   "nabywca ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Linken",
+   "Linck",
+   "sąsiad ogrodu, bez imienia",
+   "Chojnice"
+  ],
+  [
+   "Casp(er) thesken",
+   "Caspar Teszke",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Simon koppelin",
+   "Simon Koppelin",
+   "sprzedający dom",
+   "Chojnice"
+  ],
+  [
+   "Georgen koppen",
+   "Jorgen Köppe",
+   "nabywca domu",
+   "Chojnice"
+  ],
+  [
+   "Georgen Emermacherinn",
+   "",
+   "żona lub wdowa po Jorgenie Emmermacherze, sąsiadka domu",
+   "Chojnice"
+  ],
+  [
+   "barthusschen bernt",
+   "Bartholomeus Bernt",
+   "sąsiad domu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1543-07",
+  "1543-11-19",
+  "1543-11-20"
+ ],
+ "uwagi": "Karty stemplem 269 i 270; ołówkiem 268 i 269 (obok skreślone 271). Końce wierszy lewej strony giną w grzbiecie. Dopisek o Hansie Jeske, Gregoriusie Hoppe i jego bracie Cristofarze (zapewne obecni przy wpisie) wciśnięty drobniej pod koniec wpisu ze skanu 137. Liczba niedzieli po Trójcy niepewna: viij = 15 lipca 1543, vij = 8 lipca. Dzień św. Elżbiety = 19 listopada 1543 (poniedziałek), wtorek po nim = 20 listopada. W nagłówku i w tekście pisarz zaczął najpierw imię „Mi...”/„Michele” i skreślił je. „gekofft” użyte w sensie sprzedaży. Nazwa bramy przepisana jak w tekście. Na lewym marginesie znak podobny do krzyżyka. Skrót przed „die vt supra” (znak podobny do 7) oddano jako „et”."
+}
