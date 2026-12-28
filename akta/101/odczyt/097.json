@@ -1,0 +1,60 @@
+{
+ "skan": 97,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "162",
+   "tekst": [
+    "die an unserm Orth gehaltene Collecte 340 f 3 gr 9 d",
+    "getragen, gewärtig seÿende, daß Ew. Nahmh. Weißh.",
+    "belieben werden zu melden, an wem und auff was",
+    "Art und Weise diese Gelder außgezahlet oder remittiret",
+    "werden sollen. Wie nun aber Ew. Nahmh. Weißh. Ver-",
+    "sichert seÿn können, daß Wir gewünschet hätten, wenn",
+    "unsere bedruckte Umbstände es zugelaßen, daß die",
+    "allhier gehaltene Collecte ein mehreres getragen hät-",
+    "te, so werden Sie auch auß dieser kleinen Beÿhülffe",
+    "Unsere Bereitwilligkeit ihnen einige Gefälligkeiten",
+    "zu erweisen einiger maßen ersehen. Indeßen",
+    "Verbleiben Wir nach Göttl(icher) Empfehlung",
+    "Ew. Nahmh. Weißh.",
+    "Freundwillige",
+    "BürgerMeistere und Rath",
+    "der Stadt Elbing.",
+    "Elbing",
+    "d(en) 1. August.",
+    "1742."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "163",
+   "tekst": [
+    "{~~147~~}"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie listu burmistrzów i rady Elbląga do rady Chojnic z 1 sierpnia 1742 r. Kolekta w Elblągu na odbudowę spalonego kościoła i ratusza przyniosła 340 florenów 3 grosze 9 denarów. Elbląg pyta, komu i jak wypłacić pieniądze, i żałuje, że własne trudne położenie nie pozwoliło zebrać więcej.",
+ "osoby": [
+  [
+   "BürgerMeistere und Rath",
+   "",
+   "burmistrzowie i rada Elbląga, nadawcy",
+   "Elbląg"
+  ]
+ ],
+ "miejsca": [
+  "Elbląg"
+ ],
+ "daty": [
+  "1742-08-01"
+ ],
+ "uwagi": "Ciąg dalszy listu ze skanu 96. Kwotę i rok potwierdza łaciński dopisek kancelarii na skanie 98 („340 flor. 3 gross. 9 den.”, 1742). Prawa strona (karta 163) to wewnętrzna strona koperty bez tekstu: widać ciemny ślad pieczęci i przebijający z drugiej strony adres, który jest czytelny na skanie 98. Pod literą „u” w „Empfehlung” drobne uszkodzenie lub poprawka. Starszy numer karty 147 skreślony ołówkiem."
+}

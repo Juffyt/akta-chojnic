@@ -1,0 +1,98 @@
+{
+ "skan": 95,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, polski (maszynopis)",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "160",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "161",
+   "tekst": [
+    "{~~145~~}",
+    "WohlEhrenVeste, Nahmhaffte und WohlWeise Herren,",
+    "Insonders Günstige Freunde.",
+    "Auff Ew. Nahmh. Weißh. durch Dero allhier gewesene Herren",
+    "Deputirte gethanes Ansuchen, haben Wir zu Erbauung dero",
+    "[...] Collecte beÿ hiesi-",
+    "[...]lliger ge-",
+    "[...] der gro-",
+    "[...]stens be-",
+    "[...]wesen.",
+    "[...] dero be-",
+    "[...]merte",
+    "[...]hren Bür-",
+    "[...]en des",
+    "[...]ffrichti-",
+    "[...] Hertzen",
+    "[...]ichen Zu-",
+    "[...] Wir, daß",
+    "{1) List jako załącznik do przesyłki pieniężnej zebranej}",
+    "{kolekty na odbudowę oratorium w miastach Malborku,Gniewie[...]}",
+    "{Chojnicach i Grudziądzu.}",
+    "{G.G.Sorgatz donosi o pomyślnym przebiegu kolekty,któ-}",
+    "{ra dała w wyniku(w/g załączonego pokwitowania podpisanego}",
+    "{przez H.G.Pahnke)433 talary.}",
+    "{List pisany z Białego Boru,dnia 24 marca 1766 r.}",
+    "{Kwit wystawiony w Chojnicach dnia 25 marca 1766 r.}",
+    "{2)List z Torunia o wyniku kolekty na cel j.w.Wynik=1200 fl-}",
+    "{3)List j.w.z Elbląga;}",
+    "{4)List jak wyżej z Gdańska = 7693 fl.21 gr.}",
+    "{5)Pokwitowanie na odbiór kolekty z miast Malborka,Grudzią-}",
+    "{dza,Gniewu i Chojnic.}",
+    "{(-)G.Sorgatz,radca kierujący   Uwierzytelnił G.Fechner}",
+    "{notariusz w B.Borze}"
+   ]
+  }
+ ],
+ "streszczenie": "Po prawej początek listu rady Elbląga do rady Chojnic z 1742 r. o kolekcie na odbudowę kościoła, w większości zasłonięty współczesną kartką archiwum (pełny tekst na skanie 96). Kartka streszcza pięć pism o kolektach na odbudowę oratorium: list G. G. Sorgatza z Białego Boru z 24 marca 1766 i kwit z 25 marca 1766 na 433 talary, listy z Torunia (1200 florenów), Elbląga i Gdańska (7693 floreny 21 groszy) oraz pokwitowanie.",
+ "osoby": [
+  [
+   "Deputirte",
+   "",
+   "delegaci rady Chojnic, prosili w Elblągu o kolektę",
+   "Chojnice"
+  ],
+  [
+   "G.G.Sorgatz",
+   "G. G. Sorgatz",
+   "radca kierujący, donosi o kolekcie (w maszynopisie)",
+   "Biały Bór"
+  ],
+  [
+   "H.G.Pahnke",
+   "H. G. Pahnke",
+   "podpisany na pokwitowaniu kolekty (w maszynopisie)",
+   "Chojnice"
+  ],
+  [
+   "G.Fechner",
+   "G. Fechner",
+   "notariusz, uwierzytelnił pokwitowanie (w maszynopisie)",
+   "Biały Bór"
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Gniew",
+  "Chojnice",
+  "Grudziądz",
+  "Biały Bór",
+  "Toruń",
+  "Elbląg",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1766-03-24",
+  "1766-03-25"
+ ],
+ "uwagi": "Lewa strona (karta 160) pusta. Na prawej współczesna kartka archiwum z maszynopisem (w klamrach) zasłania większość listu; widać początek i prawe końcówki wierszy. Ta sama strona bez kartki jest na skanie 96 i tam jest pełny odczyt, zakończenie z datą 1 sierpnia 1742 na skanie 97. Wiersz przed słowem „Collecte” jest ucięty przez kartkę. Maszynopis podaje osoby i kwoty z pism na dalszych skanach; nazwiska przepisano z niego bez sprawdzania w rękopisach. Data 1766 dotyczy pisma z punktu 1, nie listu z Elbląga. Koniec wiersza „Gniewie” zakryty pismem. Starszy numer karty 145 skreślony."
+}

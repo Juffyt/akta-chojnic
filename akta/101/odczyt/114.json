@@ -1,0 +1,39 @@
+{
+ "skan": 114,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "francuski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "194",
+   "tekst": [
+    "A Monsieur",
+    "Monsieur Lesse",
+    "Bourgemaitre de la",
+    "Ville Rojale de &",
+    "a",
+    "Conitz",
+    "{ARCHIWUM PAŃSTWOWE W BYDGOSZCZY * 6 *}"
+   ]
+  }
+ ],
+ "streszczenie": "Adres na odwrocie listu do pana Lesse, burmistrza królewskiego miasta Chojnice. Treści listu, nadawcy ani daty na tym skanie nie ma.",
+ "osoby": [
+  [
+   "Lesse",
+   "Lesse",
+   "burmistrz, adresat listu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Strona adresowa złożonego listu, na zdjęciu obrócona o 90 stopni. Karta 193 (druga strona tej karty) jest według metryczki pusta i nie została sfotografowana, dlatego przynależności adresu nie da się stwierdzić na pewno. Może to być koperta listu z 24 marca 1766 do prezydenta miasta (karta 189, skan 112). Imienia burmistrza pismo nie podaje; nie wiadomo, czy to Jeremias Lesse wspomniany na skanach 70 i 73. „de &”: słowo „de” zapisane skrótowo, po nim znak podobny do „&”, zapewne „etc.”. „Conitz” podkreślone. Przy prawym brzegu resztka ciemnej pieczęci lakowej, rysunek nieczytelny; w lewym brzegu wycięcie po otwarciu listu. U dołu okrągła pieczątka archiwum. Prawa strona skanu to pusta kartka bez numeru."
+}
