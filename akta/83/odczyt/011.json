@@ -1,0 +1,333 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "14",
+   "tekst": [
+    "| fl | gl",
+    "Item Tewes Wolffschen | – | 5",
+    "Item einem Weibe Christian Schübschen | – | 10",
+    "Item Garde Schmölterschen | – | 15",
+    "Item dem Jungen pro labore | – | 6",
+    "Item der Alten Wÿseschen | – | 9",
+    "Item der Alten Paternaschen | – | 2",
+    "~~Item einem Weibe gegeben einen dreÿpölcher~~",
+    "Item beÿ der Session auffgegangen | – | 3",
+    "Die gelder {sindt} richtig distribuiret, biß auff 6 fl {6 gl} welche",
+    "6 fl {6 gl} beÿm register verbleiben thuen",
+    "A(nn)o 1644 ipso die S: Thomæ Ap(osto)li haben die H(er)rn Dispen-",
+    "satores als die Ehrsahmen H(er)rn Simon Ertman Scabin(us) Judicÿ",
+    "Civilis Chonicen(sis) Vndt Johannes Klatte weylandt H(er)rn",
+    "Thomæ Klatten Testaments, die Interessen Von 300 fl prin-",
+    "cipal summa bis auff 6 fl 6 gl distribuiret werd(en), Vnndt",
+    "haben Vntergeschriebene Persohnen ein jeder percepiret als folget.",
+    "| fl | gl",
+    "Denn H(er)rn Evangelischen Prædicanten zweÿen zue | 3 |",
+    "Vndt dem dritten H(er)rn Vallentino Liceo[?] Prædicanten | 2 |",
+    "Item in d(a)s Hospital S. Spirit(us) ihrer 9 à 5 gl | 1 | 15",
+    "Item in d(a)s Hospital S. Georgÿ | | 18",
+    "Item den Herren dreÿen Schulgesellen jederm | 1 |",
+    "Item der Alten Bartmanschen | | 7",
+    "Item Andres Galowen | 1 |",
+    "Item Meister Kohrt Cohnen[?] | 1 | ~~18[?]~~",
+    "Item Damasken Eva | | 6",
+    "Item Jacob Feydsche | | 6",
+    "Item dem Alten Pater | | 12",
+    "Item Nickel Piper | | 12",
+    "Item Davidt Wolff | | 12",
+    "Item der Alten Hornschen | | 5",
+    "Item plugrats schwester | | 6",
+    "Item die Alte Caschubsche | | 9",
+    "Item die Ilowsche | | 6",
+    "Item einem alten Manne Tÿges Husen | | 15",
+    "Item der Alten Costierschen | | 6",
+    "Item einem alten Weibe Engel | | 6",
+    "Item der Alten Köpschen | 1 |",
+    "Item Martten einem Kerl | | 6",
+    "Item Schorsteinfegerschen | | 6",
+    "Item der alten paternaschen | | 6",
+    "Item Christian Schubschen | | 9",
+    "Item Garde Schmölterschen | | 15",
+    "Item der alten Wÿseschen | | 15",
+    "Item Annen Starschen | | 9",
+    "Item Tyges Sonnenbark | | 9",
+    "Dem H(er)rn Evangelischen Prædicanten gegeben in seiner kranckheitt | 1 | 10"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "| fl | gl",
+    "dem Alten Spielman | 1 |",
+    "Einer Alten frawen | | 3",
+    "Einem Jungen Tÿges Pitschner | | 9",
+    "Die Alte Ilowsche | | 12",
+    "der Alten Wÿseschen | | 15",
+    "Peter Feydischen | | 4",
+    "der Alten Barttmanschen | | 15",
+    "Dem Topffer Vorm Stein Tohr | 1 |",
+    "Zum andren mahl in der Alten Teweswolffschen kranckheit | | 15",
+    "Dem Alten Spielman zum andren mahl gegeben | 1 |",
+    "den Beyden Ehleuten Ihr Vnndt Ihme Julianschen gegeben | 1 |",
+    "Dem Alten Spielman wiederümb zum drittenmahl gegeben | | 15",
+    "Der Alten wolffschen wie sie begraben worden gegeben | | 15",
+    "A(nn)o 1646 ipso die S. Thomæ Apostoli, haben die H(er)rn Dispen-",
+    "[s]atores, als die Ehrsahmen H(er)rn Simon Ertman Scabin(us) Judicÿ",
+    "[C]ivitatis Chonicen(sis) Vndt Johannes Klatte, weÿlandt H(er)rn Thomæ",
+    "Klatten Gerichts Verwanten gewehsenen alhie in Conitz Testaments,",
+    "die intressen Von 300 fl principal summ: distribuiret, Vndt haben",
+    "Vntergeschriebene Perschonen ein jeder percepiret, als folget. | fl | gl | d",
+    "Denn H(er)rn Evangelischen Prædicanten zweÿen jederem | 3[?] | |",
+    "In d(a)s Hospital S: Spirit(us) Ihrer 9 à 5 gl | 1 | 15 |",
+    "Die Alte Badegrotsche[?] mit nahmen Kadowsche | | 6 |",
+    "Item den H(er)rn dreÿen Schulgesellen ~~Ihrer[?]~~ jederem | 1 | |",
+    "Der Alten Bartmanschen | | 18 |",
+    "Damaschken Even | | 6 |",
+    "Jacob Feydschen | | 6 |",
+    "Der Alten Paterschen | | 10 |",
+    "Der Alten Hornschen | | 5 |",
+    "Davidt Wolff | | 12 |",
+    "Dem Schorstenfegerschen | | 6 |",
+    "Plugrats Schwester | | 6 |",
+    "Einem Manne Tÿges Huhsen | | 10 |",
+    "Der Alten Costirschen | | 6 |",
+    "Einem Alten Weibe Engel | | 6 |",
+    "Der Alten Köpschen | | 20 |",
+    "Garde Schmölterschen | | 15 |",
+    "Annen Starschen | | 6 |",
+    "Krehmersfrawen Mutter | | 15 |",
+    "Adam Kaffken | | 9 |",
+    "Lorentz Lantzbergk | | 9 |",
+    "Paternaschen | | 6 |",
+    "Dem Alten Spielman | 1 | |",
+    "Peter Feÿdschen | | 15 |",
+    "Der Alten Ilowschen | | 15 |",
+    "Der Alten Wÿseschen | | 15 |"
+   ]
+  }
+ ],
+ "streszczenie": "Rozliczenie odsetek od 300 florenów z testamentu Thomasa Klattego, rozdzielanych w dzień św. Tomasza kaznodziejom, nauczycielom, szpitalom i ubogim. Na karcie 14 jest koniec poprzedniej listy i lista z 1644 r., na karcie 15 jej dopiski i lista z 1646 r. Pieniądze rozdzielali Simon Ertman i Johannes Klatte; dopłacano też w chorobie i na pogrzeb starej Wolffowej.",
+ "osoby": [
+  [
+   "Simon Ertman",
+   "Simon Erttman",
+   "ławnik sądu miejskiego, wykonawca legatu Thomasa Klattego",
+   "Chojnice"
+  ],
+  [
+   "Johannes Klatte",
+   "Johannes Klatte",
+   "wykonawca legatu Thomasa Klattego",
+   "Chojnice"
+  ],
+  [
+   "Thomæ Klatten",
+   "Thomas Klatte",
+   "ławnik, fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Vallentino Liceo",
+   "",
+   "trzeci kaznodzieja",
+   ""
+  ],
+  [
+   "Tewes Wolffschen",
+   "Wolff",
+   "żona lub wdowa Tewesa Wolffa, uboga; dopisek o jej pogrzebie",
+   ""
+  ],
+  [
+   "Christian Schübschen",
+   "",
+   "żona lub wdowa Christiana Schuba (?), uboga",
+   ""
+  ],
+  [
+   "Garde Schmölterschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Bartmanschen",
+   "Barttman",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Andres Galowen",
+   "Andreas Galow",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Kohrt Cohnen",
+   "",
+   "majster, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Damasken Eva",
+   "Eva Damaschke",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Jacob Feydsche",
+   "Feyde",
+   "żona lub wdowa Jacoba Feydego, uboga",
+   ""
+  ],
+  [
+   "Alten Pater",
+   "Pater",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Nickel Piper",
+   "Nickel Pieper",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Davidt Wolff",
+   "David Wolff",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Hornschen",
+   "Horn",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "plugrats schwester",
+   "",
+   "siostra Plugrata, uboga",
+   ""
+  ],
+  [
+   "Caschubsche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Ilowsche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Tÿges Husen",
+   "Tyges Husen",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Costierschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Köpschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Annen Starschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Tyges Sonnenbark",
+   "Tyges Sonnenbarck",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Wÿseschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Tÿges Pitschner",
+   "Tyges Pitschner",
+   "chłopiec, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Peter Feydischen",
+   "Feyde",
+   "żona lub wdowa Petera Feydego, uboga",
+   ""
+  ],
+  [
+   "Julianschen",
+   "",
+   "małżonkowie, odbiorcy wsparcia",
+   ""
+  ],
+  [
+   "Kadowsche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Paterschen",
+   "Pater",
+   "wdowa po starym Paterze, uboga",
+   ""
+  ],
+  [
+   "Krehmersfrawen Mutter",
+   "",
+   "matka żony Krehmera, uboga",
+   ""
+  ],
+  [
+   "Adam Kaffken",
+   "Adam Kaffke",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Lorentz Lantzbergk",
+   "Lorentz Landsberg",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Paternaschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1644-12-21",
+  "1646-12-21"
+ ],
+ "uwagi": "Dzień św. Tomasza przeliczono na 21 grudnia. Lista na górze karty 14 jest dalszym ciągiem listy ze skanu 10. Starszy numer karty 15: 35. Litery w nawiasach [s], [C] uzupełniono, bo brzeg jest uszkodzony. Dopisane „6” nad wierszem było poprawiane. Długa linia na karcie 14 przechodzi przez wiersz o „dreÿpölcher” i uznano ją za skreślenie. „Liceo” niepewne: może to nazwisko, a może określenie miejsca pracy. „Cohnen” to zapewne ten sam majster co „Cortt Kohnen” na skanie 10. „Badegrotsche” to zapewne ta sama kobieta co „Badegretge” na skanie 10. Kwota 3 przy kaznodziejach w 1646 r. jest zamazana, a przed kwotą przy „Kadowsche” jest kleks. Kwoty stoją niżej niż wiersze tekstu; przypisano je według kolejności. Kobiety zapisano formami na „-sche/-schen” od nazwiska lub przezwiska męża albo ojca; ujednolicono tylko pewne nazwiska. Przy scalaniu jednostki formy ujednolicone dostosowano do skanów sąsiednich: „Simon Erttman”, „Erttman”, „Barttman” (skany 4–10), „Else Kaff” (skan 16); tekst bez zmian."
+}

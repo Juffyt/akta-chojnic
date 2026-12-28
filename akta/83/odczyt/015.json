@@ -1,0 +1,285 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "22",
+   "tekst": [
+    "| fl | g",
+    "[De]n 3 schul herren ieder – 1 fl | 3 |",
+    "[De]n Armen im hospital Spiritualis Sancti auff 10 perschon | 3 | 20",
+    "[D]er schürstein fegerschen. | | 10",
+    "[Ja]cob feidschen 6 gl | pater naschen | | 6",
+    "plugrats schwester 6 gl | Garden schmöltersche(n) | | 15",
+    "Anna starschen 6 gl. | Der alte Zalleterschen Garden | | 15",
+    "Der alten glaserschen 10 gl. | Der alten kafkschen[?] | | 15",
+    "Der alten broschen 9 gl | Der alten fogschen | | 9",
+    "lorentz lantzberch[?] 6 gl. | Der alten bartmanschen tochter | | 15",
+    "Nehten Vorwercksche(n) 6 gl. | bartel Wolff gegeben | | 15",
+    "Der alten Ilauschen 15 gl.",
+    "Orban Netzen gegeben 15 gl.",
+    "Dem alten Rugbart 10 gl.",
+    "Dem alten töpfer Jochim gegeben | 1 fl |",
+    "It ihrer 12[?] perschonen Welche nicht im register zufinden | 1 fl | 9",
+    "beleibet noch beim register 4 fl 28½ gl",
+    "Dem Alten Töpfer 9 gl Item einem Prædiger so blindt gewesen | | 18 g",
+    "Einer Frawen gegeben | 1 | 15 g",
+    "Wiederümb gegeben | 1 | 15 g",
+    "A(nn)o 1655 am Tage S. Thomæ Apostoli haben die H(er)rn Dis-",
+    "pensatores, als die Ehrsahmen Hans Klatte Vndt Andreas",
+    "Klatte, weylandt des Ehrenvhesten H(er)rn Thomæ Klatten Testa-",
+    "ments, die intressen, Von 300 fl Principal summa Vnter die",
+    "Armen richtig ausgetheilet, Vndt haben specificirte personen ein",
+    "jedre percipiret, wie folget p.",
+    "Erstlich den H(er)rn Prædicanten jedrem – 3 | 6 |",
+    "Den 3 Schulgesellen jedrem – 1 – | 3 |",
+    "Den Armen im Hospital Spirit(us) Sancti 10 Persohnen",
+    "gegeben | 3 | 10",
+    "Der Schursteinfegerschen 6 gl Paternaschen | | 6",
+    "Garde Schmolterschen 15 gl Plugrats Schwester | | 6"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "| fl | g",
+    "Anna Starschen 6 gl der Alten Zalleterschen Garden | | 15",
+    "Der Alten Kaffschen 15 gl der Alten Glaserschen | | 10",
+    "Der Alten Fogschen 9 gl der Alten Broseschen | | 9",
+    "Der Alten Bartmanschen 10 gl Lorentz Lantzbergschen | | 6",
+    "Bartel Wolff 10 gl Nehte Forwercksche | | 6",
+    "Der Alten Ilowschen 12 gl Orban Netzen | | 12",
+    "Dem Alten Töpffer Jochim gegeben 1 fl. Tÿges Huschen | | 8",
+    "Jacob Horn 10 gl Item ihrer 10 gegeben 1 fl 8 gl",
+    "Der Alten Pregschen[?] 12 gl Item einer Armen Frawen | 1 |",
+    "Verbleibet noch beÿm Register 2 fl 22 gl noch gegeben | | 3",
+    "Noch gegeben einem armen Prædiger | 1 | 27",
+    "Anno 1660. am Tage S: Thomæ Apostoli haben",
+    "die Dispensatores, als Andreas Klatte Vndt H(er)rn Martin",
+    "Kols, Weÿlandt des Ehrenvhesten H(er)rn Thomæ Klatten",
+    "Testaments die intresse, Von 100 fl, richtig Vnter die",
+    "Armen wie auch Vnter die H(er)rn Prædigern Vndt Schulge-",
+    "sellen ausgetheilet, Vndt haben specificirte personen",
+    "ein jedre percipiret, wie folget p.",
+    "Erstlich d(en) H(er)rn Prædicanten jedrem 2 | 4 |",
+    "Dem H(er)rn Schulgesellen | 1 |",
+    "Den Armen im Hospital Jehrer[?] dreÿ perschonen | 1 | 2",
+    "Dem Alten Töpffer | | 10",
+    "Der Alten Iloiwschen[?] | | 8",
+    "Der Alten Glaserschen | | 8",
+    "Der Alten Fogschen | | 8",
+    "Der Alten Hans Bucheltschen | | 10",
+    "Garde Schmölterschen | | 8",
+    "Else Kaffschen gegeben | | 6",
+    "Von A(nn)o 1656 bis A(nn)o 1659 Im kriegswesen ist",
+    "keine intresse nicht eingekommen {bis} A(nn)o 1660 ist wie-",
+    "derümb Von Adam Kuroffsken, Von hundert fl intreß",
+    "eingekommen 8 fl welche auch sindt laut register",
+    "ausgetheilet Vnter die Prædiger Vndt armen wie",
+    "~~folget~~ zue ersehen ist"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec listy z 1654 r., cała lista z 1655 r. (Hans i Andreas Klatte) oraz lista z 1660 r. (Andreas Klatte i Martin Kols) z rozliczeń legatu Thomasa Klattego. Dopisek wyjaśnia, że od 1656 do 1659 r. z powodu wojny odsetki nie wpływały. W 1660 r. Adam Kuroffsky wpłacił 8 florenów odsetek od 100 florenów i te 8 florenów rozdano.",
+ "osoby": [
+  [
+   "Hans Klatte",
+   "Johannes Klatte",
+   "wykonawca legatu Thomasa Klattego",
+   "Chojnice"
+  ],
+  [
+   "Andreas\nKlatte",
+   "Andreas Klatte",
+   "wykonawca legatu Thomasa Klattego",
+   "Chojnice"
+  ],
+  [
+   "Martin\nKols",
+   "Martin Kols",
+   "wykonawca legatu Thomasa Klattego",
+   "Chojnice"
+  ],
+  [
+   "Thomæ Klatten",
+   "Thomas Klatte",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Adam Kuroffsken",
+   "Adam Kuroffsky",
+   "dłużnik legatu, płaci odsetki od 100 florenów",
+   ""
+  ],
+  [
+   "feidschen",
+   "Feyde",
+   "żona lub wdowa Jacoba Feydego, uboga",
+   ""
+  ],
+  [
+   "pater naschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "plugrats schwester",
+   "",
+   "siostra Plugrata, uboga",
+   ""
+  ],
+  [
+   "Garden schmöltersche(n)",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Anna starschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Zalleterschen Garden",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "glaserschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "kafkschen",
+   "Kaffke",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "broschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "fogschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "lorentz lantzberch",
+   "Lorentz Landsberg",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "bartmanschen tochter",
+   "",
+   "córka starej Bartmanowej, uboga",
+   ""
+  ],
+  [
+   "Nehten Vorwercksche(n)",
+   "Netha Forwerck",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "bartel Wolff",
+   "Bartel Wolff",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Ilauschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Orban Netzen",
+   "",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Rugbart",
+   "Rugbart",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "töpfer Jochim",
+   "Jochim",
+   "stary garncarz, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Bartmanschen",
+   "Barttman",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Lorentz Lantzbergschen",
+   "Landsberg",
+   "żona lub wdowa Lorentza Landsberga, uboga",
+   ""
+  ],
+  [
+   "Tÿges Huschen",
+   "",
+   "żona lub wdowa Tygesa Husena (?), uboga",
+   ""
+  ],
+  [
+   "Jacob Horn",
+   "Jacob Horn",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Pregschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Hans Bucheltschen",
+   "Buchelt",
+   "żona lub wdowa Hansa Buchelta, uboga",
+   ""
+  ],
+  [
+   "Else Kaffschen",
+   "Else Kaff",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1654",
+  "1655-12-21",
+  "1656",
+  "1659",
+  "1660-12-21"
+ ],
+ "uwagi": "Dzień św. Tomasza przeliczono na 21 grudnia. Starszy numer karty 23: 43. Lewy brzeg karty 22 jest uszkodzony, a litery w nawiasach [De], [D], [Ja] uzupełniono z sensu i z innych list. Górę karty 22 pisała inna ręka. Kreska | w środku wierszy na karcie 22 oddziela dwa wpisy obok siebie. Liczba 12 (osoby spoza listy) poprawiana. „Hans Klatte” to najpewniej Johannes Klatte z wcześniejszych list; to wniosek, nie słowa źródła. „Adam Kuroffsken” to dłużnik zapisany na skanie 18 jako „Adam Kuroffskÿ”. „Pregschen” można też czytać „Progschen”, „Iloiwschen” to zapewne Ilowsche z innych list. „Jehrer” zapewne zamiast „ihrer”. Suma listy z 1660 r. zgadza się z dopiskiem: 8 florenów. Kobiety zapisano formami na „-sche/-schen” od nazwiska lub przezwiska męża albo ojca; ujednolicono tylko pewne nazwiska. Przy scalaniu jednostki formy ujednolicone dostosowano do skanów sąsiednich: „Simon Erttman”, „Erttman”, „Barttman” (skany 4–10), „Else Kaff” (skan 16); tekst bez zmian."
+}

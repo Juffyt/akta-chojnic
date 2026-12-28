@@ -1,0 +1,349 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "| fl | gl | d",
+    "Der Alten Glaserschen | | 6 |",
+    "Einem Weibe Anna Schottin | | 10 |",
+    "Einem Alten Weibe Elsa Bürsche | | 15 |",
+    "Einer Alten frawen Trinen genant | | 3 |",
+    "Der Alten Dreslerschen | | 15 |",
+    "Der Alten Gabrielschen | | 15 |",
+    "Der Alten Dönningschen | | 10 |",
+    "Der Böselendschen[?] | | 6 |",
+    "Fürchowen Höhden[?] | | 6 |",
+    "Den Armen leuten auf ~~der~~ etliche Perschonen außgetheilet | | 24[?] |",
+    "beÿ der Session aufgegangen | | 4½[?] |",
+    "der Alten Ertmanschen | 1 | 15 |",
+    "fraw Vallentinschen gegeben | | 18 |",
+    "Hans Bonnin | | 6 |",
+    "Verbleibet noch beÿm Register ubrig 2½ fl ming ein pölchen.",
+    "A(nn)o 1647. am Tage S: Thomæ Apostoli, haben die H(er)rn Dispensa-",
+    "tores, als die Ehrsahmen H(er)rn Simon Ertman Scabin(us) Judicÿ Civi-",
+    "tatis, Chonicen(sis) Vndt Johannes Klatte, weÿlandt H(er)rn Thomæ Klatten",
+    "Testaments, die intressen Von 300 fl principal sum(m) richtig distribuiret",
+    "Vndt haben Vnter geschribene perschonen ein jeder percepiret, als folget",
+    "| fl | gl | d",
+    "Denn H(er)rn Evangelischen Prædicanten jederm | 3 | |",
+    "In d(a)s Hospital S. Spirit(us) Ihrer 9 a gegeben | 1 | 24 |",
+    "Item d(en) H(er)rn Schulgesellen 3 jederm | 1 | |",
+    "Der Alten Bartmanschen | | 21 |",
+    "Damaschken Even | | 9 |",
+    "Jacob Feydschen | | 6 |",
+    "Der Alten Paterschen | | 15 |",
+    "Der Alten Hornschen | | 6 |",
+    "Davidt Wolff | | 15 |",
+    "Der Schorstenfegerschen | | 6 |",
+    "Plugrats Schwester | | 6 |",
+    "Einem Manne Tiges Husen | | 10 |",
+    "Der Alten Costirschen | | 8 |",
+    "Einem Weibe mit nahmen Engel | | 6 |",
+    "Der Alten Köpschen | 1 | 1[?] | [...]",
+    "Garde Schmölterschen | | 15 |",
+    "Anna Starschen | | 6 |",
+    "Krehmersfrawen Mutter | | 20 |",
+    "Lorentz Lantzbergk | | 12 |",
+    "Paternaschen | | 7 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "Peter Feydschen | [...]",
+    "Der Alten Ilowschen | [...]",
+    "Der Alten Wyseschen | [...]",
+    "Der Alten Glaserschen | [...]",
+    "Einer Alten frawen Trinen genandt | | 9[?]",
+    "Der Alten Zaleterschen ~~An~~ Garden | | [...]",
+    "Der Alten Gabrielschen | | 1[...]",
+    "Der Alten Dönningschen | | 10",
+    "Der Broselschen | | 8",
+    "Fraw Fallentinschen | 1 |",
+    "Der Alten Ertmanschen | 1 | 15",
+    "Hans Bonnin | | 8",
+    "Dem Alten Benken | | 15",
+    "Der Alten Burschen | | 9",
+    "Auff etzliche arme leute welche im Register nicht gewessen außgetheilet | | 17",
+    "Eve Haffmanschen gegeben | | 3",
+    "Beÿ der Session auffgegangen | | 3[?]",
+    "Verbleiben noch beÿm Register übrig 16 gl",
+    "A(nn)o 1648 am Tage S. Thomæ Apostoli, haben die H(er)rn Dispensatores,",
+    "als die Ehrsahmen H(er)rn Simon Ertman Scabin(us) Judicÿ Civitatis Cho-",
+    "nicen(sis) Vndt Johannes Klatte, weÿlandt H(er)rn Thomæ Klatten Testa-",
+    "ments, die intressen Von 300 fl. principal sum(m) richtig distribuiret,",
+    "Vndt haben Vntergeschribene perschonen ein jeder percipiret, als folget. | fl | gl | d",
+    "Denn H(er)rn Evangelischen Prædicanten jederm | 3 | |",
+    "In d(a)s Hospital S. Spirit(us) Ihrer 9 a gegeben | 1 | 24 |",
+    "Item denn H(er)rn Schulgesellen 3 jederm | 1 | |",
+    "Der Alten Bartmanschen | | 21 |",
+    "Damasken Even | | 9 |",
+    "Jacob Feydschen | | 6 |",
+    "Der ~~alten~~ Paternaschen | | 9 |",
+    "Der Alten Hornschen | | 8 |",
+    "Davidt Wolff | | 18 |",
+    "Der Schorstenfegerschen | | 6 |",
+    "Plugrats Schwester | | 6 |",
+    "Einem Manne Tigeshusen | | 10 |",
+    "Der Alten Costierschen | | 8 |",
+    "Einem Weibe mit nahmen Engel | | 6 |",
+    "Der Alten Köpschen – 26 gl Garde Schmölterschen | | 15 |",
+    "Anna Starschen – 6 gl Krehmers frawen Mutter | | 20 |",
+    "Lorentz Lantzbergk 12 gl der Alten Ilowschen 15 gl",
+    "Der Alten Wÿseschen 15 gl der Alten Glaserschen 9 gl",
+    "Einer Alten Frawen Trinen Dronschen genant 5 gl",
+    "Der Alten Zaleterschen Garden 15 gl der Alten Gabrielschen | | 18 |"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg rozliczeń odsetek od 300 florenów z testamentu Thomasa Klattego: koniec listy z 1646 r., cała lista z 1647 r. i początek listy z 1648 r. Simon Ertman i Johannes Klatte rozdzielają pieniądze w dzień św. Tomasza dwóm kaznodziejom, trzem nauczycielom, szpitalowi Św. Ducha i ubogim. Reszta wyniosła 2½ florena bez jednego „pölchen” w 1646 r. i 16 groszy w 1647 r.",
+ "osoby": [
+  [
+   "Simon Ertman",
+   "Simon Erttman",
+   "ławnik sądu miejskiego, wykonawca legatu Thomasa Klattego",
+   "Chojnice"
+  ],
+  [
+   "Johannes Klatte",
+   "Johannes Klatte",
+   "wykonawca legatu Thomasa Klattego",
+   "Chojnice"
+  ],
+  [
+   "Thomæ Klatten",
+   "Thomas Klatte",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Glaserschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Anna Schottin",
+   "Anna Schott",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Elsa Bürsche",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Dreslerschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Gabrielschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Dönningschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Böselendschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Fürchowen Höhden",
+   "",
+   "odbiorca lub odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Alten Ertmanschen",
+   "Erttman",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "fraw Vallentinschen",
+   "",
+   "pani, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Hans Bonnin",
+   "Hans Bonnin",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Bartmanschen",
+   "Barttman",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Damaschken Even",
+   "Eva Damaschke",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Jacob Feydschen",
+   "Feyde",
+   "żona lub wdowa Jacoba Feydego, uboga",
+   ""
+  ],
+  [
+   "Paterschen",
+   "Pater",
+   "wdowa po starym Paterze, uboga",
+   ""
+  ],
+  [
+   "Hornschen",
+   "Horn",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Davidt Wolff",
+   "David Wolff",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Plugrats Schwester",
+   "",
+   "siostra Plugrata, uboga",
+   ""
+  ],
+  [
+   "Tiges Husen",
+   "Tyges Husen",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Costirschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Köpschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Garde Schmölterschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Anna Starschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Krehmersfrawen Mutter",
+   "",
+   "matka żony Krehmera, uboga",
+   ""
+  ],
+  [
+   "Lorentz Lantzbergk",
+   "Lorentz Landsberg",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Paternaschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Peter Feydschen",
+   "Feyde",
+   "żona lub wdowa Petera Feydego, uboga",
+   ""
+  ],
+  [
+   "Ilowschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Wyseschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Zaleterschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Broselschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Benken",
+   "",
+   "ubogi, odbiorca wsparcia",
+   ""
+  ],
+  [
+   "Burschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Eve Haffmanschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ],
+  [
+   "Trinen Dronschen",
+   "",
+   "uboga, odbiorczyni wsparcia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1646",
+  "1647-12-21",
+  "1648-12-21"
+ ],
+ "uwagi": "Dzień św. Tomasza przeliczono na 21 grudnia. Starszy numer karty 17: 37. Prawy górny brzeg karty 17 jest oderwany i ciemny: kwoty przy pierwszych wierszach są nieczytelne, a „9” przy „Trinen” może należeć do wiersza wyżej. Kwoty 24, 4½ i 3 (posiedzenie w 1647 r.) były poprawiane. Nad kwotą 3 przy „Trinen” na karcie 16 jest mały znak podobny do 9. Kwota „Köpschen” w 1647 r. zamazana. Przy szpitalu Św. Ducha pisarz nie wpisał stawki po „a”. „Böselendschen” i „Fürchowen Höhden” niepewne; ta pierwsza może być tą samą osobą co „Broselschen” lub „Brosischen” z późniejszych list. Kobiety zapisano formami na „-sche/-schen” od nazwiska lub przezwiska męża albo ojca; ujednolicono tylko pewne nazwiska. Przy scalaniu jednostki formy ujednolicone dostosowano do skanów sąsiednich: „Simon Erttman”, „Erttman”, „Barttman” (skany 4–10), „Else Kaff” (skan 16); tekst bez zmian."
+}
