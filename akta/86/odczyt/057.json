@@ -1,0 +1,266 @@
+{
+ "skan": 57,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "212",
+   "tekst": [
+    "{Ano}",
+    "Anno 1736. Term: S: Judae Im Mohnat Novemberis",
+    "seind wir george werner und Jacob Tietz in Seeligen Hl. Stefahn | fl | grl",
+    "Seelig V: Hl. Christian H: poltzien zur Executores Seeligen",
+    "Siemeon peters Testament von papillen ambt [?] Constituiret –",
+    "worden von fl 400. Ca: auff der Stadt Stehendt welche tra",
+    "gen Interessen fl 24. im gleichen fl 200 Capi: so auff Erb:",
+    "Mstr: Martin Zadaken wohn hauß Interessen. fl 12 tragen",
+    "welches an benahnte personen auß getheilet",
+    "den beyden Hl: Predigern | 8 |",
+    "bey schul Colegen | 4 |",
+    "Hospitahl Armen | 2 |",
+    "den diener lauff geldt | — | 6",
+    "Kundschen | 2 |",
+    "anbros buchholtzsche – 12 grl. pichnehrsche 9 grl. | — | 21",
+    "frau Schnasin 21 grl. Fr: Zertnehrsche 21 grl Puschman 18 grl. | 2 |",
+    "anna Heidmannin 6 grl. diehringsch 6 grl. ohrbahnsche 3 grl. | — | 15",
+    "Maria Kranin 3 grl. Maria schlunken 3 grl. Nohverken 6 grl | — | 12",
+    "Bromin 6 grl. Kihrbachen Weise Sie: peter. 9 grl. die kranke gürgen {6 grl} | | 21.",
+    "dohrt brinsch 3 grl. Tohmsche 3 grl anna siechen 6 grl alte Eve [?] 6 grl | — | 18",
+    "eine Weise Jo: Ch: Hope = 9 grl. Maria golniken 3 grl. Maria schlichting: 12 grl | | 24",
+    "die alte bettel Vogtsche 6 grl. der itzige bettel Vogt 6 grl | — | 12",
+    "hasche 6 grl. Rücksche 6 grl fehldt 18 grl | 1. |",
+    "hauß armen | — | 21",
+    "Summa | 24 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "213",
+   "tekst": [
+    "Ao: 1736 Term: S: Judae seind die Intressen von Capital 200 | fl | grl",
+    "so auff Erb: Martin Zadaken hauße stehen an benante personen",
+    "auß getheilet",
+    "d(en) beyden Hl. Predigern | 4. |",
+    "den beyden Schul Kolegen | 2. |",
+    "Hospital armen | 1. |",
+    "den beyden diener lauff geldt | — | 3",
+    "Kundsche | | 15",
+    "anbros buchholtzsche | | 9",
+    "pichnersche | — | 6",
+    "Fa: schnassche | — | 12",
+    "Fr: Zertnersche | — | 12",
+    "~~puschmann~~ hasche 3 grl Rucksche 3 grl Feldt 6 grl puschman 12 grl | — | 24",
+    "Anna Heidmannin 3 grl. diehringsche 6 grl | — | 9",
+    "Orbahnsche 3 grl. Maria Kranin. 3 grl | — | 6",
+    "Marija schlunksche 3 grl. Nowarkin 6 grl | — | 9",
+    "alte Eve 3 grl. Bromin 6 grl | — | 9",
+    "Kirbachen Weise Sie Peter 6 grl. Tomsche 3 grl | — | 9",
+    "anna siechen 3 grl. Maria Golniken 3 grl Ma: schlichting 6 grl | — | 12",
+    "alte bettel Vogtsche 3 grl. d: ietzige bettel-Vogt 3 grl. | — | 6",
+    "hauß armen | — | 9",
+    "Suma | 12 |"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu Simona Petera na św. Judy 1736 r. George Werner i Jacob Tietz zostali ustanowieni przez urząd sierocy wykonawcami testamentu w miejsce zmarłych Stephana Seeliga i Christiana Henricha Poltzina. Rozdano 24 floreny od 400 fl ulokowanych na mieście i 12 florenów od 200 fl na domu mistrza Martina Zaddaka.",
+ "osoby": [
+  [
+   "george werner",
+   "George Werner",
+   "wykonawca testamentu Simona Petera",
+   ""
+  ],
+  [
+   "Jacob Tietz",
+   "Jacob Tietz",
+   "wykonawca testamentu Simona Petera",
+   ""
+  ],
+  [
+   "Hl. Stefahn",
+   "Stephan Seelig",
+   "zmarły poprzedni wykonawca testamentu",
+   ""
+  ],
+  [
+   "Christian H: poltzien",
+   "Christian Henrich Poltzin",
+   "zmarły poprzedni wykonawca testamentu",
+   ""
+  ],
+  [
+   "Siemeon peters",
+   "Simon Peter",
+   "zmarły fundator legatu",
+   ""
+  ],
+  [
+   "Martin Zadaken",
+   "Martin Zaddak",
+   "mistrz, właściciel domu, na którym stoi 200 florenów legatu",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "anbros buchholtzsche",
+   "Bucholtz",
+   "żona lub wdowa Ambrosa Bucholtza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "pichnehrsche",
+   "Pichner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "frau Schnasin",
+   "Schnase",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr: Zertnehrsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Puschman",
+   "Puschmann",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "anna Heidmannin",
+   "Anna Heidmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "diehringsch",
+   "Dirring",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "ohrbahnsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria Kranin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria schlunken",
+   "Maria Schlunck",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nohverken",
+   "Nowerck",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bromin",
+   "Bromm",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kihrbachen Weise Sie: peter",
+   "Simon Peter Kirbach",
+   "sierota, obdarowany z legatu (nie fundator)",
+   ""
+  ],
+  [
+   "die kranke gürgen",
+   "Gürgen",
+   "chora, obdarowana z legatu",
+   ""
+  ],
+  [
+   "dohrt brinsch",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tohmsche",
+   "Thom",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "anna siechen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "alte Eve",
+   "",
+   "stara kobieta znana z imienia, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jo: Ch: Hope",
+   "Hop",
+   "sierota, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Maria golniken",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria schlichting",
+   "Maria Schlichting",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "hasche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Rücksche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "fehldt",
+   "Feldt",
+   "obdarowany z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1736-10-28",
+  "1736-11"
+ ],
+ "uwagi": "Termin św. Judy to 28 października; nagłówek dodaje, że wypłaty były w listopadzie. „papillen ambt” to urząd do spraw sierot (Pupillenamt); drugi wyraz ma poprawkę. Znak florena w nagłówkach kolumn oddano jako „fl”. Inicjały sieroty Hope odczytano jako „Jo: Ch:”. Podsumowanie obu stron zgadza się z pozycjami. Przy karcie 212 liczba 45. Z prawej wystaje inna karta z liczbami „397” i „5”."
+}

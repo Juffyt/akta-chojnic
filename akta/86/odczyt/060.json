@@ -1,0 +1,216 @@
+{
+ "skan": 60,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "218",
+   "tekst": [
+    "Anno 1739 Am Tage Sim: Judæ des Weyhlandt Seel:",
+    "Simon Peters Test: Capit: fl 400. auff der Stadt Conitz",
+    "stehendt wovon die Interessen folgenden eingetheilet.",
+    "{Interessen 24 fl.} | fl | gl",
+    "Beyden Herren Predigern | 8. | —",
+    "Den Herren Schuhl= Collegen | 4. | —",
+    "Unserm Evangelischen Hospitahl | 2. | —",
+    "Fr: Wittw: Kundin | 2. | —",
+    "Fr: Wittw: Schnaasin | 1. | —",
+    "Fr: Wittw: Wiegantin | 1. | 6",
+    "Fr: Pichnerin | — | 18.",
+    "Fr: Wittw: Lorentzin | — | 15.",
+    "Fr: Wittw: Schlunckin | — | 6.",
+    "Fr: Wittw: Heydmannin | — | 9.",
+    "Jfr: Brommin | — | 12.",
+    "Fr: Wittw: Sichin | — | 9.",
+    "Mstr: Puschmann | — | 27.",
+    "Elisabeth Simonin | — | 9.",
+    "Einer Wäyse Hopp genant | — | 12.",
+    "Kirrbachs Wäysen | — | 12.",
+    "Dem Glöckner vor bemühung | — | 15.",
+    "Der Marianna | — | 6.",
+    "Dem alten Jochem | — | 6.",
+    "Dem Bettel Voigt | — | 3.",
+    "Den Dienern | — | 6.",
+    "Den Gassen Armen | — | 9",
+    "Summa fl | 24. | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "219",
+   "tekst": [
+    "Noch Anno 1739. in gegenstehendem Term: Seel: Sim: Pet:",
+    "Test: Cap: fl 200. bey Elias Korn stehend folgenden aus",
+    "getheilet. Interessen fl 12. | fl | gl",
+    "Beyden Herren Predigern | 4. | —",
+    "Den Herren Schuhl Collegen | 2. | —",
+    "Unserm Evangelischen Hospitahl | 1. | —",
+    "Fr: Wittw. Kundin | 1. | —",
+    "Fr: Wittw: Schnaasin | — | 15.",
+    "Fr: Wittw: Pichnerin | — | 12.",
+    "Fr: Wittw: Schlunckin | — | 3.",
+    "Fr: Wittw: Heydmannin | — | 3.",
+    "Jfr: Brommin | — | 6.",
+    "Fr: Anna Sichin | — | 6.",
+    "Kirrbachs Wäysen | — | 12.",
+    "Dem alten Jochem | — | 6.",
+    "Dem Glöckner | — | 9.",
+    "Dem Büttel Voigt | — | 6.",
+    "Der alten dito | — | 6.",
+    "Der Glocken Zieherschen | — | 6.",
+    "Der alten Frau Soffia | — | 6.",
+    "Der alten Ottschen | — | 6.",
+    "Den Dienern | — | 3.",
+    "Den Gassen Armen | — | 15.",
+    "Summa fl | 12 – | —",
+    "Obiges und gegenstehendes Testamentl. [?]",
+    "seindt so Weit richtig außgetheilet Worden",
+    "und d(en) HEr Curatoren darüber qvitieret Anno ut Supra",
+    "MKohls Præses Pupillar [?]",
+    "mppria [?]"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu Simona Petera w dniu śś. Szymona i Judy 1739 r.: 24 floreny od 400 fl ulokowanych na mieście Chojnice i 12 florenów od 200 fl u Eliasa Korna. Na końcu Kohlß, przewodniczący urzędu sierocego, kwituje kuratorom prawidłowy podział.",
+ "osoby": [
+  [
+   "Simon Peters",
+   "Simon Peter",
+   "zmarły fundator legatu",
+   ""
+  ],
+  [
+   "Fr: Wittw: Kundin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wiegantin",
+   "Wiegandt",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pichnerin",
+   "Pichner",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lorentzin",
+   "Lorentz",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schlunckin",
+   "Schlunck",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Heydmannin",
+   "Heidmann",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jfr: Brommin",
+   "Bromm",
+   "panna, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Sichin",
+   "",
+   "wdowa, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mstr: Puschmann",
+   "Puschmann",
+   "mistrz rzemieślniczy, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Elisabeth Simonin",
+   "Elisabeth Siemon",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hopp",
+   "Hop",
+   "sierota, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kirrbachs Wäysen",
+   "Kirbach",
+   "sierota lub sieroty po Kirbachu, obdarowane z legatu",
+   ""
+  ],
+  [
+   "Marianna",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Dem alten Jochem",
+   "",
+   "stary ubogi znany z imienia, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "ma u siebie 200 florenów kapitału legatu",
+   ""
+  ],
+  [
+   "Glocken Zieherschen",
+   "",
+   "dzwoniąca lub żona dzwonnika, obdarowana z legatu",
+   ""
+  ],
+  [
+   "alten Frau Soffia",
+   "",
+   "stara kobieta znana z imienia, obdarowana z legatu",
+   ""
+  ],
+  [
+   "alten Ottschen",
+   "Ott",
+   "stara kobieta, obdarowana z legatu",
+   ""
+  ],
+  [
+   "MKohls",
+   "Martin Kohlß",
+   "przewodniczący urzędu sierocego, kwituje podział",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1739-10-28"
+ ],
+ "uwagi": "Na karcie 219 jest „Büttel Voigt”, na karcie 218 „Bettel Voigt”; chodzi zapewne o ten sam urząd. Tytuł przy podpisie Kohlsa i skrót „mppria” (własnoręcznie) są pisane skrótowo i niepewne. Sumy obu stron zgadzają się z pozycjami. Przy numerze 219 skreślone 221, na marginesie 48."
+}

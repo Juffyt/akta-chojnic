@@ -1,0 +1,231 @@
+{
+ "skan": 58,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "214",
+   "tekst": [
+    "~~NB Herrn [?]~~ Anno 1737 Term: Simon Judæ sind die Intressen",
+    "von Capital 400 fl welche auff der Stadt stehen anbenand | fl | gl",
+    "te Persohnen ausgetheilett",
+    "Denn beyden Hl Predigern | 8 |",
+    "Denn Hl Schul Collegen | 4 |",
+    "Hospital Armen | 2 |",
+    "Kundschen | 1 |",
+    "Fr: Schnaasin | — | 27",
+    "Fr: Zertnerin | — | 27 [?]",
+    "Viegandtin | 1 |",
+    "Pichnerin | — | 18",
+    "Dyryngsche 6 gl Anna Heydmannin 9 gl | — | 15",
+    "Ambros Buchholtzsche | — | 15",
+    "Die alte Voigtsche 3 gl der jtzige bettel Voigt 3 gl | — | 6",
+    "Dem Glöckner | — | 6",
+    "Die alte Eva 6 gl Tohmsche 3 gl Anna Sichin 6 gl | — | 15",
+    "Maria Schlunksche 6 gl Maria schlichtinsche 12 gl | — | 18",
+    "Deutschen Dorffsche 6 gl Ein weise mit Nahmen Christoff Hop [?] 12 gl | — | 18",
+    "Susanna Hintzin 6 gl Dorth: Brinsche 6 gl Bromin 6 gl | — | 18",
+    "Denn Dienern lauff Geld 6 gl die krancke gurgensche 9 gl | — | 15",
+    "Kyrbachs Weise mit nahmen S: Peter | — | 15",
+    "Rücksche 9 gl Maria Kranin 9 gl | — | 18",
+    "Hauß Armen | — | 9",
+    "Summa – | 24 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "215",
+   "tekst": [
+    "Anno 1737 Term: S Judæ sind die Intressen von Capital fl 200",
+    "welche auff Erb: Elias Kornen wohn Hauß stehen aus getheilet word(en) | fl | gl",
+    "Denn beyden Hl Predigern | 4 |",
+    "Denn Hl Schul Collegen | 2 |",
+    "Hospital Armen | 1 |",
+    "Kundsche | 1 |",
+    "Fr: Schnaasin | — | 12",
+    "Fr Zertnerin | — | 12",
+    "Pichnersche 6 gl Dyryngsche 6 gl Ambros: Buchholtzsche 6 gl | — | 18",
+    "Anna Heydmanin 3 gl Thomsche 3 gl | — | 6",
+    "Die alte bettel Voigtsche 3 gl der jtzige bettel Voigt 3 gl | — | 6",
+    "Anna Sichin 6 gl Maria schlunckin 3 gl | — | 9",
+    "Maria schlichtinsche 6 gl Christi: Gandin [?] 6 gl | — | 12",
+    "Elisabeth Symonin 9 gl Susanna Hintzin 6 gl | — | 15",
+    "Brommin 12 gl Kyrbachs weise S: Peter 3 gl | — | 15",
+    "Den Dienern lauff geld | — | 3",
+    "Dorathea: Brzinzka [?] | — | 6",
+    "Hauß Armen ~~6~~ | — | 6",
+    "Summa | 12 |"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu na śś. Szymona i Judy 1737 r.: 24 floreny od 400 fl ulokowanych na mieście i 12 florenów od 200 fl, które stoją teraz na domu mieszkalnym Eliasa Korna. Obdarowano kaznodziejów, nauczycieli, szpital, dzwonnika, sługi oraz wymienione imiennie wdowy, sieroty i ubogich.",
+ "osoby": [
+  [
+   "Kundschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr: Schnaasin",
+   "Schnase",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr: Zertnerin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Viegandtin",
+   "Wiegandt",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pichnerin",
+   "Pichner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dyryngsche",
+   "Dirring",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Heydmannin",
+   "Anna Heidmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ambros Buchholtzsche",
+   "Bucholtz",
+   "żona lub wdowa Ambrosa Bucholtza, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Die alte Eva",
+   "",
+   "stara kobieta znana z imienia, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tohmsche",
+   "Thom",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Sichin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria Schlunksche",
+   "Maria Schlunck",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria schlichtinsche",
+   "Maria Schlichting",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Deutschen Dorffsche",
+   "",
+   "obdarowana z legatu (przydomek od wsi, zapewne Deutschendorf)",
+   ""
+  ],
+  [
+   "Christoff Hop [?]",
+   "",
+   "sierota, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Susanna Hintzin",
+   "Susanna Hintz",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dorth: Brinsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bromin",
+   "Bromm",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "die krancke gurgensche",
+   "Gürgen",
+   "chora, obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kyrbachs Weise mit nahmen S: Peter",
+   "Simon Peter Kirbach",
+   "sierota, obdarowany z legatu (nie fundator)",
+   ""
+  ],
+  [
+   "Rücksche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria Kranin",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Elias Kornen",
+   "Elias Korn",
+   "właściciel domu, na którym stoi 200 florenów legatu",
+   ""
+  ],
+  [
+   "Christi: Gandin [?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Elisabeth Symonin",
+   "Elisabeth Siemon",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dorathea: Brzinzka [?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1737-10-28"
+ ],
+ "uwagi": "Karta 214: u Schnaasin i Zertnerin druga cyfra kwoty ginie w oprawie; 27 i 27 wynika z sumy strony (24 fl). Nazwisko sieroty Christoffa jest wciśnięte przy linii i poprawiane: Hop albo Hope (rok wcześniej „Jo: Ch: Hope”). Karta 215: w „Gandin” litera „n” nadpisana nad zalaną samogłoską, możliwe też „Gädin” lub „Gnädin”. Dorathea Brzinzka to może ta sama osoba co Dorth: Brinsche. Nazwisko Korna zapisano tu „Kornen”, w latach 1738–1739 „Korn”. Na lewym brzegu widać skrawki innej karty, nieczytelne."
+}
