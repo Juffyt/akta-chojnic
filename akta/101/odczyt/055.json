@@ -1,0 +1,85 @@
+{
+ "skan": 55,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "97",
+   "tekst": [
+    "Copia Literarum Celsissimi Primatis Regni et M(agni) D(ucatus)",
+    "Lith(uaniæ) ad Perill(ust)rem et R(everen)dum D(omi)n(um) Officialem Camen(ensem).",
+    "d. 2. Januar(ii). 1738.",
+    "Secretarius Civitatis Gedanensis Varsaviæ permanens,",
+    "venit ad Me cum querela contra id, quod in annexa",
+    "transmitto copia. Notum Mihi bene, in Civitate",
+    "Conecen(si). à longo tempore Fanum Lutheranorum esse,",
+    "et in eodem Prædicantes pacificè et sine omni ab Offi-",
+    "cio disputatione extitisse; Qua de re itaq(ue) Perill(ust)ris",
+    "et R(evere)nd(issi)ma Domina(ti)o V(est)ra post fata immediati eligen-",
+    "dum Prædicantem inhibuit, et in instrumento inhi-",
+    "bitionis motiva et causam ad illam non expressit, nec",
+    "Me prius de his informavit, plane ignoro. Ut autem",
+    "in hoc negotio sciam procedere, et similibus ad Me recur-",
+    "sibus respondere, dignetur Me Perill(ust)ris et R(evere)nd(issi)ma D(omi)na(ti)o",
+    "V(est)ra de o(mn)ibus instruere et informare, in talibus verò,",
+    "quæ Acatholicos tangunt et spectant, prudenter et per-",
+    "spicaciter procedendum, ne amplius odium causemus",
+    "contra Nos et N(ost)ros Presbyteros, # quod augeret mala",
+    "{# partem captivos,}",
+    "{partem ubiq(ue) p(er)secutos,}",
+    "Reip(ubli)cæ eo fatalius et infaustius, quò incertior Ejus",
+    "adhucusq(ue) exstat Status, et quo opportuniores ipsi",
+    "undiq(ue) desiderantur amicitiæ. Expecto itaq(ue) informa-",
+    "tionem p.p.",
+    "P. S. Quoniam autem adhucusq(ue) nihil contra Fanum",
+    "et Prædicantes intervenerat, idcircò res in antiquo",
+    "Statu Perill(ust)ris et R(evere)nd(issi)ma D(omi)na(ti)o V(est)ra faciat, et",
+    "emanatam inhibitionem relaxet.",
+    "{1738}"
+   ]
+  }
+ ],
+ "streszczenie": "Odpis listu prymasa do oficjała kamieńskiego z 2 stycznia 1738 r. Sekretarz Gdańska w Warszawie poskarżył się na zakaz wyboru nowego kaznodziei luterańskiego w Chojnicach. Prymas żąda wyjaśnień, zaleca ostrożność w sprawach innowierców, a w dopisku nakazuje zostawić rzecz w dawnym stanie i cofnąć zakaz.",
+ "osoby": [
+  [
+   "Primatis Regni",
+   "",
+   "prymas, nadawca listu",
+   ""
+  ],
+  [
+   "Officialem Camen(ensem)",
+   "",
+   "oficjał, adresat listu, wydał zakaz wyboru kaznodziei",
+   "Kamień Krajeński"
+  ],
+  [
+   "Secretarius Civitatis Gedanensis",
+   "",
+   "sekretarz miasta Gdańska przebywający w Warszawie, wniósł skargę",
+   "Warszawa"
+  ],
+  [
+   "immediati",
+   "",
+   "zmarły kaznodzieja ewangelicki, poprzednik",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Kamień Krajeński",
+  "Warszawa"
+ ],
+ "daty": [
+  "1738-01-02"
+ ],
+ "uwagi": "Lewa strona (karta 96) jest pusta: to odwrót karty 95 ze skanu 54, ze skreślonym ołówkiem starszym numerem, zapewne 24. Odpis nie podaje nazwisk prymasa, oficjała, sekretarza ani zmarłego kaznodziei. Dopisek na lewym marginesie ze znakiem # należy po słowie „Presbyteros,”; pisała go ta sama ręka. Rok 1738 u dołu dopisano ołówkiem. Ósemka w dacie nagłówka jest u góry niedomknięta; ten sam rok podaje notatka na odwrocie odpisu (skan 56). „p.p.” zastępuje opuszczoną formułę końcową. Obok numeru 97 skreślony starszy numer, nieczytelny."
+}

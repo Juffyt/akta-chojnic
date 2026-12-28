@@ -1,0 +1,106 @@
+{
+ "skan": 51,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "86",
+   "tekst": [
+    "Zum voraus habe E WohlEdl noch meld(en) woll(en), daß",
+    "vor kurtzer Zeit in dem Dorffe Prust beÿ Dantzig",
+    "durch einen Dantziger Orgelbauer Nahmens Hildebrandt",
+    "ein sehr compendieuser Orgelwerck gebauet wor„",
+    "den, welches admiriret wird. Villeicht haben E.",
+    "WohlEdl Gelegenheit durch einen guten Freund aus",
+    "Dantzig die Einrichtung desselben gleichmäßig zu erhal„",
+    "ten, so würde solches villeicht dienste thun können.",
+    "Schlüßlich empfehle mich zu E WohlEdl geneigtem",
+    "Andencken und verharre mit aller Ergebenheit",
+    "E WohlEdl",
+    "Mh[?]",
+    "gehorsamer Diener",
+    "Johann Wilhelm Weinreich.",
+    "Marienb(ur)g",
+    "d. 2 Martii",
+    "1731."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "87",
+   "tekst": [
+    "WolEdler und Wolgelahrter",
+    "Insonders hochzuehrender Herr Secretarie,",
+    "Sehr wehrter Freundt",
+    "Ewr WolEdl. verlangen zu folge übersende hiemit",
+    "das Register derer Stimmen, welche in hiesigem Orgel„",
+    "werck befindlich sind, denen Ich noch beÿgefüget die",
+    "Stimmen der Dirschauschen und Zeÿerschen Orgel, welches",
+    "ein Dorff ist ohnweit Elbing, und das Werck da„",
+    "selbst durch den Orgelbauer aus Dantzig, Nahmens",
+    "Hildebrandt mit großem Ruhm gebauet seÿn soll.",
+    "Die Unkosten unserer Marienburgschen Orgel kann ich so„",
+    "genau nicht specificiren, weil die vorige alte Orgel",
+    "umbgegoßen, und mit dem Orgelbauer darüber",
+    "accordiret word(en). Doch belauffen sich die Ausgaben,",
+    "vor das Umbgießen, Windladen Transportirung des",
+    "Wercks p. über 2000 f laut Stadt-Rechnung. wie„",
+    "viel aber die alte Pfeiffen gewogen haben, finde Ich",
+    "nicht annotiret.",
+    "Hierbeÿ kann E. WohlEdl nicht uneröffnet laßen, daß",
+    "einige wackere Organisten aus Dantzig, welche",
+    "unsere"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej koniec listu Johanna Wilhelma Weinreicha z Malborka z 2 marca 1731 r.: poleca organy zbudowane niedawno w Pruszczu przez gdańskiego organmistrza Hildebrandta. Po prawej początek jego następnego listu, do sekretarza: przesyła wykaz głosów organów w Malborku, Tczewie i wsi Zeyer pod Elblągiem. Przelanie piszczałek, wiatrownice i przewóz malborskich organów kosztowały według rachunków miejskich ponad 2000 złotych.",
+ "osoby": [
+  [
+   "Hildebrandt",
+   "Andreas Hildebrand",
+   "organmistrz, budowniczy organów w Pruszczu i we wsi Zeyer",
+   "Gdańsk"
+  ],
+  [
+   "Johann Wilhelm Weinreich",
+   "Johann Wilhelm Weinreich",
+   "nadawca listu, podpisany",
+   "Malbork"
+  ],
+  [
+   "Herr Secretarie",
+   "",
+   "sekretarz, adresat drugiego listu, bez nazwiska",
+   ""
+  ],
+  [
+   "mit dem Orgelbauer",
+   "",
+   "organmistrz, który przebudował organy malborskie (nazwisko na skanie 52)",
+   ""
+  ],
+  [
+   "Organisten aus Dantzig",
+   "",
+   "organiści, którzy oglądali organy malborskie",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Malbork",
+  "Gdańsk",
+  "Pruszcz Gdański",
+  "Tczew",
+  "Elbląg"
+ ],
+ "daty": [
+  "1731-03-02"
+ ],
+ "uwagi": "Lewa strona to koniec listu ze skanu 50. Prawa zaczyna następny list tego samego nadawcy; ciągnie się na skanie 52 i kończy na skanie 53 (Malbork, 16 marca). Imienia organmistrza pismo nie podaje; to Andreas Hildebrand, bo jego umowa o organy w Pruszczu z 1727 r. jest na skanach 45 i 46. Końcówka nazwiska to splecione „dt”. „Zeÿerschen” od wsi Zeyer pod Elblągiem, dzisiejszej nazwy nie wpisano. W kwocie 2000 pierwsza cyfra ma kropkę u góry; porównano ją z „2” w datach nadawcy. Pod „E WohlEdl” nadawca dodał splątany skrót grzecznościowy, odczyt „Mh” niepewny. „compendieuser” tak w rękopisie; „Marienb(ur)g” zapisane skrótem. „Wohl” pisane tu też „Wol”. Pierwsze słowo prawej strony i „verlangen” poprawiane. „unsere” u dołu to kustosz. Obok numeru 87 skreślony ołówkiem starszy numer, zapewne 3."
+}

@@ -1,0 +1,79 @@
+{
+ "skan": 54,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "95",
+   "tekst": [
+    "Daß ich Endes unterschriebener wegen des zu verfertigenden neüen Orgelwerckes in der",
+    "Evangelischen Kirchen zur Heiligen Dreÿfaltigkeit in Conitz, die erste rata von 600 fl beÿ",
+    "Außliefferung des Contracts von dem tit./ Herrn Joann Wolff, Præsidenten der Stadt Conitz,",
+    "baar und richtig empfangen, solches bescheinige hierdurch qvietirende. Dantzig, d(en) 7ten",
+    "Augusti, A(nn)o 1731. Andreas Hildebrand mp:",
+    "Daß ich Endes benandter wegen des bedungenen neüen Orgelwercks in Conitz die folgenden",
+    "dreÿ raten, alß wegen der verfertigten Balgen und WindLaden, wie auch zum Anfange des",
+    "Pfeiffwerckes, nemlich 300 fl, 450 fl, und 400 fl, summariter 1150 fl, von dem tit./ Herrn",
+    "Daniel Wokenio, ConRectore der Schulen zu S. Joannis in Dantzig, im Nahmen der Stadt",
+    "Conitz, baar und wohl empfangen, solches bescheinige hiermit qvietirende. Dantzig,",
+    "d(en) 22 April. 1732 ./. Andreas Hildebrand mp:",
+    "Daß ich Endes unterschriebener wegen des unter Händen habenden neüen Orgelwercks in Conitz",
+    "nachstehende termine, nemlich wegen des völlig-verfertigten Pfeiffwercks und der Bildhauer-",
+    "Arbeit, alß 450 fl und 150 fl, summariter 600 fl, von dem E. Ludewig Nidardi, Bürgern",
+    "und Stadt-Eltesten in Conitz, baar erhalten, solches bezeüge hierdurch qvietirende.",
+    "Dantzig, d(en). Den 29 Janurij 1733 ./. Andreas Hildebrand. mp:",
+    "Daß ich Endes unterschriebener wegen der unter Händen habenden",
+    "und beÿ der letzteren Belagerung der Stadt Dantzig durch Einwerffung",
+    "derer Bomben schadhafft gewordenen Orgel, vor die Reparation",
+    "auff den vom 6t(en) October jetzigen Jahres getroffenen Vergleich",
+    "400 fl baar erhalten, solches bezeuge hiedurch[?] qvietirende. Dan-",
+    "tzig d(en) 1738 ./. d(en) 23. 8top: Andreas Hildebrand. mp:"
+   ]
+  }
+ ],
+ "streszczenie": "Cztery pokwitowania organmistrza Andreasa Hildebranda, wystawione w Gdańsku, za nowe organy do kościoła ewangelickiego Świętej Trójcy w Chojnicach. W 1731 r. otrzymał 600 zł od prezydenta Wolffa, w 1732 r. 1150 zł przez konrektora Wokeniusa, a w 1733 r. 600 zł przez Ludewiga Nidardiego. 23 października 1738 r. kwituje 400 zł za naprawę organów uszkodzonych bombami podczas oblężenia Gdańska.",
+ "osoby": [
+  [
+   "Joann Wolff",
+   "Joann Wolff",
+   "prezydent miasta, wypłacił pierwszą ratę",
+   "Chojnice"
+  ],
+  [
+   "Andreas Hildebrand",
+   "Andreas Hildebrand",
+   "organmistrz, wystawca pokwitowań",
+   "Gdańsk"
+  ],
+  [
+   "Daniel Wokenio",
+   "Daniel Wokenius",
+   "konrektor szkoły św. Jana, wypłacił raty w imieniu miasta",
+   "Gdańsk"
+  ],
+  [
+   "Ludewig Nidardi",
+   "Ludewig Nidardi",
+   "mieszczanin i starszy miasta (Stadt-Eltester), wypłacił raty",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1731-08-07",
+  "1732-04-22",
+  "1733-01-29",
+  "1738-10-06",
+  "1738-10-23"
+ ],
+ "uwagi": "Lewa strona (karta 92) jest pusta: to odwrót karty 91 ze skanu 53, przebija przez nią pismo. Kart 93 i 94 na skanie nie widać. Trzy pierwsze pokwitowania pisała inna ręka niż czwarte; podpisy są własnoręczne, a przy trzecim także data „Den 29 Janurij 1733” (tak w piśmie). „8top:” to skrót miesiąca October (cyfra 8 i „tob”, ostatnia litera wygląda jak p); pasuje do ugody z 6 października. Rok 1738 ma nad ostatnią cyfrą duży łuk, odczyt pewny. „hiedurch” może być też „hierdurch”. W czwartym pokwitowaniu „der” przed „unter Händen” poprawione z innego słowa. Skrót „E.” przed Nidardim to grzecznościowy tytuł, zapewne „Ehrsamen”; „tit./” to skrót tytulatury. Nazwisko Nidardi zapisane wyraźnie przez d; w aktach miasta (jednostka 71) występuje „Ludwig Nitardi”, może ta sama osoba. Obok numeru 95 skreślony ołówkiem starszy numer, zapewne 24. Prawy brzeg karty uszkodzony."
+}

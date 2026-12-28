@@ -1,0 +1,89 @@
+{
+ "skan": 56,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "100",
+   "tekst": [
+    "{Copia literarum Cels(issi)mi Principis Primatis Regni}",
+    "{ad D(omi)num Officialem Camenens(em). A(nn)o 1738.}",
+    "{N(umer)o 6.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "101",
+   "tekst": [
+    "Spectabilis ac Famate Domine",
+    "Domine Amice Observande.",
+    "Literas Celsissimi Principis Primatis, ad me ordina,,",
+    "natas, per Manus Domini Notarii Suarum",
+    "Spectabilitatum recepi, quibus mediantibus intendit",
+    "habere Celsissimus Princeps informationem per me",
+    "faciendam, de Causâ ex Inhibitione contra Suas",
+    "Spectabilitates institutâ. Si scribam rationes, et",
+    "totam seriem rei, fortè ista causa revivificari",
+    "posset, et multas quæstiones, innodationesq(ue) facere,",
+    "Et hoc est: quòd Suæ Spectabilitates non audierant",
+    "persvasionem meam, de non faciendo ulteriori re,,",
+    "cursu. Nihilominus tamen moderamen facere vo,,",
+    "lo in Informatione Celsissimo Principi transmitten,,",
+    "dâ. Causa istius Socii Artis cuprariæ",
+    "{1738}"
+   ]
+  }
+ ],
+ "streszczenie": "Na lewej stronie notatka kancelarii do odpisu listu prymasa z 1738 r. Na prawej początek listu oficjała kamieńskiego do członka władz Chojnic. Oficjał dostał przez miejskiego notariusza list prymasa żądającego wyjaśnień w sprawie zakazu; wytyka, że miasto wbrew jego radzie odwołało się wyżej, ale obiecuje łagodną odpowiedź. Zaczyna też sprawę czeladnika lub towarzysza rzemiosła kotlarskiego.",
+ "osoby": [
+  [
+   "Principis Primatis Regni",
+   "",
+   "prymas, nadawca listu do oficjała",
+   ""
+  ],
+  [
+   "Officialem Camenens(em)",
+   "",
+   "oficjał, adresat listu prymasa",
+   "Kamień Krajeński"
+  ],
+  [
+   "Spectabilis ac Famate Domine",
+   "",
+   "adresat listu, członek władz miejskich",
+   "Chojnice"
+  ],
+  [
+   "ad me",
+   "Josephus Erasmus de Platern",
+   "oficjał kamieński, nadawca listu (podpis na skanie 57)",
+   "Kamień Krajeński"
+  ],
+  [
+   "Domini Notarii",
+   "",
+   "notariusz miejski, doręczył list prymasa",
+   "Chojnice"
+  ],
+  [
+   "Socii Artis cuprariæ",
+   "",
+   "członek lub czeladnik rzemiosła kotlarskiego, strona sprawy",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1738"
+ ],
+ "uwagi": "Lewa strona to odwrót odpisu ze skanu 55, z notatką kancelarii. Spod karty 100 wystaje brzeg innej karty z początkiem jej numeru. Kart 98 i 99 na skanach nie widać. List na prawej stronie kończy się na skanie 57; tam data 26 stycznia 1738 i podpis, a adres z nazwiskiem Goedtke jest na skanie 58. „ordina,,natas” ma powtórzoną sylabę „na” (tak w piśmie); znak ,, na końcu wiersza oznacza przeniesienie. „cuprariæ” odczytane jako przymiotnik od miedzi (kotlarstwo). Rok 1738 u dołu dopisano ołówkiem. Obok numeru 101 skreślony starszy numer, zapewne 25 lub 35."
+}
