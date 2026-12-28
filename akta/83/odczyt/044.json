@@ -1,0 +1,359 @@
+{
+ "skan": 44,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "80",
+   "tekst": [
+    "Anno 1725 Term. S. Thomæ seindt die intressen v(on)",
+    "H. Georg Martin Nietz Ehrb. Peter Schmitt",
+    "Ehb. Wobermin und von der Stadt abgegeben und",
+    "an folgende ausgetheilet.",
+    "Den Beyden Herrn Predigern | 6 | –",
+    "Schull Collegen | 4 | –",
+    "Hospithal Armen | 1 | –",
+    "Drechslerschen | – | 15",
+    "Zartschen | – | 12",
+    "Kundschen | 1 | 15",
+    "Zimmermans Barben | – | 6",
+    "Gürgen Feldt und Nathanael | – | 15",
+    "Prillschen | – | 6",
+    "Morgensternschen | – | 6",
+    "Bettel Vogt | – | 6",
+    "Ottschen | – | 6",
+    "Haber Hanschen | – | 6",
+    "Ambros Bucholschen | – | 6",
+    "Anna Welliengsch(en) | – | 6",
+    "Schwanschen | – | 6",
+    "Even | – | 6",
+    "Jochomschen | – | 6",
+    "Marie | – | 6",
+    "den Diener Lauffgeldt | – | 6",
+    "Gretschen | – | 18",
+    "Hartckschen | – | 15",
+    "Kochschen | – | 24",
+    "Hanckschen [?] | – | 3",
+    "Hans Dalcken | – | 3",
+    "deutschen dorffsche | – | 15",
+    "der Lahmen Altflickersch(en) | – | 3",
+    "der alt(en) KuhHirtsch(en) | – | 3",
+    "Anna Tielsch(en) | – | 3",
+    "Einer Krancken Frauen Michelsch(en) | – | 9",
+    "An Unterschiedene Gassen Arme | 1 | 9",
+    "Summa | 21 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "81",
+   "tekst": [
+    "Anno 1726. Term. S. Thomæ seindt die Jntressen",
+    "von H. Georg Martin Nietzen. Ehrb: Peter Schm[itt]",
+    "Ehrb. Daniel Wobermin und von der Stadt abgegeb(en)",
+    "und an unten Benandte ausgetheilet.",
+    "Den Beyden Herrn Predieger(n) | 6 | –",
+    "Schull Collegen | 4 | –",
+    "Hospithal Armen | 1 | –",
+    "der alten Drechslerschen | – | 3",
+    "Zarthschen | – | 12",
+    "Kundschen | 1 | 15",
+    "Zimmermans Barben | – | 6",
+    "Gergen und Nathanael Feldt | – | 15",
+    "Prillschen | – | 6",
+    "Morgensternschen | – | 6",
+    "Bettel Vogt | – | 6",
+    "Ottschen | – | 6",
+    "Haber Hanschen | – | 6",
+    "Ambros Bucholschen | – | 6",
+    "Anna Welliengsch(en) | – | 6",
+    "Schwanschen | – | 6",
+    "Even | – | 6",
+    "Marie | – | 6",
+    "den Dienern Lauffgeldt | – | 6",
+    "Gretschen | – | 18",
+    "Hartckschen | – | 15",
+    "Kochschen | – | 24",
+    "Janckschen [?] | – | 3",
+    "Hanß Dalcken | – | 3",
+    "deutschen dorffschen | – | 15",
+    "der Lahmen Altflickersch(en) | – | 3",
+    "KuhHirtschen | – | 3",
+    "Einer Krancken Frauen Michelsch(en) | – | 9",
+    "Sebastian. 6 gl. Zimmermansche 6 gl + Alte Anna [...] 6 gl | – | 18",
+    "An unterschiede miserable Gassen Arme | 1 | 12",
+    "Pichner 21 gl.",
+    "| 21 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 21 fl odsetek z legatu w dniu św. Tomasza 1725 i 1726 r.: kwoty dla kaznodziejów, nauczycieli, szpitala, wdów, chorych i ubogich z ulicy. Odsetki wpłacili George Martin Nitz, Peter Schmitt, Daniel Wobermin i miasto.",
+ "osoby": [
+  [
+   "H. Georg Martin Nietz",
+   "George Martin Nitz",
+   "dłużnik fundacji, płaci odsetki",
+   ""
+  ],
+  [
+   "H. Georg Martin Nietzen",
+   "George Martin Nitz",
+   "dłużnik fundacji, płaci odsetki",
+   ""
+  ],
+  [
+   "Peter Schmitt",
+   "Peter Schmitt",
+   "płaci odsetki, najemca w domu zmarłego Andreasa Klatta",
+   ""
+  ],
+  [
+   "Peter Schm[itt]",
+   "Peter Schmitt",
+   "płaci odsetki, najemca w domu zmarłego Andreasa Klatta",
+   ""
+  ],
+  [
+   "Wobermin",
+   "Daniel Wobermin",
+   "dłużnik fundacji, płaci odsetki",
+   ""
+  ],
+  [
+   "Daniel Wobermin",
+   "Daniel Wobermin",
+   "dłużnik fundacji, płaci odsetki",
+   ""
+  ],
+  [
+   "Gergen",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Drechslerschen",
+   "",
+   "obdarowana z legatu, wdowa lub żona tokarza",
+   ""
+  ],
+  [
+   "alten Drechslerschen",
+   "",
+   "obdarowana z legatu, wdowa lub żona tokarza",
+   ""
+  ],
+  [
+   "Zartschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zarthschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zimmermans Barben",
+   "",
+   "obdarowana z legatu, Barbara, córka lub domownica Zimmermanna (nazwisko albo zawód: cieśla)",
+   ""
+  ],
+  [
+   "Gürgen Feldt",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Nathanael Feldt",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Prillschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Morgensternschen",
+   "Morgenstern",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ottschen",
+   "Ott",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hanschen",
+   "",
+   "obdarowana z legatu, żona lub wdowa po Hansie zwanym Haber (Haber: nazwisko albo przezwisko)",
+   ""
+  ],
+  [
+   "Ambros Bucholschen",
+   "Bucholtz",
+   "obdarowana z legatu, żona lub wdowa po Ambrosie Bucholtzu",
+   ""
+  ],
+  [
+   "Anna Welliengsch(en)",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schwanschen",
+   "Schwan",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Even",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Jochomschen",
+   "Jochem",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Marie",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Gretschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartckschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kochschen",
+   "Koch",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hanckschen [?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Janckschen [?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Dalcken",
+   "Hans Dalcke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Hanß Dalcken",
+   "Hans Dalcke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "deutschen dorffsche",
+   "",
+   "obdarowana z legatu (przydomek od wsi, zapewne Deutschendorf)",
+   ""
+  ],
+  [
+   "deutschen dorffschen",
+   "",
+   "obdarowana z legatu (przydomek od wsi, zapewne Deutschendorf)",
+   ""
+  ],
+  [
+   "Altflickersch(en)",
+   "",
+   "obdarowana z legatu, kulawa, żona lub wdowa po łataczu (Altflicker)",
+   ""
+  ],
+  [
+   "KuhHirtschen",
+   "",
+   "obdarowana z legatu, żona lub wdowa po pasterzu krów",
+   ""
+  ],
+  [
+   "Anna Tielsch(en)",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michelsch(en)",
+   "Michel",
+   "obdarowana z legatu, chora",
+   ""
+  ],
+  [
+   "Sebastian",
+   "",
+   "obdarowany z legatu, znany z imienia",
+   ""
+  ],
+  [
+   "Zimmermansche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pichner",
+   "Pichner",
+   "osoba wymieniona w dopisku, 21 gl",
+   ""
+  ],
+  [
+   "Alte Anna [...]",
+   "",
+   "obdarowana z legatu, stara",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1725-12-21",
+  "1726-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy. Końcówka „-sche(n)” oznacza żonę lub wdowę. Rok i prawy brzeg karty 81 uszkodzone, stąd uzupełnienie „Schm[itt]”. Numer karty 80 bardzo blady. W obu latach kwoty dają zapisaną sumę 21 fl; poprawiane są cyfry przy Kundschen, Hartckschen, „deutschen dorffsche” i „Gassen Arme” w 1725 r. oraz przy Drechslerschen i „Gassen Arme” w 1726 r. Dopisek „Pichner 21 gl.” pod listą nie wchodzi do sumy, może należy do kwoty dla ubogich z ulicy. Nazwisko przy „Alte Anna” rozmazane. „Hanckschen” z 1725 r. i „Janckschen” z 1726 r. stoją w tym samym miejscu listy, zapewne to jedna osoba. Kropki i kreski przed nazwiskami to znaki kontrolne. Na karcie 81 starszy numer 101. Przy scalaniu jednostki forma ujednolicona „Zimmermansche” jest pusta, bo może to być określenie zawodu (jak na skanie 37)."
+}

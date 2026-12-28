@@ -1,0 +1,397 @@
+{
+ "skan": 45,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "82",
+   "tekst": [
+    "Anno 1727 Term S. Thomæ seindt die intressen",
+    "von H. Georg Martin Nitz. Ehrb. Peter Schmitt",
+    "und Wobermin wie auch von der Stadt entrichtet",
+    "an nachfolgende vertheilet word(en).",
+    "Denen Beyden Herrn Predieger(n) | 6 | –",
+    "Schull Collegen | 4 | –",
+    "Hospital Armen | 1 | –",
+    "Kundschen | 1 | 15",
+    "Drechslerschen so zu der Römischen Cat. religion getret(en) | – | 6",
+    "Zimmermans Barben | – | 6",
+    "Gurgen und Nathanael Feldt | – | 15",
+    "Gretzschen | – | 18",
+    "Hartckschen | – | 15",
+    "Prillschen | – | 6",
+    "Bettel Vogt | – | 6",
+    "Ottschen | – | 6",
+    "Haber Hanschen | – | 6",
+    "Ambros Bucholtsche | – | 6",
+    "Anna Welliengsche | – | 6",
+    "Schwanschen | – | 6",
+    "Even | – | 6",
+    "Marie | – | 6",
+    "den Dienern Lauffgeldt | – | 6",
+    "Janckschen | – | 3",
+    "Hans Dalcken | – | 6",
+    "deutschen dorffsche | – | 15",
+    "die Lahme Altflickersche | – | 6",
+    "die Alte KuhHirtsche | – | 3",
+    "Michelsche | – | 9",
+    "Sebastian | – | 6",
+    "Anna Stermansche | – | 6",
+    "Zim{mer}mansche Anna Sopia Geskin | – | 6",
+    "Düriengsche | – | 9",
+    "Pichnersche | – | 21",
+    "Anna Margreth Richtersch(e) | – | 9",
+    "die Alte Cathrin Mellersche | – | 3",
+    "der Alte Michel | – | 3",
+    "Anna Sichsche | – | 6",
+    "Gesch[...]sche [?] und Tilsche | – | 12",
+    "An Gasse Arme | – | 12",
+    "Summa | 21 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "83",
+   "tekst": [
+    "Anno 1728 Term. S. Thomæ sind die intressen",
+    "von H. Georg Martin Nitz. Ehrb. Peter Schmitt",
+    "und Wobermin wie auch von der Stadt entrichtet.",
+    "Den Beÿden H. Predieger(n) | 6 | –",
+    "Schull Collegen | 4 | –",
+    "Hospithal Armen | 1 | –",
+    "Kundschen | 1 | 15",
+    "Drechslersche | – | 6",
+    "Zimmermans Barben | – | 6",
+    "Georg und Nathanael Feldt + | – | 15",
+    "Gretschen | – | 18",
+    "Hartckschen | – | 15",
+    "Prillschen | – | 6",
+    "Bettel Vogt | – | 6",
+    "Ottschen | – | 6",
+    "Ambroß Bucholsche | – | 6",
+    "Anna Welliengsche | – | 6",
+    "Schwanschen | – | 6",
+    "Even | – | 6",
+    "Marie | – | 6",
+    "den Dienern Lauffgeldt | – | 6",
+    "Janckschen | – | 3",
+    "deutschen dorffsche | – | 15",
+    "die Alte Kuhe Hirtin | – | 3",
+    "die Lahme Altflickersche | – | 6",
+    "Michelsche | – | 9",
+    "Sebastian | – | 6",
+    "Düriengsche | – | 9",
+    "Pichnersche | – | 21",
+    "Anna Margreht Richtersche | – | 9",
+    "Anna Sichsche | – | 6",
+    "Geschcksche [?] und Tilsche + | – | 12",
+    "Anna Stermansche | – | 6",
+    "Thomschen | – | 3",
+    "Dorthie beÿ H. Gädtcke(n) | – | 6",
+    "Girnauschen | – | 12",
+    "Litzoschen mit ihr Tochter Hanß Paulsche | – | 9",
+    "An Gassen Arme | – | 6",
+    "| 21 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 21 fl odsetek z legatu w dniu św. Tomasza 1727 i 1728 r. między kaznodziejów, nauczycieli, szpital, wdowy i ubogich. W 1727 r. zaznaczono, że wdowa po tokarzu przeszła na wyznanie rzymskokatolickie.",
+ "osoby": [
+  [
+   "H. Georg Martin Nitz",
+   "George Martin Nitz",
+   "dłużnik fundacji, płaci odsetki",
+   ""
+  ],
+  [
+   "Peter Schmitt",
+   "Peter Schmitt",
+   "płaci odsetki, najemca w domu zmarłego Andreasa Klatta",
+   ""
+  ],
+  [
+   "Wobermin",
+   "Daniel Wobermin",
+   "dłużnik fundacji, płaci odsetki",
+   ""
+  ],
+  [
+   "Nathanael Feldt",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Drechslersche",
+   "",
+   "obdarowana z legatu, wdowa lub żona tokarza",
+   ""
+  ],
+  [
+   "Zimmermans Barben",
+   "",
+   "obdarowana z legatu, Barbara, córka lub domownica Zimmermanna (nazwisko albo zawód: cieśla)",
+   ""
+  ],
+  [
+   "Gretzschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gretschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hartckschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Prillschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ottschen",
+   "Ott",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hanschen",
+   "",
+   "obdarowana z legatu, żona lub wdowa po Hansie zwanym Haber (Haber: nazwisko albo przezwisko)",
+   ""
+  ],
+  [
+   "Ambros Bucholtsche",
+   "Bucholtz",
+   "obdarowana z legatu, żona lub wdowa po Ambrosie Bucholtzu",
+   ""
+  ],
+  [
+   "Ambroß Bucholsche",
+   "Bucholtz",
+   "obdarowana z legatu, żona lub wdowa po Ambrosie Bucholtzu",
+   ""
+  ],
+  [
+   "Anna Welliengsche",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schwanschen",
+   "Schwan",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Even",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Marie",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Janckschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hans Dalcken",
+   "Hans Dalcke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "deutschen dorffsche",
+   "",
+   "obdarowana z legatu (przydomek od wsi, zapewne Deutschendorf)",
+   ""
+  ],
+  [
+   "Altflickersche",
+   "",
+   "obdarowana z legatu, kulawa, żona lub wdowa po łataczu (Altflicker)",
+   ""
+  ],
+  [
+   "KuhHirtsche",
+   "",
+   "obdarowana z legatu, żona lub wdowa po pasterzu krów",
+   ""
+  ],
+  [
+   "Kuhe Hirtin",
+   "",
+   "obdarowana z legatu, żona lub wdowa po pasterzu krów",
+   ""
+  ],
+  [
+   "Michelsche",
+   "Michel",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sebastian",
+   "",
+   "obdarowany z legatu, znany z imienia",
+   ""
+  ],
+  [
+   "Anna Stermansche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Düriengsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pichnersche",
+   "Pichner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Margreth Richtersch(e)",
+   "Anna Margaretha Richter",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Margreht Richtersche",
+   "Anna Margaretha Richter",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Sichsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Geschcksche [?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Tilsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Drechslerschen",
+   "",
+   "obdarowana z legatu, żona lub wdowa po tokarzu, przeszła na katolicyzm",
+   ""
+  ],
+  [
+   "Gurgen",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Georg und Nathanael Feldt",
+   "George Feldt",
+   "obdarowany z legatu razem z Nathanaelem Feldtem",
+   ""
+  ],
+  [
+   "Anna Sopia Geskin",
+   "Anna Sophia Geske",
+   "obdarowana z legatu, w tekście także Zimmermansche",
+   ""
+  ],
+  [
+   "Cathrin Mellersche",
+   "",
+   "obdarowana z legatu, stara",
+   ""
+  ],
+  [
+   "Alte Michel",
+   "",
+   "obdarowany z legatu, stary",
+   ""
+  ],
+  [
+   "Thomschen",
+   "Thom",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dorthie beÿ H. Gädtcke(n)",
+   "",
+   "obdarowana z legatu, Dorothea mieszkająca lub służąca u Gädtkego",
+   ""
+  ],
+  [
+   "H. Gädtcke(n)",
+   "Gädtke",
+   "u niego mieszka lub służy obdarowana Dorothea",
+   ""
+  ],
+  [
+   "Girnauschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Litzoschen",
+   "Litzo",
+   "obdarowana z legatu, z córką",
+   ""
+  ],
+  [
+   "Hanß Paulsche",
+   "Paul",
+   "obdarowana z legatu, córka Litzowej, żona lub wdowa po Hansie Paulu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1727-12-21",
+  "1728-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy. Końcówka „-sche(n)” oznacza żonę lub wdowę. W obu latach kwoty dają zapisaną sumę 21 fl. W „Zim{mer}mansche” sylabę dopisano nad wierszem; „Sopia” tak w rękopisie. Pierwsze nazwisko w parze z „Tilsche” w 1727 r. poprawiane, zapewne to samo co „Geschcksche” z 1728 r. Kwota przy „Anna Stermansche” z 1728 r. zamazana, odczyt 6 potwierdza suma. „Kuhe Hirtin” poprawiane. „Girnauschen” może też brzmieć „Gürnauschen”. Kropki i krzyżyki przy nazwiskach to znaki kontrolne. Na karcie 83 starszy numer 103."
+}

@@ -1,0 +1,437 @@
+{
+ "skan": 43,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "78",
+   "tekst": [
+    "Anno 1723 Term S. Thomæ haben die intressen",
+    "abgegeben H. Georg Martin Niet(z). Ehb. Peter",
+    "Schmitt und Wobermin welche an nachfolgende vertheilet word(en).",
+    "Beÿden Herrn Predigern a 3 fl. | 6 | –",
+    "H. Schule Collegen a 2 fl | 4 | –",
+    "denen im Hospital | 1 | –",
+    "Kundschen | – | 27",
+    "Aschbernerschen an derer Stelle Michael Kochsche | – | 24",
+    "Drechslersche x | – | 15",
+    "Zahrtschen x | – | 12",
+    "Lubnausche x | – | 6",
+    "Zim(m)ermans Barben x | – | 6",
+    "Haber Hansche x | – | 6",
+    "Morgensternsche oder Hoffmansche x | – | 6",
+    "Nathanael und Gürgen Feldt x gl | – | 15",
+    "Elisabeth Hartsche | – | 12",
+    "Gretzschen | – | 12",
+    "Cordlen | – | 9",
+    "Barbara deutschen dorffsche x | – | 15",
+    "Anna Ottsche x | – | 6",
+    "Prillsche | – | 6",
+    "Einem Krancken Mann Pantzcken x | – | 3",
+    "Bettel Vogt | – | 6",
+    "Schwanschen | – | 6",
+    "Grehte x | – | 15",
+    "Ambros Bucholtsche x | – | 6",
+    "Anna Wellingsche x | – | 6",
+    "Marie Welliengsche x | – | 3",
+    "Dort Fransche [?] x | – | 6",
+    "~~[...]sche~~ Alten lahmen Frauen | – | 6",
+    "Even | – | 3",
+    "Maria Fischersche x | – | 6",
+    "~~[...]~~ Jochemsche | – | 6",
+    "den Dienern | – | 3",
+    "Janschen | – | 6",
+    "Marie eine Alte Magdt | – | 6",
+    "An unterschiedene Gassen Arme | 1 | 6",
+    "Summa fl | 21 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "79",
+   "tekst": [
+    "Anno 1724 Term: S. Thomæ hat H. Georg Nietz Ehrb. Peter",
+    "Schmitt abgegeben. Ehrb. Meister Daniel Wobermin",
+    "hat 25 fl. capital der Stadt bezahlet giebt deßweg(en)",
+    "nur 1 fl. 15 provision. Von der Stadt habe die intressen",
+    "1 fl. 15 gl. empfangen und an folgende vertheilet.",
+    "Beyden Herrn Predigern a 3 fl. | 6 | –",
+    "Schul Collegen a 2 fl. | 4 | –",
+    "den Hospital Armen | 1 | –",
+    "Kundschen | – | 27",
+    "Kochschen | – | 24",
+    "Gretschen und Elisabet Hartckschen a 15 gl | 1 | –",
+    "Drechslerschen oder Hoffmanschen | – | 15",
+    "Zartschen | – | 12",
+    "Lubnausche Zim(m)ermans Barben a 6 gl. | – | 12",
+    "Haber Hanschen. Prillschen Schwansch(en) a 6 gl | – | 18",
+    "Morgensternschen, Anna Ottsche a 6 gl | – | 12",
+    "Nathanael und Georg Feldt 9 gl | – | 15",
+    "Cordlen | – | 9",
+    "Barb deutschen dorffsche | – | 15",
+    "Alte Grehte | – | 15",
+    "Pantzcken | – | 3",
+    "Bettel Vogt | – | 6",
+    "Ambros Bucholtzsche Anna Welliengschen a 6 gl | – | 12",
+    "Dort Frantzsche | – | 6",
+    "Even | – | 3",
+    "Jochomschen | – | 6",
+    "Marien einer alten Magdt | – | 6",
+    "Janschen | – | 6",
+    "den Dienern Lauffgeldt | – | 3",
+    "Jacob Litzo 3 gl Hanß Dalcke 3 gl | – | 6",
+    "Ephrosina Bromin [?] | – | 6",
+    "Anna Beata Steffanin Seel. Prich [?] Wittwe | – | 15",
+    "An Gassen Arme vertheilet | – | 18",
+    "Summa fl | 21 | –"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 21 fl odsetek z legatu w dniu św. Tomasza 1723 i 1724 r. między kaznodziejów, nauczycieli, szpital, wdowy i ubogich. W 1724 r. mistrz Daniel Wobermin spłacił miastu 25 fl kapitału i płaci już tylko 1 fl 15 gl, a drugie 1 fl 15 gl daje miasto.",
+ "osoby": [
+  [
+   "H. Georg Martin Niet(z)",
+   "George Martin Nitz",
+   "dłużnik fundacji, płaci odsetki",
+   ""
+  ],
+  [
+   "H. Georg Nietz",
+   "George Martin Nitz",
+   "dłużnik fundacji, płaci odsetki",
+   ""
+  ],
+  [
+   "Schmitt",
+   "Peter Schmitt",
+   "płaci odsetki",
+   ""
+  ],
+  [
+   "Daniel Wobermin",
+   "Daniel Wobermin",
+   "mistrz rzemieślniczy, dłużnik fundacji, spłacił miastu 25 fl kapitału",
+   ""
+  ],
+  [
+   "Nathanael",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbernerschen",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Michael Kochsche",
+   "Koch",
+   "obdarowana z legatu, żona lub wdowa po Michaelu Kochu",
+   ""
+  ],
+  [
+   "Kochschen",
+   "Koch",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Drechslersche",
+   "",
+   "obdarowana z legatu, wdowa lub żona tokarza",
+   ""
+  ],
+  [
+   "Drechslerschen",
+   "",
+   "obdarowana z legatu, wdowa lub żona tokarza",
+   ""
+  ],
+  [
+   "Zahrtschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zartschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lubnausche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zim(m)ermans Barben",
+   "",
+   "obdarowana z legatu, Barbara, córka lub domownica Zimmermanna (nazwisko albo zawód: cieśla)",
+   ""
+  ],
+  [
+   "Haber Hansche",
+   "",
+   "obdarowana z legatu, żona lub wdowa po Hansie zwanym Haber (Haber: nazwisko albo przezwisko)",
+   ""
+  ],
+  [
+   "Haber Hanschen",
+   "",
+   "obdarowana z legatu, żona lub wdowa po Hansie zwanym Haber (Haber: nazwisko albo przezwisko)",
+   ""
+  ],
+  [
+   "Morgensternsche",
+   "Morgenstern",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Morgensternschen",
+   "Morgenstern",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gürgen Feldt",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Georg Feldt",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Elisabeth Hartsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Elisabet Hartckschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gretzschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gretschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Cordlen",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Barbara deutschen dorffsche",
+   "",
+   "obdarowana z legatu (przydomek od wsi, zapewne Deutschendorf)",
+   ""
+  ],
+  [
+   "Barb deutschen dorffsche",
+   "",
+   "obdarowana z legatu (przydomek od wsi, zapewne Deutschendorf)",
+   ""
+  ],
+  [
+   "Anna Ottsche",
+   "Anna Ott",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Prillsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Prillschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pantzcken",
+   "Pantzke",
+   "obdarowany z legatu, chory",
+   ""
+  ],
+  [
+   "Schwanschen",
+   "Schwan",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schwansch(en)",
+   "Schwan",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Grehte",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Ambros Bucholtsche",
+   "Bucholtz",
+   "obdarowana z legatu, żona lub wdowa po Ambrosie Bucholtzu",
+   ""
+  ],
+  [
+   "Ambros Bucholtzsche",
+   "Bucholtz",
+   "obdarowana z legatu, żona lub wdowa po Ambrosie Bucholtzu",
+   ""
+  ],
+  [
+   "Anna Wellingsche",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Welliengschen",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Marie Welliengsche",
+   "Maria Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dort Fransche [?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dort Frantzsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Even",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Maria Fischersche",
+   "Maria Fischer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jochemsche",
+   "Jochem",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jochomschen",
+   "Jochem",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Janschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hanß Dalcke",
+   "Hans Dalcke",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Hoffmansche",
+   "Hoffmann",
+   "obdarowana z legatu, inne określenie wdowy Morgensternowej",
+   ""
+  ],
+  [
+   "Hoffmanschen",
+   "Hoffmann",
+   "obdarowana z legatu, inne określenie wdowy po tokarzu",
+   ""
+  ],
+  [
+   "Marie eine Alte Magdt",
+   "",
+   "obdarowana z legatu, stara służąca",
+   ""
+  ],
+  [
+   "Marien einer alten Magdt",
+   "",
+   "obdarowana z legatu, stara służąca",
+   ""
+  ],
+  [
+   "Jacob Litzo",
+   "Jacob Litzo",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Ephrosina Bromin [?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Beata Steffanin",
+   "Anna Beata Steffan",
+   "obdarowana z legatu, wdowa",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1723-12-21",
+  "1724-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy. Końcówka „-sche(n)” oznacza żonę lub wdowę. Znak „x” oddaje krzyżyki kontrolne po nazwiskach w 1723 r. Imię i nazwisko „Peter / Schmitt” rozdziela koniec wiersza. W obu latach kwoty dają zapisaną sumę 21 fl; cyfra 6 przy „Gassen Arme” z 1723 r. poprawiana. Przy „Alten lahmen Frauen” i przy „Jochemsche” pierwsze słowo zamazane lub nadpisane (przy drugim może „Alten”). Nazwisko Hoffman(n) w 1723 r. stoi przy wdowie Morgensternowej, w 1724 r. przy wdowie po tokarzu. „Fransche” i „Frantzsche” to zapewne ta sama osoba. „Prich” może być skrótem od Predigers (wdowa po kaznodziei). „Bromin” może też brzmieć „Kromin”. Na karcie 79 starszy numer 99."
+}

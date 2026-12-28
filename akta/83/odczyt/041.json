@@ -1,0 +1,341 @@
+{
+ "skan": 41,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "74",
+   "tekst": [
+    "Anno 1719. am tage S. Tohmæ sind die gewöhnlichen",
+    "Jnteressen richtig eingekommen, und unter diesse nachfol-",
+    "gende perschonen, wie zu sehen, richtig außgetheilet.",
+    "D(en) Herren Prædigern iedem a fl – 3 – | 6 | –",
+    "beÿden H(erren). SchulCollegen iedem a – 1 – | 2 | –",
+    "Jnß Hospitahl | – | 24",
+    "Kundschen | – | 27",
+    "Panckninnschen | – | 27",
+    "Aschbennersche | – | 24",
+    "Bucholtzsche | – | 24",
+    "Zahrtsche | – | 15",
+    "alte grehte | – | 15",
+    "Anna Wellingsche | – | 12",
+    "Anna Ottsche | – | 6",
+    "Maria fischersche | – | 6",
+    "Haber Hansche | – | 6",
+    "Kordel | – | 6",
+    "Jochemsche | – | 6",
+    "bettel Vogt | – | 6",
+    "Regin | – | 6",
+    "Pagelsche | – | 6",
+    "Alte Annæ | – | 3",
+    "Zim(m)ermans tochter | – | 3",
+    "Prelsche | – | 3",
+    "Nathanael Felt | – | 3",
+    "Gergen Feld | – | 12",
+    "Scherosche | – | 6",
+    "Maria Wellingsche | – | 3",
+    "Die bitowsche drechslersche | – | 3",
+    "Die Kirchen Kaste | 1 | 18"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "75",
+   "tekst": [
+    "Diese 300 fl. Capital welche bißhero auff der Stadt gestand(en)",
+    "haben auff ihre Häuser angenommen H. Andreas Klatt 150 fl.",
+    "und H. George Nietz 150 fl. davon iehrlich die intressen",
+    "a 6 p(ro) cent. zu entrichten selbige 18 fl. seind Anno 1720",
+    "Fest. S. Thomæ unter folgende Persohnen vertheilet.",
+    "Den Herrn Predigern iedem 3 fl. | 6 | –",
+    "Beÿden H(erre)n Schull Collegen iedem 1 fl. | 2 | –",
+    "das Hospitahl ~~[...]~~ | 1 | –",
+    "Aschbernersche | – | 24",
+    "Panckninsche | – | 24",
+    "Bucholtzschen zum begräbnüß | – | 15",
+    "Zahrtsche | – | 12",
+    "Alte Grete | – | 15",
+    "Anna Wellingsche | – | 12",
+    "Gergen Feldt | – | 12",
+    "Anna Ottsche | – | 6",
+    "Zim(m)ermans Tochter | – | 6",
+    "Haber Hansche | – | 6",
+    "Maria Welliengsche | – | 3",
+    "Scherosche | – | 6",
+    "Alte Anna Semersche [?] | – | 6",
+    "Cordell | – | 6",
+    "Nathanael Feldt | – | 3",
+    "Jacob Peck [?] | – | 6",
+    "Dort Janusche [?] | – | 6",
+    "Dort Dützinsche [?] | – | 3",
+    "Bettel Vogt | – | 6",
+    "Regin | – | 6",
+    "Jochemsche | – | 6",
+    "Maria Fischersche und ihre Schwester | – | 9",
+    "Einem Alten Mann | – | 15",
+    "Die Alte Drechslersche | – | 15",
+    "Prellsche | – | 9",
+    "Die Kirchen Kasten | – | 33",
+    "Summa . 18 fl."
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 fl odsetek z legatu w dniu św. Tomasza 1719 i 1720 r.: kwoty dla kaznodziejów, nauczycieli szkolnych, szpitala, wdów, ubogich i skrzynki kościelnej. W 1720 r. kapitał 300 fl, dotąd ulokowany u miasta, przejęli na swoje domy Andreas Klatt i George Nitz, po 150 fl na 6 procent.",
+ "osoby": [
+  [
+   "H. Andreas Klatt",
+   "Andreas Klatt",
+   "dłużnik fundacji, 150 fl kapitału na domu",
+   ""
+  ],
+  [
+   "H. George Nietz",
+   "George Martin Nitz",
+   "dłużnik fundacji, płaci odsetki",
+   ""
+  ],
+  [
+   "Kundschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckninnschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckninsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbennersche",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbernersche",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bucholtzsche",
+   "Bucholtz",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bucholtzschen",
+   "Bucholtz",
+   "obdarowana z legatu, pieniądze na pogrzeb",
+   ""
+  ],
+  [
+   "Zahrtsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "alte grehte",
+   "",
+   "obdarowana z legatu, stara, znana z imienia",
+   ""
+  ],
+  [
+   "Alte Grete",
+   "",
+   "obdarowana z legatu, stara, znana z imienia",
+   ""
+  ],
+  [
+   "Anna Wellingsche",
+   "Anna Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria Wellingsche",
+   "Maria Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria Welliengsche",
+   "Maria Welling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Ottsche",
+   "Anna Ott",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria fischersche",
+   "Maria Fischer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Maria Fischersche",
+   "Maria Fischer",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Haber Hansche",
+   "",
+   "obdarowana z legatu, żona lub wdowa po Hansie zwanym Haber (Haber: nazwisko albo przezwisko)",
+   ""
+  ],
+  [
+   "Kordel",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Cordell",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Jochemsche",
+   "Jochem",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Regin",
+   "",
+   "obdarowana z legatu, znana z imienia",
+   ""
+  ],
+  [
+   "Pagelsche",
+   "Pagel",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alte Annæ",
+   "",
+   "obdarowana z legatu, stara, znana z imienia",
+   ""
+  ],
+  [
+   "Zim(m)ermans tochter",
+   "",
+   "obdarowana z legatu, córka Zimmermanna (nazwisko albo zawód: cieśla)",
+   ""
+  ],
+  [
+   "Zim(m)ermans Tochter",
+   "",
+   "obdarowana z legatu, córka Zimmermanna (nazwisko albo zawód: cieśla)",
+   ""
+  ],
+  [
+   "Prelsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Prellsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Nathanael Felt",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Nathanael Feldt",
+   "Nathanael Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Gergen Feld",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Gergen Feldt",
+   "George Feldt",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Scherosche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Alte Drechslersche",
+   "",
+   "obdarowana z legatu, wdowa lub żona tokarza",
+   ""
+  ],
+  [
+   "Jacob Peck [?]",
+   "",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Dort Janusche [?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Dort Dützinsche [?]",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "bitowsche drechslersche",
+   "",
+   "obdarowana z legatu, żona lub wdowa po tokarzu z Bytowa",
+   "Bytów"
+  ],
+  [
+   "Anna Semersche [?]",
+   "",
+   "obdarowana z legatu, stara",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Bytów"
+ ],
+ "daty": [
+  "1719-12-21",
+  "1720-12-21"
+ ],
+ "uwagi": "Znak złotego oddano jako „fl”, znak grosza jako „gl”; „|” dzieli tekst od kolumn złotych i groszy. Końcówka „-sche(n)” oznacza żonę lub wdowę. Na karcie 74 kolumny mają zera i kreski („0 – 0 – 24”), tu pominięte; sumy nie wpisano, kwoty dają 18 fl. U góry karty 74 przebija pismo z drugiej strony. Końcówka nazwiska „Haber Hansche” i ósemka przy „Kirchen Kaste” są zamazane; ósemkę potwierdza suma. W 1720 r. skreślenie przy „das Hospitahl” stoi w kolumnie groszy. W „Panckninnschen” po „k” litera zalana atramentem, może „Panckeninnschen”. Na karcie 75 blady starszy numer, chyba 95; kwoty dają zapisaną sumę 18 fl. „Semersche” może też brzmieć „Semerosche”, „Peck” – „Pack”. „bettel Vogt” to urząd: wójt żebraków. „bitowsche” oznacza pochodzenie z Bytowa."
+}
