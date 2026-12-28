@@ -1,0 +1,56 @@
+{
+ "skan": 35,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina, francuski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "34",
+   "tekst": [
+    "Lenung",
+    "Dla Com(m)endy Dragonij J O X J MCi Radziwił(łowey)",
+    "Woiewodziney Wilenskiey Hetmanowey Wielkiey",
+    "Wielkiego Xtwa Lit(tewskiego) sporzodzona pro d(ie) 1. Junij",
+    "w Człuchowie R: 1767",
+    " | Zł(otych) Prus(kich)",
+    "Wachtmistr na caley Miesząc | 12 -",
+    "Standarjunker idem | 11 -",
+    "Feldcher | 18 -",
+    "Gymeynow 14 Osob idem | 98 -",
+    "Sum(m)a Efficit | 139 Zł(otych) Prus(kich)",
+    "Frid: Mazany",
+    "Cheval: de Slavat[?]",
+    "P: Lieut(enant)",
+    "69 15 g(roszy)",
+    "solvi f(lorenos) 70 ½ gb[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Spis żołdu dragonii na czerwiec 1767 r.: wachmistrz, podchorąży (Standartenjunker), felczer i 14 szeregowych, razem 139 złotych pruskich. Na dole notatki o wypłacie.",
+ "osoby": [
+  [
+   "Mazany",
+   "Friedrich Mazany",
+   "porucznik dragonii",
+   "Człuchów"
+  ],
+  [
+   "Radziwił",
+   "Anna z Mycielskich Radziwiłłowa",
+   "księżna, starościna człuchowska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1767-06-01"
+ ],
+ "uwagi": "Przydomek po „de” porucznik pisze różnie i skrótowo; litery „Sl” można też czytać „St”. 69 złotych 15 groszy to połowa sumy. Koniec notatki „solvi” (zapłaciłem) niepewny."
+}

@@ -1,0 +1,81 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina, francuski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "5",
+   "tekst": [
+    "Lenung",
+    "Dla Kompa(nij): Dragonij J: O: X: J: Radzi",
+    "wiłłowey W: W: Hetmanowey",
+    "W: W: Xtwa Litt(ewskiego) Spordz(ona): D(ie) 1ma",
+    "August(i): R: 1764",
+    " | Tyff: | gr",
+    "Dla Wachtmistra na caley Mesząc | 20 | -",
+    "Dla Podchorąsego idem | 18 | -",
+    "Dla Kaprala | 18 | -",
+    "Dla Trepacow dwoch | 50 |",
+    "Dla Feldschera | 32 | -",
+    "Dla Siodlarza | 33 | 12",
+    "Dla Dobosza | 10 |",
+    "Dla 16 Gimeynow | 160 |",
+    "Summa facit | 341 | 12",
+    "Frid: Mazany",
+    "Cheval: de Slavod[?]",
+    "P: Lieut(enant)",
+    "Jm Pan Radonski Rotmistrz",
+    "JKr(ólewskiej) M(oś)ci[?] Gubernator St(aros)twa Człucho",
+    "wskiego podług tey Specyfikacyi",
+    "na Lenungi za Kwitem JP.",
+    "Massaniego Porucznika ma wy",
+    "płacic Tynff(ów) 341. Gr(oszy) 12. Datt",
+    "w Zamku Człuchowskim d(ie) 28",
+    "Julij 1764. R(ok)u.",
+    "A: X: Radziwiłłowa",
+    "WW H WWXLi"
+   ]
+  }
+ ],
+ "streszczenie": "Spis żołdu dragonii na sierpień 1764 r.: ośmiu podoficerów i specjalistów, w tym dwóch trębaczy, oraz 16 szeregowych, razem 341 tynfów 12 groszy. 28 lipca księżna Radziwiłłowa poleca gubernatorowi Radońskiemu wypłacić tę sumę.",
+ "osoby": [
+  [
+   "Mazany",
+   "Friedrich Mazany",
+   "porucznik dragonii",
+   "Człuchów"
+  ],
+  [
+   "Massaniego",
+   "Friedrich Mazany",
+   "porucznik dragonii",
+   "Człuchów"
+  ],
+  [
+   "Radonski",
+   "Radoński",
+   "rotmistrz, gubernator starostwa człuchowskiego",
+   "Człuchów"
+  ],
+  [
+   "A: X: Radziwiłłowa",
+   "Anna z Mycielskich Radziwiłłowa",
+   "księżna, starościna człuchowska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1764-08-01",
+  "1764-07-28"
+ ],
+ "uwagi": "Przydomek po „de” porucznik pisze różnie i skrótowo; litery „Sl” można też czytać „St”. Dzień w nagłówku poprawiany. Tytuł przed słowem „Gubernator” niewyraźny. „Gimeyni” to szeregowi (niem. Gemeine)."
+}

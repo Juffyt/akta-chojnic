@@ -1,0 +1,61 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "32",
+   "tekst": [
+    "Specyfikacya kwitow JmP. Kapitana Mazaniego na pieniądze dawanych.",
+    "1mo | 11. Aug(usti) | Zł(otych). Pol(skich). 335 |",
+    "2do | 17. Aug(usti) | 653 | g(roszy) 15.",
+    "3tio | 25. Aug(usti) | 617 | 15.",
+    "4to | 1. 7bris | 502 | 12.",
+    "5to | Eadem | 300 |",
+    "6to | 8. 7bris | 660 |",
+    "7mo | 13. 8bris | 277 | 15.",
+    "8vo | Pro 8bri. Gaza | 1317 | 15.",
+    "9no | 20. 8bris | 656. | 18.",
+    "10mo | 27. 8bris | 287 |",
+    "11mo | Sub data 26. Aug(usti) | 140. | 7 ½.",
+    "Summa Zł(otych). Pol(skich). | 5747. | 7 ½.",
+    "Procz tego Wzioł JP. Kapitan od JP. Pułk(ownika)[?]. Kissa | 8000 |",
+    "Jtem od Tarnoczego Prowizora Sebeskie(g)o | 990 |",
+    "Summa. Eff(icit): Zł(otych). Pol(skich). | 14737. | g(roszy) 7 ½.",
+    "5747. | 7 ½",
+    "5329 | 15",
+    "Diff(erentia)[?]: 417 | 22 ½"
+   ]
+  }
+ ],
+ "streszczenie": "Wykaz jedenastu kwitów na pieniądze wypłacone kapitanowi Mazanemu od sierpnia do października, bez roku, razem 5747 złotych polskich 7½ grosza. Dostał też 8000 złotych od Kissa i 990 od Tarnoczego, prowizora z Sebeszu (odczyt miejsca niepewny); łącznie 14 737 złotych 7½ grosza.",
+ "osoby": [
+  [
+   "Mazaniego",
+   "Friedrich Mazany",
+   "kapitan",
+   ""
+  ],
+  [
+   "Kissa",
+   "Kiss",
+   "pułkownik (odczyt niepewny)",
+   ""
+  ],
+  [
+   "Tarnoczego",
+   "Tarnoczy",
+   "prowizor",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": "Na karcie nie ma roku; ołówkiem dopisano „b. d.”. Suma kolumn zgadza się z podaną. Mazany ma tu stopień kapitana, a w pozostałych kwitach porucznika; że to ta sama osoba, jest przypuszczeniem. W prawym górnym rogu drobne rachunki pisane ukosem, nieprzepisane. „Gaza” (gaża) to pensja."
+}

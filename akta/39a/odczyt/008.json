@@ -1,0 +1,47 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, francuski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "7",
+   "tekst": [
+    "Pro Die 1ma Junij weiąłem[?] dla Dragonij J: O X J Radziwiłłowey",
+    "Woiewodziney Wilenskiey Hetmanowey Wielkiey Wielkiego",
+    "Xtwa Litt(ewskiego) pro Mense Junio Zł(otych) Pruskich 204. 5 g(roszy) Datt",
+    "w Zamku Człuchow(skim) d(ie) ut Supra, 1765",
+    "Frid: Mazany",
+    "Cheval: de Slavat[?]",
+    "Pr: Lieut(enant)"
+   ]
+  }
+ ],
+ "streszczenie": "Porucznik Mazany kwituje 1 czerwca 1765 r. w zamku człuchowskim odbiór 204 złotych pruskich 5 groszy na żołd dragonii księżnej Radziwiłłowej.",
+ "osoby": [
+  [
+   "Mazany",
+   "Friedrich Mazany",
+   "porucznik dragonii",
+   "Człuchów"
+  ],
+  [
+   "Radziwiłłowey",
+   "Anna z Mycielskich Radziwiłłowa",
+   "księżna, starościna człuchowska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1765-06-01"
+ ],
+ "uwagi": "Przydomek po „de” porucznik pisze różnie i skrótowo; litery „Sl” można też czytać „St”."
+}

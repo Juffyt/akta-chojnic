@@ -1,0 +1,61 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, francuski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "17",
+   "tekst": [
+    "Zapłacono z kassy na Dragonią J. O. Pani, na Miesiąc Februa",
+    "rij Złotych Pruskich Sto Dziewiędziesząt, gros(zy). Pięc. z Czego",
+    "kwituię Datt. {w} Zamku Człuch(owskim). d(ie). 1. Febr(uarij). 1766. A(nn)o.",
+    "Frid: Mazany",
+    "Cheval: de Slavod[?]",
+    "P: Lieut(enant)",
+    "Zapłacono z Kassy na Dragonią J. O. Pani, na Miesiąc Mar-",
+    "zec Złotych Pruskich Sto Dziewiendziesząt, gros(zy). Pięc z Cze-",
+    "go kwituię Datt. {w} Zamku Człuch(owskim). d(ie). 1. Mar(tij). 1766 A(nn)o.",
+    "Frid: Mazany",
+    "Cheval: de Slavod[?]",
+    "P: Lieut(enant)",
+    "Zapłacono z Kassy na Dragonią. J. O. Pani na Miesiąc Apri-",
+    "lis Złotych Pruskich Sto Dziewiendziesząt. Gros(zy). Pięc z Czego",
+    "Kwituię Datt. {w} Zamku Człuch(owskim). d(ie). 1. Apr(ilis). 1766. A(nn)o.",
+    "Frid: Mazany",
+    "Cheval: de Slavod[?]",
+    "P: Lieut(enant)",
+    "Zapłacono z Kassy na Dragonią J. O. Pani na Miesiąc Maij",
+    "Złotych Pruskich Sto Dziewiendziesiąt, groszy Pięc. z Czego",
+    "Kwituię Datt. {w} Zamku Człuch(owskim). d(ie). 1. Maij 1766. A(nn)o.",
+    "Frid: Mazany",
+    "Cheval: de Slavod[?]",
+    "P: Lieut(enant)"
+   ]
+  }
+ ],
+ "streszczenie": "Cztery kwity porucznika Mazanego na żołd dragonii za luty, marzec, kwiecień i maj 1766 r., po 190 złotych pruskich 5 groszy.",
+ "osoby": [
+  [
+   "Mazany",
+   "Friedrich Mazany",
+   "porucznik dragonii",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1766-02-01",
+  "1766-03-01",
+  "1766-04-01",
+  "1766-05-01"
+ ],
+ "uwagi": "Przydomek po „de” porucznik pisze różnie i skrótowo; litery „Sl” można też czytać „St”."
+}

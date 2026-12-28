@@ -1,0 +1,41 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, francuski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "25",
+   "tekst": [
+    "Zapłacono z Kassy na Dragonią J. O. X. JMCi na Mie-",
+    "siąc Februarij Złotych Pruskich Sto Osmdziesząt trzy",
+    "groszy Pięc. z Czego Kwituię Datt. {w} Zamku Człuchow-",
+    "skim d(ie). 1. Februarij 1767. A(nn)o",
+    "Frid: Mazany",
+    "Cheval: de Slavod[?]",
+    "P: Lieut(enant)"
+   ]
+  }
+ ],
+ "streszczenie": "Kwit porucznika Mazanego z 1 lutego 1767 r. na 183 złote pruskie 5 groszy żołdu dragonii.",
+ "osoby": [
+  [
+   "Mazany",
+   "Friedrich Mazany",
+   "porucznik dragonii",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1767-02-01"
+ ],
+ "uwagi": "Przydomek po „de” porucznik pisze różnie i skrótowo; litery „Sl” można też czytać „St”."
+}

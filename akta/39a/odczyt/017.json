@@ -1,0 +1,41 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "16",
+   "tekst": [
+    "Kwity JP. Mazaniego",
+    "z zapłaconych Lenungow",
+    "Dragoniy pro Mensi",
+    "bus. Anni 1765.",
+    "Novembri",
+    "Decembri",
+    "et Januario 1766."
+   ]
+  }
+ ],
+ "streszczenie": "Dopisek na odwrocie kwitów ze skanu 16: żołd dragonii za listopad i grudzień 1765 r. oraz styczeń 1766 r.",
+ "osoby": [
+  [
+   "Mazaniego",
+   "Friedrich Mazany",
+   "porucznik dragonii",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1765-11",
+  "1765-12",
+  "1766-01"
+ ],
+ "uwagi": ""
+}

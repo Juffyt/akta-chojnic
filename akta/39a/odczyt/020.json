@@ -1,0 +1,59 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, niemiecki, łacina, francuski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "19",
+   "tekst": [
+    "Rolla.",
+    "Dla Dragonij JOX Jeymci Radziwiłłowey W:",
+    "W: Hetmanowey WWX Litt(ewskieg)o Sporządzona na",
+    "miesiąc November, {w} Roku 1764.",
+    " | | Złote | Grosze",
+    "1. | Dla wachmistrza | 24 |",
+    "1. | Dla Podchorązego | 22. |",
+    "1. | Dla Kaprala | 22. |",
+    "1. | Dla Feldszera | 36. |",
+    "1. | Dla Trębacza | 29. |",
+    "1 | Dla Siodlarza | 37. | 10.",
+    "1 | Dla Dobosza | 14. |",
+    "16. | Dla Gemeyny | 224. |",
+    "Summa Efficit f(lorenos) | 408. | 10.",
+    "Frid: Mazany",
+    "Cheval: de Slavod[?]",
+    "P: Lieut(enant)",
+    "Schlochau",
+    "d(ie) 1 Novemb(ris)."
+   ]
+  }
+ ],
+ "streszczenie": "Lista żołdu dragonii księżnej Radziwiłłowej na listopad 1764 r.: siedmiu podoficerów i specjalistów oraz 16 szeregowych, razem 408 złotych 10 groszy.",
+ "osoby": [
+  [
+   "Mazany",
+   "Friedrich Mazany",
+   "porucznik dragonii",
+   "Człuchów"
+  ],
+  [
+   "Radziwiłłowey",
+   "Anna z Mycielskich Radziwiłłowa",
+   "księżna, starościna człuchowska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1764-11-01"
+ ],
+ "uwagi": "Przydomek po „de” porucznik pisze różnie i skrótowo; litery „Sl” można też czytać „St”. Druga cyfra kwoty siodlarza poprawiana; 37 zgadza się z sumą."
+}

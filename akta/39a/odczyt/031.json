@@ -1,0 +1,98 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "30",
+   "tekst": [
+    "14 | Gymenow idem | 98",
+    "Summa Efficit Zł(otych) Pruskych | 139",
+    "Ktorę odebrałem y wlasną Ręką podpiszuę",
+    "Frid: Mazany",
+    "de Slavat[?]",
+    "P: Lieut(enant)",
+    "Idem pro Die 1 Januarii Roku 17.68",
+    "Osobi | | Zł(otych) Pruskich",
+    "1. | Dla Wachtmistrza | 12",
+    "2. | Podchorązego | 11",
+    "3. | Feldschera | 18",
+    "14. | Gymenow | 98",
+    "Summa Efficit Zł(otych) Prusk(ich) | 139",
+    "Ktorę odebrałem y wlasną Ręką podpiszuię",
+    "Frid: Mazany",
+    "de Slavat[?]",
+    "P: Lieut(enant)",
+    "Idem pro Die 1 Februarii",
+    "Osobi | | Zł(otych) Prusk(ich)",
+    "1. | Dla Wachtmistrza na caley Miesząc | 12",
+    "2. | Podchorązego idem | 11",
+    "3. | Feldschera idem | 18",
+    "14. | Gymenow idem | 98",
+    "Summa Efficit Zł(otych) Prusk(ich) | 139",
+    "Ktorę odebrałem y wlasną Ręką podpiszuię",
+    "Frid: Mazany",
+    "de Slavat[?]",
+    "P: Lieut(enant)",
+    "Idem pro Die 1 Marcii",
+    "Osobi | | Zł(otych) Prusk(ich)",
+    "1. | Dla Wachtmistrza na caley Miesząc | 12",
+    "2. | Podchorązego idem | 11",
+    "3. | Feldschera idem | 18",
+    "14. | Gymenow idem | 98",
+    "Summa Efficit Zł(otych) Prusk(ich) | 139",
+    "Ktorę odebrałem y wlasną Ręką podpiszuię",
+    "Frid: Mazany",
+    "de Slavat[?]",
+    "P: Lieut(enant)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "Idem pro Die 1. Aprilis",
+    "Osobi | | Zł(otych) Prusk(ich)",
+    "1. | Dla Wachtmistrza na caley Mięsząc | 12",
+    "2. | Podchorązego idem | 11",
+    "3. | Feldscher idem | 18",
+    "14. | Gymenow idem | 98",
+    "Summa Efficit Zł(otych) Prusk(ich) | 139",
+    "Ktorę odebrałem y wlasną Ręką podpiszuię",
+    "Frid: Mazany",
+    "de Slavat[?]",
+    "P: Lieut(enant)",
+    "Osobi | | Zł(otych) Prusk(ich)",
+    "1. | | 12",
+    "2. | | 11",
+    "3. | | 18",
+    "14. | | 98",
+    " | | 139"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie zestawienia ze skanu 30: grudzień 1767 r. oraz styczeń, luty, marzec i kwiecień 1768 r., po 139 złotych pruskich, z podpisami porucznika Mazanego. Ostatnia tabela ma wpisane tylko kwoty, bez miesiąca i podpisu.",
+ "osoby": [
+  [
+   "Mazany",
+   "Friedrich Mazany",
+   "porucznik dragonii",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1767-12-01",
+  "1768-01-01",
+  "1768-02-01",
+  "1768-03-01",
+  "1768-04-01"
+ ],
+ "uwagi": "Przydomek po „de” porucznik pisze różnie i skrótowo; litery „Sl” można też czytać „St”. Początek tabeli grudniowej jest na skanie 30. Kwity sięgają kwietnia 1768 r., choć archiwum datuje jednostkę na lata 1764–1767."
+}

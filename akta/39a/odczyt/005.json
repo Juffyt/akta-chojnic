@@ -1,0 +1,33 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "4",
+   "tekst": [
+    "Dispozycya J. O. Pani na wy",
+    "płacenie Lenungu Dragoniy",
+    "p(ro) Men(se) Junio 1764.",
+    "f(lorenos) 178 - 5 g(roszy)",
+    "N° 6.",
+    "Odebram[?] Dnia 2 Junij Roku 1764 Tyffow",
+    "170"
+   ]
+  }
+ ],
+ "streszczenie": "Dopiski na odwrocie: polecenie księżnej wypłacenia żołdu dragonii za czerwiec 1764 r. na 178 złotych 5 groszy i notatka o odebraniu 2 czerwca 170 tynfów.",
+ "osoby": [],
+ "miejsca": [],
+ "daty": [
+  "1764-06",
+  "1764-06-02"
+ ],
+ "uwagi": "Numer i notatka o odbiorze są napisane w poprzek karty. Środkowa cyfra kwoty 178 poprawiana; zgadza się z połową sumy 356 złotych 10 groszy ze skanu 4."
+}

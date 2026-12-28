@@ -1,0 +1,30 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "28",
+   "tekst": [
+    "Kwity na Lenung",
+    "dla Dragoniy pro Men",
+    "sibus Mar(tio). Apr(ili) Majo"
+   ]
+  }
+ ],
+ "streszczenie": "Dopisek na odwrocie kwitów ze skanu 28: żołd dragonii za marzec, kwiecień i maj 1767 r.",
+ "osoby": [],
+ "miejsca": [],
+ "daty": [
+  "1767-03",
+  "1767-04",
+  "1767-05"
+ ],
+ "uwagi": "Rok ustalony na podstawie skanu 28."
+}

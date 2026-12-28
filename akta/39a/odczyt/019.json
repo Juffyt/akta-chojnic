@@ -1,0 +1,37 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "18",
+   "tekst": [
+    "Kwity JP. Porucznika",
+    "z wypłaconych Lenun",
+    "gow Dragoniy p(ro)",
+    "mensibus",
+    "Februario",
+    "Martio",
+    "Aprili",
+    "Majo",
+    "1766."
+   ]
+  }
+ ],
+ "streszczenie": "Dopisek na odwrocie kwitów ze skanu 18: żołd dragonii za luty, marzec, kwiecień i maj 1766 r.",
+ "osoby": [],
+ "miejsca": [],
+ "daty": [
+  "1766-02",
+  "1766-03",
+  "1766-04",
+  "1766-05"
+ ],
+ "uwagi": ""
+}

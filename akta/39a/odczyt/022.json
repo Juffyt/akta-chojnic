@@ -1,0 +1,67 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, francuski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "21",
+   "tekst": [
+    "Zapłacono z Kassy na Dragonią J. O. Pani na Miesiąc",
+    "Junij Złotych Pruskich Sto Dziewiędziesząt groszy Pięć",
+    "z Czego Kwituię Datt. {w} Zamku Człuch(owskim). d(ie). 1. Junij 1766.",
+    "J. Sobieski",
+    "Por[...][?]",
+    "Zapłacono z Kassy na Dragonią J. O. P. na Miesiąc. Ju",
+    "lij Złotych Pruskich Sto Osmdziesiąt y Trzy. groszy Pięc.",
+    "z Czego kwituię Datt {w} Zamku Człuch(owskim). d(ie). 1. Julij 1766 A(nn)o.",
+    "Frid: Mazany",
+    "Cheval: de Slavod[?]",
+    "P: Lieut(enant)",
+    "Zapłacono z Kassy na Dragonią J. O. Pani na miesiąc",
+    "Augusti Złotych Pruskich Sto Osmdziesiąt y trzy groszy",
+    "Pięc z Czego Kwituię Datt {w} Zamku Człuch(owskim). d(ie). 1. Aug(usti) 1766 A(nn)o",
+    "Frid: Mazany",
+    "Cheval: de Slavod[?]",
+    "P: Lieut(enant)",
+    "Zapłacono z Kassy na Dragonią J. O X. Pani na Miesiąc",
+    "Septembris Złotych Pruskich Sto. Osmdziesiąt trzy Groszy",
+    "Pięc z Czego kwituię Datt. {w} Zamku Człuch(owskim). d(ie). 1. 7br(is).",
+    "1766 A(nn)o.",
+    "Frid: Mazany",
+    "Cheval: de Slavod[?]",
+    "P: Lieut(enant)"
+   ]
+  }
+ ],
+ "streszczenie": "Cztery kwity na żołd dragonii z 1766 r.: za czerwiec 190 złotych pruskich 5 groszy, za lipiec, sierpień i wrzesień po 183 złote 5 groszy. Kwit czerwcowy podpisał J. Sobieski, pozostałe porucznik Mazany.",
+ "osoby": [
+  [
+   "Mazany",
+   "Friedrich Mazany",
+   "porucznik dragonii",
+   "Człuchów"
+  ],
+  [
+   "J. Sobieski",
+   "J. Sobieski",
+   "",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1766-06-01",
+  "1766-07-01",
+  "1766-08-01",
+  "1766-09-01"
+ ],
+ "uwagi": "Przydomek po „de” porucznik pisze różnie i skrótowo; litery „Sl” można też czytać „St”. Słowo pod podpisem Sobieskiego urywa się na brzegu karty i jest nieczytelne, może to stopień. Inicjał imienia niepewny."
+}

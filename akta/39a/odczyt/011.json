@@ -1,0 +1,50 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "10",
+   "tekst": [
+    "Tabella JP. Porucznika",
+    "na wypłacenie Lenungu",
+    "dragoniy p(ro) Men(se) 7br(i). 1765.",
+    "na f(lorenos) 190 - 5 g(roszy).",
+    "Do tey Tabelli iest",
+    "Kwit więc ona",
+    "za kwit rachowana",
+    "bydź niepowinna",
+    "Jednakze tę Tabellę probat",
+    "ze juz mniey było ludzi",
+    "y mniey na nich płacono",
+    "jakoz in post ieszcze mniey",
+    "było.",
+    "Kwity z Lenungow",
+    "Dragoniy.",
+    "Kwity z Lenungow",
+    "Dragonskich",
+    "ad Calculu(m) 1765 ~~[...]~~ti",
+    "et 66ti",
+    "N° 7mo",
+    "do St(aros)twa Człuchow(skiego)"
+   ]
+  }
+ ],
+ "streszczenie": "Dopiski na odwrocie spisu ze skanu 10. Rachmistrz zaznacza, że do spisu jest osobny kwit, więc nie wolno liczyć go drugi raz; dowodzi on jednak, że ludzi było już mniej i mniej na nich płacono. Obok tytuł całej wiązki kwitów z lat 1765 i 1766.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1765-09",
+  "1765",
+  "1766"
+ ],
+ "uwagi": "Dopiski są w kilku kierunkach. Notatka jaśniejszym atramentem jest wyblakła. Za rokiem 1765 poprawka nie do odczytania."
+}

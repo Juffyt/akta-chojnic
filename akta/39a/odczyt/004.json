@@ -1,0 +1,87 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina, francuski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "3",
+   "tekst": [
+    "Lenung",
+    "Dla Dragonij J: O: Xzney JMsci Radziwiłłowey",
+    "W: W: Hetmanowey W: W: X Litt(ewskiego) sporzodzona d(ie) 31",
+    "Maij Roku 1764",
+    "{na tuteyszy Mone[...]}",
+    " | Zł(otych) | gr: | Tyffi | gr",
+    "Dla Wachtmistra na Czaly Miesząc | 20 | - | 20 | -",
+    "\" Podchorąszy idem | 18 | - | 18 | -",
+    "\" Kaprał 1 idem | 18 | - | 18 | -",
+    "\" Trębacz | 25 | - | 25 | -",
+    "\" Feldscher | 32 | - | 32 | -",
+    "\" Schodlarsz | 33 | 10 | 33 | 10",
+    "\" Dobosz na Czaley Miesząc | 10 | - | 10 |",
+    "Dla 20 Dragonij na caley Miesząc | 200 | - | 200 |",
+    "Sum(m)a facit | 356 | 10 | 356 | gr 10",
+    "Frid: Mazany",
+    "Cheval: de Slavoden[?]",
+    "P: Lieut(enant)",
+    "Jm Pan Radonski Gubernator Starostwa",
+    "mego Człuchowskiego Summę wyżey wy",
+    "rażoną Tynff(o)w Trzysta Pięcdziesiąt Szesc",
+    "Gr(oszy) Dziesięc na Lenung na nastęmpuiący",
+    "miesiąc za kwitem Jm Pana Massaniego",
+    "Porucznika dla Dragonij moiey ma wypła",
+    "cic z Jntrat Starostwa mego Człuchowskiego.",
+    "Datt w Zamku Człuchowskim d(ie) 31. maij 1764. R(ok)u.",
+    "A. X: Radziwiłłowa",
+    "WW H WWXLi",
+    "Odebrałem od WWMMPana Gubernatora",
+    "Starostwa Człuchowskiego podług teysię",
+    "Specificatij in toto~~m~~ na co się podpiszuię",
+    "ut Supra Frid: Mazany",
+    "Cheval(ier) de Slavode[...][?]",
+    "P: Lieut(enant)",
+    "Specyfikacya na Lenung dla Dragonij do Kassy St(aros)twa Człuchow(skiego)"
+   ]
+  }
+ ],
+ "streszczenie": "Spis żołdu dragonii księżnej Radziwiłłowej z 31 maja 1764 r.: siedmiu podoficerów i specjalistów oraz 20 dragonów, razem 356 złotych 10 groszy. Księżna każe gubernatorowi Radońskiemu wypłacić tę sumę z dochodów starostwa, porucznik Mazany kwituje odbiór.",
+ "osoby": [
+  [
+   "Mazany",
+   "Friedrich Mazany",
+   "porucznik dragonii",
+   "Człuchów"
+  ],
+  [
+   "Massaniego",
+   "Friedrich Mazany",
+   "porucznik dragonii",
+   "Człuchów"
+  ],
+  [
+   "Radonski",
+   "Radoński",
+   "gubernator starostwa człuchowskiego",
+   "Człuchów"
+  ],
+  [
+   "A. X: Radziwiłłowa",
+   "Anna z Mycielskich Radziwiłłowa",
+   "księżna, starościna człuchowska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1764-05-31"
+ ],
+ "uwagi": "Przydomek po „de” porucznik pisze różnie i skrótowo; litery „Sl” można też czytać „St”. Dopisek nad kolumną ucięty na brzegu, pewnie „na tuteyszy Monete”. „Schodlarsz” to siodlarz, „tyffi” to tynfy."
+}

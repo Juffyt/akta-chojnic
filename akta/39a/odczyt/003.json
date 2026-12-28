@@ -1,0 +1,39 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "2",
+   "tekst": [
+    "N° 16.",
+    "Kwit JP. Niewiadom",
+    "skiego z zapłaconych",
+    "dla Dragoniy p(ro) mense",
+    "Julio 1764. Zł(otych) Pol(skich):",
+    "316. g(roszy) 10. Eff(icit)",
+    "f(lorenos) 158...5 g(roszy)"
+   ]
+  }
+ ],
+ "streszczenie": "Dopisek na odwrocie: kwit Niewiadomskiego na żołd dragonii za lipiec 1764 r., 316 złotych polskich 10 groszy, czyli 158 złotych pruskich 5 groszy.",
+ "osoby": [
+  [
+   "Niewiadom",
+   "Niewiadomski",
+   "podskarbi",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1764-07"
+ ],
+ "uwagi": "Nazwisko podzielone między dwa wiersze: Niewiadom-skiego."
+}

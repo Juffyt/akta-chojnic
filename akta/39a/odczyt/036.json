@@ -1,0 +1,54 @@
+{
+ "skan": 36,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina, francuski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "35",
+   "tekst": [
+    "Regestr",
+    "Na Lenung Dla Dragonij J: O X MCi Radziwiłłowey",
+    "Woiewodziney Wilenskiey Hetmanowey Wielkiey Wielkiego",
+    "Xtwa Litt(ewskiego) sporzodzona pro Die prima Julij 1767 w Człuch(owie)",
+    " | Zł(otych) Prus(kich)",
+    "Dla Wachtmistra na Caley Miesząc | 12 -",
+    "Dla StandarJunkra idem | 11 -",
+    "Dla Fldschera idem | 18 -",
+    "Dla 14 Gymenow idem | 98",
+    "Sum(m)a Efficit | 139 -",
+    "Frid: Mazany",
+    "Cheval: de Slavat[?]",
+    "P: Lieut(enant)",
+    "Solutum"
+   ]
+  }
+ ],
+ "streszczenie": "Spis żołdu dragonii na lipiec 1767 r.: wachmistrz, podchorąży, felczer i 14 szeregowych, razem 139 złotych pruskich. Dopisek „Solutum”: zapłacono.",
+ "osoby": [
+  [
+   "Mazany",
+   "Friedrich Mazany",
+   "porucznik dragonii",
+   "Człuchów"
+  ],
+  [
+   "Radziwiłłowey",
+   "Anna z Mycielskich Radziwiłłowa",
+   "księżna, starościna człuchowska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1767-07-01"
+ ],
+ "uwagi": "Przydomek po „de” porucznik pisze różnie i skrótowo; litery „Sl” można też czytać „St”."
+}

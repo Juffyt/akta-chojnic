@@ -1,0 +1,59 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina, francuski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "9",
+   "tekst": [
+    "Lenung",
+    "Dla Dragonij Jasnie Oswieczoney Xsny JMsci Radzi",
+    "wiłłowey Woiewodziney Wilenskiey Hetmanowey Wielkiey",
+    "wielkiego Xstwa Litt(ewskiego): sporzodzona pro d(ie) 1 Sept(embris): 1765",
+    " | Zł(otych) | gro(szy)",
+    "Dla Wachtmistra iednego Na caley Miesząc | 24 | -",
+    "Dla Podchorąsego idem | 22 | -",
+    "Dla Kaprala | 22 | -",
+    "Dla Trębacza | 29 | -",
+    "Dla Feldschera | 36 | -",
+    "Dla Chodlarza | 37 | 10",
+    "Dla 15 Gymenow | 210 | -",
+    "Summa Efficit | 380 | 10",
+    "Frid: Mazany",
+    "Cheval: de Slavoden[?]",
+    "P: Lieut(enant)",
+    "W Schluchowie",
+    "Efficit Zł(otych) Prusskich",
+    "190 gr 5"
+   ]
+  }
+ ],
+ "streszczenie": "Spis żołdu dragonii na wrzesień 1765 r.: sześciu podoficerów i specjalistów oraz 15 szeregowych, razem 380 złotych 10 groszy, czyli 190 złotych pruskich 5 groszy.",
+ "osoby": [
+  [
+   "Mazany",
+   "Friedrich Mazany",
+   "porucznik dragonii",
+   "Człuchów"
+  ],
+  [
+   "Radzi",
+   "Anna z Mycielskich Radziwiłłowa",
+   "księżna, starościna człuchowska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1765-09-01"
+ ],
+ "uwagi": "Przydomek po „de” porucznik pisze różnie i skrótowo; litery „Sl” można też czytać „St”. „Chodlarz” to siodlarz. Nazwisko księżnej podzielone między wiersze: Radzi-wiłłowey."
+}

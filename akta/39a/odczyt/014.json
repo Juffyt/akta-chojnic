@@ -1,0 +1,62 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, francuski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "13",
+   "tekst": [
+    "Zapłacono z Kassy na Dragonią J. O. X. Pani na Miesiąc",
+    "Julius Złotych Pruskich Dwiescie cztery groszy Pięc",
+    "z czego kwituię Datt Zamku Człuch(owskim) d(ie) 1. Julij 1765 A(nn)o",
+    "Frid: Mazany",
+    "Cheval: de Slavod[?]",
+    "P: Lieut(enant)",
+    "Zapłacono z teyze Kassy na Dragonią J. O. X. Jmci na Mie",
+    "siąc Augusti Złotych Pruskich Dwiescie cztery Groszy",
+    "Pięc z czego kwituię Datt Zamku Człuch(owskim) d(ie) 1. Aug(usti).",
+    "1765 A(nn)o.",
+    "Frid: Mazany",
+    "Cheval: de Slavod[?]",
+    "P: Lieut(enant)",
+    "Zapłacono z Kassy na Dragonią J. O. X. Pani na miesiąc Septem",
+    "bris Złotych Pruskich Sto Dziewiendziesząt groszy Pięc z Cze-",
+    "go kwituię Datt {w} Zamku Człuchowskim d(ie). 1. 7bris. 1765 A(nn)o.",
+    "Frid: Mazany",
+    "Cheval: de Slavod[?]",
+    "P: Lieut(enant)",
+    "Zapłacono z kassy na Dragonią J. O X Pani na miesiąc Octobris",
+    "Złotych Pruskich Sto Dziewiendziesząt groszy Pięc z Czego kwitu",
+    "ię Datt {w} Zamku Człuchowskim d(ie) 1. 8bris 1765 A(nn)o.",
+    "Frid: Mazany",
+    "Cheval: de Slavod[?]",
+    "P: Lieut(enant)"
+   ]
+  }
+ ],
+ "streszczenie": "Cztery kwity porucznika Mazanego na żołd dragonii z 1765 r.: za lipiec i sierpień po 204 złote pruskie 5 groszy, za wrzesień i październik po 190 złotych 5 groszy.",
+ "osoby": [
+  [
+   "Mazany",
+   "Friedrich Mazany",
+   "porucznik dragonii",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1765-07-01",
+  "1765-08-01",
+  "1765-09-01",
+  "1765-10-01"
+ ],
+ "uwagi": "Przydomek po „de” porucznik pisze różnie i skrótowo; litery „Sl” można też czytać „St”. Nazwa miesiąca w pierwszym kwicie poprawiana."
+}

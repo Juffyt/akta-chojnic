@@ -1,0 +1,104 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "29",
+   "tekst": [
+    "Tabella Lenungu",
+    "Dla Kommendy Dragonyi Jasnie Oswieconey Xiężney JEMsci Ra",
+    "dziwiłłowey Woiewodziney Wilenskiey Hetmanowey Wielkiey Wielkiego",
+    "Xtwa Litt(ewskiego) Pani y Dobrodziki sporządzona pro Die 1. Septembris R. 1767",
+    "w Człuchowie",
+    "Osobi | | Zł(ote) Pruskie",
+    "1 | Daniel Baranowsky Wachtmistr na caley Miesząc | 12",
+    "2. | Jan Zabo Podchorązy idem | 11",
+    "3. | Christian Wierczewsky Feldscher idem | 18",
+    "14 | Gymenow idem | 98",
+    "Summ Efficit Zł(otych) Prus(kich) | 139",
+    "Ktorę odebrałem y wlasną Ręką podpiszuię",
+    "Fride: Mazany",
+    "de Slavat[?]",
+    "P: Lieut(enant)",
+    "Idem pro Die 1 Octobris dla",
+    "Osobi | | Zł(otych) Pruskich",
+    "1. | Wachtmistrza na caley Miesząc | 12",
+    "2. | Podchorązego idem | 11",
+    "3. | Feldschera idem | 18",
+    "14. | Gymenow idem | 98",
+    "Summa Efficit Zł(otych) Prusk(ich) | 139",
+    "Ktorę odebrałem y wlasną Ręką podpiszuię",
+    "Frid: Mazany",
+    "de Slavat[?]",
+    "P: Lieut(enant)",
+    "Idem pro Die 1. Novembris dla",
+    "Osobi | | Zł(otych) Prusk(ich)",
+    "1. | Wachtmistrza na caley Miesząc | 12",
+    "2. | Podchorązego idem | 11",
+    "3. | Feldschera idem | 18",
+    "14. | Gymenow idem | 98",
+    "Summa Efficit Zł(otych) Prusk(ich) | 139",
+    "Ktorę odebrałem y wlasną Ręką podpiszuię",
+    "Frid: Mazany",
+    "de Slavat[?]",
+    "P: Lieut(enant)",
+    "Idem pro Die 1 Decembris dla",
+    "Osobi | | Zł(otych) Prusk(ich)",
+    "1 | Wachtmistrza na caley Mięsząc | 12",
+    "2. | Podchorązego idem | 11",
+    "3. | Feldchera idem | 18",
+    "Trans(port)"
+   ]
+  }
+ ],
+ "streszczenie": "Zestawienie żołdu dragonii z Człuchowa od września do grudnia 1767 r., po 139 złotych pruskich miesięcznie, z podpisami porucznika Mazanego. Podaje nazwiska: wachmistrz Daniel Baranowski, podchorąży Jan Zabo, felczer Christian Wierczewski; do tego 14 szeregowych bez nazwisk.",
+ "osoby": [
+  [
+   "Daniel Baranowsky",
+   "Daniel Baranowski",
+   "wachmistrz dragonii",
+   "Człuchów"
+  ],
+  [
+   "Jan Zabo",
+   "Jan Zabo",
+   "podchorąży dragonii",
+   "Człuchów"
+  ],
+  [
+   "Christian Wierczewsky",
+   "Christian Wierczewski",
+   "felczer dragonii",
+   "Człuchów"
+  ],
+  [
+   "Mazany",
+   "Friedrich Mazany",
+   "porucznik dragonii",
+   "Człuchów"
+  ],
+  [
+   "dziwiłłowey",
+   "Anna z Mycielskich Radziwiłłowa",
+   "księżna, starościna człuchowska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1767-09-01",
+  "1767-10-01",
+  "1767-11-01",
+  "1767-12-01"
+ ],
+ "uwagi": "Przydomek po „de” porucznik pisze różnie i skrótowo; litery „Sl” można też czytać „St”. Grudzień kończy się na skanie 31. Nazwisko księżnej podzielone między wiersze: Ra-dziwiłłowey."
+}
