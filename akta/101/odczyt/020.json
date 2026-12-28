@@ -1,0 +1,84 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "26",
+   "tekst": [
+    "Contract der Stadt Conitz mit",
+    "dem Glocken-Giesser in Dantzig, wegen",
+    "einer neüen Glocke.",
+    "A(nn)o 1726.",
+    "Num. 55.",
+    "{2. [...] 1. Bl.[?] 1. [...] v. d. [...] nach d. [...]}",
+    "{[...]}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": [
+    "Rechnung wegen der Glocken",
+    "{~~71~~}",
+    " | C. | ",
+    "Die Neüe Glocke wieget | 18 | 20",
+    "Die Neüe Lager wiegen | – | 37 1/2",
+    "Sum(m)a | 18 C. | 57 1/2 lb",
+    "Die Alte Glocke wieget | 16 C. | 36 lb",
+    "Die Alten Lager wiegen | – | 15",
+    "Sum(m)a | 16 C. | 51 lb",
+    "Neü Mettal. darZugethan | 2 C. | 6 lb.",
+    "ArbeithsLohn vor die Glocke und Lagern,",
+    "vor jedes lb 9 gl. Macht in Allen | 591 fl | 9 gl.",
+    "Vor daß Neüe Mettal waß darZugethan",
+    "jedes lb a 1 fl Macht | 246 fl | –",
+    "Sum(m)a | 837 fl | 9 gl",
+    "Restirt mir noch 437 fl 9 gl.",
+    "Vor die Alte Glocke herunter Zuführen",
+    "vor jedes schiffpund 4 fl. helt schiffpund 6 und 1 C.",
+    "macht | 25 fl. | 6 gl.",
+    "~~[...]~~ | ~~6[?] f~~ | ",
+    " | 862 f | 15 gr.",
+    "Lasch[?] auff ds Marcksche geldt gegeben | 6 | ~~[...]~~",
+    "Zu hohen Danck[?] be Zahlt",
+    "2 Schffl[?] haber dehm Fuhrman gegeben | 2. | 12",
+    "Vorß Speisen da die Giesers so wohl Zum Ehesten alß ds ander Mahl",
+    "hier wahren | 9 | –",
+    "Laut abgegebener Rechnung an dH Kohlsen wegen des beschlags | f 109. | 24",
+    "~~[...]~~",
+    "Vor 7 Leuchter auff den Rath-Stuhl | f 18 | –",
+    " | f 1007 | 21 gr"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek ludwisarni z Gdańska za nowy dzwon dla Chojnic z 1726 r., z dopiskami miasta. Nowy dzwon z panwiami waży 18 centnarów 57 1/2 funta, stary 16 centnarów 51 funtów; robocizna i nowy metal kosztują 837 florenów 9 groszy, z czego po zaliczce zostaje 437 florenów 9 groszy. Z przewozem, okuciem, siedmioma świecznikami do ławy rady i innymi wydatkami koszt wynosi 1007 florenów 21 groszy.",
+ "osoby": [
+  [
+   "Glocken-Giesser in Dantzig",
+   "",
+   "ludwisarz, strona umowy z 1726 r.",
+   "Gdańsk"
+  ],
+  [
+   "dH Kohlsen",
+   "Kohlß",
+   "rozliczał okucie dzwonu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1726"
+ ],
+ "uwagi": "Po lewej odwrocie umowy ze skanów 17–18: streszczenie kancelarii i niżej drobna, późniejsza notatka ze skrótami, w większości nieodczytana. Po prawej osobny rachunek; do wiersza z 25 fl. 6 gl. pisany jedną ręką, dalej (suma 862 f 15 gr. i wydatki) inną, a wiersz „Zu hohen Danck be Zahlt” większym pismem, zapewne wystawcy. Prawy brzeg karty naddarty, podklejony i ciemny: nagłówek kolumny funtów oddarty, a z „20” przy wadze nowego dzwonu zostały resztki; liczbę potwierdza suma i skan 21. Szóstkę w „schiffpund 6 und 1 C.” zalewa kleks, potwierdza ją rachunek (25 fl. 6 gl.). Rachunki się zgadzają: 837 fl 9 + 25 fl 6 = 862 f 15, razem z dalszymi pozycjami 1007 f 21. „Lasch[?]”: może chodzić o ażio (dopłatę) od marchijskiej monety. Dwa wiersze zamazane przez pisarza są nieczytelne; kleksem zakryto też grosze przy 6 f. „C.” to centnar, „lb” oddaje znak funta, „gl.” i „gr.” grosze. „dH” to skrót „den Herrn”. Kohlsen podany bez imienia, zapis w odmianie. Dawny numer karty 71 skreślony ołówkiem. Odwrocie rachunku i zestawienie tych samych kosztów są na skanie 21."
+}

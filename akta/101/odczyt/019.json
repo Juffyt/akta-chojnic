@@ -1,0 +1,170 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "24",
+   "tekst": [
+    "{Umowa m.Chojnice z gdańską firmą ludwisarską Zuzanna Maria Wittwerg}",
+    "{i Benjamin Wittwerg syn.}",
+    "{Umowa opiewa na :}",
+    "{1/odlanie dzwonu o jasnym,melodyjnym tonie z dostarczonego przez firmę kru-}",
+    "{szcu;}",
+    "{2/dostawę odlanego dzwonu z Gdańska do Chojnic na ryzyko firmy;}",
+    "{3/zdjęcie starego dzwonu z wieży i zawieszenie nowego dzwonu na wieży;}",
+    "{4/zważenie starego dzwonu i dostawienie go do Gdańska na koszt miasta za}",
+    "{opłatą 9 groszy pruskich za każdy funt wagi;}",
+    "{5/zapłacenie ludwisarzowi po 1 guldenie za każdy funt nadwagi nowego metalu}",
+    "{w nowym dzwonie;}",
+    "{6/wypłacie awansem 400 florenów pruskich gotówką za pokwitowaniem firmie;}",
+    "{reszta zostanie za pokwitowaniem zapłacona w Gdańsku przy dostarczeniu}",
+    "{starego dzwonu,włączając w to opłaty za opakowanie,serce dzwonu i uprząż;}",
+    "{7/nowy dzwon nie powinien ważyć więcej niż 19 centnarów/=950 kg ?/.}",
+    "{Chojnice,dnia 10.10.1726 r.}",
+    "{Postulowany przez miasto napis na odlewie :}",
+    "{\"Bogu samemu chwała.Z pomocą boską odlał mnie Benjamin Wittwerg w Gańsku}",
+    "{1726.\"}",
+    "{Na jednej stronie :}",
+    "{\"Kolegium radzieckie w Chojnicach : Paweł Schnaase,prezydent}",
+    "{Szymon Buchholtz,wiceprezydent,}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "{~~69~~}",
+    "Oben um den Rand.",
+    "Soli Deo gloria. Divino auxilio fudit me",
+    "{Benjamin}",
+    "~~Ephraim~~ Wittwerg, Gedani, 1726.",
+    "Auf einer Seiten.",
+    "Rahts-Collegium, in Conitz.",
+    "Paul Schnaase, Præsident,",
+    "Simon Buchholtz, Vice-Præsident,",
+    "Joann Wolff, Bürgermeister,",
+    "Joann Vergin senior, Cämmerer,",
+    "Joann Andreas Voigt, Cämmerer,",
+    "Joann Vergin junior,",
+    "Michäel Kresin,",
+    "Joann Fritzius,",
+    "Daniel Mosolff,",
+    "Gottfried Giese,",
+    "Rahtsverwandte.",
+    "Auf der anderen Seiten",
+    "Evangelische Prediger, in Conitz.",
+    "Joann Wilke, Conicensis Prussus,",
+    "Joann Valentin Vieweg, Hala-Magdeburgicus.",
+    "Noch kommet dieses allein.",
+    "Es ist das dritte mahl nach dem verhängten Brand,",
+    "Daß diese Glocke wird erneürt durchs Gießers Hand.",
+    "Gott laße weder Riß noch Schmeltz sie mehr erfahren,",
+    "Daß sie gezogen werd zum Brauch nach späthen Jahren."
+   ]
+  }
+ ],
+ "streszczenie": "Projekt napisów na nowy dzwon dla Chojnic z 1726 r.: ludwisarz Benjamin Wittwerg z Gdańska, skład rady miejskiej, dwaj kaznodzieje ewangeliccy oraz czterowiersz o tym, że dzwon odnowiono trzeci raz po pożarze. Po lewej współczesne polskie streszczenie umowy o dzwon z 10 października 1726 r.",
+ "osoby": [
+  [
+   "Zuzanna Maria Wittwerg",
+   "Susanna Maria Wittwerck",
+   "wdowa, prowadzi ludwisarnię, strona umowy",
+   "Gdańsk"
+  ],
+  [
+   "Wittwerg, Gedani",
+   "Benjamin Wittwerck",
+   "ludwisarz, syn Susanny Marii",
+   "Gdańsk"
+  ],
+  [
+   "Paul Schnaase",
+   "Paulus Schnase",
+   "prezydent miasta (burmistrz prezydujący)",
+   "Chojnice"
+  ],
+  [
+   "Simon Buchholtz",
+   "Simon Buchholtz",
+   "wiceprezydent miasta",
+   "Chojnice"
+  ],
+  [
+   "Joann Wolff",
+   "Joann Wolff",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Joann Vergin senior",
+   "Joann Vergin senior",
+   "kamlarz",
+   "Chojnice"
+  ],
+  [
+   "Joann Andreas Voigt",
+   "Joann Andreas Voigt",
+   "kamlarz",
+   "Chojnice"
+  ],
+  [
+   "Joann Vergin junior",
+   "Joann Vergin junior",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Michäel Kresin",
+   "Michel Kresin",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Joann Fritzius",
+   "Joann Fritzius",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Daniel Mosolff",
+   "Daniel Mosolff",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Gottfried Giese",
+   "Gottfried Giese",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Joann Wilke",
+   "Joann Wilck",
+   "kaznodzieja ewangelicki, chojniczanin",
+   "Chojnice"
+  ],
+  [
+   "Joann Valentin Vieweg",
+   "Joann Valentin Vieweg",
+   "kaznodzieja ewangelicki, pochodził z Halle",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Halle"
+ ],
+ "daty": [
+  "1726-10-10",
+  "1726"
+ ],
+ "uwagi": "Te same karty 24 i 25 co na skanie 18, ale ze współczesną kartką położoną na lewej stronie zamiast na prawej. Niemiecki tekst karty 24 (dokończenie umowy) jest w całości na skanie 18, tu przepisano tylko współczesny maszynopis archiwum leżący na dolnej połowie (w klamrach); jego dalszy ciąg jest na skanie 18. Prawa strona widoczna cała, więc przepisana w całości. „Gańsku” tak w maszynopisie. Formy ujednolicone Paulus Schnase, Michel Kresin i Joann Wilk przyjęto za innymi jednostkami (tu „Paul Schnaase”, „Michäel Kresin”, „Joann Wilke”); Wittwerck za umową na skanie 17 (tu „Wittwerg”). Imię Ephraim skreślono i nadpisano Benjamin, tak samo na skanie 17. Rajców od Vergina juniora do Giesego łączy klamra z dopiskiem „Rahtsverwandte”. Dawny numer karty 69 skreślony ołówkiem. Przy scalaniu jednostki: forma „Joann Wilck” jak w jednostkach 154 i 155."
+}

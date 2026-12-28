@@ -1,0 +1,177 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "24",
+   "tekst": [
+    "und gehen soll, lieffern, ~~wie auch~~ und aufbringen, wie auch die alte Glocke",
+    "alßdenn abnehmen und herunter bringen von dem Thurm. Dahingegen",
+    "verspricht Ein Raht der obgedachten Stadt Conitz der Frau Wittiben und",
+    "ihrem Sohne die alte Glocke, welche auf ihrem Gewicht ebenfalß gewo-",
+    "gen werden soll, zusamt denen beÿden alten Pfannen anzugeben, und die-",
+    "selbe biß an den Orth, woselbst sie soll gewogen werden, auf eigene Kosten",
+    "zu lieffern, auf jedes Pfund aber des alten Metalles neün Groschen preüßisch",
+    "zuzulegen, und das neüe Metall, so viel daßelbe am Gewicht mehr alß die",
+    "alte Glocke halten wird, mit einem Gulden preüßisch vor jedes Pfund, wie auch",
+    "vor die beÿde neüen Pfannen, zu bezahlen. Hierauf nun werden der Frau Wit-",
+    "tiben und ihrem Sohne auf Rechnung alsobald 400 f pr(eüßisch) außgezahlet, über",
+    "deren baaren Empfang dieselbe Einen Raht hierdurch bestens qvietiren, das",
+    "übrige wird beÿ der Abgabe und Lieferung der alten Glocke gegen Qvittung",
+    "richtig außgezahlet werden. Beÿ Abnehmung der alten, und Auffbringung",
+    "der neüen Glocke wird Ein Raht so viel Leüte, alß dazu nöthig seÿn werden,",
+    "bestellen, und selbige befriedigen, imgleichen den neüen Block, Beschlag, Kle-",
+    "pel und Riemen in Dantzig bezahlen. Zu mehrerer Beglaubigung und",
+    "Befestigung deßen allen sind zweÿ gleich lautende Stücke hievon außgeferti-",
+    "get, untergeschrieben und besiegelt worden, so geschehen in Conitz, d. 10.",
+    "Octobr A(nn)o 1726.",
+    "hier auff empfangen",
+    "400 f",
+    "Susanna Maria",
+    "Wiettwerckin"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "{~~69~~}",
+    "Oben um den Rand.",
+    "Soli Deo gloria. Divino auxilio fudit me",
+    "{Benjamin}",
+    "~~Ephraim~~ Wittwerg, Gedani, 1726.",
+    "Auf einer Seiten.",
+    "Rahts-Collegium, in Conitz.",
+    "Paul Schnaase, Præsident,",
+    "Simon Buchholtz, Vice-Præsident,",
+    "Joann Wolff, Bürgermeister,",
+    "Joann Vergin senior, Cämmerer,",
+    "Joann Andreas Voigt, Cämmerer,",
+    "Joann Vergin junior,",
+    "Michäel Kresin,",
+    "Joann Fritzius,",
+    "Daniel Mosolff,",
+    "Gottfried Giese,",
+    "Rahtsverwandte.",
+    "Auf der anderen Seiten",
+    "Evangelische Prediger, in Conitz.",
+    "Joann Wilke, Conicensis Prussus",
+    "{Jan Wolff,burmistrz,}",
+    "{Jan Wergin,komornik,}",
+    "{Jan Andrzej Voigt,komornik,}",
+    "{Jan Wergin junior,Michał Kresin,Jan Fritzius,Daniel Mosolff,}",
+    "{Gotfryd Giese,deputowani rady miejskiej.\"}",
+    "{Na drugiej stronie odlewu :}",
+    "{\" Ewangeliccy pradykanci w Chojnicach :}",
+    "{Jan Wilke chojniczanin z Prus}",
+    "{Jan Walenty Vieweg z Hali magdeburczyk\".}",
+    "{Poniżej : \" Po raz trzeci po pożarze wskrzesza dzwon ręka ludwisarza.}",
+    "{Niech Bóg ustrzeże dzwon od pęknięcia lub przegrzania i sprawi,}",
+    "{by dzwonił do późnych lat.\"-}"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie umowy rady Chojnic z ludwisarką z Gdańska, wdową Susanną Marią Wittwerck i jej synem, o nowy dzwon, z 10 października 1726 r. Rada odda stary dzwon z dwiema panwiami, dopłaci 9 groszy pruskich od funta starego metalu i gulden pruski od funta nowego; na rachunek wypłaca od razu 400 florenów, co wdowa kwituje. Po prawej projekt napisów na dzwon: ludwisarz, skład rady i kaznodzieje ewangeliccy.",
+ "osoby": [
+  [
+   "Susanna Maria\nWiettwerckin",
+   "Susanna Maria Wittwerck",
+   "wdowa, prowadzi ludwisarnię, strona umowy, podpisana",
+   "Gdańsk"
+  ],
+  [
+   "ihrem Sohne",
+   "Benjamin Wittwerck",
+   "ludwisarz, syn Susanny Marii, strona umowy",
+   "Gdańsk"
+  ],
+  [
+   "Paul Schnaase",
+   "Paulus Schnase",
+   "prezydent miasta (burmistrz prezydujący)",
+   "Chojnice"
+  ],
+  [
+   "Simon Buchholtz",
+   "Simon Buchholtz",
+   "wiceprezydent miasta",
+   "Chojnice"
+  ],
+  [
+   "Joann Wolff",
+   "Joann Wolff",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Joann Vergin senior",
+   "Joann Vergin senior",
+   "kamlarz",
+   "Chojnice"
+  ],
+  [
+   "Joann Andreas Voigt",
+   "Joann Andreas Voigt",
+   "kamlarz",
+   "Chojnice"
+  ],
+  [
+   "Joann Vergin junior",
+   "Joann Vergin junior",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Michäel Kresin",
+   "Michel Kresin",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Joann Fritzius",
+   "Joann Fritzius",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Daniel Mosolff",
+   "Daniel Mosolff",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Gottfried Giese",
+   "Gottfried Giese",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Joann Wilke",
+   "Joann Wilck",
+   "kaznodzieja ewangelicki, chojniczanin",
+   "Chojnice"
+  ],
+  [
+   "Jan Walenty Vieweg",
+   "Joann Valentin Vieweg",
+   "kaznodzieja ewangelicki, pochodził z Halle",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Halle"
+ ],
+ "daty": [
+  "1726-10-10"
+ ],
+ "uwagi": "Lewa strona to ciąg dalszy umowy ze skanu 17. Podpis i kwit na 400 f inną ręką niż umowa; kwit stoi na prawo od podpisu. W podpisie „Wiettwerckin” (między „Wiett” i „werckin” odstęp), w umowie na skanie 17 „Wittwerckin”. Kilka pojedynczych słów przeprawiono (np. „Thurm”). Dolną część prawej strony zasłania współczesna kartka archiwum z maszynopisem (przepisana w klamrach), druga część tłumaczenia; początek jest na kartce na skanie 19. Pełny tekst prawej strony także na skanie 19. „komornik” w maszynopisie to błędne tłumaczenie „Cämmerer” (kamlarz). Formy ujednolicone Paulus Schnase, Michel Kresin i Joann Wilk przyjęto za innymi jednostkami (tu „Paul Schnaase”, „Michäel Kresin”, „Joann Wilke”); Wittwerck za umową na skanie 17 (tu „Wittwerg”). Imię Ephraim skreślono i nadpisano Benjamin, tak samo na skanie 17. Rajców od Vergina juniora do Giesego łączy klamra z dopiskiem „Rahtsverwandte”. Dawny numer karty 69 skreślony ołówkiem. Przy scalaniu jednostki: forma „Joann Wilck” jak w jednostkach 154 i 155."
+}

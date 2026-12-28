@@ -1,0 +1,72 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "28",
+   "tekst": [
+    "Rechnung wegen der neüen Glocke,",
+    "A(nn)o 1726.",
+    "Num. 56."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "29",
+   "tekst": [
+    "Specification Wegen der Neüen",
+    "Klocke",
+    "{~~73~~}",
+    "1726",
+    "d. 11. Novemb. | Die Neüe Klocke wieget | 18. Centner. 20 lb.",
+    "Laager darZu | 37 1/2 lb",
+    "Sum(m)a. | 18. C. 57. 1/2 lb",
+    "Die alte Klocke Wieget",
+    "mit den Lager. | 16 C. 51 lb",
+    "Ist also Neü Metal. | 2. C. 6 1/2 lb",
+    " | 18. C. 57 1/2 lb.",
+    "Arbeits Lohn Vor die Klocke und Lager.",
+    "Vor 16 C. 51 oder 1971 lb à 9 gr | f 591 | 9",
+    "2 C 57 1/2 oder 246 1/2 lb Neü Metall. à f 1. | f 246 | –",
+    "Vor den Eichenen Klotz Zu beschlagen | f 55 | –",
+    "Vor den Kleppel so da wiegt 72 lb. à 12 gr | f 28 | 24",
+    "Vor den Eichen Klotz. und auß Zu haüen | f 15 | –",
+    "Vor den Riemen Zu der Klocke | f 2 | –",
+    "UnKosten den Klotz hin und herr Zu führen | f 1 | –",
+    "Vor die alte Klocke und hebZeüg Nach Dantzig fuhrloh(n) | f 25 | 6",
+    "Vor Sieben Leuchter in die Kierch auff den RathStuhl | f 21 | –",
+    "Den Gesellen Zur Discretion | f 8 | –",
+    "Auff die gutte[?] grosch u d. Marcksch gelde | f 6 | –",
+    "Vors Speisen, so wohl Zum Ehesten alß ander Mahl da die",
+    "giesers hier wahren | f 9 | –",
+    "2 Scheffel haber deh(m) Fuhrma(n) | f 2 | 12.",
+    "Sum(m)a. | f 1010 | 21",
+    "Hierauff Empfang",
+    "5 lb Mettall à 18 gr. | f 3.",
+    "bargeldt | f 1007. 21 gr.",
+    " | 1010 21 gr",
+    "27.",
+    "22 Januar. | Diese f 1007. 21 gr. werden der Kierch Von deh(m) auff der Stadt",
+    "Stehendes Capital. abgeschrieben. Laut E. W. w Raths[?]: Schluß."
+   ]
+  }
+ ],
+ "streszczenie": "Zestawienie kosztów nowego dzwonu z 11 listopada 1726 r.: robocizna, metal, okucie, serce, dębowa belka, przewóz starego dzwonu do Gdańska, siedem świeczników do ławy rady i wydatki na ludwisarzy, razem 1010 florenów 21 groszy. Po odliczeniu 3 florenów za 5 funtów metalu wypłacono 1007 florenów 21 groszy. 22 stycznia 1727 r. sumę tę, zgodnie z uchwałą rady, odpisano kościołowi od kapitału ulokowanego u miasta.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1726-11-11",
+  "1727-01-22"
+ ],
+ "uwagi": "Lewa strona to odwrocie rachunku ze skanu 20 (przebija z niego pismo), z zapiską kancelarii; u góry współczesna podklejka z białego papieru. Prawa strona to osobne zestawienie tych samych kosztów inną ręką. Początki dat na lewym marginesie giną w oprawie: z „d.” widać resztkę, a z „27.” przed „22 Januar.” tylko końcówkę roku, stąd 1727. Pozycje sumują się do 1010 f 21. W wierszu „2 C 57 1/2 oder 246 1/2 lb” pisarz się pomylił: 246 1/2 funta to 2 centnary 6 1/2 funta (po 120 funtów), jak wyżej i na skanie 20. Świeczniki kosztują tu 21 f, na skanie 20 18 f; różnicę 3 f tłumaczy metal przyjęty w zamian. Znak grosza oddano przez „gr”, znak funta przez „lb”, „C.” to centnar. Cudzysłowy i kreski przy wierszach pominięto, podobnie jak ukośną kreskę końcową. „Raths” poprawiane i zalane atramentem; „E. W. w” to skrót tytułu rady, nierozwinięty. Dawny numer karty 73 skreślony ołówkiem. Osób z nazwiska nie ma. Miejscem jest Chojnice, choć na tym skanie nie jest nazwane; wynika to z umowy na skanach 17–20."
+}
