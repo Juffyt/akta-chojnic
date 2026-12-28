@@ -1,0 +1,63 @@
+{
+ "skan": 40,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "38",
+   "tekst": [
+    "{AR, dz. V}",
+    "Celsissima Princeps ac Domina,",
+    "Domina et Capitanea gratiosissima.",
+    "Exoptatissimum Celsitudinis Suæ adventum in has oras",
+    "qvi nuntiaverant dudum et antea, magnam certe lœti-",
+    "tiam in me excitaverant; spe autem omni tantæ felicita-",
+    "tis frustratum me sentiens, recurro ad solitum et unicum",
+    "afflictorum solatium, calamo siqvidem concredo animi",
+    "mei angustias, qvas ore indiserto exprimere ad præsens",
+    "non valeo. Cum enim Generosus Adamus Michäel",
+    "Poczynski Capitaneus[?] Sacræ Regiæ Majestatis, qvi sub",
+    "altissimo imperio Celsissimi Principis, Exercituum Magni",
+    "Ducatus Lithuaniæ Ducis Campestris, Suæ vero Celsitudinis",
+    "Filii Herois gloriosissimi, stipendia meretur, ante qvadri-",
+    "ennium ferme elapsum debitum qvoddam pro summa",
+    "necessitate regiminis apud me contraxisset, summam adeoq(ue)",
+    "centum aureorum ungaricalium effective a me mutuo acce-",
+    "pisset, in eo maiorem qvoq(ue) fidem ac pleniorem rei certitudinem",
+    "{110-29[?]}"
+   ]
+  }
+ ],
+ "streszczenie": "Początek listu burmistrza Chojnic Lessego z 27 listopada 1741 r. do księżnej, starościny człuchowskiej. Zawiedziony, że księżna nie przyjechała, pisze o swoim kłopocie: kapitan królewski Adam Michał Poczynski, służący pod jej synem, hetmanem polnym litewskim, pożyczył od niego blisko cztery lata wcześniej sto czerwonych złotych węgierskich na pilne potrzeby regimentu.",
+ "osoby": [
+  [
+   "Celsissima Princeps ac Domina",
+   "",
+   "adresatka, księżna, starościna człuchowska",
+   ""
+  ],
+  [
+   "Adamus Michäel\nPoczynski",
+   "Adamus Michäel Poczynski",
+   "kapitan królewski, dłużnik",
+   ""
+  ],
+  [
+   "Celsissimi Principis",
+   "",
+   "książę, hetman polny litewski, syn adresatki",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1741-11-27"
+ ],
+ "uwagi": "Początek listu; ciąg dalszy na skanach 41 i 42, adres na skanie 43. Data i nadawca ze skanu 42, nazwisko adresatki jest dopiero na stronie adresowej. Syn adresatki podany tylko tytułem. Końcówka słowa „Capitaneus” zamazana poprawką, możliwe też „Capitanus”; na skanie 41 „Capitano”. Poprawki atramentem także w „nuntiaverant”, „præsens” i „acce-”. Dopisek na dole na późniejszym pasku papieru, którym podklejono brzeg; pierwszy znak niepewny. Numer karty słabo widoczny w zacieku. U góry z prawej duży zaciek i ubytek papieru."
+}
