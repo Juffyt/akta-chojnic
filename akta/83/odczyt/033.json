@@ -1,0 +1,252 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "58",
+   "tekst": [
+    "Anno 1699 S: Thomæ sindt die",
+    "gewönlichen Interessen außgetheilet. | fl | g",
+    "Herren Predigern. | 6 | –",
+    "H Schul Collegen | 2 | –",
+    "Fr. Sivertschen | 1 | –",
+    "Fr Urschul | – | 24",
+    "Fr. Woÿkschen | – | 24",
+    "alt aschbarnschen | – | 12",
+    "Fr Florent. Zaddakin | 1 | 9",
+    "Mst(r) Hanschen | – | 6",
+    "blinde baderschen | – | 12",
+    "Hospital | 1 | 6",
+    "alt Kannen gießerschen | – | 9",
+    "alt Klütkschen | – | 12",
+    "Lahm Lucie | – | 9",
+    "Lahm Lehnen | – | 6",
+    "Panckninschen | – | 12",
+    "Woÿwan | – | 12",
+    "alten Even Kokofschen [?] Schwester | – | 12",
+    "dem alten Hartken | – | 6",
+    "klein Jabken | – | 6",
+    "alt Hundtpeitzersche | – | 6",
+    "Stockschen | – | 12",
+    "der alten Kaschen | – | 3",
+    "der krancken Magdt im alt(en) Hospital | – | 6",
+    "der armen Magdt so d(as) Schwere gebrechen bekombt | – | 6",
+    "Facit fl. | 18 | 0",
+    "H ~~Braun rest 6 fl~~ abgeführt [?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "59",
+   "tekst": [
+    "Anno 1700 S: Thomæ Apostoli",
+    "sindt die gewönlichen Interessen außgetheilet | fl | gl.",
+    "Hern Predigern | 6 | –",
+    "H Schuel Collegen | 2 | –",
+    "Fr Sivertsche | 1 | –",
+    "Fr Urschul | 1 | –",
+    "Fr Woÿkschen | – | 24",
+    "Hospital | 1 | 6",
+    "alt Aschbernersche | – | 12",
+    "Klütschen | – | 12",
+    "Ann Voschen [?] | – | 6",
+    "Mst Hanschen | – | 6",
+    "Panckninschen | – | 12",
+    "alt Kannengisterschen | – | 6",
+    "Lahm Lehn | – | 6",
+    "alt Hundtpeitzerschen | – | 6",
+    "der krancken Magdt im alt Hospital | – | 6",
+    "alt Kaschen | – | 6",
+    "Woÿwanschen | – | 12",
+    "Lahm Lucie | – | 9",
+    "der Magdt die d(as) Schwere gebrech(en) hatt | – | 6",
+    "klein Jabken [?] | – | 6",
+    "alten Even Kokofschen [?] Schwester | – | 12",
+    "Patzschen oder Mosolffsche | – | 12",
+    "der blinden Baders Kaschen | – | 12",
+    "Fr Florentin Zaddackin | 1 | 3",
+    "Facit fl. | 18 | 0"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 fl odsetek z legatu w dniu św. Tomasza 1699 i 1700 r.: kaznodzieje, nauczyciele szkolni, szpital, wdowy, chore służące i ubodzy. Pod listą z 1699 r. skreślono zapis o zaległych 6 fl pana Brauna.",
+ "osoby": [
+  [
+   "Fr. Sivertschen",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym",
+   ""
+  ],
+  [
+   "Fr Sivertsche",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym",
+   ""
+  ],
+  [
+   "Fr Urschul",
+   "",
+   "obdarowana z legatu, wcześniej zapisywana jako siostra kotlarza (lub Kupferschmidta)",
+   ""
+  ],
+  [
+   "Fr. Woÿkschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Woÿkschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "aschbarnschen",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbernersche",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Florent. Zaddakin",
+   "Florentina Zadack",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Florentin Zaddackin",
+   "Florentina Zadack",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mst(r) Hanschen",
+   "",
+   "obdarowana z legatu, żona lub wdowa po majstrze Hansie",
+   ""
+  ],
+  [
+   "Mst Hanschen",
+   "",
+   "obdarowana z legatu, żona lub wdowa po majstrze Hansie",
+   ""
+  ],
+  [
+   "Klütkschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klütschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckninschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woÿwan",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woÿwanschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Even Kokofschen",
+   "",
+   "jej siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "dem alten Hartken",
+   "",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "klein Jabken",
+   "",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Stockschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "der alten Kaschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "alt Kaschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Ann Voschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Patzschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mosolffsche",
+   "Mosolff",
+   "obdarowana z legatu, w tekście także Patzschen",
+   ""
+  ],
+  [
+   "Baders Kaschen",
+   "",
+   "obdarowana z legatu, niewidoma",
+   ""
+  ],
+  [
+   "Braun",
+   "Braun",
+   "dłużnik fundacji, zalega z odsetkami 6 fl",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1699-12-21",
+  "1700-12-21"
+ ],
+ "uwagi": "Obie sumy zgadzają się (po 18 fl). Kwota grosza przy Zaddakin z 1699 r. poprawiana; 9 zgadza się z sumą. Nazwisko „Ann Voschen” (1700) niepewne, może „Voßen” lub „Voßken”. „Kannengisterschen” tak w rękopisie, chodzi o żonę lub wdowę po konwisarzu (gdzie indziej „Kannengießersche”). Słowo „Jabken” z 1700 r. poprawiane i niepewne. Końcówka nazwiska „Kokofschen” w obu latach niepewna (gdzie indziej „Kokofsken”). Na marginesie kreski. „Schwere gebrechen” to zapewne padaczka. Na karcie 59 widać też starszy numer 79."
+}

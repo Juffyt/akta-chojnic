@@ -1,0 +1,251 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "60",
+   "tekst": [
+    "Anno 1701 S. Thomæ sindt die",
+    "gewönlichen Interessen außgetheilet | fl | gl.",
+    "D(en) Herrn Prædigern a 3 fl. | 6 | –",
+    "H Schuel Collegen | 2 | –",
+    "Fr Sivertschen | 1 | –",
+    "Fr Urschulen | 1 | –",
+    "Fr. Woÿkschen | – | 24",
+    "Hospital | 1 | 6",
+    "alt aschbernerschen der witfrauen | – | 12",
+    "Klütschen | – | 9",
+    "alten Meister Hanschen | – | 6",
+    "Panckninschen | – | 9",
+    "alt Kannengiserschen | – | 6",
+    "lahm Lehnen | – | 6",
+    "alt Hundepeitzerschen | – | 6",
+    "der krancken Magdt | – | 6",
+    "Woÿwan | – | 12",
+    "lahm Lucie | – | 6",
+    "klein Jabken | – | 6",
+    "der alten Even Kokowsken Schwester | – | 9",
+    "der blinden Baders Kaschen | – | 12",
+    "der alten Dreylerschen [?] | – | 9",
+    "alten Landtmeserschen | – | 9",
+    "der Martin Bensicschen [?] da der Man weg wahr | – | 15",
+    "der Stockschen | – | 9",
+    "Fr Florent Zaddackschen | 1 | 3 [?]",
+    "Summa fl. | 18 | 0",
+    "H Braun rest. 6 fl. mir"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "61",
+   "tekst": [
+    "Anno 1702 S Thomæ sindt die",
+    "gewönligen Interessen außgetheilet | fl | gl.",
+    "D(en) Hern Prædigern a 3 fl. | 6 | –",
+    "H Schuel Collegen a 1 fl. | 2 | –",
+    "Fr Sivertschen | 1 | –",
+    "Fr Urschulen | 1 | –",
+    "Hospital | 1 | 6",
+    "Klütschen | – | 6",
+    "alt aschbernersche | – | 12",
+    "Panckninsche | – | 9",
+    "alt Kannengießerschen | – | 6",
+    "Lam Lehnen | – | 6",
+    "alt Hundepeitzerschen | – | 6",
+    "der krancken Magdt | – | 6",
+    "Woÿwan | – | 12",
+    "klein Jabken [?] | – | 6",
+    "der alten Even Kokowschen Schwester | – | 9",
+    "der blinden Baders Kaschen | – | 12",
+    "der alten Dreylerschen [?] | – | 12",
+    "der alten Landtmeßerschen | – | 12",
+    "der Martin Bensicschen [?] | – | 15",
+    "der Stockschen | – | 9",
+    "der alten Fr Mster Hanschen | – | 6",
+    "der alten Gröningschen | – | 12",
+    "der alten Patzschen | – | 12",
+    "der Magdt so d(as) böse [?] gebrechen | – | 6",
+    "der alten Sperlingschen | – | 3",
+    "alten Lubenauschen | – | 9",
+    "der krancken Magdt Marie | – | 6",
+    "Fr Zadackschen | – | 12",
+    "Summa fl. | 18 | – 0",
+    "H Braun rest mir 6 fl"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 18 fl odsetek z legatu w dniu św. Tomasza 1701 i 1702 r.: kaznodzieje, nauczyciele szkolni, szpital, wdowy, chore służące i ubodzy. W obu latach pan Braun zalega z 6 fl.",
+ "osoby": [
+  [
+   "Fr Sivertschen",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym",
+   ""
+  ],
+  [
+   "Fr Urschulen",
+   "",
+   "obdarowana z legatu, wcześniej zapisywana jako siostra kotlarza (lub Kupferschmidta)",
+   ""
+  ],
+  [
+   "Fr. Woÿkschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "aschbernerschen",
+   "Aschberner",
+   "obdarowana z legatu, wdowa",
+   ""
+  ],
+  [
+   "aschbernersche",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klütschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Meister Hanschen",
+   "",
+   "obdarowana z legatu, żona lub wdowa po majstrze Hansie",
+   ""
+  ],
+  [
+   "Fr Mster Hanschen",
+   "",
+   "obdarowana z legatu, żona lub wdowa po majstrze Hansie",
+   ""
+  ],
+  [
+   "Panckninschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckninsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woÿwan",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "klein Jabken",
+   "",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "Even Kokowsken",
+   "",
+   "jej siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Even Kokowschen",
+   "",
+   "jej siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Baders Kaschen",
+   "",
+   "obdarowana z legatu, niewidoma",
+   ""
+  ],
+  [
+   "Dreylerschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Martin Bensicschen",
+   "",
+   "obdarowana z legatu, żona Martina, którego nie było na miejscu",
+   ""
+  ],
+  [
+   "Stockschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Florent Zaddackschen",
+   "Florentina Zadack",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Zadackschen",
+   "Zadack",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gröningschen",
+   "Gröning",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Patzschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sperlingschen",
+   "Sperling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lubenauschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Magdt Marie",
+   "",
+   "obdarowana z legatu, chora służąca",
+   ""
+  ],
+  [
+   "H Braun",
+   "Braun",
+   "dłużnik fundacji, zalega z odsetkami 6 fl",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1701-12-21",
+  "1702-12-21"
+ ],
+ "uwagi": "Obie sumy zgadzają się (po 18 fl). Kwota grosza przy Zaddackschen z 1701 r. zalana kleksem, 3 wynika z sumy; kwota Zadackschen z 1702 r. poprawiana. „Dreylerschen” niepewne, na skanie 35 zapewne ta sama kobieta to „Drechslerschen” (tokarzowa). Nazwisko „Bensicschen” niepewne; „Jabken” z 1702 r. też, może „Jabucken” lub „Jabecken”. „böse” można też czytać „biese”. Na marginesie kreski, przy liście z 1702 r. także krzyżyki. Na karcie 61 widać też starszy numer 81."
+}

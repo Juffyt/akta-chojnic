@@ -1,0 +1,208 @@
+{
+ "skan": 35,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "62",
+   "tekst": [
+    "Anno 1703. am tage S: Thomæ seÿnd die gewöhnlichen",
+    "Interessen von fl 300 richtig außgetheület, wie zu sehen.",
+    "Auff der Stadt stehen 200 fl undt beÿ H(err) Braunen 100. geben 6 pro cent.",
+    "D(en) Herren Prædigern — à 3 fl | 6 | –",
+    "2. Schul Collegen — a 1 | 2 | –",
+    "Inß Hospitahl | 1 | 6.",
+    "Alt Klütschen | 0 | 9.",
+    "Kannengißerschen | – | 9.",
+    "alt Drechslerschen | – | 12.",
+    "Woÿwahnsche | – | 12.",
+    "alte Hundpeitscherschen | – | 6.",
+    "Krancken Magd | – | 6.",
+    "Kackoffsken Schwester | – | 9.",
+    "Lahm Lehnen | – | 6.",
+    "alt Lubnauschen | – | 9.",
+    "Wruckschen | – | 0.",
+    "Landtmesserschen | – | 15.",
+    "Gröhningschen | – | 12.",
+    "Panckenihnschen | – | 9.",
+    "alte Garde | – | 3.",
+    "Pracher König | – | 3.",
+    "Stockschen | – | 9.",
+    "Flöhmschen heckerschen | – | 6.",
+    "alt Bahrtmanschen | – | 6.",
+    "Sperlingschen | – | 6.",
+    "Aschbernerschen | – | 12.",
+    "Zadachschen | 1. | 0.",
+    "Mons. Jergen Bucholtz zum studiren d(as) übrige | 3 | 0",
+    "Summa fl | 18. | 6."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "63",
+   "tekst": [
+    "Anno 1704 am tage S: Thomæ seÿnd die Interess gelder von",
+    "d(en) fl 200, so auff der Stadt stehen, außgetheilet worden, von d(en)",
+    "fl 100 aber so beÿ H(errn) Braunen stehen, ist die Interesse n(on) abgetragen",
+    "Alß d(en) H(erren) Prädigern iedem à fl — 3 | 6 | –",
+    "Schul Collegen a fl — 1 | 2 | –",
+    "Hospitahl | 1 | 6.",
+    "Alt Klühtschen | 0 | 9.",
+    "Dem jungen Bucholtzen zu fort=",
+    "setzungk seiner studien | 2 | 15.",
+    "| 12 |",
+    "Von Ao. 1704. ist Seel. H. George Braun ~~rest[...]~~ {schuldig} die Intressen",
+    "von itzigen [?] jahr fl 6. geblieben."
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu w dniu św. Tomasza 1703 i 1704 r. Kapitał to 300 fl na 6 procent: 200 fl u miasta i 100 fl u pana Brauna; w 1704 r. Braun odsetek nie zapłacił, więc rozdano tylko 12 fl. Część pieniędzy dostał Bucholtz na studia.",
+ "osoby": [
+  [
+   "H(err) Braunen",
+   "Braun",
+   "dłużnik fundacji, ma u siebie 100 fl kapitału",
+   ""
+  ],
+  [
+   "H(errn) Braunen",
+   "Braun",
+   "dłużnik fundacji, ma u siebie 100 fl kapitału",
+   ""
+  ],
+  [
+   "Seel. H. George Braun",
+   "Georg Braun",
+   "dłużnik fundacji, zmarły, winien odsetki 6 fl za 1704 r.",
+   ""
+  ],
+  [
+   "Klütschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klühtschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Drechslerschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woÿwahnsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Kackoffsken",
+   "",
+   "jej siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Lubnauschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wruckschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Gröhningschen",
+   "Gröning",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckenihnschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "alte Garde",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Pracher König",
+   "",
+   "obdarowany z legatu, przezwisko lub funkcja: „król żebraków”",
+   ""
+  ],
+  [
+   "Stockschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Flöhmschen",
+   "",
+   "obdarowana z legatu, przekupka",
+   ""
+  ],
+  [
+   "Bahrtmanschen",
+   "Bartmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Sperlingschen",
+   "Sperling",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbernerschen",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Zadachschen",
+   "Zadack",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Jergen Bucholtz",
+   "George Bucholtz",
+   "obdarowany z legatu na studia",
+   ""
+  ],
+  [
+   "jungen Bucholtzen",
+   "Bucholtz",
+   "obdarowany z legatu na dalsze studia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1703-12-21",
+  "1704-12-21"
+ ],
+ "uwagi": "Inna, wyraźniejsza ręka niż na poprzednich skanach. Z pozycji listy z 1703 r. wychodzi 18 fl 15 gr, a zapisano 18 fl 6 gr; przyczyna różnicy nieustalona. Przy Wruckschen zapisano 0. Suma z 1704 r. (12 fl) się zgadza. Zdanie o zmarłym George Braunie dopisała pod listą inna ręka; „n(on)” w nagłówku z 1704 r. to rozwinięty znak skrótu. „Klütschen” i „alte Garde” bez pewności, czy to nazwiska. Dolna połowa karty 63 pusta, przebija pismo z drugiej strony. Na karcie 63 widać też starszy numer 83."
+}

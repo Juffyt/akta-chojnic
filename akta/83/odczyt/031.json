@@ -1,0 +1,240 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "54",
+   "tekst": [
+    "Anno 1695 am Tage S. Thomæ sindt die",
+    "Interess außgetheilet wie folget",
+    "Den Hern Prädigern a 3 fl. | 6 | –",
+    "D(en) Hern Schul Collegen. 3. | 3 | –",
+    "Fr Sivertschen | 1 | –",
+    "Stockschen | – | 12",
+    "Fr Urschulken. Kupfferschmids Schwester | – | 18",
+    "Fr Mendischen Cantors witwe | – | 18",
+    "Klütschen | – | 12",
+    "hinckende Hundpeitzersche | – | 6",
+    "Lame Lucie | – | 12",
+    "alt Bartmanschen | – | 12",
+    "alt Nachtwechterschen | – | 6",
+    "Anna Sützen [?] | – | 12",
+    "Hospital | – | 24",
+    "Panckninsche | – | 12",
+    "alt aschbarnersche | – | 12",
+    "Eva Kockofsken Schwester | – | 12",
+    "Woÿwansche | – | 12",
+    "Schwartz Tischersche | – | 12",
+    "Lam Lenen | – | 6",
+    "alten Even | – | 6",
+    "Meybaumschen | – | 6",
+    "Fr. Florent Zaddackin | ~~1~~ | 24",
+    "alt Stad Knechtsche | – | 6",
+    "ist richtig außgetheilt | 18 |",
+    "~~richtig außgefolget [?]~~ bleibt [?] ~~H Braun~~ rest 6 fl"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "55",
+   "tekst": [
+    "Ao 1696 am Tage Sanct Thomæ",
+    "sindt die Interessen außgetheilet worden. | fl | g",
+    "Den Herren Prädiegern a 3 fl. | 6 | –",
+    "Hern Schuel Collegen. a 1 fl | 2 | –",
+    "Fr Sivertschen | 1 | –",
+    "Fr Urschul Kupfferschmieds Schwester | – | 18",
+    "Fr Mendsche Cantors witwe | – | 18",
+    "alt Bartmansche | – | 12",
+    "Stockschen | – | 12",
+    "Lame Lucie | – | 9",
+    "alt Nachtwechterschen | – | 6",
+    "Panckninschen | – | 12",
+    "alt Aschbarnerschen | – | 12",
+    "Woÿwan | – | 12",
+    "~~Meibaumsche [?]~~ Hospital | 1 | 6",
+    "Eva Kokofsken Schwester | – | 12",
+    "alt Stadt Knechtschen | – | 6",
+    "alt Kannen gießerschen | – | 12",
+    "alten Elßen | – | 6",
+    "Lamen Lehnen | – | 6",
+    "Alt Grete | – | 6",
+    "alten Hartken | – | 6",
+    "alt Klutkschen | – | 12",
+    "Fr Florent. Zaddacksche | 1 | 15",
+    "Dem kleinen Jabken | – | 6",
+    "Einem alten lahmen Mann | – | 9",
+    "ist außgetheilet fl. Facit | 18 |",
+    "H Braun Rest. 6 fl mir"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu w dniu św. Tomasza 1695 i 1696 r., po 18 fl: kaznodzieje, nauczyciele szkolni, szpital, wdowy i ubodzy. Pod listami zapisano, że pan Braun zalega z 6 fl.",
+ "osoby": [
+  [
+   "Fr Sivertschen",
+   "Siebert",
+   "obdarowana z legatu, wdowa po duchownym",
+   ""
+  ],
+  [
+   "Stockschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Urschulken. Kupfferschmids Schwester",
+   "",
+   "obdarowana z legatu, siostra kotlarza (lub Kupferschmidta)",
+   ""
+  ],
+  [
+   "Fr Urschul Kupfferschmieds Schwester",
+   "",
+   "obdarowana z legatu, siostra kotlarza (lub Kupferschmidta)",
+   ""
+  ],
+  [
+   "Fr Mendischen",
+   "",
+   "obdarowana z legatu, wdowa po kantorze",
+   ""
+  ],
+  [
+   "Fr Mendsche",
+   "",
+   "obdarowana z legatu, wdowa po kantorze",
+   ""
+  ],
+  [
+   "Klütschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Klutkschen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bartmanschen",
+   "Bartmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bartmansche",
+   "Bartmann",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Anna Sützen",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Panckninsche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "aschbarnersche",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Aschbarnerschen",
+   "Aschberner",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Eva Kockofsken",
+   "",
+   "jej siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Eva Kokofsken",
+   "",
+   "jej siostra obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woÿwansche",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Woÿwan",
+   "",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Meybaumschen",
+   "Meybaum",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Meibaumsche",
+   "Meybaum",
+   "wpis skreślony",
+   ""
+  ],
+  [
+   "Fr. Florent Zaddackin",
+   "Florentina Zadack",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "Fr Florent. Zaddacksche",
+   "Florentina Zadack",
+   "obdarowana z legatu",
+   ""
+  ],
+  [
+   "alten Hartken",
+   "",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "kleinen Jabken",
+   "",
+   "obdarowany z legatu",
+   ""
+  ],
+  [
+   "H Braun",
+   "Braun",
+   "dłużnik fundacji, zalega z odsetkami 6 fl",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1695-12-21",
+  "1696-12-21"
+ ],
+ "uwagi": "Suma listy z 1695 r. się zgadza (18 fl). Z pozycji listy z 1696 r. wychodzi 18 fl 3 gr, a zapisano 18 fl. Kwota przy Zaddackin (1695) poprawiana: skreślone 1, zostało 24. Nazwisko „Sützen” niepewne, na skanach 29-30 ta sama osoba to „Sichen”; „Woÿwansche” z 1695 r. można też czytać „Weÿwansche”. Dolny dopisek pod listą z 1695 r. w większej części skreślony i słabo czytelny. Na marginesie listy z 1695 r. kreski i krzyżyki. Na karcie 55 widać też starszy numer, zapewne 75."
+}
