@@ -1,0 +1,81 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "30",
+   "tekst": [
+    "{Jhr Gresameg[?] [...] H(errn)[?] CrohnSchatz-}",
+    "{meisters Vniversal so publiciret}",
+    "{undt angeschlagen werden sol}",
+    "{./. 1658.}",
+    "{Boguslai Leszczynski Capitanei Człuchoviensis}",
+    "{Mandatum de manutenendis literis Salvi Conductus}",
+    "{per S. R. M(ajes)t(at)em Civitati Conicensi concessis.}",
+    "{A(nn)o 1658.}",
+    "{Num. 81.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "Poświadczenie wydane dla m.Chojnice w związku z zabój-",
+    "stwem porucznika Eberhardta Krzysztofa von Brügnera,po-",
+    "twierdzające ujęcie sprawcy i zabezpieczenie go.",
+    "Frydląd,dnia 9.03.1665 r.",
+    "(-)Ropping",
+    "(odcisk sygnetu)"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona to odwrocie pisma z 1658 r. z dwiema notatkami: niemiecką o uniwersale podskarbiego koronnego do ogłoszenia i przybicia oraz łacińską o nakazie starosty człuchowskiego Bogusława Leszczyńskiego, by przestrzegać listu żelaznego nadanego Chojnicom przez króla. Po prawej współczesna kartka archiwum ze streszczeniem poświadczenia z 9 marca 1665 r. dla Chojnic w sprawie zabójstwa porucznika von Brügnera.",
+ "osoby": [
+  [
+   "CrohnSchatz",
+   "",
+   "podskarbi koronny, wystawca uniwersału",
+   ""
+  ],
+  [
+   "Boguslai Leszczynski",
+   "Bogusław Leszczynski",
+   "starosta człuchowski, wystawca nakazu",
+   "Człuchów"
+  ],
+  [
+   "S. R. M(ajes)t(at)em",
+   "",
+   "król, nadał Chojnicom list żelazny",
+   ""
+  ],
+  [
+   "Eberhardta Krzysztofa von Brügnera",
+   "Eberhardt Christof von Brügner",
+   "porucznik, zabity w Chojnicach",
+   ""
+  ],
+  [
+   "Ropping",
+   "Kopping",
+   "wystawca poświadczenia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1658",
+  "1665-03-09"
+ ],
+ "uwagi": "Lewa strona: odwrocie pisma ze skanu 20 (karta 30), ze śladami pieczęci i odciskami. Niemiecka notatka jest napisana w poprzek (bokiem). W pierwszym wierszu niemieckiej notatki tytuł po „Jhr” jest niepewny. Podskarbi koronny z niemieckiej notatki to według skanu 20 zapewne ten sam Leszczyński. Prawa strona: maszynopisowa kartka archiwum zasłania dolną część rękopisu; rękopis to ta sama strona co na skanie 22 i tam jest przepisany. Skreślone ołówkiem „11” u góry to dawny numer. Na kartce jest „Ropping”, ale na rękopisie podpis czyta się „Kopping”, a notatka kancelarii na skanie 23 ma „Koppingij”; stąd forma ujednolicona. Imiona porucznika w formie ujednoliconej według rękopisu ze skanu 22. „Frydląd” (w rękopisie „FridLandt”) nie rozpoznano na pewno, dlatego nie ma go w miejscach."
+}

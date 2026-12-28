@@ -1,0 +1,71 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "31",
+   "tekst": [
+    "{~~11~~}",
+    "Demnach ein Kläglicher todesfal nechst verwichenen",
+    "5.ten Martÿ dieses 1665sten Jahres sich beÿ der König-",
+    "lichen Stadt Conitz Zugetragen, in dem der Edle Veste",
+    "undt Manhaffte H(er)r Leutenant Eberhardt Christof",
+    "von Brügner entleibet worden, da meine Leute den",
+    "thäter feste genom(m)en, undt mehrer sicherheit halben",
+    "vor denselben ein Losament in der Stadt erbeten,",
+    "biß mir dessen Wissendtschafft Zugebracht würde,",
+    "undt ich nu solchen thäter alß meinen Gefangenen",
+    "von dar Zu mir undt in meine sichere verwahrung",
+    "nehmen müssen, alß quietire ich hiemit die Stadt",
+    "deßfalß, undt gelobe Krafft diesem die gedachte",
+    "Stadt undt dero Bürgere undt einwohner vor ie-",
+    "der-Männiglichen an undt Zusprüche, so ihnen deß-",
+    "wegen Könten gemachet werden, noht undt schadloß",
+    "Zuhalten, in alle Kom(m)ende Zeiten. Zu mehrer",
+    "sicherung dessen hab ich mich mit eigener handt unter",
+    "schrieben undt solches mit meinen Petzschafft be-",
+    "Krefftiget, So Gegeben undt geschehen in FridLandt",
+    "den 9. Martÿ A(nn)o 1665.",
+    "HLv[?] Kopping",
+    "{W}",
+    "{[...]}"
+   ]
+  }
+ ],
+ "streszczenie": "Kopping, którego ludzie ujęli zabójcę, kwituje miasto Chojnice. 5 marca 1665 r. pod Chojnicami zabito porucznika Eberhardta Christofa von Brügnera; sprawcę trzymano w kwaterze w mieście, a teraz Kopping zabrał go jako swojego więźnia. Obiecuje chronić miasto, jego mieszczan i mieszkańców przed wszelkimi roszczeniami z tego powodu. Dano 9 marca 1665 r. w „FridLandt”.",
+ "osoby": [
+  [
+   "Eberhardt Christof\nvon Brügner",
+   "Eberhardt Christof von Brügner",
+   "porucznik, zabity 5 marca 1665 r.",
+   ""
+  ],
+  [
+   "thäter",
+   "",
+   "zabójca porucznika, więzień Koppinga",
+   ""
+  ],
+  [
+   "Kopping",
+   "Kopping",
+   "zwierzchnik ludzi, którzy ujęli zabójcę; wystawca poświadczenia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1665-03-05",
+  "1665-03-09"
+ ],
+ "uwagi": "Lewa strona (karta 30) to ta sama strona co na skanie 21, tu od dołu zasłonięta białą kartką; tekst jest na skanie 21. Prawa strona to pełny widok rękopisu częściowo zasłoniętego na skanie 21. Obok podpisu okrągła czarna pieczęć lakowa, rysunek nieczytelny. Przed nazwiskiem w podpisie splecione inicjały, odczytane niepewnie; nazwisko potwierdza notatka kancelarii na skanie 23 („Koppingij”), kartka archiwum ma „Ropping”. W nazwisku „Brügner” znak nad „u” zlewa się z literą z wiersza wyżej, możliwe też „Brugner”. Imię i nazwisko porucznika podkreślono. „FridLandt” nie rozpoznano na pewno (możliwy Debrzno albo inny Friedland), dlatego nie ma go w miejscach. Na dole ołówkiem litera „W” i jedno nieczytelne słowo. Znaki dzielenia wyrazów zapisano jako „-”."
+}

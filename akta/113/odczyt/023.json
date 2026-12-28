@@ -1,0 +1,132 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "34",
+   "tekst": [
+    "{Assecuratio Koppingij data}",
+    "{Civitati Conicensi, ratione homicidij}",
+    "{in eadem commissi, de A(nn)o 1665.}",
+    "{Num. 90.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "{1665}",
+    "Joannes Casimirus D(ei) gratia Rex Poloniæ, Magnus Dux",
+    "Lithu(ani)æ, Russiæ, Prussiæ, Masouiæ, Samogitiæ, Liuoniæ, Smolensciæ, Czerniechouiæq(ue)",
+    "Necnon Suecorum, Gotthorum, Vandalorumq(ue) Hæreditarius REX.",
+    "Vobis Spectabilibus, Proconsuli, Consulibus, Aduocato et Scabinis, Oppidi N(ost)ri Choÿ",
+    "nice sed præcipuè Famato Danielo Buholz et Leonardo Wulff, pro eo",
+    "tempore Officium Procult[?] exeren(tibus) et alias, quos Causa præsens, aliqual(ite)r tangit",
+    "et concernit, de Officiis, personis, Causaq(ue) infra scripta mandamus: quat(e)n(u)s coram Nobis",
+    "et Judicio N(ost)ro Assessoriali, Varsauiæ, aut Vbi tunc cum Curia N(ost)ra feliciter consti:",
+    "tuti fuerimus, recte in quatuor Septimanis, seu tum, dum et quando Causa præsens ex Rege",
+    "stro iudicandar(um) Causarum publicè acclamata fuerit, et inciderit leg(iti)mè et peremptorie",
+    "compareant. idq(ue) ad Instantiam Instigator(is) N(ost)ri eiusq(ue) Delator(is) Nobilis Andreæ Vmiasto:",
+    "wski olim Nobilis Stanislai filii, et Nobilis olim Jacobi Vmiastowski crudel(ite)r et",
+    "nefarie interempti fratris. Qui Vos tam ex Vi Officiorum V(est)rorum quàm ratione",
+    "complicitat(is) post obtentam, ex admissione Judicij N(ost)ri Contumaciæ pœnam, occasio:",
+    "ne facti infra scripti commissi, sed (præ)cipue te Danielem Buholz secundo Citat pro",
+    "eo. Quod cum G(e)n(er)osus olim Jacobus Vmiastowski Frater Delatoris per aliquot",
+    "annos, in exercitu Reip(ubli)cæ, Vltimariè verò sub Vexillo, G(e)n(er)osi Joannis Trach",
+    "Gninski Succamerarij Pomeraniæ, Naklen(sis) et Gnesnen(sis) Capitanei stipendia",
+    "meruisset, et pro Maiestate N(ost)ra Regia et defensione Reip(ubli)cæ, sanguinem suum fu:",
+    "disset, atq(ue) Anno Mill(esi)mo, Sexcen(tesi)mo, Sexag(esi)mo, Secundo, à Vexillo suo ad Capitaneatum",
+    "Czluchon(ensem)[?] et Oppidum Choÿnice pro recipien(do) pane Militari, ex quolibet Laneo mis",
+    "sus fuisset, et in illo Capitaneatu Czluchon(ensi)[?] ac Oppido N(ost)ro Choÿnice, eund(e)m panem",
+    "Militarem, ex quolibet Laneo prouenien(tem), modestè ac citra omnem extorsionem et",
+    "iniuriam recipere Voluisset. Vos eund(e)m Jacobum Vmiastowski Militem, Delatoris",
+    "Fratrem, solenni quodam prandio, ad speciem humanitat(is), excepistis, ac eo tempore, insi:",
+    "dias eid(e)m N(o)b(i)li Jacobo Vmiastowski, ad eum occiden(dum) et nefariè interimen(dum) struxistis, ad",
+    "quod opus, pro Voluntate V(est)ra, prout monstrauit euentus, perpetran(dum), quendam Joannem",
+    "Sztorek subordinastis et præparastis. quiquid(e)m Sztorek, Mandata V(est)ra exequen(s), è latebris",
+    "et tenebris prodiens, primo defunctum olim Jacobum Vmiastowski, verbis iniuriosis",
+    "afficere, famam et honorem eius summopere lædere cæpit; postea verò framea sua",
+    "{W}",
+    "{~~Adel~~[?] Tötung des Jakob Umiatowski[?] durch}",
+    "{adligen[?]}",
+    "{die Konitzer}"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej notatka kancelarii do poświadczenia Koppinga z 1665 r. Po prawej pozew króla Jana Kazimierza: burmistrz, rajcy, wójt i ławnicy Chojnic, a zwłaszcza Daniel Buholz i Leonard Wulff, mają stanąć w ciągu czterech tygodni przed sądem asesorskim. Skarży Andreas Umiastowski, brat zabitego Jacoba, żołnierza chorągwi Joannesa Trach Gninskiego, wysłanego w 1662 r. do starostwa człuchowskiego i Chojnic po chleb żołnierski z łanów. Według skargi mieszczanie podjęli Jacoba ucztą i nasłali na niego Joannesa Sztorka.",
+ "osoby": [
+  [
+   "Koppingij",
+   "Kopping",
+   "wystawca poświadczenia dla miasta",
+   ""
+  ],
+  [
+   "Joannes Casimirus",
+   "Joannes Casimirus",
+   "król polski, wystawca pozwu",
+   ""
+  ],
+  [
+   "Danielo Buholz",
+   "Daniel Buholz",
+   "pozwany, sprawował urząd miejski w czasie zabójstwa",
+   "Chojnice"
+  ],
+  [
+   "Leonardo Wulff",
+   "Leonardus Wulff",
+   "pozwany, sprawował urząd miejski w czasie zabójstwa",
+   "Chojnice"
+  ],
+  [
+   "Andreæ Vmiasto:\nwski",
+   "Andreas Vmiastowski",
+   "szlachcic, brat zabitego, oskarżyciel (delator)",
+   ""
+  ],
+  [
+   "Stanislai",
+   "Stanislaus Vmiastowski",
+   "szlachcic, zmarły ojciec Andreasa",
+   ""
+  ],
+  [
+   "Jacobi Vmiastowski",
+   "Jacobus Vmiastowski",
+   "szlachcic, żołnierz, zabity",
+   ""
+  ],
+  [
+   "Joannis Trach\nGninski",
+   "Joannes Trach Gninski",
+   "podkomorzy pomorski, starosta nakielski i gnieźnieński, dowódca chorągwi",
+   ""
+  ],
+  [
+   "Joannem\nSztorek",
+   "Joannes Sztorek",
+   "oskarżony o zabójstwo Jacoba Umiastowskiego",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Warszawa",
+  "Nakło nad Notecią",
+  "Gniezno"
+ ],
+ "daty": [
+  "1662",
+  "1665"
+ ],
+ "uwagi": "Lewa strona: odwrocie poświadczenia ze skanu 22, tylko notatka kancelarii. Numer karty 34 słabo widoczny. Prawa strona: początek pozwu, ciąg dalszy na skanie 24 (tam data). W pierwszym zapisie nazwiska „Buholz” środek jest poprawiany przez pisarza (możliwe „Buchholz”); dalej wyraźnie „Buholz”, kartka archiwum na skanie 24 ma „Bucholza”. „Wulff” w pierwszym miejscu także poprawiane. Skrót „Procult” to zapewne „Proconsulatus”. Końcówki skrótu przy „Czluchon” są niepewne; chodzi o starostwo człuchowskie. „Gninski” tak w rękopisie, kartka archiwum czyta „Gumiński”. „Sztorek” tak w rękopisie, kartka archiwum ma „Storch”. Nazwisko ojca oskarżyciela uzupełniono według syna, w tekście jest samo imię. Na dole późniejsza notatka ołówkiem po niemiecku, częściowo nieczytelna; „adligen” dopisano nad wierszem. Pod wierszami podkreślenia ołówkiem. Rok 1665 u góry ołówkiem."
+}
