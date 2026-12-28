@@ -1,0 +1,308 @@
+{
+ "skan": 185,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "{I.}",
+    "[P]astores Ecclesiæ Evangelicæ Conicensis. | kam her. | kam weg. | starb.",
+    "1 Elroterus[?] Berent | 1555 | — | 1568",
+    "2 Petrus Taubenheim | 1567 | — | 1590",
+    "3 Bernardus Ülfter[?] {ward 1580 Emeritus} | 1568 | 1580* | 1600",
+    "4 David Rast | 1580 | — | 1588",
+    "5 Joannes Neühoff | 1588 | — | 1604",
+    "~~Clemens Möller~~",
+    "6 M. Casparus Schumann {ward 1609. Emer.} | 1591 | 1609* | 1639",
+    "7 Clemens Möller | 1604 | — | 1613",
+    "8 Adamus Petzoldus {zog 1611. weg.} | 1609 | 1611* | 16[..]*",
+    "9 Joannes Pischelius | 1611 | — | 1631",
+    "10 Christianus Broening | 1613 | — | 1620",
+    "11 Valentinus Lycæus {ward 1644. Emerit.} | 1620 | 1644* | 1645",
+    "12 Georgius Melchior Gerheuserus | 1631 | — | 1657",
+    "13 Christianus Techenius | 1644 | — | 1657",
+    "14 Christianus von Holtzen | 1657 | — | 1663",
+    "15 Michäel Glagovius {ward 1667. abgesetzt} | 1659 | 1667* | 1684",
+    "16 Daniel Sibertus | 1663 | — | 1667",
+    "17 Georgius Stephani | 1667 | — | 1681.",
+    "18 David Spilenberger | 1668 | — | 1704",
+    "19 Christianus Goedtke | 1681 | — | 1705",
+    "Rectores Scholæ Evangelicæ Conicen[sis] | kam her. | kam weg | [...]",
+    "~~M. Jacobus Braunsbergk~~ | 1556 | | [...]",
+    "1 David Rast | 1560 | [15]80 | 1588[?]",
+    "2 Matthias Loth | 1580 | 1581* | *",
+    "3 Joachimus Angelus | 1581 | 1588* | *",
+    "4 Christianus … | 1588 | 1589* | *",
+    "5 Simon Sellonius | 1589 | 1599* | *",
+    "6 Joannes Boldt | 1600 | 1603[?]* | *",
+    "7 Christianus Broening | 1604 | — | 1620",
+    "8 Jacobus Westphalus | 1621 | — | 1628[?]",
+    "9 Joannes Halwegius † | 1628 | 1650 | 1666[?]",
+    "~~Elisæus Gleserus[?]~~ | 1648[?] | 1650 | 16[...]",
+    "10 Petrus Henning | 1650 | 1660* | 169[...]",
+    "11 Michäel Matthiæ | 1661 | 1667* | *",
+    "12 Andreas … | 1667 | 1669* | *",
+    "13 Joannes Cneiphovius | 1669 | 1679 | 1681[?]",
+    "14 Gallus Fürst | 1679 | 1686[?]* | 1702[?]",
+    "15 Henricus Zinck | 1686 | — | 1692[?]",
+    "16 Joannes Waschetta | 1692 | 1693* | 1719[?]",
+    "17 Christianus Jacobus Schultz | 1693 | 1697* | *",
+    "18 Joannes Bolte | 1697 | 1709* | 171[...]",
+    "19 Joannes Andreas Voigt | 1709 | 1710 | 173[...]",
+    "20 Daniel Wokenius | 1711[?] | 1752[?]* | 17[...]",
+    "21. [...]",
+    "{† Johann Halweg, auß Neü-Stettin, ist 1628 Rector}",
+    "{in Conitz, 1650 Cantor, 1659 Subrector des Neüstetti-}",
+    "{nischen gymnasii geworden, und 1666. daselbst ge-}",
+    "{storben. Altes und Neües von Schul-Sachen}",
+    "{tom. 1. part. 1. pag. 333. num. 63[?].}"
+   ]
+  }
+ ],
+ "streszczenie": "Wklejona, składana kartka z dwiema listami. Pierwsza podaje 19 kaznodziejów ewangelickich w Chojnicach od 1555 do 1705 r., druga rektorów szkoły ewangelickiej od 1556 r. do Daniela Wokeniusa, z latami przyjścia, odejścia i śmierci. Dopisek opisuje losy rektora Johanna Halwega ze Szczecinka.",
+ "osoby": [
+  [
+   "Elroterus[?] Berent",
+   "",
+   "kaznodzieja ewangelicki od 1555 r., zm. 1568",
+   "Chojnice"
+  ],
+  [
+   "Petrus Taubenheim",
+   "Petrus Taubenheim",
+   "kaznodzieja ewangelicki od 1567 r., zm. 1590",
+   "Chojnice"
+  ],
+  [
+   "Bernardus Ülfter[?]",
+   "",
+   "kaznodzieja ewangelicki od 1568 r., emeryt od 1580 r., zm. 1600",
+   "Chojnice"
+  ],
+  [
+   "David Rast",
+   "David Rast",
+   "kaznodzieja ewangelicki od 1580 r., zm. 1588; wcześniej rektor szkoły od 1560 r.",
+   "Chojnice"
+  ],
+  [
+   "Joannes Neühoff",
+   "Joannes Neühoff",
+   "kaznodzieja ewangelicki od 1588 r., zm. 1604",
+   "Chojnice"
+  ],
+  [
+   "M. Casparus Schumann",
+   "Casparus Schumann",
+   "kaznodzieja ewangelicki, magister, od 1591 r., emeryt od 1609 r., zm. 1639",
+   "Chojnice"
+  ],
+  [
+   "Clemens Möller",
+   "Clemens Möller",
+   "kaznodzieja ewangelicki od 1604 r., zm. 1613",
+   "Chojnice"
+  ],
+  [
+   "Adamus Petzoldus",
+   "Adamus Petzoldus",
+   "kaznodzieja ewangelicki od 1609 r., odszedł w 1611 r.",
+   "Chojnice"
+  ],
+  [
+   "Joannes Pischelius",
+   "Joannes Pischelius",
+   "kaznodzieja ewangelicki od 1611 r., zm. 1631",
+   "Chojnice"
+  ],
+  [
+   "Christianus Broening",
+   "Christianus Broening",
+   "kaznodzieja ewangelicki od 1613 r., zm. 1620; wcześniej rektor szkoły od 1604 r.",
+   "Chojnice"
+  ],
+  [
+   "Valentinus Lycæus",
+   "Valentinus Lycæus",
+   "kaznodzieja ewangelicki od 1620 r., emeryt od 1644 r., zm. 1645",
+   "Chojnice"
+  ],
+  [
+   "Georgius Melchior Gerheuserus",
+   "Georgius Melchior Gerheuserus",
+   "kaznodzieja ewangelicki od 1631 r., zm. 1657",
+   "Chojnice"
+  ],
+  [
+   "Christianus Techenius",
+   "Christianus Techenius",
+   "kaznodzieja ewangelicki od 1644 r., zm. 1657",
+   "Chojnice"
+  ],
+  [
+   "Christianus von Holtzen",
+   "Christianus von Holtzen",
+   "kaznodzieja ewangelicki od 1657 r., zm. 1663",
+   "Chojnice"
+  ],
+  [
+   "Michäel Glagovius",
+   "Michäel Glagovius",
+   "kaznodzieja ewangelicki od 1659 r., usunięty w 1667 r., zm. 1684",
+   "Chojnice"
+  ],
+  [
+   "Daniel Sibertus",
+   "Daniel Sibertus",
+   "kaznodzieja ewangelicki od 1663 r., zm. 1667",
+   "Chojnice"
+  ],
+  [
+   "Georgius Stephani",
+   "Georgius Stephani",
+   "kaznodzieja ewangelicki od 1667 r., zm. 1681",
+   "Chojnice"
+  ],
+  [
+   "David Spilenberger",
+   "David Spilenberger",
+   "kaznodzieja ewangelicki od 1668 r., zm. 1704",
+   "Chojnice"
+  ],
+  [
+   "Christianus Goedtke",
+   "Christianus Goedtke",
+   "kaznodzieja ewangelicki od 1681 r., zm. 1705",
+   "Chojnice"
+  ],
+  [
+   "M. Jacobus Braunsbergk",
+   "Jacobus Braunsbergk",
+   "rektor szkoły ewangelickiej, magister, od 1556 r.; wpis skreślony",
+   "Chojnice"
+  ],
+  [
+   "Matthias Loth",
+   "Matthias Loth",
+   "rektor szkoły ewangelickiej 1580-1581",
+   "Chojnice"
+  ],
+  [
+   "Joachimus Angelus",
+   "Joachimus Angelus",
+   "rektor szkoły ewangelickiej 1581-1588",
+   "Chojnice"
+  ],
+  [
+   "Simon Sellonius",
+   "Simon Sellonius",
+   "rektor szkoły ewangelickiej 1589-1599",
+   "Chojnice"
+  ],
+  [
+   "Joannes Boldt",
+   "Joannes Boldt",
+   "rektor szkoły ewangelickiej od 1600 r.",
+   "Chojnice"
+  ],
+  [
+   "Jacobus Westphalus",
+   "Jacobus Westphalus",
+   "rektor szkoły ewangelickiej od 1621 r.",
+   "Chojnice"
+  ],
+  [
+   "Joannes Halwegius",
+   "Joannes Halwegius",
+   "rektor szkoły ewangelickiej 1628-1650, ze Szczecinka; potem kantor i od 1659 r. subrektor gimnazjum w Szczecinku, zm. 1666",
+   "Chojnice"
+  ],
+  [
+   "Elisæus Gleserus[?]",
+   "",
+   "rektor szkoły ewangelickiej; wpis skreślony",
+   "Chojnice"
+  ],
+  [
+   "Petrus Henning",
+   "Petrus Henning",
+   "rektor szkoły ewangelickiej 1650-1660",
+   "Chojnice"
+  ],
+  [
+   "Michäel Matthiæ",
+   "Michäel Matthiæ",
+   "rektor szkoły ewangelickiej 1661-1667",
+   "Chojnice"
+  ],
+  [
+   "Joannes Cneiphovius",
+   "Joannes Cneiphovius",
+   "rektor szkoły ewangelickiej 1669-1679",
+   "Chojnice"
+  ],
+  [
+   "Gallus Fürst",
+   "Gallus Fürst",
+   "rektor szkoły ewangelickiej od 1679 r.",
+   "Chojnice"
+  ],
+  [
+   "Henricus Zinck",
+   "Henricus Zinck",
+   "rektor szkoły ewangelickiej od 1686 r.",
+   "Chojnice"
+  ],
+  [
+   "Joannes Waschetta",
+   "Joannes Waschetta",
+   "rektor szkoły ewangelickiej 1692-1693",
+   "Chojnice"
+  ],
+  [
+   "Christianus Jacobus Schultz",
+   "Christianus Jacobus Schultz",
+   "rektor szkoły ewangelickiej 1693-1697",
+   "Chojnice"
+  ],
+  [
+   "Joannes Bolte",
+   "Joannes Bolte",
+   "rektor szkoły ewangelickiej 1697-1709",
+   "Chojnice"
+  ],
+  [
+   "Joannes Andreas Voigt",
+   "Joann Andreas Voigt",
+   "rektor szkoły ewangelickiej 1709-1710",
+   "Chojnice"
+  ],
+  [
+   "Daniel Wokenius",
+   "Daniel Wokenius",
+   "rektor szkoły ewangelickiej od około 1711 r.",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Szczecinek"
+ ],
+ "daty": [
+  "1555",
+  "1556",
+  "1628",
+  "1650",
+  "1659",
+  "1666",
+  "1705"
+ ],
+ "uwagi": "Strona lewa księgi jest pusta (pieczątka archiwum i przebijający tekst ze skanu 184), dlatego jej nie opisano. Prawa strona to wklejona kartka bez dawnego numeru; ołówkowy numer karty: 183, napisany dwa razy. Kolumny: numer i nazwisko, kiedy przyszedł, kiedy odszedł, kiedy zmarł. Brzegi kartki są wytarte i ucięte, stąd braki w ostatniej kolumnie listy rektorów i nieczytelny wiersz 21. Nagłówki drugiej listy wyblakły. Gwiazdka przy roku zapewne znaczy odejście lub nieznany rok śmierci. „Christianus …” i „Andreas …” to wpisy bez nazwiska, kropki postawił autor. Dopisek o Halwegu zapisano pionowo między kolumnami, znak † łączy go z numerem 9; rok 1628 w tabeli jest zamazany, potwierdza go dopisek. Niepewne cyfry: 1568 przy Berencie (6 poprawiana), śmierć Westphalusa (1628, 1629 lub 1639), odejście Boldta (1603), śmierć Henninga (169., możliwe 1682), rok przyjścia Wokeniusa (1711), numer 63 lub 13 na końcu dopisku. Jacobus Braunsbergk, Elisæus Gleserus[?] i pierwszy wpis Clemensa Möllera są skreślone. Nazwiska są w formie łacińskiej jak w tekście. „Neü-Stettin” to Szczecinek. Daty w polu „daty” to tylko wybrane, pewne lata."
+}
