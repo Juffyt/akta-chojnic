@@ -1,0 +1,39 @@
+{
+ "skan": 71,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "95",
+   "tekst": [
+    "{16}",
+    "{~~3~~ 94}",
+    "An",
+    "Einen HochEdlen und Wohlwei-",
+    "sen Magistrat der Königlich",
+    "Pohlnischen Stadt",
+    "Conitz"
+   ]
+  }
+ ],
+ "streszczenie": "Adres listu Moritza von Anhalt-Dessau z 28 października 1755 r. do magistratu królewskiego polskiego miasta Chojnic.",
+ "osoby": [
+  [
+   "Magistrat",
+   "",
+   "magistrat miasta, adresat",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Lewa strona (dokończenie listu Moritza von Anhalt-Dessau, Stargard, 28 października 1755 r.) to ta sama strona co na skanie 70 i tam jest przepisana; początek listu na skanie 62. Autora i datę podano według tego listu. Prawa strona: na karcie 95 leży koperta (karta 94), tu stroną z adresem; na skanie 70 widać jej odwrót z pieczęciami i dopiskami kancelarii. Liczba skreślona przy numerze 94 odczytana niepewnie. Na adresie duży odręczny zakrętas, a na skrzydełku koperty znak podobny do #."
+}

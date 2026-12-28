@@ -1,0 +1,95 @@
+{
+ "skan": 75,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "102",
+   "tekst": [
+    "{S(acr)æ R(egi)æ M(aies)t(a)tis Prussiæ Generalis Maioris de Platen}",
+    "{assecuratio de optima militari disciplina per milites}",
+    "{pruthenos pro copiis Russorum observandis huc mit-}",
+    "{tendos exacte servanda. A(nn)o 1758.}",
+    "{N° 265[?].}",
+    "An Einen Hochlöblichen",
+    "und Wohlweysen Magistrat",
+    "der Königlichen Polnischen Stadt",
+    "zu",
+    "Kaunitz",
+    "{1758. April 10 [...] Empfangen}",
+    "{p(er) Posto[?].}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "103",
+   "tekst": [
+    "{x}",
+    "{~~35~~}",
+    "Hoch und Wohledle",
+    "Hoch und Wohlgelahrte H(er)rn BürgerMeister",
+    "und Rath!",
+    "Ich beklage daß unter meinem Comendo",
+    "stehende Ew Edlen Ungelegenheit und Kosten",
+    "Verursachet haben; Versichere aber, daß ich eine",
+    "Untersuchung des anbefehlen, und hinführo",
+    "Denen Exactoribus eine solche Ordre stellen",
+    "werde, Damit Sie nicht als Lastige sondern",
+    "angenehme Gäste von Ihnen aufgenom(m)en werden",
+    "könten; solte aber meiner Ordre in etwas zu-",
+    "wieder gelebet werden, so Bitte mir solches zu",
+    "hinterbringen, alsdenn soll eine Sufficente Sa-",
+    "tisfaction erfolgen: übrigens verharre mit",
+    "allem Estime",
+    "Ew HochWEdlen[?] D. W[?].",
+    "Franciscus de Skorzewski",
+    "Gen: Leut: Cheff D: R[?] ~~[...]~~",
+    "Margonin",
+    "d(en) 14 Junÿ",
+    "1766."
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: adres listu generała von Platena do magistratu Chojnic z 1758 r. z łacińskim streszczeniem kancelarii (zapewnienie o karności żołnierzy pruskich wysyłanych do obserwacji Rosjan) i notatką o odbiorze 10 kwietnia 1758 r. Prawa strona: generał lejtnant Franciscus de Skorzewski pisze z Margonina 14 czerwca 1766 r. do burmistrza i rady. Ubolewa, że jego ludzie narazili miasto na kłopoty i koszty, zapowiada śledztwo i rozkaz dla egzekutorów, a w razie nieposłuszeństwa obiecuje zadośćuczynienie.",
+ "osoby": [
+  [
+   "Generalis Maioris de Platen",
+   "von Platen",
+   "pruski generał major, autor listu z 1758 r.",
+   ""
+  ],
+  [
+   "Magistrat",
+   "",
+   "magistrat miasta, adresat listu z 1758 r.",
+   "Chojnice"
+  ],
+  [
+   "Franciscus de Skorzewski",
+   "Franciscus de Skorzewski",
+   "generał lejtnant, autor listu z 1766 r.",
+   "Margonin"
+  ],
+  [
+   "BürgerMeister",
+   "",
+   "burmistrz, adresat listu z 1766 r.",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Margonin"
+ ],
+ "daty": [
+  "1758-04-10",
+  "1766-06-14"
+ ],
+ "uwagi": "Lewa strona to odwrocie listu ze skanu 74; adres napisany w poprzek karty. W numerze „265” środkowa cyfra ma nietypowy kształt. Znak przed „Empfangen” nieczytelny. Prawa strona: cały list; adres i maszynopis archiwum są na skanie 76. Według nich adresatem są Chojnice, choć sam list nie wymienia miasta. Maszynopis pisze „Skurczewski” i „Skurzewski”, ale w podpisie po „Sk” stoi „o”; „w” i „s” w końcówce nazwiska poprawiane. Zwrot grzecznościowy przed podpisem mocno skrócony i częściowo zamazany; po tytule przy podpisie coś zamazano kreskami. „Exactores” to egzekutorzy, zapewne wojskowi. „Comendo” i „Sufficente” tak w rękopisie. Znak x u góry i skreślona liczba 35 inną ręką."
+}
