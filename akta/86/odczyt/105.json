@@ -1,0 +1,66 @@
+{
+ "skan": 105,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "308",
+   "tekst": [
+    "Pro. 1800.",
+    "[inną ręką:] Mein Antheil mit 4 fl richtig erhalten zu",
+    "haben bescheinige ich hiemit quittirend",
+    "d. 21t Aug. 1800",
+    "Orthmann.",
+    "[inną ręką:] Ueber den Empfang von 4 fl quitiret hierdurch",
+    "Mützell.",
+    "d. 21 August. 1800.",
+    "[inną ręką:] 2 fl richtig erhalten d 24t xbr 1800 Loreck",
+    "[inną ręką:] 2 fl richtig erhalten d 24t Xbr 1800 Rostkovius",
+    "Pro. 1801.",
+    "[inną ręką:] 2 fl richtig erhalten d 23t Xbr 1801. Rostkovius",
+    "[inną ręką:] 2 fl richtig erhalten d 24t xbr 1801. Loreck."
+   ]
+  }
+ ],
+ "streszczenie": "Kwity z odbioru odsetek z legatu Simona Petera za lata 1800 i 1801. Za 1800 rok kaznodzieje Orthmann i Mützell wzięli po 4 floreny, a rektor Lorek i konrektor Rostkovius po 2. Za 1801 rok są tylko kwity Rostkoviusa i Lorka.",
+ "osoby": [
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Mützell",
+   "Mützell",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Loreck",
+   "Lorek",
+   "rektor, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "konrektor, kwituje odbiór",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1800-08-21",
+  "1800-12-24",
+  "1801-12-23",
+  "1801-12-24"
+ ],
+ "uwagi": "Prawa strona (karta 309, skreślony starszy numer 311) jest pusta. „xbr” to December. Nazwa legatu nie pada na tym skanie, wynika z ciągu rachunków. Za 1801 r. brak kwitów kaznodziejów. Na dole karty 308 współczesna pieczęć archiwum w Bydgoszczy."
+}

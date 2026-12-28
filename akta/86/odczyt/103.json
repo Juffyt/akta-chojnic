@@ -1,0 +1,103 @@
+{
+ "skan": 103,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "304",
+   "tekst": [
+    "Pro 1795 den 19t August 96. aus der",
+    "Cämmereÿ Casse eingegangen.",
+    "| fl | gl",
+    "Die Herren Prediger | 8 |",
+    "„ „ Schuhllehrer | 4 |",
+    "„ Hospitaliten | 3 |",
+    "„ Armen Casse | 8 | ~~6~~",
+    "Michaelis | | 24",
+    "[inną ręką:] der Bettelvogt | | 6",
+    "| 24 |",
+    "[inną ręką:] richtig erhalten d. 21t Aug. 96.",
+    "Orthmann.",
+    "[inną ręką:] Mützell.",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "305",
+   "tekst": [
+    "Pro. 1796.",
+    "Wurden die Zinßen von dem Simon Peterschen",
+    "Legat ad 400. fl. so auf der Conitzschen Cäm̄ereÿ",
+    "Casse steht mit 24. fl. folgende ausge-",
+    "geben, als;",
+    "Denen Herrn Predigern | 8. fl. |",
+    "„ „ Schul-Lehrern | 4. |",
+    "„ Hospital Armen | 3 |",
+    "zur Armen Casse | 8 | 6.",
+    "Michaelis. | | 24.",
+    "thut. | 24. fl |",
+    "[inną ręką:] Richtig erhalten den 23t Jan. 1797.",
+    "Orthmann.",
+    "[inną ręką:] Mützell.",
+    "[inną ręką:] Lorek.",
+    "[inną ręką:] Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 24 florenów odsetek z legatu Simona Petera za 1795 rok (wpływ 19 sierpnia 1796) i za 1796 rok (kwit z 23 stycznia 1797). Kapitał 400 florenów stoi w kasie miejskiej Chojnic. W 1795 roku 6 groszy przeniesiono z kasy ubogich na dozorcę żebraków.",
+ "osoby": [
+  [
+   "Simon Peterschen",
+   "Simon Peter",
+   "fundator legatu",
+   ""
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik, odbiorca 24 gr",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Mützell",
+   "Mützell",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "rektor, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "konrektor, kwituje odbiór",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1796-08-19",
+  "1796-08-21",
+  "1797-01-23"
+ ],
+ "uwagi": "Kreski i kropki prowadzące do kwot pominięto, „|” dzieli tekst od kolumn florenów i groszy (1 fl = 30 gr). Obie sumy się zgadzają (24 fl). Wiersz „der Bettelvogt” dopisano później, a 6 gr przy kasie ubogich skreślono. Na karcie 305 początek słowa „Legat” ginie w oprawie, skreślony starszy numer 307."
+}

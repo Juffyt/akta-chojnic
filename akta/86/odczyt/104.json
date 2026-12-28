@@ -1,0 +1,129 @@
+{
+ "skan": 104,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "306",
+   "tekst": [
+    "Pro. 1797.",
+    "Wurden von dem Simon Peterschen Le-",
+    "gat von 400. fl. die Zinßen mit",
+    "24. fl. nachstehend ausgezahlt, als",
+    "An die Herrn Prediger. | 8. fl. |",
+    "„ „ „ Schul Lehrer | 4. |",
+    "„ „ Hospital Armen | 3. |",
+    "„ „ Armen Casse. | 8 | 6 gl",
+    "„ Michaelis. | | 24.",
+    "Thut. | 24. fl |",
+    "[inną ręką:] Unser Antheil richtig erhalten zu",
+    "haben, bescheinigen wir quittirend d. 9t",
+    "Novbr. 1797.",
+    "Orthmann.",
+    "[inną ręką:] Mützell. et Lorek",
+    "[inną ręką:] 2 fl aus[?] obig(en) Legat ad rat[?]: dato d 11t Nov: 97[?] erhalten zu hab(en) quittire Rostk[...]",
+    "[inną ręką:] Pro 1798",
+    "habe ich von den Zinsen des Simon Peterschen Legats",
+    "erhalten 4 fl. worüber quittire d. 19t October 1798",
+    "Orthmann.",
+    "[inną ręką:] 4 fl. habe ich von diesen Legat-Zinsen richtig erhalten. d 19t",
+    "October 1798. Mützell."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "307",
+   "tekst": [
+    "Pro. 1798.",
+    "An die Hospitaliten | 3. fl |",
+    "„ „ Armen Casse | 8 | 6 gl",
+    "„ Michaelis | | 24",
+    "d 19. Novbr. 1798. baar ausgezahlt.",
+    "Rotzoll[?].",
+    "[inną ręką:] pro 1798. meinen Antheil aus dem Simon Pe-",
+    "terschen Legat mit 2 fl richtig erhalten",
+    "zu haben bescheinige hiemit d 3ten",
+    "Jan. 1799 Lorek",
+    "[inną ręką:] pro 1798 2 fl aus diesem Legat erhalten",
+    "d 3t Jan. 99 Rostkovius",
+    "Pro. 1799.",
+    "[inną ręką:] Mein Antheil mit 4 fl. richtig erhalten",
+    "d. 31t Aug. 1799 Orthmann.",
+    "[inną ręką:] den Empfang von 4 fl quitirt Mützell",
+    "d. 31 Aug. 1799.",
+    "[inną ręką:] 2 fl richtig erhalten zu haben bescheine[?] quittirend",
+    "d 21t Dec. 1799. Rostkovius",
+    "[inną ręką:] 2 fl habe dato ebenfals erhalten, welches quittirend",
+    "bescheinige d 21t Dec. 1799 Loreck."
+   ]
+  }
+ ],
+ "streszczenie": "Podział 24 florenów odsetek z legatu Simona Petera (kapitał 400 florenów) za 1797 rok oraz wypłaty i kwity za lata 1798 i 1799. Kaznodzieje Orthmann i Mützell brali po 4 floreny, rektor Lorek i konrektor Rostkovius po 2. Resztę za 1798 rok wypłacono gotówką 19 listopada 1798 roku.",
+ "osoby": [
+  [
+   "Simon Peterschen",
+   "Simon Peter",
+   "fundator legatu",
+   ""
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik, odbiorca 24 gr",
+   "Chojnice"
+  ],
+  [
+   "Rotzoll",
+   "",
+   "podpis pod wypłatą z 19 listopada 1798 r., odczyt niepewny",
+   ""
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Mützell",
+   "Mützell",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "rektor, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Loreck",
+   "Lorek",
+   "rektor, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "konrektor, kwituje odbiór",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1797-11-09",
+  "1797-11-11",
+  "1798-10-19",
+  "1798-11-19",
+  "1799-01-03",
+  "1799-08-31",
+  "1799-12-21"
+ ],
+ "uwagi": "Kreski i kropki prowadzące do kwot pominięto, „|” dzieli tekst od kolumn florenów i groszy (1 fl = 30 gr). Suma za 1797 r. się zgadza (24 fl); za 1798 r. 12 fl z karty 307 i kwity 4+4+2+2 fl dają też 24 fl. W dopisku Rostkoviusa z 1797 r. pierwsze słowo po kwocie jest poprawiane (zapewne „aus”), „ad rat:” to zapewne „ad rationem”, choć pierwsza litera wygląda też na „n”; cyfry roku są ściśnięte, a koniec podpisu ginie w oprawie. Podpis „Rotzoll” niepewny, ten sam co w jednostkach 83 (skan 71), 84 (skan 30) i 85 (skan 37). Na karcie 307 skreślony starszy numer 309."
+}

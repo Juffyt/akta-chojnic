@@ -1,0 +1,129 @@
+{
+ "skan": 102,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "302",
+   "tekst": [
+    "Pro 92 sind von der Cäm̄erey 24 f Interessen",
+    "eingekom̄en, welche den 11 7br 93 vertheilet",
+    "worden.",
+    "Die Herrn Prediger f | 8 | —",
+    "H. Schull-Lehrer | 4 | —",
+    "Hospitalitten | 3 | —",
+    "Michelis | | 24",
+    "Armen Casse | 8 | 6",
+    "f | 24 | —",
+    "[inną ręką:] Obiges Legat richtig er-",
+    "halten zu haben bescheinigen.",
+    "Conitz den 11t Septbr. 1793.",
+    "Orthmann.",
+    "[inną ręką:] Richardi.",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius",
+    "Pro 93. sind vertheilet f",
+    "Die H. Prediger | 8 | —",
+    "H. Schull-Lehrer | 4 | —",
+    "Hospitalitten | 3 | —",
+    "Michelis | | 24",
+    "Armen Casse | 8 | 6",
+    "den 29 Julii f | 24 |",
+    "1794",
+    "{[inną ręką:] Haben richtig",
+    "erhalten",
+    "Orthman̄.",
+    "Richardi.",
+    "Lorek",
+    "Rostkovius}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "303",
+   "tekst": [
+    "Pro 94. sind von der Cäm̄erey",
+    "24 fl Interessen eingekom̄en, welche",
+    "vertheilet, wie folget",
+    "| fl | gl | d",
+    "Die Herren Prediger | 8 | —",
+    "„ „ Schullehrer | 4 | —",
+    "„ Hospitaliten | 3 | —",
+    "„ Armen Casse | 8 | 6",
+    "Michaelis | — | 24",
+    "| 24. |",
+    "[inną ręką:] für mich u H. Prediger Mützell",
+    "richtig erhalten d. 14t Julij 95",
+    "Orthmann.",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek po 24 floreny rocznie z legatu Simona Petera, wpłaconych przez kasę miejską, za lata 1792 (11 września 1793), 1793 (29 lipca 1794) i 1794 (kwit z 14 lipca 1795). Dostali je kaznodzieje, nauczyciele, szpital, kasa ubogich i Michaelis. W 1795 roku Orthmann pokwitował także za kaznodzieję Mützella.",
+ "osoby": [
+  [
+   "Michelis",
+   "Michaelis",
+   "dzwonnik, odbiorca 24 gr",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik, odbiorca 24 gr",
+   "Chojnice"
+  ],
+  [
+   "Orthman̄",
+   "Orthmann",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Richardi",
+   "Richardi",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Mützell",
+   "Mützell",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "rektor, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "konrektor, kwituje odbiór",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1793-09-11",
+  "1794-07-29",
+  "1795-07-14"
+ ],
+ "uwagi": "Kreski i kropki prowadzące do kwot pominięto, „|” dzieli tekst od kolumn florenów i groszy (1 fl = 30 gr). Wszystkie trzy sumy się zgadzają (24 fl). „7br” to September. Kwit za 1793 r. stoi na lewym marginesie obok rachunku. Nazwa legatu nie pada na tym skanie, wynika z ciągu rachunków. Mützell jest tu tylko wymieniony, sam się nie podpisał. Na karcie 303 skreślony starszy numer 305."
+}

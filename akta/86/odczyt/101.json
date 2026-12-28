@@ -1,0 +1,108 @@
+{
+ "skan": 101,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "300",
+   "tekst": [
+    "Pro 1790 wurden die Interessen vom",
+    "Peterschen Legat, in 24 f den 11 Julii 179[...]",
+    "vertheilet.",
+    "Die H. Prediger f | 8 | —",
+    "H. Schull-Lehr(er) | 4 | —",
+    "Hospitalitt(en) | 3 | —",
+    "Armen-Casse | 8 | —",
+    "Michelis | | 24",
+    "Puschman | | 6",
+    "f | 24 | —",
+    "[inną ręką:] Mein Antheil von obigen Legat",
+    "habe ich erhalten d. 11t Jul. 1791.",
+    "Orthmann.",
+    "[inną ręką:] Richardi.",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "301",
+   "tekst": [
+    "Pro 91. kahmen 24 f. Interessen ein, und",
+    "wurden den 21 Junii 1792 vertheilet",
+    "Die H. Prediger f | 8 | —",
+    "H. Schull-Lehrer | 4 | —",
+    "Hospitalitte(n) | 3 | —",
+    "Michelis | | 24",
+    "Armen Casse | 8 | 6",
+    "f. | 24 | —",
+    "[inną ręką:] Obiges Legat richtig erhalten",
+    "zu haben, bescheinigen, Conitz",
+    "d. 21t Junij 1792.",
+    "Orthmann.",
+    "[inną ręką:] Richardi.",
+    "[inną ręką:] Lorek",
+    "[inną ręką:] Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Podział 24 florenów odsetek z legatu Simona Petera za 1790 rok (11 lipca 1791) i za 1791 rok (21 czerwca 1792). Dostali je kaznodzieje, nauczyciele, szpital, kasa ubogich, Michaelis, a w pierwszym roku także Puschmann. Pod każdym podziałem podpisy odbiorców.",
+ "osoby": [
+  [
+   "Peterschen",
+   "Simon Peter",
+   "fundator legatu",
+   ""
+  ],
+  [
+   "Michelis",
+   "Michaelis",
+   "dzwonnik, odbiorca 24 gr",
+   "Chojnice"
+  ],
+  [
+   "Puschman",
+   "Puschmann",
+   "odbiorca 6 gr z legatu",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Richardi",
+   "Richardi",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "rektor, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "konrektor, kwituje odbiór",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1791-07-11",
+  "1792-06-21"
+ ],
+ "uwagi": "Kreski i kropki prowadzące do kwot pominięto, „|” dzieli tekst od kolumn florenów i groszy (1 fl = 30 gr). Obie sumy się zgadzają (24 fl). Na karcie 300 ostatnia cyfra roku w nagłówku ginie w oprawie; kwit pod spodem ma 1791. Na karcie 301 kleksy, „21” w nagłówku zalane, dzień potwierdza kwit. Na karcie 301 skreślony starszy numer 303, na marginesie stara liczba 89."
+}
