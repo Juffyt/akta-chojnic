@@ -1,0 +1,96 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "22",
+   "tekst": [
+    "{Testimonium Ordinationis Joannis Seidel}",
+    "{Ministri V(erbi) D(ivini)[?] Conicens. A(nn)o 1705.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "{~~67~~}",
+    "Kund und zu wißen seÿ hierdurch jedermänniglich, absonderlich",
+    "aber denen hieran gelegen, daß in dem untergesetzten Tage zwischen",
+    "Einem Raht der Königlichen Stadt Conitz, an einem, und Frauen Susan-",
+    "na Maria verwittibten Wittwerckin, wie auch derselben Sohne H(er)rn ~~Ephraim~~ {Benjamin}",
+    "Wittwerck von Dantzig, am andern Theil, wegen Verfertigung und Lieffe-",
+    "rung einer neüen Glocke ein aufrichtiger fester und unwiederruff-",
+    "licher Contract berahmet geschloßen und gemachet worden folgender",
+    "gestalt. Die Frau Wittibe nebst ihrem Sohne wollen gehalten",
+    "seÿn, eine Glocke von neüem reinen und feinen Metall, # ohne dem",
+    "{# welches}",
+    "{mit dem Metall}",
+    "{in der alten}",
+    "{Glocke die Pro-}",
+    "{be halten soll,}",
+    "geringsten Fehler, von reinem hellen und guten Thon und Klang seÿende,",
+    "die da am Gewicht biß auf das höchste 19 Centner halten soll,",
+    "imgleichen die dazu gehörige beÿde Pfannen, gießen zu laßen, der-",
+    "gestalt daß sie beÿderseits innerhalb Jahr und Tag vor allen Scha-",
+    "den stehen, und im Fall dieselbe Glocke in solcher Zeit schadhafft",
+    "würde, oder einen Riß bekäme, eine andere neüe Glocke von gleicher",
+    "Würde und Gewicht auf eigene Kosten lieffern wollen, es wäre dann,",
+    "daß der Schaden dem Versehen der Glockenzieher augenscheinlich zuge-",
+    "schrieben werden könte, alßdenn sie außer aller Schuld gehalten",
+    "werden. Überdem versprechen sie den Block, nebst dem eisernen Be-",
+    "schlage, Klepel und Riemen, nach gehöriger Arth und proportion in",
+    "Dantzig gantz neü machen zu laßen, alles auf das genaueste zu bedingen,",
+    "und die Glocke vollkommen fertig und beschlagen # zu lieffern. Ehe sie",
+    "{# innerhalb}",
+    "{vier Wochen}",
+    "{von jetzund an}",
+    "{zu rechnen}",
+    "aber beschlagen wird, wollen sie dieselbe in Gegenwarth desjenigen,",
+    "so von Einem Raht deßwegen nacher Dantzig abgeschicket werden soll,",
+    "auf ihrer eigenen Wage aufrichtig wägen mit eben denselben Ge-",
+    "wichten, womit künfftig die alte Glocke gewogen werden muß, inzwi-",
+    "schen soll das Gewicht der neüen Glocke auf dieselbe aufgeschlagen wer-",
+    "den. Letzlich wollen sie solche neüe Glocke, vollkommen fertig und",
+    "beschlagen, auf ihre eigene Kosten allein, biß an den Orth, da sie hängen",
+    "{1726}"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej notatka kancelarii na odwrocie świadectwa ordynacji pastora Joannesa Seidela z 1705 r. Po prawej początek umowy rady Chojnic z wdową Susanną Marią Wittwerck i jej synem Benjaminem z Gdańska o odlanie nowego dzwonu (najwyżej 19 centnarów) z dwiema panewkami. Wykonawcy dają rok gwarancji i mają dostarczyć gotowy dzwon w ciągu czterech tygodni na własny koszt.",
+ "osoby": [
+  [
+   "Joannis Seidel",
+   "Joannes Seidel",
+   "pastor ewangelicki",
+   "Chojnice"
+  ],
+  [
+   "Susan-\nna Maria verwittibten Wittwerckin",
+   "Susanna Maria Wittwerck",
+   "wdowa, wykonawczyni dzwonu, strona umowy",
+   "Gdańsk"
+  ],
+  [
+   "{Benjamin}\nWittwerck",
+   "Benjamin Wittwerck",
+   "syn wdowy, ludwisarz, strona umowy",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1705",
+  "1726"
+ ],
+ "uwagi": "Lewa strona to odwrocie świadectwa ze skanów 15 i 16, poza notatką pusta, z podklejonym paskiem papieru; w skrócie „V. D.” druga litera jest zamazana. Prawa strona to początek umowy, dalszy ciąg, data (10 października 1726 r.) i podpis na skanie 18. Imię syna poprawiono: skreślone „Ephraim”, nad nim „Benjamin”. Dopiski oznaczone # stoją na lewym marginesie i należą do miejsc ze znakiem # w tekście. Liczba „19” jest pogrubiona, zapewne poprawiana; w słowie „Riß” środek jest zamazany. Rok 1726 u dołu ołówkiem. „Wittwerckin” to żeńska forma nazwiska."
+}

@@ -1,0 +1,66 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, wtręty łacińskie; kartka archiwum po polsku",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "{86.}",
+    "auffsteigenden uneinigkeiten nicht genugsam",
+    "kündig, alß gelanget hiemit an E. E. N. W unser",
+    "freündliches ersuchen Sie wollen uns desfals",
+    "einigen genauern Nachricht ertheilen; Dabey",
+    "dennoch das gerahtsamste zu seyn scheinet, dz man",
+    "auf mittel und wege bedacht sey, wie sothane",
+    "ihres ohrts innerliche Mißhelligkeiten, dergleiche(n)",
+    "meistentheils zum nachtheil allerseits interes-",
+    "senten auszuschlag(en) pflegen, in primâ herbâ",
+    "unterdrucket, und dem weitern daraus be-",
+    "sorglichem unheil frühezeitig gesteuret werd(en)",
+    "möge: Womit wir dieselben zu allem glück-",
+    "lichen wollwesen in den Schutz des Aller-",
+    "höchsten empfehlen",
+    "E. E. N. W.",
+    "freündwillige",
+    "Bürgermeistere und Raht",
+    "der Stadt Dantzig.",
+    "Dantzig",
+    "den 21. Nov.",
+    "1685."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "{~~33~~}",
+    "List magistratu miasta Gdańska do magistratu miasta Chojnice.",
+    "w sprawie taktyki odnośnie niepokojów szerzących się w Chojnicach w związ-",
+    "ku z 2 kaznodziejami ewangelickimi,których wyproszono i ewakuowano/evoci-",
+    "ret worden und ausgeladen./",
+    "Gdańsk uważa sprawę kaznodziejów ewangelickich za wspólną sprawę",
+    "wszystkich miast.",
+    "Gdańsk poleca swe usługi.",
+    "Gdańsk,dnia 21 listopada 1685 r.",
+    "/-/burmistrz i rada miasta Gdańska."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie listu burmistrzów i rady Gdańska do rady Chojnic z 21 listopada 1685 r. Gdańsk prosi o dokładniejsze wiadomości o sporach w Chojnicach i radzi stłumić je w zarodku, zanim przyniosą szkodę wszystkim stronom. Po prawej współczesne streszczenie listu.",
+ "osoby": [],
+ "miejsca": [
+  "Gdańsk",
+  "Chojnice"
+ ],
+ "daty": [
+  "1685-11-21"
+ ],
+ "uwagi": "Lewa strona to ciąg dalszy i koniec listu ze skanu 13; adres listu jest na skanie 15. Podpis zbiorowy, bez nazwisk. „86.” ołówkiem to dawny numer. Końce wierszy „dergleiche(n)” i „werd(en)” są skrócone lub wyblakłe przy krawędzi. Po prawej na pustej karcie leży współczesna kartka archiwum z maszynopisem; zasłania dolną część karty, a u góry widać odbity ślad pieczęci. Według skanu 13 kaznodziejów pozwano na dwór królewski („evociret”), „ewakuowano” w maszynopisie jest błędnym tłumaczeniem."
+}

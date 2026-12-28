@@ -1,0 +1,93 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, pojedyncze słowo greckie",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "18",
+   "tekst": [
+    "{86a}",
+    "Denen Erbaren Nam-",
+    "hafften und Weisen Herrn",
+    "Bürgermeistern und Raht",
+    "der Stadt Konitz, Un-",
+    "sern besonders gutten",
+    "Freunden.",
+    "{In causa Mag(istra)tus et Ministerij Lutherani Conic(en)sis}",
+    "{Litterae Ci(vita)tis Gedanensis de A(nn)o 1685[?].}",
+    "{Num. 120.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "19",
+   "tekst": [
+    "{~~5~~}",
+    "GRATIAM ET PACEM",
+    "CUM ÆTERNA SA-",
+    "lute, à DEO Patre, per JESUM CHRI-",
+    "STUM, Immanuelem & Salvatorem nostrum, in",
+    "virtute Spiritus Sancti omnibus piis & bonis,",
+    "hoc testimonium lecturis, P.",
+    "MAnifestum est, pios Episcopos in Ecclesia profitente Ev-",
+    "angelium Domini nostri JESU CHRISTI, habere jus &",
+    "potestatem ordinandi & constituendi Presbyteros, Pasto-",
+    "res & Ministros Evangelii; sicut docent hæc dicta Chri-",
+    "sti & Pauli: Sicut me misit Pater; sic ego mitto",
+    "vos. Et Paulus Tito Episcopo Ecclesiarum DEI in Creta inquit:",
+    "Te reliqui ibi (in Creta) ut quæ desunt (reliqua) corrigas",
+    "& constituas oppidatim (per civitates) Presbyteros: Et",
+    "Timotheo Episcopo Ephesi inquit: Nemini citò manus impo-",
+    "ne, & ministerium, quod tibi tradidi, commenda fideli-",
+    "bus viris, qui ad docendum idonei sunt.",
+    "Ritus etiam expressè ab Apostolis traditus est, ut vocati, factâ",
+    "exploratione doctrinæ & vitæ, oratione & impositione manuum",
+    "Presbyterii, ad Ministerium ordinentur, segregati à mundo ad opus",
+    "propagandi Evangelii, consecrati DEO, & sic Ecclesiæ, factâ publi-",
+    "câ invocatione, commendentur.",
+    "Quæ doctrina opponenda est clamoribus adversariorum, cri-",
+    "minantium ordinatos in Ecclesiis nostris; & audaciæ fanaticorum,",
+    "Stellionum & Neophytorum, qui, non missi, per Ecclesias vagantur,",
+    "aut indulgentes cupiditati Potentûm, aut vulgi, Ministerium inordina-",
+    "tè affectant & occupant.",
+    "Ea de caussa Venerabilem & eruditum virum, D(omi)n(um) Johannem",
+    "Seidelium, Gedanensem, vocatum ad Ministerium",
+    "& officium Pastoris in Ecclesia Cosnicensi ~~[...]~~ – – – –",
+    "ad nos missum, ad Examen admisimus: In quo cùm ostendisset, se am-",
+    "plecti sincerum & pium consensum doctrinæ Propheticæ & A-",
+    "postolicæ, & alienum esse ab omnibus Sectis & falsis opinionibus,",
+    "pugnantibus cum Augustana Confessione, eaq(ue) invariatâ:",
+    "& promiserit datâ dexterâ societatis, se diligentiam in studio doctrinæ",
+    "cœlestis, assiduitatem in ardente ac pia invocatione DEI, fidelitatem",
+    "& εὐταξίαν in toto Ministerio, præstiturum esse, vitaturum falsa do-",
+    "gmata, & nihil facturum contra ordinem receptum in nostris Eccle-",
+    "siis,",
+    "{1705}"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej adres listu rady Gdańska do rady Chojnic z 1685 r. z łacińską notatką kancelarii: sprawa magistratu i luterańskich duchownych w Chojnicach. Po prawej początek drukowanego świadectwa ordynacji: duchowni gdańscy przeegzaminowali gdańszczanina Johannesa Seidela, powołanego na pastora w Chojnicach.",
+ "osoby": [
+  [
+   "Johannem\nSeidelium",
+   "Joannes Seidel",
+   "ordynowany pastor ewangelicki, gdańszczanin",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1685",
+  "1705"
+ ],
+ "uwagi": "Lewa strona to zewnętrzna strona listu ze skanów 13 i 14 (21 listopada 1685 r.); u góry ślad okrągłej pieczęci pod papierową osłoną, legendy nie widać. Rok w notatce kancelarii jest poprawiany i zalany atramentem, odczyt „1685” zgadza się z datą listu. „86a” ołówkiem to dawny numer. Prawa strona to druk (blankiet) z wpisami ręcznymi: „Dn. Johannem Seidelium, Gedanensem,” i „Cosnicensi”, po którym jest zamazany znak i kreski wypełniające wolne miejsce; długie s oddano jako s. „Cosnicensi” (tak w rękopisie) oznacza Chojnice. Wiersz „Ritus etiam…” jest częściowo schowany w zagięciu karty, a słowo „Pauli” pod plamą. „siis,” to kustosz; dalszy ciąg, data i podpis na skanie 16."
+}
