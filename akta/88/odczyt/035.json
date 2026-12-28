@@ -1,0 +1,74 @@
+{
+ "skan": 35,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "106",
+   "tekst": [
+    "A(nn)o 1756. d(en) 2. Dec.",
+    "Sind die Zinsen des Legats der Seel. Fr. Anna",
+    "Landmeßerin ihren Willen gemäß vertheilet.",
+    "wie in vorig(en) Jahren.",
+    "JGEwerbeck",
+    "Ch. Splitgarbe"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "107",
+   "tekst": [
+    "A(nn)o 1757. M(ense) Xb(r).",
+    "Sind die Zinsen dieses Legats Fr.",
+    "Anna Landmeßerin Seel. ihren Willen",
+    "gemäß vertheilet. neml(ich)",
+    "D(enen) H(errn) Predigern. | f. 6 | –",
+    "D(enen) H(errn) Schul-Collegen. | 3 | –",
+    "Den Hospitals-Armen | 1 | 15",
+    "andren Armen Bürger-Witt(wen) | 1 | 15",
+    "f. | 12 | –",
+    "JGEwerbeck",
+    "Christoph Splitgarbe"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa zapisy o podziale odsetek z legatu zmarłej Anny Landmesser: 2 grudnia 1756 r. bez kwot, „jak w poprzednich latach”, i w grudniu 1757 r. z kwotami. W 1757 r. rozdano 12 florenów: kaznodziejom 6, nauczycielom 3, ubogim ze szpitala i ubogim wdowom po mieszczanach po 1½ florena.",
+ "osoby": [
+  [
+   "Anna Landmeßerin",
+   "Anna Landmesser",
+   "zmarła fundatorka legatu",
+   ""
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Ch. Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Christoph Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1756-12-02",
+  "1757-12"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy). Suma 12 florenów na karcie 107 zgadza się z pozycjami. „–” oznacza brak groszy, kreski prowadzące do kwot pominięto. W dacie z 1757 r. przed „Xb(r)” (grudzień) stoi „M.”, zapewne „Mense” (w miesiącu); dnia nie podano. Nazwa miejscowości nie pada, Chojnice przyjęto z kontekstu jednostki."
+}

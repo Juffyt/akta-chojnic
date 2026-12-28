@@ -1,0 +1,71 @@
+{
+ "skan": 34,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "104",
+   "tekst": [
+    "A(nn)o 1754 d(en) 20 Xb(r)",
+    "Ist das Legat Weyl. Seel. Fr. Annæ Landmeßerin ihren",
+    "Willen gemäß vertheilet. wie in",
+    "den vorigen Jahren.",
+    "JGEwerbeck",
+    "Christoph Splitgarbe"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "105",
+   "tekst": [
+    "A(nn)o 1755. d(en) 2. Xb(r).",
+    "Sind die Zinsen des Legats Seel. Fr. Annæ",
+    "Landmeßerin ihren Willen gemäß",
+    "an die H(errn) Prediger. Schul-Collegen, Spital-",
+    "und Hauß-Arme wie gewöhnl(ich)",
+    "vertheilet worden",
+    "JGEwerbeck",
+    "Ch. Splitgarbe"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa krótkie zapisy, że odsetki z legatu zmarłej Anny Landmesser rozdzielono zgodnie z jej wolą: 20 grudnia 1754 r. i 2 grudnia 1755 r. W 1755 r. dostali je jak zwykle kaznodzieje, nauczyciele oraz ubodzy ze szpitala i z domów. Kwot nie podano.",
+ "osoby": [
+  [
+   "Annæ Landmeßerin",
+   "Anna Landmesser",
+   "zmarła fundatorka legatu",
+   ""
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Christoph Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Ch. Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1754-12-20",
+  "1755-12-02"
+ ],
+ "uwagi": "„Xb(r)” to grudzień, „Weyl.” to „Weyland” (zmarła). „Hauß-Arme” to ubodzy mieszkający we własnych domach, poza szpitalem. „Annæ” to łaciński dopełniacz imienia Anna. Dolna część obu stron jest pusta. Nazwa miejscowości nie pada, Chojnice przyjęto z kontekstu jednostki."
+}

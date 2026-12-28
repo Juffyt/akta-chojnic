@@ -1,0 +1,80 @@
+{
+ "skan": 40,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "116",
+   "tekst": [
+    "A(nn)o 1766. & 67. d(en) 26 Novemb(er)",
+    "Sind die Zinße des Testaments Seel. Frau",
+    "Anna Landmesserin vor 2. Jahr richtig",
+    "und wieder gewöhnl. vertheilet worden.",
+    "D(enen) Herrn Predigern U. A. C. | f 12 | –",
+    "D(enen) Herrn Schul-Collegen | 6 | –",
+    "den Hospitals-Armen | 2 | –",
+    "den Hauß-Armen nebst Glöckner | 4 | –",
+    "f | 24 | –",
+    "JGEwerbeck",
+    "Ch Splitgarbe"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "117",
+   "tekst": [
+    "A(nn)o 1769 d(en) 18. Jan: Sind die Zinße des",
+    "Testaments Seel: Frau Anna Landmesserin",
+    "wie gewohnlich vertheilet worden {vor 1768}",
+    "D(enen) Herrn Predigern U. A. C. | f 6 | –",
+    "D(enen) H(erren) Schul-Collegen | 3 | –",
+    "denen Hospitals Armen | 1 | 15",
+    "denen Haußarmen nebst Glöckner | 1 | 15",
+    "f | 12 | –",
+    "JGEwerbeck",
+    "Christoph Splitgarbe"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa podziały odsetek z legatu Anny Landmesser: z 26 listopada, zapewne 1767 r., za dwa lata 1766 i 1767 (24 floreny) oraz z 18 stycznia 1769 r. za rok 1768 (12 florenów). W pierwszym kaznodzieje dostali 12 florenów, nauczyciele szkolni 6, ubodzy ze szpitala 2, a ubodzy domowi z dzwonnikiem 4; w drugim odpowiednio 6 i 3 floreny oraz dwa razy po 1 florenie 15 groszy. Podpisali Ewerbeck i Splitgarbe.",
+ "osoby": [
+  [
+   "Anna Landmesserin",
+   "Anna Landmesser",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Ch Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Christoph Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1766",
+  "1767-11-26",
+  "1768",
+  "1769-01-18"
+ ],
+ "uwagi": "To podziały odsetek z legatu Anny Landmesser, innej fundatorki niż Catharina Schmidt z pierwszej części księgi. Na lewej stronie wypłata obejmuje dwa lata („1766. & 67.”), więc rok przy dacie 26 listopada (1767) wynika z kontekstu; koniec słowa „November” jest zalany. Ubodzy ze szpitala dostali tam 2 floreny, a domowi 4, inaczej niż przy zwykłym równym podziale. Na prawej „vor 1768” to dopisek na końcu wiersza, koniec słowa „Collegen” jest zamazany, a cyfra 1 w ostatniej pozycji pogrubiona; „gewohnlich” zapisano bez przegłosu. Dzwonnik (Glöckner) bez nazwiska. Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Skrót przed „Predigern” i „Schul-Collegen” (D i splecione H z zawijasem) rozwinięto w nawiasie jako „Denen Herren”, a „U. A. C.” to „Unveränderter Augsburgischer Confession”. Kreski prowadzące do kwot pominięto. Obdarowanych nie wymieniono z nazwiska."
+}

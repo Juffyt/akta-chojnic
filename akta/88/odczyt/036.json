@@ -1,0 +1,78 @@
+{
+ "skan": 36,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "108",
+   "tekst": [
+    "A(nn)o 1758 d(en) 21. Xb(r).",
+    "Sind die Zinsen des Legats Seel. Fr. Anna",
+    "Landmesserin ihren Willen gemäß ver-",
+    "theilet. neml.",
+    "D(enen) H(erren) Predigern U. A. C. | f 6 | –",
+    "D(enen) H(erren) Schul Collegen. | 3 | –",
+    "den Hospitals Armen | 1 | 15",
+    "andren Hauß-Armen. | 1 | 15",
+    "f | 12 | –",
+    "JGEwerbeck",
+    "Ch. Splitgarbe"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "109",
+   "tekst": [
+    "A(nn)o 1759. d(en) 18. Xb(r)",
+    "Sind die Zinsen des Legats Seel. Fr. Ann. Landmesserin",
+    "ihren Willen gemäß vertheilet. neml.",
+    "D(enen) H(erren) Predigern. U. A. C. | f 6 | –",
+    "D(enen) H(erren) Schul-Collegen. | 3 | –",
+    "den Hospitals-Leüten | 1 | 15",
+    "an die Hauß-Armen | 1 | 15",
+    "f | 12 | –",
+    "JGEwerbeck",
+    "Ch. Splitgarbe"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa podziały odsetek z legatu Anny Landmesser, po 12 florenów: z 21 grudnia 1758 r. i z 18 grudnia 1759 r. Za każdym razem kaznodzieje dostali 6 florenów, nauczyciele szkolni 3 floreny, a ubodzy ze szpitala i ubodzy domowi po 1 florenie 15 groszy. Podpisali Ewerbeck i Splitgarbe.",
+ "osoby": [
+  [
+   "Landmesserin",
+   "Anna Landmesser",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Ann. Landmesserin",
+   "Anna Landmesser",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Ch. Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1758-12-21",
+  "1759-12-18"
+ ],
+ "uwagi": "To podziały odsetek z legatu Anny Landmesser, innej fundatorki niż Catharina Schmidt z pierwszej części księgi. Na prawej stronie koniec nazwiska „Landmesserin” jest stłoczony przy krawędzi karty, a nad słowem „die” w ostatniej pozycji jest kleks. Znaki na dole po lewej stronie to odbity atrament, nie tekst. „Xbr” to grudzień (December). Kwoty we florenach i groszach (1 floren = 30 groszy); wypisane pozycje zgadzają się z sumą. Skrót przed „Predigern” i „Schul-Collegen” (D i splecione H z zawijasem) rozwinięto w nawiasie jako „Denen Herren”, a „U. A. C.” to „Unveränderter Augsburgischer Confession”. Kreski prowadzące do kwot pominięto. Obdarowanych nie wymieniono z nazwiska."
+}

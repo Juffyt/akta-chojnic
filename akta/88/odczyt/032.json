@@ -1,0 +1,171 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "100",
+   "tekst": [
+    "A(nn)o 1750. d(en) 30. Jul:",
+    "Sind die Interessen des Capitals f. 200. à 6 pCto. auff",
+    "H(errn) Felschen Hause stehend von Seel. Fr. LandMeßerin",
+    "folgendergestalt vertheilet",
+    "Denen H(errn) Predigern U. A. C. à f. 3. | f. 6 | –",
+    "Den H(errn) Schul Collegen | 3 | –",
+    "Den Hospitals Leüten | ~~21[?]~~ | 21",
+    "Den alten Mahlcke. | 1 | –",
+    "Fr. Schnaasin | \" | 9",
+    "Görckin | \" | 9",
+    "Marxin | \" | 6",
+    "Schum̄anin | \" | 6",
+    "Wygandtin | \" | 6",
+    "J. Brum̄in | \" | 3",
+    "f | 12 | –",
+    "JGEwerbeck",
+    "C: Splitgarbe"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "101",
+   "tekst": [
+    "A(nn)o 1751. d(en) 30. Jul.",
+    "Sind die Interessen des Capit. f 200. à 6 pC. auff H(errn) Felsch",
+    "Hause stehend von Seel. Fr. Anna Landmeßerin folgendergestalt",
+    "vertheilet.",
+    "D(enen) H(errn) Predigern. U. A. C. | f. 6 | –",
+    "D(enen) H(errn) Schul-Collegen. | 3 | –",
+    "Denen Hospitals Leüten | \" | 21",
+    "Fr. Schnaasin | \" | 12",
+    "Görckin | \" | 12",
+    "Schum̄annin | \" | 6",
+    "Wygandtin | \" | 6",
+    "J. Brum̄in. | \" | 6",
+    "Der Hogschen | \" | 6",
+    "Bornheiser | \" | 12",
+    "Dem Glöckner. | | 6",
+    "Dem Kirchen Knecht. | | 3",
+    "f. | 12 | –",
+    "JGEwerbeck",
+    "Christoph Splitgarbe"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa podziały odsetek, po 12 florenów, z legatu zmarłej Anny Landmesser: 30 lipca 1750 r. i 30 lipca 1751 r. Kapitał 200 florenów na 6 procent był zapisany na domu pana Felscha. Pieniądze dostali kaznodzieje, nauczyciele, ubodzy ze szpitala i wymienione z nazwiska osoby, a w 1751 r. także dzwonnik i sługa kościelny.",
+ "osoby": [
+  [
+   "LandMeßerin",
+   "Anna Landmesser",
+   "zmarła fundatorka legatu",
+   ""
+  ],
+  [
+   "Anna Landmeßerin",
+   "Anna Landmesser",
+   "zmarła fundatorka legatu",
+   ""
+  ],
+  [
+   "Felschen",
+   "Felsch",
+   "właściciel domu, na którym zapisano kapitał legatu",
+   "Chojnice"
+  ],
+  [
+   "Felsch",
+   "Felsch",
+   "właściciel domu, na którym zapisano kapitał legatu",
+   "Chojnice"
+  ],
+  [
+   "Mahlcke",
+   "Malke",
+   "starzec, obdarowany z legatu",
+   ""
+  ],
+  [
+   "Schnaasin",
+   "Schnase",
+   "kobieta obdarowana z legatu",
+   ""
+  ],
+  [
+   "Görckin",
+   "Görck",
+   "kobieta obdarowana z legatu",
+   ""
+  ],
+  [
+   "Marxin",
+   "",
+   "kobieta obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schum̄anin",
+   "Schuman",
+   "kobieta obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schum̄annin",
+   "Schuman",
+   "kobieta obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wygandtin",
+   "Wiegandt",
+   "kobieta obdarowana z legatu",
+   ""
+  ],
+  [
+   "Brum̄in",
+   "Bromm",
+   "panna obdarowana z legatu",
+   ""
+  ],
+  [
+   "Hogschen",
+   "Hoog",
+   "kobieta obdarowana z legatu",
+   ""
+  ],
+  [
+   "Bornheiser",
+   "Bornheyser",
+   "osoba obdarowana z legatu",
+   ""
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "C: Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "Christoph Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1750-07-30",
+  "1751-07-30"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy). Obie sumy 12 florenów zgadzają się z pozycjami i potwierdzają kwoty poprawiane lub słabo czytelne: 6 groszy przy „Wygandtin” na karcie 100 i 12 groszy przy „Bornheiser” na karcie 101. Znak „\"” oznacza brak florenów, „–” brak groszy; kreski prowadzące do kwot pominięto. Kreska nad „m” lub „n” oznacza podwojenie, „J.” przed nazwiskiem to Jungfer (panna). Na karcie 100 przy szpitalu zamazano kwotę (zapewne 21) wpisaną najpierw omyłkowo w kolumnie florenów. Dom należał do Joanna Fridericha Felscha (skan 30). „Hogschen”: w podziałach innego legatu z 1752 i 1753 r. (skany 8 i 9) to samo nazwisko odczytano jako „Hopsche”, tu trzecia litera wygląda na „g”. „Marxin”: formy nie ujednolicono. „U. A. C.” to zapewne „Unveränderter Augsburgischer Confession” (niezmienionego wyznania augsburskiego). Nazwa miejscowości nie pada, Chojnice przyjęto z kontekstu jednostki."
+}

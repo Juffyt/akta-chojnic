@@ -1,0 +1,132 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "40",
+   "tekst": [
+    "Pro 90, sind 6 f von Schmdtsch Legat eingekom̄,",
+    "den 11 Julii 1791 vertheilet.",
+    "H(errn) Prediger | f 3 | –",
+    "H(errn) Schull Collegen | 1 | 15",
+    "Hospitallitten | – | 15",
+    "Armen Casse | – | 15",
+    "Michelis 9. Giehse 6 | – | 15",
+    "| f 6 | –",
+    "Obiges Legat haben richtig",
+    "erhalten d. 11t(en) Jul. 1791.",
+    "Orthmann.",
+    "Richardi.",
+    "Lorek",
+    "Rostkovius",
+    "Pro 91. sind vertheilet 6 f",
+    "die H(errn) Prediger | f 3 | –",
+    "H(errn) Schull Collegen | 1 | 15",
+    "{den 3 Aprill 1792.}",
+    "Hospitalitten | – | 15",
+    "Michelis | – | 6",
+    "Armen Casse | – | 24",
+    "| f 6 | –",
+    "Obiges Legat richtig erhal-",
+    "ten zu haben bescheinigen Conitz.",
+    "d. 3t(en) Apr. 1792. Orthmann",
+    "Richardi.",
+    "Lorek",
+    "Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "41",
+   "tekst": [
+    "Pro 92, sind die Interessen vom Schmidtschen Legat",
+    "mit 6 f vertheilet",
+    "Die Herrn Prediger | f 3 | –",
+    "H(errn) Schull Collegen | 1 | 15",
+    "Hospitalitten | – | 15",
+    "Michaelis | – | 6",
+    "Armen Casse | – | 24",
+    "| f 6 | –",
+    "Obiges Legat haben richtig",
+    "erhalten d. 18t(en) Merz 1793.",
+    "Orthmann.",
+    "Richardi.",
+    "Lorek",
+    "Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy podziały rocznych odsetek (po 6 florenów) z legatu Schmidt: za 1790 r. (11 lipca 1791), za 1791 r. (3 kwietnia 1792) i za 1792 r. (kwit z 18 marca 1793). Pieniądze dostali kaznodzieje, nauczyciele, szpitalnicy, kasa ubogich i dzwonnik Michaelis, a za 1790 r. także Giehse. Odbiór za każdym razem kwitują Orthmann, Richardi, Lorek i Rostkovius.",
+ "osoby": [
+  [
+   "Schmdtsch",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Michelis",
+   "Michaelis",
+   "dzwonnik",
+   "Chojnice"
+  ],
+  [
+   "Giehse",
+   "",
+   "obdarowany, urząd niepodany",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Richardi",
+   "Richardi",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "nauczyciel (rektor), kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "nauczyciel (konrektor), kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Schmidtschen",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1791-07-11",
+  "1792-04-03",
+  "1793-03-18"
+ ],
+ "uwagi": "Kwoty we florenach (f, fl) i groszach (1 floren = 30 groszy). Kreski, kropki i znaki powtórzenia prowadzące do kwot pominięto. Wszystkie trzy sumy po 6 f się zgadzają. Lata zapisano skrótowo: „Pro 90”, „91” i „92” to 1790–1792. Data „den 3 Aprill 1792.” stoi na lewym marginesie obok rachunku za 1791 r. Nazwisko w nagłówku karty 40 jest skrócone („Schmdtsch”). Imię fundatorki pochodzi z poprzednich kart. Numer 41 jest bardzo blady."
+}

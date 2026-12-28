@@ -1,0 +1,134 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "98",
+   "tekst": [
+    "A(nn)o 1748. d(en) 30. Jul:",
+    "Sind die Zinsen des Capitals f 200. à 6 pCto",
+    "4. Jährige Provision vor. 1745. 46. 47. 48. folgender",
+    "maaßen vertheilet",
+    "Denen H(errn) Predigern. | f. 24 | –",
+    "Den H(errn) Schul-Collegen. | 12 | –",
+    "Der Kirche(n) | 6 | –",
+    "Den Hospitals Leüten | 1 | 12",
+    "Fr. Schnaasin | 1 | 15",
+    "Görckin | 1 | –",
+    "Banckin | \" | 15",
+    "Marxin. | \" | 15",
+    "Schuman̄in | \" | 15",
+    "J. Brum̄in | \" | 9",
+    "Fr. Wygandtin | \" | 9",
+    "~~[...]~~",
+    "f | 48 | –",
+    "JGEwerbeck mpria",
+    "C. Splitgarbe."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "99",
+   "tekst": [
+    "A(nn)o 1749. d(en) 30. Jul.",
+    "Sind die Zinsen des Capitals f 200. à 6 pCto vor dieses",
+    "Jahr folgender maaßen vertheilet",
+    "D(enen) Herren Predigern. U. A. C. à f 3. | f 6 | –",
+    "D(enen) H(errn) Rector & Conrect. à 45 gl. | 3 | –",
+    "Den Hospitals Leüten | \" | 21",
+    "Den alten H. Mahlcke | 1 | –",
+    "Fr. Schnaasin | \" | 9",
+    "Görckin | \" | 9",
+    "Marxin | \" | 6",
+    "Schuman̄in | \" | 6",
+    "Wyandtin | \" | 6",
+    "J. Brum̄in | \" | 3",
+    "f. | 12 | –",
+    "JGEwerbeck mppria",
+    "C. Splitgarbe"
+   ]
+  }
+ ],
+ "streszczenie": "Dwa podziały odsetek od legatu 200 florenów na 6 procent: 30 lipca 1748 r. rozdano 48 florenów za lata 1745–1748, a 30 lipca 1749 r. 12 florenów za jeden rok. Pieniądze dostali kaznodzieje, nauczyciele, ubodzy ze szpitala i wymienione z nazwiska osoby, w 1748 r. także kościół. Podziały podpisali Ewerbeck i Splitgarbe.",
+ "osoby": [
+  [
+   "Schnaasin",
+   "Schnase",
+   "kobieta obdarowana z legatu",
+   ""
+  ],
+  [
+   "Görckin",
+   "Görck",
+   "kobieta obdarowana z legatu",
+   ""
+  ],
+  [
+   "Banckin",
+   "Banck",
+   "kobieta obdarowana z legatu",
+   ""
+  ],
+  [
+   "Marxin",
+   "",
+   "kobieta obdarowana z legatu",
+   ""
+  ],
+  [
+   "Schuman̄in",
+   "Schuman",
+   "kobieta obdarowana z legatu",
+   ""
+  ],
+  [
+   "Brum̄in",
+   "Bromm",
+   "panna obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wygandtin",
+   "Wiegandt",
+   "kobieta obdarowana z legatu",
+   ""
+  ],
+  [
+   "Wyandtin",
+   "Wiegandt",
+   "kobieta obdarowana z legatu",
+   ""
+  ],
+  [
+   "Mahlcke",
+   "Malke",
+   "starzec, obdarowany z legatu",
+   ""
+  ],
+  [
+   "JGEwerbeck",
+   "Joann George Ewerbeck",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ],
+  [
+   "C. Splitgarbe",
+   "Christoph Splitgarbe",
+   "wykonawca legatu, podpis pod podziałem",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1748-07-30",
+  "1749-07-30"
+ ],
+ "uwagi": "Kwoty we florenach i groszach (1 floren = 30 groszy). Obie sumy (48 i 12 florenów) zgadzają się z pozycjami. Znak „\"” oznacza brak florenów, „–” brak groszy; kreski prowadzące do kwot pominięto. Kreska nad „m” lub „n” oznacza podwojenie, „J.” przed nazwiskiem to Jungfer (panna). Fundatorki tu nie nazwano; na sąsiednich kartach ten sam legat 200 florenów nosi nazwisko Anny Landmesser. Na karcie 98 pod wierszem „Fr. Wygandtin” jest zaczęty i roztarty wiersz, nieczytelny. „Wyandtin” na karcie 99 zapisano bez „g”, to zapewne ta sama „Wygandtin”; kwotę 6 groszy przy tym nazwisku poprawiano. „Marxin”: może być od Marx albo Marks, formy nie ujednolicono. „mpria” i „mppria” to „manu propria” (ręką własną). „U. A. C.” to zapewne „Unveränderter Augsburgischer Confession” (niezmienionego wyznania augsburskiego). Nazwa miejscowości nie pada, Chojnice przyjęto z kontekstu jednostki."
+}

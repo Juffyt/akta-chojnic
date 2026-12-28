@@ -1,0 +1,128 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "42",
+   "tekst": [
+    "Pro 1793. sind die Interessen von Schmidtschen",
+    "Legat mit 6 f eingekom̄en und vertheilet d(en) 31 Mertz",
+    "die H(errn) Prediger | f 3 | –",
+    "Schull Collegen | 1 | 15",
+    "Hospitalitten | – | 15",
+    "Michelis | – | 6",
+    "Armen Casse | – | 24",
+    "| f 6 | –",
+    "Obiges Legat richtig erhalten zu",
+    "haben, bescheinigen hiemit. Conitz",
+    "den 15t(en) April 1794.",
+    "Orthmann",
+    "Richardi",
+    "Lorek",
+    "Rostkovius",
+    "Pro 94. wurden von obigem Legate bezahlet",
+    "die Hn Prediger | f 3 | –",
+    "H(errn) Schull Lehrer | 1 | 15",
+    "{den 14 Aprill 1795.}",
+    "Hospitalitten | – | 15",
+    "Michellis | – | 6",
+    "Armen Casse | – | 24",
+    "| f 6 | –",
+    "Richtig erhalten d. 16t(en) April 1795.",
+    "Orthmann.",
+    "Richardi.",
+    "Lorek",
+    "Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "Pro 95 sind die Interessen vom Schmidtschen",
+    "Legat, eingegangen, und den 19 Febr 1796 vertheilet",
+    "die Herrn Prediger | f 3 | –",
+    "Schull Lehrer | 1 | 15",
+    "Hospitalitten | – | 15",
+    "Michelis | – | 6",
+    "Armen Casse | – | 24",
+    "| f 6 | –",
+    "Ueber den richtigen Empfang obi-",
+    "gen Legats quittiren hiemit. Conitz",
+    "den 19t(en) Febr. 1796.",
+    "Orthmann. Mützell.",
+    "Lorek",
+    "Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Trzy podziały rocznych odsetek (po 6 florenów) z legatu Schmidt: za 1793 r. (31 marca, kwit z 15 kwietnia 1794), za 1794 r. (14 kwietnia 1795) i za 1795 r. (19 lutego 1796). Pieniądze dostali kaznodzieje, nauczyciele, szpitalnicy, dzwonnik Michaelis i kasa ubogich. Kwitują Orthmann, Richardi, Lorek i Rostkovius; w 1796 r. zamiast Richardiego podpisał się Mützell.",
+ "osoby": [
+  [
+   "Schmidtschen",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Michelis",
+   "Michaelis",
+   "dzwonnik",
+   "Chojnice"
+  ],
+  [
+   "Orthmann",
+   "Orthmann",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Richardi",
+   "Richardi",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Lorek",
+   "Lorek",
+   "nauczyciel (rektor), kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "nauczyciel (konrektor), kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Michellis",
+   "Michaelis",
+   "dzwonnik",
+   "Chojnice"
+  ],
+  [
+   "Mützell",
+   "Mützell",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1794-03-31",
+  "1794-04-15",
+  "1795-04-14",
+  "1795-04-16",
+  "1796-02-19"
+ ],
+ "uwagi": "Kwoty we florenach (f, fl) i groszach (1 floren = 30 groszy). Kreski, kropki i znaki powtórzenia prowadzące do kwot pominięto. Wszystkie trzy sumy po 6 f się zgadzają. Przy „31 Mertz” nie ma roku; z kwitu z 15 kwietnia wynika 1794. „Pro 94” i „Pro 95” to lata 1794 i 1795. Data „den 14 Aprill 1795.” stoi na lewym marginesie obok rachunku za 1794 r. Imię fundatorki pochodzi z poprzednich kart. Numer 43 jest bardzo blady."
+}

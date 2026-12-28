@@ -1,0 +1,107 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "36",
+   "tekst": [
+    "Pro 1782. sind 6 f Interessen von Catharina",
+    "Schmidtin Legat eingekom̄en u(nd) den 1 7br 1783. wie",
+    "folget vertheilet worden",
+    "Die Herrn Prediger | f 3 | –",
+    "H(errn) Schull Collegn | 1 | 15",
+    "Hospitalitten | – | 15",
+    "Glökner | – | 6",
+    "Armen Casse 18, Bettl Vgt 6, | – | 24",
+    "| f 6 | –",
+    "Für den Herrn Inspector Hevelcke u. für mich",
+    "habe dieses Legat richtig erhalten",
+    "d. 1 Septbr. 1783. From",
+    "Kleiner.",
+    "Rostkovius",
+    "~~Dieses Legat habe ich für Hn Insp. Hevelcke~~",
+    "~~und auch für mich erhalten~~",
+    "~~d. 1 Septbr. 1784 From~~"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "37",
+   "tekst": [
+    "Pro 1783. sind 6 f Interessen von Catharina Schmidtin",
+    "Legat eingekom̄en, den 1 7br 1784. und wurden",
+    "so gleich wie folget vertheilet.",
+    "Die Herrn Prediger | f 3 | –",
+    "H(errn) Schull Collegen | 1 | 15",
+    "Hospitallitten | – | 15",
+    "Michelis | – | 6",
+    "~~[...]~~ Paulin | – | 18",
+    "Bettel Vogt | – | 6",
+    "| f 6 | –",
+    "Dieses. Legat für Hn Insp. Hevelcke und",
+    "für mich richtig erhalten",
+    "d. 1. Septbr. 1784. From.",
+    "Kleiner.",
+    "Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Podział odsetek z legatu Cathariny Schmidt za lata 1782 i 1783, po 6 florenów, rozdanych 1 września 1783 i 1 września 1784 r. Pieniądze dostali kaznodzieje, nauczyciele, szpitalnicy, dzwonnik Michaelis, kasa ubogich i dozorca żebraków, a w 1784 r. zamiast kasy ubogich 18 groszy otrzymała Paulin. From kwituje także za inspektora Hevelckego, za nauczycieli podpisują się Kleiner i Rostkovius.",
+ "osoby": [
+  [
+   "Catharina Schmidtin",
+   "Catharina Schmidt",
+   "fundatorka legatu, zmarła",
+   "Chojnice"
+  ],
+  [
+   "Hevelcke",
+   "J. D. Hevelcke",
+   "inspektor (pastor), odbiór kwituje za niego From",
+   "Chojnice"
+  ],
+  [
+   "From",
+   "From",
+   "kaznodzieja, kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Kleiner",
+   "Ephraim Kleiner",
+   "nauczyciel (rektor), kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "nauczyciel (konrektor), kwituje odbiór",
+   "Chojnice"
+  ],
+  [
+   "Michelis",
+   "Michaelis",
+   "dzwonnik",
+   "Chojnice"
+  ],
+  [
+   "Paulin",
+   "",
+   "kobieta obdarowana 18 groszami, zapewne uboga",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1783-09-01",
+  "1784-09-01"
+ ],
+ "uwagi": "Kwoty we florenach (f, fl) i groszach (1 floren = 30 groszy). Kreski, kropki i znaki powtórzenia prowadzące do kwot pominięto. Obie sumy po 6 f się zgadzają. „7br” i „Septbr.” to wrzesień. „Bettel Vogt” to dozorca żebraków. Kwit Froma za 1784 r. wpisano najpierw omyłkowo na karcie 36 i skreślono; właściwy jest na karcie 37. Słowo przed „Paulin” jest grubo zamazane (może „Wittwe”); „Paulin” to zapewne żona lub wdowa człowieka o nazwisku Paul, ale tekst tego nie rozstrzyga. Przy Michaelisie nie podano urzędu, wynika on z miejsca na liście."
+}
