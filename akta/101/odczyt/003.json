@@ -1,0 +1,34 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "{Akta m. Chojnic}",
+    "Zbór kościoła ewangelickiego w Chojnicach i jego stosunki z miastem",
+    "1643.23.IV – 24.III.1766",
+    "{~~110~~}",
+    "{(101)}",
+    "{~~193~~}"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesna okładka teczki archiwalnej z tytułem jednostki i datami krańcowymi 23 kwietnia 1643 – 24 marca 1766.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1643-04-23",
+  "1766-03-24"
+ ],
+ "uwagi": "Lewa strona pusta. „Akta m. Chojnic” to pieczątka, liczby u dołu dopisano ołówkiem (dawne numery 110 i 193 przekreślone, 101 w kółku)."
+}

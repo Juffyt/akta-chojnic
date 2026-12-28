@@ -1,0 +1,84 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "{Michaell Rode verkauft[?]}",
+    "{Zum begrebnuß der Euan:}",
+    "{gelischen ein stuck ackers.}",
+    "{Conitz J. J 1643, d. 23. April gemacht[?].}",
+    "{N. 1. # d.[?] 6[?] im Archiv-}",
+    "{register 2 B.[?] 1. Abth.[?]}",
+    "{1. Kapitel.}",
+    "{Papierne Urkunden, vom Evangel.}",
+    "{Kirchenwesen, nach der Augsb. Konfession}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "{1666}",
+    "Ehrenveste, Namhaffte, Wollweise Herren,",
+    "Günstige Freunde.",
+    "Nachdem Ich newlich von S. Ehrwürden H. Wil-",
+    "{er heist Daniel Sibertus}",
+    "helmo Siverto. Pfarherrn in Conitz im nahmen",
+    "der Christlichen Evangelischen Gemeine daselbst",
+    "bin angesprochen worden, in ihrem, dem Aller-",
+    "hochsten Gott zu ehren newerbaweten Gottes",
+    "hauß, ein gedechtnüs, undt zwar ein Fenster",
+    "zu verehren: habe ich mich zu beforderung sol-",
+    "ches Christlichen begehren gantz willig wollen",
+    "finden laßen, mit hertzlichem wuntsch",
+    "daß in solchem Gotteshause die Reine",
+    "Evangelische Lehre ohne Menschen Satzungen mö-",
+    "ge geprediget undt viel Seelen dem Herrn",
+    "Christo zugeführet werden: Bin auch er-",
+    "bötig nach dem von E. Namhafften Weißh:",
+    "überschickten maaß das Wapen alhier",
+    "2 mahl verfertigen zu laßen, wen ich",
+    "nur vorgengig von Ihnen verstendiget",
+    "{1666}"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: dopiski kancelarii na odwrocie umowy z 23 kwietnia 1643 r., którą Michael Rode sprzedał ewangelikom kawałek roli na cmentarz. Prawa strona: początek listu z 1666 r. do władz Chojnic. Nadawca, poproszony przez pastora chojnickiego Siverta o ufundowanie okna do nowo zbudowanego kościoła ewangelickiego, chętnie się zgadza i proponuje wykonać na miejscu dwa razy swój herb według przysłanej miary.",
+ "osoby": [
+  [
+   "Michaell Rode",
+   "Michael Rohde",
+   "sprzedający rolę na cmentarz ewangelicki",
+   "Chojnice"
+  ],
+  [
+   "Wil-\n{er heist Daniel Sibertus}\nhelmo Siverto",
+   "Daniel Sibertus",
+   "pastor ewangelicki, prosił o ufundowanie okna",
+   "Chojnice"
+  ],
+  [
+   "Daniel Sibertus",
+   "Daniel Sibertus",
+   "pastor ewangelicki, poprawka imienia na marginesie",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1643-04-23",
+  "1666"
+ ],
+ "uwagi": "Lewa strona to odwrót karty ze skanu 4; dopiski (kilka rąk) są na zdjęciu do góry nogami, końce wierszy częściowo pod paskami naprawczymi i ciemną taśmą. U dołu okrągła pieczątka archiwum w Bydgoszczy z cyfrą 6. „Sygnatura” kancelarii (znak po „N. 1.” i skróty w wierszu „register”) niepewna. Prawa strona: początek listu, dalszy ciąg, data (Gdańsk, 13 września 1666) i podpis nadawcy, Adriana von der Linde, są na skanie 6. Rok 1666 dopisano ołówkiem u góry i u dołu; obok numeru karty 3 przekreślony dawny numer 31[?]. Nadawca nazwał pastora „Wilhelmo Siverto”, a inna ręka poprawiła na marginesie: „er heist Daniel Sibertus”; nazwisko podkreślono. Forma „Daniel Sibertus” jak w jednostce 154."
+}
