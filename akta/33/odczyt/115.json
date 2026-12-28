@@ -1,0 +1,173 @@
+{
+ "skan": 115,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "223",
+   "tekst": [
+    "Genczlich frey / ledick / vnde loß gegebenn hoth X",
+    "ßich czu ernerenn [?] noch Szeynem besthen wolgefal:",
+    "lenn / Vnde von dem Erbarn vnde Erenthfeste[...]",
+    "Jocob fyrßbande vnde tomas fyrßbande Szeynem",
+    "leyblichenn bruder vnde alle den yhren Geborn",
+    "adder vngebornn / nymmer czu forderen auff Szeine",
+    "hubenn / adder Szunsth anderley / Szunder Sich frey",
+    "von yhm gekofft vnde von yhn abe geßun:",
+    "derth etc Bey welcher vortracht Sein gewesth",
+    "Der vbben genompte her Johannes Coßczyeleczk[...]",
+    "tomas fyrßbanth : Eyn Erßamer Radt der",
+    "Stadt konicz Der erbar Greger labanicke : hans",
+    "lullaw Simo(n) Gericke : tomas Gericke vnde",
+    "Greger niczcze / Welche vortracht czum vullen",
+    "ende czum leczten geschen ysth yn deß erßa:",
+    "menn Simo(n) Gerickenn hauße Genompter Stadt",
+    "konicz / noch lauthe yhres vorßygelten vortracht",
+    "brieues Act(um) yn der ko(niglich)en Stadt konicz deß",
+    "Donnerstag(is) noch osthernn Anno 1538 t(is)",
+    "X Vnde auch Seine gebruder alßo Jorgen vnde pauel",
+    "czu czythen gebornn X",
+    "Merten löbelinck / Greger niczcze",
+    "Wissentlich vnde czeugbar ysth Burgermeisther",
+    "vnde Radtma(n)ne Der ko(niglich)en Stadt konicz wy",
+    "Daß vor eynem Erßame(n) Rothe erschinenn",
+    "ysth Der vorßichtige merten löuelinck vnde",
+    "aldo gedancket myth hande vnde mu(n)de"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "224",
+   "tekst": [
+    "Dem erßame(n) Greger niczczen gutther vnde vuller",
+    "beczalunge eynes Remens halben, gelegen hynger",
+    "peter Sluncken auff der mawer alßo daß gemel:",
+    "ther Greger niczcze Den Reme(n) ßal gebrauchenn",
+    "ahne allenn ahn Spruch her vnde alle dy",
+    "Szeyne(n) etc Act(um) deß mo(n)tag(is) noch michael(is)",
+    "Anno 1538 t(is)",
+    "Benedict(us) Schepeler / Wolff Schepeler",
+    "Wissentlich vnde czeugbar ysth Burgermeister vnde",
+    "Radtma(n)ne Der ko(niglich)en Stadt konicz ~~D~~ wy daß vor",
+    "eynem Erßame(n) Rothe erschine(n) ysth Der Vorßichtige",
+    "Wolff Schepeler vnde aldo myth hande vnde mu(n)de",
+    "wy recht / dem Erßame(n) Benedicto Schepeler Szeynem",
+    "naturlichen bruder / fulle vorlasszunge gethan vnde",
+    "yhm gedancket vuller vnde gutther beczalung",
+    "deß fyrden part(is) halbenn X von Szeinem veterlichen",
+    "erbe theel ßo yhm czu ku(m)mende : myth aller czu",
+    "behorunge Alßo daß gemelter Benedict(us) Schepeler",
+    "ßal daß Szaltige fyrde parth wy vormelth her",
+    "vnde alle Szeyne rechten erben neben Szeynem",
+    "antheel frydßam vnde ahn allenn ahn Spruch",
+    "geborn adder vngeborenn von wegen vbben vor:",
+    "melthen Wolff Schepelers / gebrauchen vnde beßycz:",
+    "czen ßal etc Act(um) deß mo(n)tag(is) noch michael(is)",
+    "Anno 1538 t(is) X Szo an dem melczhauße hoth X",
+    "gelegen auff dem orthe noch den hogen houen Szampt",
+    "dem garten dar neben gelegen X"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie ugody: Marx Yßberner i jego bracia Jorgen i Pauel zostają uwolnieni od zależności od Jacoba i Tomasa Fyrßbantów. Ugodę domknięto w domu Simona Gerickego w Chojnicach przy świadkach, wśród nich staroście Johannesie Coschieletzkym. Merten Lövelinck kwituje Gregera Niczcze z zapłaty za ramę przy murze, a Wolff Schepeler odstępuje bratu Benedictowi czwartą część ojcowizny w słodowni wraz z ogrodem.",
+ "osoby": [
+  [
+   "Jocob fyrßbande",
+   "Jacob Fyrßbant",
+   "szlachcic, uwalnia Marxa Yßbernera z poddaństwa",
+   ""
+  ],
+  [
+   "tomas fyrßbanth",
+   "Tomas Fyrßbant",
+   "brat Jacoba, obecny przy ugodzie",
+   ""
+  ],
+  [
+   "Johannes Coßczyeleczk[...]",
+   "Johannes Coschieletzky",
+   "starosta, obecny przy ugodzie",
+   "Człuchów"
+  ],
+  [
+   "Greger labanicke",
+   "Greger Labanicke",
+   "świadek ugody",
+   ""
+  ],
+  [
+   "lullaw",
+   "Hans Lollaw",
+   "świadek ugody (imię w poprzednim wierszu)",
+   "Chojnice"
+  ],
+  [
+   "Simo(n) Gericke",
+   "Symon Gerke",
+   "świadek ugody, w jego domu ją zawarto",
+   "Chojnice"
+  ],
+  [
+   "tomas Gericke",
+   "Thomas Gericke",
+   "świadek ugody",
+   "Chojnice"
+  ],
+  [
+   "Greger niczcze",
+   "Greger Nitze",
+   "świadek ugody; nabywca ramy przy murze",
+   "Chojnice"
+  ],
+  [
+   "Jorgen",
+   "",
+   "brat Marxa Yßbernera, uwolniony razem z nim",
+   ""
+  ],
+  [
+   "pauel",
+   "",
+   "brat Marxa Yßbernera, uwolniony razem z nim",
+   ""
+  ],
+  [
+   "merten löuelinck",
+   "Merten Lövelinck",
+   "sprzedający ramę",
+   "Chojnice"
+  ],
+  [
+   "peter Sluncken",
+   "Peter Slunck",
+   "mieszka przy murze, obok ramy",
+   "Chojnice"
+  ],
+  [
+   "Wolff Schepeler",
+   "Wolff Schepeler",
+   "odstępuje bratu czwartą część ojcowizny",
+   "Chojnice"
+  ],
+  [
+   "Benedict(us) Schepeler",
+   "Benedict Schepeler",
+   "nabywca czwartej części ojcowizny",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1538-04-25",
+  "1538-09-30"
+ ],
+ "uwagi": "Karty stemplem 223 i 224; ołówkiem 222 oraz 223 (obok skreślone 225); na prawej stronie także atramentem 50. Początek pierwszego wpisu jest na skanie 114. Znak X wskazuje miejsce uzupełnień dopisanych pod wpisami: o braciach w pierwszym i o słodowni w ostatnim. Czwartek po Wielkanocy 1538 = 25 kwietnia; poniedziałek po św. Michale = 30 września. „ernerenn” niepewne. „czu czythen gebornn” niejasne, możliwe, że „Czythen” to nazwa miejsca urodzenia braci. „Remen” to zapewne rama sukiennicza. Peter Slunck może być tą samą osobą co „petter Sluntke [?]” na wcześniejszym skanie. Nad słowem „rechten” na prawej stronie mały zamazany dopisek. Końce dwóch wierszy na lewej stronie giną w grzbiecie."
+}

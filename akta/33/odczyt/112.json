@@ -1,0 +1,176 @@
+{
+ "skan": 112,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "217",
+   "tekst": [
+    "valentin(us) Ster(n)neberger",
+    "Wissentlich yst Burgemeister vnde Radtma(n)ne der ko(niglich)en",
+    "Stadt konicz wy der vorßichtige valentin(us) hoth burger",
+    "recht Gewo(n)nen wy recht act(um) deß Szontag(is) vor wey:",
+    "nachten Anno 1537 t(is)",
+    "Jorgenn Bölicke",
+    "Wissentlich vnde czeugbar yst Burgermeister",
+    "vnde Radtma(n)ne Der ko(niglich)en Stadt konicz wy daß",
+    "Der vorßichtige Jorgen bölicke hoth burger",
+    "recht gewo(n)nenn / wy recht / Act(um) deß Sontag(is)",
+    "vocem Jocunditat(is) Anno 1538",
+    "Nicolaus Czegenhagenn",
+    "Wissentlich vnde czeugbar ysth Burgermeyster",
+    "vnde Radtma(n)ne Der ko(niglich)en Stadt konicz ~~D~~ wy daß",
+    "Der vorßichtige nicolaus czegenhagen hoth burger",
+    "recht gewo(n)nen wy recht Act(um) deß mo(n)tag(is) noch",
+    "michael(is) Anno 1538",
+    "Matz Der mewler [?]",
+    "It(em) matz der mewler [?] hoth Burger recht gewo(n)nen",
+    "Wy recht Anno 1538",
+    "Merten kardelaw",
+    "It(em) merten kardelaw hoth Burger Recht gewo(n)nen",
+    "wy recht Anno 1538 t(is)",
+    "lorencz becker",
+    "It(em) lorencz moller eyn becker hoth burger recht",
+    "gewo(n)nen wy recht Anno 1538 t(is)",
+    "Wyßentlich vnnd tzeugbar ist Burgermeyster vnnd",
+    "Radmanne der Koniglichen Stadt Conitz wie das der",
+    "vorsichtige Valentin Hocke montags noch Michaelis",
+    "im 41 Burgerrecht gewonnen Hot"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "218",
+   "tekst": [
+    "Benedict(us) Schepeler myth Szeynen kinderenn",
+    "It(em) Wissentlich vnde czeugbar ysth Burgermeyster vnde",
+    "Rothma(n)ne der ko(niglich)en Stadt konicz wy daß vor eynem e: R: erschinen",
+    "ysth der vorßichtige benedict(us) Schepeler vnde aldo Seiner ersthen Frau:",
+    "en hedewich yn goth vorstorbenn noch gelaßene kynderen alße bene:",
+    "dict(us) : Daniel : vnde hedewich : yhr gruß Vater theel pawel",
+    "Judas vnde gruß mutther teel Den kynderenn czu kumende",
+    "beweglich vnde vnbeweglich Von deß ~~vater~~ Gruß vaters vnde",
+    "gruß mutther erbe theel yn eynes erßame(n) rot(is) buche hoth",
+    "lasszen vorßicherenn Wy volgende Ins ersthe habe ich bene:",
+    "dict(us) Schepeler meyner kinder / wy beno(m)meth / gruß Vater",
+    "vnde gruß mutther erbe theel entfangen Von wegenn",
+    "yrer mutther hedewich vbben geno(m)meth / ij czy(n)nen Schuß:",
+    "ßelnn : ij hakenn [?] j czy(n)nen Scheybe j messziges kesszel",
+    "j messzyg(is) durch Slach j betthe iij laken j kusszenn",
+    "j kelle j töpt daß ysth beweglich / vorder Szal Jacob(us) iudas",
+    "von wegen der kynder gruß Vater vnde grußmutter theel",
+    "von wegen Szeines haußes wo ynne woneth xl m(a)rke",
+    "preuscher Ganghafftiger muncze Jor Jerlich myth iiij marck",
+    "auff martini abe czu leggen wy yhr beyde auß Geßnit:",
+    "thene bryue mytthe brengenn / vorder Szal Greger Ju:",
+    "das der ander bruder Von wegen der gutther vnde hube(n)",
+    "czu polniczcze vnde ander Der kinder grußvater vnde",
+    "gruß mutther erbe theel / wy vormelth / ~~welch~~ Szal geben(n)",
+    "xx m(a)rke preusch vor Sein theel vor all(is) vnde all(is)",
+    "Waß den kinderenn von Seinem theel von Vater vnde",
+    "mutther wegen czu kompt etc welche xx m(a)rke ich bene:",
+    "dict(us) Schepeler Von dem erßame(n) Greger Judas meynem",
+    "Schwager Von wegenn der gemelthenn kinder gleich wy",
+    "eyn vormunder vnde Vater czu vuller Genug entf(angen)"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: wpisy o nabyciu prawa miejskiego w Chojnicach przez sześć osób w latach 1537–1538 i dopisany inną ręką wpis o Valentinie Hocke z 1541 r. Prawa strona: Benedict Schepeler zabezpiecza w księdze rady majątek swoich dzieci po zmarłej żonie Hedewich, należny im z działu dziadków Judasów. Wylicza otrzymane sprzęty, 40 grzywien na domu Jacoba Judasa (spłata po 4 grzywny rocznie na św. Marcina) i 20 grzywien odebranych od szwagra Gregera Judasa.",
+ "osoby": [
+  [
+   "valentin(us) Ster(n)neberger",
+   "Valentinus Sternneberger",
+   "nowy obywatel miasta (1537)",
+   "Chojnice"
+  ],
+  [
+   "Jorgen bölicke",
+   "Jorgen Bolicke",
+   "nowy obywatel miasta (1538)",
+   "Chojnice"
+  ],
+  [
+   "nicolaus czegenhagen",
+   "Nicolaus Czegenhagen",
+   "nowy obywatel miasta (1538)",
+   "Chojnice"
+  ],
+  [
+   "matz der mewler [?]",
+   "",
+   "nowy obywatel miasta (1538)",
+   "Chojnice"
+  ],
+  [
+   "merten kardelaw",
+   "Merten Kardelaw",
+   "nowy obywatel miasta (1538)",
+   "Chojnice"
+  ],
+  [
+   "lorencz moller",
+   "Lorentz Moller",
+   "piekarz, nowy obywatel miasta (1538); w nagłówku „lorencz becker”",
+   "Chojnice"
+  ],
+  [
+   "Valentin Hocke",
+   "Valentin Hocke",
+   "nowy obywatel miasta (1541)",
+   "Chojnice"
+  ],
+  [
+   "benedict(us) Schepeler",
+   "Benedict Schepeler",
+   "ojciec i opiekun dzieci, odbiera ich spadek",
+   "Chojnice"
+  ],
+  [
+   "hedewich",
+   "",
+   "zmarła pierwsza żona Benedicta Schepelera, z domu zapewne Judas; to samo imię nosi córka",
+   "Chojnice"
+  ],
+  [
+   "Daniel",
+   "",
+   "syn Benedicta Schepelera; drugi syn Benedict",
+   "Chojnice"
+  ],
+  [
+   "pawel",
+   "Pawel Judas",
+   "dziadek dzieci Schepelera (nazwisko w następnym wierszu)",
+   "Chojnice"
+  ],
+  [
+   "Jacob(us) iudas",
+   "Jacob Judas",
+   "syn Pawla Judasa, winien dzieciom 40 grzywien z domu",
+   "Chojnice"
+  ],
+  [
+   "Greger Judas",
+   "Greger Judas",
+   "szwagier Benedicta Schepelera, zapłacił 20 grzywien",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1537-12-23",
+  "1538-05-26",
+  "1538-09-30",
+  "1538",
+  "1541-10-03"
+ ],
+ "uwagi": "Karty stemplem 217 i 218; ołówkiem 216 oraz 217 (obok skreślone 219); na prawej stronie także atramentem 47. Rok pierwszego wpisu ma ostatnią cyfrę podobną do 1, ale to 7: tak samo pisany rok na następnym skanie zgadza się z kalendarzem tylko dla 1537. Daty: niedziela przed Bożym Narodzeniem 1537 = 23 grudnia; niedziela Vocem Iucunditatis 1538 = 26 maja; poniedziałek po św. Michale 1538 = 30 września, a 1541 = 3 października. Trzy krótkie wpisy mają tylko rok. „Ster(n)neberger” ma kreskę skrótu nad „ne”, możliwe też „Sterneberger”. „mewler” może być zawodem (murarz), odczyt niepewny. Końcówka nazwiska „Hocke” ma zawijas pod literą e. „Jorgen Bölicke” może być tą samą osobą co Jorgen Bulicke ze skanu 90, a „Kardelaw” może łączyć się z nazwiskiem Kartlaw ze skanu 89. „polniczcze” to zapewne Połnica koło Chojnic. „töpt” pisarz napisał zapewne zamiast „töpf”; „hakenn” niepewne. W wierszu 3 po prawej kleks. Na marginesie przy „czu polniczcze” rozmazany znak. Prawy wpis kończy się na skanie 113."
+}

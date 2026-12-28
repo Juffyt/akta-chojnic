@@ -1,0 +1,191 @@
+{
+ "skan": 114,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "221",
+   "tekst": [
+    "Greger niczcze lorencz niczcze tewes niczcze",
+    "Asm(us) niczcze : Hans pyper",
+    "Wissentlich Vnde czeugbar ysth Burgermeyster",
+    "vnde Radtma(n)ne Der ko(niglich)en Stadt konicz wy yn",
+    "Sziczczendem Rothe erschinenn Szein Dy vorßich",
+    "tigen Greger niczcze lorencz niczcze tewes niczcze",
+    "vnde asm(us) niczcze alle iiij gebruder vnde",
+    "aldo myth reyffer Vornunfft myth hande",
+    "vnde munde Gedancket Dem vorßichtigenn",
+    "Hans pyper gutther vnde vuller beczalung",
+    "eynes houes vnde ij houbenn halbenn",
+    "gelege(n) czwischenn lorencz nyczczen vnde Jorgenn",
+    "brodde auff der vorstadt alßo daß gemelter",
+    "Hans pyper adder dy Szeine rechten erbenn",
+    "eyne(n) Szulchen hoff : hauß vnde ij hubenn",
+    "frydßam an allen anßproch geborenn adder",
+    "vngeborene(n) gebrauchen vnde beßyczczen ßal",
+    "Act(um) deß Sontag(is) mi(sericor)d(ia) [?] Anno 1538",
+    "Asm(us) Schulcze vnde ambrosius alde",
+    "Wissentlich vnde czeugbar yst Burgermeister vnde",
+    "Radtma(n)ne der ko(niglich)en Stadt konicz Wy vor eynem erßame(n)",
+    "Rothe erschinen ysth Der vorßichtige asm(us) Schulcze vnde",
+    "aldo gedancket myth hande vnde munde dem vorsich[...]",
+    "tigenn ambrosio alde gutther vnde vuller beczalung",
+    "eyner huben halbenn gelegenn czwischen Jacob nyna[...]",
+    "vnde Casper Schmydes yn dem felde noch der",
+    "lychtenaw An allen anspruch czu gebrauchenn",
+    "geborn adder vngeborn etc Act(um) deß montag(is)",
+    "vor visitation(is) marie Anno 1538 t(is)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "222",
+   "tekst": [
+    "Lucas Buße : Marx yßberner",
+    "Wissentlich vnde czeugbar yst Burgermeister vnde",
+    "Radtma(n)ne Der ko(niglich)en Stadt konicz wy daß eynem",
+    "erßame(n) Rothe geko(m)menn ysth Der volsichtige lucas buße",
+    "vnde aldo dem erßame(n) marc(us) yßberner myth hande",
+    "vnde munde gedancket gutter vnde vuller becza:",
+    "lunge vor eynen garten gelegenn czwischen bonyn [?]",
+    "vnde gemelten lucas buße(n) alßo daß geno(m)mpter",
+    "marc(us) yßberner ßal den garten myt iiij walle",
+    "frydßam beßyczczen vnde gebrauchen ahne allen",
+    "an Spruch geboren adder vngeborn etc Act(um) deß",
+    "Sontag(is) p(os)t laurenti Anno 1538 t(is)",
+    "Jacob fyrßbanth tomas fyrßbant vnde",
+    "marc(us) yßberner",
+    "Wissentlich vnde czeugbar ysth Burgermeister",
+    "vnde Radtma(n)ne der ko(niglich)en Stadt konicz wy der erbar vnde",
+    "Erentfeste Jacob fyrßbant Sich, myth Szeinem vnder thane(n) / alßo",
+    "marc(us) yßberner vnde yn vulmacht vnde kraffth Seines",
+    "naturlichenn bruders tomas fyrßbanth / vor dem Gruß:",
+    "mechtigenn vnde Genedigenn herrenn hern Johanni Coß:",
+    "czyeleczky czum tauchel bromberch Slochaw etc her vnde",
+    "hoptman / yn der ko(nigliche)r burch Slochaw geschehenn / Alßo",
+    "Daß Sich vbben gemelter Jacob fyrßbant yn vulmacht",
+    "Szeines bruders tomas fyrßbanth myth Seinem vnder:",
+    "thane / wy vormelth / marc(us) yßberner mythburger",
+    "Der ko(niglich)en Stadt konicz genczlich vortragenn vnde yhm"
+   ]
+  }
+ ],
+ "streszczenie": "Czterej bracia Niczcze kwitują Hansa Pypera z zapłaty za dwór z dwiema hubami na przedmieściu, Asmus Schulcze Ambrosiusa Alde z zapłaty za hubę w polu od strony Lichnów, a Lucas Buße Marxa Yßbernera z zapłaty za ogród. Ostatni wpis: Jacob Fyrßbant, także w imieniu brata Tomasa, zawiera na zamku w Człuchowie przed starostą Johannesem Coschieletzkym ugodę ze swoim poddanym Marxem Yßbernerem, mieszczaninem chojnickim.",
+ "osoby": [
+  [
+   "Greger niczcze",
+   "Greger Nitze",
+   "sprzedający dwór i dwie huby, jeden z czterech braci",
+   "Chojnice"
+  ],
+  [
+   "lorencz niczcze",
+   "Lorencz Nicze",
+   "sprzedający dwór i dwie huby, brat Gregera",
+   "Chojnice"
+  ],
+  [
+   "tewes niczcze",
+   "Tewes Nicze",
+   "sprzedający dwór i dwie huby, brat Gregera",
+   "Chojnice"
+  ],
+  [
+   "asm(us) niczcze",
+   "Asmus Nitze",
+   "sprzedający dwór i dwie huby, brat Gregera",
+   "Chojnice"
+  ],
+  [
+   "Hans pyper",
+   "Hans Pyper",
+   "nabywca dworu i dwóch hub na przedmieściu",
+   "Chojnice"
+  ],
+  [
+   "brodde",
+   "Jorgen Brodde",
+   "sąsiad dworu (imię w poprzednim wierszu)",
+   "Chojnice"
+  ],
+  [
+   "asm(us) Schulcze",
+   "Asmus Schultze",
+   "sprzedający hubę",
+   "Chojnice"
+  ],
+  [
+   "ambrosio alde",
+   "Ambrosius Alde",
+   "nabywca huby",
+   "Chojnice"
+  ],
+  [
+   "Jacob nyna[...]",
+   "",
+   "sąsiad huby",
+   ""
+  ],
+  [
+   "Casper Schmydes",
+   "Caspar Schmidt",
+   "sąsiad huby",
+   "Chojnice"
+  ],
+  [
+   "lucas buße",
+   "Lucas Busze",
+   "sprzedający ogród",
+   "Chojnice"
+  ],
+  [
+   "marc(us) yßberner",
+   "Marx Yßberner",
+   "nabywca ogrodu; poddany Fyrßbantów, mieszczanin chojnicki",
+   "Chojnice"
+  ],
+  [
+   "bonyn [?]",
+   "",
+   "sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Jacob fyrßbant",
+   "Jacob Fyrßbant",
+   "szlachcic, pan Marxa Yßbernera, zawiera ugodę",
+   ""
+  ],
+  [
+   "tomas fyrßbanth",
+   "Tomas Fyrßbant",
+   "brat Jacoba, reprezentowany przez niego",
+   ""
+  ],
+  [
+   "Johanni Coß:",
+   "Johannes Coschieletzky",
+   "starosta Tucholi, Bydgoszczy i Człuchowa (dokończenie nazwiska w następnym wierszu)",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Lichnowy",
+  "Tuchola",
+  "Bydgoszcz",
+  "Człuchów"
+ ],
+ "daty": [
+  "1538",
+  "1538-07-01",
+  "1538-08-11"
+ ],
+ "uwagi": "Karty stemplem 221 i 222; ołówkiem 220 oraz 221 (obok skreślone 223); na prawej stronie także atramentem 49. Skrót po „Sontag(is)” w pierwszym wpisie przypomina „mid” z kreską: jeśli to Misericordia (Domini), dniem był 5 maja 1538; w datach tylko rok. Poniedziałek przed Nawiedzeniem Marii = 1 lipca 1538; niedziela po św. Wawrzyńcu = 11 sierpnia 1538. Nazwisko „nyna…” urywa się na brzegu karty, może „nynaß”. „bonyn” może być tą samą osobą co Hans Bonyen ze skanu 83. Ostatni wpis nie ma tu daty i kończy się na skanie 115."
+}
