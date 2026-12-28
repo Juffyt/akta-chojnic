@@ -1,0 +1,100 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "52",
+   "tekst": [
+    "Pro 1783. den 8ten Julii sind von der Cäm̄erey",
+    "von Jacobi Georgi Testament eingekom̄en, und wie",
+    "folget vertheilet worden",
+    "Die Herrn Prediger f | 4 | –",
+    "Schull Collegen | 2 | –",
+    "Hospitalitten | 1 | –",
+    "Armen | 1 | 18",
+    "Michaelis | – | 9",
+    "Giehse | – | 3",
+    "f | 9 | –",
+    "[inną ręką:] Dieses Legat für die Prediger empfangen",
+    "d. 8. Julii 1783. From",
+    "[inną ręką:] für die beiden Schullehrer ebenfalls Kleiner",
+    "[inną ręką:] Rostkovius"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": [
+    "Pro 1784. den 20ten Janu: hat die Cäm̄erey",
+    "die von Jacobi Georgi Testament gehörige Interessen",
+    "eingekom̄en und wie folget vertheilet",
+    "Die Herrn Prediger f | 4 | –",
+    "H Schull Collegen | 2 | –",
+    "Hospitalitten | 1 | –",
+    "Armen | 1 | 18",
+    "Michaelis | – | 9",
+    "Giehse | – | 3",
+    "f | 9 | –",
+    "[inną ręką:] Dieses Legat, habe ich auf des Herrn",
+    "Inspectoris und mein Theil richtig empfang(en)",
+    "Conitz, d. 20. Januar. 1784. From.",
+    "[inną ręką:] Kleiner",
+    "[inną ręką:] Rostkovius"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z testamentu Jacoba Georgisa, po 9 florenów, wypłaconych z kamlarii miejskiej 8 lipca 1783 i 20 stycznia 1784 roku. Dostają je kaznodzieje, nauczyciele, ubodzy szpitalni i domowi, dzwonnik Michaelis oraz Giehse. Kaznodzieja From kwituje odbiór także za inspektora, a za nauczycieli podpisują się Kleiner i Rostkovius.",
+ "osoby": [
+  [
+   "Jacobi Georgi",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik, odbiorca 9 gl",
+   "Chojnice"
+  ],
+  [
+   "Giehse",
+   "",
+   "odbiorca 3 gl (kwota wypłacana wcześniej żebraczemu wójtowi)",
+   "Chojnice"
+  ],
+  [
+   "From",
+   "From",
+   "kaznodzieja, odbiorca, podpis",
+   "Chojnice"
+  ],
+  [
+   "Kleiner",
+   "Ephraim Kleiner",
+   "nauczyciel, odbiorca, podpis",
+   "Chojnice"
+  ],
+  [
+   "Rostkovius",
+   "Rostkovius",
+   "nauczyciel, odbiorca, podpis",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1783-07-08",
+  "1784-01-20"
+ ],
+ "uwagi": "Znak florena oddano jako „f” lub „fl”, grosza jako „gl”; kropki i kreski prowadzące oraz znaki powtórzenia w kolumnach pominięto. Numer 52 po lewej i 53 po prawej to numery stron, późniejszy ołówkowy 27 po prawej to numer karty. Po lewej trójka przy nazwisku Giehse jest blada, potwierdza ją suma 9 fl. Po prawej słowo „hat” wpisano na poprawce, końcówka nazwiska Michaelis i ósemka w „18” są zamazane, a przy sumie są plamy atramentu. Inspektor wspomniany w pokwitowaniu nie jest nazwany."
+}

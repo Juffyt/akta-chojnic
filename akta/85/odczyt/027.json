@@ -1,0 +1,158 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "46",
+   "tekst": [
+    "Pro. 1775 Sind die Intressen von dem Weil Jacob. Georgii",
+    "Testament von Capit 150 f a 6 p C. so auf der Stadt stehet",
+    "an folgende Vertheilet worden. Machet 9 f",
+    "| f | gl | [?]",
+    "Den Herrn Prediger | 4 | – | –",
+    "– Herrn Schull Collegen | 2 | – | –",
+    "Hosspitahl Armen | 1. | – | –",
+    "dem Glökner | – | 9 | –",
+    "– Bettl. Vogt | – | 3 | –",
+    "denen Hauß Armen | 1. | 18 | –",
+    "Sum. | 9 | – | –",
+    "Nahmen der Hauß Armen",
+    "Wittw. Bajrin",
+    "– Letzerin",
+    "– Huthin",
+    "– Woberminin",
+    "– Riemanin",
+    "– Hardtwichin",
+    "Lahme Magdt"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "24",
+   "tekst": [
+    "Pro. 1776. Sind die Intressen von dem Weyl Jacob Georgii",
+    "Testamente von Capital 150 f a 6 pro Cent so auf der Stadt",
+    "stehet, an folgende Vertheilet Macht 9 f.",
+    "| f | gl | –",
+    "Den Herrn Predigern | 4 | – | –",
+    "– Schull Collegen | 2 | – | –",
+    "Hosspetahls: Armen | 1. | – | –",
+    "dem Glöckner | – | 9 | –",
+    "– Bettell Vogt | – | 3 | –",
+    "Hauß Armen | 1. | 18 | –",
+    "Sun | 9 | – | –",
+    "Nahmen der Hauß Arme",
+    "Wittw Simmson",
+    "– Dahlkin",
+    "– Huthin",
+    "– Hardtwigin",
+    "– Jankin",
+    "– Haasskin",
+    "– Mundtin",
+    "– Woberminin"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z testamentu Jacoba Georgisa (150 florenów na 6 procent, ulokowane na mieście) w latach 1775 i 1776, po 9 florenów rocznie: kaznodzieje 4 fl, nauczyciele 2 fl, ubodzy szpitalni 1 fl, dzwonnik 9 gl, żebraczy wójt 3 gl, ubodzy domowi 1 fl 18 gl. Pod każdym rachunkiem jest lista ubogich domowych, głównie wdów.",
+ "osoby": [
+  [
+   "Jacob. Georgii",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Jacob Georgii",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Wittw. Bajrin",
+   "Beyer",
+   "wdowa, uboga domowa, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Letzerin",
+   "Letzer",
+   "wdowa, uboga domowa, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Huthin",
+   "",
+   "wdowa, uboga domowa, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Woberminin",
+   "Wobermin",
+   "wdowa, uboga domowa, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Riemanin",
+   "Riemann",
+   "wdowa, uboga domowa, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Hardtwichin",
+   "Hartwig",
+   "wdowa, uboga domowa, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Hardtwigin",
+   "Hartwig",
+   "wdowa, uboga domowa, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Wittw Simmson",
+   "Simpson",
+   "wdowa, uboga domowa, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Dahlkin",
+   "Dalcke",
+   "wdowa, uboga domowa, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Jankin",
+   "",
+   "wdowa, uboga domowa, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Haasskin",
+   "",
+   "wdowa, uboga domowa, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Mundtin",
+   "Mundt",
+   "wdowa, uboga domowa, obdarowana z legatu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1775",
+  "1776"
+ ],
+ "uwagi": "Znak florena oddano jako „f” lub „fl”, grosza jako „gl”; kropki i kreski prowadzące oraz znaki powtórzenia w kolumnach pominięto. Numer 46 po lewej i 47 po prawej to numery stron, późniejszy ołówkowy 24 po prawej to numer karty. Kreska przed nazwiskiem zastępuje słowo „Wittw” (wdowa). Czwarty nagłówek kolumny po lewej (najmniejsza moneta) to znak nieodczytany. „Sun” po prawej tak wygląda w rękopisie (zamiast „Sum”). Kwotę 150 na obu stronach poprawiano; potwierdzają ją odsetki 9 fl przy 6 procentach. Obie sumy się zgadzają. „Lahme Magdt” (kulawa służąca) jest bez nazwiska."
+}

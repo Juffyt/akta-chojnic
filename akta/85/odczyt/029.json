@@ -1,0 +1,113 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "50",
+   "tekst": [
+    "Pro 1781. sind die Interessen von dem Jacobi",
+    "Georgi Testament, auf die gewöhnliche Weise",
+    "den 10 Julii vertheilet worden.",
+    "Die Herrn Prediger f | 4 | –",
+    "– Schull Collegen | 2 | –",
+    "Hospitalitten | 1 | –",
+    "Armen | 1 | 18",
+    "Glokner | – | 9",
+    "Giehse | – | 3",
+    "f | 9 | –",
+    "[inną ręką:] Mein contingent bekom̄en. d. 10 Julij 1781.",
+    "Hevelcke.",
+    "[inną ręką:] Dasselbe Legat habe empfangen",
+    "d. 10. Julii 1781. From",
+    "[inną ręką:] Die beiden Schullehrer ihr Antheil ebenfals",
+    "Kleiner.",
+    "[inną ręką:] Pro 1782. habe mein Antheil hievon bekom̄(en) Hevelcke.",
+    "[inną ręką:] habe eben dieses empfangen From"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "26",
+   "tekst": [
+    "Pro 1782. sind die Intr: von der Cäm̄erey eingekom̄en",
+    "von Jacobi Georgi Testa: den 28 Julii [...] wie",
+    "folget vertheilet.",
+    "Die Herrn Prediger f | 4 | –",
+    "Schull Collegen | 2 | –",
+    "Hospitalitten | 1 | –",
+    "Hauß Armen | 1 | 18",
+    "Michaelis | – | 9",
+    "Giehse | – | 3",
+    "f | 9 | –",
+    "[inną ręką:] Meinen Antheil habe ebenfals erhalten. Kleiner.",
+    "[inną ręką:] Masuch."
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z testamentu Jacoba Georgisa, po 9 florenów: za 1781 rok wypłacone 10 lipca, za 1782 rok wpłynęły z kamlarii miejskiej 28 lipca. Pieniądze dostają kaznodzieje, nauczyciele, ubodzy szpitalni i domowi, dzwonnik oraz Giehse. Odbiór potwierdzają podpisami Hevelcke, From, Kleiner i Masuch.",
+ "osoby": [
+  [
+   "Jacobi",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Jacobi Georgi",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Giehse",
+   "",
+   "odbiorca 3 gl (kwota wypłacana wcześniej żebraczemu wójtowi)",
+   "Chojnice"
+  ],
+  [
+   "Michaelis",
+   "Michaelis",
+   "dzwonnik, odbiorca 9 gl",
+   "Chojnice"
+  ],
+  [
+   "Hevelcke",
+   "J. D. Hevelcke",
+   "pastor, odbiorca, podpis",
+   "Chojnice"
+  ],
+  [
+   "From",
+   "From",
+   "kaznodzieja, odbiorca, podpis",
+   "Chojnice"
+  ],
+  [
+   "Kleiner",
+   "Ephraim Kleiner",
+   "nauczyciel, odbiorca, podpis",
+   "Chojnice"
+  ],
+  [
+   "Masuch",
+   "J. F. Masuch",
+   "nauczyciel, odbiorca, podpis",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1781-07-10",
+  "1782-07-28"
+ ],
+ "uwagi": "Znak florena oddano jako „f” lub „fl”, grosza jako „gl”; kropki i kreski prowadzące oraz znaki powtórzenia w kolumnach pominięto. Numer 50 po lewej i 51 po prawej to numery stron, późniejszy ołówkowy 26 po prawej to numer karty. Dwa ostatnie wiersze po lewej to pokwitowania kaznodziejów za 1782 rok, czyli do rachunku z prawej strony. Po „28 Julii” jest krótkie wyblakłe słowo, zapewne „u” (und). Imię i nazwisko fundatora po lewej jest podzielone między dwa wiersze („Jacobi / Georgi”). Obie sumy się zgadzają."
+}

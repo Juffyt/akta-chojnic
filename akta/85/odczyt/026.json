@@ -1,0 +1,209 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "44",
+   "tekst": [
+    "An̄o 1773 Sind die Intressen von der Weyl Jacob Geor",
+    "gii Testament von Cap 150 f @ 6 p Cent so auf der Stadt stehet",
+    "an folgende vertheilet machet 9 f.",
+    "| f |",
+    "Die Hrn Predigern | 4 |",
+    "Die Hrn Schuhl- Colleigen[?] | 2 |",
+    "Die Hospitahl- Armen | 1 |",
+    "Der Glökner | | 9.",
+    "Mundtin und Hartwichin | | 6",
+    "Haasin und Rieman̄in | | 6",
+    "Letzersche und Bayerin | | 6",
+    "Jgfr Thiedin und Mundtin | | 6",
+    "dem bettel Vogt | | 3",
+    "Bruntzel und Kruger | | 4½",
+    "Raddig und Goercke | | 4½",
+    "Michelsche und An̄trin | | 6.",
+    "Benj. Teichman̄ | | 9",
+    "Sum̄a f. | 9. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "An̄o 1774 Sind die Intressen von dem Weyl. Jacob. Georgii",
+    "Testament von Cap 150 f. @ 6 p Cent so auf der Stadt. stehet an folgende",
+    "vertheilet. machet 9 f.",
+    "| fl | gl",
+    "[inną ręką:] Die beyden Prediger | 4 | –",
+    "[inną ręką:] Die beyden Schullehrer | 2 | –",
+    "Die Hospitahl- Armen. | 1. |",
+    "[inną ręką:] Olaff Dahlstrohm | – | 9",
+    "Bayerin und Thiedin | | 6",
+    "Mundtin und Hartwichin | | 6",
+    "Letzerin und Haasin | | 6",
+    "Rieman̄in und Teichman̄in | | 6",
+    "Valentinsche und Bruntzel | | 6",
+    "Krüger und Raddig | | 6",
+    "Göerg. und. An̄trin | | 6.",
+    "der bettel- Vogt | | 3",
+    "Areggsche[?] Sohn. | | 6",
+    "fl. | 9. |"
+   ]
+  }
+ ],
+ "streszczenie": "Rozdział odsetek z testamentu Jacoba Georgisa (kapitał 150 florenów na 6 procent, ulokowany na mieście) w latach 1773 i 1774, po 9 florenów rocznie. Dostają je kaznodzieje (4 fl), nauczyciele (2 fl), ubodzy szpitalni (1 fl), dzwonnik (9 gl), żebraczy wójt (3 gl) i ubodzy wymienieni z nazwiska, zwykle po dwoje na jedną kwotę.",
+ "osoby": [
+  [
+   "Jacob Geor",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Jacob. Georgii",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Mundtin",
+   "Mundt",
+   "uboga, obdarowana z legatu (w 1773 r. wpisana dwa razy)",
+   "Chojnice"
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "uboga, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Haasin",
+   "",
+   "uboga, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Rieman̄in",
+   "Riemann",
+   "uboga, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Letzersche",
+   "Letzer",
+   "uboga, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Letzerin",
+   "Letzer",
+   "uboga, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Bayerin",
+   "Beyer",
+   "uboga, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Jgfr Thiedin",
+   "",
+   "panna, uboga, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Bruntzel",
+   "Bruntzel",
+   "ubogi lub uboga, obdarowani z legatu",
+   "Chojnice"
+  ],
+  [
+   "Kruger",
+   "Krüger",
+   "ubogi lub uboga, obdarowani z legatu",
+   "Chojnice"
+  ],
+  [
+   "Krüger",
+   "Krüger",
+   "ubogi lub uboga, obdarowani z legatu",
+   "Chojnice"
+  ],
+  [
+   "Raddig",
+   "Raddig",
+   "ubogi lub uboga, obdarowani z legatu",
+   "Chojnice"
+  ],
+  [
+   "Goercke",
+   "Görck",
+   "ubogi lub uboga, obdarowani z legatu",
+   "Chojnice"
+  ],
+  [
+   "Göerg.",
+   "Görck",
+   "ubogi lub uboga, obdarowani z legatu, zapis skrócony",
+   "Chojnice"
+  ],
+  [
+   "Michelsche",
+   "Michel",
+   "uboga, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "An̄trin",
+   "",
+   "uboga, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Benj. Teichman̄",
+   "Teichmann",
+   "ubogi, obdarowany z legatu",
+   "Chojnice"
+  ],
+  [
+   "Teichman̄in",
+   "Teichmann",
+   "uboga, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Olaff Dahlstrohm",
+   "Olof Dahlstrom",
+   "dzwonnik, odbiorca 9 gl, podpis",
+   "Chojnice"
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "uboga, obdarowana z legatu",
+   "Chojnice"
+  ],
+  [
+   "Areggsche[?]",
+   "",
+   "jej syn obdarowany z legatu, zapis niepewny",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1773",
+  "1774"
+ ],
+ "uwagi": "Znak florena oddano jako „f” lub „fl”, grosza jako „gl”; kropki i kreski prowadzące oraz znaki powtórzenia w kolumnach pominięto. Numer 44 po lewej i 45 po prawej to numery stron, późniejszy ołówkowy 23 po prawej to numer karty. Nagłówek kolumny groszy po lewej nie został wpisany. Obie sumy się zgadzają (po 9 fl, 1 fl = 30 gl). Kwoty 4½ i 6 gl przypadają na dwie osoby łącznie. W 1773 r. „Colleigen” tak wygląda w rękopisie (zamiast „Collegen”), a „Mundtin” jest w dwóch wierszach. W 1774 r. wiersze kaznodziejów, nauczycieli i dzwonnika wpisano innymi rękami, zapewne przez samych odbiorców. „Areggsche” niepewne. „n” z kreską oddano jako „n̄”, „m” z kreską jako „m̄”."
+}

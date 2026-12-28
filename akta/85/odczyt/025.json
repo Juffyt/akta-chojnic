@@ -1,0 +1,205 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "42",
+   "tekst": [
+    "A(nn)o 1771. d(en) 30 Xbr. Sind die Intreßen von des Weÿl. Jacobi.",
+    "Georgii Testament. von Cap 150 f. @ 6 p Cent so auf der Stadt",
+    "stehet an folgende vertheilet. sind 9 f | f. | gl",
+    "die Hrn Prediger | 4 |",
+    "die Hrn Schul-Colleegen | 2 |",
+    "die Hospitahl-Armen | 1 |",
+    "der Glöckner | | 9",
+    "Fr. Mundtin und Hartwichin | | 6",
+    "Fr. Kleinin | | 3",
+    "Fr. Haasin und Riemañin | | 6",
+    "Fr Klattsche und Letzersche | | 6",
+    "Fr. Baÿerin und Jgfr. Tiedin | | 6",
+    "[...]. Kohlsen | | 3",
+    "Erdmuth und Drechslersche | | 4½",
+    "Valentinsche und Bruntzel | | 4½",
+    "Gorck und der lahme Radik | | 4½",
+    "Radschen ihr lahmer Sohn | | 4½",
+    "der Bettel Vogt | | 3",
+    "Sum̄a | f 9. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "A(nn)o 1772. Sind die Intreßen von des Weÿl. Jacobi Georgii Testament",
+    "von Cap. 150 f so auf der Stadt @ 6 p Cent. stehet an folgende vertheilet.",
+    "machet 9 f. | f. | gl",
+    "denen Hrn Prediger | 4 |",
+    "denen Hrn Schuhl-Colleegen | 2 |",
+    "den Hospitahl-Armen | 1 |",
+    "dem Glöckner | | 9",
+    "Klattsche und Mundtsche | | 6",
+    "Hartwichsche und Riemansche | | 6",
+    "Beyersche und Kohlsen | | 6",
+    "Haasin und Letzersche | | 6",
+    "Jgfr Tiedin | | 3",
+    "Valentinsche und Drechslersche | | 4",
+    "Goercke und Michelsche | | 4",
+    "Dobront und Krüger | | 4",
+    "lahm Raddig und Radschen lahmer Sohn | | 5",
+    "Isbernersches lahmes Mädchen und Mewsch[?] Tochter | | 4",
+    "der Bettel. Vogt | | 3",
+    "Sum̄a | f 9. |"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek podziału odsetek z legatu Jacoba Georgisa za lata 1771 i 1772: po 9 złotych od kapitału 150 złotych na 6%, ulokowanego u miasta. Lista ubogich jest dłuższa niż wcześniej; są na niej między innymi chromy Raddig, chromy syn Radschen i chroma dziewczyna z rodziny Isbernerów. Obie strony są bez pokwitowania.",
+ "osoby": [
+  [
+   "Jacobi Georgii",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Mundtin",
+   "Mundt",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Hartwichin",
+   "Hartwig",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Kleinin",
+   "",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Haasin",
+   "",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Riemañin",
+   "Riemann",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Klattsche",
+   "Klatt",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Letzersche",
+   "Letzer",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Baÿerin",
+   "Beyer",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Tiedin",
+   "",
+   "panna, uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Kohlsen",
+   "Kohlß",
+   "otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Erdmuth",
+   "",
+   "uboga, otrzymuje jałmużnę z legatu (samo imię)",
+   "Chojnice"
+  ],
+  [
+   "Valentinsche",
+   "Valentin",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Bruntzel",
+   "Bruntzel",
+   "otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Gorck",
+   "Görck",
+   "ubogi, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Radik",
+   "Raddig",
+   "ubogi, chromy, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Radschen",
+   "",
+   "chromy syn tej osoby otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Michelsche",
+   "Michel",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Dobront",
+   "",
+   "otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Krüger",
+   "Krüger",
+   "otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Isbernersches",
+   "Isberner",
+   "chroma dziewczyna z tej rodziny otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Mewsch[?]",
+   "",
+   "córka tej osoby otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1771-12-30",
+  "1772"
+ ],
+ "uwagi": "Na skanie dwie strony rachunku, każda na osobny rok. Znak złotego (w rękopisie skrót florena) oddano jako „f”, puste pola to puste rubryki. Kolumny: złote | grosze (30 groszy = 1 złoty). Na obu stronach pozycje sumują się do 9 złotych, czyli 6% od 150 złotych. Końcówki „-in”, „-sch”, „-sche” i „-s” przy nazwiskach oznaczają zwykle żonę lub wdowę. Skrót przed „Kohlsen” na lewej stronie jest nieczytelny: wygląda inaczej niż „Fr.” w sąsiednich wierszach (może „Hr.”), więc nie wiadomo, czy to kobieta, czy mężczyzna. „Kleinin” poprawiano. Kwoty stoją nieco niżej niż nazwy; przypisano je po kolei, a suma to potwierdza. „Mewsch” ma niewyraźny koniec (może „Mews”). „Radik” z 1771 r. i „Raddig” z 1772 r. to zapewne ten sam chromy człowiek. „Drechslersche” to raczej określenie od zawodu (tokarz) niż nazwisko; w 1771 r. słowo poprawiano i nie ma go na liście osób. Na prawej stronie jest też późniejszy numer karty „22”."
+}

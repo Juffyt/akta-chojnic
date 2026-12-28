@@ -1,0 +1,160 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "38",
+   "tekst": [
+    "Añno 1767 den 30. Novembr Sind des Weÿl: Jacobi",
+    "Georgis Test: Cap 150 fl a 6 p:c: so auf der Stadt stehet",
+    "an folgende vertheilet",
+    "Die HH Prediger | 4 | –",
+    "Die HH Schul Collegen | 2 | –",
+    "Hospitalschen | 1 | –",
+    "Der Glöckner | – | 9",
+    "Fr: Mundtin et Hartwichen | – | 6",
+    "Fr: Haaßckin et Riemannin | – | 6",
+    "Kruppatz | – | 3",
+    "Blocksch und Dreslersch | – | 6",
+    "Ertmuth und Heedwich | – | 6",
+    "Valentinsch und Zaadacksch | – | 6",
+    "Goerck und der Lahme Man̄ | – | 6",
+    "Ißbarner mit seiner Frau | – | 6",
+    "der Bettel Voigt | – | 6",
+    "| fl 9 | –"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "39",
+   "tekst": [
+    "Anno 1768 den 30sten Novembr Sind des Weÿl: Jacobi",
+    "Georgiis Test: cap fl 150 a 6 p:c: so auf der Stadt stehet",
+    "an folgende vertheilet",
+    "Die HH Prediger | 4 | –",
+    "Die HH Schul Collegen | 2 | –",
+    "Die Hospital Armen | 1 | 6",
+    "Der Glöckner | – | 9",
+    "Frau Mundtin et Hartwichin | – | 9",
+    "Frau Haaskin et Riemanin | – | 9",
+    "Kruppatsch | – | 3",
+    "Blocksch und Dreckslersch | – | 6",
+    "Ertmuth und Heedwig | – | 6",
+    "Valentinsch | – | 3",
+    "Goerck und der Lahme Man | – | 6",
+    "der Bettel Voigt | – | 3",
+    "| fl 9 | –",
+    "Wegen Richtiger Vertheilung der verfloßenen",
+    "Zinßen werden d(en) H(er)r(en) Executor:",
+    "darüber gebührendt Qvietiret",
+    "Conitz d(en) 3 Maertz",
+    "A(nn)o 1769",
+    "SG Pahnke mppa",
+    "Judicii Pup= Præses."
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek podziału odsetek z legatu Jacoba Georgisa za lata 1767 i 1768: po 9 złotych od kapitału 150 złotych ulokowanego u miasta. Dostali je kaznodzieje, nauczyciele, ubodzy ze szpitala, dzwonnik i imiennie wymienieni ubodzy. Podział za 1768 r. pokwitował 3 marca 1769 r. przewodniczący sądu opiekuńczego Pahnke.",
+ "osoby": [
+  [
+   "Georgis",
+   "Jacob Georgis",
+   "fundator legatu, nieżyjący",
+   "Chojnice"
+  ],
+  [
+   "Mundtin",
+   "Mundt",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Hartwichen",
+   "Hartwig",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Haaßckin",
+   "",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Riemannin",
+   "Riemann",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Kruppatz",
+   "Krupatsch",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Blocksch",
+   "Block",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Ertmuth",
+   "",
+   "uboga, otrzymuje jałmużnę z legatu (samo imię)",
+   "Chojnice"
+  ],
+  [
+   "Heedwich",
+   "",
+   "uboga, otrzymuje jałmużnę z legatu (samo imię)",
+   "Chojnice"
+  ],
+  [
+   "Valentinsch",
+   "Valentin",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Zaadacksch",
+   "Zadack",
+   "uboga, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Goerck",
+   "Görck",
+   "ubogi, otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "Ißbarner",
+   "Isberner",
+   "ubogi, z żoną otrzymuje jałmużnę z legatu",
+   "Chojnice"
+  ],
+  [
+   "SG Pahnke",
+   "Simon Gottfried Pahncke",
+   "przewodniczący sądu opiekuńczego, podpisał pokwitowanie",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1767-11-30",
+  "1768-11-30",
+  "1769-03-03"
+ ],
+ "uwagi": "Na skanie dwie strony rachunku, każda na osobny rok. Znak złotego (w rękopisie skrót florena) oddano jako „fl”, puste pola to puste rubryki. Kolumny: złote | grosze (30 groszy = 1 złoty). Na obu stronach pozycje sumują się do 9 złotych, czyli 6% od 150 złotych. Końcówki „-in”, „-sch”, „-sche” i „-s” przy nazwiskach oznaczają zwykle żonę lub wdowę. Rok 1767 nie ma pokwitowania. Na prawej stronie 6 groszy przy ubogich ze szpitala wpisano na kresce, a 9 przy „Mundtin et Hartwichin” poprawiano; obie kwoty potwierdza suma. W „Riemanin” nad „n” jest kreska podwojenia. „Dreslersch” i „Dreckslersch” to raczej określenie od zawodu (tokarz) niż nazwisko, dlatego nie ma go na liście osób. „Der Lahme Man” (chromy) nie ma nazwiska. Na prawej stronie jest też późniejszy numer karty „20”."
+}
