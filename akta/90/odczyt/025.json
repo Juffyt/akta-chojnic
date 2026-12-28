@@ -1,0 +1,188 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "44",
+   "tekst": [
+    "Nach publicirter Rahts-Kühr ist d(en) 11. April(is) A(nn)o 1732. zur Gerichts-Wahl geschritten worde[...]",
+    "Der jetzige neüe H(err) Præsident Joann Andreas Voigt schläget zu neüen Gerichts-Personen vor H(err) G. Werner, H(err) P. Leiner[...]",
+    "{H(err) J. Tietz, H(err) P. J. Tischer, H(err) C. Wecker [?].}",
+    "tit./ H(err) J. A. Voigt confirmiret die vota alle.",
+    "H(err) S. Buchholtz - dito.",
+    "H(err) J. Wolff - dito.",
+    "H(err) M. Kresin - dito.",
+    "H(err) G. Giese - dito.",
+    "H(err) C. F. Kohlß - dito.",
+    "H(err) M. Kohlß - dito.",
+    "H(err) J. M. Lesse giebet seine Stimme H(er)rn G. Werner",
+    "Ist also H(err) George Werner der erste Schöppe.",
+    "tit./ H(err) J. A. Voigt confirmiret die obigen vota.",
+    "H(err) S. Buchholtz - dito",
+    "H(err) J. Wolff - dito.",
+    "H(err) M. Kresin - dito.",
+    "H(err) G. Giese - dito.",
+    "H(err) C. F. Kohlß - dito.",
+    "H(err) M. Kohlß - dito.",
+    "H(err) J. M. Lesse giebet seine Stimme H(er)rn P. Leinert",
+    "Ist also H(err) Paul Leinert der ~~erste~~ andere Schöppe.",
+    "Der H(err) Præsident schläget zu dem Vorsteher-Am(m)te beÿ der Evangelischen Stadt-Kirche vor J. F. Achterberg, C. E. Ko[...]",
+    "J. F. Götze und J. Mahlcke.",
+    "tit./ H(err) J. A. Voigt confirmiret die vorigten vota alle.",
+    "H(err) S. Buchholtz - dito.",
+    "H(err) J. Wolff - dito.",
+    "H(err) M. Kresin - dito.",
+    "H(err) G. Giese - dito.",
+    "H(err) C. F. Kohlß - dito.",
+    "H(err) M. Kohlß - dito.",
+    "H(err) J. M. Lesse giebet seine Stimme H(er)rn F. Achterberg.",
+    "Ist also H(err) Friderich Achterberg Vorsteher beÿ der Evangelischen Stadt-Kirche zur H. Dreÿfaltigkeit.",
+    "Der H(err) Præsident schläget zu dem Vorsteher-Ammte beÿ der Evangelischen Hospital-Kirche vor C. E. Koch, J. F. Götze",
+    "tit./ H(err) J. A. Voigt confirmiret die vota wegen C. E. Koch.",
+    "H(err) S. Buchholtz - dito.",
+    "H(err) J. Wolff - dito.",
+    "H(err) M. Kresin - dito.",
+    "H(err) G. Giese - dito.",
+    "H(err) C. F. Kohlß - dito.",
+    "H(err) M. Kohlß - C. E. Koch.",
+    "H(err) J. M. Lesse giebet seine Stimme dem E. J. F. Götze.",
+    "Ist also der E. Christoph Ernst Koch Vorsteher beÿ der Evangelischen Hospital-Kirche zum H. Geist.",
+    "Provisor Cassæ et Aerarij Civitatis ist H(err) Stephan Seelig.",
+    "Provisores Ecclesiæ Parochialis ad S. Joannem sind H(err) Esaias Senff und H(err) George Werner.",
+    "Accisæ Inspector et Molendinorum Curator ist H(err) Gottfried Giese.",
+    "Aedilis ist H(err) Martin Kohlß.",
+    "Judicij Pupillaris Præses tit./ H(err) B(ürger)m(ei)st(e)r Joann Wolff, H(err) Gottfried Giese und H(err) Christian Friderich Kohlß.",
+    "Collegium Scholarchale, Proto-Scholarcha tit./ H(err) B(ürger)m(ei)st(e)r Joann Wolff, Scholarchæ H(err) Gottfried Giese und H(err) Joann Matthias Lesse"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg protokołu ze skanu 24: 11 kwietnia 1732 r. rada Chojnic pod przewodnictwem nowego prezydenta Joanna Andreasa Voigta wybrała ławników George’a Wernera i Paula Leinerta, starszego ewangelickiego kościoła miejskiego Świętej Trójcy Fridericha Achterberga i starszego ewangelickiego kościoła szpitalnego Świętego Ducha Christopha Ernsta Kocha. Na końcu obsada innych urzędów: kasa miejska, kościół parafialny św. Jana, akcyza i młyny, budownictwo, sąd sierocy i nadzór szkolny.",
+ "osoby": [
+  [
+   "Joann Andreas Voigt",
+   "Joann Andreas Voigt",
+   "burmistrz i prezydent, prowadził wybory",
+   "Chojnice"
+  ],
+  [
+   "George Werner",
+   "George Werner",
+   "wybrany na pierwszego ławnika, prowizor kościoła parafialnego św. Jana",
+   "Chojnice"
+  ],
+  [
+   "Paul Leinert",
+   "Paul Leinert",
+   "wybrany na drugiego ławnika",
+   "Chojnice"
+  ],
+  [
+   "J. Tietz",
+   "Jacob Tietz",
+   "kandydat na ławnika",
+   "Chojnice"
+  ],
+  [
+   "P. J. Tischer",
+   "Philipp Jacob Tischer",
+   "kandydat na ławnika",
+   "Chojnice"
+  ],
+  [
+   "C. Wecker [?]",
+   "",
+   "kandydat na ławnika",
+   "Chojnice"
+  ],
+  [
+   "S. Buchholtz",
+   "Simon Buchholtz",
+   "burmistrz, głosował",
+   "Chojnice"
+  ],
+  [
+   "Joann Wolff",
+   "Joann Wolff",
+   "burmistrz, przewodniczący sądu sierocego i kolegium szkolnego",
+   "Chojnice"
+  ],
+  [
+   "M. Kresin",
+   "Michel Kresin",
+   "członek rady, głosował",
+   "Chojnice"
+  ],
+  [
+   "Gottfried Giese",
+   "Gottfried Giese",
+   "rajca, inspektor akcyzy i kurator młynów, członek sądu sierocego, scholarcha",
+   "Chojnice"
+  ],
+  [
+   "Christian Friderich Kohlß",
+   "Christian Friderich Kohlß",
+   "rajca, członek sądu sierocego",
+   "Chojnice"
+  ],
+  [
+   "Martin Kohlß",
+   "Martin Kohlß",
+   "rajca, edyl (nadzór budowlany)",
+   "Chojnice"
+  ],
+  [
+   "Joann Matthias Lesse",
+   "Joann Matthias Lesse",
+   "rajca, scholarcha",
+   "Chojnice"
+  ],
+  [
+   "Friderich Achterberg",
+   "Friederich Achterberg",
+   "wybrany na starszego ewangelickiego kościoła miejskiego Świętej Trójcy",
+   "Chojnice"
+  ],
+  [
+   "Christoph Ernst Koch",
+   "Christoph Ernst Koch",
+   "wybrany na starszego ewangelickiego kościoła szpitalnego Świętego Ducha",
+   "Chojnice"
+  ],
+  [
+   "J. F. Götze",
+   "J. F. Götze",
+   "kandydat na starszego obu kościołów ewangelickich",
+   "Chojnice"
+  ],
+  [
+   "J. Mahlcke",
+   "Jacob Mahlcke",
+   "kandydat na starszego kościoła miejskiego",
+   "Chojnice"
+  ],
+  [
+   "Stephan Seelig",
+   "Stephan Seelig",
+   "prowizor kasy miejskiej",
+   "Chojnice"
+  ],
+  [
+   "Esaias Senff",
+   "Esaias Senff",
+   "prowizor kościoła parafialnego św. Jana",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1732-04-11"
+ ],
+ "uwagi": "Dalszy ciąg protokołu ze skanu 24 (strona prawa). Końce kilku wierszy giną w oprawie („[...]”): zapewne „worden”, „Leinert”, „Koch”. Trzy nazwiska kandydatów na ławników dopisano drobno między wierszami; ostatnie, „Wecker”, niepewne (środek wyrazu zlany). „M.” przed „Kresin” w drugim głosowaniu poprawiane. Imiona Jacoba Tietza, Philippa Jacoba Tischera i Jacoba Mahlckego przyjęto według innych jednostek (tekst ma tylko inicjały). Przy kościele miejskim kandydat jest nazwany „J. F. Achterberg”, dalej „F. Achterberg” i „Friderich Achterberg”; znaczek nad literą A powtarza się też w słowie „Ammte”, więc uznano go za część litery, nie za przegłos. Ciągi kresek między nazwiskiem a głosem oddano jednym „-”. „tit./” to skrót „titulo” zastępujący tytuły, „E.” przed nazwiskami rzemieślników to zapewne „Ehrsamer”. Strona prawa (karta 45, skreślony starszy numer 51) pusta."
+}

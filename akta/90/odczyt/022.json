@@ -1,0 +1,58 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "38",
+   "tekst": [
+    "Ducatus Lithvaniæ, Dominæ et Capitaneæ nostræ gratiosissimæ, confirma[...]",
+    "dignetur, obseqviosissime rogamus, felicitatem de cætero omnimodam atqv[...]",
+    "perennem apprecati, debito venerationis cultu perseveramus,",
+    "Magnificentiæ Suæ,",
+    "Domini benignissim[...]",
+    "Conicij, die 16. Maji, | addictissimi servi,",
+    "Anno 1729. | PræConsules et Consules",
+    " | Regiæ Civitatis Conicensis.",
+    "Electionem p(raece)den(tem) Spectabilis Magistrat[...]",
+    "Conicen(sis) nomine Celsissimæ Princip[...]",
+    "sæ. Loci p(raese)n(t)is [?] Capitaneæ uti eius Sur[...]",
+    "gatus eiu(sdem) Capitaneatus Judex. in toto",
+    "approbo Confirmo. et ratifico. Dat(um)",
+    "Conicii Die. 16 M(ensis) Maij anno 1729n[?]",
+    "Sventoslaus a Radowiska Radowick[...]",
+    "Vexillifer P[...]tus Culmensis Jud[...]",
+    "Surogatus [...] Człuchovien(sis) mpria"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie pisma rady Chojnic ze skanu 21, datowanego 16 maja 1729 r. Pod nim zatwierdzenie: Sventoslaus Radowicki, chorąży chełmiński, sędzia surogator człuchowski, w imieniu księżnej starościny zatwierdza wybór magistratu w Chojnicach tego samego dnia.",
+ "osoby": [
+  [
+   "Sventoslaus a Radowiska Radowick[...]",
+   "Sventoslaus Radowicki",
+   "chorąży chełmiński, sędzia surogator starostwa człuchowskiego, zatwierdził wybór",
+   ""
+  ],
+  [
+   "Dominæ et Capitaneæ nostræ",
+   "Anna Radziwiłł",
+   "księżna, starościna człuchowska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1729-05-16"
+ ],
+ "uwagi": "Tekst zaczyna się w środku zdania; początek na skanie 21, gdzie starościna jest nazwana Anną Radziwiłłową. Końce wierszy giną w oprawie („[...]”): zapewne „confirmare”, „atqve”, „Magistratus”, „Principis-sæ”, „Surrogatus”, „Radowicki”, „Judex”. Ostatnia litera słowa „benignissimi” oraz część wyrazów „Palatinatus” i „Capitaneatus” są zasłonięte papierem pieczęci. Skróty w zatwierdzeniu rozwinięto z kontekstu; „p(raese)n(t)is” niepewne. Po roku 1729 stoi jeszcze litera, zapewne początek „no”. Znak „|” oddziela lewą i prawą część podpisu, między nimi pieczęć miejska. „Radowiska” to miejscowość, z której pisał się Radowicki; nieustalona. W jednostce 81 ta sama osoba zapisana jest jako Świętosław Radowicki. Pod podpisem druga pieczęć pod papierem. Strona prawa (karta 39, skreślony starszy numer 43) pusta."
+}

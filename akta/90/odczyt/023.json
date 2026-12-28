@@ -1,0 +1,129 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "40",
+   "tekst": [
+    "Confirmatio Electionis Consularis,",
+    "de A(nn)o 1729.",
+    "Num. 185."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "41",
+   "tekst": [
+    "{1732}",
+    "Magnifice Domine,",
+    "Domine benignissime.",
+    "Post fata olim Sp(ecta)b(i)lis Joannis Vergin jun(ioris) tempore ordinario et statuto,",
+    "adjuvante Supremi Numinis gratia, Sp(ecta)b(i)lem Joannem Andream Voigt",
+    "PræConsulem, atq(ue) Sp(ecta)b(i)les Martinum Kohls et Joannem Matthiam Lesse",
+    "Consules, nec non Joannem Henricum Kühn Judicem, unanimi consensu elegimus.",
+    "Sunt itaq(ue) moderno tempore in Ordine Consulari Spectabiles et Consultissimi Domini,",
+    "D(omi)nus Joannes Andreas Voigt, PræConsul et Præses,",
+    "D(omi)nus Simon Buchholtz, PræConsul et Vice-Præses,",
+    "D(omi)nus Joannes Wolff, PræConsul,",
+    "D(omi)nus Joannes Vergin, Camerarius,",
+    "D(omi)nus Michaël Kresin, Vice-Camerarius,",
+    "D(omi)nus Godofredus Giese, Consul,",
+    "D(omi)nus Christianus Fridericus Kohls, Consul,",
+    "D(omi)nus Martinus Kohls, Consul,",
+    "D(omi)nus Joannes Matthias Lesse, Consul, et",
+    "D(omi)nus Joannes Henricus Kühn, Judex.",
+    "Eam proinde legitime factam supraq(ue) scriptam Electionem autoritate",
+    "Celsissimæ Principis et Dominæ, Dominæ Annæ de Sanguszkie Radzi-",
+    "wiłłowa, Supremæ Cancellariæ Magni Ducatus Lithvaniæ, tanqvam"
+   ]
+  }
+ ],
+ "streszczenie": "Strona lewa: notatka na odwrocie zatwierdzenia wyborów z 1729 r. Strona prawa: początek pisma rady Chojnic z 26 lutego 1732 r. (data na skanie 24) do sędziego surogatora człuchowskiego: po śmierci burmistrza Joannesa Vergina młodszego wybrano burmistrza Joannesa Andreasa Voigta, rajców Martinusa Kohlsa i Joannesa Matthiasa Lessego oraz sędziego Joannesa Henricusa Kühna. Podany jest cały skład rady; miasto prosi o zatwierdzenie w imieniu starościny Anny z Sanguszków Radziwiłłowej.",
+ "osoby": [
+  [
+   "Joannis Vergin jun(ioris)",
+   "Joann Vergin junior",
+   "zmarły burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Joannes Andreas Voigt",
+   "Joann Andreas Voigt",
+   "nowo wybrany burmistrz i prezydent, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Simon Buchholtz",
+   "Simon Buchholtz",
+   "burmistrz i wiceprezydent, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Joannes Wolff",
+   "Joann Wolff",
+   "burmistrz, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Joannes Vergin",
+   "Joann Vergin senior",
+   "kamlarz miejski, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Michaël Kresin",
+   "Michel Kresin",
+   "wicekamlarz, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Godofredus Giese",
+   "Gottfried Giese",
+   "rajca, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Christianus Fridericus Kohls",
+   "Christian Friderich Kohlß",
+   "rajca, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Martinus Kohls",
+   "Martin Kohlß",
+   "nowo wybrany rajca, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Joannes Matthias Lesse",
+   "Joann Matthias Lesse",
+   "nowo wybrany rajca, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Joannes Henricus Kühn",
+   "Joann Henrich Kühn",
+   "nowo wybrany sędzia, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Annæ de Sanguszkie Radzi-\nwiłłowa",
+   "Anna Radziwiłł",
+   "księżna, kanclerzyna wielka litewska, starościna człuchowska",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1729",
+  "1732"
+ ],
+ "uwagi": "Pismo kończy się w środku zdania; ciąg dalszy, data i zatwierdzenie na skanie 24, protokół głosowania na skanach 24 i 25. Strona lewa to odwrocie pisma ze skanów 21 i 22. Rok 1732 u góry to dopisek ołówkiem; starszy numer karty 45 skreślony. Kamlarz Joannes Vergin to zapewne „senior” ze skanu 21, bo młodszy już nie żył. Wyraz „jun” kończy się zakrętasem skrótu. Przegłos w nazwisku Kühn pisany jest jako małe „e” nad „u”."
+}

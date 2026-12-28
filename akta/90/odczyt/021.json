@@ -1,0 +1,120 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "36",
+   "tekst": [
+    "Confirmatio Electionis Consularis",
+    "Conicen(sis) de A(nn)o 1723.",
+    "Num: 171."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "37",
+   "tekst": [
+    "{1729}",
+    "Magnifice Domine,",
+    "Domine benignissime.",
+    "Loca in Magistratu hactenus vacantia juxta institutum Majorum",
+    "nostrorum pristinumq(ue) antiqvum morem, annuente divini Numinis",
+    "gratia, facta legitima libera Electione supplevimus, atq(ue) unanimi",
+    "consensu Spectabiles et Consultissimos Joannem Vergin in PræCon-",
+    "sulem, Christianum Fridericum Kohls in Consulem, et Martinum",
+    "Kohls in Judicem elegimus. Sunt itaq(ue) nomina Virorum Consultis-",
+    "simorum in Magistratu qvæ seqvuntur.",
+    "{S} Sp(ecta)b(i)lis Simon Buchholtz PræConsul et Præses,",
+    "{Ap.} Joannes Wolff PræConsul et Vice-Præses,",
+    "{R. [?]} Joannes Vergin PræConsul,",
+    "{K} Joannes Vergin senior Camerarius,",
+    "{St. t.} Joannes Andreas Voigt Vice-Camerarius,",
+    "{K.} Michaël Kresin Consul,",
+    "{Fry.} Godefridus Giese Consul,",
+    "{S.} Christianus Fridericus Kohls Consul,",
+    "{S} Martinus Kohls Judex.",
+    "Qvam eqvidem Electionem rite et legitime peractam ut Magni-",
+    "ficentia Sua nomine atq(ue) autoritate Celsissimæ Principis ac",
+    "Dominæ Annæ Radziwiłłowa Supremæ Cancellariæ Magni"
+   ]
+  }
+ ],
+ "streszczenie": "Strona lewa: notatka na odwrocie zatwierdzenia wyborów z 1723 r. Strona prawa: początek pisma rady Chojnic z 16 maja 1729 r. (data na skanie 22) do sędziego surogatora człuchowskiego: na wolne miejsca wybrano burmistrza Joannesa Vergina, rajcę Christianusa Fridericusa Kohlsa i sędziego Martinusa Kohlsa. Podany jest cały skład magistratu; miasto prosi o zatwierdzenie go w imieniu starościny człuchowskiej, Anny Radziwiłłowej.",
+ "osoby": [
+  [
+   "Simon Buchholtz",
+   "Simon Buchholtz",
+   "burmistrz i prezydent, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Joannes Wolff",
+   "Joann Wolff",
+   "burmistrz i wiceprezydent, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Joannem Vergin",
+   "Joann Vergin junior",
+   "nowo wybrany burmistrz, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Joannes Vergin senior",
+   "Joann Vergin senior",
+   "kamlarz miejski, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Joannes Andreas Voigt",
+   "Joann Andreas Voigt",
+   "wicekamlarz, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Michaël Kresin",
+   "Michel Kresin",
+   "rajca, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Godefridus Giese",
+   "Gottfried Giese",
+   "rajca, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Christianus Fridericus Kohls",
+   "Christian Friderich Kohlß",
+   "nowo wybrany rajca, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Martinus Kohls",
+   "Martin Kohlß",
+   "nowo wybrany sędzia, wybór zatwierdzony",
+   "Chojnice"
+  ],
+  [
+   "Annæ Radziwiłłowa",
+   "Anna Radziwiłł",
+   "księżna, kanclerzyna wielka litewska, starościna człuchowska",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1723",
+  "1729"
+ ],
+ "uwagi": "Pismo kończy się w środku zdania; ciąg dalszy, data i zatwierdzenie na skanie 22. Strona lewa to odwrocie wcześniejszego pisma z 1723 r. Rok 1729 u góry i skróty przed nazwiskami (S, Ap., R. lub K., K, St. t., Fry.; zapewne zawody) to późniejsze dopiski ołówkiem. Jest dwóch Joannesów Verginów: burmistrz (na skanie 23 nazwany młodszym, „jun.”) i kamlarz „senior”. Na prawym brzegu wystają litery z następnych kart, pominięto je."
+}
