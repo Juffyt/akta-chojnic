@@ -1,0 +1,111 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, wtręty łacińskie",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "46",
+   "tekst": [
+    "{14}",
+    "A(nn)o 1693. d(en) 13. Julÿ",
+    "Jürgen Semerauen von der BuschMühlen",
+    "Mit Emerentia Hedwig Manteüffelin.",
+    "A(nn)o 1719. d(en) 10. Januarÿ.",
+    "Peter Semerau, Ein Schäfferknecht auff",
+    "der hintersten BuschMühlen, mit",
+    "Jungfer. Elisabeth Rosenanin, seeligen",
+    "Michel Rosenanen, nachgelaßene Tochter",
+    "A(nn)o 1720. d(en) 23. April.",
+    "Andreas Semerau, der Walcker auff der",
+    "DickMühlen, mit Frau Anna Maria",
+    "Wrögelin, seeligen Georg Pohls,",
+    "hinterlaßenen Wittwe.",
+    "Extrahiret auß unsern",
+    "Kirchen=Büchern",
+    "von",
+    "J. W. und J. V. V.",
+    "Dat: 3. Julÿ",
+    "A(nn)o: 1736."
+   ]
+  }
+ ],
+ "streszczenie": "Koniec czystopisu wykazu ślubów z chojnickich młynów: Jürgen Semerau z Emerentią Hedwig Manteuffel (1693), Peter Semerau z Elisabeth Rosenau (1719) i folusznik Andreas Semerau z Anną Marią Wrögel, wdową po Georgu Pohlu (1720). Wyciąg z ksiąg kościelnych sporządzili 3 lipca 1736 r. J. W. i J. V. V.",
+ "osoby": [
+  [
+   "Jürgen Semerauen",
+   "Jürgen Semerau",
+   "z Buschmühle, pan młody (1693)",
+   "Chojnice"
+  ],
+  [
+   "Emerentia Hedwig Manteüffelin",
+   "Emerentia Hedwig Manteuffel",
+   "panna młoda (1693)",
+   ""
+  ],
+  [
+   "Peter Semerau",
+   "Peter Semerau",
+   "parobek owczarski w tylnej Buschmühle, pan młody (1719)",
+   "Chojnice"
+  ],
+  [
+   "Elisabeth Rosenanin",
+   "Elisabeth Rosenau",
+   "panna młoda (1719), córka zmarłego Michela",
+   ""
+  ],
+  [
+   "Michel Rosenanen",
+   "Michel Rosenau",
+   "zmarły, ojciec Elisabeth",
+   ""
+  ],
+  [
+   "Andreas Semerau",
+   "Andreas Semerau",
+   "folusznik w Dickmühle, pan młody (1720)",
+   "Chojnice"
+  ],
+  [
+   "Anna Maria\nWrögelin",
+   "Anna Maria Wrögel",
+   "wdowa po Georgu Pohlu, panna młoda (1720)",
+   ""
+  ],
+  [
+   "Georg Pohls",
+   "Georg Pohl",
+   "zmarły, pierwszy mąż Anny Marii Wrögel",
+   ""
+  ],
+  [
+   "J. W.",
+   "",
+   "sporządził wyciąg z ksiąg kościelnych (1736)",
+   "Chojnice"
+  ],
+  [
+   "J. V. V.",
+   "",
+   "sporządził wyciąg z ksiąg kościelnych (1736)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1693-07-13",
+  "1719-01-10",
+  "1720-04-23",
+  "1736-07-03"
+ ],
+ "uwagi": "Ciąg dalszy czystopisu wykazu ślubów ze skanu 29; brudnopis tych wpisów jest na skanach 26 i 27. Prawa strona (karta 47, ołówkiem także skreślone 15) jest pusta. Liczba 14 ołówkiem to starsza numeracja. „Rosenanin/Rosenanen”: pisarz nie dał nad literą haczyka, którym zwykle oznacza u, więc przepisano n; formę Rosenau przyjęto za wypisem tego samego ślubu w jednostce 155, skan 114 („Elisabeth Rosenauin”). W brudnopisie na skanie 27 folusznik Andreas Semerau jest „auff der BuschMühlen”, tu „auff der DickMühlen”. Inicjały pod wyciągiem pasują do ówczesnych kaznodziejów ewangelickich (Joann Wilk, Joann Valentin Vieweg), ale nazwisk w piśmie nie ma. Data i miejsce sporządzenia stoją na dole po lewej, obok podpisu; miejsca nie podano. U dołu obu stron plamy."
+}

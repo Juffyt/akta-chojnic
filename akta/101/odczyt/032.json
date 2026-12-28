@@ -1,0 +1,63 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "50",
+   "tekst": [
+    "{22}",
+    "parata officiorum promtitudine demereri studebim(us). Cæterùm Per-",
+    "Ill(ust)ri et R(evere)nd(issi)mæ D(omi)na(ti)o(n)i V(est)ræ firmam et inconcussam valetudinem",
+    "cum omni prosperitatum genere à Deo O. M. pientissimè appre-",
+    "camur. p."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "51",
+   "tekst": [
+    "{Kppia listu do Józefa Erazma de Platern z dnia 6 lipca 1736 r.}",
+    "{List zredagowano w magistracie miasta Chojnice.W uniżonej,pełnej baroko-}",
+    "{wych zwrotów i tchnnącej bezprzykładnym,lecz chytrym lizusowstwem łacinie}",
+    "{redaktor listu prosi archidiakona o załatwienie w możliwie najkrótszy}",
+    "{i najdyskretniejszy sposób skandalu,stojącego w związku z doktryną ministra}",
+    "{ewangelickiego,Walentyna Viewega,pozwanego o to przed sąd konsystorialnego}",
+    "{w Kamieniu.}",
+    "{Autor listu prosi o taktowne zmanewrowanie sprawy z drogi prawnej i nada-}",
+    "{nia jej biegu kameralnego,a to dla dobra skołatanego tylu nieszczęściami}",
+    "{miasta,które sławić będzie nie tylko takt i umiar archidiakona,ale i szukać}",
+    "{sposobów rewanżu.}"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej zakończenie kopii listu do oficjała kamieńskiego Josepha Erasmusa de Platern z 6 lipca 1736 r.: nadawcy obiecują odwdzięczyć się usługami i życzą mu zdrowia. Po prawej współczesne streszczenie tego listu, napisanego w sprawie pozwanego przed konsystorz w Kamieniu kaznodziei ewangelickiego Viewega.",
+ "osoby": [
+  [
+   "Józefa Erazma de Platern",
+   "Josephus Erasmus de Platern",
+   "archidiakon kamieński, adresat listu (w maszynopisie)",
+   "Kamień Krajeński"
+  ],
+  [
+   "Walentyna Viewega",
+   "Joann Valentin Vieweg",
+   "kaznodzieja ewangelicki pozwany przed konsystorz (w maszynopisie)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1736-07-06"
+ ],
+ "uwagi": "Lewa strona to ciąg dalszy listu ze skanu 31; list nie ma podpisu. Liczba 22 ołówkiem to inna numeracja. „p.” na końcu to znak „itd.”. Prawa strona (karta 51) jest pusta, naklejono na niej współczesny maszynopis archiwum (w klamrach); „Kppia”, „tchnnącej” i „konsystorialnego” tak w maszynopisie. Maszynopis przypisuje list magistratowi Chojnic, ale z treści (skan 31) wynika, że nadawcy wstawiają się za miastem z zewnątrz."
+}
