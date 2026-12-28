@@ -1,0 +1,205 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "26[?]",
+    "Litterae innotescentiae Commissionis S. R. M(aies)t(at)is",
+    "in causa Scultetiae Conicensis, de A(nn)o 1600.",
+    "Num. 42."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Actum in Prætorio Choÿnicien(si) Cora(m) G(e)n(er)osis Chr(ist)ophero Conarskj Ju=",
+    "dice T(er)r(est)ri Słuchouien(si), Gregorio Nowodworskj Judice T(er)r(est)ri Tucholien(si)",
+    "Procopio Samostrzelskj, Janusio Ostromięczkj, Georgio Sołdanskj",
+    "Joanne Łÿskowskj et Stanislao Tuchołkj, Com(m)issarijs Sacr(æ) Regiæ",
+    "M(aies)t(a)tis ad infrascriptum actu(m), datis et deputatis f(e)ria secunda post",
+    "festu(m) Sancti Mÿchaelis Archangeli proxima An(n)o D(omi)ni Millesi=",
+    "mo Sexingentesimo, In P(rae)sentia G(e)n(er)osi Martini Vnimierskj",
+    "Vicecap(itan)ei Słuchouien(sis), Tum etia(m) Honesti Jacobi Węntch[?] de",
+    "Tuchola[?] Minist(eria)lis T(er)r(est)ris totius Regni.",
+    "Coram quibusquid(em) D(omi)nis Com(m)issarijs, nobilis Albertus Jezew=",
+    "skj Stipator Sacr(æ) Regiæ M(aies)t(a)tis, Jus donatoriu(m), ab ead(em) Sacr(a)",
+    "Regia M(aies)t(a)te ad infrascripta habens, p(er)sonal(ite)r comparens ex=",
+    "hibuit Com(m)issione(m) eiusd(em) Sacr(æ) M. R. qua Sacr(a) R. M(aies)tas",
+    "ipsis Com(m)ittere dignata est, vt habita mutua inter se coin=[?]",
+    "teligentia, tempore aliquo competenti, ad bona Aduocatiæ",
+    "Choÿnicen(sis), sibi p(er) eand(em) Sacr(am) Regiam M(aies)t(a)tem jure aduitalitio",
+    "[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Dekret Komisji Królewskiej w sprawie adwokatury i sołectwa",
+    "chojnickiego z roku 1600.",
+    "Miasto zostaje zwolnione od akcji sądowej.",
+    "Działo się to w magistracie chojnickim w obecności szlachet-",
+    "nych Krzysztofa Conarskiego/!/,sędziego ziemskiego człu-",
+    "chowskiego,Grzegorza Nowodworskiego,sędziego tucholekiego,",
+    "Prokopa Samostrzeskiego/?/,Janusza Ostromięckiego,Grzego-",
+    "rza Sołdańskiego,Jana Łyszkowskiego i Stanisława Grzechotki",
+    "jako członków komisji królewskiej do niżej wypisanej sprawy",
+    "wyznaczonych i deputowanych dnia 2 po święcie Michała Archa",
+    "niła tysiąc sześćsetnego roku po nar.Chr.w obecności Marci-",
+    "na Unimierskiego,podstarościego człuchowskiego,tudzież ucz-",
+    "ciwego Jakuba Węsierskiego...................całego królestw",
+    "Wobec każdego ze wspomnianych komisarzy,szlachcic urodzony",
+    "Albert Jeżewski,członek gwardii JKM,posiadający dokument",
+    "darowizny/?/od JKM do n/w,zjawił się osobiście,pokazał Ko-",
+    "misji królewskiej dokument JKM,Który JKM raczyła im powie-",
+    "rzyć w tym celu,by po dokonaniu wzajemnego porozumienia w",
+    "pewnym koniecznym czasie,do dóbr sołectwa chojnickiego,daro",
+    "wanego mu przez tęż JKM prawem starń dożywotnio,które te-",
+    "muż obdarowanemu taż sama JKM dał możność wykupienia z rąk"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej nota na odwrocie pisma komisarzy królewskich w sprawie sołectwa chojnickiego z 1600 r. (numer 42). Po prawej początek dekretu komisji, wydanego w ratuszu w Chojnicach w poniedziałek po św. Michale 1600 r. wobec siedmiu komisarzy, podstarościego człuchowskiego i woźnego sądowego: szlachetny Albert Jezewski stawił się osobiście i okazał królewskie zlecenie w sprawie wójtostwa nadanego mu dożywotnio. Dół rękopisu zakrywa kartka z początkiem współczesnego polskiego tłumaczenia (maszynopis), którego nagłówek mówi, że miasto zostaje zwolnione od akcji sądowej.",
+ "osoby": [
+  [
+   "Chr(ist)ophero Conarskj",
+   "Christophorus Conarski",
+   "sędzia ziemski, komisarz królewski",
+   "Człuchów"
+  ],
+  [
+   "Gregorio Nowodworskj",
+   "Gregorius Nowodworski",
+   "sędzia ziemski, komisarz królewski",
+   "Tuchola"
+  ],
+  [
+   "Procopio Samostrzelskj",
+   "Procopius Samostrzelski",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "Janusio Ostromięczkj",
+   "Janusius Ostromieczki",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "Georgio Sołdanskj",
+   "Georgius Soldanski",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "Joanne Łÿskowskj",
+   "Joannes Lyskowski",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "Stanislao Tuchołkj",
+   "",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "Martini Vnimierskj",
+   "Martinus Unimierski",
+   "podstarości",
+   "Człuchów"
+  ],
+  [
+   "Jacobi Węntch[?]",
+   "",
+   "woźny sądowy ziemski całego Królestwa",
+   "Tuchola"
+  ],
+  [
+   "Albertus Jezew=\nskj",
+   "Albertus Jezewski",
+   "szlachcic, przyboczny (stipator) króla, ma przejąć wójtostwo w Chojnicach",
+   ""
+  ],
+  [
+   "Krzysztofa Conarskiego",
+   "Christophorus Conarski",
+   "sędzia ziemski, komisarz królewski",
+   "Człuchów"
+  ],
+  [
+   "Grzegorza Nowodworskiego",
+   "Gregorius Nowodworski",
+   "sędzia ziemski, komisarz królewski",
+   "Tuchola"
+  ],
+  [
+   "Prokopa Samostrzeskiego",
+   "Procopius Samostrzelski",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "Janusza Ostromięckiego",
+   "Janusius Ostromieczki",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "Grzego-\nrza Sołdańskiego",
+   "Georgius Soldanski",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "Jana Łyszkowskiego",
+   "Joannes Lyskowski",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "Stanisława Grzechotki",
+   "",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "Marci-\nna Unimierskiego",
+   "Martinus Unimierski",
+   "podstarości",
+   "Człuchów"
+  ],
+  [
+   "Jakuba Węsierskiego",
+   "",
+   "woźny sądowy ziemski całego Królestwa",
+   ""
+  ],
+  [
+   "Albert Jeżewski",
+   "Albertus Jezewski",
+   "szlachcic, przyboczny (stipator) króla, ma przejąć wójtostwo w Chojnicach",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Tuchola"
+ ],
+ "daty": [
+  "1600",
+  "1600-10-02"
+ ],
+ "uwagi": "Poniedziałek po św. Michale (29 września) 1600 r. to według kalendarza gregoriańskiego 2 października. Drugi blok prawej strony to maszynopis leżący na rękopisie; zakryty tekst łaciński jest w całości na skanie 14, a dalsze strony maszynopisu na skanach 11–13. Maszynopis myli się w nazwiskach: „Grzechotki” to w rękopisie Tuchołkj, „Grzegorza Sołdańskiego” to Georgius, czyli Jerzy, „Węsierskiego” to Węntch lub Wentch (na skanie 15 „Jacobo Wentch”); nie ujednolicono ich, bo mianownik pierwszego (może Tuchołka) i dokładny odczyt drugiego są niepewne. Błędy pisowni („tucholekiego”, „starń”) są w maszynopisie. Liczba po lewej jest pisana pionowo; czytana od drugiej strony byłaby to 92."
+}

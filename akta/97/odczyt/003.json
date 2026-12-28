@@ -1,0 +1,45 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "97",
+    "B. Z P. P. T.",
+    "Cena detaliczna zł 1,50"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Akta m. Chojnic",
+    "Poświadczenia sądów w Debrznie i Człuchowie o obrabowaniu archiwum",
+    "miejskiego w Chojnicach w r. 1706",
+    "1724, 13-14.III",
+    "97"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesna teczka archiwalna z tytułem jednostki: poświadczenia z Debrzna i Człuchowa z 13-14 marca 1724 r. o obrabowaniu archiwum miejskiego w Chojnicach w 1706 r.",
+ "osoby": [],
+ "miejsca": [
+  "Debrzno",
+  "Człuchów",
+  "Chojnice"
+ ],
+ "daty": [
+  "1706",
+  "1724-03-13",
+  "1724-03-14"
+ ],
+ "uwagi": "Współczesna teczka z tasiemkami: „Akta m. Chojnic” to pieczątka, tytuł i data są pisane ręcznie, numer 97 odbity stemplem. Po lewej tył teczki z nadrukiem producenta. W prawym dolnym rogu słaba liczba ołówkiem, zapewne 17. Tytuł mówi o sądach, ale pismo na skanach 4-5 wystawili burmistrzowie i rajcy Człuchowa."
+}

@@ -1,0 +1,42 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "Quæ quidem omnia uti nobis vicinis proximis sunt notiss[...]",
+    "ma, ipsiq(ue) veritati conformia, ita eadem quoq(ue) publice testam[...]",
+    "et in fidem eo meliorem præsens testimonium consueto Civi[...]",
+    "tis hujus sigillo roborari ac communiri fecimus, Datu[...]",
+    "Szlochoviæ[?] die decima tertia mensis Martij Anno mill[...]",
+    "simo septing[...]simo quarto.",
+    "Michal Candel[?]",
+    "P. P. Mppria"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie poświadczenia władz Człuchowa (początek na skanie 4): wszystko to jest im jako najbliższym sąsiadom dobrze znane i zgodne z prawdą, dlatego pismo opatrzono pieczęcią miasta. Dano w Człuchowie 13 marca 1724 r.; podpisał własnoręcznie Michal Candel (nazwisko niepewne), obok pieczęć pod papierem.",
+ "osoby": [
+  [
+   "Michal Candel[?]",
+   "",
+   "podpisał poświadczenie władz miasta, zapewne burmistrz",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1724-03-13"
+ ],
+ "uwagi": "Dokończenie pisma ze skanu 4. Końce wierszy giną w oprawie, brakuje po kilka liter: notissi-, testamur, Civita-, Datum, millesimo. Papierowa osłona pieczęci zakrywa środek ostatniego wiersza daty: widać „septing...”, „...simo” i „quarto” (początek słowa częściowo zakryty), czyli zapewne „septingentesimo vigesimo quarto”; rok 1724 potwierdzają tytuł na teczce (skan 3) i nota na odwrocie (skan 6). Koniec słowa „Szlochoviæ” też jest pod osłoną. Nazwisko w podpisie niepewne: Candel, Candell albo Caudel. Litery „P. P.” pod podpisem to zapewne skrót urzędu (Præconsul?), a „Mppria” to manu propria. Napis na pieczęci nieczytelny. Prawa strona pusta, z numerem 3 (skreślone 7), odciskiem pieczęci i zaciekami. Na dole lewej strony okrągła pieczątka Archiwum Państwowego w Bydgoszczy."
+}

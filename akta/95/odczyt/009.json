@@ -1,0 +1,86 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "Christof Connarskij",
+    "Sendzia Ziemskij po",
+    "wiathu Słuchowskiego[?]",
+    "ręką własną",
+    "Grzegorz Nowo",
+    "dworskij szendzia",
+    "powiatu Tucholskiego[?]",
+    "manu p(ro)pria s(ub)scripsit[?]",
+    "Bartholom[...]",
+    "Thurzyn[...]",
+    "bur: terr[...]",
+    "Naklens[...]",
+    "prokop samo",
+    "strzelskij ręką[?]",
+    "wła[...]",
+    "Janusi(us) os",
+    "tromijeczkÿ",
+    "manu p(ro)pria",
+    "Jan Lÿskowskÿ",
+    "manu p(ro)pria s(cri)p(si)t"
+   ]
+  }
+ ],
+ "streszczenie": "Odwinięty pasek papieru z siedmioma pieczęciami i własnoręcznymi podpisami komisarzy królewskich, należący do ich pisma do Chojnic z 12 sierpnia 1600 r. (skany 7 i 8). Podpisali się sędziowie ziemscy człuchowski i tucholski, burgrabia nakielski oraz trzej inni komisarze; przy siódmej pieczęci nie ma podpisu.",
+ "osoby": [
+  [
+   "Christof Connarskij",
+   "Christophorus Conarski",
+   "sędzia ziemski, komisarz królewski",
+   "Człuchów"
+  ],
+  [
+   "Grzegorz Nowo\ndworskij",
+   "Gregorius Nowodworski",
+   "sędzia, komisarz królewski",
+   "Tuchola"
+  ],
+  [
+   "Bartholom[...]\nThurzyn[...]",
+   "",
+   "burgrabia ziemski, komisarz królewski",
+   "Nakło nad Notecią"
+  ],
+  [
+   "prokop samo\nstrzelskij",
+   "Procopius Samostrzelski",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "Janusi(us) os\ntromijeczkÿ",
+   "Janusius Ostromieczki",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "Jan Lÿskowskÿ",
+   "Joannes Lyskowski",
+   "komisarz królewski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Tuchola",
+  "Nakło nad Notecią"
+ ],
+ "daty": [
+  "1600-08-12"
+ ],
+ "uwagi": "Data pochodzi z pisma na skanie 8. Końce wierszy trzeciego podpisu giną w zgięciu paska; kopia na skanie 16 podaje w tym miejscu Bartłomieja Turzyńskiego, burgrabiego nakielskiego. Ta sama kopia wymienia jako ostatniego Jerzego Sołdańskiego, zapewne właściciela siódmej pieczęci. Podpis Janusza Ostromięckiego: końcówka imienia zapisana skrótem. Pod paskiem leży odwrócona pusta kartka, prawa strona (karta 5) jest pusta; na brzegu widać końcówki wierszy następnego dokumentu."
+}

@@ -1,0 +1,47 @@
+{
+ "skan": 8,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "et priuilegia, si quæ vos super eandem Scultetiam, siue sum(m)as ibidem habere p(rae)=",
+    "tenditis, tum ad leuandas et p(er)cipien(das), si quæ et qua(n)do vobis legitimè prouenerint",
+    "vel ad uos ex legum præscripto pertinebunt, easdem vobis per dictum Nobilem",
+    "Albertum Jezewski reponi, et numerari, vosq(ue) possess(io)ne eiusdem Aduocatiæ seu[?]",
+    "Scultetiæ cu(m) suis o(mn)ibus attinen(tijs) priuari, et eam ipsimet Donatario Sac(ræ) Re=",
+    "giæ M(aies)t(at)is assignari, omniaq(ue) per nos iuxta l(ite)ras easdem Com(m)issionis exequi.",
+    "Certifican(tes) vos, quod siue in eodem termino comparueritis, siue non, nihilomin(us)",
+    "nos, contumacia v(est)ra no(n) obstante, iuxta iuris formam, et negocij præsentis e=",
+    "xigentia(m) con(tra) vos procedemus. Sitis ig(itu)r ad præmissa latius vobis in ter=",
+    "mino futuro declaran(da), et producenda iud(icia)l(ite)r r(espo)nsuri. Dat(um) ex Edibus nostris",
+    "duodetima Agusty A[...]",
+    "1600.",
+    "{Konitzer Schulzengut 1600}"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie pisma komisarzy królewskich do Chojnic z 12 sierpnia 1600 r. Wezwani mają okazać prawa i przywileje do wójtostwa oraz odebrać należne im sumy, które wypłaci szlachetny Albert Jezewski. Wójtostwo zostanie im odjęte i przekazane jemu jako obdarowanemu przez króla. Komisarze zapowiadają, że będą postępować także wobec tych, którzy się nie stawią. Pod tekstem widać siedem pieczęci.",
+ "osoby": [
+  [
+   "Albertum Jezewski",
+   "Albertus Jezewski",
+   "szlachcic, przyboczny (stipator) króla, ma przejąć wójtostwo w Chojnicach",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1600-08-12"
+ ],
+ "uwagi": "Początek pisma jest na skanie 7. Data („duodetima Agusty”, tak w rękopisie) wpisana innym atramentem, zapewne inną ręką; koniec wiersza, zapewne „A(nn)o”, ginie w oprawie. Ostatni wiersz to późniejszy niemiecki dopisek ołówkiem. Nazwisko „Jezewski” leży na zatartym zagięciu. Prawa strona (karta 5) nie ma własnego tekstu: leży na niej pasek papieru z siedmioma pieczęciami, widziany od spodu, z prześwitującymi podpisami komisarzy, przepisanymi ze skanu 9; jest tam też przekreślony, słabo czytelny ołówkowy numer."
+}

@@ -1,0 +1,62 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "Nos PræConsules et Consules Regiæ Civitatis Szchlo-",
+    "choviensis notum testatumq(ue) facimus quorum interest",
+    "omnibus et singulis, Quia Spectabilis Magistratus Re-",
+    "giæ Civitatis Conicensis testimonium fide dignum",
+    "à nobis requisivit, quatenus notitiam nostram quam",
+    "de expilatione et direptione in dicta Civitate Conicensi",
+    "ab exercitu Czareæ Majestatis facta habemus, publico",
+    "in scripto exponeremus ac testaremur, cui requisitioni",
+    "veritati et æquitati consonæ benevole annuentes,",
+    "pro fide et conscientia nostra præsentibus testamur,",
+    "quod sæpe memorata Civitas Conicensis nobis admodum",
+    "vicina in Anno millesimo septingentesimo sexto et men-",
+    "se Martio à milite Moscovitico, cui tum temporis Co-",
+    "lonellus Szulc imperabat, per duas et ultra septimanas",
+    "intra et extra mœnia fuit bonis omnibus spoliata, totaliter",
+    "direpta et expilata, Prætorium effractum, Archivum in quo",
+    "publica Civitatis ejusdem scripta, monumenta, documenta",
+    "et Privilegia erant reposita et custodita, spoliatum, permulta",
+    "ex eodem Archivo desumta scripta dilacerata, sigilla pensilia",
+    "revulsa et abscissa, atq(ue) de fenestris dicti Prætorij in plateas",
+    "Civitatis projecta, in varia loca per ipsos milites et alios pere-",
+    "grinos adventantes homines delata et deportata, imo tam",
+    "lugubris, flebilis et miseranda Civitatis eo tempore fuit condi-",
+    "tio, ut nulli fere civium penes lares et focos suos remanse-",
+    "rint, sed omnes propemodum ex Urbe egressi in vicinum Duca-",
+    "tum Pomeraniæ se receperint, in tutioraq(ue) loca confugerint."
+   ]
+  }
+ ],
+ "streszczenie": "Burmistrzowie i rajcy Człuchowa poświadczają na prośbę magistratu Chojnic, że w marcu 1706 r. wojsko moskiewskie pod dowództwem pułkownika Szulca przez ponad dwa tygodnie łupiło Chojnice. Żołnierze wyłamali drzwi ratusza i splądrowali archiwum: dokumenty podarto, pieczęcie zerwano i odcięto, a pisma wyrzucono oknami na ulice i rozniesiono. Prawie wszyscy mieszczanie uciekli na sąsiednie Pomorze. Data wystawienia (13 marca 1724 r.) jest na skanie 5.",
+ "osoby": [
+  [
+   "Szulc",
+   "Schultz",
+   "pułkownik wojska moskiewskiego (carskiego), dowodził w Chojnicach w marcu 1706 r.",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Chojnice",
+  "Pomorze"
+ ],
+ "daty": [
+  "1706-03"
+ ],
+ "uwagi": "Początek pisma, dalszy ciąg i data na skanie 5. Lewa strona to pusta wewnętrzna strona teczki z numerem 97 ołówkiem. Numer karty 1 ołówkiem; cyfry 2 i 5 nad kartą należą do kart leżących pod spodem. Słowa „Archivum in quo publica Civitatis ejusdem scripta, monumenta” podkreślono. Haczyki nad „u” i kreski nad innymi samogłoskami pominięto. Atrament przebija z odwrotu, kilka słów jest zalanych („Spectabilis”), ale odczyt potwierdza prawie identyczne pismo Debrzna (skan 6). Forma ujednolicona „Schultz” według pisowni na skanie 6 („Colonellus Schultz”)."
+}

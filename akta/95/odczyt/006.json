@@ -1,0 +1,111 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "Rescriptum S. R. M(aies)t(at)is ad Ci(vita)tem Conicensem",
+    "ratione Advocatiae seu Scultetiae Conicensis,",
+    "de Anno 1600.",
+    "Num. 41."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "List członków komisji królewskiej do magistratu chojnic-",
+    "kiego w sprawie przejęcia od m.Chojnice adwokatury i so-",
+    "łectwa w mieście i przekazania ich Albertowi Jeżewskiemu.",
+    "Komisarze wzywają przedstawicielstwo Chojnic do stawie-",
+    "nia się na rozprawę w w/w materii łącznie z przedłożeniem",
+    "przywilejów i praw nadanych sołectwu dawniej oraz wykazu",
+    "obciążeń,długów i wierzytelności,ażeby przekazanie urzę-",
+    "dów  A.Jeżewskiemu mogło nastąpić zgodnie z zarządzeniem",
+    "królewskim.",
+    "W siedzibie komisji,dnia 12 sierpnia 1600 r.",
+    "Podpisy z piczęciami herbowymi:",
+    "/-/Krzysztof Konnarski",
+    "\"sendzia ziemski czł.\"",
+    "/-/Grzegorz Nowodworski",
+    "\"szandzia tucholski",
+    "/-/Bartłomiej T.Szarzyński",
+    "sędzia ziemski nakielski",
+    "/-/Prokop Sampławski /?/",
+    "/-/Jan Zygmunt Ostrowiecki",
+    "/-/Jan Lÿskowskÿ",
+    "/-/pieczęć bez podpisu"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej noty na odwrocie mandatu królewskiego z 1600 r. do miasta Chojnic w sprawie wójtostwa, czyli sołectwa, chojnickiego (numer 41). Po prawej współczesne polskie streszczenie (maszynopis) listu komisarzy królewskich z 12 sierpnia 1600 r.: wzywają oni Chojnice na rozprawę o przejęcie wójtostwa i przekazanie go Albertowi Jeżewskiemu oraz każą przedłożyć przywileje, prawa i wykaz obciążeń. Kartka leży na łacińskim oryginale, który w całości widać na skanie 7.",
+ "osoby": [
+  [
+   "Albertowi Jeżewskiemu",
+   "Albertus Jezewski",
+   "szlachcic, przyboczny (stipator) króla, ma przejąć wójtostwo w Chojnicach",
+   ""
+  ],
+  [
+   "A.Jeżewskiemu",
+   "Albertus Jezewski",
+   "szlachcic, przyboczny (stipator) króla, ma przejąć wójtostwo w Chojnicach",
+   ""
+  ],
+  [
+   "Krzysztof Konnarski",
+   "Christophorus Conarski",
+   "sędzia ziemski, komisarz królewski",
+   "Człuchów"
+  ],
+  [
+   "Grzegorz Nowodworski",
+   "Gregorius Nowodworski",
+   "sędzia ziemski, komisarz królewski",
+   "Tuchola"
+  ],
+  [
+   "Bartłomiej T.Szarzyński",
+   "Bartholomeus Thurzynski",
+   "komisarz królewski (w maszynopisie sędzia ziemski, w oryginale burgrabia)",
+   "Nakło nad Notecią"
+  ],
+  [
+   "Prokop Sampławski",
+   "Procopius Samostrzelski",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "Jan Zygmunt Ostrowiecki",
+   "Janusius Ostromieczki",
+   "komisarz królewski",
+   ""
+  ],
+  [
+   "Jan Lÿskowskÿ",
+   "Joannes Lyskowski",
+   "komisarz królewski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Tuchola",
+  "Nakło nad Notecią"
+ ],
+ "daty": [
+  "1600",
+  "1600-08-12"
+ ],
+ "uwagi": "Lewa strona to odwrót karty z mandatem ze skanu 5; jest na niej też pieczątka archiwum w Bydgoszczy i ślad pieczęci. W numerze „41” cyfry są poprawiane i zlewają się. Widoczne spod maszynopisu fragmenty rękopisu są w całości na skanie 7 i nie zostały tu powtórzone. Maszynopis błędnie odczytuje podpisy: „T.Szarzyński”, „Sampławski” i „Jan Zygmunt Ostrowiecki” to według oryginału (skan 9) i kopii (skan 16) Thurzyński, Samostrzelski i Janusz Ostromięcki; formy ujednolicone podano według rękopisów. Błędy pisowni („piczęciami”, „szandzia”) są w maszynopisie."
+}
