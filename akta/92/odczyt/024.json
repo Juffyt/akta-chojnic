@@ -1,0 +1,88 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "36",
+   "tekst": [
+    "A(nn)o 1740: 19 Xbr(is)",
+    "Denen Wohlehrenvesten, Nahm-",
+    "hafften und Wohlweisen Herren",
+    "Herren BürgerMeistern und Rath",
+    "Königl(icher) Stadt Conitz, unsern",
+    "Hochgeehrten Herren, und Nach-",
+    "barlich Geliebten Freunden",
+    "in",
+    "Conitz."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "37",
+   "tekst": [
+    "{1741}",
+    "Wohlehrenveste, Nahmhafte und Wohlweise",
+    "Insonders Hochgeehrte Herren,",
+    "E. E. N. W. beyde geehrteste",
+    "Schreiben sind uns richtig eingehändiget worden,",
+    "und haben Wir daraus die Situation der",
+    "Tauchelschen Sache zur Gnüge ersehen, auch",
+    "das erstere nebst der Beylage an unsern",
+    "Secretarium nach Warschau geschicket, um",
+    "des H(er)rn Rÿbczÿnski Rath und Gutachten",
+    "anzufragen, das letztere aber heute an die",
+    "Erbb. von Graudentz communiciret, umb",
+    "derselben Meinung gleichfals einzuhohlen,",
+    "und alsdenn einen gemeinsamen Schluß",
+    "zu fassen. Vorgängig aber haben Wir E. E.",
+    "N. W. hiedurch ersuchen wollen, den H(er)rn Bgmstr",
+    "Koenig fordersamst zu sich zu bescheiden und",
+    "demselben nomine Civitatum zu hinterbringen,",
+    "daß, so wie die Städte sich in dortige Händel",
+    "nicht weiter gemischet, als umb die von des",
+    "H(er)rn Cron-Groß-Cantzlers Excell(enz) declarirte",
+    "Städtische Commission zum Stande zu bringen,",
+    "auch deßfals ex Consilio des Herrn Rÿbczÿn-"
+   ]
+  }
+ ],
+ "streszczenie": "Z lewej odwrocie listu z 19 grudnia 1740 r. z pieczęcią Malborka i adresem do burmistrzów i rady Chojnic. Z prawej początek następnego listu z Malborka do rady Chojnic, z 21 stycznia 1741 r. (data według maszynopisu na skanie 26): Malbork otrzymał dwa listy o sprawie tucholskiej, pierwszy posłał sekretarzowi do Warszawy po opinię Rybczyńskiego, drugi przekazał Grudziądzowi, i prosi, by Chojnice wezwały burmistrza Koeniga i oznajmiły mu stanowisko miast.",
+ "osoby": [
+  [
+   "Rÿbczÿnski",
+   "Rybczynski",
+   "doradca, którego miasta pytają o opinię",
+   ""
+  ],
+  [
+   "Koenig",
+   "König",
+   "burmistrz, strona sporu tucholskiego",
+   "Tuchola"
+  ],
+  [
+   "Cron-Groß-Cantzlers",
+   "",
+   "kanclerz wielki koronny",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Tuchola",
+  "Warszawa",
+  "Grudziądz"
+ ],
+ "daty": [
+  "1740-12-19",
+  "1741-01-21"
+ ],
+ "uwagi": "Skróty tytułu adresatów „E. E. N. W.” zostawiono bez rozwinięcia. List na karcie 37 urywa się w środku nazwiska „Rÿbczÿn-ski”; ciąg dalszy na skanach 25 i 26. Karta 36 to odwrocie listu ze skanów 21-23, pieczęć wyciśnięta przez papier. Dzień i miesiąc drugiego listu znane na razie tylko z maszynopisowej kartki archiwum na skanie 26; rok „1741” u góry karty 37 to późniejszy dopisek ołówkiem. To, że Koenig był burmistrzem Tucholi, podają skany 10 i 14; w samym liście nie jest to powiedziane wprost. Skrótu „Erbb.” (zapewne Erbbaren) nie rozwinięto."
+}

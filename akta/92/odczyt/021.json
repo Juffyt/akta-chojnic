@@ -1,0 +1,72 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "32",
+   "tekst": [
+    "Der Pohte ist bedungen 3 f:",
+    "weil es Schlim(m)er Weg ist.",
+    "A(nn)o 1740: 6 Xbr(is).",
+    "Denen WohlEhrenvesten, Nahm-",
+    "hafften und Wohlweisen Herren,",
+    "Herrn BürgerMeistern und Rath",
+    "Königlicher Stadt Conitz, unsern",
+    "insonders Hochgeehrten Herren",
+    "und Nach-barlich-Geliebten",
+    "Freunden",
+    "in",
+    "Conitz."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "33",
+   "tekst": [
+    "{1740}",
+    "Wohlehrenveste Nahmhafte und",
+    "Wohlweise,",
+    "Insonders Hochzuehrende Herren,",
+    "Nachbarlich-Geliebte Freunde,",
+    "So Wie Wir E. E. N. W. vor dero",
+    "bey der Tauchelschen Commission über-",
+    "nommene Bemühung und vor den an",
+    "Uns deßwegen eingesandten Bericht",
+    "hiedurch dienst-freundlichen Danck ab-",
+    "statten: Also ersuchen Wir E. E. N. W.,",
+    "Copiam Decreti Contumacialis, und",
+    "was dem anhängig, uns mit ehester",
+    "Gelegenheit ferner zu communiciren,",
+    "da Wir denn solches alles an H(er)rn",
+    "Rybczÿnski, und wohin es sonsten",
+    "nöthig seyn möchte, berichten, Uns",
+    "guten Rath ausbitten, auch alle Mühe"
+   ]
+  }
+ ],
+ "streszczenie": "Z lewej odwrocie listu do burmistrzów i rady Chojnic z pieczęcią, adresem, zapiskiem o zapłacie dla posłańca (3 floreny, bo droga jest zła) i notą z datą 6 grudnia 1740 r. Z prawej początek listu burmistrzów i rady Malborka do rady Chojnic z 19 grudnia 1740 r. (data na skanach 22-23): dziękują za trud przy komisji tucholskiej i za sprawozdanie, proszą o odpis wyroku zaocznego, aby donieść o wszystkim Rybczyńskiemu i zasięgnąć rady.",
+ "osoby": [
+  [
+   "Rybczÿnski",
+   "Rybczynski",
+   "osoba, której Malbork zdaje sprawę i którą prosi o radę",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Tuchola"
+ ],
+ "daty": [
+  "1740-12-06",
+  "1740-12-19"
+ ],
+ "uwagi": "Skróty tytułu adresatów „E. E. N. W.” zostawiono bez rozwinięcia. List na karcie 33 urywa się w środku zdania; ciąg dalszy na skanie 22, zakończenie z datą i podpisem na skanie 23. Karta 32 to odwrocie wcześniejszego pisma, którego treści na tym skanie nie ma. Pieczęć wyciśnięta przez papier, słabo czytelna. Dopisek o posłańcu jest bardzo blady; znak złotego oddano jako „f”. Rok „1740” nad listem to późniejszy dopisek ołówkiem. „Tauchel” to Tuchola."
+}
