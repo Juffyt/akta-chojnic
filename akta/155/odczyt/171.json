@@ -1,0 +1,503 @@
+{
+ "skan": 171,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-28"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, wtręty łacińskie",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "76",
+   "tekst": [
+    "{An. 1762. mens. Jul.}",
+    "{Rectores der hiesigen}",
+    "{Stadt-Schule von a. 1560.}",
+    "I. Rectores scholæ Conicensis, ab ipsis repurgatæ doctrinæ initiis.",
+    "| Kam her | Kam weg | Starb",
+    "David Rast | 1560 | 1580 | 1588",
+    "Matthias Loht | 1580 | 1581 * |",
+    "Joachim Angelus | 1581 | 1588 * |",
+    "Christian — — | 1588 | 1589 * |",
+    "Simon Sellonius | 1589 | 1599 * |",
+    "Johann Goldt | 1600 | 1603 * |",
+    "Christian Gröning | 1604 | — | 1620",
+    "Jacob Westphalus | 1621 | — | 1628",
+    "Johann Halweg | 1628 | 1650 * | 1666",
+    "Peter Henning | 1650 | 1660 [?] | 169.",
+    "Michäel Matthiä | 1661 | 1667 * |",
+    "Andreas — — | 1667 | 1669 * |",
+    "Johann Cneiphovius | 1669 | 1679 | 1681",
+    "Gallus Fürst | 1679 | 1686 | 1702",
+    "Henrich Zinck | 1686 | — | 1692",
+    "Johann Wascheta | 1692 | 1693 * | 1719",
+    "Christian Jacob Schultz | 1693 | 1697 * |",
+    "Johann Bolte | 1697 | 1707 * | 1741",
+    "Johann Andreas Voigt | 1709 | 1710 | 1736",
+    "Daniel Wokenius | 1711 | 1732 * | 1757",
+    "George Jacob Kerstinius | 1732 | 1738 * | .",
+    "Jacob Friederich Mahlke | 1738 | 1755 * | .",
+    "Johann Christian Brintmeÿer | 1755 | . | .",
+    "II. Conrectores scholæ Conicensis, et ab a. 1697.",
+    "insimul Directores chori musici.",
+    "— — Koppe | 1574 | 1579 * |",
+    "Sebastian — — | 1579 | 1585 * |",
+    "Martin Grammellonius | 1585 | 1609 * |",
+    "Johann Brachius | 1609 | 1613 * |",
+    "— — — | — | — | —",
+    "Crato Büttnerus | 1633 | 1640 * |",
+    "Elisäus Gleverus | 1640 | 1644 | 1662",
+    "Jacob Lycäus | 1644 | 1660 | 1664",
+    "Johann — — | 1660 | 1664 * |",
+    "Daniel Schultz | 1664 | 1668 * |",
+    "Sigmund Constantin Golius | 1668 | 1674 * |",
+    "Lorentz"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "77",
+   "tekst": [
+    "{An. 1762. mens. Jul.}",
+    "Lorentz Moderhack | 1674 | 1683 | 1696",
+    "Martin Helbig | 1683 | 1686 * |",
+    "Johann Marckfelner | 1687 | 1688 | 1708",
+    "Andreas Senfftenberg | 1688 | 1693 [?] * | 1721",
+    "Henrich Gottlob Portinreüter | 1694 | 1697 * | 1705",
+    "Henrich Hammerstein | 1697 | 1700 * |",
+    "Michael Crusius | 1700 | 1706 * | 1710",
+    "George Bucholtz | 1707 | 1709 * | 1746",
+    "Johann Andreas Voigt | 1709 | 1709 | 1736",
+    "Daniel Wokenius | 1709 | 1710 | 1756",
+    "Johann Melchior Agricola | 1711 | ~~1710~~ | 1711",
+    "Friederich Peter Serin | 1712 | 1713 * | 1731",
+    "Christian Gÿlich | 1713 | 1728 * | 1747",
+    "Michael Kuppisch | 1729 | 1738 | .",
+    "Peter Ferschner | 1739 | 1758 | .",
+    "Johann Thiel | 1759 | — | 1761",
+    "David Geÿda | 1762 | . | .",
+    "III. Cantores scholæ Conicensis ad annum usque 1697.",
+    "| Kam her | Kam weg | Starb",
+    "— — — | — | — | —",
+    "Daniel Zech | 1573 [?] | — | 1578",
+    "Valentin ~~Weber [?]~~ | 1578 | ~~1582 *~~ | 1586",
+    "George Feld | 1586 [?] | 1587 * |",
+    "Matthias Scheinfogel | 1587 | 1595 * |",
+    "Joachim — — | 1595 | 1600 * |",
+    "Johann Mauritius | 1600 | — | 1607",
+    "Arnold Cuperus | 1607 | 1609 * |",
+    "Joachim Matthäi | 1610 | 1616 * |",
+    "Frantz Beuschius | 1619 | 1619 * |",
+    "— — — | — | — | —",
+    "Wolfgang Stadelmannus | 1631 | 1645 | 1654",
+    "David Neuberus | 1645 | 1651 * |",
+    "Johann Schmidt | 1651 | 1654 * | 1703",
+    "Jacob — — | 1654 | 1660 * |",
+    "Johann Cneiphovius | 1660 | 1669 | 1681",
+    "Gottowaltus Böttiger | 1669 | — | 1683",
+    "Samuel Rohncke | 1684 | — | 1685 [?]",
+    "Johann Gottwald | 1686 | — | 1691",
+    "Martin"
+   ]
+  }
+ ],
+ "streszczenie": "Wykaz nauczycieli chojnickiej szkoły ewangelickiej wpisany pod lipcem 1762 r.: rektorzy od 1560 r., konrektorzy od 1574 r. (od 1697 r. zarazem kierownicy muzyki) i kantorzy do 1697 r., z latami przyjścia, odejścia i śmierci. Lista kantorów kończy się na następnym skanie.",
+ "osoby": [
+  [
+   "David Rast",
+   "David Rast",
+   "rektor szkoły ewangelickiej 1560-1580",
+   "Chojnice"
+  ],
+  [
+   "Matthias Loht",
+   "Matthias Loth",
+   "rektor szkoły ewangelickiej 1580-1581",
+   "Chojnice"
+  ],
+  [
+   "Joachim Angelus",
+   "Joachimus Angelus",
+   "rektor szkoły ewangelickiej 1581-1588",
+   "Chojnice"
+  ],
+  [
+   "Christian — —",
+   "",
+   "rektor szkoły ewangelickiej 1588-1589, bez nazwiska",
+   "Chojnice"
+  ],
+  [
+   "Simon Sellonius",
+   "Simon Sellonius",
+   "rektor szkoły ewangelickiej 1589-1599",
+   "Chojnice"
+  ],
+  [
+   "Johann Goldt",
+   "Joannes Goldt",
+   "rektor szkoły ewangelickiej 1600-1603",
+   "Chojnice"
+  ],
+  [
+   "Christian Gröning",
+   "Christianus Gröning",
+   "rektor szkoły ewangelickiej 1604-1620",
+   "Chojnice"
+  ],
+  [
+   "Jacob Westphalus",
+   "Jacobus Westphalus",
+   "rektor szkoły ewangelickiej 1621-1628",
+   "Chojnice"
+  ],
+  [
+   "Johann Halweg",
+   "Joannes Halwegius",
+   "rektor szkoły ewangelickiej 1628-1650",
+   "Chojnice"
+  ],
+  [
+   "Peter Henning",
+   "Petrus Henning",
+   "rektor szkoły ewangelickiej od 1650",
+   "Chojnice"
+  ],
+  [
+   "Michäel Matthiä",
+   "Michäel Matthiæ",
+   "rektor szkoły ewangelickiej 1661-1667",
+   "Chojnice"
+  ],
+  [
+   "Andreas — —",
+   "",
+   "rektor szkoły ewangelickiej 1667-1669, bez nazwiska",
+   "Chojnice"
+  ],
+  [
+   "Johann Cneiphovius",
+   "Joannes Cneiphovius",
+   "rektor szkoły ewangelickiej 1669-1679, przedtem kantor 1660-1669",
+   "Chojnice"
+  ],
+  [
+   "Gallus Fürst",
+   "Gallus Fürst",
+   "rektor szkoły ewangelickiej 1679-1686",
+   "Chojnice"
+  ],
+  [
+   "Henrich Zinck",
+   "Henricus Zinck",
+   "rektor szkoły ewangelickiej 1686-1692",
+   "Chojnice"
+  ],
+  [
+   "Johann Wascheta",
+   "Joannes Waschetta",
+   "rektor szkoły ewangelickiej 1692-1693",
+   "Chojnice"
+  ],
+  [
+   "Christian Jacob Schultz",
+   "Christianus Jacobus Schultz",
+   "rektor szkoły ewangelickiej 1693-1697",
+   "Chojnice"
+  ],
+  [
+   "Johann Bolte",
+   "Joannes Bolte",
+   "rektor szkoły ewangelickiej 1697-1707",
+   "Chojnice"
+  ],
+  [
+   "Johann Andreas Voigt",
+   "Joann Andreas Voigt",
+   "rektor szkoły ewangelickiej 1709-1710, przedtem konrektor",
+   "Chojnice"
+  ],
+  [
+   "Daniel Wokenius",
+   "Daniel Wokenius",
+   "rektor szkoły ewangelickiej 1711-1732, przedtem konrektor",
+   "Chojnice"
+  ],
+  [
+   "George Jacob Kerstinius",
+   "Georgius Jacobus Kerstinius",
+   "rektor szkoły ewangelickiej 1732-1738",
+   "Chojnice"
+  ],
+  [
+   "Jacob Friederich Mahlke",
+   "Jacob Friderich Mahlcke",
+   "rektor szkoły ewangelickiej 1738-1755",
+   "Chojnice"
+  ],
+  [
+   "Johann Christian Brintmeÿer",
+   "Joann Christian Brintmeier",
+   "rektor szkoły ewangelickiej od 1755",
+   "Chojnice"
+  ],
+  [
+   "Koppe",
+   "Koppe",
+   "konrektor szkoły ewangelickiej 1574-1579",
+   "Chojnice"
+  ],
+  [
+   "Sebastian — —",
+   "",
+   "konrektor szkoły ewangelickiej 1579-1585, bez nazwiska",
+   "Chojnice"
+  ],
+  [
+   "Martin Grammellonius",
+   "Martinus Grammellonius",
+   "konrektor szkoły ewangelickiej 1585-1609",
+   "Chojnice"
+  ],
+  [
+   "Johann Brachius",
+   "Joannes Brachius",
+   "konrektor szkoły ewangelickiej 1609-1613",
+   "Chojnice"
+  ],
+  [
+   "Crato Büttnerus",
+   "Crato Buttnerus",
+   "konrektor szkoły ewangelickiej 1633-1640",
+   "Chojnice"
+  ],
+  [
+   "Elisäus Gleverus",
+   "Elisæus Gleverus",
+   "konrektor szkoły ewangelickiej 1640-1644",
+   "Chojnice"
+  ],
+  [
+   "Jacob Lycäus",
+   "Jacobus Lycæus",
+   "konrektor szkoły ewangelickiej 1644-1660",
+   "Chojnice"
+  ],
+  [
+   "Johann — —",
+   "",
+   "konrektor szkoły ewangelickiej 1660-1664, bez nazwiska",
+   "Chojnice"
+  ],
+  [
+   "Daniel Schultz",
+   "Daniel Schultz",
+   "konrektor szkoły ewangelickiej 1664-1668",
+   "Chojnice"
+  ],
+  [
+   "Sigmund Constantin Golius",
+   "Sigismundus Constantinus Golius",
+   "konrektor szkoły ewangelickiej 1668-1674",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Moderhack",
+   "Laurentius Moderhack",
+   "konrektor szkoły ewangelickiej 1674-1683",
+   "Chojnice"
+  ],
+  [
+   "Martin Helbig",
+   "Martin Helbig",
+   "konrektor szkoły ewangelickiej 1683-1686",
+   "Chojnice"
+  ],
+  [
+   "Johann Marckfelner",
+   "Joannes Marckfelner",
+   "konrektor szkoły ewangelickiej 1687-1688",
+   "Chojnice"
+  ],
+  [
+   "Andreas Senfftenberg",
+   "Andreas Senfftenberg",
+   "konrektor szkoły ewangelickiej od 1688",
+   "Chojnice"
+  ],
+  [
+   "Henrich Gottlob Portinreüter",
+   "Henricus Gottlieb Portinreüter",
+   "konrektor szkoły ewangelickiej 1694-1697",
+   "Chojnice"
+  ],
+  [
+   "Henrich Hammerstein",
+   "Henricus Hammerstein",
+   "konrektor szkoły ewangelickiej 1697-1700",
+   "Chojnice"
+  ],
+  [
+   "Michael Crusius",
+   "Michäel Crusius",
+   "konrektor szkoły ewangelickiej 1700-1706",
+   "Chojnice"
+  ],
+  [
+   "George Bucholtz",
+   "Georgius Buchholtz",
+   "konrektor szkoły ewangelickiej 1707-1709",
+   "Chojnice"
+  ],
+  [
+   "Johann Melchior Agricola",
+   "Joannes Melchior Agricola",
+   "konrektor szkoły ewangelickiej 1711",
+   "Chojnice"
+  ],
+  [
+   "Friederich Peter Serin",
+   "Fridericus Petrus Serin",
+   "konrektor szkoły ewangelickiej 1712-1713",
+   "Chojnice"
+  ],
+  [
+   "Christian Gÿlich",
+   "Christianus Gülich",
+   "konrektor szkoły ewangelickiej 1713-1728",
+   "Chojnice"
+  ],
+  [
+   "Michael Kuppisch",
+   "Michäel Kuppisch",
+   "konrektor szkoły ewangelickiej 1729-1738",
+   "Chojnice"
+  ],
+  [
+   "Peter Ferschner",
+   "Peter Ferschner",
+   "konrektor szkoły ewangelickiej 1739-1758",
+   "Chojnice"
+  ],
+  [
+   "Johann Thiel",
+   "Joann Thiel",
+   "konrektor szkoły ewangelickiej 1759-1761",
+   "Chojnice"
+  ],
+  [
+   "David Geÿda",
+   "David Gayda",
+   "konrektor szkoły ewangelickiej od 1762",
+   "Chojnice"
+  ],
+  [
+   "Daniel Zech",
+   "Daniel Zech",
+   "kantor szkoły ewangelickiej do 1578",
+   "Chojnice"
+  ],
+  [
+   "Valentin ~~Weber [?]~~",
+   "",
+   "kantor szkoły ewangelickiej od 1578, nazwisko przekreślone",
+   "Chojnice"
+  ],
+  [
+   "George Feld",
+   "George Feld",
+   "kantor szkoły ewangelickiej do 1587",
+   "Chojnice"
+  ],
+  [
+   "Matthias Scheinfogel",
+   "Matthias Scheinfogel",
+   "kantor szkoły ewangelickiej 1587-1595",
+   "Chojnice"
+  ],
+  [
+   "Joachim — —",
+   "",
+   "kantor szkoły ewangelickiej 1595-1600, bez nazwiska",
+   "Chojnice"
+  ],
+  [
+   "Johann Mauritius",
+   "Joannes Mauritius",
+   "kantor szkoły ewangelickiej 1600-1607",
+   "Chojnice"
+  ],
+  [
+   "Arnold Cuperus",
+   "Arnoldus Cuperus",
+   "kantor szkoły ewangelickiej 1607-1609",
+   "Chojnice"
+  ],
+  [
+   "Joachim Matthäi",
+   "Joachimus Matthæi",
+   "kantor szkoły ewangelickiej 1610-1616",
+   "Chojnice"
+  ],
+  [
+   "Frantz Beuschius",
+   "Franciscus Beuschius",
+   "kantor szkoły ewangelickiej do 1619",
+   "Chojnice"
+  ],
+  [
+   "Wolfgang Stadelmannus",
+   "Wolffgangus Stadelmannus",
+   "kantor szkoły ewangelickiej 1631-1645",
+   "Chojnice"
+  ],
+  [
+   "David Neuberus",
+   "David Neuberus",
+   "kantor szkoły ewangelickiej 1645-1651",
+   "Chojnice"
+  ],
+  [
+   "Johann Schmidt",
+   "Joannes Schmidt",
+   "kantor szkoły ewangelickiej 1651-1654",
+   "Chojnice"
+  ],
+  [
+   "Jacob — —",
+   "",
+   "kantor szkoły ewangelickiej 1654-1660, bez nazwiska",
+   "Chojnice"
+  ],
+  [
+   "Gottowaltus Böttiger",
+   "Gottowaltus Böttiger",
+   "kantor szkoły ewangelickiej 1669-1683",
+   "Chojnice"
+  ],
+  [
+   "Samuel Rohncke",
+   "Samuel Rohncke",
+   "kantor szkoły ewangelickiej od 1684",
+   "Chojnice"
+  ],
+  [
+   "Johann Gottwald",
+   "Joannes Gottwald",
+   "kantor szkoły ewangelickiej 1686-1691",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1560",
+  "1574",
+  "1697",
+  "1762"
+ ],
+ "uwagi": "Ołówkiem na prawej stronie numer karty 167. Rok i miesiąc z nagłówków marginesowych. Kustosze: „Lorentz” (lewa), „Martin” (prawa); spis kantorów biegnie dalej na następnym skanie. Gwiazdka przy roku odejścia stoi w rękopisie nad liczbą, jej znaczenia autor tu nie podaje. Kropka w kolumnie śmierci to znak w rękopisie (data niepodana), „169.” ma pustą ostatnią cyfrę. Wiersze samych kresek to luka w spisie. Rok odejścia Henninga poprawiany i zalany, 1660 niepewne. Ostatnia cyfra roku odejścia Senfftenberga poprawiana (1693 albo 1696). Poprawiane także lata: przyjście Agricoli (1711), odejście Stadelmannusa (1645), śmierć Rohnckego (1685), przyjście Zecha (1573, druga cyfra zalana) i Felda (1586). Przy Agricoli i Thielu w kolumnie odejścia skreślenie lub kreska na poprawce. Sprzeczność w rękopisie: śmierć Wokeniusa 1757 na lewej, 1756 na prawej stronie. Podobny spis w jednostce 154 (skany 185-187) podaje inaczej: Bolte rektorem do 1709, Beuschius od 1616; tam też „Georgius Seld”, tu wyraźniej „Feld”. Przy Büttnerusie znaczek nad „u” może nie oznaczać „ü”."
+}
