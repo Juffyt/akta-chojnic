@@ -1,0 +1,136 @@
+{
+ "skan": 124,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 131v",
+   "tekst": [
+    "Czinsze od Karczma= | fl | gl | d",
+    "rzow w Polskiem",
+    "Kaczie.",
+    "5. Karczmarz Isaak Grabowsky nad",
+    "rzeką Dbrą czinszu od Karczmy | 1 | 10 |",
+    "Tenze łącznego | 2 | |",
+    "6. Karczmarz Mateuss Benwicza [?] nad rze=",
+    "ką Dbrą stey stronie, czinszu | 1 | 10 |",
+    "Tenze łącznego | 2 | |",
+    "Summa od Karczmarzow odlie=",
+    "głych percepty czinszow",
+    "fl 41/7/..",
+    "Czinsze od Młyna=",
+    "rzow Postronnych.",
+    "1. Młynarz Borowy od koła iednego daie",
+    "czinszu ro(n)e mensurar(um) | 5 | 10 |",
+    "Tenze od łąk s thowarzyszem | 4 | |",
+    "Tenze od roli morgow 29. per gl 6 | 5 | 24 |",
+    "Wieprza vkarmicz powinien.",
+    "Szarwarkowego - fl. 6.",
+    "Przy timze młynie ogrodnikow 7. od roli",
+    "morgow 172½ per gl 6 | 34 | 15 |",
+    "Tamze Jakub od morgow 24 per gl 6 | 4 | 24 |",
+    "Tamze Kołodziey za drzewo do koł | 2 | 20 |",
+    "Kowal węgielnego | | 15 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 132",
+   "tekst": [
+    "2. Młynarz Barkrieysky czinszu zmłyna o ie= | fl | gl | d",
+    "dnim kolie | 20 | |",
+    "Tenze od łąk. | 8 | |",
+    "Szarwarkowego | 6 | |",
+    "Wieprza vkarmicz powinien.",
+    "3. Młynarz Osuszniczkj Czinszu zmłyna o. 2 koł",
+    "korzecznych | 10 | |",
+    "Łącznego | 2 | |",
+    "Rybnego od Jeziorka zelgoszia | 1 | 10 |",
+    "Thenze mlynarz od roli morgu iednego",
+    "czo w Lustraty dawal gl 6. Then morg",
+    "spusczieł Adamowi Lipienskie(m)v. ktory",
+    "daie od nie(g)o gl 6. przj wsi Lipieniczi.",
+    "Szarwarkowego mlynarz | 6 | |",
+    "Wieprza vkarmicz powinien.",
+    "4. Młynarz Wyssoczkj daie do zamku zmłyna",
+    "czinszu - zyta - Łast 1.",
+    "Panom Wyssoczkiem daie",
+    "takze. Łast. 1.",
+    "Szarwarkowego do zamku daie | 3 | |",
+    "Panom Wyssoczkiem takze",
+    "daie fl 3.",
+    "Wieprza vkarmicz powinien.",
+    "Su(m)ma od młynarzow Postronnych Czin=",
+    "szu y s szarwarkowemy fac(it) fl 119/28/..",
+    "N(ota). Młynarz Wyssoczkj daie od roli",
+    "morgow 15 per gl 6. - fl 3/../.. | 3 | |"
+   ]
+  }
+ ],
+ "streszczenie": "Karczmarze nad Brdą i czterej młynarze poza wsiami: Borowy, Barkriejski, Osusznicki i Wysocki. Przy Borowym Młynie siedzi 7 ogrodników, kołodziej i kowal. Karczmarze płacą razem 41 złotych 7 groszy, młynarze 119 złotych 28 groszy.",
+ "osoby": [
+  [
+   "Isaak Grabowsky",
+   "Izaak Grabowski",
+   "karczmarz",
+   "nad Brdą"
+  ],
+  [
+   "Mateuss Benwicza",
+   "Mateusz Benwica",
+   "karczmarz",
+   "nad Brdą"
+  ],
+  [
+   "Borowy",
+   "Borowy",
+   "młynarz",
+   "Borowy Młyn"
+  ],
+  [
+   "Barkrieysky",
+   "Barkriejski",
+   "młynarz",
+   "Barkriej"
+  ],
+  [
+   "Osuszniczkj",
+   "Osusznicki",
+   "młynarz",
+   "Osusznica"
+  ],
+  [
+   "Adamowi Lipienskie(m)v",
+   "Adam Lipiński",
+   "dzierżawca morgi roli",
+   "Lipienice"
+  ],
+  [
+   "Wyssoczkj",
+   "Wysocki",
+   "młynarz",
+   "Wysoka"
+  ],
+  [
+   "Panom Wyssoczkiem",
+   "Wysoccy",
+   "właściciele połowy dochodu z młyna",
+   "Wysoka"
+  ]
+ ],
+ "miejsca": [
+  "Borowy Młyn",
+  "Osusznica",
+  "Lipienice"
+ ],
+ "daty": [
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze | denary. Młynarze: suma się zgadza (bez dopisanych na końcu 3 złotych). Karczmarze: z pozycji na skanach 123–124 wychodzi 43/25, pisarz podał 41/7. „Dbra” to Brda. Na dole ołówkiem współczesna sygnatura „A.S.K. 56 S.w 7”."
+}

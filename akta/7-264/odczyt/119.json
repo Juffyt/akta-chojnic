@@ -1,0 +1,90 @@
+{
+ "skan": 119,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 126v",
+   "tekst": [
+    "Ferstinowo: | fl | gl | d",
+    "Owsa zwłok 40. gburzj - Czwierczien 40.",
+    "Owsa wieczne(g)o gburow 20 - Czwierczien. 20.",
+    "Owsa zwłok 7. szołtissi - Czwierczien. 7.",
+    "Owsa wieczne(g)o szołtissi - Czwierczien. 2.",
+    "Gęsi gb(urow) 20 - n(umer)o - 20.",
+    "Kurow zwłok 40 po. 2. n(umer)o - 80.",
+    "Jaiecz zwłok 40 po. 10. Kop - 6/40.",
+    "Siemienia lniane(g)o tota villa. Czwierczien 1.",
+    "Su(m)ma dochodow rocznych tey wsi.",
+    "Pieniędzi | 48 | 17 |",
+    "Owsa.",
+    "Gęsi.",
+    "Kurow",
+    "Jaiecz.",
+    "Siemienia lnianego Czwiertnię. 1.",
+    "26. wieś. Koczalia: | fl | gl | d",
+    "Liezy od zamku mil pięcz ku graniczi Pomorskj.",
+    "pięcz mil od Bitowa. graniczi z Reinfeldem y",
+    "z Hamrem Pomorskiem y s szwessinem Pomorską",
+    "wsią. Ma włok wszystkych. 64. Miedzi kto=",
+    "remy szołtiskych. 6. Plebanskych. 4.",
+    "Czinszowych włok 52. na ktorych gburow 26.",
+    "płaczą snych po gl 20. includuiącz y wybranczo=",
+    "wą iednę. - fac(it) | 34 | 20 |",
+    "Zwłok pustych 2 po fl 2 | 4 | |",
+    "Od łąk | 29 | 8 |",
+    "Od zarosli dway | 1 | |",
+    "Rybiczkiego | 8 | |",
+    "Młynarz ad Annu(m) 1611. wypowiedział naiem",
+    "od Jeziorka Restka sktorego dawal. fl 2."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 127",
+   "tekst": [
+    "Koczalia:. | fl | gl | d",
+    "Karczmy 3. per fl 1. | 3 | |",
+    "Kowal węgielnego | | 15 |",
+    "Owsa zwłok 52. gburzj - Czwierczien 52",
+    "Owsa wiecznego gburow 26. Czwierczien 26.",
+    "Owsa zwłok. 6. szołtissi - Czwierczien. 6.",
+    "Owsa wieczne(g)o szoltissi - Czwierczien. 2.",
+    "Gęsi gburow 26. - n(umer)o. - 26.",
+    "Kurow zwłok 52. po. 2. n(umer)o. - 104.",
+    "Jaiecz zwłok 52. po. 10. kop - 8/40.",
+    "Młyn przy they wsi, w ktorym koł 2. daie",
+    "czinszu sniego młynarz ro(n)e mensurar(um) | 20 | |",
+    "Szarwarkowego - fl. 6. | 6 | |",
+    "Wieprzow powinien vkarmicz 2.",
+    "Siemienia lniane(g)o albo konopne(g)o tota villa",
+    "Czwiertnię 1.",
+    "Summa dochodow rocznych they wsi.",
+    "Pieniędzi | 106 | 13 |",
+    "Owsa.",
+    "Gęsi.",
+    "Kurow.",
+    "Jaiecz.",
+    "Siemienia lnianego albo konopne(g)o Czwierczien. 1."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie Ferstinowa (48 złotych 17 groszy). Koczała, pięć mil od zamku przy granicy z Pomorzem i pięć mil od Bytowa: 64 włóki, 26 gburów, 106 złotych 13 groszy. W 1530 roku wieś była pusta.",
+ "osoby": [],
+ "miejsca": [
+  "Koczała",
+  "Bytów"
+ ],
+ "daty": [
+  "1609",
+  "1610",
+  "1611"
+ ],
+ "uwagi": "Kwoty: złote | grosze | denary. Suma Koczały się zgadza; w Ferstinowie zgadza się tylko przy łącznym 4/8 (na skanie 118 wygląda jak 4/18). Porównanie z 1530 rokiem na podstawie skanów 9 i 17."
+}

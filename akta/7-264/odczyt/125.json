@@ -1,0 +1,144 @@
+{
+ "skan": 125,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 132v",
+   "tekst": [
+    "Naimowanie rol na | fl | gl | d",
+    "morgi poddanim ze wsi",
+    "szliacheczkych.",
+    "Kiedrowczanie naimuią roli morgow",
+    "n(umer)o. 46 per gl 6. fac(it) | 9 | 6 |",
+    "z Glisna Chamir od morg(ow) 7 per gl 6 | 1 | 12 |",
+    "Szerzino [?] w Pomorskj | 4 | 26 | 12",
+    "Rekowo w Pomorskj | | 26 | 12",
+    "Ostrowite od morgow 175 per gl 6 | 35 | |",
+    "Procz Karczmarza ktory suo loco",
+    "przj Karczmie daie. fl. 4/24/..",
+    "Lipienicza od morgow 158. per gl 6 | 31 | 18 |",
+    "Grabowo od morgow 20. per gl 6 | 4 | |",
+    "Stegosz Grabowa od zarosłj | 2 | |",
+    "Młynarz suchy od morgow 10 per gl 6. | 2 | |",
+    "Su(m)ma od morgow - fl 90/29/6."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 133",
+   "tekst": [
+    "Naimowianie łąk Slia= | fl | gl | d",
+    "chczie y poddanym iey.",
+    "Hamerstein Bartniczi od łąk daią | 6 | |",
+    "Lipienicza | 10 | 12 |",
+    "Ostrowite | 6 | 20 |",
+    "w Lustraty Anni 1602. iest fl 11/20/..",
+    "To iest: Karczmarza ktory przy Karczmie",
+    "czinsz od łąk daie fl 3. na tym mieysczu",
+    "drugi raz wsu(m)mę includowano:.",
+    "Stach Mareczk dawał od łąk fl 2. ktore",
+    "łąkj opusczieł, niedaie thę fl 2.",
+    "Borzyskowy | 3 | 16 |",
+    "w Lustraty iest: fl. 3/28/.. Kxiądz",
+    "ktory dawał od łączkj fl ../12/. opu=",
+    "sczieł ią. niedaie gl 12.",
+    "Borowianie | 16 | 12 |",
+    "Prądzona | 11 | 7 |",
+    "Lustratia ma. fl 15/23/.. To iest: Grze=",
+    "gorz Sznas dawał od łąkj fl 2/10/. ktore",
+    "spusczieł Kristkowi Kozikowi w Borowym",
+    "młynie, ktory thenze czinsz daie przy wsi.",
+    "Drugi Paweł Prądzinskj dawał od łąk",
+    "fl 2/6/.. ktorych spusczieł Gąsiorowi",
+    "w zychczach. Then przy they wsi daie tenze",
+    "naiem. - fl 2/. 6/..",
+    "Lustratia ma Bredfelth od Barkriey fl 6.",
+    "The łąki odięto Panom Bornom. y nazyczo=",
+    "no młynarzowi Barkrieyskie(m)v. ktory daie",
+    "od nych przy młynie - fl. 8.",
+    "Sczythno | 6 | |",
+    "Zawada | 4 | 20 |",
+    "Brzezno Polskie | 3 | 10 |"
+   ]
+  }
+ ],
+ "streszczenie": "Wynajem ziemi okolicznej szlachcie i jej poddanym. Role na morgi: Kiedrowice, Glisno, Rekowo, Ostrowite, Lipienice, Grabowo, razem 90 złotych 29 groszy 6 denarów. Łąki: Czarne, Lipienice, Ostrowite, Borzyszkowy, Prądzona, Sczytno, Zawada, Brzeźno. Pisarz porównuje kwoty z lustracją 1602 roku i podaje, kto komu odstąpił łąkę.",
+ "osoby": [
+  [
+   "Chamir",
+   "Chamir",
+   "dzierżawca morgów",
+   "Glisno"
+  ],
+  [
+   "Stegosz",
+   "Stęgosz",
+   "dzierżawca zarośli",
+   "Grabowo"
+  ],
+  [
+   "Stach Mareczk",
+   "Stach Mareczk",
+   "dawny dzierżawca łąki",
+   "Ostrowite"
+  ],
+  [
+   "gorz Sznas",
+   "Grzegorz Sznas",
+   "dawny dzierżawca łąki",
+   "Prądzona"
+  ],
+  [
+   "Kristkowi Kozikowi",
+   "Krystek Kozik",
+   "dzierżawca łąki",
+   "Borowy Młyn"
+  ],
+  [
+   "Paweł Prądzinskj",
+   "Paweł Prądzyński",
+   "dawny dzierżawca łąk",
+   "Prądzona"
+  ],
+  [
+   "Gąsiorowi",
+   "Gąsior",
+   "dzierżawca łąk",
+   "Zychce"
+  ],
+  [
+   "Panom Bornom",
+   "Bornowie",
+   "dawni dzierżawcy łąk nad Barkriejem",
+   "Bredfelt"
+  ]
+ ],
+ "miejsca": [
+  "Kiedrowice",
+  "Glisno",
+  "Rekowo",
+  "Ostrowite",
+  "Lipienice",
+  "Grabowo",
+  "Borzyszkowy",
+  "Prądzona",
+  "Zychce",
+  "Borowy Młyn",
+  "Czarne",
+  "Sczytno",
+  "Zawada",
+  "Brzeźno"
+ ],
+ "daty": [
+  "1602",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze | denary. Suma „od morgów” się zgadza. „Szerzino” na Pomorzu niepewne. „Hamerstein” to Czarne."
+}

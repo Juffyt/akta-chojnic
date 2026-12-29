@@ -1,0 +1,62 @@
+{
+ "skan": 122,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 129v",
+   "tekst": [
+    "32 wieś Łączk [?] | fl | gl | d",
+    "Nowo osadzona wieś w ktory gburow 7.",
+    "liath wolnych wysiedziawszj płaczą zwłok",
+    "cztirnascie po. fl. 4. - fac(it) | 56 | |",
+    "Łącznego daią | 7 | 19 |",
+    "Rybiczkiego | 1 | |",
+    "Su(m)ma stey wsi pieniędzi gotowych | 64 | 19 |",
+    "Szołtis Borzyskow=",
+    "sky",
+    "Do zamku naliezączi daie względem szar=",
+    "warku na rok | 7 | 6 |",
+    "Ze wsi Przyległych Szlia=",
+    "checzkych:",
+    "Według Lustraty Anni 1602 Przychodzieło",
+    "owsa za Paszą y drwa liezącze",
+    "Łastow 13/56.",
+    "Pro Anno 1609 beło. Łastow 12/53.",
+    "Bo niktore wsi naiem opuszaią.",
+    "Summa gotowych Pieniędzi Czin=",
+    "szowych z Miast y ze Wsi wyzey mia",
+    "nowanych - fac(it) - fl 2616/4/15.",
+    "Su(m)ma pieniędzi szarwarkowych od",
+    "młynarzow - fac(it) - fl 118/2/0."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 130",
+   "tekst": [
+    "Summa Summarum tak gothowych",
+    "pieniędzy iako y Szarwarkowych",
+    "z Miast z ~~Miasteczek~~ i ze Wsi",
+    "przychodzących Czyni fl 2734/6/15."
+   ]
+  }
+ ],
+ "streszczenie": "Łącz(k), wieś nowo osadzona: 7 gburów po odsiedzeniu lat wolnych płaci 64 złote 19 groszy. Okoliczne wsie szlacheckie dają owies za wypas i drewno leżące. Miasta i wsie starostwa dają razem 2616 złotych 4 grosze 15 denarów czynszu i 118 złotych 2 grosze szarwarkowego od młynarzy, łącznie 2734 złote 6 groszy 15 denarów.",
+ "osoby": [],
+ "miejsca": [
+  "Borzyszkowy"
+ ],
+ "daty": [
+  "1602",
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze | denary. Obie sumy się zgadzają. Nazwa wsi z ozdobnym zakończeniem, niepewna (może Łąckie). „Miasteczek”: kreska może być ozdobą, a nie skreśleniem. 13/56 to 13 łasztów 56 korcy."
+}

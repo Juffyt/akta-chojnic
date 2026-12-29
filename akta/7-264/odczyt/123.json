@@ -1,0 +1,101 @@
+{
+ "skan": 123,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 130v",
+   "tekst": [
+    "[strona pusta]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 131",
+   "tekst": [
+    "Drugie do=",
+    "chody. z Mły=",
+    "now z Łąk, Pił,",
+    "z Borow z Jezior, z Barczi etc. ktore | fl | gl | d",
+    "nie przyległe wsiam, alie na ossobnych",
+    "mieysczach liezą.",
+    "Karczmarze w Polskiem",
+    "Kączie.",
+    "1. Karczmarz w zychczach do zamku nalie",
+    "zączi. Macziey Kozyk czinszu od Kar=",
+    "czmy | 1 | 10 |",
+    "Tenze od łąk | 1 | 20 |",
+    "Tenze Karczmarz, czo w Lustratiey",
+    "trzymał Jacz od ktore(g)o dawał fl 3.",
+    "Then Jacz P(a)nu Kossowskie(m)v naięto.",
+    "daie od niego thę. fl 3. | 3 | |",
+    "2. Karczmarz na Choczini Macziey Reszka",
+    "od Karczmy czinszu daie | 1 | 10 |",
+    "Tenze od łąk y za paszą | 2 | 15 |",
+    "Tamze ogrodnik szimek Reszka od ogroda | 2 | |",
+    "Tenze od łąk | 2 | |",
+    "3. Karczmarz z Ostrowitego Jakob Kieł=",
+    "bassa czinszu od Karczmy | 1 | 10 |",
+    "Tenze od łąk | 3 | |",
+    "Tenze od roli morgow 24. per gl 6. | 4 | 24 |",
+    "4. Karczmarz Borowy szimek od Karczmy | 1 | 10 |",
+    "Tenze od łąk | 4 | 20 |",
+    "Tenze od roli morgow 31. per gl 6 | 6 | 6 |",
+    "Tenze rybnego czinszu od Jeziora gwiazde(g)o | 2 | |"
+   ]
+  }
+ ],
+ "streszczenie": "Początek innych dochodów starostwa: młyny, łąki, tartaki, bory, jeziora i barcie. Karczmarze w „Polskim Kącie”: w Zychcach, na Chocinie, w Ostrowitem i Borowy.",
+ "osoby": [
+  [
+   "Macziey Kozyk",
+   "Maciej Kozik",
+   "karczmarz",
+   "Zychce"
+  ],
+  [
+   "Kossowskie(m)v",
+   "Kossowski",
+   "dzierżawca jazu",
+   "Zychce"
+  ],
+  [
+   "Macziey Reszka",
+   "Maciej Reszka",
+   "karczmarz",
+   "Chocina"
+  ],
+  [
+   "szimek Reszka",
+   "Szymon Reszka",
+   "ogrodnik",
+   "Chocina"
+  ],
+  [
+   "Jakob Kieł=",
+   "Jakub Kiełbasa",
+   "karczmarz",
+   "Ostrowite"
+  ],
+  [
+   "Borowy szimek",
+   "Szymon Borowy",
+   "karczmarz",
+   "Borowy Młyn"
+  ]
+ ],
+ "miejsca": [
+  "Zychce",
+  "Ostrowite"
+ ],
+ "daty": [
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze | denary. „Jacz” to jaz, przegroda do połowu ryb. „Choczina” to rzeka Chocina lub osada nad nią. „Jezioro gwiazde”: zapewne Gwiazda."
+}

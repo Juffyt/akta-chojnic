@@ -1,0 +1,113 @@
+{
+ "skan": 120,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 127v",
+   "tekst": [
+    "27. wieś. Rzeczenicza: | fl | gl | d",
+    "Liezy 2 mili od zamku. graniczi z Rittersber=",
+    "kiem, z Richwaldem, z Goczkowamy z Hamerstinem",
+    "y s Pakotulskiem. Ma włok wszystkych 84. mie",
+    "dzy ktoremy Szołtiskych. 8. Plebanskych. 4.",
+    "Czinszowych włok 54. na ktorych gburow 27",
+    "płaczą od kazdy per gl 20 - fac(it) | 36 | |",
+    "Trzey gburzi pogorzeli in Anno 1608.",
+    "niedali pro A(nn)o 1609. zwłok 6. fl. 4/../.",
+    "Zasz gbur ieden pogorzał in Anno 1610.",
+    "niedał pro eodem Anno - fl 1/10/..",
+    "Zwłoky wybranczowy | | 20 |",
+    "Zwłok pustych 3. per fl 2 - fac(it) | 6 | |",
+    "Strzelecz Kristan zwłoky iedny | | 20 |",
+    "Od Borku to iest morgowe(g)o daią | 2 | 18 |",
+    "Karczmy 3. od 2 czinszu daią po gl 40 | 2 | 20 |",
+    "Strzeczi Karczmy szołtissi czinsz bierzą.",
+    "Pro Anno 1609. Karczmarze obay. ysz",
+    "pogorzeli, niedali od Karczem. fl 2/20/..",
+    "Ogrodnikow 4. per gl 7. - fac(it) | | 28 |",
+    "Kowal węgielne(g)o | | 15 |",
+    "Lączne(g)o pro Anno 1609. dali | 22 | 5 |",
+    "Rybiczkie(g)o pro eodem Anno dali | 2 | |",
+    "Owsa gburzy zwłok 54. Czwierczien. 54.",
+    "Owsa wieczne(g)o gburzj - Czwierczien 27.",
+    "Owsa zwłok szołtissi - Czwierczien. 8.",
+    "Owsa wieczne(g)o szołtissj - Corcy. 3.",
+    "Pogorzelczi pro Anno 1609 niedali owsa",
+    "Czwierczien 12.",
+    "Gęsi gb(urow) 27. - n(umer)o - 27.",
+    "Kurow zwłok 54 po. 2 n(umer)o - 108.",
+    "Jaiecz zwłok 54. po 10. Kop - 9/20.",
+    "Pogorzelczi trzey niedali gęsi ani Kurow ani",
+    "Jaiecz."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 128",
+   "tekst": [
+    "Rzeczenicza:. | fl | gl | d",
+    "Młynarz Rzeczenskj od młyna o iednym kolie da=",
+    "ie czinszu ro(n)e mensurar(um) | 20 | |",
+    "Szarwarkowego - fl. 6. | 6 | |",
+    "Wieprza vkarmicz powinien.",
+    "Siemienia lniane(g)o daie tota villa Czwierczien. 1.",
+    "Summa dochodow rocznych they wsi.",
+    "Pieniędzi | 100 | 6 |",
+    "Owsa.",
+    "Gęsi",
+    "Kurow.",
+    "Jaiecz.",
+    "Siemienia lniane(g)o. Czwierczien. 1.",
+    "28 wieś. Starzno: | fl | gl | d",
+    "Liezy od zamku 4. mile. Ma włok wszystkych",
+    "n(umer)o. 25. To iest: szoltiskych. 4. Czinszowych 14",
+    "na ktorych gburow 7. płaczą snich per gl 20 fac(it). | 9 | 10 |",
+    "Lemanskych włok 7.",
+    "Szarwarkowego ieden gbur daie zwłok 2 | 6 | |",
+    "Łącznego | 5 | 2 |",
+    "Borowego alias od zarosli daią | 5 | 10 |",
+    "Rybiczkie(g)o od Jeziorek dali pro Anno 1609 | 10 | 15 |",
+    "Od zarosli, ut supra, daią fl 5/10/. ktore",
+    "się pod Borowym Czinszem zamykaią. Bo",
+    "zaroslie y Borowe iedno iest.",
+    "Karczmy 3 per gl 20 | 2 | |",
+    "Gęsi gb(urow). 6. daią - n(umer)o - 6.",
+    "Kurow zwłok 12 po 2. n(umer)o. - 24.",
+    "Jaiecz zwłok 12 po 10. Kop - 2.",
+    "Su(m)ma dochodow rocznych they wsi",
+    "Pieniędzi | 38 | 7 |",
+    "Gęsi. n(umer)o. 6. Kurow n(umer)o. 24. Jaiecz Kop 2.",
+    "Jeden gbur czo szarwarkowe daie. niepowinien gęsz",
+    "ani kurow ani Jaiecz."
+   ]
+  }
+ ],
+ "streszczenie": "Rzeczenica: 84 włóki, 27 gburów, razem 100 złotych 6 groszy. W 1608 roku spaliło się trzech gburów i obie karczmy, w 1610 roku kolejny gbur. Starzno: mała wieś, 25 włók, 7 gburów, 38 złotych 7 groszy.",
+ "osoby": [
+  [
+   "Kristan",
+   "Krystian",
+   "strzelec",
+   "Rzeczenica"
+  ]
+ ],
+ "miejsca": [
+  "Rzeczenica",
+  "Starzno",
+  "Pakotulsko",
+  "Czarne"
+ ],
+ "daty": [
+  "1608",
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze | denary. Sumy obu wsi się zgadzają. „Hamerstin” to Czarne; „Goczkowamy”, „Ritersberk”, „Richwald”: do ustalenia."
+}

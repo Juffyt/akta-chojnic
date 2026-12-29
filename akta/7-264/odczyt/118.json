@@ -1,0 +1,105 @@
+{
+ "skan": 118,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 125v",
+   "tekst": [
+    "24 wieś Polenicza: | fl | gl | d",
+    "Liezy w mili od zamku. grainiczi skełpinem",
+    "z Czarniczą. z zemłamy. s Cziechaliewem wsiamy",
+    "szliacheczkimy. Ma włok wszystkych 54 miedzi",
+    "ktoremy. szołtiskych. 6. Lemanskych. 9.",
+    "Czinszowych włok 39. na ktorych gburow 20.",
+    "sktorych ieden. iedno włokę iednę ma płaczą",
+    "per gl 20 - fac(it). | 21 | 20 |",
+    "Łącznego | 20 | 3 |",
+    "Rybiczkie(g)o | 9 | |",
+    "Ogrodniczi 3. po gl 7. - fac(it) | | 21 |",
+    "Jeden ogrodnik pogorzał niedał pro An=",
+    "no 1609. gl. 7.",
+    "Karczmy 3. per gl 30 | 3 | |",
+    "Kowal węgielnego | | 15 |",
+    "Owsa zwłok czinszowych 39. gburzj Czwierczien 39.",
+    "Owsa wieczne(g)o gburzj - Czwierczien 20.",
+    "Owsa zwłok 6. szołtissi - Czwierczien. 6.",
+    "Owsa wieczne(g)o szołt(issi) - Czwierczien. 2.",
+    "Gęsi gburow 20. - n(umer)o - 19. Gbur",
+    "dwudziesti czo iednę telko włokę ma daie",
+    "przes rok gęsz iednę.",
+    "Kurow zwłok 39. po 2. n(umer)o - 78.",
+    "Jaiecz zwłok 39. po. 10. Kop - 6/30.",
+    "Młyny trzy ziednego czinszu względem miar",
+    "o dwu koł korzecznych. daie | 10 | |",
+    "z drugiego młyna o dwu Kołach płaczi mły=",
+    "narz czinszu | 20 | |",
+    "Od Kopernika | 20 | |",
+    "Tenze młynarz od Jeziorek 2. okoniewka y",
+    "Ławna | 2 | |",
+    "Szarwarkowego - fl 6. | 6 | |",
+    "Wieprzow powinien vkarmicz 2.",
+    "Strzecziego młyna Poliędzkie(g)o o dwu kołach.",
+    "korzecznych daie ro(n)e mensurar(um) | 8 | |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 126",
+   "tekst": [
+    "Polenicza: | fl | gl | d",
+    "Młynarz Polędzkj od Jeziorek Poliędzka y",
+    "osienka daie | 1 | 15 |",
+    "Tenze szarwarkowe(g)o - fl. 6. | 6 | |",
+    "Wieprzow powinien vkarmicz 2.",
+    "Siemienia lnianego albo konopne(g)o tota villa",
+    "Czwierczien 1.",
+    "Su(m)ma dochodow rocznych they wsi.",
+    "Pieniędzi | 128 | 14 |",
+    "Owsa.",
+    "Gęsi.",
+    "Kurow",
+    "Jaiecz.",
+    "Siemienia konopne(g)o. Czwierczien 1.",
+    "25. wieś Ferstinowo: | fl | gl | d",
+    "Liezy pułtory mile od zamku. graniczi z Ritters=",
+    "berkiem, z Elznowem, szliacheczkimy wsiamy.",
+    "Ma włok wszystkych. 71. To iest: szołtiskych. 7.",
+    "Plebanskych. 4.",
+    "Czinszowych włok 40. na ktorych gburow 20.",
+    "płaczą od nych per gl. 20. - fac(it) | 26 | 20 |",
+    "zwłok pustych 20. płaczą po gl 15. fac(it) | 10 | |",
+    "Karczmy 2. per gl 40 - fac(it) | 2 | 20 |",
+    "Lącznego | 4 | 18 [?] |",
+    "Rybiczkiego | 2 | |",
+    "Ogrodnikow 2. per gl. 7 | | 14 |",
+    "Trzeczi ogrodnik ktory wolien od szarwarku | 2 | |",
+    "Kowal węgielnego | | 15 |"
+   ]
+  }
+ ],
+ "streszczenie": "Polnica: 54 włóki, 20 gburów, trzy młyny (jeden w Poledzku), kuźnica miedzi („kopernik”) i jeziora; razem 128 złotych 14 groszy. Ferstinowo: 71 włók, 20 gburów, 20 włók pustych.",
+ "osoby": [
+  [
+   "Polędzkj",
+   "Polędzki",
+   "młynarz",
+   "Polędzki Młyn"
+  ]
+ ],
+ "miejsca": [
+  "Polnica",
+  "Kiełpin"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze | denary. Suma Polnicy się zgadza. „Od Kopernika” to najpewniej opłata od kuźnicy miedzi. Ferstinowo (Förstenau): dzisiejsza nazwa zapewne Gwieździn, do sprawdzenia; łączne 4/18 niepewne, z sumy na skanie 119 wychodzi 4/8."
+}
