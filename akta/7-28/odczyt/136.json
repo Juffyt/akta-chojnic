@@ -1,0 +1,80 @@
+{
+ "skan": 136,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "272",
+   "tekst": [
+    "Czwarti Folwark",
+    "Koczalia,",
+    "Mil piencz od Slvchowa, nowo zbudowany",
+    "na Roliach pustei Dziędzini, na ktorich Ra-",
+    "thai mieska, y orze ie, Do tego Folwarku rol",
+    "nyewielie iest, iß Grunt piasczisthi Borowi",
+    "Vrodzai zboża te(g)o Folvarku",
+    "Zita ozimie(g)o kop 40, sieczonego vra-",
+    "dza ßię, Sktorego kopa czini po 2 Czwierczien,",
+    "Czinią Czwierczien 80",
+    "Wißiewaią Czwierczien 34",
+    "Ostawa nad wisianie Czwierczien 46",
+    "Jęnczmienia zentego vradza się kop",
+    "39 kopa czini po 2 Czwierczien facit",
+    "Czwierczien 78",
+    "Wißiewaią Czwierczien 18",
+    "Ostawa Czwierczien 60",
+    "Owssa sieczone(g)o vradza się kop 37",
+    "Czini kopa po 3 Czwierthnie facit 111",
+    "Wißiewaią Czwierczien 18",
+    "Ostawa owssa Czwierczien 93",
+    "Griki ktorą wtei Stronie zowią,"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "273",
+   "tekst": [
+    "bukwiethą, vradza ßię kop 20 każda czini",
+    "po czwierthni facit Czwierczien 20",
+    "Wißiewaią Czwierczien 8",
+    "Ostawa Czwierczien 12",
+    "Svmma zboża, mianowi-",
+    "tego Folwarku koczalie,",
+    "nad, wissianie czini",
+    "Zita | Czvierczie(n) | 46",
+    "Jęnczmienia | 60",
+    "Owscha | 93",
+    "Bukwiethi | 12",
+    "Obora tego folwarku, niewielka iest, Bi-",
+    "dla 15, Owiecz 300, za pieniądze Pana",
+    "Starosczini, Budowanie niżei napissane",
+    "Summa zboża Folwarkow",
+    "czterech, Starosthwa",
+    "Sluchowskie(g)o, czini",
+    "Zita | Czwierczien | 1792 | Per gr(oszy) 13",
+    "Jenczmienia | 863 | Per gr(oszy) 9",
+    "Owßa | 1153 | Per gr(oszy) 6",
+    "Grochu | 12 | per gr(oszy) ʘ",
+    "Bukwiethi | 12 | Na wichowanie",
+    "Svmma Pieniendzi za zboża mianowite ossaczowane",
+    "czini Polskiej lidzbi Floren(i) 1266/1/ʘ"
+   ]
+  }
+ ],
+ "streszczenie": "Czwarty folwark, Koczała, założony na pustej wsi: mało ziemi, gryka („bukwita”), 15 sztuk bydła i 300 owiec. Zboże ze wszystkich czterech folwarków wyceniono na 1266 złotych i 1 grosz.",
+ "osoby": [],
+ "miejsca": [
+  "Koczała",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Suma zgadza się co do grosza z podanych cen: 13 gr za żyto, 9 za jęczmień, 6 za owies. Groch i gryka nie mają ceny („na wychowanie”). Drugi numer na prawej stronie: 203."
+}

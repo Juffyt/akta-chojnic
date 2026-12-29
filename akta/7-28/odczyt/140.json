@@ -1,0 +1,66 @@
+{
+ "skan": 140,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "280",
+   "tekst": [
+    "Czeliadz do czte-",
+    "rech Folwarkow",
+    "Czeliadz w Folwar-",
+    "ku Caldowie",
+    "Dworka ktorei vrocziste(g)o y zbotami fl. | 3 | 28",
+    "Dziewkam dwiema per flor(enow) 2 fl. | 4",
+    "Themże na Bothi per Gr(oszy) 28 fl. | 1 | 26",
+    "PAsturzom dwiema do Bidla y",
+    "do owiecz per flor(enow) 4 fl. | 8",
+    "Themże na Bothi per Gr(oszy) 24 fl. | 1 | 18",
+    "Pasturzowi czo gęßi paßie y Jagnientha",
+    "na Suknią y na Bothi gr(oszy) | 20",
+    "Summa Roschodu",
+    "pieniendzi, czeliadzi",
+    "W folwarku Caldowie,",
+    "Floren(i) 20/2"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "281",
+   "tekst": [
+    "Czeliadz Folwar-",
+    "ku Stranczonei",
+    "VRzendnikowi y Suknem fl. | 10 | 6",
+    "Dworcze zbothami fl. | 2 | 28",
+    "Dziewkam trzem, y Sbothami, tho iest po",
+    "kopie każdei y na Boti Swienthoianskie",
+    "per Gr(oszy) 28 facit fl. | 8 | 24",
+    "Dziewcze czwarthei pomoczniczi, okolo Spu-",
+    "sczania owiecz, y Sprzanthania Bidla, fl. | 2 | 22",
+    "Pasturzom Dwiema Sbothami fl. | 6 | 10",
+    "Summa Roscho-",
+    "du Pieniendzi, Cze-",
+    "liadzi Folwarku",
+    "Stranczonei, czini",
+    "Floren(i) 31"
+   ]
+  }
+ ],
+ "streszczenie": "Płace służby w folwarkach Kałdowo i Stręczona: dworka, dziewki, pastuchy bydła, owiec i gęsi. Każdy dostaje też pieniądze na buty. Razem 20 złotych 2 grosze i 31 złotych.",
+ "osoby": [],
+ "miejsca": [
+  "Kałdowo",
+  "Stręczona",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Obie sumy się zgadzają. Drugi numer na prawej stronie: 207."
+}
