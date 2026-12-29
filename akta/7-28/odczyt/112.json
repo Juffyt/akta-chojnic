@@ -1,0 +1,70 @@
+{
+ "skan": 112,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "224",
+   "tekst": [
+    "S Xiestwem Pomorskiem z iednei stroni, A,",
+    "z drugiei stroni, z Wierzchniem, Wssią ziemia(n)ską",
+    "A Strzecziei stroni, Puscza Borowa, w ktorei Bar-",
+    "czi Kroliewskie,",
+    "Summa Dochodow,",
+    "Wssi Kocziala czini Floren(ow) | 34 | 27 | 6",
+    "Pieniendzi gotowich flor(enow) 25/28",
+    "Owssa wsseliakiego Cor(etos) 32",
+    "Gęssi 4",
+    "Kurow 32",
+    "Jaiecz Kop 2/40",
+    "Folwark przi tei Wßi bendą-",
+    "czi, niżei napissan bendzie,"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "225",
+   "tekst": [
+    "Wies. Ferstnouo. 19.",
+    "Robi do Folwarku przechiliewa",
+    "Siedzi od zamku pultori milie, nad Jeziorem,",
+    "Krąpskiem, na Grunczie Sapowem, i piasczistę(m),",
+    "Ma in Summa Wlok 51",
+    "Soltiskich | Wlok | 7",
+    "Kosczielnich | 4",
+    "Ktore Pleban orze,",
+    "Osiadlich wlok 40",
+    "Zktorich Gburzi, placzą czinßu, placzą per gr(oszy) 20",
+    "Faciunt fl. | 26 | 20",
+    "Osiadloscz Gburow 17",
+    "Kurow po 2 Jaiecz po 10, czinią Kurow 80",
+    "Ktore czinią in Sum(m)a Jaiecz kop 6/40",
+    "Owssa Chelmienskie(g)o",
+    "Zwlok 35, bo piencz nowo ossiadlich, Gburzi i Sol-",
+    "tissi, czo Czini po Czwierczi Cor(etos) 42",
+    "Owssa Viecznego",
+    "Zoßiadlosczi Domowei, Gburzi, po Czwiertni",
+    "faciunt",
+    "Cor(etos) 17",
+    "Gęssi 4"
+   ]
+  }
+ ],
+ "streszczenie": "Koczała graniczy z księstwem pomorskim i daje zamkowi 34 złote 27 groszy 6 denarów rocznie. Dziewiętnasta wieś, Ferstnowo, leży nad jeziorem Krępskim: 51 włók i 17 gburów.",
+ "osoby": [],
+ "miejsca": [
+  "Koczała",
+  "Przechlewo",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Gotówka, owies i włóki się zgadzają. Dzisiejszej nazwy wsi Ferstnowo nie ustalono. Drugi numer na prawej stronie: 179."
+}

@@ -1,0 +1,80 @@
+{
+ "skan": 111,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "222",
+   "tekst": [
+    "Wies. Koczalia. 18.",
+    "Od Zamku myl piencz, robi wswem Folwar-",
+    "ku Koczali, Siedzi na Grunczie, prawie,",
+    "niedobrem,",
+    "Ma wlok in Sum(m)a 26",
+    "Soltiskich | 6",
+    "Pustich | 4",
+    "Ktore Gburzi przijęli, iedno wolnosczi maią",
+    "do trzech liat,",
+    "Osiadlich wlok 16, Na ktorich siedzi Gbu-",
+    "row 8, placzą Czinßu zkażdei per gr(oszy) 20",
+    "facit fl. | 10 | 20",
+    "Kurow po 2, Jaiecz po 10, zWloki Czini",
+    "Kurow 32",
+    "Jaiecz kop 2/40",
+    "Owssa Chelmienskie(g)o zWloki każdei",
+    "Gburzi i Soltissi po Czwiertni Czini",
+    "Czwiercz(ien) 24",
+    "Owssa wiecznego zossiadlosczi Domow, Gbu-",
+    "rzi, placzą po Czwiertni, Czini Cor(etos) 8",
+    "Lanczne(g)o, naimv manu coniuncta, Gburzi pla-"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "223",
+   "tekst": [
+    "Gburzi placzą, iß lank wlaßnich niemaią",
+    "fl. | 5 | 28",
+    "Ribitwiei naimv, od wolnego lowienia Rib, na,",
+    "Jeziorach",
+    "fl. | 1 | 20",
+    "Kaczmarze 2 placzą Czinßu per gr(oszy) 30",
+    "Czini",
+    "fl. | 2",
+    "Mlin przi tei Wssi na rzecz-",
+    "cze Koczalniczi",
+    "Ktora bieżi ze zDroiow blotnich, iedno Kolo,",
+    "korzeczne, Mlinarz placzi na Rok",
+    "fl. | 2 | 20",
+    "Wieprza, winien karmicz nakladem swem, do",
+    "zamku,",
+    "Jezioro przi tei Wssi",
+    "Stoiąncze, przezwiskiem Dimno, na dlużą, na Sta-",
+    "iach 2 Poprzec o iednem Staiu, Wktorem toni,",
+    "6 przewlocznich, vczinicz może; przeß zimę fl. | 3",
+    "Kaplicza wtei Wschi",
+    "Kaplana Gburzi niemaią, iedno naimvią go,",
+    "ze wßi bliskiei Sczitna, placzą iemu pulthori",
+    "czwiertnie żita, od Sacramentu per d(enarow) 9",
+    "Granicza,"
+   ]
+  }
+ ],
+ "streszczenie": "Koczała w 1564 roku, pięć mil od Człuchowa: tylko 26 włók, ośmiu gburów, dwóch karczmarzy, młyn na Koczalnicy i jezioro Dymno. Własnego księdza wieś nie ma, wynajmuje go ze Szczytna.",
+ "osoby": [],
+ "miejsca": [
+  "Koczała",
+  "Szczytno",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Włóki, czynsz, kury, jaja i owies się zgadzają. W prawym dolnym rogu znak składki. Drugi numer na prawej stronie: 178."
+}

@@ -1,0 +1,72 @@
+{
+ "skan": 110,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "220",
+   "tekst": [
+    "Skażdei ossiadlosczi Gburskiei po Korczu facit",
+    "Cor(etos) 13",
+    "Gęßi wiecznich 4",
+    "Ribitwiei, Gburowie tei Wßi, znaimv wolnosczi lo-",
+    "wienia, Rib wJezierze placzą, fl. | 2 | 4",
+    "Jezioro przi Wssi ma-",
+    "lich Choiniczkach",
+    "Przezwane Baruni, Tho Krol Je(g)o M(iloś)cz Sliachcziczo-",
+    "wi Powalskiemv dal, in recompenssam, iß mial,",
+    "brzeg Jeziora lukomia, dlia ktorego miewal thonią",
+    "zimie, Tego Jeziora Barvni, iest przewloki Sążon,",
+    "100, y 20, po obu stronach,",
+    "Koscziol",
+    "Podawania Cro(la) Je(g)o M(iloś)czi, do ktorego Plebanowi Gbu-",
+    "rzi placzą po czwiertni zboża na Rok od Sacramentv",
+    "per d(enarow) 12 Kolendi per gr(osz) 1",
+    "Granicza tei Wssi",
+    "Skharzikowiami, Sziarcziewem Zie-",
+    "mianskiemi wßiami, i z miastem choi-",
+    "niczami"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "221",
+   "tekst": [
+    "Summa Dochodow,",
+    "Vroczistich malich",
+    "Choiniczek Floreni | 37 | 19 | 9",
+    "{Tho iesth} Pieniendzi gotowich flor(enow) 23/7/12",
+    "Owssa Chelmienskie(g)o i Vieczne(g)o Cor(etos) 49",
+    "Gęßi 4",
+    "Kurow 62",
+    "Jaiecz Kop 5/10"
+   ]
+  }
+ ],
+ "streszczenie": "Małe Chojniczki, ciąg dalszy: jezioro przy wsi nazywa się Baruni. Król dał je szlachcicowi Powalskiemu w zamian za prawo do brzegu jeziora Łukom (dziś Charzykowskie). Wieś graniczy z Charzykowami, Jarcewem i Chojnicami i daje zamkowi 37 złotych 19 groszy 9 denarów rocznie.",
+ "osoby": [
+  [
+   "Powalskiemv",
+   "Powalski",
+   "szlachcic, dostał od króla jezioro przy Chojniczkach",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojniczki",
+  "Chojnice",
+  "Charzykowy",
+  "Jarcewo",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "WAŻNE dla Chojniczek i Chojnic. Nazwisko „Powalski”: pierwsza litera jest taka sama jak w słowie „Plebanowi”. Gotówka i owies się zgadzają. Drugi numer na prawej stronie, 177, powtórzony po skanie 109."
+}

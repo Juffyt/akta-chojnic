@@ -1,0 +1,73 @@
+{
+ "skan": 114,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "228",
+   "tekst": [
+    "Lancznego naimv, od lank miedzi barcziami, fl. | 1 | 16",
+    "Ribiczkiego, naimv ieden Gbur, iß ma wolnoscz",
+    "lowienia Gr(oszy) | 8",
+    "Owssa Chelmienskie(g)o",
+    "Gburzi i Soltißi, zkażdei Wloki, po Czwierti, Czini,",
+    "Cor(etos) 48",
+    "Owssa Viecznego",
+    "Gburzi zossiadlosczi Domowei po czwiertni Czini",
+    "Cor(etos) 20",
+    "Gęssi 4",
+    "Robota tei Wssi.",
+    "Robią Gburzi do Przechiliewa, zossiadlosczi swei,",
+    "wedlie zwiczaiu każdei Wssi, Robotę wsseliaką, czo,",
+    "iem roskażą tak Sarwarkiem konnem, iako",
+    "wolowem, odwoß winni, do Gdanska z żitem,",
+    "Mlin przi tei Wssi",
+    "Nad Jeziorem Krampskiem zbudowani, bieżi do",
+    "niego woda ze zdroiow: kolo korzeczne: placzi Mli-",
+    "narz, ratione, emolimentoru(m) fl. | 4 | 20",
+    "Koscziol",
+    "Podawania Croliewskiego, Plebanowi Gburzi zka-",
+    "żdei Wloki po Czwiertni zboża",
+    "Dziesienczina"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "229",
+   "tekst": [
+    "Arczibiskupowi Gnieznienskiemu do kamienia",
+    "przichodzi",
+    "Granicza",
+    "Srichwaldem, S Boczkowem, S Ferstniowem,",
+    "Spakothilskiem,",
+    "Svmma Dochodow",
+    "Wssi Rzeczennicze,",
+    "Floreni | 55 | 8",
+    "Pieniendzi Gotowich flor(enow) 36/ʘ/12",
+    "Owssa Cor(etos) 68",
+    "Gęssi 4",
+    "Kurow 80",
+    "Jaiecz Kop 6/40"
+   ]
+  }
+ ],
+ "streszczenie": "Rzeczenica daje zamkowi 55 złotych 8 groszy rocznie. Młyn stoi nad jeziorem Krępskim, a gburzy muszą robić na folwarku w Przechlewie końmi i wołami oraz wozić żyto do Gdańska.",
+ "osoby": [],
+ "miejsca": [
+  "Rzeczenica",
+  "Przechlewo",
+  "Gdańsk",
+  "Gniezno",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Gotówka i owies się zgadzają. Nazwy wsi granicznych podano dosłownie. Drugi numer na prawej stronie: 181."
+}
