@@ -1,0 +1,76 @@
+{
+ "skan": 62,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 65v",
+   "tekst": [
+    "Summa exposity zytha na roschody",
+    "zamkowe i folwarkowe Łasztow | 4 | 43",
+    "{Vend(ito)} Przedano zytha Łasztow | 64 | 47½",
+    "Rozborgowano Łasztow | 16 | 9½",
+    "Summa zytha przedanego i rozborgo:",
+    "wanego Anni 1609. Łasztow | 80 | 57",
+    "{Vend(ito) infra} Choyniczanie restant z młyna | | 56",
+    "Fabyan Kusz restat zytha | | 1½",
+    "Summa tota exposity zytha Anni",
+    "1609 na Roschody, Przedanego Ro- | 116 | 5",
+    "zborgowanego i na Rescie Łasztow | ~~117 | 2½~~",
+    "Vrodzay Jęczmienia Anni",
+    "1609",
+    "Jęczmienia Kałdowskie(g)o spola podano Kop | ~~307~~ |",
+    "Nalazło się go kop 429½ z ktorych Łasztow | 23 | 43"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 66",
+   "tekst": [
+    "Strzeczenskiego ięczmienia spola podano Kop | ~~190~~ |",
+    "Nalazło się go kop 191½ z ktorych Łasztow | 11 | 38½",
+    "Prucfolskiego było Kop | 36 |",
+    "z ktorych namierzono Łasztow | 2 | 28½",
+    "Przechlewskie(g)o spola podano Kop | ~~177~~ |",
+    "Nalazło się go kop 178/22 z ktorych Łasztow | 8 | 4",
+    "Hamerskiego spola podano Kop | 60 |",
+    "Nalazło się go kop 64. z ktorych Łasztow | 3 | 3½",
+    "Bukolskiego było Kop | 75 |",
+    "z ktorych namierzono Łasztow | 4 | 26",
+    "Summa wszytkiego Jęczmie:",
+    "nia vrodzaiu folwarkowego z pola",
+    "podano Kop | ~~893~~ |",
+    "Nalazło się go po młodzbie Kop | 974 | 22",
+    "z ktorych namierzyło się Łasztow | 53 | 23½",
+    "Z włok Szluchowskich 16½",
+    "Powinni possessores dawac po korcy 3:",
+    "oddali | | 49½"
+   ]
+  }
+ ],
+ "streszczenie": "Rozliczenie żyta: sprzedano 64 łaszty 47½ korca, rozpożyczono 16 łasztów 9½ korca, chojniczanie zalegają z młyna 56 korcy. Potem zbiór jęczmienia w sześciu folwarkach: 53 łaszty 23½ korca.",
+ "osoby": [
+  [
+   "Fabyan Kusz",
+   "Fabian Kusz",
+   "dłużnik",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Chojnice",
+  "Strzeczona",
+  "Przechlewo"
+ ],
+ "daty": [
+  "1609"
+ ],
+ "uwagi": "Suma kop podanych z pola wychodzi 845, w rękopisie 893; pozostałe sumy się zgadzają."
+}

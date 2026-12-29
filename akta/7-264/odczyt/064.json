@@ -1,0 +1,77 @@
+{
+ "skan": 64,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 67v",
+   "tekst": [
+    "Na słod obrocono Łasztow | 49 | 21½",
+    "{Vend(ito)} Przedano | | 25½",
+    "Suma na słod obroconego i prze",
+    "danego Łasztow | 49 | 47",
+    "Sum(m)a exposity Jęczmienia z Perce:",
+    "pty Anni 1609 tota Łasztow | 59 | 22",
+    "Terminata słodu z Jęczmienia",
+    "Anni 1609 vrobionego y dannego",
+    "Słodu (vt in expositis) zrobiono z Jęczmienia",
+    "swego Łasztow | 49 | 21½",
+    "Slodu danne(g)o s Choynic oddano p(ro) A(nn)o 1609 Lasztow | 4 | 30",
+    "Za Je(g)o M(o)sci Pana Tylickie(g)o oddano quartale san:",
+    "Michaelis Anni 1609 Łasztow | 1 | 30",
+    "Slodu danne(g)o z młyna Frydlackiego Łasztow | 1 |",
+    "Slodu z młynka dembnickie(g)o wymiaru | | 40",
+    "Summa percepty Łasztow | 55 | 31½"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 68",
+   "tekst": [
+    "Exposita słodu",
+    "Do piwnice zwarzono piwa stołowego warow 11 po",
+    "Korcy 30. facit Łasztow | 5 | 30",
+    "Do piwnice zwarzono piwa obrocznego warow 14 po",
+    "Korcy 30 facit Łasztow | 7 |",
+    "{Vend(ito) infra} Na karczmy zwarzono piwa warow 28 po",
+    "Korcy 30 facit Łasztow | 14 |",
+    "{Vend(ito) infra} Na karczmy wydano słodu Łasztow | 28 | 43",
+    "Vrzednikom do folwarkow dano na piwo | | 18½",
+    "Summa exposity Łasztow | 55 | 31½",
+    "Vrodzay Owsa Anni 1609",
+    "Owsa Kałdowskiego spola podano Kop | ~~236~~ |",
+    "Nalazło się go kop 289 z ktorych Łasztow | 27 | 30½",
+    "Strzeczenskiego spola podano kop | ~~172~~ |",
+    "Nalazło się go kop 181 z ktorych Łasztow | 16 | 22½",
+    "Prucfelskie(g)o spola podano kop | ~~93~~ |",
+    "Nalazło się go kop 101 z ktorych Łasztow | 14 | 14"
+   ]
+  }
+ ],
+ "streszczenie": "Słód i piwo zamkowe w 1609 roku: przychód słodu 55 łasztów 31½ korca, w tym 4½ łaszta z Chojnic. Uwarzono 11 warów piwa stołowego, 14 obrocznego i 28 na karczmy. Potem początek spisu owsa.",
+ "osoby": [
+  [
+   "Pana Tylickie(g)o",
+   "Tylicki",
+   "„Jegomość Pan”, za którego odbierano słód",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Dębnica",
+  "Człuchów",
+  "Strzeczona"
+ ],
+ "daty": [
+  "1609"
+ ],
+ "uwagi": "Suma słodu zgadza się bez wiersza „Za Jegomości Pana Tylickiego” (1 łaszt 30 korcy); ta pozycja jest widocznie częścią słodu z Chojnic."
+}

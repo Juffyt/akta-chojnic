@@ -1,0 +1,107 @@
+{
+ "skan": 65,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 68v",
+   "tekst": [
+    "Przechlewskiego spola podano Kop | ~~178~~ |",
+    "Nalazło się go Kop 209½ z ktorych Łasztow | 14 | 45",
+    "Hamerskiego spola podano Kop | ~~205~~ |",
+    "Nalazło się go kop 223 z ktorych Łasztow | 16 | 20½",
+    "Bukolskiego było kop | 193 |",
+    "z ktorych namierzyło się Łasztow | 19 | 30",
+    "Summa owsa spola podane(g)o kop | ~~1077~~ |",
+    "Nalazło się go po młodzbie Kop | 1196½ |",
+    "Z ktorych namierzyło się Łasztow | 108 | 42½",
+    "Percepta owsa dannego",
+    "Szluchowianie z włok 16½ po kor 3 oddali | | 49½",
+    "Cżisż [?] od wygonu Łasztow | 1 |",
+    "Choyniczanie z włok przedmieyskich 100. po kor:",
+    "cy 2 oddali Łasztow | 3 | 20",
+    "Frydlant oddali Łasztow | 1 |",
+    "Rychnowianie oddali Łasztow | 1 | 4",
+    "Strzeczona oddali Łasztow | 1 | 14",
+    "z domu iedne(g)o puste(g)o nie oddano kor 3.",
+    "Barkfelt oddali Łasztow | 2 | 31",
+    "z domow pustych 2 nie oddano kor. 10."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 69",
+   "tekst": [
+    "Henrichswolth oddali Łasztow | 2 | 24",
+    "Steinborna oddali Łasztow | 1 | 22",
+    "Pruczwolt oddali Łasztow | 1 | 28",
+    "Rosfelt oddali Łasztow | 1 | 11",
+    "Petersfelt oddali Łasztow | 1 | 32",
+    "Lichtain oddali Łasztow | 1 | 24",
+    "Wierschowo z sreder(em) oddali Łasztow | 1 | 6",
+    "z domow pustych 6 nie dano kor. 18.",
+    "Jacżniki oddali Łasztow | 3 | 1",
+    "Moszyna z szwancem | | 35",
+    "Jeden gbur nie dodał kor 1.",
+    "Bukolc oddali Łasztow | 1 | 12",
+    "z domow 9 co folwark na nich zało",
+    "zono nie dodano po kor 3. f. Korcy 27.",
+    "Dembnica oddali Łasztow | 1 | 54",
+    "z domu iedne(g)o puste(g)o nie dano kor 5.",
+    "Małe choyniczki oddali Łasztow | | 58",
+    "Biskupnica oddali Łasztow | 1 | 36",
+    "Nowacerkiew oddali Łasztow | 1 | 1",
+    "Brzezno oddali Łasztow | 1 | 33",
+    "Ogrodnik ieden nie dał gaione(g)o kor 1",
+    "Rzeczenica oddali Łasztow | 1 | 20",
+    "Pogorzelcy 4 to iest szołtys 1 a",
+    "gburzy trzey nie dali kor 12",
+    "Koczała oddali Łasztow | 1 | 26",
+    "Ferstinowo oddali Łasztow | 1 | 9",
+    "Krampsk oddali Łasztow | 1 | 12"
+   ]
+  }
+ ],
+ "streszczenie": "Owies: zbiór folwarków 108 łasztów 42½ korca i owies oddany przez miasta i wsie. Chojniczanie ze stu włók przedmiejskich oddali 3 łaszty 20 korcy, Małe Chojniczki 58 korcy, Nowa Cerkiew 1 łaszt 1 korzec. Zaznaczono puste domy i pogorzelców.",
+ "osoby": [
+  [
+   "sreder(em)",
+   "Szreder",
+   "posiadacz dwóch włók",
+   "Wierzchowo"
+  ],
+  [
+   "szwancem",
+   "Szwanc",
+   "posiadacz włóki",
+   "Moszyna"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Chojniczki",
+  "Nowa Cerkiew",
+  "Człuchów",
+  "Debrzno",
+  "Rychnowy",
+  "Strzeczona",
+  "Barkowo",
+  "Dębnica",
+  "Biskupnica",
+  "Rzeczenica",
+  "Koczała",
+  "Krępsk",
+  "Jęczniki",
+  "Przechlewo"
+ ],
+ "daty": [
+  "1609"
+ ],
+ "uwagi": "Nazwy niemieckie (Henrichswolth, Steinborna, Pruczwolt, Rosfelt, Petersfelt, Lichtain, Ferstinowo) podano jak w rękopisie; dzisiejsze nazwy do ustalenia. „Cżisż od wygonu”: zapewne nazwa grupy albo miejsca pod Człuchowem, do sprawdzenia."
+}

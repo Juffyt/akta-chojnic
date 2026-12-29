@@ -1,0 +1,87 @@
+{
+ "skan": 66,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 69v",
+   "tekst": [
+    "Przechlew oddali | | 57",
+    "Pogorzelcy trzey niedaly Korcy. 9.",
+    "Polenica oddali Lasztow | 1 | 7½",
+    "Krysfelt oddali Lasztow | 1 | 30",
+    "Czarny kakus od morgow | | 15½",
+    "Summa tota owsa z włok czyn:",
+    "szowych i od osiadlosci domow per",
+    "cepty pro Anno 1609. Lasztow | 42 | 17½",
+    "{Jndefferib(us) [?]} Reszty nieoddaney Kor 2.",
+    "Z domow pustych i od pogorzelcow nie od:",
+    "dano Last 1/24.",
+    "Percepta owsa za paszą danne(g)o",
+    "y za drwa leżące Anni 1609.",
+    "Dambrowianie oddali | | 40",
+    "Ostrowite oddali | | 40",
+    "Prandzona oddali | | 50",
+    "Borzykowy oddali | | 35",
+    "Lipienica oddali | | 35",
+    "Mlynarz Szenwardersky | | 4",
+    "Kramża oddali | | 30",
+    "Bredfelt z barkryey [?] oddali | | 30"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 70",
+   "tekst": [
+    "Glisno oddali | | 15",
+    "Kiedrowice oddali Lasztow | 1 |",
+    "Obiezierze oddali | | 18",
+    "Bylo w tey wsi gburow 10 oddawali po",
+    "Cor. 3. facit Cor 30. In Anno 1609. tylko",
+    "gburow 6 oddali vt supra",
+    "Szenfelt oddali Lasztow | 1 | 30",
+    "Sampolna oddali Lasztow | 1 | 10",
+    "Heningowicza oddali | | 30",
+    "Ciecholewo oddali | | 30",
+    "Lissowo oddali | | 56",
+    "Zukowo oddali | | 8",
+    "Nowa wies oddali | | 20",
+    "Pawłowko oddali | | 30",
+    "Wysoka oddali | | 22",
+    "Dzwierstno oddali | | 40",
+    "Platodinst oddali | | 20",
+    "Summa percepty owsa za paszą y",
+    "za drwa leżące. Lasztow | 12 | 53",
+    "Summa sumarum wszystkiey perce",
+    "pty Owsa, thak vrodzaiu swego iako",
+    "i dannego pro Anno 1609 Lasztow. | 163 | 53"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie owsa z włók czynszowych (razem 42 łaszty 17½ korca) i owies płacony za pastwisko i za drewno leżące w lesie przez okoliczne wsie, między innymi Ostrowite, Prądzonę, Borzyszkowy, Lipienicę, Kiedrowice i Ciecholewy. Cały przychód owsa: 163 łaszty 53 korce.",
+ "osoby": [],
+ "miejsca": [
+  "Przechlewo",
+  "Polnica",
+  "Ostrowite",
+  "Prądzona",
+  "Borzyszkowy",
+  "Lipienice",
+  "Glisno",
+  "Kiedrowice",
+  "Sąpolno",
+  "Ciecholewy",
+  "Lisewo",
+  "Pawłówko"
+ ],
+ "daty": [
+  "1609"
+ ],
+ "uwagi": "Suma owsa ze wszystkich wsi wychodzi z odczytu 42 łaszty 12½ korca, w rękopisie 42 i 17½; pozostałe sumy się zgadzają. Nazwy Czarny kakus, Kramża, Bredfelt, Obiezierze, Szenfelt, Heningowicza, Zukowo, Dzwierstno i Platodinst: dzisiejsze miejscowości do ustalenia."
+}

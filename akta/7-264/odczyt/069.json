@@ -1,0 +1,67 @@
+{
+ "skan": 69,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 72v",
+   "tekst": [
+    "Przechlewskie(g)o grochu belo Kop | 15 |",
+    "Z ktorych namierzono | | 22",
+    "Hamerskiego było Kop | 12 |",
+    "Z ktorych namierzono | | 25",
+    "Bukolskie(g)o było Kop | 7½ |",
+    "Z ktorych namierzono | | 10",
+    "Sum(m)a Grochu było Kop | 56 |",
+    "Z ktorych namierzono Laszt | 1 | 44",
+    "Exposita Grochu An:",
+    "ni 1609",
+    "Wysiewek",
+    "Na kałdowie wysiano grochu | | 6",
+    "W Strzeczenie wysiano | | 3",
+    "W Prucfoldzie wysiano | | 3",
+    "W Przechlewie wysiano | | 4"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 73",
+   "tekst": [
+    "W Hamrze wysiano grochu | | 4",
+    "W Bukolcu wysiano | | 2",
+    "Summa exposity na nasienie | | 22",
+    "Na Roschody",
+    "Przy zamku na Kuchnią | | 25",
+    "Xiedzu szluchowskiemu | | 1",
+    "Xiedzu Krysfelskie(m)u | | 1½ [?]",
+    "Xiedzu Henrychfelskie(m)u | | ½",
+    "W Strzecienie do warzenia | | ½",
+    "W Prucfeldzie do warzenia | | 1",
+    "W Przechlewie do warzenia | | 2",
+    "W Hamrze do warzenia | | 1",
+    "Sum(m)a exposity grochu na roschody",
+    "przy zamku i folwarkach | | 32",
+    "{Vend(ito) infra} Przedano go Anno 1609 | | 50",
+    "Summa tota exposity wszystkiey",
+    "grochu Anni 1609 Lasztow | 1 | 44"
+   ]
+  }
+ ],
+ "streszczenie": "Zbiór grochu w folwarkach (1 łaszt 44 korce), wysiew, zużycie w kuchni zamkowej i dla księży, sprzedaż 50 korcy.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Przechlewo",
+  "Strzeczona"
+ ],
+ "daty": [
+  "1609"
+ ],
+ "uwagi": "Kop grochu wychodzi 56½, w rękopisie 56. Przy księdzu „Krysfelskim” liczba poprawiana: jedynka i ułamek nałożone na siebie; suma 32 wychodzi przy jednym korcu."
+}

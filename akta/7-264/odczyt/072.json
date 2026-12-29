@@ -1,0 +1,66 @@
+{
+ "skan": 72,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 76v",
+   "tekst": [
+    "pusta"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 77",
+   "tekst": [
+    "Percepta czynszow:",
+    "zamku szluchowskie",
+    "go Anni 1609.",
+    "Szłuchow R | 79 | 21",
+    "Choynice s foliuszami ktorych prouent. in",
+    "Anno 1609 R 58/20. summa R | 112 | 29/9",
+    "Frydlant z szarwarkowym od młynarza",
+    "R 6 summa R | 158 | 25",
+    "Rychnowy z zaroslami R 1. summa R | 70 | 24",
+    "Strzeczona oprocz szarwarkowe(g)o od mły:",
+    "narza R. 6. summa R | 33 | 21",
+    "Od włok 2 pustych niedano R 1/10",
+    "Barkfelt oprocz szarwarkowego od mły:",
+    "narza R 6. summa R | 75 |",
+    "Od włok 2 pustych niedano R 1/10. od",
+    "2 włok pustych proch daie R 4. kto:",
+    "re w tey summie są includowane.",
+    "Petersfelt oprocz szarwarkowego od młyna:",
+    "rza R 6 summa R | 46 | 20/12",
+    "Henrichswolt z morgowym R 1/8/9. su(mm)a R | 78 | 25/9",
+    "Steinborna R | 49 | 20",
+    "Prusfelt R | 30 | 23",
+    "Rosfelt oprocz szarwarkowe(g)o od mly: R 3. R | 51 | 9",
+    "Landek oprocz szarwarkowego mly: R 6 R | 90 | 11/12",
+    "Wierschowo oprocz szarwar: mlynar: R 12. R | 41 | 5",
+    "Leichtan R | 61 | 22"
+   ]
+  }
+ ],
+ "streszczenie": "Początek spisu czynszów zamku człuchowskiego za rok 1609. Chojnice razem z foluszami płacą 112 złotych 29 groszy 9 denarów, z czego same folusze przyniosły 58 złotych 20 groszy. Debrzno płaci 158 złotych 25 groszy.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Chojnice",
+  "Debrzno",
+  "Rychnowy",
+  "Strzeczona",
+  "Barkowo",
+  "Lędyczek"
+ ],
+ "daty": [
+  "1609"
+ ],
+ "uwagi": "Karta 76 niezapisana. Znak „R” oznacza tu złoty po 30 groszy (wynika z rachunku na skanie 73: sześciu ogrodników po 7 groszy to 1 i 12). Kolumny: złote | grosze/denary. „Szarwarkowe” to opłata zamiast robocizny."
+}

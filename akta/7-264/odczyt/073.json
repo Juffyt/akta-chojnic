@@ -1,0 +1,100 @@
+{
+ "skan": 73,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 77v",
+   "tekst": [
+    "Z włok pustych 10. niedano R 6/20",
+    "Jaczniki oprocz szarwar: od mlyna: R 2/26 R | 49 | 25",
+    "Moszyna R | 61 | 22",
+    "Z włok pustych 2 niedano R 1/20.",
+    "Bukolc oprocz szarwarkowego od mlyna: R 12 R | 32 | 5",
+    "Z wlok 18. z ktorych folwark nowy",
+    "niedano R 12.",
+    "Dembnica oprocz szarwarko: mlynar: R 6 R | 55 | 7/6",
+    "Z włok pustych 2 niedano R 1/20.",
+    "Od łąk niedano gr 10",
+    "Morgowego niedano R 3/6.",
+    "Małe choyniczky R | 60 | 21/12",
+    "Charzykowy oprocz szarwar: mlynar: R 6 R | 57 | 17/12",
+    "Biskupnica R | 55 | 20",
+    "Rzeczenica oprocz szarwarkowe(g)o Mły R 6. R | 86 | 26",
+    "Strzelec od włoki został gr 20.",
+    "ten wolność swą alleguie iż zam",
+    "kowi nadsługuie ktorą ma zdawna",
+    "W tey wsi pogorzelcy trzey niedali",
+    "od włok 6. R 4.",
+    "Ogrodnicy dwa ktorzy siedzieli w domach",
+    "gburskich pustych niedali gr 14 bo te do",
+    "my znowu gburami osadzono.",
+    "Koczala oprocz szarwarkowe(g)o młynar: R 6. R | 98 | 13",
+    "Fersztynowo R | 48 | 27",
+    "Krampsk oprocz szarwar: mlynar: R. 6. R | 68 | 14",
+    "Przechlew oprocz szarwarkowe(g)o młyna: R 3 R | 57 | 9",
+    "W tey wsi pogorzelcy trzey niedali",
+    "od włok szesci R. 4."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 78",
+   "tekst": [
+    "Czisż [?] niedali od łąk R 2/23.",
+    "Młynarz Przechlewski trzymal Jeziorko Lu:",
+    "bocżenie s ktorego dawal R 3. To ieziorko",
+    "P. Kosowskj teras ma w naymie daie",
+    "od niego R 3. przy ieziorkach",
+    "Polenicża oprocz szar: Młyn(arza) R 12. sum(m)a R | 119 | 7",
+    "Przy tey wsi Młynarze maią w używaniu",
+    "Jeziorka pewne s ktorych dawaią",
+    "R 6/15 ktory Czynsz w sum(m)ie includowany",
+    "Pogorzelec ieden ogrodnik niedal czynsu gr 7.",
+    "Krysfelt oprocz szarwa: Młyn(arza) R 6 summa R | 71 | 6",
+    "Czarnykakus R | 154 | 19",
+    "Brzezikakus R | 209 | 15",
+    "Starzno includuiąc od zarosli R 5/10 y",
+    "od Jeziorek ktore maią w naymie R 10/15 R | 38 | 7",
+    "Hamer ogrodnikow 6 p(er) gr 7. R | 1 | 12",
+    "Mlynarka pogorzala niedala szarwarkowe(g)o R 6.",
+    "Łąck Nowa wies R | 64 | 19",
+    "Szołtys Borzykowskj szarwarkowe(g)o R | 7 | 6",
+    "Summa percepty czynszow"
+   ]
+  }
+ ],
+ "streszczenie": "Czynsze wsi za rok 1609: Małe Chojniczki 60 złotych 21 groszy, Charzykowy 57 złotych 17 groszy, do tego jest tam młynarz. Zaznaczono puste włóki i pogorzelców w Rzeczenicy, Przechlewie i Polnicy. Strzelec w Rzeczenicy nie płaci, bo z dawna służy zamkowi. Jeziorko w Przechlewie dzierżawi pan Kosowski.",
+ "osoby": [
+  [
+   "P. Kosowskj",
+   "Kosowski",
+   "dzierżawca jeziorka Luboczenie",
+   "Przechlewo"
+  ]
+ ],
+ "miejsca": [
+  "Chojniczki",
+  "Charzykowy",
+  "Jęczniki",
+  "Dębnica",
+  "Biskupnica",
+  "Rzeczenica",
+  "Koczała",
+  "Krępsk",
+  "Przechlewo",
+  "Polnica",
+  "Starzno",
+  "Borzyszkowy"
+ ],
+ "daty": [
+  "1609"
+ ],
+ "uwagi": "Kwoty: złote | grosze/denary. Przy „Summa percepty czynszow” nie wpisano kwoty. Czarnykakus, Brzezikakus i Łąck Nowa wies: dzisiejsze nazwy do ustalenia."
+}

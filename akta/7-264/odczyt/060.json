@@ -1,0 +1,103 @@
+{
+ "skan": 60,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 63v",
+   "tekst": [
+    "Summa wszystkiego zytha vrodzaiu",
+    "folwarkowego z pola podano Kop | ~~1783~~ |",
+    "Nalazło się go po młodzbie. Kop | 1987 |",
+    "Z ktorych namierzyło się Łasztow | 93 | 33",
+    "Z włok czynszowych szołtyskich 16½",
+    "Powinni possessores dawać annuatim po korcy 3. facit:",
+    "korcy 49½ oddano | | 48",
+    "Fabyan Kusz rest: korcy 1½",
+    "Z włok Przedmieyskich choynickich",
+    "sta: powinni possessores dawac po kor. 3. oddaly Łaszt: | 5 |",
+    "Z włok 2 w wierschowie Caspar",
+    "Szreder oddał | | 6",
+    "Z włoki iedney w Moszynie Szwanc",
+    "Piotr oddał | | 3",
+    "Summa zytha dannego z włok",
+    "Czynszowych oddanego pro anno",
+    "1609 Łasztow | 5 | 57",
+    "restat vt supra kor 1½"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 64",
+   "tekst": [
+    "Z młynow choynickich pro quartali:",
+    "bus s: Michaelis et s: Luciae Anni 1609 oddano Łasz:",
+    "tow 2/40. Za Je(g)o M(o)sci Pana Tylickiego odebrano od",
+    "nich pro quartalibus Cinerum et pentecostes Anni 1610.",
+    "oddano Łasztow 2/4.",
+    "Summa oddanego Łasztow | 4 | 44",
+    "Restant de quartali pentecostes | | 56",
+    "Z młyna Frydlackiego de quartali:",
+    "bus s: Michaelis et s: Luciae Anni 1609. Cineru(m) et Pe(n):",
+    "tecostes Anni 1610 oddano Łasztow | 2 |",
+    "Z wierschowskie(g)o de eisdem quartalibus od:",
+    "dano Łasztow | 2 |",
+    "Z Strzeczenskiego oddano Łasztow | 1 |",
+    "Z Blumfelskiego oddano Łasztow | 1 |",
+    "Z Nowe(g)o mlyna oddano Łasztow | 1 |",
+    "Z Przechlewskiego oddano Łasztow | 1 |",
+    "Z młyna wysockiego pro quartalibus san:",
+    "cti Michaelis et s: Luciae Anni 1609. Cinerum",
+    "et pentecostes Anni 1610 oddano Łasztow | 1 |",
+    "Z Mankowskiego oddano Łasztow | 1 | 20",
+    "Z Szenwarderskiego oddano | | 5",
+    "Z Hamerskie(g)o było wymiaru ad 24 Junij Ani 1610 Łasztow | 1 |"
+   ]
+  }
+ ],
+ "streszczenie": "Żyto z włók czynszowych i z młynów za rok 1609. Ze stu włók przedmieścia Chojnic oddano 5 łasztów żyta, z młynów chojnickich 4 łaszty 44 korce, a 56 korcy zostało do oddania. Dalej młyny: frydlandzki (Debrzno), wierzchowski, strzeczoński, przechlewski i inne.",
+ "osoby": [
+  [
+   "Fabyan Kusz",
+   "Fabian Kusz",
+   "dłużnik, posiadacz włóki czynszowej",
+   "Człuchów"
+  ],
+  [
+   "Szreder",
+   "Kasper Szreder",
+   "posiadacz dwóch włók",
+   "Wierzchowo"
+  ],
+  [
+   "Szwanc",
+   "Piotr Szwanc",
+   "posiadacz włóki",
+   "Moszyna"
+  ],
+  [
+   "Pana Tylickiego",
+   "Tylicki",
+   "„Jegomość Pan”, za którego odbierano czynsz",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Człuchów",
+  "Strzeczona",
+  "Przechlewo"
+ ],
+ "daty": [
+  "1609;",
+  "1610"
+ ],
+ "uwagi": "Suma żyta z młynów wychodzi 16 łasztów 9 korcy, a na następnym skanie podano 16 i 35."
+}

@@ -1,0 +1,54 @@
+{
+ "skan": 59,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 61v",
+   "tekst": [
+    "pusta"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 63",
+   "tekst": [
+    "Prowenta zamku Szłu:",
+    "chowskiego wszelakie Roku:",
+    "Panskiego 1609",
+    "Percepta zbosz wszelakich tak",
+    "dannych iako i z vrodzaiu",
+    "Vrodzay zytha szłuchowskie(g)o",
+    "Kałdowskiego spola podano Kop | ~~666~~ |",
+    "Nalazło się go Kop 736½ z ktorych Łasztow | 30 | 9",
+    "Strzeczenskiego spola podano Kop | ~~243~~ |",
+    "Nalazło się go kop 319 z ktorych Łasztow | 16 | 50½",
+    "Prucfolskiego spola podano Kop: Kop | 105 |",
+    "Z ktorych namierzono Łasztow | 7 | 45½",
+    "Przechlewskiego spola podano Kop | ~~304~~ |",
+    "Nalazło się go Kop 339½ z ktorych Łasztow | 15 | 11½",
+    "Hamerskiego spola podano Kop | ~~190~~ |",
+    "Nalazło się go Kop 207 z ktorych Łasztow | 6 | 3½",
+    "Bukolskiego spola podano kop | ~~275~~ |",
+    "Nalazło się go Kop 280 z ktorych Łasztow | 17 | 23"
+   ]
+  }
+ ],
+ "streszczenie": "Początek rachunków dochodów zamku człuchowskiego za rok 1609. Zbiory żyta w sześciu folwarkach: ile kop podano z pola, ile znaleziono po młóceniu i ile łasztów i korcy z tego namierzono.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Strzeczona",
+  "Przechlewo"
+ ],
+ "daty": [
+  "1609"
+ ],
+ "uwagi": "Karta 62 niezapisana i pominięta na skanach. Kolumny po prawej: kopy albo łaszty | korce (1 łaszt = 60 korcy). Liczby „spola podano” są w rękopisie przekreślone tam, gdzie obok podano „nalazło się”. Suma łasztów z tej strony wychodzi 93 łaszty 23 korce, a na następnym skanie podano 93 i 33. Kropek nad y nie oddano."
+}
