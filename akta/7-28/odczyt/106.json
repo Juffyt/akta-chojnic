@@ -1,0 +1,82 @@
+{
+ "skan": 106,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "212",
+   "tekst": [
+    "Soltiskich | 7",
+    "Plebanskich | 4",
+    "Pusta | 1",
+    "Osiadlich | 62",
+    "Na ktorich Gburow 31 Placzą Czinßu z ka-",
+    "żdei per gr(oszy) 25 facit fl. | 51 | 20",
+    "Kurow po 2 Z Wloki każdei, przi Czinßu,",
+    "Czinią Kurow 124",
+    "Jaiecz z Wloki po 10 Jaiecz kop 10/20",
+    "Owssa Chelmienskie(g)o nie placzą",
+    "Owssa vieczne(g)o, Gburzi zossiadlosczi Domow, po,",
+    "Czwiertni facit Cor(etos) 31",
+    "Gęßi 4",
+    "Lanczne(g)o, naimu placzą pewni Gburovie 2, gr(oszy) | 8",
+    "Ribitwi od lowienia wolnego rib w Jeziorach fl. | 1 | 1",
+    "Robotę winni Gburzi, do Folwarku Wsseliaką,",
+    "ilie razow, i do cze(g)o potrzeba iest,",
+    "Odwoß Gburzi, wozmi swemi, z żitem, do Gdanska,",
+    "Soltißi z miodem, winni",
+    "Koscziol",
+    "Pleban orze wloki 4, ktoremu Gburzi i Soltißi",
+    "zossiadlosczi wlok, po czwiertni zboża placzą, od",
+    "Sacramentu, na wielką nocz per d(enarow) 12"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "213",
+   "tekst": [
+    "Dziesienczina",
+    "Kxiendzu Arczibiskupowi, z Wloki każdei",
+    "per gr(oszy) 3/6,",
+    "Granicza",
+    "Stinbornem Wssią Croliewską, z iednei stroni,",
+    "Z Drugiei zewßiami ziemianskiemi, Tho iest",
+    "Szmarweldem Grusczinskie(g)o, Splatowniczą",
+    "z Bucholczem,",
+    "Summa Dochodow,",
+    "wssi Mossini uroczi-",
+    "stich",
+    "czini Floren(ow) | 67 | 18 | 12",
+    "{Tho iesth} Pieniendzi gotowich flor(enow) 52/29",
+    "Gęßi 4",
+    "Kurow 124",
+    "Jaiecz Kop 10/20",
+    "Owsa wieczne(g)o cor(etos) 31"
+   ]
+  }
+ ],
+ "streszczenie": "Mosiny w 1564 roku: 31 gburów, czynsz wyższy niż gdzie indziej (25 groszy z włóki), ale bez owsa chełmińskiego. Wieś daje zamkowi 67 złotych 18 groszy 12 denarów rocznie.",
+ "osoby": [
+  [
+   "Grusczinskie(g)o",
+   "Gruszczyński",
+   "właściciel wsi Marwelt",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Mosiny",
+  "Gdańsk",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Włóki, czynsz, kury, jaja, owies i gotówka się zgadzają. Właściciela Marweltu pisarz nazwał tu Gruszczyńskim, a na skanie 88 Grudzińskim. Drugi numer na prawej stronie: 174."
+}

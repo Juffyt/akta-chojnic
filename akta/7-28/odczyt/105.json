@@ -1,0 +1,69 @@
+{
+ "skan": 105,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "210",
+   "tekst": [
+    "Gęssi 4",
+    "Mlin tei Wssi",
+    "Lieżi na Rzeczcze plinączei, z blota przedewssią,",
+    "vktorego kolo korzeczne 1, z ktorego Mlinarż,",
+    "za Wimiarę placzi fl. | 2 | 20",
+    "Wieprza do zamku suo sumptu karmi",
+    "Lancznego Naimv, Soltiß z Gburami manu co(n)iun-",
+    "cta placzą, fl. | 4 | 24",
+    "Ribitwi, od wolnego lowienia Rib, w Stawku,",
+    "Mlinskiem Gburzi fl. | 2",
+    "Koscziol",
+    "Podawania Croliewskiego, do ktorego Gburzi Pleba-",
+    "nowi, i, z Soltissami zossiadlosczi Wlok, po Czwier-",
+    "tni zBoża, placzą od Sacramentu ossobi, każdei per,",
+    "d(enarow) 12 Koliendi per gr(osz) 1",
+    "Dziesienczina",
+    "Xiendzu Arczibiskupowi do kamienia",
+    "per grossos 3 d(enarow) 12 przichodzi",
+    "Granicza",
+    "Skrzizweldami, S Bornoldami, Sÿlbarkiem,",
+    "Wssią Ziemianską,"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "211",
+   "tekst": [
+    "Summa Dochodow,",
+    "Wssi Barkwelda Floreni | 80 | 21 | 6",
+    "{Tho iesth} Pieniendzi gotowich flor(enow) 52/27/6",
+    "Owßa wsseliakie(g)o Cor(etos) 98",
+    "Gęßi 4",
+    "Kurow 120",
+    "Jaiecz Kop 10",
+    "Wiesz. Mossina",
+    "Czuartonasta",
+    "Siedzi od zamku Myla, na Grunczie Sapowem,",
+    "Robi, do Folwarku zamkowego",
+    "Ma wlok in Sum(m)a 74"
+   ]
+  }
+ ],
+ "streszczenie": "Barkweld daje zamkowi 80 złotych 21 groszy 6 denarów rocznie. Tamtejszy młynarz tuczy wieprza na własny koszt. Czternasta wieś to Mosiny, milę od Człuchowa: 74 włóki.",
+ "osoby": [],
+ "miejsca": [
+  "Barkowo",
+  "Mosiny",
+  "Człuchów",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Gotówka i owies zgadzają się ze skanem 104. „Krzizweldy” to zapewne wieś Krisuelt ze skanu 98. Drugi numer na prawej stronie: 173."
+}

@@ -1,0 +1,80 @@
+{
+ "skan": 103,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "206",
+   "tekst": [
+    "Mlin przi tei Wssi",
+    "Na Rzeczcie Granstawa, zbudowani, ktora bieżi zJe-",
+    "ziora Sluchowskie(g)o, o iednem Kolie, S ktore(g)o za Vro-",
+    "czistą miarą, Mlinarz placzi do Zamkv fl. | 2 | 20",
+    "Tenże Wieprza Jedne(g)o na Rok winien karmicz,",
+    "Koscziol",
+    "Podawania Croliewskiego, do ktorego Gburzi, placzą",
+    "z Wloki po czwiertni zboża, Od Sacramentu od ka-",
+    "żdei ossobi per d(enarow) 6, Koliendą gr(osz) 1",
+    "Dziesienczina",
+    "Kxiendzu Arczibiskupowi do Kamienia z,",
+    "wloki per großos 3/6 przichodzi,",
+    "Granicza,",
+    "Z rozwelda Wßią Croliewską, Znadibarde(m), Zan-",
+    "derswoldem ziemiańskiemi,",
+    "Sum(m)a Dochodow Wssi",
+    "Petterzwolda Floren(ow) | 40 | 13 | 12",
+    "Pieniendzi gotowich flor(enow) 24/7",
+    "Owssa wsseliakie(g)o Cor(etos) 58",
+    "Gęßi 4",
+    "Kurow 64",
+    "Jaiecz Kop 5/20"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "207",
+   "tekst": [
+    "Wiesch. Anderswolt",
+    "Duanasta",
+    "Lieżi od, ~~Je~~ zamku, dwie mili, robi Folwarku Strą-",
+    "czonei, na Grunczie, Sapowem, i piasczistem",
+    "Ma wlok in Sum(m)a 87:",
+    "{To iest}",
+    "Soltiskich | 8",
+    "Liemanskich | 12",
+    "Kosczielnich | 4",
+    "Pusta iedna ktora prziięta na drugi Rok",
+    "placzicz bendzie iako insse Wloki,",
+    "Osiadlich Wlok 62, Na ktorich Gburow",
+    "31; zkażdei Czinßu per gr(oszy) 20 facit fl. | 41 | 10",
+    "Kurow za Czinßem po 2, zwloki, Jaiecz po 10,",
+    "Czini Summam Kurow 124",
+    "Jaiecz kop 10/20",
+    "Owssa Chelmienskie(g)o zkażdei Wloki Gbu-",
+    "rzi i Soltißi po Korczu 1 facit Cor(etos) 70",
+    "Owssa Vieczne(g)o Gburzi zoßiadlosczi Domow",
+    "po korczu owssa Facit Cor(etos) 31",
+    "Gęßi wiecznich, Gburzi manu coniuncta, skla-",
+    "daią 4",
+    "Lancznego Naimv, Spuscz Bartnich placzą fl. | 1 | 8"
+   ]
+  }
+ ],
+ "streszczenie": "Peterzwold daje zamkowi 40 złotych 13 groszy 12 denarów rocznie, a tamtejszy młyn stoi na rzeczce Granstawie płynącej z jeziora Człuchowskiego. Dwunasta wieś, Anderswolt: 87 włók i 31 gburów, jedna z większych.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Stręczona",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Włóki, czynsz, kury, jaja, owies i gotówka się zgadzają. Dzisiejszych nazw wsi nie ustalono. W prawym dolnym rogu litera „D.”, znak składki. Drugi numer na prawej stronie: 170."
+}

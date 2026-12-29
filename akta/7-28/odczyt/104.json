@@ -1,0 +1,83 @@
+{
+ "skan": 104,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "208",
+   "tekst": [
+    "Ribitwi, od wolnego lowienia, Rib, w Jeziorach, gr(oszy) | 12",
+    "{Robo-}",
+    "{ta}",
+    "Robotę robią Gburzi wsseliaką, do Folwarku, czo ie(m),",
+    "roskażą",
+    "Odwoz winnni do Gdanska Szitem",
+    "Koscziol",
+    "Podawania Cro(la) Je(g)o M(ilosci): Plebanowi Gburzi zWloki",
+    "każdei, i Soltißi, po korczu zboża, od Sacramentv,",
+    "ossobi każdei, per d(enarow) 12, Koliendi po gr(osz) 1",
+    "Dziesienczina",
+    "Kxiendzu Arczibiskupowi, do kamienia",
+    "zwloki, per gr(oszy) 3, d(enarow) 6 przichodzi,",
+    "Granicza",
+    "Speterzwoldem, Sbarkfeldem Kroliewskiemi,",
+    "Zuliwandrem[?], Beroldem, Ziemianskiemi wßia(m)i,",
+    "Sum(m)a Dochodow Wssi",
+    "Anderzwolda czini Floren(ow) | 71 | 19 | 12",
+    "Pienię(n)dzi gotowich flor(enow) 43/0",
+    "Owssa wßeliakie(g)o Cor(etos) 101",
+    "Gęßi 4",
+    "Kurow 124",
+    "Jaiecz Kop 10/20"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "209",
+   "tekst": [
+    "Wiesch. Barkweldh",
+    "Trzeczianasta",
+    "Siedzi od zamku, pultori milie, na Grunczie {nie}dobre(m),",
+    "kamienistem, robi do Strączonei,",
+    "Ma Wlok in Sum(m)a 72",
+    "{Tho iest}",
+    "Soltiskich | 8",
+    "Kosczielnich | 4",
+    "Osiadlich | 60",
+    "Na ktorich Gburow 30 placzą Czinßu z każdei,",
+    "per grossos 20 facit",
+    "fl. | 40",
+    "Kurow po 2; Jaiecz po 10, zWloki każdei",
+    "Czinią",
+    "Kurow 120",
+    "Jaiecz kop 10",
+    "Kaczmarze 3; placzą per gr(oszy) 30, Czini fl. | 3",
+    "Ogrodnikow 2 placzą manu co(n)iuncta Czinßu gr(oszy) | 13 | 6",
+    "Owssa Chelmienskie(g)o Gburzi, z Soltißami, Szoßia-",
+    "dlosczi Wlok, każdi po czwiertni owßa, facit",
+    "Cor(etos) 68",
+    "Owssa Wieczne(g)o Gburzi z oßiadlosczi, Do-",
+    "mow swich, po Czwiertni owßa, faciunt Cor(etos) 30"
+   ]
+  }
+ ],
+ "streszczenie": "Anderswolt daje zamkowi 71 złotych 19 groszy 12 denarów rocznie. Trzynasta wieś, Barkweld, półtorej mili od Człuchowa: 72 włóki, 30 gburów, trzech karczmarzy i dwóch ogrodników.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Barkowo",
+  "Stręczona",
+  "Gdańsk",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Włóki, czynsz, owies i gotówka się zgadzają. „Barkweld” to zapewne Barkowo. Wyraz przed „dobre(m)” poprawiany, nie jest pewne, czy grunt jest dobry, czy niedobry. „Uliwander” i „Berold” podano dosłownie. Drugi numer na prawej stronie to 172, numeru 171 brak."
+}
