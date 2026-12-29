@@ -1,0 +1,57 @@
+{
+ "skan": 57,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "59v",
+   "tekst": [
+    "Rÿbÿthwÿ Cztherzi",
+    "Them na Cwarthal po zlothemu placzą.",
+    "Sukna Choÿnÿczkiego na Suknÿą",
+    "praczka",
+    "Tha wssithką poslugą na zamku czini",
+    "placzą Jeÿ na Cwarthal po zlothemu.",
+    "Podstarosicziego sluzebnik",
+    "Themu na Cwarthal placzą gr 48",
+    "Sukna Czeskiego lokieth 8",
+    "Czeladzÿ na dwu folvarczech",
+    "dwornÿczi dwa Them placzą na Cwarthal",
+    "po dwu zlothech",
+    "Dwornÿczki dwÿe. Them na Cwarthal",
+    "po zlothemu placzą.",
+    "dzÿewek Cztherzi. Them na Cwarthal",
+    "placzą po gr 20",
+    "pasterza dwa. daÿą Jednemu na Cwar,",
+    "thal po zlothemu",
+    "pasterz drugÿ Themu daÿą na Cwarthal",
+    "po gr 20",
+    "Na mloczki vÿchodzi na rok zlothech 14",
+    "Summa czeladzi 58 ossob",
+    "Summa na nÿe vÿchodzi",
+    "flor 418. gr 28"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "60",
+   "tekst": []
+  }
+ ],
+ "streszczenie": "Inwentarz starostwa z 1535 roku: koniec spisu czeladzi zamkowej: czterej rybacy (dostają sukno chojnickie), praczka, sługa podstarościego, a na dwóch folwarkach dwaj dwornicy, dwie dworniczki, cztery dziewki i dwaj pasterze; do tego młocka. Razem 58 osób, które kosztują rocznie 418 złotych 28 groszy.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Chojnice"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "Prawa strona (karta 60) jest pusta; dawne numery: 54a i 214. Osób na skanach 55–57 jest rzeczywiście 58. Samych zapłat w pieniądzach wychodzi 340 złotych 28 groszy; różnica może być wartością sukna, ale tekst tego nie mówi."
+}

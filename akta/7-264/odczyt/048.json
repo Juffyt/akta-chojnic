@@ -1,0 +1,64 @@
+{
+ "skan": 48,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "50v",
+   "tekst": [
+    "Vÿess Rÿchnowe",
+    "W Theÿ wssÿ wlok osadzonech 15",
+    "Z kalzdeÿ wloki Czinssu gr 20",
+    "Cur z wloki | 2",
+    "Jaÿecz z wlokÿ | 10",
+    "Carczma",
+    "Na rok placzi ku zamku gr 25",
+    "Soltiskÿech wlok 8",
+    "Cosiczielnech 4",
+    "Summa",
+    "Plathu golego flor 10 gr 25",
+    "Kur ~~Jaÿecz~~ 30",
+    "Jaÿecz dannech kopie 2. Jaÿ 30"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "51",
+   "tekst": [
+    "Vÿess Sampolna",
+    "W Theÿ osÿadlech wlok 26",
+    "Z nÿech placzą czinssu po gr 20",
+    "Owssa Czvÿerczien | 26",
+    "kur z wloki | 2",
+    "Jaÿecz z wlokÿ | 10",
+    "Carczma",
+    "Na zamek placzi gr 20",
+    "Mlin",
+    "Na zamek placzi flor 1. vÿeprza Carmÿ",
+    "Soltiskiech wlok 3",
+    "Cosiczielna 1 wloka",
+    "Summa",
+    "golego plathu flor 19",
+    "Owssa Czvÿerczien | 26",
+    "kur dannech | 52",
+    "Jaÿecz dannech kop 4. Jaÿ 20"
+   ]
+  }
+ ],
+ "streszczenie": "Inwentarz starostwa z 1535 roku: wieś „Rÿchnowe” (zapewne Rychnowy), 15 włók osadzonych i karczma, 10 złotych 25 groszy; „Sampolna” (zapewne Sąpolno), 26 włók, karczma i młyn, 19 złotych.",
+ "osoby": [],
+ "miejsca": [
+  "Rychnowy",
+  "Sąpolno"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "Dawne numery prawej karty: 46 i 205. Sumy się zgadzają. Dzisiejsze nazwy wsi do sprawdzenia."
+}

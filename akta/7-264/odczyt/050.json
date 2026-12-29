@@ -1,0 +1,93 @@
+{
+ "skan": 50,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "52v",
+   "tekst": [
+    "Wssÿ Lemanskÿech sÿedm ktho,",
+    "re polskÿem kąnthem zową",
+    "W Thech sÿedmÿ wssÿach ssą Lemani abo Manovÿe",
+    "Czÿ zadnech podathkow. anÿ ssarvarkow ku",
+    "zamku nÿe vÿnnÿ. Jedno gdi ÿech z zamku",
+    "obesslu. Thedi ssą vÿnnÿ. kalzdÿ sswą osobą",
+    "na konÿu w zbrogi. ku zamkoveÿ potrzebÿe etc.",
+    "Jmÿenÿa Thech wssÿ Lemanskiech",
+    "Borziskowa",
+    "Ostrovithi",
+    "Lipÿenÿcza",
+    "Ląnki",
+    "Glisno",
+    "kÿedrovÿcze tha vÿess daÿe flor 8 od trzech Jezior",
+    "vÿes prąndzona w theÿ iest mlÿn dawa na rok do",
+    "zamku flor 5 gr 10, J dwa vÿeprza karmÿ",
+    "Suma",
+    "plathu z thech wssÿ flor 13. gr 10",
+    "Vÿess Nowa",
+    "W nÿeÿ Jedenze Soltis mÿesska. nÿcz nÿe dava.",
+    "Jedno ku zamku sluzi.",
+    "Konÿecz wssech wssÿ ku zamku",
+    "Slochowskiemu sslussaÿąnczich"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "53",
+   "tekst": [
+    "Mÿasteczko hamerssthenck w",
+    "zastavÿe. J z Trzemÿ wssÿamÿ. Na Jmÿą",
+    "Hansfelth",
+    "ffalkenvelth",
+    "Domslaw",
+    "Mÿasteczko. Bÿalobork. z wssÿą Schonowką",
+    "Jmÿenÿem thez w zastavÿe",
+    "The dwÿe mÿasteczki. J z Cztherzmÿ wsÿamÿ",
+    "iest w zastavÿe u zÿemÿanÿna Jmÿenÿem",
+    "Cnuth, a tho odervano od starosthwa",
+    "Slochowskiego.",
+    "Zastawnech wlok 10 w Crola J. m.",
+    "wssÿ w Strzeczoneÿ. ve sthu grzÿwnach",
+    "pruskÿech. u ziemÿanÿna. kthoremu Jmÿą",
+    "Mandÿwel. ~~a thich braczia dwa~~",
+    "Konÿecz"
+   ]
+  }
+ ],
+ "streszczenie": "Inwentarz starostwa z 1535 roku: siedem wsi lennych, które nazywają „polskim kątem” (między innymi Borzyszkowy, Ostrowite, Lipienice, Łąki, Glisno, Kiedrowice i Prądzona). Lennicy nie płacą podatków ani nie odrabiają szarwarku, ale na wezwanie zamku mają stawić się osobiście, konno i w zbroi. Dalej dobra oddane w zastaw: miasteczko „hamerssthenck” (Czarne) z trzema wsiami i Biały Bór z jedną wsią trzyma ziemianin Knut, a dziesięć włók w Strzeczonie Mandywel za sto grzywien pruskich.",
+ "osoby": [
+  [
+   "Cnuth",
+   "Knut",
+   "ziemianin, trzyma w zastawie Czarne i Biały Bór",
+   ""
+  ],
+  [
+   "Mandÿwel",
+   "Mandywel",
+   "ziemianin, trzyma w zastawie 10 włók",
+   "Strzeczona"
+  ]
+ ],
+ "miejsca": [
+  "Borzyszkowy",
+  "Ostrowite",
+  "Lipienice",
+  "Glisno",
+  "Kiedrowice",
+  "Prądzona",
+  "Czarne",
+  "Biały Bór",
+  "Strzeczona"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "Dawne numery prawej karty: 48 i 207. „Lemani” to lennicy (z niemieckiego Lehnmann). „hamerssthenck” to zapewne Hammerstein, dziś Czarne; ostatnie litery nazwy są niepewne. Dzisiejsze nazwy wsi do sprawdzenia („Ostrovithi” to może Ostrowite, „Ląnki” to może Łąkie). Ostatnie słowa o Mandywelu („a tych bracia dwa”) przekreślone. Suma się zgadza."
+}

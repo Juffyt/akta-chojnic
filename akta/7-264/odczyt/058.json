@@ -1,0 +1,53 @@
+{
+ "skan": 58,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "60v",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "61",
+   "tekst": [
+    "Summariuss. wssech dochodow",
+    "do zamku Slochowskiego. przichodząn,",
+    "czech.",
+    "Summa pÿenÿązna dochodow Slochowskiech",
+    "J z Them czo k Themu przedaÿą. ÿako Mÿod. J czo",
+    "przipada Jako z ffolussa Choÿnÿczkiego czini.",
+    "flor 950. gr 24. d 12. okrom Jezior",
+    "Summa wssech Spÿ. Mąnki. J zboza wssela,",
+    "kiego rodzaÿu. kthore sÿą dosthawa na zamek",
+    "Slochowskiech Czini lassthow 96. Czvÿerthnÿe pol.",
+    "{z slody}",
+    "Summa. wssech kur kthorÿch sÿą dostaÿe",
+    "na zamek. oprocz ffolvarkowech. 1532",
+    "Summa Gąnssÿ dannech. 87.",
+    "Summa Jaÿecz dannech do zamku. kop 118.",
+    "Jaÿecz 10.",
+    "Summa Mÿodu dannego kthora w pÿenÿąnzneÿ",
+    "summÿe. vÿsseÿ iesth ssaczovana. czini beczek 30 pulpÿąnthi beczki",
+    "Konÿecz Jnventarza z Sum,",
+    "mariussa"
+   ]
+  }
+ ],
+ "streszczenie": "Podsumowanie wszystkich dochodów zamku człuchowskiego z 1535 roku: 950 złotych 24 grosze 12 denarów w pieniądzach (z miodem i foluszem chojnickim, bez jezior), 96 łasztów zboża i mąki, 1532 kury, 87 gęsi, 118 kop i 10 jaj oraz 34½ beczki miodu. Koniec inwentarza.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Chojnice"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "Lewa strona (karta 60v) jest pusta. Dawne numery prawej karty: 55 i 215. 87 gęsi to danina z 87 włók przedmieścia Chojnic (skan 35)."
+}
