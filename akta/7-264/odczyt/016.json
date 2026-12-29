@@ -1,0 +1,85 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "18v",
+   "tekst": [
+    "Reichnowo h(abe)t x mansos",
+    "p(ro) quol(ibe)t per vna(m) marca(m) sol(ui)t",
+    "It(em) Tres mansj noviter suscepti per annu(m) vnu(m)",
+    "Habent Libertate(m)",
+    "Aduc duo mansj s(un)t susceptj in bienniu(m)",
+    "Habent Libertate(m)",
+    "It(em) Pro quol(ibe)t manso duos pullos et x ova sol(ui)t",
+    "Avena(m) no(n) obligatur",
+    "It(em) taberna {de 1 m(arca)} ad vnius annj spaciu(m) H(abe)t libertate(m)",
+    "Su(mm)a h(uius) m(arcae) 16",
+    "Prechlowo h(abe)t xxxv ma(n)sos",
+    "Pro quib(us) p(er) vna(m) marca(m) | sol(ui)t",
+    "It(em) q(uatu)or mansj ia(m) susceptj p(er) duos annos",
+    "Habent Libertate(m)",
+    "Est adhuc alius mans(us) qui p(er) iiij annos",
+    "Habet Libertate(m)",
+    "It(em) due tabernae iiij marcas soluunt",
+    "It(em) Pro q(u)ol(ibe)t manso vna(m) me(n)sura(m) avenae p(er) duos",
+    "pullos et per x ova | sol(ui)t",
+    "Su(mm)a h(uius) m(arcae) 44",
+    "Lanack Hortulanj",
+    "Qui p(ro) ix hort(is) Pro q(u)ol(ibe)t p(er) mediam",
+    "marca(m) | sol(ui)t",
+    "It(em) Hort(us) vnus ~~[...]~~ vj gros(sos) ij s(olidos) | sol(ui)t",
+    "Sunt adhuc iij hortj qui h(abe)nt Libertate(m)",
+    "It(em) Theoloneu(m) iiij marcas | sol(ui)t",
+    "It(em) taberna duas cu(m) media marc(a) | sol(ui)t",
+    "Su(mm)a h(uius) m(arcae) 12 gr(ossi) 16 s(olidi) 2",
+    "Su(mm)a Lateris marc(ae) 72 gr(ossi) 16 s(olidi) 2"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "19",
+   "tekst": [
+    "Preuschvaldt h(abe)t ij ma(n)sos",
+    "p(ro) quib(us) p(er) vna(m) marca(m) | sol(ui)t",
+    "It(em) Duo mansj noviter susceptj p(er) duos annos",
+    "H(abe)nt Libertate(m)",
+    "It(em) Pro q(u)ol(ibe)t manso vna(m) mensura(m) avene et",
+    "duos pullos et x ova | sol(ui)t",
+    "Su(mm)a h(uius) m(arcae) 4",
+    "Nova Cerkiew Hic solu(m) duo",
+    "Scultetj Habitant qui pro Iu-",
+    "gerib(us) x marc(as) soluunt",
+    "It(em) Ab appib(us) vna(m) marca(m) | sol(ui)t",
+    "It(em) Vnus Laic(us) de duob(us) mansis h(abe)t",
+    "Libertate(m)",
+    "Su(mm)a h(uius) m(arcae) 13",
+    "Szichcze om(n)es s(un)t lemanj",
+    "It(em) Taberna duas marcas soluit",
+    "Kiedrowycz s(un)t lemanj",
+    "Duodeci(m) marc(as) soluunt",
+    "Su(mm)a Lateris m(arcae) 31"
+   ]
+  }
+ ],
+ "streszczenie": "Krótki rejestr z 1530 roku, dalej: „Reichnowo” 16 grzywien, Przechlewo 44, Lędyczek („Lanack”) 12 i „Preuschvaldt” 4. W Nowej Cerkwi mieszkają tylko dwaj sołtysi; płacą 10 grzywien od morgów i 1 od pszczół. Do tego jeden gospodarz na dwóch włókach z ulgą. W Zychcach i Kiedrowicach sami lemani.",
+ "osoby": [],
+ "miejsca": [
+  "Przechlewo",
+  "Lędyczek",
+  "Nowa Cerkiew",
+  "Zychce",
+  "Kiedrowice"
+ ],
+ "daty": [
+  "1530"
+ ],
+ "uwagi": "WAŻNE dla Nowej Cerkwi: pokazuje, że wieś była prawie pusta. Skan 9 podaje inaczej: od morgów 4½ grzywny, a razem 10. Suma 13 powstaje z 10, 1 i 2 grzywien od włók z ulgą. „Lanack” to Landek ze skanu 8, bo zgadza się 9 ogrodów, cło i karczma. Sumy stron się zgadzają. Na prawej stronie także dawne numery 15 i 174."
+}

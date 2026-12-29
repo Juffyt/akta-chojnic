@@ -1,0 +1,64 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "22v",
+   "tekst": [
+    "Molendina frumentaria",
+    "Molendinu(m) Ciuitat(is) Conicz",
+    "Annuati(m) sex Lastas Siliginis",
+    "It(em) Et Sex Lastas Brasej | sol(ui)t",
+    "Molendinu(m) fredladt",
+    "Annuatim vna(m) Lasta(m) Et xx me(n)-",
+    "suras farine siue siliginis | sol(ui)t",
+    "Id(em) Annuati(m) xl mensuras Brasej | sol(ui)t",
+    "Molendinu(m) Virchowo",
+    "Annuati(m) Lasta(m) vna(m) et xxx me(n)suras farine",
+    "Idem porcu(m) nutrit siue siliginis",
+    "Molendinu(m) Blumfeldt",
+    "Annuati(m) xlv mensuras siliginis",
+    "siue farine | sol(ui)t"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "23",
+   "tekst": [
+    "Su(m)ma Gallor(um) Censualiu(m) Mille qua-",
+    "dringenti et octuaginta nouem gallj",
+    "Sunt eci(am) octuaginta novem anseres Censuales",
+    "Ouorum habet de Censu Centum et",
+    "sedecim sexagenas vel 7000 Oua",
+    "Su(m)ma frume(n)tor(um) Censualiu(m)",
+    "Siligi(nis) Censual(is) tam villar(um) q(uam) mole(n)di-",
+    "nor(um) ac Ciuita(tis) Conycz(ensis) sunt",
+    "laste quatuordecim et quinquaginta",
+    "tres mensur(e)",
+    "Tritici ex Suburbio Conycz due laste",
+    "et quinq(ua)ginta octo mensur(e)",
+    "Ordei quatuor laste et viginti septe(m) me(n)s(ure)",
+    "Tocius Auene su(mm)a laste decemsepte(m) et sex me(n)sur(e)",
+    "brasej ad octo lastas"
+   ]
+  }
+ ],
+ "streszczenie": "Zboża i drób z 1530 roku. Młyn miasta Chojnic daje rocznie 6 łasztów żyta i 6 łasztów słodu, najwięcej ze wszystkich; dalej młyny w Debrznie, Wierzchowie i „Blumfeldt”. Suma starostwa: 1489 kogutów, 89 gęsi, około 7000 jaj, a z przedmieścia Chojnic 2 łaszty i 58 miar pszenicy.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno",
+  "Wierzchowo"
+ ],
+ "daty": [
+  "1530"
+ ],
+ "uwagi": "WAŻNE dla Chojnic: młyn miejski i pszenica z przedmieścia. 116 kop jaj to 6960, stąd „7000” (siódemka pisana jak daszek). W młynie w Wierzchowie słowa „siue siliginis” należą do końca poprzedniego wiersza. Na prawej stronie także dawne numery 19 i 178."
+}

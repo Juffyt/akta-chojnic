@@ -1,0 +1,67 @@
+{
+ "skan": 11,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "14",
+   "tekst": [
+    "Regestrum Schlochouiense De omni-",
+    "bus obuentionibus Vt Magnifico D(omi)no",
+    "Stanislao kosczelyeczkj Palatino Poz-",
+    "namien(si) et C(etera). A Generoso Domi(n)o Achaczio",
+    "Czeme Anno Domi(ni) M D XXX",
+    "In vi(gi)lia Corporis christi resignatum",
+    "Ciuitas Conycz",
+    "It(em) Pro Homogio xxviij Grosos | sol(ui)t",
+    "Ite(m) omni quartalj viij̸ marcas facit annu-",
+    "atim xxx marcas | sol(ui)t",
+    "It(em) annuatim p(ro) larido xl marcas domi(ni)ca Esto m(ich)i | sol(ui)t",
+    "Molendinu(m) Pannifici(um) com(m)unit(er) xxxij marcas",
+    "quandoq(ue) plus annuatim | soluit",
+    "Laniones quol(ibe)t anno xij lapides sepj crudj",
+    "Vel sex lapides sepi mu(n)dj | sol(ui)t",
+    "Pistores quol(ibe)t anno sex tal(enta) piper(is) | sol(ui)t",
+    "Summa h(uius) m(arcae) 103 gr(ossi) 8",
+    "Suburbium Conycz vt infra patebit",
+    "frumenta sol(ui)t",
+    "Oppidu(m) Schlochow de xvij mansis vt",
+    "Infra patebit frume(n)ta | sol(ui)t",
+    "It(em) Pro Hort(is) ta(m) maiorib(us) qua(m) minorib(us) ix m(a)rc(as) | sol(ui)t",
+    "It(em) a Lignis vij marcas | sol(ui)t",
+    "It(em) ab agr(is) versus Conycz ij̸ marca(m) | sol(ui)t",
+    "Summa h(uius) m(arcae) 17 gr(ossi) 10",
+    "Summa Lateris 120 m(arcae) et 18 gr(ossi)"
+   ]
+  }
+ ],
+ "streszczenie": "Drugi, krótszy rejestr dochodów z 1530 roku, z obliczonymi sumami. Chojnice: 28 groszy hołdu, 30 grzywien rocznie w ratach co kwartał, 40 grzywien za słoninę, około 32 grzywny z folusza, łój od rzeźników i 6 funtów pieprzu od piekarzy, razem 103 grzywny i 8 groszy. Dalej Człuchów.",
+ "osoby": [
+  [
+   "Stanislao kosczelyeczkj",
+   "Stanisław Kościelecki",
+   "wojewoda poznański, nowy starosta człuchowski",
+   ""
+  ],
+  [
+   "Achaczio",
+   "Achacy Czema (Cema)",
+   "ustępujący starosta człuchowski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1530-06-15"
+ ],
+ "uwagi": "WAŻNE dla Chojnic: potwierdza skan 5 i podaje sumę. Suma się zgadza (1 grzywna = 20 groszy). Przekreślona ostatnia cyfra rzymska oznacza pół mniej: „viij̸” to 7½, „ij̸” to 1½. Rejestr przechodzi od numeru 9 do 14: strony 10–13 są według planszy niezapisane. Na stronie także dawne numery 10 i 169. Lewa strona pusta."
+}

@@ -1,0 +1,98 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "24v",
+   "tekst": [
+    "Appiariu(m) Mellificij Polincz",
+    "Ite(m) vij cu(m) medio Pokow | sol(ui)t",
+    "Id(em) vij Lipczow | sol(ui)t",
+    "Appiariu(m) Mellificij Landzisko",
+    "Id(em) Nove(m) cu(m) medio Pokow soluit",
+    "Apiariu(m) Lothinsko",
+    "Idem Nove(m) Pokow | sol(ui)t",
+    "Appiarium pro media parte",
+    "Mellis Mellacionis Laboran(tium)",
+    "Opidum Schlocho",
+    "Quida(m) methlik Pro mellificijs popowe",
+    "blotho. Duas tunnas mell(is) et mediu(m)",
+    "Pokow | sol(ui)t"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "25",
+   "tekst": [
+    "Ide(m) Quidam Mozolw Ciuis Czlochouiens(is)",
+    "ex siluis Crischwelth Duas tunnas",
+    "mellis et mediu(m) Pokkow | sol(ui)t",
+    "Scultetus De Karschikowo Semisalteru(m)",
+    "Pokow | sol(ui)t",
+    "Clemay[?] ex siluis Lodzin media(m) tunna(m)",
+    "mell(is) | sol(ui)t",
+    "Id(em) ex Desert(is) pinetis biskvbnicze vnu(m)",
+    "Pokow dare obligatur",
+    "Appiaria villaru(m)",
+    "Villa Genczink[?]",
+    "Andreas koppa vna(m) tunna(m) sol(ui)t",
+    "Villa Moschino",
+    "Claus mediam tunnam soluit",
+    "Ville Bukolcz wirchowo et barkfeldt",
+    "Mediam tunna(m) mellis | sol(ui)t"
+   ]
+  }
+ ],
+ "streszczenie": "Rejestr barci z 1530 roku, dalej. Miód oddają między innymi mieszczanie człuchowscy Methlik i Mozolw, sołtys z Charzyków (półtora „pokowa”), Andrzej Koppa i Klaus z Mosin.",
+ "osoby": [
+  [
+   "methlik",
+   "Methlik",
+   "bartnik z Człuchowa",
+   "Człuchów"
+  ],
+  [
+   "Mozolw",
+   "Mozolw",
+   "mieszczanin człuchowski, bartnik",
+   "Człuchów"
+  ],
+  [
+   "Clemay",
+   "Clemay[?]",
+   "bartnik",
+   ""
+  ],
+  [
+   "Andreas koppa",
+   "Andrzej Koppa",
+   "bartnik w „Genczink”",
+   ""
+  ],
+  [
+   "Claus",
+   "Klaus (Mikołaj)",
+   "bartnik w Mosinach",
+   "Mosiny"
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Charzykowy",
+  "Mosiny",
+  "Wierzchowo",
+  "Barkowo",
+  "Biskupnica"
+ ],
+ "daty": [
+  "1530"
+ ],
+ "uwagi": "WAŻNE dla Charzyków („Karschikowo”): był tam sołtys, który dawał miód. „Semisalterum” to półtora. Skan 9 podaje dla „Polincz” 8, a dla „Landzisko” 10 miar. Na prawej stronie także dawne numery 21 i 180."
+}

@@ -1,0 +1,85 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16v",
+   "tekst": [
+    "Cristfelth h(abe)t xxv mansos",
+    "p(ro) ~~qol(ibe)t~~ quib(us) p(er) vna(m) marca(m) | sol(ui)t",
+    "It(em) Due taberne ij marcas | sol(ui)t",
+    "It(em) Hortus vnus ij solidos et vj gros(sos) | sol(ui)t",
+    "It(em) alius Hort(us) iij gros(sos) et vnu(m) s(olidum) | sol(ui)t",
+    "It(em) p(ro) quol(ibe)t manso vna(m) mensura(m) avenae",
+    "et duos pullos et x ova | sol(ui)t",
+    "It(em) Scultet(us) viij me(n)suras avene | sol(ui)t",
+    "It(em) Su(mm)a h(uius) m(arcae) 27 gr(ossi) 10",
+    "Lichtenhagen h(abe)t xxiiij mansos",
+    "p(ro) quib(us) dat 1 marca(m) | sol(ui)t",
+    "It(em) p(ro) quol(ibe)t manso p(er) vna(m) me(n)sura(m) avenae",
+    "et p(er) duos pullos et p(er) x ova | sol(ui)t",
+    "It(em) Scultetj x mensuras avenę | sol(ui)t",
+    "It(em) taberna iiij mensuras avenae | sol(ui)t",
+    "Su(mm)a h(uius) m(arcae) 24",
+    "Polintz h(abe)t xxxviij ma(n)sos",
+    "p(ro) quib(us) p(er) xvj grossos et p(er) ij s(olidos) | sol(ui)t",
+    "It(em) taberna duas marcas | sol(ui)t",
+    "It(em) pro quol(ibe)t manso p(er) vna(m) me(n)sura(m) avenae",
+    "et p(er) duos pullos et p(er) x ova | sol(ui)t",
+    "Su(mm)a h(uius) m(arcae) 31 gr(ossi) 13 s(olidus) 1",
+    "Su(mm)a Lateris m(arcae) 83 gr(ossi) 3 s(olidus) 1"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "Biskupicze h(abe)t xxiiij mansos",
+    "pro quib(us) p(er) vna(m) marca(m) | sol(ui)t",
+    "It(em) iiij mansj noviter susceptj qui trice-",
+    "simo secundo anno soluent",
+    "It(em) Due taberne ij marcas | sol(ui)t",
+    "It(em) ab apib(us) in Horto vna(m) marca(m) | sol(ui)t",
+    "It(em) pro q(u)ol(ibe)t ma(n)so vna(m) me(n)sura(m) avenae",
+    "et duos pullos et x ova | sol(ui)t",
+    "It(em) Scultetus v mensuras avenae | sol(ui)t",
+    "Su(mm)a h(uius) m(arcae) 31",
+    "Janczniik h(abe)t ~~xxxxvij~~ {xlvij} mansos",
+    "p(ro) quib(us) p(er) vna(m) marca(m) | sol(ui)t",
+    "It(em) taberna vna(m) marca(m) | sol(ui)t",
+    "It(em) p(ro) quol(ibe)t manso vna(m) mensura(m) ave-",
+    "ne et ij pullos et x ova | sol(ui)t",
+    "It(em) Scultet(us) vj mensuras avenae | sol(ui)t",
+    "It(em) p(ro) pascuis vna(m) lasta(m) avenae | sol(ui)t",
+    "Su(mm)a h(uius) m(arcae) 48",
+    "Virchowo h(abe)t xl mansos",
+    "p(ro) quib(us) p(er) vna(m) marca(m) | sol(ui)t",
+    "It(em) taberna vna(m) marca(m) sol(ui)t | sol(ui)t",
+    "It(em) Duo mansj Hoc anno susceptj soluent",
+    "anno tricesimo quarto",
+    "It(em) pro quol(ibe)t manso p(er) vna(m) me(n)sura(m) avenae",
+    "et per duos pullos et p(er) x ova | sol(ui)t",
+    "It(em) Scultetus vj mensuras avenae | sol(ui)t",
+    "Su(mm)a h(uius) m(arcae) 43",
+    "Su(mm)a Lateris m(arcae) 122"
+   ]
+  }
+ ],
+ "streszczenie": "Krótki rejestr z 1530 roku, dalej: „Cristfelth” 27 grzywien, „Lichtenhagen” 24, „Polintz” 31, Biskupnica („Biskupicze”) 31, „Janczniik” 48 i Wierzchowo 43 grzywny.",
+ "osoby": [],
+ "miejsca": [
+  "Biskupnica",
+  "Wierzchowo"
+ ],
+ "daty": [
+  "1530"
+ ],
+ "uwagi": "W „Polintz” 38 włók po 16 groszy i 2 szelągi to już 31 grzywien, 13 groszy i 1 szeląg, więc pisarz nie doliczył 2 grzywien z karczmy. Pozostałe sumy się zgadzają (z nowymi włókami). Na prawej stronie także dawne numery 13 i 172."
+}

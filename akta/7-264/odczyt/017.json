@@ -1,0 +1,87 @@
+{
+ "skan": 17,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "19v",
+   "tekst": [
+    "Nova villa deserta",
+    "Coschalie",
+    "Hic quida(m) Mathias Kliccz Anno 1529",
+    "Scultecia(m) suscepit Qui r(ati)one Scultecie viij",
+    "agricolas His t(em)p(or)ib(us) possesionare pollicit(us)",
+    "est. Qui a dato vij annis ab omnj da-",
+    "cione et Labore erunt liberj. tand(em) omnia",
+    "Vt cetere villae solue(n)t. Actu(m) do(min)ica",
+    "Judica Anno Vt Supr(a)",
+    "Idem Mathias Kliccz suscepit molendinu(m)",
+    "pro scindendis asserib(us) suis impensis et sump-",
+    "tib(us) aedeifficare Liber erit a dacione ad tres",
+    "annos Quib(us) elapsis medietate(m) proventuu(m)",
+    "aseru(m) et pecuniaru(m) in Arce(m) obligabitur",
+    "Cu(m) v(er)o id(em) molendinu(m) omnino p(er)fectu(m) et restau-",
+    "ratu(m) fuerit tres p(ar)tes in arce(m) dabit et sibj",
+    "q(ua)rta(m) p(ro) vsu suo seruabit",
+    "It(em) prata p(er) desertos mansos vendita",
+    "prout Communiter faciu(n)t xl marcas",
+    "{Idem} It(em) facit Piscatora Incol(is) villaru(m) per villas",
+    "appreciata id est xl marcas qu(an)doq(ue) Pluris",
+    "qu(an)doq(ue) minus",
+    "Su(mm)a Lateris m(arcae) 80"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "20",
+   "tekst": [
+    "Regestru(m) Omniu(m) obue(n)-",
+    "cionu(m) et Prouentuu(m)",
+    "Arcis Stumensis",
+    "Oppidum Sthom",
+    "Quinquaginta duas marc(as) sol(ui)t",
+    "Sthomska vyessz soluit Centu(m) et tredeci(m) marc(as)",
+    "Losendorff soluit xxiiij marcas",
+    "Kalva soluit xl marcas gros(sum) vnu(m)",
+    "Grunhayn soluit xxxviij marca(s)",
+    "Thesmesdorf sol(ui)t xlij marcas",
+    "Malewo soluit xix marc(as)",
+    "Dambrowa soluit xxxv marc(as)",
+    "Conradzwalt soluit xlvj marc(as)",
+    "Georgsdorff soluit xlvij marcas gros(sos) xj sol(idum) 1",
+    "Vilienberk soluit xlv marcas",
+    "Kislink soluit xxxij marcas vj gros(sos) ij s(olidos)",
+    "Polosamp Soluit xxxij marcas",
+    "Laba Soluit xxviij marcas",
+    "Pirschewincz sol(ui)t L marcas",
+    "Peterzwaldt sol(ui)t Lix marcas",
+    "Nebmarkt soluit Lxiiij marcas",
+    "Braunswaldt soluit Lj marca(m) iiij gros(sos)"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec wsi człuchowskich z 1530 roku: pusta Nowa Wieś i Koczała, gdzie Maciej Klycz objął w 1529 roku sołectwo, obiecał osadzić ośmiu gospodarzy i odbudować tartak. Łąki na pustych włókach i rybołówstwo dają po około 40 grzywien. Od prawej strony osobny rejestr dochodów zamku w Sztumie.",
+ "osoby": [
+  [
+   "Mathias Kliccz",
+   "Maciej Klycz",
+   "sołtys w Koczale, odbudowuje tartak",
+   "Koczała"
+  ]
+ ],
+ "miejsca": [
+  "Koczała",
+  "Sztum"
+ ],
+ "daty": [
+  "1529-03-14",
+  "1530"
+ ],
+ "uwagi": "Rejestr sztumski nie dotyczy starostwa człuchowskiego, ale jest pisany tą samą ręką. Umowa z Klyczem ma datę niedzieli „Judica” 1529 roku, a skan 9 podaje „anno xxx”. „Coschalie” to Koczała ze skanu 9. Dzisiejszych nazw wsi sztumskich nie dopisywałem. Na prawej stronie także dawne numery 16 i 175."
+}

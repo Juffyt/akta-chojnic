@@ -1,0 +1,39 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "22",
+   "tekst": [
+    "Oppidu(m) Schlochow",
+    "Habet xvij mansos Pro quib(us) p(ro) q(u)ol(ibe)t",
+    "manso p(er) tres mensuras siliginis",
+    "Per tres mensuras avenae",
+    "Per tres mensuras ordej | Sol(ui)t",
+    "Triticu(m) no(n) obligat(ur) dare",
+    "It(em) Ab omnj braxatura tenetur dare",
+    "vna(m) mensura(m) brasej et hoc p(otes)t",
+    "facere ad 40 me(n)suras",
+    "Sunt et Ad Hanc",
+    "Arcem duo predia in q(ui)b(us)",
+    "ecia(m) aratur et seminatur"
+   ]
+  }
+ ],
+ "streszczenie": "Daniny zbożowe miasta Człuchowa z 1530 roku: 17 włók, z każdej po trzy miary żyta, owsa i jęczmienia, a od każdego warzenia piwa miara słodu. Do zamku należą dwa folwarki.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1530"
+ ],
+ "uwagi": "Lewa strona pusta. „Sol(ui)t” stoi przy klamrze obejmującej trzy zboża. Liczba „40” pisana jest jak „+10”. Na prawej stronie także dawne numery 18 i 177."
+}

@@ -1,0 +1,69 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20v",
+   "tekst": [
+    "Nowa wyesz soluit xxxiij marc(as)",
+    "Benhowo[?] Soluit xxxij marcas",
+    "Pruska Dambrovka soluit xviij marc(as)",
+    "Navigiu(m) Schadlig[?] soluit viij marcas",
+    "Wuznych[?] sol(ui)t vj marcas",
+    "Ville racione triturature soluunt",
+    "xxx marcas",
+    "It(em) Paschua faciu(n)t iij ce(n)tas marcas",
+    "Inicra[?] faciunt ad quadraginta marcas",
+    "Prata que vltra necessitate(m) arc(is) venduntur",
+    "et inter segetes faciu(n)t ad centu(m) marcas",
+    "Rubeta et Ligna que ve(n)duntur",
+    "faciunt ad L marcas",
+    "Summa Summaru(m)",
+    "facit Mille Quadringentas",
+    "triginta iiij marcas et",
+    "Duodecim grossos et duos",
+    "solidos"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "21",
+   "tekst": [
+    "It(em) dicte ville soluunt Avena(m) Censualem",
+    "decemseptem lastas et q(ua)dragi(n)ta me(n)sur(as)",
+    "It(em) Dicte ville soluunt sexcentos et",
+    "octuaginta pullos seu gallos",
+    "It(em) Ad hanc arcem sunt",
+    "duo bona p(rae)dia",
+    "It(em) et piscatura bona",
+    "Sunt et tria molendina",
+    "vnu(m) Molendinu(m) Costzieletz",
+    "q(uo)d annatim soluit ad q(ua)tuor lastas",
+    "siligin(is)",
+    "Aliud Mole(n)dinu(m) Conradwaldt",
+    "q(uo)d soluit tres lastas siligin(is)",
+    "Idem soluit eci(am) ad quinq(ue) lastas brasej",
+    "Idem soluit eci(am) octo me(n)s(uras) triticj",
+    "Aliud Molendinum Sarre[?], pro scindend(is)",
+    "roborib(us)",
+    "Id(em) eci(am) annatim ad vna(m) lasta(m) siligi(nis) sol(ui)t"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg i koniec rejestru zamku w Sztumie: pozostałe wsie, przewóz, pastwiska, łąki i drewno, razem 1434 grzywny, 12 groszy i 2 szelągi. Do tego owies, 680 kur, dwa folwarki, rybołówstwo i trzy młyny.",
+ "osoby": [],
+ "miejsca": [
+  "Sztum"
+ ],
+ "daty": [
+  "1530"
+ ],
+ "uwagi": "Nie dotyczy Chojnic ani Człuchowa. Suma z odczytanych kwot wychodzi 1435 grzywien i 3 grosze, więc zgadza się prawie dokładnie. „Inicra” niepewne. Na prawej stronie także dawne numery 17 i 176."
+}

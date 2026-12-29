@@ -1,0 +1,83 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "14v",
+   "tekst": [
+    "Oppidum fredlant h(abe)t xlviij ma(n)sos",
+    "Pro quibus p(er) ij̸ marca(m) | sol(ui)t",
+    "It(em) tres mansj noviter possesionatj habe(n)t",
+    "Libertate(m) in trienniu(m)",
+    "It(em) Pro areis xxv̸ marc(as) | sol(ui)t",
+    "It(em) Pro quol(ibe)t manso duos Gallos | sol(ui)t",
+    "Su(mm)a h(uius) ~~gr~~ m(arcae) 101",
+    "Villa Dambnicza h(abe)t xxxij mansos",
+    "p(ro) quib(us) dat vna(m) marca(m) | sol(ui)t",
+    "It(em) Pro quol(ibe)t manso vna(m) me(n)sura(m) avene | sol(ui)t",
+    "It(em) ~~Pro~~ Scultetj vj mensuras avene | sol(ui)t",
+    "It(em) Pro quol(ibe)t manso duos pulos | sol(ui)t",
+    "It(em) Pro quol(ibe)t manso x owa | sol(ui)t",
+    "Su(mm)a h(uius) 32 m(arcae)",
+    "Villa Stegers h(abe)t xxvij ma(n)sos",
+    "Pro quib(us) p(er) 1 marca(m) | sol(ui)t",
+    "It(em) a Duabus tabernis iij marc(as) | sol(ui)t",
+    "It(em) Pro quol(ibe)t manso vna(m) me(n)sura(m) avene | sol(ui)t",
+    "It(em) Scultetj octo me(n)suras avene | soluit",
+    "It(em) pro quol(ibe)t manso duos pullos | sol(ui)t",
+    "It(em) Pro quol(ibe)t ma(n)so x owa | soluit",
+    "Summa h(uius) 30 m(arcae)",
+    "Summa Lateris 163 m(arcae)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "Harsikowo om(ne)s s(un)t Hortulanij",
+    "Et H(abe)nt xliij̸ hortos pro quib(us)",
+    "per media(m) marca(m) | sol(ui)t",
+    "It(em) Taberna vna(m) marca(m) et vj gros(sos) 2 s(olidos) | sol(ui)t",
+    "Avena(m) owa et pullos no(n) obligant(ur)",
+    "Summa h(uius) 22 m(arcae) et 16 gr(ossi) s(olidi) 2",
+    "Petersvaldt h(abe)t xviij mansos",
+    "pro quib(us) p(er) xv. grossos | sol(ui)t",
+    "It(em) Vnus mans(us) noviter suscept(us) h(abe)t liber-",
+    "tate(m) ad festu(m) s(an)ctj Martinj proximu(m)",
+    "It(em) taberna vna(m) marca(m) | sol(ui)t",
+    "It(em) p(ro) quol(ibe)t ma(n)so duos pullos et x ova | sol(ui)t",
+    "It(em) pro quol(ibe)t manso 1 me(n)sura(m) avene | sol(ui)t",
+    "It(em) Scultetus 7 me(n)suras avene | sol(ui)t",
+    "Su(mm)a h(uius) m(arcae) 15 gr(ossi) 5",
+    "Rosenfeldt h(abe)t xj mansos",
+    "p(ro) quib(us) p(er) vna(m) marcas | sol(ui)t",
+    "It(em) Vnus mans(us) noviter susceptus soluet",
+    "ad festu(m) s(an)ctj martinj proximu(m)",
+    "It(em) Pro quol(ibe)t manso vna(m) mensura(m) avene | sol(ui)t",
+    "It(em) pro quol(ibe)t manso duos pullos et x ova | sol(ui)t",
+    "It(em) Scultetus vij me(n)suras avene | sol(ui)t",
+    "Summa h(uius) m(arcae) 12",
+    "Summa Lateris m(arcae) 50 gr(ossi) 1 s(olidi) 2"
+   ]
+  }
+ ],
+ "streszczenie": "Krótki rejestr z 1530 roku, dalej: Debrzno („Fredlant”) 101 grzywien, Dębnica 32, Rzeczenica („Stegers”) 30, Charzykowy („Harsikowo”) 22 grzywny 16 groszy 2 szelągi, „Petersvaldt” i „Rosenfeldt”. W Charzykowach sami ogrodnicy, 42½ ogrodu po pół grzywny i karczma.",
+ "osoby": [],
+ "miejsca": [
+  "Debrzno",
+  "Dębnica",
+  "Rzeczenica",
+  "Charzykowy"
+ ],
+ "daty": [
+  "1530"
+ ],
+ "uwagi": "WAŻNE dla Charzyków. Pisarz liczył w sumach także nowe włóki z ulgą: Debrzno 51 włók, „Petersvaldt” 19, „Rosenfeldt” 12. Suma Charzyków wychodzi dla 43 ogrodów, a nie 42½. „xliij̸” to 42½, „xxv̸” to 24½. Sumy stron się zgadzają. Na prawej stronie także dawne numery 170 i 11."
+}

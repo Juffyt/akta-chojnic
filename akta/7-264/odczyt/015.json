@@ -1,0 +1,106 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "17v",
+   "tekst": [
+    "Strzeczona h(abe)t xxx mansos",
+    "pro quib(us) per vna(m) marca(m) | sol(ui)t",
+    "It(em) tarberne duae quel(ibe)t p(er) vna(m) marca(m) | sol(ui)t",
+    "It(em) Scultet(us) p(ro) mellarijs in desert(is) 1 marc(am) | sol(ui)t",
+    "It(em) pro alio mellario vna(m) marca(m) ~~et pro~~ | sol(ui)t",
+    "Et pro Horto vno vj gros(sos) ij s(olidos) | sol(ui)t",
+    "It(em) p(ro) q(uo)l(ibe)t ma(n)so p(er) vna(m) me(n)sura(m) avene et per",
+    "duos pullos et per x ova | sol(ui)t",
+    "It(em) Scultet(us) iiij me(n)suras avenae | sol(ui)t",
+    "Su(mma) h(uius) m(arcae) 34 gr(ossi) 6 s(olidi) 2",
+    "Bucholcz h(abe)t Lv mansos",
+    "p(ro) quib(us) p(er) vnam marca(m) | sol(ui)t",
+    "It(em) taberne Due ~~duas~~ {tres} marcas | sol(ui)t",
+    "It(em) p(ro) ~~L~~ Quinquaginta trib(us) ma(n)sis p(er) vna(m) me(n)sura(m)",
+    "avenae et p(er) duos pullos et x ova | sol(ui)t",
+    "It(em) Scultet(us) vij mensuras avenae | sol(ui)t",
+    "Su(mm)a h(uius) 58 m(arcae)",
+    "Berckfeldt h(abe)t xxiij ma(n)sos",
+    "p(ro) quib(us) ~~dat~~ p(er) vna(m) marca(m) | sol(ui)t",
+    "It(em) quatuor mansj noviter susceptj vnu(m)",
+    "annu(m) H(abe)nt Libertate(m)",
+    "It(em) mansus vnus iteru(m) suscept(us) iiij annos",
+    "H(abe)t libertate(m)",
+    "It(em) pro quada(m) libertate deserta ij marc(as) | sol(ui)t",
+    "It(em) pro prat(is) xv grossos | sol(ui)t",
+    "It(em) taberna ij marcas | sol(ui)t",
+    "It(em) alia taberna vnu(m) a(n)nu(m) h(abe)t libertate(m)",
+    "It(em) p(ro) q(uo)l(ibe)t mansos duos pullos et x ova | sol(ui)t",
+    "avena(m) non obligatur",
+    "Su(mm)a h(uius) m(arcae) 35 gr(ossi) 15",
+    "Su(mm)a Lateris m(arcae) 128 gr(ossi) 1 s(olidi) 2"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "18",
+   "tekst": [
+    "Schteynborn habet Quinquaginta",
+    "quinq(ue) mansos pro quibus per vna(m) mar(cam) | sol(ui)t",
+    "It(em) Mansus vnus ad vnu(m) annu(m) Habet Libertate(m)",
+    "qui noviter susceptus",
+    "It(em) In Hac villa s(un)t ecia(m) sex mansj qui vocant(ur)",
+    "Liberj p(ro) quib(us) p(er) media(m) altera(m) marca(m) | sol(ui)t",
+    "et Hij nec avena(m), nec pullos, nec ova,",
+    "Dare obligant(ur)",
+    "It(em) tabernae Duae ~~iiij~~ ~~duas~~ {~~duas~~} {tres} marcas | sol(ui)t",
+    "It(em) Duo Hortj cu(m) mellarijs quil(ibe)t p(er) vna(m) marca(m) | sol(ui)t",
+    "It(em) Pro prat(is) iiij̸ marca(m) | sol(ui)t",
+    "It(em) Georgius Dithrich p(ro) medio Horto media(m)",
+    "marca(m) dare obligabit(ur)",
+    "It(em) Pro quol(ibe)t manso vna(m) mensura(m) avenae",
+    "Duos pullos et x ova | sol(ui)t",
+    "Su(mm)a h(uius) m(arcae) 74",
+    "Mosschino Habet xxxviij mansos",
+    "pro quibus p(er) xxv gros(sos) | sol(ui)t",
+    "It(em) taberna duas marcas | sol(ui)t",
+    "It(em) quida(m) Jo(han)nes reichenvaldt anno xxviij",
+    "vnu(m) mansu(m) et taberna(m) suscepit ad",
+    "q(uat)uor annos H(abe)t Libertate(m)",
+    "It(em) De quol(ibe)t manso duos pullos et x ova | sol(ui)t",
+    "Avena(m) dare no(n) obligat(ur)",
+    "Su(mm)a h(uius) m(arcae) 52 gr(ossi) 15",
+    "Su(mm)a Lateris m(arcae) 126 gr(ossi) 15"
+   ]
+  }
+ ],
+ "streszczenie": "Krótki rejestr z 1530 roku, dalej: Strzeczona 34 grzywny, „Bucholcz” 58, Barkowo („Berckfeldt”) 35, „Schteynborn” 74 i Mosiny 52 grzywny. W Mosinach Jan Reichenwald objął w 1528 roku włókę i karczmę z czteroletnią ulgą.",
+ "osoby": [
+  [
+   "Georgius Dithrich",
+   "Jerzy Dietrich",
+   "ogrodnik w „Schteynborn”",
+   ""
+  ],
+  [
+   "Jo(han)nes reichenvaldt",
+   "Jan (Hans) Reichenwald",
+   "gospodarz i karczmarz w Mosinach",
+   "Mosiny"
+  ]
+ ],
+ "miejsca": [
+  "Strzeczona",
+  "Barkowo",
+  "Mosiny"
+ ],
+ "daty": [
+  "1528",
+  "1530"
+ ],
+ "uwagi": "Kwota karczem w „Schteynborn” trzy razy poprawiana: skreślono „iiij” i dwa razy „duas”, pod spodem dopisano „tres”. Suma 74 wychodzi z 3 grzywnami, gdy policzyć 56 włók. „iiij̸” to 3½, tak samo jak „tres cum media” na skanie 8. Rok „xxviij” przy Reichenwaldzie pozwolił poprawić odczyt roku na skanie 8. W Barkowie „libertate deserta” to zapewne pomyłka pisarza: skan 8 ma „hereditate deserta”. W Barkowie z zapisanych 28 włók (23, 4 i 1) wychodzi 32 grzywny i 15 groszy, a nie 35; nawet z drugą karczmą brakuje 1 grzywny. Na prawej stronie także dawne numery 14 i 173."
+}

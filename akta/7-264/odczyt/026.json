@@ -1,0 +1,81 @@
+{
+ "skan": 26,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "28v",
+   "tekst": [
+    "Budovanÿe Wtorego Zamku",
+    "Od pÿrwssego zamku przekop vÿmorovanÿ vod-",
+    "nÿ sserokÿ przezenÿ mosth dobrÿ drzevÿanÿ z",
+    "zwodem dobrem. I z Lanczochi zelaznemÿ",
+    "Brana w Murze. przÿ nÿeÿ fforthka ze Zwo-",
+    "dem. I z drzvÿamÿ. I z zamkÿ",
+    "Na branÿe Izdebka bÿala w drzewo murovana",
+    "ssesczÿ okÿen w nÿeÿ zasklonech. stol okrąg-",
+    "lÿ czarnÿ",
+    "Przed thą Izdebką sÿedzenÿe lethnÿe",
+    "pod thą Izdebką Comora pusta murovana okna",
+    "dwÿe w nÿeÿ z Crathamÿ zelaznemÿ",
+    "dom vÿelkÿ murovanÿ {dom Vÿelkÿ}",
+    "pod Them domem pÿwnÿcze cztherzi nÿe sklepiste",
+    "nad themÿ pÿwnÿczamÿ Comori cztherzÿ nÿe",
+    "sklepisthe, dwÿe z kominÿ, v wssech w",
+    "oknach zelazne Crathi, {Vÿelką Izba}",
+    "Na Thech komorach Izba murovana vÿelka",
+    "o trzech oknach zasklonech z Crathamÿ zelaznemÿ",
+    "w nÿeÿ stol okrąglÿ. Lichtharz zelaznÿ",
+    "z ssesczią rurek posrzod Izbÿ",
+    "Przed Izbą Syen murovana nÿesklepistha",
+    "o dw oknach zasklonech Crathi zelazne w",
+    "nÿech"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "29",
+   "tekst": [
+    "przeczÿw Izbÿe z Syenÿ Cownathka z Comÿnem",
+    "o dw oknach zasklonech w nÿch Crathi ze-",
+    "lazne z vychodem",
+    "w bok Theÿ Comnathki Izdebka biala murova-",
+    "na malovana, w nÿeÿ dwÿe okna zas-",
+    "klone",
+    "O ssczÿaną z thą Izdebką druga Izdebka mala",
+    "murovana bÿala o Jednem oknÿe zasklo-",
+    "nem",
+    "Na Them wssem Budovanÿu Comora z Thar-",
+    "czÿcz prozna",
+    "Alkÿerza dwa przeczÿw sobie iuz pod samem",
+    "dachem vipussczone w drzewo murovane",
+    "a dobrze zasklone",
+    "Then wssithek dom I brana dachowka przÿ-",
+    "krith chiba Alkÿerzow {gonthi} a w nąthrz czeglą",
+    "polozon",
+    "Staÿnÿa w drzewo murovana na 24 konÿ",
+    "Za Staÿnÿą vÿeza murovana dachowką",
+    "przikritha na nÿeÿ Izdebka biala A thą",
+    "zową kuÿawską vÿezą",
+    "przi theÿ vÿezi brana w murze, od nÿeÿ",
+    "Jdzie most na przigrodek kthorÿ Cuÿavamÿ",
+    "zową, zwod na nÿem z Lanczochi zelaznemÿ"
+   ]
+  }
+ ],
+ "streszczenie": "Inwentarz zamku w Człuchowie z 1535 roku: drugi zamek. Brama z izdebką o sześciu szklonych oknach, duży murowany dom z piwnicami, komorami i wielką izbą, malowana izdebka, dwa alkierze pod dachem, stajnia na 24 konie, wieża zwana Kujawską i most na przygródek zwany Kujawami.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "Przy punktach znaki w kształcie „)” z kropką. Zapisano „Vÿelką Izba” poprawiane większym pismem. Na lewej stronie u dołu późniejszy ołówkowy dopisek „A.S.K. 56 S. nr 7”, na prawej także dawne numery 25 i 184."
+}

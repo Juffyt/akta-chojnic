@@ -1,0 +1,47 @@
+{
+ "skan": 21,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "24",
+   "tekst": [
+    "Registrum mellificiorum",
+    "De Anno Dominj M D XXX°",
+    "Mellificioru(m) Kiedrowo",
+    "~~[...]~~",
+    "Eiusdem mellificia apiarij septem Pokow",
+    "Et vnu(m) Lippyecz",
+    "Mellificium Pramczon",
+    "Eiusdem mellificia apiarij viij pokkow",
+    "soluunt",
+    "Mellificium almamen[?]",
+    "Eiusdem Decemocto pokkoru(m) | sol(ui)t",
+    "Et sedeci(m) Lipcze | sol(ui)t",
+    "Mellificium Sampolno",
+    "Eiusde(m) mellificij appiarij dece(m) Pokkow | sol(ui)t",
+    "Et x Lipczow | sol(ui)t",
+    "Mellificium Ziczko",
+    "Eiusdem mellificij appiarij vndeci(m)",
+    "Pokkow | sol(ui)t",
+    "Id(em) Lipczow dece(m) | sol(ui)t"
+   ]
+  }
+ ],
+ "streszczenie": "Rejestr barci z 1530 roku: ile miar miodu („pokow”) i miodu lipcowego dają bory „Kiedrowo”, „Pramczon”, „almamen”, „Sampolno” i „Ziczko”.",
+ "osoby": [],
+ "miejsca": [
+  "Kiedrowice",
+  "Zychce"
+ ],
+ "daty": [
+  "1530"
+ ],
+ "uwagi": "Lewa strona pusta. To samo co na skanie 9, tam barcie nazwane po polsku: „Kijedrowska”, „Prandzijenska”, „Nijemeczka” (tu „almamen”, czyli niemiecka), „Sampolska” i „Szijchczka”. Miodu lipcowego z barci niemieckiej jest tu 16, a na skanie 9 było 18. Na prawej stronie także dawne numery 20 i 179."
+}

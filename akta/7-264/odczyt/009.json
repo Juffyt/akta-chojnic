@@ -2,7 +2,7 @@
  "skan": 9,
  "czytal": {
   "model": "claude-opus-5-6",
-  "dnia": "2026-12-29"
+  "dnia": "2026-12-30"
  },
  "sprawdzil": "",
  "rodzaj": "tekst",
@@ -13,7 +13,7 @@
    "karta": "7v",
    "tekst": [
     "Villa Nowatzijrkijew",
-    "In ista villa tantum scultetus[?] fugerunt[?] duo et soluu(n)t Mor-",
+    "In ista villa tantum scultetus fugerunt duo et soluu(n)t Mor-",
     "gowego quatuor cum media marcas Item de suis mansis",
     "Chelmijenski soluit p(er) vna(m) mensuram auene Item In ista",
     "villa fuit vnus kmetho qui ab apibus soluit vnam marca(m)",
@@ -141,5 +141,5 @@
  "daty": [
   "1530"
  ],
- "uwagi": "WAŻNE dla Nowej Cerkwi i Chojniczek. Drugi wiersz o Nowej Cerkwi jest poprawiany i niejasny; sens to zapewne: „został tylko sołtys, dwaj uciekli”. „Lijpijecz” to miód lipcowy, „pokow” to miara miodu: trzy dają beczkę. „Lvkomije” to jezioro Łukom, dzisiejsze Charzykowskie. Na prawej stronie także przekreślone numery 208 i 7."
+ "uwagi": "WAŻNE dla Nowej Cerkwi i Chojniczek. W pierwszym wierszu o Nowej Cerkwi stoi „scultetus fugerunt duo” (uciekli), ale chodzi zapewne o „sculteti fuerunt duo”: byli tylko dwaj sołtysi. Tak mówi wprost skan 16. „Lijpijecz” to miód lipcowy, „pokow” to miara miodu: trzy dają beczkę. „Lvkomije” to jezioro Łukom, dzisiejsze Charzykowskie. Na prawej stronie także przekreślone numery 208 i 7."
 }

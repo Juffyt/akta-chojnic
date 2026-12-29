@@ -1,0 +1,52 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "26v",
+   "tekst": [
+    "Su(m)ma Su(m)mar(um) tocius prove(n)tus",
+    "pecuniarij facit Mille, ducentas",
+    "et sedecim m(arcas), et 3 gr(ossos)"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "27",
+   "tekst": [
+    "Inventarz Zamku Slochowa po",
+    "smÿerczi Vÿelmoznego pana Stanisla-",
+    "va z Cosczielcza Voÿevodÿ poznani-",
+    "skiego etc. I Thego zamku Slochowa",
+    "Starosthÿ z roskazanÿa Crola Jego",
+    "M(ilosczi) Spisanÿ w Slochovÿe w Sobo-",
+    "thą po s. Agnessze Latha bozego",
+    "1535 xxiiij° dnÿa Sthÿcznÿa"
+   ]
+  }
+ ],
+ "streszczenie": "Suma wszystkich dochodów pieniężnych starostwa człuchowskiego w 1530 roku: 1216 grzywien i 3 grosze. Dalej zaczyna się nowy inwentarz zamku w Człuchowie, spisany po polsku na rozkaz króla 24 stycznia 1535 roku, po śmierci starosty Stanisława Kościeleckiego.",
+ "osoby": [
+  [
+   "Stanisla-",
+   "Stanisław Kościelecki",
+   "wojewoda poznański, starosta człuchowski, zmarły",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1530",
+  "1535-01-24"
+ ],
+ "uwagi": "Sobota po świętej Agnieszce wypadła w 1535 roku 23 stycznia, a pisarz podał 24. Nazwisko starosty jest podzielone między dwa wiersze. Na prawej stronie także dawne numery 23 i 182."
+}

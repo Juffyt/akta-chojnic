@@ -1,0 +1,50 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "28",
+   "tekst": [
+    "Budovanÿe pÿrwssego Zamku",
+    "Przekop od Mÿasteczka czeglą vÿmorovanÿ",
+    "vodnÿ dossÿczÿ sserokÿ. przez przekop mosth",
+    "drzevÿanÿ dobrÿ ku branÿe",
+    "Brana w Murze ze Zwodem novem, v",
+    "nÿego Lanczochÿ dwa zelazne nowe",
+    "fforthka ze Zwodem vedle branÿ I ze drzvÿa-",
+    "mÿ drzevÿanemÿ. I z zamkÿ",
+    "Vÿeza przi branÿe Murovana w nÿeÿ",
+    "Izdebka slosarska, gdzie robÿ {slosarz} tha skorupą",
+    "przikritha",
+    "Vÿeza Murovana skorupą przikritha. na",
+    "nÿeÿ Izdebka murovana biala, przednÿą",
+    "dwa sklepi Jeden na drugiem, pod Themÿ",
+    "sklepi pÿwnÿcza murovana sklepista",
+    "Basstha vÿelka nÿe przikritha pusta",
+    "Przÿ theÿ bassczie ku muru przibudovana",
+    "staÿnÿa Lepiona w drzewo, w kthoreÿ",
+    "Stanÿe konÿ 40",
+    "Mlÿn Conskÿ pusthÿ",
+    "Staÿenka mala na konÿ 6",
+    "Cuznÿcza ze wssemÿ potrzebamÿ kovalskiemÿ",
+    "Murÿ thego Zamku dessczkamÿ Crithe"
+   ]
+  }
+ ],
+ "streszczenie": "Inwentarz zamku w Człuchowie z 1535 roku: pierwszy zamek (przedzamcze). Fosa wymurowana cegłą, most, brama ze zwodem, wieża z izdebką ślusarza, druga wieża, pusta baszta, stajnia na 40 koni, młyn koński, kuźnia, mury kryte deskami.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "„Skorupą przykryta” to zapewne kryta dachówką. Przy punktach znaki w kształcie „)” z kropką. Lewa strona pusta, tylko późniejszy ołówkowy dopisek „A.S.K. 56 S. nr 7”. Na prawej stronie także dawne numery 24 i 183."
+}
