@@ -1,0 +1,82 @@
+{
+ "skan": 115,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "230",
+   "tekst": [
+    "21a",
+    "Wiesz Nowa Czerkiew",
+    "Lieżi od Zamku trzi mylie, na Grunczie prawie",
+    "piasczistem Borowem, robi do folwarku Zamkove(g)o",
+    "Ma wlok in Sum(m)a Osiadlich 59",
+    "Soltiskich 6",
+    "Kaplanskich 4",
+    "Pustich ktore Borem zarosli Wlok 41",
+    "Ossiadlich czo ie Gburow 4 orzą 8",
+    "Placzą znich Czinschu per gr(oszy) 20 Czini fl. | 5 | 10",
+    "Kurow po 2 Jaiecz po 10 Swloki Czini",
+    "Kurow 16",
+    "Jaiecz kop 1/20",
+    "Z Rol pustich ktore klioczami roskopano placzą",
+    "Gburzi thei wschi manu coniuncta fl. | 3 | 10",
+    "Karczma iedna Sktorei placzą Czinssu,",
+    "vroczistego, fl. | 1 | 10",
+    "Owssa Chelmienskie(g)o",
+    "Gburzi y Soltißi, zwloki ka-",
+    "żdei po czwierthni, Czo Czini",
+    "Cor(etos) 22."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "231",
+   "tekst": [
+    "Owssa Wieczne(g)o",
+    "Zossiadlosczi Domow Gburzi placzą Cor(etos) 4",
+    "Gęssi wiecznich 4",
+    "Lanczne(g)o Naimu",
+    "Niektorzi Gburzi wedlie Regestru placzą",
+    "Gr(oszy) | 20",
+    "Gęssi 2",
+    "Robota tich Gburow",
+    "Robią na Folwarku pod zAmkiem, y wzam-",
+    "ku robothę wsseliaką, czo iem roskażą,",
+    "Odwosz do Gdaniska Sżitem,",
+    "Mlin przi thei Wssi",
+    "nowo zbudowani,",
+    "Na Rzeczcze Pierzanka zbloth bieżącze y,",
+    "o iednem kolie korzecznem, lieczie niemielie",
+    "A wsakże Mlinarz expirata libertate, trien-",
+    "nij, ma placzicz zniego do zamku Pruskich",
+    "Grziwien 4",
+    "Koscziol",
+    "Gburzi Plebanowi zoßiadlosczi Wlok,",
+    "po czwierthni zboża daią od Sacramentu",
+    "per d(enarow) 12",
+    "Dziesienczina",
+    "Per Gr(oszy) 3/6 zwloki do Kamienia Kxię-",
+    "dzu Arczibiskupowy,"
+   ]
+  }
+ ],
+ "streszczenie": "Nowa Cerkiew w 1564 roku, dwudziesta pierwsza wieś starostwa: z 59 włók aż 41 zarosło borem, a orze tylko czterech gburów. Jest karczma, kościół i nowo zbudowany młyn, który latem nie miele, bo brakuje wody.",
+ "osoby": [],
+ "miejsca": [
+  "Nowa Cerkiew",
+  "Człuchów",
+  "Gdańsk",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Włóki, czynsz, kury i jaja się zgadzają. Owsa chełmińskiego podano 22, choć z 14 włók (gburzy i sołtysi) wypadałoby 14; suma na skanie 116 liczy 22. Drugi numer na prawej stronie: 182."
+}

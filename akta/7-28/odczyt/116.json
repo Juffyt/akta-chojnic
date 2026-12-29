@@ -1,0 +1,80 @@
+{
+ "skan": 116,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "232",
+   "tekst": [
+    "Pvscza",
+    "Przi thei wschi zarosla na Wlokach pustich,",
+    "ktorei vżiwaią ku pothrzebie swei Gburzi,",
+    "Granicza",
+    "S Pawlowem, Szieziorkami, Zlotiniem, Wßia-",
+    "mi Ziemianskiemi",
+    "Barcz tamże wtei Wschi, Spusczei",
+    "Ktorei Dochodi napissani bendą niżei,",
+    "Svmma Dochodow rocznich",
+    "Wschi Nowei Czerkwie Floren(i) | 17 | 20 | 12",
+    "Pieniendzi Gotowich Flor(enow) 10/20",
+    "Owscha Cor(etos) 26",
+    "Gęssi 6",
+    "Kurow 16",
+    "Jaiecz Kop 1/20"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "233",
+   "tekst": [
+    "Wies. Brzezno 22a",
+    "Od zamku mylią, Siedzi na Grunczie piasczistem,",
+    "borowem, robi do Folwarku zamkowego,",
+    "Ma wlok in Sum(m)a 54",
+    "Soltiskich | Tho iest | 5",
+    "Plebanskich, | 4",
+    "Osiadlich | 45",
+    "Na ktorich Gburow 22, placzi zwloki per gr(oszy) 20",
+    "Czinią in Summa",
+    "fl. | 30",
+    "Miedzi temi Wlokami ossiadlemi ktorich iest 45,",
+    "iedna na wigon zostawiona, Czinß placzi Owssa ani",
+    "Kurow nicz,",
+    "Karczma 1",
+    "Placzi Czinßu vroczne(g)o",
+    "gr(oszy) | 20",
+    "Owssa Chelmienskiego,",
+    "Gburzi z Wlok 44, Soltißi zwlok piącziu, pla-",
+    "czą owssa,",
+    "Cor(etos) 49",
+    "Owssa Viecznego,",
+    "Zossiadlosczi każdego Domu, po czwiertni placzą",
+    "Cor(etos) 22",
+    "Gęssi Viecznich 4",
+    "Kurow po 2 Jaiecz per 10 zwloki",
+    "Kurow 90",
+    "Jaiecz kop 7/30"
+   ]
+  }
+ ],
+ "streszczenie": "Nowa Cerkiew graniczy z Pawłowem, Jeziorkami i Lotyniem i daje zamkowi 17 złotych 20 groszy 12 denarów rocznie. Dwudziesta druga wieś, Brzeźno, leży milę od zamku: 54 włóki, 22 gburów i karczma, jedna włóka zostawiona na wygon.",
+ "osoby": [],
+ "miejsca": [
+  "Nowa Cerkiew",
+  "Pawłowo",
+  "Jeziorki",
+  "Lotyń",
+  "Brzeźno",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "„Zlotiniem” czytamy jako „z Lotiniem”. Gotówka, owies, gęsi, włóki, czynsz i jaja się zgadzają. Kur w Brzeźnie policzono z 45 włók, choć pisarz mówi, że włóka na wygon kur nie daje. Drugi numer na prawej stronie: 183."
+}

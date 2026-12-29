@@ -1,0 +1,82 @@
+{
+ "skan": 119,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "238",
+   "tekst": [
+    "Robothą",
+    "Gburzi na Folwarku ZAmkowem Sluchowskiem,",
+    "robią iako inßi każdą czo roskażą i iako wielie,",
+    "Odwoss, do Gdanska winni,",
+    "Mlini 2 przilieglie tei Wssi zbudo:",
+    "Wgraniczi ziemian Bluuenskich,",
+    "Pierwssi Mlin na Rzeczcze Kamioncze, ktora bieżi",
+    "zblot od Dembnicze o iednem Kolie korzecznem,",
+    "stego polowicze ziemianow staradawna, Drugą zam-",
+    "kowi Mlinarz, in(ux)ta contractum, placzi żita,",
+    "Czwierczien 45",
+    "Drugi Mlin na teiże rzeczce polowiczą ziemianom,",
+    "Bluwenskiem, Drugą zamkowi Daie żita",
+    "Czwierczien 25",
+    "Koscziol",
+    "GBurzi Plebanowi placzą zboża wedlie zwiczaiv in-",
+    "ßich wßi od Sacramentu per d(enarow) 12",
+    "Dziesienczina",
+    "Arczibiskupowi staradawna zWloki per Gr(oszy) 3,",
+    "d(enarow) 6 placzą",
+    "Jezioro",
+    "Przi tei Wßi, ktorego polowicza w Graniczi Zie-",
+    "mianskiei, Druga w Graniczi Wßi Bucholcza,",
+    "i Wierzchowa, z ktorego od lowienia Gburzi",
+    "placzą vt infra,"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "239",
+   "tekst": [
+    "Granicza",
+    "Z Blumweldem, S Gronowem, Ziemian-",
+    "skiemi, Sucossiną[?], y Wierzchowem, Skro-",
+    "liewskiemi Wßiami,",
+    "Summa Dochow Wssi",
+    "Bucholcza uroczistich",
+    "Floreni | 104 | 3 | 15",
+    "Pieniendzi Gotowich flor(enow) 46/2",
+    "Owßa wsseliakie(g)o Cor(etos) 97",
+    "{Tho iest} Gęßi Wiecznich 4",
+    "Kurow Czinßowich 122",
+    "Jaiecz Czinßowich Kop 10/10",
+    "Zita ze 2 Mlinow Cor(etos) 70"
+   ]
+  }
+ ],
+ "streszczenie": "Bucholc daje zamkowi ponad 104 złote rocznie. Na rzeczce Kamionce pracują dwa młyny: połowę zboża biorą z nich ziemianie Bluweńscy, a połowę zamek. Połowa jeziora należy do ziemian, druga do wsi Bucholc i Wierzchowo.",
+ "osoby": [
+  [
+   "Bluuenskich",
+   "Bluweńscy",
+   "ziemianie, współwłaściciele dwóch młynów na Kamionce",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Gdańsk",
+  "Dębnica",
+  "Wierzchowo",
+  "Gronowo"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Gotówka, owies i żyto się zgadzają. Pisarz napisał „Dochow” zamiast „Dochodow”. „in(ux)ta” – w rękopisie skrót „in xta”, zapewne „iuxta” (według umowy). Drugi numer na prawej stronie: 186."
+}

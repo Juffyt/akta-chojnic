@@ -1,0 +1,92 @@
+{
+ "skan": 118,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "236",
+   "tekst": [
+    "Lancznego Naimu Soltiß placzi na każdi Rok, gr(oszy) | 14",
+    "Ribitwiei naimv biwalo gr(oszy) 30, Alie vmarl ieden",
+    "Gbur zaplaczili Gr(oszy) | 20",
+    "Tha Wieß niema wlaßnich lank, przi Roliach,",
+    "na ktoreßię gaią, do Grudzienskiego, ziemianina,",
+    "z ktorich iemv placzą, na Rok, po trzi czwiertnie",
+    "Owssa, po dwu kuri, i sarwarkuią, okolo roliei dni 5",
+    "Robotha Gburow",
+    "Robią na folwarku Strączonei, wsseliaką robotą, czo",
+    "iem roskażą, tak zimie, iako Lieczie, i maią pewnei miari",
+    "rolią na zimę, i na Jarz, ktorą zaoriwaią, i sprzątaią",
+    "zboże do Gumna,",
+    "Koscziol",
+    "Podawania Kroliewskiego sktorego na żiwnoscz Ple-",
+    "banowi Gburzi, i Soltißi, placzą zboża, po czwiertni od",
+    "Sacramentu d(enarow) 12 Colendi Gr(osz) 1",
+    "Granicza",
+    "Zewssiami Croliewskiemi Strączoną, Moßiną, i z Mar-",
+    "woldem, ziemianską wssią",
+    "Sum(m)a Dochodow Wssi,",
+    "Stemborna czini Floren(ow) | 69 | 28 | 12",
+    "Pieniendzi gotowich flor(enow) 46/14",
+    "Owssa wsseliakiego Cor(etos) 79",
+    "{Tho iesth} Gęssi viecznich 4",
+    "Kurow Czinßowich 112",
+    "Jaiecz Czinßowich Kop 9/20"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "237",
+   "tekst": [
+    "Wies. Bucholcz 24a",
+    "Mylia od zAmku na Grunczie Srzedniem, ro-",
+    "bi do Folwarku Podzamkowego",
+    "Ma wlok in Sum(m)a 75",
+    "Soltiskich | Tho iest | 6",
+    "Plebanskich | 4",
+    "Na koscziol zossobna nadanich | 2",
+    "Liemanskich | 2",
+    "osiadlich, | 61",
+    "Ktore trzimaią Gburow 30 Placzą zkażdei Wlo-",
+    "ki per gr(oszy) 20 Facit fl. | 40 | 20",
+    "Kurow po 2 Jaiecz po 10, zkażdei Wloki Czini,",
+    "in Summa Kurow 122",
+    "Jaiecz kop 10/10",
+    "Owssa Chelmienskie(g)o Gburzi zossiadlich,",
+    "Wlok i Soltissi zkażdei po Czwiertni, Czinią",
+    "Cor(etos) 67",
+    "Owssa Viecznego Gburzi z Domu każdego,",
+    "Gbura po Czwiertni Czini Cor(etos) 30",
+    "Gęßi Wiecznich manu coniuncta 4",
+    "Ribitwiei naimv pewni Gburowie, w zaie(m)[?] placzą",
+    "fl. | 2 | 12",
+    "Kaczmar(z)e 3 placzą per gr(oszy) 30 Czinią",
+    "fl. | 3"
+   ]
+  }
+ ],
+ "streszczenie": "Stemborn nie ma własnych łąk, więc gburzy dzierżawią je od ziemianina Grudzińskiego za owies, kury i pięć dni pracy. Wieś daje zamkowi prawie 70 złotych rocznie. Dwudziesta czwarta wieś, Bucholc, jest duża: 75 włók, 30 gburów i trzech karczmarzy.",
+ "osoby": [
+  [
+   "Grudzienskiego",
+   "Grudziński",
+   "ziemianin, właściciel łąk koło Stemborna",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Stręczona",
+  "Mosiny",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Słowo „Ribitwiei” przecina gruba kreska, ale to zawijas litery „L” z wiersza wyżej, nie skreślenie. Gotówka, owies, włóki, czynsz, kury i jaja się zgadzają. Drugi numer na prawej stronie: 185."
+}
