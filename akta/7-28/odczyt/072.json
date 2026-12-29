@@ -1,0 +1,86 @@
+{
+ "skan": 72,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "144",
+   "tekst": [
+    "Wtora Wies, Swenberg",
+    "Nad Jeziorem Thesentinem, na Grvnczie niedo-",
+    "brem, Wktorei ossiadlosczi Wlok 8: ktore,",
+    "possiedli Gbvrowie czterzei, Placzą skazdei",
+    "Czinßu per Gr(oszy) 20: fac(i)t fl. | 5 | 10",
+    "Kurow Dannich Skazdei po 2, Jaiecz po 10:",
+    "Fac(i)t Kurow | 16",
+    "Jaiecz, kop | 1/20",
+    "Robota Gburow",
+    "Robią do Folwarku przilieglę(g)o, v Bialoborka,",
+    "czo iest pothrzeba, do kąd stawa robothi wßelia-",
+    "kiei, do kąd stawa robothi wsseliakiei tak zimie",
+    "iako lieczie kiedi roskażą.",
+    "Moze do thei wschi iescze przisiescz",
+    "Gbur albo 6. Bo iest do tego Dzie-",
+    "dzina przestrona, acz niedobri Grunt",
+    "Summa Dochodow, vroczi-",
+    "stich, Wszi Swenberg Floren(ow) | 6 | 2 | 12",
+    "{THo iest} Pieniendzi Gotowich | fl. | 5/10",
+    "Kurow | 16",
+    "Jaiecz | Kopa | 1/20"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "145",
+   "tekst": [
+    "Trzeczia Wiesz,",
+    "Withfelth",
+    "Przi Graniczi Eberswelda wßi ziemianskiei,",
+    "Wktorei Grunt niedobri Sczerkowathi, Ma,",
+    "Wlok ossiadlich 28. Na ktorich siedzi",
+    "Gburow 14. Placzą Skazdei Wloki vrocziste(g)o",
+    "Czinschu per Gr(oszy) 20: fac(i)t fl. | 18 | 20",
+    "Kvrow Dannich Skazdei po 2, Jaiecz po 10.",
+    "fac(i)t Kurow | 56",
+    "Jaiecz kop | 4/40",
+    "GBvr ieden Roku przeslego",
+    "oßiadl, na Dw Wlokach, ktori",
+    "placzicz bendzie, iako inßi Gbu-",
+    "rzi, ma wolnosczi do trzech liat.",
+    "Sarwarknie y roby tha Wieß, robothi wße-",
+    "liakie, iako inße Wschi, Winna thesch",
+    "Odwoß do Gdańska Żithem, wedlie",
+    "pothrzebi.",
+    "Wßi trzi mianowithe, od czaßow",
+    "dawnich, bili Dziedziną pusthą, na",
+    "ktorich niebil Gbur żaden oßiadli,",
+    "Yß za przyienciem Pana Konarskie(g)o",
+    "oßadzoni, y poßiedlioni zwielką praczą",
+    "y trudnosczią y nakladem"
+   ]
+  }
+ ],
+ "streszczenie": "Dwie dalsze wsie Białego Boru w 1564 roku: Swenberg nad jeziorem Tesentin (8 włók, czterech gburów, miejsce jeszcze dla sześciu) i Withfelt (28 włók, 14 gburów). Wszystkie trzy wsie były dawniej puste, Konarski zasiedlił je „z wielką pracą i trudnością”.",
+ "osoby": [
+  [
+   "Pana Konarskie(g)o",
+   "Konarski",
+   "dzierżawca Białego Boru",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Biały Bór",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Czynsz i kury się zgadzają. Przy Withfelt pisarz podał 4 kopy i 40 jaj, co odpowiada 28 włokom po 10. W Swenbergu powtórzył słowa „do kąd stawa robothi”. „Swenberg” na skanie 55 to „Sonberg”. Drugi numer na prawej stronie: 140."
+}

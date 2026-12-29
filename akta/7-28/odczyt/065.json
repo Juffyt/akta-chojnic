@@ -1,0 +1,67 @@
+{
+ "skan": 65,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "130",
+   "tekst": [
+    "Drugi Folwark nowo",
+    "zbudowani y ossadzo-",
+    "ni na Roliach pustich",
+    "W Domislawiu",
+    "Na ktorzi orzą Pustich Wlok 10 SDomisla-",
+    "wia, SHannsfelda 19, ktorich iescze nieroskopano,",
+    "Vradza sie na tem folwarku",
+    "barzo miernie, is rolie piascziste",
+    "Zita ozimie(g)o vradza sie kop | 300",
+    "Sktorich wißiewaią Czwierczien 220 A kopa",
+    "Czini Czwierczien 2 Czinią in Svm(m)a",
+    "Czwierczien | 600",
+    "Ostawa in Sum(m)a Czwierczien | 380",
+    "Jenczmienia vradza sie kop | 70",
+    "ßieczone(g)o, Czini kopa po 3 Czwiertnie, Czini",
+    "Czwierc(zien) in Svm(m)a | 210",
+    "Wißiewaią Jenczmienia Czwier(czien) | 40",
+    "Ostawa | 170",
+    "Owssa vradza sie sieczone(g)o kop | 130",
+    "Kopa Czini po 3 Wiertelie, fac(i)t Czwier(czien) | 390",
+    "Wißiewaią Owßa | 160",
+    "Ostawa nad wißianie Czwier(czien) | 230"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "131",
+   "tekst": [
+    "Summa Pieniendzi za zbo-",
+    "za folwarkowe nad wicho-",
+    "wanie dw, Folwarku czini ʘ",
+    "Summa zboza Folwar-",
+    "kow mianowitich pozo-",
+    "stalich po wisianiu",
+    "Zita ozimiego | Czwier(czien) | 550 per gr(oszy) 13",
+    "Jenczmienia | Czwier(czien) | 260 per gr(oszy) 9",
+    "Owßa | Czwier(czien) | 380 per gr(oszy) 6",
+    "Svmma pieniendzi, extimowania",
+    "mianowithe(g)o zboża, czini",
+    "Floren(ow): 392/10"
+   ]
+  }
+ ],
+ "streszczenie": "Drugi folwark koło Czarnego, dopiero założony na pustej ziemi w Domisławiu. Zboże z obu folwarków po siewie: 550 ćwiertni żyta, 260 jęczmienia i 380 owsa, wycenione razem na 392 złote 10 groszy.",
+ "osoby": [],
+ "miejsca": [
+  "Domisław"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Wszystkie rachunki się zgadzają, także wycena: 550 po 13, 260 po 9 i 380 po 6 groszy daje 392 złote 10 groszy (30 groszy na złoty). Na skanie 59 przy Hannsfelcie jest 31 pustych włók, tu wymieniono 19."
+}

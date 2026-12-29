@@ -1,0 +1,70 @@
+{
+ "skan": 74,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "148",
+   "tekst": [
+    "Svmma Dochodow, vroczi-",
+    "stich SBialoborka Mia-",
+    "steczka, y zetrzech Wszi",
+    "przilieglich mianowitich Floren(ow) 204",
+    "gr(oszy) 6",
+    "{[...]} Pieniendzi Gotowich Czinssowich zmlina y",
+    "Szieżior Floren(ow) | 78",
+    "Svmma Miodv Beczek | 2",
+    "Svmma Slodu wimiarnego Czwier(czien) | 30",
+    "Svmma Żita wimiarne(g)o Czwier(czien) | 130",
+    "Sum(m)a Owsa Gaiowego y Danne(g)o",
+    "Czwier(czien) | 150",
+    "Svmma Krup wimiarnich Jenczmienich",
+    "Czwier(czien) | 10",
+    "Svmma Kurow Dannich na każdi Rok",
+    "vt supra mianowitich | 246",
+    "Svmma Jaiecz Dannich Kop | 6."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "149",
+   "tekst": [
+    "Dochodi Folwarkow,",
+    "dw, do, Bialoborka przi-",
+    "lieglich.",
+    "Pierwssi Folwark, nowo od",
+    "dw liat, na roliach dawnich",
+    "zbudowani, y nowo rosko-",
+    "pani, Gruntu niedobre(g)o piasczi-",
+    "ste(g)o, Na ktorem sie vradza.",
+    "Żita ozimie(g)o sieczonego kop | 30",
+    "Sktorego kopa czini po trzi czwierthnie",
+    "Czini | 90",
+    "Wißiewaią na każdi Rok Czwier(czien) | 40",
+    "Ostawa Czwier(czien) | 50",
+    "Svm(m)a vrodzaiu Jenczmienia kop | 20",
+    "Czini kopa po 3 Czwiertnie, fac(i)t Czvier(czien) | 60",
+    "Wißiewaią Czwierczien | 15",
+    "Ostawa Czwier(czien) | 45",
+    "Svmma vrodzaiu Owssa kop | 30",
+    "Czini każda wedlie mlądzbi po 3 Czwierthnie",
+    "fac(i)t Czwier(czien) | 90"
+   ]
+  }
+ ],
+ "streszczenie": "Dochód Białego Boru z trzema wsiami: 204 złote 6 groszy rocznie, w tym gotówką 78 złotych, do tego miód, słód, zboże, 246 kur i 6 kop jaj. Potem pierwszy z dwóch folwarków, założony dwa lata wcześniej na piaszczystym gruncie.",
+ "osoby": [],
+ "miejsca": [
+  "Biały Bór"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Suma się zgadza z kwotami na skanach 70–73 (147 zł 14 gr, 9 zł 10 gr, 6 zł 2 gr 12 den., 21 zł 9 gr 6 den. i 20 zł za miód), jeśli grosz liczyć po 18 denarów. Kury i jaja też się zgadzają. Dopisek na lewym marginesie jest schowany w oprawie. Drugi numer na prawej stronie: 142."
+}

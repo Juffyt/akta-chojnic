@@ -1,0 +1,75 @@
+{
+ "skan": 66,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "132",
+   "tekst": [
+    "Svmma Summarum Pieniendzi",
+    "Gotowich tak Czinssowich ia-",
+    "ko Dannich, Mlinskich, Folwar-",
+    "kowich, do zameczku Amer-",
+    "stina na rok przichodzączich",
+    "czini lidzbi Polskiei Floren(ow): 614 / 7 / 9",
+    "Pieniendzi gotowich lidzbi Polskiei Flor(enow) | 155/20",
+    "Zita tak Mlinskie(g)o, iako folwarkowego wicho-",
+    "wania nieostawiaiąncz. Czwierczien | 640",
+    "{[...]estsiwe [...]exh: [...]ania}",
+    "Slodu Jenczmienne(g)o | Czwierczien | 30",
+    "Krup Jenczmiennich | Czwierczien | 10",
+    "Jenczmienia | Czwierczien | 260",
+    "Owscha | Czwierczien | 402",
+    "Kurow | 158",
+    "Jaiecz | kop | 15/30",
+    "Stei Sum(m)i mianowitei Pan Konarski",
+    "opowiadal onera niemalhe, A zwlascza",
+    "na Slugi ktorich chowa vstawicznich",
+    "8. Dlia nieBiespieczenstwa nieprzyia-",
+    "czielia, od Granicz thudzieß, dlia nie-",
+    "biespieczenstwa zdrowia swe(g)o podda-"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "133",
+   "tekst": [
+    "nich zlich liudzi, ktorem ßie niemoże przikrzicz,",
+    "bo gdzie bi ktorego Skaral, bandz winą, chocz",
+    "czem inßem, albo więzieniem, Wneth ßie vczie-",
+    "ka, do przyiacziol do Kaßub, ktorzi pothem ogni(em)",
+    "odpowiadaią, y palią, ~~kto~~ {te}mu spalili bili przi Bialo-",
+    "borku, folwark zbożem, nad tho Bidla kilkadzie-",
+    "ßianth pozabiali, y Slug kilkanasczie vrąbali,",
+    "Icz ßą liudzie vbodzi, Boga nieznaią, żiwnosczi",
+    "okrom chlieba żadnei niemaią, Bo Grochow Ka-",
+    "pust Rzep Jagiel Pasternakow, Marchwie nie-",
+    "maią, Jeno Jarmuß a Brukieph czo wpolsże,",
+    "żowią Broskieff them ziwi,"
+   ]
+  }
+ ],
+ "streszczenie": "Dochód zameczku w Czarnem razem: 614 złotych 7 groszy 9 denarów rocznie. Konarski skarży się na koszty: trzyma ośmiu ludzi służby dla bezpieczeństwa, bo ukarani poddani uciekają na Kaszuby, a potem grożą ogniem. Spalili mu folwark ze zbożem pod Białym Borem, zabili kilkadziesiąt sztuk bydła i porąbali kilkunastu służących. Jedzą tylko chleb, jarmuż i brukiew.",
+ "osoby": [
+  [
+   "Pan Konarski",
+   "Konarski",
+   "dzierżawca Czarnego i Białego Boru",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Czarne",
+  "Biały Bór"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Suma zgadza się z rachunkami na skanach 63 i 65 (221 zł 27 gr 9 den. i 392 zł 10 gr). Dopisek na lewym marginesie jest częściowo schowany w oprawie. Wyraz przed „mu spalili” jest poprawiany."
+}

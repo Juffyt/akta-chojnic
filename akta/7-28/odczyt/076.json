@@ -1,0 +1,80 @@
+{
+ "skan": 76,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "Drugi Folwark, nad Mia-",
+    "steczkiem, od siedmi liat",
+    "przes, Pana Konarskie(g)o",
+    "zalożoni, y zbudowani",
+    "Na Grunczie nowem srzedniego vrodzaiu, nowo",
+    "roskopani, y postanowioni nakladem wielkie(m)",
+    "ktorego niemasch pewnei miari Rol, Bo,",
+    "okręgami miedzi liaschem, y miedzi Borem",
+    "roskopani.",
+    "Vradza sie na tem Fol-",
+    "warku Roku rodziwe(g)o",
+    "Żita ozimie(g)o kop 100 Czini kopa po 3,",
+    "Czwierthnie fac(i)t Czwierczien | 300",
+    "Wißiewaią na zimę Czwierczien | 120",
+    "Ostawa Czvierczien | 180",
+    "Jenczmienia vradza sie kop | 40",
+    "ktori thamże Czeliadz folwarkowa strawi",
+    "Bo owßa ani zboża inße(g)o nießiewaią",
+    "Dom te(g)o folwarku nowo zbu-",
+    "dowani Wktorem iest Sien y Jzba komin Piecz,",
+    "Okna trzi Wizbie vJzbi pothrzebne zamknie-",
+    "nie y vßieni Tamże komora SZizbi Wbok",
+    "Zbudowana zamczista Dom pobithi Draniczą"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "153",
+   "tekst": [
+    "Przi them Domu chliewi nowę, y Stodola zbu-",
+    "dowane, nowo wedlie pothrzebi Bidla, y we-",
+    "dlie zachowania vrodzaiu zboża.",
+    "Summa zboża, Sgum-",
+    "na mianowite(g)o, wtore(g)o",
+    "Folwarku przi Bialo-",
+    "borku,",
+    "Zita Czwierczien | 180",
+    "Svmma Summarum zboża",
+    "Folwarkow dw, pozosta-",
+    "lego w Bialoborku.",
+    "Zita | Czwierczien | 240",
+    "Jenczmienia | 45",
+    "Owßa | 50",
+    "Svmma za przerzeczone zboża",
+    "extimowane, czini",
+    "Floren(ow) 127/15"
+   ]
+  }
+ ],
+ "streszczenie": "Drugi folwark pod Białym Borem, założony przez Konarskiego siedem lat wcześniej na polanach wyrąbanych między lasem a borem. Zboże z obu folwarków wyceniono na 127 złotych 15 groszy.",
+ "osoby": [
+  [
+   "Pana Konarskie(g)o",
+   "Konarski",
+   "dzierżawca Białego Boru",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Biały Bór"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Żyta z obu folwarków wychodzi 230 ćwiertni (50 i 180), a pisarz podał 240 i od tej liczby policzył wycenę (240 po 13, 45 po 9 i 50 po 6 groszy daje 127 złotych 15 groszy). Na lewej stronie nie widać numeru (152); drugi numer na prawej: 144."
+}

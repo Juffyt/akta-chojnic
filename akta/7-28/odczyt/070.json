@@ -1,0 +1,89 @@
+{
+ "skan": 70,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "140",
+   "tekst": [
+    "Pierwsse Jezioro Tesentin, przi Gra-",
+    "niczi Pomorskiei, Wktorem Thoni Niewodowich",
+    "6: ktorego polowicze vżiwa kxiąże Pomorskie,",
+    "Drugiei Pan Konarski, ku wichowaniu ßwemu.",
+    "Awsakże vczinicz moze wedlie polow zimie, ci-",
+    "tra vel vltra, nad wichowanie Grziwien 5.",
+    "Czo czini lidzbi Polskiei fl. | 3 | 10",
+    "Drugie Jezioro Lapsk, wktore bieżi",
+    "Rzeka Biala podlieglą Miastu, przeß Jezioro Te-",
+    "ßentin, Ma thoni Niewodowich wielkich 3: Prze-",
+    "wlocznich 5: ktore wedlie polow zimi, nad wi-",
+    "chowanie vczinicz może, Grziwien 8",
+    "Czo czini lidzbi Polskiei fl. | 5 | 10",
+    "Trzeczie Jezioro wielkie Belsk.",
+    "ktorego iest nadlużą mylią Polską, na ßerżą,",
+    "Morgi 2: Wktore bieżi Rzeka biala, Polawia-",
+    "yą ßie wniem Sczuki, y Ribi inße, Jeno iß tha(m)",
+    "wtem kraiu Rib wßendzie doßicz, ktorich nieka-",
+    "żdi kupuye, A wsakże vczinicz może, nad za-",
+    "placzenie Sieczi, y Robothnikom, wedlie polow,",
+    "Alie niezawzdi Pruskich Grziwien 15: Czinią fl. | 10",
+    "Czwarte Jeziorko niewielkie, wedlie",
+    "Folwarku iego stoyącze, ktore zowią Withemfelts,",
+    "Sktore(g)o Jeziorka Rzeczka idzie wstaw zbudo-",
+    "wani nowo, To nieczini nicz pożithku pienieżne(g)o,",
+    "ieno lowią ku pothrzebie zamkowej.",
+    "Staw nowo zbudowani przesz P."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "141",
+   "tekst": [
+    "Konarskie(g)o, Jest niemali, tak nadlużą,",
+    "iako na Serżą, na Grunczie dobrem przeß",
+    "P. Konarskie(g)o, niemalem kostem zbudowani,",
+    "Wktorem gdi bi Rib bila wielkoscz, rozmnożo-",
+    "na, mogl bi vczinicz wielki pożitek, A może",
+    "bicz ßnadnie zieżior naribioni.",
+    "Kosczioł w Miasteczku, Pleban orze",
+    "Wlok Ses, Do te(g)o Koscziola przisluchaią",
+    "Wieski przilieglie Bialoborku.",
+    "Sum(m)a Dochodow vroczistich",
+    "Miasta Bialoborku Czini Floren(ow) 147/14",
+    "Pieniendzi gotowich Sczinßu zląk y Sziezior",
+    "fl. | 47/10",
+    "{To iest} Slodu Jenczmienne(g)o | Czwierczie(n) | 30",
+    "Zita wimiarnego | Czwierczie(n) | 120",
+    "Owßa Gaiowego | Czwierczie(n) | 140",
+    "Krup wymiarnich | Czwierczie(n) | 10",
+    "Kurow Dannich | 154",
+    "Przitem Miasteczku wokrąg iest",
+    "Pvscza wielka Borowa, y liessna,",
+    "przi ktorem też iest Liasch nye-",
+    "mali Czißowi"
+   ]
+  }
+ ],
+ "streszczenie": "Cztery jeziora pod Białym Borem w 1564 roku: Tesentin (pół należy do książąt pomorskich), Łapsk, wielki Bielsk ze szczupakami i małe Withemfelts, a do tego duży nowy staw Konarskiego. Miasto daje rocznie 147 złotych 14 groszy, z tego gotówką 47 złotych 10 groszy. Wokół jest wielka puszcza i las cisowy.",
+ "osoby": [
+  [
+   "Pan Konarski",
+   "Konarski",
+   "dzierżawca Białego Boru",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Biały Bór"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Gotówka zgadza się z rachunkami na skanach 68–70 (bez niepewnego jeszcze dochodu z tartaku). „Belsk” to jezioro Bielsko. „Toń” – miejsce zaciągu niewodu. Przy górnym brzegu prawej strony drugi numer, 138."
+}

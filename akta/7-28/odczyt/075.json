@@ -1,0 +1,69 @@
+{
+ "skan": 75,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "150",
+   "tekst": [
+    "Wißiewaią Czwierczien | 40",
+    "Ostawa nad naßienie Czwierczien | 50",
+    "Svmma zboża, Sgumna",
+    "mianowitego Folwar-",
+    "ku, przi Bialoborku,",
+    "Czini.",
+    "Svmma Zita | Czwier(czien) | 50",
+    "Svmma Jenczmienia | Czwier(czien) | 45",
+    "Svmma Owssa | Czwier(czien) | 50",
+    "Lank wtem Folwarku",
+    "pothrzeba Folwarku"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "151",
+   "tekst": [
+    "Budowanie wtem Fol-",
+    "warku,",
+    "Starodawne, wktorem Dom po kaßubsku",
+    "sbudowani, Jest wniem Schien Biala, Sko-",
+    "minem ßrzednia, Przi niei Jzba niemalha,",
+    "Wktorei okna trzi, lawi, Stoli, y naczinia,",
+    "domowego doßicz. Naprzecziwko thei Jzbie,",
+    "Jzdebka mala, o dw Oknach, Wktorei Piecz",
+    "prosti tamże nabial chowaią zamknieniem",
+    "pothrzebnem,",
+    "Sbudowal tego Roku Pan Konarski",
+    "Stodolę nyemalhą, dlia chowania zboża, nie-",
+    "malem nakladem, o yednem kliepisku, Slo-",
+    "mą possitha, Drzwi zamcziste, Tegoß Roku",
+    "dlia Bidla zbudowal, chliew wielki, y Owczar-",
+    "nią, wktorei Bidla doßicz, y owiecz, wloßne(g)o",
+    "Pana Konarskie(g)o ktore(g)o on za pieniądze",
+    "ßwe nabil"
+   ]
+  }
+ ],
+ "streszczenie": "Folwark pod Białym Borem w 1564 roku: stary dom zbudowany „po kaszubsku”, z białą sienią, kominem i izbą o trzech oknach. Konarski postawił tego roku stodołę, duży chlew i owczarnię.",
+ "osoby": [
+  [
+   "Pan Konarski",
+   "Konarski",
+   "dzierżawca Białego Boru",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Biały Bór"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "WAŻNE dla regionu: opis kaszubskiego domu z 1564 roku. Drugi numer na prawej stronie: 143."
+}
