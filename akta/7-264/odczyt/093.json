@@ -1,0 +1,57 @@
+{
+ "skan": 93,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 99v",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 100",
+   "tekst": [
+    "INWENTARZ STA=",
+    "rostwa Stüchowskie(g)o za=",
+    "arendowane(g)o przess Krola Je(g)o",
+    "M(oś)ci Je(g)o M(oś)ci Panu Ludwikowj",
+    "Waierowi Dzierzawcy Sta=",
+    "rostwa Koscierzynskie(g)o. Przes",
+    "Jana Białobrzeskie(g)o od skarbu",
+    "spisany.",
+    "Die 22 Decembris.",
+    "ANNO",
+    "1.6.1.0."
+   ]
+  }
+ ],
+ "streszczenie": "Karta tytułowa inwentarza starostwa człuchowskiego z 22 grudnia 1610 roku. Król wydzierżawił starostwo Ludwikowi Wejherowi, dzierżawcy starostwa kościerskiego. Spis zrobił w imieniu skarbu Jan Białobrzeski.",
+ "osoby": [
+  [
+   "Ludwikowj",
+   "Ludwik Wejher",
+   "dzierżawca starostwa człuchowskiego i kościerskiego",
+   "Człuchów"
+  ],
+  [
+   "Jana Białobrzeskie(g)o",
+   "Jan Białobrzeski",
+   "spisujący z ramienia skarbu królewskiego",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Kościerzyna"
+ ],
+ "daty": [
+  "1610-12-22"
+ ],
+ "uwagi": "Karta 99v niezapisana. Nazwisko Waier w następnym wierszu. Pod tytułem na karcie 100 słaby dopisek „1628”, zapewne późniejszy."
+}

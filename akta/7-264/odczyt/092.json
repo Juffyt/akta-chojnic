@@ -1,0 +1,36 @@
+{
+ "skan": 92,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 97v",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 98",
+   "tekst": [
+    "Do Wilgosłowskiego sprawy nalezy"
+   ]
+  }
+ ],
+ "streszczenie": "Pusta karta i dawna okładka z dopiskiem, że papiery należą do sprawy Wilgosłowskiego.",
+ "osoby": [
+  [
+   "Wilgosłowskiego",
+   "Wilgosłowski",
+   "osoba, której sprawy dotyczą papiery",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": "Karta 97v niezapisana. Nie wiadomo, o jaką sprawę chodzi."
+}

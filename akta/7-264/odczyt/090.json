@@ -1,0 +1,64 @@
+{
+ "skan": 90,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 94v",
+   "tekst": [
+    "Od poprawy okien w Ryntarzu wielkie(m) | | 26",
+    "Summa sklarzowj R | 7 | 2",
+    "Zdunowy",
+    "Od poprawy piecow przy zamku R | 1 | 20",
+    "Mulárzowj",
+    "Od roboty przy zamku R | 2 |",
+    "Od roboty znowu rozney i od piecow R | 8 |",
+    "Summa mularzowj R | 10 |",
+    "Bednarzowj",
+    "Za beczek 33. do miodu czy(n)szowe(g)o R | 4 | 12",
+    "Za ceber do kuchniey | | 6",
+    "Za węborek do folwarku strzeciskie(g)o | | 4",
+    "Za Achteli 5. do masła przechlewskie(g)o | | 10",
+    "Za Achteli 9. do masła Kałdowskie(g)o | | 18",
+    "Summa bednarzowi R | 6 | 6"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 95",
+   "tekst": [
+    "Płociennikowj",
+    "Od robienia płotna do miechow słodo:",
+    "wych łokci 80. | | 24",
+    "Powroznikowj",
+    "Od robienia postronkow do potrzeby",
+    "zamkowey i za sztelgarn do niewodo: R | 1 | 22",
+    "Confisarzowj",
+    "Od poprawy kotłow i łyzek kuche(n)nych | | 12",
+    "Exposita na chmiel.",
+    "Za chmielu kor 83 per gr 10. R | 27 | 20",
+    "Za chmielu kor 15½ per gr 12 R | 10 | 6",
+    "Za korcy 37½ per gr 12 R | 15 |"
+   ]
+  }
+ ],
+ "streszczenie": "Zapłaty dla rzemieślników pracujących na zamku człuchowskim w latach 1609–1610: szklarz, zdun, murarz, bednarz, płóciennik, powroźnik i konwisarz naprawiający kotły. Potem wydatki na chmiel do browaru.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Strzeczona",
+  "Przechlewo",
+  "Kałdowo"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze/denary. Bednarz: z pozycji wychodzi 5 złotych 20 groszy, pisarz podał 6 złotych 6 groszy. Przy chmielu 15½ korca po 12 groszy nie daje 10 złotych 6 groszy (tyle dałoby 25½). „Achtel” to beczułka na masło, „confisarz” to konwisarz. „Ryntarz” to refektarz, czyli duża sala jadalna."
+}
