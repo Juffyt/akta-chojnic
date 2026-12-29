@@ -1,0 +1,85 @@
+{
+ "skan": 127,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "254",
+   "tekst": [
+    "Svmma,",
+    "Zita, albo Mąki mianowitich, do",
+    "zAmku na zupelni Rok przicho-",
+    "dzanczich, Szmlinow, tak Miescz-",
+    "kich, iako Wssiam podlieglich,",
+    "Czwierczien 630",
+    "Svmma",
+    "Loiu od Rzeżnikow, do zamku na Rok przi-",
+    "chodzancze(g)o, z miasteczek mianowitich,",
+    "Kamion 11",
+    "Svmma,",
+    "Pieprzu, do zamku przichodzancze(g)o, od Mie-",
+    "sczan, Choinicz Librę 10",
+    "Svmma",
+    "Owssa Dannego, tak Szmia-",
+    "steczek, iako ze Wschi, od",
+    "Gburow, y Soltischow, mianv-",
+    "iancz in Svmmam Owiesz,",
+    "Chelmienski, y Wieczni, do,",
+    "Zamku na Rok przichodzącze(g)o",
+    "Czvierczien 1869",
+    "Slvchowa 49 1/2 | Schoinicz 200 | SRichnowa 50",
+    "Slichtania 51 | Swierzchowa 72 | Sdembnicze 72"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "255",
+   "tekst": [
+    "SPolienicze 64 1/2 | SziaCzinkow 81 | Skrizwelta 91",
+    "SPrußwolda 33 | Szrozwelda 54 1/2 | Speterswolda 58",
+    "Z Anderswolda 101 | Sblankfelda 98 | Szmoßini 31",
+    "SPrzechiliewa 61 | Smalich choiniczek 49 | Skoczalie 32",
+    "SFerstnowa 59 | Szrzeczenicze 68 | znowei czerkwie, 26",
+    "Szbrzezna 71 | Stemborna 79 | Sbucholcza 97",
+    "Sbiskupnicze 86 | Skrampska 62 1/2 | Stręczona 72",
+    "Summa Gęssi, tak Dannich, iako wiecznich,",
+    "do zamku na Rok, wedlia mianowania wi-",
+    "żei przichodzanczich, 202",
+    "Summa kurow Dannich, do zamku ze wssi",
+    "mianowitich przichodzanczich, 2146",
+    "Svmma Jaiecz Dannich, zewssi wiżei miano-",
+    "witich, przipadaianczich, kop 165/10,"
+   ]
+  }
+ ],
+ "streszczenie": "Podsumowanie danin dla zamku w Człuchowie: 630 ćwiertni żyta z młynów, 1869 ćwiertni owsa, 202 gęsi, 2146 kur i 165 kop jaj rocznie. Mieszczanie Chojnic dają 10 funtów pieprzu i 200 ćwiertni owsa.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Chojnice",
+  "Chojniczki",
+  "Rychnowy",
+  "Wierzchowo",
+  "Dębnica",
+  "Polnica",
+  "Przechlewo",
+  "Mosiny",
+  "Koczała",
+  "Rzeczenica",
+  "Nowa Cerkiew",
+  "Brzeźno",
+  "Biskupnica",
+  "Krępsk",
+  "Stręczona"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "WAŻNE dla Chojnic. 27 liczb z wykazu owsa daje dokładnie 1869, tyle, ile podał pisarz. Drugi numer na prawej stronie: 194."
+}

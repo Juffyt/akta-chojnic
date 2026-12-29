@@ -1,0 +1,109 @@
+{
+ "skan": 128,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "256",
+   "tekst": [
+    "Rewidowanie Docho-",
+    "dow, Szieżior, do Staro-",
+    "stwa Sluchowskie(g)o przi-",
+    "nalieżanczich popissanie",
+    "Pierwsse Dochodi Szribi-",
+    "twiei, Jezior wielkich, przeß",
+    "ktore, rzeka Bra bieżi",
+    "Ktorich jezior iako niżei napißano iest czteri, na,",
+    "ktorich Niewodami wielkiemi czaßu zimi lowią",
+    "po liedzie,",
+    "Pierwsse Jezioro lukom, pulmilie",
+    "od Miasteczka Choinicz, nad wieską charzikowę",
+    "lieżancze, iest wielkie na dlużą milią kassubską,",
+    "Naserza miesczi ßerokie, a wdrugich stronach wą-",
+    "skie, liedwo na 60 Prentow, Przeß tho jezioro bieżi",
+    "Rzeka Bra, koniczami ktorego iest glembokoscz",
+    "Sążon 18: Naniem zlawiaią zimie wielkich Nie-",
+    "wodowich 29: Thoni, Na them jezierze lowią ßię,",
+    "kliescze, Ploczicze, Okunie, Sczuka rzadka, ktore(g)o",
+    "Spolow Dochod niżei zinßemi napissan,",
+    "Do tego Jeziora, wczieliaią ßię ziemianie",
+    "Jezierszi, y Powalsczi, iß mayą brzeg",
+    "swoi, Mieniącz ßię miecz Prziwilieie, kto-",
+    "rich nam Rewizorom nieokazowali, ani"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "257",
+   "tekst": [
+    "Listow zadnich, za czo abi dali lowieniu,",
+    "pokoi, Thedi od niebosczika Pana Woie-",
+    "wodi Poznańskie(g)o, dano iem Jeziorko",
+    "Boruni, ktorego wżiwaniu ßą",
+    "Drugie Jezioro Krampsko, ktore(g)o",
+    "iest na dobrą mylie na dlużą, Poprzecz barzo wą-",
+    "skie, Na ktorem w wieliu miesczach, nielowią,",
+    "poprzecz, ieno wzdluß, dlia wąskosczi, przeß to,",
+    "Jezioro Rzeka Bra bieżi, miedzi Wßiami prze-",
+    "rzeczonemi krampskiem, Ferstinowem, kroliew-",
+    "skiem, Sdrugiei stroni miedzi Wßiami Ziemian-",
+    "skiemi, Niedankiem, Sczithnem, Zawadą, Pako-",
+    "thilskiem, W ktorem jezierze Wschi przerzeczo-",
+    "nich, Panowie maią wolnoscz lowienia Rib, cza-",
+    "ßu liethnego, Wlokiem, na czo Prawa maią, od",
+    "krolia Je(g)o M(iłoś)czi, dlia brzegow wloßnich swich,",
+    "ktorego Jeziora Dochod Spolow, vrocziste(g)o niżei",
+    "napißan bendzie,",
+    "Wtem Jezierze Thoni Niewodowich wielkich",
+    "25: Na ktorem vlawiayą ßię, Sczuka, jasv,",
+    "Okvnie, Czerthi, Ploczicze, Pstrąg, kliescz, rządko,",
+    "Trzeczie Jezioro koniussewo, pul-",
+    "milie na dlużą, Poprzecz czteri staię, przeß ktore,",
+    "Rzeka Bra bieżi, Na ktorem Thoni z Niewodo-",
+    "we, przewlocznich siedm, Tho Jezioro dlia zarosli",
+    "y glembokosczi, na wieliu miescz powiadali przed,",
+    "nami Rewizormi, chlopi, niema polow, Wktore(m)",
+    "Riba pospolita, niewielka vlawia ßię, ktorego,"
+   ]
+  }
+ ],
+ "streszczenie": "Opis wielkich jezior, przez które płynie Brda. Pierwsze to Łukom, dziś Jezioro Charzykowskie, pół mili od Chojnic, głębokie na 18 sążni; zimą spod lodu łowi się leszcze, płocie i okonie. Szlachcie Jezierskim i Powalskim oddano małe jezioro Boruni, żeby nie przeszkadzali w połowach. Dalej jeziora Krępsko i Koniussewo.",
+ "osoby": [
+  [
+   "Jezierszi",
+   "Jezierscy",
+   "ziemianie z brzegiem przy jeziorze Łukom",
+   ""
+  ],
+  [
+   "Powalsczi",
+   "Powalscy",
+   "ziemianie z brzegiem przy jeziorze Łukom, dostali jezioro Boruni",
+   ""
+  ],
+  [
+   "Pana Woie-",
+   "nieboszczyk wojewoda poznański",
+   "dał ziemianom jezioro Boruni",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Charzykowy",
+  "Krępsk",
+  "Szczytno",
+  "Pakotulsko",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "WAŻNE dla Chojnic i Charzyków. „Boruni” to jezioro przy Małych Chojniczkach ze skanu 110, tam zapisane jako „Baruni”. Trzecie jezioro, „Koniussewo”, to zapewne dzisiejsze Końskie (niepewne). Zakończenia „spolow” i „polow” znaczą połów ryb. Drugi numer na prawej stronie: 195."
+}

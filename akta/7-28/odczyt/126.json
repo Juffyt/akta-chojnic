@@ -1,0 +1,77 @@
+{
+ "skan": 126,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "252",
+   "tekst": [
+    "Zamknienie Sumownę, mia-",
+    "nouitich Dochodow uro-",
+    "czistich,",
+    "Summa Summarum, Doc-",
+    "hodow wsistkich miano-",
+    "witich, z Miast, ze Wssi, z,",
+    "Mlinow, z ląnk, z naimu, lo-",
+    "wienia rib wolnego, tak Czin-",
+    "sowich pienieznich, iako po,",
+    "spolitich, przes Rok zupelni",
+    "do zamku Sluchowskiego,",
+    "przipadaianczich, czini,",
+    "Floreni 2578/10/9",
+    "Summa Pieniendzi gotowich Czini",
+    "{To iesth we-",
+    "dlie miano-",
+    "withego ex-",
+    "timowania}",
+    "[...] Grziwien Pruskich, na Polską reduco-",
+    "waną,",
+    "Floren(i) 1200/11/9",
+    "Summa Pssenicze danei z Rol Miasteczka,",
+    "z Rol Choinicz przichodzanczei zamkowi,",
+    "na każdi Rok miari Gdańskiei,",
+    "Czwierczien, 200"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "253",
+   "tekst": [
+    "Svmma",
+    "Slodow Jęnczmiennich mia-",
+    "nowitich, do zamku przesz,",
+    "zesczie Roku przipadaian-",
+    "czich, czwierczien miari,",
+    "Gdanskiei Czwierczie(n) 550",
+    "Svmma",
+    "Jęnczmieniow Dannich, do",
+    "Zamku, iako wiżei miano-",
+    "wano, przipadaianczich",
+    "Czwierczien 349 1/2",
+    "Svmma.",
+    "Zita Dannego, wiżei mia-",
+    "nowitego, do zAm-",
+    "ku przichodzanczego,",
+    "na Zupelni Rok",
+    "Czwierczie(n), 349 1/2"
+   ]
+  }
+ ],
+ "streszczenie": "Podsumowanie całego starostwa człuchowskiego: rocznie 2578 złotych 10 groszy 9 denarów, z tego 1200 złotych gotówką. Pola Chojnic dają zamkowi 200 ćwiertni pszenicy rocznie, do tego dochodzi 550 ćwiertni słodu.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "WAŻNE dla Chojnic: 200 ćwiertni pszenicy z pól miasta. Przed „Grziwien Pruskich” mały nieczytelny dopisek z liczbą. Jęczmień i żyto mają tę samą liczbę, 349 1/2. Drugi numer na prawej stronie: 193."
+}
