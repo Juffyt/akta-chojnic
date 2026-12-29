@@ -1,0 +1,86 @@
+{
+ "skan": 91,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "182",
+   "tekst": [
+    "Wiesz Lichtanie, 2a",
+    "Siedzi nad Jeziorem Sluchowskiem: na Grunczie,",
+    "Piasczistem, wetrzech Poliach",
+    "Ma wlok in Sum(m)a 64",
+    "{Tho iesth}",
+    "Soltiskich | wlok | 6",
+    "Plebanskich | 4",
+    "Liemanskich wolnich | 4",
+    "Pustich wzarosli Borowei | 16",
+    "Osiadlich wlok czinsowich 34",
+    "Naktorich Gburow 17: placzą: zWloki per, gr(oszy) 20",
+    "Czinią in Sum(m)a fl. | 22 | 20",
+    "Kurow dannich zwloki 2: Jaiecz 10: facit",
+    "in summa zwlok 34,",
+    "Kurow 68",
+    "Jaiecz kop 5/40",
+    "Owssa chelmienskiego Gburzi Soltiß i",
+    "Liemani zwloki po Korczu facit Cor(etos) 34",
+    "Owssa vieczne(g)o Gburowie zoßiadlosczi per,",
+    "Cor(etos) 1 placzą, czini Cor(etos) 17",
+    "Gęssi wiecznich Gburzi manu co(n)iuncta placzą 4",
+    "Kaczmarz ieden maiąncz po 2 Morgu roliei"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "183",
+   "tekst": [
+    "W każdem Poliu placzi do zamku czinsu vrocziste(g)o gr(oszy) | 20",
+    "Naimv Ribaczkie(g)o zwolne(g)o lowienia Rib w Jezie-",
+    "rzech skladaią Gburzi thei wschi na rok kasdi",
+    "fl. | 1 | 2",
+    "Robota Gburow",
+    "Wsseliaka do Folwarku Caldowa: ilie potrzeba iest,",
+    "Odwoz do Gdanska Gburzi z żitem: Soltißi do Toru-",
+    "nia z Miodem winni,",
+    "Koscziol wtei Wssi",
+    "Podawania Crolia Je(g)o M(iloś)czi Pleban orze Wloki 4",
+    "Daią mu Gburzi zwloki i Soltißi i Liemani, po Czwier-",
+    "tni zboża, iako inße Wßi, Od Sacrame(n)tu per d(enarow) 12",
+    "Dziesienczina",
+    "Piemczna[?] z każdei wloki per gr(oszy) 3/6 Arczibisku-",
+    "powi do Kamienia, przichodzi",
+    "Granicza",
+    "Szrichnowem, ZJacznikami, wßiami Croliewskie(m)i",
+    "A zmankowem i z Dembniczą ziemianskiemi,",
+    "Summa Dochodu Lichtana Floreni 39/[...]",
+    "Pieniendzi gotowich flor(enow) 24/12",
+    "Owssa chelmi(n)skie(g)o i wieczne(g)o Cor(etos) 51",
+    "Gęßi 4",
+    "Kurow, 68",
+    "Jaiecz Kop 5 /40"
+   ]
+  }
+ ],
+ "streszczenie": "Wieś Lichtanie nad jeziorem Człuchowskim w 1564 roku: 64 włóki, z czego 16 zarosło borem, 17 gburów i karczmarz. Gburzy składają się na prawo do łowienia ryb.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Kałdowo",
+  "Gdańsk",
+  "Toruń",
+  "Rychnowy",
+  "Jęczniki",
+  "Dębnica",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Włóki, czynsz, gotówka i owies się zgadzają. Grosze w sumie końcowej ucięte na brzegu. Dzisiejszej nazwy wsi Lichtanie nie ustalono. „Piemczna” to zapewne „pienięczna” (pieniężna). Na prawej stronie drugi numer 158, powtórzony po skanie 90."
+}

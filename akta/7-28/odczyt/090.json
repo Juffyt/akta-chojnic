@@ -1,0 +1,75 @@
+{
+ "skan": 90,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "Owssa Chelmienskiego",
+    "Po iednem Korczu zwloki facit Czwierczie(n) 28",
+    "Soltissi: Z Gburami owssa zwloki per cor(etos) 1 ~~fc~~",
+    "facit cor(etos) 8",
+    "Owssa Viecznego",
+    "z Domu każdi Gbur swego facit Cor(etos) 14",
+    "Gęssi Wiecznich",
+    "Gburzi placzą 4",
+    "Robota do Folwarku Kaldowa pod",
+    "Zamkiem",
+    "Robią robotę wsseliaką czo iem roskażą Tho iest,",
+    "Sarwarkuią wozem, orzą pewną częscz roliei, kto-",
+    "rą sprzataią do Gumna Odwosz winni do Gdan-",
+    "ska z żitem Soltissi z Miodem do Torunia,",
+    "Koscziol",
+    "Koscziol podawania Croliewskie(g)o: Pleban ktore-",
+    "mu Gburzi: a Soltissi z wloki, placzą po Pulcz-",
+    "wierthi żita owßa Pulczwierthi Od Sacra-",
+    "mentu per d(enarow) 12",
+    "Dziesienczinę",
+    "Arczibiskupowi do Kamienia z każdei Wlo-"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "181",
+   "tekst": [
+    "Wloki per gr(oszy) 3 d(enarow) 12 placzą",
+    "Granicza",
+    "Z Lichtaniem: Brzeziniem SMieswiencziem, Wßią",
+    "Ziemianską: z Drugiei stroni z Kielpine(m) Wßią",
+    "Croliewską,",
+    "Puscza",
+    "Borowa wktorei ßą Barczi: Zktorich Miod do,",
+    "zamku, Bartniczi placzą: ograniczona: o ktorem,",
+    "bendzie napissano niżei,",
+    "Summa Dochodow",
+    "Richnoua czini Floren(ow) | 33 | 21 | 6",
+    "{To iesth} Pieniendzi gotowich flor(enow) 19/18",
+    "Owsa chelmienskie(g)o i Vieczne(g)o Cor(etos) 50",
+    "Kurow 56",
+    "Gęßi 4",
+    "Jaiecz kop 4/40"
+   ]
+  }
+ ],
+ "streszczenie": "Rychnowy w 1564 roku: gburzy robią na folwarku Kałdowo, wożą żyto do Gdańska, a sołtysi miód do Torunia. Wieś daje zamkowi 33 złote 21 groszy 6 denarów rocznie.",
+ "osoby": [],
+ "miejsca": [
+  "Rychnowy",
+  "Kałdowo",
+  "Gdańsk",
+  "Toruń",
+  "Kamień Krajeński",
+  "Kiełpin"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Gotówka i owies się zgadzają. Nazwy wsi granicznych podano dosłownie. Drugi numer na prawej stronie: 158."
+}

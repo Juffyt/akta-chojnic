@@ -1,0 +1,68 @@
+{
+ "skan": 89,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "Okolo tego Miasteczka drzeua,",
+    "dereniowego barzo wielie: alie nie,",
+    "wielkiego: A ktemu rzadko prosti",
+    "naidzie,",
+    "Summa Dochodow,",
+    "vroczistich Miastecz-",
+    "ka Ferlianda do Sta-",
+    "rostua Sluchowskie(g)o",
+    "przidaianczich Floreni | 200 | 10",
+    "{Tho iest} Pieniendzi gotowich flor(enow) 137/1",
+    "Slodu Jenczmianne(g)o zmlina Czwiercz(ien) 50",
+    "Mąnki do zamku Czwiercz(ien) 90",
+    "Kurow, 164",
+    "Loiu od Rzeznika kamien 1"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "179",
+   "tekst": [
+    "Prouenti Wssi do Sta-",
+    "rostua Sluchowskie(g)o",
+    "Pierwssa Viesz",
+    "Richnouo",
+    "Ma wlok wsistkich in",
+    "Summa .40, Tho iest,",
+    "Soltiskich | 8",
+    "Kosczielnich | 4",
+    "Osiadlich ktore orzą Gburow 14 W,",
+    "liczbie 28 placzą per gr(oszy) 20 faciunt fl. | 18 | 20",
+    "Kurow",
+    "Po Dwu zwloki faciunt Kurow 56",
+    "Jaiecz",
+    "Po 10 zwloki faciunt Jaiecz kop 4/40",
+    "Kaczmarz 1 {Roliei nie} gr(oszy) 15",
+    "{ma, placzi czinsu}",
+    "Lancznego",
+    "Od lak sieczenia w Borach Bartniczich gr(oszy) | 13",
+    "Gburzi thei wschi placzą"
+   ]
+  }
+ ],
+ "streszczenie": "Debrzno daje zamkowi 200 złotych 10 groszy rocznie, a wokół miasteczka rośnie dużo drzew dereniowych. Potem zaczyna się opis wsi starostwa: pierwsza to Rychnowy – 40 włók, 14 gburów i karczmarz.",
+ "osoby": [],
+ "miejsca": [
+  "Debrzno",
+  "Człuchów",
+  "Rychnowy"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Gotówka się zgadza (109 zł 10 gr, 26 zł 26 gr i 25 gr). „Łączne” – opłata za koszenie łąk w borach bartnych; to wyjaśnia słowo „Lancznego” na skanie 81. Dopiski przy karczmarzu drobnym pismem. Drugi numer na prawej stronie: 157."
+}

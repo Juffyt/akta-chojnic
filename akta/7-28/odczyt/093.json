@@ -1,0 +1,67 @@
+{
+ "skan": 93,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "186",
+   "tekst": [
+    "Ze Wßią ziemianską Mankowem i zbrumuelte(m)",
+    "zstroni iednei Szdrugiei z Buholthem, i zIaczinskai[?],",
+    "Summa Dochodow,",
+    "Wszi Vierzchouei czini Floren(ow) | 91 | 26 | 12",
+    "Pieniendzi gotowich Flor(enow) 36/20",
+    "żita z Mlina Cor(etos) 80",
+    "Owßa chelmienskie(g)o i Viecznego Cor(etos) 72",
+    "Kurow 88",
+    "Gęßi 4",
+    "Jaiecz Kop 7/20"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "187",
+   "tekst": [
+    "Wiesz, Dembnicza 4a",
+    "Nad Jeziorem Sluchowskiem: na Grunczie Boro-",
+    "wem, Piasczistem: wetrzech Poliach: robi do Fol-",
+    "warku zamkowego:",
+    "Ma wlok in Sum(m)a 58",
+    "{Tho iesth}",
+    "Soltiskich | wlok | 6",
+    "Plebanskich | 4",
+    "Osiadlich na ktorich Gburow 22 | 44",
+    "Pustich | 4",
+    "Zossiadlich Wlok placzą z każdei wloki per gr(oszy) 20",
+    "czinsu vrocziste(g)o Facit fl. | 29 | 10",
+    "Kurow po 2 Jaiecz per 10 Facit,",
+    "zwloki kasdei ossiadlei",
+    "Kurow 88",
+    "Jaiecz kop 7/20",
+    "Owssa Chelmienskie(g)o Soltißi i Gburzi",
+    "zwloki per Cor(etos) 1 Facit Cor(etos) 50",
+    "Owssa wieczne(g)o Gburzi zossiadlosczi Domow,",
+    "per Cor(etos) 1 Facit Cor(etos) 22",
+    "Gęssi 4",
+    "Naimv wlok Pustich 4: zossobna manu coniuncta"
+   ]
+  }
+ ],
+ "streszczenie": "Wierzchowo daje zamkowi 91 złotych 26 groszy 12 denarów rocznie. Czwarta wieś to Dębnica nad jeziorem Człuchowskim: 58 włók i 22 gburów.",
+ "osoby": [],
+ "miejsca": [
+  "Wierzchowo",
+  "Dębnica",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Gotówka i owies z Wierzchowa zgadzają się ze skanem 92. Ostatni wyraz granicy niepewny. Drugi numer na prawej stronie: 160."
+}
