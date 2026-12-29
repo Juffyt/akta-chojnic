@@ -1,0 +1,102 @@
+{
+ "skan": 109,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 116v",
+   "tekst": [
+    "7. Wieś. Nowaczerkiew. | fl | gl | d",
+    "Liezy pułtrzeczi mile od zamku, graniczy",
+    "s Pawłowem, skraienką, z Jeziorky, z Lotinem",
+    "y z zoczkowiczamy, z Retslawką y zobiekie=",
+    "rzem sliacheczkimy wsiamy. Ma włok. 60.",
+    "To iest: szołtiskych. 6. Plebanskych. 4..",
+    "Szliacheczkych 10. dziedzicznych. {karczmy 2.} | 2 | 20 |",
+    "Czinszowych włok 40. na ktorych gburow 13",
+    "płaczą snich po gl 20. fac(it) | 26 | 20 |",
+    "Szarwarkowych gburzi płaczą 13 p(er) fl 5/10/.",
+    "fac(it). fl 69/10/.. A ieden zwłokj iedny daie",
+    "fl. 1/23/6. fac(it) in su(m)ma szarwarkowego",
+    "zwłok 40 | 71 | 3 | 6",
+    "Lącznego | 6 | 4 |",
+    "Kowal węgielnego | | 15 |",
+    "Owsa zwłok 40. gburzj - Czwierczien 40.",
+    "Owsa wieczne(g)o gb(urzj) - Czwierczien 13.",
+    "Owsa zwlok szołtissi - Czwierczien. 6",
+    "Owsa wieczne(g)o Szołtissi - Czwierczien. 2.",
+    "Gęsi gburow 13 - n(umer)o - 13.",
+    "Kurow zwłok 40. po 2. n(umer)o - 80.",
+    "Jaiecz zwłok 40 po 10. Kop - 6/40.",
+    "Młynarz suchi Czinszu daie | 4 | |",
+    "Tenze Szarwarkowego. - fl. 3. | 3 | |",
+    "Wieprza iednego vkarmicz powinien.",
+    "Siemienia lniane(g)o tota villa Czwierczien. 1.",
+    "Su(m)ma dochodow rocznych they wsi.",
+    "Pieniędzi | 114 | 2 | 6",
+    "Owsa",
+    "Gęsi.",
+    "Kurow",
+    "Jaiecz.",
+    "Siemienia lnianego - Cor(zecz) - 1."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 117",
+   "tekst": [
+    "8. Wieś Brzezno: | fl | gl | d",
+    "Liezy milę od zamku, graniczi z Moszniczą",
+    "z Szenfeldem y z Niezwięcziem sliacheczkimy wsia=",
+    "my. Ma włok wszystkych 54. To iest: szolty=",
+    "skych. 5. Plebanskych. 4.",
+    "Czinszowych włok y zwybranczową 45. Na ktorych",
+    "gburow 18. płaczą skazdy po gl 20 | 30 | |",
+    "Od wygonu daią | | 20 |",
+    "Rybiczkiego (ieden rybiczkj umarl) | | 15 |",
+    "Łącznego | 12 | 21 |",
+    "Karczmy 2. per gl 20 - fac(it). | 1 | 10 |",
+    "Kowal węgielne(g)o | | 15 |",
+    "Owsa zwłok 45. gburzj - Czwierczien 45.",
+    "Owsa wieczne(g)o - gburzj - Czwierczien. 18.",
+    "Owsa gaiowe(g)o - gburzj - Czwierczien. 23.",
+    "Owsa zwłok 5. szoltissi - Czwierczien. 5.",
+    "Owsa wieczne(g)o. szołtissi - Czwierczien. 2.",
+    "Owsa gaiowe(g)o - szołtissi - Czwierczien. 2.",
+    "Gęsi gburow 18. - n(umer)o - 18.",
+    "Kurow zwłok 44. po 2. - n(umer)o - 88.",
+    "Jaiecz zwłok 44 po 10. - Kop - 7/20.",
+    "Zwłokj wybranczowy niedaią gęsz ani",
+    "kurow ani Jaiecz.",
+    "Siemienia lnianego tota villa Czwierczien. 1.",
+    "Su(m)ma dochodow rocznych they wsi",
+    "Pieniędzi | 45 | 21 |",
+    "Owsa",
+    "Gęsi.",
+    "Kurow",
+    "Jaiecz",
+    "Siemienia lniane(g)o - Czwiertnię. 1."
+   ]
+  }
+ ],
+ "streszczenie": "Nowa Cerkiew, dwie i pół mili od zamku: 60 włók, w tym 10 szlacheckich dziedzicznych. 13 gburów na 40 włókach zamiast robocizny płaci 71 złotych; razem 114 złotych 2 grosze 6 denarów, najwięcej ze wsi na tych stronach. Sąsiaduje m.in. z Pawłowem, Jeziorkami i Lotyniem. Brzeźno: 54 włóki, 18 gburów, 45 złotych 21 groszy.",
+ "osoby": [],
+ "miejsca": [
+  "Nowa Cerkiew",
+  "Pawłowo",
+  "Jeziorki",
+  "Lotyń",
+  "Brzeźno"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze | denary. Sumy się zgadzają. Sąsiednie wsie „skraienką”, „zoczkowiczamy”, „Retslawką”, „zobiekierzem”: dzisiejsze nazwy do sprawdzenia (Retslawka to zapewne Racławki). „Młynarz suchi”: młyn, w którym zapewne brakuje wody."
+}

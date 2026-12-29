@@ -1,0 +1,104 @@
+{
+ "skan": 111,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 118v",
+   "tekst": [
+    "Wierschowo: | fl | gl | d",
+    "Siemienia lnianego tota villa Czwierczien. 1.",
+    "Summa dochodow rocznych tey wsi.",
+    "Pieniędzi | 60 | 15 |",
+    "Owsa.",
+    "Zyta",
+    "Gęsi.",
+    "Kurow",
+    "Jaiecz.",
+    "Siemienia lnianego - Czwierczien. 1.",
+    "{Te wsi maią granicę Zgrunowem [?]}",
+    "11. Wieś. Moszina: {Grani czą Zgrono wem Marthuel dem [?]}",
+    "Liezy milę od zamku: Grainiczi z Gronowem",
+    "z Marfeldem. s Platodinstem wsiamy szlia=",
+    "checzkimy. Ma włok wszystkych 74. Miedzi",
+    "ktoremy Szołtiskych 7. Plebanskych. 4.",
+    "Czinszowych włok 60. na ktorych gburow 30.",
+    "płaczą snych per gl 25 fac(it) | 48 | 10 |",
+    "In Anno 1609. ieden gbur zubozały",
+    "niedał zwłok 2 - fl 1/20/..",
+    "Zwybranczowych włok 2. | 1 | 20 |",
+    "Pusta włoka iedna sktory pieniędzi nie",
+    "dawaią iedno zboze To iest: zyto Czwierczien. 6.",
+    "Jęczmien(ia). Czwierczien. 3.",
+    "Owsa Czwierczien. 3.",
+    "Lącznego | 4 | 22 |",
+    "In Anno 1609 łączne(g)o telko fl 4/17/..",
+    "Morgowe(g)o daią | 4 | |",
+    "Rybiczkie(g)o. ysz ieden rybak vmarł | | 15 |",
+    "Karczmy 3. po gl 20 | 2 | |",
+    "Kowal węgielne(g)o | | 15 |",
+    "Owsa gburzi y szoltissi daią wiecznego",
+    "Corczi 32. Niedostawa iedny Czwiertnie",
+    "dlia spustoszenia iednego."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 119",
+   "tekst": [
+    "Moszina: | fl | gl | d",
+    "Gęsi gburow 29. - n(umer)o - 29.",
+    "Kurow zwłok 58 po 2. n(umer)o - 116.",
+    "Jaiecz zwłok 58 po 10 Kop - 9/40.",
+    "Siemienia lniane(g)o tota villa. Czwierczien 1.",
+    "Su(m)ma dochodow rocznych tey wsi.",
+    "Pieniędzi | 61 | 22 |",
+    "Zyta",
+    "Owsa",
+    "Jęczmienia",
+    "Gęsi.",
+    "Kurow",
+    "Jaiecz.",
+    "Siemienia lnianego - Czwierczien. 1.",
+    "12 wieś Biskupnicza: | fl | gl | d",
+    "Liezy w mili od zamku. graniczi z Elzanowem,",
+    "z Berwoldem wsiamy szliacheczkimy. Ma włok",
+    "wszystkych 74. To iest: Szołtiskych. 6.",
+    "Plebanskych. 4..",
+    "Czinszowych włok 45. na ktorych siedzi gbu=",
+    "row 22. płaczą snych per gl 20. fac(it) | 30 | |",
+    "Zwłok pustych 19. płaczą gburzy per fl 1. | 19 | |",
+    "Ogrodnik ieden od ogroda | | 7 |",
+    "Ogrodnik drugi | 1 | 6 |",
+    "Ogrodnik trzeczi | 2 | |",
+    "Lącznego Dionis Zander | | 12 |",
+    "Rybiczkie(g)o | 1 | |"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie Wierzchowa (60 złotych 15 groszy). Moszyna: 74 włóki, 30 gburów, z których jeden w 1609 roku zubożał i nie zapłacił; 61 złotych 22 grosze. Biskupnica: 74 włóki, 22 gburów, 19 włók pustych, trzech ogrodników.",
+ "osoby": [
+  [
+   "Dionis Zander",
+   "Dionizy Zander",
+   "dzierżawca łąki",
+   "Biskupnica"
+  ]
+ ],
+ "miejsca": [
+  "Wierzchowo",
+  "Mosiny",
+  "Biskupnica"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze | denary. Sumy się zgadzają. Dopiski nad tytułem i na marginesie Moszyny inną ręką, częściowo niepewne. „Moszina” to zapewne Mosiny, do sprawdzenia."
+}

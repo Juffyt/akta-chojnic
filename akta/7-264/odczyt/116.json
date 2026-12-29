@@ -1,0 +1,119 @@
+{
+ "skan": 116,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 123v",
+   "tekst": [
+    "20 wieś. Peterswolth: | fl | gl | d",
+    "Liezy od zamku mil dwie, graniczi s szenwar=",
+    "drem y skrąmką. Ma włok wszystkych n(umer)o 53.",
+    "To iest: Szołtiskych. 7. Plebanskych. 4.",
+    "Czinszowych włok 40. na ktorych gburow 20.",
+    "płaczą snich per gl 20. - fac(it) | 26 | 20 |",
+    "Thę wies w Lustraty Anni 1602. połozono ze",
+    "płaczi zwłok Czinszowych 40. fac(it) ut supra.",
+    "Antiquitus niedawali więczey od włoki telko po",
+    "gl 15. fac(it). fl 20. Nad czo ie do tych czassow",
+    "niewycziągano.",
+    "Młynarz zwłok 2. per fl 2 | 4 | |",
+    "Thenze od łąk | | 25 |",
+    "Tenze morgowe(g)o | 4 | |",
+    "Kowal | | 15 |",
+    "Ogrodniczi 3. per gl 6. d 12 | | 20 |",
+    "Ogrodnik czwarty | 1 | |",
+    "Łączne(g)o płaczą gburzy | 4 | 24 |",
+    "Owsa zwłok 40. gburzi - Czwierczien 40.",
+    "Owsa wiecznego gb(urzi) - Czwierczien 20.",
+    "Owsa łącznego gb(urzi) - Corcy. 20.",
+    "Owsa zwłok 7 szołtissi - Czwierczien. 7.",
+    "Owsa wieczne(g)o szołt(issi) - Czwierczien. 2.",
+    "Owsa Młynarz od 2 włok - Czwierczien. 2.",
+    "Owsa tenze łączne(g)o - Czwierczien. 1.",
+    "Gęsi gburow 20 - n(umer)o - 20.",
+    "Kurow zwłok 40. po. 2. n(umer)o - 80.",
+    "Jaiecz zwłok 40. po 10. Kop - 6/40.",
+    "Młyn przy tey wsi o dwu koł, daie czinszu | 16 | |",
+    "Szarwarkowe(g)o - fl. 6. | 6 | |",
+    "Wieprzow 2 vkarmicz powinien.",
+    "Siemienia lniane(g)o - Czwiertnię. 1.",
+    "Summa dochodow rocznych they wsi.",
+    "Pieniędzi | 64 | 14 |",
+    "Owsa.",
+    "Gęsi.",
+    "Kurow",
+    "Jaiecz.",
+    "Siemienia lnianego - Czwierczien. 1."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 124",
+   "tekst": [
+    "21. wies: Landek: | fl | gl | d",
+    "Liezy trzy mile od zamku, graniczi s Pomorską",
+    "z Radowniczą, s Pani Bornamy. Niema włok",
+    "osiadłych, telko ogrodnikow 19. sktorych 18 płaczą",
+    "od ogrodow po talerow 2. per gl 36. fac(it). | 43 | 6 |",
+    "Dziewiętnasti ktory boru strzesz powinien",
+    "wolien od czinszu, niedaie fl 2/12/..",
+    "Karczmy, 3. sktorych płaczą per gl 40. fac(it). | 4 | |",
+    "Karczmarz ieden Radka od roli daie | 2 | 20 |",
+    "Karczmarz drugi Jeda od roli daie | 3 | |",
+    "Łącznego ogrodniczi zmłynarzem daią | 2 | 5 |",
+    "Rzemięsniczi 4. płaczą po gl 30. fac(it). | 4 | |",
+    "Kowal węgielnego niedaie. Bo na zagrodniczy sie=",
+    "dzi, y rowno zdrugimy ogrodnikamy czinsz za=",
+    "stempuie.",
+    "Rybiczkie(g)o daią | 2 | 15 |",
+    "Mostowego beło pro Anno 1609 | 16 | 17 | 12",
+    "Młynarz zmłyna o dwu koł daie czinszu | 10 | 20 |",
+    "Szarwarkowego - fl. 6. | 6 | |",
+    "Tenze od morgow | 1 | 18 |",
+    "Wieprzow dwu vkarmicz powinien:",
+    "Su(m)ma dochodow rocznych they wsi",
+    "Pieniędzi - fl | 96 | 11 | 12",
+    "22. wieś. Przechlewo: | fl | gl | d",
+    "Liezy od zamku we dwu mil. Ma włok wszyst=",
+    "kych. 61. To iest: szoltiskych 4. Lemanskych 12.",
+    "Plebanskych. 4.",
+    "Czinszowych włok osiadłych 40. na ktorych gbu=",
+    "row 20. płaczą snich per gl 20. fac(it). | 26 | 20 |",
+    "In Anno 1609. pogorzelczi trzey, od ktorych przy=",
+    "chodzi zwłok 6. fl 4. niedali tego czinszu."
+   ]
+  }
+ ],
+ "streszczenie": "Peterswolt: 53 włóki, 20 gburów, 64 złote 14 groszy; do niedawna płacili tylko po 15 groszy z włóki. Lędyczek: 19 ogrodników, trzy karczmy, czterech rzemieślników i mostowe; 96 złotych 11 groszy 12 denarów. Jeden ogrodnik pilnuje boru i jest wolny od czynszu. Początek Przechlewa: trzech pogorzelców nie zapłaciło w 1609 roku.",
+ "osoby": [
+  [
+   "Radka",
+   "Radka",
+   "karczmarz",
+   "Lędyczek"
+  ],
+  [
+   "Jeda",
+   "Jeda",
+   "karczmarz",
+   "Lędyczek"
+  ]
+ ],
+ "miejsca": [
+  "Lędyczek",
+  "Radawnica",
+  "Przechlewo"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze | denary. Sumy obu wsi się zgadzają. Peterswolt: dzisiejsza nazwa do ustalenia. „s Pani Bornamy”: zapewne z panami Bornami, pomorską rodziną szlachecką."
+}

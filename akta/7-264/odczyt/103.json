@@ -1,0 +1,62 @@
+{
+ "skan": 103,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 110v",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 111",
+   "tekst": [
+    "Miasto Schłuchow: | fl | gl | d",
+    "Siedzi nad Jeziorem Schłuchowem przezwanym.",
+    "Ma włok wszystkych n(umer)o 42 Miedzi ktoremy Szolti=",
+    "skych. 9. Plebanskych. 4. Woznego zamkowe(g)o wol=",
+    "na iedna.",
+    "Pustych włok n(umer)o 10. ktore Borem liezą Freyheitem",
+    "the włoky nazywaią, ktore Miasto trzyma pro com=",
+    "modo RP. Civilis.",
+    "Włoka iedna, ktora na ogrody obroczona, sktory czinsz",
+    "do zamku idzie.",
+    "Od włok 16½ płaczą do zamku annis singulis skazdj",
+    "po trzy czwiertnie zboza. to iest: Zyta Czwier: 3.",
+    "Jęczmienia Czwierczien 3. Owsa Czwierczien 3. fac(it)",
+    "Zyta - Czwierczien 49½.",
+    "Jęczmienia - Czwierczien. 49½.",
+    "Owsa - Czwierczien. 49½.",
+    "Czinszu zogrodow mieyskych su(m)marie płaczą na rok | 6 | |",
+    "Zwłok z Dąmbrowy, ktorych iest n(umer)o. 44. y mor=",
+    "gow 6. płaczą od włoky per fl 1. fac(it) | 44 | 5 |",
+    "Od ogrodow podlie wygonu płaczą pro A(nn)o 1609. | 9 | 20 |",
+    "Z Jatek przekupczych podlie Rathussa daią | 1 | |",
+    "Gaiowego od lassu daią grzywienek Pruskych 7. fac(it) | 4 | 20 |",
+    "W Jarmark przekupniowie od kos pro Anno 1609. | | 7 |",
+    "Bywa czassem więczey.",
+    "Łącznego od naimowania łąk pro Anno 1609. dali | 10 | 29 |",
+    "Rybiczkiego od wolne(g)o łowienia ryb na Jezierze",
+    "daią indifferenter, iako ich w ktorym roku mniey",
+    "albo więczey naimuią. pro Anno 1609. szescz ich dali | 3 | |",
+    "Od wygonu daią na rok - Owsa Łast. 1/.."
+   ]
+  }
+ ],
+ "streszczenie": "Miasto Człuchów w 1609 roku: 42 włóki ziemi, z tego 9 sołtysich, 4 plebańskie i jedna wolna dla woźnego zamkowego. Dziesięć pustych włók porosłych borem trzyma miasto na swoje potrzeby. Czynsze z ogrodów, jatek koło ratusza, łąk i jarmarku, opłaty za łowienie ryb w jeziorze.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Dąbrowa"
+ ],
+ "daty": [
+  "1609"
+ ],
+ "uwagi": "Karta 110 niezapisana. Kwoty: złote | grosze | denary. „Rybiczkie” to opłata za połów ryb. Położenie Dąbrowy („Dąmbrowa”) do ustalenia."
+}

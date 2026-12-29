@@ -1,0 +1,119 @@
+{
+ "skan": 115,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 122v",
+   "tekst": [
+    "18. wieś Pruczwolth: | fl | gl | d",
+    "Liezy trzy mile od zamku. graniczi z Mar=",
+    "feldem, skielpinem, z Landikiem Polskiem, z Lum=",
+    "czowem od Pomorskj. z Hamerstinem, z Bredfeldem",
+    "z ostarzem y skrumką. Ma włok 74. To iest:",
+    "szołtiskych. 7. Plebanskych. 4.",
+    "Czinszowych włok 30. na ktorych gburow 15 daią",
+    "zwłoky per gl 20 - fac(it) | 20 | |",
+    "Zwłoky wybranczowy iedny | | 20 |",
+    "Ostatek włok to iest: 32. na folwark obroczone.",
+    "Ogrodnikow 8. per gl 6. - fac(it) | 1 | 18 |",
+    "Ogrodnik ieden od ogroda wolnego | 2 | |",
+    "Zdunowa od ogroda | 3 | |",
+    "Karczmy 3. per fl 1 | 3 | |",
+    "Kowal węgielnego | | 15 |",
+    "Owsa zwłok 30. gburzy - Czwierczien 30.",
+    "Owsa wieczne(g)o gb(urow) 15 - Czwierczien 15.",
+    "Owsa łączne(g)o gburzj - Czwierczien 30.",
+    "Owsa zwłok 7 szołtissi - Czwierczien. 7.",
+    "Owsa wieczne(g)o Szołtissi - Czwierczien. 2.",
+    "Owsa łączne(g)o szołtissi - Czwierczien. 4.",
+    "Gęsi gburow 15 - n(umer)o - 15.",
+    "Kurow zwłok 30. po 2. n(umer)o - 60.",
+    "Jaiecz zwłok 30. po 10. Kop - 5.",
+    "Łącznego czo ieden gbur dawał gęsi 2. daie | | 16 |",
+    "Siemienia lnianego tota villa Czwierczien. 1.",
+    "Summa dochodow rocznych tey wsi.",
+    "Pieniędzi | 31 | 9 |",
+    "Owsa.",
+    "Gęsi.",
+    "Kurow.",
+    "Jaiecz.",
+    "Siemienia lnianego - Czwierczien. 1."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 123",
+   "tekst": [
+    "19. wieś. Rozwelth: | fl | gl | d",
+    "Liezy dwie mili od zamku, graniczi s Trudniczą",
+    "wsią sliacheczką przes Rzeczkę. Ma. włok wszystkych",
+    "n(umer)o 80. To iest: szołtiskych 8. Plebanskych. 4.",
+    "Czinszowych włok 40. na ktorych gburow 20. pła=",
+    "czą snych per gl 20. - fac(it). | 26 | 20 |",
+    "Wybranczowa iedna | | 20 |",
+    "Ostatek włok Fredliądzianie im odgraniczilj,",
+    "czo się zdawney Revisy pokazuie na czo po=",
+    "trzeba pomiaru.",
+    "Ogrodnikow 8. per gl 7. - daią | 1 | 26 |",
+    "Ogrodnik ieden od ogroda wolne(g)o | 2 | |",
+    "Łącznego daią gburzj | 1 | 5 |",
+    "Rybiczkie(g)o | 3 | 26 |",
+    "Owsa zwłok 40. gburzj - Czwierczien 40.",
+    "Owsa wieczne(g)o gburzj - Czwierczien 20",
+    "Owsa zwłok 8. szołtissi - Czwierczien. 8.",
+    "Owsa wieczne(g)o szołt(issi) - Czwierczien. 3.",
+    "Gęsi gburow 20. - n(umer)o - 20.",
+    "Kurow zwłok 40. po 2. n(umer)o - 80.",
+    "Jaiecz zwłok 40. po 10. Kop - 6/40.",
+    "Karczmy 3. per fl 1 | 3 | |",
+    "Kowal węgielne(g)o | | 15 |",
+    "Młyn przy tey wsi o dwu koł, daie sniego mły=",
+    "narz czinszu ro(n)e mensurar(um) | 10 | |",
+    "Panu Podwelsowy daie drugą - fl 10.",
+    "Szarwarkowe(g)o do zamku. - fl - 6. | 6 | |",
+    "Morgowe(g)o tenze daie | 1 | 10 |",
+    "Wieprza vkarmicz powinien iednego.",
+    "Siemienia lniane(g)o tota villa. Czwierczien. 1.",
+    "Summa dochodow rocznych they wsi.",
+    "Pieniędzi | 57 | 2 |",
+    "Owsa.",
+    "Gęsi.",
+    "Kurow.",
+    "Jaiecz.",
+    "Siemienia lnianego - Czwierczien. 1."
+   ]
+  }
+ ],
+ "streszczenie": "Pruczwolt przy granicy z Pomorzem: z 74 włók 32 obrócono na folwark, 15 gburów płaci 31 złotych 9 groszy. Rozwelt: 80 włók, z których część zagarnęli mieszkańcy Debrzna („Fredlądzianie”), więc trzeba pomiaru; 57 złotych 2 grosze.",
+ "osoby": [
+  [
+   "Zdunowa",
+   "Zdunowa",
+   "dzierżawczyni ogrodu",
+   "Pruczwolt"
+  ],
+  [
+   "Panu Podwelsowy",
+   "Podwels",
+   "właściciel połowy dochodu z młyna",
+   "Rozwelt"
+  ]
+ ],
+ "miejsca": [
+  "Debrzno",
+  "Czarne",
+  "Lędyczek"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze | denary. Sumy się zgadzają. Kwota sumy Rozweltu poprawiana (51 na 57). Dzisiejsze nazwy Pruczwolt i Rozwelt do ustalenia (Rozwelt to zapewne Rozwory); „Hamerstin” to Czarne. „Zdunowa” może oznaczać żonę lub wdowę po zdunie."
+}

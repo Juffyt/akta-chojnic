@@ -1,0 +1,101 @@
+{
+ "skan": 114,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 121v",
+   "tekst": [
+    "16 wieś. Strzeczona | fl | gl | d",
+    "Liezy pułtory mili od zamku, graniczi s szil=",
+    "barkiem, Marfeldem szliacheczkimy wsiamy,",
+    "Ma włok wszystkych 58. To iest: szołtis=",
+    "kych. 6. Plebanskych. 4. Koszczielnych. 2.",
+    "Czinszowych włok 46. na ktorych gburow 23",
+    "płaczą od nych per gl 20. - fac(it) | 30 | 20 |",
+    "Ogrodnikow 8. per gl 7. - fac(it) | 1 | 26 |",
+    "Kowal węgielnego | | 15 |",
+    "Owsa zwłok 46. gburzi - Czwierczien 46.",
+    "Owsa wieczne(g)o gburow 23. - Czwierczien 23.",
+    "Owsa zwłok 6. szołtissi - Czwierczien. 6.",
+    "Owsa wieczne(g)o szołtissi - Czwierczien. 2.",
+    "Gęsi gburow 23 - n(umer)o - 23.",
+    "Kurow zwłok 46 po. 2. n(umer)o - 92.",
+    "Jaiecz zwłok 46. po 10. Kop - 7/40.",
+    "Młyn przy tey wsi o dwu Kolach sktorego",
+    "daie mlynarz ro(n)e mensurar(um) zyta Łast 1/12",
+    "Szarwarkowego tenze - fl. 6. | 6 | |",
+    "Wieprzow 2 vkarmicz powinien.",
+    "Karczmy 3. per gl 20. fac(it) | 2 | |",
+    "Siemienia lnianego tota villa Czwierczien. 1.",
+    "Summa dochodow rocznych tey wsi.",
+    "Pieniędzi | 35 {6} | 1 |",
+    "Zyta - Czwierczien 72.",
+    "Owsa - Czwierczien.",
+    "Gęsi - n(umer)o - 23.",
+    "Kurow - n(umer)o - 92.",
+    "Jaiecz - Kop - 7/40.",
+    "Siemienia lnianego Czwiertnia. 1."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 122",
+   "tekst": [
+    "17. wieś Barkfelth: | fl | gl | d",
+    "Lezy od zamku na pułtoru mil. grainiczi",
+    "z Berwoldem wsią szliacheczką, sktorą są rozni=",
+    "cze, y iako sprawę daią zorano grunta Bark=",
+    "felskie(g)o po częsczi. Ma włok wszystkych 72",
+    "miedzi temy Szoltiskych 8. Plebanskych. 4.",
+    "Czinszowych włok 56. na ktorych gburow 28.",
+    "płaczą snych per gl 20 - fac(it) | 37 | 10 |",
+    "Dwie włocze puste sktorych | 4 | |",
+    "Dwie puste zostawaią na ktorych gbur zubo=",
+    "zał, niedał snych pro Anno 1609. fl 1/10/.",
+    "Karczmy 3. per gl 40 - fac(it) | 4 | |",
+    "Ogrodnikow. 5. per gl 7. - fac(it) | 1 | 5 |",
+    "Ogrodniczi 2 czo nieszarwarkuią per fl 2. | 4 | |",
+    "Rybiczkiego | 2 | 20 |",
+    "Kowal węgielnego | | 15 |",
+    "Owsa zwłok 56. gburzi - Czwierczien 56.",
+    "Owsa wieczne(g)o gb(urow) 28. - Czwierczien 28.",
+    "Owsa łącznego gb(urzi) - Czwierczien 60.",
+    "Owsa zwłok 8. szołtissi - Czwierczien. 8.",
+    "Owsa wiecznego szoltissi - Czwierczien. 3.",
+    "Gęsi gburow 28 - n(umer)o - 28.",
+    "Kurow zwłok 56. po 2. n(umer)o - 112.",
+    "Jaiecz zwłok 56 po 10. Kop - 9/20.",
+    "Młyn przy they wsi w ktorym kol. 2. daie",
+    "czinszu ro(n)e mensurar(um) | 20 | |",
+    "Szarwarkowego - fl. 6. | 6 | |",
+    "Wieprzow 2 vkarmicz powinien.",
+    "Siemienia lnianego tota villa. Czwierczien. 1.",
+    "Summa dochodow rocznych tey wsi.",
+    "Pieniędzi | 79 | 20 |",
+    "Owsa.",
+    "Gęsi.",
+    "Kurow",
+    "Jaiecz.",
+    "Siemienia lniane(g)o - Czwierczien. 1."
+   ]
+  }
+ ],
+ "streszczenie": "Strzeczona: 58 włók, 23 gburów, 8 ogrodników, młyn; 41 złotych 1 grosz i 72 korce żyta. Barkowo: 72 włóki, 28 gburów, 79 złotych 20 groszy. Mieszkańcy skarżą się na spór o granicę: szlachecka wieś Berwold zaorała część ich gruntów.",
+ "osoby": [],
+ "miejsca": [
+  "Strzeczona",
+  "Barkowo"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze | denary. Sumy się zgadzają; w Strzeczonie „6” dopisane pod 35 to szarwarkowe młynarza, razem 41."
+}

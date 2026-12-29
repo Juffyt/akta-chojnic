@@ -1,0 +1,117 @@
+{
+ "skan": 113,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 120v",
+   "tekst": [
+    "14. wies. Kristfelth: | fl | gl | d",
+    "Liezy w mili od zamku, Ma włok wszyst=",
+    "kych. 72. To iest: Szoltiskych. 7. Pleban=",
+    "skych. 4.",
+    "Czinszowych włok 46. na ktorych gburow",
+    "n(umer)o 20. płaczą snich per gl 20. fac(it) | 30 | 20 |",
+    "Wybranczowa włoka iedna | | 20 |",
+    "Pustych włok gburzi trzymaią 12. po fl 1. | 12 | |",
+    "Łącznego | 12 | 16 |",
+    "Rybiczkiego | 1 | 15 |",
+    "Od zarosli | 1 | |",
+    "Karczmy 3. płaczą po gl 20 | 2 | |",
+    "Ogrodnik ieden od ogroda | | 10 |",
+    "Kowal węgielnego | | 15 |",
+    "Owsa zwłok 58. gburzi Czwierczien 58.",
+    "Owsa wieczne(g)o gburow 23 Czwierczien 23.",
+    "Owsa zwłok szoltissi - Czwierczien. 7.",
+    "Owsa wiecznego szołtissi - Czwierczien. 2.",
+    "Gęsi gb(urow) 23. - n(umer)o - 23.",
+    "Kurow zwłok - n(umer)o - 115.",
+    "Jaiecz zwłok 58 po 10. Kop - 9/40.",
+    "Młynarz zmłyna o 2 koł korzecznych.",
+    "daie czinszu ro(n)e mensurar(um) | 10 | |",
+    "Szarwarkowe(g)o - fl 6. | 6 | |",
+    "Wieprza vkarmicz powinien. 1.",
+    "Siemienia lniane(g)o tota villa. Czwierczien 1.",
+    "Su(m)ma dochodow rocznych they wsi.",
+    "Pieniędzi | 77 | 6 |",
+    "Owsa.",
+    "Gęsi",
+    "Kurow",
+    "Jaiecz.",
+    "Siemienia lniane(g)o - Czwiertnia. 1."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 121",
+   "tekst": [
+    "15. wieś Henrichswolt. | fl | gl | d",
+    "Liezy pułtory mile od zamku: graniczi s Szen=",
+    "wardrem y z Berwoldem, Ma włok wszystkych",
+    "n(umer)o 112. To iest: Szołtiskych 8. Plebanskych 4.",
+    "Koszczielnych. 2.",
+    "Czinszowych osiadłych włok 70. na ktorych gbu=",
+    "row 35. płaczą snich per gl 20 - fac(it). | 46 | 20 |",
+    "s Pustych włok 18. płaczą per gl 40 fac(it) | 24 | |",
+    "Lemanskych włok 10. sktorych telko daią owsa",
+    "po Czwierczien. 1. fac(it). - Czwierczien 10.",
+    "Łącznego gburzy | 2 | 12 |",
+    "Rybiczkie(g)o niemasz gl 15. Bo rybak prze sta=",
+    "roscz zaniechal łowienia:.",
+    "W tey wsi gbur ieden miewał łąkę sktory da=",
+    "wal. fl. 1/. 6/.. Thę łąkę spuscził gburowi",
+    "w Peterswolszie, ktory sniey daie fl 1/. 6/.",
+    "przy wsi Peterswolszie:.",
+    "Morgowe(g)o Halwega y Pankenin daią | 1 | 8 | 9",
+    "Karczmy 3. per gl 40 | 4 | |",
+    "Kowal węgielne(g)o | | 15 |",
+    "Owsa zwłok 70 gburzi - Czwierczien 70.",
+    "Owsa wieczne(g)o gburow 35 - Czwierczien 35.",
+    "Owsa zwłok pustych 18 - Czwierczien. 18.",
+    "Owsa zwłok szolt(issi). 8. - Czwierczien. 8.",
+    "Owsa wieczne(g)o szolt(issi). 3 - Czwierczien. 3.",
+    "Gęsi gburow 35. - n(umer)o - 35.",
+    "Kurow zwłok 70. po 2. n(umer)o - 140.",
+    "Jaiecz zwłok 70. po. 10. Kop - 11/40.",
+    "Siemienia lnianego tota villa Czwierczien. 1.",
+    "Summa dochodow rocznych they wsi.",
+    "Pieniędzi | 78 | 25 | 9",
+    "Owsa.",
+    "Gęsi",
+    "Kurow",
+    "Jaiecz.",
+    "Siemienia lnianego - Cor(zecz). 1."
+   ]
+  }
+ ],
+ "streszczenie": "Kristfelt: 72 włóki, 20 gburów, 77 złotych 6 groszy. Henrichswolt: aż 112 włók, 35 gburów, 18 włók pustych, 78 złotych 25 groszy 9 denarów. Rybak przestał łowić ze starości, więc opłaty za ryby nie ma.",
+ "osoby": [
+  [
+   "Halwega",
+   "Halweg",
+   "gospodarz płacący morgowe",
+   "Henrichswolt"
+  ],
+  [
+   "Pankenin",
+   "Pankenin",
+   "gospodarz płacący morgowe",
+   "Henrichswolt"
+  ]
+ ],
+ "miejsca": [
+  "Chrząstowo",
+  "Uniechów"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze | denary. Sumy się zgadzają. Dzisiejsze nazwy zapewne Chrząstowo (Christfelde) i Uniechów (Heinrichswalde), do sprawdzenia. W Kristfelcie kur powinno być 116 (58 włók po 2), pisarz podał 115."
+}

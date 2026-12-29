@@ -1,0 +1,90 @@
+{
+ "skan": 106,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 113v",
+   "tekst": [
+    "1. Wieś Richnowo. | fl | gl | d",
+    "Ma włok wszystkych n(umer)o. 79½. To iest: Szoł=",
+    "tiskych 8. Plebanskych. 4. Czinszowych",
+    "włok 36. na ktorych gburow 18. Płaczą",
+    "snych per gl 20 - fac(it) | 24 | |",
+    "Zwłok 18. płaczą per gl 60. fac(it) | 36 | |",
+    "Włok 13 ktore zostaią nieorane wszakze",
+    "daią snych sep zyta albo owsa.",
+    "Karczmy 2. płaczą snich per gl 15. fac(it). | 1 | |",
+    "Ogrodnik ktory teras gburem od ogroda | | 15 |",
+    "Od łąk pro Anno 1609 dali | 6 | 24 |",
+    "Rybiczkie(g)o | 1 | 15 |",
+    "Kowal węgielne(g)o | | 15 |",
+    "Od zarosli. alias od Borku szoltis daie | 1 | 6 |",
+    "Owsa gburzj zwłok 36. - Czwierczien 36.",
+    "Owsa gaiowe(g)o. gb(urow) 18. - Czwierczien 18.",
+    "Owsa zwłok 8. szoltissi - Czwierczien. 8.",
+    "Owsa wieczne(g)o - szołtissi - Czwierczien 2.",
+    "Gęsi gburow 18. po iedney fac(it) n(umer)o. 18.",
+    "Kurow zwłok 36. po 2. - fac(it). n(umer)o 72.",
+    "Jaiecz zwłok 36. po 10. - fac(it) Kop. 6/..",
+    "Siemienia lnianego. Corzecz 1.",
+    "Summa dochodow rocznych tey",
+    "wsi. Pieniędzi | 71 | 15 |",
+    "Owsa - Czwierczien",
+    "Gęsi - n(umer)o",
+    "Kurow - n(umer)o",
+    "Jaiecz Kop",
+    "Siemienia lnianego. Corzecz 1."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 114",
+   "tekst": [
+    "2. Wieś Lichtań: | fl | gl | d",
+    "Liezy od zamku przes Jezioro. Ma włok wszyst=",
+    "kych 64. To iest: Szołtiskych 10. Pleban(skych): 4.",
+    "Czinszowych włok 34. na ktorych gburow 17.",
+    "płaczą snich per gl 20. - fac(it) | 20 | 20 |",
+    "Zwłok pustych 16. per fl 2 | 32 | |",
+    "Lącznego | 4 | 22 |",
+    "Rybiczkie(g)o | | 15 |",
+    "Jeden rybithwy umarl. Bywało ich dway.",
+    "Karczmy 2. płaczą snych per gl 20 | 1 | 10 |",
+    "Kowal węgielne(g)o | | 15 |",
+    "Owsa zwłok 34. gburzi - Czwierczien 34.",
+    "Owsa wieczne(g)o - gburzj - Czwierczien. 17.",
+    "Owsa zwłok 10. Szołtissi - Czwierczien 10.",
+    "Owsa wieczne(g)o - Szołtissi - Czwierczien. 3.",
+    "Owsa gaiowe(g)o gburzi y Szołtissi. Czwierczien 20.",
+    "Gęsi gburow 17 - n(umer)o - 17.",
+    "Kurow zwłok 34 po. 2 n(umer)o - 68.",
+    "Jaiecz zwłok 34 po 10. Kop - 5/40.",
+    "Siemienia lnianego tota villa Czwierczien. 1.",
+    "Su(m)ma dochodow rocznych they wsi",
+    "Pieniędzi gotowych | 59 | 22 |",
+    "Owsa",
+    "Gęsi",
+    "Kurow",
+    "Jaiecz.",
+    "Siemienia lnianego tota villa Czwierczien 1."
+   ]
+  }
+ ],
+ "streszczenie": "Opis wsi starostwa z 1610 roku. Rychnowy: 79½ włóki, 18 gburów, 71 złotych 15 groszy czynszów. Lichtań za jeziorem człuchowskim: 64 włóki, 17 gburów, 59 złotych 22 grosze; jeden z dwóch rybaków umarł.",
+ "osoby": [],
+ "miejsca": [
+  "Rychnowy"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze | denary. Sumy obu wsi się zgadzają. Lichtań: dzisiejsza nazwa do ustalenia. Pisarz nie wpisał sum owsa i drobiu. „Węgielne”: opłata kowala za węgiel."
+}

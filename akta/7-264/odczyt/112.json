@@ -1,0 +1,82 @@
+{
+ "skan": 112,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 119v",
+   "tekst": [
+    "Biskupnicza: | fl | gl | d",
+    "Karczmy, 3. ze dwu płaczą po gl 20. | 1 | 10 |",
+    "Strzeczi Karczmy szołtissi czinsz",
+    "bierzą.",
+    "Kowal węgielne(g)o | | 15 |",
+    "Owsa zwłok 45. gburzi - Czwierczien 45.",
+    "Owsa wieczne(g)o gburzj - Czwierczien 22.",
+    "Owsa zwłok pustych - Czwierczien 19.",
+    "Owsa zwłok 6. szołtissj - Czwierczien. 6.",
+    "Owsa wieczne(g)o szołtissi - Corcy = 2.",
+    "Gęsi gburow 22 - n(umer)o - 22.",
+    "Kurow zwłok 64. po 2. n(umer)o - 128.",
+    "Jaiecz zwłok 64. po 10. Kop - 10/40.",
+    "Siemienia lniane(g)o tota villa. Czwierczien. 1.",
+    "Su(m)ma dochodow rocznych tey wsi.",
+    "Pieniędzi gotowych | 55 | 20 |",
+    "Owsa.",
+    "Gęsi.",
+    "Kurow",
+    "Jaiecz",
+    "Siemienia lnianego - Czwierczien. 1."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 120",
+   "tekst": [
+    "13. wieś Charzikowy. | fl | gl | d",
+    "Liezy, pułtory mile od zamku. graniczi z Nie=",
+    "zwięcziem y z Jarczowem, wsiamy szliacheczkimy,",
+    "Niema włok rolnych ani gburow telko ogrodniczi",
+    "17. płaczą po fl. 1. - fac(it) | 17 | |",
+    "Karczmy 2. płaczą po gl 43 d 6. fac(it) | 2 | 26 | 12",
+    "Od chałupki iedney przez ogroda | | 8 |",
+    "Od they chałupkj in Anno 1609 niedano gl 8.",
+    "Rybiczkiego (ieden rybithwy vmarł) | 24 | 24 |",
+    "Łącznego | 2 | 13 |",
+    "Kurow od ogrodnikow 17 po 6. fac(it). 102.",
+    "Gęsi daią - n(umer)o - 8½.",
+    "Kowal węgielne(g)o | | 15 |",
+    "Kowal in Anno 1609. niedal the gl 15",
+    "Bo go we wsi nie beło:.",
+    "Młyn przy they wsi o dwu koł. daie Czinszu | 10 | |",
+    "Szarwarkowego - fl. 6. | 6 | |",
+    "Wieprzow powinien vkarmicz. 2.",
+    "Młynarz Borowego alias od zarosli daie | | 20 |",
+    "Thenze mlynarz daie z boru miodu pokow",
+    "ieden. ktory czinsz miedzi Bartnikamy.",
+    "Su(m)ma dochodow rocznych tey wsi.",
+    "Pieniędzi | 64 | 16 | 12",
+    "Gęsi.",
+    "Kurow."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie Biskupnicy (55 złotych 20 groszy). Charzykowy, półtorej mili od zamku: nie ma roli ani gburów, tylko 17 ogrodników po złotym. Rybacy płacą prawie 25 złotych, dwie karczmy, młyn o dwóch kołach, młynarz daje też miód z boru. Razem 64 złote 16 groszy 12 denarów, do tego 102 kury i 8½ gęsi. Kowala w 1609 roku we wsi nie było.",
+ "osoby": [],
+ "miejsca": [
+  "Biskupnica",
+  "Charzykowy",
+  "Jarcewo"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze | denary. Sumy obu wsi się zgadzają. „Gl 43”: pierwsza cyfra poprawiana i wygląda jak 33, ale z wyniku 2 złote 26 groszy 12 denarów wynika 43. „Niezwięcz”: na skanie 109 sąsiad Brzeźna; tutaj może chodzić o Nieżychowice, do sprawdzenia. Odległość „półtory mile” od Człuchowa."
+}

@@ -1,0 +1,93 @@
+{
+ "skan": 108,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 115v",
+   "tekst": [
+    "{Te wsi maią granicę Zgrunowem [?]}",
+    "5. Wies Steinborna | fl | gl | d",
+    "Liezy od zamku pułtory mile, grainiczi z Mar=",
+    "feldem, s szilbarkiem sliacheczkimy osadzamy",
+    "Ma włok wszystkych 70. To iest: szoltiskych 4",
+    "Plebanskych. 4.. Lemanskych. 6. ktorzy zadnych",
+    "poslug niepowinni, telko płaczą od włokj p(er) fl 1. | 6 | |",
+    "Czinszowych włok 56 wybranczową iedną",
+    "ktorą miedzi się podzielili, na ktorych iest",
+    "gburow 18. płaczą snych per gl 20. fac(it). | 37 | 10 |",
+    "Karczmy, 2. per gl 30 | 2 | |",
+    "Łącznego | 1 | 10 |",
+    "Rybiczkie(g)o. Jeden rybak umarł | | 15 |",
+    "Ogrodnik ieden od ogroda wolne(g)o | 2 | |",
+    "Kowal | | 15 |",
+    "Owsa zwłok 56. gburzj. Czwierczien 56.",
+    "Owsa wieczne(g)o - Czwierczien 19.",
+    "Owsa zwłok szołtis - Czwierczien. 4.",
+    "Owsa wieczne(g)o Szoltis - Czwierczien 1.",
+    "Gęsi gburzj - n(umer)o - 19.",
+    "Kurow zwłok 55. po 2. n(umer)o 110.",
+    "Jaiecz zwłok 55. po 10. - Kop. 9/20.",
+    "Zwłoki wybranczowy niedaią gęsi ani",
+    "Kurow, ani Jaiecz.",
+    "Siemienia lnianego. Czwierczien. 1.",
+    "Summa dochodow rocznych tey wsi.",
+    "Pieniędzi | 49 | 20 |",
+    "Owsa",
+    "Gęsi",
+    "Kurow",
+    "Jaiecz.",
+    "Siemienia lnianego Czwiertnię. 1."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 116",
+   "tekst": [
+    "6. Wieś Małechoniczky. | fl | gl | d",
+    "Liezy we dwu mil od zamku, grainiczi z Jarczewem,",
+    "szliacheczką wsią. Ma włok wszystkych 50. To iest",
+    "szołtiskych. 5. Plebanskych. 4. Czinszowych",
+    "włok 34. na ktorych gburow 17. płaczą snych",
+    "po gl 20. fac(it). | 22 | 20 |",
+    "Zwłok pustych 7. per fl. 2 - fac(it) | 14 | |",
+    "Szarwarkowego gburow 17. per gl 40. fac(it) | 22 | 20 |",
+    "Szoltis od Jeziorka małego daie | 2 | 8 |",
+    "Karczmarze dway per gl 13 d. 6 | | 26 | 12",
+    "Kowal węgielnego | | 15 |",
+    "Owsa gburzi zwłok 34 - Czwierczien 34.",
+    "Owsa gburzi wieczne(g)o - Czwierczien 17.",
+    "Owsa zwłok 5. szołtissi - Czwierczien. 5.",
+    "Owsa wieczne(g)o Szołtissi - Czwierczien. 2.",
+    "Gęsi gburow 17. - n(umer)o - 17.",
+    "Kurow zwłok 34 po 2. n(umer)o - 68.",
+    "Jaiecz zwłok 34 po 10. - Kop. 5/40.",
+    "Siemienia lnianego Cor(zecz). 1.",
+    "Summa dochodow rocznych they wsi.",
+    "Pieniędzi gotowych | 62 | 29 | 12",
+    "Owsa",
+    "Gęsi",
+    "Kurow",
+    "Jaiecz",
+    "Siemienia lnianego Czwiertnię. 1."
+   ]
+  }
+ ],
+ "streszczenie": "Steinborna: 70 włók, 18 gburów, 49 złotych 20 groszy. Małe Chojniczki, dwie mile od zamku, graniczą ze szlacheckim Jarcewem: 50 włók, 17 gburów na 34 włókach, 7 włók pustych, dwóch karczmarzy, kowal, małe jeziorko sołtysa. Płacą 62 złote 29 groszy 12 denarów, 58 korcy owsa, 17 gęsi, 68 kur i 340 jaj.",
+ "osoby": [],
+ "miejsca": [
+  "Chojniczki",
+  "Jarcewo"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze | denary. Sumy obu wsi się zgadzają. Steinborna: dzisiejsza nazwa do ustalenia. Dopisek nad tytułem inną ręką, nazwa niepewna; podobny na skanie 111. „/40” przy jajach to sztuki ponad pełne kopy (kopa = 60)."
+}
