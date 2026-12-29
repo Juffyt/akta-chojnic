@@ -1,0 +1,71 @@
+{
+ "skan": 97,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "194",
+   "tekst": [
+    "Wielkie, ktore iest wspominano wiżei, to iakie iest,",
+    "wssobie i iako wielie pożitku czini Zamkowi bendzie",
+    "niżei za Proventami Wieiskiemi wipissano,",
+    "Granicza",
+    "Tei Wßi ze Wssiami Croliewskiemi, Male-",
+    "mi choiniczkami, Znizwenczem, A z drugą",
+    "stronę Jezioro zalieglo,",
+    "Summa Dochodow",
+    "Vroczistich Charzi-",
+    "koua.",
+    "Pieniendzi gotowich flor(enow) 31/20/12",
+    "Rib na Rok 0,"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "195",
+   "tekst": [
+    "Wies Janczniki 7a",
+    "Milia Drogi od Zamku,",
+    "Siedzi na Grunczie Piasczistem, Srednie(g)o vrodzaiu,",
+    "Ma wlok in Sum(m)a 64",
+    "{Tho iest Wlok}",
+    "Soltiskich | 6",
+    "Plebanskich | 4",
+    "Pustich | 4",
+    "Ossiadlich | 50",
+    "Ktore posiedli Gburow 25 zkażdei placzą Czinßu,",
+    "per gr(oszy) 20 Facit fl. | 33 | 10",
+    "Kurow po 2 Jaiecz po 10 Facit Kurow 100",
+    "Jaiecz kop 8/20",
+    "Kaczmarz 1 placzi Czinßu Gr(oszy) | 20",
+    "Owssa Chelmienskie(g)o Gburzi i Soltißi zWloki,",
+    "po iednem Korczu, Facit Cor(etos) 56",
+    "Owssa Vieczne(g)o, zossiadlosczi Domow, Gburzi po,",
+    "1 Korczu Facit Cor(etos) 25",
+    "Gęssi Viecznich 4",
+    "Mlin przi tei Wssi Sero-",
+    "czinski przezwani,",
+    "Lieżi na bloczie miedzi Pniewiną, na Rzecze Kie-"
+   ]
+  }
+ ],
+ "streszczenie": "Charzykowy graniczą z królewskimi wsiami Małe Chojniczki i Nieżywięć i dają zamkowi 31 złotych 20 groszy 12 denarów rocznie. Siódma wieś to Jęczniki: 64 włóki, 25 gburów, karczmarz i młyn na błocie wśród pni.",
+ "osoby": [],
+ "miejsca": [
+  "Charzykowy",
+  "Chojniczki",
+  "Nieżywięć",
+  "Jęczniki",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "WAŻNE: wzmianka o Chojniczkach („Male Choiniczki”) z 1564 roku. Przy rybach zamiast ilości stoi kółko. Włóki, czynsz, owies i gotówka się zgadzają. Drugi numer na prawej stronie: 164."
+}

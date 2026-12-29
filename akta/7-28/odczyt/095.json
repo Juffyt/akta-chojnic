@@ -1,0 +1,80 @@
+{
+ "skan": 95,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "190",
+   "tekst": [
+    "Wiess. Polienicza. 5",
+    "Na Grunczie piasczistem, wetrzech Poliach mila,",
+    "od zamku,",
+    "Ma Wlok in Sum(m)a 51",
+    "Tho iest Wlok",
+    "Soltiskich | 6",
+    "Wolnich ziemianskich zktorich Pan Staro-",
+    "sta ma Posessią | 6",
+    "Ossiadlich Wlok 39 Naktorich siedzi Gbur(ow) 19",
+    "Placzi Czinßu po gr(oszy) 16 d(enarow) 12 Facit fl. | 21 | 20",
+    "Naimv lank w Borach Bartniczich iß lak niema-",
+    "ią placzą fl. | 1 | 20",
+    "Naimu Ribitwi dlia wolne(g)o lowienia Rib w",
+    "Jeziorach Placzą fl. | 3 | 20",
+    "Owssa. Chelmienskie(g)o Gburzi i Soltißi zWloki",
+    "per Cor(etos) 1 Facit Cor(etos) 45",
+    "Owssa Viecznego Gburzi zossiadlosci Domow,",
+    "Cor(etos) 19 1/2",
+    "Gęssi wiecznich 4",
+    "Kur Czinsowich per 2 Jaiecz per 10 Facit",
+    "Kurow 78"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "191",
+   "tekst": [
+    "Jaiecz Kop 6/30",
+    "Kaczmarze 2 per gr(oszy) 40 placzą Facit fl. | 2 | 20",
+    "Ogrodnik gr(oszy) | 6",
+    "Mlini dwa przi tei Wssi.",
+    "Pierwssi na Stawku Blotnem do ktorego Woda ze",
+    "zDroiow Blotnich plinie, o iednem Kolie korzeczne(m)",
+    "S ktore(g)o Mlinarz ratione emolimentoru(m) placzi in",
+    "Annum fl. | 2",
+    "Drugi Mlin na rzecze Rogozniczi o iednem Kolie,",
+    "zktorego per Contractum placzi fl. | 4",
+    "Robotha",
+    "Gburzi winni robicz do Folwarku Zamkowego,",
+    "ilie iest potrzeba, i czo iem roskażą,",
+    "Odwosz Gburzi winni do Gdanska, z Żitem,",
+    "Soltißi z Miodem etc(etera)",
+    "Jeziorko",
+    "Przi tei Wßi niewielkie, rzeczone Gostucz, Wktore",
+    "woda Rogoznicza bieżi, Ma wßobie Toni 3",
+    "przewlokiem pożitku nieczini do Zamku, ieno,",
+    "czo Gburom naimuią,",
+    "Granicza",
+    "Ze Wßiami ziemianskiemi, S Kielpincze(m), Paw-",
+    "lowkiem, Sziecholiewskiem, Sczarnozickie(m),"
+   ]
+  }
+ ],
+ "streszczenie": "Polnica w 1564 roku: 51 włók, 19 gburów, dwóch karczmarzy, ogrodnik i dwa młyny, jeden na błotnym stawku, drugi na rzece Rogoźnicy. Jeziorko Gostucz wynajmują gburzy.",
+ "osoby": [],
+ "miejsca": [
+  "Polnica",
+  "Człuchów",
+  "Gdańsk",
+  "Kiełpin"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Włóki, czynsz, owies, kury i jaja się zgadzają. Nazwy wsi granicznych podano dosłownie. Drugi numer na prawej stronie: 162."
+}

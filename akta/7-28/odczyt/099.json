@@ -1,0 +1,75 @@
+{
+ "skan": 99,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "198",
+   "tekst": [
+    "Kurow po 2 Jaiecz po 10 zwloki facit",
+    "Kurow 120",
+    "Jaiecz Kop 10",
+    "Mlinarskich Wlok 2, S ktorich nicz wienczei",
+    "iedno Czinß placzi, per gr(oszy) 20 facit fl. | 1 | 10",
+    "Owßa Chelmienskie(g)o Gburzi i Soltißi z każdei,",
+    "Wloki per 1 Cor(etos) facit Cor(etos) 67",
+    "Owßa Vieczne(g)o Gburzi zossiadloschi Domow per",
+    "Cor(etos) 1 facit Cor(etos) 24",
+    "Gęssi Wiecznich 4",
+    "Kaczmarze 2 Placzą per gr(oszy) 30 fl. | 2",
+    "Ogrodniczi 3 placzą gr(oszy) | 20",
+    "Naimv, lanczne(g)o, zlank wolnich, do sieczenia, zbar-",
+    "czi, certi posessores, placzą fl. | 2 | 16",
+    "Naimv Ribiczkie(g)o od wolnego Lowienia Rib wJe-",
+    "ziorach, Gburzi fl. | 1 | 3",
+    "Mlin przi tei Wssi ieden,",
+    "Lieżi na Stawku blotnem, do ktorego Woda rowe(m),",
+    "Kopanem, bieżi z Jeziora Sluchowskiego,",
+    "Rzeczkę przeziwaią, Granstaba, o iednem Ko-",
+    "lie korzecznem: placzi loco mensurar(um) fl. | 2 | 20"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "199",
+   "tekst": [
+    "Koschiol",
+    "Podawania Krolewskiego: do ktorego Gburzi,",
+    "Plebanowy, i Soltißi, na Rok każdi dawaią,",
+    "Zwloki po Czwiertni zboża, Od Sacramentv,",
+    "per d(enarow) 12, od ossobi",
+    "Dziesienczina",
+    "Kxiendzu Arczibiskupowi, do Kamienia,",
+    "Zwloki per gr(oszy) 3: d(enarow) 6",
+    "Granicza",
+    "S Kliawfeldem ziemianską, S Barkfeldem, Za(m)-",
+    "kową: z Biskupniczą wssiami, ma,",
+    "Summa Dochodow",
+    "Wssi Krisuelta Floren(ow) | 76 | 21",
+    "Pienie(n)dzi gotowich Flor(enow) 50/9",
+    "Owssa wsseliakie(g)o Cor(etos) 91",
+    "Kurow 120",
+    "Gęssi 4",
+    "Jaiecz Kop 10"
+   ]
+  }
+ ],
+ "streszczenie": "Krisuelt w 1564 roku: dwóch karczmarzy, trzech ogrodników i młyn, do którego wodę doprowadza rów wykopany z jeziora Człuchowskiego. Wieś daje zamkowi 76 złotych 21 groszy rocznie.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Kamień Krajeński",
+  "Barkowo",
+  "Biskupnica"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Gotówka i owies się zgadzają. „Barkfeld” to zapewne Barkowo. Drugi numer na prawej stronie: 166."
+}

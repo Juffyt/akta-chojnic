@@ -1,0 +1,68 @@
+{
+ "skan": 96,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "192",
+   "tekst": [
+    "Summa Dochod-",
+    "ow Wssi Poliemcze, Floren(ow) | 54 | 9 | 3",
+    "{To iesthe} Pieniendzi gotowich flor(enow) 35/26/12",
+    "Owssow wsseliakich Cor(etos) 64 1/2",
+    "Gęßi 4",
+    "Kurow 78",
+    "Jaiecz Kop 6/30"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "193",
+   "tekst": [
+    "Wiess. Charzikouo. 6",
+    "Siedzi nad Jeziorem Lukomliem przezwanem na Gru(n)-",
+    "czie piasczistem, Wktorei Wssi niemaß Gburow,",
+    "iedno Ogrodniczi, ktorzi zrol swich placzą per gr(oszy)",
+    "10 Czo czini fl. | 16",
+    "Kaczmarze 2 placzą manu co(n)iuncta fl. | 2 | 26",
+    "Czi Ogrodniczi nie powinni do żadnei inßei roboti,",
+    "lieczie, iedno do pielczia Ogrodow, Folwarkowich,",
+    "i zamkowich, bo zimie robiią okolo niewodu i okolo,",
+    "Rib lowienia,",
+    "Czinssu Ribaczkie(g)o iß iem wolno tak zimie, iako",
+    "lieczie, lowicz ku potrzebie swei W Jezierze Ribi,",
+    "i gdzie mogą na inßich Jeziorach placzą fl. | 6",
+    "A nad to, czo tidzien do Zamku Rib iako mogą do-",
+    "stacz czo liepßich Dwa Wemborki,",
+    "Czinssu lanczne(g)o od naimu lak w Borach Bartni-",
+    "czich ktore siekaią ku potrzebie swei iß niemaią Lank",
+    "inßich placzą,",
+    "fl. | 3 | 14",
+    "Mlin przi tei Wssi ieden,",
+    "Sbudowani, na Stawku blotnem, i glnączem, ktori,",
+    "wąsko bieżi, Rib żadnich wniem na potrzebę za(m)-",
+    "kową nielawiaią, tilko Mlinarz ktori z postanowie-",
+    "nia zamkowego, Ziedne(g)o kola korzeczne(g)o placzi,",
+    "fl. | 3 | 10",
+    "Jezioro Lukom przi tei Wssy"
+   ]
+  }
+ ],
+ "streszczenie": "Charzykowy w 1564 roku: we wsi nie ma gburów, tylko ogrodnicy i dwóch karczmarzy. Mieszkańcy latem pielą ogrody zamkowe, zimą łowią niewodem i co tydzień oddają na zamek dwa wiadra najlepszych ryb. Obok suma dochodów Polnicy: 54 złote 9 groszy 3 denary.",
+ "osoby": [],
+ "miejsca": [
+  "Charzykowy",
+  "Polnica",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "WAŻNE dla Charzyków. „Jezioro Łukomlie” to dzisiejsze Jezioro Charzykowskie. „Wemborek” – węborek, wiadro. Gotówka i owies z Polnicy zgadzają się ze skanem 95. Drugi numer na prawej stronie: 163."
+}
