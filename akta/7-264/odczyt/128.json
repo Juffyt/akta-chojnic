@@ -1,0 +1,90 @@
+{
+ "skan": 128,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 135v",
+   "tekst": [
+    "Na they gorze pod dachem okiennicze na za=",
+    "wiasach, drzwi ku oborąm drugie na zawiasach,",
+    "skobl y wrzecziądz y klamka. Stey sieni",
+    "drzwi do Izby, na zawiasach y skobl y wrze=",
+    "cziądz y klamka. Wthey izbie dwie oknie",
+    "wołow, ławy proste wkoło, piecz szorstin,",
+    "Stey izby drzwi do Komory na zawiassach,",
+    "zamek, skobl y hanthaba przy nich, wthey Ko=",
+    "morze okno wołow niedobre, u tego okna szyn",
+    "zeliaznych cztery miasto Kraty. Przy tim",
+    "domu Obora, w ktorey trzy szopy wielkie,",
+    "w pierwszy szopie wprawo zdomu wyszedszy,",
+    "chliewow pięcz, unych drzwi na biegunach,",
+    "we szrzedny szopie trzy chliewi, trzeczia po=",
+    "boczna, uniey dwoie wrota na biegunach.",
+    "Bydło.",
+    "Stadnik | 1",
+    "Krow | 24",
+    "Wołow | 3",
+    "Jałowicz | 2",
+    "Juniecz dwulietny | 1",
+    "Latowanych Jałowiczek | 3",
+    "Wołek takze | 1",
+    "Czieliąth teraznieyszych | 4",
+    "Świnie.",
+    "Stadnik | 1",
+    "Wieprzow starych | 6",
+    "Mniszek | 3",
+    "Szwini macziorek | 10",
+    "Prosziąth czo się po wielkiej noczi",
+    "vrodziły | 8",
+    "Prosziąth terazmieyszych | 9",
+    "Gąsi | 19",
+    "Kurow | 2",
+    "Kokoszy | 13"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 136",
+   "tekst": [
+    "Wtym folwarku Owczarnia: Naprzod dom, u",
+    "niego wsieni wchodząncz drzwi na zawasach, wze=",
+    "cziądz y klamka y skobl, wthey sieni drugie drzwi",
+    "ku sadzawcze, u nych drzwi na zawiasach y klamka,",
+    "stey sieni izba, u niey drzwi na zawiasach, y",
+    "klamka, okna dwie w drzewo, piecz y szorstin,",
+    "stey izby Komora, drzwi na zawiasach y wrze=",
+    "cziądz y skobl. Wthey Komorze okienko w drze=",
+    "wo małe. Przy thim domu staienka, drzwi na",
+    "biegunach, skobl y wrzecziądz.",
+    "Od Jeziora owczarnia.",
+    "Wktory owcze do doienia bywaią. U niey wrota",
+    "na biegunach. Przy teyze s sczytem druga.",
+    "w ktory skopy bywaią, uniey wrota na biegu=",
+    "nach dwoie. Trzeczia szopa niewielka w ktory",
+    "owczarz krowy y swinie swoie chowa, u niey",
+    "wrota na biegunach. Za thą Owczarnią sto=",
+    "doła nowo przybudowana, uniey dwoie wrota",
+    "na biegunach, sąsiekow dwa, kliepisko iedno,",
+    "na dłuzą tha stodoła sązon 14: A pułszosta",
+    "sąznia wszerz, u they stodoły kłotka na łan=",
+    "czuszku, y kuna zeliazna."
+   ]
+  }
+ ],
+ "streszczenie": "Folwark Kałdowo, dalszy ciąg: obora z trzema szopami, 24 krowy i inne bydło, 37 świń, gęsi i kury. Owczarnia: dom owczarza, osobne szopy dla owiec dojnych i skopów, nowa stodoła na 14 sążni długa.",
+ "osoby": [],
+ "miejsca": [
+  "Kałdowo"
+ ],
+ "daty": [
+  "1610"
+ ],
+ "uwagi": "„Latowany”: roczny, z zeszłego lata. „Mniszka”: wysterylizowana maciora. „Drzwi na biegunach”: obracane na drewnianych czopach, bez zawiasów. „Skop”: kastrowany baran. „Terazmieyszych”, „zawasach”, „wzecziądz” zapisano tak, jak wyglądają na skanie."
+}
