@@ -1,0 +1,75 @@
+{
+ "skan": 43,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "45v",
+   "tekst": [
+    "Vÿess Nowa Czerkÿew",
+    "W theÿ wssÿ ÿesth wlok osÿadlech 4",
+    "Z snÿech plathu w rok z wloki gr 20",
+    "kur z wloki kalzdeÿ 2",
+    "Soltissow dwa",
+    "W theÿ wssÿ dzierza Soltissÿ wlok 6. z kthorech",
+    "davaÿą w rok po 20 gr",
+    "Czÿ Soltissÿ okrom thech wlok. po dw wlok",
+    "sswech maÿą z kthorech sluzą",
+    "Summa",
+    "Plathu golego flor 6 gr 20",
+    "Kur 8",
+    "Vÿess Prusswalth",
+    "W nÿeÿ osÿadlech wlok 4",
+    "Z kalzdeÿ wloki gr 20",
+    "owssa czvÿerthnÿa 1 z wlokÿ",
+    "kur z wloki 2",
+    "Jaÿecz z wloki 10",
+    "Soltiskÿech wlok 8. na nÿech Soltissow 2",
+    "z thego sluzba",
+    "Summa",
+    "plathu golego flor 2 gr 20 | kur 8",
+    "owssa Czvÿerczien 4 | Jaÿecz 40"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "46",
+   "tekst": [
+    "Vÿess Mossÿna",
+    "W theÿ osÿadlech wlok 38",
+    "Z kalzdeÿ wloki plathu gr 25",
+    "Cur z wlokÿ 2",
+    "Jaÿecz z wloki 10",
+    "dwÿe Carczmÿe",
+    "daÿą w rok plathu flor 2 gr 20 Thego Soltis",
+    "bÿerze gr 40. na zamek druga 40",
+    "Soltissow trzÿ pod nÿemÿ wlok 7. z thego",
+    "sluzą ku zamku",
+    "Cosiczielnech wlok 4",
+    "Item",
+    "w theÿze wssÿ Jesth wloka Jedna kthorą karczmarz",
+    "dzÿerzÿ z theÿ daÿe gr 25",
+    "Summa",
+    "plathu golego flor 33 gr 25",
+    "Cur dannech 76",
+    "Jaÿecz kop pulsÿodmÿ"
+   ]
+  }
+ ],
+ "streszczenie": "Inwentarz starostwa z 1535 roku: Nowa Cerkiew, tylko 4 włóki osiadłe i dwaj sołtysi, którzy trzymają 6 włók za czynsz i po dwie własne za służbę, razem 6 złotych i 20 groszy. Potem „Prusswalth” z 4 włókami i „Mossÿna” z 38 włókami i dwiema karczmami.",
+ "osoby": [],
+ "miejsca": [
+  "Nowa Cerkiew",
+  "Mosiny"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "WAŻNE dla Nowej Cerkwi: w 1530 roku siedzieli tam tylko dwaj sołtysi (skany 9 i 16), teraz są już cztery włóki kmieci. Sumy się zgadzają, tylko jaj z „Mossÿny” wychodzi 6 kop i 20 sztuk, a pisarz podał 6½ kopy. Dzisiejsza nazwa wsi „Prusswalth” do ustalenia. Na prawej stronie także dawne numery 41 i 200."
+}

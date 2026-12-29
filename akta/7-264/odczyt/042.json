@@ -1,0 +1,70 @@
+{
+ "skan": 42,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "44v",
+   "tekst": [
+    "Vÿess Brzezno",
+    "W theÿ wssÿ osÿadlech 24",
+    "Z kalzdeÿ wlokÿ Czÿnssu gr 20",
+    "owssa z wloki Czvÿerthnÿa 1",
+    "Kur z wloki | 2",
+    "Jaÿecz z wloki | 10",
+    "Carczma",
+    "Placzÿ na rok gr 30. Soltis 10 bÿerze. na zamek",
+    "ostathek",
+    "Z pusthech wlok na rok daÿą zitha pulpÿąth-",
+    "nastheÿ Czwÿerthnÿe. owssa pulpÿąnthÿ Czvÿerthnÿe",
+    "Soltiskÿech wlok pÿąnczÿ. Snÿech sluzba na zamek",
+    "Plebanskiech wlok 4",
+    "Summa",
+    "Plathu golego flor 16 gr 20",
+    "ospi w theÿ wssi 43 Czvÿerthnÿe",
+    "Kur Czÿnssovech 48",
+    "Jaÿecz kop 4"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "45",
+   "tekst": [
+    "Vÿess Stemborn",
+    "W theÿ wssÿ wlok osÿadlech 55",
+    "Z kalzdeÿ wloki czÿnssu gr 20",
+    "owssa z wloki Czvÿerthnÿa 1",
+    "Kur z wlokÿ 2",
+    "Jaÿecz Czinssowech z wloki 10",
+    "Carczma",
+    "Placzÿ na rok flor 2. z Thech Soltis bÿerze",
+    "gr 20",
+    "Soltiskÿech wlok cztherzi. Z thego sluzą",
+    "Cosiczielnech 4",
+    "W theÿ wssÿ ssą 6 wlok okrom thech volnech",
+    "z kthorech Jedno po 30 gr dawssi. thedi od wssech",
+    "roboth I podathkow volni",
+    "Summa",
+    "Plathu golego flor 44",
+    "owssa Czvÿerczien | 55",
+    "Kur | 110",
+    "Jaÿecz kop | 9. Jaÿ 10"
+   ]
+  }
+ ],
+ "streszczenie": "Inwentarz starostwa z 1535 roku: Brzeźno, 24 włóki, karczma, zboże z pustych włók, 5 włók sołtysich i 4 plebańskie, oraz „Stemborn”, 55 włók i 6 wolnych, które za 30 groszy nie mają żadnych robót ani danin.",
+ "osoby": [],
+ "miejsca": [
+  "Brzeźno"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "Wszystkie sumy się zgadzają. „Pulpÿąthnastheÿ” to 14½, „pulpÿąnthÿ” 4½. „Stemborn” to niemieckie Steinborn, dzisiejsza nazwa do ustalenia. Na prawej stronie także dawne numery 40 i 199."
+}

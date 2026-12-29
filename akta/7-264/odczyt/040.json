@@ -1,0 +1,73 @@
+{
+ "skan": 40,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "42v",
+   "tekst": [
+    "Vÿess Male Choÿnÿczki",
+    "W theÿ wssÿ osÿadlech wlok 20",
+    "Z kalzdeÿ wloki czÿnssu gr 20",
+    "Owssa z kalzdeÿ wlokÿ czvÿerthnÿa | 1",
+    "kur z kalzdeÿ wloki | 2",
+    "Jaÿecz z kalzdeÿ wlokÿ | 10",
+    "Carczma",
+    "Tha w rok placzi gr 20. z thech Soltis bÿerze",
+    "pulosma gr. a na zamek ostaÿe pultrzinastha",
+    "Z pustech wlok",
+    "Zitha daÿą na zamek Czvÿerczien | 12",
+    "owssa daÿą Czvÿerczien | 9",
+    "Z Ląnki. kthorą sobÿe kossą daÿą gr 10",
+    "Soltiskÿech wlok pÿąnczÿ",
+    "Cosczielnech 4",
+    "Summa",
+    "Plathu golego flor 14 gr 2 cum medio",
+    "zboza wssego w theÿ wssÿ Czvÿerczien 41",
+    "Kur Czÿnssowech 40",
+    "Jaÿecz Czÿnssowech kop 3. Jaÿecz 20"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "43",
+   "tekst": [
+    "Vÿess Forstnow",
+    "W theÿ wssÿ wlok osÿadlech 22. dwÿe novo",
+    "osÿadle z thech plath roku pÿąnthego od thego",
+    "czassu",
+    "Z kalzdeÿ wloki plathu gr 20",
+    "owssa Czvÿerthnÿa ÿedna z wloki",
+    "Kur z wloki 2",
+    "Jaÿecz z wloki 10",
+    "Carczma",
+    "Placzi na rok flor 4. z thech Soltis bÿerze",
+    "gr 40, zamkovi ostatek",
+    "Z pustech wlok mÿasto ospow daÿą na",
+    "zamek flor 5 gr 10",
+    "Wlok ssoltiskÿech Sÿedm",
+    "Cosiczielnech Cztherzÿ",
+    "Summa",
+    "Plathu golego flor 22 gr 20",
+    "owssa Czvÿerczien 22",
+    "kur Czÿnssowech 44",
+    "Jaÿecz Czÿnssowech kop 3. Jaÿecz 40"
+   ]
+  }
+ ],
+ "streszczenie": "Inwentarz starostwa z 1535 roku: Małe Chojniczki, 20 osiadłych włók i puste, karczma, łąka, 5 włók sołtysich i 4 kościelne, razem 14 złotych i 2½ grosza. Potem „Forstnow”, 22 włóki, w tym dwie nowo osiadłe, wolne od czynszu na kilka lat.",
+ "osoby": [],
+ "miejsca": [
+  "Chojniczki"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "WAŻNE dla Chojniczek: w 1530 roku było 19 włók (skan 7). Wszystkie sumy się zgadzają. „Ląnki” poprawione z innego słowa. „Pulosma” to 7½, „pultrzinastha” 12½. „Forstnow” to wieś „Fforstenaw” ze skanów 6 i 7. Na prawej stronie także dawne numery 38 i 197."
+}

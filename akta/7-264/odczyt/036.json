@@ -1,0 +1,74 @@
+{
+ "skan": 36,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "38v",
+   "tekst": [
+    "Mÿasteczko ffredlanth",
+    "w nÿem wlok osadzonech | 55",
+    "z kalzdeÿ wlokÿ czÿnssu gr 30",
+    "Od Sÿedlÿsk placzą flop 16 gr 20",
+    "Mlin dawa mąnki rzaneÿ na kalzdÿ kwarthal",
+    "dwadziesÿczÿa Czvÿerczÿen dw vÿeprzu karmÿ",
+    "Slodu Czarnego Jąnczmÿennego Thenze mlin",
+    "na kalzdÿ kwarthal dawa Czvÿerczien 10",
+    "Cur z kalzdeÿ wlokÿ daÿą po dwoÿgu",
+    "Voÿthow dwa",
+    "Czÿ Jedno poslugą zamkową vÿnnÿ, a listhÿ Jezdno",
+    "nossą gdzie Starostha kaze",
+    "Summa pÿenÿązna z Thego mÿasteczka czini",
+    "flop 71 gr 20",
+    "Summa Mąnki z Thego mÿasteczka z Mlina czini",
+    "Czvÿerczieni 80. Summa Cur 110",
+    "Summa Slodu z Mlina na rok czini Czvÿerczien 40",
+    "Summa spi lassth 1 Czvÿerczien 40",
+    "Nÿcz vÿąnthczeÿ nÿe vÿnnÿ",
+    "Konÿecz mÿasteczek"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "39",
+   "tekst": [
+    "Poczeth wssÿ I ffolvarkow z",
+    "ÿech pozithki na pirveÿ",
+    "Folvark Caldow okrom wssÿ",
+    "w nÿem krow doÿnech | 30",
+    "Crow Jalowech | 17",
+    "Czieląnth dwlethnÿch | 10",
+    "Czÿeląnth lonskÿech | 26",
+    "Czÿeląnth lathosÿech | 8",
+    "Swÿnÿe Stare I mlode",
+    "Swÿnÿ I vÿeprzow Starech | 48",
+    "prossÿąnth lonskiech | 40",
+    "prosÿąnth lathosÿech | 40",
+    "Wsÿewa sÿą na Them ffolvarku na zÿmą I na",
+    "Latho. zitha, Jąnczmÿenÿa, owssa grochu lassthow",
+    "dwanasÿczie. Uznÿe sÿą gdi napleÿnÿesse",
+    "zboze lassthow 20. gdi nagorssa uroda lass(thow) 16",
+    "Summa Bidla rogathego starego I mlodego w them",
+    "folvarku 144",
+    "Summa Svÿnÿ Starech I mlodech 128",
+    "ku Themu ffolvarkovi wssithkÿ wssÿ robÿą"
+   ]
+  }
+ ],
+ "streszczenie": "Inwentarz starostwa z 1535 roku: Debrzno („Fredlanth”), 55 włók, młyn i dwaj wójtowie, którzy konno wożą listy starosty, razem 71 złotych i 20 groszy. Dalej folwark Kałdowo („Caldow”): krowy, świnie i zasiewy; pracują na nim wszystkie wsie.",
+ "osoby": [],
+ "miejsca": [
+  "Debrzno",
+  "Kałdowo"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "Suma pieniędzy w Debrznie i suma świń się zgadzają. Bydła z wykazu jest 91, a pisarz podał 144. Mąka i słód to razem 120 ćwiertni, czyli 2 łaszty, a pisarz podał 1 łaszt i 40 ćwiertni. Na prawej stronie także dawne numery 34 i 193."
+}

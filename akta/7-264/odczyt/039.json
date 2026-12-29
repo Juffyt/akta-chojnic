@@ -1,0 +1,73 @@
+{
+ "skan": 39,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "41v",
+   "tekst": [
+    "Vÿess Jącznÿczka",
+    "W nÿeÿ wlok osÿadlech 47",
+    "Z kalzdeÿ wloki po gr 20",
+    "Owssa z wlokÿ po czvÿerthni 1",
+    "Kur z wlokÿ po | 2",
+    "Jaÿecz z wloki po | 10",
+    "Carczma",
+    "do roku czini gr 40. polowÿczą thego bÿerze ssoltis",
+    "na zamek polowÿcza",
+    "Z Pustech rol daÿą wssithczi. Czvÿerczien 11",
+    "kthorech wlok ÿesth 8",
+    "Soltisow dwa. maÿą pod Sobą wlok 6. I male",
+    "Jezÿorko. Z thego zamkowa sluzba",
+    "Mlin pusthÿ",
+    "Cosiczielnech wlok 4",
+    "Summa",
+    "Plathu golego flor 32",
+    "owssa Czvÿerczien | 47",
+    "Kur Czÿnssowech pultori kopi. kur 4 | 94",
+    "Jaÿcza czÿnssowe kop 7. Jaÿecz 50"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "42",
+   "tekst": [
+    "Vÿess Vÿrzkow",
+    "W nÿeÿ osÿadlech wlok 42",
+    "Z kalzdeÿ wloki Czÿnssu gr 20",
+    "Owssa z kalzdeÿ wloki Czvÿerthnÿa | 1",
+    "kur z kalzdeÿ wloki | 2",
+    "Jaÿecz z kalzdeÿ wloki | 10",
+    "Carczma",
+    "Placzÿ na rok gr 40. Thego ssoltis polowÿczą",
+    "Bÿerze",
+    "Mlin",
+    "dawa w rok Czvÿerczien mąnki Rzaneÿ 90",
+    "vÿeprza zamkovego karmÿ",
+    "Soltissow dwa Pod nÿemÿ wlok 6. Z Thech",
+    "sluzba zamkowa",
+    "Cosczielnech wlok Cztherzi",
+    "Summa",
+    "Plathu golego flor 28 gr 20",
+    "owssa Czvÿerczien | 42",
+    "Kur Czÿnssowech | 84",
+    "Jaÿecz kop | 7"
+   ]
+  }
+ ],
+ "streszczenie": "Inwentarz starostwa z 1535 roku: „Jącznÿczka”, 47 włók, pusty młyn, dwaj sołtysi z małym jeziorkiem, oraz „Vÿrzkow” (Wierzchowo), 42 włóki, karczma i młyn, który daje 90 ćwiertni mąki i karmi zamkowego wieprza.",
+ "osoby": [],
+ "miejsca": [
+  "Wierzchowo"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "„Jącznÿczka” to zapewne Jęczniki koło Człuchowa, do sprawdzenia. W sumie owsa nie ma 11 ćwiertni z pustych ról; pozostałe sumy się zgadzają. Na prawej stronie także dawne numery 37 i 196."
+}

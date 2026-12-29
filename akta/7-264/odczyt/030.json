@@ -1,0 +1,48 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "32v",
+   "tekst": [
+    "Za Themÿ zamkÿ. przigrodek. ktho-",
+    "rÿ Cuÿavamÿ zową.",
+    "Then przigrodek murem obvÿedzion ale nÿe",
+    "do konÿcza. ostathek drzewem zapravÿono",
+    "Cztherzi vÿeze. I Brana nÿe przikrithe",
+    "dwÿe Stodole vÿelkie. w kthorech zitha dla",
+    "potrzebi zamkoweÿ Chowaÿą",
+    "Pod Cuÿavamÿ slodownÿa. w Theÿ",
+    "Czarne I Bÿale slodÿ czinÿą",
+    "Na slodownÿ oznÿcza",
+    "Brovar przed slodownÿą gdzie pÿwa Bÿale",
+    "varzą",
+    "W Brovarze kocziel pÿwnÿ vÿelkÿ dobrÿ",
+    "kadzie vÿelkie trzi",
+    "Laznÿa Bÿala za Cuÿavamÿ nad Jezio-",
+    "rem. w nÿeÿ kocziel dobrÿ. oknÿe zasklone",
+    "dwÿe. vanna drzevÿana",
+    "Przed Laznÿą Sÿeni z Comÿnem",
+    "Laznÿa Czarna. pod mÿasteczkiem zam-",
+    "kowa. przed nÿą Sÿeni",
+    "Konÿecz Budovanÿa zamkovego"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec opisu budynków zamku w Człuchowie z 1535 roku: przygródek zwany Kujawami z czterema wieżami i dwiema stodołami, słodownia, browar białego piwa, biała łaźnia nad jeziorem i czarna łaźnia pod miasteczkiem.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "Prawa strona (33) pusta, z dawnym przekreślonym numerem 28a."
+}

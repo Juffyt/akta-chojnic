@@ -1,0 +1,73 @@
+{
+ "skan": 44,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "46v",
+   "tekst": [
+    "Vÿess Petherswalth",
+    "W theÿ wssÿ wlok osÿadlech 19",
+    "Z kalzdeÿ wloki gr 15",
+    "owssa czvÿerthnÿa z wloki 1",
+    "kur z wlokÿ po 2",
+    "Jaÿecz z wlokÿ po 10",
+    "Carczma",
+    "Placzÿ na rok gr 20. thego Soltis polovÿcza. zamek",
+    "polovÿczą bÿerze",
+    "Mlin",
+    "Na rok placzi gr 20 vÿeprza zamkovego Carmÿ",
+    "Soltiskiech wlok 7",
+    "Cosczielnech 4",
+    "Summa",
+    "Plathu golego flor 10 gr 25",
+    "owssa czvÿerczien 19",
+    "kur 38",
+    "Jaÿecz dannech kop 3. Jaÿ 10"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "47",
+   "tekst": [
+    "Vÿess Rozemffelth",
+    "W theÿ wssÿ wlok osÿadlech 12",
+    "Czÿnssu z wlokÿ daÿą gr 20",
+    "owssu z wloki Czvÿerthnÿa 1",
+    "kur z wloki | 2",
+    "Jaÿecz z wloki | 10",
+    "Soltiskÿech wlok 8. snÿech sluzba",
+    "Summa",
+    "golego plathu flor 8",
+    "Cur Czinsowech 24",
+    "owssa Czvÿerczien 12",
+    "Jaÿecz dannech kop 2",
+    "Villa Landek",
+    "W nÿeÿ ogrodnÿkow 14",
+    "Czi daÿą plathu po gr 10",
+    "Carczma",
+    "Placzÿ na rok flor 2 gr 20. Soltis polovÿczą",
+    "thego bÿerze",
+    "Czla",
+    "W theÿ wssÿ flor 2 gr 20",
+    "Summa",
+    "plathu golego flor 8 gr 20"
+   ]
+  }
+ ],
+ "streszczenie": "Inwentarz starostwa z 1535 roku: „Petherswalth”, 19 włók, karczma i młyn; „Rozemffelth”, 12 włók; Lędyczek („Landek”), 14 ogrodników, karczma i cło, które daje 2 złote i 20 groszy.",
+ "osoby": [],
+ "miejsca": [
+  "Lędyczek"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "W „Petherswalth” pisarz doliczył cały czynsz karczmy, choć połowę bierze sołtys. Pozostałe sumy się zgadzają. Dzisiejsze nazwy „Petherswalth” i „Rozemffelth” do ustalenia. Na prawej stronie także dawne numery 42 i 201."
+}

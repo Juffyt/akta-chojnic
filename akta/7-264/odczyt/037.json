@@ -1,0 +1,77 @@
+{
+ "skan": 37,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "39v",
+   "tekst": [
+    "Vÿes Strzeczona w nÿeÿ Folvark",
+    "w folvarku nalezÿono",
+    "doÿnech Krow | 9",
+    "nÿedoÿnech Krow | 3",
+    "lonskiech Czieląnth | 5",
+    "Lathosÿech Czieląnth | 6",
+    "Starech Svÿnÿ | 54",
+    "Mlonech Swÿnÿ | 8",
+    "gąnssÿ | 42",
+    "Kaczek | 13",
+    "Cur mlodech I Starech | 56",
+    "Na ffolvarku Cocziel nÿe malÿ z vÿczÿą",
+    "Na Them ffolvarku sÿą wssÿewa. zitha, Jączmÿenÿu",
+    "I owssa. lassthow 7. uzÿna sÿą lassthow 15. a",
+    "na mnÿeÿ 10",
+    "Ogrod nÿe vÿelkÿ pod dworem, gdzie Jarzinÿ Sÿevaÿą",
+    "na zamkową zÿwnosÿczÿ I ffolvarkową",
+    "Summa bÿdla rogathego Starego I mlodego 23",
+    "Swÿnÿ Starech I mlodech 62"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "40",
+   "tekst": [
+    "Strzeczona Vÿess placzi na",
+    "S Marczin. iako wssithkÿ",
+    "W theÿ wssi osÿadlech wlok | 30",
+    "Z kalzdeÿ wloki placzą w rok na swÿąnthÿ",
+    "Marczÿn. po dwdziesthu grossÿ",
+    "Z kalzdeÿ wlokÿ daÿą po Jedneÿ Czwÿerthnÿ owssa",
+    "Z kalzdeÿ wloki po dwoÿgu kur",
+    "Z kalzdeÿ wloki po 10 Jaÿecz",
+    "Carczma",
+    "Placzÿ Carczma dwa zlotha I dwadziesiczia gr polo-",
+    "vÿczą thego Soltisovÿe Bÿorą. Bo thak na przivÿle-",
+    "ÿu maÿą, a na zamek polovÿczą",
+    "Mlin",
+    "Mlin dawa w rok Czinssu gr 20",
+    "vÿeprza zamkovego karmÿ",
+    "Soltiskÿech wlok 4. Z thech placzą do zamku owssa",
+    "Czvÿerczien 4 nÿcz vÿąnthczeÿ. a wsselaką poslugą",
+    "zamkową povÿnnÿ. kthorech iesth dwa",
+    "Cosiczielnech wlok 4",
+    "Summa Czinssu theÿ wssi flor 22",
+    "owssa Czvÿerczien | 34",
+    "kur Czinssowech | 60",
+    "Jaÿecz Czinssowech | 300. kop 5",
+    "Tha vÿess robothą vÿnna wsselaką gdi kazą Jako I kalzda",
+    "vÿess"
+   ]
+  }
+ ],
+ "streszczenie": "Inwentarz starostwa z 1535 roku: Strzeczona. Folwark: bydło, świnie, gęsi, kaczki, kury, zasiewy i ogród warzywny. Wieś: 30 włók, czynsz na świętego Marcina po 20 groszy, owies, kury i jaja, karczma, młyn i dwaj sołtysi z przywilejem.",
+ "osoby": [],
+ "miejsca": [
+  "Strzeczona"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "Wszystkie sumy się zgadzają (1 złoty = 30 groszy). „Mlonech” tak w tekście, chodzi o młode. „Kocioł z wiczyą” był też w piekarni zamkowej (skan 29). Na prawej stronie także dawne numery 35 i 194."
+}

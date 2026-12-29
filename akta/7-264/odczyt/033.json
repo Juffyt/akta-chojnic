@@ -1,0 +1,68 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "35v",
+   "tekst": [
+    "W pÿwnÿczÿ",
+    "pÿwa od trzech lath varzonego. czarnego.",
+    "omankovego. ffas pÿączÿ. w kalzdeÿ",
+    "fasÿe dwÿe Beczcze gdaniskie",
+    "Pÿwa Lavendlovego. od dw lath varzonego",
+    "czarnego ffas | 4",
+    "Pÿwa pÿolonkowego lonskiego ffas | 4",
+    "pÿwa Lathosiego czarnego ffas | 10",
+    "pÿwa pssenÿcznego bÿalego Beczek | 20",
+    "oczthu pÿwnego Beczek | 3",
+    "oczthu Mÿodovego Beczek | 2",
+    "Summa pÿwa wssithkiego beczek 66",
+    "Slodow Summa",
+    "Slodu Jączmÿennego czarnego lassthi 4 Czvÿerczien 44",
+    "Slodu pssenÿcznego bÿalego Czvÿerczien 44",
+    "Chmÿelu lassth Jeden",
+    "Item",
+    "ffas ku pÿw proznÿech | 10",
+    "Beczek ku pÿw proznÿech | 24"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "36",
+   "tekst": [
+    "Zboza na pÿąthrach",
+    "Pssenÿcze pultora lasstha",
+    "zitha lassthow | 20",
+    "Jączmÿenÿa lassthow | 8",
+    "owssa lassthow | 19",
+    "Tho zboze iest z ffolvarkow. I Thech",
+    "z Jnech Czinssowech I podathnech spÿ, ktho-",
+    "rą ku zamku daÿą, Tho ostalo od zamko-",
+    "vego stravÿenÿa",
+    "Summa zitha na pÿąthrach lassthow 40",
+    "I poldzievÿątha",
+    "Czegli paloneÿ osÿm Thÿssÿącz",
+    "Czegli ssuroweÿ dzÿessÿączÿ Thÿssÿącz",
+    "Vapna gassonego lassthow 12",
+    "Konÿecz wssech rzeczÿ I Spÿz",
+    "na zamku nalezÿonech"
+   ]
+  }
+ ],
+ "streszczenie": "Inwentarz zamku w Człuchowie z 1535 roku: 66 beczek piwa, w tym trzyletnie omankowe, lawendowe, fiołkowe („pÿolonkowe”) i białe pszeniczne, ocet, słód i chmiel. Na strychach 48½ łaszta zboża, do tego cegła i wapno.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "Suma piwa się zgadza, bo fasa to dwie beczki. Suma zboża też: 1½, 20, 8 i 19 to 48½, czyli „40 i pół dziewiąta”. „Omankowe” to piwo z omanem (ziołem). Na prawej stronie także dawne numery 31 i 190."
+}

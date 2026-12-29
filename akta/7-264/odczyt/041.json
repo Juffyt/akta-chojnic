@@ -1,0 +1,69 @@
+{
+ "skan": 41,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "43v",
+   "tekst": [
+    "Vÿess Polenÿcza",
+    "W nÿeÿ osÿadlech wlok trzÿdziesÿczÿ osÿm",
+    "Z kalzdeÿ wloki daÿą gr 16 d 12",
+    "owssa z kalzdeÿ wloki po Czwÿerthnÿ 1",
+    "Kur z kalzdeÿ wlokÿ po 2",
+    "Jaÿecz z wloki 10",
+    "Carczma",
+    "Placzÿ na rok gr 40. Thego Soltis polovÿczą bÿerze",
+    "na zamek polovÿcza",
+    "Mlin",
+    "daÿe w rok gr 15. vÿeprza zamkovego karmÿ",
+    "Soltiskiech wlok 6. Z thech sluzba na zamek",
+    "Summa",
+    "Plathu golego flor 22 gr 8 d 6",
+    "owssa Czvÿerczien | 38",
+    "kur Czÿnssowech | 76",
+    "Jaÿecz Czÿnssowech kop 6. Jaÿecz 20"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "44",
+   "tekst": [
+    "Vÿess Bukolcz",
+    "W theÿ osÿadlech wlok 55",
+    "Z wloki Czÿnssu gr 20",
+    "owssa Czvÿerczien 53",
+    "Kur z wloki po 2",
+    "Jaÿecz z wloki 10",
+    "Carczma",
+    "Czÿnÿ do roku flor 4. Thego Soltis polovÿczą",
+    "Bÿerze. na zamek druga",
+    "Soltiskÿech wlok 7. Z thech sluzba zamkova",
+    "Cosiczielnech wlok 4",
+    "Summa",
+    "Plathu golego flor 38 gr 20",
+    "owssa Czvÿerczien 53",
+    "Kur Czÿnssowech 106",
+    "Jaÿecz kop 8. Jaÿecz 50",
+    "W theÿ wssÿ ssą wlocze dwÿe nÿe daÿą",
+    "podathku Jedno czÿnss. I ssarvarku nÿe",
+    "vÿnnÿ"
+   ]
+  }
+ ],
+ "streszczenie": "Inwentarz starostwa z 1535 roku: Polnica, 38 włók po 16 groszy i 12 denarów, karczma i młyn, oraz „Bukolcz”, 55 włók, karczma, 7 włók sołtysich i 4 kościelne. Dwie włóki płacą tylko czynsz i nie odrabiają szarwarku.",
+ "osoby": [],
+ "miejsca": [
+  "Polnica"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "Wszystkie sumy się zgadzają (1 grosz = 18 denarów). „Bukolcz” to niemieckie Buchholz, dzisiejsza nazwa do ustalenia. Na prawej stronie także dawne numery 39 i 198."
+}

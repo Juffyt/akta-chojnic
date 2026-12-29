@@ -1,0 +1,69 @@
+{
+ "skan": 35,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "37v",
+   "tekst": [
+    "Mÿasto Choÿnÿcze",
+    "pÿenÿąznego plathu z mÿasta flp 20",
+    "Za slonÿnÿ flp 26 gr 20",
+    "foluss",
+    "foluss na kwarthal na vÿąnthczeÿ po osÿmÿ zlothech",
+    "placzi. na mnÿeÿ po ssesczi flp w rok",
+    "Malÿ Mlin",
+    "Then na kwarthal placzi gr 25",
+    "Mlin vÿelkÿ",
+    "Z Thego mlina na kalzdÿ kwarthal na zamek",
+    "daÿą",
+    "Slodu Jącznmÿennego czarnego pultora lasstha",
+    "zitha pultora lasstha",
+    "Pÿekarze",
+    "Od pÿekarzow w rok daÿą na zamek pÿeprzu ffunthow 6",
+    "Rrzeznÿczi",
+    "Od Rrzeznÿkow w rok na zamek loÿu kamÿenÿ 6",
+    "Summa pÿenÿąznego plathu z mÿasta, w tho kladącz",
+    "ffoluss na dwa kwarthali po osÿmi zlothech a na",
+    "dwa po ssesczi, w rok, czini golego plathu mÿesczkiego",
+    "ze wssemi pÿenÿąznemÿ dochodÿ flop 78"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "38",
+   "tekst": [
+    "Przedmÿesczie Choÿnÿczkie",
+    "Na Them przedmÿesczu iest wlok osÿadlech 87",
+    "Z Thech wlok daÿą Sepi do zamku",
+    "{w rok}",
+    "Pssenÿcze z kalzdeÿ wloki po Czvÿerczien 2",
+    "Zitha z kalzdeÿ wlokÿ po Czvÿerczien 3",
+    "Owssa z kalzdeÿ wloki po Czvÿerczien 2",
+    "Jąnczmÿenÿa z kalzdeÿ wloki po Czvÿerczien 3",
+    "Item",
+    "Z kalzdeÿ Wlokÿ po Jedneÿ gąnssÿ a nÿcz vÿąnthczeÿ",
+    "nÿe ssą povÿnnÿ",
+    "Summa Spi zboza na gorze vÿpisanego Thak",
+    "z vÿelkiego Mlina mÿesczkiego. Jako thez I z",
+    "przedmÿesczkÿech wlok czini lassthow 26",
+    "Czvÿerczien 12"
+   ]
+  }
+ ],
+ "streszczenie": "Chojnice w inwentarzu starostwa z 1535 roku: miasto płaci zamkowi 78 złotych rocznie (podatek, słonina, folusz, mały młyn), a wielki młyn co kwartał daje po 1½ łaszta słodu i żyta. Piekarze oddają 6 funtów pieprzu, rzeźnicy 6 kamieni łoju. Przedmieście Chojnic: 87 włók, z każdej zboże i jedna gęś.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "WAŻNE dla Chojnic. Suma 78 złotych się zgadza (1 złoty = 30 groszy). Siódemka pisana jest jak daszek. Suma zboża wychodzi 26 łasztów i 30 ćwiertni, a pisarz podał 12 ćwiertni. W 1530 roku (skan 11) przedmieście miało 84 włóki i 5 nowych. Na prawej stronie także dawne numery 33 i 192."
+}

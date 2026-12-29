@@ -1,0 +1,60 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "34v",
+   "tekst": [
+    "Cuchenne rzeczÿ",
+    "Czenowech mÿs vÿelkÿech | 5",
+    "Czenowech pulmÿskow | 3",
+    "Czenowa przistawka | 1",
+    "Thalerzow Czenowech | 12",
+    "Cothlow malech I vÿelkÿech | 6",
+    "Brithwannÿ | 2",
+    "Durszlak mÿedzÿanÿ | 1",
+    "patella mÿedziana | 1",
+    "Sÿekaczow | 4",
+    "kÿelnÿa mÿedziana | 1",
+    "Topor. czo mÿąsso rąmbaÿą",
+    "dwa Caganÿcza zelazne"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "35",
+   "tekst": [
+    "Cuchenna Spizarnÿa w nÿeÿ",
+    "Mÿąssa vÿeprzovego polczÿ | 99",
+    "Sadl vÿeprzowech | 13",
+    "Soli krupÿasteÿ beczek | 10",
+    "Soli drohobÿczkieÿ beczka | 1",
+    "Crup zÿthnech Beczek | 3",
+    "Crup Jączmÿennech Beczek | 3",
+    "Czÿbule Czvÿerczienÿ | 30",
+    "Masla Beczek | 2",
+    "Sÿrow Beczka | 1",
+    "vÿeprzovego ssmalczu pul Beczkÿ",
+    "Conopnego Sÿemÿenÿa Czvÿerczÿen | 5",
+    "Capusthÿ kffassoneÿ Beczek | 15",
+    "Grochu Czvÿerczien | 15"
+   ]
+  }
+ ],
+ "streszczenie": "Inwentarz zamku w Człuchowie z 1535 roku: naczynia kuchenne (cynowe misy i talerze, kotły, patelnia, topór do mięsa) i zapasy w spiżarni: 99 połci mięsa, sól krupiasta i drohobycka, krupy, cebula, masło, sery, kapusta kwaszona, groch.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "Przy punktach znaki w kształcie „)” z kropką. Na prawej stronie także dawne numery 30 i 189."
+}

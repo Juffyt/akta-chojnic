@@ -1,0 +1,65 @@
+{
+ "skan": 45,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "47v",
+   "tekst": [
+    "Vÿess Barkffelth",
+    "W theÿ wssÿ osadzonech wlok 29",
+    "Snÿech placzu po 20 gr",
+    "kur z wloki 2",
+    "Jaÿecz z wlokÿ 10",
+    "Carczma",
+    "Placzÿ na rok flor 2",
+    "Mlin",
+    "Na rok gr 20. vÿeprza zamkovego Carmÿ",
+    "ssoltiskÿech wlok 8 snÿech sluzba na zamek",
+    "Cosczielnech wlok 4",
+    "Summa",
+    "Plathu golego flor 22",
+    "kur Czinssovech 58",
+    "Jaÿecz dannech kop 4. Jaÿ 50"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "48",
+   "tekst": [
+    "Vÿess Cristhwelth",
+    "W theÿ wssÿ wlok osÿadlech 27",
+    "Z kalzdeÿ wloki po 20 gr",
+    "owssa z wloki czvÿerthnÿa 1",
+    "Cur z wloki 2",
+    "Jaÿecz z wloki 10",
+    "Carczma",
+    "Placzÿ na rok gr 40",
+    "Mlin",
+    "Na rok placzi gr 20. vÿeprza na zamek Carmÿ",
+    "Wlok Soltiskÿech 7. z snÿech sluzą",
+    "Cosiczielnech wlok 4",
+    "Summa",
+    "Plathu golego flor 20",
+    "owssa Czvÿerczien | 27",
+    "kur dannech | 54",
+    "Jaÿecz dannech kop 4. Jaÿ 30"
+   ]
+  }
+ ],
+ "streszczenie": "Inwentarz starostwa z 1535 roku: wsie „Barkffelth”, 29 włók, i „Cristhwelth”, 27 włók, każda z karczmą i młynem, który karmi zamkowego wieprza.",
+ "osoby": [],
+ "miejsca": [
+  "Barkowo"
+ ],
+ "daty": [
+  "1535"
+ ],
+ "uwagi": "Wszystkie sumy się zgadzają. „Barkffelth” to zapewne Barkowo (niem. Barkenfelde). Dzisiejsza nazwa „Cristhwelth” do ustalenia. „Placzu” tak w tekście, chodzi o płat. Na prawej stronie także dawne numery 43 i 202."
+}
