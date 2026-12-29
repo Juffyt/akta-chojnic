@@ -1,0 +1,105 @@
+{
+ "skan": 123,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "246",
+   "tekst": [
+    "nicz inssego, ieno piessą wsseliaką robotę lieczie, kiedi",
+    "iem roskażą, A czaßu zimi mloczą, z wimloczku, i bie-",
+    "rzą każdego zboża iedennastą czwiertnią",
+    "Kaczmarze mianowiczi wiżei, maią po trzi Morgi roliei,",
+    "w każdem Poliu,",
+    "Lancznego naimv pewni naiemniczi Gburow, placzą",
+    "iß niemaią lank dostatek, dlia cze(g)o naimuią w Borach",
+    "Bartnich Gr(oszy) | 28",
+    "Robotha tei Wssi Gburska",
+    "Robią robotę wsseliaką, czo iem roskażą, okolo rolei, kto-",
+    "rei częscz pewną maią wimierzaną, ktorą zaoriwaią",
+    "zaßiewaią i pożinaią i potem do Gumna sprzątaią,",
+    "Lanki także spilnosczią, wedlia miari swei sprzątaią,",
+    "Odwos Gburzi winni zkażdei Wloki, po trzi Czwiertnie",
+    "żita raß w Rok,",
+    "Soltissi winni iachacz zlisti, gdzie iem roskażą, Miod,",
+    "zamkowi, ktori od Bartnikow na każdi Rok do zam-",
+    "ku odbieraią, po klodzie zinßemi Soltißami, i inßich",
+    "Wßi odwożą",
+    "Liassow na tei Wßi niemaß, okrom Borow, trochą,",
+    "ktore maią Gburzi, na Roliach swich w zarosliach,",
+    "ku potrzebie, ich",
+    "Mlin przi thei Wssi ieden,",
+    "Na Rzeczce przezwanei Granstawa, ktora plinie z",
+    "Jeziora Sluchowskie(g)o, Jedno kolo ma korzeczne,",
+    "placzi Mlinarz do zamkv, ratione emolimentor(um)",
+    "Grziwien Pruskich 4 facit fl. | 2 | 20",
+    "Robi okolo poprawi zamkv, kiedi mu roskażą, y Vie-",
+    "prza danego, folwarku na Rok vkarmią sumptu",
+    "suo,"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "247",
+   "tekst": [
+    "Koscziol wtei Wssi",
+    "Do ktorego Gburzi miasto Dziesienczini, po Czwier-",
+    "tni żita placzą, Kolendi po grossv na S. Vielko-",
+    "nocznę, od Sacramentv ossobi każdei, tak starei",
+    "iako malei per d(enarow) 9.",
+    "Dziesienczinę Placzą pieniężną do Ka-",
+    "mienia, Xiendzu Arczibiskvpowi Gniezien-",
+    "skiemv, zWloki per gr(oszy) 3/6",
+    "Jezioro przi tei Wssi",
+    "niewielkie,",
+    "Stoiancze, ktore zowią Sczworn, blotne, na ktorem",
+    "malą Siatką lowią, Sktorego Vrzendnik wicho-",
+    "wanie ma,",
+    "Granicze tei Wssi",
+    "Ziednei stroni ze wssią Marweldem, Grudzien-",
+    "skiego, z drugiei Stimbornem, z Trzecziei Sil-",
+    "bargiem, Wssią ziemian Silbarskich Sczwartą",
+    "z Rozwoldem, i Freliandem,",
+    "Sum(m)a Dochodow,",
+    "wssi Strączonei, Vroczistich",
+    "Floren(i) | 55 | 14 | 12",
+    "Pieniendzi gotowich fl. 34/28",
+    "Owssa wsseliakiego Cor(etos) 72",
+    "Kurow 88",
+    "Gęssi 4",
+    "Jaiecz Kop 7/20"
+   ]
+  }
+ ],
+ "streszczenie": "Stręczona, ciąg dalszy: robocizny gburów, młyn na rzeczce płynącej z jeziora człuchowskiego, kościół i błotne jeziorko Sczworn. Sołtysi wożą listy i miód. Wieś daje zamkowi 55 złotych 14 groszy 12 denarów rocznie.",
+ "osoby": [
+  [
+   "Grudzien-",
+   "Grudziński",
+   "właściciel wsi Marwelt",
+   ""
+  ],
+  [
+   "Silbarskich",
+   "Silbarscy",
+   "ziemianie, właściciele wsi Silbarg",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Stręczona",
+  "Człuchów",
+  "Kamień Krajeński",
+  "Gniezno"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Gotówka i owies zgadzają się ze skanem 122. „Bory bartne” to lasy z barciami. Nazwy wsi granicznych podano dosłownie. Drugi numer na prawej stronie: 190."
+}

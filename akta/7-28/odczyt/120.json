@@ -1,0 +1,97 @@
+{
+ "skan": 120,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "240",
+   "tekst": [
+    "Wiesz. Biskupnicza 25a",
+    "Mylia od zamku, na Grunczie piasczistem Borowe(m)",
+    "przinalieżi robotha do Folwarku zamkowego,",
+    "Ma wlok in Summa 72",
+    "Soltiskich | Wlok | 6",
+    "Plebanskich | 4",
+    "Puste zarosle | 2",
+    "Ossiadlich | 60",
+    "Na ktorich Gburow 18 siedzi",
+    "Placzą Skażdei Wloki per gr(oszy) 20 Czinschu na",
+    "Dzien S Marczina czini fl. | 40",
+    "Dwie Wlocze mianowite puste y prziienthe przeß",
+    "Gbura ktoremu dano wolnosczi ad annu(m) 1566",
+    "Karczmarze 2",
+    "Placzą Skarczem per gr(oszy) 20 Czini fl. | 1 | 10",
+    "Ogrodnikow 3 Placzą manu coniuncta Gr(oszy) | 20",
+    "Owssa Chelmienskie(g)o Gburzi y Soltißi",
+    "Szwlok swich zkażdei po czwiertni owßa",
+    "facit Cor(etos) 66",
+    "Owssa Vieczne(g)o Gburzi zoßiadlosczi Domow",
+    "swich Cor(etos) 20",
+    "Gęssi 4 kurow nieplaczą",
+    "Robota Gburow,",
+    "Robią Gburzi, robothę wßeliaką na pothrzebę Fol-",
+    "warku swego, y zamku, czo yem roskażą tak okolo"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "241",
+   "tekst": [
+    "Roliei, iako okolo Sarwarkow wozowich.",
+    "Odwoß Gburzi winni do Gdańska,",
+    "Soltissi z miodem do Gdanska,",
+    "Jezioro ktore zowią Czemą",
+    "Lieżi miedzi Graniczami ziemianskiemi, Helznowskich,",
+    "i Wierzbienti, w ktorem maią wedlie Brzegow,",
+    "swich polowicze lowienia, Drugą polowicze, na za-",
+    "mek ku wichowaniu, ktorei Ribakowi naimuią iß",
+    "niepolowne a niewielkie, gr(oszy) | 24",
+    "Lancznego naimv",
+    "Placzą Gburzi, gaiancz ßię na Siano gr(oszy) | 28",
+    "Koscziol",
+    "Gburzi Plebanowi z Soltißami, placzą po Czwiertni",
+    "zboża Od Sacramentu per d(enarow) 9",
+    "Granicza",
+    "S Berwoldem Wßią ziemianską, i zelznowem, A,",
+    "z drugiei stroni, S Krampskiem i liaßem Miesczkie(m)",
+    "Sum(m)a Dochodow uro-",
+    "czistich Biskupnicze",
+    "Floreni | 61 | 14",
+    "{To iest} Pieniendzi gotowich flor(enow) 43/22",
+    "Owßa pospolitego Cor(etos) 86",
+    "Gęßi 4"
+   ]
+  }
+ ],
+ "streszczenie": "Biskupnica w 1564 roku, dwudziesta piąta wieś starostwa: 72 włóki, 18 gburów, dwóch karczmarzy i trzech ogrodników. Daje zamkowi 61 złotych 14 groszy rocznie. Jezioro, które „zowią Czemą”, dzielą zamek i ziemianie Helznowscy oraz Wierzbięta.",
+ "osoby": [
+  [
+   "Helznowskich",
+   "Helznowscy",
+   "ziemianie, współwłaściciele jeziora przy Biskupnicy",
+   ""
+  ],
+  [
+   "Wierzbienti",
+   "Wierzbięta",
+   "ziemianin, współwłaściciel jeziora przy Biskupnicy",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Biskupnica",
+  "Człuchów",
+  "Gdańsk",
+  "Krępsk"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Włóki, czynsz, gotówka i owies się zgadzają. Owsa wiecznego podano 20 przy 18 gburach. Kwota czynszu z trzech ogrodników zapisana łącznie. Drugi numer na prawej stronie: 187."
+}

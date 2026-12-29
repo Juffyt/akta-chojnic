@@ -1,0 +1,83 @@
+{
+ "skan": 122,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "244",
+   "tekst": [
+    "Wies. Starsna 27a",
+    "Sescz mil od zamku, na Graniczach Kaßubskich,",
+    "Ktora temi czaßi, przes P. Starostę ossadzona nowo,",
+    "W ktorei ossiadlosczi Wlok 10: ktore oßiedli Gbu-",
+    "rzi trzei, i Soltiß y może ßię więnczei prziczinicz",
+    "gdi ßię roskopa rolia",
+    "Czi Gburzi i Soltißi maią wolnosczi do 10 liath",
+    "A wsakże placzicz bendą, expirata libertate tak",
+    "iako inßi Gburzi,",
+    "Jezioro przi thei Wiescze",
+    "przezwane Starsno,",
+    "Stego pożitku niemaß, iß się wnie Gburzi Kaßubsczi",
+    "wczieliaią, ktorego iem bronią, Jest niemale w dlu-",
+    "gosczi i wserokosczi,",
+    "Sum(m)a Dochodow",
+    "wssi Starsna, ʘ"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "245",
+   "tekst": [
+    "Wieß. Strączona 28a",
+    "Prziliczi do {niei} Folwark [...] wktorei iest zbudowan,",
+    "Lieżi od Sluchowa trzi milie na Grunczie dobrem,",
+    "Ma wlok in Sum(m)a 55",
+    "Soltiskich | Tho iest | 6",
+    "Plebanskich, | 4",
+    "Ossiadlich | 44",
+    "Pusta 1",
+    "Ktore Gburow 22 poßiadlo Osiadlich",
+    "Placzą Czinßu na Dzien, S Marczina per gr(oszy) 20 facit",
+    "fl. | 29 | 10",
+    "Kurow po 2 Jaiecz po 10 zWloki facit,",
+    "Kurow 88",
+    "Jaiecz kop 7/20",
+    "Owssa Chelmienskiego zkażdei Wloki, Gburzi",
+    "Soltißi, także po iednei Czwiertni, faciunt Czwier(cien) 50",
+    "Owssa Viecznego Gburzi zDomu każdi swego, po",
+    "iednei Czwiertni faciunt Czwier(cien) 22",
+    "Gęssi Viecznich manu coniuncta Gburzi 4",
+    "Karczem 2 Sktorich Kaczmarze Czinßu,",
+    "per gr(oszy) 20 placzą, faciunt fl. | 1 | 10",
+    "Ogrodnikow 3 placzą Czinßu po 20 Seliang",
+    "to iest per gr(oszy) 6 d(enarow) 12 facit gr(oszy) | 20",
+    "Rol dwa maią wkażdem Poliu po Morgu, Trze-",
+    "czi niema, Czi Ogrodniczi trzei nierobią nicz,"
+   ]
+  }
+ ],
+ "streszczenie": "Starzno, sześć mil od zamku, to wieś świeżo założona na granicy kaszubskiej: trzech gburów i sołtys mają dziesięć lat wolnych od opłat. O jezioro Starzno trwa spór z kaszubskimi gburami. Dwudziesta ósma wieś, Stręczona, ma 55 włók, 22 gburów i folwark.",
+ "osoby": [
+  [
+   "P. Starostę",
+   "Stanisław Latalski",
+   "starosta człuchowski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Starzno",
+  "Stręczona",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Po słowie „Folwark” jedno słowo starte. Włóki, czynsz, kury, jaja i owies się zgadzają. Drugi numer na prawej stronie: 189."
+}

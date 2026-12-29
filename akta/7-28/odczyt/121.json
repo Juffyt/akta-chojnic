@@ -1,0 +1,87 @@
+{
+ "skan": 121,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "242",
+   "tekst": [
+    "Wies. Krampsko. 26a",
+    "Siedzi od zamku milią, na Grunczie piasczistem,",
+    "Robi do Folwarku Przechiliewskiego,",
+    "Ma wlok in Sum(m)a 52",
+    "Soltiskich | Sktorich | 7",
+    "Pliebanskich do kosczioła, | 4",
+    "Ossiadlich, | 41",
+    "Na ktorich siedzi Gburow 18",
+    "Placzą Czinßu, zkażdei per gr(oszy) 20 facit fl. | 27 | 10",
+    "Kurow po 2, Jaiecz po dziesianczin,",
+    "Zkażdei Wloki Ktore czinią",
+    "Kur(ow) 82",
+    "Jaiecz kop 6/50",
+    "Decrescentia tei Wssi Kra(m)pska,",
+    "Czassu niedawnego, Roku ninieissego zgorzalo Gbu-",
+    "row 15, ktorzi mieli woßiadlosczi Wlok 28, Stich",
+    "Czinßu, ani dani, dawacz niebendą, aß się pobuduią",
+    "Owssa Chelmienskie(g)o, Soltißi i Gburzi, zWlok",
+    "swich, zkażdei po czwiertni owßa, faciunt Cor(etos) 45",
+    "Owssa, Viecznego, Gburzi tilko sami zossiadlo-",
+    "sczi Domow, Poczwiertni facit, Cor(etos) 17 1/2",
+    "Gęssi Viecznich 4",
+    "Kaczmarze 2, placzą Czinßu per Gr(oszy) 20",
+    "facit flor(enow) | 1 | 10"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "243",
+   "tekst": [
+    "Robotha GBurow",
+    "Robią robotę wsseliaką na Folwarku, Przechilewie,",
+    "i orzą pewną częscz roliei, ktorą zaßiewaią i do,",
+    "Gumna sprzątaią",
+    "Lancznego Naimv placzą pewni Gburowie za ląki",
+    "gr(oszy) | 25",
+    "Ribiczkiego Naimu od wolnosczi lowienia Rib,",
+    "wJezierze Na rok fl. | 1",
+    "Jeziora przi tei Wssi 2.",
+    "Jedno Krampsko wielkie jezioro, Drugie Orze-",
+    "skowo male, sktorich Dochod niżei napissani",
+    "Koscziol ktori pogorzal",
+    "Do tego Kaplanowi Gburzi, powinni bili placzic z,",
+    "każdei Wloki po czwiertni żita, od Sacramentu,",
+    "per d(enarow) 9",
+    "Dziesienczinę Kxiendzu Arczibiskupowi placzą",
+    "Granicza",
+    "Stotffeldem, S Pawlowkiem, Helznowem, Wßiami",
+    "ziemianskiemi ziednei stroni A zdrugiei ze Wßią",
+    "Biskupniczą Kroliewską,",
+    "Sum(m)a Dochodu Kra(m)pska",
+    "Vroczistig(o) Floren(i) | 48 | 11 | 3",
+    "{To iest} Pieniendzi gotowich fl. 30/15",
+    "Kurow 82",
+    "Jaiecz kop 6/50",
+    "Gęßi 4",
+    "Owßa Cor(etos) 62 1/2"
+   ]
+  }
+ ],
+ "streszczenie": "Krępsk w 1564 roku, dwudziesta szósta wieś starostwa. Niedawny pożar zniszczył 15 z 18 gospodarstw i kościół, więc pogorzelcy nie płacą, dopóki się nie odbudują. Przy wsi leżą jeziora Krępsko i małe Orzeszkowo.",
+ "osoby": [],
+ "miejsca": [
+  "Krępsk",
+  "Przechlewo",
+  "Biskupnica",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Włóki, czynsz, kury, jaja, gotówka i owies się zgadzają; suma liczy wieś tak, jakby pożaru nie było. Druga cyfra w kwocie „11” groszy poprawiana. Drugi numer na prawej stronie: 188."
+}
