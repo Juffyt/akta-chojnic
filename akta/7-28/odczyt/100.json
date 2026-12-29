@@ -1,0 +1,83 @@
+{
+ "skan": 100,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "200",
+   "tekst": [
+    "Wiesch. Pruswold. 9.",
+    "Od Zamku Sluchowskiego pultrzeczi milie, robi",
+    "do Folwarku, strączonei, ręńczną robothę.",
+    "Siedzi na Grunczie piasczistem, Borowe(m), Srednie(m),",
+    "Ma Wlok in Sum(m)a 70",
+    "{Tho iesth}",
+    "Soltiskich | 8",
+    "Pustich | 40",
+    "Zaroslich drzewe(m) ktore nießą oßadzone",
+    "Ossiadlich | 22",
+    "Na ktorich Gburow | 11",
+    "placzą znich Czinßu per gr(oszy) 20",
+    "facit fl. | 14 | 20",
+    "Kurow po 2, Jaiecz po 10, zwloki facit",
+    "Kurow 44",
+    "Jaiecz kop 3/40",
+    "Owssa Chelmienskie(g)o Gburzi zWloki po,",
+    "Czwiertni facit Cor(etos) 22",
+    "Owssa wieczne(g)o Gburzi zossiadloschi Domow,",
+    "Cor(etos) 11",
+    "Gęßi wiecznich 4",
+    "Kaczmarze 2 placzą per Gr(oszy) 30",
+    "facit fl. | 2"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "201",
+   "tekst": [
+    "Ogrodniczi znaimem roboti, Dwa, placzą manu,",
+    "coniuncta,",
+    "fl. | 1 | 23",
+    "Naimv lączne(g)o od sieczenia wolnego, lak, ku potrze-",
+    "bie,",
+    "fl. | 3 | 11",
+    "Naimu Ribiczkie(g)o od Jezior lowyenia wolne(g)o gr(oszy) | 7",
+    "Robotą",
+    "Renczną winni do Folwarku Strączonei tak zi-",
+    "mie, iako lieczie, kiedi roskażą",
+    "Dziesienczina",
+    "Arczibiskupowi, do Kamienia zWloki każdej",
+    "per Gr(oszy) 3 d(enarow) 6.",
+    "Granicza",
+    "Siedzi ta Wieß zewsząd miedzi Wssiami Zam-",
+    "kowemi, tho iest Zlandikiem. Zrozweldem,",
+    "Zostassem, Wssią Ziemianską",
+    "Sum(m)a Dochodow Wssy",
+    "Pruswolda: czini Floren(ow) | 31 | 29 | 12",
+    "Pieniendzi gotowich Flor(enow) 22/1/6",
+    "Owßa wsseliakie(g)o Cor(etos) 33",
+    "Gęssi 4",
+    "Kurow 44",
+    "Jaiecz Kop 3/40,"
+   ]
+  }
+ ],
+ "streszczenie": "Dziewiąta wieś, Pruswold, dwie i pół mili od Człuchowa: 70 włók, z których 40 zarosło drzewami, i tylko 11 gburów. Robią pracę ręczną na folwarku w Stręczonie. Zamek dostaje 31 złotych 29 groszy 12 denarów rocznie.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Stręczona",
+  "Lędyczek",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Włóki, czynsz, owies i gotówka się zgadzają. Dzisiejszej nazwy wsi nie ustalono. Drugi numer na prawej stronie: 167."
+}

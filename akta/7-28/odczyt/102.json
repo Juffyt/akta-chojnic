@@ -1,0 +1,73 @@
+{
+ "skan": 102,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "204",
+   "tekst": [
+    "Summa Dochodow,",
+    "Wssi Rozuelda Floren(ow) | 44 | 16",
+    "Pieniendzi gotowich flor(enow) 29/5",
+    "Gęßi 4",
+    "Kurow 62",
+    "Jaiecz Kop 5/10",
+    "Owssa wsseliakiego Cor(etos) 54 1/2",
+    "Wiesch Peterzwold",
+    "iedennasta,",
+    "Lieżi, od zamku Dwie Myli Kassubskie, na Grun-",
+    "czie, Borowem, Robią, do Folwarku Strączonei",
+    "Ma Wlok in Sum(m)a 49 Tho iest",
+    "Soltiskich | 7"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "205",
+   "tekst": [
+    "Kaplanskich | 4",
+    "Mlinarskich | 2",
+    "Ossiadlich | 30",
+    "Na ktorich Gburow 19 placzą znich per gr(oszy) 15",
+    "facit fl. | 15",
+    "Mlinarz ze Dwu Wlok fl. | 1",
+    "Gburzi wsisczi manu coniuncta zWlok sesczi,",
+    "mianowitich, Czinßu poprawne(g)o placzą fl. | 3",
+    "Kurow za Czinßem Gburzi zkażdei Wloki, po",
+    "2 Kuru, Jaiecz po 10 y z mlinarze(m), facit",
+    "Kurow 64",
+    "Jaiecz Kop 5/20",
+    "Owssa chelmienskiego Soltißi, z Gburami",
+    "zwloki każdei po czwiertni owssa facit Cor(etos) 39,",
+    "Owssa vieczne(g)o Gburzi z oßiadlosczi Domow,",
+    "po czwiertni owßa facit Cor(etos) 19",
+    "Gęssi wiecznich 4",
+    "Kaczmarze 2, Czinßu placzą, zkarczem,",
+    "manu coniuncta",
+    "fl. | 1 | 10",
+    "Lanczne(g)o, za laki, w Borach Bartniczich ktore,",
+    "siekaią ku potrzebie swei, placzą",
+    "fl. | 1",
+    "Ribaczkie(g)o, od wolnego lowienia, Rib wJe-",
+    "zierzech placzi",
+    "gr(oszy) | 7"
+   ]
+  }
+ ],
+ "streszczenie": "Rozwelt daje zamkowi 44 złote 16 groszy rocznie. Jedenasta wieś, Peterzwold, leży dwie mile kaszubskie od Człuchowa: 49 włók, 19 gburów i dwóch karczmarzy.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Stręczona"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Gotówka i owies z Rozweltu zgadzają się ze skanem 101. Suma 49 włók zgadza się, gdy doliczyć 6 włók z osobnym czynszem. Dzisiejszych nazw wsi nie ustalono. Drugi numer na prawej stronie: 169."
+}

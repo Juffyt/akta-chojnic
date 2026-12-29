@@ -1,0 +1,82 @@
+{
+ "skan": 101,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "202",
+   "tekst": [
+    "Wiesch. Rozuelt. 10.",
+    "Trzi milie, od zamku, do Folwarku Strączonei,",
+    "prziliegla,",
+    "Ma Wlok in Sum(m)a 80",
+    "Soltiskich | wlok | 8",
+    "Plebanskich | 4",
+    "Pustich czo zarosli drzewem | 37",
+    "Ktore czaßu niedawne(g)o odgraniczono, do",
+    "Miasteczka Frelianda, że ich dowiedli, Prawi,",
+    "swemi",
+    "Osiadlich Wlok 31 Gburow na nich 16 placzą",
+    "z k[aż]dei[?] per gr(oszy) 20 fl. | 20 | 20",
+    "Kurow po 2 Jaiecz po 10 z Wloki Czini",
+    "kurow 62",
+    "Jaiecz kop 5/10",
+    "Owssa Chelmienskie(g)o Soltißi, z Gburami",
+    "Zwloki, każdei po Czwiertni, facit Cor(etos) 39",
+    "Owssa, vieczne(g)o Gburzi, zossiadlosczi Domow, po,",
+    "Czwiertni facit Czwierczen 15 1/2",
+    "Gęßi wiecznich 4",
+    "Kaczmarze 2, placzą na Rok, fl. | 3",
+    "Ogrodnikow 3 placzą gr(oszy) | 28"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "203",
+   "tekst": [
+    "Naimv od Sieczenia lank gr(oszy) | 17",
+    "Mlin przi tei Wssi",
+    "Sbudowani, na Stawie, do ktore(g)o bieżi Rzeczka,",
+    "Debrnicza, od Freliąnda z blot, od krainię Polskiei,",
+    "Granicze, Mlinarz Dziedziczni, placzi wedlia Prżi-",
+    "wilieiu swego, na Rok",
+    "fl. | 4",
+    "Vieprza do zamku karmi iedne(g)o, dane(g)o z Za(m)ku",
+    "Koscziol",
+    "W Podawaniv Croliewskie(m), do ktorego Gburzi tei,",
+    "Wssi, i z Soltißi zkażdei wloki, placzą po Czwier-",
+    "tni zboża,",
+    "Dziesienczinę Gburzi, placzą pieniczną do Ka-",
+    "mienia: Kxiendzu Arczibiskupowi",
+    "Robotha",
+    "Robią Sarwarkiem, czo ieno potrzeba iest,",
+    "Drwa wożą, roliei pewną, częscz odmierzaną",
+    "sprawią, i sprzątaią, Odwoß winni, do Gdańska,",
+    "z żitem.",
+    "Granicza",
+    "z Newinkliem, pustą Dziedziną, do Fre-",
+    "liąda prziliegla, Speterwoldem i Spru-",
+    "ßwoldem Kroliewskiemi Wßiami,"
+   ]
+  }
+ ],
+ "streszczenie": "Dziesiąta wieś, Rozwelt, trzy mile od zamku: 80 włók, z czego 37 pustych, które niedawno przyznano Debrznu na podstawie jego przywilejów. Mieszka tam 16 gburów, trzech ogrodników i dwóch karczmarzy. Młynarz nad rzeczką Debrznicą tuczy zamkowi wieprza.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Stręczona",
+  "Debrzno",
+  "Gdańsk",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Włóki, czynsz, kury, jaja i owies się zgadzają. Jedno miejsce na lewej stronie zamazane. Dzisiejszej nazwy wsi nie ustalono. Drugi numer na prawej stronie: 168."
+}
