@@ -1,0 +1,96 @@
+{
+ "skan": 139,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 146v",
+   "tekst": [
+    "Młodzba Jęczmienia urodzaiu A(nn)i 1610",
+    "w folwarkach zamku Schluchowskie(g)o:.",
+    "Kałdowskie(g)o zmłoczono | Kop 49. Łasti 3/55½ [?]",
+    "Strzeczinskie(g)o | skop 14. Last ../27¼ [?]",
+    "Pruczwolskie(g)o | skop 3. Łast ../5",
+    "Przechlewskie(g)o | skop 3. Łast ../7",
+    "Hamerskie(g)o | skop 2. Last ../5",
+    "Bukolskie(g)o | skop 4. Last ../17",
+    "Su(m)ma mlodzby. skop | Łastow 3/55¾",
+    "Jęczmienia danne(g)o oddane(g)o | Last ../44",
+    "Summa tota percepty | Łastow 4/39¾",
+    "Exposita.",
+    "Na roschod to iest. Mnichom y na",
+    "kaszę dano | Łast ../7¼",
+    "Na słod obroczono | Lasti 3/31",
+    "Su(m)ma exposity | Łastow 3/38¼",
+    "Zostanie Jęczmienia | Łast 1 Czwier(tnia) 1",
+    "Percepta słodu.",
+    "Jęczmienia na słod obroczono ut supra",
+    "Łastow 3/31",
+    "Dannego słodu oddano | Lasti 2/10",
+    "Su(m)ma percepty słodu | Lastow 5/41",
+    "Exposita słodu.",
+    "Za slod Anni 1609. czo go Jeo M(ś)cz PAn Admini=",
+    "strator dal od Swiętego Jana do piwnicze wro=",
+    "czieło się | Łasti 2/..",
+    "Ossobno zasz do piwnicze warzono potim piwa",
+    "warow 6. po czw(iertni) 30. fa(cit) | Łasti 3/.."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 147",
+   "tekst": [
+    "Exposita slodu Anni 1610.",
+    "Urzędnikom dano na piwo do folwarkow.",
+    "Last ../4",
+    "Summa exposity slodu | Łastow 5/4",
+    "Rest slodu | Łast ../37",
+    "Młodzba owsa urodzaiu Anni 1610:",
+    "w folwarkach zamku Schłuchowskiego",
+    "Kałdowskie(g)o zmłoczono | Kop 54. Lasti 3/49",
+    "Strzeczinskie(g)o | skop 2½ Łast ../13½",
+    "Pruczwolskie(g)o | skopy 1 Last ../7",
+    "Przechlewskie(g)o | skop 2. Last ../9¼",
+    "Hamerskie(g)o | skop 2. Łast ../13",
+    "Bukolskie(g)o | skop 3. Last ../15½",
+    "Summa tota skop 64½ | Łasti 4/47¼",
+    "Owsa danne(g)o oddano | Lastow 40/23½",
+    "Su(m)ma tota percepty | Łastow 45/10¾",
+    "Exposita.",
+    "Na konie Jeo m(ś)ci Pana Administratora y",
+    "sstarym owsem od S. Jana wydanym ktory się",
+    "wrocieł | Lastow 6/27",
+    "Na konie gosczinne y sstarym czo",
+    "się wrocieł | Last 1/5½",
+    "Na konie Jeo M(ś)ci Pana Jaskolskie(g)o | Last 1/2½",
+    "Na konie P. Podstarosczie(g)o y inne zam=",
+    "kowe y sstarym od S. Jana wy=",
+    "danim ktory się wrocieł | Lastow 6/29"
+   ]
+  }
+ ],
+ "streszczenie": "Omłot jęczmienia, słodu i owsa w 1610 roku. Jęczmień poszedł głównie na słód, a z niego uwarzono sześć warów piwa do piwnicy zamkowej. Owsa zebrano 45 łasztów, najwięcej z danin; szedł dla koni administratora, gości, pana Jaskólskiego i podstarościego.",
+ "osoby": [
+  [
+   "Jeo M(ś)ci Pana Jaskolskie(g)o",
+   "Maciej Jaskólski",
+   "pełnomocnik starosty Wejhera",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Kałdowo",
+  "Strzeczona",
+  "Przechlewo"
+ ],
+ "daty": [
+  "1610"
+ ],
+ "uwagi": "Sumy słodu i owsa się zgadzają. Pozycje omłotu jęczmienia dają prawie łaszt więcej niż suma pisarza (3/55¾). Reszta jęczmienia z rachunku wynosi 1/1½."
+}

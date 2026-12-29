@@ -1,0 +1,93 @@
+{
+ "skan": 138,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 145v",
+   "tekst": [
+    "Urodzay Owsa 1610.",
+    "Na kałdowie | Kop 263",
+    "Na strzeczenie | Kop 190½",
+    "Na Pruczwoldzie | Kop 41",
+    "Na Przechlewie | Kop 147",
+    "Na Hamrze | Kop 107",
+    "Na Bukholczu | Kop 219",
+    "Su(m)ma owsa | Kop 967½",
+    "Grochu.",
+    "Na kałdowie | Kop 6½",
+    "Na strzeczenie | Kop 6¼",
+    "Na Pruczwoldzie | Kop 3¾",
+    "Na Przechlewie | Kop 10¾",
+    "Na Hamrze | Kop 5",
+    "Na Bukholczu | Kopa 1",
+    "Su(m)ma grochu | Kop 32¼",
+    "Tatarky:.",
+    "Na Pruczwoldzie | Kop 4½",
+    "Na Hamrze | Kop 30",
+    "Su(m)ma Tatarky | Kop 34½"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 146",
+   "tekst": [
+    "Młodzba zyta urodzaiu A(nn)i 1610",
+    "w folwarkach zamku Schluchowskie(g)o",
+    "Kałdowskie(g)o zmłoczono | Kop 95. Łastow 5/59½",
+    "Strzeczinskie(g)o | skop 135. Łastow 5/58¾ [?]",
+    "Pruczwolskie(g)o | skop 56 Łastow 3/56",
+    "Przchlewskie(g)o | skop 112 Łastow 5/23",
+    "Hamerskie(g)o | skop 67. Łastow 3/3",
+    "Bukolskie(g)o | skop 129. Łastow 9/1",
+    "Summa tota skop 594. | Łastow 33/21¼",
+    "Dannego zwłok oddano | Łastow 4/41",
+    "Dannego zmłynow oddano | Last 1/4½",
+    "Summa tota percepty | Lastow 39/6¼",
+    "Exposita.",
+    "Wysiano Na kałdowie | Lastow 8/36½",
+    "w Strzeczenie | Lastow 5/24",
+    "w Pruczwolzie | Lasti 3/56",
+    "Na Hamrze | Lasti 3/2",
+    "w Przechlewie | Lastow 5/18",
+    "w Bukolczu | Lastow 5/51",
+    "Summa exposity na nasienie | Łastow 32/7½",
+    "Na chlieb ad 15 Decembris Anni 1610.",
+    "includuiącz y to, czo się wrocieło Jeo m(ś)ci",
+    "Panu Krzowskie(m)v zyta od S. Jana asz do",
+    "zbosz urodzaiu teraznieyszego na potrzebę",
+    "familij zamkowy wydano Czwierczien 36..",
+    "Lasti 2/..",
+    "Mnichom z Bydgosci y Czeliadzi zam=",
+    "kowy dano czo przyięto | Last ../13",
+    "Summa tota exposity zyta | Lastow 34/20½",
+    "Zostanie reszty | Lastow 4/45¾"
+   ]
+  }
+ ],
+ "streszczenie": "Zbiory owsa (967½ kopy), grochu i tatarki z folwarków w 1610 roku. Omłot żyta: z 594 kóp wyszły 33 łaszty. Ponad 32 łaszty poszły na siew, 2 na chleb dla zamku, trochę dostali mnisi z Bydgoszczy, zostało 4 łaszty i 45¾ korca.",
+ "osoby": [
+  [
+   "Panu Krzowskie(m)v",
+   "Abraham Krzewski",
+   "administrator starostwa, sekretarz królewski",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Kałdowo",
+  "Strzeczona",
+  "Przechlewo",
+  "Bydgoszcz"
+ ],
+ "daty": [
+  "1610-12-15"
+ ],
+ "uwagi": "Zapis 5/59½ to łaszty i ćwiertnie (60 na łaszt). Tatarka: gryka. Suma grochu powinna wynosić 33¼, pisarz podał 32¼. Liczba łasztów przy Strzeczonie jest poprawiana i zalana, 5/58¾ wynika z sumy. Suma przychodu żyta wychodzi 39/6¾, pisarz ma 39/6¼."
+}
