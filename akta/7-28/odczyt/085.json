@@ -1,0 +1,98 @@
+{
+ "skan": 85,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "Piwowarowie malo niewßisczi warzą, ilie Do-",
+    "mow iest,",
+    "Zbroie Miesczkiei na Rathußu na 2 oßobie, A",
+    "Miesczanie maią zbroie swe, wktorei jezdno oka-",
+    "zacz ßie może oßob 45 A pießich 350 gdzie bi przi-",
+    "sla pothrzeba,",
+    "Ma thes to Miasto Choinicze trzi wschi swe",
+    "kupne staradawna, Sktorich Dochodi maią pro com-",
+    "modo Reipublicæ: Pierwsa iest Jersmanki, ktora",
+    "ma wlok oßiadlich Soltischem 30 Sktorich Miastu",
+    "placzą y Skarczmami Marc(as) 33 1/2",
+    "y Sarwarknią na Roliach Miesczkich.",
+    "Nad to placzą Miesczanom kurow 100",
+    "ktoremißie rada dzieli pro vsu suo,",
+    "Jtem skażdei wloki placzą owßa per Cor(etos) 1",
+    "Czo iem czini Cor(etos) 30",
+    "Druga wies iest Obrowo, wktorei wlok 23",
+    "Trzeczia Tvnkiel Wktorei wlok 13 Thi",
+    "wßi nießą oßiadle, ktorich wschi Roliei częscz",
+    "Miesczanie obraczaią, y orzą pro commodo Rei-",
+    "publicæ. Ostatek lieżi pvstho. Na ktorich maią Pa-",
+    "ßnię, Bidlu swemu Miesczkiemu",
+    "Sandi ziemskie",
+    "w Miesczie",
+    "Biwaią dwa krocz przeß Rok, ktore Pan Woiewo-",
+    "da Pomorski sądzi, Sendzia, y lawniczi ziemsczi",
+    "na Rathußu,"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "171",
+   "tekst": [
+    "Ratus Miesczky",
+    "Jest dobrze a moczno Zmvrowani na dlużą",
+    "ina serzą, wktorem budowania dossich iest",
+    "tak Sendziom ziemskiem, iako Mieschanom,",
+    "Przi tem Ratussu, iest bud niemalo, z ktorich",
+    "Miasto wibiera, pro commodo suo M(a)rc(as) 30",
+    "Wedlia Ratussa po dwie stronie, są dwie Stu-",
+    "dnie, okwite wodzie, ktorei nigdi nieprzebiera-",
+    "ią, i zniei Piwo warzą,",
+    "Koscziolow Wmiesczie i na przed,",
+    "Miesczin 3",
+    "Pierwssi koscziol podawania Cro(la) Je(g)o M(iłości): wtem Ko-",
+    "sczielie sluzba boza Chrzescziianska, iedno Sacramen-",
+    "tum sub vtraque spetie; Pleban orze Wlok 6",
+    "A nad to ma od Miesczan z Skarbu Miesczkie(g)o",
+    "M(a)rc(as) 20",
+    "Drugi Koscziol na przedmiesczin od Tucholi",
+    "S: Jerze(g)o pusti, wktorem sluzba boza niebiwa, {Ogrody ma 3[...]}",
+    "{Czÿnßow circa: 100. in arc(e)[?] Pruten(icae)[?]. Census a[...]}",
+    "Trzeczi Koscziol S. Ducha przed Miaste(m), od, {8 mart[...]}",
+    "Sluchowa Proventow żadnich nie ma, {4 marc: [...]}",
+    "Jest przi niem spital ktori jalmvżną żiwie, do kto- {Lucas O[...]}",
+    "rego Każnodzieiom dwiema, i do Miesczkiego, {[...] Pog[...] / Castel La[...]}",
+    "Koscziola, placzą Miesczanie; Skarbu Miesczkie(g)o {An: 162[...]}",
+    "per M(a)rc(as) 60 {8a Febr[...]}",
+    "Granicza Miesczka",
+    "Ze Wsziami przerzeczoni z Pawlowiani"
+   ]
+  }
+ ],
+ "streszczenie": "Chojnice w 1564 roku: piwo warzy prawie każdy dom, a miasto może wystawić 45 jezdnych i 350 pieszych. Ma trzy wsie (Jersmanki, Obrowo, Tunkiel), solidny ratusz, w którym dwa razy w roku sądzi wojewoda pomorski, i dwie obfite studnie. W kościele parafialnym komunia jest pod dwiema postaciami, św. Jerzy stoi pusty, a przy św. Duchu działa szpital żyjący z jałmużny.",
+ "osoby": [
+  [
+   "Pan Woiewo-",
+   "wojewoda pomorski",
+   "sędzia sądów ziemskich na ratuszu w Chojnicach",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Obrowo",
+  "Tuchola",
+  "Człuchów",
+  "Pawłowo"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "WAŻNE dla Chojnic: ratusz, sądy, trzy kościoły i miejskie wsie. Komunia pod dwiema postaciami oznacza nabożeństwo ewangelickie. Dopiski przy kościele św. Jerzego są z lutego 162[.] roku, innej ręki i ucięte na brzegu, więc odczyt jest niepewny. Dzisiejszych nazw wsi Jersmanki i Tunkiel nie ustalono. Drugi numer na prawej stronie: 153."
+}

@@ -1,0 +1,89 @@
+{
+ "skan": 84,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "Jte(m) od Rzemiesnikow to iest od Sewczow",
+    "M(a)rc(as) 6",
+    "Jte(m) od Sukiennikow M(a)rc(as) 16",
+    "Od Krawczow maią M(a)rc(as) 4",
+    "Jtem Złąk pustei Dziedzini; nad Jeziorem Charzbiko-[?]",
+    "wem, ktorich naimuią Gburom, maią pro Repub(lica):",
+    "M(a)rc(as) 3",
+    "Osiadloscz Miesczka",
+    "Tho Miasto Choinicze, lieżi zbudowane, nad Stawami",
+    "dwiema, wielkiemi, po iednei stronie, na poludnie,",
+    "Mur, zewsistkich stron, na ktorem iest Wieß do-",
+    "brze naprawnich 12, Zepssowanich dlia starosczi 12,",
+    "ktore potrzebuią wielkiei poprawi, dlia obroni, podlia",
+    "Murow, na zachod, i Pulnoczi 2 Przekopi, i wal, wielki",
+    "vsipani: wiednem przekopie woda,",
+    "Drugi sucho lieżi: Wiazd do Miasta po Mosczie,",
+    "nad przekopem, od Tucholiei, Na ktorem Mosczie, iest,",
+    "wzwod Zorawiem, i ktemu wrota spusczistę, Nad",
+    "ktoremi iest wieża wielka okrągla, zmiąsse(g)o Muru,",
+    "zmurowana, Na ktorei Dzial iest 2, Prochow zpotrzebę;",
+    "Zamikaią Miasto na nocz vstawicznie,",
+    "Są teß insse Dwie bramie, jedna Sluchowska, na kto-",
+    "rei wieża wielka iest, Zamknienie brami iest zwo-",
+    "dem, przeß przekop od Mostu. Drugie zamknienie,"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "169",
+   "tekst": [
+    "wrotami mocznemi, y krathą Spusczistą. Wtei",
+    "Bramie Dzialo krothkie, wielkie y przestrone, na",
+    "dw kolach. Druga Brama Mlinska, thę zami-",
+    "kaią wzwodem od Mostu, ktori iesth nad prze-",
+    "kopem, od wallu, ktemu wrotha moczne ku",
+    "wzwodowi, ktore obwarowane żieliazem, y za-",
+    "mikaią ye,",
+    "Domow wsistkich w murze zbudowanich, we-",
+    "dlie przemożenia każdego w Drzewo z murem po-",
+    "bicie, v Domu każdego, Dachowką in Sum(m)a",
+    "250",
+    "Wtem Miesczie iest Rzemie-",
+    "snikow in Summa 150",
+    "Tho iest,",
+    "Knapiow | 58",
+    "Sewczow | 28",
+    "Kowaliow | 6",
+    "Slioßarzow | 2",
+    "Krawczow | 14",
+    "Miecznikow | 2",
+    "Rimarz | 1",
+    "Slioßarz | 1",
+    "Zdunow | 2",
+    "Tkaczow | 22",
+    "Czapnikow | 2",
+    "Bednarzow | 3",
+    "Zlotnikow | 2",
+    "Rzeznikow | 3",
+    "Piekarzow | 4"
+   ]
+  }
+ ],
+ "streszczenie": "Mury i domy Chojnic w 1564 roku: 24 wieże, z tego 12 naprawionych i 12 zniszczonych ze starości, dwie fosy i wał. Trzy bramy: od Tucholi (z okrągłą wieżą, dwoma działami i zwodzonym mostem), Człuchowska i Młyńska. W murach stoi 250 domów krytych dachówką i pracuje 150 rzemieślników, w tym 58 sukienników, 28 szewców i 22 tkaczy.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Tuchola",
+  "Człuchów",
+  "Charzykowy"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "WAŻNE dla Chojnic: opis murów, bram i pełny spis rzemiosł. Liczby rzemieślników się zgadzają (150). „Slioßarz” zapisany dwa razy (2 i 1). Czwórka przy piekarzach poprawiana. „Knap” – sukiennik. Nazwa jeziora poprawiana, zapewne Charzykowskie. Drugi numer na prawej stronie: 152."
+}

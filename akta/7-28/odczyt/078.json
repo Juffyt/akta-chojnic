@@ -1,0 +1,59 @@
+{
+ "skan": 78,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "Svmma",
+    "Slodow zmlinow Czini czvierczien | 60",
+    "Svmma",
+    "Zita tak Szmlinow iako folwarkow, nie-",
+    "ostawiaiancz wichovania.",
+    "Czvierczien | 1000",
+    "Svmma.",
+    "Jenczmienia Sfolwarkow Czvier(czien) | 305",
+    "Svmma",
+    "Krup wimiarnich czini Czwier(czien) | 20",
+    "Svmma",
+    "Owssa Sfolwarkow wsistkie(g)o i Danne(g)o",
+    "Czvierczie(n) | 602",
+    "SVMMA",
+    "Kvrow Dannich czini | 404",
+    "Svmma",
+    "Jaiecz wsistkich czini Kop | 21/30"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "157",
+   "tekst": [
+    "Rewidowanie Bagna Brzożowe(g)o",
+    "vide post bona reuisa supra Do-",
+    "minorum Konarskich",
+    "Rewidowanie Jezior dw Glem-",
+    "bocża[?] y Zichczin[?] wpowieczie",
+    "Thuholskiem, vide post Tucho-",
+    "lia(m) A principio"
+   ]
+  }
+ ],
+ "streszczenie": "Naturalia z Czarnego i Białego Boru razem: 1000 ćwiertni żyta, 305 jęczmienia, 602 owsa, 404 kury i 21 i pół kopy jaj. Obok odsyłacze do rewizji Bagna Brzozowego i dwóch jezior w powiecie tucholskim.",
+ "osoby": [],
+ "miejsca": [
+  "Biały Bór",
+  "Czarne",
+  "Tuchola"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Wszystkie sumy zgadzają się ze skanami 66 i 77. Nazwy dwóch jezior tucholskich niepewne. Odsyłacze na prawej stronie pisał ktoś inny, drobniejszym pismem. Na lewej stronie nie widać numeru (156); drugi numer na prawej: 146."
+}

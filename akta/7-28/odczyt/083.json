@@ -1,0 +1,85 @@
+{
+ "skan": 83,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "Miasto Choinicze",
+    "Siedzi na Grunczie na dobrem rolnem, maiącz Wlok 118 {Acz na ich Prziwileiu}",
+    "z ktorich Plebanskich 6 {stoy 131. Alie ßię}",
+    "Soltiskich 12 ktore miasto, orze pro com(m)odo, Rei- {niemogą dowiedziecz}",
+    "publicæ {o wlokach 13}",
+    "Osiadlich wlok 100, Sktorich Gburzi, na przed-",
+    "miesczin mieskaiączi, placzą do zamku, miari Gdan-",
+    "skiei Pßenicze {Per} Cor(etos) 2, żita: {Per} Cor(etos) 3 z Jenczmienia {Per} Cor(etos)",
+    "3, Owßa {Per} Cor(etos) 2, Czini in Sum(m)a",
+    "Psenicze | Coretos | 200",
+    "Żita, | 300",
+    "Jenczmienia | 300",
+    "Owßa | 200",
+    "Nad to z każdei wloki Gęßi po iednei facint",
+    "Gessi 100",
+    "A wsakże nad Gburami temi, czo na przed Miesczin",
+    "mieskaią, Respublica ma Jurisditią, i Sarwarknią,",
+    "Miastu, robiącz, okolo rol, Miesczkich; ktore maią",
+    "pro commodo Reipublicæ",
+    "{Mlini}",
+    "Jtem Miasto Choinicze ma Mlinow podlieglich",
+    "Miastu trzi, wktorich mielią wsseliakie zboże, z kto-",
+    "rich, iß są Miesczkie, tedi znich Respublica placzi, ra-",
+    "tione mensurarum, na każdi Rok, do zamku Slu-",
+    "chowskie(g)o",
+    "Żita miari Gdan(skiei): last(ow) 6",
+    "Slodu Jenczmienne(g)o teize miari last(ow) 6,"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "167",
+   "tekst": [
+    "Nad to z Mlinku, trzecie(g)o, kupionego skarbu Miescz-",
+    "kiego, placzą, do zamku Grziwien 5, Pruteni(cae) fl. | 3 | 10",
+    "Jtem Passnego od Pastwisk wolnich, bidlu placzą",
+    "fl. | 20",
+    "Jt(em) Za miesso ktore bili powinni dawacz zamkowi sta-",
+    "radawna, dlia przigodi zamkowei, placzą do zamku,",
+    "iuxta Priuilegia sua, M(a)rc(as) 40, ktore Czinią fl. | 26 | 20",
+    "Jte(m) Pieprzu do zamku placzą, Lib(ras) 10",
+    "Jte(m) loiu Smelczowane(g)o placzą, lapid(es) 10",
+    "Jt(em) Recognitionem Panu Starosczie, Annis singulis,",
+    "iß one(g)o wiznawaią bicz swem Starostą, placzą",
+    "fl. | 1 | 4 | 3",
+    "Czopowego",
+    "Każdego czaßu od waru, wktorem poliewaią, Jencz-",
+    "mienia Czwierczień 40, placzą do Skarbu zam-",
+    "ku Malborskie(g)o, czo vczinicz może citra vel vltra",
+    "M(a)rc(as) 600",
+    "Prouenti ktore ma Miasto",
+    "pro commodo Reipublicæ,",
+    "Naprzod: Soltiskich wlok 12, ktore orzą, pro vsu Ciuita-",
+    "tis: A okrąng roliei, gdzie klastor bil",
+    "Jte(m) Zogrodow Miesczkich maią ~~i wibieraią~~",
+    "i wibieraią iux(ta) rationem M(a)rc(as) 100"
+   ]
+  }
+ ],
+ "streszczenie": "Chojnice w 1564 roku, początek opisu miasta: 118 włók na dobrej ziemi (przywilej mówi o 131, trzynastu nie umieją wyjaśnić), trzy miejskie młyny i chłopi na przedmieściach płacący zbożem i gęśmi. Zamek w Człuchowie dostaje też od miasta 10 funtów pieprzu, 10 kamieni łoju i opłatę za uznanie starosty. Miasto orze ziemię „gdzie klasztor był”.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Malbork"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "WAŻNE: opis Chojnic z 1564 roku zajmuje skany 83–86. Włóki się zgadzają (6, 12 i 100). Klasztor to zapewne dom augustianów, wtedy już nieistniejący. Dopisek przy włókach pisarz umieścił w prawych kolumnach. „Pasne” – opłata za pastwiska. Drugi numer na prawej stronie: 151; numer 167 częściowo ucięty."
+}

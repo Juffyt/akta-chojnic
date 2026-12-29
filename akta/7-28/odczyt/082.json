@@ -1,0 +1,78 @@
+{
+ "skan": 82,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "pliaczu gdzie mial bicz Rathusch, per Gr(oszy) 12 maią,",
+    "Czo czini annvatim Flor(enow) 3/6",
+    "Jtem zbud Przekupczich, czo wedlia tich Domow, na",
+    "pliaczu Rathußnem siedzą, maią Gr(oszy) 15",
+    "Jtem od Pulwloczka Roliei, ktori maią przi Boru,",
+    "wlok dzießianczi, na Prawie swem maią Gr(oszy) 20",
+    "Jtem zboru Miesczkie(g)o, ktorego iest wlok 10",
+    "maią Miesczanie Sbarczi tam bendanczei, Beczkę",
+    "Miodu, ktora iem czini Floren(ow) 10 fl. | 10",
+    "Osiadloscz Miesczka",
+    "Miasteczko tho nieiest budowne, ani obwarowane",
+    "dlia nieprzijaczielia, ktorego iest Domow 56 Pu-",
+    "stich Pliaczow 8. Rzemießnikow Miasteczka iesth",
+    "Sewczow 4 Piekarz 1, Slioßarz 1, kowalie 2.",
+    "in Sum(m)a 8",
+    "Koscziol",
+    "Podawania krolia Je(g)o m(iło)sczi, Pleban ma żonę, Placzą",
+    "yemu Miesczanie zwlok 16 1/2 pulczwierczi Żitha,",
+    "po pulczwiertni Owßa, od Sacramentu na wiel-",
+    "ką nocz od oßobi każdei per d(enarow) 12",
+    "Dziesienczina",
+    "Thę placzą kxiendzu Arczibiskupowi do Kamienia",
+    "z wloki per Gr(oszy) 3/6",
+    "Onera Miesczkie",
+    "Gdi krolia Je(g)o m(iło)sczi komornik przijezdże do Miasta"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "165",
+   "tekst": [
+    "do Miasteczka winni dacz Podwodę, ilie bi potrzeba bila",
+    "Granicza Miesczka",
+    "Spusta Dziedziną, Dembnicza, Sklanfeltem, Wssią Zie-",
+    "mianską, Spusczą Kroliewską, nazwaną Lodzina, a zro-",
+    "liami, Folwarku Podzamkowe(g)o, przezwane(g)o Caldowo,",
+    "Thargi Miesczkie",
+    "Nigdi niebiwaią, okrom Jarmarkow 2: przeß Rok, ~~z~~",
+    "Sktorich Dochodu, żadne(g)o, ani zamkowi, ani Miastu, nie,",
+    "przichodzi,",
+    "Summa Prouentow: z Mia-",
+    "steczka Sluchoua, do za(m)-",
+    "ku przipadaianczich Floren(ow) | 140 | 15",
+    "{To iesth} Pieniendzi gotowich flor(enow) 52/9",
+    "Żita | Coretos | 49 1/2",
+    "Jenczmienia | 49 1/2",
+    "Owßa | 49 1/2",
+    "Slodu Jenczmienne(g)o z miasta coret(os) | 140"
+   ]
+  }
+ ],
+ "streszczenie": "Człuchów miał w 1564 roku tylko 56 domów i ośmiu rzemieślników, a obok 8 domów na placu, gdzie miał stanąć ratusz. Pleban ma żonę, czyli był protestantem. Targów nie było, tylko dwa jarmarki w roku. Zamek dostaje z miasteczka 140 złotych 15 groszy.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Kamień Krajeński",
+  "Kałdowo",
+  "Dębnica"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Suma się zgadza przy cenach 13, 9 i 6 groszy za ćwiertnię żyta, jęczmienia (i słodu) i owsa. Nazwę wsi „Sklanfelt” podano dosłownie. Drugi numer na prawej stronie: 150, numer 165 częściowo ucięty."
+}
