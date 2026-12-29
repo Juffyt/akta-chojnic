@@ -1,0 +1,73 @@
+{
+ "skan": 133,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "266",
+   "tekst": [
+    "Jęnczmienia sieczonego vradza się",
+    "kop 140 Czini kopa po czwierczien 2 1/2",
+    "facit Czwierczien 350",
+    "Wißiewaią Czwierczien 130",
+    "Ostawa Czwierczien 220",
+    "Owssa vradza się kop 170, Czini kopa",
+    "3 Czwiertnie, facit Czwierczien 510,",
+    "Wißiewaią owßa na Jarzne Polia,",
+    "Czwierczien 96",
+    "Ostawa ku przedaniu",
+    "Czwierczien 414",
+    "Grochu vradza się",
+    "kop 19",
+    "Sktorich czini każda po",
+    "Czwierthni Grochu",
+    "facit 19",
+    "Wißiewaią Grochu Czvier(cien) 6",
+    "Na wichowanie Czvier(cien) 6",
+    "Ostawa Grochu Czwier(cien) 7"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "267",
+   "tekst": [
+    "Svmma zboża tego",
+    "Folwarku, ostawa-",
+    "iącze(g)o nad vissianie,",
+    "Zitha | Czvierczie(n) | 387",
+    "Jęnczmienia | 220",
+    "Owscha | 414",
+    "Grochu | 7",
+    "Obora tego Folwarku dostate-",
+    "czna, wktorei Bidla, y Owiecz do-",
+    "statek, ktore skvpione szą za wlo-",
+    "ßne pieniądze Pana Starosczine,",
+    "Bvdowanie te(g)o folvarku, będzie niżei",
+    "Wipissane,"
+   ]
+  }
+ ],
+ "streszczenie": "Zbiory folwarku Kałdowo: żyto, jęczmień, owies i groch, z podziałem na siew i sprzedaż. Bydło i owce kupiono za własne pieniądze starosty.",
+ "osoby": [
+  [
+   "Pana Starosczine",
+   "Stanisław Latalski",
+   "starosta człuchowski, właściciel bydła i owiec w folwarku",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Kałdowo",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Wszystkie rachunki się zgadzają. Drugi numer na prawej stronie: 200."
+}

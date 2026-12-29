@@ -1,0 +1,80 @@
+{
+ "skan": 130,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "260",
+   "tekst": [
+    "mianowane wiżei, przi Wßiach, ktore przezi-",
+    "waią Czinßem Ribiczkiem, przichodzi na ka-",
+    "żdi Rok, spewnego naimu, in Sum(m)a fl. 23",
+    "Ktorich Pustich jeziorek, Svm(m)a iest 31, Poliewsk,",
+    "Kwieczk, Gacze, Bachowisko, Zielionę, choczina,",
+    "Zlawno[?], Gwaßde, Pluczicze 2 Gwiezdzie-",
+    "niecz Okunienko 2, Jezierwi, Trzenie, Pier-",
+    "dißek, kAmieniczno, Rosthki, Bielsko, So-",
+    "mini, Dibrsk, Pczienie, Borziskowskie, Krą-",
+    "żeli, Orzeskowo, Seligoscz, Dlugie, Wą-",
+    "gorzewko, Malhechoiniczki",
+    "Svm(m)a Pieniendzi Szie-",
+    "zior mianowitich, zlo-",
+    "wienia i znaimv na,",
+    "Rok zupelni odebra-",
+    "nich czini,",
+    "Floren(i) 234/20"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "261",
+   "tekst": [
+    "Dochodow Spusczei,",
+    "przilieglei Starostw.",
+    "W ktorei Bartniczi, ni-",
+    "żei wipissani, Barczi swe",
+    "wedlie rozdzielnosczi Sta-",
+    "rostw. maią Popissanie,",
+    "Okolo wibierania Miodu przerzeczone(g)o Staro-",
+    "stwa, tak ma bicz rozvmiano, iß Barthnik ka-",
+    "żdi, wedlie zwiczaiu starodawne(g)o, winien dacz",
+    "Pokow Miodu, miari zwiklei, na S. Michal,",
+    "do zamku, Sktorich Pokowow trzech, biwa na-",
+    "pelniona Beczka Gdańska, ktorą przedawaią",
+    "wegdańsku, wedlie zrodzaiu Miodu, A wsakże",
+    "Roku przeslego bila przedawana, Beczka lidz-",
+    "bi Pruskiei, po Grziwien 15: Czo czini lidzbi Pol-",
+    "skiei, fl. 10,",
+    "Ktora Puscza iest rozdzie-",
+    "liona staradawna, Barth-",
+    "nikom na dziewiencz częsczi,",
+    "Pierwssa częscz Miemieczka, kto-",
+    "ra ßię poczina od wschi Kroliewskiei, Rze-",
+    "czenicze, A kończi ßię, SGraniczami przerzeczo-",
+    "nemi Szamerstinem, Stramliowem, SGrabowe(m)",
+    "koczalią przichodzącza do Barczi Sempolinskiei,",
+    "Sktorei dawaią Pokowow 18"
+   ]
+  }
+ ],
+ "streszczenie": "Wykaz 31 małych jeziorek, m.in. Dybrzk, Borzyszkowskie, Somin i „Małe Chojniczki”. Wszystkie jeziora dają zamkowi 234 złote 20 groszy rocznie. Potem bartnicy: każdy oddaje na św. Michała miód, a beczkę sprzedaje się w Gdańsku po 10 złotych. Puszcza jest podzielona na dziewięć części.",
+ "osoby": [],
+ "miejsca": [
+  "Chojniczki",
+  "Gdańsk",
+  "Rzeczenica",
+  "Czarne",
+  "Koczała",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "WAŻNE dla Chojniczek: jest tam jeziorko „Malhechoiniczki”. „Pokow” to miara miodu, trzy pokowy to beczka. „Miemieczka” zapewne „niemiecka”. Suma 234/20 zgadza się bez 23 złotych czynszu rybackiego. Drugi numer na prawej stronie: 197."
+}

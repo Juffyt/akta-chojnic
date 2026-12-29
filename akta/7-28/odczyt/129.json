@@ -1,0 +1,78 @@
+{
+ "skan": 129,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "258",
+   "tekst": [
+    "Spolow vrocziste(g)o, Dochod wipißan bendzie",
+    "niżei,",
+    "Czwarte Jezioro Slvchowskie,",
+    "Na ktorem zamek zaßadzon iest, ktore ßamo wso-",
+    "bie iest, nyemaiącze Rzeki żadnei do ßiebie, kto-",
+    "rego na dlużą iest pulmylie wielkie, Na ktore(m)",
+    "Jezierze przi thei kempie, na ktorei Zamek za-",
+    "ßiadl, iest Ostrow wielki, y na Polvdnie Liasch,",
+    "wielki Dembowi, ieno wąski, poprzecz iest go na-",
+    "czterech Morgach, A wdrugą stronę, na oszmiu,",
+    "Lawiaią naniem Thoni 18 Niewodowich, Przewlo-",
+    "cznich 8, Lowią ßię Ribi wniem, Sczuka, klieszcz,",
+    "Solnicze, kAraßie, Jazie, Ploczicze, Lini",
+    "Svmma Pieniendzi zmianowi-",
+    "tich Jezior, odebranich przeß",
+    "zimę, wedlie powiesczi, i spra-",
+    "wi dania, przeß Garmistrze,",
+    "i Ribiczkie, nad kupienie sie-",
+    "czi, i nad zaplaczenie, Cze-",
+    "liadzi, Floreni 170/25"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "259",
+   "tekst": [
+    "Drugich Jezior, mnieissich,",
+    "na ktorich przewlokiem,",
+    "lowią Popissanie,",
+    "Jest Jezior stoianczich, srzedniei dlugosczi, y ße-",
+    "rokosczi 13, Tho iest Jezioro Sczenna, Zamarskie,",
+    "Blumwelskiego polowicza Sprzindza, Thuczno,",
+    "Ritha, Siecz, Blothko, Gostudze, Lawno, Oku-",
+    "niewko, Plintha, koniusrewo[?], Skrzinka Stich,",
+    "jezior czaßu zimi zlowienia, y polow, dobrego,",
+    "nad wichowanie zamkowe, Czeliadzi Niewo-",
+    "dowei, y nad zaplaczenie Sieczi kupionich, na,",
+    "przewloki, iako dali Sprawę Garmistrze, y Ri-",
+    "biczczi ktorzi tego przigliądaią, mniei albo vien-",
+    "czei Czini Svm(m)a fl. | 63 | 25",
+    "Jeziorek pomnieissich bloth-",
+    "nich, miedzi Borami, y miedzi",
+    "Niwami Gburskiemi, lieżan-",
+    "czemi Popissanie,",
+    "Jest Jeziorek nad mianowithe jeziora, ktore przi-",
+    "nalieżą Starostw. Sluchowskiemu, miedzi Borami",
+    "lieżanczich, na ktorich Niewodki, ani Przewlo-",
+    "ki zamkowe niechodzą, bo zarosle Sithkowiem,",
+    "ktemu blothne, y niewielkie, W ktorich Gbu-",
+    "rom dlia ich żiwnosczi, dopusczaią lowienia,",
+    "Sktorich zAmkowi nad insche, ktore ßą mia-"
+   ]
+  }
+ ],
+ "streszczenie": "Czwarte jezioro to Człuchowskie, na którym stoi zamek: szczupaki, leszcze, karasie, liny. Z czterech wielkich jezior zamek ma zimą 170 złotych 25 groszy. Dalej 13 średnich jezior, które dają prawie 64 złote.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Kwotę 170 potwierdza suma ze skanu 130 (170 zł 25 gr + 63 zł 25 gr = 234 zł 20 gr). „Garmistrze” to kierownicy połowów niewodem. Nazwy jezior podano dosłownie; dzisiejszych nie ustalano. Drugi numer na prawej stronie: 196."
+}

@@ -1,0 +1,90 @@
+{
+ "skan": 131,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "262",
+   "tekst": [
+    "Druga częscz Landiczka, bie-",
+    "żi od Rzeki Debrnicze, A kończi ßię do Rzeki",
+    "Kudai, ktora Graniczi Prussi, Spomorsczani,",
+    "Sktorei przichodzi Pokowow 14 1/2",
+    "Trzeczia częscz Pusczei Sam-",
+    "polska, Poczina ßię od Granicze Miasta,",
+    "Sluchowa, aß do Koczalie Wschi Kroliewskiei,",
+    "idancz wedlia nowei Wschi P. Konarskich,",
+    "Sktorei przichodzi, Miodu Pokowow 11,",
+    "Czwarta częscz Pusczei Sziczka,",
+    "Poczina ßię podlia Barczi Sampolskiei, A kończi",
+    "ßię do Pietrzikowa Wschi Ziemianskiei, Skto-",
+    "rei przichodzi Miodu Pokowow 10.",
+    "Pianta częscz Przedzeniska, Gra-",
+    "niczi Sziemianską wßią Ląnczkiemi, wedlia",
+    "Barczi Kiedrowskiei, Graniczancz do Li-",
+    "pieńskich, Przichodzi zniei Pokowow 8",
+    "Sosta częscz Pvsczei, kiedrowska,",
+    "Graniczi Starostwem Tvcholskiem, poczina ßię",
+    "v Wschi kiedrowicz ziemianskiei, Sktorei",
+    "przichodzi Pokowow 7",
+    "Siodma częscz Pusczei Polieniska,",
+    "Graniczi Scziecholiewem Gwiazdem koniczi",
+    "ßię do Pawlowka Sktorei przichodzi",
+    "Pokowow 8"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "263",
+   "tekst": [
+    "Ossma częscz Pvsczei",
+    "koczalia Lieżancza na Boru koczali",
+    "Sktorei Klamen Sliachczicz Placzi",
+    "Pokowow 9",
+    "Dziewianta częscz Pusczei",
+    "Lotinska ktora ßię poczina v zarzecza",
+    "Rzeki Bri, A koniczi ßię do czarnei thami",
+    "Sktorei przichodzi Pokowow 8,",
+    "Summa Miodu przerzeczo-",
+    "nego, Spusczei mianowi-",
+    "tei, Starostwa Sluchow-",
+    "skiego, na Rok każdi przi-",
+    "padaianczego, czini,",
+    "Pokowow 90 1/2",
+    "Wkażdą Beczkę liczancz po thrzi Pokowi",
+    "Czini Beczek 30 Pokowow 1/2",
+    "Każda beczka extimowana per fl. 12. czinią",
+    "In sum(m)a",
+    "Floren(i) 362"
+   ]
+  }
+ ],
+ "streszczenie": "Dziewięć części puszczy z barciami, od Lędyczka po Kiedrowice i Brdę. Razem dają zamkowi 90 i pół pokowu miodu, czyli 30 beczek wartych 362 złote rocznie.",
+ "osoby": [
+  [
+   "Klamen",
+   "Klamen",
+   "szlachcic, płaci miód z puszczy koczalskiej",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Lędyczek",
+  "Człuchów",
+  "Koczała",
+  "Kiedrowice",
+  "Ciecholewy",
+  "Tuchola",
+  "Lotyń"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Dziewięć pozycji daje razem 93 1/2, a pisarz podał 90 1/2. Na skanie 130 beczkę wyceniono na 10 złotych, tu na 12. Zdania „Każda beczka…” dopisała inna ręka. Drugi numer na prawej stronie: 198."
+}
