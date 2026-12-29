@@ -1,0 +1,67 @@
+{
+ "skan": 55,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "111",
+   "tekst": [
+    "REVIDOWANIE",
+    "y Popissanie, Miasteczek",
+    "dw Amerstina, y, Biallo-",
+    "borku, ze Wsziami przilie-",
+    "gliemi, ktore, lieżą w Powie-",
+    "czie Starostwa Sluchow-",
+    "skie(g)o Vrodzonich, Pana,",
+    "Mikolaia y Sczesnego, Ko-",
+    "narskich, dzierzawi przes",
+    "Pani, Rewizori, ziemie, Pru-",
+    "skiei, Vndecima Septem-",
+    "bris vczinione.",
+    "Ktorich Rewizia przipadla S Termi-",
+    "nacziei Seimowei, gdi Listi swe, Panowie",
+    "Konarsczi, okazali in hæc verba.",
+    "Mikolai Sczeßni pozostali ziwi Konarsczi, oka-",
+    "zali list dzißieisżego krolia Je(g)o M(oś)czi, ktorem ra-",
+    "czil iem dacz Lenno, Miasteczko Amerstin, zewßia-",
+    "mi Hannsfeld, Domiczlaw, Walkiemwold, y",
+    "drugie Miasteczko Bialobork, Sprzerzeczonemi",
+    "Wßiami Withfolt, Nowodwor, Linav, Sonberg,",
+    "Wikiemfelt, Brzeznicze, y Stremlav, w Powieczie",
+    "Sluchowskie(m) lieżącze, Lenno nowe zle, zostacz ßie",
+    "nyemoże."
+   ]
+  }
+ ],
+ "streszczenie": "Początek części o starostwie człuchowskim. 11 września 1564 roku królewscy rewizorzy spisują dwa miasteczka z wsiami: Czarne (Amerstin) i Biały Bór. Trzymają je bracia Mikołaj i Szczęsny Konarscy, którzy pokazali nadanie od króla.",
+ "osoby": [
+  [
+   "Mikolaia y Sczesnego, Ko-",
+   "Mikołaj Konarski",
+   "dzierżawca Czarnego i Białego Boru",
+   ""
+  ],
+  [
+   "Sczeßni pozostali ziwi Konarsczi",
+   "Szczęsny Konarski",
+   "dzierżawca Czarnego i Białego Boru",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Czarne",
+  "Biały Bór",
+  "Człuchów",
+  "Domisław"
+ ],
+ "daty": [
+  "1564-09-11"
+ ],
+ "uwagi": "Lewa strona (110) jest pusta. „Amerstin” to Hammerstein, dziś Czarne. Rok pochodzi z tytułu jednostki, na stronie jest tylko dzień i miesiąc. Zdanie „Lenno nowe zle, zostacz ßie nyemoże” to ocena rewizorów: nadanie uznano za nieważne. Dzisiejszych nazw pozostałych wsi nie ustalono."
+}

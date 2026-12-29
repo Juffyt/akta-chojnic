@@ -1,0 +1,64 @@
+{
+ "skan": 60,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "120",
+   "tekst": [
+    "Svmma Dochodow",
+    "Vroczistich Wssi",
+    "Hannsfelta Floreni | 24 | 0 | 9",
+    "{THo iest} Pieniendzi Gotowich | fl. | 20",
+    "Owßa | Cor(cow) | 7",
+    "Kurow | 56",
+    "Jaiecz | Kop | 4/30"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "121",
+   "tekst": [
+    "Druga Wies Domislaw,",
+    "Siedzi na Grunczie srzednie rodziwem, wetrzech",
+    "Poliach.",
+    "Ma wlok in Sum(m)a 55",
+    "THo iest Soltiskich 5, Plebanskich 4, Pustich 10,",
+    "Ossiadlich Sktorich Czinsch placzą 36, Na kto-",
+    "rich siedzi Gburow 18, Placzą skażdei czinßu per",
+    "gr(oszy) 20. fac(i)t fl. | 24",
+    "Kvrow po 2 fac(i)t | Kurow | 72",
+    "Jaiecz po 10 | Jaiecz kop | 6",
+    "Wlok 10 Pustich mianowitich nieo-",
+    "ßiadlich, orzą ye na folwark wtei",
+    "Wßi Domislawiu, ktori nowo oßa-",
+    "dzoni, ktori bendzie nizei napissan",
+    "Soltissi Szwlok swich owssa wieczne(g)o po Czwier-",
+    "tni Czwierczien | 5",
+    "Karczmarz 1 Placzi Czinssu na Rok fl. | 1 | 10",
+    "Druga Karczma tego Roku oßa-",
+    "dzona, iescze nieplaczi, Maią kar-",
+    "czmarze po trzi Morgi, robią piessą",
+    "Sarwark, do lopzenicze winni.",
+    "Robota thei Wssi",
+    "Robią Gburzi na Folwarku swem, czo yem roska-",
+    "żą, ylie iest pothrzeba, tak okolo Roliei, iako"
+   ]
+  }
+ ],
+ "streszczenie": "Podsumowanie wsi Hannsfelt (24 złote z naturaliami) i początek opisu wsi Domisław w 1564 roku: 55 włók, 18 gburów na 36 włókach, jedna karczma czynna, druga dopiero założona.",
+ "osoby": [],
+ "miejsca": [
+  "Domisław"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Włóki w Domisławiu się zgadzają: 5, 4, 10 i 36 daje 55. Kury i jaja też (po 2 i po 10 z włóki, 6 kop to 360 jaj). „Lopzenicza” – być może Łupienica albo zajęcie, znaczenie niepewne."
+}

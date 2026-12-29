@@ -1,0 +1,61 @@
+{
+ "skan": 64,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "128",
+   "tekst": [
+    "Folwarki dwa do Amer-",
+    "stina zameczku przilieglie",
+    "Pierwsi Folwark.",
+    "Na ktori orzą, pustich Wlok na Grunczie Wßi Wal-",
+    "kiemwold 19, Gruntu piasczistę(g)o, ktore przeß Roki",
+    "orzą, dlia odlieżenia na vrodzai liepßi na ktorich",
+    "vradza ßie.",
+    "Zita Ozimie(g)o sieczone(g)o kop 130: Sktorich",
+    "kopa dawa Miari Gdanskiei po 2 Czwierthni Czini",
+    "Czwierczien | 260",
+    "Wißiewaią na tem folwarku.",
+    "Czwierczien | 90",
+    "Ostawa po Wissianiu Czwierczien | 170",
+    "Jenczmienia vradza sie kop | 40",
+    "ktore czinią po 3 Czwiertnie fac(i)t",
+    "Czwierczien. | 120",
+    "Wißiewaią Czwierczien | 30",
+    "Ostawa Cor(cow) | 90",
+    "Owssa vradza sie kop 100 Sktore(g)o",
+    "Mloczbi kopa czini trzi czwiertnie Czinią",
+    "in Sum(m)a Czwierczie(n) | 300",
+    "Wißiewaią Owßa Czwierc(zien) | 150"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "129",
+   "tekst": [
+    "Ostawa | 150",
+    "Grochu vradza sie kop 10 ten na",
+    "wichowanie wichodzi Domowe",
+    "Summa Pieniendzi Go-",
+    "towich Sfolwarku",
+    "Zamkowe(g)o ʘ"
+   ]
+  }
+ ],
+ "streszczenie": "Pierwszy folwark zamku w Czarnem, na 19 pustych włókach wsi Walkiemwold. Żyta zostaje po siewie 170 ćwiertni, jęczmienia 90, owsa 150, a groch idzie na potrzeby domu. Gotówki folwark nie daje.",
+ "osoby": [],
+ "miejsca": [
+  "Czarne"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Rachunki się zgadzają. Kółko z kropką przy ostatniej sumie znaczy zero."
+}

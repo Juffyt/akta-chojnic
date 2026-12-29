@@ -1,0 +1,64 @@
+{
+ "skan": 63,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "126",
+   "tekst": [
+    "Mieli then Mlin za Decretem Com(m)issarskie(m)",
+    "dawno zrzuczicz, pod zakladem 100 Czerwonich",
+    "zlotich, Przedßie otho nicz niedbaią, thrą y czi-",
+    "nią pożitek ßobie.",
+    "Nad to zakazano yem bilo, abi tarczicz stęgo Mlina",
+    "nikomu inßemu, ieno ludziem wossadzie mye-",
+    "skaiączem nieprzedawali, ktore oni do kxięstwa",
+    "Pomorskie(g)o nad zakazanie przedaią.",
+    "Svmmarie, uero Sum(m)a Docho-",
+    "dow vroczistich tak pienię-",
+    "znich Czinssowich iako po-",
+    "spolitich, Szmiasteczka",
+    "Amerstina y Wszi miano-",
+    "witich trzech, przes Rok",
+    "do zameczku Amerstina",
+    "Przipadaianczich Czini",
+    "Floreni 221/27/9",
+    "{THo iest} Svmma Pieniendzi Gotowich",
+    "Czini Floren(ow) 155/20"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "127",
+   "tekst": [
+    "Svmma Mąki zmlina iedne(g)o pod Amer-",
+    "stinem | Czwierczien | 90",
+    "Summa Slodu Jenczmienne(g)o zwimiaru Mia-",
+    "steczka Amerstina | Czwierczien | 30",
+    "Summa Krup Jenczmiennich ste(g)o Mlina",
+    "Czwierczien | 10",
+    "Svmma Owssa od Soltissow wieczne(g)o",
+    "Czwierczien. | 22",
+    "Svmma Kurow Dannich Czinssowich",
+    "Czini | 158",
+    "Summa Jaiecz Dannich Czinssowich",
+    "Czini kop | 15/30"
+   ]
+  }
+ ],
+ "streszczenie": "Spór o tartak Wrankow w Dębnicy: mieli go rozebrać pod karą 100 czerwonych złotych, a oni dalej tną drewno i sprzedają tarcice na Pomorze. Potem roczny dochód miasteczka Czarne z trzema wsiami: 221 złotych 27 groszy 9 denarów, w tym gotówką 155 złotych 20 groszy.",
+ "osoby": [],
+ "miejsca": [
+  "Czarne"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Sumy pieniędzy, kur i jaj zgadzają się z rachunkami na skanach 58, 60, 61 i 62. Owsa pisarz policzył 22 ćwiertnie, a z wierszy wychodzi 27 (7, 5 i 15)."
+}

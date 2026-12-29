@@ -1,0 +1,98 @@
+{
+ "skan": 62,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "124",
+   "tekst": [
+    "thedi bierzą wymloczku czwiertnią iedennastą",
+    "Robota Gbvrow",
+    "Robią do Folwarku zamkowe(g)o, robothę ktorą ye(m)",
+    "roskażą, y wielie pothrzeba, Awsakże żoßobna od-",
+    "woß winni Sżitem do Gdańska, każdi po 12 Czwier(czien).",
+    "Soltissi Zmiodem ku przedaniu, do Gdańska winni.",
+    "Koscziola niemaią",
+    "Jeno do Hannsfelda chodzą, Scze(g)o Plebanowi zka-",
+    "żdei Wloki po czwiertni placzą żitha. Od Sacra-",
+    "mentu na wielkenocz per d(enarow) 9",
+    "Dziesienczina",
+    "KXiendzu Arczibiskupowi Zwloki per gr(oszy) 3/6:",
+    "do Kamyenia placzą",
+    "Puscza",
+    "Niemaią żadnei lak barzo wielie tilko miedzi roliami",
+    "Granicza",
+    "Maią zAmerstinem, Sbreiweldem, Domislawie(m),",
+    "Wßią zamkową.",
+    "Suma dochodow vroczistich",
+    "Wssi Valkiemwold Czini flor(enow) | 21 | 5",
+    "{THo iest} Pieniendzi Gotowich | fl. | 16/10",
+    "Owßa | Cor(cow) | 15",
+    "Kurow | 30",
+    "Jaiecz | Kop | 5"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "125",
+   "tekst": [
+    "Czwarta, Wieś ktora",
+    "bila pusta dziedzina",
+    "Dembienicza.",
+    "Siedzą naniei WRankowie, Prawa niemaiącz,",
+    "nießą Sliachta, ani Liemani, Maią pod ßobą",
+    "tak oßiadlich, iako Borem zaroslich Wlok 40.",
+    "Sktorich nicz nieplaczą.",
+    "Placzili czi WRankowie staradawna do zam-",
+    "ku Szmiesczkiemi Barthniki, Pulbeczki Miodu",
+    "miari Gdanskiei, Przilainego gr(oszy) 10.",
+    "Niedawno od trzech liath, vporem swe(m) niechczą",
+    "placzicz, iß ßą ludzie zli y Msciwi, ktori Miod",
+    "gdi nanich chcze Pan Konarski bracz, iako od tich",
+    "ktorego Jurisditiei zdawna do Amerstina pod-",
+    "liegli, Thedi iemu odpowiadaią, Ogniem, bicziem,",
+    "Bidla, ktoremu razow kilka porąbali slużebniki",
+    "Sktoremi myewal Com(m)ißią y Decret Com(m)issar-",
+    "ski wichodził. Oni przedßie iako ludzie vporni",
+    "thedi na to nicz niedbaią y owssem Sposlußen-",
+    "stwa y powinnosczi Pana Konarskie(g)o wibijaią ßię",
+    "Czisz WRankowie",
+    "W Dembieniczi",
+    "Sbudowali Mlin Tarthi, na ktorem vstawicznie",
+    "thrą Czamri, Spusczei Amerstinskiei, y ginią",
+    "skodę wielką Barthnikom, W Sosniach rąbiąc"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec opisu wsi Walkiemwold (21 złotych 5 groszy rocznie) i wieś Dębnica w 1564 roku. Siedzą tam bez prawa Wrankowie. Od trzech lat nie chcą płacić miodem, grożą Konarskiemu ogniem, porąbali mu służących i postawili własny tartak, który niszczy barcie w puszczy.",
+ "osoby": [
+  [
+   "WRankowie",
+   "Wrankowie",
+   "chłopi trzymający Dębnicę bez prawa",
+   "Dębnica"
+  ],
+  [
+   "Pan Konarski",
+   "Konarski",
+   "dzierżawca Czarnego",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Domisław",
+  "Czarne",
+  "Gdańsk",
+  "Kamień Krajeński"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "„Dembienicza” – zapewne Dębnica koło Czarnego, do potwierdzenia. „Odpowiadać ogniem” – grozić podpaleniem. „Bicziem” odczytane ze skrótu, niepewne. „Czamry” to kłody drewna."
+}

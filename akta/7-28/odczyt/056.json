@@ -1,0 +1,54 @@
+{
+ "skan": 56,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "113",
+   "tekst": [
+    "Rewidowanie Mia-",
+    "steczka Amerstina",
+    "Siedzi to Miasto, na Grunczie prawie piasczistem, niero-",
+    "dziwem, v ktorego ziednę stronę od Freliarda wal",
+    "y Przekop Suchi. Sdrugą stronę Rzeczka przilieglia",
+    "przezwiskiem Czarna.",
+    "Wtem Miasteczku Domow oßiadlich 80.",
+    "Miasteczko drzewiane niemaiąncz muru żadne(g)o.",
+    "THo Miasteczko Amerstin, Ma na prawie",
+    "swem, wlok 100, ktorich nieorżą, ieno lieżą okolo",
+    "Miasteczka Borem, y Gorami.",
+    "Nad thę Sto Wlok, Ma kupnich Wlok 12",
+    "wgrunczie Wschi Walkiemwold sktorich placzą",
+    "per gr(oszy) 20. Czinią fl. | 8",
+    "Jt(em) maią Blota przezwane, Mokiernicza na ktorich",
+    "Paßnie Bidlu zachowiwaią Sktorich spolecznie skla-",
+    "daią 5 Grziwien Pruskich. Czinią fl. | 3 | 10",
+    "Na teiże Mokierniczi, Miesczanie maią",
+    "lank doßicz, ku pothrzebie ßwei, do kto-",
+    "rei Mokiernicze, przista Granicza do,",
+    "Rzeczki Kuida, ktora bieżi od Sczeczinka,",
+    "Maią tesch Miesczanie żoßobna Rolie, insche,",
+    "nad the Sto y dwanasczie wlok, ktore orzą anye-",
+    "maią ich na Prawiech swich, ktore Rolie zo-",
+    "wią Krukakier, Szniemieczka Popolsku Ro-",
+    "lie karczemne, Thi pusczicz mußą albo placzicz"
+   ]
+  }
+ ],
+ "streszczenie": "Opis miasteczka Czarne (Amerstin) w 1564 roku: leży na piaszczystym gruncie nad rzeczką Czarną, ma wał i suchy przekop, 80 drewnianych domów i żadnego muru. Do miasta należy 100 włók boru i wzgórz oraz 12 włók kupnych i błota Mokiernica na paszę.",
+ "osoby": [],
+ "miejsca": [
+  "Czarne",
+  "Szczecinek"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Lewa strona (112) jest pusta. Rzeczka „Kuida” to Gwda. Kwoty stoją w kolumnach: złote (znak przekreślonego „fl”) i grosze, 30 groszy na złoty. „Krukakier” – z niemieckiego Krugacker, role karczemne. „Freliard” niejasne."
+}
