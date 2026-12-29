@@ -1,0 +1,85 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "1a",
+   "tekst": [
+    "Regestru(m) victualiu(m) et aliaru(m) reru(m)",
+    "in arce Czlochowien(si) per Generosu(m) d(omi)n(u)m",
+    "Achaciu(m) Czema heredem Crisporien(sem)",
+    "et Capitan(eum) pro tu(n)c in Czlochow Magni-",
+    "fico d(omi)no Stanislao de Coscznelecz Pa-",
+    "latino poznanien(si) Mariemborien(si) Bidg(ostien)s(i) (et)c(etera)",
+    "Capitaneo p(er) manus Generosi Mathie",
+    "Nyemoyewski aulici Curie maies(ta)tis Re-",
+    "gie polonie oblataru(m) et relictaru(m) ffe-",
+    "ria q(ua)rta in vigilia corp(or)is (Christi) Anno",
+    "salutis 1530",
+    "Inprimis Siligo oblata dimidiu(m) qui(n)tu(m) lasth cu(m) sedecim",
+    "mensuris",
+    "It(em) braseu(m) ordeaceu(m) Lasthi tres cum nouem mensuris",
+    "It(em) Ordeum mensure quadraginta cum media",
+    "It(em) ffarina oblata dimidiu(m) alteru(m) lasth cu(m) q(ua)tuor me(n)sur(is)",
+    "It(em) Auena oblata Lasthi sex",
+    "It(em) Pisa oblata dimidia septima mensura",
+    "It(em) humulus oblatus octoaginta me(n)sure min(us) vna",
+    "Res oblate in Cellarijs",
+    "Ceruisia braxata in marcio viginti ~~tunne al(ia)s~~ wasschi",
+    "It(em) Ceruisia duoru(m) annor(um) due ~~tunne al(ia)s~~ wasschi",
+    "It(em) Ceruisia triu(m) annor(um) due ~~tunne al(ia)s~~ wasschi",
+    "{4 ~~sex~~} It(em) Ceruisia obroczne ~~tres~~ wasschi ~~et vna tunna~~",
+    "It(em) In alio celario vna wasscha Gdanen(sis) ceruisie a sex",
+    "annis",
+    "It(em) Ibidem vna tunna Gdanen(sis) ceruisie a tribus annis",
+    "It(em) ibid(em) tercia tunna Gdanen(sis) ceruisie, et q(ua)rta tunna Gdanen(sis)",
+    "Thaffelbijr",
+    "It(em) vna tunna ceruisie ~~bidgostien(sis)~~ Lobzensis",
+    "It(em) Molendinu(m) est in vno promptuario manuale cum",
+    "omnib(us) et singulis attine(n)cijs ad molendum fruges",
+    "{schare} It(em) Due Sagene al(ia)s Nijewodij prolixe Centu(m) et decem",
+    "cubitorum vnu(m) skrzijdlo ~~cu(m) funibus et om(n)ib(us) attine(n)cijs~~",
+    "It(em) Rethe vnu(m) al(ia)s klepij ad piscandum antiquu(m)",
+    "It(em) Recia venatoria ad venand(um) dorcas octo schare",
+    "{No 18}"
+   ]
+  }
+ ],
+ "streszczenie": "Spis żywności i sprzętów na zamku w Człuchowie z 15 czerwca 1530 roku. Achacy Czema przekazał je nowemu staroście Stanisławowi Kościeleckiemu przez dworzanina Macieja Niemojewskiego. Na tej stronie zboże, piwo w piwnicach (także gdańskie i łobżenickie), młynek ręczny, sieci na ryby i na sarny.",
+ "osoby": [
+  [
+   "Achaciu(m) Czema",
+   "Achacy Czema (Cema)",
+   "ustępujący starosta człuchowski, dziedzic Dzierzgonia",
+   ""
+  ],
+  [
+   "Stanislao de Coscznelecz",
+   "Stanisław Kościelecki",
+   "wojewoda poznański, starosta malborski i bydgoski, nowy starosta",
+   ""
+  ],
+  [
+   "Mathie",
+   "Maciej Niemojewski",
+   "dworzanin królewski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Gdańsk",
+  "Łobżenica"
+ ],
+ "daty": [
+  "1530-06-15"
+ ],
+ "uwagi": "Data: środa, wigilia Bożego Ciała 1530. Lewa strona pusta. Notatki archiwalne ołówkiem i czerwoną kredką („No 18”). Szare plamy na piśmie to odbicie i proszek do osuszania atramentu. „Schare” to polskie „szare” (stare, zużyte)."
+}
