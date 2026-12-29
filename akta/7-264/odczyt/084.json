@@ -1,0 +1,89 @@
+{
+ "skan": 84,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 88v",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 89",
+   "tekst": [
+    "Exposita s Percepty",
+    "Anni 1609 Na sługi",
+    "zamkowe pro quartalibus",
+    "Sancti Michaelis et: S:",
+    "Luciæ Anni memorati",
+    "A Cinerum et pentecostes",
+    "Anni 1610, Amputuiącz ie:",
+    "dnak dwá miesiącá od: s: Janá",
+    "Anni 1609 bliśsze",
+    "Podstarosciemu Zamkowe(m)u Jalowskie(m)u R | 65 | 20",
+    "Pisarzowi Prouetowemu Michalo:",
+    "wi Burgmanowi R | 50 |",
+    "{Grodzanie} Krzysztofowi Prochowi R | 16 | 20",
+    "{No 10} Melchrowi Goyszewskiemu R | 12 |",
+    "{ktorzy na} Kaczewiczowj R | 12 |",
+    "{koniech służą} Przecimienskiemu R | 12 |",
+    "Jaśkowi R | 12 |",
+    "Bornie R | 12 |",
+    "Domkowi R | 12 |"
+   ]
+  }
+ ],
+ "streszczenie": "Początek wydatków zamku z dochodu 1609 roku: płace służby. Podstarości Jałowski dostaje 65 złotych 20 groszy, pisarz Michał Burgman 50 złotych, a „grodzanie”, czyli zbrojni służący konno, zwykle po 12 złotych.",
+ "osoby": [
+  [
+   "Jalowskie(m)u",
+   "Jałowski",
+   "podstarości zamku",
+   "Człuchów"
+  ],
+  [
+   "Krzysztofowi Prochowi",
+   "Krzysztof Proch",
+   "grodzanin (służba konna)",
+   "Człuchów"
+  ],
+  [
+   "Melchrowi Goyszewskiemu",
+   "Melchior Gojszewski",
+   "grodzanin (służba konna)",
+   "Człuchów"
+  ],
+  [
+   "Kaczewiczowj",
+   "Kaczewicz",
+   "grodzanin (służba konna)",
+   "Człuchów"
+  ],
+  [
+   "Przecimienskiemu",
+   "Przecimieński",
+   "grodzanin (służba konna)",
+   "Człuchów"
+  ],
+  [
+   "Bornie",
+   "Borna",
+   "grodzanin (służba konna)",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Karta 88v niezapisana. Kwoty: złote | grosze/denary. Pisarz „prouetowy” nazywał się Michał Burgman (imię i nazwisko w dwóch wierszach)."
+}

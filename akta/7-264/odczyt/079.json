@@ -1,0 +1,67 @@
+{
+ "skan": 79,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 83v",
+   "tekst": [
+    "Za Czwiertni 27½ per gr 31 R | 28 | 11",
+    "Za Czwiertni 2 per gr 34 rozborgowa(neg)o R | 2 | 8",
+    "Za Łasztow 15/55½ rozborgowa(neg)o per gr 35 R | 1114 | 12/9",
+    "Choyniczanie za Czwiertni 56 z młynow",
+    "per gr 26 R | 48 | 16",
+    "W szluchowie ieden co restabat czynszo:",
+    "wego z włoki korcy 1½ oddał R | 1 | 15",
+    "Summa summarum percepty",
+    "za zytha Łasztow 81/41 R | 4924 | 1",
+    "W Bytowie na mierze vtracił kor 1½",
+    "Xiędzu Szluchowskie(m)u odpusczono kor 12.",
+    "Summa tota przedanego i co nie do:",
+    "mierzył w bytowie i co xiędzu odpu",
+    "sczono Łasztow 81/54½",
+    "{z Choynicz danna} Za Pszenice Łasztow 2 per R 60 R | 120 |",
+    "{pssenicza Łast 3} Za Pszenice Łaszt 1 per R 60 R | 60 |",
+    "Summa R | 180 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 84",
+   "tekst": [
+    "Za Jęczmienia dannego Anni 1609. Kor:",
+    "cy 25½ per gr 30. oddano R | 25 | 15",
+    "Za słodu Łasztow 28/43.",
+    "Przy zamku i w Przechlewie",
+    "wydanego połowica per gr 35.",
+    "a połowica per gr 30 facit R | 1867 | 15",
+    "Za Piwo z słodow Anni 1609.",
+    "{x Łast 14 beczek [?]} na Karczmy wydane ktorego zwa:",
+    "rzono warow 28. to iest bra:",
+    "no v warow 14 po beczek 20.",
+    "a v drugich warow 14 brano",
+    "po 18 beczek. sum(m)a beczek na",
+    "Karczmy wydanych N(umer)o 526. be:",
+    "czka po gr 70. fac(it) R | 1227 | 10"
+   ]
+  }
+ ],
+ "streszczenie": "Za żyto z 1609 roku wpłynęło razem 4924 złote 1 grosz (prawie 82 łaszty). Chojniczanie zapłacili za 56 ćwiertni żyta z młynów 48 złotych 16 groszy. Trzy łaszty pszenicy oddanej z Chojnic sprzedano za 180 złotych. Słód dał 1867 złotych, a 526 beczek piwa wydanych na karczmy 1227 złotych.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Bytów",
+  "Przechlewo"
+ ],
+ "daty": [
+  "1609"
+ ],
+ "uwagi": "Kwoty: złote | grosze/denary. Suma za żyto zgadza się z pozycjami ze skanów 78–79. Cyfra 8 w kwocie chojniczan jest poprawiana; rachunek (56 × 26 groszy) ją potwierdza. Piwo: z warów wychodzą 532 beczki, pisarz podał 526. Za słód wychodzi około 1866 złotych 17 groszy."
+}

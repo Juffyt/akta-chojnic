@@ -1,0 +1,87 @@
+{
+ "skan": 78,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 82v",
+   "tekst": [
+    "Summa percepty szarwarkowych",
+    "pieniędzy pro Anno 1609 R | 1158 | 23",
+    "Reszty oprocz tego s polenice co",
+    "{vt supra} mu odpusczono R 5). R 15/25.",
+    "Percepta pieniędzy za zytho",
+    "Anni 1609.",
+    "{na gdanską miarę} Za trzy Łaszty zytha ktore przedano we:",
+    "Gdansku, za ktore per R 60. przed Jamro(kiem) [?] R | 180 |",
+    "Za Łaszt ktore przedano w słupsku R | 60 |",
+    "Do Gdanska zawieziono miary zamkowey",
+    "Łasztow 4/48 tam sie namierzyło Łasztow",
+    "4/50 ktore płacono p(er) R 46 fac(it) {na priorz [?]} R | 226 | 5",
+    "Do Gdanska zawieziono miary szluchowskiey",
+    "Łasztow 13/55½ tam się namierzyło Łasz:",
+    "tow 14/20 ktore płacono po złot: 46. R | 647 | 25",
+    "Szumanowi Miesczaninowi Gdanskiemu ktory",
+    "to zytho kupił odpuscieło sie Czwie: 15. względem",
+    "tego ze Hemerskie zytho nie chędogie było Oddał",
+    "pieniądze za Łasztow 14/5"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 83",
+   "tekst": [
+    "Do Słupska zawieziono żytha Łaszt R | 70 |",
+    "Do Słupska zawieziono zytha Łaszt 1/40.",
+    "przedano korzec po gr 30 R | 100 |",
+    "Do Słupska zawieziono Łasztow 2/5. prze:",
+    "dano kor po gr 30 R | 125 |",
+    "Do Sławna zawieziono Łaszt 1/34½ prze:",
+    "dano Kor po g 30½ R | 96 | 3",
+    "Z Strzeczoney Chłop za korzec",
+    "co go niedowiosł dał złoty ten:",
+    "że gbur został winien gr 4.",
+    "Do Słupska zawieziono Łasztow 3/42. przeda:",
+    "no kor po gr 24 R | 193 | 18",
+    "Poddani zapłacili Łasztow 25/58. po złote:",
+    "mu i po gr 3. kor facit R | 1713 | 24",
+    "Do Bytowa zawieziono Łasztow 2. tam sie",
+    "namierzyło Łaszt 1/58½ przedano po gr 27. R | 106 | 19/9",
+    "Vtraciel na mierze kor 1½",
+    "Za ktore nieoddal R 1/10/9.",
+    "Do Słupska zawieziono Łasztow 2. przeda:",
+    "no Korzec po gr 27. R | 108 |",
+    "Do Szczecinka przedanych p(er) gr 27 Czwiert: 30 R | 27 |",
+    "Za Łaszt 1/6 per gr 34 R | 74 | 24"
+   ]
+  }
+ ],
+ "streszczenie": "Za robociznę wpłynęło 1158 złotych 23 grosze. Potem sprzedaż żyta z 1609 roku: do Gdańska, Słupska, Sławna, Bytowa i Szczecinka. Gdański mieszczanin Szuman dostał opust, bo żyto z Hamru było nieczyste. Najwięcej, 1713 złotych, zapłacili sami poddani.",
+ "osoby": [
+  [
+   "Szumanowi Miesczaninowi Gdanskiemu",
+   "Szuman",
+   "mieszczanin, kupiec zbożowy",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Słupsk",
+  "Sławno",
+  "Bytów",
+  "Szczecinek",
+  "Strzeczona",
+  "Polnica"
+ ],
+ "daty": [
+  "1609"
+ ],
+ "uwagi": "Kwoty: złote | grosze/denary. Łaszty zapisano jako łaszt/korzec (60 korcy w łaszcie). Suma szarwarkowego się zgadza. Przy sprzedaży 3 łasztów 42 korcy zapisana cena 24 grosze nie pasuje do kwoty 193 złotych 18 groszy (wychodziłoby około 26). Dwa krótkie dopiski („przed Jamro…”, zapewne „przed jarmarkiem”, i „na priorz”) niepewne."
+}

@@ -1,0 +1,71 @@
+{
+ "skan": 83,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 87v",
+   "tekst": [
+    "row 44. Zapłacieli 44 per gr 5. R 7/10. Oddali Ja:",
+    "iec kop 3/40 Zapłacieli kop 3/40 R 1/6/12 sum(m)a R | 8 | 16/12",
+    "Przechlewo gburow 17. Oddali Gęsi 17. Oddali ku:",
+    "row 34. Zapłacieli 44/ R 5/25 Oddali Jaiec",
+    "kop 2/50 Zapłacieli kop 2/50./ gr 28/6. sum(m)a R | 6 | 18/6",
+    "{indifferibus [?]} Pogorzelcy trzey w tey wsi niedali",
+    "Gęsi 3. kurow. 12. Jaiec kopę 1.",
+    "Polenica gburow 18½ Oddali Gęsi 19. Odda:",
+    "li kurow 78. Oddali Jaiec kop 6/30.",
+    "Kryszffelth gburow 23 Oddali Gęsi 23. Od:",
+    "dali kurow 116. Oddali Jaiec kop 9/40",
+    "Starzno Gburow 6. Oddali Gęsi 6. Odda:",
+    "li kurow 24. Oddali Jaiec kop 2.",
+    "Summa tota percepty za Gęsi ku:",
+    "ry i Jayca pro Anno 1609. R | 143 | 6/3"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 88",
+   "tekst": [
+    "Summa omnium summarum",
+    "Percepty wszelakiey zamku",
+    "Szluchowskiego Anni 1609. R | 17655 | 17/15",
+    "Widze(licet) [?]",
+    "Czynszow R | 3241 | 24/12",
+    "Szarwarkowych R | 1158 | 23",
+    "Za zytho R | 4924 | 1",
+    "Za Pszenicę R | 180 |",
+    "Za Jęczmienia reszte danne(g)o R | 25 | 15",
+    "Za słod R | 1867 | 15",
+    "Za piwo na Karczmy wydane R | 1227 | 10",
+    "Za Owies R | 2879 | 7",
+    "Za Groch R | 40 |",
+    "Za Tatarke R | 2 | 4",
+    "Za siemie lniane R | 26 |",
+    "Za siano s folwarkow R | 36 | 16",
+    "Za Miod R | 900 |",
+    "Za Ryby z niewodow R | 1003 | 16",
+    "Za Gęsi kury i yaica R | 143 | 6/3",
+    "Sum(m)a vt sup(ra) R | 17655 | 17/15"
+   ]
+  }
+ ],
+ "streszczenie": "Zestawienie całego dochodu zamku człuchowskiego za 1609 rok: 17 655 złotych 17 groszy 15 denarów. Najwięcej dało żyto (4924), czynsze (3241), owies (2879) i słód (1867). Wyżej koniec danin w drobiu i jajach.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów",
+  "Przechlewo",
+  "Polnica",
+  "Starzno"
+ ],
+ "daty": [
+  "1609"
+ ],
+ "uwagi": "Kwoty: złote | grosze/denary. Suma ogólna zgadza się co do denara. Suma za drób: z wypisanych kwot wychodzi 139 złotych 4 grosze, a po poprawieniu wpisu Petersfolt (7 zamiast 3) 143 złote 4 grosze; pisarz podał 143 złote 6 groszy 3 denary."
+}

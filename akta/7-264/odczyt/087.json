@@ -1,0 +1,84 @@
+{
+ "skan": 87,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 91v",
+   "tekst": [
+    "Exposita ná kuchnią",
+    "Zá mięso swieże przes dziesięc mie:",
+    "sięcy {Grodzanom wssiczkim y Vrzendnikom} R | 100 |",
+    "Za szafran R | 12 |",
+    "Za garńce do potrzeby zakowey [?] R | 5 | 23",
+    "Summa exposity na po:",
+    "trzeby kuchenne i na mięso R | 117 | 23"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 92",
+   "tekst": [
+    "Zá sol {do folwarkow}",
+    "Za soli gradowey beczek 12 per gr 30.",
+    "a pakowego per dena(r) 9. od beczkj R | 12 | 6",
+    "Za soli Luneburskiey beczke 1 R | 3 | 6",
+    "Za soli gradowey znowu beczek 4",
+    "per gr 30. a pakowe(g)o per d(enar) 9 R | 4 | 2",
+    "Sum(m)a exposity na sol R | 19 | 14",
+    "Na drogi i posłance",
+    "Bornie grodzaninowi z zythem do",
+    "Słupska | | 12",
+    "Sziatkowskiemu z Ludwikiem przy:",
+    "miedzie posłanym do Torunia R | 2 | 15",
+    "Bornie z zythem do słupska | | 15",
+    "Zawadzkiemu do Tucholi | | 15",
+    "Bornie z zythem do Rywolda | | 12",
+    "Zawadzkiemu do Rogozna R | 1 |",
+    "Bornie z owsem do Słupska | | 15",
+    "Temusz z zythem do słupska | | 15",
+    "Temusz z zythem do słupska | | 15",
+    "Pisarz z zythem do Gdanska R | 2 | 13"
+   ]
+  }
+ ],
+ "streszczenie": "Wydatki kuchni: 100 złotych za świeże mięso przez dziesięć miesięcy, 12 złotych za szafran, garnki. Sól, w tym beczka lüneburskiej, 19 złotych 14 groszy. Potem koszty podróży: grodzanin Borna wozi zboże do Słupska, dwaj ludzie jadą z miodem do Torunia, pisarz ze zbożem do Gdańska.",
+ "osoby": [
+  [
+   "Bornie grodzaninowi",
+   "Borna",
+   "grodzanin",
+   "Człuchów"
+  ],
+  [
+   "Sziatkowskiemu",
+   "Siatkowski",
+   "posłaniec z miodem",
+   "Człuchów"
+  ],
+  [
+   "Zawadzkiemu do Tucholi",
+   "Zawadzki",
+   "posłaniec",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Słupsk",
+  "Toruń",
+  "Tuchola",
+  "Gdańsk",
+  "Lüneburg"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze/denary. Obie sumy się zgadzają. Rywold i Rogozno do ustalenia. Słowo po „do potrzeby” przy garnkach niepewne, może „zamkowey”."
+}

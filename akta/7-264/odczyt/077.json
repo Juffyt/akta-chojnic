@@ -1,0 +1,126 @@
+{
+ "skan": 77,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 81v",
+   "tekst": [
+    "z Piły Lendyckiey za tarcice R | 33 | 20",
+    "Z drugich dwu to iest z Rogozni:",
+    "cky i z Hamerskiey niedano nic",
+    "Summa summarum wszystkiey",
+    "Percepty czynszow wszelakich",
+    "zamku szluchowskiego pro An:",
+    "no 1609. R | 3241 | 24/12",
+    "Retentow iest R 12/8. Widze(licet) [?]",
+    "{defferib(us) [?]} W rzeczenicy strzelec od włoki gr 20",
+    "Młynarz suchy morgowe(g)o R 2",
+    "Mlynarz nadolny za paszą gr 23",
+    "P. Stanisław Pawłowski pogorzal od łąk",
+    "nie oddal R 5.",
+    "W lisowie Michal Kaszuba rybic(kiego) gr 15",
+    "W Brzeznie Polskiem Martin pestka",
+    "rybickiego gr 20.",
+    "Tamze paweł Rogusz rybickie(g)o gr 20.",
+    "Młynarz Jezierny w starostwie",
+    "Hamerstynskiem za drwa leżą",
+    "ce nieoddal R 2.",
+    "Reszty vt sup(ra)."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 82",
+   "tekst": [
+    "Percepta pieniędzy Szarwar:",
+    "kowych Anni 1609.",
+    "{Robotę od(e)jmowali isz wsty [?] inych}",
+    "{do robothy dostatek}",
+    "Steinborna gburow 18. z włok 54 per R 5.",
+    "facit R 270 oddali R | 265 | 20",
+    "Martin Wirchow został R 4/10.",
+    "Kryszfelt gburow 23 z włok 57½ per R 5.",
+    "facit R 289/18. Oddali R | 281 | 3",
+    "Waltin Teczlaf został R 8/15.",
+    "Petersfelt gburow 20. z włok 40 per R 6/15",
+    "facit R 260. Oddali R | 257 |",
+    "Hans Halwelga został R 3.",
+    "Nowa Cerkiew gburow 13 per R 4. R | 52 |",
+    "Starzno gburow 6 per R 17. a ieden {syodmy} tylko",
+    "R 11. Bo za Administratyey",
+    "Burbachowey weszło do Rege:",
+    "stru Czynszowe(g)o z lustratyey od",
+    "dali in summa R | 113 |",
+    "Polenica gburow 19½ per R 10 fa:",
+    "cit R 195. Oddali R | 190 |",
+    "Jednemu nowotnemu odpusczono R 5."
+   ]
+  }
+ ],
+ "streszczenie": "Koniec czynszów: tartak w Lędyczku dał 33 złote 20 groszy, wszystkie czynsze zamku w 1609 roku to 3241 złotych 24 grosze 12 denarów. Lista zaległości. Potem pieniądze za robociznę od sześciu wsi, które wolały zapłacić, niż pracować: Nowa Cerkiew, 13 gburów, płaci 52 złote.",
+ "osoby": [
+  [
+   "P. Stanisław Pawłowski",
+   "Stanisław Pawłowski",
+   "szlachcic, pogorzelec",
+   "Konarzyny"
+  ],
+  [
+   "Michal Kaszuba",
+   "Michał Kaszuba",
+   "rybak",
+   "Lisewo"
+  ],
+  [
+   "Martin pestka",
+   "Marcin Pestka",
+   "rybak",
+   "Brzeźno"
+  ],
+  [
+   "paweł Rogusz",
+   "Paweł Rogusz",
+   "rybak",
+   "Brzeźno"
+  ],
+  [
+   "Martin Wirchow",
+   "Marcin Wirchow",
+   "gbur",
+   "Kamionka (Steinborn)"
+  ],
+  [
+   "Waltin Teczlaf",
+   "Walenty Teclaf",
+   "gbur",
+   "Krysfelt"
+  ],
+  [
+   "Hans Halwelga",
+   "Hans Halwelga",
+   "gbur",
+   "Petersfelt"
+  ]
+ ],
+ "miejsca": [
+  "Lędyczek",
+  "Rogoźnica",
+  "Rzeczenica",
+  "Konarzyny",
+  "Czarne",
+  "Nowa Cerkiew",
+  "Starzno",
+  "Polnica"
+ ],
+ "daty": [
+  "1609"
+ ],
+ "uwagi": "Kwoty: złote | grosze/denary. Suma czynszów i suma zaległości się zgadzają. Lisowo do ustalenia. Dopisek pod tytułem „Szarwarkowych” innym pismem, środek niepewny."
+}

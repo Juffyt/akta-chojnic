@@ -1,0 +1,91 @@
+{
+ "skan": 82,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 86v",
+   "tekst": [
+    "Petersfolt gburow 20. oddali gęsi 20. oddali",
+    "Kurow 40. Zapłacili 40. R 6/20. Oddali Ja:",
+    "iec kop 3/20 zapłacili kop 3/20 R 1/3. sum(m)a R | 3 | 23",
+    "Lichtan gburow 17. oddali gęsi 17. Oddali ku:",
+    "row 66. Zapłacili 2. / gr 10. Oddali Jaiec kop 5/40",
+    "facit za kury | | 10",
+    "Wierschowo gburow 17. oddali gęsi 17. odda",
+    "li Kurow 68. oddali Jaiec kop 2/50 zapła",
+    "cili kop 2/50. gr 28/6. sum(m)a | | 28/6",
+    "S tey wsi z domow piąciu spustoszałych",
+    "nedano gęsi 5. kurow 20. Jaiec kopę 1/40",
+    "Jaczinki gburow 22. oddali gęsi 28/ od:",
+    "dali kurow 104 oddali Jaiec kop 4/20 za:",
+    "płacieli kop 4/20. R 1/13/6. zapłacieli gęsi.",
+    "4. per gr 8 R 1/2. summa R | 2 | 15/6",
+    "Moszyna gburow 29. oddali gęsi 29. Oddali",
+    "Kurow 58. Zapłacieli 58 R 9/20. Oddali:",
+    "Jaiec kop 4/50 Zapłacili kop 4/50 R 1/18/6 su(mma) R | 11 | 8/6",
+    "Bukolc gburow 20 Oddali gęsi 20. oddali",
+    "Kurow 40. Zapłacili 40 R 6/20. Oddali",
+    "Jaiec kop 3/20 Zapłacieli kop 3/20 R 1/3/6 sum(m)a R | 7 | 23/6",
+    "Dembnica gburow 20. Oddali gęsi 20. Odda",
+    "li Kurow 100. Oddali Jaiec kop 8/20.",
+    "Małe choyniczky gburow 17. oddali gęsi 17.",
+    "Oddali kurow 34 zapłacili 34/ R 5/20"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 87",
+   "tekst": [
+    "Oddali Jaiec Kop 2/40 Zapłacili kop 3/ R 1/.",
+    "Summa R | 6 | 20",
+    "Charzykowy Oddali Gęsi 8. Oddali kurow 102.",
+    "Biskupnica gburow 22. Oddali gęsi 22. Oddali",
+    "Kurow 42. Zapłacieli 46. R 7/20 Oddali Ja:",
+    "iec kop 5/30 Zapłacieli kop 5/30/ R 1/28/6 sum(m)a R | 9 | 23/6",
+    "Nowa Cerkiew gburow 13½ Oddali gęsi 13. Oddali",
+    "Kurow 40. Zapłacieli 40./ R 6/20 Oddali Jaiec",
+    "Kop 3/20 Zapłacili kop 3/20/ R 1/8/6 sum(m)a R | 7 | 23/6",
+    "Brzezno gburow 18 Oddali Gęsi 18. Oddali ku:",
+    "row 72. Zapłacili 18/ R 3. Oddali Jaiec kop:",
+    "3./36 zapłacili kop 3/54/ R 1/8 sum(m)a R | 4 | 8",
+    "Rzeczenica gburow 24 Oddali Gęsi 24 Od:",
+    "dali kurow 96. Oddali Jaiec Kop 8.",
+    "Pogorzelcy trzey w tey wsi nedali",
+    "gęsi 3. kurow 12. Jaiec kopę 1.",
+    "Koczala gburow 26. Zapłacieli Gęsi 26. per",
+    "gr 8. R 6/28. Oddali kurow 70. Zapłacieli 32.",
+    "R 5/10. Oddali Jaiec kop 4/20. Zapłacieli kop:",
+    "4/20. R 1/13/6 summa R | 13 | 21/6",
+    "Fersztynowo Gburow 20. Oddali Gęsi 20. Odda:",
+    "li kurow 40. Zapłacieli 40./ R 6/20 Zapłacie:",
+    "li Jaiec kop 6/40/ R 2/6/12 sum(m)a R | 8 | 16/6",
+    "Krampsk gburow 22. Oddali Gęsi 22. Oddali ku"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg danin w gęsiach, kurach i jajach za 1609 rok. Małe Chojniczki, 17 gburów: 17 gęsi, 34 kury, 2 kopy 40 jaj i 6 złotych 20 groszy za resztę. Charzykowy: 8 gęsi i 102 kury. Nowa Cerkiew, 13½ gbura: 13 gęsi, 40 kur i 7 złotych 23 grosze.",
+ "osoby": [],
+ "miejsca": [
+  "Małe Chojniczki",
+  "Charzykowy",
+  "Nowa Cerkiew",
+  "Biskupnica",
+  "Brzeźno",
+  "Rzeczenica",
+  "Koczała",
+  "Krępsk",
+  "Jęczniki",
+  "Dębnica"
+ ],
+ "daty": [
+  "1609"
+ ],
+ "uwagi": "Kwoty: złote | grosze/denary. Petersfolt: z części wychodzi 7 złotych 23 grosze, a pisarz wpisał 3. Nowa Cerkiew: z części wychodzi 7 złotych 28 groszy, pisarz wpisał 7 złotych 23 grosze. Liczba kop jaj przy Lichtan jest poprawiana i niepewna."
+}

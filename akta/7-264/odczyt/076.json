@@ -1,0 +1,120 @@
+{
+ "skan": 76,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 80v",
+   "tekst": [
+    "oprocz karczmarza ktory przy karczmie",
+    "daie od łąk R 3. W Ostrowitem gbur",
+    "opuscił łąki z ktorych dawał R 2.",
+    "Borzykowy od łąk R | 3 | 16",
+    "Kxiądz tamze opuscił łączkę z kto",
+    "rey dawał gr 12.",
+    "Borowianie od łąk R | 16 | 12",
+    "Prądzona od łąk R | 11 | 7",
+    "Przy tey wsi Grzegorz Sznasz dawał",
+    "od łąki R 2/20 ktorą opusciel",
+    "Krystkowi Kozikowj w borowym",
+    "młynie ktory przy borowianiech",
+    "daie R 2/20 Drugi Paweł prą:",
+    "dzynskj dawal od łąki R 2/6 kto:",
+    "rą opusciel kasiorowj w zychcach.",
+    "ten daie od niey przy wsi R 2/6. {Te pieniądze są}",
+    "{w inych wsiach}",
+    "Łąki ktore w Bredfeldzie P.P. Bornowie mie",
+    "li w possessyey dawali od nich R 6. Teras mły:",
+    "narz Barksieysky daie od nich przy młynie R 8.",
+    "Sczytno od łąk R | 6 |",
+    "Zawada od łąk R | 4 | 20",
+    "Brzezno polskie od łąk R | 3 | 10",
+    "Łąkie R | 5 | 4",
+    "{indifferib(us) [?]} W tey wsi opuscieli dru",
+    "dzy łąki z ktorych da:",
+    "wali R 1/20."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 81",
+   "tekst": [
+    "Semfelth [?] od łąk | | 24",
+    "Jeden w tey wsi opusciel łąkę",
+    "z ktorey dawal R 1/10.",
+    "Retel od łąk R | 2 | 20",
+    "Raciąsz R | | 24",
+    "Młynarz nadolny restat gr 23.",
+    "Pakotulsk od łąk R | 3 | 10",
+    "Karczmarz s Chocyni daie",
+    "przy karczmie od łąk R 4.",
+    "Pan Kosowsky trzymal łąki z ktorych",
+    "dawal R 8. the łąki ma teras P. Jerzy",
+    "Borna daie od nich R | 9 |",
+    "Zychce od łąk R | 33 | 5",
+    "Z Pawlowka P. Krzysztof Borna od łąk R | 5 |",
+    "{indifferibus [?]} W Konarzynie P. Stanislaw Pa:",
+    "włowsky pogorzal nie dal od",
+    "łąk pro Anno 1609. R 5.",
+    "Summa tota percepty czynszu łą:",
+    "cznego od postronnych R | 128 | 4",
+    "Rybickiego od Jeziorek małych",
+    "i od Jazow oddano R | 54 | 1",
+    "Za drwa suche leżące i od karczy",
+    "do smolenia oddano R | 126 | 29"
+   ]
+  }
+ ],
+ "streszczenie": "Opłaty za łąki w 1609 roku od wsi spoza dóbr zamku: Borzyszkowy, Prądzona, Szczytno, Zawada, Brzeźno, Łąkie, Rytel, Raciąż, Pakotulsko, Zychce, Pawłówko. Razem 128 złotych 4 grosze. Za ryby z małych jezior i jazów 54 złote, za suche drewno i karpy do smolenia 126 złotych 29 groszy.",
+ "osoby": [
+  [
+   "Grzegorz Sznasz",
+   "Grzegorz Sznasz",
+   "gospodarz",
+   "Prądzona"
+  ],
+  [
+   "Krystkowi Kozikowj",
+   "Krystek Kozik",
+   "dzierżawca łąki",
+   "młyn borowy"
+  ],
+  [
+   "P. Krzysztof Borna",
+   "Krzysztof Borna",
+   "dzierżawca łąk",
+   "Pawłówko"
+  ],
+  [
+   "Pan Kosowsky",
+   "Kosowski",
+   "dawny dzierżawca łąk",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Ostrowite",
+  "Borzyszkowy",
+  "Prądzona",
+  "Szczytno",
+  "Zawada",
+  "Łąkie",
+  "Rytel",
+  "Raciąż",
+  "Pakotulsko",
+  "Chocina",
+  "Zychce",
+  "Pawłówko",
+  "Konarzyny"
+ ],
+ "daty": [
+  "1609"
+ ],
+ "uwagi": "Kwoty: złote | grosze/denary. Suma opłat za łąki się zgadza (razem z pozycjami ze skanu 75). Semfelth i Bredfeld do ustalenia. Dzisiejsze nazwy wsi zapewne takie, jak podano, do sprawdzenia."
+}

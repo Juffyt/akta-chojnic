@@ -1,0 +1,125 @@
+{
+ "skan": 85,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 89v",
+   "tekst": [
+    "Felixowj R | 12 |",
+    "Hanusowj Szycc R | 12 |",
+    "Stafastowj R | 12 |",
+    "Jochymowj R | 12 |",
+    "Zawadzkiemu zabitemu R | 3 |",
+    "Dorowowj za puł roka R | 6 |",
+    "{Piechota Zamkowa} Jakubowj Czechowj R | 6 | 13/6",
+    "{No 10} Adamowj Kopcikowj R | 6 | 13/6",
+    "Adamowj Szocikowj R | 6 | 13/6",
+    "Rącce R | 6 | 13/6",
+    "Radziemu R | 6 | 13/6",
+    "Woytkowj R | 6 | 13/6",
+    "Matysowj R | 6 | 13/6",
+    "Chrzanowj wrotnemu R | 6 | 13/6",
+    "Łukaszowj wrotnemu R | 6 | 13/6",
+    "Zoltkowj strozowj R | 6 | 13/6",
+    "Piekarzowj R | 16 | 20/",
+    "Kucharzowi R | 17 | 20/",
+    "Mielcarzowi Andrysowi R | 12 | 15",
+    "Mielcarzowi Jurkowi R | 12 | 15",
+    "Hanusowi Woznicy Grodzkie(m)u R | 6 | 13/6",
+    "Szafarzowi Marcinowi Konewce R | 12 |",
+    "Chmielarzowi co chmielniki opatruie R | 3 | 10/",
+    "Sum(m)a exposity ná czeladź zamko(wą) R | 406 | 26/12"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 90",
+   "tekst": [
+    "Kxiędzu Kapelanowj zamkowe(m)u R | 32 |",
+    "Exposita na czeladz fol",
+    "warkową",
+    "Kałdowo",
+    "Dworce R | 3 | 7/9",
+    "Dziewce iedney R | 2 | 10",
+    "Dziewce drugiey R | 2 | 10",
+    "Pasturzowi do bydla R | 3 | 13/6",
+    "Pasturzowi do swiń R | 3 | 13/6",
+    "Summa R | 14 | 24/3",
+    "Strzeczona",
+    "Vrzednikowi R | 18 |",
+    "Dworce R | 3 | 1",
+    "Dziewce R | 2 | 10",
+    "Pasturzowi do bydla R | 3 | 13/6",
+    "Summa R | 26 | 24/6"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg płac na zamku człuchowskim: konni po 12 złotych, dziesięciu ludzi piechoty po 6 złotych 13 groszy, piekarz, kucharz, dwóch słodowników, woźnica, szafarz i chmielarz. „Zabitemu Zawadzkiemu” wypłacono 3 złote. Razem 406 złotych 26 groszy. Kapelan zamkowy dostaje 32 złote. Potem płace na folwarkach w Kałdowie i Strzeczonie.",
+ "osoby": [
+  [
+   "Hanusowj Szycc",
+   "Hanus Szyc",
+   "służba konna zamku",
+   "Człuchów"
+  ],
+  [
+   "Zawadzkiemu zabitemu",
+   "Zawadzki",
+   "służba konna zamku, zabity",
+   "Człuchów"
+  ],
+  [
+   "Jakubowj Czechowj",
+   "Jakub Czech",
+   "piechota zamkowa",
+   "Człuchów"
+  ],
+  [
+   "Adamowj Kopcikowj",
+   "Adam Kopcik",
+   "piechota zamkowa",
+   "Człuchów"
+  ],
+  [
+   "Adamowj Szocikowj",
+   "Adam Szocik",
+   "piechota zamkowa",
+   "Człuchów"
+  ],
+  [
+   "Chrzanowj wrotnemu",
+   "Chrzan",
+   "wrotny",
+   "Człuchów"
+  ],
+  [
+   "Zoltkowj strozowj",
+   "Żołtek",
+   "stróż",
+   "Człuchów"
+  ],
+  [
+   "Marcinowi Konewce",
+   "Marcin Konewka",
+   "szafarz",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Kałdowo",
+  "Strzeczona"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze/denary. Wszystkie trzy sumy się zgadzają. „Dworka” to gospodyni folwarku. Na dole karty 89v ołówkiem dawna sygnatura „A.S.K. 56 S nr 7”."
+}

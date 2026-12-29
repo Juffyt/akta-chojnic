@@ -1,0 +1,96 @@
+{
+ "skan": 74,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 78v",
+   "tekst": [
+    "z miast i ze wsi zamku szlu:",
+    "chowskiego pro Anno 1609 R | 2538 | /6",
+    "Sum(m)a szarwarkowego od mły:",
+    "narzow R | 107 | 26",
+    "{Et indifferibus [?] ponit}",
+    "{vt in Specificatione [?]}",
+    "Percepta Czynszow Anni",
+    "1609 Od Karczmarzow w Pol:",
+    "skiem Kącie",
+    "Karczmarz w zychcach do zamku należą:",
+    "cy daie od karczmy czynszu R | 1 | 10",
+    "Tenze od łąk R | 1 | 20",
+    "Tenze od roley morgow 2 p(er) gr 6 | | 12",
+    "Tenze karczmarz miewał w naymie Jas od",
+    "ktorego dawał R 3. Panu Kosowskiemu",
+    "ten Jas dano w używanie ktory od nie(g)o",
+    "daie czynszu R 3 Przy Jeziorkach niżey.",
+    "Karczmarz w Chocynie od karczmy R | 1 | 10",
+    "Tenze od łąk stowarzyszem R | 4 |",
+    "Tenże od pastwiska R | | 15"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 79",
+   "tekst": [
+    "Tamże ogrodnik od ogroda wolnego R | 2 |",
+    "Karczmarz z Ostrowitego od karczmy R | 1 | 10",
+    "Tenże od łąk R | 3 |",
+    "Tenze od roli morgow 24 p(er) gr 6 R | 4 | 24",
+    "Karczmarz borowy od karczmy R | 1 | 10",
+    "Tenze od łąk R | 4 | 20",
+    "Tenze od morgow 31 p(er) gr 6 R | 6 | 6",
+    "Tenze od Jeziora gwiazdego [?] R | 2 |",
+    "Karczmarz Jsaak Grabowskj na dbrze",
+    "rzecze od karczmy R | 1 | 10",
+    "Tenze od łąk R | 2 |",
+    "Karczmarz Mateusz Benwica [?] na Dbrze",
+    "rzecze od karczmy R | 1 | 10",
+    "Tenze od łąk R | 2 |",
+    "Summa percepty Czynszu od kar",
+    "czmarzow w polskiem kącie R | 41 | 7",
+    "Od młynarzow postron(n)ych.",
+    "Młynarz borowy czynszu z młyna R | 5 | 10",
+    "Tenze od łąk R | 4 |",
+    "Szarwarkowego R | 6 |"
+   ]
+  }
+ ],
+ "streszczenie": "Suma czynszów z miast i wsi zamku człuchowskiego za rok 1609: 2538 złotych i 6 denarów, od młynarzy za robociznę 107 złotych 26 groszy. Potem karczmarze „polskiego kąta” (Zychce, Chocina, Ostrowite, karczma borowa, dwie karczmy nad Brdą): razem 41 złotych 7 groszy. Zaczynają się młynarze spoza dóbr.",
+ "osoby": [
+  [
+   "Jsaak Grabowskj",
+   "Izaak Grabowski",
+   "karczmarz",
+   "nad Brdą"
+  ],
+  [
+   "Mateusz Benwica",
+   "Mateusz Benwica",
+   "karczmarz",
+   "nad Brdą"
+  ],
+  [
+   "Panu Kosowskiemu",
+   "Kosowski",
+   "użytkownik jazu",
+   "Zychce"
+  ]
+ ],
+ "miejsca": [
+  "Człuchów",
+  "Zychce",
+  "Chocina",
+  "Ostrowite",
+  "Brda"
+ ],
+ "daty": [
+  "1609"
+ ],
+ "uwagi": "Kwoty: złote | grosze/denary. „Dbra rzeka” to zapewne Brda, „Jas” to jaz do łowienia ryb. Suma karczmarzy się zgadza. Suma czynszów wsi: z kwot wypisanych na skanach 72–73 wychodzi 2380 złotych 16 groszy, a pisarz podał 2538 złotych 6 denarów (na liście nie ma Nowej Cerkwi i Brzeźna). Dopisek na marginesie i nazwisko Benwica niepewne."
+}

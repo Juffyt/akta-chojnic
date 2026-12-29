@@ -1,0 +1,73 @@
+{
+ "skan": 86,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 90v",
+   "tekst": [
+    "Prucfolt",
+    "Vrzednikowj R | 12 |",
+    "Dworce R | 3 | 1",
+    "Dziewce R | 2 | 10",
+    "Pasturzowi R | 3 | 13/6",
+    "Summa R | 20 | 24/6",
+    "Przechlewo",
+    "Vrzędnikowi R | 16 |",
+    "Dworce R | 3 | 1",
+    "Dziewce R | 2 | 10",
+    "Pasturzowi R | 3 | 13/6",
+    "Summa R | 24 | 24/6",
+    "Hamer",
+    "Vrzednikowi R | 12 |",
+    "Dworce R | 3 | 1",
+    "Dziewce R | 2 | 10",
+    "Pasturzowi R | 3 | 13/6",
+    "Summa R | 20 | 24/6"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 91",
+   "tekst": [
+    "Bukolcz",
+    "Vrzednikowj R | 12 |",
+    "Dworce R | 3 | 1",
+    "Dziewce R | 2 | 10",
+    "Summa R | 17 | 11",
+    "Summa tota exposity ná",
+    "czeladz folwarkową R | 125 | 11/9",
+    "Summa summarum ex",
+    "posity na sługi zamkowe",
+    "i folwarkowe z percepty",
+    "Anni 1609 includuiąc",
+    "i xiędza Kapelana R | 564 | 8/3",
+    "Konewce Grodzaninowi staremu",
+    "niebespiecznemu w głowę R | 2 |"
+   ]
+  }
+ ],
+ "streszczenie": "Płace na folwarkach Prucfolt, Przechlewo, Hamer i Bukolcz: urzędnik, dworka, dziewka i pasterz. Folwarki razem 125 złotych 11 groszy, cała służba z kapelanem 564 złote 8 groszy. Osobno 2 złote dla starego grodzanina Konewki, „niebezpiecznego w głowę”, czyli chorego umysłowo.",
+ "osoby": [
+  [
+   "Konewce Grodzaninowi",
+   "Konewka",
+   "stary grodzanin, chory umysłowo",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Przechlewo",
+  "Człuchów"
+ ],
+ "daty": [
+  "1609"
+ ],
+ "uwagi": "Kwoty: złote | grosze/denary. Suma folwarków: z kwot wychodzi 125 złotych 12 groszy 9 denarów, pisarz podał o grosz mniej. Dzisiejsze nazwy Prucfolt, Hamer i Bukolcz do ustalenia. Na dole karty 90v ołówkiem dawna sygnatura."
+}

@@ -1,0 +1,113 @@
+{
+ "skan": 88,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 92v",
+   "tekst": [
+    "Bornie z żythem do sławna | | 15",
+    "Bornie do sławna posłane(m)u dla stargowa:",
+    "nia się s kupcem o owies | | 15",
+    "Pisarz z zythem do Gdanska R | 2 | 26/9",
+    "Bornie do Slupska posłane(m)u dla stargowa:",
+    "nia sie s kupcem o żytho | | 26",
+    "Springerowi w tymze do Kolbrzega R | 1 | 15",
+    "Temusz zaś do Gdanska R | 1 | 20",
+    "Bornie z Owsem do pomorskiey R | 1 | 24",
+    "Ludwikowi z zythem do Bitowa | | 12",
+    "Pisarz do Gdanska R | 3 | 12/9",
+    "Vrzednikowi Hamerskie(m)u z Owsem do:",
+    "Słupska | | 15",
+    "Pisarz będąc we Gdansku a die 4. ad 17 Juny",
+    "pieniądze za zbożá odbieraiąc i dla innych",
+    "spraw tamże mieszkaiąc strawił samotrzec R | 15 | 7/9",
+    "Vrzednik Hamerskj z zytem do Gdanska | | 24",
+    "Stafastowi do woytala | | 10",
+    "Felixowi do Ragozna | | 15",
+    "Jaśkowi do Tucholi posłane(m)u | | 8",
+    "Bornie z Owsem do poznania | | 15",
+    "Stafastowi z listy do Tucholi | | 15",
+    "Jachymowi do Tucholi | | 5",
+    "Galęskie(m)u do Rogozna | | 20",
+    "Matyaszowi do Rogozna | | 15",
+    "Kaczewiczowi do Rogozna R | 2 |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 93",
+   "tekst": [
+    "Summa tota exposity na dro:",
+    "gi i posłance R | 45 | 7/9",
+    "Od poprawy statkow i na ro",
+    "żne roschody Exposita",
+    "Od oprawy kubla w strzeczenie kowalowj | | 6",
+    "Za puł czwiertnie nowe i zawiertel do po:",
+    "trzeby zamkowey | | 12/12",
+    "Za trzy łyszki zelazne do kuchniey | | 12",
+    "Od mierzenia zytha Lasz: 4/55 we gda(n)sku | | 10",
+    "Miernikom na piwo po dwa kroć | | 12",
+    "Za dwoje sieth do piekarni | | 6/9",
+    "Za cztery wiersze do stawiania na ryby",
+    "przy Rogoznicy | | 12",
+    "Za trzy Czwiertnie nowe do potrzeby",
+    "folwarkow | | 17",
+    "Woznemu co iezdził dla obeyrzenia szkod",
+    "w boru szluchowskiem do Tucholstwa R | 2 |",
+    "Za stęgę zelaza do potrzeby zamko: R | 1 | 20",
+    "Woznemu dla policzenia drzewa w boru",
+    "szluchowskiem przes welsztedę pocięte(g)o R | 2 |"
+   ]
+  }
+ ],
+ "streszczenie": "Dalsze koszty podróży: targowanie się z kupcami o owies i żyto w Sławnie i Słupsku, wyjazdy do Kołobrzegu, Gdańska, Bytowa, Tucholi i Poznania. Pisarz spędził w Gdańsku dwa tygodnie, od 4 do 17 czerwca, odbierając pieniądze za zboże. Razem 45 złotych 7 groszy. Potem drobne naprawy i zakupy, między innymi opłata dla woźnego za obejrzenie szkód w borze.",
+ "osoby": [
+  [
+   "Springerowi",
+   "Springer",
+   "posłaniec",
+   "Człuchów"
+  ],
+  [
+   "Galęskie(m)u",
+   "Gałęski",
+   "posłaniec",
+   "Człuchów"
+  ],
+  [
+   "Kaczewiczowi",
+   "Kaczewicz",
+   "posłaniec",
+   "Człuchów"
+  ],
+  [
+   "welsztedę",
+   "Welszteda",
+   "osoba, która wycięła drzewa w borze",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Sławno",
+  "Gdańsk",
+  "Słupsk",
+  "Kołobrzeg",
+  "Bytów",
+  "Tuchola",
+  "Poznań",
+  "Rogoźnica",
+  "Strzeczona"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze/denary. Suma podróży: z pozycji na skanach 87–88 wychodzi 44 złote 22 grosze 9 denarów, pisarz podał 45 złotych 7 groszy 9 denarów (o 15 groszy więcej). „Wiersze” to plecione pułapki na ryby. „Woytal” do ustalenia."
+}

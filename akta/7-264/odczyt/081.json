@@ -1,0 +1,72 @@
+{
+ "skan": 81,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 85v",
+   "tekst": [
+    "Za Grochu Czwiertni 50. p(er) gr 24. R | 40 |",
+    "Za Tatarki Czwier: 4. per gr [1]6 R | 2 | [...]",
+    "Za siemienia lnianego Czwier: 26 [?] R | 26 |",
+    "Za siano s folwarkow przedane R | 36 | 16",
+    "Za miodu czynszowe(g)o beczek 33. R | 900 |",
+    "Widze(licet) [?]",
+    "Beczek 26 per R 26. fac(it) R 676.",
+    "Beczek 7. per R 32 fac(it) R 224.",
+    "Za ryby z niewodow i s przywłoki co sie",
+    "dostało. a diebus 10bris Anni 1609 ad dies",
+    "Aprilis Anni 1610 oddano R | 1003 | 16"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 86",
+   "tekst": [
+    "Percepta za Gęsi Kury i Jayca",
+    "Z włok przedmieyskich Choynickich sta. za gę:",
+    "si sto. per gr 6. R | 20 |",
+    "Rychnowianie gburow 18 oddali do Zamku",
+    "gęsi 18. oddali kurow 72. oddali Jaiec kop 3.",
+    "Zapłacieli kop 3. per gr 10 R | 1 |",
+    "Strzeczona gburow 22. oddali gęsi 22. odda:",
+    "li kurow 88. oddali Jaiec Kop 7.",
+    "Z iednego domu niedano gęsi 1. kuro: 4.",
+    "Jaiec 20. ktory spustoszał.",
+    "Barkfelt gburow 28. oddali gęsi 28. oddali",
+    "Kurow 112. oddali Jaiec kop 4/40. zapłacili",
+    "kop 4/40 R | 1 | 16/12",
+    "Henrischwolt gburow 35. oddali gęsi 35 od:",
+    "dali kurow 70. zapłacili 70. per gr 5 R 11/20",
+    "Oddali Jaiec kop 6. zapłacili kop 5/40 facit",
+    "R 1/26/12. summa R | 13 | 16/12",
+    "Steinborna gburow 18. oddali gęsi 18. oddali ku:",
+    "row 56 zapłacili 54 per gr 5 fac(it) R 9. Oddali",
+    "Jaiec kop 4/40 Zapłacili kop 4/30/ R 1/15 Sum(m)a R | 10 | 15",
+    "Prucfolt gburow 15. oddali gęsi 20. oddali ku:",
+    "row 60. Oddali Jaiec kop 5.",
+    "Rosfelt gburow 20. oddali gęsi 20. oddali ku",
+    "row 86 [?]. Oddali Jaiec kop 6/40."
+   ]
+  }
+ ],
+ "streszczenie": "Dochód z grochu, tatarki, siemienia, siana, miodu (33 beczki za 900 złotych) i ryb (1003 złote 16 groszy od grudnia 1609 do kwietnia 1610). Potem daniny w gęsiach, kurach i jajach. Sto włók przedmiejskich Chojnic płaci za sto gęsi 20 złotych.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Rychnowy",
+  "Strzeczona",
+  "Barkowo"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze/denary. Przy tatarce brzeg kolumny zakrywa podklejony papier; w zestawieniu na skanie 83 jest 2 złote 4 grosze, co daje 16 groszy za ćwiertnię. Kopa to 60 jaj, zapis 4/40 znaczy 4 kopy i 40 jaj."
+}

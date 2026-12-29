@@ -1,0 +1,97 @@
+{
+ "skan": 75,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 79v",
+   "tekst": [
+    "Tenze od morgow 29 p(er) gr 6 R | 5 | 24",
+    "Tamze ogrodnicy od roley morgow 172½ p(er) gr 6. R | 34 | 15",
+    "Tamze Jakub szołtys od morgow 24 p(er) gr 6 R | 4 | 24",
+    "Tamze kołodziey od lasu R | 2 | 20",
+    "Tamze kowal węgielnego R | | 15",
+    "Młynarz Barkreyskj czynszu z młyna R | 20 |",
+    "Tenze łącznego od bornow R | 8 |",
+    "Tenże szarwarkowe(g)o R | 6 |",
+    "Młynarz Oszusnicky czynszu z młyna R | 10 |",
+    "Tenze łącznego R | 2 |",
+    "Tenze rybne(g)o od Jeziorka żelgoscia R | 1 | 10",
+    "Tenze Szarwarkowego R | 6 |",
+    "Tenze Młynarz od roley morgu iedne(g)o",
+    "dawał gr 6. ktory morg spusciel Adamowi",
+    "Lipienskiemu w Lipienicy ktory daie od nego",
+    "przy wsi gr 6.",
+    "Młynarz Wysocky czynszu z młyna dal",
+    "zyta Łast 1.",
+    "To iest pro quartalibus s: Michaelis et s:",
+    "Luciæ Anni 1609 Czwiertni 30.",
+    "A pro quartalibus Ciner(um) et Pentecostes",
+    "Anni 1610 Czwiertni 30.",
+    "Tenze Szarwarkowego R | 3 |",
+    "Summa percepty czynszow od mły:"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 80",
+   "tekst": [
+    "narzow postronnych y z szarwar:",
+    "kowymi R | 122 | 28",
+    "Percepta czynszu Anni",
+    "1609. morgowego od postronnych",
+    "Kiedrowice od morgow 46. per gr 6 R | 9 | 6",
+    "Z Glisna chanie [?] od morgow 7. per gr 6 R | 1 | 12",
+    "Szerzyno w pomorskiey od roley R | 4 | 26/12",
+    "Rekowo w pomorskiey od roley | | 26/12",
+    "Ostrowite od morgow 175. per gr 6. R | 35 |",
+    "Lipienica od morgow 158 per gr 6 R | 31 | 18",
+    "Grabowo od morgow 20 per gr 6 R | 4 |",
+    "Tamze od zarosli R | 2 |",
+    "Summa percepty od mor:",
+    "gow i z zaroslami R | 88 | 29/6",
+    "Mlynarz suchy restat od mor:",
+    "gow per gr 6 R 2.",
+    "Łączne od postronnych",
+    "Hamersztyn bartnicy R | 6 |",
+    "Lipienica R | 10 | 12",
+    "Ostrowite R | 6 | 20"
+   ]
+  }
+ ],
+ "streszczenie": "Czynsze młynarzy spoza dóbr zamku (młyn borowy, Barkrejski, Oszuśnicki, Wysocki) oraz opłaty od morgów w Kiedrowicach, Gliśnie, Ostrowitem, Lipienicach i Grabowie, za rok 1609. Dalej początek opłat za łąki; płacą między innymi bartnicy z Czarnego.",
+ "osoby": [
+  [
+   "Jakub szołtys",
+   "Jakub",
+   "sołtys",
+   "młyn borowy"
+  ],
+  [
+   "Lipienskiemu w Lipienicy",
+   "Adam Lipieński",
+   "gospodarz",
+   "Lipienice"
+  ]
+ ],
+ "miejsca": [
+  "Kiedrowice",
+  "Glisno",
+  "Rekowo",
+  "Ostrowite",
+  "Lipienice",
+  "Grabowo",
+  "Czarne"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze/denary. Suma młynarzy: z kwot wychodzi 119 złotych 28 groszy, pisarz podał 122 złote 28 groszy. Suma morgowego się zgadza. „Hamersztyn” to Czarne. Szerzyno do ustalenia."
+}

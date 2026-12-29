@@ -1,0 +1,53 @@
+{
+ "skan": 89,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "karta 93v",
+   "tekst": [
+    "Za papieru libry 3. | | 12",
+    "Za sztęgę żelaza R | 1 | 11",
+    "Za trzy ~~funty~~ cebulne(g)o nasienia do fol:",
+    "warkow R | 1 | 15",
+    "Summa exposity potoczney",
+    "in Anno 1609. et 1610 R | 10 | 26/3"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 94",
+   "tekst": [
+    "Exposita na sieci",
+    "Za niewod ieden nowy R | 180 |",
+    "Za łyczakow kop 12 p(er) gr 7½ R | 3 |",
+    "Od roboty wyndrychow powroznikowj | | 26",
+    "Za drugi niewod nowy R | 180 |",
+    "Summa za sieci R | 363 | 26",
+    "Kowalowj",
+    "Od roboty zamkowey koło koni i wozow",
+    "grodzkich R | 1 | 24",
+    "Sklarzowj",
+    "Od oprawy okien przy zamku R | 3 | 18",
+    "Od okien w mieszkaniu podstaro: R | 2 | 12",
+    "Od poprawy okien gdzie xiądz mies: R | | 6"
+   ]
+  }
+ ],
+ "streszczenie": "Drobne wydatki 1609–1610: papier, żelazo, nasiona cebuli. Dwa nowe niewody do łowienia ryb kosztowały po 180 złotych, tyle co trzy łaszty pszenicy z Chojnic. Dalej zapłata dla kowala i szklarza za naprawę okien na zamku.",
+ "osoby": [],
+ "miejsca": [
+  "Człuchów"
+ ],
+ "daty": [
+  "1609",
+  "1610"
+ ],
+ "uwagi": "Kwoty: złote | grosze/denary. Suma drobnych wydatków: wychodzi 11 złotych 26 groszy 3 denary, pisarz podał o złoty mniej. Suma za sieci się zgadza. „Wyndrychy” to zapewne liny lub kołowroty do niewodu. W karcie 93v skreślony znak odczytany jako „funty”."
+}
