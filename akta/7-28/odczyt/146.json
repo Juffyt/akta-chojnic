@@ -1,0 +1,90 @@
+{
+ "skan": 146,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "294",
+   "tekst": [
+    "czaschu pollownego zimi, citra vel vltra fl. | 10",
+    "Svmma pożithku vroczi-",
+    "ste(g)o, siezior mianowitich",
+    "wedlie czassu pollow-",
+    "wne(g)o, nad wichowanie,",
+    "i nad kosth sieczi vczini",
+    "Floren(i) 30",
+    "Summarie summa Pożithkow",
+    "mianowitich, dzierżaw Pa-",
+    "now Konarskich, thak Wsi,",
+    "iako Folwarku y Jezior czini",
+    "{wedlie extimo-",
+    "wania na pie-",
+    "niądze. czinią",
+    "Floren(i) 181.}",
+    "Pieniendzi gotowich lidzbi Polskiei Floren(i) | 74 | 10",
+    "{To iesth} Zitha Folwarkowe(g)o | Czwierczien | 80",
+    "Jęnczmienia | 100",
+    "Owscha | 210"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "295",
+   "tekst": [
+    "REwidowanie Bagna prze-",
+    "zwane(g)o Brzozowe(g)o, w Povie-",
+    "czie Sluchowskiem, Dzier-",
+    "żawi Melchiora Borni",
+    "Sza oznaczeniem TErminacziei Seimowei,",
+    "stroni rewidowania Bagna brzozowe(g)o, dzier-",
+    "żawi w LEnno Melchiora Borni.",
+    "PAnowie Rewizorowie bendąncz w Amerstinie,",
+    "przipithawschi ßię tego Bagna brzozowego, ziacha-",
+    "li, y rewidowali ye wokrąg, ktorego ad poßibi-",
+    "litatem Bagna, iest in circumferentia mylia.",
+    "THo Bagno, niemoże miecz rol żadnich, ieno",
+    "Pastwiska dlia Bidla, y chrosti brzozowe zewßąd,",
+    "A lieżi tho Bagno, miedzi Dziedzinami, thego",
+    "Melchiora Borni, w powieczie Amerstinskiem,",
+    "mylią od Amerstina, pożithku żadne(g)o czinicz nie-",
+    "może, ieno Pasrie[?] wolne, y drwa drobne Brzo-",
+    "zowe, ma wßobie, Wthem Bagnie ßą lużiska,",
+    "na Xtalth Jeziork, alie Rib wnich nielowią",
+    "ktemu nad themi Lużiskami, iesth nieczo Boru",
+    "Wktorem ßą drzewa dzienne, psczelne, Skto-",
+    "rich przichodzi citra vel vltra Beczek 2 miodu",
+    "Extimowane vczinicz mogą na każdi Rok",
+    "fl. 20"
+   ]
+  }
+ ],
+ "streszczenie": "Dzierżawy Konarskich dają razem 181 złotych rocznie. Dalej rewizja Brzozowego Bagna, milę od Czarnego, lenna Melchiora Borna: tylko pastwiska, brzozowe zarośla, kałuże jak jeziorka i barcie warte dwie beczki miodu.",
+ "osoby": [
+  [
+   "Melchiora Borni",
+   "Melchior Born",
+   "dzierżawca Brzozowego Bagna",
+   ""
+  ],
+  [
+   "Konarskich",
+   "Konarscy",
+   "dzierżawcy Nowej Wsi i Nowego Dworu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Czarne",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Sumy 181 zł i 74 zł 10 gr zgadzają się ze skanami 143–146. „Pasrie” zapewne „pasze”. Drugi numer na prawej stronie: 213. Tu kończy się opis starostwa człuchowskiego."
+}

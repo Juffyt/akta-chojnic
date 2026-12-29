@@ -1,0 +1,86 @@
+{
+ "skan": 143,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "288",
+   "tekst": [
+    "ktorego P. Conarsczi skupili, i dali mu grziwien 60",
+    "Pruskich, przi ktorich wlokach; bilo Gruntu puste(g)o",
+    "w pomiarze borowei; wlok trzidziesczi",
+    "Sktorich Panowie Conarsczi: oßadzili wlok 17, ku trze(m)",
+    "Soltiskiem, Naktorich dziß iest Gburow 10, Placzą",
+    "Czinß z wlok Dwudziestu, skażdei per Gr(oszy) 20 facit",
+    "in Sum(m)a fl. | 13 | 10",
+    "Kurow dannich po 2 z wloki Czinią Kurow 40",
+    "każdi per gr(osz) 1 vczinią fl. | 1 | 10",
+    "Owssa CHelmienskiego, z wloki po Czwiertni,",
+    "Czini in Sum(m)a Czwierczien 20, per gr(oszy) 5 facit flor(enow) | 3 | 20",
+    "THei wschi Grunt iest barzo piasczisti, i",
+    "nierodziwi; A wsakże, ląk; ma na bloczięch",
+    "dossicz",
+    "Inßa częscz tich, wlok trzidziesczia mianowitich,",
+    "to iest wlok 10 lieżi blotem i Borem,",
+    "Miod w Barcziach tei Dziedzini,",
+    "Z ktorich staradawna; do zamku Sluchowskiego nalie-",
+    "żala Beczka Miodu; ktorą od Barthnikow PAnowie,",
+    "Conarsczi, iako Posessorowie blisczi odkupili; M(a)rc(is) 150",
+    "ktorą dziß oprawuią; kostem swem, Sktorei przicho-",
+    "dzi Miodu Beczka; ktora czini wedlie extimacziei fl. | 10",
+    "Jezioro przi thei Wssi ktore",
+    "zowią male, zichczienko",
+    "Wthem niemaß thoni Niewodowich, ieno przewlo-",
+    "czne, ktore Wedlie Pollowu czaßu zimi vczinicz może fl. | 3"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "289",
+   "tekst": [
+    "Summa Dochodow thei,",
+    "wssi, tak Czinssouich",
+    "iako na pieniądze ossaczo-",
+    "wanich,",
+    "Floren(i) 31/10",
+    "Druga Dziedzina Nowo-",
+    "dwor; ktora bila przed te(m),",
+    "pusta; ktorą panowie Co-",
+    "narsczi na Foluark obro-",
+    "czili,",
+    "Ktorei Dziedzini wedlie zeznania przisiężnich; niebilo",
+    "ieno pulmorga A wokrąg w zarosliach Borowich,",
+    "wlok 20; Gruntu Borowego, i piasczistego, A na,",
+    "niektorem miesczu ku iezioru, gruntu liesnego,",
+    "THego Gruntu; P. Conarsczi roskopali gdzie ßię,",
+    "godzilo wlok 10: na folwark; wtroie Polie,",
+    "Na ktorem vradza się,",
+    "Wedlie czaßu rodziwe(g)o"
+   ]
+  }
+ ],
+ "streszczenie": "Nowa Wieś: Konarscy wykupili sołtysa za 60 grzywien i osadzili 10 gburów, wieś daje im ponad 31 złotych rocznie. Druga dziedzina, Nowy Dwór, była pusta, a Konarscy wykarczowali tu 10 włók i założyli folwark.",
+ "osoby": [
+  [
+   "Conarsczi",
+   "Konarscy",
+   "dzierżawcy Nowej Wsi i Nowego Dworu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Nowa Wieś",
+  "Nowy Dwór",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Suma 31/10 się zgadza. Sam owies policzono jednak źle: 20 ćwiertni po 5 groszy to 3 zł 10 gr, a nie 3 zł 20 gr. Drugi numer na prawej stronie: 210 (poprawiany)."
+}

@@ -1,0 +1,70 @@
+{
+ "skan": 141,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "282",
+   "tekst": [
+    "Czeliadz Folwar-",
+    "ku Przechiliewa",
+    "VRzendnikowi y Suknem fl. | 10 | 6",
+    "Dworcze Sbothami y Swientoianskie(mi) fl. | 2 | 28",
+    "Dziewkam dwiema y Dziewczencziu fl. | 7 | 14",
+    "Pasturzowi Sbothami fl. | 2 | 25",
+    "Summa Roscho-",
+    "du Pieniendzi, Fol-",
+    "warku Przechilie-",
+    "wa czini",
+    "Floren(i) 23/13"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "283",
+   "tekst": [
+    "Czeliadz Fol-",
+    "warku czwar-",
+    "te(g)o Koczalie",
+    "RAthayowi y na Poganiacza fl. | 5",
+    "Dwornikowi fl. | 1",
+    "Svmma Roschodu Pie-",
+    "niendzi Folwarku Ko-",
+    "czalie Floren(i) 6.",
+    "Summarie uero svmma",
+    "Roschodu Pieniendzi",
+    "na czeliadz zamku Slu-",
+    "chowskie(g)o, y Folwarkow",
+    "czini Floren(i) 622/28",
+    "Vkazal nad to Pan Starosta,",
+    "drugie onera wichowania",
+    "zamkowe(g)o ktorich tv niemaß",
+    "napissanich"
+   ]
+  }
+ ],
+ "streszczenie": "Płace w folwarkach Przechlewo i Koczała. Cała służba zamku i folwarków kosztuje 622 złote 28 groszy rocznie. Starosta wykazał też inne koszty, ale tu ich nie spisano.",
+ "osoby": [
+  [
+   "Pan Starosta",
+   "Stanisław Latalski",
+   "starosta człuchowski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Przechlewo",
+  "Koczała",
+  "Człuchów"
+ ],
+ "daty": [
+  "1564"
+ ],
+ "uwagi": "Suma wszystkich części wychodzi 622 złote 29 groszy, o grosz więcej niż u pisarza. To zapewne ta sama kwota, która wyblakła na skanie 137. Na prawej stronie u góry najpierw numer 283, pod nim 208."
+}

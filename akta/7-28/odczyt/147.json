@@ -1,0 +1,68 @@
+{
+ "skan": 147,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-29"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "300",
+   "tekst": [
+    "[strona pusta]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "301",
+   "tekst": [
+    "Revidovanie",
+    "i popissouanie Staro-",
+    "stua Mirakowskiego,",
+    "Vrodzonego P. Mikola-",
+    "ia Sczawinskiego, Sta-",
+    "rosti i Dzierżawcze",
+    "Die 22a Septembris",
+    "Vczinione.",
+    "Do tego Starostwa niemaß żadnego",
+    "zamku, Jeno Dwor w Mirakowie, Nad",
+    "Jeziorem zbudowani, w ktore(m) Dworze,",
+    "biwali Sądi Ziemskie, tego powiatu,",
+    "Sliachti, Ktorei niemalo iest, Kthore,",
+    "Sądi, dlia zaniedbania iakiegosr[?], ßą",
+    "odlożone do Swieczia Miasteczka, kto-",
+    "re tam Czassow przipadlich Pan Woiewo-",
+    "da i Sendzia teß ziemski sądzi wedlia,",
+    "potrzebi,",
+    "Do thego Starostwa iest Puscza wielka Blotna,",
+    "i gorna, okwitniącza Drzewa, rozmaitego, Bu-",
+    "kowego, Grabowego Dembowego, Sossnowego,",
+    "a lieżi wielkiemi, a Gęstemi zarosliami, Sktorei bi",
+    "mogl bicz wielki pożitek Gbi bi Popjoli paliono, i lie-",
+    "ßne roboti robiono, Ktorei poklepem[?], dlia Gęstosczi",
+    "barzo wielie lieżi, i mogl bi nalieżion bicz Grunt,",
+    "rodziwi, ku ossadzeniu Wssi, Bo ziemia Glinna, można"
+   ]
+  }
+ ],
+ "streszczenie": "Początek opisu sąsiedniego starostwa mirachowskiego, spisanego 22 września 1564 roku. Nie ma tam zamku, tylko dwór nad jeziorem w Mirachowie; sądy ziemskie przeniesiono do Świecia. Puszcza jest wielka i niewykorzystana.",
+ "osoby": [
+  [
+   "Mikola-",
+   "Mikołaj Szczawiński",
+   "starosta i dzierżawca mirachowski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Mirachowo",
+  "Świecie"
+ ],
+ "daty": [
+  "1564-09-22"
+ ],
+ "uwagi": "To już inne starostwo, o Chojnicach nic. Lewa strona pusta; numery przeskakują z 295 (skan 146) na 300. Środek nazwiska „Sczawinskiego” poprawiany. Drugi numer na prawej stronie: 214."
+}
