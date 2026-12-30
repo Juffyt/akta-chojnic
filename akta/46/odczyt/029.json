@@ -1,0 +1,151 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "46",
+   "tekst": [
+    "46. Tit. H. Klewert mit — 6 fl. —",
+    "Tit. HH Węsierski wegen baar[?] und",
+    "Malten[?] Hefen[?] mit — 16 —",
+    "Der Schultz wegen Wiesen-Geld[?] mit — 1 —",
+    "Der Schäffer mit — „ — [...]",
+    "Seel.[?] H. Bürgermeister Wolffs[?] Erben mit — 3 —",
+    "~~Tit. H.~~ H. Probst von Schlochau Szatkiewicz mit — 18 —",
+    "Tit. H. H. Cämerer H. Grabowski, welcher wegen",
+    "der Abwesenheit des Creditoris, welcher selbi-",
+    "ger den gehabten[?] Krug[?] im Brande[?]",
+    "aufgehen laßen, auf des besagten",
+    "Creditoris[?] seine Güther[?] Arrest ge-",
+    "leget hat, mit — 150. —",
+    "Christian Dolisch wegen baar mit — 6. —",
+    "Jacob Halertag[?] wegen bier mit — 36. —",
+    "Pro Taxatione der Gründe — 6 —",
+    "Pro Sessione — 6. —",
+    "Pedellen — 2 —",
+    "Sum(m)a 264 fl. – 14",
+    "Darauf giebet der Schuldner an sein",
+    "Wohnhauß vor — 210[?] fl. —",
+    "Von der Fr. Kühnin einen Wall vor — 18 fl. —",
+    "Von den Schwieger Eltern einen Graßhoff[?] vor — 40 —",
+    "Von der Fr. Titzin im Graßwall vor — 12 —",
+    "Hauß Geräthe — 7 —",
+    "Sum(m)a 277 fl.",
+    "Ziegel-Scheune",
+    "wird verarren-",
+    "diret.",
+    "Wir Bürgermeistere und Raht Königl.",
+    "Stadt Conitz in Preußen thun kund",
+    "und"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "46a",
+   "tekst": [
+    "und zu wißen iedermänniglich, insonderheit denen so",
+    "daran gelegen, daß im heutigen dato",
+    "zwischen E. Wohledl. W. W. Raht eines, und",
+    "Tit. Herrn Michael Kuppisch Rahts-Ver-",
+    "wandten hieselbst andern Theils, ein aufrichti-",
+    "ger Contract und Vergleich, wegen der hiesi-",
+    "gen Stadt-Ziegel-Scheune folgendergestalt",
+    "verabredet und getroffen worden. Es über-",
+    "giebet nemlich E. Wohledl. W. W. Raht diese",
+    "Ziegel-Scheune obgedachtem Hh. Contrahenten",
+    "mit beÿden Ziegel-Ofen, Scheune, Garten, und",
+    "was dem anhängig, so daß die Scheune nebst",
+    "den Ofen und anderen Gebäuden auf der",
+    "Stadt-Kosten im gutten baulichen Stand erhal-",
+    "ten werden, zu welchem Bau erwehnter Hh.",
+    "Contrahent 3 gl. von iedwedem 100. Ziegel und",
+    "Pfannen, welche über den üblichen Preiß",
+    "ein ieder Käuffer geben wird, anzuwen-",
+    "den und mit der Stadt zu berechnen; das-",
+    "ienige aber, so über dieses vorgeschoßen",
+    "würde, aus der Stadt-Cassa zu empfangen",
+    "befugt seÿn soll. Über dem, sollen von ie-",
+    "der Hufe Landes, so von Bürgern, Vorstädtern",
+    "und andern gehalten wird, iährlich dreÿ",
+    "Fuder Leim zu dieser Scheune, oder anstatt",
+    "eines"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg spisu wierzycieli stelmacha Beniamina Stoltmana (z poprzedniego skanu, wpis z 3 lipca 1742): m.in. Klewert 6 fl., Węsierski 16, sołtys 1, spadkobiercy burmistrza Wolffa[?] 3, proboszcz człuchowski Szatkiewicz 18, kamlarz Grabowski 150 (z aresztem na dobrach), Christian Dolisch 6, Jacob Halertag[?] 36 za piwo, koszty taksy, sesji i pedli; razem 264 fl. 14 gr. Dłużnik podaje majątek: dom mieszkalny, wał od pani Kühnin, ogród od teściów, grunt od pani Titzin, sprzęty; razem 277 fl. Potem początek kontraktu, którym burmistrzowie i rada Chojnic wydzierżawiają miejską cegielnię (Stadt-Ziegel-Scheune) z dwoma piecami, szopą i ogrodem rajcy Michaelowi Kuppischowi: budynki utrzymuje miasto, dzierżawca przeznacza na to 3 gr od każdej setki cegieł i dachówek; z każdej włóki rocznie trzy fury gliny.",
+ "osoby": [
+  [
+   "Klewert",
+   "",
+   "wierzyciel",
+   "Chojnice"
+  ],
+  [
+   "Węsierski",
+   "Węsierski",
+   "wierzyciel",
+   ""
+  ],
+  [
+   "Wolffs[?]",
+   "",
+   "zmarły burmistrz, którego spadkobiercy są wierzycielami",
+   "Chojnice"
+  ],
+  [
+   "Szatkiewicz",
+   "Szatkiewicz",
+   "proboszcz człuchowski, wierzyciel",
+   "Człuchów"
+  ],
+  [
+   "Grabowski",
+   "Grabowski",
+   "kamlarz (Cämerer), wierzyciel",
+   "Chojnice"
+  ],
+  [
+   "Christian Dolisch",
+   "Christian Dolisch",
+   "wierzyciel",
+   "Chojnice"
+  ],
+  [
+   "Jacob Halertag[?]",
+   "",
+   "wierzyciel (za piwo)",
+   "Chojnice"
+  ],
+  [
+   "Kühnin",
+   "Kühn",
+   "poprzednia właścicielka wału",
+   "Chojnice"
+  ],
+  [
+   "Titzin",
+   "Titz",
+   "poprzednia właścicielka gruntu w Graßwall",
+   "Chojnice"
+  ],
+  [
+   "Michael Kuppisch",
+   "Michael Kupisch",
+   "rajca, dzierżawca cegielni miejskiej",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [],
+ "uwagi": "Lewa strona numerowana ręką pisarza 46; prawa nie ma numeru pisarza, w rogu ołówkiem późniejszą ręką „46a”. Spis wierzycieli Stoltmana przechodzi z poprzedniego skanu (28, wpis z 3 lipca 1742); kontrakt o cegielni zaczyna się u dołu lewej strony („und” to kustosz) i ciągnie się na następnym skanie („eines” to kustosz). Hasło „Ziegel-Scheune wird verarrendiret.” stoi na lewym marginesie, pisane ręką wpisu. Prawa strona ma pismo większe i okrąglejsze niż zwykle u Christopha Biebera, może to inna ręka. Końce wierszy lewej strony (kolumna groszy) giną w zszyciu. Rachunek: pozycje ze skanu 28 i 29 dają 263 fl. 20 gr, suma zapisana to 264 fl. 14 gr, więc przy owczarzu (Schäffer) stało zapewne 24 gr w kolumnie groszy, dziś niewidocznej. Dom mieszkalny: liczba wygląda jak 210, ale suma 277 fl. zgadza się tylko z 200. Niepewne: nazwiska „Wolffs”, „Halertag” (może Habertag), słowa „Malten Hefen”, „Wiesen-Geld”, „Graßhoff”, cały ustęp o areszcie Grabowskiego („gehabten Krug im Brande”, „Creditoris seine Güther”). „Klewert” to zapewne ten sam Joannes Albertus Klevert co na skanie 26, ale tekst nie podaje imienia."
+}
