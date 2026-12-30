@@ -1,0 +1,95 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "{~~16~~}",
+    "{46}",
+    "{46}",
+    "{[...] 320,15.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "I",
+   "tekst": [
+    "{I}",
+    "{P. 308. u 309. Apothekerprivilegium des",
+    "J. G. Ewerbeck, vom Aug. III d. 11. 7br 1744.",
+    "P. 437.–440. d. R.[?] [...] 2. Apothekerprivil. v. 1748. u 1742",
+    "In dem Bande Acta Consul. v. 1716–1729",
+    "befindet sich P. 171. u 172 das Apothekerprivil. v. Joh. Wolf[?]",
+    "v. Rath 1719 d. 6. März ertheilt.",
+    "Im Bande Acta Consul. v. 1766.–1773.",
+    "befindet sich P. 97. ~~100~~ das K. Apothekerprivil. des Lorenz",
+    "Gonda[?], d. 3. Xbr 1766. ertheilt.",
+    "Im Bande Acta consul. 1670–1680.83. findet",
+    "sich p. 8 d. 1. Juli 1681. der Apothekergeselle Chr. Lorenz",
+    "Holzhau~~tter~~ hierselbst[?] das[?] Bürg.[?] erhielt einen Apothek.",
+    "[...] zu Thorn[?], [...] gewesenen[?] Bürgermeisters[?] Sohn[?]",
+    "(nach d. alt.[?] Bürgerbuch) auch kurz zuvor (den 3.[?] Xbr[?] 1645[?].) der Apotheker Johann[?] Hermann[?]",
+    "aus [...] in Schweden[?] ╒ von dem sich aber in dem",
+    "Raths und[?] Erbbüchern[?] nichts findet [...] p 10.[?] [...] 1646. [...]",
+    "╒ Bürgerrecht.}"
+   ]
+  }
+ ],
+ "streszczenie": "Wyklejka przedniej okładki z dawnym i obecnym numerem księgi oraz karta ochronna z późniejszą notatką badacza: spis miejsc w księgach radzieckich, gdzie wpisano przywileje aptekarskie w Chojnicach (J. G. Ewerbecka od Augusta III z 11 września 1744 w tym tomie na s. 308–309, dalsze z lat 1748 i 1742 na s. 437–440, przywilej rady z 6 marca 1719 w tomie 1716–1729, królewski z 3 grudnia 1766 w tomie 1766–1773) oraz wzmianki o aptekarzach z 1681 i ok. 1645 r.",
+ "osoby": [
+  [
+   "J. G. Ewerbeck",
+   "Joann George Ewerbeck",
+   "aptekarz, odbiorca przywileju aptekarskiego z 1744 r.",
+   "Chojnice"
+  ],
+  [
+   "Aug. III",
+   "August III",
+   "król polski, wystawca przywileju",
+   ""
+  ],
+  [
+   "Joh. Wolf[?]",
+   "",
+   "aptekarz, przywilej rady z 1719 r.",
+   "Chojnice"
+  ],
+  [
+   "Lorenz",
+   "",
+   "aptekarz, przywilej królewski z 1766 r. (nazwisko w następnym wierszu niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Chr. Lorenz",
+   "",
+   "czeladnik aptekarski, 1681 (nazwisko w następnym wierszu niepewne)",
+   "Chojnice"
+  ],
+  [
+   "Johann[?] Hermann[?]",
+   "",
+   "aptekarz, ok. 1645 r.",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1744-09-11",
+  "1719-03-06",
+  "1766-12-03",
+  "1681-07-01"
+ ],
+ "uwagi": "Cała prawa strona to notatka późniejszą, bardzo pospieszną ręką (zapewne XIX w.), nie tekst księgi, dlatego ujęto ją w klamry; w prawym górnym rogu ołówkiem numer karty „I”. Odczyt w wielu miejscach niepewny: w w. 3 po „d.” stoi nieodczytane nazwisko lub tytuł; nazwiska „Wolf”, „Gonda” (może „Gouda”, „Gerda”), „Holzhau…” (końcówka skreślona i poprawiona) oraz „Johann Hermann” są niepewne i nie dostały form ujednoliconych; wiersze 12–16 (od „Holzhau”) odczytane tylko częściowo, daty 1645 i 1646 niepewne, „Thorn” i „Schweden” niepewne, dlatego nie ma ich w miejscach. „7br” = wrzesień, „Xbr” = grudzień. Znak ╒ to odsyłacz do dopisku „Bürgerrecht.” na marginesie. Lewa strona (wyklejka): w kółku skreślony dawny numer 16, pod nim 46; w lewym dolnym rogu 46 w kółku; u dołu słabo ołówkiem „320,15.” z nieczytelnym znakiem przed liczbą. „J. G. Ewerbeck” utożsamiono z Joannem George Ewerbeckiem znanym z innych jednostek (późniejszy burmistrz), co wymaga sprawdzenia."
+}

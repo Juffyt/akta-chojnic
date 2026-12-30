@@ -1,0 +1,135 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "II",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "1.",
+    "Actum Conicii coram Sp(ecta)b(i)li Magistratu Consulari",
+    "die 2 Maii Anno Domini 1741.",
+    "Wolff",
+    "wieder den",
+    "Götze.",
+    "In Sachen des Ehrbaren Adolff Wolff bür-",
+    "gers und Buchbinders zu Alt Stetin Klägers",
+    "an einem, und den Ehrb. Christoph Götze hiesige(n)",
+    "bürgern und buchbindern beklagten am an-",
+    "dern Theil, eine Schuldforderung von 76 rthlr.",
+    "und 5 guten gl. betreffende wird erkandt,",
+    "dieweilen beklagter wegen erlittenen Bran-",
+    "des die Unmöglichkeit andeutet die obige Schuld",
+    "so gleich zu erlegen, dahero[?] selbigem zugeste-",
+    "het, daß[?] wieder an Klägern so gleich 6 rthlr.",
+    "künfftigen Johan(ni) 10 rthlr, künfftigen Michael",
+    "ebenfals 10. Rthlr, und den Rest vor Verflies-",
+    "sung eines Jahres ohne einige Ausflucht zu",
+    "zahlen gehalten seyn, krafft gegenwärtigen",
+    "bescheides.",
+    "Actum Conicii coram Sp(ecta)b(i)li Mag(ist)r(a)tu die 4 Maii",
+    "A(nn)o Domini 1741.",
+    "Schreyer",
+    "verkaufft sei-",
+    "nen Bauer-Hoff",
+    "und eine Huffe",
+    "Landes an",
+    "Korn.",
+    "Erscheinet persöhnlich der Ehrb. Andreas Schreyer",
+    "Vorstädter hieselbst, derselbe verlautbahret",
+    "sanus etc.[?], welchergestalt er seinen Bauer-Hoff",
+    "zwischen George Neuleuff[?] und Michael Otte Vor-",
+    "städter allhier, und eine mit Winter Saat besäete",
+    "Huffe, in einem Felde, am Schlochauschen Landwege",
+    "und an Michael Otten Hube, und im andern Felde",
+    "zwischen der fr. Wittib. Zugehmannin[?] und Ehrn[?]",
+    "Ludwig Adam, das dritte Feld am Ziegelbergschen[?]",
+    "Wege zwischen der fr Wittib. Hochbrauerin[?] und",
+    "Michael Otte, wie auch einen Kavel[?] zwischen Straßen",
+    "und Wegen nach Müskendorff, und ein kleines Feld",
+    "zwischen fr Zugehmannin[?] und Michael Otte nach",
+    "dem Sigel[?] gelegen vor die Sum(m)e d(er) 115 rthlr[?] an d(en) H. Elias Korn ver[...],",
+    "dafür er ihm solche Stücke frei und eigenthümlich",
+    "über-"
+   ]
+  }
+ ],
+ "streszczenie": "Początek protokołów rady. 2 maja 1741: w sprawie o dług 76 talarów i 5 dobrych groszy rada orzeka, że chojnicki introligator Christoph Götze, który ucierpiał w pożarze, ma spłacić Adolffa Wolffa, introligatora ze Szczecina, w ratach: od razu 6 talarów, po 10 na św. Jana i św. Michała, a resztę w ciągu roku. 4 maja 1741: przedmieszczanin Andreas Schreyer zeznaje, że sprzedał Eliasowi Kornowi za 115 talarów swoje gospodarstwo i włókę ziemi obsianą oziminą, położoną w trzech polach, z dodatkowymi kawałkami gruntu; opis granic z sąsiadami.",
+ "osoby": [
+  [
+   "Adolff Wolff",
+   "Adolff Wolff",
+   "mieszczanin i introligator, powód",
+   "Szczecin"
+  ],
+  [
+   "Christoph Götze",
+   "Christoph Götze",
+   "mieszczanin i introligator, pozwany",
+   "Chojnice"
+  ],
+  [
+   "Andreas Schreyer",
+   "Andreas Schreyer",
+   "przedmieszczanin, sprzedający",
+   "Chojnice"
+  ],
+  [
+   "George Neuleuff[?]",
+   "",
+   "przedmieszczanin, sąsiad",
+   "Chojnice"
+  ],
+  [
+   "Michael Otte",
+   "Michael Otte",
+   "przedmieszczanin, sąsiad",
+   "Chojnice"
+  ],
+  [
+   "Zugehmannin[?]",
+   "",
+   "wdowa, sąsiadka pola",
+   "Chojnice"
+  ],
+  [
+   "Ludwig Adam",
+   "Ludwig Adam",
+   "sąsiad pola",
+   "Chojnice"
+  ],
+  [
+   "Hochbrauerin[?]",
+   "",
+   "wdowa, sąsiadka pola",
+   "Chojnice"
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "kupujący",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Szczecin",
+  "Człuchów"
+ ],
+ "daty": [
+  "1741-05-02",
+  "1741-05-04"
+ ],
+ "uwagi": "Lewa strona to puste odwrocie karty tytułowej (przebija tytuł, u dołu pieczątka archiwum). „1.” to dawny atramentowy numer strony. Wiersze „Wolff / wieder den / Götze.” oraz „Schreyer / verkaufft sei- / nen Bauer-Hoff / und eine Huffe / Landes an / Korn.” to hasła na prawym marginesie obok wpisów, tą samą ręką. „über-” na dole to kustosz; wpis ciągnie się na skanie 7. Niepewne: nazwiska sąsiadów „Neuleuff” (może Neulieff), „Zugehmannin” (może Zagelmannin) i „Hochbrauerin”, nazwy terenowe „Ziegelbergschen” i „Sigel”, słowo „Kavel” (dział gruntu), słowa „dahero” (może „dieserhalben”) i „daß” w w. 9–10 pierwszego wpisu; koniec wiersza z kwotą 115 talarów i nazwiskiem Korna jest wpisany drobniej, ostatnie słowo (ver…) nieodczytane. Pierwsza rata: 6 talarów. „Alt Stetin” = Szczecin; „Schlochauscher Landweg” = droga do Człuchowa; „Müskendorff” to zapewne Charzykowy (niem. Müskendorf), nie wpisano do miejsc."
+}

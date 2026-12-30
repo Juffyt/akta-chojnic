@@ -1,0 +1,74 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "I",
+   "tekst": [
+    "{I v}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "II",
+   "tekst": [
+    "{II}",
+    "ACTA",
+    "CONSVLARIA",
+    "REGIÆ CIVITATIS",
+    "CONICENSIS,",
+    "ANNORVM",
+    "1741.",
+    "1742.",
+    "1743.",
+    "1744.",
+    "1745.",
+    "1746.",
+    "1747.",
+    "1748.",
+    "1749",
+    "&",
+    "1750.",
+    "in præsens VOLVMEN redacta",
+    "addito gemino Actuum Indice",
+    "per",
+    "Christophorum Biber,",
+    "Lübemühlensem Borussum",
+    "Regiæ Civitatis Conicens. Notarium."
+   ]
+  }
+ ],
+ "streszczenie": "Karta tytułowa: akta radzieckie królewskiego miasta Chojnic z lat 1741–1750, zebrane w ten tom i opatrzone podwójnym indeksem przez notariusza miejskiego Christopha Bibera, Prusaka z Miłomłyna.",
+ "osoby": [
+  [
+   "Christophorum Biber",
+   "Christoph Bieber",
+   "notariusz miejski, autor tomu i indeksów",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Miłomłyn"
+ ],
+ "daty": [
+  "1741",
+  "1742",
+  "1743",
+  "1744",
+  "1745",
+  "1746",
+  "1747",
+  "1748",
+  "1749",
+  "1750"
+ ],
+ "uwagi": "Lewa strona to puste odwrocie karty I (ołówkiem „I v”), przebija na nim tytuł. Tytuł pisany ozdobnie, kapitałą i kursywą, pod nim zawijas. „Lübemühlensem” = z Liebemühl, czyli z Miłomłyna w Prusach. Forma „Christoph Bieber” przyjęta według innych jednostek (m.in. 155); w tekście stoi „Biber”, w mianowniku łacińskim „Christophorus Biber”."
+}
