@@ -1,0 +1,40 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "18",
+   "tekst": [
+    "{18}",
+    "Copia Rela(ti)o(n)is exportatæ",
+    "p(er) M(inisteria)lem C(ita)t(i)o(n)is",
+    "Regiæ ex parte Civitatis Conicens(is) contra",
+    "Officiales Castri Skarzeviens(is) A. 1700",
+    "Num. 131."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "19",
+   "tekst": [
+    "{—15—}",
+    "{19}"
+   ]
+  }
+ ],
+ "streszczenie": "Nota kancelarii na odwrociu: odpis relacji woźnego o doręczeniu pozwu królewskiego ze strony miasta Chojnic przeciw urzędnikom grodu skarszewskiego, 1700 r., numer 131. Prawa strona pusta.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Skarszewy"
+ ],
+ "daty": [],
+ "uwagi": "Lewa strona (karta 18): pusta poza notą kancelarii w dolnej części i numerem karty; dwa pierwsze wiersze noty innym, szybszym pismem niż dwa następne. Prawa strona (karta 19): pusta, u góry ołówkiem „—15—” i numer karty. Kart 16 i 17 nie ma na mikrofilmie (metryczka na skanie 17: „BRAK: 16, 17”). Rok podany tylko w nocie („A. 1700”), bez dnia."
+}

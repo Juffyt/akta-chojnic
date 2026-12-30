@@ -1,0 +1,45 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "20",
+   "tekst": [
+    "{20}",
+    "1700",
+    "Relatio exportata per Ministeria=",
+    "lem Citationis",
+    "Num 2.",
+    "Relatio exportati Mandati Re=",
+    "gij in causa et actione judiciaria",
+    "~~Civitatis[?]~~ inter Civitatem Conicensem et Castell. Elbingens.",
+    "atq(ue) Officiales Castrenses Skarszev(ien)ses de A(nn)o 1700.",
+    "Num. 130.",
+    "{ARCHIWUM PAŃSTWOWE W BYDGOSZCZY 6}"
+   ]
+  }
+ ],
+ "streszczenie": "Odwrocie ostatniej karty z notami kancelarii: relacja woźnego o doręczeniu pozwu (mandatu królewskiego) w sprawie sądowej między miastem Chojnice a kasztelanem elbląskim i urzędnikami grodu skarszewskiego, 1700 r., numer 130.",
+ "osoby": [
+  [
+   "Castell. Elbingens.",
+   "",
+   "kasztelan elbląski, pozwany",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Elbląg",
+  "Skarszewy"
+ ],
+ "daty": [],
+ "uwagi": "Widać jedną kartę (20), odwrocie złożonego arkusza ze śladami zgięć; z prawej tło. Trzy pierwsze wiersze („1700”, „Relatio exportata per Ministeria=/lem Citationis”) oraz „Num 2.” są napisane do góry nogami względem numeru karty; przepisano je w kolejności czytania po obróceniu, „Num 2.” jest podkreślone i przekreślone ołówkiem. Niżej nota kancelarii z numerem 130: na początku trzeciego wiersza skreślone słowo, czytane niepewnie; w „Officiales” pierwsza litera poprawiana. W dolnej części okrągła pieczątka archiwum z cyfrą 6. Kasztelan elbląski wymieniony tylko z urzędu (w skanach 5–8 to Ioannes Chrisosthomus Czapski). Rok podany tylko w notach, bez dnia."
+}
