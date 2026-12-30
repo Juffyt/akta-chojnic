@@ -1,0 +1,443 @@
+{
+ "skan": 91,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "162",
+   "tekst": [
+    "{162.}",
+    "Haseman . . . 25. | Kedau[?] . . . [...]",
+    "Mar. Albrecht d(er) Bötticher . . 20. | Caritius . . . [...]",
+    "Bachman[?] . . . 25. | Norde[?] . . . [...]",
+    "Fr. Mertenin[?] . . . 25. | Kilian . . . [...]",
+    "Witibe Zimmermanin . . 25. | Marx . . . [...]",
+    "Wittibe Tischerin . . . 15. | Linde . . . [...]",
+    "Weberin senior . . . 15. | Strauß d(er) Leinweber . . [...]",
+    "Christian Hensche[?] . . . 20. | Dahlke iunior . . . [...]",
+    "Bromesch[?] . . . 25. | M(ei)st(e)r ~~[...]~~ Blich[?] . . . [...]",
+    "Fetzer[?] . . . 15. | Grotowski . . . [...]",
+    "Gabr. Pauli . . . 15 | Fischer . . . [...]",
+    "M(ei)st(e)r Ehlert . . . 25. | Hinanin[?] . . . [...]",
+    "Götze[?] iunior . . . 10. | Littel[?] . . . [...]",
+    "Rönner[?] . . . 10. | Bornhäuser[?] . . . [...]",
+    "Fr. Lützinderin[?] . . . 25. | Blinter[?] . . . [...]",
+    "Rickert[?] . . . 15. | Trenttler[?] . . . [...]",
+    "Corrau[?] . . . 20. | Düring iunior . . . [...]",
+    "Cwikowski . . . 15. | Wittibe Mundtin . . [...]",
+    "Hering[?] der Bötticher . . 20. | Witt. Büschin[?] . . . [...]",
+    "Hoffman(n) . . . 10. | Domachowska [...]",
+    "Werner d(er) Stellmacher . 15. | Wittib Hoffma-",
+    "Weberin iunior . . . 8. | nin . . . 1[...]",
+    "Lindicke[?] der Leinweber . . 10. | Wittibe Bläsin[?] . . 8[?]",
+    "Fr. Witt. Müllerin . . . 10. | M(ei)st(e)r Hoge[?] . . . 6[?]",
+    "Witt. Schultzin . . . 8. |",
+    "Kraffts[?] Wittibe u. Sohn . . 25. |",
+    "Bertramin . . . 15. |",
+    "Dahlke senior . . . 10. |",
+    "Christian Schmiedt 15. |",
+    "Heydenreich[?] . . . 8. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "163",
+   "tekst": [
+    "{163.}",
+    "Mohnats-",
+    "Geld soll von",
+    "allen u. ieden Häu-",
+    "sern gegeben",
+    "werden.",
+    "2. Haben Löbliche Ordnungen beschloßen, daß",
+    "[...]on dem Zu künfftigen Mohnat October",
+    "[...]on allen und ieden Häusern das gewöhnliche",
+    "Mohnats-Geld soll entrichtet werden.",
+    "Actum Conicii coram Spectabili Ma-",
+    "gistratu Consulari d. 24. Septembr. 1744.",
+    "Holtin",
+    "wieder",
+    "Fanßner",
+    "In Sachen der Ehrb. Barbara Holtin des weyl. Arbeits-",
+    "[...]amen George Strauß[?] geweßenen Zimmermans hinter-",
+    "laßenen Wittibe Klägerin an einem u. gebüh-",
+    "renden Beystande ihres Schwieger Sohns des Vorsich(tigen)",
+    "George Zelinski Baumgärtners[?] hieselbst, u. des",
+    "Ehrb. Joann Gabriel Fanßner Mauer-Gesellen",
+    "Beklagten am andern Theil einiger wegen Ab-",
+    "tretung des Hauses vorgegangenen Streitigkei-",
+    "ten und Schlägerey betreffende wird er-",
+    "kant. Obzwar Klägerin aus einigen bewe-",
+    "genden Gründen Beklagtem währender Zeit",
+    "der Ehe-Beredung[?] das Hauß abzutreten und",
+    "solches verschreiben zu laßen sich anheischig",
+    "gemachet; Nichtsdestoweniger, weilen die",
+    "andere Tochter solches feyerlichst wiedersprochen",
+    "und dieses nicht zugeben wollen; wird also",
+    "Klägerin bey dem Besitz ihres Wohnhauses nicht",
+    "allein geschützet, sondern auch umb zwischen Mut-",
+    "ter und Schwieger Sohne Frieden zu stifften",
+    "die Veränderung der Wohnung u. zwar innerhalb",
+    "14 Tage"
+   ]
+  }
+ ],
+ "streszczenie": "Karta 162: koniec listy składki mieszczan uchwalonej 18 września 1744 (kwoty od 25 do 8). Karta 163: drugi punkt uchwały ordynków – od października wszystkie domy płacą zwykłe miesięczne; potem 24 września 1744 rada rozstrzyga spór wdowy Barbary Holtin z zięciem, czeladnikiem murarskim Fanßnerem, o odstąpienie domu i bójkę: wdowa zostaje przy domu, a dla zgody nakazana jest zmiana mieszkania w ciągu 14 dni (dalszy ciąg na następnym skanie).",
+ "osoby": [
+  [
+   "Haseman",
+   "Haseman",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Mar. Albrecht",
+   "",
+   "bednarz, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Bachman[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Mertenin[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Zimmermanin",
+   "",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Tischerin",
+   "",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Weberin senior",
+   "Weber",
+   "mieszczka, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Christian Hensche[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Bromesch[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Fetzer[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Gabr. Pauli",
+   "Gabriel Pauli",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Ehlert",
+   "Ehlert",
+   "mistrz, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Götze[?] iunior",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Rönner[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Lützinderin[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Rickert[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Corrau[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Cwikowski",
+   "Cwikowski",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Hering[?]",
+   "",
+   "bednarz, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Hoffman(n)",
+   "Hoffmann",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Werner d(er) Stellmacher",
+   "Werner",
+   "kołodziej, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Weberin iunior",
+   "Weber",
+   "mieszczka, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Lindicke[?]",
+   "",
+   "tkacz płótna, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Müllerin",
+   "Müller",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Schultzin",
+   "Schultz",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Kraffts[?]",
+   "",
+   "wdowa z synem, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Bertramin",
+   "Bertram",
+   "mieszczka, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Dahlke senior",
+   "Dahlke",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Christian Schmiedt",
+   "Christian Schmiedt",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Heydenreich[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Kedau[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Caritius",
+   "Caritius",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Norde[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Kilian",
+   "Kilian",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Marx",
+   "Marx",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Linde",
+   "Linde",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Strauß d(er) Leinweber",
+   "Strauß",
+   "tkacz płótna, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Dahlke iunior",
+   "Dahlke",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Blich[?]",
+   "",
+   "mistrz, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Grotowski",
+   "Grotowski",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Fischer",
+   "Fischer",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Hinanin[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Littel[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Bornhäuser[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Blinter[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Trenttler[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Düring iunior",
+   "Düring",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Mundtin",
+   "Mundt",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Büschin[?]",
+   "",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Domachowska",
+   "Domachowska",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Hoffma-",
+   "",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Bläsin[?]",
+   "",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Hoge[?]",
+   "",
+   "mistrz, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Barbara Holtin",
+   "Barbara Holt",
+   "wdowa po cieśli, powódka",
+   "Chojnice"
+  ],
+  [
+   "George Strauß[?]",
+   "",
+   "zmarły cieśla, mąż powódki",
+   "Chojnice"
+  ],
+  [
+   "George Zelinski",
+   "George Zelinski",
+   "zięć i asystent powódki",
+   "Chojnice"
+  ],
+  [
+   "Joann Gabriel Fanßner",
+   "Joann Gabriel Fanßner",
+   "czeladnik murarski, pozwany, zięć powódki",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1744-09-24"
+ ],
+ "uwagi": "Pisarz księgi: notariusz Christoph Bieber. Karty 162 (lewa) i 163 (prawa), numery ołówkiem inną ręką. Karta 162 to dalszy ciąg listy składki ze skanu 90, w dwóch kolumnach; znak | oddziela kolumny, wiersze zestawiono po kolei (pierwsza kolumna 30 pozycji, druga 23, w tym „Wittib Hoffma- / nin” w dwóch wierszach). Kwoty drugiej kolumny giną w zszyciu (widać tylko ślady przy trzech ostatnich), podobnie początki wierszy karty 163. Pod listą karta 162 pusta. Hasła na prawym marginesie karty 163 tą samą ręką wstawione jako wiersze przed wpisami: „Mohnats- / Geld soll von / allen u. ieden Häu- / sern gegeben / werden.” i „Holtin / wieder / Fanßner”. Punkt „2.” jest dalszym ciągiem uchwały ordynków z 18 września 1744 (data na skanie 90, tu nie pada). Wpis o sprawie Holtin przechodzi na skan 92 (kustosz „14 Tage”). Skreślenie przed „Blich[?]”. Nazwiska z [?] na liście niepewne, bez form; „Götze[?]” – pierwsza litera G albo D (tak samo jak „Götze[?] senior” na skanie 90); „Fr. Lützinderin[?]” to zapewne ta sama wdowa co „Lutzin[?] deren[?]” na skanie 89. Nazwy typu „Zimmermanin”, „Tischerin” mogą oznaczać zawód męża, a nie nazwisko. Niepewne: nazwisko zmarłego męża powódki „Strauß[?]”, zawód Zelinskiego „Baumgärtners[?]”, słowo „Ehe-Beredung[?]”. Drugie spojrzenie (powiększenia 3,6–4×): potwierdzono datę 24 września 1744, „14 Tage”, nazwiska Holtin, Zelinski, Fanßner, Cwikowski, Grotowski, Domachowska, Caritius, Kilian, Marx i kwoty pierwszej kolumny; poprawiono „severlichst” na „feyerlichst”, „Hostman” na „Hoffman(n)”, „Aman[?]” na „Kedau[?]”, a „Strauß” w nazwisku męża powódki oznaczono [?]."
+}

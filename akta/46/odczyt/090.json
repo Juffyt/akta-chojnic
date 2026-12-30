@@ -1,0 +1,524 @@
+{
+ "skan": 90,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "160",
+   "tekst": [
+    "{160.}",
+    "che aufs allerärgste beschimpffet, auch damit sch[...]",
+    "achtet demselben zu unterschiedenen Mahlen v[...]",
+    "regierenden Bürgerm(ei)st(e)r ein Stillschweigen auferl[...]",
+    "nicht zufrieden gewesen, sondern auch in die [...]",
+    "er wäre ein ehrlicher Man(n), u. es würde kein[...]",
+    "den Tag erleben, daß er ein Bauer oder ein Bü[...]",
+    "werden möchte, außgebrochen, dadurch also die g[...]",
+    "tze Bürgerschafft hintangesetzet, und selbige a[...]",
+    "das gröbste beschimpffet; alß wird selbiger sei[...]",
+    "Unfug wegen nicht allein verbunden seyn eine[...]",
+    "muthige Abbitte zu thun, u. zu wiederruffen, d[...]",
+    "er nichts anders so wohl auf die Bürger alß au[...]",
+    "die Vorstädter, alß was der Ehren u. Redlichkeit[...]",
+    "stehet zu sprechen wiße, sondern auch zur wohl[...]",
+    "dienten Straffe 100 f. Pr. zum künfftigen Bau [...]",
+    "Rathhaußes von Stund an ohne verZug[?] zu g[...]",
+    "zuerlegen, krafft dieses.",
+    "Actum Conicii in Congressu Trium",
+    "Ordinum die 18 Septembr. Ao 1744.",
+    "Ordnun-",
+    "gen",
+    "Schlüße.",
+    "Ist von allen dreyen löbl. Ordnungen ein Schluß ge-",
+    "faßet worden, laut welchem hiesige Bürger [...]",
+    "Ein vierthel iährlich[?] contribuiren solten wie folg[...]",
+    "H. Præses Lesse - - - 300. | H. Hasem[?] . . . 1[...]",
+    "H. Bürgerm(ei)st(e)r Goedtke - - 300. | H. Schöning . . . 1[...]",
+    "H. George Leße[?] . . 300. | H. König . . . [...]",
+    "H. Joann Wilhelm Hiller . 300. | H. Koch . . . [...]",
+    "H. Jer. Lesse . . . 300 | H. Fierberg[?] . . . 1[...]",
+    "H. Kupisch . . . 140. | H. Esaias Senff . . . 1[...]",
+    "H. Klewert . . . 140. |"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "161",
+   "tekst": [
+    "{161.}",
+    "[...]auert[?] 140. | Haseman der Schneider 40.",
+    "[...]öttgerber[?] 140. | Weßler[?] 35.",
+    "Zorn[?] 100. | Lübnau 40.",
+    "H. Hiller senior 90. | Starbusch 35.",
+    "[...] Paul Senff 150. | Lötzer 50.",
+    "Zachert 80. | Ohlbötter[?] 35.",
+    "[...] Wernerin 130. | Joan(n) Mich. Schultz 35.",
+    "Haseman[?] 90. | Mentzel 40.",
+    "[...]sch[?] 120. | Düring der Drechsler 25.",
+    "Klemer[?] 90. | Dolisch 40.",
+    "H. Bürgerm(ei)st(e)r ~~[...]~~ Kohls 60. | H. Joan(n) Stoltman[?] 20.",
+    "[...] Fechtmeisterin[?] 60. | M(ei)st(e)r ~~[...]~~ Hand[?] 25.",
+    "Weber 60. | Jacob Mahlke[?] 25.",
+    "[...]uchterberg[?] 60. | Zipfert[?] 25.",
+    "H. Ludwig Adam 80. | Rasche[?] 25.",
+    "Peter Schmiedt 70. | Haseman der Tischer 25.",
+    "Steinhauer 60. | Blatt[?] 20.",
+    "John 60. | Mamon 25.",
+    "Fried. Kohls[?] 33. | Lentz 25.",
+    "Haase der Schuster 80. | Fix 30.",
+    "M(ei)st(e)r Hennig 90. | Färber 30.",
+    "[...]eiger[?] der Töpffer 60 | Wende[?] 25",
+    "Götze[?] senior 50. | Eberh. Hast 25.",
+    "[...]stian Schmiedt Tuchscherer 70. | Dahlstron 25.",
+    "[...] Mosolf 40. | Pauli d(er) Tischer 25.",
+    "[...]atthias Fleischhauer 40. | Engel 25.",
+    "[...]phr: Fleischhauer 35. | Riemand Zimmer(mann)[?] 25.",
+    "[...]utt senior 40. | Düring Leinweber 25.",
+    "[...]utt iunior 50. |",
+    "Klein[?] 70. |"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec wyroku rady na młynarza Gauerta: ma pokornie przeprosić i odwołać obelgi wobec mieszczan i przedmieszczan oraz zapłacić 100 f. pruskich kary na przyszłą budowę ratusza. 18 września 1744 trzy ordynki uchwalają składkę mieszczan; dalej idzie lista nazwisk z kwotami (od 300 do 20), ciągnąca się przez kartę 161.",
+ "osoby": [
+  [
+   "Præses Lesse",
+   "Johann Mathias Lesse",
+   "prezydent, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "George Leße[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Joann Wilhelm Hiller",
+   "Joann Wilhelm Hiller",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Jer. Lesse",
+   "Jeremias Lesse",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Kupisch",
+   "Michael Kupisch",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Klewert",
+   "Johann Albert Klevert",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Hasem[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Schöning",
+   "David Wilhelm Schöning",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "König",
+   "König",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Koch",
+   "Koch",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Fierberg[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Esaias Senff",
+   "Esaias Senff",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "[...]auert[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "[...]öttgerber[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Zorn[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Hiller senior",
+   "Hiller",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Paul Senff",
+   "Paul Senff",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Zachert",
+   "Zachert",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Wernerin",
+   "Werner",
+   "mieszczka, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Haseman[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "[...]sch[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Klemer[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Kohls 60",
+   "Martin Kohls",
+   "burmistrz, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Fechtmeisterin[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Weber",
+   "Weber",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "[...]uchterberg[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Ludwig Adam",
+   "Ludwig Adam",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Peter Schmiedt",
+   "Peter Schmiedt",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Steinhauer",
+   "Steinhauer",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "John",
+   "John",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Fried. Kohls[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Haase",
+   "Haase",
+   "szewc, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Hennig",
+   "Hennig",
+   "mistrz, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "[...]eiger[?]",
+   "",
+   "garncarz, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Götze[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "[...]stian Schmiedt",
+   "Schmiedt",
+   "postrzygacz sukna, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Mosolf",
+   "Mosolf",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "[...]atthias Fleischhauer",
+   "Mathias Fleischhauer",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "[...]phr: Fleischhauer",
+   "Ephraim Fleischhauer",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "[...]utt senior",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "[...]utt iunior",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Klein[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Haseman der Schneider",
+   "Haseman",
+   "krawiec, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Weßler[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Lübnau",
+   "Lübnau",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Starbusch",
+   "Starbusch",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Lötzer",
+   "Loetzer",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Ohlbötter[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Joan(n) Mich. Schultz",
+   "Joann Michael Schultz",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Mentzel",
+   "Mentzel",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Düring der Drechsler",
+   "Düring",
+   "tokarz, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Dolisch",
+   "Dolisch",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Stoltman[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Hand[?]",
+   "",
+   "mistrz, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Jacob Mahlke[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Zipfert[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Rasche[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Haseman der Tischer",
+   "Haseman",
+   "stolarz, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Blatt[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Mamon",
+   "Mamon",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Lentz",
+   "Lentz",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Fix",
+   "Fix",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Färber",
+   "Färber",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Wende[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Eberh. Hast",
+   "Eberhard Hast",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Dahlstron",
+   "Dahlstrom",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Pauli",
+   "Pauli",
+   "stolarz, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Engel",
+   "Engel",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Riemand",
+   "Riemann",
+   "cieśla[?], płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Düring Leinweber",
+   "Düring",
+   "tkacz płótna, płatnik składki",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1744-09-18"
+ ],
+ "uwagi": "Pisarz księgi: notariusz Christoph Bieber. Karty 160 (lewa) i 161 (prawa), numery ołówkiem inną ręką. Początek karty 160 to koniec wpisu o ukaraniu Gauerta ze skanu 89 (nazwisko na tym skanie nie pada). Hasło na lewym marginesie tą samą ręką wstawione jako wiersze przed wpisem: „Ordnun- / gen / Schlüße.”. Lista składki zapisana w dwóch kolumnach na każdej karcie; znak | oddziela kolumny, a wiersze kolumn zestawiono po kolei (kolumna pierwsza karty 161 ma 30 pozycji, druga 28). Końce wierszy karty 160 (w tym kwoty drugiej kolumny, widać tylko „1”) i początki wierszy karty 161 (tytuły „H.”, imiona, pierwsze litery nazwisk) giną w zszyciu. Nad kolumnami kwot karty 161 drobny znak (może „f.”), nieczytelny. Skreślenia: słowo między „Bürgermeister” a „Kohls” oraz przed „Hand[?]”; kwoty „120” przy „[...]sch[?]” i „25” przy „Zipfert[?]” poprawiane. Lista jest trudna: nazwiska z [?] są niepewne i nie nadano im form; „Zorn[?]” może być „Korn”, „[...]öttgerber[?]” może być nazwą zawodu (Rothgerber), „Fechtmeisterin[?]” też raczej nazwa zawodu lub wdowa, „Haseman[?]” (90) może być „Hechert”. Osobom zapisanym samym nazwiskiem dano w formie samo nazwisko, bo w księdze jest po kilku Hasemanów, Düringów i Hillerów; pełne formy tylko dla urzędników i osób z imieniem. „Ein vierthel iährlich[?]” – niepewne, na jaki okres składka. Drugie spojrzenie (powiększenia 3,5–6×): potwierdzono datę 18 września 1744 i 100 f. Pr.; w kolumnie pierwszej karty 161 ustalono „Haase der Schuster 80”, „Mstr Hennig 90”, „Götze[?] senior 50”, „Tuchscherer 70”, „Matthias/Ephr: Fleischhauer 40/35”, „Kohls 60”; w drugiej poprawiono „Dolisch[?]” na „Dolisch”, „Engel[?]” na „Engel”, „Dahlstrom” na „Dahlstron”, „Riemand[?]” na „Riemand”; kwoty kolumny drugiej potwierdzone."
+}
