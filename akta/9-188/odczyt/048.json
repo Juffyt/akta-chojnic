@@ -1,0 +1,49 @@
+{
+ "skan": 48,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "46",
+   "tekst": [
+    "Hochwürdiger Herr Prelat",
+    "Hochwohlgebohrner und Hochgeehrtester",
+    "Herr",
+    "Ew Hochwohlgeb(ohren) briefe sind sogleich per Expressen nach",
+    "Corlin zu weiterer bestellung abgelaßen.",
+    "Ich bitte nur noch wenige tage gedultig und ruhig",
+    "zu Coniz zubleiben, und so viel geld als Sie belieben beÿ",
+    "mir abhohlen zulaßen. Ich bin mit hochachtung",
+    "Ew Hochwohlgeb(ohren)",
+    "gehorsamer Diener",
+    "Comte de Tottleben",
+    "Eiligst Neustettin",
+    "d(en) 21. Mey. 1760"
+   ]
+  }
+ ],
+ "streszczenie": "List generała Totlebena do prałata, Szczecinek, 21 maja 1760: prosi, by jeszcze kilka dni cierpliwie i spokojnie został w Chojnicach, i pozwala odebrać u siebie tyle pieniędzy, ile zechce.",
+ "osoby": [
+  [
+   "Comte de Tottleben",
+   "Gottlob Kurt Heinrich von Totleben",
+   "generał major w służbie rosyjskiej, hrabia, autor listu",
+   "Szczecinek"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Karlino",
+  "Szczecinek"
+ ],
+ "daty": [
+  "1760-05-21"
+ ],
+ "uwagi": "Oryginał z podpisem Totlebena."
+}

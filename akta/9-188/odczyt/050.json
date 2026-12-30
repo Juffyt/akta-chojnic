@@ -1,0 +1,40 @@
+{
+ "skan": 50,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "48",
+   "tekst": [
+    "worten sondern in der That zeigen",
+    "daß ich sey",
+    "Dein treuer Bruder",
+    "CWBlanckenburg [?]",
+    "Schievelbein d(en) 29 Mey",
+    "1760"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie drugiego listu brata, Świdwin, 29 maja 1760.",
+ "osoby": [
+  [
+   "Blanckenburg",
+   "von Blanckenburg",
+   "brat prałata, autor listu",
+   "Świdwin"
+  ]
+ ],
+ "miejsca": [
+  "Świdwin"
+ ],
+ "daty": [
+  "1760-05-29"
+ ],
+ "uwagi": ""
+}

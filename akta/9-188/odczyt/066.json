@@ -1,0 +1,54 @@
+{
+ "skan": 66,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "64",
+   "tekst": [
+    "die Salve Garden, welche H(err) bruder auf sich",
+    "nahm mit dem bothen zubesorgen, seindt",
+    "nicht nach Frilandt [?] gekommen, ich weiß",
+    "nicht was schuld dran ist. Ubrigens Empfehle",
+    "mich wie auch an alle betrübte",
+    "und wünsche baldige Erlößung, welche",
+    "verhoffe. bin allezeit",
+    "mon tres cher frere",
+    "tres humble serviteur",
+    "et frere",
+    "[...]WBlanckenburg",
+    "Dantzig d(en) 1 Juny",
+    "1760",
+    "An bey komt Ein brieff von deiner",
+    "frauen. die antworth v H(errn) General können",
+    "H(err) bruder öffnen, den ich habe drumb gebethen",
+    "und mir selbiger durch Ein Frachtwagen",
+    "herunter schicken, das ich mich darnach",
+    "richten kan und Gedult."
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie listu brata z Gdańska (1.06.1760): listy ochronne (Salve Garden) nie dotarły do Mirosławca; życzy rychłego uwolnienia. Odpowiedź generała prałat może otworzyć i odesłać mu wozem towarowym.",
+ "osoby": [
+  [
+   "WBlanckenburg",
+   "von Blanckenburg",
+   "brat prałata, nadawca",
+   "Dantzig"
+  ]
+ ],
+ "miejsca": [
+  "Dantzig = Gdańsk",
+  "Frilandt [?] = prawdopodobnie Märkisch Friedland, Mirosławiec"
+ ],
+ "daty": [
+  "1760-06-01"
+ ],
+ "uwagi": ""
+}

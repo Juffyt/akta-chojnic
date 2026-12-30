@@ -1,0 +1,55 @@
+{
+ "skan": 72,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "70",
+   "tekst": [
+    "reiten biß Hinrichsdorff und von dar",
+    "ab nach stettin, nun habe Wol so viel nach",
+    "richt das der oberst nicht mit gereiset ist",
+    "Wo aber der jeger bleibt kan ich nicht",
+    "Wißen, er ist schon über 8 tage Weg und",
+    "seindt nur 7 Meilen, der Mensch spricht",
+    "gut polnisch, und ist auch mit guten peßen",
+    "versehen, ich muß Weiter nach frage",
+    "thun und den mit Erster gelegenheit",
+    "ihnen Melden Wie es ab gelauffen ist",
+    "die andtWort von dero H(errn) bruder komt",
+    "hirbeÿ, so mir der H(err) amtman auß",
+    "güntershagen bestellet Weil mein bot",
+    "nicht durch gelaßen Wurdt, Weiter",
+    "hat er nichtes mit geschickt Welches ja hette",
+    "geschehen können auch hemden, gestern",
+    "ist unßere post auß gebliben da mir",
+    "briefe von lottchen vermuthen War, der",
+    "H(err) Sohn haben nuhr gedult biß Wil",
+    "helmchen zu hauße komt, Wir seindt auch",
+    "gürden [?] Vermuthen, die Werden ihr",
+    "bestes thun müßen, den geben sie nur",
+    "gute Wort, ich kan ihnen versichern, das"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg listu: strzelca nie ma już ponad 8 dni, choć to tylko 7 mil, zna dobrze polski i ma dobre paszporty. Odpowiedź brata prałata przekazał urzędnik z Güntershagen. Poczta nie przyszła, czekają na listy od Lottchen; prosi o cierpliwość do powrotu Wilhelmchena.",
+ "osoby": [
+  [
+   "lottchen",
+   "Lottchen",
+   "osoba z rodziny prałata, wspomniana",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "stettin = Szczecin"
+ ],
+ "daty": [],
+ "uwagi": ""
+}

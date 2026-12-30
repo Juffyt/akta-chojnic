@@ -1,0 +1,55 @@
+{
+ "skan": 71,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "69",
+   "tekst": [
+    "d(en) 3ten Juny 1760",
+    "Hoch Wohl gebohrner H(err)",
+    "Sehr werter H(err) Sohn",
+    "ihr betroffnes unglück krencket mich",
+    "recht Hertzlig ich Weiß ihnen aber",
+    "vor meine persohn nicht weiter",
+    "zu helffen ich habe mir Einen guten",
+    "briff an den graff Von totleben",
+    "schreiben laßen das man in der",
+    "meinung war, das er sich möchte be",
+    "wegen laßen ihnen loß zu geben",
+    "schrieb auch dar beÿ an den obersten",
+    "Von Hinrichsdorff und bat instendig",
+    "beÿ ihm herüber zu reißen, und",
+    "dem General Mündtliche Vorstellung",
+    "en wegen ihrent halben zu thun",
+    "und schickte unßern jeger zu"
+   ]
+  }
+ ],
+ "streszczenie": "Początek listu „matki” (zapewne teściowej) do prałata, 3.06.1760: kazała napisać dobry list do Totlebena i prosiła pułkownika von Hinrichsdorffa, by osobiście wstawił się u generała. Posłała z tym konno swojego strzelca.",
+ "osoby": [
+  [
+   "totleben",
+   "Gottlob Curt Heinrich von Totleben",
+   "generał major rosyjski",
+   ""
+  ],
+  [
+   "obersten",
+   "von Hinrichsdorff",
+   "pułkownik, proszony o wstawiennictwo",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1760-06-03"
+ ],
+ "uwagi": ""
+}

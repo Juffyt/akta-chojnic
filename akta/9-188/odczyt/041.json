@@ -1,0 +1,76 @@
+{
+ "skan": 41,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "39",
+   "tekst": [
+    "Mein lieber Bruder!",
+    "Deine gehabte Fatalité gehet mir nahe, jedoch",
+    "soulagiret mich einige maßen, daß dir gut",
+    "begegnet wird. Ich werde meine Schuldigkeit",
+    "gemes allens anwenden was zu deiner",
+    "loslaßung contribuiren kan, zu dem Ende",
+    "ich an den General v Willich geschrieben, allein",
+    "ob ich zwar Antwort erhalten, so scheint er",
+    "sich nicht unmittelbar in der Sache melliren",
+    "zuwollen, daher ich an den Cammer Rath v",
+    "Woedtke und an die Aubt[...]",
+    "v Schlabberndorffin ~~geschrieben und~~ gebeten",
+    "deine loslaßung durch ihren bruder den",
+    "General v Woedtke in polnischen dienste",
+    "und den Cron Schatz Meister von Flemming",
+    "in Litthauen zu bewirken, da sie beyde",
+    "{nahe} mit uns alliiret so glaube ich Sie werden",
+    "sich die Sache eher als deine Collegen",
+    "die andern Herren Prælaten angelegen",
+    "seyn laßen, als von welchen du dies"
+   ]
+  }
+ ],
+ "streszczenie": "List brata prałata ze Świdwina, część pierwsza: szuka pomocy u krewnych, między innymi u generała von Woedtke w służbie polskiej i u podskarbiego Flemminga na Litwie. Uważa, że zrobią więcej niż koledzy z kapituły.",
+ "osoby": [
+  [
+   "General v Willich",
+   "von Willich",
+   "generał",
+   ""
+  ],
+  [
+   "Woedtke",
+   "von Woedtke",
+   "radca kamery",
+   ""
+  ],
+  [
+   "Schlabberndorffin",
+   "von Schlabrendorff",
+   "krewna, siostra generała von Woedtke",
+   ""
+  ],
+  [
+   "General v Woedtke",
+   "von Woedtke",
+   "generał w służbie polskiej",
+   ""
+  ],
+  [
+   "Flemming",
+   "von Flemming",
+   "podskarbi na Litwie",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1760-05-13"
+ ],
+ "uwagi": "Tytuł pani von Schlabrendorff nieodczytany. Podpis i data na skanie 44."
+}

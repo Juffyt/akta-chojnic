@@ -1,0 +1,53 @@
+{
+ "skan": 57,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "55",
+   "tekst": [
+    "Mein allerlibstes manchen",
+    "Ich lebe alhier in recht große bekumernuß",
+    "umb deine personne. da vorauß unsere",
+    "trouppen alhier allens besetzt haben",
+    "die lieferung so wir zusamen gebracht",
+    "haben ist von unsere leutten wegenomen",
+    "worden, hofe daß Ihr Excelence der",
+    "H(err) general doch die schuld anjezo",
+    "nicht auf Euch legen wirdt und Euch",
+    "bald anhero senden BaKhoff ~~und~~",
+    "ist noch in stettin, und der decany",
+    "in Colberg, BaKhoff will allens",
+    "thun und Eingehen, ich habe auch",
+    "schon Einen brief von fridlandt der",
+    "bruder hat so gleich an den general",
+    "geschrieben um deine befreiung und",
+    "offerirt mich und meine kinder hinzunehmen",
+    "Er will mir pferde auch scher geleit",
+    "von den Russen verschafen, anjezo wirdt"
+   ]
+  }
+ ],
+ "streszczenie": "Kolejny list żony do prałata, bez daty, część pierwsza: w Kamieniu stoi już wojsko pruskie i zabrało zebraną dla Rosjan dostawę. Żona boi się, że generał obwini za to zakładników.",
+ "osoby": [
+  [
+   "BaKhoff",
+   "von Bachoff",
+   "baron, członek kapituły",
+   "Szczecin"
+  ]
+ ],
+ "miejsca": [
+  "Szczecin",
+  "Kołobrzeg",
+  "Mirosławiec"
+ ],
+ "daty": [],
+ "uwagi": "Fridlandt to Märkisch Friedland, zob. skan 53."
+}

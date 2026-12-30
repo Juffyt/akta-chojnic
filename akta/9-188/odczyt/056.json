@@ -1,0 +1,40 @@
+{
+ "skan": 56,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "francuski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "54",
+   "tekst": [
+    "A Monsieur",
+    "Monsieur de Blancken",
+    "burg Prelat du Chapitre de",
+    "Camin",
+    "P. Estaffet",
+    "a",
+    "Conitz"
+   ]
+  }
+ ],
+ "streszczenie": "Adres listu wysłanego sztafetą do prałata von Blanckenburga w Chojnicach.",
+ "osoby": [
+  [
+   "Monsieur de Blancken",
+   "von Blanckenburg",
+   "prałat kapituły, adresat",
+   "Kamień Pomorski"
+  ]
+ ],
+ "miejsca": [
+  "Kamień Pomorski",
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Napis obrócony o 90 stopni."
+}

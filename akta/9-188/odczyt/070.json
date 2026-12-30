@@ -1,0 +1,31 @@
+{
+ "skan": 70,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "francuski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "68",
+   "tekst": [
+    "A Messieurs",
+    "Messieurs les Deputes",
+    "de Camin",
+    "a",
+    "Coniz"
+   ]
+  }
+ ],
+ "streszczenie": "Adres listu Totlebena: do panów deputowanych z Kamienia w Chojnicach. Resztki pieczęci.",
+ "osoby": [],
+ "miejsca": [
+  "Coniz = Chojnice",
+  "Camin = Kamień Pomorski"
+ ],
+ "daty": [],
+ "uwagi": ""
+}

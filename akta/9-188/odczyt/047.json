@@ -1,0 +1,46 @@
+{
+ "skan": 47,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "45",
+   "tekst": [
+    "Er dich bald zu hause komen",
+    "deine kinder seindt gotlob gesundt",
+    "und in Leppin ist noch allens",
+    "gut, schreib doch bald wieder",
+    "antdtwort, Nu mein herze man",
+    "ich kuße dich zu 1000 mallen",
+    "und verbleibe",
+    "dein getreue frau",
+    "deblanKenburg",
+    "Camin",
+    "d(en) 21 May",
+    "1760"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie listu żony, Kamień, 21 maja 1760: dzieci zdrowe, w Leppin wszystko dobrze, „całuję cię tysiąc razy”.",
+ "osoby": [
+  [
+   "deblanKenburg",
+   "von Blanckenburg",
+   "żona prałata, autorka listu",
+   "Kamień Pomorski"
+  ]
+ ],
+ "miejsca": [
+  "Kamień Pomorski"
+ ],
+ "daty": [
+  "1760-05-21"
+ ],
+ "uwagi": ""
+}

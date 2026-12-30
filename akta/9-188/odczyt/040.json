@@ -1,0 +1,84 @@
+{
+ "skan": 40,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "38",
+   "tekst": [
+    "verrichtungen, nach wunsch, und",
+    "unser allerseitigen Vergnü=",
+    "gen auß schlagen, so geben",
+    "gott, das Sie balde beÿ unß",
+    "sind, die guhte Cammerer",
+    "Brockhausen, so mit einer",
+    "jungen tochter entbunden, am",
+    "7n tage Ihrer wochen aber",
+    "zu unsern aller Leidwesen",
+    "mit tode abgegangen, ich",
+    "empfehle mich Ewer Hochwür=",
+    "den gehorsamst und beharre",
+    "mit allem Respect",
+    "Ewer Hochwürden",
+    "Meines Hochgeneigtesten und",
+    "gnädigen Herrn Prælaten",
+    "gantz gehorsamer",
+    "Diener",
+    "Joh: H: Zimmerman",
+    "Das dieser und der Frau Ge=",
+    "mahlin, der Frau Burgerm(eisterin)",
+    "und der Frau Günthern brieffe",
+    "dem bohten in Pohlen von einem",
+    "Russischen Husaren abgenom=",
+    "men, ist zu beklagen, um so mehr",
+    "da Sie in ungewißer hoffnung",
+    "gesetzet werden. Cammin d(en) 21 M:",
+    "in Eyle. 1760",
+    "{Dehm H(errn) Syndicus, H(errn) Burgermeist:}",
+    "{und H(errn) Günthern bitte mein}",
+    "{Compliment zu machen,}"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec listu Zimmermanna i dopisek z 21 maja 1760: żona kamlarza Brockhausena zmarła tydzień po urodzeniu córki. Rosyjski huzar odebrał w Polsce posłańcowi listy żon do zakładników, więc wysłano je ponownie.",
+ "osoby": [
+  [
+   "Joh: H: Zimmerman",
+   "Johann H. Zimmermann",
+   "urzędnik kapituły, autor listu",
+   "Kamień Pomorski"
+  ],
+  [
+   "Brockhausen",
+   "Brockhausen",
+   "żona kamlarza, zmarła w połogu",
+   "Kamień Pomorski"
+  ],
+  [
+   "Frau Günthern",
+   "Günther",
+   "żona zakładnika",
+   "Kamień Pomorski"
+  ],
+  [
+   "Günthern bitte",
+   "Günther",
+   "zakładnik w Chojnicach",
+   "Kamień Pomorski"
+  ]
+ ],
+ "miejsca": [
+  "Kamień Pomorski"
+ ],
+ "daty": [
+  "1760-05-16",
+  "1760-05-21"
+ ],
+ "uwagi": "Pozdrowienia zapisane pionowo na marginesie. Zakładnikami z Kamienia byli więc prałat, syndyk, burmistrz i Günther."
+}

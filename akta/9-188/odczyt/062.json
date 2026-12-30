@@ -1,0 +1,67 @@
+{
+ "skan": 62,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "60",
+   "tekst": [
+    "Eine sehr große geselschafft In den",
+    "heren decany garten von alle",
+    "anwesende heren und Dames Es",
+    "wirdt concert gehalten und Nachgehendts",
+    "soupiret, Er lebt gantz lustig und",
+    "vergnugt und goth weiß wie schlechte",
+    "zeitten wir alhier haben, beÿ uns",
+    "ist gotlob biß datto noch gut",
+    "allens ist fort gereist dein {schwiger} bruder",
+    "mit seiner famillie nach stettin",
+    "Es bleibt keiner, ich ubersende dir",
+    "dem somer roK wunsche daß Er",
+    "gut heruber komt daß Sindicus",
+    "famillie laßen grußen, steinman",
+    "und seine frau seindt hier Es",
+    "ist Ein falscher Bricht wegen daß",
+    "Er solte Ober Proviant meister geworden",
+    "sein alle gute freunde Laßen grußen",
+    "und ich bin stets",
+    "Mein herze man",
+    "deine liebe",
+    "und getreue frau",
+    "deblanKenburg",
+    "Camin",
+    "d(en) 1 Juny",
+    "1760 in Eil."
+   ]
+  }
+ ],
+ "streszczenie": "Koniec listu żony prałata von Blanckenburga (Kamień Pomorski, 1.06.1760). W ogrodzie dziekana koncerty i kolacje, a oni mają złe czasy; wszyscy wyjeżdżają, szwagier z rodziną pojechał do Szczecina. Posyła mężowi letni surdut, przekazuje pozdrowienia od rodziny syndyka i dementuje plotkę o Steinmanie.",
+ "osoby": [
+  [
+   "deblanKenburg",
+   "von Blanckenburg",
+   "żona prałata, nadawczyni",
+   "Camin"
+  ],
+  [
+   "steinman",
+   "Steinman",
+   "wspomniany w liście",
+   "Camin"
+  ]
+ ],
+ "miejsca": [
+  "Camin = Kamień Pomorski",
+  "Stettin = Szczecin"
+ ],
+ "daty": [
+  "1760-06-01"
+ ],
+ "uwagi": ""
+}

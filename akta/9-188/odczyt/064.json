@@ -1,0 +1,57 @@
+{
+ "skan": 64,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "62",
+   "tekst": [
+    "Monsieur mon tres chere frere.",
+    "H(err) bruder schreiben gar gewaltig ungedüldig und bedencken",
+    "nicht, daß man dar mit nichts gewinnet, sondern die",
+    "Umbstande Verschlimmert, es ist gewiß Ein Fatales Maleur",
+    "welches Ein jeder Erkennet, aber die Sachen seindt itzo",
+    "so critisch daß man es mit der grösten behut=",
+    "samkeit treiben muß, wo man es gantz und gar",
+    "nicht Verderben will, die raisons seindt Ihnen nicht bekandt",
+    "wie ich mercke. Ich bin versprochener maßen geweßen",
+    "en compagnie des H: Rexin [?]; aber derjenige hat sich gar",
+    "an alle die Umbstände nicht gekehret, sondern ist höchste",
+    "brouilleret, und haben Ihro Excellen(ce) H(err) General Major",
+    "Graff v Tottleben daß commando immediate von Ihro",
+    "Kay Mayst. Erhalten, und zwar auf die Gracieuste Arth",
+    "wieder des Ersten intention, worüber H(err) bruder also",
+    "ferner schließen können, daß die Sache Eintzig und allein",
+    "bey des H(errn) Graff Excellence zu treiben ist, deshalben",
+    "da ich seinen itzigen aufenthalt alhier nicht habe",
+    "Erfahren können, so hat man auch bis itzo nichts",
+    "tentiren können. Mit dem H(errn) Rex: ist es nicht",
+    "rathsam."
+   ]
+  }
+ ],
+ "streszczenie": "Brat prałata pisze z Gdańska i uspokaja: niecierpliwość tylko pogarsza sprawę. Rozmawiał z panem Rexinem, ale ten jest skłócony, a dowództwo dostał bezpośrednio od cesarzowej Totleben, więc sprawę można załatwić tylko u niego.",
+ "osoby": [
+  [
+   "Rexin",
+   "Rexin (niepewne)",
+   "pośrednik, wspomniany w liście",
+   ""
+  ],
+  [
+   "Graff v Tottleben",
+   "Gottlob Curt Heinrich von Totleben",
+   "generał major rosyjski",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": ""
+}

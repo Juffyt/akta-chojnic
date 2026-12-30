@@ -1,0 +1,59 @@
+{
+ "skan": 52,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "50",
+   "tekst": [
+    "d(en) ~~30~~ {29}t(en) Maji 1760.",
+    "Hochgebohrner Herr Reichs Graff",
+    "Mein Gnädiger Herr",
+    "General Major,",
+    "Ew. Hochreichsgräfl. Excellentz geruhen",
+    "es lediglich den Gesetzen der Noth als",
+    "der stärcksten Gesetzgeberinn zuzuschreiben,",
+    "daß ich mich abermals unterthänigst er",
+    "dreiste, dieses an Höchst dieselben ge",
+    "langen zu laßen. Die lange Gewohn",
+    "heit, täglich auszureiten ist bey mir",
+    "zur Natur geworden, der Abgang dieser",
+    "Bewegung, meine Gemüths= Unruhe,",
+    "und die unaufhörliche Bekümmer",
+    "niß wegen meiner verlaßenen Familie",
+    "haben mir einen hefftigen Ansatz einer",
+    "Schwindsucht zugezogen, wovon der",
+    "trockene Husten {+} und das tägliche Blut",
+    "Spucken untriegliche Kenn= Zeichen",
+    "sind. Ew. Hochreichsgräfl. Excellentz",
+    "sind viel zu gnädig, ~~daß~~ als daß",
+    "dieselbten auf mich uti privatum",
+    "einiges Augenmerck haben sollten,",
+    "~~hoff~~ es zeiget aber auch das hier an",
+    "liegende original ~~brief~~ {+} meiner Frauen",
+    "welches über Rutow [?] hieher gekommen,",
+    "daß meine ~~Herr~~ Collegen für das",
+    "Dom Capitul sich in nichts einlaßen,",
+    "ja ~~mich~~ ohne Anfrage bey der Cam",
+    "mer mich nicht einmahl mit den",
+    "~~erfo~~ nöthigen Verpflegungs Geldern",
+    "{+ die große Mattig}",
+    "{keit}",
+    "{+ Antwordts Schreiben}"
+   ]
+  }
+ ],
+ "streszczenie": "Brudnopis listu prałata z Chojnic do Totlebena, 29 maja 1760, część pierwsza. Skarży się na początki suchot: suchy kaszel, wielkie osłabienie i codzienne plucie krwią. Kapituła nie przysłała nawet pieniędzy na utrzymanie.",
+ "osoby": [],
+ "miejsca": [],
+ "daty": [
+  "1760-05-29"
+ ],
+ "uwagi": "Nazwa miejscowości Rutow niepewna."
+}

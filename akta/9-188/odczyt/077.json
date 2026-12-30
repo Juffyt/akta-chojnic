@@ -1,0 +1,54 @@
+{
+ "skan": 77,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "75",
+   "tekst": [
+    "unter uns noch gesund und ich be",
+    "sonders werde ~~mit~~ von einem hefftigen",
+    "Husten und Bluth Spucken so mitge",
+    "nommen, daß ich zu weilen gantz",
+    "ohnmächtig werde. Hierzu kommt",
+    "die Angst wegen der verlaßenen",
+    "~~Kinder~~ Familien, die Sorge wegen",
+    "ihres Unterhalts und der Verdruß",
+    "welcher einigen von uns durch die",
+    "Eigenthümer der Häuser worinnen",
+    "sie geleget worden, und mir beson",
+    "ders durch den Sergeanten von",
+    "Jaedelmann [?], welchen Ew. Excellentz",
+    "mir doch zum Soulagement ~~zu~~ gegeben",
+    "haben, fast täglich verursachet wird.",
+    "{[...]er bis Coerlin unter einer sichern Escorte von hochbe}",
+    "{[...] vorderhand aber}",
+    "{[...]ircken ~~auch~~ den Sergeanten von Jaedelmann [?]}",
+    "{[...] der letzte Bluths Tropfen von uns soll für Ew. Excellentz und dero}",
+    "{[...] ~~ich ersterbe mit tiefster Ehrfurcht~~ Hochfreyherrliches}",
+    "{[...] Haus zum Opffer seyn und ich werde mit tiefer Submission ersterben}",
+    "{[...]ther mit einer lebendigen Sauve garde von}"
+   ]
+  }
+ ],
+ "streszczenie": "Dolna połowa karty (górna: skan 81). Mało kto z zakładników jest zdrowy, prałat kaszle, pluje krwią i mdleje. Dokuczają im właściciele domów, w których ich zakwaterowano, a jemu także przydzielony do pomocy sierżant. Dopiski na marginesie łączą się z marginesem skanu 81.",
+ "osoby": [
+  [
+   "Sergeanten von",
+   "von Jaedelmann (niepewne)",
+   "sierżant pilnujący prałata w Chojnicach",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Coerlin = Karlino"
+ ],
+ "daty": [],
+ "uwagi": ""
+}

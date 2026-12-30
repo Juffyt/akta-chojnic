@@ -1,0 +1,62 @@
+{
+ "skan": 58,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "56",
+   "tekst": [
+    "Es wohl nicht nöttig sein, ich schreibe",
+    "auch anjezo ~~auch~~ gleich an Ihm daß",
+    "Er selber oder mama möchte hinfahren",
+    "und vor {sich} dich intercediren, mein goth",
+    "waß muß man nicht vor angst auß=",
+    "stehen, der liebe goth Erhalte dich",
+    "gesundt, gieb mir doch baldt Nachricht",
+    "deine kinder kußen dich und alle",
+    "deine gutte freunde hier auf dem",
+    "Dohm, sie sindt schon meist wieder",
+    "alhier weg, der gutte Erliche H(err)",
+    "Zimerman giebt sich alle muhe",
+    "um Euch, den lieben Sindicus gruße",
+    "H(err) steinman ist ober proviantmeister",
+    "geworden, nu mein schatz ich kuße",
+    "dich in gedanKen und verbleibe",
+    "deine getreue frau",
+    "deblanKenburg",
+    "In Crumensee grüße",
+    "sie doch alle von mir"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie listu żony: „mój Boże, ileż trzeba strachu znieść”. Brat lub matka mają pojechać prosić o uwolnienie. Pozdrawia syndyka i rodzinę w Crumensee.",
+ "osoby": [
+  [
+   "deblanKenburg",
+   "von Blanckenburg",
+   "żona prałata, autorka listu",
+   "Kamień Pomorski"
+  ],
+  [
+   "Zimerman",
+   "Johann H. Zimmermann",
+   "urzędnik kapituły",
+   "Kamień Pomorski"
+  ],
+  [
+   "steinman",
+   "Steinmann",
+   "główny prowiantmistrz",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": "Bez daty. Crumensee to Krummensee, może wieś koło Człuchowa."
+}

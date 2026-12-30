@@ -1,0 +1,39 @@
+{
+ "skan": 80,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "78",
+   "tekst": [
+    "d(en) 14t(en) Jun. 1760.",
+    "Hoch und Wohlgebohrner Freyherr",
+    "Mein Höchstgeneigter Herr",
+    "Brigardier",
+    "Ew. Excellentz mir gegebene Proben",
+    "eines gütigen ~~beytrags~~ Wohlwollens",
+    "und dero von jedermann gepriesene",
+    "Leutseeligkeit bringet mich abermals",
+    "zu der Freyheit, mein und meiner",
+    "Gefehrten Elend vor Denenselben un",
+    "terthänig auszuschütten. Wir erfuhren,",
+    "daß die Kayserliche Armee unsere",
+    "Gegend ebenfalls occupiret habe und",
+    "macht[...] also die frohe Hoffnung,"
+   ]
+  }
+ ],
+ "streszczenie": "Początek brudnopisu listu prałata z 14.06.1760 do brygadiera, barona, którego nazwiska nie podano: znowu opisuje nędzę zakładników; zajęcie ich okolicy przez wojsko cesarskie dało im nadzieję na powrót.",
+ "osoby": [],
+ "miejsca": [],
+ "daty": [
+  "1760-06-14"
+ ],
+ "uwagi": "Górna połowa rozdartej karty. Kolejność czytania skanów: 80, 76, 81, 77, 82, 78, 83, 79."
+}

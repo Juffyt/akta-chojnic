@@ -1,0 +1,39 @@
+{
+ "skan": 51,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "francuski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "49",
+   "tekst": [
+    "Monsieur",
+    "Monsieur de Blanckenburg",
+    "Prælat au grand Chapitre",
+    "de Camin present",
+    "a",
+    "Conitz"
+   ]
+  }
+ ],
+ "streszczenie": "Adres na liście brata: do pana von Blanckenburga, prałata wielkiej kapituły w Kamieniu, obecnie w Chojnicach.",
+ "osoby": [
+  [
+   "Blanckenburg",
+   "von Blanckenburg",
+   "prałat kapituły, adresat",
+   "Kamień Pomorski"
+  ]
+ ],
+ "miejsca": [
+  "Kamień Pomorski",
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Napis obrócony o 90 stopni. Ślady pieczęci lakowej."
+}

@@ -1,0 +1,62 @@
+{
+ "skan": 67,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "65",
+   "tekst": [
+    "Leppin und Rog zow [?] fußfällig",
+    "~~an. Meine~~ und desto zuversicht",
+    "licher an, da Ew. Hochgräflichen",
+    "Excellentz mir beydes zu ver",
+    "sprechen gütigst geruhet haben auch",
+    "von meinem Elende, meiner",
+    "Bekümmerniß und dem",
+    "Jammer meiner Familie durch",
+    "den Burgemeister Goeden nähern",
+    "Unterricht huldreich werden einge",
+    "zogen haben. Die Größe davon {+}",
+    "würde mich zwar ohnfehlbar ins",
+    "Grab meine Familie aber ins",
+    "Verderben bringen. ~~Jedoch~~ {Aber [?]} Ew.",
+    "Hochgräfl. Excellentz weltbekannte",
+    "Großmuth und schon geprüfte",
+    "Leutseeligkeit giebt mir Trost",
+    "in meinem Jammer. Ich ver",
+    "hoffe also unterthänigst keine",
+    "Fehlbitte zu thun, versichere daß",
+    "wiedrigenfalls ~~meine~~ {unsere} arme",
+    "Frauens Höchstdenenselben per",
+    "sönlich zu Fuße fallen und",
+    "nicht eher, als bis sie ihre Män",
+    "{ner} wieder erhalten {mit flehen} nachlaßen",
+    "werden, und verharre mit",
+    "tiefstem Respect.",
+    "{+ und ~~deßen~~ {deren} längere}",
+    "{Dauer}"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie brudnopisu, którego początek jest na skanie 68. Prałat powołuje się na wyjaśnienia burmistrza Goedena i ostrzega, że w razie odmowy żony zakładników same padną generałowi do nóg i nie ustąpią, póki nie odzyskają mężów.",
+ "osoby": [
+  [
+   "Burgemeister Goeden",
+   "Goeden",
+   "burmistrz",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Leppin = Lepino",
+  "Rog zow [?] = prawdopodobnie Rogzow, Rogowo koło Białogardu"
+ ],
+ "daty": [],
+ "uwagi": "Karty 65 i 66 leżą w odwrotnej kolejności: tekst zaczyna się na skanie 68."
+}
