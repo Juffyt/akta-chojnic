@@ -1,0 +1,402 @@
+{
+ "skan": 124,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, formuły łacińskie",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "228",
+   "tekst": [
+    "sich aller ferneren Anforderungen mit seinen Successoren",
+    "in allen zukommenden Zeiten begiebet und sich deßwegen",
+    "nichts vorbehält, krafft seiner persönlichen ausdrücklichen",
+    "Verlautbahrung.",
+    "Actum Conicii in Congressu Trium Ordinum",
+    "die 25 Februarii Anno 1746.",
+    "Ordnungen",
+    "revidiren die Taxe",
+    "nach der von E. E.",
+    "Rath gemachten",
+    "balance der",
+    "Einnahme und",
+    "Ausgabe der",
+    "Stadt,",
+    "und laudiren.",
+    "Demnach E. Wohl(Edler) Rath einer genauen Untersuchung",
+    "der Einnahme und Ausgabe dieser Stadt gethan, und",
+    "selbige folgendergestalt befunden worden:",
+    "Einnahme der Stadt. | Ausgabe der Stadt.",
+    "Bier und Brandtwein Accise 4500 | Provision von dem Capital der f",
+    "Becker v. Fleischer Accise .. 168. | Stadt Schuld von 77789 f. .. 4531-",
+    "Wein accise 40. | Kopffgeld an die Cron Armeè in",
+    "Mohnatsgeld 700. | zweÿen[?] rathen 4000.",
+    "Grund Zinsen 60. | Brodgeld v. andere Zinsen nach dem",
+    "Rahmgeld 21. | Schloß 1625-",
+    "Tuchmacher Pacht 120. | Contentationgeld beÿ Quittung 24-",
+    "Arende vom Ziegel[?] 120. | Kopffgeld an Cron Armeè von",
+    "Höcker. v. Töpffer[?] geld 30 | der Mühle zum Funkiel[?] 9",
+    "Zinß von Stadt Krüge[?] 50. | der H. Præpositus 230-",
+    "Schanck Geld von 4 Krügen 40 | beÿde Herren Pastores 310-",
+    "Vorstädter zum Brodgeld 240. | der H. Notarius 250-",
+    "dieselben zum Kopffgeld 120. | beÿde Hn. Collegæ Scholæ 218.",
+    "Kopff Geld vom Gesinde 250. | der Stadt Musicus 90.",
+    "Kuh- v. Schwein Geld 100. | beÿde Stadtdiener 129.",
+    "Wachen Geld von Brauern | der Wettdiener 50.",
+    "und Taglöhnern 300. | beÿde Nachtwächter 41.",
+    "Dütchen Geld von den Grün= | der Kuhhirte 45.",
+    "den der Taglöhner 60. | der Schwein Hirt 30.",
+    "Suma der Einnahme 6925 f | der Raths[?]-Hirt 12.",
+    "noch jährlich darzu gezahlt wird 6449 | der Wald Knecht 50.",
+    "Suma 13374 | Zum Mühlen Bau 300.",
+    "Bleibt annoch übrig der Stadt 635. | Außerordentliche Aus=",
+    "| gaben beÿ der Stadt 500.",
+    "| Suma der Ausgabe f 12744[?]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "229",
+   "tekst": [
+    "Alß haben sämtl. Löbl. Ordnungen die unter dem 18",
+    "September Ao 1744 ratione Nahrungs-Gelder ge=",
+    "faßete[?] Schlüße[?] revidiret, und laut itzigen Umbstän=",
+    "den der Bürgerschafft dergestalt geändert, daß vermö=",
+    "ge der gefundenen balance der Einnahme und Aus=",
+    "gabe in diesem gegenwärtigen Jahre contribuiret wer=",
+    "den solle wie folget. f",
+    "1. H. Burgermstr Lesse 300. | 25. verwittibte Frau Fechtme[?]=",
+    "2. Hr Burgermstr Goedtke an= | rin anstat 60 40.",
+    "statt 300 250. | 26. H. Weber 60.",
+    "3. Hr George Lesse 300 | 27. H. Lichterberg[?] 60.",
+    "4. H. Joann Vilelm Hilleÿ 300. | 28. H. Ludwig Adam anstat 80 20.",
+    "5. H. Jeremias Lesse anstatt | 29 E. Peter Schmiedt 70.",
+    "300 400. | 30. Ehreng. Steinhauer 60.",
+    "6. H. Kupisch 140. | 31 E. John 60",
+    "7. H. Klevert 140 | 32 E. Friedrich Kohls 33.",
+    "8. H. Jahncke 140. | 33 E. Haase der Schuster 80.",
+    "9. H. Schönig 140. | 34. E. Hennig anstatt 90 80.",
+    "10. H. König 80. | 35. E. Heiniger[?] der Töpffer",
+    "11. H. Koch anstatt 200 180. | anstatt 60 70.",
+    "12. H. Ewerbeck 140 | 36. Ehreng. Bötze[?] senior 50.",
+    "13. H. Esaias Senff anstatt | 37. Ehrb. Christian Schmiedt Tuchscher 70.",
+    "160 180. | 38. H. Mosolf anstatt 40 50.",
+    "14. H. Leinert[?] anstatt 140 120. | 39 Ehrb. Matthias Fleischhauer",
+    "15. H. Flittgarbe[?] 140. | anstat 40 50.",
+    "16 Ehreng. Korn 100. | 40. E. Ephraim Fleischhauer",
+    "17 verwitt. Fr. Hilleÿin anstatt | anstat 35 40",
+    "90 60. | 41= Hutt senior 40.",
+    "18 H. Paul Senff anstatt 150 160. | 42= Hutt iunior anstat 50 60",
+    "19 Ehreng. Zachert 80 | 43= Klein anstat 70 80.",
+    "20. verwitt. Fr. Wernerin 130. | 44 = Haseman d(er) Schneid(er) 40",
+    "21. Ehreng. Hehnert[?] 90. | 45= Weller[?] 35.",
+    "22 H. Felsch 120. | 46 = Wohlehrb.[?] Lübnau 40.",
+    "23 Ehreng. Klebe 90. | 47 Ehrb. Stabusch 35.",
+    "24. Herr Præsident Kohls 60. | 48 = Lötzer 50."
+   ]
+  }
+ ],
+ "streszczenie": "Koniec kwitu Heÿdenreicha dla Ludwiga Adama. Na zgromadzeniu trzech ordynków 25 lutego 1746 r. rada przedstawia bilans dochodów (6925 f oraz 6449 f dopłacanych rocznie, razem 13374 f) i wydatków miasta, a ordynki zmieniają uchwałę z 18 września 1744 r. o składce od mieszczan (Nahrungs-Gelder). Na prawej stronie początek nowej listy płatników (nr 1–48) z kwotami, przy części z dawną stawką („anstatt”).",
+ "osoby": [
+  [
+   "Burgermstr Lesse",
+   "Johann Mathias Lesse",
+   "burmistrz, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "George Lesse",
+   "George Lesse",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Joann Vilelm Hilleÿ",
+   "Joann Wilhelm Hiller",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Jeremias Lesse",
+   "Jeremias Lesse",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Kupisch",
+   "Michael Kupisch",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Klevert",
+   "Johann Albert Klevert",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Jahncke",
+   "Jahncke",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Schönig",
+   "David Wilhelm Schöning",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "König",
+   "König",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Koch",
+   "Koch",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Ewerbeck",
+   "Ewerbeck",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Esaias Senff",
+   "Esaias Senff",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Leinert[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Flittgarbe[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Korn",
+   "Korn",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Hilleÿin",
+   "Hilley",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Paul Senff",
+   "Paul Senff",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Zachert",
+   "Zachert",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Wernerin",
+   "Werner",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Hehnert[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Felsch",
+   "Felsch",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Klebe",
+   "Kleben",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Præsident Kohls",
+   "Martin Kohls",
+   "prezydent, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Fechtme[?]=",
+   "",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Weber",
+   "Weber",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Lichterberg[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Ludwig Adam",
+   "Ludwig Adam",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Peter Schmiedt",
+   "Peter Schmiedt",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Steinhauer",
+   "Steinhauer",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "John",
+   "John",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Kohls",
+   "Friedrich Kohls",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Haase der Schuster",
+   "Haase",
+   "szewc, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Hennig",
+   "Hennig",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Heiniger[?]",
+   "",
+   "garncarz, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Bötze[?] senior",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Christian Schmiedt",
+   "Christian Schmiedt",
+   "postrzygacz sukna, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Mosolf",
+   "Mosolf",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Matthias Fleischhauer",
+   "Mathias Fleischhauer",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Ephraim Fleischhauer",
+   "Ephraim Fleischhauer",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Hutt senior",
+   "Hutt",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Hutt iunior",
+   "Hutt",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Klein",
+   "Klein",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Haseman",
+   "Haseman",
+   "krawiec, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Weller[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Lübnau",
+   "Lübnau",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Stabusch",
+   "Starbusch",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Lötzer",
+   "Loetzer",
+   "płatnik składki",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1746-02-25",
+  "1744-09-18"
+ ],
+ "uwagi": "Pierwsze cztery wiersze lewej strony kończą wpis z 22 lutego 1746 r. ze skanu 123. Lista płatników zapewne ciągnie się na skanie 125. Nagłówek na lewym marginesie tą samą ręką („Ordnungen revidiren die Taxe nach der von E. E. Rath gemachten balance der Einnahme und Ausgabe der Stadt, und laudiren.”) wpisano jako zwykłe wiersze przed wpisem; jego wiersze 2–3 są grubo poprawione. Obie strony mają układ dwukolumnowy: w zapisie kreska „|” oddziela lewą kolumnę od prawej, a rzędy kropek między nazwą i kwotą pominięto; pozycja zajmująca dwa wiersze w jednej kolumnie stoi w dwóch kolejnych wierszach zapisu. Znak nad kolumnami kwot to „f” (floren). W sumie wydatków ostatnie cyfry są przekreślone lub poprawione (czytam 12744[?]; z rachunku 13374 − 635 wynikałoby 12739). Numery porządkowe 1–24 częściowo giną w zszyciu, uzupełniono je z kolejności. Skróty tytułów przed nazwiskami: H. = Herr, Ehreng. = Ehrengeachter[?], E. i Ehrb. = Ehrbar. Nazwiska porównano z listą z 18 września 1744 r. (skan 090): tu wyraźnie Jahncke, Ewerbeck, Korn, Felsch, Klebe, które tam odczytano niepewnie inaczej. Niepewne: Leinert[?] (możliwe Reinert/Weinert), Flittgarbe[?], Hehnert[?], Fechtme[?]=rin, Lichterberg[?] (możliwe Luchterberg), Heiniger[?], Bötze[?] (możliwe Götze), Weller[?]; w wydatkach „zweÿen[?] rathen”, „Funkiel[?]”, „Raths[?]-Hirt”, w dochodach „Ziegel[?]”, „Töpffer[?] geld” (pierwsza litera poprawiona). „Stabusch” napisane bez r (forma Starbusch). Pisarz: notariusz Christoph Bieber. Numery kart ołówkiem: 228, 229."
+}
