@@ -210,7 +210,7 @@ Co jeszcze sprawdzono 27 grudnia 2026:
 
 | Co | Gdzie | Uwagi |
 |---|---|---|
-| **Johann Daniel Tietz, „Die gänzliche Ergebung der Lande Preußen an Polen, mittelst des A. 1466, nach der Einnahme von Conitz (…) geschlossenen Friedens”**, Wittenberga 1766 | [Halle](https://opendata.uni-halle.de/handle/1981185920/74098), 23 skany, 16 stron druku | napisane na 300-lecie pokoju toruńskiego dla rady miasta. Domena publiczna |
+| **Johann Daniel Tietz, „Die gänzliche Ergebung der Lande Preußen an Polen, mittelst des A. 1466, nach der Einnahme von Conitz (…) geschlossenen Friedens”**, Wittenberga 1766 | [Halle](https://opendata.uni-halle.de/handle/1981185920/74098), 23 skany, 16 stron druku | napisane na 300-lecie pokoju toruńskiego dla rady miasta. Domena publiczna. [Przepisane w całości](ksiazki/tietz-1766/README.md) |
 | J. F. Plessing, życzenia na ślub Bennwitz–Senff w Chojnicach, 25 stycznia 1776 | [Halle](https://opendata.uni-halle.de/handle/1981185920/78339), 2 karty | domena publiczna |
 | J. F. Plessing, wiersz na ślub J. C. Hessego z Renatą Christiną Senff w Chojnicach, 11 listopada 1777 | [Halle](https://opendata.uni-halle.de/handle/1981185920/69369), 2 karty | domena publiczna |
 | Mapa Pomorza „La Pomerelle tant deca que delà la reviere de Vistule…”, ok. 1566 | [Europeana, oryginał w Bibliotece Narodowej Francji](https://www.europeana.eu/en/item/9200517/ark__12148_btv1b525113847) | nie sprawdzono, czy zaznaczono na niej Chojnice |

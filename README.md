@@ -79,6 +79,8 @@ Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md). Co zd
 
 [Uppenkamp, historia Chojnic, 1873](ksiazki/uppenkamp-1873/README.md): druk z domeny publicznej, przepisany w całości, osobno od akt.
 
+[Tietz o zdobyciu Chojnic i pokoju z 1466, druk z 1766](ksiazki/tietz-1766/README.md): też przepisany w całości.
+
 ## Dawne gazety
 
 [Rosyjski generał zaskoczony w Chojnicach, 1759](gazety/1759-02-28-wienerisches-diarium.md): wiadomość z gazety wiedeńskiej.
