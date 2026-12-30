@@ -1,0 +1,107 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "16",
+   "tekst": [
+    "nae Vladislaviensis Klägeren an einem, und",
+    "dem Ehrb. Johann Christian Bertram Bürger(n)",
+    "und Tuchscherern allhier Beklagten am an-",
+    "dern Theil eine Schuldforderung von 200 f pr.",
+    "nebst denen 1½ jährigen versessenen Interess(en)",
+    "von 18 f betreffende wird erkandt; Obwohl",
+    "Beklagter nicht allein die Schuld zuständig",
+    "ist, sondern auch selbige zubezahlen und Klä-",
+    "geren Klagloß zustellen sich nicht weigert;",
+    "In Ansehung aber dieser itzigen nahrlosen",
+    "und theuren Zeiten in solche Umbstände ge-",
+    "setzet worden, daß ohngeachtet er mehreren Cre-",
+    "ditoribus mit Schulden verhafftet ist, Er[?] voll-",
+    "kommen Genüge nicht leisten kan und also auff[?]",
+    "seine Gläubiger zu ruffen u. aus dessen ha-",
+    "benden beweg- u. unbeweglichen Güttern",
+    "zubefriedigen sich genöthiget siehet; Alß",
+    "wird selbiger seine Schulden auffzusetzen und",
+    "vor öffentlicher Rechts Banck auf den 29 Tag",
+    "des Mohnaths Novembr. itztlauffenden Jahres",
+    "anzuzeigen imgleichen alle seine beweg- und",
+    "unbewegliche Gütter zuverzeichnen und als-",
+    "dann rechtlichen Entscheids zuerwarten ver-",
+    "pflichtet und verbunden seÿn V. R. W.",
+    "Sub eodem",
+    "Nachdem d(er) Ehrb. Gewerck der Tuchscherer offici-",
+    "ose"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "17",
+   "tekst": [
+    "{Decretum}",
+    "{In Sachen}",
+    "{des Ehrb. Gewercks}",
+    "{der}",
+    "{Tuchscherer.}",
+    "ose an dem heutigen Tage, der laut Rahts",
+    "Acten unter dem 3 Tage des Mohnats Maj[?]",
+    "1740. ihm zuerkandt(en) und bißhero nicht erlegt(en)",
+    "Straffe von 200 Rthlr wegen vorgeladen wor-",
+    "den, selbiges aber in Ansehung daß in",
+    "einem Stücke dem obgesagten Rahts Urthel[?]",
+    "nämlich die Einnehmung des WohlEhrb. Jere-",
+    "mias Lesse geleistet, gebührende(n) Gehorsams",
+    "halber obige Straffe nicht allein zuerlaßen",
+    "sondern auch die in diesem Geschäffte ein-",
+    "gelegte billige Execution abzunehmen",
+    "demüthigst gebehten; Alß hat E. E. W. W.",
+    "Raht selbigem demüthigen Ansuchen umb",
+    "derer gäntzlichen Ruin u. Untergang nicht",
+    "zubefördern hiemit aus Obrigkeitlicher",
+    "Macht und Gewalt zwar nachgegeben",
+    "und die Execution nach abgelegter Exe-",
+    "cutions-Gebühr und Entrichtung vor die",
+    "vielfältigen und die lange Zeit durch verur-",
+    "sachte und erwachsten[?] Versäumniß derer",
+    "10 Rthlr abzunehmen hiedurch erkandt. Doch",
+    "also und dergestalt daß obigem Decreto aber[?]-",
+    "mahl so offt es die Noth erheischen würde sich",
+    "gehorsamlich unterwerffen. Übrigens wird",
+    "sich E. Ehrb. Gewerck der Tuchscherer dahin zu-",
+    "bearbeiten haben daß zwisch(en) demselben an",
+    "einem und obgedachten WohlEhrb. Jeremias",
+    "Lesse"
+   ]
+  }
+ ],
+ "streszczenie": "Rada rozstrzyga 24 października 1741 r. sprawę kustosza katedry włocławskiej (Czapskiego, nazwisko na skanie 13) przeciw Johannowi Christianowi Bertramowi, mieszczaninowi i postrzygaczowi sukna, o dług 200 florenów pruskich z zaległym półtorarocznym procentem 18 florenów: pozwany długu nie przeczy, ale ma wielu wierzycieli, więc ma spisać długi i cały majątek i przedstawić je przed sądem 29 listopada. Tego samego dnia rada na prośbę cechu postrzygaczy sukna darowuje mu karę 200 talarów nałożoną w 1740 r. i zdejmuje egzekucję po opłaceniu jej kosztów i 10 talarów, bo cech przyjął Jeremiasa Lesse na majstra; cech ma z nim żyć w zgodzie (koniec na skanie 15).",
+ "osoby": [
+  [
+   "Johann Christian Bertram",
+   "Johann Christian Bertram",
+   "mieszczanin, postrzygacz sukna, pozwany dłużnik",
+   "Chojnice"
+  ],
+  [
+   "Jeremias",
+   "Jeremias Lesse",
+   "nowy majster cechu postrzygaczy sukna",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Włocławek"
+ ],
+ "daty": [
+  "1741-10-24"
+ ],
+ "uwagi": "Lewa strona zaczyna się w środku wpisu ze skanu 13 (nagłówek z datą 24 października 1741 jest na skanie 13, drugi wpis ma „Sub eodem”); na samym skanie 14 nagłówka z datą nie ma. Wpis o cechu postrzygaczy przechodzi na skan 15. Ostatnie wiersze „ose” i „Lesse” to kustosze. Termin dla Bertrama zapisano tu wyraźnie jako „29 Tag des Mohnaths Novembr.”, a wpis na skanie 16 mówi o „28ste Tag Novembr.”: zostawiam jak w rękopisie. Niepewne: nazwa miesiąca „Maj” w dacie dekretu z 1740 r. (dzień 3 i rok 1740 pewne), słowa „Er”, „auff”, „Urthel”, „erwachsten”, „aber-mahl”. Kwoty 200 f pr., 18 f, 200 Rthlr i 10 Rthlr sprawdzone w powiększeniu."
+}
