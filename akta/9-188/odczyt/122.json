@@ -1,0 +1,97 @@
+{
+ "skan": 122,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "120",
+   "tekst": [
+    "Transp. | 36 rl 2 g(r)",
+    "Transp | 23 rl 4 g(r)",
+    "5 von Slage bis Coeslin | 8 \" 12",
+    "6. von Coeslin bis Coerlin | 5 \" 17",
+    "7. von Coerlin bis Leppin | 2 \" 13",
+    "8. von Leppin bis Greiffenberg | 9 \" 8",
+    "49 \" 6",
+    "{~~Verste~~}",
+    "d. An Diæten. a. wegen der Conitzschen Gefangenschafft",
+    "1. d(em) H(errn) Prælaten von Blanckenburg an Diæten",
+    "für 81 Tage a 2 rthl. | 162",
+    "2. dem Syndico Lietzmann ~~a 81 Tage~~",
+    "für 81 Tage a 1 rl. 8 g(r). | 108 \"",
+    "b. wegen verschiedener anderer Reisen",
+    "3. d(em) H(errn) Decanus von Platen | 57 .",
+    "4. d(em) H(errn) Structuario Egerland | 12",
+    "5. dem Syndico Lietzmann für die",
+    "Reise nach Coerlin zum Fürsten Wol",
+    "Konsky auf 9 Tage nemlich vom",
+    "19t(en) Febr 1762 bis zum 4t(en) Mart. incl. 14 Tage",
+    "a 1 rl. 8 g(r). | 19 \" 8",
+    "6. demselben Diæten vom 9t(en) bis zum",
+    "15t(en) Novbr. 1761. zur Rußischen Armee",
+    "auf 7 Tage | 9 \" 8",
+    "367 \" 16 g(r)",
+    "Summa | 453 ~~rthl~~ [...]",
+    "~~Vor~~ die Richtigkeit vorstehender Rechnung ~~attestire~~ wird",
+    "hierdurch pflichtmäßig attestiret. Die estaffetten Zettel",
+    "sind theils nicht gegeben, ~~the wor~~ theils nach erfolgter",
+    "approbation der Königl. Hochpreißl. Regierung nicht",
+    "asservirt worden. DCammin d(en) 29t(en) Octbr 1764."
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie rachunku ze skanu 121, 29.10.1764: diety za 81 dni „chojnickiej niewoli” dla prałata 162 i syndyka 108 talarów, dalej podróże dziekana, strukturariusza Egerlanda i syndyka do księcia Wołkońskiego w Karlinie (luty–marzec 1762). Razem ok. 453 talarów.",
+ "osoby": [
+  [
+   "Prælaten von Blanckenburg",
+   "von Blanckenburg",
+   "prałat kapituły, były zakładnik",
+   ""
+  ],
+  [
+   "Lietzmann",
+   "Lietzmann",
+   "syndyk kapituły, były zakładnik",
+   ""
+  ],
+  [
+   "von Platen",
+   "von Platen",
+   "dziekan kapituły",
+   ""
+  ],
+  [
+   "Egerland",
+   "Egerland",
+   "strukturariusz kapituły",
+   ""
+  ],
+  [
+   "Fürsten Wol",
+   "Wołkoński",
+   "książę, generał rosyjski",
+   "Coerlin"
+  ]
+ ],
+ "miejsca": [
+  "Conitz = Chojnice",
+  "Coeslin = Koszalin",
+  "Coerlin = Karlino",
+  "Leppin = Lepino",
+  "Greiffenberg = Gryfice",
+  "Cammin = Kamień Pomorski"
+ ],
+ "daty": [
+  "1764-10-29",
+  "1762-02-19",
+  "1762-03-04",
+  "1761-11-09"
+ ],
+ "uwagi": ""
+}

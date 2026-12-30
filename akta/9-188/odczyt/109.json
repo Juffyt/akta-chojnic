@@ -1,0 +1,30 @@
+{
+ "skan": 109,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "francuski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "107",
+   "tekst": [
+    "A Messieurs",
+    "Messieurs Le Doyen et Prelats du grand",
+    "Chapitre de la Cathedrale de Cammin.",
+    "a",
+    "Cammin."
+   ]
+  }
+ ],
+ "streszczenie": "Adres listu von Wylicha: do dziekana i prałatów kapituły katedralnej w Kamieniu Pomorskim. Pismo pionowe, resztki pieczęci.",
+ "osoby": [],
+ "miejsca": [
+  "Cammin = Kamień Pomorski"
+ ],
+ "daty": [],
+ "uwagi": ""
+}

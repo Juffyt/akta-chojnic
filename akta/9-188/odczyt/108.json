@@ -1,0 +1,77 @@
+{
+ "skan": 108,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "106",
+   "tekst": [
+    "Ins. d(en) 4te(n) Mart: 63.",
+    "Hoch Würdige Hoch Wohlgebohrne Herren",
+    "Insonders Hochzu Ehrende Herren.",
+    "Ew. Hoch Würd(en). und Hoch Wohlgeb. ermangele ich nicht auf",
+    "Dero an mich unter den 9ten. vorigen Monaths abge",
+    "laßenes gantz ergebenst in Antworth zu vermelden,",
+    "wie daß ich nicht abgeneigt bin, die 500 fl. oder 333 rl",
+    "8 g(r). von denen Kosten, welche auf die Auslösung des",
+    "H(err)n Prælaten v. Blanckenburg Hoch Würd(en) und des",
+    "Sÿndicus Litzmann, wie beyde von denen Rußen",
+    "als Geiseln nach Conitz mitgenommen worden, ge",
+    "gangen sind, auf die Probsteÿ solchergestallt zu",
+    "übernehmen, wie unter den 9ten. vorigen Monaths,",
+    "mir von Capituls wegen vorgeschlagen worden ist,",
+    "nehmlich, daß ich die 500 fl. oder 333 rl. 8 g(r). von",
+    "meinen Probsteylichen Revenues, biß zu meinem",
+    "Ableben verzinnsen will, sodann aber meine Erben",
+    "zu Tilgung dieser Schuld mehr nicht als nur 100 rthlr",
+    "bezahlen, auch von ihnen dazu nicht mehr gefordert",
+    "werden soll. Als worüber Ew. Hoch Würd(en) und",
+    "Hoch Wohlgeb. mir nur, Capituls wegen, annoch",
+    "eine beglaubte Versicherung {Vorher [?]} zukommen zu laßen,",
+    "belieben wollen.",
+    "Der ich mit aller Hochachtung beharre",
+    "Ew. Hoch Würd. und Hoch Wohlgeb.",
+    "gantz ergebenster diener",
+    "[...]v Wÿlich",
+    "Saalfeld.",
+    "den 8ten Febr:",
+    "1763."
+   ]
+  }
+ ],
+ "streszczenie": "Proboszcz kapituły von Wylich (Saalfeld, 8.02.1763) zgadza się przejąć na dochody probostwa 500 florenów (333 talary 8 groszy) kosztów wykupu prałata i syndyka, których Rosjanie zabrali jako zakładników do Chojnic; będzie płacił odsetki do śmierci, a spadkobiercy dadzą najwyżej 100 talarów.",
+ "osoby": [
+  [
+   "Prælaten v. Blanckenburg",
+   "von Blanckenburg",
+   "prałat kapituły, były zakładnik",
+   ""
+  ],
+  [
+   "Litzmann",
+   "Lietzmann",
+   "syndyk kapituły, były zakładnik",
+   ""
+  ],
+  [
+   "v Wÿlich",
+   "von Wylich",
+   "proboszcz kapituły kamieńskiej, nadawca",
+   "Saalfeld"
+  ]
+ ],
+ "miejsca": [
+  "Conitz = Chojnice"
+ ],
+ "daty": [
+  "1763-02-08",
+  "1763-03-04"
+ ],
+ "uwagi": ""
+}

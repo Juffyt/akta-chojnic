@@ -1,0 +1,76 @@
+{
+ "skan": 112,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "110",
+   "tekst": [
+    "Als die Königl. Hochpreißl. Regierung unterm",
+    "27.ten Sept a c aufs neue Subscriptum excitiret,",
+    "die demselben aufgetragen Untersuchung in Sachen",
+    "der samtlichen Cam̄inschen Capituls Dorfer wieder das",
+    "Hochwürdige Dohm Capitul wegen der prætendirten",
+    "Vergütigung rati der Rußl. Reise nach Conitz aufs",
+    "schleunigste vorzunehmen, und Relation einzusen",
+    "den: So werden die sam̄tlichen Cam̄inschen Capituls Dör",
+    "fer hindurch vi Com̄issorii citiret und vorgeladen d(en) 24te(n)",
+    "Octobr als Mittwoch nach d(en) 18ten Trinit Son̄tag",
+    "Morgens um 9 Uhr coram Com̄issione in Cam̄in",
+    "in des H(er)rn Structuarii Egerlands Wohnung",
+    "unausbleiblich mit einen Rechterfahrnen Assistenten,",
+    "der ihre Nothdurft ordentlich ad Protocollum an",
+    "zeigt, zu erscheinen und die Versuchung der Güte,",
+    "in deren Entstehung aber deren Instruirung zur",
+    "Decision der Königl. Regierung zu gewärtigen Wor",
+    "nach sie sich gebuhrent zu achten Siegl. Nutelwitz [?]",
+    "d(en) 15ten Octobr 1764.",
+    "(L.S.) G. W. v. Lettow",
+    "Commissarius",
+    "Vorstehendes muß von Dorff zu Dorf gehen und",
+    "Coeselitz muß es ohnfehlbar wieder herein schicken",
+    "es muß auch ein jeder Schultze hier hinten ver",
+    "zeichnen, daß und wenn {er} es erhalten hat.",
+    "Cammin d(en) 17t(en) Octbr. 1764.",
+    "HLietzmann"
+   ]
+  }
+ ],
+ "streszczenie": "Komisarz von Lettow wzywa wszystkie wsie kapitulne na 24.10.1764 do Kamienia, do domu strukturariusza Egerlanda, w sprawie zwrotu kosztów „rosyjskiej podróży do Chojnic”. Syndyk Lietzmann poleca przekazywać pismo od wsi do wsi, a sołtysi mają na odwrocie poświadczyć odbiór.",
+ "osoby": [
+  [
+   "Egerlands",
+   "Egerland",
+   "strukturariusz (zarządca budowli) kapituły",
+   "Cammin"
+  ],
+  [
+   "v. Lettow",
+   "von Lettow",
+   "tajny radca, komisarz",
+   ""
+  ],
+  [
+   "HLietzmann",
+   "Lietzmann",
+   "syndyk kapituły",
+   "Cammin"
+  ]
+ ],
+ "miejsca": [
+  "Conitz = Chojnice",
+  "Cammin = Kamień Pomorski"
+ ],
+ "daty": [
+  "1764-10-15",
+  "1764-10-17",
+  "1764-10-24"
+ ],
+ "uwagi": ""
+}

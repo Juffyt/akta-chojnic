@@ -1,0 +1,45 @@
+{
+ "skan": 116,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "114",
+   "tekst": [
+    "Copia",
+    "Vor eine Estaffette nach Cammin sind",
+    "7 rthlr richtig bezahlt Coslin [?] d(en) 25 febr 1762",
+    "PostAmt",
+    "Das Vorstehende quittung mit dem original gleich",
+    "lautend, solches wird hiemit attestiret.",
+    "Coerlin d(en) 27 febr 17[...]",
+    "[...]Backmann",
+    "Post Secretair hieselbst"
+   ]
+  }
+ ],
+ "streszczenie": "Odpis pokwitowania: 25.02.1762 zapłacono 7 talarów za sztafetę do Kamienia Pomorskiego; zgodność poświadcza sekretarz poczty w Karlinie, 27.02.",
+ "osoby": [
+  [
+   "Backmann",
+   "Backmann (niepewne)",
+   "sekretarz poczty",
+   "Coerlin"
+  ]
+ ],
+ "miejsca": [
+  "Cammin = Kamień Pomorski",
+  "Coerlin = Karlino"
+ ],
+ "daty": [
+  "1762-02-25",
+  "1762-02-27"
+ ],
+ "uwagi": "Pieczęć zasłania koniec daty; rok 1762 jak w skanie 118. Nazwa pierwszego urzędu niepewna (Koszalin albo Karlino)."
+}

@@ -1,0 +1,66 @@
+{
+ "skan": 120,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "118",
+   "tekst": [
+    "Vorzeiger dieses des Brauers und Kauff-",
+    "mans H(errn) George Mærtens Knecht Namens",
+    "Joseph Fischer wird mit einem versiegel-",
+    "ten Briefe, welcher gestern Abends ~~auf~~ {mit} der",
+    "Post angekom̄en und an den Prælaten des",
+    "Stifts Camin H(errn) v. Blankenburg Hochwohlgeb.",
+    "adressirt ist, nach Conitz gesandt. Weil",
+    "nun hiesiges Post-Amt ersuchet worden",
+    "diesen Brief an Ort und Stelle zu befor-",
+    "dern: So werden alle und jede nach Stan-",
+    "des Gebühr und Würden, denen dieses",
+    "vorgezeiget wird, gehorsamst gebeten,",
+    "vorbenanten Knecht frey und unge",
+    "hindert nebst seinem bey sich habenden",
+    "Pferde pass- und repassiren zu lassen.",
+    "Bütow d(en) 28t(en) May 1760",
+    "Bürgermeister",
+    "und Rath."
+   ]
+  }
+ ],
+ "streszczenie": "Przepustka wystawiona przez burmistrza i radę Bytowa 28.05.1760: Joseph Fischer, parobek piwowara i kupca George'a Märtensa, wiezie konno do Chojnic zapieczętowany list dla prałata von Blankenburga; prosi się o przepuszczenie go w obie strony.",
+ "osoby": [
+  [
+   "George Mærtens",
+   "George Märtens",
+   "piwowar i kupiec",
+   "Bütow"
+  ],
+  [
+   "Joseph Fischer",
+   "Joseph Fischer",
+   "parobek, posłaniec do Chojnic",
+   "Bütow"
+  ],
+  [
+   "v. Blankenburg",
+   "von Blanckenburg",
+   "prałat, adresat listu",
+   "Conitz"
+  ]
+ ],
+ "miejsca": [
+  "Bütow = Bytów",
+  "Conitz = Chojnice",
+  "Camin = Kamień Pomorski"
+ ],
+ "daty": [
+  "1760-05-28"
+ ],
+ "uwagi": ""
+}

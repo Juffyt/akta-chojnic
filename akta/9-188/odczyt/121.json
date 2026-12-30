@@ -1,0 +1,93 @@
+{
+ "skan": 121,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "119",
+   "tekst": [
+    "Designation der Diæten und Auslagen, welche das",
+    "Dom Capitul Cammin so wol wegen der d(en) 18t(en) Apr. 1760",
+    "aus deßen Mitteln nach Conitz durch die Rußen ge",
+    "schleppten Geißeln als auch wegen einiger zur Rußischen",
+    "Armee oder sonst geschehenen nothwendigen Reisen",
+    "~~zu~~ von der totalitæt zu fordern hat und zwar",
+    "a. An Estaffetten Geld",
+    "1. d(en) 16t(en) Apr. 1760. nach Colberg an d(es) H(errn) Decani von",
+    "Platen Hochwürden wegen der ~~gefor~~ sub eod. dato",
+    "geforderten starcken Lieferung | 2 rl 6 g(r)",
+    "2. d(en) 8t(en) Jun. [?] bey der retour von Conitz muste",
+    "an estaffetten Geld bezahlet werden ~~[...]~~ | 5 \"",
+    "{d(en) 16t(en) Apr.}",
+    "3. für eine estaffette von Cammin bis Stettin",
+    "an des Hertzogs von Bevern Durchl. | 5 \" 12",
+    "4. für eine estaffette von Butow bis Conitz",
+    "d(en) 8t(en) Maji | 3 \" 12",
+    "5. Eod. von Neuen Stettin bis Conitz | 3 \" 12.",
+    "6. für 4 estaffetten sind nach und nach von",
+    "Cammin bis Naugardt bezahlet worden | 8 \"",
+    "27 \" 18",
+    "b. an bothen lohn",
+    "1. d(en) 23t(en) Apr. von Conitz bis Crummensee | 22 g(r)",
+    "2. d(en) 3t(en) Maji von Conitz bis Meseritz | 1 rl 2 \"",
+    "3. d(en) 5t(en) ej. bothen lohn nach Crummensee | – \" 12",
+    "4. d(en) 23t(en) ej. bothen lohn nach Neuen Stettin. | 1 \" 12",
+    "5. d(en) 25t(en) ej. bothen lohn nach Cujahn | – \" 20",
+    "noch dem bothen | – \" 4",
+    "6. d(en) 18t(en) Jun. bothen lohn nach Coerlin",
+    "und Belgardt | 3 \" 8",
+    "8 rl. 8 g(r)",
+    "c. An extra Post Geld",
+    "1. d(en) 18t(en) Apr: ~~d(en) 18t(en) Apr.~~ in Neuen Stettin | 1 rl 4 g(r)",
+    "{~~zu Rummelsburg für die extra Post~~}",
+    "2. d(en) 28t(en) Jun. von Conitz bis Rummelsburg | 14 \"",
+    "3. ~~Eod.~~ von Rummelsburg bis Farbezin | 5 \"",
+    "4. von Farbetzin bis Slage | 3",
+    "Latus | 23 rl 4",
+    "Latus | 36 rl 2"
+   ]
+  }
+ ],
+ "streszczenie": "Brudnopis rachunku kapituły dla prowincji (1764): koszty zakładników „zawleczonych przez Rosjan do Chojnic” i innych podróży do armii rosyjskiej. Sztafety, m.in. do księcia von Bevern w Szczecinie, posłańcy z Chojnic, poczta nadzwyczajna w drodze powrotnej.",
+ "osoby": [
+  [
+   "Decani von",
+   "von Platen",
+   "dziekan kapituły",
+   ""
+  ],
+  [
+   "Hertzogs von Bevern",
+   "książę August Wilhelm von Braunschweig-Bevern",
+   "gubernator Szczecina",
+   "Stettin"
+  ]
+ ],
+ "miejsca": [
+  "Cammin = Kamień Pomorski",
+  "Conitz = Chojnice",
+  "Colberg = Kołobrzeg",
+  "Stettin = Szczecin",
+  "Butow = Bytów",
+  "Neuen Stettin = Szczecinek",
+  "Naugardt = Nowogard",
+  "Crummensee = Krzemieniewo",
+  "Cujahn = Kujan",
+  "Coerlin = Karlino",
+  "Belgardt = Białogard",
+  "Rummelsburg = Miastko"
+ ],
+ "daty": [
+  "1760-04-16",
+  "1760-04-23",
+  "1760-05-03",
+  "1760-06-28"
+ ],
+ "uwagi": "Data „18 Apr. 1760” w nagłówku nie zgadza się z rachunkiem (wyjazd 14 kwietnia); niektóre daty w brudnopisie są niewyraźne. Na skanie 117 w tym samym miejscu jest Stargard zamiast Nowogardu."
+}

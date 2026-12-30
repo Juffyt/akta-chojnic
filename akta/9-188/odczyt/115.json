@@ -1,0 +1,28 @@
+{
+ "skan": 115,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "113",
+   "tekst": [
+    "Estaffette",
+    "nach",
+    "Conitz"
+   ]
+  }
+ ],
+ "streszczenie": "Podpis na odwrocie druku ze skanu 114: „Sztafeta do Chojnic”.",
+ "osoby": [],
+ "miejsca": [
+  "Conitz = Chojnice"
+ ],
+ "daty": [],
+ "uwagi": ""
+}

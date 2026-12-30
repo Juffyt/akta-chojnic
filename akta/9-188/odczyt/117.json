@@ -1,0 +1,95 @@
+{
+ "skan": 117,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "115",
+   "tekst": [
+    "Von der übergebenen Rechnung würden, von der totalitæt des Landes",
+    "Zu vergütigen, und die Rechnung an die Land Stube ein Zu reichen seyn.",
+    "An Estaffetten Geldern.",
+    "1. Nach Colberg d(en) 16t(en) April 1760 | 2 . 6",
+    "2. Von Leppin d(en) 28t(en) Jun: | 5 – \"",
+    "3. Vor 1 Estaffette nach Stettin | 5 – 12",
+    "4. Von Butow bis Conitz | 3 – 12",
+    "5. Von Neustettin bis Conitz | 3 – 12.",
+    "6. Vor 4 Estaffetten nach Stargardt | 8 – \" | 27 . 18.",
+    "An Bothenlohn.",
+    "Nach Crumensee Bothenlohn | \" – 22",
+    "Nach Meseritz | 1 – 2",
+    "Nach Crumensee | \" – 12",
+    "nach Neustettin | 1 – 12",
+    "Von Cujahn | \" – 20",
+    "nach | \" – 4",
+    "Nach Cörlin und Belgardt | 3 – 8 | 8 – 8.",
+    "An Extra Post Geldern",
+    "d(en) 18t(en) April | 1 – 4.",
+    "d(en) 28t(en) Jun: nach Rumelsburg | 14 – \"",
+    "Von Rumelsburg bis Farbtzin | 5 – \"",
+    "Von Farbtzin bis Schlage | 3 – \"",
+    "Von Schlage bis Cöslin | 8 – 12.",
+    "Von Cöslin bis Corlin | 5 – 17",
+    "Von Cörlin bis Leppin | 2 – 13",
+    "Von Leppin bis Greiffenberg | 9 – 8",
+    "49 – 6.",
+    "NB. müst wohl nach Meilen reducirt werden.",
+    "An Diæten H(err)n Prælat v. Blanckenburg.",
+    "auf 81 Tage a 2 rl. | 162 . \"",
+    "H(err)n Synd: Lietzman a 1 rl. 8 g(r). | 108 – \"",
+    "H(err) Decanus v. Plathen | 57 – \"",
+    "H(err)n Structuario | 12 – \"",
+    "H(err)n Synd. Lietzmann nach Cöslin 9 Tage | 12 – \" | 351",
+    "436 rl. 8 g(r)"
+   ]
+  }
+ ],
+ "streszczenie": "Zestawienie kosztów niewoli prałata, które miałby zwrócić cały kraj (prowincja): sztafety 27 talarów 18 groszy, posłańcy 8 i 8, poczta nadzwyczajna 49 i 6, diety 351. Razem 436 talarów 8 groszy. Widać całą trasę powrotu z Chojnic.",
+ "osoby": [
+  [
+   "v. Blanckenburg",
+   "von Blanckenburg",
+   "prałat kapituły, były zakładnik",
+   ""
+  ],
+  [
+   "Lietzman",
+   "Lietzmann",
+   "syndyk kapituły, były zakładnik",
+   ""
+  ],
+  [
+   "v. Plathen",
+   "von Platen",
+   "dziekan kapituły",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Conitz = Chojnice",
+  "Colberg = Kołobrzeg",
+  "Leppin = Lepino",
+  "Stettin = Szczecin",
+  "Butow = Bytów",
+  "Neustettin = Szczecinek",
+  "Stargardt = Stargard",
+  "Crumensee = Krzemieniewo",
+  "Cujahn = Kujan",
+  "Cörlin = Karlino",
+  "Belgardt = Białogard",
+  "Rumelsburg = Miastko",
+  "Cöslin = Koszalin",
+  "Greiffenberg = Gryfice"
+ ],
+ "daty": [
+  "1760-04-16",
+  "1760-06-28"
+ ],
+ "uwagi": ""
+}

@@ -1,0 +1,61 @@
+{
+ "skan": 114,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "112",
+   "tekst": [
+    "Nachdem an dem hiebey",
+    "kommenden {Schreiben}",
+    "{an Mr de Blanckenburg Hoch[...]}",
+    "zum höchsten gelegen, und solches dannenhero durch eine",
+    "eigene Staffette so wohl zu Nachtszeit als bey Tage von Post zu Post",
+    "aufs schleunigste fortgeschaffet, und darunter bey Vermeidung höch-",
+    "ster Ungnade nichts verabsäumet werden soll; Als werden Seiner",
+    "Königlichen Majestät Post-Meistere, Post-Bediente und sonst jeder-",
+    "männiglich, so hiemit berühret werden, dahin bedacht seyn, daß obi-",
+    "ges Paquet Briefe von Post zu Post an gehörigen Ort und Stelle",
+    "sicher und ohne die geringste Zeit-Verlust bestellet werden möge, und",
+    "damit man sehen könne, welcher Postilion seinen Ritt nicht fleißig",
+    "versehen, um denselben nach Befinden zu behöriger Strafe zu",
+    "ziehen; So wird ein jeder, dem diese Staffette zugebracht wird, der",
+    "Ankunft und wieder Abfertigung derselben auch wie hoch das Reit-",
+    "Gebühr von Ort zu Ort sich beträget, dessen Bezahlung von hier-",
+    "aus erfolgen soll, hierunter verzeichnen. Signatum {Bütow d(en) 28t(en) Maÿ}",
+    "{1760}",
+    "Königl. Preuß. Post-Amt.",
+    "{abgegangen Zu Bütow umb 7 Uhr des Morgends}",
+    "{Reitgebühr biß Conitz pr. 7 Meil(en) 3 rl 12 g(r)}",
+    "{Königl Preüschl Post-Ambt}",
+    "{Es wirdt ergebenst gebeten}",
+    "{Richtige abgabe Zu qvittieren.}",
+    "{Der Estaffetten Zettul wirdt}",
+    "{Zurück erbeten}"
+   ]
+  }
+ ],
+ "streszczenie": "Drukowany list przewozowy sztafety pruskiej poczty (dopiski ręczne w klamrach): list do pana von Blanckenburga wysłano z Bytowa 28.05.1760 o 7 rano do Chojnic, 7 mil, opłata 3 talary 12 groszy. Druk grozi karą pocztylionowi, który by się ociągał.",
+ "osoby": [
+  [
+   "Mr de Blanckenburg",
+   "von Blanckenburg",
+   "adresat, prałat, zakładnik",
+   "Conitz"
+  ]
+ ],
+ "miejsca": [
+  "Bütow = Bytów",
+  "Conitz = Chojnice"
+ ],
+ "daty": [
+  "1760-05-28"
+ ],
+ "uwagi": "Ta sama opłata za sztafetę z Bytowa jest w rachunku prałata (skan 95)."
+}

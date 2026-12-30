@@ -1,0 +1,53 @@
+{
+ "skan": 113,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "111",
+   "tekst": [
+    "Schaarchow den 19t(en) octbr",
+    "nachmittage gekom̄en und",
+    "so gleich ab geschickt",
+    "in Cäeselitz ist Es d(en)",
+    "20t(en) october des Morgens",
+    "um 8 uhr an gekom̄en",
+    "und so gleich wieder abgeschickt",
+    "Jacob Krüger schultz",
+    "Revenow",
+    "Jassow",
+    "Schonhow [?]",
+    "Gristow",
+    "Polchow",
+    "Coeselitz",
+    "des abens um",
+    "5 uhr des Mor",
+    "gens 6 uhr wider ab",
+    "D(en) 19 october um 12 Uhr an gekom",
+    "men und um 1 Uhr wieder weg",
+    "Jassow d(en) 19 october"
+   ]
+  }
+ ],
+ "streszczenie": "Odwrocie wezwania z października 1764: lista wsi kapitulnych (Revenow, Jassow, Schonhow?, Gristow, Polchow, Coeselitz) i poświadczenia, kiedy pismo przyszło i kiedy posłano je dalej. Podpisał się sołtys Jacob Krüger z Coeselitz.",
+ "osoby": [
+  [
+   "Jacob Krüger",
+   "Jacob Krüger",
+   "sołtys",
+   "Coeselitz"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1764-10-19",
+  "1764-10-20"
+ ],
+ "uwagi": ""
+}

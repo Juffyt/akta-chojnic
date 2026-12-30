@@ -1,0 +1,75 @@
+{
+ "skan": 110,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "108",
+   "tekst": [
+    "Cop",
+    "Friderich König in Preußen p",
+    "Geben denen Dorffschafften des Camminschen Dohm-",
+    "Capituls hiebeÿ abschrifftl. zu ersehen was der",
+    "Decanus und residirende Prælaten des Dohm-",
+    "Capituls zu Cammin auf die von eüch geführte",
+    "beschwerden, wegen der Concurrentz zu denen",
+    "Conitzer Reise- und Zehrungs Kosten unterm",
+    "8 hujus einberichtet haben;",
+    "Als nun diese Sache nicht, wie Supplican-",
+    "ten vermeÿnen zum Ressort Unserer hiesi-",
+    "gen Krieges- und Dom. Cammer, sondern",
+    "Unserer hiesigen Regierung gehöret,",
+    "So haben wir Unserm geheimten Rath v Lettow",
+    "aufgetragen nach dem Inhalt des abschrifftl.",
+    "beÿgefügten Commissorii diese Sache zu unter-",
+    "suchen, gütlich wo möglich abzumachen, und",
+    "allenfalß das davon aufgenommene",
+    "Protocoll Unserer hiesigen Regierung ein-",
+    "zusenden. Sigl. Stettin d(en) 9 Mart. 1763",
+    "K. P. P. Regierung",
+    "an",
+    "Die Dorffschafften des",
+    "Camminschen Dohm Capituls",
+    "insin. d(en) 19t(en) ejusd.",
+    "Kirstein."
+   ]
+  }
+ ],
+ "streszczenie": "Odpis: rejencja w Szczecinie, 9.03.1763, powierza tajnemu radcy von Lettowowi zbadanie i w miarę możności ugodowe załatwienie sporu wsi z kapitułą o „chojnickie koszty podróży i utrzymania”.",
+ "osoby": [
+  [
+   "Friderich König",
+   "Fryderyk II",
+   "król Prus",
+   ""
+  ],
+  [
+   "v Lettow",
+   "von Lettow",
+   "tajny radca, komisarz",
+   ""
+  ],
+  [
+   "Kirstein",
+   "Ernst Peter Kirstein",
+   "adwokat wsi kapitulnych",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Conitz = Chojnice",
+  "Stettin = Szczecin",
+  "Cammin = Kamień Pomorski"
+ ],
+ "daty": [
+  "1763-03-09",
+  "1763-03-19"
+ ],
+ "uwagi": ""
+}

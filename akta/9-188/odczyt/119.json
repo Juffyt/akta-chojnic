@@ -1,0 +1,64 @@
+{
+ "skan": 119,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "117",
+   "tekst": [
+    "Greiffenbergischer Creyß",
+    "1761. Vom 9t(en) bis zum 15t(en) Novbr. incl. habe ich auf",
+    "Erfordern Sr. Hochwohlgeb. des Herrn Hauptmanns",
+    "von Woedtken als Senioris des Greiffenbergischen",
+    "Creyßes zur Rußischen Armee gehen müßen,",
+    "um die Wegnehmung zwey drittel von allem Vieh",
+    "abzuwenden und die moderation des dieserhalb",
+    "ergangenen harten Befehls auszuwürcken, wor",
+    "unter es mir denn auch durch Vermittelung und",
+    "Connivence des damaligen Commendanten und",
+    "Obristlieutenants von Kamingk ziemlich ge",
+    "glücket ist. 7 Tage Diæten a 2 fl. – 9 rl 8 g(r).",
+    "DCammin",
+    "d(en) 25t(en) Octbr 1764.",
+    "HLietzmann"
+   ]
+  }
+ ],
+ "streszczenie": "Syndyk Lietzmann rozlicza podróż do armii rosyjskiej 9–15.11.1761: dzięki podpułkownikowi von Kamingkowi w dużej mierze udało się odwrócić zabranie dwóch trzecich bydła w powiecie gryfickim.",
+ "osoby": [
+  [
+   "von Woedtken",
+   "von Woedtke",
+   "kapitan, senior powiatu gryfickiego",
+   ""
+  ],
+  [
+   "von Kamingk",
+   "von Kamingk",
+   "komendant, podpułkownik rosyjski",
+   ""
+  ],
+  [
+   "HLietzmann",
+   "Lietzmann",
+   "syndyk kapituły",
+   "Cammin"
+  ]
+ ],
+ "miejsca": [
+  "Greiffenberg = Gryfice",
+  "Cammin = Kamień Pomorski"
+ ],
+ "daty": [
+  "1761-11-09",
+  "1761-11-15",
+  "1764-10-25"
+ ],
+ "uwagi": ""
+}
