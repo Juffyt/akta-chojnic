@@ -1,0 +1,57 @@
+{
+ "skan": 177,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "175",
+   "tekst": [
+    "H(errn) Prælat von Blancken-",
+    "burg Hochwürden in die",
+    "Gefangenschaft geschleppet",
+    "worden, weil sie sich gewei-",
+    "gert hätten, die Enorme",
+    "Brandschatzung an Geld",
+    "und Naturalien Aus zu-",
+    "schreiben, und zu repar-",
+    "tiren. Eben deßhalb weil",
+    "man nicht zu gleich",
+    "Geißel nehmen und Fou",
+    "ragiren Könte, wären die",
+    "Capituls Dörffer damahls",
+    "verschont geblieben, dem",
+    "Greiffenbergschen Creiß wä-",
+    "re es so gut nicht gewor-",
+    "den, sondern es hätte",
+    "H(err) Hauptmann von",
+    "Wedtcke als damahliger"
+   ]
+  }
+ ],
+ "streszczenie": "Protokół, odpowiedź syndyka: jego i prałata zawleczono do niewoli, bo odmówili rozpisania na wsie ogromnej kontrybucji. Dlatego wsie kapitulne ocalały, a powiat gryficki musiał wszystko dostarczyć.",
+ "osoby": [
+  [
+   "Prælat von Blancken",
+   "von Blanckenburg",
+   "prałat kapituły, były zakładnik",
+   ""
+  ],
+  [
+   "Wedtcke",
+   "von Wedtcke",
+   "kapitan, tymczasowy dyrektor powiatu gryfickiego",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Greiffenberg = Gryfice"
+ ],
+ "daty": [],
+ "uwagi": ""
+}
