@@ -1,0 +1,42 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "{106}",
+    "Gdańskie Zakłady Papiernicze Przemysłu Terenowego Gd.-Wrzeszcz, Grunwaldzka 20[?]",
+    "GZP Druk. Malbork Nr zlec. 901 karton 250 g nakład 100.000 cena detal. zł 0.70"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "{Akta m. Chojnic}",
+    "Okładka do akt",
+    "{Przewód sądowy: miasto c/a v-wojewoda i.i.}",
+    "{1700.17.IX - 3.XII.1700}",
+    "{106}"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesna tekturowa okładka archiwalna jednostki 106: przewód sądowy miasta przeciw wicewojewodzie i innym, 1700 r.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1700-09-17",
+  "1700-12-03"
+ ],
+ "uwagi": "Rozłożona okładka: po lewej tylna strona z nadrukiem drukarni i numerem 106 kredką, po prawej przednia z pieczątką „Akta m. Chojnic”, drukowanym napisem „Okładka do akt”, tytułem wpisanym ręcznie i numerem 106. „c/a” to contra, „i.i.” to „i inni”. Na okładce początek sprawy ma datę 17.IX, a na maszynopisowej kartce archiwum ze skanu 5 stoi 7.IX."
+}

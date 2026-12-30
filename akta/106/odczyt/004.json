@@ -1,0 +1,79 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Pozew Augusta II skierowany do Olbrachta Kawczyńskiego,",
+    "starosty brodnickiego,wicewojewody pomorskiego,do~~X~~ Andrzeja",
+    "Grabowskiego,notariusza i obu urzędników skarszewskich,do Ja",
+    "na Krzysztofa Czapskiego,kasztelana elbląskiego oraz do Jerz",
+    "go Henryka Bartscha,podpułkownika,do stawienia się w prze-",
+    "ciągu 6 tygodni albo.....osobiście w Warszawie na rozprawę",
+    "w sądzie asesorialnym w sprawie zlekceważenia praw kraju",
+    "i dzielnicy pruskiej.Stroną powodową będzie miasto Chojnice",
+    "Przedmiotem sprawy będzie casus Klattowie.",
+    "Warszawa,dnia 6 przed świętem św.Barbary,panny i męczen-",
+    "niczki 1790 r.",
+    "{m.-p.}",
+    "(-)CMOvDSM"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesna maszynopisowa kartka archiwum ze streszczeniem pozwu króla Augusta II: wicewojewoda pomorski Olbracht Kawęczyński, urzędnicy grodu skarszewskiego, kasztelan elbląski Czapski i podpułkownik Bartsch mają się stawić w ciągu 6 tygodni przed sądem asesorskim w Warszawie na skargę miasta Chojnic (sprawa Klattów). Sam pozew (karta 1) jest odczytany przy skanie 5.",
+ "osoby": [
+  [
+   "Augusta II",
+   "Augustus Secundus",
+   "król polski, wystawca pozwu",
+   ""
+  ],
+  [
+   "Olbrachta Kawczyńskiego",
+   "Olbrachtus Kawęczynski",
+   "starosta brodnicki, wicewojewoda pomorski, pozwany",
+   ""
+  ],
+  [
+   "Grabowskiego",
+   "Andreas Theodorus Grabowski",
+   "pisarz grodzki skarszewski, pozwany",
+   "Skarszewy"
+  ],
+  [
+   "Krzysztofa Czapskiego",
+   "Ioannes Chrisosthomus Czapski",
+   "kasztelan elbląski, pozwany",
+   ""
+  ],
+  [
+   "Henryka Bartscha",
+   "Georgius Henricus Bartsch",
+   "podpułkownik, pozwany",
+   ""
+  ],
+  [
+   "Klattowie",
+   "",
+   "mieszczanie chojniccy, których sprawa jest przedmiotem sporu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Brodnica",
+  "Chojnice",
+  "Elbląg",
+  "Skarszewy",
+  "Warszawa"
+ ],
+ "daty": [],
+ "uwagi": "Lewa strona: pusta wewnętrzna strona okładki z numerem 106 ołówkiem, bez innego tekstu. Prawa strona: współczesna maszynopisowa kartka archiwum (regest pozwu), która leży na karcie 1 i zasłania jej górę; pełny tekst karty 1 jest przy skanie 5, więc tu go nie powtarzam. Spod kartki wystaje brzeg karty 3. Kartka ma błędy względem źródła: „Kawczyńskiego” (w pozwie „Kawęczynski”), „Krzysztofa Czapskiego” (w pozwie „Ioanni Chrisosthomo”, czyli Chryzostom), „dnia 6 przed świętem” (w pozwie „feria sexta pridie”, czyli piątek w wigilię św. Barbary, 3 grudnia) oraz rok „1790” z nadbitą trzecią cyfrą (w pozwie 1700); dlatego pole dat zostaje puste. Nazwiska rozdzielone między wiersze: „Andrzeja / Grabowskiego”, „Ja/na”, „Jerz/go” (bez litery e). W „do~~X~~” litera zabita na maszynie. Ołówkiem „m.-p.” (miejsce pieczęci). „(-)CMOvDSM” to oddany na maszynie podpis-monogram z karty 2. Formy ujednolicone osób według pozwu (skan 5)."
+}
