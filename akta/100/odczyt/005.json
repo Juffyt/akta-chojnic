@@ -1,0 +1,104 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łaciński",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "4",
+   "tekst": [
+    "Quanta a(utem) necessitas atq(ue) utilitas litterar(um) e(st) in divinis, tanta",
+    "et non minor quoq(ue) e(st) in humanis reb(us), q(ui) sine litteris meris errorib(us)",
+    "confusionib(us) babylonicis et feris motib(us) sunt obnoxij. siquidem",
+    "exulantib(us) litteris tanq(uam) [...]ctorib(us) ~~[...]~~ mentisq(ue) rec-",
+    "torib(us) nil aliud sperandum, q(uam) q(uod) q(ui)libet p(ro) lubitu et n(atu)ræ suæ",
+    "instinctu vivere atq(ue) agere tentabit quodcunq(ue) voluerit.",
+    "Jam v(er)o sacris edocti scim(us) [?]. ad quod [?] ho(m)i(n)es n(atur)a proni n(em)pe [?]",
+    "ad nulla non flagitia perpetranda promptissimi sunt, q(uod)",
+    "et historiar(um) monumenta de populis istis barbaricis Tarta-",
+    "ris et Indis, qui sine litteris educati non procul à bestijs",
+    "distant, ferinæq(ue) brutalem vitam vivunt, tumultib(us) o(mn)ia implent,",
+    "cupidine habendi aliena invadunt, rapinis quoq(ue) amicor(um) ac socio-",
+    "r(um) ora devastant, depopulationib(us) incendijs, ac nefandis cædib(us)",
+    "quasi beluæ rabie correptæ o(mn)ia devastant atq(ue) pessumdant proh",
+    "dolor satis abundè comprobant. Hinc est q(uod) Theander n(oste)r",
+    "Lutherus tam solicitè Magistratib(us) ac Senatorib(us) Civitatum Ger-",
+    "maniæ litteraturam dicto libello persuasam {~~atq(ue) commendatam [?]~~} litterisq(ue) o(mn)em ju-",
+    "ventam imbuendam ~~[...]~~ nullatenus author e(ss)e cupit, ut sint ad [?]",
+    "administrandas Resp: bovi Cyprio a(ut) porco acarnani si(mi)les [?], ut",
+    "ipsemet d. l. explicat, Homini bruto a(ut) impio cui non q(uo)d",
+    "ex usu sit publico, sed q(uod) rei privatæ serviat, cordi e(st) stolidè",
+    "committet(ur), siquidem Civitatis incrementum, sunt verba ej(us) non",
+    "in hoc tantum consistit, ut ingentes h(abe)at thesauros reconditos,",
+    "ut muris probè sit cincta, sup(er)bis ædificijs exornata et q(uod) Tor-",
+    "mentis bellicis et o(mn)i armor(um) gen(er)e sit instructissima. Imo po-",
+    "ti(us) ubi har(um) rer(um) o(mn)ium paratur copia, in hancq(ue) stolidi irru- [?]",
+    "unt temerarijq(ue) audaces, tanto pej(us) ei Urbi consultum e(st),",
+    "vel certe pessimum [?] e(st). Veru(m) ut Respubl: p(er) o(mn)ia secunda floreat",
+    "et vigeat, ut salva sit ac potens, in hoc consistit potissimum,",
+    "ut doctos, honestos, ratione pr(æ)ditos, liberal(ite)r educatos cives et",
+    "quidem n(on) paucos possideat, quor(um) studium tandem et dexteritas",
+    "p(er)facile thesauros cumulatim reponere, et reliqua q(uæ) Resp: neces-",
+    "saria sunt, procurare et conservare poterit."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "5",
+   "tekst": [
+    "Probatq(ue) idem l. cit: id ipsum ex(em)plo Romanor(um), q(ui) hac r(ati)one consue-",
+    "verunt educare suos Adolescentes, ut intra annum quindeci-",
+    "mum a(ut) duodevigesimum latinæ græcæq(ue) linguæ ad amussim",
+    "peritos, adhæc o(mn)ib(us) disciplinis liberalib(us), quos vocant, p(er)itos",
+    "statim in militiam compulerint tradita in manum Resp.",
+    "administrandæ ipsis functione. Hinc oriebant(ur) viri sapientes",
+    "Egregij o(mn)ib(us) seculis memorabiles illi Camilli, Fabij, Scipiones",
+    "Catones et reliq(ui) innumeri [?] [...] scientiar(um) gen(er)e exculti, nulloq(ue)",
+    "non rer(um) usu exercitati, nullamq(ue) aliam subesse ca(us)am tam lon-",
+    "gè latèq(ue) propagati tamq(ue) felicis Romanor(um) Imp(er)ij meritò",
+    "p(ræ)dict(us) n(oste)r Lutherus l. c. augurat(ur), quam Quod ho(m)i(n)es ipsis ade-",
+    "rant reb(us) o(mn)ib(us) obeundis accommodi. Hinc e(st), q(uod) [...]",
+    "hodiernum adhuc nonnulla Regna ad tanta potentiæ ac gloriæ",
+    "fastigia surgunt atq(ue) crescunt q(uod) ad clav(um) ipsor(um) sedeant viri",
+    "sapientes atq(ue) prudentes, quor(um) Consilijs tota q(uod) dici solet pro-",
+    "ra et puppis regit(ur). Quid eruditissimi illi(us) Cardinalis Richelij",
+    "jam dudum defuncti consilia valeant, quos vivacissimos p(ro)du-",
+    "cant effect(us) magno suo commodo et honoris incremento tota",
+    "hodie experit(ur) Gallia. Econtra v(er)o cum gubernaculo Resp:",
+    "assident viri, quos magis vel gen(us) Avor(um), v. favor Principum",
+    "vel Plutonis opulentia, q(uam) erudita sapientia rer(um)q(ue) experientia",
+    "collocavit, quam tenues habuere ejusmodi Regna exit(us) ita",
+    "ut deploranda metamorphosi ad nihilum sint redacta, q(uod) pr(æ)ter",
+    "multifaria historiar(um) documenta vel exinde patet, q(uod) Deus",
+    "perituro Regno minitet(ur), se velle ipsi pueros, h. e. rudes et",
+    "imperitos Rectores dare.",
+    "Quod ne nobis quoq(ue) contingat argumento a majori ad min(us)",
+    "desumpto, o(mn)ib(us) modis allaborandum censui in tanta n(ost)ra viror(um)",
+    "eruditor(um) penuria et mundana tantum sectantium copia"
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy mowy inauguracyjnej z 1 grudnia 1681 r. Mówca wywodzi, że nauka jest równie potrzebna w sprawach ludzkich jak boskich: ludy bez nauki (Tatarzy, Indianie) żyją jak zwierzęta, a siła miasta i państwa, jak pisał Luter, leży nie w skarbach, murach i działach, lecz w uczonych i uczciwych obywatelach. Przytacza przykład Rzymian i kardynała Richelieu we Francji oraz upadek królestw rządzonych przez nieuków.",
+ "osoby": [
+  [
+   "Lutherus",
+   "Martinus Lutherus",
+   "reformator, autor pisma o zakładaniu szkół, przytaczany przez mówcę",
+   ""
+  ],
+  [
+   "Cardinalis Richelij",
+   "Richelius",
+   "kardynał, zmarły doradca królów Francji, przykład uczonego męża stanu",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": "Rękopis (brudnopis z poprawkami), ta sama ręka co na skanie 4; ciąg dalszy ze skanu 4, dalej skan 6. Na lewej stronie u dołu okrągła pieczęć archiwum; ostatnie wiersze lewej strony i pierwsze prawej zaznaczone pionową kreską na marginesie. Kleksy: w 4. wierszu lewej strony (słowo zaczynające się przed „…ctorib(us)” i przekreślenie nieczytelne) oraz w 8. wierszu prawej strony (po „innumeri”, zapewne „in omni”). Dopisek nad wierszem „atq(ue) commendatam” przekreślony, odczyt niepewny. Koniec 12. wiersza prawej strony (po „Hinc e(st), q(uod)”) nieodczytany, zapewne „in”. Nazwisko kardynała zapisane „Richelij” albo „Richelli” (końcówka niewyraźna). Mówca wymienia też rzymskie rody: Camilli, Fabij, Scipiones, Catones. Kilka skrótów rozwiązano niepewnie (oznaczone [?])."
+}

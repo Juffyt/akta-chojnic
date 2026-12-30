@@ -1,0 +1,42 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "{100}",
+    "B. Z. P. P. T.",
+    "Cena detaliczna zł 1,50"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "{Akta m. Chojnic}",
+    "Mowy na inaugurację roku szkolnego w szkole ewang.",
+    "w Chojnicach 1681. 1.12. – 1686.",
+    "{100}",
+    "{19}"
+   ]
+  }
+ ],
+ "streszczenie": "Współczesna okładka teczki archiwalnej z tytułem jednostki: mowy na inaugurację roku szkolnego w szkole ewangelickiej w Chojnicach, 1 grudnia 1681 – 1686.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1681-12-01",
+  "1686"
+ ],
+ "uwagi": "Rozłożona okładka: po lewej tył (nadruk wytwórcy teczki i cena), po prawej przód. „Akta m. Chojnic” to pieczątka, tytuł wpisany ręcznie, duże „100” odbite numeratorem na obu stronach (pod prawym słaby ślad ołówka, nieczytelny), „19” ołówkiem w prawym dolnym rogu."
+}

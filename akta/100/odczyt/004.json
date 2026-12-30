@@ -1,0 +1,83 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łaciński",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "Oratiuncula inauguralis {habita tempore inaugurationis Scho-}",
+    "~~responsionis loco~~ Inauguranti et benedicenti D. {læ Chojnicensis A. 1681}",
+    "Spilenbergero Respondens. {d. 1 Decr. facta}",
+    "Si Veniâ V(est)râ Viri plurimum Reverendi Doctissimi",
+    "Amplissimi Consultissimi, Præeximij Politissimiq(ue) omniumq(ue)",
+    "ordinum Honoratissimi. si inq(uam) Ve(niâ) V(est)râ liceret tenuiora",
+    "a(nim)i mei sensa ponderosiorib(us) atq(ue) optimè exasciatis Viri",
+    "Reverendissimi D. S. [?] Compatris atq(ue) Affinis mei suavissimi",
+    "{Davidis Spilenbergeri}",
+    "dictis in pr(æ)sentiar(um) addere. Non possum non in rem pr(æ)-",
+    "sentem Co(mmun)is illi(us) Germaniæ præceptoris Phil: Melanchtonis",
+    "verba in pr(æ)fatione {ad} Megalandri n(ost)ri Lutheri libellum",
+    "q(ue)m de Constituendis Scholis Magistratib(us) ac Senatorib(us)",
+    "Civitatum Germaniæ inscriptum consecravit apprimè",
+    "prolata, adducere, quib(us) strenuè asseruit: Quod",
+    "Omnino major vis litterar(um) sit q(uam) vulgo existimant.",
+    "Et q(uod) nullum religionis ornamentum sit splendidius,",
+    "Civiliumq(ue) rer(um) status prorsus e litteris pendeat.",
+    "Quod dictum ut elegantissimum ita et verissimum cujus",
+    "libet cordati assensum merito quoq(ue) meret(ur). Siquidem tanta",
+    "litterar(um) e(st) necessitas ut sine illis nec Deus ille Creator, ille",
+    "Redemtor et Sanctificator rectè cognosci nedum congruè",
+    "coli pot(est), q(uod) pr(æ)ter varia S. Scripturæ testimonia clarum",
+    "quoq(ue) reddunt Ethnicor(um) superstitiosa Idololatricor(um) commenta",
+    "genuinæ litteraturæ ignara. Accedit et hoc, q(uod) [...]",
+    "e(st) sc(ilicet) [?] sine litteris Hominem vitæ æternæ participem fieri [?] posse",
+    "testante S. Script(u)ra, quâ asserit(ur) Vitam {æternam} in eo consistere",
+    "ut Deum P(at)rem et quem misit filium J. C. rectè cognoscant [?]",
+    "Ex quo virtute contrarior(um) infallib(ilite)r sequit(ur): Quod q(ui) non co-",
+    "gnoscant Deum P(at)rem et quem misit filium J. C. æternæ",
+    "morti fore obnoxios. Quomodo a(utem) cognoscere pot(er)it si non",
+    "fiderent [?], quomodo a(utem) fidere ~~[...]~~ si non sacris litteris eruditi fuerint?"
+   ]
+  }
+ ],
+ "streszczenie": "Początek mowy inauguracyjnej wygłoszonej 1 grudnia 1681 r. przy otwarciu szkoły chojnickiej, w odpowiedzi na wystąpienie inaugurującego i błogosławiącego Spilenbergera. Mówca, powołując się na przedmowę Melanchtona do pisma Lutra o zakładaniu szkół, dowodzi, że bez nauki nie można ani należycie poznać i czcić Boga, ani osiągnąć życia wiecznego.",
+ "osoby": [
+  [
+   "Spilenbergero",
+   "David Spilenberger",
+   "inaugurujący i błogosławiący szkołę, kum i powinowaty mówcy; jemu mówca odpowiada",
+   "Chojnice"
+  ],
+  [
+   "Phil: Melanchtonis",
+   "Philippus Melanchton",
+   "reformator, autor przytoczonej przedmowy",
+   ""
+  ],
+  [
+   "Lutheri",
+   "Martinus Lutherus",
+   "reformator, autor pisma o zakładaniu szkół",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1681-12-01"
+ ],
+ "uwagi": "Rękopis (brudnopis z poprawkami), jedna ręka. Lewa strona pusta, tylko ołówkowy numer karty 2. W nagłówku pierwotny tytuł „Oratiuncula inauguralis responsionis loco… Respondens” uzupełniono inną ręką z prawej strony trzema wierszami dopisku (w klamrach); „responsionis loco” przekreślone. „Davidis Spilenbergeri” to dopisek obcej ręki jaśniejszym pismem (chyba ołówkiem) na prawym marginesie obok wiersza „Reverendissimi D. S. Compatris…”; wyżej na tym marginesie ołówkowy znaczek (jakby „k.”); skrót „D. S.” niepewny. Autor mowy nie jest wymieniony. Wiersz „Accedit et hoc…” kończy się nieodczytanym skrótem, kolejny zaczyna się skrótem odczytanym niepewnie jako „e(st) sc(ilicet)”; przed „posse” może stać skrócone „non”. Koniec słowa „cognoscant” poprawiany. Ciąg dalszy na skanie 5."
+}
