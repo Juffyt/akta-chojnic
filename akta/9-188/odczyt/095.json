@@ -1,0 +1,79 @@
+{
+ "skan": 95,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "93",
+   "tekst": [
+    "Transport",
+    "Vier Pferde auch nicht einmal Ochsen",
+    "zu haben waren | 2 rthl",
+    "für die Fuhre von Farbtzin bis",
+    "Schlage | 3 rthl",
+    "denen Fuhr Leuten in Schlage Trinck",
+    "Geld | 4 g(r)",
+    "von Schlage bis Coeslin extra Post | 8 rthl 10",
+    "Schmier Geld | 2",
+    "in Coeslin trinck Geld | 10",
+    "daselbst bis Coerlin für die",
+    "Extra Post | 5 rthl 17",
+    "Bier Geld | 8",
+    "in Coerlin für die Extra Post",
+    "bis Leppin nebst Bier Geld be",
+    "zahlet | 2 rthl 13 g(r) 6 [?]",
+    "in Leppin ist an Staffetten Geld",
+    "bezahlet | 5 rthl",
+    "von Leppin bis Greiffenberg ist für",
+    "die Fuhr und extra Post bezahlet | 9 [?] 8",
+    "vor der Abreise habe ich den Ritt",
+    "meister Pequin [?] {+} und unterwegens",
+    "die officier tractiren müßen dafür",
+    "will nur rechnen | 20",
+    "{An estaffetten Geld {und both(en) loh(n)} ist noch bezahlet}",
+    "{a. hieselbst die estaffette nach Stettin | 5 rthl 12}",
+    "{b. in Crummensee Post Geld {und} both(en) lohn ppt. | 4}",
+    "{c. von Butow bis Konitz estaffett(en) Geld | 3 rthl 12}",
+    "{d. do von Neuen Stettin bis Konitz | 3 rthl 12}",
+    "{~~e~~}",
+    "Für 81 Tage denen Bedienten Kost Geld",
+    "a 16 g(r) | 54 rthl",
+    "Zwolf Bouteillen Ungerschen Wein",
+    "bey verschiedenen Gelegenheiten ~~ver~~",
+    "~~braucht~~ da vornehme Officier",
+    "zugegen gewesen verbraucht | 24 rthl",
+    "Latus",
+    "{+ und deß(en)}",
+    "{meiste Leute}"
+   ]
+  }
+ ],
+ "streszczenie": "Powrót zakładników: Miastko, Sławno, Koszalin, Karlino, Leppin, Gryfice (w Miastku brakowało koni, a nawet wołów). Sztafety Bytów–Chojnice i Szczecinek–Chojnice po 3 talary 12 groszy. Służba miała utrzymanie przez 81 dni, z oficerami wypito 12 butelek węgierskiego wina za 24 talary.",
+ "osoby": [
+  [
+   "meister Pequin",
+   "Paecken (Pequin)",
+   "rotmistrz rosyjski, ugaszczany przez prałata",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Schlage = Schlawe, Sławno",
+  "Coeslin = Koszalin",
+  "Coerlin = Karlino",
+  "Leppin = Lepino",
+  "Greiffenberg = Gryfice",
+  "Butow = Bytów",
+  "Konitz = Chojnice",
+  "Neuen Stettin = Szczecinek",
+  "Stettin = Szczecin"
+ ],
+ "daty": [],
+ "uwagi": ""
+}

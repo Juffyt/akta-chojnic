@@ -1,0 +1,93 @@
+{
+ "skan": 92,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "90",
+   "tekst": [
+    "Ausgabe",
+    "1.) Waren unter den Zimmermannschen Geldern 100 rthl",
+    "ingleichen die 70 rthl so ich von dem Verwalter zu",
+    "Revenow empfangen {lauter} Bärenburgische und Sächsische",
+    "8 gr(oschen) Stücken an jeden waren 2 dütgen Verlust",
+    "macht von 170 rthl der Verlust | 34 rthl",
+    "d(en) 14ten April zu Theer | 1 g(r)",
+    "d(en) 15ten dito | 1",
+    "denen Bauren Trinck Geld | 2",
+    "dem Wach Meister | 16",
+    "in Belgardt denen Bauren | 1",
+    "d(en) 16ten H(errn) Schmelingen mit gegeben | 2 rthl",
+    "Staffetten Geld nach Colberg | 2 rthl 6",
+    "d(en) 17ten den Dollmetscher | 16",
+    "eod der Wache | 1 rthl",
+    "in Papenhagen denen Fuhr Leuten | 2 g(r) 6",
+    "d(en) 18ten in Flaessenheide [?] vor Bier {für die Cosacken} und Brandwein | 10",
+    "in Neuen Stettin den Wach Meister | 16",
+    "dem Post Wärter daselbst | 16",
+    "Wagen Schmier Trinck und Futter Geld",
+    "für die Fuhr Leute weil sie weiter",
+    "fahren müßen und kein Futter ge",
+    "habt | 1 rthl 4",
+    "d(en) 19ten ej: Herrn Lieutenant Pfaffius zum",
+    "Geschenck | 5 rthl",
+    "zu Conitz Trinck Geld an die Knechte | 4 [?]",
+    "d(en) 21ten den Wach haltenden Husaren | ~~1~~ 16",
+    "d(en) 23t der Annuschen zum Douceur | 5 rthl",
+    "eod Theer und Trahn Geld | 3",
+    "d(en) ej. den Bothen nach Crummensee | 22",
+    "d(en) 25ten zu Papier | 2 g(r) 6",
+    "d(en) 3ten Maii in Konitz Trinck Geld | 16",
+    "dem Bothen nach Meeseritz | 1 rthl 2",
+    "Latus | 57 rthl 13 g(r)"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek prałata z niewoli, 14.04–3.05.1760. Dziegieć do wozu, napiwki, piwo i wódka dla kozaków, tłumacz, straż, 5 talarów prezentu dla porucznika Pfaffiusa. Widać drogę: Białogard (15.04), Szczecinek (18.04), Chojnice (19.04). W Chojnicach płacił huzarom na warcie i 5 talarów „Annuschen”.",
+ "osoby": [
+  [
+   "Zimmermannschen",
+   "Zimmermann",
+   "pożyczkodawca",
+   ""
+  ],
+  [
+   "Schmelingen",
+   "Schmeling",
+   "(niepewna rola, może egzekutor kapituły)",
+   ""
+  ],
+  [
+   "Lieutenant Pfaffius",
+   "Pfaffius",
+   "porucznik wojsk rosyjskich, obdarowany",
+   ""
+  ],
+  [
+   "Annuschen",
+   "Annuschen",
+   "obdarowana",
+   "Conitz"
+  ]
+ ],
+ "miejsca": [
+  "Belgardt = Białogard",
+  "Colberg = Kołobrzeg",
+  "Neuen Stettin = Szczecinek",
+  "Conitz, Konitz = Chojnice",
+  "Crummensee = Krzemieniewo"
+ ],
+ "daty": [
+  "1760-04-14",
+  "1760-04-19",
+  "1760-04-21",
+  "1760-05-03"
+ ],
+ "uwagi": ""
+}

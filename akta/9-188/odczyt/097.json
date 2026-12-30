@@ -1,0 +1,76 @@
+{
+ "skan": 97,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "95",
+   "tekst": [
+    "S T.",
+    "Insonders Hochzuehrender Herr Gevatter",
+    "Ewr Hochedelgeb. ist erinnerlich, daß ich beÿ der abreise",
+    "aus Conitz dem H(errn) Prelat von Blanckenburg Hochwürd(en)",
+    "150 rthlr. in brandenb. 1/3 tel noch auf dero ansuch(en), zu an",
+    "kauffung einiger Pferde von deßen H(errn) bruder, unter",
+    "der versicherung angelieh(en), daß mir solche so fort",
+    "beÿ der retour alhier zu hause wieder bezahlet",
+    "werden solten; ich habe darauf gehoffet auch mit",
+    "der Frau Prelatin Hochwürd(en) vor 8 tagen deshalb",
+    "schrifftlich erinnerung gethan, allein ich erhalte keine",
+    "antwort und kein geldt. ich muß rechnung ablegen",
+    "und den bestandt einliefern hiezu gehoren diese",
+    "Gelder, ich bin schon executiret und habe mit un",
+    "ruhigen leuthen zu thun, weshalb bitte da Ewr",
+    "Hochedelgeb. mehr gelegenheit haben, und ich nicht",
+    "gerne einen expressen deshalb absenden möchte",
+    "Sr Hochwürden doch daran zu erinnern daß ich",
+    "mit denen Geldern nicht langer warten",
+    "könte. ist es Ewr Hochedelgeb. gefällig die",
+    "5 rthlr 12 g(r) so H(err) Gunther vorgeschoß(en) u(nd) die gleich",
+    "fals dazu gehoren mir beliebigst zu übersend(en)",
+    "so wird auch dieses zu meiner beruhigung helffen.",
+    "der ich mit aller hochachtung bin",
+    "Ewr Hochedelgeb.",
+    "gantz ergebenster diener",
+    "C Samnitz",
+    "Cammin",
+    "d(en) 25 Jul 1760."
+   ]
+  }
+ ],
+ "streszczenie": "Burmistrz Samnitz skarży się (Kamień Pomorski, 25.07.1760), że przy wyjeździe z Chojnic pożyczył prałatowi 150 talarów na kupno koni od jego brata i nie może ich odzyskać, a sam musi rozliczyć kasę. Prosi adresata, zapewne syndyka, o przypomnienie.",
+ "osoby": [
+  [
+   "Prelat von Blanckenburg",
+   "von Blanckenburg",
+   "prałat, dłużnik",
+   ""
+  ],
+  [
+   "Gunther",
+   "Günther",
+   "kupiec, pożyczył 5 talarów 12 groszy",
+   ""
+  ],
+  [
+   "C Samnitz",
+   "Samnitz",
+   "burmistrz Kamienia Pomorskiego, nadawca",
+   "Cammin"
+  ]
+ ],
+ "miejsca": [
+  "Conitz = Chojnice",
+  "Cammin = Kamień Pomorski"
+ ],
+ "daty": [
+  "1760-07-25"
+ ],
+ "uwagi": ""
+}

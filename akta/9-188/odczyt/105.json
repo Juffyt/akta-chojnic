@@ -1,0 +1,63 @@
+{
+ "skan": 105,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "103",
+   "tekst": [
+    "Wir sind durch den Krieg und durch das",
+    "Viehsterben totaliter ruiniret.",
+    "Das Dohm Capitul giebt uns nichts",
+    "sondern wir müßen uns alles ex propriis",
+    "wieder anschaffen, desto unbilliger",
+    "würde es seÿn, wenn wir an das Dohm",
+    "Capitul Krieges-Kosten erstatten solten",
+    "Die an uns wegen der bezahlung ergangene",
+    "ordres sind von dem Decano von Plat(en)",
+    "und Prælat v Blanckenburg ergangen,",
+    "dahero wir wieder diese in specie un",
+    "sere Klage richten müßen. Man hat",
+    "uns auf die Kosten schon mit Exe",
+    "cution beleget, womit so hart ver",
+    "fahren worden, daß uns sogar der",
+    "Executions-ordnung entgegen, das",
+    "Pfluggeräth abgepfändet worden.",
+    "Vor ausgemachter Sache kann uns indeßen",
+    "keine Bezahlung angemuthet werden",
+    "sondern, es muß erst rechtskräfftig",
+    "feste stehen, daß wir zu bezahlen",
+    "schuldig sind, sonst würde der Process",
+    "ab executione angefangen werden",
+    "Ewr Königl. Mayt. bitten wir demnach",
+    "allerunterthänigst",
+    "1. denen Gegnern aufzugeb(en)",
+    "daß sie sich in termino"
+   ]
+  }
+ ],
+ "streszczenie": "Wsie są zrujnowane wojną i pomorem bydła, a kapituła nic im nie daje. Za koszty prałata zajęto im nawet pługi, wbrew ordynacji egzekucyjnej. Proszą króla, by najpierw rozstrzygnięto, czy w ogóle muszą płacić.",
+ "osoby": [
+  [
+   "Decano von Plat",
+   "von Platen",
+   "dziekan kapituły, pozwany",
+   ""
+  ],
+  [
+   "Prælat v Blanckenburg",
+   "von Blanckenburg",
+   "prałat kapituły, pozwany",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": ""
+}

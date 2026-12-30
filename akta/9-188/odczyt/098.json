@@ -1,0 +1,76 @@
+{
+ "skan": 98,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "96",
+   "tekst": [
+    "Ins: d(en) 19t(en) Feb(ruarii) 1763.",
+    "Von Gottes Gnaden Friderich König in Preussen",
+    "Marggraf zu Brandenburg des Heil. Römisch(en)",
+    "Reichs Ertzkämmerer und Churfurst p",
+    "Unsern gnädigen Gruß zuvor würdige",
+    "und Veste, liebe getreue. Wir communi",
+    "ciren euch hiebeÿ abschrifftl. welcherge",
+    "stalt sämtliche Capituls Dorfschafften",
+    "wieder euch wegen prætendirten Kosten",
+    "Klage führen: Mit allergnädigstem",
+    "Befehl innerhalb 14 Tagen von be",
+    "schaffenheit der Sache pflichtmäßig zu",
+    "berichten, inzwischen beÿ arbitrar stra",
+    "fe euch alles executivischen Verfah",
+    "rens zuenthalten. Und da sich",
+    "von selbst verstehet, daß ihr euch",
+    "in Absicht dieser Klage alles Zwan",
+    "ges und bestraffung gegen die Klä",
+    "ger zuenthalten, so habt ihr euch",
+    "auch darnach von selbst zu achten",
+    "Seynd euch mit Gnaden gewogen",
+    "Signatum Stettin d(en) 14ten Febr: 1763",
+    "Königl. Preuß. Pommersche Regierung",
+    "[podpis]",
+    "an",
+    "das Dohm Capitul Cammin in specie",
+    "den Decanum von Platen und",
+    "Prælat von Blanckenburg"
+   ]
+  }
+ ],
+ "streszczenie": "Królewska rejencja pomorska w Szczecinie, 14.02.1763: wsie kapitulne skarżą kapitułę o koszty niewoli prałata. Kapituła ma w 14 dni złożyć wyjaśnienia i wstrzymać egzekucję oraz wszelkie kary wobec skarżących.",
+ "osoby": [
+  [
+   "Friderich König in Preussen",
+   "Fryderyk II",
+   "król Prus",
+   ""
+  ],
+  [
+   "Decanum von Platen",
+   "von Platen",
+   "dziekan kapituły kamieńskiej",
+   "Cammin"
+  ],
+  [
+   "Prælat von Blanckenburg",
+   "von Blanckenburg",
+   "prałat kapituły",
+   "Cammin"
+  ]
+ ],
+ "miejsca": [
+  "Stettin = Szczecin",
+  "Cammin = Kamień Pomorski"
+ ],
+ "daty": [
+  "1763-02-14",
+  "1763-02-19"
+ ],
+ "uwagi": "Podpis pod pismem nieodczytany."
+}

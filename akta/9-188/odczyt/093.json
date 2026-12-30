@@ -1,0 +1,88 @@
+{
+ "skan": 93,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "91",
+   "tekst": [
+    "Transport | 57 rthl 13 g(r) d",
+    "d(en) 5ten Maii Bothen lohn von Crummensee | 12 g(r)",
+    "eod in der Apotheque bezahlet wie",
+    "der Rußische Obrist Lieut. ist tractiret",
+    "worden | 3 rthl 23",
+    "d(en) 8ten für Papier | 1",
+    "für die Coffree zu repariren | 4 g(r) 6",
+    "den Infanteristen Bier Geld | 4",
+    "den Husaren dito | 8",
+    "d(en) 12ten fürs Sergeanten Zeug zum Schlaff Rock | 5 rthl",
+    "d(en) 13ten für Papier | 9 d",
+    "{d(en) 14te(n) der Köchin Trinck Geld | 16}",
+    "d(en) 15ten dem Soldaten der Wache gehalten | 8",
+    "~~eod~~ den Sergeanten v Zeedelmann bis",
+    "hieher zu speisen | 13 rthl",
+    "d(en) 16ten in der Apotheque bezahlet, da einige",
+    "Officier sind Tracktiret worden | 5 rthl 4 g(r) 4",
+    "für 2 Birck Hüner womit ~~dem~~ {den} Brigadier",
+    "ist ein præsent gemachet worden | 1 rthl 8",
+    "d(en) 23ten denen abgehenden Soldaten der Wache",
+    "gehalten Trinck Geld | 4",
+    "eod der neuen Wache | 4",
+    "eund Bothen Lohn nach Neuen Stettin | 1 rthl 12",
+    "{denen Mädgens ins neue Quartier Trinck Geld | 16}",
+    "d(en) 25ten Bothen lohn von Kujahn | 20",
+    "d(en) 28ten dem Bothen von Bütow trinck Geld | 4",
+    "NB das Staffetten Geld von daher ist noch",
+    "nicht bezahlet.",
+    "d(en) 29ten für Papier und Dinte | 1 g(r) 9",
+    "d(en) 3ten Junij dem Sergeanten zum Duceur | 16",
+    "d(en) 10ten ej: Trinck Geld an die abgehende",
+    "Wache | 8",
+    "d(en) 11te(n) für Papier | 1 g(r) 9",
+    "d(en) 15ten dito | 1 g(r) 3",
+    "d(en) 18ten ej: Bothen Lohn nach Coerlin [?] und",
+    "Belgardt | 3 rthl 8",
+    "{Für Speisung des Sergeanten vom 16ten Maÿ bis d(en) 18te(n) Junij | 18 rthl 2 g(r) 9}",
+    "d(en) 2[.] für den Wagen aus Gaedkens Scheune",
+    "nach des Sattlers Hoff zu fahren | 4",
+    "{+ demselben auf die Reise | 1 rthl}",
+    "115 rthl 15 g(r) 1"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek prałata z Chojnic, 5.05–czerwiec 1760. W aptece gościł rosyjskiego podpułkownika i oficerów, dla brygadiera kupił 2 cietrzewie, sierżantowi von Zeedelmannowi materiał na szlafrok i utrzymanie (razem ponad 31 talarów). Do tego papier, posłańcy, napiwki dla straży, kucharki i służących.",
+ "osoby": [
+  [
+   "v Zeedelmann",
+   "von Zeedelmann",
+   "sierżant pilnujący prałata",
+   "Conitz"
+  ],
+  [
+   "Gaedkens",
+   "Gaedke",
+   "właściciel stodoły",
+   "Conitz"
+  ]
+ ],
+ "miejsca": [
+  "Crummensee = Krzemieniewo",
+  "Neuen Stettin = Szczecinek",
+  "Bütow = Bytów",
+  "Belgardt = Białogard",
+  "Kujahn = Kujan"
+ ],
+ "daty": [
+  "1760-05-05",
+  "1760-05-16",
+  "1760-05-23",
+  "1760-06-18"
+ ],
+ "uwagi": ""
+}

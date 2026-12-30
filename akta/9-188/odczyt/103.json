@@ -1,0 +1,66 @@
+{
+ "skan": 103,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "101",
+   "tekst": [
+    "Exhib: Stettin d(en) 14 Febr. 1763",
+    "Libellus actionis",
+    "in causa",
+    "sämtl. Camminsche Capituls",
+    "Dorffschaff(ten)",
+    "contra",
+    "das Dohm Capitul. Cam̄in",
+    "in specie Decanum v. Plat(en)",
+    "und Prælat v Blanckenburg",
+    "in p(unc)to præt: Kost(en)",
+    "Allerdurchl. p",
+    "Der Prælat von Blanckenburg wurde",
+    "anno 1761 von denen Rußen aufgehoben",
+    "und nach Conitz gebracht. wegen die",
+    "ses Vorfalls hat er eine Rechnung",
+    "an Diæten und Kosten von 1279 rthlr",
+    "gemacht, und diese hat man auf uns",
+    "gesamte Capituls-Dorfschafften",
+    "dergestalt repartiret, daß wir",
+    "sie theils in Sächsischer theils in",
+    "Preuß. Müntze bezahlen sollen,",
+    "wir sehen nicht ab, wie wir dazu",
+    "schuldig seyn können, und gegen",
+    "seitig hat man in der wegen Aufbringung"
+   ]
+  }
+ ],
+ "streszczenie": "Pozew wsi kapituły kamieńskiej przeciw dziekanowi von Platenowi i prałatowi von Blanckenburgowi, złożony w Szczecinie 14.02.1763: prałat, uprowadzony przez Rosjan do Chojnic, naliczył 1279 talarów diet i kosztów, a kapituła każe je zapłacić wsiom.",
+ "osoby": [
+  [
+   "Decanum v. Plat",
+   "von Platen",
+   "dziekan kapituły, pozwany",
+   "Cammin"
+  ],
+  [
+   "Prælat von Blanckenburg",
+   "von Blanckenburg",
+   "prałat kapituły, pozwany",
+   "Cammin"
+  ]
+ ],
+ "miejsca": [
+  "Stettin = Szczecin",
+  "Conitz = Chojnice",
+  "Cammin = Kamień Pomorski"
+ ],
+ "daty": [
+  "1763-02-14"
+ ],
+ "uwagi": "W pozwie podano rok uprowadzenia 1761, z pozostałych akt wynika 1760."
+}

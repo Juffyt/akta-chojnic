@@ -1,0 +1,72 @@
+{
+ "skan": 99,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "97",
+   "tekst": [
+    "d(en) 22t(en) Febr. 1763. | ad Regem",
+    "Auf die allergnädigste Verordnung vom",
+    "14t(en) huj. Zeigen wir allergehorsamst an",
+    "daß der General Graf Tottleben das",
+    "Ausschreiben ~~sub A~~. vom 8t(en) Apr. 1760",
+    "sub A. dem Dom Capitul præsenti",
+    "ren ließ und weil die Dorfschafften",
+    "nicht im Stande waren einen eintzigen",
+    "Articul, vielweniger denn alle zu",
+    "erfüllen: mich den Prælat von Blan",
+    "ckenburg und mich den Syndicum",
+    "Lietzmann {+} als Geißeln mit nach",
+    "Conitz schleppen ließ. Wir mußten",
+    "daselbst über ein gantzes Viertel Jahr",
+    "sitzen, erhielten aber endlich durch",
+    "wohl angebrachte Geschencke und",
+    "gute intercession die völlige Frey",
+    "heit, ohnerachtet gar nichts gelie",
+    "fert worden war. Nachdem wir",
+    "sämmtliche Decanus und residirende",
+    "Prælaten die von diesen beyden",
+    "übergebene Rechnung examiniret hatten:",
+    "so überreichten wir solche der Königl.",
+    "Krieges- und Domainen Cammer,",
+    "als zu deren cognition die Sache",
+    "gehöret. Es wurde dieselbe feste",
+    "gesetzet und zugleich veranlaßet, daß",
+    "die Gelder nach und nach von",
+    "{A.}",
+    "{+ die damals hierzu}",
+    "{gegen waren}"
+   ]
+  }
+ ],
+ "streszczenie": "Brudnopis odpowiedzi kapituły do króla, 22.02.1763: Totleben 8.04.1760 zażądał dostaw, wsie nie mogły ich dać, więc prałata i syndyka zawleczono jako zakładników do Chojnic. Siedzieli tam ponad kwartał i wyszli dzięki dobrze użytym prezentom i wstawiennictwu, choć niczego nie dostarczono.",
+ "osoby": [
+  [
+   "Graf Tottleben",
+   "Gottlob Curt Heinrich von Totleben",
+   "generał major rosyjski",
+   ""
+  ],
+  [
+   "Lietzmann",
+   "Lietzmann",
+   "syndyk kapituły, były zakładnik",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Conitz = Chojnice"
+ ],
+ "daty": [
+  "1763-02-22",
+  "1760-04-08"
+ ],
+ "uwagi": ""
+}

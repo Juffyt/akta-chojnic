@@ -1,0 +1,50 @@
+{
+ "skan": 86,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "84",
+   "tekst": [
+    "d(en) 15t(en) Jun. 1760",
+    "Hochwohlgebohrner Herr,",
+    "Mein Höchstgeehrtester Herr Rittmeister",
+    "Da mir mein Inspector Schmidt gemeldet hat, daß",
+    "meine Güther durch Ew. Hochwohlgebohren hochgeneigte",
+    "Vermittelung mit einer lebendigen Sauve garde",
+    "sind versehen worden: so erkenne ich diese aber",
+    "malige Probe dero gütigen Mitleydens mit",
+    "gantz ergebensten Danck: Wenn aber Dieselben",
+    "von dem bemeldeten Inspector auch schon werden",
+    "erfahren haben, daß mir aller von sothaner",
+    "Sauve garde angewandten Bemühung ohnge",
+    "achtet, meine noch übrigen 4 Acker Pferde von",
+    "den Husaren sind genommen worden: so zwinget",
+    "mich die Noth, Ew. Hochwohlgeb. um Gottes willen",
+    "flehentlich zu ersuchen, ~~dero be~~ die fernere",
+    "Barmhertzigkeit an mir auszuüben und theils",
+    "durch eigene theils auch durch Sr. Excellentz auto"
+   ]
+  }
+ ],
+ "streszczenie": "Brudnopis listu prałata do rotmistrza (zapewne Paeckena), 15.06.1760: dziękuje za wartę ochronną w majątkach, ale mimo niej huzarzy zabrali mu ostatnie 4 konie robocze.",
+ "osoby": [
+  [
+   "Inspector Schmidt",
+   "Schmidt",
+   "zarządca majątków prałata",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1760-06-15"
+ ],
+ "uwagi": "Dalszy ciąg na skanie 85."
+}

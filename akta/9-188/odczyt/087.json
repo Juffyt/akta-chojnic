@@ -1,0 +1,80 @@
+{
+ "skan": 87,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "85",
+   "tekst": [
+    "Besondere Instruction für des Herrn",
+    "Obristen Hochwohlgeb.",
+    "1. sind dieselben bemühet, die sämmtlichen",
+    "Deputirte ohne Ausnahme loszumachen,",
+    "und zwar für die mitgegebene 500rthl",
+    "sollte aber der 1000rthl. so der Camminsche",
+    "Herr Burgemeister bey sich hat, erwehnet",
+    "werden; so bezahlet ~~man~~ {er} solche noch über",
+    "dieß; doch ist einige Tage Aufschub zu",
+    "bitten, weil von diesen 1000rthl. 400rl.",
+    "zur Reise sind genommen worden.",
+    "Sollte es",
+    "2. nicht möglich seyn, aller Deputirten Los",
+    "laßung auszuwürcken: so ist darauf",
+    "zu bestehen, daß d(er) H(err) Prælat und der",
+    "Syndicus, ferner die beyden aus Cammin",
+    "ingleichen d(er) H(err) Lieutenant von Reppert und",
+    "d(er) H(err) von Schoenholtz {+} los gelaßen wer",
+    "den. Sollte es aber",
+    "3. gar nicht angehen wollen, aller dieser",
+    "ietztbenannten Deputirten Befreiung aus",
+    "zuwürcken: so wenden doch wenigstens",
+    "der Herr Obriste alle Kräffte dahin an,",
+    "solche für d(en) H(errn) Prælaten, den Syndicum,",
+    "den Burgemeister Samnitz und den",
+    "Kauffmann Günter für 500rthl",
+    "zu effectuiren. Wäre aber",
+    "4. über alles Vermuthen auch dieses schlech",
+    "terdings unmöglich: so ist zuletzt",
+    "{+ für 500rl.}"
+   ]
+  }
+ ],
+ "streszczenie": "Tajna instrukcja dla pułkownika (von Blanckenburga), który ma wykupić zakładników z Chojnic. Najpierw wszystkich za 500 talarów (w razie czego dopłacić 1000, które ma burmistrz Kamienia); jeśli się nie da, choć prałata, syndyka, Samnitza, Güntera, porucznika von Repperta i von Schoenholtza.",
+ "osoby": [
+  [
+   "Lieutenant von Reppert",
+   "von Reppert",
+   "porucznik, zakładnik",
+   ""
+  ],
+  [
+   "von Schoenholtz",
+   "von Schoenholtz",
+   "zakładnik",
+   ""
+  ],
+  [
+   "Burgemeister Samnitz",
+   "Samnitz",
+   "burmistrz Kamienia Pomorskiego, zakładnik",
+   "Cammin"
+  ],
+  [
+   "Kauffmann Günter",
+   "Günter (Günther)",
+   "kupiec, zakładnik",
+   "Cammin"
+  ]
+ ],
+ "miejsca": [
+  "Cammin = Kamień Pomorski"
+ ],
+ "daty": [],
+ "uwagi": ""
+}

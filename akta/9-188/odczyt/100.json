@@ -1,0 +1,72 @@
+{
+ "skan": 100,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "98",
+   "tekst": [
+    "den Hufen aufgebracht werden sollte.",
+    "Diesem gemäß haben wir das",
+    "aufzubringende quantum auf gewiße",
+    "termine gesetzet und den ersten aus",
+    "geschrieben, da sich aber die Dorfschafft(en)",
+    "in der Güthe zu nichts verstehen",
+    "wollten; so sahen wir uns genöthiget,",
+    "die execution darauf wieder die",
+    "selben zu veranlaßen. Die Leute",
+    "haben um so weniger Uhrsache sich",
+    "zu beschweren, als zudem ~~die Depu~~",
+    "in Greiffenberg schon 80 Cosacken",
+    "zur execution bereit stunden und",
+    "durch flehentliche Vorstellung der",
+    "beyden Deputirten bey dem Ritt",
+    "meister Peckin, dem Obristen von",
+    "Larritzsch [?] und dem General Tottleben",
+    "solche nicht nur aufgeschoben {wurde} son",
+    "dern auch gäntzlich unterblieb, welches",
+    "nimmermehr geschehen seyn würde",
+    "wenn ~~sich~~ die Feinde nicht anfangs",
+    "geglaubet hätten, durch {die} Geißeln hin",
+    "länglich gesichert zu seyn. Bevor",
+    "wir zur execution schritten, beschieden",
+    "wir alle Dörfer anhero, unterrichteten",
+    "sie mündlich von allen Umständen,",
+    "es schien auch, daß sie sich dazu",
+    "verstehen wollten, ~~w~~ weshalb wir"
+   ]
+  }
+ ],
+ "streszczenie": "Kapituła tłumaczy, czemu ściągała koszty od wsi z łanów: w Gryficach czekało już 80 kozaków, a wsie ocalały tylko dlatego, że wróg miał zakładników, którzy wstawili się u rotmistrza Peckina, pułkownika i Totlebena.",
+ "osoby": [
+  [
+   "meister Peckin",
+   "Paecken (Peckin)",
+   "rotmistrz rosyjski",
+   ""
+  ],
+  [
+   "Larritzsch",
+   "von Larritzsch (niepewne)",
+   "pułkownik rosyjski",
+   ""
+  ],
+  [
+   "General Tottleben",
+   "Gottlob Curt Heinrich von Totleben",
+   "generał major rosyjski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Greiffenberg = Gryfice"
+ ],
+ "daty": [],
+ "uwagi": ""
+}

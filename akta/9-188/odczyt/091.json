@@ -1,0 +1,65 @@
+{
+ "skan": 91,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "89",
+   "tekst": [
+    "Copia",
+    "Da Ihro Excellence der Herr General Mayor Graff von",
+    "Tottleben auf ordre Sr Exellence des H(er)rn General Feldt Marschal",
+    "de Saltikoff sind gnädigst bewogen worden mir dergestalt",
+    "meine Freÿheit von Connitz nach Hause zu denen Meinigen",
+    "zu gehen auff folgende Arth gestatten.",
+    "1.",
+    "Als Erstlich daß ich Endes benandter ungezwungen hiemit",
+    "schwere und angelobe daß ich vor meine Persohn mich",
+    "nicht aus dem Creÿße worinnen ich wohne und meine Güther",
+    "habe begeben will",
+    "2.",
+    "Zweytens daß Ich verspreche die der Stadt Cammin auf",
+    "erlegte und ausgeschriebene Contribution an Geld",
+    "Proviant und furage auff reqvisition der Rußischen",
+    "Kaÿserliche Generalität an stell und Orth zu liefern",
+    "wohin es von der Generalität verlangt wirdt auch",
+    "solches an meiner Persohn verstehe.",
+    "Diese beÿde Puncte verspreche nach allen Kräfften",
+    "richtig zu erfüllen so wahr mir Gott helffe und",
+    "sein Heÿl. Evangelium dieserwegen habe, mich eigen",
+    "händig zu mehrer beglaubigung unterschrieben und",
+    "mit meinen Pittschafft untersiegelt: Connitz d(en) 17.t(en)",
+    "Junÿ: Alten Stÿl Anno. 1760."
+   ]
+  }
+ ],
+ "streszczenie": "Odpis przysięgi, którą podpisał zwalniany zakładnik (Chojnice, 17.06.1760 starego stylu, czyli 28.06). Na rozkaz feldmarszałka Sałtykowa Totleben puszcza go do domu; przysięga nie opuszczać swojego powiatu i dostarczyć kontrybucję nałożoną na Kamień.",
+ "osoby": [
+  [
+   "Tottleben",
+   "Gottlob Curt Heinrich von Totleben",
+   "generał major rosyjski",
+   ""
+  ],
+  [
+   "de Saltikoff",
+   "Piotr Sałtykow",
+   "feldmarszałek rosyjski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Connitz = Chojnice",
+  "Cammin = Kamień Pomorski"
+ ],
+ "daty": [
+  "1760-06-28"
+ ],
+ "uwagi": "Data w dokumencie jest według starego stylu (17 czerwca); 28 czerwca to ta sama data w nowym stylu."
+}

@@ -1,0 +1,71 @@
+{
+ "skan": 94,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "92",
+   "tekst": [
+    "Transport | 115 rthl 15 g(r) 1",
+    "{dem neuen Corporal ~~bier~~ | 1 rl}",
+    "da derselbe am Leder und Tuch sehr",
+    "bestohlen worden, und in Konitz nur",
+    "das nothwendige repariret werden",
+    "können, so wird der Schaden nur gering",
+    "gerechnet | 15 rthl",
+    "für reperation des Wagens Herrn",
+    "Decani Hochwürden",
+    "solchen nach Greiffenberg zu bringen | ppt. 10",
+    "d(en) 28ten für einen Bett Sack | 8 g(r)",
+    "eod: der Wache {beym Abzuge} | 8 {~~16~~}",
+    "dem Corporal ~~16 g(r) zweyen mahlen~~ | 1 rthl",
+    "denen abgebrandten in die Collecte | 1 rthl ~~12~~",
+    "ej: für die Fuhre nach Rummelsburg | 14 rthl",
+    "in der Cantzelley bezahlet | 1 rthl 8",
+    "{dem Stadt diener [?] | 8}",
+    "die denen durfftigen {Geißeln} vorgeschoßene trac",
+    "tamenten habe ich wie allen deputirten",
+    "bewust ist dem Fürsten Turckostanoff [?]",
+    "erstatten müßen mit | 7 rthl",
+    "demselben und andere officiers zu",
+    "tractiren habe ich {in der Apotheque} bezahlen müßen | 19 rthl",
+    "denen Mädgens und der sämbtl. Wache",
+    "sind beym Abzuge bezahlet | 1 rthl 8",
+    "die hällffte des ~~pr~~ an obgedachten",
+    "Fürsten gemachten præsents be",
+    "tragen | 4 rthl 12",
+    "in Rummelsburg für die Pferde",
+    "bis Farbtzin | 3 rthl",
+    "denen Leuthen welche die Pferde nach",
+    "Conitz zurück bringen müßen, weil",
+    "in Rummelsburg nicht mehr als",
+    "Latus"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg rachunku: wyjazd z Chojnic 28.06.1760. Powóz w Chojnicach okradziono ze skóry i sukna, naprawiono tylko to, co konieczne. Datek na kolektę dla pogorzelców, opłata w kancelarii, przyjęcia dla księcia Turckostanoffa i oficerów w aptece (19 talarów), prezent dla księcia, przejazd do Miastka 14 talarów.",
+ "osoby": [
+  [
+   "Fürsten Turckostanoff",
+   "Turckostanoff (niepewne, może Turkiestanow)",
+   "książę, oficer rosyjski",
+   "Conitz"
+  ]
+ ],
+ "miejsca": [
+  "Konitz, Conitz = Chojnice",
+  "Greiffenberg = Gryfice",
+  "Rummelsburg = Miastko",
+  "Farbtzin = prawdopodobnie Varzin, Warcino"
+ ],
+ "daty": [
+  "1760-06-28"
+ ],
+ "uwagi": ""
+}
