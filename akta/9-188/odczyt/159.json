@@ -1,0 +1,59 @@
+{
+ "skan": 159,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "157",
+   "tekst": [
+    "geruhet, die Beschwerden der",
+    "Dorffschafften des Dohm",
+    "Capituls Cammin wieder H(errn)",
+    "Decanum, und residirende H(errn)",
+    "Prælaten wegen den ver-",
+    "wandten Kosten beÿ Auf-",
+    "hebung H(errn) Prælat Blanckenburg",
+    "und H(errn) Syndici Lietzmanns",
+    "und deren Fortführung nach",
+    "Conitz zu untersuchen, beÿde",
+    "theile, über die von den",
+    "Dorffschafften erhobene",
+    "Klage ad Protocollum",
+    "zu vernehmen, die",
+    "Rechnung von den Ko-",
+    "sten und deren Repar",
+    "tition zu revidiren deren",
+    "Justification zu urgiren",
+    "und ob Klägere solche",
+    "allein, oder mit Concurrentz"
+   ]
+  }
+ ],
+ "streszczenie": "Protokół, ciąg dalszy: komisarz miał zbadać skargi wsi na dziekana i prałatów o koszty uprowadzenia Blanckenburga i Lietzmanna do Chojnic, przesłuchać strony i sprawdzić rachunek oraz jego podział.",
+ "osoby": [
+  [
+   "Blanckenburg",
+   "von Blanckenburg",
+   "prałat kapituły, były zakładnik",
+   ""
+  ],
+  [
+   "Lietzmann",
+   "Lietzmann",
+   "syndyk kapituły, były zakładnik",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Conitz = Chojnice",
+  "Cammin = Kamień Pomorski"
+ ],
+ "daty": [],
+ "uwagi": ""
+}

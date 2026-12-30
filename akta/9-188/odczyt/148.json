@@ -1,0 +1,95 @@
+{
+ "skan": 148,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "146",
+   "tekst": [
+    "Cop. | Designation",
+    "Wegen der Conitzschen Gefangenschaft.",
+    "1760. | rl | g(r) | d",
+    "Waren unter denen von Herr Zimmermann gehobenen",
+    "Geldern 100 rl und denen Revenoischen Geldern 170 rl",
+    "Bernburgische und Sächsch 8 g(r). Stücken an jedem war",
+    "2 Dütgen Verlust macht von 270 rl | 59 . 20",
+    "d(en) 14 Appril zu Ther | 1",
+    "d(en) 15 ej dito. | 1",
+    "denen Bauren Tranck Geld | 2",
+    "dem Wachtmeister | 16.",
+    "in Berlgard denen Bauren Trinck Geld | 1",
+    "d(en) 16 ej. der Execution Schmelingen mitgegeben | 2 .",
+    "Estaffetten Geld nach Colberg | 2 . 6.",
+    "d(en) 17. ej. dem Dollmetscher | 16.",
+    "der Wacht | 1 .",
+    "in Papenhagen denen Fuhrleuten | 2. 6",
+    "d(en) 18 ej. in Falckenhagen für Bier und {Brandtwein} dem Cosacken | 10.",
+    "in Neuen Stettin dem Wachtmeister | 16.",
+    "Wagenschmier Trinck und Futter Geld für die Furleu",
+    "te weil sie weitter fahren musten und kein Futer",
+    "gehabt | 1 . 4",
+    "d(en) 19 ej dem Leutenant Paffius zum Geschenck | 5 .",
+    "zu Conitz Trinck Geld an die Knechte | 4.",
+    "d(en) 21 ej dem Wachhaltenden Husaren | 16.",
+    "d(en) 23 ej der Annunhen zum Douceur | 5 .",
+    "Ther und Trahn Geld | 3.",
+    "Bother Lohn nach Rum̄ensee | 22.",
+    "d(en) 25 ej. zu Papier | 2. 6",
+    "d(en) 3 May in Conitz Trinck Geld | 16.",
+    "dem Bothen nach Meseritz | 1 . 2.",
+    "d(en) 5 ej Bothenlohn von Crum̄ensee | 12.",
+    "eod. in der Apothecke bezahlet da der Rusische",
+    "Obrist Lieutenant Tractiret Worden | 3 . 23",
+    "Latus. | 87 . 5."
+   ]
+  }
+ ],
+ "streszczenie": "Odpis (1764) rachunku „w sprawie chojnickiej niewoli”, część 1: od uprowadzenia 14.04.1760 do 5.05.1760. Te same wydatki co na skanie 92, ale z wyższą stratą na kiepskiej monecie. W Chojnicach płacono huzarom na warcie, parobkom i w aptece za przyjęcie podpułkownika.",
+ "osoby": [
+  [
+   "Zimmermann",
+   "Zimmermann",
+   "pożyczkodawca",
+   ""
+  ],
+  [
+   "Schmelingen",
+   "Schmeling",
+   "egzekutor kapituły",
+   ""
+  ],
+  [
+   "Leutenant Paffius",
+   "Pfaffius",
+   "porucznik wojsk rosyjskich, obdarowany",
+   ""
+  ],
+  [
+   "Annunhen",
+   "Annuschen",
+   "obdarowana",
+   "Conitz"
+  ]
+ ],
+ "miejsca": [
+  "Conitz = Chojnice",
+  "Berlgard = Białogard",
+  "Colberg = Kołobrzeg",
+  "Neuen Stettin = Szczecinek",
+  "Crummensee, Rummensee = Krzemieniewo"
+ ],
+ "daty": [
+  "1760-04-14",
+  "1760-04-19",
+  "1760-04-23",
+  "1760-05-03",
+  "1760-05-05"
+ ],
+ "uwagi": "Kopista myli nazwy: Falckenhagen zamiast Flaessenheide, Rummensee zamiast Crummensee, Annunhen zamiast Annuschen."
+}

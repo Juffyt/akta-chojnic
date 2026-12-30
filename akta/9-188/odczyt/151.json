@@ -1,0 +1,76 @@
+{
+ "skan": 151,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "149",
+   "tekst": [
+    "rl | g(r) | d",
+    "Tr | 261 23 7",
+    "Vor der Abreise habe ich den Rüttmeister Peckin und",
+    "dessen meiste Leute unterwegens aber die Offi",
+    "ciers Tractiren müssen dafür will ich nur",
+    "Rechnen | 20",
+    "an Estaffetten Geld und Bothen lohn hat hieselbst",
+    "noch bezahlt werden müßen",
+    "A, für eine Estaffette nach Stettin | 5 12",
+    "B, in Crum̄ensee porto und Bothen lohn | 4",
+    "C, von Bütow bis Conitz Estaffetten Geld | 3 12",
+    "D von Neuen Stettin bis Conitz | 3 12",
+    "12 Butaellien Ungarischen Wein welchen ich von ander",
+    "werts nach Conitz bringen laßen sind mit vorneh",
+    "men Rußischen Officiren verbraucht worden | 24",
+    "Diæten auf 81 Tage für mich a 4 rl | 324",
+    "Dito für den Sindicum Lietzmann a 3 rl",
+    "als soviel denen Naugardtschen und derfer [?]",
+    "schen Geißel sind zu gestanden worden | 243",
+    "Nach der Convention vom 28 Jun: 1761 betreget",
+    "das quantum Contribuendum des Doh Capi",
+    "tuls noch sind einigen aunditirten [?] officiers",
+    "welche an unserer befreiung arbeiten",
+    "oder solche doch auszu wircken versprachen nach",
+    "und nach gegeben worden | 60",
+    "Summa | 1286 23 7",
+    "Dazu die Zinsen, wovon ich die von den gehobe",
+    "nen Kirchen Capitalien denselben Gebürende",
+    "Zinsen berichtigen will vom 25 Juni a. p. bis",
+    "zum 28ten Septbr: c: 1 1/4 Jahr | 80 8 9",
+    "Suma an Capital und Zinsen | 1367 8 5"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek, część 4, z odsetkami do września 1761: 1367 talarów. 12 butelek węgierskiego wina prałat kazał sprowadzić do Chojnic skądinąd i wypito je ze znaczniejszymi oficerami rosyjskimi; 60 talarów dano oficerom, którzy starali się o uwolnienie albo je obiecywali.",
+ "osoby": [
+  [
+   "meister Peckin",
+   "Paecken (Peckin)",
+   "rotmistrz rosyjski",
+   ""
+  ],
+  [
+   "Lietzmann",
+   "Lietzmann",
+   "syndyk kapituły, były zakładnik",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Conitz = Chojnice",
+  "Stettin = Szczecin",
+  "Crummensee = Krzemieniewo",
+  "Bütow = Bytów",
+  "Neuen Stettin = Szczecinek",
+  "Naugard = Nowogard"
+ ],
+ "daty": [
+  "1760-06-28"
+ ],
+ "uwagi": "W odpisie rok ugody 1761 zamiast 1760; kopista opuścił kwotę udziału kapituły (337 talarów 12 groszy), ale wliczył ją do sumy."
+}

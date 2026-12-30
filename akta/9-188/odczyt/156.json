@@ -1,0 +1,58 @@
+{
+ "skan": 156,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "154",
+   "tekst": [
+    "cop. | pr: d(en) 4ten 9br. 1764.",
+    "Allerdurchlauchtigster pp.",
+    "Was Ew: Königl Maytl. mir wegen der Klage",
+    "deren Camminschen Capitals Dorffschafften, wieder",
+    "den Decanum und residirende Prælaten die Auf",
+    "bringung derer Reise und Zehrungs Kosten",
+    "so der Prælat v. Blanckenburg, und der Syndicus",
+    "Lietzmann beÿ ihrer Aufhebung, und Fortschlep-",
+    "pung nach Conitz Verwandt haben, betreffend,",
+    "zu committiren allergnädigst geruhet haben,",
+    "solches habe endlich nach Möglichkeit zu expediren",
+    "gesuchet, und übergebe nunmehro Allerhöchst",
+    "denenselben hiebeÿ daß da von gehaltenen",
+    "Protocollum Commissiones allerunterthänigst.",
+    "Es hat nicht so wohl an Mir, als an denen",
+    "Interessenten selbst gelegen, daß diese Unter",
+    "suchung"
+   ]
+  }
+ ],
+ "streszczenie": "Odpis sprawozdania komisarza von Lettowa dla króla (rejencji), złożonego 4.11.1764: przesyła protokół w sprawie skargi wsi kapitulnych o koszty uprowadzenia prałata i syndyka do Chojnic. Zwłoka nie była jego winą.",
+ "osoby": [
+  [
+   "v. Blanckenburg",
+   "von Blanckenburg",
+   "prałat kapituły, były zakładnik",
+   ""
+  ],
+  [
+   "Lietzmann",
+   "Lietzmann",
+   "syndyk kapituły, były zakładnik",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Conitz = Chojnice",
+  "Cammin = Kamień Pomorski"
+ ],
+ "daty": [
+  "1764-11-04"
+ ],
+ "uwagi": "Kopista napisał Capitals zamiast Capituls. Ciąg dalszy na skanie 157."
+}

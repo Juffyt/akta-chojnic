@@ -1,0 +1,91 @@
+{
+ "skan": 152,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "150",
+   "tekst": [
+    "1. Waren unter den Zimmermannschen Geldern 100 rl",
+    "imgleichen ~~die~~ {200 rl} 170 rl so ich von dem Verwalter zu",
+    "Revenow empfangen lauter Barenburgische und",
+    "Sächsische 8 grl. Stücken, an jeden waren 2 dütgen",
+    "Verlust macht von 270 rl der Verlust | 34 rl",
+    "1760",
+    "d(en) 14ten April zu Theer | 1.",
+    "d(en) 15ten dito | 1",
+    "\" denen Bauern Trinck Geld | 2",
+    "\" dem Wach Meister | 16",
+    "\" in Belgardt denen Bauern dito | 1",
+    "d(en) 16ten \" Herr Schmelingen mit gegeben | 2",
+    "\" Staffetten Geld nach Collberg | 2. 6",
+    "d(en) 17ten \" den Dollmetscher | 16",
+    "\" der Wache | 1.",
+    "\" in Papenhagen denen Fuhr Leuten | 2",
+    "d(en) 18ten in Flaessen heyde vor Bier und Brandt-",
+    "wein für die Cosaquen | 10",
+    "\" in Neuen Stettin den Wach Meister | 16",
+    "\" dem Post Wärter daselbst | 16",
+    "Wagen Schmier Trinck und Futter Geld für",
+    "die Fuhr Leute weil sie weiter fahren",
+    "müßen und kein Futter gehabt | 1. 4",
+    "d(en) 19ten Herrn Lieut: Pfaffius zum Geschenck | 5.",
+    "zu Conitz Trinck Geld an die Knechte | [...]",
+    "d(en) 21ten den Wach haltenden Husaren | [...]",
+    "d(en) 23ten der Annuschen zum Douceur | [...]",
+    "Theer und Trahn Geld | [...]",
+    "den Bothen nach Crummensee | [...]",
+    "d(en) 25ten zu Papier | [...]",
+    "d(en) 3ten Maii in Konitz Trinck Geld | [...]",
+    "dem Bothen nach Meeseritz | 1. [...]",
+    "Latus | 57 13"
+   ]
+  }
+ ],
+ "streszczenie": "Jeszcze jeden odpis rachunku prałata z niewoli, część 1 (14.04–3.05.1760). Treść jak na skanie 92.",
+ "osoby": [
+  [
+   "Zimmermannschen",
+   "Zimmermann",
+   "pożyczkodawca",
+   ""
+  ],
+  [
+   "Schmelingen",
+   "Schmeling",
+   "egzekutor kapituły",
+   ""
+  ],
+  [
+   "Pfaffius",
+   "Pfaffius",
+   "porucznik wojsk rosyjskich, obdarowany",
+   ""
+  ],
+  [
+   "Annuschen",
+   "Annuschen",
+   "obdarowana",
+   "Conitz"
+  ]
+ ],
+ "miejsca": [
+  "Conitz, Konitz = Chojnice",
+  "Belgardt = Białogard",
+  "Collberg = Kołobrzeg",
+  "Neuen Stettin = Szczecinek",
+  "Crummensee = Krzemieniewo"
+ ],
+ "daty": [
+  "1760-04-14",
+  "1760-04-19",
+  "1760-05-03"
+ ],
+ "uwagi": "Prawy dolny brzeg oderwany, brak części kwot."
+}

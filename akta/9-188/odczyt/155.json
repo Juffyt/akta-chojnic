@@ -1,0 +1,74 @@
+{
+ "skan": 155,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "153",
+   "tekst": [
+    "1760 | rl | g(r) | d",
+    "Transport | 213 11 1",
+    "Bier Geld | 8",
+    "in Coerlin für die Extra Post bis Leppin",
+    "nebst Bier Geld bezahlet | 2 13 6",
+    "in Leppin ist an Staffetten Geld bezahlet | 5",
+    "Von Leppin bis Greiffenberg ist für die",
+    "Fuhr und Extra Post bezahlet | 9 8",
+    "Vor der Abreise habe ich den Rittmeister",
+    "Peqin und deßen meiste Leute, und unter-",
+    "wegens die Officier tractiren müßen",
+    "dafür will nur rechnen | 20",
+    "An Estaffetten Geld und Bothen Lohn ist noch",
+    "bezahlet",
+    "a hieselbst die Estaffette nach Stettin | 5 12",
+    "b in Crummensee Post Geld und Bothen Lohn ppter | 4",
+    "c. von Buthow bis Conitz Estaffetten Geld | 3 12",
+    "d von Neuen Stettin bis Conitz | 3 12",
+    "Für 81 Tage denen Bedienten Kost Geld",
+    "a 16 g(r) | 54.",
+    "Zwölff Bouteillen Ungerschen Wein beÿ",
+    "verschiedenen Gelegenheiten da vornehme",
+    "Officiers zu gegen gewesen verbrauchet | 24.",
+    "Einigen Officiers so beÿ der Generalitæt",
+    "accrediret waren | 60",
+    "Diæten auf 81 Tage für mich a 3 rl | 243",
+    "Diæten für den Syndicum auf so viel",
+    "Tage da es außer Landes und an",
+    "einem theuren Ort gewesen | 162",
+    "Nach der Convention v 28ten Jun: a. c.",
+    "beträget das Quantum contribuendum",
+    "des Dom Capituls | 337. 12",
+    "Summa | 1147 16 7."
+   ]
+  }
+ ],
+ "streszczenie": "Koniec odpisu rachunku z 1760 r.: razem 1147 talarów 16 groszy 7 fenigów. Diety syndyka liczono za 81 dni, bo był „za granicą i w drogim miejscu”, czyli w Chojnicach; na utrzymanie służących poszły 54 talary, na udział kapituły w okupie 337 talarów 12 groszy.",
+ "osoby": [
+  [
+   "Peqin",
+   "Paecken (Pequin)",
+   "rotmistrz rosyjski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Conitz = Chojnice",
+  "Greiffenberg = Gryfice",
+  "Stettin = Szczecin",
+  "Crummensee = Krzemieniewo",
+  "Buthow = Bytów",
+  "Neuen Stettin = Szczecinek",
+  "Coerlin = Karlino",
+  "Leppin = Lepino"
+ ],
+ "daty": [
+  "1760-06-28"
+ ],
+ "uwagi": ""
+}

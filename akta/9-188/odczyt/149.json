@@ -1,0 +1,96 @@
+{
+ "skan": 149,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "147",
+   "tekst": [
+    "rl | g(r) | d",
+    "Tr. | 87 . 5.",
+    "d(en) 8 May für Papier | 1",
+    "für Reparation der Coffres | 4 . 6",
+    "denen Infanteristen bier Gelt | 4",
+    "dem Husaren dito | 8",
+    "d(en) 12 ej. dem Sergeanten zum Schlafrock | 5 .",
+    "d(en) 13 ej. für Papier | 1 . 9",
+    "d(en) 14 ej der Köchin Trinck Geld | 16",
+    "d(en) 15 ej. dem Soldaten der die Wach gehabt | 8",
+    "eod: für Speisung des Sergeanten Zedelmus",
+    "bis hieher | 13 .",
+    "d(en) 16 ej. in der Apothecke bezahlt da einige Offici",
+    "eirs Tracktieret worden | 5 . 4 . 4.",
+    "für 2 Bürckhüner Womit dem Brigodier von Brill",
+    "ein Geschenck gemacht worden | 1 . 8.",
+    "d(en) 23 ej denen abgehenden Soldaten so die Wache gehabt",
+    "Trinckgeld | 4.",
+    "eod: der neuen Wache | 4.",
+    "Bothenlohn nach Neuen Stettin | 1 . 12.",
+    "denen Mädgens in neuen Quartier Trinckgeld | 16.",
+    "d(en) 25 ej. Bothen lohn von Cujahn | 20.",
+    "d(en) 28 ej. dem Bothen von Bütow Trinckgeld | 4.",
+    "N. Das Estaffetten Geld von daher ist",
+    "noch nicht bezahlet.",
+    "d(en) 29. ej. für Papier und Tünte | 1 . 9",
+    "d(en) 3 Jun. dem Serganten zum Douceur | 16.",
+    "d(en) 10 ej. Trinck Geld an die abgehende Wache | 8.",
+    "d(en) 11 ej. für Papier | 1 . 9",
+    "d(en) 15 ej. dito | 1 . 8",
+    "d(en) 18 ej. Bothen lohn nach Cörlin und Belgardt | 3 . 8.",
+    "für Speisung des Sergeanten von",
+    "16 May bis zum 18 Junÿ | 18 . 2. 9",
+    "d(en) 23 ej den Wagen aus Goedickens Scheune nach des",
+    "Sattlers Hof zu fahren | 4",
+    "dem Sergeanten auf die Reise | 1 .",
+    "dem neuen Sergeanten zum douceur | 1",
+    "da der Wagen an Leder und Tuch gäntzlich bestoh",
+    "len worden und in Conitz nur das nothwendig",
+    "ste repariret worden so Rechne ich dessen",
+    "Völlige Reparation wenigstens | 30 .",
+    "Latus. | 171 . 19 . 1."
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek z Chojnic, część 2 (8.05–23.06.1760). Dwa cietrzewie dostał brygadier von Brill. Powóz stał w Chojnicach w stodole Goedickego, okradziono go ze skóry i sukna, naprawiał go siodlarz.",
+ "osoby": [
+  [
+   "Zedelmus",
+   "von Zeedelmann (Zedelmus)",
+   "sierżant pilnujący prałata",
+   "Conitz"
+  ],
+  [
+   "Brigodier von Brill",
+   "von Brill",
+   "brygadier rosyjski, dostał w prezencie cietrzewie",
+   "Conitz"
+  ],
+  [
+   "Goedickens",
+   "Goedicke (Gaedke)",
+   "właściciel stodoły",
+   "Conitz"
+  ]
+ ],
+ "miejsca": [
+  "Conitz = Chojnice",
+  "Neuen Stettin = Szczecinek",
+  "Cujahn = Kujan",
+  "Bütow = Bytów",
+  "Cörlin = Karlino",
+  "Belgardt = Białogard"
+ ],
+ "daty": [
+  "1760-05-08",
+  "1760-05-12",
+  "1760-05-16",
+  "1760-06-23"
+ ],
+ "uwagi": ""
+}

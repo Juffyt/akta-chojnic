@@ -1,0 +1,89 @@
+{
+ "skan": 153,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "151",
+   "tekst": [
+    "1760. | rthlr | g(r) | d",
+    "Transport | 57. 13",
+    "d(en) 5ten Maii Bothen Lohn von Crummensee | 12",
+    "eod: in der Apotheque bezahlet wie der Rußische",
+    "Obrist Lieut: ist tractiret worden | 3 23",
+    "d(en) 8ten Für Papier | 1",
+    "\" für die Coffree zu reparieren | 4 6.",
+    "denen Infanteristen Bier Geld | 4",
+    "den Husaren dito | 8",
+    "d(en) 12ten Fürs Sergeanten Zeüg zum Schlaff Rock | 5.",
+    "d(en) 13ten für Papier | 9",
+    "d(en) 14ten der Köchin Trinck Geld | 16",
+    "d(en) 15ten dem Soldaten der Wache gehalten | 8",
+    "eod: dem Sergeanten v Zeedelmann bis",
+    "hieher zu speisen | 13",
+    "d(en) 16ten in der Apotheque bezahlet da einige",
+    "Officier sind tractiret worden | 5. 4 4.",
+    "für 2 Birck Hüner womit Herrn Brigadeur",
+    "ein præsent ist gemachet worden | 1. 8",
+    "d(en) 23ten den abgehenden Soldaten der Wache ge-",
+    "halten Trinck gelt | 4.",
+    "eod: der neuen Wache | 4",
+    "Bothen Lohn nach Neuen Stettin | 1. 12",
+    "denen Mädgens ins neüe Quartier Trinck-",
+    "Geld | 16",
+    "d(en) 25ten Bothen Lohn von Kujahn | 20",
+    "d(en) 28ten dem Bothen von Buthow Trinck Geld | 4",
+    "NB das Staffetten Geld von daher ist noch",
+    "nicht bezahlt",
+    "d(en) 29ten für Papier und Tindte | 1 9",
+    "d(en) 3ten Junii den Sergeanten zum Duceur | 16",
+    "d(en) 10ten Trinck Geld an die abgehende Wache | 8",
+    "d(en) 11ten für Papier | 1 9",
+    "d(en) 15ten dito | 1 3.",
+    "d(en) 18ten Bothen Lohn nach Coeslin und Belgardt | 3 8",
+    "Für Speisung des Sergeanten von 16ten Maÿ bis",
+    "d(en) 18ten Junÿ | 18 2 9",
+    "d(en) 23ten für den Wagen aus Gaedckens Scheune",
+    "nach des Sattlers Hoff zu fahren | 4",
+    "denselben auf die Reise | 1",
+    "Latus | 115 15 1"
+   ]
+  }
+ ],
+ "streszczenie": "Ten sam odpis rachunku, część 2 (5.05–23.06.1760, Chojnice). Treść jak na skanie 93, tu wyraźnie widać datę przewiezienia powozu do siodlarza: 23 czerwca.",
+ "osoby": [
+  [
+   "v Zeedelmann",
+   "von Zeedelmann",
+   "sierżant pilnujący prałata",
+   "Conitz"
+  ],
+  [
+   "Gaedckens",
+   "Gaedke",
+   "właściciel stodoły",
+   "Conitz"
+  ]
+ ],
+ "miejsca": [
+  "Crummensee = Krzemieniewo",
+  "Neuen Stettin = Szczecinek",
+  "Kujahn = Kujan",
+  "Buthow = Bytów",
+  "Coeslin = Koszalin",
+  "Belgardt = Białogard"
+ ],
+ "daty": [
+  "1760-05-05",
+  "1760-05-12",
+  "1760-05-16",
+  "1760-06-23"
+ ],
+ "uwagi": ""
+}

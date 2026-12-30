@@ -1,0 +1,102 @@
+{
+ "skan": 150,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "148",
+   "tekst": [
+    "1760 | rl | g(r) | d",
+    "Tr | 171. 19 1",
+    "Die Reparation des Wagens Sr Hochwürden und Hochw",
+    "Herrn Decani von Platen welcher von hier mitge",
+    "nom̄en wurde aber dichte beÿ Leppin zerbrach, daß ich",
+    "also gezwungen wurde meinen großen Wagen zu",
+    "nehmen, kan noch nicht bestim̄et werden.",
+    "d(en) 28 Jun. für einen Sack zu den Betten | 8",
+    "eod. der Wache beim Abzuge | 8",
+    "dem Corporal | 1",
+    "dem Abgebranten zur beisteuer | 1",
+    "für die Fuhre nach Rum̄elsburg | 14.",
+    "in der Cantzlei bezahlt | 1 8",
+    "dem Stadtdiener | 8",
+    "das denen Nothdürftigen Geißeln gereichte.",
+    "Tractament habe ich an allen Geißeln bewust",
+    "ist dem Fürsten Tumastonow erstatten müsen",
+    "mit | 7",
+    "denselben und andern Officiren zu Tractiren",
+    "habe ich in der Apothecke bezahlen müßen | 19",
+    "denen Mädchens und der sämtlichen Wache sind",
+    "beim Abzuge bezahlet | 1 8",
+    "die Hälfte des dem vorgedachten Fürsten ge",
+    "machten present beträg | 4 12",
+    "in Rum̄elsburg für die Pferde bis Farbezin | 3",
+    "denen Leuten welche die Pferde nach Conitz",
+    "zurück bringen müsten weil die Knechte davon",
+    "gelauffen und in Rum̄elsburg keine Pferde zu",
+    "bekom̄en waren | 2",
+    "für die Fuhre von Farbetzin bis Slage | 3",
+    "denen Fuhr Leuten in Slage Trinck Geld | 4",
+    "von Slage bis Cörlin Extra Post | 8 10",
+    "Schmir Geld | 2",
+    "in Cörlin Trinck Geld | 10",
+    "daselbst bis Cörlin für die Extra Post | 5 17",
+    "Bier Geld | 8",
+    "in Cörlin Extra Post bis Leppin | 2 13 6",
+    "in Leppin an Estaffetten Geld bezahlt | 5",
+    "von Leppin biß Greiffenberg für die Fuhr | 9 8",
+    "Latus | 261 23 7",
+    "Diese dreÿ Latera bishieher sind in",
+    "unserm attest Begriffen. Cam̄in d(en) 23ten Octob",
+    "1764.",
+    "C Samnitz Christoph Gottlieb Günther"
+   ]
+  }
+ ],
+ "streszczenie": "Rachunek, część 3: wyjazd z Chojnic 28.06.1760 i powrót do domu. Woźnice, którzy mieli odwieźć konie do Chojnic, uciekli. Zgodność poświadczyli w 1764 r. współzakładnicy: burmistrz Samnitz i kupiec Christoph Gottlieb Günther.",
+ "osoby": [
+  [
+   "Decani von Platen",
+   "von Platen",
+   "dziekan kapituły, właściciel powozu",
+   ""
+  ],
+  [
+   "Fürsten Tumastonow",
+   "Tumastonow (na innych skanach Turckostanoff)",
+   "książę, oficer rosyjski",
+   "Conitz"
+  ],
+  [
+   "C Samnitz",
+   "Samnitz",
+   "burmistrz Kamienia Pomorskiego, były zakładnik",
+   "Cammin"
+  ],
+  [
+   "Christoph Gottlieb Günther",
+   "Christoph Gottlieb Günther",
+   "kupiec, były zakładnik",
+   "Cammin"
+  ]
+ ],
+ "miejsca": [
+  "Conitz = Chojnice",
+  "Leppin = Lepino",
+  "Rummelsburg = Miastko",
+  "Cörlin = Karlino",
+  "Greiffenberg = Gryfice",
+  "Cammin = Kamień Pomorski"
+ ],
+ "daty": [
+  "1760-06-28",
+  "1764-10-23"
+ ],
+ "uwagi": "Kopista dwa razy napisał Cörlin tam, gdzie w pierwszym rachunku jest Coeslin (Koszalin)."
+}

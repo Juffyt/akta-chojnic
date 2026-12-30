@@ -1,0 +1,79 @@
+{
+ "skan": 154,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "152",
+   "tekst": [
+    "1760. | rl | g(r) | d",
+    "d(en) 23ten Junÿ | Transport | 115 15 1.",
+    "den neuen Corporal | 1",
+    "da der Wagen an Lehder und Tuch sehr",
+    "bestohlen worden, und in Conitz nur das",
+    "nothwendige repariret werden können,",
+    "so wird der Schaden nur gering ge-",
+    "rechnet | 15",
+    "Für reparation des Wagens Herrn Decani",
+    "Hochwürden und solchen nach Greiffenberg",
+    "zu bringen ppter | 10.",
+    "d(en) 28ten für einen Bett-Sack | 8",
+    "eod: der Wache beym Abzuge | 8",
+    "dem Corporal | 1.",
+    "denen Abgebrandten in die Collecte | 1",
+    "ej: für die Fuhre nach Rummelsburg | 14.",
+    "in der Cantzelleÿ bezahlet | 1 8",
+    "dem Stadt Diener | 8",
+    "die denen dürfftigen Geißeln vorge-",
+    "schoßene tractament habe ich wie allen",
+    "Deputirten bewust ist dem Fürsten Turc-",
+    "kostanoff erstatten müßen mit | 7",
+    "demselben und andere officiers zu tractiren",
+    "habe ich in der Apotheque bezahlen müßen | 19",
+    "denen Mädgens und der sämbtl. Wache sind",
+    "sind beym Abzuge bezahlet | 1 8",
+    "die hällffte des an obgedachten Fürsten ge-",
+    "machtes præsent beträget | 4. 12",
+    "in Rummelsburg für die Pferde bis Farbzin | 3",
+    "denen Leüten welche die Pferde nach Conitz",
+    "zurück bringen müßen, weil in Rum̄elsburg",
+    "nicht mehr als 4 Pferde auch nicht einmahl",
+    "Ochsen zu haben waren | 2",
+    "Für die Fuhre von Farbzin bis Schlage | 3",
+    "denen Fuhr Leüten in Schlage Trinck Geld | 4",
+    "von Schlage bis Coeslin Extra Post | 8 10",
+    "Schmier Geld | 2",
+    "in Coeslin Trinck Geld | 10",
+    "daselbst bis Coerlin für die Extra Post | 5 17",
+    "Latus | 213 11"
+   ]
+  }
+ ],
+ "streszczenie": "Ten sam odpis rachunku, część 3: naprawa powozu w Chojnicach, wyjazd 28.06.1760 i droga przez Miastko do Koszalina i Karlina. Treść jak na skanach 94 i 95.",
+ "osoby": [
+  [
+   "kostanoff",
+   "Turckostanoff",
+   "książę, oficer rosyjski",
+   "Conitz"
+  ]
+ ],
+ "miejsca": [
+  "Conitz = Chojnice",
+  "Greiffenberg = Gryfice",
+  "Rummelsburg = Miastko",
+  "Coeslin = Koszalin",
+  "Coerlin = Karlino"
+ ],
+ "daty": [
+  "1760-06-23",
+  "1760-06-28"
+ ],
+ "uwagi": ""
+}

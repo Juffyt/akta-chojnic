@@ -1,0 +1,49 @@
+{
+ "skan": 170,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "168",
+   "tekst": [
+    "Klage, betreffend die",
+    "der Hochverordneten Com-",
+    "mission, durch H(errn) Capituls",
+    "Syndicum Lietzmann über-",
+    "gebene Rechnungen 1279 rl. 16 gl.",
+    "darüber würde exipiendo",
+    "nur Vorläuffig so viel",
+    "geantwortet, daß solche",
+    "nach allen ihren Pösten",
+    "noch alt~~er~~ioris indaginis",
+    "seÿ. Denn einmahl seÿ",
+    "solche mit Belägen noch",
+    "gar nicht justificiret,",
+    "und man Könte auch",
+    "nicht wißen, ob durch",
+    "Bezahlung derer Specifi-",
+    "cirten Gelder denen",
+    "Dorffschaften das gering-",
+    "ste Soulagement wegen"
+   ]
+  }
+ ],
+ "streszczenie": "Protokół, odpowiedź wsi: rachunek na 1279 talarów 16 groszy wymaga dokładnego zbadania, nie ma żadnych kwitów i nie wiadomo, czy te wydatki cokolwiek wsiom ulżyły.",
+ "osoby": [
+  [
+   "Lietzmann",
+   "Lietzmann",
+   "syndyk kapituły, były zakładnik",
+   "Cammin"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": ""
+}

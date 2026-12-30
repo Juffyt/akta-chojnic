@@ -1,0 +1,56 @@
+{
+ "skan": 167,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "165",
+   "tekst": [
+    "Decano und H(errn) Prælaten",
+    "Hochwürden übersandten",
+    "Vorstellung vom 22ten ~~Dec~~ {Febr}.",
+    "1763. bereits deduciret, wor-",
+    "in man sich hauptsächlich",
+    "auf die Ausschrifft H(errn)",
+    "General Graff v. Tottleben",
+    "vom 8ten Aprill 1760 be-",
+    "zogen nach welcher.",
+    "2000 schll. Rocken",
+    "2000 schll. Haber",
+    "25000 Stein Heu",
+    "3000 rl. Geld.",
+    "und über diß noch",
+    "5000 Rationes Heu Haber",
+    "und Hechsel",
+    "2300 Brodt",
+    "100 Ochsen",
+    "und 50 zug Pferde.",
+    "nach Conitz gebracht werden",
+    "sollen. Von allen diesen"
+   ]
+  }
+ ],
+ "streszczenie": "Protokół, ciąg dalszy: czego Totleben zażądał 8.04.1760 z dostawą do Chojnic: po 2000 korców żyta i owsa, 25 000 kamieni siana, 3000 talarów, 5000 racji paszy, 2300 chlebów, 100 wołów i 50 koni pociągowych.",
+ "osoby": [
+  [
+   "v. Tottleben",
+   "Gottlob Curt Heinrich von Totleben",
+   "generał rosyjski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Conitz = Chojnice"
+ ],
+ "daty": [
+  "1760-04-08",
+  "1763-02-22"
+ ],
+ "uwagi": ""
+}
