@@ -1,0 +1,62 @@
+{
+ "skan": 18,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "16",
+   "tekst": [
+    "Actum Conitz d(en) 8t(en) May 1760",
+    "Demnach die hieselbst vorhandene unterschriebene",
+    "Geisseln nöthig gefunden haben, einige Depu=",
+    "tirte an des Herrn Generals {en Cheff} Reichs Grafen",
+    "von Fermor Excell. zu senden: so ist vor=",
+    "läufig abgemacht worden, daß diejeni=",
+    "gen, welche dahin geschickt werden, die be=",
+    "nöthigte Reise Kosten mitgegeben wer=",
+    "den sollen, sie kön(n)en also alles dasjenige,",
+    "was sie der Reise wegen an Vorspann,",
+    "Nachtlagers, und andern nöthigen Kosten",
+    "so sie hieselbst nicht gehabt hätten, ver",
+    "wenden müßen, aber keinesweges Diæten,",
+    "als welche sie von ~~seinem~~ {ihrem} corpore be",
+    "kommen, in Rechnung bringen. Sollten",
+    "sie auch der sämmtlichen Geisseln be=",
+    "freyung durch ein wohlangebrachtes",
+    "Geschenck würcklich auswürcken können:",
+    "so wird ihnen hierdurch Vollmacht gege=",
+    "ben, bis fünfhundert Rthlr aber mit",
+    "dem beding, daß alle Geisseln sofort",
+    "befreyet und bis zu ihrer Heimath oder",
+    "einen Ort der Sicherheit escortiret",
+    "werden, zu offeriren und sollen selbige",
+    "sodann nach untenstehender propor=",
+    "tion aufgebracht werden. Würden sie",
+    "auch über Vermuthen an Sr. Excell.",
+    "den Herrn General Feldmarschall ver"
+   ]
+  }
+ ],
+ "streszczenie": "Protokół spisany w Chojnicach 8 maja 1760 przez zakładników: postanawiają wysłać delegatów do naczelnego wodza, hrabiego Fermora. Delegaci dostaną zwrot kosztów podróży i mogą obiecać do 500 talarów w podarunku, jeśli wszyscy zakładnicy zostaną od razu uwolnieni i odprowadzeni w bezpieczne miejsce.",
+ "osoby": [
+  [
+   "Fermor",
+   "Wilhelm von Fermor",
+   "naczelny wódz wojsk rosyjskich, hrabia Rzeszy",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1760-05-08"
+ ],
+ "uwagi": "Brudnopis. Ciąg dalszy na skanach 19–21."
+}

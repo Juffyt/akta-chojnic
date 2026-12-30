@@ -1,0 +1,64 @@
+{
+ "skan": 6,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "4",
+   "tekst": [
+    "Weil sich des Zugegen gewesenen Herrn Prælaten",
+    "von Blanckenburg Hochwürden nebst mir subscripto",
+    "in eine so ungeheure Anforderung nicht ein",
+    "laßen wollen noch können: so sind wir vom",
+    "Rittmeister Peckin durch Cosacken Calmücken",
+    "und Tartarn gefänglich fortgeführet worden",
+    "DCammin d(en) 14t Apr. 1760.",
+    "Lietzmann [?]",
+    "hies. [?] Cap. Synd:",
+    "Das original von rückstehender Ausschrifft",
+    "hat H(err) Burgemeister Sumnitz an sich",
+    "genommen."
+   ]
+  }
+ ],
+ "streszczenie": "Dopisek syndyka kapituły z 14 kwietnia 1760: prałat von Blanckenburg i syndyk nie zgodzili się na tak ogromne żądanie, więc rotmistrz Peckin kazał ich uprowadzić Kozakom, Kałmukom i Tatarom. Oryginał rozkazu zabrał burmistrz Sumnitz.",
+ "osoby": [
+  [
+   "Blanckenburg",
+   "von Blanckenburg",
+   "prałat kapituły",
+   "Kamień Pomorski"
+  ],
+  [
+   "Lietzmann",
+   "Lietzmann",
+   "syndyk kapituły",
+   "Kamień Pomorski"
+  ],
+  [
+   "Rittmeister Peckin",
+   "Paecken",
+   "rotmistrz w wojsku rosyjskim",
+   ""
+  ],
+  [
+   "Sumnitz",
+   "Sumnitz",
+   "burmistrz",
+   "Kamień Pomorski"
+  ]
+ ],
+ "miejsca": [
+  "Kamień Pomorski"
+ ],
+ "daty": [
+  "1760-04-14"
+ ],
+ "uwagi": "Podpis syndyka niepewny w pierwszej literze."
+}

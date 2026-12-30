@@ -1,0 +1,69 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "3",
+   "tekst": [
+    "Daß Stifft und Stadt Cammin soll nach",
+    "Verlesung dieses ohne den mindesten Zeit",
+    "Verlust nach Conitz liefern",
+    "Zweÿ tausend Scheffel Rocken",
+    "Zweÿ tausend Scheffel Hafer",
+    "Fünf und Zwantzig tausend Steine Heu",
+    "Dreÿ tausend ~~[...]~~ Geld zur Contri",
+    "bution und die König(lichen) Steuern und",
+    "andern Revenues von Monath Febr:",
+    "und Mertz.",
+    "Ferner soll daß Stifft und Stadt liefern",
+    "künfftigen Freÿtag anhero nach Bellgardt",
+    "5000 Rationes Heü Hafer und Hexel",
+    "2300 Brode und",
+    "100 Ochsen",
+    "50 Zug Pferde oder 25 Vorspann",
+    "In soferne dieses alles nicht so gleich præ=",
+    "stiret wird, und wan die Lieferung nach",
+    "Conitz in acht Tagen nicht geschicht, die",
+    "schärfferste Execution und Fouragirunge",
+    "unausbleiblich erfolgen wird. Zu welchen",
+    "Ende auch Herr Capitain Paecken beordert ist",
+    "die Zweÿ Vornemsten vom Stiffte und Stadt",
+    "Cammin daselbst mitzunehmen. Welche",
+    "so lange bis dieses alles geschehen zur Geissel",
+    "in Conitz verbleiben müssen Sig: Bellgardt",
+    "d(en) 8te April 1760. Graf v Tottleben"
+   ]
+  }
+ ],
+ "streszczenie": "Odpis rozkazu generała Totlebena, Białogard, 8 kwietnia 1760: kapituła i miasto Kamień mają dostarczyć do Chojnic 2000 korcy żyta, 2000 korcy owsa, 25 000 kamieni siana i 3000 w pieniądzach. Do Białogardu żąda 5000 racji paszy, 2300 chlebów, 100 wołów i 50 koni. Dwaj najznaczniejsi ludzie z kapituły i miasta mają siedzieć w Chojnicach jako zakładnicy aż do wykonania dostaw.",
+ "osoby": [
+  [
+   "Tottleben",
+   "Gottlob Kurt Heinrich von Totleben",
+   "generał w służbie rosyjskiej, hrabia",
+   "Białogard"
+  ],
+  [
+   "Capitain Paecken",
+   "Paecken",
+   "kapitan, w innym piśmie rotmistrz, w wojsku rosyjskim",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Kamień Pomorski",
+  "Chojnice",
+  "Białogard"
+ ],
+ "daty": [
+  "1760-04-08"
+ ],
+ "uwagi": "Poplamiona karta. Nazwisko oficera zapisywano różnie: Paecken, Peckin, Poecken. Zero w dacie rocznej poprawiane. Waluta przy trzech tysiącach zamazana."
+}

@@ -1,0 +1,64 @@
+{
+ "skan": 25,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "23",
+   "tekst": [
+    "von wir die original briefe des Herrn",
+    "General Majors von Treden Excell. vorge",
+    "zeiget haben. Sie {be}finden sich größten",
+    "theils und so viel das Stifft Cammin",
+    "betrifft insgesammt abwesend und",
+    "alle Verordnungen, welche wir der",
+    "Ablieferung wegen von Belgard aus",
+    "und hier {auch} ergehen laßen, sind ohne",
+    "Würckung gewesen. Das Stifft und",
+    "die Stadt Cammin haben überdieß",
+    "der Schwedischen Armee schon brand",
+    "schatzen müßen ~~und es ist sehr ver~~",
+    "~~muthlich, daß sie die Stadt schon~~",
+    "~~wieder besetzet habe oder bald be=~~",
+    "~~[...] besetzen werde, weil sie bey~~",
+    "~~unserer Abreise ein Commando~~",
+    "~~nach Wollin so nur 2 Meilen davon~~",
+    "~~entfernet ist, gesandt hatte.~~",
+    "Wir insgesammt sind auf das",
+    "allerhöchste Manifest Ihro Kayserl. Majest",
+    "bey den unsrigen geblieben und der",
+    "Meinung ferner bey ihnen zu bleiben",
+    "Unser längerer Auffenthalt hieselbst",
+    "könte zwar unser und unser armen",
+    "Familien Unglück vergrößern",
+    "auch vielleicht den ruin des Stiffts ~~und~~",
+    "der Amts und der Städte ~~nach sich~~",
+    "dörfer nach sich ziehen, unsere Er="
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy prośby: wójtowie i członkowie kapituły w większości uciekli, zarządzenia wysyłane z Chojnic nie działają, a Kamień musiał już zapłacić okup Szwedom. Dłuższy pobyt zakładników powiększy tylko nieszczęście ich rodzin.",
+ "osoby": [
+  [
+   "Treden",
+   "von Treyden",
+   "generał major w służbie rosyjskiej",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Kamień Pomorski",
+  "Białogard",
+  "Wolin"
+ ],
+ "daty": [
+  "1760-05"
+ ],
+ "uwagi": ""
+}

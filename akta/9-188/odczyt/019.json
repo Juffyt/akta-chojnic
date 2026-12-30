@@ -1,0 +1,54 @@
+{
+ "skan": 19,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "17",
+   "tekst": [
+    "wiesen: so müßen sie sich bis zu deßen",
+    "Ankunfft verweilen oder Sr Excell.",
+    "wenn sie nicht gar zu weit entfernet",
+    "seyn möchten, entgegen gehen. Ubrigens",
+    "müßen sich dieselben zu keinerley",
+    "Lieferung oder Geld præstationen ver=",
+    "stehen, weil ihnen die Unmöglichkeit",
+    "davon hinlänglich bekannt ist. Wird",
+    "die Befreyung ausgewürcket: so",
+    "bemühen sich die Herrn Deputati",
+    "sofort um eine escorte bis zum",
+    "Ort der Sicherheit und eine seauve",
+    "garde ~~für wo nicht~~ für den gan=",
+    "tzen Ort, ~~doch wenigstens für die~~",
+    "~~sämmtlichen Häuser der Geisseln;~~",
+    "~~doch müßen sie vorher äußerst~~",
+    "~~darauf bestehen, daß sothane~~",
+    "~~seauves gardes auf den gantzen~~",
+    "~~Ort extendiret werden.~~ Sollte wegen",
+    "des weggelauffenen Geissels Erweh=",
+    "nung geschehen: so ist anzuzeigen,",
+    "daß derselbe nicht aus Pommern,",
+    "sondern der in der Neumarck be=",
+    "legenen Stadt Reetz gewesen",
+    "sey. Wofern des Herrn General",
+    "en Cheff Excell. die von Pommern",
+    "geschehene præstationes zu wißen"
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy pouczenia dla delegatów: nie wolno im się zgodzić na żadne dostawy ani pieniądze, mają prosić o eskortę i ochronę dla miejscowości. O zakładniku, który uciekł z Chojnic, mają powiedzieć, że był z Recza w Nowej Marchii, a nie z Pomorza.",
+ "osoby": [],
+ "miejsca": [
+  "Recz"
+ ],
+ "daty": [
+  "1760-05-08"
+ ],
+ "uwagi": "„Seauve garde”: sauvegarde, ochrona wojskowa."
+}

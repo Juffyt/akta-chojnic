@@ -1,0 +1,65 @@
+{
+ "skan": 20,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "18",
+   "tekst": [
+    "verlangen möchten: so ist zu antwordten, daß",
+    "Deputati davon nicht Nachricht hätten, übrigens",
+    "aber",
+    "1. das Dom Capitul und die Stadt Cammin",
+    "dem Greiffenbergischen Creyse zu Hülfe ge=",
+    "liefert hätten, auch von der Stadt hieselbst",
+    "in Conitz vor etwan 6 Wochen 1000 rl.",
+    "bezahlet worden",
+    "2. Die Stadt Coerlin hätte ~~4~~ 3856 rl. bezahlet",
+    "3. die Stadt Treptoo 1500 rl. und das Amt 1200 rl",
+    "4. der Creyß und die Stadt Daber 800 rl.",
+    "5. die Stadt Lauenburg 2350 rthlr",
+    "6. die {Amts}Städtl(ein) Zachan hat Naturalien {zum Amt Doelitz} geliefert",
+    "7. Von der Stadt Plage [?] ist es nicht bekannt,",
+    "weil der Accise Inspector damit nichts",
+    "zu thun hat.",
+    "Uberdieß ~~sind~~ {wären} viele Naturalien geliefert",
+    "worden, wovon man, weil ~~Dep~~ die",
+    "Geisseln unvermuthet mitgenommen",
+    "worden, keinen Aufsatz geben könte.",
+    "Es sind indeßen Neuntzig [?] Rthlr. zur Reise",
+    "aufgebracht und zwar",
+    "1. vom Stifft und der Stadt Cammin baar | 20 rthlr",
+    "2. Vom Amt Treptoo | 10",
+    "3. Von der Stadt Treptoo | 10",
+    "4. Von der Stadt Coerlin | 10",
+    "restiret noch Zehen Rthlr",
+    "5. Von der Stadt Zachan | 5",
+    "6. Von ~~der Stadt~~ Dewitzschen Creyß | 15",
+    "Summa | 70 rthlr"
+   ]
+  }
+ ],
+ "streszczenie": "Wykaz tego, co już dały miejscowości na Pomorzu: Karlino 3856 talarów, Trzebiatów 1500 i jego domena 1200, Dobra 800, Lębork 2350. Miasto Kamień wpłaciło w Chojnicach około sześciu tygodni wcześniej 1000 talarów. Na podróż delegatów zebrano 70 talarów.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice",
+  "Kamień Pomorski",
+  "Gryfice",
+  "Karlino",
+  "Trzebiatów",
+  "Dobra",
+  "Lębork",
+  "Suchań",
+  "Dolice"
+ ],
+ "daty": [
+  "1760-05-08"
+ ],
+ "uwagi": "Suma 70 się zgadza, w tekście pisarz podał chyba 90. Coerlin = Karlino, Treptoo = Trzebiatów, Daber = Dobra, Zachan = Suchań. Nazwa siódmego miasta niepewna, może Plate, czyli Płoty."
+}

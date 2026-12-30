@@ -1,0 +1,85 @@
+{
+ "skan": 27,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "25",
+   "tekst": [
+    "Ew. Erlauchten und Hochreichs gräfl: Excellentz werden unser",
+    "Anliegen aus der von des Herrn General Majors von Treden",
+    "Excell. übermachten unterthänigsten Vorstellung schon gnä=",
+    "digst ersehen haben. Wir sind zum theil aus dem äußersten",
+    "Ende von Hinter Pommern ~~unser g~~ anhero gebracht worden,",
+    "ohnerachtet wir unsere allerunterthänigste Bereitwilligkeit",
+    "überall gezeiget haben und nach äußerstem Vermögen ferner",
+    "zu erweisen erböthig waren. ~~Wir~~ Wir sind auf die von",
+    "Ihro Kayserl. Majest allerhuldreichst gegebene Versicherung",
+    "bey den unsrigen geblieben, ~~andere aber~~ und sollen",
+    "nunmehro für andere büßen, welche sich ab Seiten",
+    "gemacht haben. Unser längerer Auffenthalt hieselbst",
+    "würde uns freylich noch unglücklicher machen, einige",
+    "~~die schon~~ um Gesundheit und Leben, uns insgesammt",
+    "aber um den wenigen Uberrest unsers Vermögens",
+    "bringen: es ist aber unmöglich den geringsten",
+    "Vortheil für die Kayserliche Armee dadurch zu",
+    "erzwingen, weil dasjenige was dem Stettin",
+    "schen Manifest vom 31t Mart. entgegen geliefert",
+    "werden wollen ~~unterwegens~~ von Preußischen",
+    "Trouppen unterwegens ist abgenommen worden. {+}",
+    "~~Viele~~ Verschiedene von uns sind gäntzlich vom",
+    "Gelde entblößet und sehen kein Mittel vor sich,",
+    "diesem Mangel abzuhelfen. Wir insgesammt",
+    "haben mit ~~den Creysen~~ Creyß Sachen nichts zu",
+    "thun und ~~sind unser in Ansehung der gantzen~~",
+    "~~aus 40 Städten und~~ {aus} 15 Creysen ~~befinden sich~~",
+    "ist unter uns nur ein Creyß Verwandter, ~~und~~ welcher",
+    "zudem nicht einmal angeseßen ist und {+} ~~aus~~ 40 ~~dörfern~~",
+    "Städten ~~nur~~ sind {nur blos} ~~nur~~ aus 7 Städten ~~Geisseln~~ zu",
+    "sam(m)en gebracht word(en). Ew. Erlauchten und Hochreichs",
+    "gräfl. Excell. erlauben ~~also gnädigst~~ uns also ~~die Wiederhohlung~~",
+    "daß wir durch die Uberreicher dieses unser unterthäniges {+}",
+    "{+ Ansuchen dahin wiederhohlen dürfen, daß wir}",
+    "{durch eine sichere escorte wieder zu den unsrigen}",
+    "{gebracht werd(en)}",
+    "{der wir ersterben mit tiefster Submission}",
+    "{+ ~~das~~ die zum}",
+    "{Greiffenbergisch(en)}",
+    "{Creyse mit belege}",
+    "{ne Stifft und Stadt}",
+    "{Cammin haben}",
+    "{auch der Schwedi}",
+    "{schen Armee}",
+    "{brandschatz(en)}",
+    "{müßen}",
+    "{+ von denen}",
+    "{in Pommern}",
+    "{befindlich}"
+   ]
+  }
+ ],
+ "streszczenie": "Drugi brudnopis prośby do Fermora: zakładnicy pokutują za innych, którzy uciekli. Z piętnastu powiatów jest wśród nich tylko jeden człowiek, a z czterdziestu miast Pomorza zabrano ludzi tylko z siedmiu. Część nie ma już wcale pieniędzy, a dostawy przejmują po drodze wojska pruskie.",
+ "osoby": [
+  [
+   "Treden",
+   "von Treyden",
+   "generał major w służbie rosyjskiej",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Szczecin",
+  "Gryfice",
+  "Kamień Pomorski"
+ ],
+ "daty": [
+  "1760-05"
+ ],
+ "uwagi": "Dużo skreśleń i dopisków na marginesach, kolejność niektórych skreślonych słów niepewna."
+}

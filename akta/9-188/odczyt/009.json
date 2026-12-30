@@ -1,0 +1,48 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "7",
+   "tekst": [
+    "Hochwürdiger Hochwollgebohrner",
+    "Herr",
+    "Hochgeneigtester Herr",
+    "Prælat",
+    "Gnädiger Herr",
+    "Es sind die Brieffe hier p. estaffet",
+    "richtig eingegangen, noch haben",
+    "wir darin schlechten Trost ge=",
+    "funden, Gott habe Ihnen beÿ ge=",
+    "standen, und gebe das Sie",
+    "beÿ S(eine)r Excellence eine Stunde",
+    "nach wunsch gefunden, wir thun",
+    "gerne was wir können, Natu=",
+    "ralien sind nicht verhanden,",
+    "und noch weniger die Fuhren,",
+    "indeß da wir pressirt werden,",
+    "müßen wir heute noch haffer",
+    "und heu nach Greiffenberg",
+    "da es Ihnen daran schon fehlet",
+    "Lieffern, Ewer Hochwürden",
+    "werden, mit unssern Herrn, das"
+   ]
+  }
+ ],
+ "streszczenie": "List z Kamienia do uprowadzonego prałata, część pierwsza. Zboża nie ma, a jeszcze mniej wozów, ale pod przymusem jeszcze dziś posyłają owies i siano do Gryfic.",
+ "osoby": [],
+ "miejsca": [
+  "Gryfice"
+ ],
+ "daty": [
+  "1760-04-19"
+ ],
+ "uwagi": "Greiffenberg to Gryfice na Pomorzu. Ciąg dalszy na skanach 10 i 11."
+}

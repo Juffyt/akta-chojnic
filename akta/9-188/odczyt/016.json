@@ -1,0 +1,40 @@
+{
+ "skan": 16,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "14",
+   "tekst": [
+    "Hochwohlgebohrner Herr",
+    "Mein höchstgeehrtester Herr Prælaht.",
+    "Eür Hoch Wohlgeboh(ren) und dero mit genoßenen übeles",
+    "schicksahl gehet mir um so viel mehr zu Hertzen,",
+    "weil die Hochachtung so ich vor das Fuhlbeck=",
+    "sche Haus jederzeit hege, beÿ mir niehmahls",
+    "erlöschen wird; woraus den gar leicht zu",
+    "schließen, das daran nicht weniger antheil",
+    "nehme als wen es Meinem eignen Hauße",
+    "wiederfahren währe. In dießem bößen",
+    "umstande wolte nichts mehr wünschen",
+    "als vermögendt zu seÿn denenselben",
+    "thätlich helffen zu können, aber Eür Hoch=",
+    "wohlgeboh(ren) werden ohn maßgeblich selbst",
+    "erachten, das ohne rerum gerendarum"
+   ]
+  }
+ ],
+ "streszczenie": "List barona von Mehlinga do uwięzionego prałata, część pierwsza: współczuje mu, bo zawsze szanował jego dom, i chciałby pomóc, ale bez pieniędzy nie ma na co liczyć.",
+ "osoby": [],
+ "miejsca": [],
+ "daty": [
+  "1760-05-07"
+ ],
+ "uwagi": "Dom „Fuhlbeck” to zapewne siedziba rodziny prałata. „Rerum gerendarum [nervus]”: łacińskie powiedzenie o pieniądzach. Ciąg dalszy na skanie 17."
+}

@@ -1,0 +1,73 @@
+{
+ "skan": 32,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "30",
+   "tekst": [
+    "n.",
+    "Hochgebohrner Herr Reichs Graff",
+    "Hochgebietender Herr General Major,",
+    "Ew. Hochgräflichen Excellentz hohe Ordre vom",
+    "8t(en) huj. wurde uns durch den Herrn Rittmeister",
+    "Paeiken d(en) 13t(en) ej. gegen Abend zugestellet.",
+    "Wir haben den Winter durch unsern gerin=",
+    "gen Vorrath theils nach Stettin theils nach Conitz",
+    "geliefert, und ~~weil wir ehedeß~~ vermuthlich",
+    "daher, daß wir ehemals zu Vorpommern",
+    "gehöret auch der Schwedischen Armee ein be=",
+    "trächtliches geben müßen. ~~die Stadt hat~~",
+    "~~in Conitz~~ Überdieß hat die Stadt ~~kürtzlich~~",
+    "{Vor 4 woch(en) durch ihre}",
+    "{deputirte nach Conitz}",
+    "1000 rl. für sich und das Dom Capitul",
+    "ein ansehnliches dem Greiffenbergschen",
+    "Creyse zu Hülfe bezahlet. Krieg ~~und~~",
+    "Mißwachs {+} haben {[...]} unser Elend ~~so groß~~",
+    "~~gemacht~~ zum höchsten grad ge{bracht}.",
+    "~~Heu und Stroh~~ der Mangel an Heu und",
+    "Stroh {+} treibt den Land Mann schon hin und",
+    "wieder die Dächer abzunehmen. Dieser",
+    "und die vielen Krieges Fuhren haben ~~das~~",
+    "~~zug~~ die Pferde gröstentheils unbrauch",
+    "bar gemacht. Es fehlen uns also die Natu",
+    "ralien und das Vorspann und da die Gelder",
+    "aus unser Gegend zwar gezogen aber",
+    "auf keine Art wieder dahin gefloßen",
+    "sind: so ist {es} fast unmöglich auf die sicher",
+    "sten Grund Stücke Capitalien zu bekom(men)",
+    "{+ und die ietzt}",
+    "{anhaltende}",
+    "{Kälte.}",
+    "{+ welches nach unserer ~~Lage~~ situation}",
+    "{da wir zwischen Sand, waßer und}",
+    "{Moräst(en) liegen stets sehr geringe}"
+   ]
+  }
+ ],
+ "streszczenie": "Brudnopis prośby do generała Totlebena, część pierwsza: zimą wozili zapasy do Szczecina i do Chojnic, płacili też Szwedom, a cztery tygodnie wcześniej delegaci miasta zawieźli do Chojnic 1000 talarów. Z braku siana i słomy chłopi zdejmują już strzechy z dachów na paszę.",
+ "osoby": [
+  [
+   "Rittmeister",
+   "Paecken",
+   "rotmistrz w wojsku rosyjskim",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Szczecin",
+  "Chojnice",
+  "Gryfice"
+ ],
+ "daty": [
+  "1760-04"
+ ],
+ "uwagi": "Jedno słowo dopisane nad wierszem nieodczytane."
+}

@@ -1,0 +1,44 @@
+{
+ "skan": 15,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "francuski, niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "13",
+   "tekst": [
+    "A Monsieur",
+    "Monsieur de Blankenburg",
+    "Prælat du grand Chapitre Caminensis [?]",
+    "de et",
+    "a",
+    "Belgardt",
+    "p Estafette",
+    "Abgegangen Cammin",
+    "d(en) 19ten April um 2 Uhr nach Mittag"
+   ]
+  }
+ ],
+ "streszczenie": "Adres listu do prałata von Blanckenburga w Białogardzie, wysłanego sztafetą z Kamienia 19 kwietnia o drugiej po południu.",
+ "osoby": [
+  [
+   "Blankenburg",
+   "von Blanckenburg",
+   "prałat kapituły",
+   "Białogard"
+  ]
+ ],
+ "miejsca": [
+  "Białogard",
+  "Kamień Pomorski"
+ ],
+ "daty": [
+  "1760-04-19"
+ ],
+ "uwagi": "Adres napisany bokiem, resztki pieczęci lakowej."
+}

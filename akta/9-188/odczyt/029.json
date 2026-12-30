@@ -1,0 +1,58 @@
+{
+ "skan": 29,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "27",
+   "tekst": [
+    "Wir sind auf das aller",
+    "höchste Manifest Ihro Kayserlichen",
+    "Majestæt bey dem unsrigen",
+    "geblieben und ~~unterthänigst~~",
+    "~~bereit, uns {unserer} kräfftigst zu rever=~~",
+    "~~siren, daß~~ der Meinung",
+    "~~uns nur~~ ferner bey ihnen zu bleiben,",
+    "~~und sondern auch zu~~",
+    "hab(en) theils nicht mehr zu zehren"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "",
+   "tekst": [
+    "Unser längerer Auffenthalt hieselbst",
+    "könte zwar unser und unser armen",
+    "Familien Unglück vergrößern auch",
+    "vielleicht den ruin der Stadt und {der} Stiffts",
+    "dörfer nach sich ziehen: Unsere Er",
+    "laßung hingegen würde effectuiren,",
+    "daß der allerhöchste Entzweck Ihro",
+    "Kayserlichen Majestæt und Dero höchsten",
+    "Generalitæt ~~er~~ nach aller Möglichkeit",
+    "erreichet und sothaner ruin ver",
+    "mieden würde. Dürfften Ew.",
+    "Erlauchten und Hochreichsgräflichen",
+    "Excellentz wir also flehentlich",
+    "ersuchen, gnädigst zu geruhen,",
+    "daß wir unter einer sicheren",
+    "escorte wieder zurück geschickt",
+    "würden. Wir verharren mit",
+    "tieffster Submission"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie brudnopisu ze skanu 28: dłuższy pobyt w Chojnicach zrujnuje miasto i wsie kapituły. Na marginesie notatka, że część zakładników nie ma już za co żyć.",
+ "osoby": [],
+ "miejsca": [],
+ "daty": [
+  "1760-04"
+ ],
+ "uwagi": "Lewa kolumna to dopiski na marginesie tej samej karty."
+}

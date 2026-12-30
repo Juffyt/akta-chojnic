@@ -1,0 +1,71 @@
+{
+ "skan": 36,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "34",
+   "tekst": [
+    "Demnach des Herrn General Majors Reichs",
+    "Grafen von Tottleben Hochgräfl: Excell.",
+    "mir gütigst erlaubet haben, ~~auf einige~~",
+    "~~Tage~~ mich mit meiner Mit= Geissel dem",
+    "Stiffts Syndico Lietzmann [?] zu wieder",
+    "herstellung unser Gesundheit auf",
+    "einige Tage aufs Land {+} zu begeben:",
+    "so reversire ich mich hierdurch sowohl",
+    "für meine Person als auch für",
+    "ietztgedachten Mit Geissel, {+} daß ich nach",
+    "Ablauf der ~~zu bestimmenden Zeit~~ {bestimmten 8 Tage}",
+    "oder sofort auf die von Ihro Reichs",
+    "Gräfl. Excell. erhaltene hohe Ordre",
+    "mich mit dem Stiffts Syndico ohne den",
+    "allergeringsten Einwand hieselbst",
+    "sofort wieder gestellen will. Deßen",
+    "zu Uhrkund ich diesen Revers eigen",
+    "händig unterschrieben und besiegelt habe.",
+    "So geschehen Conitz d(en) 18t(en) Maji 1760.",
+    "{+ zu dem}",
+    "{Herrn von}",
+    "{Meling}",
+    "{+ auf}",
+    "{Cavallier}",
+    "{parole}"
+   ]
+  }
+ ],
+ "streszczenie": "Zobowiązanie spisane w Chojnicach 18 maja 1760: Totleben pozwolił prałatowi i syndykowi wyjechać dla zdrowia na osiem dni na wieś, do pana von Mehlinga. Prałat daje słowo honoru, że obaj wrócą do Chojnic po tym czasie albo na każde wezwanie.",
+ "osoby": [
+  [
+   "Tottleben",
+   "Gottlob Kurt Heinrich von Totleben",
+   "generał major w służbie rosyjskiej, hrabia",
+   ""
+  ],
+  [
+   "Syndico Lietzmann",
+   "Lietzmann",
+   "syndyk kapituły, zakładnik",
+   "Kamień Pomorski"
+  ],
+  [
+   "Meling",
+   "F. W. von Mehling",
+   "baron",
+   "Potulice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1760-05-18"
+ ],
+ "uwagi": "Brudnopis bez podpisu."
+}

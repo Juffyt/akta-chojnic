@@ -1,0 +1,70 @@
+{
+ "skan": 33,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "31",
+   "tekst": [
+    "Uberdieß sind wir durch das ~~patent~~ {Manifest} vom",
+    "31t(en) Mart. c. in ~~die stärckste~~ {solche} Verlegenheit ge",
+    "setzet worden, daß unsere Einsicht unzu",
+    "reichend ist, uns daraus zu wickeln.",
+    "Da wären wir auch im Stande gewesen,",
+    "etwas aufzubringen: so litte ~~da es doch~~",
+    "~~die Eyle des Herrn Rittm~~ es doch die Zeit",
+    "nicht. Wir sind diejenigen, welche die Na",
+    "turalien hätten ~~aus p~~ repartiren, ~~aus~~",
+    "und beytreiben müßen, wir musten,",
+    "aber sofort {des} Tages ~~darauf~~ {nach producirter ordre nemlich d(en) 14t(en) huj} als Geissel",
+    "mit ~~an~~{hie}hero gehen. Der Capituls Executor",
+    "{hat zwar Ordre daß}",
+    "~~gehet zwar heute wieder zurück, damit~~",
+    "er alles was sich nur irgend findet",
+    "auf~~treiben möge~~ {bring(en)} und hieher senden",
+    "möge; es wird aber sehr wenig ~~seyn~~",
+    "und blos ein Merckmal unser unter",
+    "thänigen Bereitwilligkeit seyn. Ich",
+    "der Prælat von Blanckenburg ~~so und~~",
+    "nebst dem Syndico Lietzmann [?] haben",
+    "~~wegen nicht einmal Vollmach~~ wegen",
+    "der Eyle nicht einmal Vollmacht von",
+    "meinen abwesenden ~~C~~ drey Collegen",
+    "erhalten können. Dadurch erwächset",
+    "mir eine neue Verlegenheit, wenn",
+    "ich mich für meine Person engagiren",
+    "möchte; doch soll mich selbige nicht",
+    "abhalten, mit der Stadt gemeinschaftl(ich)",
+    "zu entriren, ~~weil Ew. Excell.~~ wenn",
+    "wir nur so glücklich seyn könten,",
+    "von Ew. Hochgräfl. Excell. ~~landes[...]~~"
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy prośby do Totlebena: to właśnie oni mieli rozdzielić i zebrać dostawy, ale zabrano ich już 14 kwietnia, dzień po pokazaniu rozkazu. Prałat von Blanckenburg i syndyk nie mają nawet pełnomocnictwa od trzech nieobecnych kolegów.",
+ "osoby": [
+  [
+   "Blanckenburg",
+   "von Blanckenburg",
+   "prałat kapituły",
+   "Kamień Pomorski"
+  ],
+  [
+   "Lietzmann",
+   "Lietzmann",
+   "syndyk kapituły",
+   "Kamień Pomorski"
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1760-04"
+ ],
+ "uwagi": "Pierwsza litera nazwiska syndyka niepewna (L, C lub H)."
+}

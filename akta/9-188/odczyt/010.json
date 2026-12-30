@@ -1,0 +1,71 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "8",
+   "tekst": [
+    "zu bewürcken suchen, was wir",
+    "præstiren können, thun Sie",
+    "was Sie können, suchen Sie",
+    "eine ordre an H(errn) Rittmeister",
+    "von Poecken u(nd) Treiffenb(erg)",
+    "zu bewürcken, daß keine",
+    "execution gesand wird, bis",
+    "hieher habe es hinter=",
+    "trieben, ich bin selbst nach",
+    "Greiffenberg gewesen, ich",
+    "nahm H(errn) Schmehlingen von",
+    "Greiffenberg mit zurück,",
+    "ich assistire Ihm so viel",
+    "möglich, H(err) Baron ist nicht",
+    "da, H(err) Decane von Platen",
+    "Hochwürden, habe heute p.",
+    "Reitenden Bothen, alle mög=",
+    "liche Demonstration ge=",
+    "than, damit alles unglück",
+    "vermieden würde, ich hoffe",
+    "Sie werden, nicht allein",
+    "zu Hause kommen, sondern",
+    "auch Ihnen das verlangte",
+    "sende, dero Frau gemahlin",
+    "ist noch woll, und ich erman="
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy listu: prośba, by prałat wyjednał u rotmistrza Poeckena wstrzymanie egzekucji. Piszący sam był w Gryficach i przywiózł stamtąd pana Schmelinga. Żona prałata jest zdrowa.",
+ "osoby": [
+  [
+   "Rittmeister",
+   "Paecken",
+   "rotmistrz w wojsku rosyjskim",
+   "Gryfice"
+  ],
+  [
+   "Schmehlingen",
+   "Schmeling",
+   "urzędnik kapituły zbierający dostawy",
+   "Kamień Pomorski"
+  ],
+  [
+   "Decane von Platen",
+   "G. E. von Platen",
+   "dziekan kapituły",
+   "Kołobrzeg"
+  ]
+ ],
+ "miejsca": [
+  "Gryfice"
+ ],
+ "daty": [
+  "1760-04-19"
+ ],
+ "uwagi": "Pisarz napisał „Treiffenb.” zamiast Greiffenberg. Baron to von Bachoff, zob. skan 37."
+}

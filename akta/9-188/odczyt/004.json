@@ -1,0 +1,67 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "[...] . . 15 – 25 – 12",
+    "[...] ~~[...]~~ 2 (2)",
+    "[...] Zu Grabow",
+    "[...] rthl: a . . „ – 34 [?] – 12 „",
+    "[...] zu Gristow – 2 – „ – „",
+    "[...] empfang.",
+    "[...]rende fuhr geld 1 – 12 – „",
+    "[...] abgetrag(en) d(en) 10 Febr. 1717 [?] (1 rthl 12 gl)",
+    "[...]rabow . „ – 24 – „",
+    "[...] mich gezahlt [?].",
+    "[...] Ninickow",
+    "[...] gestempelten",
+    "[...]tes accepi . 1 – 1 – 12 „",
+    "[...] Diener Jahnn",
+    "[...]gen des H(errn)",
+    "[...]s von Puttkam(mer)",
+    "[...] Zirzow [?] [...] „ – 24 – „ | 22 „ 13 „ 12",
+    "bleiben – – „ 7 „ 11 –",
+    "[...]nd wird S. H(err) Syndicg ersuchet, über denn",
+    "[...]für 98. schfl: Neuer od(er) 100. schfl: alte Maße",
+    "[...]1. augl. 1716.",
+    "M. Schultze mpp."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "karta 2",
+   "tekst": [
+    "[pusta, tylko pieczątka dawnego Archiwum Krajowego w Greifswaldzie]"
+   ]
+  }
+ ],
+ "streszczenie": "Wewnętrzna strona okładki: urwany rachunek z około 1716 roku, z wydatkami w Grabowie, Gristowie i Ninikowie. Nie ma związku z aktami.",
+ "osoby": [
+  [
+   "M. Schultze",
+   "M. Schultze",
+   "wystawca rachunku",
+   ""
+  ],
+  [
+   "Jahnn",
+   "Jahnn",
+   "sługa",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1716"
+ ],
+ "uwagi": "Lewa krawędź urwana, wiele słów i liczb niepewnych."
+}

@@ -1,0 +1,40 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "10",
+   "tekst": [
+    "Hochwürdiger und Hochwohlgebohrner Herr",
+    "Mein Hochgebiethender Gnädiger Herr Prælat!",
+    "Ew: Hochwürden muß gehorsambst berichten, wie ich bereits",
+    "mir alle mühe gegeben die Naturalien vor die Kaÿserl(ich)",
+    "Russischen Truppen in hiesigen Capituls dörffern",
+    "zusam(m)en zu treiben, so ist mir doch auf der Welt",
+    "nicht möglich wo nichts ist was zu nehmen, ich habe",
+    "Gestern bereits 12 W(ispel) [?] Heu und heute wieder",
+    "50 sch(effel) haber und 100 bundt heu a 10 lb schwer",
+    "nach Greiffenberg gesandt, in dem es denen da=",
+    "selbst stehenden Truppen an Fourage sehr",
+    "mangelt, ich will nun sogleich wieder Ordres",
+    "in alle Dörffer senden auch selbst bereisen"
+   ]
+  }
+ ],
+ "streszczenie": "List Schmelinga do prałata, część pierwsza: stara się zebrać dostawy we wsiach kapituły, ale nie da się wziąć tam, gdzie nic nie ma. Wysłał do Gryfic siano i 50 korcy owsa.",
+ "osoby": [],
+ "miejsca": [
+  "Gryfice"
+ ],
+ "daty": [
+  "1760-04-19"
+ ],
+ "uwagi": "Miara siana przy liczbie 12 niepewna. Ciąg dalszy na skanie 13."
+}

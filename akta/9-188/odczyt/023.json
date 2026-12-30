@@ -1,0 +1,53 @@
+{
+ "skan": 23,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "21",
+   "tekst": [
+    "Art komme ich mit meiner ietzt schwange=",
+    "ren Frau und meinen kleinen Kin=",
+    "dern in die allerelendesten Umstän=",
+    "de. Ich bin ein Ausländer für mich",
+    "in dem Creyse nicht angeseßen",
+    "und aus einem Deputirten zur",
+    "Geissel, den niemand lösen wird,",
+    "geworden. Der Creyß nimt sich",
+    "meiner in keinem Stück an, auf",
+    "meine Klag= Schreiben habe ich nicht",
+    "~~einmal~~ Antwordt erhalten, und",
+    "man giebt mir nicht ~~einmal~~ {einmal}",
+    "die ausgemachte Diæten. Ew.",
+    "Hochreichsgräfl. Excellentz sind viel",
+    "zu leutseelig als daß Denen",
+    "selben der gäntzliche ruin einer",
+    "Familie gleichgültig seyn sollte.",
+    "Es geschicht also mit unterthäniger",
+    "Zuversicht, wenn Ew. Hochreichsgräfl.",
+    "Excell. ich ~~unterthän~~ flehentlich er",
+    "suche,",
+    "mich nicht nur hochstgeneigt zu",
+    "dimittiren und mit einem",
+    "Reise Paß zu versehen; son",
+    "dern auch zu veranstalten,",
+    "daß mir wenigstens der Werth",
+    "der abgenommenen Pferde",
+    "erstattet werde"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie prośby: autor nie jest nawet osiadły w powiecie, z delegata zrobił się zakładnikiem, którego nikt nie wykupi. Żona jest w ciąży, dzieci małe, powiat nie płaci mu diet. Prosi o zwolnienie, paszport i zwrot wartości zabranych koni.",
+ "osoby": [],
+ "miejsca": [],
+ "daty": [
+  "1760"
+ ],
+ "uwagi": ""
+}

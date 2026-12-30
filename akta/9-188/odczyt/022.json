@@ -1,0 +1,81 @@
+{
+ "skan": 22,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "20",
+   "tekst": [
+    "Hochgebohrner Herr Reichs Graff",
+    "Mein Gnädiger Herr General",
+    "Major",
+    "Ew. Hochreichsgräfl. Excellentz geruhen",
+    "sich gnädig zu erinnern, daß ich mich",
+    "schon über ~~[...]~~ {12} Wochen hieselbst befinden",
+    "und meine Wirtschafft inmittelst",
+    "gäntzlich verabsäumet habe. Uber",
+    "dieß hat mir der Herr Rittmeister",
+    "von Pequin gemeldet, daß {mir} die",
+    "Cosacken {+} ~~aus~~ einige Pferde abge=",
+    "nommen und er auf meiner",
+    "Frauen Anhalten, sich alle nur",
+    "ersinnliche aber doch vergebliche",
+    "Mühe, ihr die Pferde wieder zu",
+    "schaffen gegeben habe. ~~Dieses~~ {Das} Guth",
+    "~~habe~~ hat meine Frau vom Herrn",
+    "Obristlieutenant von Dewitz wie=",
+    "der käufflich erhandelt; es macht",
+    "aber der Landrath von Dewitz",
+    "ex jure agnationis Ansprache",
+    "daran und es hat mir der junge",
+    "Holtzhauer die chagrinante Nach=",
+    "richt gebracht, daß der {Landrath} in meiner",
+    "Abwesenheit einen Regierungs",
+    "Befehl, sie ausweisen zu laßen",
+    "ausgewürcket habe. Auf solche",
+    "{+ wieder die von Ew.}",
+    "{Hochreichsgräfl. Excell.}",
+    "{mir ~~huldreich~~ gnädigst gege=}",
+    "{bene seauve garde}"
+   ]
+  }
+ ],
+ "streszczenie": "Brudnopis prośby jednego z zakładników do rosyjskiego generała majora, część pierwsza: siedzi w Chojnicach już ponad 12 tygodni, jego gospodarstwo podupada, a Kozacy mimo listu ochronnego zabrali mu konie. O majątek, który jego żona kupiła od podpułkownika von Dewitza, upomina się starosta (landrat) von Dewitz.",
+ "osoby": [
+  [
+   "Pequin",
+   "Paecken",
+   "rotmistrz w wojsku rosyjskim",
+   ""
+  ],
+  [
+   "Obristlieutenant von Dewitz",
+   "von Dewitz",
+   "podpułkownik, sprzedawca majątku",
+   ""
+  ],
+  [
+   "Landrath von Dewitz",
+   "von Dewitz",
+   "landrat",
+   ""
+  ],
+  [
+   "Holtzhauer",
+   "Holtzhauer",
+   "młody człowiek, przyniósł wiadomość",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1760"
+ ],
+ "uwagi": "Liczba tygodni poprawiana. Rotmistrz to ten sam, który zabrał zakładników z Kamienia. Autor nie podpisał brudnopisu."
+}

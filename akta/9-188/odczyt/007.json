@@ -1,0 +1,59 @@
+{
+ "skan": 7,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "",
+   "tekst": [
+    "Pr: pr:",
+    "{Ps. Belgardt d(en) 17t Apr.}",
+    "{1760}",
+    "Ich habe Ewr: Hochwürden Hochwohlgebohrn",
+    "als auch des Herrn Syndici Schicksal",
+    "und Unfall mit vielen Leidwesen vernom=",
+    "men, und beklage solches aufrichtigst, preise",
+    "zugleich die göttliche Vorsehung, welche den",
+    "mir als einen Krancken elenden Mann",
+    "diese Ungemächlichkeit abgewendet hat, welche",
+    "meinen Wiederwärtigkeiten das Maaß",
+    "füllen können. Ich wünsche daß Ewr: Hochwür=",
+    "den sich mit des Herrn General v Tottleben",
+    "Excellenz baldigst auf die beste Art zu",
+    "Dero eigenen satisfaction und dem besten",
+    "des Dom Capituls setzen und die unmög=",
+    "liche Forderungen decliniren mögen, und",
+    "würde nicht den geringsten Anstand nehmen",
+    "Denenselben die mir vorgeschriebene Voll=",
+    "macht zu übersenden, wenn mir hierunter",
+    "nicht das bekannte Gouvernement Manifest",
+    "vom 31ten Mart: die Hände bünden, als nach",
+    "welchem auch alle solche Engagements für",
+    "nul und nichtig declariret werden. Ich",
+    "kan mich also der angedrohten Gefahr"
+   ]
+  }
+ ],
+ "streszczenie": "List dziekana von Platena do uprowadzonego prałata, część pierwsza. Współczuje mu i syndykowi, życzy porozumienia z generałem Totlebenem. Żądanego pełnomocnictwa nie wyśle, bo pruski manifest z 31 marca unieważnia takie umowy.",
+ "osoby": [
+  [
+   "General v Tottleben",
+   "Gottlob Kurt Heinrich von Totleben",
+   "generał w służbie rosyjskiej",
+   "Białogard"
+  ]
+ ],
+ "miejsca": [
+  "Białogard"
+ ],
+ "daty": [
+  "1760-04-17"
+ ],
+ "uwagi": "Ciąg dalszy na skanie 8. Data u góry to dzień otrzymania listu w Białogardzie."
+}

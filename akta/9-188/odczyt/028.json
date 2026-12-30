@@ -1,0 +1,76 @@
+{
+ "skan": 28,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "26",
+   "tekst": [
+    "Ew ~~Excell.~~ Erlauchten und Hochreichs gräfl(ichen)",
+    "Excellentz geruhen es gnädigst den Gesetzen",
+    "der ~~der [...]~~ Noth zuzuschreiben wenn wir uns",
+    "unterthänigst erdreisten, dieses ~~auf hohe~~ {~~erhaltene~~}",
+    "~~Erlaubniß des Herrn General Majors Reichs~~",
+    "~~Grafen von Tottleben~~ an Höchst dieselben",
+    "ergehen zu laßen. Der Herr Rittmeister von",
+    "Pecken wieß uns d(en) 13t(en) huj(us) gegen Abend",
+    "eine hohe Ordre vor nach welcher unser",
+    "Stifft und Stadt unerschwingliche ~~an~~ præsta=",
+    "tiones an Geld und Naturalien thun sollte.",
+    "Ob zwar unser Elend sehr groß {+} und die",
+    "~~wenigste~~ wenigen Pferde so schlecht sind,",
+    "daß der H(err) Rittmeister keines davon",
+    "gebrauchen konte: so waren wir doch",
+    "bereit, alles nur mögliche aufzutreiben",
+    "und abzuliefern, wir wurden aber",
+    "Tages darauf mit {anhero} ~~fort~~genommen",
+    "~~und anhero geliefert~~. Wir haben seit",
+    "dem unsere Collegen ~~ver~~ inständigst",
+    "ersuchet, mit der Lieferung den Anfang",
+    "zu machen, ~~weil~~ sie haben sich aber {+}",
+    "erklähret, daß sie sich wegen des",
+    "Manifestes vom 31t m. pr. dazu durch",
+    "aus nicht verstehen würden: sie befin",
+    "den sich auch so viel das Stifft be",
+    "trifft insgesammt abwesend und",
+    "alle Verordnungen welche wir der",
+    "Ablieferung wegen ergehen laßen",
+    "sind ohne Würckung gewesen. {+}",
+    "{+ ~~und das Futter~~ der}",
+    "{weg sehr weit ist}",
+    "{+ nach dem Anschluß}",
+    "{+ Wir sollen also leyden, weil}",
+    "{wir die eintzigen gewesen, so}",
+    "{auf das allerhöchste Manifest Ihro}",
+    "{Kayserl. Majestæt bey dem ihrigen}",
+    "{geblieben}"
+   ]
+  }
+ ],
+ "streszczenie": "Wcześniejszy brudnopis prośby delegatów kapituły i miasta Kamienia: rotmistrz Pecken pokazał im rozkaz 13 kwietnia wieczorem, a następnego dnia zabrał ich ze sobą. Cierpią, bo jako jedyni zaufali manifestowi carycy i zostali w domach.",
+ "osoby": [
+  [
+   "Rittmeister von",
+   "Paecken",
+   "rotmistrz w wojsku rosyjskim",
+   ""
+  ],
+  [
+   "Tottleben",
+   "Gottlob Kurt Heinrich von Totleben",
+   "generał major w służbie rosyjskiej",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1760-04"
+ ],
+ "uwagi": "Brudnopis z wieloma skreśleniami."
+}

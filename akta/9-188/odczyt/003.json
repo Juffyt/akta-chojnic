@@ -1,0 +1,61 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "",
+   "tekst": [
+    "Acta",
+    "{der Russischen}",
+    "Wegen der von {General} Graff und",
+    "Tottleben aus geschriebenen",
+    "Fourage auf das Dom Stifft",
+    "und der Stadt Cammin, ingl(eichen)",
+    "wegen dieser Lieferung als",
+    "Geißel nach Conitz mitgenommen",
+    "{vornehmsten [?] des Dom u(nd) Stadt}",
+    "Rep. 8",
+    "VIII 77",
+    "[na odwróconej części okładki, z dawnego rachunku:]",
+    "„ An die Frauw HoffRäthin [...]",
+    "lg. [?] welche dem H(errn) Synd: [...]",
+    "gestellet worden . .",
+    "2 „ Garten gewächß vor .",
+    "3 „ Dem Fuhrmann Falcken [...]",
+    "dungene Fracht für ein [...]",
+    "von Berlin mit zubri[...]",
+    "4 „ Gerichts= kosten wegen deß [...]",
+    "laut Rechnung die Helffte a[...]",
+    "5. „ H(err) Dopp prætendiret wegen lie[...]",
+    "des Korns warthe geldter",
+    "Reise und zehrungs Kost m[...]",
+    "3. rthl: thut die Helffte"
+   ]
+  }
+ ],
+ "streszczenie": "Karta tytułowa akt o furażu, którego rosyjski generał hrabia Totleben zażądał od kapituły i miasta Kamienia, oraz o zakładnikach zabranych z tego powodu do Chojnic. Okładkę zrobiono z dawnego rachunku kapituły.",
+ "osoby": [
+  [
+   "Tottleben",
+   "Gottlob Kurt Heinrich von Totleben",
+   "generał w służbie rosyjskiej, hrabia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Kamień Pomorski",
+  "Chojnice",
+  "Berlin"
+ ],
+ "daty": [
+  "1760"
+ ],
+ "uwagi": "Rachunek na okładce nie dotyczy sprawy; prawa krawędź urwana. Sygnatury i numery późniejszych archiwistów pominięto częściowo."
+}

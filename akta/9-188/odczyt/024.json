@@ -1,0 +1,65 @@
+{
+ "skan": 24,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "22",
+   "tekst": [
+    "{Erlauchter}",
+    "Hochgebohrner Herr Reichs= Graff,",
+    "Gnädigster Herr General en",
+    "Cheff,",
+    "Ew. Hochreichsgräflichen Excellentz geruhen es",
+    "gnädigst denen Gesetzen der Noth zuzuschreiben",
+    "wenn wir uns unterthänigst erdreisten,",
+    "dieses an Höchst dieselben ergehen zu laßen.",
+    "Es wurde uns eine hohe Ordre zugestellet",
+    "nach welcher wir unerschwingliche præstanda",
+    "an Geld und Naturalien anhero und nach Bel=",
+    "gardt bringen sollten ~~[...]~~ Ob zwar un",
+    "ser Elend {und ~~Mangel~~ Dürfftigkeit} sehr groß, der Weg sehr ~~weit~~",
+    "weit ist und unsere Pferde wegen {der vorig(en) Lieferung und} Futter=",
+    "Mangels so schlecht sind, daß der H(err) Ritt",
+    "meister ~~[...]~~ {von} Peckin ~~keines~~ an vielen Orten {+}",
+    "keines davon gebrauchen könte: so",
+    "waren wir doch bereit alles nur mög=",
+    "liche aufzutreiben und abzuliefern,",
+    "wir wurden aber sofort mit anhero",
+    "genommen. Wir haben seitdem",
+    "unsere Collegen und Creyß Verwandte",
+    "inständigst ersuchet, mit der Lieferung",
+    "den Anfang zu machen sie haben sich",
+    "aber erklähret, daß sie sich wegen",
+    "des {Stettinsch(en)} Manifestes vom 31t m. pr. dazu",
+    "durchaus nicht verstehen ~~würden~~ {könten}, wo",
+    "{+ besonders}",
+    "{+ nach genauer}",
+    "{Besichtigung}"
+   ]
+  }
+ ],
+ "streszczenie": "Brudnopis wspólnej prośby zakładników do naczelnego wodza, hrabiego Fermora, część pierwsza: żądania były nie do spełnienia, drogi dalekie, konie wycieńczone, a ich zabrano od razu. Ludzie w domu odmawiają dostaw z powodu szczecińskiego manifestu z 31 marca.",
+ "osoby": [
+  [
+   "Peckin",
+   "Paecken",
+   "rotmistrz w wojsku rosyjskim",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Białogard",
+  "Szczecin"
+ ],
+ "daty": [
+  "1760-05"
+ ],
+ "uwagi": "Liczne poprawki. „Hieselbst” i „anhero” oznacza w tych pismach Chojnice."
+}

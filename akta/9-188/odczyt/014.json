@@ -1,0 +1,32 @@
+{
+ "skan": 14,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "12",
+   "tekst": [
+    "P. S. die dörfer Zücker [?] und Medwitz haben",
+    "im geringsten nichts mehr, sondern die Cossacken",
+    "haben es Zimlich abgeholet, und fallen diese beÿde",
+    "dorfer also von der Natural lieferung weg",
+    "H(errn) Syndici Hauß empfielet sich auch und sind",
+    "alle gesund S.",
+    "In Eÿl"
+   ]
+  }
+ ],
+ "streszczenie": "Dopisek Schmelinga: dwie wsie nie mają już nic, bo Kozacy wszystko zabrali, więc odpadają z dostaw. Dom syndyka też przesyła pozdrowienia.",
+ "osoby": [],
+ "miejsca": [],
+ "daty": [
+  "1760-04-19"
+ ],
+ "uwagi": "Nazwa pierwszej wsi niepewna; druga to prawdopodobnie Miodowice koło Kamienia."
+}

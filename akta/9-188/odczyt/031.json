@@ -1,0 +1,64 @@
+{
+ "skan": 31,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, francuski",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "29",
+   "tekst": [
+    "wieder zu den unsrigen und würden",
+    "~~wir durch von~~ gehörig unterstützet:",
+    "so möchte doch wenigstens ein theil des",
+    "aus geschriebenen ohne völligen ruin",
+    "der armen Bürger und Bauern erfolgen",
+    "können. ~~Ew. Hoch~~ Wir kämen wieder",
+    "in die Arme unser verlaßenen und",
+    "bis auf den Todt betrübten Familien,",
+    "die gröstentheils aus unmündigen",
+    "Kindern bestehen {+}. Ew. Hochreichsgräfl.",
+    "Excell. ersuchen wir also ~~fußfälligst~~",
+    "flehentlich, Höchst dieselben wollen",
+    "gnädigst verfügen, daß wir unter",
+    "einer sicheren escorte wieder zu",
+    "rück geschickt werden. Wir verharren",
+    "mit tieffster Submission",
+    "Ew. ~~Hochr~~ Erlauchten und Hoch",
+    "reichsgräfl. Excell.",
+    "unterthänigste diener",
+    "von Seiten des ~~Dom~~ Stiffts ~~Capituls~~ Cammin | von Seiten der Stadt Cammin",
+    "{+ und wir könten}",
+    "{den geringen Uber}",
+    "{rest unsers Ver}",
+    "{mögens erhalten.}",
+    "{a Son Excellence}",
+    "{Monseigneur le Comte de Soltikoff}",
+    "{Comte du St. Empire et General}",
+    "{Feld Marechall {en Chef} des Armees}",
+    "{de Sa Majesté l'Imperatrice}",
+    "{de toute la Russie}"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie prośby do feldmarszałka hrabiego Sałtykowa, naczelnego wodza armii rosyjskiej: zakładnicy chcą wrócić do rodzin, głównie do małych dzieci. Piszą w imieniu kapituły i miasta Kamienia.",
+ "osoby": [
+  [
+   "Soltikoff",
+   "Piotr Sałtykow",
+   "feldmarszałek, naczelny wódz armii rosyjskiej, hrabia",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Kamień Pomorski"
+ ],
+ "daty": [
+  "1760"
+ ],
+ "uwagi": "Adres po francusku zapisany ukośnie na marginesie."
+}

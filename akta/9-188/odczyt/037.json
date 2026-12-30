@@ -1,0 +1,69 @@
+{
+ "skan": 37,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "35",
+   "tekst": [
+    "Copia. Cammin d(en) 16 Maÿ 1760.",
+    "Hochwürdiger Hochwollgebohrner",
+    "Herr",
+    "Mein Hochgeneigtester Herr Prælat",
+    "Gnädiger Herr:",
+    "Ewer Hochwürden sehr geEhrtes vom",
+    "5. hujus ist allererst am 13. woll ein=",
+    "gegangen. ich bin so gleich bemüht ge=",
+    "wesen, die mir auff getragene Com=",
+    "mission zu bewürcken, so eben da ich",
+    "dero brieff erbreche gehen des H(errn)",
+    "Decane von Plathen Hochwürden",
+    "beÿ mir vorbeÿ, ich Communicire",
+    "dehnenselben auß Schuldigkeit,",
+    "Ewer Hochwürden Schreiben, diesel=",
+    "ben declarirte gantz Resonable, Sie",
+    "wehren jar nicht geneigt den ge=",
+    "ringsten wieder willen Ihrer aller=",
+    "seitigen befreÿung zu bezeigen, ich",
+    "muß diesem H(errn) zum ruhm nach",
+    "sagen, das Sie jar die hindan=",
+    "setzung groß müthig übersehen,",
+    "Ewer Hochwürden wißen ja daß H(err)",
+    "Baron von Bachoff, ohne dieses",
+    "H(errn) vorwißen nichtes thun, Sr Hoch=",
+    "würden wahren dennoch so gratiöse",
+    "und fuhren mit mir nach Fritzo",
+    "wo alles mit H(errn) Baron pro et",
+    "Contra überleget wurde, entlich"
+   ]
+  }
+ ],
+ "streszczenie": "Odpis listu z Kamienia do prałata w Chojnicach, 16 maja 1760, część pierwsza: list prałata z 5 maja doszedł dopiero 13. Autor pojechał z dziekanem von Platenem do Fritzow, do barona von Bachoffa, naradzić się nad uwolnieniem zakładników.",
+ "osoby": [
+  [
+   "Decane von Plathen",
+   "G. E. von Platen",
+   "dziekan kapituły",
+   "Kamień Pomorski"
+  ],
+  [
+   "Baron von Bachoff",
+   "von Bachoff",
+   "baron, członek kapituły",
+   "Wrzosowo"
+  ]
+ ],
+ "miejsca": [
+  "Kamień Pomorski"
+ ],
+ "daty": [
+  "1760-05-16"
+ ],
+ "uwagi": "Pismo Zimmermanna, jak na skanach 9–11. Fritzo to Fritzow, dziś prawdopodobnie Wrzosowo koło Kamienia."
+}

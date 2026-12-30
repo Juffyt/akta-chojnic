@@ -1,0 +1,63 @@
+{
+ "skan": 30,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "28",
+   "tekst": [
+    "Erlauchter Reichs Graff",
+    "Gnädigster Herr General Feld",
+    "Marschall,",
+    "Ew. Hochreichsgräfl. Excellentz ~~erlauben gnädigst~~",
+    "geruhen gnädigst, es den Gesetzen der dringen=",
+    "den Noth zuzuschreiben wenn wir uns unter",
+    "thänigst erdreisten, dieses an Höchst dieselben",
+    "gelangen zu laßen. {+} Wir sind von dem äußer",
+    "sten Ende Hinter Pommerns ~~als Geissel~~",
+    "anhero gebracht worden. ~~Unser Anliegen~~",
+    "haben wir in dem copeyl(ichen) Anschluß des",
+    "Herrn General Majors Reichs Grafen von",
+    "Tottleben {Excell.} der Wahrheit gemäß vorge",
+    "stellet. Unsere Collegen haben uns hier",
+    "nächst gemeldet, daß ihnen das darinnen",
+    "berührte Manifest vom 31t(en) Mart. a. c.",
+    "~~entge~~ und der Unmöglichkeit wegen",
+    "Mangels an Geld und Naturalien entge",
+    "gen stünde, uns auszulösen: sie haben",
+    "sich vielmehr demselben gemäß nach",
+    "Stettin und Colberg begeben. Wir haben",
+    "die Ehre gehabt, dieses Hochbemeldetem",
+    "Herrn General {Majorn} mündlich vorzustellen: sie",
+    "haben aber bedencken gehabt, unserem",
+    "Gesuch zu deferiren, und uns erlaubt,",
+    "an Ew. Hochreichsgräfl. Excell. uns",
+    "unterthänigst zu wenden. Kämen wir",
+    "{+ Es verlangte}"
+   ]
+  }
+ ],
+ "streszczenie": "Brudnopis prośby do feldmarszałka, część pierwsza: koledzy z Kamienia nie chcą ani nie mogą ich wykupić i zgodnie z manifestem wyjechali do Szczecina i Kołobrzegu. Totleben nie zgodził się na zwolnienie, ale pozwolił im napisać do feldmarszałka.",
+ "osoby": [
+  [
+   "Tottleben",
+   "Gottlob Kurt Heinrich von Totleben",
+   "generał major w służbie rosyjskiej",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Szczecin",
+  "Kołobrzeg"
+ ],
+ "daty": [
+  "1760"
+ ],
+ "uwagi": "Adresat podany na skanie 31."
+}

@@ -1,0 +1,61 @@
+{
+ "skan": 13,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "11",
+   "tekst": [
+    "und sende etwas so viel möglich nach Greiffen=",
+    "berg. nach Conitz zu Liefern ist von hier ab",
+    "eine wahre un möglichkeit, Ew: Hochwürden",
+    "werden also gnädigst geruhen und um die bezahlung",
+    "und an käuffung der Naturalien, beÿ Sr.",
+    "Excell(ence) dem Gen: Graff v. Tottleben nochmahls",
+    "an zu halten, als denn so viel Geld als nur im(m)er",
+    "auf zu treiben, zur bezahlung anstalt machen",
+    "Ihro Gnaden empfehlen sich und ich bin mit",
+    "dem aller vollkommensten Respect.",
+    "Ew Hochwürden",
+    "gehorsambster Diener",
+    "FSchmeling",
+    "Dom Cammin d(en) 19ten April",
+    "1760.",
+    "{P. S. die Fräuleins [?] Hohadeliche Famille sind noch}",
+    "{gesund, auch bin in Ihren [...] Hause}",
+    "{gewesen welche sich alle empfehlen und sind}",
+    "{noch gesundt}"
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie listu Schmelinga z 19 kwietnia 1760: dostawa z Kamienia do Chojnic jest zupełnie niemożliwa. Prosi, by prałat namówił Totlebena na zapłatę i zakup zboża zamiast dostawy. Rodzina prałata jest zdrowa.",
+ "osoby": [
+  [
+   "Tottleben",
+   "Gottlob Kurt Heinrich von Totleben",
+   "generał w służbie rosyjskiej, hrabia",
+   "Białogard"
+  ],
+  [
+   "FSchmeling",
+   "F. Schmeling",
+   "urzędnik kapituły zbierający dostawy",
+   "Kamień Pomorski"
+  ]
+ ],
+ "miejsca": [
+  "Gryfice",
+  "Chojnice",
+  "Kamień Pomorski"
+ ],
+ "daty": [
+  "1760-04-19"
+ ],
+ "uwagi": "Dopisek na lewym marginesie, pisany bokiem."
+}
