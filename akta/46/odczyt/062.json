@@ -1,0 +1,85 @@
+{
+ "skan": 62,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "108v",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "109",
+   "tekst": [
+    "{109.}",
+    "zum Heil. Geist gehörigen Grunde u. der von dem Wey-",
+    "land H(errn) Joann Christian Fleßing herrührenden",
+    "nachmahls aber A(nn)o 1717 selbiger Kirche freywillig",
+    "geschenckten wüsten Hauß-Stelle belegen, so der-",
+    "selben Groß-Mutter Barbara Duntzin[?] weyland",
+    "Mstr. Joachim Webs[?] nachgelaßene Wittibe in ihrer",
+    "gemachten gerichtlichen Dispositione mortis causa",
+    "vom 22 Junii A(nn)o 1711. ihnen denen Erben, als ein",
+    "nach ihrem zu erfolgenden Todes-Fall zugehörendes",
+    "Erb- u. [...], ohne genugsames Recht der",
+    "vorerwehnter Kirche einverleibet: Nun aber [...] und",
+    "hinlängliche Nachricht vorhanden, daß unsere in Gott",
+    "ruhende Vorfahren eben zu der Zeit, da obgedachter H(err)",
+    "Fleßing seine an der äußersten Ecke nach dem Graben",
+    "werts daselbst habende Hauß-Stelle dieser Kirche ge-",
+    "schencket, ein Jahr nach dem Todes-Fall der Testatricin,",
+    "so d(en) 14 Januarii A(nn)o 1716 erfolget, die von denen Erben",
+    "strittig gemachte Stelle in ~~[...]~~ einen Zaun ziehen u. sel-",
+    "bige aus keiner anderen Ursache der Kirche zukomen",
+    "laßen, als daß von solcher Stelle in fast [...] undenckli-",
+    "chen Jahren kein Grund-Zinsen an das Rahthauß abge-",
+    "zahlet worden, wie man denn bey genauer Durchsuchung",
+    "derer bey dieser Stadt annoch vorhandenen öffentl.",
+    "bücher befunden, daß obgleich das letztere biß zum",
+    "ersten allgemeinen brand von A(nn)o 1657. befindliche",
+    "Grund-Zinsen-buch nur biß A(nn)o 1634 eingerechnet, das",
+    "itzige gewöhnliche Grundzinsen-buch dahingegen nur von",
+    "A(nn)o 1696. anfangende unter dem Nahmen Joachim",
+    "Webs[?], ungeachtet er schon A(nn)o 1677. d(en) 15 Junii das hie-",
+    "sige"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg orzeczenia rady z 9 lipca 1743 w sprawie spadkobierców Simona: sporna pusta parcela leży między gruntem kościoła Św. Ducha a parcelą po Joannie Christianie Fleßingu, darowaną kościołowi w 1717 r.; babka spadkobierców Barbara, wdowa po majstrze Joachimie, zapisała im ją rozporządzeniem na wypadek śmierci z 22 czerwca 1711 (zmarła 14 stycznia 1716). Rada stwierdza, że poprzednicy kazali parcelę ogrodzić i przekazali kościołowi dlatego, że od niepamiętnych lat nie płacono z niej czynszu gruntowego; przywołuje księgi czynszów (dawną, sprzed pożaru 1657 r., i obecną od 1696 r.), w których pod nazwiskiem Joachima tej parceli nie ma, choć już 15 czerwca 1677 uzyskał prawo miejskie.",
+ "osoby": [
+  [
+   "Joann Christian Fleßing",
+   "Joann Christian Fleßing",
+   "zmarły, darczyńca parceli dla kościoła szpitalnego (1717)",
+   "Chojnice"
+  ],
+  [
+   "Barbara Duntzin[?]",
+   "",
+   "babka spadkobierców, testatorka, zm. 1716",
+   "Chojnice"
+  ],
+  [
+   "Joachim Webs[?]",
+   "",
+   "majster, mąż Barbary, mieszczanin od 1677",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1743-07-09",
+  "1711-06-22",
+  "1716-01-14",
+  "1677-06-15"
+ ],
+ "uwagi": "Pisarz: notariusz Christoph Bieber. Prawa strona to karta 109 (numer ołówkiem); wpis z 9 lipca 1743 zaczyna się na skanie 61 i ciągnie na skanie 63 (kustosz „sige”). Lewa strona skanu to odwrocie luźnej karteczki z kwitem Orlikowskiego (108v, zob. skan 61) na szarym tle: jest niezapisane, prześwituje tylko pismo z drugiej strony. Niepewne nazwiska: babka „Barbara Duntzin” (możliwe Dunckin, Düntzin) i jej mąż „Joachim Webs” (dwa razy; możliwe Webb, Wels). Imiona Fleßinga czytam „Joann Christian”; we wcześniejszych skanach jest forma „Christian Fleßing”, zapewne ta sama osoba, ale tego nie rozstrzygałem (to nie Joann Friedrich Fleßing). Nieodczytane: słowo po „Erb- u.”, słowo po „Nun aber” („aber” dopisane nad wierszem), skreślenie przed „einen Zaun”, dopisek nad wierszem po „in fast”. Daty roczne w tekście: 1717, 1711, 1716, 1657, 1634, 1696, 1677."
+}
