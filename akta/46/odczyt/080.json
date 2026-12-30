@@ -1,0 +1,178 @@
+{
+ "skan": 80,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "140",
+   "tekst": [
+    "{140.}",
+    "E. E. Rath zu solchem Amte constituiret und bestät[...]",
+    "get worden, und zwar zum Præside",
+    "Tit. H(err) Michael Kupisch.",
+    "H. Werner.",
+    "H. Fahncke[?].",
+    "H. Dr Hilleß[?].",
+    "H. Jer: Lesse.",
+    "Dan: Conrad Hindert[?].",
+    "Christoph Bötzer[?].",
+    "Peter Zachert.",
+    "Elias Korn und",
+    "Weller[?]",
+    "zu Assessoren",
+    "Es sollen aber Mittwoch und Freytag die ordentl[...]",
+    "Sessions Tage dieses Wettgerichts seyn, und obs[...]",
+    "viret werden.",
+    "Actum Conicii coram Sp(ecta)bili Magistratu",
+    "Consulari die 29 Maji Anno 1744.",
+    "Kupisch",
+    "c(on)tra",
+    "Klewert.",
+    "Kläger) Tit. H(err) Michael Kupisch Vice Cämmerer Acci[...]",
+    "Inspector und Mühlen Herr komt officiose klag[...]",
+    "ein, wasmaßen Tit. H(err) Joannes Albertus Klewer[...]",
+    "Raths-Verwandter und Bau-Herr alhier schon vor me[...]",
+    "als einer Jahres Frist ein Stück Maltz in einer vorm[...]",
+    "und zwar in der äußern Mühle mahlen laßen",
+    "und in den Verdacht, als wenn er die ordentlich[...]",
+    "Accise vorbey gegangen, verfallen. Dahero er",
+    "es E. E. Rath anheimstellet in dieser Sache zu[...]",
+    "verfahren zu inqviriren und darin zu spre[...]",
+    "chen was Rechtens seyn wird."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "141",
+   "tekst": [
+    "{141.}",
+    "[...]klagter übergiebet seine defension schrifftlich",
+    "[...]d will sich durch einen cörperlichen Eyd von solchem",
+    "[...]rdacht purgiren, Cujus defensionis tenor",
+    "seqvitur talis: Beklagter antwortet auf die",
+    "[...] Tit. H(errn) Michael Kupisch Raths Verwandten und",
+    "Accise Inspectore wieder ihn angestrengte Klage:",
+    "[...]ß demselben niemahls in den Sinn gekommen wäre,",
+    "[...]e accise arglistiger weise zu hintergehen, wird aus",
+    "nachstehenden Umbständen deutlich zu ersehen seyn.",
+    "[...]förderst habe deßen Eheliebste, das damahlige",
+    "Kinder Mädchen Nahmens Anna Lötzkin[?] den Abend",
+    "[...]vor in die Maltz-Mühle geschicket u. fragen laßen,",
+    "[...] ein Stück Maltz könte gemahlen werden, da denn",
+    "[...]s Maltz Müllers Ehefrau in Abwesenheit seiner",
+    "geantwortet, ihr Mann wäre schon wegen Mangel des",
+    "Waßers mit einer Schrot-Fuhr nach der Czernikschen[?]",
+    "Mühle verreiset, und es wäre dermaßen wenig",
+    "vorhanden, daß sich nicht eine Kuh satt trincken,",
+    "[...]ielweniger das Stück Maltz abgemahlet wer-",
+    "den könte. Den Tag darauf sey beklagter sel-",
+    "bsten auf das Maltz Hauß gegangen und wäre das",
+    "Morgends etwa zwischen 8 und 9 Uhr in seiner Ge-",
+    "genwarth 39½ Scheffel Maltz |: laut einer besondern",
+    "hierüber gehaltenen Raths Unterredung :| einmeßen",
+    "laßen; weilen aber deßen damahliger Knecht",
+    "Nahmens Adam Blum[?], um die Schrot-Fuhr von",
+    "der Funckel[?]-Mühle abzuholen verreiset,",
+    "wieder des beklagten Vermuthen, daß solches",
+    "daselbst nicht abgemahlet war, sondern von dor-",
+    "ten aus nach der hintersten Busch-Mühle wie-",
+    "derum geführet werden muste; solches nicht eher",
+    "biß"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec wpisu ze skanu 79: rada zatwierdza skład sądu wetowego (Wettgericht): prezesem zostaje Michael Kupisch, asesorami Werner, Fahncke, dr Hilleß, Jeremias Lesse, Daniel Conrad Hindert, Christoph Bötzer, Peter Zachert, Elias Korn i Weller (kilka nazwisk niepewnych); posiedzenia w środy i piątki. Posiedzenie rady 29 maja 1744: Michael Kupisch, wicekamlarz, inspektor akcyzy i pan młyński, skarży z urzędu rajcę i budowniczego miejskiego Joannesa Albertusa Kleverta, że przeszło rok temu kazał zemleć sztukę słodu w obcym, zewnętrznym młynie i jest podejrzany o ominięcie akcyzy. Pozwany składa obronę na piśmie i chce się oczyścić przysięgą: żona posłała wieczorem służącą do młyna słodowego, gdzie z braku wody mleć nie było można; nazajutrz między 8 a 9 rano odmierzono 39½ korca słodu, a parobek Adam Blum (nazwisko niepewne) zastał to samo w innych młynach (dalszy ciąg na skanie 81).",
+ "osoby": [
+  [
+   "Michael Kupisch",
+   "Michael Kupisch",
+   "prezes sądu wetowego; wicekamlarz, inspektor akcyzy, pan młyński, powód z urzędu",
+   "Chojnice"
+  ],
+  [
+   "H. Werner.",
+   "",
+   "asesor sądu wetowego",
+   "Chojnice"
+  ],
+  [
+   "H. Fahncke[?].",
+   "",
+   "asesor sądu wetowego",
+   "Chojnice"
+  ],
+  [
+   "H. Dr Hilleß[?].",
+   "",
+   "doktor, asesor sądu wetowego",
+   "Chojnice"
+  ],
+  [
+   "H. Jer: Lesse.",
+   "Jeremias Lesse",
+   "asesor sądu wetowego",
+   "Chojnice"
+  ],
+  [
+   "Dan: Conrad Hindert[?].",
+   "",
+   "asesor sądu wetowego",
+   "Chojnice"
+  ],
+  [
+   "Christoph Bötzer[?].",
+   "",
+   "asesor sądu wetowego",
+   "Chojnice"
+  ],
+  [
+   "Peter Zachert.",
+   "Peter Zachert",
+   "asesor sądu wetowego",
+   "Chojnice"
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "asesor sądu wetowego",
+   "Chojnice"
+  ],
+  [
+   "Weller[?]",
+   "",
+   "asesor sądu wetowego",
+   "Chojnice"
+  ],
+  [
+   "Joannes Albertus Klewer[...]",
+   "Johann Albert Klevert",
+   "rajca, budowniczy miejski (Bau-Herr), pozwany",
+   "Chojnice"
+  ],
+  [
+   "Anna Lötzkin[?]",
+   "",
+   "służąca do dzieci u pozwanego",
+   "Chojnice"
+  ],
+  [
+   "Adam Blum[?]",
+   "",
+   "parobek pozwanego",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1744-05-29"
+ ],
+ "uwagi": "Pisarz księgi: notariusz Christoph Bieber. Karty 140 (lewa) i 141 (prawa). Górny wpis karty 140 kończy uchwałę o sądzie wetowym ze skanu 79 (zjazd 22 maja 1744); sprawa Kupisch contra Klewert ciągnie się na skanach 81–82 (kustosz „biß” na dole karty 141). Hasło na lewym marginesie karty 140, tą samą ręką: „Kupisch c(on)tra Klewert.”. Lista asesorów stoi w słupku spiętym klamrą, przy której z lewej napisano „zu Assessoren”. Słowo „Eyd” na karcie 141 dopisane nad wierszem tą samą ręką. Końce wierszy karty 140 i początki wierszy karty 141 giną w zszyciu. Niepewne nazwiska asesorów: Fahncke, Hilleß, Hindert, Bötzer, Weller (ten bez imienia); „H. Werner” bez imienia, więc formy nie podano. Niepewne: Lötzkin, Blum (tak samo pisany na skanach 81 i 82), „Czernikschen[?] Mühle” i „Funckel[?]-Mühle” (pierwsza litera F albo K); nazw młynów nie wpisano do miejsc. Nazwisko pozwanego pisane tu „Klewert” (w haśle całe), forma ujednolicona Klevert. Drugie spojrzenie: po porównaniu ze skanami 81–82 poprawiono „Kunckel[?]-Mühle” na „Funckel[?]-Mühle” i „Buch[?]-Mühle” na „Busch-Mühle”; potwierdzono datę „29 Maji Anno 1744”, „39½ Scheffel”, „8 und 9 Uhr” i nazwiska Kupisch, Klewert, Lesse, Zachert, Korn."
+}
