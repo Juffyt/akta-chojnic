@@ -55,6 +55,10 @@ Kwoty z „ok.” to szacunek, bo katalogi często nie podają liczby stron. Prz
 | Gdańsk (Pomorska BC, kopie w archive.org) | [list z Chojnic, 1657](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl48) i [gazetka o oblężeniu, 1656](https://archive.org/details/pbc.gda.pl.Nl_5_8_adl45) | 8 i 4 skany | **tak**, krótkie |
 | Holandia i Szwecja (gazety) | [wiadomości o Chojnicach 1656–1775](na-pozniej.md#czwarte-szukanie-dawne-gazety-holenderskie-i-szwedzkie) | 14 krótkich notatek | **tak**, potrzebne tłumaczenie z holenderskiego, szwedzkiego i francuskiego |
 | Kujawsko-Pomorska Biblioteka Cyfrowa | [księga fary z 1738, wydanie muzeum z 2001](https://fbc.pionier.net.pl/publication/bb64f46fb720da53fcda) | 174 strony | przeczytać dla siebie; prawa zastrzeżone, nie przepisywać do repozytorium |
+| archive.org | [podatek z Chojnic i Chojniczek, 1570–1571](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/231/mode/1up), domy i rzemieślnicy | 2 strony | [przepisane](dokumenty/1571-podatek-chojnice.md) |
+| Heidelberg | [rachunki krzyżackie 1399–1409](na-pozniej.md#dwunaste-szukanie-źródła-wydane-drukiem), Chojnice na ok. 25 stronach | po kilka zdań | **tak**, jałmużny, szkoła, szpital, żołd |
+| Monachium (Biblioteka Bawarska) | [Goldbeck, opis Chojnic z 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=84) | półtorej strony | **tak**, krótkie i pełne liczb |
+| archive.org | [wpisy z ksiąg królewskich 1454–1504 i spisy studentów](na-pozniej.md#dwunaste-szukanie-źródła-wydane-drukiem) | 8 wpisów i ponad 30 nazwisk | tak, przy okazji |
 | Archion | księgi ewangelickie od 1632 | dostęp płatny | raczej do projektu z metrykami |
 
 W Toruniu i Krakowie nie znaleziono skanów o Chojnicach. Tallinn, Lubeka i Drezno nie pokazują skanów pozycji z naszej listy.

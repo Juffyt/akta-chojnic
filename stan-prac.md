@@ -28,7 +28,8 @@ Notatka dla Claude Code na innym komputerze. Stan z 30 grudnia 2026. Liczby bie�
 - Teksty z dawnych gazet: [1759](gazety/1759-02-28-wienerisches-diarium.md), [styczeń 1769](gazety/1769-01-11-wienerisches-diarium.md), [1774](gazety/1774-05-17-reichspostreuter.md), [listopad 1769](gazety/1769-11-21-reichs-post-reuter.md) i [1807](gazety/1807-02-12-berlinische-nachrichten.md).
 - Spis listów krzyżackich o Chojnicach, 1323–1522, na podstawie bazy z Hamburga: [listy-krzyzackie.md](listy-krzyzackie.md). To opis streszczeń, oryginałów nie czytano.
 - Dwa dokumenty Chojniczek, łacina i tłumaczenie: [założenie wsi 1326](dokumenty/1326-10-09-chojniczki.md) i [młyn 1334](dokumenty/1334-mlyn-chojniczki.md).
-- Jedenaście tur szukania źródeł i audyt: [na-pozniej.md](na-pozniej.md), wybór w [co-warto.md](co-warto.md), rzeczy bez skanów w [bez-skanow.md](bez-skanow.md).
+- [Podatek z Chojnic i Chojniczek, 1570–1571](dokumenty/1571-podatek-chojnice.md): liczba domów i rzemieślników, łacina i tłumaczenie.
+- Dwanaście tur szukania źródeł i audyt: [na-pozniej.md](na-pozniej.md), wybór w [co-warto.md](co-warto.md), rzeczy bez skanów w [bez-skanow.md](bez-skanow.md).
 - [do-zdobycia.md](do-zdobycia.md): zbiór rzeczy do samodzielnego zdobycia, z numerami i kolejnością.
 - Kontrola prac Kuby 28 grudnia: cztery fragmenty porównane ze skanami, bez błędów. Najmniej pewna jest jednostka 82. Żadnego jego odczytu nie sprawdził jeszcze człowiek.
 
@@ -37,11 +38,16 @@ Notatka dla Claude Code na innym komputerze. Stan z 30 grudnia 2026. Liczby bie�
 1. **Gazety wiedeńskie (ANNO), wiek XIX i XX:** ok. 270 trafień „Conitz”, nieprzejrzane. Dwanaście numerów sprzed 1800 [jest gotowych](na-pozniej.md#gazety-wiedeńskie-anno).
 2. **[Katalog dawnych ksiąg miejskich](https://www.stadtbuecher.de/de/stadtbuecher/polen/woiwodschaft-pommern/konitz/)**: zamknięty dla gości do 6 stycznia 2027, sprawdzić zaraz potem.
 3. **Muzeum w Wejherowie:** zapytać o egzemplarz „Historii Chojnic” Goedtkego i jego kronikę 1742–1748. Mail odłożony, wysyła go właściciel.
-4. **Archiwa, które nie odpowiadały:** brytyjskie (Kew) i duńskie. Gazety amerykańskie w Library of Congress: test robota przechodzi właściciel.
+4. **Strony, które nie odpowiadały:** archiwum duńskie, VD17, VD18 i Wolfenbüttel. Test robota przechodzi właściciel: gazety amerykańskie (Library of Congress), gazety szwajcarskie i Archives Portal Europe.
 5. **Do przepisania na prośbę:** Goedtke 1724 (odłożony) i 1845, przywileje augustianów, gazetka z 1656 i list z 1657, warunki poddania z 1656, notatki z gazet holenderskich i szwedzkich, Brillowski, Benwitz, pastorzy 1753.
 6. **Starostwo człuchowskie z Warszawy:** pięć jednostek (674 skany) jest w programie, etap 4a w [kolejnosc.txt](kolejnosc.txt). Wszystkie pięć jest przeczytanych, człowiek jeszcze nie porównał ich ze skanami.
 7. **Wizytacja z lat 1652–1653**, druk w domenie publicznej, trzy części: [do-zdobycia.md](do-zdobycia.md#pelplin-archiwum-diecezjalne). Znaleźć strony o Chojnicach i zdecydować, czy je przepisać.
 8. **Źródła miejscowe:** zapytać muzeum, farę i parafie w okolicy, potem Pelplin o gotowe skany. Lista: [do-zdobycia.md](do-zdobycia.md#chojnice-na-miejscu). Maile wysyła właściciel.
+9. **Reszta książki Panskego** „Handfesten der Komturei Schlochau” z 1921, ponad 170 dokumentów ([Polona](https://polona.pl/item-view/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc?page=0)). Zacząć od przywileju miasta Chojnic, potem młyny, Pawłowo, Nowa Cerkiew i Ostrowite.
+10. **Sprawdzenie przez człowieka:** teksty z [1326](dokumenty/1326-10-09-chojniczki.md), [1334](dokumenty/1334-mlyn-chojniczki.md) i [1570–1571](dokumenty/1571-podatek-chojnice.md) porównać ze skanami.
+11. **Zapytać archiwum w Gdańsku** o średniowieczną księgę przywilejów Chojnic i Człuchowa (dawniej „Abt. 3 Nr. 1”) i jej odpis z Królewca („Ordensfoliant 90”). Maila wysyła właściciel.
+12. **Wybrać i zamówić w Berlinie** najciekawsze listy krzyżackie z [listy](listy-krzyzackie.md).
+13. **Do przepisania z [dwunastego szukania](na-pozniej.md#dwunaste-szukanie-źródła-wydane-drukiem):** opis Chojnic Goldbecka z 1789 (półtorej strony), wzmianki z rachunków krzyżackich 1399–1409, nazwiska studentów z Królewca. Dokończyć też szukanie umowy o Chojniczki z 1344.
 
 ## Ustalenia
 

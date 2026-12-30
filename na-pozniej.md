@@ -341,7 +341,7 @@ Bez wyniku: łacińskie i staropolskie pisownie „Choynice” i „Choynic” w
 | Co | Data | Gdzie | Uwagi |
 |---|---|---|---|
 | **Księga rady 1544–1622 po polsku**, omówił i tłumaczył M. Ichnowski | XVI–XVII w. | [Historia Chojnic, 12 części, od części 1](https://www.historiachojnic.pl/artykuly/materialy/Sredniowiecze/48/kronika-sprzed-wiekow--cz1) | wypisy z księgi, nie cały tekst. Dobra pomoc dla czytających księgi rady z Bydgoszczy. Współczesny przekład: linkować, nie kopiować |
-| **J. Możdżeń, „Buch des Gedächtniß – najstarsza księga miasta Chojnic (1436–1544)”** | 2022 | [Studia z Dziejów Średniowiecza 25, s. 190–210](https://www.ceeol.com/search/article-detail?id=1080105) | naukowy opis naszej jednostki 33: jak powstała i jak jest zbudowana. Przeczytać przed odczytem tej księgi. To nie jest wydanie tekstu; samego artykułu nie otwierano |
+| **J. Możdżeń, „Buch des Gedächtniß – najstarsza księga miasta Chojnic (1436–1544)”** | 2022 | [Studia z Dziejów Średniowiecza 25, s. 190–210](https://www.ceeol.com/search/article-detail?id=1080105) | naukowy opis naszej jednostki 33: jak powstała i jak jest zbudowana. Przeczytać przed odczytem tej księgi. To nie jest wydanie tekstu. Cały artykuł jest [bezpłatnie na stronie czasopisma](https://czasopisma.bg.ug.edu.pl/index.php/stzdsr/article/view/7175) |
 | **Lustracja Chojnic z 1564 roku** | 1564 | [Historia Chojnic](https://www.historiachojnic.pl/artykuly/materialy/Sredniowiecze/70/z-lustracji-chojnic-) | staropolski opis miasta: mury, 12 wież, bramy, przekopy. Wydawcy i źródła strona nie podaje, w tekście są opuszczenia |
 | Spis wiadomości o Chojnicach z czasów krzyżackich | XIV–XV w. | [Historia Chojnic](https://www.historiachojnic.pl/artykuly/materialy/Sredniowiecze/161/repertorium-wiadomosci-w-okresie-krzyzackim) | rok po roku, m.in. przywilej lokacyjny z datą 12 lipca 1310 i jego odnowienie w 1360; do sprawdzenia w źródłach |
 | „Zeszyty Chojnickie”, numery 25–41 | 2010–2025 | [strona miasta](https://miastochojnice.pl/zeszyty-chojnickie/) | całe w PDF, mają dział „Materiały źródłowe”, np. [nr 38](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-38.pdf): inwentarz wsi Polnica z 1738. Prawa zastrzeżone. Starszych numerów nie znaleziono |
@@ -373,6 +373,44 @@ Bez nowych źródeł: archiwum w Londynie (Kew), 18 trafień, na pierwszych pozy
 Kalliope, niemiecki katalog rękopisów: „Conitz” daje 47 trafień, a pierwsze to nazwisko Conitzer. Obu list nie przejrzano do końca.
 
 Nadal nie odpowiadają: VD17, VD18 i Wolfenbüttel. Test robota mają szwajcarskie gazety i Archives Portal Europe.
+
+### Dwunaste szukanie: źródła wydane drukiem
+
+Sprawdzone 30 grudnia 2026. To dawne wydania dokumentów, w których są też Chojnice.
+Poza podatkiem z 1570–1571 i Goldbeckiem miejsca o mieście znaleziono w odczycie maszynowym, więc przed cytowaniem trzeba porównać je ze skanem.
+
+| Co | Lata źródeł | Gdzie | Co jest o Chojnicach |
+|---|---|---|---|
+| **Rejestr podatkowy Prus Królewskich**, wyd. I. T. Baranowski, 1911 | 1570–1571 | [archive.org](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/231/mode/1up) | 228 domów i liczba rzemieślników w każdym zawodzie, także Chojniczki. [Przepisane z tłumaczeniem](dokumenty/1571-podatek-chojnice.md). Są też wsie okolicy, s. 224 i dalej |
+| **Rachunki skarbnika krzyżackiego** („Das Marienburger Tresslerbuch”), wyd. E. Joachim, 1896 | 1399–1409 | [Heidelberg](https://digi.ub.uni-heidelberg.de/diglit/joachim1896/0640) | w skorowidzu ok. 25 stron: jałmużny dla klasztoru, uczniów, trędowatych i szpitala, kaplica św. Jerzego przed miastem, żołd dla zaciężnych w 1409 |
+| **Streszczenia ksiąg kancelarii królewskiej** („Matricularum Regni Poloniae summaria”) | 1447–1506 | [część 1](https://archive.org/details/matricularumreg01krakgoog), [2](https://archive.org/details/matricularumreg02krakgoog), [3](https://archive.org/details/matricularumreg00krakgoog) | co najmniej 8 wpisów, lista niżej |
+| **Goldbeck, opis Prus Zachodnich**, 1789 | 1783–1789 | Monachium, [s. 70](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=84) i [71](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=85) | półtorej strony: 311 domów, w 1783 roku 1350 mieszkańców w mieście i 690 na przedmieściach, handel suknem, młyny, folwarki miejskie, pożary |
+| Spis studentów Królewca, wyd. Erler, 3 tomy | 1544–1829 | [tom 1](https://archive.org/details/erler-die-matrikel-der-universitat-konigsberg-i-pr-bd-1), [2](https://archive.org/details/erler-die-matrikel-der-universitat-konigsberg-i-pr-2), [3, skorowidz](https://archive.org/details/erler-die-matrikel-der-universitat-konigsberg-i-pr-v-3) | skorowidz pod „Konitz, Westpr.” podaje ponad 30 nazwisk, m.in. Goedke, Isberner, Hevelius |
+| Spis studentów Wittenbergi | 1502–1602 | [archive.org](https://archive.org/details/albumacademiaev00biblgoog) | kilka osób z „Konitz”. Uwaga: jest też inna miejscowość o tej nazwie, w Turyngii |
+| Spis studentów Krakowa | 1400–1489 | [archive.org](https://archive.org/details/bub_gb_z4MNAAAAYAAJ) | Mikołaj, syn Piotra „de Choynicz”, ok. 1478; może chodzić o wieś pod Poznaniem |
+| M. Perlbach, dokumenty Pomorza Gdańskiego, 1882 | do 1315 | [archive.org](https://archive.org/details/pommerellisches00gescgoog) | „Mislibous Malowy de Choyniz” w dokumencie z lat 70. XIII wieku; Panske uważa to za pierwszą wzmiankę o nazwie |
+| P. Panske, „Urkunden der Komturei Tuchel”, 1911 | XIV wiek | [Polona](https://polona.pl/item-view/cea8eeea-7154-4484-8388-c182e68a10e7?page=0) | o samym mieście nic nie widać; wsie dawnego powiatu, m.in. Brusy, Ostrowite, Odry, Małachin |
+| K. Kasiske, „Ordenskomturei Schlochau” | opracowanie | [Polona](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) | książka pomocnicza o komturstwie człuchowskim |
+
+Wpisy o Chojnicach w księgach królewskich (numery jak w druku):
+
+| Data | Część i numer | Treść |
+|---|---|---|
+| 25.09.1454 | 1, nr 227 | umowa króla z zaciężnymi, którzy leżą pod Chojnicami, tydzień po przegranej bitwie |
+| 1456 | 1, nr 382–388 | zaciężni mają oddać królowi zamki, w tym Chojnice |
+| 26.10.1466 (rok wyliczony) | 3, nr 186 | nagroda dla Piotra Kmity za zdobywanie Chojnic |
+| 17.12.1474 | 1, nr 1243 | Andrzej Puszkarz, dzierżawca Chojnic: 300 florenów na wsiach powiatu, m.in. Krupsko i Nowa Cerkiew, oraz na młynie Tunkel i drugim młynie przed miastem |
+| lipiec 1493 | 2, nr 211 | podział dóbr królewskich między braci Kościeleckich, w tym zamek w Człuchowie i miasto Chojnice |
+| 23.11.1494 | 2, nr 458 | Lichnowy i Granowo koło Chojnic jako zabezpieczenie posagu |
+| czerwiec 1498 | 2, nr 1235 | Jakub z Glinek może wykupić Człuchów, Chojnice, Debrzno i Lędyczek za 4400 florenów |
+| ok. 1504 | 3, nr 1241 | Piotr Górski, starosta, może zastawić radzie Chojnic 20 florenów rocznego czynszu zwanego „lardi” |
+
+W tych tomach i w dokumentach Wielkopolski „Choynicza” pod Poznaniem to inna wieś. Tak samo „Conycze” w księdze uposażeń Jana Łaskiego, której drugiego tomu nie sprawdzono.
+W samej bazie dokumentów Wielkopolski nie dokończono szukania umowy z 1344 o zamianie Chojniczek; według Panskego to nr 1234 i 1235.
+
+Książki współczesne, tylko do czytania: J. Knopek, [„Wypisy do «Dziejów Chojnic»”](https://kpbc.umk.pl//Content/255109/PDF/EOD_OPEN_011_007.pdf), 2018, z wypisami z księgi rady (strona ma sprawdzanie przeglądarki, nie otwierano).
+
+Bez skanu: P. Petras, „Chronik der Stadt Konitz”, 1910; W. Look, „Inwentarz archiwum miasta Chojnic”, 1975, maszynopis w archiwum w Bydgoszczy.
 
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 

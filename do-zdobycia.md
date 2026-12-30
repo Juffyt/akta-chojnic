@@ -246,6 +246,8 @@ Pomagają trafić do źródeł. Nie wrzucamy ich do repozytorium, bo zwykle chro
 - **Nowe.** Książka adresowa Chojnic i powiatu, Schmolke, 1908. Sam plan miasta [jest w sieci](#plany-miasta-są-już-w-sieci).
 - **Nowe.** Artykuł o rejestrze pogłównego z 1662 dla Chojnic, Zeszyty Chojnickie 20, 2005, s. 116–129.
 - **Nowe.** P. P. Mynarczyk, „Zarys dziejów klasztoru oo. Augustianów Eremitów w Chojnicach”, 2011, oraz „Procesy sądowe…”, Zeszyty Chojnickie 18, 2003, s. 7–24.
+- **Nowe.** W. Look, „Inwentarz archiwum miasta Chojnic 1356–1772/1801”, 1975, maszynopis w Archiwum Państwowym w Bydgoszczy. Poprosić o niego przy pierwszej wizycie.
+- **Nowe.** P. Petras, „Chronik der Stadt Konitz”, 1910: skanu nie znaleziono.
 - Z. Kratochwil, „Inwentarz regestrów – streszczeń akt chojnickich”, Gdańsk 1991.
 - P. Panske, [„Documenta capitaneatus Slochoviensis”](https://kpbc.umk.pl/dlibra/publication/12214/edition/24281), 1935, skan w domenie publicznej: wydane dokumenty starostwa człuchowskiego z lat 1471–1770. Sprawdzić przed zamawianiem skanów z Warszawy.
 
