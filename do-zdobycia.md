@@ -231,6 +231,7 @@ Mapa okolic, arkusz 2371 „Konitz”, 1923–1926, jest w Zbiorach Kartograficz
 - **Berlin, GStA**: które listy z lat 1390–1521 zamówić, pokazuje [listy-krzyzackie.md](listy-krzyzackie.md).
 - **Berlin, GStA**, listy i teczki: [spis](na-pozniej.md#niemcy-tajne-archiwum-państwowe-w-berlinie-gsta-pk) i [ceny](co-warto.md).
   **Nowe:** spis czynszów z okręgu tucholskiego, ok. 1450, XX. HA, OBA nr 28267 (L). Obejmuje wsie koło Chojnic, m.in. Silno, Lichnowy i Ostrowite.
+- **Gdańsk, Archiwum Państwowe:** zapytać o księgę przywilejów komturstwa człuchowskiego, dawniej „Abt. 3 Nr. 1” i Ordensfoliant 90. W katalogu w sieci jej nie znaleziono.
 - **Lubeka, Sztokholm, Tallinn, Drezno, Marburg:** [spis z sygnaturami](na-pozniej.md#niemcy-pozostałe) i dalsze rozdziały tej samej strony.
 - **Rzym, archiwum jezuitów (ARSI)**, **nowe:** kronika rezydencji w Chojnicach, Hist. Pol. 58 (m.in. 1718 i 1719), 59 (1730, 1737) i 60 (1744) (L).
   Numery podaje P. P. Rogólski w [artykule o kościele jezuitów w Chojnicach](https://ojs.tnkul.pl/index.php/rh/article/view/4742). Według niego kronika obejmuje lata 1620–1773.

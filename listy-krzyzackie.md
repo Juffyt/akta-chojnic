@@ -16,7 +16,7 @@ To baza niemieckich streszczeń (regestów) dokumentów o Prusach i zakonie krzy
 |---|---|---|
 | 16.01.1323 | PrUB 2.397 | 44 łany w „Mosnitz” dla Jana z „Parsow” |
 | 1.04.1324 | PrUB 2.457 | zamiana ziemi w Kosobudach |
-| 9.10.1326 | PrUB 2.568 | **lokacja „Klein Konitz” (Chojniczki): sołtys Siffrid, 50 łanów** |
+| 9.10.1326 | PrUB 2.568 | **lokacja „Klein Konitz” (Chojniczki): sołtys Siffrid, 50 łanów**, [cały tekst z tłumaczeniem](dokumenty/1326-10-09-chojniczki.md) |
 | 1326 | PrUB 2.571 | lokacja Nowej Cerkwi |
 | 9.10.1332 | PrUB 2.764 | lokacja Pawłowa, 76 łanów |
 | 1334 | PrUB 2.869 | młyn w Chojniczkach dla Mikołaja i Jana Glambecków |
