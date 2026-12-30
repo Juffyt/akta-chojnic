@@ -27,7 +27,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 30 grudnia 2026. Liczby bie�
 - [Uppenkamp, historia Chojnic, 1873](ksiazki/uppenkamp-1873/README.md): przepisana, bez tłumaczenia (taka była decyzja).
 - Teksty z dawnych gazet: [1759](gazety/1759-02-28-wienerisches-diarium.md), [styczeń 1769](gazety/1769-01-11-wienerisches-diarium.md), [1774](gazety/1774-05-17-reichspostreuter.md), [listopad 1769](gazety/1769-11-21-reichs-post-reuter.md) i [1807](gazety/1807-02-12-berlinische-nachrichten.md).
 - Spis listów krzyżackich o Chojnicach, 1323–1522, na podstawie bazy z Hamburga: [listy-krzyzackie.md](listy-krzyzackie.md). To opis streszczeń, oryginałów nie czytano.
-- Dokument założenia Chojniczek z 1326, łacina i tłumaczenie: [dokumenty](dokumenty/1326-10-09-chojniczki.md).
+- Dwa dokumenty Chojniczek, łacina i tłumaczenie: [założenie wsi 1326](dokumenty/1326-10-09-chojniczki.md) i [młyn 1334](dokumenty/1334-mlyn-chojniczki.md).
 - Jedenaście tur szukania źródeł i audyt: [na-pozniej.md](na-pozniej.md), wybór w [co-warto.md](co-warto.md), rzeczy bez skanów w [bez-skanow.md](bez-skanow.md).
 - [do-zdobycia.md](do-zdobycia.md): zbiór rzeczy do samodzielnego zdobycia, z numerami i kolejnością.
 - Kontrola prac Kuby 28 grudnia: cztery fragmenty porównane ze skanami, bez błędów. Najmniej pewna jest jednostka 82. Żadnego jego odczytu nie sprawdził jeszcze człowiek.

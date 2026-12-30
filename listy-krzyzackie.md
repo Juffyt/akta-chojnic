@@ -19,7 +19,7 @@ To baza niemieckich streszczeń (regestów) dokumentów o Prusach i zakonie krzy
 | 9.10.1326 | PrUB 2.568 | **lokacja „Klein Konitz” (Chojniczki): sołtys Siffrid, 50 łanów**, [cały tekst z tłumaczeniem](dokumenty/1326-10-09-chojniczki.md) |
 | 1326 | PrUB 2.571 | lokacja Nowej Cerkwi |
 | 9.10.1332 | PrUB 2.764 | lokacja Pawłowa, 76 łanów |
-| 1334 | PrUB 2.869 | młyn w Chojniczkach dla Mikołaja i Jana Glambecków |
+| 1334 | PrUB 2.869 | młyn w Chojniczkach dla Mikołaja i Jana Glambecków, [cały tekst z tłumaczeniem](dokumenty/1334-mlyn-chojniczki.md) |
 | 29.06.1338 | PrUB 3.173 | dobra Ogorzeliny, 120 łanów |
 | 24.08.1338 | PrUB 3.191 | przywilej Ostrowitego, 84 łany |
 | 4.03.1363 | PrUB 6.1.127 | nowy dokument dla sołtysa Lichnów, bo stary spłonął |

@@ -36,4 +36,4 @@ Na świadectwo i dla większej pewności kazaliśmy to spisać i umocnić naszą
 - „Parva Conitz”, czyli Małe Chojnice, to niemieckie Klein Konitz, dzisiejsze Chojniczki.
 - Wśród świadków są wójt i mieszczanin z Chojnic, więc miasto już wtedy istniało.
 - Panske (s. 11) sądzi, że Siffrid zaczął osadzać wieś już w 1324 roku, a po dokumencie dostał jeszcze dwa lata bez czynszu.
-- W tej samej książce jest dokument młyna w Chojniczkach z 1334 (s. 17) i ponad 170 innych dokumentów z okolicy.
+- W tej samej książce jest [dokument młyna w Chojniczkach z 1334](1334-mlyn-chojniczki.md) i ponad 170 innych dokumentów z okolicy.
