@@ -1,0 +1,122 @@
+{
+ "skan": 9,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "12",
+   "tekst": [
+    "artium et pietatis officinæ, huic eruditionis gazophila=",
+    "cio, huic gloriæ tuæ Emporio nunquam deesse velis,",
+    "tuæ p(ro)tectioni non t(antu)m S(a)cram R(egi)am M(ajes)t(a)tem D(omi)n(u)m n(ost)r(u)m Cle=",
+    "mentissimum, sub cuj(us) Clypeo hoc op(us) pacifice p(er)ficere",
+    "licuit, Verum et hanc ipsam ædificatam bonæ mentis",
+    "{[...] Defende ~~defende~~ [...] à[?] Vulcani insidijs atq(ue) violen[...]}",
+    "palæstram ~~[...]~~ contra Tartari[?] insult(us) ~~[...]~~,",
+    "Sis amic(us) o(mn)ib(us) illis, q(ui) ei commoda optant incrementa",
+    "addunt, confundas eor(um) Consilia, q(ui) Confusionem eidem",
+    "meditant(ur), Instruas pectora p(ræ)ceptorum mascula pru=",
+    "dentia et foecunda solertia, ut op(us) tuum D(omi)ne fide",
+    "debita feliciter p(ro)moveant[?], et amico animor(um) coalitu",
+    "illuc fideliter conspirent, quo p(ræ)clar(us) ille Reip: thesaur(us),",
+    "Juvent(us) pietate egregijs morib(us) et exquisita doctrina",
+    "in tui no(min)is gloriam, Patriæ dec(us), parentum delecta=",
+    "mentum et proprium emolumentum instruat(ur), augeat(ur)",
+    "perficiat(ur)q(ue). Dixi",
+    "{Manuscripta}",
+    "{Georgÿ Nitz, Scholarchæ Conicensis,}",
+    "{Oratio responsoria, cum Pastor Evangelicus David Spilenberger}",
+    "{Scholam Evangelicam Conicensem neo-erectam d. 1. Decembris}",
+    "{A(nn)o 1681. solenniter inaugurasset ~~[...]~~.}",
+    "{Est ipsum Nobilissimi Nitz autographum.}",
+    "{Num. 74.}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "13",
+   "tekst": [
+    "{1686}",
+    "J. N. J.[?]",
+    "Viri pl: R. atq(ue) Doctissimi Nec non Amplissimi",
+    "Prudentissimi atq(ue) Consultissimi O(mn)iumq(ue) Ordinum Specta=",
+    "tissimi honoratissimiq(ue). Inauguralis D(omi)ni Rect[...]",
+    "Quanq(uam) p(er)multa ad rem p(ræ)sentem",
+    "facientia Viri ~~pl. Rev. atq(ue) Doctis=~~",
+    "~~simi~~ Amplissimi Cons. atq(ue) Prudentissi",
+    "o(mn)iumq(ue) ordinum Spectatissimi honoratissiq(ue)",
+    "in medium possent {adduci} ~~p(ro)ferri~~, q(ui)b(us) juven=",
+    "tutis rectè educandæ legitimeq(ue) informa=",
+    "dæ summa necessitas ~~necessariaq(ue)~~ {honestaq(ue)} uti=",
+    "litas stabiliret(ur) {[...]}. Attamen nec",
+    "temporis ratio (nec cognita jam p(ræ)sentis",
+    "eruditæ coronæ notitia hisce diu im=",
+    "morari et Entia p(ræ)ter necessitatem mul=",
+    "tiplicare ~~[...]~~ sinunt. Siquidem jam",
+    "dudum hæc Vobis Viri Doctissimi me=",
+    "lius innotuere, q(uam) deficiens balbutiesq(ue)",
+    "mea in hoc exiguo temporis articulo",
+    "valeat lingua {exprimere} ~~p(ro)ferre~~. ~~[...]~~",
+    "~~[...] existimo~~ si è tot innu=",
+    "mero sapientum foetu in p(ræ)sentiar(um) Vobis tantum",
+    "in memoriam revoco unicum illud Dio=",
+    "togenis Pythagoræ quond(am) auditoris ver=",
+    "bum, quo prudentissime æque sapientiss(ime)",
+    "asseruit:"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: zakończenie mowy scholarchy Georga Nitza, modlitwa za króla, nową szkołę, nauczycieli i młodzież; pod nią późniejsza notatka, że to własnoręczna mowa Nitza, odpowiedź na uroczyste otwarcie nowo wzniesionej szkoły ewangelickiej w Chojnicach przez pastora Davida Spilenbergera 1 grudnia 1681. Prawa strona: początek drugiej mowy, na wprowadzenie rektora, z dopisanym ołówkiem rokiem 1686; mówca zapowiada jedno zdanie pitagorejczyka Diotogenesa o wychowaniu.",
+ "osoby": [
+  [
+   "Georgÿ Nitz",
+   "Georgius Nitz",
+   "scholarcha, autor mowy z 1681 r.",
+   "Chojnice"
+  ],
+  [
+   "David Spilenberger",
+   "David Spilenberger",
+   "pastor ewangelicki, otworzył szkołę 1 XII 1681",
+   "Chojnice"
+  ],
+  [
+   "S(a)cram R(egi)am M(ajes)t(a)tem",
+   "",
+   "król, pod którego opieką zbudowano szkołę (bez imienia)",
+   ""
+  ],
+  [
+   "Inauguralis D(omi)ni Rect[...]",
+   "",
+   "rektor wprowadzany na urząd (bez nazwiska)",
+   "Chojnice"
+  ],
+  [
+   "togenis",
+   "Diotogenes",
+   "filozof pitagorejski, autor przytoczonego zdania",
+   ""
+  ],
+  [
+   "Pythagoræ",
+   "Pythagoras",
+   "filozof",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1681-12-01",
+  "1686"
+ ],
+ "uwagi": "Rękopis, brudnopis jedną ręką z licznymi skreśleniami, dopiskami nad wierszem i skrótami. Lewa strona: koniec mowy ze skanów 6–8, potem siedem wierszy notatki inną, późniejszą ręką (w nawiasach klamrowych) z numerem „Num. 74.”; w słowie „Manuscripta” poprawiona końcówka. Wiersz 6 to dopisek autora między wierszami, częściowo nieczytelny. Prawa strona: początek nowej mowy, ciąg dalszy na skanie 10; tekst pisany wąską kolumną po lewej, prawa połowa strony pusta. Rok „1686” w lewym górnym rogu dopisany ołówkiem, późniejszą ręką. Numery kart 12 i 13 ołówkiem; na prawej stronie obok 13 inny numer przekreślony ołówkiem, na lewej u góry dwie kreski atramentem. Nagłówek prawej strony pisany w dwóch kolumnach z poprawkami i znakami przestawienia, kolejność słów niepewna; „J. N. J.” niepewne, koniec trzeciego wiersza nagłówka („Rect…”) nieczytelny. Imię Diotogenesa podzielone między wiersze („Dio=togenis”). Niepewne: „Tartari”, „p(ro)moveant”. Przy scalaniu jednostki: nazwisko scholarchy poprawione z „Kitz” na „Nitz” po porównaniu na zdjęciu skanu 9 z literą N w „Num.” i „Nobilissimi” oraz z dopiskiem na skanie 13."
+}

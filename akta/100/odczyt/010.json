@@ -1,0 +1,140 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "14",
+   "tekst": [
+    "Educationem liberor(um) e(ss)e fundamentum totius",
+    "Reipb(licæ). Quod ~~ut~~ elegantissimum {pariter} atq(ue) ~~et~~ verissimum",
+    "dicterium non immerito cujuslibet Cordati assensum meret(ur)",
+    "Siquidem ut Poëta canit: A teneris assuescere multu(m) e(st)",
+    "~~Ast~~ Quo semel e(st) imbuta recens servabit odorem",
+    "testa diu.",
+    "Ita vel maxè, si tenera hæc ætas ductu et suasu Præcep=",
+    "tor(um) à cunabulis usq(ue) q(ui)d(em), Virtuti et moderationi Vitæ",
+    "assuefiat, sic adultior consuetudine ista q(ua)s(i) altera",
+    "n(atur)a corroborata et indurata reliquo totius Vitæ",
+    "spatio salutiferis hisce morib(us) summo cum emolumento",
+    "Reipub: atq(ue) Eccl(esi)æ immorabit(ur) et non nisi Virtuosis ac=",
+    "tionib(us) delectabit(ur). E contra si supina quadam oscitan=",
+    "tia negligat(ur) et naturali pessimo suo instinctui relin=",
+    "quat(ur) tenell(us) hicce surcul(us), nec prudenti doctrinæ ful=",
+    "cimini alligat(us), nec castigantis luxuriantium mor(um) scal=",
+    "pello tempestivè commiss(us), {sibi soli relict(us)} adoleverit, Quid aliud speran=",
+    "dum, quam q(uod) supina hac incuria ceu sylva veprib(us) ac",
+    "dumetis arbustisq(ue) minutiorib(us) occupata, inverso ordine",
+    "in perniciem {suiipsi(us)} Eccl(esi)æ ac Reip: succrescat atq(ue) sic nullum",
+    "p(ro)ferat lignum ædificior(um) compagib(us) aptum, sed materiem",
+    "inutilem, reliquis rectè succrescentib(us) noxiam et q(uæ) non",
+    "nisi foculo instruendo sit apta atq(ue) idonea. Quod satis",
+    "abunde patescit exemplo filior(um) Eli, q(ui) paterna incuria"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "15",
+   "tekst": [
+    "non solum in perniciem Reip: sed et suimetipsius et",
+    "negligentis Parentis succrescentes una cum Genitore",
+    "miserrimè {ipsos}[?] p(er)iere ⊕ ~~Hinc[?] [...]~~ Jehova ille ter O. M.",
+    "Parentib(us) {q(uo)q(ue)}[?] adeo tam seriò Curam liberor(um) toties p(er) Moysen",
+    "et Psalmistam inculcat ~~[...]~~ p(ræ)cipiendo Nota ~~[...]~~ ea facere de=",
+    "bere filijs suis, ut cognoscat generatio altera. It: Filij ~~q(ui)~~",
+    "exsurgent et nascent(ur), narrabunt filijs suis. Illuc quoq(ue) colli=",
+    "mat 4 Decalogi p(ræ)ceptum, q(uod) Major(um) obedientiam tantopere",
+    "mandat liberis ut eor(um) reluctandi pertinaciam quoq(ue) poe=",
+    "na colli castigandam censeat: Hinc Moyses Deut: 32",
+    "p(ræ)cipit: Interroga Patrem tuum et annuntiabit Majores",
+    "tuos et dicent tibi, ut vel ex unico h. l. pateat: Deum",
+    "n(ost)ræ curæ atq(ue) informationi nesciam hanc ætatem unicè",
+    "commisisse atq(ue) demandasse ut q(ui) ætate p(ro)vectiores",
+    "usu rer(um) edoctiores magis intelligam(us), q(uæ) rudi huic æta=",
+    "tulæ sint utilia a. noxia, amplectenda v. fugienda",
+    "Hinc q(uo)q(ue) illud ~~[...]~~ Matth: 13 horribile illud anathe=",
+    "matis fulmen originem suum traxit, q(uod) Judex ille seve=",
+    "rissim(us) detorquet in scandalizantem quenq(uam) pueror(um)",
+    "pusillor(um). Quapp(ropter) Beat(us) n(oste)r Megalander in libello",
+    "suo quem ad Magistrat(us) Civitatum Germaniæ de Constitu=",
+    "endis scholis sapientissime scripsit, non incongruè asseruit:",
+    "Scholasticum quemq(ue) dare neglectui e(ss)e tantum facin(us)",
+    "ac Virgunculam comprimere, imò longe tollerabili(us)",
+    "virgineam Zonam dissolvere a. mulierem stupro oblatam",
+    "{⊕ Id ipsum Sapien=}",
+    "{tissim(us) Lacedæmonior(um)}",
+    "{Princeps legislator ille}",
+    "{Lycurg(us) exemplo ex}",
+    "{natura brutor(um) desum=}",
+    "{to comprobavit aptissimè}",
+    "{dum vim et efficaciam}",
+    "{bonæ malæve educationis}",
+    "{subditis suis ostendere in=}",
+    "{tendens aliquando in}",
+    "{concionem duos catulos}",
+    "{una eademq(ue) parente}",
+    "{prognatos p(ro)duxisset,}",
+    "{quor(um) alter(um) venationib(us)}",
+    "{assuefecerat alter(um) gulæ}",
+    "{deditum neglexerat. Utriq(ue)}",
+    "{ferculor(um) apparatis}",
+    "{[...] lepori[?] silicet[?] [...]}",
+    "{sed qua[...] fuerant edu=}",
+    "{cati, eadem et q(uo)q(ue) comissum}",
+    "{strenuè peregerunt. Hic negle=}",
+    "{ct(us) ~~[...]~~ [...] redit ad inge=}",
+    "{nium et gulæ unicè inser=}",
+    "{vit; Alter v(er)ò ille assuet(us)}",
+    "{venationib(us) spreto cibo}",
+    "{sed et jejun(us) laboriosum subit}",
+    "{op(us) feramq(ue) p(er)seq(uitur)[?]. Quo p(ræ)=}",
+    "{claro ex(em)plo Vir sapientis=}",
+    "{sim(us) fidem ~~[...]~~ Civib(us)}",
+    "{o(mn)ib(us) Concivi[...] fecit q(uod) ex bona}",
+    "{v. mala educatione tota vita}",
+    "{ho(min)is bona quoq(ue) v. mala de=}",
+    "{pendeat. Quapp(ropter)}"
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy mowy na wprowadzenie rektora (rok 1686 dopisany ołówkiem na skanie 9). Mówca rozwija zdanie, że wychowanie dzieci jest fundamentem całej rzeczypospolitej: cytuje Horacego, przywołuje synów Helego, nakazy Mojżesza i psalmisty, czwarte przykazanie oraz przestrogę z Ewangelii Mateusza, a za Lutrem („Megalander”) twierdzi, że zaniedbać ucznia to gorzej niż zhańbić pannę. Na marginesie dopisał przykład Likurga z dwoma szczeniętami, różnie wychowanymi.",
+ "osoby": [
+  [
+   "Eli",
+   "Eli",
+   "kapłan biblijny, przykład ojca zaniedbującego synów",
+   ""
+  ],
+  [
+   "Moysen",
+   "Moyses",
+   "prawodawca biblijny",
+   ""
+  ],
+  [
+   "Megalander",
+   "Martinus Lutherus",
+   "reformator, autor pisma do rajców miast niemieckich o zakładaniu szkół",
+   ""
+  ],
+  [
+   "Lycurg(us)",
+   "Lycurgus",
+   "prawodawca Lacedemończyków",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Niemcy"
+ ],
+ "daty": [
+  "1686"
+ ],
+ "uwagi": "Rękopis, brudnopis jedną ręką z licznymi skreśleniami, dopiskami nad wierszem i skrótami. Ciąg dalszy ze skanu 9 (prawa strona), dalszy ciąg na skanie 11. Rok 1686 znany tylko z ołówkowego dopisku na skanie 9. Numery kart 14 i 15 ołówkiem. Na prawej stronie długi dopisek autora w wąskiej kolumnie na prawym marginesie (33 wiersze, podane na końcu w nawiasach klamrowych), wstawka w miejscu znaku ⊕ w wierszu 3; kończy się słowem „Quapp(ropter)”, które łączy ją z tekstem głównym. Środkowa część dopisku (wiersze 17–22) z poprawkami i kleksami, częściowo nieczytelna. Na lewej stronie w wierszach 16–17 skreślony dopisek między wierszami, pominięty jako nieczytelny. Fragment od „Interroga Patrem tuum” do „fugienda” powtarza prawie dosłownie początek lewej strony skanu 7. „Matth: 13” odczytane w powiększeniu wyraźnie, choć przytoczona przestroga o zgorszeniu maluczkich jest w rozdziale 18. „Megalander” to Luter. Niepewne: „{ipsos}”, „{q(uo)q(ue)}”, „p(er)seq(uitur)”."
+}
