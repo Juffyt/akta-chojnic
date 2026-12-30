@@ -1,0 +1,89 @@
+{
+ "skan": 10,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "6",
+   "tekst": [
+    "-4-",
+    "O powyższym ministeriał uczynił nin.wzmiankę a sąd nasz to zatwierdził.",
+    "Dla większej jeszcze wiarogodności te sprawy wyciskamy pod odpis pieczęć",
+    "miasta naszego królewskiego Skarszewy.",
+    "/-/Bartłomiej Balle",
+    "sędzia",
+    "/niem./",
+    "Z protokolarza akt cywilnych i adwokackich",
+    "Skarszewskich wydał w nieobecności notariu-",
+    "sza miejskiego",
+    "/-/Jerzy Schröter",
+    "ławnik",
+    "/niem./"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "7",
+   "tekst": [
+    "{—3—}",
+    "{7}",
+    "succubitis: Quia Vos, et primo qvidem Pars adhærens,",
+    "non attentis Legibus et Constitutionibus Regni, qvæ",
+    "unicuiq(ue) Ordini, ex qvibus Respublica Polona consi=",
+    "stit, Ordinarium præscripsere Judicem, et Speciale or=",
+    "dinarunt Forum et Subsellium, præcipue Civibus",
+    "Regni et Terrarum Prussiæ, ubi juridicè conveni=",
+    "ri, et respondere obstricti sunt, nempe coram sola",
+    "Maiestate Regia, vel Judicio ejus Assessoriali, præ=",
+    "sertim in Causis Personalibus, omni alio Judice pror=",
+    "sus excluso, ac severissimo rigore, si qvis eosdem Cives",
+    "Regales, contra has Leges in aliis Subselliis, et coram",
+    "Judice incompetenti, vel levi saltem litigio turbare,",
+    "et fatigare ausus fuerit, apposito. Quem Tu,",
+    "Pars adhærens, minime reformidando, ausa es et",
+    "præsumpsisti Actores, Causarum qvarundam cum",
+    "uno Concivium suorum, nempe Famato Andrea",
+    "Klatt et Conjuge, ratione certarum prætensionum,",
+    "per Vos qvasi ad eosdem habitarum, prout actio ea=",
+    "dem primo ad Judicium Sui Actorum intentata, et",
+    "per omnes Circumstantias examinata, sententiaq(ue) ex seriis",
+    "Controversiis sat rigorose, juxta observantiam legum,",
+    "una cum rigore et poenis ibidem expressis, lata, ac à",
+    "Partibus non acceptata, sed ad competentem Judicem",
+    "appella="
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: czwarta, ostatnia kartka współczesnego polskiego tłumaczenia (maszynopis archiwum) aktu skarszewskiego: woźny złożył relację, sąd ją poświadczył i przycisnął pieczęć miasta Skarszew; podpisali sędzia Bartłomiej Balle i ławnik Jerzy Schröter, który wydał odpis pod nieobecność pisarza miejskiego. Prawa strona: ciąg dalszy odpisu pozwu królewskiego: pozwani, a najpierw strona przystępująca, wbrew prawom, które mieszczanom Prus dają za sędziego tylko króla i jego sąd asesorski, ośmielili się pozwać powodów w sprawie ich współmieszczanina Andrzeja Klatta i jego żony, choć sprawa była już rozpatrzona przez właściwy sąd miejski, a od wyroku strony apelowały do właściwego sędziego.",
+ "osoby": [
+  [
+   "Andrea",
+   "Andreas Klatte",
+   "mieszczanin chojnicki, strona w sprawie przed sądem miejskim",
+   "Chojnice"
+  ],
+  [
+   "Bartłomiej Balle",
+   "Barthellomeus Balle",
+   "sędzia (wójt) miejski w Skarszewach",
+   "Skarszewy"
+  ],
+  [
+   "Jerzy Schröter",
+   "Georgius Schröter",
+   "ławnik skarszewski, wydał odpis",
+   "Skarszewy"
+  ]
+ ],
+ "miejsca": [
+  "Skarszewy"
+ ],
+ "daty": [],
+ "uwagi": "Lewa strona: na karcie 6 leży współczesna maszynopisowa kartka archiwum (nr 4) z końcem polskiego tłumaczenia; przepisano ją tutaj. W maszynopisie litera „o” jest wytarta i wygląda jak „e”; przepisano zwykłą polską pisownią. Spod kartki widać dolne wiersze karty 6, przepisanej przy skanie 8; nie powtarzano ich. Prawa strona (karta 7): ciąg dalszy czystopisu z karty 6, dalej na karcie 8 (skan 11); „appella=” na dole to kustosz. U góry ołówkiem „—3—”. Imię i nazwisko mieszczanina rozdzielone między wiersze („Andrea / Klatt”); tutaj „Klatt”, na kartach 1 i 3 (skany 5–6) „Klatte”, forma ujednolicona według tamtych skanów. W „sententiaq(ue)” litery poprawiane. Imiona sędziego i ławnika w tłumaczeniu są spolszczone; formy ujednolicone według podpisów na karcie 10 (skan 12)."
+}

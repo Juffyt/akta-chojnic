@@ -1,0 +1,134 @@
+{
+ "skan": 12,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "10",
+   "tekst": [
+    "{10}",
+    "Ministerialis præsentem fecit relationem, Judicio",
+    "Nostro hisce attestante. In cujus etiam rei majo=",
+    "rem fidem Sigillum Civitatis Nostræ Regiæ",
+    "Skarszeviensis subappressum.",
+    "Barthellomeus",
+    "Balle Richter",
+    "Ex Protocollo Actoru(m) Civiliu(m)",
+    "Advocat. Skarszev. extradidi",
+    "in absentia Notarii Civitaten(sis)",
+    "Georgius Schröter mpp.",
+    "Scabinus"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "11",
+   "tekst": [
+    "{~~7~~[?]}",
+    "{11}",
+    "Actum Skarszeviæ coram",
+    "Judicio Civili Advocatiali Skar=",
+    "szevien(si) die decima septima Septem=",
+    "bris Anno Millesimo Septingentesi(m)o",
+    "Ad Judicium Actaq(ue) pr(æse)ntia Civilia Skarszevi=",
+    "en(sia) p(er)sonal(ite)r veniens M(inisteria)lis R(eg)ni G(e)n(era)lis",
+    "Providus Michael Cycka[?], ex Districtu Człucho=",
+    "vien(si), in vim juramenti sui sup(er) Officium M(inisteria)l(ia)t(us)",
+    "sui pr(æ)stiti, ac veræ ubivis locoru(m) faciendæ",
+    "relationis, sanus Mente corporeq(ue) existens",
+    "palam, ultro, libere ac benevole recognovit:",
+    "Quia ipse C(ita)t(i)onem literalem authenticam",
+    "Copiæ infrascriptæ p(er) o(mn)ia similem, sigillo R(eg)ni",
+    "munitam, et ad Judicium post Curiam Sa(cræ)",
+    "R(egiæ) M(ajes)t(a)tis Domini N(ost)ri Clementissimi,",
+    "spectantem ex p(ar)te C(ivi)t(a)tis R(egi)æ Conicen(sis)",
+    "contra M(agni)f(i)cum Olbrachtum Kawieczinski",
+    "Cap(ita)neu(m) Brodnicen(sem) et Vice-Pal(a)t(i)nu(m) Pomeran(iæ)[?]",
+    "ac G(e)n(e)rosu(m) Andream Theodorum Grabowski",
+    "Notariu(m) Castri Skarszevien(sis), utrosq(ue) Officia=",
+    "les Castren(ses) Skarszevien(ses) Pal(a)t(ina)tus Pomeran(iæ)[?]",
+    "ibidemq(ue) Judices, nec non Ill(ust)rem et M(a)g(ni)f(icu)m",
+    "Joannem Chrisostomum Czapski Castellanu(m)",
+    "Elbingen(sem) et G(e)n(e)rosu(m) Georgiu(m) Henricum",
+    "Bartsch Vice-Colonellu(m) S(acræ) R(egiæ) M(ajes)t(a)tis datam",
+    "et extraditam de Tenore tali: Augustus",
+    "Secundus Dei Gr(ati)a Rex Polo(niæ) Magnus",
+    "Dux Lythvaniæ, Russiæ, Prussiæ, Masoviæ",
+    "Podlachiæ, Podoliæ, Livoniæ, Kyoviæ,",
+    "Volhyniæ, Smolensciæ, Severiæ, Czernie=",
+    "choviæq(ue). Nec non P(rin)c(e)ps Elector et Dux",
+    "Hæreditarius Saxoniæ etc. Vobis M(a)g(ni)f(i)co",
+    "Olbrachto Kawieczinski, Cap(ita)neo Brodni=",
+    "cen(si) Vice-Pal(a)t(i)no Pomeran(iæ)[?] et G(e)n(e)roso"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: zakończenie czystopisu aktu skarszewskiego z 17 września 1700 r.: woźny złożył relację, sąd ją poświadcza i dla większej wiary przyciska pieczęć królewskiego miasta Skarszew; podpisy sędziego (wójta) Barthellomeusa Balle i ławnika Georgiusa Schrötera, który wydał wypis z protokołu akt wójtowskich pod nieobecność pisarza miejskiego. Prawa strona: początek drugiego, pobieżnego egzemplarza tego samego aktu, pisanego kursywą z licznymi skrótami: relacja woźnego o doręczeniu pozwu i początek pozwu króla Augusta II.",
+ "osoby": [
+  [
+   "Barthellomeus",
+   "Barthellomeus Balle",
+   "sędzia (wójt) miejski w Skarszewach",
+   "Skarszewy"
+  ],
+  [
+   "Georgius Schröter",
+   "Georgius Schröter",
+   "ławnik skarszewski, wydał odpis",
+   "Skarszewy"
+  ],
+  [
+   "Michael Cycka[?]",
+   "",
+   "woźny generalny koronny (ministerialis) z powiatu człuchowskiego",
+   ""
+  ],
+  [
+   "Olbrachtum Kawieczinski",
+   "Olbrachtus Kawęczynski",
+   "starosta brodnicki, wicewojewoda pomorski, sędzia grodzki skarszewski, pozwany",
+   ""
+  ],
+  [
+   "Andream Theodorum Grabowski",
+   "Andreas Theodorus Grabowski",
+   "pisarz grodzki skarszewski, pozwany",
+   "Skarszewy"
+  ],
+  [
+   "Joannem Chrisostomum Czapski",
+   "Ioannes Chrisosthomus Czapski",
+   "kasztelan elbląski, pozwany",
+   ""
+  ],
+  [
+   "Henricum",
+   "Georgius Henricus Bartsch",
+   "podpułkownik JKM, pozwany",
+   ""
+  ],
+  [
+   "Secundus",
+   "Augustus Secundus",
+   "król polski, wystawca pozwu",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Skarszewy",
+  "Człuchów",
+  "Chojnice",
+  "Brodnica",
+  "Elbląg"
+ ],
+ "daty": [
+  "1700-09-17"
+ ],
+ "uwagi": "Lewa strona (karta 10): koniec czystopisu z karty 9 (skan 11). Podpis sędziego w dwóch wierszach, z zawijasem; „Richter” po niemiecku. Pod nim pieczęć miasta Skarszew odciśnięta przez papier; osłona papierowa jest odgięta i naddarta, wizerunku ani legendy nie widać. Początki trzech ostatnich wierszy częściowo zasłania papier pieczęci. Prawa strona (karta 11): drugi egzemplarz tego samego aktu, pisany pospiesznie, z wieloma skrótami, które rozwinięto według czystopisu (karty 5–10, skany 7–12); ciąg dalszy na skanie 13. U góry ołówkiem przekreślony znak podobny do „7”, obok numer karty 11. Nazwisko woźnego jest tu zapisane inaczej niż w czystopisie (tam „Michäel Zik”), odczyt niepewny; powiat tutaj „Człuchovien(si)”, tam „Slochoviensi”. Końcówka skrótu „Pomeran” niepewna. Imiona i nazwisko Bartscha rozdzielone między wiersze; tutaj pisownia „Kawieczinski”, formy ujednolicone według skanów 5–6. Przy scalaniu jednostki: przy niepewnym zapisie nazwiska woźnego forma ujednolicona zostaje pusta; czystopis na skanie 7 ma „Michäel Zik”, to zapewne ta sama osoba."
+}
