@@ -1,0 +1,101 @@
+{
+ "skan": 64,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina, polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "112",
+   "tekst": [
+    "{112.}",
+    "u. des Ehrb. Imanuel Lesky[?] seinem Wohnhause[?] be[...]",
+    "gen in ihren uralten gräntzen und Mahlen fr[...]",
+    "von allen Schulden cum onerib(us) publicis de[...]",
+    "Kunsterfahrnen Henrico Jodoco Brückner [...]",
+    "co Instrumentali alhier vor die Suma der 21[...]",
+    "verkauffet habe. Wofür er ihm solche erb- u. [...]",
+    "thüml. überträget übergiebet u. gerichtl. [...]",
+    "ben läßet. Hiebey er den Käuffer über [...]",
+    "baaren Empfang der gedachten Suma in [...]",
+    "ma Juris Forma quietiret, sich aller Nach[...]",
+    "in allen zukomenden Zeiten entsaget gel[...]",
+    "ihn in Ansehung deßen noht- u. schadloß [...]",
+    "krafft seiner persönl. Verlautbahrung.",
+    "Actu(m) Conicii cora(m) Sp(ecta)b(i)li M(a)g(istra)tu Cons(ula)ri",
+    "die 28 Julii Anno 1743.",
+    "Pruszak",
+    "wieder[?]",
+    "Flachshaar.",
+    "In Sachen zwischen dem Edelgebohrnen [...]",
+    "Pruszak Klägern an einem, u. dem Kun[...]",
+    "erfahrnen Christian Flachshaar Apotheque[...]",
+    "sellen beklagten am andern Theil: D[...]",
+    "Kläger beybringet daß er von beklagten[...]",
+    "Principaln Frau[?] so wohl mit unanständigen [...]",
+    "den Adel-Stand lauffenden Worten wäre[?]",
+    "angegriffen, als auch aus dem Hause in den",
+    "Koht gestoßen worden seyn, der beklag[...]",
+    "hingegen sich damit schützet, daß Kläger [...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "108v",
+   "tekst": [
+    "[...]lacu zgorzałego Nalezący Kursznierzowi Kono-",
+    "packiemu. odebrałem Złotych mnie Nalezących",
+    "Dwadzie~~[...]~~scia dico Złotych 20. W Choincach[?] die 24",
+    "Juny A(nn)o 1743.",
+    "Gerzy[?] Bogusłaff Orlikowski",
+    "{108v}"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie wpisu z 24 lipca 1743: krawiec Heycke sprzedaje pustą parcelę przy ulicy Gdańskiej, obok domu Imanuela, muzykowi Henricowi Jodocowi Brücknerowi (kwota ucięta w zszyciu, zaczyna się od 21). Posiedzenie rady 28 lipca 1743: początek sprawy szlachetnie urodzonego Pruszaka przeciw czeladnikowi aptekarskiemu Christianowi Flachshaarowi; powód skarży, że został znieważony słowami godzącymi w stan szlachecki i wypchnięty z domu w błoto (dalszy ciąg na następnym skanie). Po prawej jeszcze raz luźna karteczka z polskim kwitem Orlikowskiego na 20 złotych z 24 czerwca 1743, leżąca na karcie 109.",
+ "osoby": [
+  [
+   "Imanuel Lesky[?]",
+   "",
+   "sąsiad, właściciel domu mieszkalnego",
+   "Chojnice"
+  ],
+  [
+   "Henrico Jodoco Brückner",
+   "Henricus Jodocus Brückner",
+   "muzyk (Musicus Instrumentalis), kupujący",
+   "Chojnice"
+  ],
+  [
+   "Pruszak Klägern",
+   "Pruszak",
+   "szlachcic, powód",
+   ""
+  ],
+  [
+   "Christian Flachshaar",
+   "Christian Flachshaar",
+   "czeladnik aptekarski, pozwany",
+   "Chojnice"
+  ],
+  [
+   "Gerzy[?] Bogusłaff Orlikowski",
+   "",
+   "wystawca kwitu na 20 złotych",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1743-07-24",
+  "1743-07-28",
+  "1743-06-24"
+ ],
+ "uwagi": "Pisarz księgi: notariusz Christoph Bieber. Lewa strona to karta 112 (numer ołówkiem); pierwszy wpis przechodzi ze skanu 63, ostatni ciągnie się na następnym skanie. Końce prawie wszystkich wierszy giną w zszyciu, stąd między innymi brak końca kwoty („21…”), imienia Pruszaka i części słów „[Musi]co”, „[opti]ma”. Hasło „Pruszak wieder Flachshaar.” na lewym marginesie tą samą ręką, jaśniejszym atramentem, podane jako zwykłe wiersze. Prawa strona skanu nie pokazuje karty 113, lecz ponownie kartę 109 (odczytaną na skanie 62) z położoną na niej luźną karteczką 108v: polskim kwitem Orlikowskiego, pisanym inną ręką niż księga, odczytanym już na skanie 61; tutaj powtórzono tylko tekst karteczki, widocznych wierszy karty 109 nie przepisywano drugi raz. Lewy brzeg karteczki i tu jest zasłonięty („…lacu”, zapewne „Placu”); po „Dwadzie” skreślone litery, nad nimi dopisane „scia”. Niepewne: nazwisko sąsiada „Lesky” (możliwe Leschy), „Wohnhause”, „Frau”, „wäre” (może „hätte”), „wieder” w haśle, nazwa miejscowości w kwicie („W Choincach”) i pierwsze imię w podpisie („Gerzy”). Dopiski nad wierszem tą samą ręką: „mit” przed „unanständigen” i „auch” po „als”."
+}
