@@ -228,6 +228,7 @@ Mapa okolic, arkusz 2371 „Konitz”, 1923–1926, jest w Zbiorach Kartograficz
 
 ## Zagranica
 
+- **Berlin, GStA**: które listy z lat 1390–1521 zamówić, pokazuje [listy-krzyzackie.md](listy-krzyzackie.md).
 - **Berlin, GStA**, listy i teczki: [spis](na-pozniej.md#niemcy-tajne-archiwum-państwowe-w-berlinie-gsta-pk) i [ceny](co-warto.md).
   **Nowe:** spis czynszów z okręgu tucholskiego, ok. 1450, XX. HA, OBA nr 28267 (L). Obejmuje wsie koło Chojnic, m.in. Silno, Lichnowy i Ostrowite.
 - **Lubeka, Sztokholm, Tallinn, Drezno, Marburg:** [spis z sygnaturami](na-pozniej.md#niemcy-pozostałe) i dalsze rozdziały tej samej strony.
@@ -255,7 +256,7 @@ Sprawdzane ponownie 28 grudnia 2026.
 - **Włocławek, Archiwum Diecezjalne:** ma część wizytacji archidiecezji gnieźnieńskiej, sygnatury 1–66 z lat 1602–1766. Czy są tam Chojnice, pokaże S. Librowski, „Repertorium akt wizytacji kanonicznych dawnej archidiecezji gnieźnieńskiej”, Archiwa, Biblioteki i Muzea Kościelne 28 i 29 (1974). Część o Pelplinie i Warszawie: tom 34 (1977), s. 5–150.
 - **Tuchola, Czersk, Sępólno:** akt miejskich i muzeów nie sprawdzono dokładniej.
 - **Arolsen Archives, Wojskowe Biuro Historyczne, katalog FamilySearch:** nie sprawdzono.
-- **Kalliope**, niemiecki katalog rękopisów: strona nie odpowiada.
+- **Kalliope**, niemiecki katalog rękopisów: sprawdzone 30 grudnia tylko początki list, nic z miasta.
 - **Leo Baeck Institute i Centrum Judaicum:** szukanie w internecie nic nie dało, a katalog w Nowym Jorku odmówił dostępu.
 - **Biblioteka Gdańska PAN:** sprawdzone są stare katalogi drukowane, późniejszych nabytków nie.
 - **Biblioteka Kórnicka, Ossolineum:** w wyszukiwarce nic o Chojnicach. To nie znaczy, że nic nie mają.

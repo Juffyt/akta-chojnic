@@ -26,6 +26,7 @@ Kwoty z „ok.” to szacunek, bo katalogi często nie podają liczby stron. Prz
 | Berlin (GStA) | to samo, okręg tucholski, 9 tomów (Tit. 93 Nr. 37) | 2849 skanów | jak wyżej |
 | Berlin (GStA) | [tabela Żydów 1806–1807](https://www.archivportal-d.de/item/65BLUFGZWYDG4N6POTF3YNNNYVQL4Y3M), m.in. powiat chojnicki (I. HA Rep. 104, IV C Nr. 045) | liczba nieznana | tak, spis ludności |
 | Berlin (GStA) | [urząd budowlany w Chojnicach](https://www.archivportal-d.de/item/G5VSFOYEE24ZSKPNMQ65W5LNSSFMMR5T) 1907–1920, 2 teczki | liczba nieznana | później |
+| Hamburg (baza) | [streszczenia listów krzyżackich o Chojnicach, 1323–1522](listy-krzyzackie.md) | około 300 wpisów, bez skanów | tak: pokazują, które listy zamówić w Berlinie |
 | Sztokholm | [rysunek walki pod Chojnicami, 1656](https://sok.riksarkivet.se/arkiv/VomnHZml6qzQ1k6jRntGP1) | 1 rysunek | tak |
 | Elbląska Biblioteka Cyfrowa | [Uppenkamp, historia Chojnic, 1873](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/69903/edition/64618) | 66 stron | [przepisane w całości](ksiazki/uppenkamp-1873/README.md); domena publiczna |
 | Drezno (SLUB) | [Goedtke, historia Chojnic, 1724](https://sachsen.digital/werk/66095/9), z panoramą i planem miasta | 67 stron | **tak, w pierwszej kolejności**; domena publiczna |

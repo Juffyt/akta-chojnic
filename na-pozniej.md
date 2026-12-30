@@ -355,8 +355,24 @@ O bitwie pod Czarnem w 1627 są [cztery](https://cbdu.ijppan.pl/id/eprint/3720/)
 **Do sprawdzenia później, bo strony teraz nie wpuszczają:**
 
 - [Katalog dawnych ksiąg miejskich z Halle, strona Chojnic](https://www.stadtbuecher.de/de/stadtbuecher/polen/woiwodschaft-pommern/konitz/): zamknięty dla gości do 6 stycznia 2027. To spis zachowanych ksiąg, więc sprawdzić go jako pierwszy.
-- Archiwum brytyjskie (Kew): przerwa w działaniu. Archiwum duńskie: strona nie odpowiada.
+- Archiwum duńskie: strona nie odpowiada.
 - Gazety amerykańskie (Library of Congress): strona sprawdza, czy to człowiek, trzeba otworzyć ją samemu. Szukać „Konitz” w latach 1900–1901.
+
+### Jedenaste szukanie: listy krzyżackie, Tallinn, Ryga i Londyn
+
+Sprawdzone 30 grudnia 2026.
+
+| Co | Data | Gdzie | Uwagi |
+|---|---|---|---|
+| **Streszczenia listów i dokumentów krzyżackich** | 1323–1522 | [Uniwersytet w Hamburgu](https://www.spaetmittelalter.uni-hamburg.de/Urkundenbuch/) | około 300 wpisów z nazwą miasta, w tym listy rady i dwa opisy bitwy z września 1454. Wybór po polsku: [listy-krzyzackie.md](listy-krzyzackie.md) |
+| List z Chojnic, kwatery głównej rosyjskiego generała Wittgensteina | luty 1813 | [gazeta z Parnawy, 13 marca 1813](https://dea.digar.ee/page/pernauschewochentliche/1813/03/13/1), także „Rigasche Zeitung” z 1 marca | o zwycięstwie pod Kaliszem i jeńcach; z odczytu maszynowego, praw nie sprawdzono |
+| Gazety z Tallinna i okolic | 1813–1909 | [DIGAR, „Konitz”](https://dea.digar.ee/cgi-bin/dea?a=q&hs=1&r=1&results=1&txq=Konitz&dafyq=1689&datyq=1914&l=en&sf=byDA) | 21 trafień, m.in. podział powiatu i kolej (1875); jedno z 1866 dotyczy Konic na Morawach |
+| Gazety łotewskie, głównie z Rygi | 1806–1959 | [Periodika, wpisać „Konitz”](https://periodika.lndb.lv/) | 451 trafień, w tym 108 z lat 1900–1909, gdy pisano o sprawie Wintera. Przejrzano 20 najstarszych: o Chojnicach są tylko list z 1813 i dwie wzmianki z czerwca 1852 o podróży misyjnej jezuity. Reszta to pomyłki odczytu, „König” jako „Könitz” |
+
+Bez nowych źródeł: archiwum w Londynie (Kew), 18 trafień, na pierwszych pozycjach akta osób z XX wieku, m.in. Lisa Friedlander urodzona w Chojnicach w 1880 (HO 396/24/144);
+Kalliope, niemiecki katalog rękopisów: „Conitz” daje 47 trafień, a pierwsze to nazwisko Conitzer. Obu list nie przejrzano do końca.
+
+Nadal nie odpowiadają: VD17, VD18 i Wolfenbüttel. Test robota mają szwajcarskie gazety i Archives Portal Europe.
 
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 
@@ -364,7 +380,7 @@ Katalog: [Archivportal-D, hasło „Konitz”](https://www.archivportal-d.de/obj
 
 | Temat | Lata | Sygnatura |
 |---|---|---|
-| Listy do i od wielkiego mistrza krzyżackiego: rada Chojnic, oblężenie 1433, wojna trzynastoletnia | XV w. | XX. HA, OBA (ok. 240 trafień) |
+| Listy do i od wielkiego mistrza krzyżackiego: rada Chojnic, oblężenie 1433, wojna trzynastoletnia | XV w. | XX. HA, OBA (ok. 240 trafień), [streszczenia](listy-krzyzackie.md) |
 | Miasto i powiat po zaborze: rzemiosło, klasztory, urzędnicy, kasa miejska | 1772–1806 | II. HA GD, Abt. 9 |
 | Landratura chojnicka: szkoły, Żydzi, wybory, drogi, raporty | 1775–1945 | XIV. HA Rep. 198 (ok. 70 teczek) |
 | Zarząd miasta, mury i bramy, pożary, bractwo kurkowe | 1805–1922 | I. HA Rep. 77, Tit. 1485, 1486, 1136a |
@@ -426,8 +442,8 @@ Katalog nie pokazuje treści ani skanu. To jedyne trafienie, pisownie „Conitz�
 | Finlandia | 1 trafienie: arkusz mapy niemieckiej „161. Konitz” |
 | Holandia | 3 archiwa, wszystkie z XX wieku; jedno wspomina parę urodzoną w Chojnicach (archiwum H. D. Salingera, 2.21.199) |
 | Francja | 14 trafień; pokazane na początku to osoby o nazwisku Konitz z XX wieku, reszty nie przeczytano |
-| Wielka Brytania (Kew) | katalog nie działał, **niesprawdzone** |
-| Dania, Łotwa | strony nie odpowiadały, **niesprawdzone**. W Kopenhadze szukać w Tyske Kancelli, Udenrigske Afdeling, dział Polska |
+| Wielka Brytania (Kew) | 18 trafień, na początku listy tylko XX wiek ([jedenaste szukanie](#jedenaste-szukanie-listy-krzyżackie-tallinn-ryga-i-londyn)) |
+| Dania, Łotwa | strony archiwów nie odpowiadały, **niesprawdzone**; łotewskie gazety są w jedenastym szukaniu. W Kopenhadze szukać w Tyske Kancelli, Udenrigske Afdeling, dział Polska |
 | Litwa, Archives Portal Europe, Uppsala i Lund (Alvin) | strony nie wpuszczają programów, **niesprawdzone** |
 | Norwegia | wyszukiwarka nie przyjęła hasła, **niesprawdzone** |
 | Watykan, jezuici w Rzymie (ARSI) | kronika jezuitów z Chojnic: Hist. Pol. 58–60, [więcej](do-zdobycia.md#zagranica); Watykanu **nie sprawdzono** |
