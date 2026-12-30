@@ -1,0 +1,603 @@
+{
+ "skan": 125,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, wtręty łacińskie",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "230",
+   "tekst": [
+    "49. Ohlböter 35 | 80. H. Brompsch[?] anstat 25. 30",
+    "50 = Joan Mich. Schultz 35. | 81. H. Tetzer[?] 15.",
+    "51 = Mentzel anstat 40 50. | 82. = Gabriel Pauli anstat 15, 10.",
+    "52 = Düring der Nagler[?] 25. | 83 = Ehlert 25.",
+    "53 = Bolund[?] anstat 40 50. | 84 = Bötze iunior 10.",
+    "54 = Hr Joan Stielman an | 85 = Witt. Lutzingern an=",
+    "stat 20 10. | stat 25 20",
+    "55 Ehrb. Fünck[?] 25 | 86 Ehrb. Lutzinger 10.",
+    "56 = Maschke 25. | 87 = Förner[?] 10.",
+    "57 = Bischoff 25. | 88 = Funtert[?] anstat 15 10.",
+    "58 = Kaschke 25. | 89 = Coserau 20.",
+    "59 = Haseman d Tischer 25. | 90 = Cwikowski 15.",
+    "60 = Martin Klatt 20. | 91 = Leyding[?] d Böttcher 20.",
+    "61 = Mamon 25. | 92 = Hoffmann anstat 10 15.",
+    "62 = Lentz anstat 25 30. | 93 = Werner d Stellmacher 15.",
+    "63 = Fix 30. | 94 = Wörenin[?] iunior 8",
+    "64 = Färber 30. | 95 = Linde d Leineweber 10.",
+    "65 = Wende[?] 25. | 96 = Witt. Müllerin 10.",
+    "66 = Eberh. Hast anstat | 97 = Witt Schultzin 8.",
+    "25 20. | 98 = Kropff[?] 25.",
+    "67 = Dahlstrom 25. | 99 = Bertramin 15.",
+    "68 = Pauli d Tischer 25. | 100 Ehrb. Dahlke sen. 10",
+    "69 = Engel 25. | 101 = Christian Schmiedt an=",
+    "70 = Rieman 25. | statt 15 10.",
+    "71 = Düring d Leineweber 25. | 102 = Heydenreich 8",
+    "72 = Peter Hasman[?] 25. | 103 = Klebau anstat 10 15",
+    "73 = Martin Albrecht d Böttcher 20. | 104 = Charitius 6.",
+    "74 = Boßdman[?] anstat 25 – 15. | 105 = Norde 6.",
+    "75. verwitt. Fr. Klaturgin[?] 25. | 106 = Kilian 6.",
+    "76. Witt. Zimmermanin an | 107 = Marx anstat 12 10.",
+    "stat 25 30. | 108 = Tiede[?] 10.",
+    "77 Fr Witt. Tischerin anstat 15, 10. | 109 = Strauß 10",
+    "78. Ehrb Wörenin[?] senior 15 | 110 = Dahlke iunior 10",
+    "79. Christian Heyde[?] ist weg= | Mstr Kluß[?] bleibt annoch aus=",
+    "gezogen. | gesetzt."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "231",
+   "tekst": [
+    "111. H. Grotowski 8 | 120 Witt Domachowska 2.",
+    "112 = Fischer 8 | 121. Witt. Hoffmanin anstat 15 – 12.",
+    "113 = Tittel[?] 8. | 122. Witt Klähnin[?] 8.",
+    "114 = Dornhäuser[?] 6. | 123. H. Hoge[?] 6.",
+    "115 = Klinter[?] 6 | 124 = Friedrich Hilley 20.",
+    "116 = Treitler[?] 15. | 125 = Olbötter[?] iunior 15",
+    "117 = Düring iunior 6 | 126 = Ehrb. Mär=",
+    "118 = Witt. Mundtin an= | tens 15.",
+    "statt 6. 2. |",
+    "119 = Witt. Kühnin 2. | 127 = Richter 10.",
+    "macht überhaupt in eine Summa[?] 6439 f",
+    "Da nun die Stadt auszahlen soll,",
+    "An die Cron Völcker 2000 f",
+    "das Oster Quartal 450",
+    "Dem Hr. Burger Mei",
+    "ster Lesse wegen Vorschuß 419.",
+    "Dem Hrn Cassæ Provisori 180.",
+    "Dem Hrn König vor Haber 19.",
+    "Ehreng. Kleben vor Licht 14.",
+    "Denen Krügern[?] 60.",
+    "an Provision 300.",
+    "Welches macht 3442.",
+    "Hat aber dagegen.",
+    "In der Accise Cassa 400.",
+    "die Helffte Brandtw. accise 400.",
+    "An Kopff=Geld 260.",
+    "von der Vorstadt 60.",
+    "Welches macht 1120.",
+    "braucht also noch 2322",
+    "Also {soll} vor dieses mahl das dritte Theil",
+    "von gegenwärtigen Laudo von der",
+    "Burgerschafft gegeben werden."
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg listy płatników składki (Nahrungs-Gelder) uchwalonej na zgromadzeniu trzech ordynków 25 lutego 1746 r.: pozycje 49–127 z kwotami, przy części z dawną stawką („anstat”); razem 6439 f. Potem wyliczenie bieżących płatności miasta (m.in. 2000 f dla wojska koronnego, 450 f kwartału wielkanocnego, 419 f zaliczki burmistrza Lessego; razem 3442 f) i środków w kasie (1120 f); brakuje 2322 f, więc tym razem mieszczanie mają zapłacić trzecią część uchwalonej składki.",
+ "osoby": [
+  [
+   "Ohlböter",
+   "Ohlböter",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Brompsch[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Joan Mich. Schultz",
+   "Joann Michael Schultz",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Tetzer[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Mentzel",
+   "Mentzel",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Gabriel Pauli",
+   "Gabriel Pauli",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "52 = Düring",
+   "Düring",
+   "płatnik składki, gwoździarz (?)",
+   "Chojnice"
+  ],
+  [
+   "Ehlert",
+   "Ehlert",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Bolund[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Bötze iunior",
+   "",
+   "płatnik składki (Bötze młodszy)",
+   "Chojnice"
+  ],
+  [
+   "Joan Stielman",
+   "Joann Stielmann",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Lutzingern",
+   "Lutzinder",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Fünck[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Ehrb. Lutzinger",
+   "Lutzinder",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Maschke",
+   "Maschke",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Förner[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Bischoff",
+   "Bischoff",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Funtert[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Kaschke",
+   "Kaschke",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Coserau",
+   "Coserau",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Haseman d Tischer",
+   "Haseman",
+   "płatnik składki, stolarz",
+   "Chojnice"
+  ],
+  [
+   "Cwikowski",
+   "Cwikowski",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Martin Klatt",
+   "Martin Klatt",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Leyding[?]",
+   "",
+   "płatnik składki, bednarz",
+   "Chojnice"
+  ],
+  [
+   "Mamon",
+   "Mamon",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Hoffmann anstat",
+   "Hoffmann",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Lentz",
+   "Lentz",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Werner d Stellmacher",
+   "Werner",
+   "płatnik składki, kołodziej",
+   "Chojnice"
+  ],
+  [
+   "Fix",
+   "Fix",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Wörenin[?] iunior",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Färber",
+   "Färber",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Linde d Leineweber",
+   "Linde",
+   "płatnik składki, tkacz płótna",
+   "Chojnice"
+  ],
+  [
+   "Wende[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Müllerin",
+   "Müller",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Eberh. Hast",
+   "Eberhard Hast",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Schultzin",
+   "Schultz",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Kropff[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Dahlstrom",
+   "Dahlstrom",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Bertramin",
+   "Bertram",
+   "płatnik składki (kobieta)",
+   "Chojnice"
+  ],
+  [
+   "Pauli d Tischer",
+   "Pauli",
+   "płatnik składki, stolarz",
+   "Chojnice"
+  ],
+  [
+   "Dahlke sen.",
+   "Dahlke",
+   "płatnik składki (starszy)",
+   "Chojnice"
+  ],
+  [
+   "Engel",
+   "Engel",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Christian Schmiedt",
+   "Christian Schmiedt",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Rieman",
+   "Riemann",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Düring d Leineweber",
+   "Düring",
+   "płatnik składki, tkacz płótna",
+   "Chojnice"
+  ],
+  [
+   "Heydenreich",
+   "Heydenreich",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Peter Hasman[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Klebau",
+   "Klebau",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Martin Albrecht",
+   "Martin Albrecht",
+   "płatnik składki, bednarz",
+   "Chojnice"
+  ],
+  [
+   "Charitius",
+   "Caritius",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Boßdman[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Norde",
+   "Norde",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Klaturgin[?]",
+   "",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Kilian",
+   "Kilian",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Zimmermanin",
+   "Zimmerman",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Marx",
+   "Marx",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Tiede[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Witt. Tischerin",
+   "",
+   "wdowa po stolarzu (?), płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Strauß",
+   "Strauß",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Wörenin[?] senior",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Dahlke iunior",
+   "Dahlke",
+   "płatnik składki (młodszy)",
+   "Chojnice"
+  ],
+  [
+   "Christian Heyde[?]",
+   "",
+   "dawny płatnik, wyprowadził się",
+   "Chojnice"
+  ],
+  [
+   "Kluß[?]",
+   "",
+   "mistrz, na razie pominięty w składce",
+   "Chojnice"
+  ],
+  [
+   "Grotowski",
+   "Grotowski",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Domachowska",
+   "Domachowska",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Fischer",
+   "Fischer",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Hoffmanin",
+   "Hoffmann",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Tittel[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Klähnin[?]",
+   "",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Dornhäuser[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Hoge[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Klinter[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Hilley",
+   "Friedrich Hiller",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Treitler[?]",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Olbötter[?] iunior",
+   "",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Düring iunior",
+   "Düring",
+   "płatnik składki (młodszy)",
+   "Chojnice"
+  ],
+  [
+   "Mär=",
+   "Märtens",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Mundtin",
+   "Mundt",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Kühnin",
+   "Kühn",
+   "wdowa, płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "Richter",
+   "Richter",
+   "płatnik składki",
+   "Chojnice"
+  ],
+  [
+   "ster Lesse",
+   "Johann Mathias Lesse",
+   "burmistrz, miasto zwraca mu 419 f zaliczki",
+   "Chojnice"
+  ],
+  [
+   "Hrn König",
+   "König",
+   "miasto płaci mu 19 f za owies",
+   "Chojnice"
+  ],
+  [
+   "Kleben",
+   "Kleben",
+   "miasto płaci mu 14 f za świece",
+   "Chojnice"
+  ],
+  [
+   "Cassæ Provisori",
+   "",
+   "prowizor kasy, ma otrzymać 180 f",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Ciąg dalszy listy ze skanu 124 (tam nagłówek i data zgromadzenia 25 lutego 1746 r.). Obie strony w dwóch kolumnach, w odczycie rozdzielonych znakiem |; wiersze zestawiono parami według wysokości na stronie. Znak „=” przed nazwiskiem zastępuje tytuł z poprzedniej pozycji. Wiele nazwisk bez imion, pisanych pospiesznie, jest niepewnych i ma [?]: Brompsch, Tetzer, Bolund (może Bolduan), Fünck, Förner, Funtert (w tych trzech nie rozstrzygnięto pierwszej litery: F, T albo V), Leyding, Wörenin (senior i iunior), Wende, Kropff, Hasman, Boßdman, Klaturgin, Tiede, Heyde, Kluß, Tittel, Dornhäuser, Klinter, Treitler, Hoge, Klähnin, Olbötter (zapewne to samo nazwisko co „Ohlböter” w poz. 49). „Nagler[?]” przy Düringu to zawód. „Friedrich Hilley”: forma ujednolicona „Friedrich Hiller” za wcześniejszymi skanami tej księgi; „Charitius” ujednolicono jako „Caritius”, „Lutzinger(n)” jako „Lutzinder”. W poz. 107 kwota 10 poprawiona przez pisarza (kleks), także liczba „12” pogrubiona. W poz. 56 numer poprawiony. „soll” w przedostatnim zdaniu dopisane nad wierszem tą samą ręką. „macht überhaupt in eine Summa[?]”: słowa przed kwotą 6439 f odczytane niepewnie. Rachunki się zgadzają: 2000+450+419+180+19+14+60+300=3442; 400+400+260+60=1120; 3442−1120=2322. Numery kart 230 i 231 ołówkiem."
+}
