@@ -1,0 +1,83 @@
+{
+ "skan": 141,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "139",
+   "tekst": [
+    "Hochedelgebohrner Herr",
+    "Hochzuehrender H(err) Syndicus",
+    "Sie melden in dero Schreib(en) nicht an wem ich",
+    "die volmacht, {send(en) soll} und an wem sie die information",
+    "gesandt ich habe also diese Sache durch d(en) H(errn) Secr: [?]",
+    "Baheman H(errn) Laudewig wieder abnehm(en) lassen",
+    "[u(nd)] solche nebst einer Volmacht an H(errn) Hofraht Quicgman",
+    "gesandt dieser hatte d(en) H(errn) Regierungs Raht ~~auch~~ {löper} schon",
+    "[...] weg(en) den verlohren ge~~ge~~gang(en) acten",
+    "auf der Post habe mit d(em) H(errn) Postmeist(er) zu Cörlin",
+    "gesproch(en) der sagt daß von rück werts als von Cam̄in",
+    "ab müste nachgesucht werd(en) wo sie geblieb(en) u(nd) nicht vor",
+    "werts hier sindt sie nicht gekom̄en d(em) H(errn) Pastor Tibesius",
+    "in so ferne ihm d(er) H(err) Decanus sein Votum gegeben zur",
+    "Damnitzsch(en) Pfarre will ichs auch mit vergnüg(en) tuhn",
+    "die Acten erfolg(en) zurück, kan ich den Gersten [?] von",
+    "ihrer Præbende krieg(en) so erbitte mir mit nechster Post",
+    "Antworth ich will geb(en) waß ihr H(err) Decanus gebe, unser Preiß ist",
+    "aber noch nicht feste mein Compl(iment) an die Ihrig(en) ich bin mit",
+    "Hochachtung Ew Hochedelgeb(ohren)",
+    "Lepin d(en) 2t(en) Ja: 1765",
+    "ergebener D(iener)",
+    "WBlanckenburg"
+   ]
+  }
+ ],
+ "streszczenie": "Prałat von Blanckenburg do syndyka, Lepino, początek stycznia 1765: odebrał sprawę Ladewigowi i przekazał z pełnomocnictwem radcy Quickmannowi (dawny współzakładnik w Chojnicach). Akta zaginęły na poczcie; do tego sprawa parafii i zboża z prebendy.",
+ "osoby": [
+  [
+   "Baheman",
+   "Bahnemann",
+   "sekretarz lub agent w Szczecinie",
+   ""
+  ],
+  [
+   "Laudewig",
+   "Ladewig (Ludewig)",
+   "adwokat",
+   ""
+  ],
+  [
+   "Quicgman",
+   "Quickmann",
+   "radca dworu, nowy pełnomocnik",
+   ""
+  ],
+  [
+   "Tibesius",
+   "Tibesius",
+   "pastor, kandydat na parafię Damnitz",
+   ""
+  ],
+  [
+   "WBlanckenburg",
+   "von Blanckenburg",
+   "prałat kapituły, nadawca",
+   "Lepin"
+  ]
+ ],
+ "miejsca": [
+  "Lepin = Lepino",
+  "Cörlin = Karlino",
+  "Cammin = Kamień Pomorski"
+ ],
+ "daty": [
+  "1765-01"
+ ],
+ "uwagi": "Pismo bardzo niewyraźne, dzień i kilka słów niepewne."
+}

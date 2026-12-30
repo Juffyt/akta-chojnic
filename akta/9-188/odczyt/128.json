@@ -1,0 +1,30 @@
+{
+ "skan": 128,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "brak",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "126",
+   "tekst": [
+    "363",
+    "747",
+    "1100",
+    "453",
+    "647",
+    "38 – 16",
+    "608 – 8"
+   ]
+  }
+ ],
+ "streszczenie": "Kartka z obliczeniami. Liczba 453 to suma rachunku kosztów niewoli (skan 122).",
+ "osoby": [],
+ "miejsca": [],
+ "daty": [],
+ "uwagi": ""
+}

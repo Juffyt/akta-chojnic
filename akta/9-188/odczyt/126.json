@@ -1,0 +1,40 @@
+{
+ "skan": 126,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "124",
+   "tekst": [
+    "gantzgehorsamst, diese Sache gelegentlich des",
+    "Herrn Regierungs Raths Loepers Wohlgeb. hochge",
+    "neigt zu empfehlen. Es überkommt hierbey",
+    "auch ein Post Schein, wodurch ich docire, daß",
+    "das Protocoll wegen der Damnitzer Pfarre",
+    "d(en) 3t(en) Septbr. a. c. abgegang(en) sey.",
+    "d(en) 22t(en) Decbr. 1764"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec listu, 22.12.1764: prośba, by prałat polecił sprawę radcy rejencji Loeperowi; dołączony kwit pocztowy w sprawie parafii Damnitz.",
+ "osoby": [
+  [
+   "Loepers",
+   "Loeper",
+   "radca rejencji w Szczecinie",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1764-12-22",
+  "1764-09-03"
+ ],
+ "uwagi": "Ostatnia cyfra roku niewyraźna; 1764 wynika z wyroku z 30.11.1764 (skan 127)."
+}

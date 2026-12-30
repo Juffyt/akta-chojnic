@@ -1,0 +1,39 @@
+{
+ "skan": 139,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "francuski, niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "137",
+   "tekst": [
+    "A Monsieur",
+    "Monsieur de Blankenburg",
+    "Prælat du Grand Chapitre",
+    "a",
+    "~~Cammin~~ {Leppin}",
+    "{Ist in Leppen retur}"
+   ]
+  }
+ ],
+ "streszczenie": "Adres listu do prałata von Blankenburga: Kamień skreślono i dopisano, że prałat jest w Leppinie. Pismo pionowe, ślady pieczęci i opłat pocztowych.",
+ "osoby": [
+  [
+   "Monsieur de Blankenburg",
+   "von Blanckenburg",
+   "prałat kapituły, adresat",
+   "Leppin"
+  ]
+ ],
+ "miejsca": [
+  "Cammin = Kamień Pomorski",
+  "Leppin = Lepino"
+ ],
+ "daty": [],
+ "uwagi": ""
+}

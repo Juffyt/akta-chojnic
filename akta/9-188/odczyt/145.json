@@ -1,0 +1,89 @@
+{
+ "skan": 145,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "143",
+   "tekst": [
+    "in præs. Sr. Hochw. und | Actum Aufm Dom Cammin",
+    "Hochw. d(es) H(errn) Decani von Platen | d(en) 1t(en) Apr. 1765",
+    "Weil in dem Commissions Protocoll vom 4t(en)",
+    "Novbr. a. pr. die Zinsen von denen der Conitzschen",
+    "Gefangenschafft halber von der Kirchen und dem",
+    "Closter aufgenommenen Capitalien sind ge",
+    "strichen worden: so hat man zu forderst nothig",
+    "gefunden, solche den Königl. Edictis ge",
+    "mäß zu bestimmen.",
+    "1. das Closter vom Juliusschen Capital der 333 rl. 8 g(r). diese",
+    "übernehmen vom 17t(en) Decbr. 1762. an Ihro Excellentz der Herr",
+    "General Lieutenant Freyherr von Wylich als Dom Probst.",
+    "Sie können also hier nur vom 3 1/2 Jahr gerechnet werden",
+    "a 3 1/2 pro Cent macht 60 fl. 4 g(r) oder 40 rl. 4 g(r). in Sächs. 1/3 St. thut",
+    "in ~~schwerem~~ {leichtem} Courant de 1763 | 24 \" 12",
+    "2. die Kirche muß haben das Stadt Capital mit | 333 rl. 8 g(r)",
+    "Zinsen davon a. vom 8t(en) Apr. 1760. bis zum",
+    "a. vom 15t(en) Apr. 1760 bis zum 15t(en) Febr. 1763",
+    "a 3 1/2 pro Cent also von 2 Jahr 10 Monathen",
+    "in Sächs. 1/3 St. {33} ~~32~~ rl. 2 g(r) oder in leichtem",
+    "courant | 19 \" 13 \"",
+    "b. dito vom 15t(en) Febr 1763 bis zum 1t(en) Jun. ej.",
+    "also von 3 1/2 Monath {a 4 pro Cent} 3 rl. 7 g(r). 4 d. in Sächs. 1/3 St.",
+    "oder in leichtem courant | 2 \" –",
+    "c. dito vom Trin. 1763. bis dahin 1765. in",
+    "leichtem courant a 4 pro Cent. 40 fl. oder | 26 \" 16 \"",
+    "3. die bona communia bekommen | 200 \" –",
+    "4. noch der Dom Kirche die mitgegebenen | 100 \" –",
+    "5. Ihro Hochwürden d(er) H(err) Decanus, für den Wag(en) | 100 \" –",
+    "6. demselben Diæten | 57 \" –",
+    "7. dem Syndico Lietzmann Diæten | 19 \" 8 \"",
+    "8. d(em) H(errn) Structuario Egerland dito. | 12 \" –",
+    "Latus | 794 rl 9 g(r)"
+   ]
+  }
+ ],
+ "streszczenie": "Protokół kapituły z 1765 r. o rozliczeniu „chojnickiej niewoli”: skąd pożyczono pieniądze na wykup (klasztor i kościół, po 333 talary 8 groszy), jakie narosły odsetki i komu trzeba oddać, m.in. dziekanowi 100 talarów za powóz.",
+ "osoby": [
+  [
+   "Decani von Platen",
+   "von Platen",
+   "dziekan kapituły",
+   "Cammin"
+  ],
+  [
+   "von Wylich",
+   "von Wylich",
+   "generał lejtnant, proboszcz kapituły",
+   ""
+  ],
+  [
+   "Lietzmann",
+   "Lietzmann",
+   "syndyk kapituły, były zakładnik",
+   ""
+  ],
+  [
+   "Egerland",
+   "Egerland",
+   "strukturariusz kapituły",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Conitz = Chojnice",
+  "Cammin = Kamień Pomorski"
+ ],
+ "daty": [
+  "1765-04-01",
+  "1764-11-04",
+  "1762-12-17",
+  "1760-04-15"
+ ],
+ "uwagi": "Dzień kwietnia 1765 i niektóre liczby w obliczeniach odsetek niepewne; karta uszkodzona u góry."
+}

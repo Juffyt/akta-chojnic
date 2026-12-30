@@ -1,0 +1,62 @@
+{
+ "skan": 127,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2026-12-30"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "125",
+   "tekst": [
+    "Cop:",
+    "Friederich König. p.",
+    "Geben denen Dorffschafften des Dohm",
+    "Capituls zu Cam̄in hiebei abschrifftl. zu-",
+    "ersehen, wie das gedachte Dohm Capitul",
+    "mit abschrifftl. beigehender Vorstellung",
+    "vom 10. h. das remedium appellationis",
+    "wieder die Erkäntnüß vom 30. Nov: c.",
+    "interponiret. Da wir nun demselben",
+    "deferiret: So laßen wir Euch solches nach-",
+    "richtl. bekant machen. Sigl. Stettin d(en)",
+    "12. xbr. 1764.",
+    "K.P.P. Regierung.",
+    "An",
+    "die Dorffschafften",
+    "des Dohm Capituls",
+    "zu Cam̄in.",
+    "insin: d(en) 19. ejusd.",
+    "Kirstein."
+   ]
+  }
+ ],
+ "streszczenie": "Rejencja w Szczecinie zawiadamia wsie 12.12.1764, że przyjęła apelację kapituły od wyroku z 30.11.1764.",
+ "osoby": [
+  [
+   "Friederich König",
+   "Fryderyk II",
+   "król Prus",
+   ""
+  ],
+  [
+   "Kirstein",
+   "Ernst Peter Kirstein",
+   "adwokat wsi kapitulnych",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Cammin = Kamień Pomorski",
+  "Stettin = Szczecin"
+ ],
+ "daty": [
+  "1764-12-12",
+  "1764-11-30",
+  "1764-12-19"
+ ],
+ "uwagi": ""
+}
