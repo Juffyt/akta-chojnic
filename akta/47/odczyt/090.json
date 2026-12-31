@@ -1,0 +1,132 @@
+{
+ "skan": 90,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "200",
+   "tekst": [
+    "200.",
+    "re von Termino S. Joannis dieses 1756ten biß eodem T(e)r(mi)no",
+    "1759ten Jahres zu rechnen, bestmöglichst zu besitzen zu nützen",
+    "und zu gebrauchen, doch dergestalt daß das Vorwerck von",
+    "allen Einqvatirungen befreÿt bleibet. Dahingegen obge-",
+    "dachter Ehrsame Lützau will schuldig und verbunden seÿn nicht",
+    "allein obberührte Gebäude im guten Stand und Bau-Wesen",
+    "vor seine eigene Kosten zu unterhalten, und künfftig beÿ",
+    "dem Abtritt des Vorwercks gut zu übergeben, sondern auch",
+    "die obbeschriebene Außsaat, weilen ihm ein Vieh- und Schaaf-",
+    "Stall erbauet worden, wiederum zu liefern, und an stat der",
+    "Arende in Erwägung derer auf die Stadt zur Versicherung",
+    "ohne einige Provision gegebenen 300 f. pr. in zweÿ terminen",
+    "nemlich auf Weÿhenachten und S. Joann, 175. Guld. Preuß.[?]",
+    "der Stadt iährlich zu geben. Übrigens wird er einen Baum-",
+    "Garten anzulegen, selbigen alle Jahr nach Vermögen zu ver-",
+    "beßern und zu bepflantzen, auch iährlich eine freÿe Fuhre",
+    "ohne Entgeld biß auf 8. Meilen der Stadt zum besten zu thun",
+    "gehalten seÿn; was darüber ist, soll ihm von der Stadt vor",
+    "iedwede Meile gutgethan oder in Berechnung angenommen",
+    "werden. — Die Auffkündigung solcher Arende stehet",
+    "einem iedweden Theil ein halbes Jahr zu thun freÿ; und",
+    "wenn sich Jemand finden möchte, welcher die Arende im",
+    "baren Gelde verbeßern wolte so wird dem Ehrsamen",
+    "Michael Lützau als ietzigem Verwalter des Guthes die",
+    "Näherheit[?] ~~[...]~~ außdrücklich vorbehalten, versichert und ver-",
+    "sprochen, doch dergestalt, daß derselbe dasienige, was von",
+    "einem andern zugeleget und mehr gebothen wird, eben-",
+    "fals zuzulegen und zu geben verbunden seÿn soll. Um",
+    "mehrerer Sicherheit willen, ist gegenwärtiger Arende-",
+    "Contract mit dieser Stadt gewöhnlichem Insie-",
+    "gel"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "201",
+   "tekst": [
+    "Insiegel corroboriret und bekräfftiget worden. 201.",
+    "So geschehen in Conitz den 26 Monaths-Tag Maii An-",
+    "no Domini 1756.",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "~~[...]~~",
+    "Ex Decreto",
+    "Magistratus,",
+    "accedente par-",
+    "tium consensu",
+    "Cassatum.",
+    "Actum Conicii coram Spectabili Magistra-",
+    "tu Consulari, die 1. Mens. Julii, Anno 1756.",
+    "Radde",
+    "contra",
+    "Teichman(n).",
+    "In Sachen des Ehrsamen Laurentii Radde, im Nah-",
+    "men und mit Vollmacht des Ehrsamen Joann Tiel, Klä-",
+    "gern an einem, und des Ehrbaren Martin Teichman(n)",
+    "alhiesigen Bürgern und Mitmeistern des Wohlehrbaren",
+    "Gewercks der Tuchmacher hieselbst, Beklagten am",
+    "andern"
+   ]
+  }
+ ],
+ "streszczenie": "Dokończenie kontraktu dzierżawy folwarku (Giegel) dla Michaela Lützaua: na trzy lata od św. Jana 1756 do św. Jana 1759, folwark wolny od kwaterunków; dzierżawca utrzymuje budynki, zwraca zasiew, płaci miastu 175 guldenów pruskich rocznie w dwóch ratach (z uwzględnieniem 300 f danych miastu bez prowizji jako zabezpieczenie), zakłada sad, odbywa rocznie jedną darmową podwodę do 8 mil; wypowiedzenie pół roku naprzód, pierwszeństwo dla Lützaua przy wyższej ofercie; spisano w Chojnicach 26 V 1756. Dalej wpis w całości zamazany, z notą na marginesie, że skasowano go dekretem magistratu za zgodą stron. Na posiedzeniu rady 1 VII 1756 początek wyroku w sprawie Laurentiusa Radde, pełnomocnika Joanna Tiela, przeciw sukiennikowi Martinowi Teichmannowi.",
+ "osoby": [
+  [
+   "Michael Lützau",
+   "Michael Lützau",
+   "dzierżawca i dotychczasowy zarządca folwarku",
+   "Igły"
+  ],
+  [
+   "Laurentii Radde",
+   "Laurentius Radde",
+   "pełnomocnik powoda",
+   ""
+  ],
+  [
+   "Joann Tiel",
+   "Joann Tiel",
+   "powód (wierzyciel), zastępowany przez pełnomocnika",
+   ""
+  ],
+  [
+   "Martin Teichman(n)",
+   "Martin Teichmann",
+   "mieszczanin, mistrz cechu sukienników, pozwany",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1756-05-26",
+  "1756-07-01"
+ ],
+ "uwagi": "Lewa strona i trzy pierwsze wiersze prawej to dalszy ciąg kontraktu dzierżawy folwarku Giegel ze skanu 089 (nazwa folwarku na tym skanie nie pada); wyrok Radde contra Teichmann przechodzi na skan 091 (kustosze „gel” i „andern”). Numery stron „200.” i „201.” ręką pisarza. Na prawej stronie po kontrakcie cały wpis jest zamazany gęstymi pętlami i nieczytelny: dwa wiersze wyśrodkowanego nagłówka i około 20 wierszy tekstu (liczba przybliżona), oddane jako 22 wiersze „~~[...]~~”; zamazane jest też hasło na prawym marginesie (około 4-5 wierszy, nie podano). Niżej na prawym marginesie, obok zamazanego wpisu, nota pismem łacińskim „Ex Decreto / Magistratus, / accedente par- / tium consensu / Cassatum.”, drobniejsza i bardziej pochyła, zapewne tą samą ręką; podano ją po zamazanych wierszach. Hasło „Radde / contra / Teichman(n).” stoi na prawym marginesie obok początku wpisu, tą samą ręką, podano je po nagłówku posiedzenia; nad końcowym „n” kreska podwojenia. Po „Näherheit[?]” jedno krótkie słowo przekreślone. Skrót po „175. Guld.” oddano jako „Preuß.[?]” (koniec wiersza przy zszyciu, kleks). W skrócie „T(e)r(mi)no” litery „rno” z nadpisanym znakiem."
+}
