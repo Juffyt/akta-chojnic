@@ -1,0 +1,127 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "2",
+   "tekst": [
+    "{2}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "3",
+   "tekst": [
+    "{3}",
+    "Testimonium Famati Ryk. vide in mundis actis sub die 1 Julii 1750.",
+    "Actum Conicii coram Sp(ecta)bili M(a)g(ist)ratu Consulari die 14 Aug A(nn)o 1750.",
+    "Erscheinet persönlich Christoph Biber hiesiger Gerichts-Verwandter",
+    "u. Stadt Notarius, u. verlautbahret sich gesund an Leib u. Sinnen",
+    "befindende, welchergestalt er seine in Mühlen-Straße zwisch(en)",
+    "des H. Joann George Ewerbeck wüsten Stelle[?] und des H. Philipp Hoffmans-Hause",
+    "belegene zweÿ Brau-Erb-Stellen, benebst dem darauf be-",
+    "findlichen Hinterhause, wie auch Brau-Geräth, in derselben",
+    "uhralten Gräntzen u. Mahlen, freÿ p cum oneribus publicis, vor",
+    "die Sume der 850 fl. Pr. an den Ehrb. Johañ Graffe hiesigen Loh-",
+    "u. Roth-Gerber verkauffet habe, dafür er ihm selbige erb- u.",
+    "eigenthümlich überträget übergiebet u. gerichtl. zuschreiben läßet.",
+    "Da aber der Käuffer ~~die obige~~ Sume der 750 fl. ~~an~~ an den Recognoscenten",
+    "gezahlet, alß quietiret ihn derselbe darüber in der besten u.",
+    "zu Recht beständigen Art- Form u. Weise, sich aller ferneren",
+    "Anforderung in allen zukomenden Zeiten entsaget u. gelobet",
+    "denselben in Ansehung deßen gegen iedermäniglich noth-",
+    "u. schadloß zu halten. Weil aber auf denen obberegten",
+    "Stellen sich eine Sume von 100 fl. Pfarr- ~~[...]~~ Kirchen Gelder",
+    "hafftet, so setzet er selbige nicht nur denen Herren Vorstehern",
+    "der gedachten Kirchen zur gerichtl. Unterpfande sondern gelobet",
+    "auch die provision davon mit ~~6.~~[?] 8 fl. T(ermi)no S. Johanis zu zahlen und iährlich zu",
+    "geben u. V. G. V.[?] Sub eodem",
+    "Erscheinet persönlich der H. Joann Graffe, hiesiger Loh- u. Roth-Ger-",
+    "ber, derselbe verlautbahret sanus p [...], da er",
+    "die Sume von 700 fl. Pr., welche als das dritte Theil von dem an dem",
+    "Marckte u. zwar an der Ecke beÿ des H. George Hause[?] belegenen und",
+    "von dem Herrn Jacob König hiesigen Schöppen Elterman herrührend(en)",
+    "Hauses, des Herrn Fridrich Achterberg hiesigen Vice-Schöppen Elter-",
+    "mans Eheliebsten nahment. Ursula gebohrne Vorwerckin[?] zustehet,",
+    "~~auch~~ in Ansehung derer obberegten an sich gekaufften ~~Stellen~~ zweÿen[?] [...]",
+    "Stellen des in dem vorigten actu benandten Recognoscenten Chri-",
+    "stoph Biber, dem obbemeldten Herrn Friedrich Achterberg",
+    "u. zwar T(ermi)no S. Martini ani curr. 200 fl. Pr. ohne provision, die übrig(en)",
+    "500. fl. über ein Jahr von dem bemeldten T(ermi)no S. Martini mit den",
+    "landüblichen Zinsen à 6 p Centum zu zahlen sich verpflichtet, u. eben-"
+   ]
+  }
+ ],
+ "streszczenie": "Początek brudnopisu protokołu radzieckiego. Odsyłacz do świadectwa Ryka w czystopisie (1 VII 1750). 14 VIII 1750: Christoph Biber, ławnik i notariusz miejski, zeznaje sprzedaż dwóch parcel browarnych z domem tylnym i sprzętem browarnym przy ul. Młyńskiej garbarzowi Johannowi Graffe za 850 fl. pr.; kwituje 750 fl., a 100 fl. pieniędzy kościoła farnego zostaje na parcelach z roczną prowizją. Tego samego dnia Graffe zobowiązuje się spłacić Friedrichowi Achterbergowi, wicestarszemu ławników, 700 fl. (trzecia część domu przy Rynku należna jego żonie Ursuli): 200 fl. na św. Marcina 1750 bez prowizji, 500 fl. rok później z odsetkami 6%.",
+ "osoby": [
+  [
+   "Ryk",
+   "Joannes Michael Ryk",
+   "osoba, której dotyczy świadectwo",
+   "Chojnice"
+  ],
+  [
+   "Christoph Biber",
+   "Christoph Bieber",
+   "ławnik i notariusz miejski, sprzedający",
+   "Chojnice"
+  ],
+  [
+   "Joann George Ewerbeck",
+   "Joann George Ewerbeck",
+   "właściciel sąsiedniej pustej parceli",
+   "Chojnice"
+  ],
+  [
+   "Philipp Hoffmans",
+   "Philipp Hoffmann",
+   "właściciel sąsiedniego domu",
+   "Chojnice"
+  ],
+  [
+   "Johañ Graffe",
+   "Joann Grave",
+   "garbarz, kupujący",
+   "Chojnice"
+  ],
+  [
+   "George Hause[?]",
+   "",
+   "właściciel sąsiedniego domu przy Rynku",
+   "Chojnice"
+  ],
+  [
+   "Jacob König",
+   "Jacob König",
+   "starszy ławników, dawny właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "Fridrich Achterberg",
+   "Friederich Achterberg",
+   "wicestarszy ławników, wierzyciel",
+   "Chojnice"
+  ],
+  [
+   "Ursula gebohrne Vorwerckin[?]",
+   "",
+   "żona Friedricha Achterberga",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1750-07-01",
+  "1750-08-14"
+ ],
+ "uwagi": "Lewa strona pusta, tylko numer „2” ołówkiem. Brudnopis: czystopis tych samych wpisów jest w jednostce 46, skan 250 (s. 477–478), i z nim porównano odczyt. Nad wierszem tą samą ręką dopisano: „A(nn)o” w nagłówku, „wüsten Stelle[?]”, „der 750 fl.”, „T(ermi)no S. Johanis”, „ani curr.” oraz słowa po skreślonym „Stellen”. Prowizja: przed „8 fl.” cyfra, zapewne skreślone „6.”; czystopis ma 8 fl. „V. G. V.” to skrót formuły końcowej, litery niepewne. Po „sanus p” nieodczytane słowo skrótu formuły. Nazwisko sąsiada przy Rynku niepewne (Hause/Hauß/Haase). Nazwisko wicestarszego ławników czytam „Achterberg” (w odczycie czystopisu jedn. 46 jest „Lichterberg”/„Westerberg”). Ostatni wpis przechodzi na skan 5."
+}

@@ -1,0 +1,33 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "",
+   "tekst": [
+    "{Akta miasta Chojnic}",
+    "{[Acta consularia Civitatis Conicensis]}",
+    "{[1750-1763]}",
+    "{18}",
+    "{48}",
+    "{48}",
+    "{48.}",
+    "{48}"
+   ]
+  }
+ ],
+ "streszczenie": "Rozłożona papierowa oprawa księgi (tylna okładzina, grzbiet, przednia okładzina) z archiwalnym tytułem i sygnaturą.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Brak oryginalnego tytułu. Wszystkie napisy są archiwalne: po lewej stempel „Akta miasta” z odręcznym „Chojnic”, ołówkiem w nawiasach kwadratowych tytuł łaciński i lata, liczba „18” w kółku ołówkiem i stempel „48” w dolnym rogu; po prawej „48” w kółku, „48.” ołówkiem i stempel „48”. Kolejność wierszy: lewa połowa od góry, potem prawa."
+}
