@@ -1,0 +1,73 @@
+{
+ "skan": 277,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "531",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "532",
+   "tekst": [
+    "Anno 1742 den 15 April hat sich durch Gottes",
+    "gerechtes Verhängniß, und seine willkühr-",
+    "liche Straffe zugetragen, daß zwischen 12 und",
+    "[...] Uhr des Nachts, beÿ H(errn) Ludvig Adam Ge-",
+    "richts-Verwandten in der Schlochauschen Stra-",
+    "ße, und zwar in deßen Stalle gantz schleu-",
+    "nig ein Feuer entstanden, und des tit.",
+    "H(errn) Michael Kupisch Rahts-Verwandten",
+    "darneben stehendes Wohnhauß ergriffen",
+    "und angezündet. Weilen nun das",
+    "Ungestüm des Windes mehr und mehr",
+    "die Flammen exagitiret, und bald hin bald",
+    "da zerstreuet hatte: so sind an unterschie-",
+    "denen Örten in und außerhalb der Stadt",
+    "durch das in der Lufft fliegende entsetzliche",
+    "Feuer viele Gebäude auf einmahl an-",
+    "gestecket worden. Durch solchen unver-",
+    "muhtlich geschehenen Unglücks-Fall wur-",
+    "den denn sämtliche Einwohner dieser",
+    "Stadt in solche Angst und Schrecken gesetzet,",
+    "daß fast ein ieder nur sein Leben, und nicht",
+    "sein Gutt und Vermögen zu retten trachtete,",
+    "zumahlen zur Löschung derer außerordentlich",
+    "wütenden Flammen keine Hoffnung vorhan-",
+    "den gewesen. Es sind demnach durch sol-",
+    "che zu erstaunende Entzündung, und fast",
+    "unerlöschliche Feuers-brunst nicht allein",
+    "viele"
+   ]
+  }
+ ],
+ "streszczenie": "Początek opisu wielkiego pożaru Chojnic. 15 kwietnia 1742 r. po północy w stajni ławnika Ludwiga Adama przy ulicy Człuchowskiej wybuchł ogień i zajął sąsiedni dom mieszkalny rajcy Michaela Kupischa. Gwałtowny wiatr rozniósł płomienie, tak że naraz zapaliło się wiele budynków w mieście i poza nim; przerażeni mieszkańcy ratowali tylko życie, bo na ugaszenie nie było nadziei.",
+ "osoby": [
+  [
+   "Ludvig Adam",
+   "Ludwig Adam",
+   "ławnik (Gerichts-Verwandter); w jego stajni wybuchł pożar",
+   "Chojnice"
+  ],
+  [
+   "Michael Kupisch",
+   "Michael Kupisch",
+   "rajca (Rahts-Verwandter); jego dom zapalił się jako pierwszy",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1742-04-15"
+ ],
+ "uwagi": "Pisarz tomu: notariusz Christoph Bieber. Lewa strona pusta, tylko numer 531; prawa ma numer 532. Nowy wpis; zdanie urywa się na kustoszu „viele” i przechodzi na skan 278. Początek wiersza 4 (godzina: „zwischen 12 und [...] Uhr”) ginie w zszyciu; polska rota przysięgi na skanie 280 mówi „w nocy o dwunasty”. Po słowie „Adam” w wierszu 4 zamazana poprawka pisarza. Imię ławnika zapisane „Ludvig”, forma ujednolicona jak w jednostce: Ludwig Adam. Nazwa ulicy „Schlochausche Straße” (Człuchowska) to ulica w Chojnicach, nie podano jej w miejscach. Znaki przeniesienia na końcach wierszy oddane jako „-”."
+}

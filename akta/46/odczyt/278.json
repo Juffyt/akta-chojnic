@@ -1,0 +1,372 @@
+{
+ "skan": 278,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "533",
+   "tekst": [
+    "viele Kauffmans-Wahren, kostbahres Haußgerä[...]",
+    "und Lebens-Mittel zur Asche gebrant, sond[...]",
+    "auch die Evangelische Kirche zur Heil. Dreyfal[...]",
+    "tigkeit, das Rath-Hauß, und die Evangelis[...]",
+    "Schule, wie auch die in der unten gesetzte[...]",
+    "Tabelle specificirte Wohn-Häuser [...] Speicher u[...]",
+    "Scheunen verwüstet und zerstöhret worden",
+    "I. In der Stadt selbst.",
+    "1 In der Schlochauschen Straße lincker Hand wenn ma[...]",
+    "zur Stadt eingehet. | Brauhäus. | Wohnhäus. | Hauß[...]",
+    "1 Joann Steinhauer | 1 | — | —",
+    "2 Joann Diderich Haseman | — | 1 | —",
+    "3 Balthasar Tix | — | 1 | —",
+    "4 H(err) Ludvig Adam | 1 | — | —",
+    "5 H(err) Michael Kupisch | 1 | — | —",
+    "6. Jacob Ohlböter | 1 | — | —",
+    "7 Christian Müllers Wittibe | 1 | — | —",
+    "8 Michael Benwitz | — | — | 2",
+    "9 H(err) Jacob König | — | 1 | —",
+    "2 In derselben Straße rechter Hand.",
+    "1. Stadt-Hauß worinne ein Stadt-diener gewohnet | — | 1 | —",
+    "2. Mich. Broms | — | 1 | —",
+    "3 Peter Herman Dolnig[?] | — | 1 | —",
+    "4. Christian Bertram | — | 1 | —",
+    "5. David Vilelm Schöning | 1 | — | —",
+    "6 H(err) George Werner | 1 | — | —",
+    "7. Peter Zachert | 1 | — | —",
+    "8 H(err) Joannes Albertus Klevert | 1 | — | —",
+    "9 H(err) Christoph Ernst Koch | 1 | — | —",
+    "10 Peter Schmiedt | 1 | — | —",
+    "11. Joann Abraham Körner | 1 | — | —",
+    "Suma | 12 | 7 | 2",
+    "Transport"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "534",
+   "tekst": [
+    "Brauhäus. | Wohnhäus. | Hauß Ställe",
+    "Transp. | 11 | 7 | 2",
+    "H. Isaac Gottfried Goedtke | 1 | — | —",
+    "[...] Am Ringe gegen Abend.",
+    "Carl Kuhnert | 1 | — | —",
+    "Gabriel Pauli | — | 1 | —",
+    "H(err) Jacob König | 1 | — | —",
+    "H. Nitzen[?] Wittibe | 1 | — | —",
+    "H. Martin Kohls | 1 | — | —",
+    "Daniel Buchholtz | 1 | — | —",
+    "H Joann Friedrich Hilley | 1 | — | —",
+    "Hr. Wolffens Erben | 1 | — | —",
+    "4. Am Ringe gegen Mitternacht.",
+    "Adam Kuhs[?] | 1 | — | —",
+    "H Friedrich Zesterberg[?] | 1 | — | —",
+    "Daniel Andreas Kohls | 1 | — | —",
+    "Hrn. Joh. Fried. Eschbrenners[?] Wittibe | 1 | — | —",
+    "Samuel John | 1 | — | —",
+    "Hr. Joann Valentin Vieweck | 1 | — | —",
+    "Hrn Philipp Eichlers Wittibe | 1 | — | —",
+    "Priester Hauß | — | 1 | —",
+    "Priester Hauß | — | 1 | —",
+    "Joh. Gottlieb Schultz | 1 | — | —",
+    "Hr. Goedtke | 1 | — | —",
+    "Jodocus Brischner[?] | — | 1 | —",
+    "5. Am Ringe gegen Mittag.",
+    "H. Martin Korn | 1 | — | —",
+    "H Jonathan Metners Wittibe | 1 | — | —",
+    "H Joan Matthias Lesse | 1 | — | —",
+    "Dan. Conrad Hoecker | 1 | — | —",
+    "H. Sim. Gottfr. Pahncke | 1 | — | —",
+    "H David Mosanski | 1 | — | —",
+    "Lutzinders Wittibe | 1 | — | —",
+    "H George Lesse | 1 | — | —",
+    "6 Am Ringe gegen Morgen.",
+    "Jacob König | 1 | — | —",
+    "George Hase | 1 | — | —"
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy opisu pożaru Chojnic z 15 kwietnia 1742 r.: spłonęły towary kupieckie, sprzęty i żywność, kościół ewangelicki Świętej Trójcy, ratusz, szkoła ewangelicka oraz domy, spichrze i stodoły wyliczone w tabeli. Początek tabeli spalonych budynków (kolumny: domy browarne, domy mieszkalne, stajnie przy domach) z nazwiskami właścicieli: I. w samym mieście – ulica Człuchowska po lewej i po prawej ręce (suma 12 browarnych, 7 mieszkalnych, 2 stajnie), dalej Rynek od zachodu, od północy, od południa i początek pierzei wschodniej.",
+ "osoby": [
+  [
+   "Joann Steinhauer",
+   "Joann Steinhauer",
+   "właściciel spalonego domu browarnego, ul. Człuchowska",
+   "Chojnice"
+  ],
+  [
+   "Joann Diderich Haseman",
+   "Johann Dietrich Haseman",
+   "właściciel spalonego domu mieszkalnego, ul. Człuchowska",
+   "Chojnice"
+  ],
+  [
+   "Balthasar Tix",
+   "Balthasar Tix",
+   "właściciel spalonego domu mieszkalnego, ul. Człuchowska",
+   "Chojnice"
+  ],
+  [
+   "Ludvig Adam",
+   "Ludwig Adam",
+   "właściciel spalonego domu browarnego, ul. Człuchowska (ławnik, u niego wybuchł pożar)",
+   "Chojnice"
+  ],
+  [
+   "Michael Kupisch",
+   "Michael Kupisch",
+   "właściciel spalonego domu browarnego, ul. Człuchowska (rajca)",
+   "Chojnice"
+  ],
+  [
+   "Jacob Ohlböter",
+   "Jacob Ohlböter",
+   "właściciel spalonego domu browarnego, ul. Człuchowska",
+   "Chojnice"
+  ],
+  [
+   "Christian Müllers",
+   "Christian Müller",
+   "zmarły; wdowa po nim właścicielką spalonego domu browarnego, ul. Człuchowska",
+   "Chojnice"
+  ],
+  [
+   "Michael Benwitz",
+   "Michael Benwitz",
+   "właściciel spalonego dwóch stajni, ul. Człuchowska",
+   "Chojnice"
+  ],
+  [
+   "Jacob König",
+   "Jacob König",
+   "właściciel spalonego domów przy ul. Człuchowskiej i przy Rynku (wymieniony trzy razy)",
+   "Chojnice"
+  ],
+  [
+   "Mich. Broms",
+   "Michael Broms",
+   "właściciel spalonego domu mieszkalnego, ul. Człuchowska",
+   "Chojnice"
+  ],
+  [
+   "Peter Herman Dolnig[?]",
+   "",
+   "właściciel spalonego domu mieszkalnego, ul. Człuchowska",
+   "Chojnice"
+  ],
+  [
+   "Christian Bertram",
+   "Christian Bertram",
+   "właściciel spalonego domu mieszkalnego, ul. Człuchowska",
+   "Chojnice"
+  ],
+  [
+   "David Vilelm Schöning",
+   "David Wilhelm Schöning",
+   "właściciel spalonego domu browarnego, ul. Człuchowska",
+   "Chojnice"
+  ],
+  [
+   "George Werner",
+   "George Werner",
+   "właściciel spalonego domu browarnego, ul. Człuchowska",
+   "Chojnice"
+  ],
+  [
+   "Peter Zachert",
+   "Peter Zachert",
+   "właściciel spalonego domu browarnego, ul. Człuchowska",
+   "Chojnice"
+  ],
+  [
+   "Joannes Albertus Klevert",
+   "Johann Albert Klevert",
+   "właściciel spalonego domu browarnego, ul. Człuchowska (rajca)",
+   "Chojnice"
+  ],
+  [
+   "Christoph Ernst Koch",
+   "Ernst Christoph Koch",
+   "właściciel spalonego domu browarnego, ul. Człuchowska",
+   "Chojnice"
+  ],
+  [
+   "Peter Schmiedt",
+   "Peter Schmiedt",
+   "właściciel spalonego domu browarnego, ul. Człuchowska",
+   "Chojnice"
+  ],
+  [
+   "Joann Abraham Körner",
+   "Joann Abraham Körner",
+   "właściciel spalonego domu browarnego, ul. Człuchowska",
+   "Chojnice"
+  ],
+  [
+   "Isaac Gottfried Goedtke",
+   "Isaac Gottfried Goedtke",
+   "właściciel spalonego domu browarnego",
+   "Chojnice"
+  ],
+  [
+   "Carl Kuhnert",
+   "Carl Kuhnert",
+   "właściciel spalonego domu browarnego, Rynek od zachodu",
+   "Chojnice"
+  ],
+  [
+   "Gabriel Pauli",
+   "Gabriel Pauli",
+   "właściciel spalonego domu mieszkalnego, Rynek od zachodu",
+   "Chojnice"
+  ],
+  [
+   "Nitzen[?]",
+   "",
+   "zmarły; wdowa po nim właścicielką spalonego domu browarnego, Rynek od zachodu",
+   "Chojnice"
+  ],
+  [
+   "Martin Kohls",
+   "Martin Kohls",
+   "właściciel spalonego domu browarnego, Rynek od zachodu (burmistrz)",
+   "Chojnice"
+  ],
+  [
+   "Daniel Buchholtz",
+   "Daniel Buchholtz",
+   "właściciel spalonego domu browarnego, Rynek od zachodu",
+   "Chojnice"
+  ],
+  [
+   "Joann Friedrich Hilley",
+   "Joann Friedrich Hilley",
+   "właściciel spalonego domu browarnego, Rynek od zachodu",
+   "Chojnice"
+  ],
+  [
+   "Wolffens",
+   "",
+   "zmarły (bez imienia); spadkobiercy właścicielami spalonego domu browarnego, Rynek od zachodu",
+   "Chojnice"
+  ],
+  [
+   "Adam Kuhs[?]",
+   "",
+   "właściciel spalonego domu browarnego, Rynek od północy",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Zesterberg[?]",
+   "",
+   "właściciel spalonego domu browarnego, Rynek od północy",
+   "Chojnice"
+  ],
+  [
+   "Daniel Andreas Kohls",
+   "Daniel Andreas Kohls",
+   "właściciel spalonego domu browarnego, Rynek od północy",
+   "Chojnice"
+  ],
+  [
+   "Joh. Fried. Eschbrenners[?]",
+   "",
+   "zmarły; wdowa po nim właścicielką spalonego domu browarnego, Rynek od północy",
+   "Chojnice"
+  ],
+  [
+   "Samuel John",
+   "Samuel John",
+   "właściciel spalonego domu browarnego, Rynek od północy",
+   "Chojnice"
+  ],
+  [
+   "Joann Valentin Vieweck",
+   "Joann Valentin Vieweck",
+   "właściciel spalonego domu browarnego, Rynek od północy",
+   "Chojnice"
+  ],
+  [
+   "Philipp Eichlers",
+   "Philipp Eichler",
+   "zmarły; wdowa po nim właścicielką spalonego domu browarnego, Rynek od północy",
+   "Chojnice"
+  ],
+  [
+   "Joh. Gottlieb Schultz",
+   "Joann Gottlieb Schultz",
+   "właściciel spalonego domu browarnego, Rynek od północy",
+   "Chojnice"
+  ],
+  [
+   "Jodocus Brischner[?]",
+   "",
+   "właściciel spalonego domu mieszkalnego, Rynek od północy",
+   "Chojnice"
+  ],
+  [
+   "Martin Korn",
+   "Martin Korn",
+   "właściciel spalonego domu browarnego, Rynek od południa",
+   "Chojnice"
+  ],
+  [
+   "Jonathan Metners",
+   "Jonathan Metner",
+   "zmarły; wdowa po nim właścicielką spalonego domu browarnego, Rynek od południa",
+   "Chojnice"
+  ],
+  [
+   "Joan Matthias Lesse",
+   "Johann Mathias Lesse",
+   "właściciel spalonego domu browarnego, Rynek od południa (burmistrz)",
+   "Chojnice"
+  ],
+  [
+   "Dan. Conrad Hoecker",
+   "Daniel Conrad Hecker",
+   "właściciel spalonego domu browarnego, Rynek od południa",
+   "Chojnice"
+  ],
+  [
+   "Sim. Gottfr. Pahncke",
+   "Simon Gottfried Pahncke",
+   "właściciel spalonego domu browarnego, Rynek od południa",
+   "Chojnice"
+  ],
+  [
+   "David Mosanski",
+   "David Mosanski",
+   "właściciel spalonego domu browarnego, Rynek od południa",
+   "Chojnice"
+  ],
+  [
+   "Lutzinders",
+   "Lutzinder",
+   "zmarły; wdowa po nim właścicielką spalonego domu browarnego, Rynek od południa",
+   "Chojnice"
+  ],
+  [
+   "George Lesse",
+   "George Lesse",
+   "właściciel spalonego domu browarnego, Rynek od południa",
+   "Chojnice"
+  ],
+  [
+   "George Hase",
+   "George Hase",
+   "właściciel spalonego domu browarnego, Rynek od wschodu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Pisarz tomu: notariusz Christoph Bieber. Paginacja pisarza 533 i 534. Zdanie wstępne przechodzi ze skanu 277 (pożar 15 kwietnia 1742 r.; daty na tym skanie nie ma), tabela ciągnie się dalej na skanie 279. Kolumny: Brauhäus. | Wohnhäus. | Hauß Ställe; kreska „—” oznacza puste pole (w rękopisie kreski lub kropki). Cyfry w kolumnach nie zawsze stoją dokładnie na wysokości nazwisk; przypisano je według kolejności wierszy, a suma lewej strony (12, 7, 2) zgadza się z odczytem. Na prawej stronie pisarz przeniósł „Transp. 11”, choć suma na lewej to 12. Końce wierszy wstępu na lewej stronie giną w zszyciu ([...]); w wierszu 6 po „Wohn-Häuser” nieczytelne słowo lub dopisek nad wierszem. Numer pierwszego nagłówka prawej strony („[...] Am Ringe gegen Abend”, zapewne 3) ginie w zszyciu, tak samo numery porządkowe nazwisk na prawej stronie. Nazwisko Pauli poprawiane przez pisarza. Niepewne nazwiska: Dolnig[?], Nitzen[?], Kuhs[?] (możliwe też Ruhs lub Rutz), Zesterberg[?], Eschbrenners[?], Brischner[?]. Różnice zapisu wobec form użytych w jednostce: „Joann Diderich Haseman” (Johann Dietrich Haseman), „Ludvig Adam”, „David Vilelm Schöning”, „Christoph Ernst Koch” (tu odwrotna kolejność imion niż Ernst Christoph Koch), „Dan. Conrad Hoecker” (w jednostce Daniel Conrad Hecker), „Joan Matthias Lesse”. „Hr. Goedtke” bez imienia (Rynek od północy) nie został wpisany do osób, bo nie wiadomo, czy to Isaac Gottfried. „George Hase” czytam tak, jak napisano; czy to George Haseman znany z jednostki, nie wiadomo. Nazwy ulic i pierzei Rynku dotyczą Chojnic."
+}
