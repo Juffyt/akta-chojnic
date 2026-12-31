@@ -1,0 +1,220 @@
+{
+ "skan": 153,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "s. 326",
+   "tekst": [
+    "{326}",
+    "Pagina",
+    "B.",
+    "Beÿder Gewerke Pfunde werden überschlagen | 66.",
+    "Böttchern eidigen | 117.",
+    "Brintmeÿer wird zum Rectorat beÿ der Evangelischen StadtSchule beruffen | 124",
+    "Brintmeÿer erhält 8 Scheffel Roggen jährlich Zulage | 241.",
+    "Bürger sollen kein Geld ohne Vorbewust der Obrigkeit aufnehmen | 115",
+    "Bürger Geld wird gemindert | 13.",
+    "Bürgermeister Ämter werden versetzt | 3.",
+    "BürgerRecht wird gewonnen | 17.",
+    "BürgerRecht wird gewonnen | 33",
+    "BürgerRecht wird gewonnen | 276.",
+    "BürgerRecht wird gewonnen | 133.",
+    "BürgerRecht wird gewonnen | 254.",
+    "BürgerRecht wird gewonnen | 218.",
+    "BürgerRecht wird gewonnen | 318.",
+    "Buschmühle wird dem Schübbe verpachtet | 10.",
+    "Buschmühle wird dem Schübbe verpachtet | 85.",
+    "Buschmühle wird dem Winter verpachtet | 187.",
+    "Buschmühle wird dem Hahlweg verpachtet | 301.",
+    "Buschmühle, Beweiß daß die Stadt davon nur 5 Marck aufs Schloß jährlich",
+    "zu geben verpflichtet ist | 181.",
+    "C.",
+    "Cassa Provisor wird gesetzt | 3.",
+    "Cassa Provisor wird gesetzt | 122.",
+    "Conrectorat beÿ der Evangelischen StadtSchule erhält Thiel | 271.",
+    "G.",
+    "Gauert erhält einen Pacht Contract auf beÿde Windmühlen | 34. 207. 273.",
+    "GerichtsWahl wird gehalten 1757. | 222.",
+    "Gerichts Wahl wird gehalten 1759 | 281.",
+    "Giegel wird Lützauen verpachtet | 34. 199. 278.",
+    "Gierzewski transfundiret sein auf das Buchholtzsche Brand„",
+    "Hauß habendes Recht auf die Stadt Conitz | 74.",
+    "Groß eidiget als Wettdiener | 314.",
+    "H."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "s. 327",
+   "tekst": [
+    "{327}",
+    "Pagina",
+    "H.",
+    "Hülffe das Gutt darinnen wird verpachtet an Remus | 5.",
+    "Hülffe das Gutt darinnen wird verpachtet an Knuth | 195.",
+    "Hahlweg erhält die Buschmühl zur Arende | 301.",
+    "I.",
+    "Inhibition wegen des Getreides, so die Vorstädter hieselbst an keine",
+    "Auswärtige verkauffen sollen | 97.",
+    "Inhibition daß die Judenschafft in der Schlochauischen Starosteÿ",
+    "kein Tuch verschneiden soll | 233.",
+    "Intimation des Absterbens der Königin von Pohlen | 250.",
+    "Inqvisition wegen des auf der Vorstadt entstandenen Feuers | 308.",
+    "K.",
+    "Kirchen Vorstehern beÿ der Pfarre | 222.",
+    "Kirchen Vorstehern zur Heil. Dreÿfaltigkeit | 222.",
+    "Kirchen Vorstehern zum Heil. Geist | 222.",
+    "Kirchen Vorsteher zum Heil. Geist verkauffen eine wüste Hauß„",
+    "stelle an Firmann[?] | 139.",
+    "Krüger eidiget als Amtsdiener | 314.",
+    "Ksepka wird zum Notariat beruffen | 319",
+    "Kühnin StadtSchuld und Verfall ihrer Gütter an die Stadt | 46.",
+    "L.",
+    "Leße bekommt das Stipendium in Leipzig | 225",
+    "M.",
+    "Mältzern werden vereidet | 117.",
+    "MaltzMühle wird Fischern verpachtet | 15",
+    "Maltzmühle wird Ramelauen verpachtet | 21.",
+    "Maltzmühle wird wird[?] Stach verpachtet | 209.",
+    "Mosanski qvietiret die Stadt Conitz über 5000 Flor. | 30.",
+    "N."
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy indeksu aktów tomu (ze skanu 152), litery B–M z numerami stron: m.in. sprawdzenie funtów obu cechów, przysięgi bednarzy i słodowników, powołanie Brintmeyera na rektora i Thiela na konrektora ewangelickiej szkoły miejskiej, przyjęcia do prawa miejskiego, dzierżawy Buschmühle (Schübbe, Winter, Hahlweg), wiatraków (Gauert), Giegla (Lützau), Hülffe (Remus, Knuth) i młyna słodowego (Fischer, Ramelau, Stach), wybory sądu 1757 i 1759, zakazy (zboże przedmieszczan, sukno Żydów w starostwie człuchowskim), obwieszczenie o śmierci królowej, śledztwo w sprawie pożaru na przedmieściu, witrycy kościelni, powołanie Ksepki na notariusza, dług Kühnowej, stypendium lipskie Lessego, pokwitowanie Mosanskiego na 5000 florenów.",
+ "osoby": [
+  [
+   "Brintmeÿer",
+   "Joann Christoph Brintmeier",
+   "rektor ewangelickiej szkoły miejskiej (s. 124, 241)",
+   "Chojnice"
+  ],
+  [
+   "Schübbe",
+   "Gottfried Schübbe",
+   "dzierżawca Buschmühle (s. 10, 85)",
+   "Chojnice"
+  ],
+  [
+   "Winter",
+   "Ephraim Winter",
+   "dzierżawca Buschmühle (s. 187)",
+   "Chojnice"
+  ],
+  [
+   "Hahlweg",
+   "Hahlweg",
+   "dzierżawca Buschmühle (s. 301)",
+   "Chojnice"
+  ],
+  [
+   "Thiel",
+   "Johann Thiel",
+   "konrektor ewangelickiej szkoły miejskiej (s. 271)",
+   "Chojnice"
+  ],
+  [
+   "Gauert",
+   "Johan David Gauert",
+   "dzierżawca obu wiatraków (s. 34, 207, 273)",
+   "Chojnice"
+  ],
+  [
+   "Lützauen",
+   "Michael Lützau",
+   "dzierżawca folwarku Giegel (s. 34, 199, 278)",
+   "Chojnice"
+  ],
+  [
+   "Gierzewski",
+   "Erdmann Gierszewski",
+   "przelewa na miasto prawo do browaru po Buchholtzu (s. 74)",
+   "Chojnice"
+  ],
+  [
+   "Groß",
+   "Johann Gottfried Gross",
+   "zaprzysiężony sługa wetowy (s. 314)",
+   "Chojnice"
+  ],
+  [
+   "Remus",
+   "Christian Remus",
+   "dzierżawca dobra w Hülffe (s. 5)",
+   "Chojnice"
+  ],
+  [
+   "Knuth",
+   "Knuth",
+   "dzierżawca dobra w Hülffe (s. 195)",
+   "Chojnice"
+  ],
+  [
+   "Firmann[?]",
+   "",
+   "kupujący pusty plac od witryków kościoła Św. Ducha (s. 139)",
+   "Chojnice"
+  ],
+  [
+   "Krüger",
+   "Gottlieb Krüger",
+   "zaprzysiężony sługa urzędowy (s. 314)",
+   "Chojnice"
+  ],
+  [
+   "Ksepka",
+   "Heinrich Benjamin Ksepka",
+   "powołany na notariusza miejskiego (s. 319)",
+   "Chojnice"
+  ],
+  [
+   "Kühnin",
+   "Lovisa Kühn z domu Fichner",
+   "dłużniczka miasta, wdowa po Alexandrze Kühnie (s. 46)",
+   "Chojnice"
+  ],
+  [
+   "Leße",
+   "Gottfried Lesse",
+   "student, otrzymuje stypendium w Lipsku (s. 225)",
+   "Chojnice"
+  ],
+  [
+   "Fischern",
+   "Michael Fischer",
+   "dzierżawca młyna słodowego (s. 15)",
+   "Chojnice"
+  ],
+  [
+   "Ramelauen",
+   "David Ramelau",
+   "dzierżawca młyna słodowego (s. 21)",
+   "Chojnice"
+  ],
+  [
+   "Stach",
+   "George Stach",
+   "dzierżawca młyna słodowego (s. 209)",
+   "Chojnice"
+  ],
+  [
+   "Mosanski",
+   "Benjamin Mosanski",
+   "kwituje miasto z 5000 florenów (s. 30)",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [],
+ "uwagi": "Rozkładówka, s. 326-327: ciąg dalszy indeksu ze skanu 152 (tam kustosz B.), dalszy ciąg na skanie 154 (kustosz N.). Numery stron 326 i 327 dopisane inną, późniejszą ręką; kolumna Pagina oddzielona znakiem |. Po literze C następuje od razu G (liter D-F brak), u dołu lewej strony kustosz H. Przy Gauert i Giegel po trzy numery stron (trzeci pod wierszem). Wpis Kirchen Vorsteher ... Haußstelle ma numer zapisany jako 139 z jedynką zlaną z kreską kolumny. Formy osób przyjęto według wpisów tomu na wskazanych stronach (te same sprawy); zapis Gierzewski różni się od Gierszewski ze skanu 42, Brintmeÿer od Brintmeier ze skanu 67, Leße od Lesse; imienia Hahlwega z samego indeksu ustalić się nie da. Niepewne: nazwisko Firmann (pierwsza litera F, T albo Z; na skanie 74 ze s. 139 takiego wpisu nie odczytano), powtórzone słowo w Maltzmühle wird wird Stach (drugie bez kropki nad i). Wpis Buschmühle, Beweiß ... 5 Marck odsyła do s. 181, gdzie odczyt skanu 80 mówi o Fisch-Mühle. Ręka ta sama co na skanach 148-152, nie Biebera (kolofon na skanie 152)."
+}

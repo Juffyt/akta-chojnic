@@ -1,0 +1,101 @@
+{
+ "skan": 150,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, zwroty łacińskie",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "s. 320",
+   "tekst": [
+    "320.",
+    "und krafft dieses den itztgedachten H(errn) Ksepka zu",
+    "unserm StadtNotario dergestalt daß selbiger die ihm",
+    "anvertraute Acta und Stadt„Bücher seinem höchsten Vermö„",
+    "gen und Wißen nach in bester Obacht halte, insonderheit",
+    "beÿ dem Præsidirlich„ und Richterlichem Amte, wie auch beÿ",
+    "E. W. W. Raths, Gericht und WettGericht allhier im schrei„",
+    "ben und verlesen und sonsten in allen seinen Verrichtun„",
+    "gen redlich und verschwiegen sich halte, die ihm concredirte",
+    "Raths, wie auch Wäÿsen, Gerichts, und Wett„Gerichts Bü„",
+    "cher nebst allen andern Stadt„Sachen, imgleichen die",
+    "von Herrn Præsidenten unterschriebene Acta und",
+    "Copeÿen in keinem Buchstaben ändere, keine Inventaria",
+    "und Testamenta ohne Vorwißen des Præsidirlich„ und Rich„",
+    "terlichen Amtes verfertige und ohne deßen Consens",
+    "nichts denen Actis ingrossire, vielweniger die ihm über„",
+    "gebene Acta iemanden communicire noch zu verlesen gebe.",
+    "Die Raths, Wäÿsen, Gerichts und Wett„Gerichts Protocolla",
+    "so er selber halten wird alle ViertelJahre richtig und",
+    "fleißig mundire und in das Reine bringe auch ordent„",
+    "liche Register darüber verfertige, imgleichen alle",
+    "Consilia und Abhandlungen sowohl E. E. W. Raths,",
+    "Gerichts und Wettgerichts, als auch Privat Audien„",
+    "tzen höchsten Fleißes ohne einige Partheiligkeit",
+    "und"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "s. 321",
+   "tekst": [
+    "321.",
+    "und Zusatz verzeichne registrire und protocollire,",
+    "auch alles beÿ sich verschwiegen halte, nichts minder",
+    "nöthige StadtReisen ohne einzigen Vorwand auf sich neh„",
+    "me und verrichte, überhaupt seinem Amte iuxta Ju„",
+    "ramentum circa Ingressum Officii sui præstandum wie",
+    "einem getreuen und aufrichtigen StadtNotario sowohl",
+    "zu Rathhause als auch privatim ~~vorzu~~ stehen gebühret",
+    "vorstehe. Dagegen wird er nicht allein das Salarium",
+    "Fixum sondern auch alle und iede Accidentia",
+    "so wie sie in denen Annexis Vocationis enthalten, so",
+    "vollkom(m)en als seine Antecessores selbige genoßen",
+    "ebenfals zu genießen haben. Im Fall auch derselbe",
+    "irgendswo auszureisen hätte, wird er sich desfalls",
+    "beÿ dem Amte des Herren Præsidenten melden, und",
+    "da er auch künfftig aus dieser Function zu treten ge„",
+    "sonnen wäre, soll er solches E. E. W. Rath ein Viertel",
+    "Jahr vorhero aufkündigen et vice versa. Zu meh„",
+    "rerer Versicherung ist diese unsere Vocation mit dem",
+    "gewöhnlichen Innsiegel dieser Stadt corroboriret",
+    "worden. So geschehen Conitz d. 24. Septbr 1760.",
+    "Annexa Vocationis",
+    "Annexa",
+    "Vocationis ad",
+    "Notariatum",
+    "Es wird der H(er)r StadtNotarius Heinrich",
+    "Benjamin Ksepka nebst freÿer Wohnung wie",
+    "auch obrigkeitlichem Schutz und gäntzlicher Befreÿ„",
+    "ung von allen und jeden Oneribus und Contributionib(us)",
+    "sie"
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy i koniec wokacji rady miasta Chojnic na urząd notariusza miejskiego dla Heinricha Benjamina Ksepki: obowiązki (piecza nad aktami i księgami miejskimi, zachowanie tajemnicy, prowadzenie i przepisywanie na czysto protokołów rady, sądu, sądu sierocego i wetowego, podróże w sprawach miasta), prawo do stałej pensji i akcydensów, wypowiedzenie na kwartał naprzód; wystawiono w Chojnicach 24 września 1760. Na prawej stronie zaczynają się załączniki do wokacji (Annexa Vocationis): wolne mieszkanie, ochrona zwierzchności i zwolnienie od ciężarów.",
+ "osoby": [
+  [
+   "H(errn) Ksepka",
+   "Heinrich Benjamin Ksepka",
+   "powołany notariusz miejski",
+   "Chojnice"
+  ],
+  [
+   "Heinrich",
+   "Heinrich Benjamin Ksepka",
+   "notariusz miejski",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1760-09-24"
+ ],
+ "uwagi": "Rozkładówka, s. 320-321 (numeracja atramentem). Wpis zaczyna się na skanie 149 i przechodzi na skan 151. Hasło Annexa Vocationis ad Notariatum stoi na prawym marginesie, tą samą ręką, podane przed pierwszym wierszem załączników. W wierszu 8 prawej strony jedno słowo skreślone (chyba vorzu). Na dole obu stron kustosze (und, sie). Imię i nazwisko notariusza rozdzielone między dwa wiersze (Heinrich / Benjamin Ksepka)."
+}
