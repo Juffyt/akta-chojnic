@@ -1,0 +1,523 @@
+{
+ "skan": 322,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "619",
+   "tekst": [
+    "Mieszczanie | Przedmieszczanie | Robotnicy | Dymy Wielkie | Dymy Małe | Place: wolne | Puste | Płatne | Włoki: wolne | Płatne",
+    "Dalsze opisanie Przedmiast Choynickich",
+    "Nad Jeziorkiem.",
+    "Cegielnia Mieyska. przyktorey Domek",
+    "Adama Ryka krawca domek z ogrodem.",
+    "Esaiasza Semfy Ławnika Gorzalnia, wktorey nie palą.",
+    "Macieia Maszki robotnika domek. z ogrodem",
+    "Marcina Cadacha domek z ogrodem",
+    "Hoffmana Szewca domek z ogrodem.",
+    "Michała Kupisza Raycy Gorzalnia.",
+    "Nieb. Jana Wilhelmy Hylleia Ławnika Wdowy Gorzalnia",
+    "Teyze Wdowy Domek z ogrodem.",
+    "Davida Henryka Mende Powroznika domek z ogrodem.",
+    "Jerzego Lessego ~~Ławnika~~ Raycy domek z ogrodem.",
+    "Jerzego Abrahama Mozolfa Ławnika domek z ogrodem.",
+    "Przedmiescie za Bramą Gdanską.",
+    "Polewey stronie Goscinca Gdanskiego.",
+    "Jana Woyciecha Klewerta Raycy mielcuch.",
+    "Karczma Jezuicka.",
+    "Samula Jonasza rzeznika Gorzalnia.",
+    "Jana Jerzego Ewerbeka z Krysz. Szplitgarbem[?] ~~gorzalnia~~ mielcuch.",
+    "Michała Kupisza pusty plac na ktorym mielcuch stoiał",
+    "Isaaka Goedtki Prezydenta Mielcuch z ogrodem.",
+    "Poprawey stronie Goscinca Gdanskiego.",
+    "Cmientarz Luterski.",
+    "Isaaka Goedtki Prezydenta Karczma z Goscincem.",
+    "Karczma z goscincem do Probostwa naleząca przyktorey domek",
+    "naktorych mieyscach przedtym był Szpital Katolicki.",
+    "przytym, Pusty Plac z Bozą męką, na ktorym był",
+    "przedtym Koscioł S. Jerzego.",
+    "Dwa place puste Esaiasza Semfy Fabarza na kto-",
+    "rych mielcuchy stoiały.",
+    "Macieia y Jeremiasza Lessego Mielcuch.",
+    "Esaiasza Semfy Farbarnia.",
+    "Trzy puste place na ktorych mielcuchy stoiały.",
+    "Krysztofa Kochy Ławnika mielcuch przy Bramie Gdansk[...]",
+    "Przy Kaminskiey drodze na stronie od Południa.",
+    "Domek z ogrodem do Probostwa nalezący.",
+    "Jakuba Königa Ławnika Gorzalnia.",
+    "Jana Jerzego Ewerbeka Gorzalnia.",
+    "Tegoz Karczma z Goscincem.",
+    "Na stronie Pułnocney Stodoły y dwa Wietraki mieysk[...]",
+    "Przedmiescie za Bramą Mnichowską.",
+    "Za mostym na stronie wchodniey, Andrzeia Seeliga Farbarn[...]",
+    "Szymona Pahnki Woyta Gorzalnia.",
+    "na stronie od zachodu Ogrod Macieia Lessego Burmistr[...]",
+    "Ku południowi. Koscioł y Klasztor XX. Augustyanow. Przy",
+    "ktorym mieszkancow do tychze Xięzy nalezących. 9.",
+    "Natymze Przedmiesciu jeszcze się ~~[...]~~ domki znaydują",
+    "Robotnika domek",
+    "Wdowy nieboz. Kleynkiego robotnika Domek",
+    "Michała Kupisza domek z ogrodem",
+    "Jochyma Starbusza domek z ogrodem",
+    "Piotra Zacherta domek z ogrodem."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "620",
+   "tekst": [
+    "Sumaryusz",
+    "Opisania Miasta J. K. Mci Choynic.",
+    "w Miescie Choynicach znayduie się",
+    "1.) Mieszczanow - - 109.",
+    "2.) Przedmiszczanow - - 27.",
+    "3.) Robotnikow - - 80.",
+    "4.) Dymow wielkich - - 53.",
+    "5.) Dymow małych w miescie 83.",
+    "Dymow na przedmiastach - 77.",
+    "6.) Wolnych placow - - 3.",
+    "7.) Pustych placow w miescie 110.",
+    "Pustych placow na przedmiesciu - 9",
+    "8.) Placow płatnych - - 250.",
+    "9.) Wolnych włok zazywaiących 21.",
+    "10.) Płatnych włok - - 100.",
+    "Robotnicy niemaiący Domow",
+    "1. Andreas Hoffman. | 21. David Wynkelmann.",
+    "2. Bartholomæus Neymann. | 22 Frydryk Teffs.",
+    "3. Dawid Harffgutt. | 23 Jerzy Zebinski.",
+    "4. Jerzy Habermann. | 24. Jerzy Remmer.",
+    "5. Jerzy Berendt. | 25 Jochym Toc.",
+    "6. Bogumiły[?] Neymann. | 26. Jan Klos.",
+    "7. Jakub Koznowski. | 27. Jakub Jahnke.",
+    "8. Jakub Blok. | 28. Jakub Codel.",
+    "9 Jakub Krüger. | 29. Jan Zych.",
+    "10. Marcin Berendt. | 30 Jakub Klawyter.",
+    "11. Ulrich Linde. | 31. Jan Jakub Kohn.",
+    "12. Adam Michel. | 32. Marcin Kop.",
+    "13. Krystyan Meger. | 33. Marcin Fryc.",
+    "14 Krystyan Grünholc. | 34. Maciey Maszke.",
+    "15. Krystyan Kremer. | 35. Michał Bandolin.",
+    "16. Krystyan Lycau. | 36. Paweł Nyc.",
+    "17. Krystyan Lande. | 37. Piotr Borsz.",
+    "18 Krystyan Bandolin. | 38. Piotr Möller.",
+    "19 Krystyan Nyderlage. | 39. Szymon Marchewka.",
+    "20. Daniel Sztuff[?].",
+    "Koniec",
+    "Opisania Miasta J. K. Mści",
+    "Choynic.",
+    "Von gegenwärtiger Beschreibung ist 1749 d(en) 11. October auf Verlan-",
+    "gen des Hochwohlgebohr(nen) Herrn Eysymąt General Comissarii",
+    "Ihro fürstl. Durchl. des hiesigen Starosten durch den Stadt-",
+    "Notarium Biber, die Copey auf dem Schloße Schlochau, dem-",
+    "selben überreichet worden."
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg i koniec polskiego opisania miasta Chojnic z 1749 r.: przedmieścia Nad Jeziorkiem, za Bramą Gdańską i za Bramą Mnichowską z właścicielami domków, gorzelni, mielcuchów i karczem. Na prawej stronie sumariusz (109 mieszczan, 27 przedmieszczan, 80 robotników, dymy, place, włóki) i lista 39 robotników bez domów. Niemiecka notatka: kopię opisania notariusz Biber wręczył 11 X 1749 na zamku w Człuchowie komisarzowi generalnemu starosty, Eysymątowi.",
+ "osoby": [
+  [
+   "Adama Ryka",
+   "Adamus Ryk",
+   "krawiec, właściciel domku z ogrodem nad Jeziorkiem",
+   "Chojnice"
+  ],
+  [
+   "Esaiasza Semfy",
+   "Esaias Senff",
+   "ławnik, farbiarz; gorzelnia, farbiarnia i dwa puste place",
+   "Chojnice"
+  ],
+  [
+   "Macieia Maszki",
+   "Mathias Maschke",
+   "robotnik, właściciel domku z ogrodem",
+   "Chojnice"
+  ],
+  [
+   "Marcina Cadacha",
+   "",
+   "właściciel domku z ogrodem (robotnik według rubryki)",
+   "Chojnice"
+  ],
+  [
+   "Hoffmana Szewca",
+   "",
+   "szewc, właściciel domku z ogrodem",
+   "Chojnice"
+  ],
+  [
+   "Michała Kupisza",
+   "Michael Kupisch",
+   "rajca; gorzelnia, pusty plac po mielcuchu, domek z ogrodem",
+   "Chojnice"
+  ],
+  [
+   "Jana Wilhelmy Hylleia",
+   "Joann Wilhelm Hiller",
+   "zmarły ławnik; wdowa po nim ma gorzelnię",
+   "Chojnice"
+  ],
+  [
+   "Teyze Wdowy",
+   "",
+   "wdowa, właścicielka domku z ogrodem",
+   "Chojnice"
+  ],
+  [
+   "Davida Henryka Mende",
+   "",
+   "powroźnik, właściciel domku z ogrodem",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Lessego",
+   "George Lesse",
+   "rajca (skreślone: ławnik), właściciel domku z ogrodem",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Abrahama Mozolfa",
+   "George Abraham Mosolff",
+   "ławnik, właściciel domku z ogrodem",
+   "Chojnice"
+  ],
+  [
+   "Jana Woyciecha Klewerta",
+   "Johann Albert Klevert",
+   "rajca, właściciel mielcucha",
+   "Chojnice"
+  ],
+  [
+   "Samula Jonasza",
+   "",
+   "rzeźnik, właściciel gorzelni",
+   "Chojnice"
+  ],
+  [
+   "Jana Jerzego Ewerbeka",
+   "Joann George Ewerbeck",
+   "współwłaściciel mielcucha; gorzelnia i karczma z gościńcem",
+   "Chojnice"
+  ],
+  [
+   "Krysz. Szplitgarbem[?]",
+   "",
+   "współwłaściciel mielcucha",
+   "Chojnice"
+  ],
+  [
+   "Isaaka Goedtki",
+   "Isaac Gottfried Goedtke",
+   "prezydent; mielcuch z ogrodem i karczma z gościńcem",
+   "Chojnice"
+  ],
+  [
+   "Macieia y Jeremiasza Lessego",
+   "Johann Mathias Lesse",
+   "współwłaściciel mielcucha; niżej jako burmistrz, właściciel ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Jeremiasza Lessego",
+   "Jeremias Lesse",
+   "współwłaściciel mielcucha",
+   "Chojnice"
+  ],
+  [
+   "Krysztofa Kochy",
+   "Ernst Christoph Koch",
+   "ławnik, właściciel mielcucha przy Bramie Gdańskiej",
+   "Chojnice"
+  ],
+  [
+   "Jakuba Königa",
+   "Jacob König",
+   "ławnik, właściciel gorzelni",
+   "Chojnice"
+  ],
+  [
+   "Andrzeia Seeliga",
+   "",
+   "właściciel farbiarni za Bramą Mnichowską",
+   "Chojnice"
+  ],
+  [
+   "Szymona Pahnki",
+   "Simon Gottfried Pahncke",
+   "wójt, właściciel gorzelni",
+   "Chojnice"
+  ],
+  [
+   "Kleynkiego",
+   "",
+   "zmarły robotnik; wdowa po nim ma domek",
+   "Chojnice"
+  ],
+  [
+   "Jochyma Starbusza",
+   "Joachim Starbusch",
+   "właściciel domku z ogrodem",
+   "Chojnice"
+  ],
+  [
+   "Piotra Zacherta",
+   "Peter Zachert",
+   "właściciel domku z ogrodem",
+   "Chojnice"
+  ],
+  [
+   "Andreas Hoffman",
+   "Andreas Hoffman",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Bartholomæus Neymann",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Dawid Harffgutt",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Habermann",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Berendt",
+   "George Berendt",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Bogumiły[?] Neymann",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Jakub Koznowski",
+   "Jacob Koznowski",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Jakub Blok",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Jakub Krüger",
+   "Jacob Krieger",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Marcin Berendt",
+   "Martin Berendt",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Ulrich Linde",
+   "Ulrich Linde",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Adam Michel",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Meger",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Grünholc",
+   "Christian Grünholtz",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Kremer",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Lycau",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Lande",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Bandolin",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Nyderlage",
+   "Kristian Niederlage",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Daniel Sztuff[?]",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "David Wynkelmann",
+   "David Winckelman",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Frydryk Teffs",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Zebinski",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Remmer",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Jochym Toc",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Jan Klos",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Jakub Jahnke",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Jakub Codel",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Jan Zych",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Jakub Klawyter",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Jan Jakub Kohn",
+   "Joann Jacob Kohn",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Marcin Kop",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Marcin Fryc",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Michał Bandolin",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Paweł Nyc",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Piotr Borsz",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Piotr Möller",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Szymon Marchewka",
+   "",
+   "robotnik niemający domu",
+   "Chojnice"
+  ],
+  [
+   "Eysymąt",
+   "",
+   "komisarz generalny starosty, odbiorca kopii opisania",
+   "Człuchów"
+  ],
+  [
+   "Biber",
+   "Christoph Bieber",
+   "notariusz miejski, doręczył kopię opisania",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [
+  "1749-10-11"
+ ],
+ "uwagi": "Ołówkowe numery kart 619 (lewa) i 620 (prawa). Lewa strona to ciąg dalszy tabeli ze skanu 321; pierwszy wiersz odczytu to nagłówki rubryk (pisane pionowo), dwie rubryki bez nagłówka. Znaków w rubrykach nie rozpisano w wierszach, bo przypisanie do wierszy jest miejscami niepewne: „1” w Dymach Małych przy Cegielni, Ryku, Maszkem (także Robotnicy 1), Cadachu (Robotnicy 1), Hoffmanie, wdowie Teyże, Mende, Lessem, Mozolfie, farbiarni Semfy, karczmie Ewerbeka i farbiarni Seeliga; „6” we Włokach wolnych przy karczmie do Probostwa; „2” i „3” w Placach Pustych przy „Dwa place puste” i „Trzy puste place”; gorzelnie i mielcuchy mają same kreski; pięć ostatnich wierszy ma jedynki i krzyżyki, których nie dało się pewnie przypisać; przez rubrykę Płatne biegnie falista linia. Nagłówki działów i podtytuły tą samą ręką. „Mende” dopisane nad wierszem (w innych odczytach powroźnik to David Heinrich Mentzel – tu wyraźnie krótsza forma, formy nie nadano); „Raycy” nad skreślonym „Ławnika”; „mielcuch” nad skreślonym „gorzalnia”; wiersz o pustym placu Kupisza dopisany drobniej; „domek” dopisany pod końcem wiersza. „Semfy” z kreską nad m (Semmfy?); „Hylleia” można też czytać „Hyllcia”; „Fabarza” tak w oryginale. „Szplitgarbem” niepewne (w innych odczytach występuje Christoph Wittgarbe – nie utożsamiano). Marcin Cadach: w innych odczytach jest Christian Zadach, inne imię, formy nie nadano. Końce kilku wierszy lewej strony giną w zszyciu. Prawa strona: lista robotników w dwóch kolumnach (oddzielone „|”); „Bogumiły” poprawiane, „Sztuff” może „Szluff”; imiona polskie w formach ujednoliconych zastąpiono formami z innych odczytów tylko tam, gdzie osoba wydaje się ta sama (Grünholc = Grünholtz, Nyderlage = Niederlage, Krüger = Krieger, Wynkelmann = Winckelman). Punkt 5 i 7 sumariusza obejmują klamrą po dwa wiersze. Notatka niemiecka na dole tą samą ręką (notariusz)."
+}

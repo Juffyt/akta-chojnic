@@ -1,0 +1,712 @@
+{
+ "skan": 326,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "626",
+   "tekst": [
+    "| Pag.",
+    "Bürcke wird ratione Contraventionis Decreto lato gefänglich eingezogen - - | 300[?]",
+    "Bürcke wieder Draheim - - | 181",
+    "Bürcke wieder Draheim - - | 183",
+    "Busch und Drabe contra Pauli - - | 269",
+    "Busch und Drabe wieder Pauli bekommen ein End-Urtheil - - | 271.",
+    "C.",
+    "Chełmowski wieder Starbusch - - | 317",
+    "Chełmowski bekom(m)t ein Gezeugniß - - | 368",
+    "Ciera ein Wald-Knecht wird gestraffet und abgesetzt - - | 148",
+    "Chinaus creditores melden sich - - | 303",
+    "Chinaus Creditores werden angewiesen - - | 380",
+    "Comprich wieder Goetze - - | 363",
+    "Comprich und Goetze vergleichen sich - - | 364",
+    "Conrads Concursus Creditorum - - | 3",
+    "Conrad soll das Bürger-Recht und die Stadt-Schulden erlegen - - | 179.",
+    "Conrad soll das Bürger-Recht erlegen oder in Entstehung deßen die Stadt meiden - - | 202",
+    "Conrad giebt ad rationem des Bürger-Rechts 8 f. - - | 213",
+    "Cubalin wird zum andern mahl verwiesen - - | 252",
+    "Czapski contra Bertram - - | 15.",
+    "Czapski an einem, und Goltzin am andern Theil Decretum - - | 175",
+    "Czapski wieder Fix - - | 355.",
+    "Czarnicki et Lipinski contra Schmiedt - - | 276",
+    "Czarnicki et Lipinski bekommen ein Endurtheil contra Schmied - - | 280",
+    "D.",
+    "Dahlcke verkaufft ein Häußchen an Seelentrost[?] - - | 459",
+    "Dębinski contra Brederborn - - | 472",
+    "Doberstein und Bertramin vergleichen sich wegen einer Schuld - - | 101",
+    "Domachowska vergleichet sich mit ihren Stief-Söhnen - - | 107",
+    "Domachowski verkaufft einen Garten benebst einem Wohnhause an Lesse - - | 224",
+    "Domachowska begiebt sich der Näherheit[?] - - | 225.",
+    "Dorengowski contra Benwitz - - | 468",
+    "Dorengowski contra Benwitz - - | 500",
+    "Draheim verkaufft eine Hufe Landes an John - - | 23",
+    "Dubbermann bekom(m)t ein Gezeugniß - - | 399",
+    "Dubbermanns beschworenes Testimonium - - | 468",
+    "Düring wieder Kunde - - | 119",
+    "Düring wieder Rielmann[?] - - | 120",
+    "Düring verkaufft ein Hauß an Kleben - - | 342",
+    "E.",
+    "Eisentraut wieder die Maurer Zunfft - - | 166",
+    "Engels Hauß wird dem Priester-Wittben-Fisco zur hypothec gegeben - - | 504",
+    "Ewerbecks Servitorat - - | 307",
+    "Ewerbeck wird ein Rahts-Apothecker - - | 308",
+    "Ewerbeck bekom(m)t ein Testimonium wegen der Verwandschafft mit Lessen - - | 467",
+    "F.",
+    "Felschens[?] Verlautbahrung vom verkaufften Silber - - | 147.",
+    "Fetzer verkaufft einen Platz an Schönig - - | 458",
+    "Fix verkaufft eine Hauß-Stelle an Kaschke - - | 137.",
+    "Flatau quietiret Otte über das väterliche Antheil - - | 255.",
+    "Fleischhauer wieder Heydenreich - - | 31",
+    "Frantzdorff contra Tuleh[?] - - | 473",
+    "Freytag contra Müller - - | 153",
+    "G."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "627",
+   "tekst": [
+    "G. | Pag.",
+    "Gaustin[?] wird dem Gerichte übergeben - - | 25",
+    "Gaßmann, der eine Badery[?] anzulegen schuldig, werden von der Wohnstäte[?] contr. 6 f. monathl.",
+    "abgelaßen - - | 60",
+    "Gaßmann wieder Starbusch - - | 333",
+    "Gauert wieder Lessing - - | 136",
+    "Gauert wird auf 100 f. bestrafft - - | 159",
+    "Gauert bekom(m)t eine gerichtl. hypothec in Lessings Güther - - | 215",
+    "Gauert contra Lessing - - | 332",
+    "Gebhard contra matrem - - | 208",
+    "Glegin[?] wird verwiesen - - | 260",
+    "Gliszczynski aliiq(ue) Studiosi contra Neulaufs[?] Benwitz et alios - - | 322",
+    "Goedtcke verkaufft eine Hauß-Stelle an Hohman[?] - - | 129.",
+    "Goedtcke überträgt einen Theil seines Hoff-Raumes Kochen - - | 156",
+    "Goedtcke und Prądzynskie vergleichen sich - - | 357.",
+    "Goedtke verkaufft eine Hauß-Stelle an Zimmermann cum Quietatione. - - | 457",
+    "Goedtke wieder Klatt - - | 466",
+    "Goedtke verkaufft eine halbe Maltz-Hauß-Stelle an Bandolin - - | 470.",
+    "Golnicks Erben quietiren Golnickin über das Erbtheil - - | 374",
+    "Götze verkaufft zwey Hufen Landes an Dega - - | 240",
+    "Grave setzt Achterberge seine Güther zur hypothec - - | 478.",
+    "Gromsch verkaufft zwey Wälle an Ohlböter - - | 388",
+    "H.",
+    "Haasemann wieder das Gewerck der Schneider - - | 40",
+    "Haasemanns Echtschafft[?] mit soloecismis wird denen Acten einverleibet - - | 47",
+    "Haasemanns Geburths-Brief ist in denen Lebrischen[?] Büchern laut dem",
+    "producirten Gezeugniß, so diesen Büchern einverleibet worden, nicht befindlich. - - | 50",
+    "Haase und König werden wegen Fenster u. Abzuges entschieden - - | 102",
+    "Haase wird vom Verdacht wegen des Schoppen[?] Dache loßgezählt - - | 170",
+    "Hahlweg verkaufft ein Hauß an Zielinski - - | 389",
+    "Haßische Erbnehmere quietiren Ludwig Adam - - | 5",
+    "Hennigs Hauß wird denen executoribus legati Feldtiani und denen Vor-",
+    "mündern derer Liebnauischen Erben zur Versicherung gesetzet - - | 82",
+    "Hennig wird von der zugemutheten Unzucht loßgezählt - - | 152",
+    "Hennig und Hilley vergleichen sich - - | 215",
+    "Hecker offerirt seine Servitorats - - | 437",
+    "Herckenrath cassiret eine manifestation - - | 93",
+    "Heyde verkaufft ein Hauß an Höfflich - - | 474.",
+    "Heyde verkaufft eine Hauß-Stelle an Brückner - - | 111.",
+    "Heydenreich contra Bernau - - | 330",
+    "Heydenreich wieder Adam - - | 219",
+    "Heydenreich quietiret Adam über sein mütterl. Antheil - - | 227",
+    "Hilleys Erben quittiren Pauli - - | 285",
+    "Hilleys Erbnehmere vergleichen sich - - | 315",
+    "Hilleys Erben verkauffen zwey Hauß-Stellen an Biber - - | 352",
+    "Hilleyin creditores verkauffen ein Häußchen an Klatt - - | 449",
+    "Hilleyin verkaufft eine halbe Maltz-Hauß-Stelle an Bandolin - - | 470",
+    "Hilley wird wegen Schmäh-Worte gestraffet - - | 99",
+    "Hilleyin Curator - - | 210",
+    "Hilleyin verkaufft ihren Krug an Hilley - - | 211.",
+    "Hilleys Erben vergleichen sich mit Hilleyin - - | 215",
+    "Hilleys Erben contra Pauli - - | 201[?]",
+    "Hilley wieder Zachert - - | 319",
+    "Hirsch wieder Zachert - - | 319",
+    "Hohstadt[?] wieder Starbuschin - - | 275",
+    "I."
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg alfabetycznego indeksu akt cywilnych prywatnych miasta Chojnic: koniec litery B oraz litery C, D, E, F (lewa strona) i G, H (prawa strona). Hasła dotyczą sporów sądowych, ugód, pokwitowań spadkowych, sprzedaży domów, parceli i włók, z numerami stron księgi.",
+ "osoby": [
+  [
+   "Bürcke",
+   "Laurentius Bürcke",
+   "uwięziony za wykroczenie; powód przeciw Draheimowi",
+   "Chojnice"
+  ],
+  [
+   "Draheim",
+   "George Draheim",
+   "pozwany; sprzedaje włókę ziemi",
+   "Chojnice"
+  ],
+  [
+   "Busch",
+   "Daniel Gottlieb Busch",
+   "powód przeciw Pauliemu",
+   "Chojnice"
+  ],
+  [
+   "Drabe",
+   "George Friedrich Drabe",
+   "powód przeciw Pauliemu",
+   "Chojnice"
+  ],
+  [
+   "Pauli",
+   "Gabriel Pauli",
+   "pozwany",
+   "Chojnice"
+  ],
+  [
+   "Chełmowski",
+   "",
+   "powód przeciw Starbuschowi; otrzymuje świadectwo",
+   ""
+  ],
+  [
+   "Starbusch",
+   "Joachim Starbusch",
+   "pozwany",
+   "Chojnice"
+  ],
+  [
+   "Ciera",
+   "Albrecht Ciera",
+   "strażnik leśny ukarany i usunięty",
+   "Chojnice"
+  ],
+  [
+   "Chinaus",
+   "",
+   "dłużnik, którego wierzyciele się zgłaszają",
+   ""
+  ],
+  [
+   "Comprich",
+   "Abraham Comprich",
+   "strona sporu i ugody z Goetzem",
+   ""
+  ],
+  [
+   "Goetze",
+   "Friedrich Goetz",
+   "strona sporu i ugody z Comprichem",
+   ""
+  ],
+  [
+   "Conrads",
+   "George Christian Conrad",
+   "dłużnik (konkurs wierzycieli); ma zapłacić prawo miejskie",
+   "Chojnice"
+  ],
+  [
+   "Cubalin",
+   "Dorothea Cubalin",
+   "wydalona po raz drugi",
+   "Chojnice"
+  ],
+  [
+   "Czapski",
+   "",
+   "strona sporów z Bertramem, Goltzową i Fixem",
+   ""
+  ],
+  [
+   "Bertram",
+   "",
+   "pozwany",
+   ""
+  ],
+  [
+   "Goltzin",
+   "",
+   "strona dekretu",
+   ""
+  ],
+  [
+   "Fix",
+   "Balthasar Fix",
+   "pozwany; sprzedaje parcelę",
+   "Chojnice"
+  ],
+  [
+   "Czarnicki",
+   "",
+   "powód przeciw Schmiedtowi",
+   ""
+  ],
+  [
+   "Lipinski",
+   "Franciscus Lipinski",
+   "powód przeciw Schmiedtowi",
+   ""
+  ],
+  [
+   "Schmiedt",
+   "",
+   "pozwany",
+   ""
+  ],
+  [
+   "Dahlcke",
+   "",
+   "sprzedaje domek",
+   ""
+  ],
+  [
+   "Seelentrost[?]",
+   "",
+   "nabywca domku",
+   ""
+  ],
+  [
+   "Dębinski",
+   "Joann Dębinski",
+   "powód",
+   ""
+  ],
+  [
+   "Brederborn",
+   "Beniamin Brederborn",
+   "pozwany",
+   ""
+  ],
+  [
+   "Doberstein",
+   "",
+   "strona ugody o dług",
+   ""
+  ],
+  [
+   "Bertramin",
+   "",
+   "strona ugody o dług",
+   ""
+  ],
+  [
+   "Domachowska",
+   "Domachowska",
+   "zawiera ugodę z pasierbami; zrzeka się prawa bliższości",
+   "Chojnice"
+  ],
+  [
+   "Domachowski",
+   "",
+   "sprzedaje ogród z domem mieszkalnym",
+   "Chojnice"
+  ],
+  [
+   "Lesse",
+   "",
+   "nabywca ogrodu z domem",
+   ""
+  ],
+  [
+   "Dorengowski",
+   "Adam Dorengowski",
+   "powód",
+   ""
+  ],
+  [
+   "Benwitz",
+   "",
+   "pozwany",
+   ""
+  ],
+  [
+   "John",
+   "Samuel John",
+   "nabywca włóki ziemi",
+   "Chojnice"
+  ],
+  [
+   "Dubbermann",
+   "Michael Dubberman",
+   "otrzymuje świadectwo",
+   ""
+  ],
+  [
+   "Düring",
+   "",
+   "powód; sprzedaje dom",
+   ""
+  ],
+  [
+   "Kunde",
+   "Andreas Kunde",
+   "pozwany",
+   ""
+  ],
+  [
+   "Rielmann[?]",
+   "",
+   "pozwany",
+   ""
+  ],
+  [
+   "Kleben",
+   "Ernst Erdmann Kleben",
+   "nabywca domu",
+   "Chojnice"
+  ],
+  [
+   "Eisentraut",
+   "",
+   "powód przeciw cechowi murarzy",
+   ""
+  ],
+  [
+   "Engels",
+   "David Engel",
+   "właściciel domu danego w zastaw kasie wdów po duchownych",
+   "Chojnice"
+  ],
+  [
+   "Ewerbecks",
+   "Joann George Ewerbeck",
+   "aptekarz radziecki; serwitorat",
+   "Chojnice"
+  ],
+  [
+   "Lessen",
+   "",
+   "krewny Ewerbecka",
+   ""
+  ],
+  [
+   "Felschens[?]",
+   "",
+   "oświadczenie o sprzedanym srebrze",
+   ""
+  ],
+  [
+   "Fetzer",
+   "David Fetzer",
+   "sprzedaje plac",
+   "Chojnice"
+  ],
+  [
+   "Schönig",
+   "David Wilhelm Schöning",
+   "nabywca placu",
+   "Chojnice"
+  ],
+  [
+   "Kaschke",
+   "Friedrich Kaschke",
+   "nabywca parceli",
+   "Chojnice"
+  ],
+  [
+   "Flatau",
+   "",
+   "kwituje Ottego z części ojcowskiej",
+   ""
+  ],
+  [
+   "Otte",
+   "",
+   "pokwitowany",
+   ""
+  ],
+  [
+   "Fleischhauer",
+   "",
+   "powód",
+   ""
+  ],
+  [
+   "Heydenreich",
+   "Joann Gottfried Heydenreich",
+   "pozwany; powód przeciw Bernauowi i Adamowi",
+   "Chojnice"
+  ],
+  [
+   "Frantzdorff",
+   "Christoph Frantzdorff",
+   "powód",
+   ""
+  ],
+  [
+   "Tuleh[?]",
+   "",
+   "pozwany",
+   ""
+  ],
+  [
+   "Freytag",
+   "Joann Freytag",
+   "powód",
+   ""
+  ],
+  [
+   "Müller",
+   "",
+   "pozwany",
+   ""
+  ],
+  [
+   "Gaustin[?]",
+   "",
+   "przekazana sądowi",
+   ""
+  ],
+  [
+   "Gaßmann",
+   "Joann Diedrich Gaßmann",
+   "ma założyć łaźnię; powód przeciw Starbuschowi",
+   "Chojnice"
+  ],
+  [
+   "Gauert",
+   "Johan David Gauert",
+   "strona sporu z Lessingiem; ukarany grzywną 100 fl.",
+   "Chojnice"
+  ],
+  [
+   "Lessing",
+   "Emanuel Lessing",
+   "pozwany; hipoteka na jego dobrach",
+   "Chojnice"
+  ],
+  [
+   "Gebhard",
+   "Gustav Christian Gebhard",
+   "powód przeciw matce",
+   ""
+  ],
+  [
+   "Glegin[?]",
+   "",
+   "wydalona",
+   ""
+  ],
+  [
+   "Gliszczynski",
+   "Franciscus Gliszczynski",
+   "student, powód",
+   ""
+  ],
+  [
+   "Goedtcke",
+   "Isaac Gottfried Goedtke",
+   "sprzedaje parcele; strona ugody i sporu",
+   "Chojnice"
+  ],
+  [
+   "Hohman[?]",
+   "",
+   "nabywca parceli",
+   ""
+  ],
+  [
+   "Kochen",
+   "Ernst Christoph Koch",
+   "otrzymuje część podwórza",
+   "Chojnice"
+  ],
+  [
+   "Prądzynskie",
+   "",
+   "strona ugody z Goedtckem",
+   ""
+  ],
+  [
+   "Zimmermann",
+   "David Zimmerman",
+   "nabywca parceli",
+   "Chojnice"
+  ],
+  [
+   "Klatt",
+   "Martin Klatt",
+   "pozwany; nabywca domku",
+   "Chojnice"
+  ],
+  [
+   "Bandolin",
+   "Martin Bandolin",
+   "nabywca połowy parceli słodowni",
+   "Chojnice"
+  ],
+  [
+   "Golnicks",
+   "",
+   "spadkodawca",
+   ""
+  ],
+  [
+   "Golnickin",
+   "",
+   "pokwitowana z działu spadku",
+   ""
+  ],
+  [
+   "Götze",
+   "",
+   "sprzedaje dwie włóki ziemi",
+   ""
+  ],
+  [
+   "Dega",
+   "Matthias Dega",
+   "nabywca dwóch włók",
+   ""
+  ],
+  [
+   "Grave",
+   "Joann Grave",
+   "zastawia dobra Achterbergowi",
+   "Chojnice"
+  ],
+  [
+   "Achterberge",
+   "Friederich Achterberg",
+   "wierzyciel hipoteczny",
+   ""
+  ],
+  [
+   "Gromsch",
+   "",
+   "sprzedaje dwa wały",
+   ""
+  ],
+  [
+   "Ohlböter",
+   "",
+   "nabywca dwóch wałów",
+   ""
+  ],
+  [
+   "Haasemann",
+   "",
+   "strona sporu z cechem krawców",
+   ""
+  ],
+  [
+   "Haase",
+   "",
+   "strona rozstrzygnięcia o okno i odpływ; uwolniony od podejrzenia",
+   ""
+  ],
+  [
+   "König",
+   "Jacob König",
+   "strona rozstrzygnięcia o okno i odpływ",
+   "Chojnice"
+  ],
+  [
+   "Hahlweg",
+   "",
+   "sprzedaje dom",
+   ""
+  ],
+  [
+   "Zielinski",
+   "George Zielinski",
+   "nabywca domu",
+   "Chojnice"
+  ],
+  [
+   "Ludwig Adam",
+   "Ludwig Adam",
+   "pokwitowany przez spadkobierców Haßego",
+   "Chojnice"
+  ],
+  [
+   "Hennigs",
+   "",
+   "właściciel domu danego na zabezpieczenie; uwolniony od zarzutu nierządu",
+   ""
+  ],
+  [
+   "Hilley",
+   "",
+   "strona ugód i sporów; ukarany za obelgi",
+   ""
+  ],
+  [
+   "Hilleyin",
+   "",
+   "sprzedaje karczmę i połowę parceli słodowni; ma kuratora",
+   ""
+  ],
+  [
+   "Hecker",
+   "Daniel Conrad Hecker",
+   "ofiaruje serwitorat",
+   "Chojnice"
+  ],
+  [
+   "Herckenrath",
+   "Joannes Wilhelmus Herckenrath",
+   "unieważnia manifestację",
+   ""
+  ],
+  [
+   "Heyde",
+   "",
+   "sprzedaje dom i parcelę",
+   ""
+  ],
+  [
+   "Höfflich",
+   "Franciscus Höflich",
+   "nabywca domu",
+   "Chojnice"
+  ],
+  [
+   "Brückner",
+   "Henricus Jodocus Brückner",
+   "nabywca parceli",
+   "Chojnice"
+  ],
+  [
+   "Bernau",
+   "Daniel Bernau",
+   "pozwany",
+   ""
+  ],
+  [
+   "Biber",
+   "",
+   "nabywca dwóch parceli",
+   ""
+  ],
+  [
+   "Zachert",
+   "Peter Zachert",
+   "pozwany",
+   ""
+  ],
+  [
+   "Hirsch",
+   "",
+   "powód",
+   ""
+  ],
+  [
+   "Hohstadt[?]",
+   "",
+   "powód",
+   ""
+  ],
+  [
+   "Starbuschin",
+   "",
+   "pozwana",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Ołówkowe numery kart 626 (lewa) i 627 (prawa). Indeks w rubrykach hasło | Pag.; kropkowane linie oddano jako „- -”. Litery działów tą samą ręką; u dołu stron kustosze „G.” i „I.”. Na prawej stronie numery stoją nieco niżej lub wyżej niż wiersze – przypisano je po kolei (liczba haseł i numerów się zgadza: 20 w dziale G, 30 w dziale H). Numer „300” przy pierwszym haśle zamazany (może skreślony). Hasło „Gauert contra Lessing 332” dopisane drobniej między wierszami; „cum Quietatione” dopisane ciemniejszym atramentem tą samą ręką. Numer przy „Hilleys Erben contra Pauli”: środkowa cyfra niewyraźna (201, 261 lub 281). Niepewne nazwiska: „Seelentrost”, „Rielmann” (może „Kielmann”), „Tuleh” (drobne, z poprawką), „Gaustin” (może „Gauertin”), „Glegin”, „Hohman”, „Hohstadt”, „Neulaufs”. „Felschens”: inicjał wygląda jak w „Fetzer” i hasło stoi w dziale F; to zapewne ta sama osoba, którą na skanie 325 (hasło „Abraham ein Jude contra Selsch”, s. 135) i we wcześniejszych odczytach (skany 077, 083: Friedrich Selsch) czytano „Selsch” – formy nie nadano. Niepewne słowa: „Näherheit”, „Badery”, „Wohnstäte” (może „Monats”), „Echtschafft” (może „Lehrzeugniß”), „Lebrischen”, „Schoppen”. Formy osób według wcześniejszych odczytów tych samych spraw; gdzie w aktach występuje kilka osób o tym nazwisku (Chełmowski, Czapski, Dahlcke, Düring, Benwitz, Schmiedt, Otte, Fleischhauer, Müller, Hennig, Hilley, Haase/Haasemann, Ohlböter, Hirsch, Lesse), formy nie nadano. „Goedtcke”/„Goedtke”, „Schmiedt”/„Schmied”, „Goetze”/„Götze” – tak w oryginale. „Biber” – być może notariusz Christoph Bieber."
+}

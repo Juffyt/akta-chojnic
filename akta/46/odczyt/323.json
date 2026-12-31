@@ -1,0 +1,115 @@
+{
+ "skan": 323,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "620v",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "621",
+   "tekst": [
+    "Index Actuum Civitatis Conicensis",
+    "publicorum, secundum Alphabeti",
+    "ordinem.",
+    "A. | Pag.",
+    "Accise vom Wein - - | 521.",
+    "Accise vom Meht - - | 521.",
+    "Accise vom fremden Bier - - | 521.",
+    "Accise-Zettul über ¼ Maltz, soll nur einmahl im Mohnath ertheilet werden | 521",
+    "B.",
+    "Brandtwein-Brenner werden vereydet - - | 225",
+    "Bürger-Recht wird gewonnen - - | 73",
+    "Bürger-Recht wird gewonnen - - | 127",
+    "Bürger-Recht wird gewonnen - - | 232",
+    "Bürger-Recht wird gewonnen - - | 285",
+    "Bürger-Recht wird gewonnen - - | 342",
+    "Bürger-Recht wird gewonnen - - | 407.",
+    "Bürger-Recht wird gewonnen - - | 421",
+    "Bürger-Recht wird gewonnen - - | 425",
+    "Bürger-Recht wird gewonnen - - | 457",
+    "C.",
+    "Candidaten zur Priester-Wahl werden bestimet - - | 393.",
+    "Cantzel in der Kirche zur Heil. Dreyfaltigkeit, soll Krafft[?] verfertigen - - | 450.",
+    "Conitzer-Plenipotentz-Städte vereinigen sich über gewiße vom Direct. übersandte puncta | 336.",
+    "F.",
+    "Fleischer-Gewerck wird eine dreymohnathliche Accise erlaßen - - | 207",
+    "Fleischer-Gewercks-Gerichte werden nach dem Stadt-Gericht überschlagen - | 212",
+    "G.",
+    "Gawarecki wird vom Recht bevollmächtiget eine Sum(m)e we-",
+    "gen derer alhier gestandenen Ulanen zu heben - - | 270.",
+    "Georgische Testament-Geld wird auf die Stadt locirt - - | 282",
+    "Gerichts-Kühr wird gehalten - - | 425",
+    "Gerichts-Meinung auf gewiße von der dritten Ordnung übergebene puncta | 518",
+    "Giegel wird dem Lützau verarendiret - - | 42",
+    "Giegel wird dem Lützau verarendiret - - | 284",
+    "Gräntzstein zwischen dem Mönchen- und Stadt-Grunde wird an den gehörigen Ort gebracht | 150.",
+    "H.",
+    "Hanisch wird zum hiesigen Pastore beruffen - - | 411",
+    "Hanischen-an(n)exa vocationis - - | 432",
+    "Häuser in der Stadt sollen nach gezogener Schnur gebauet werden - - | 72.",
+    "Hospital Aufseherin wird Hahnin[?] - - | 446",
+    "K.",
+    "Kirchen-Ceremonien Verordnung - - | 430",
+    "Kirchen-Vorsteher zur Heil. Dreyfaltigkeit - - | 426",
+    "Kirchen-Vorsteher zum Heil. Geist - - | 426",
+    "Kirchen-Vorsteher der Pfarre - - | 426",
+    "2. Kopff-Geld von welchem Einheimische freygesprochen werden - - | 41",
+    "1. Knütter wird in Eydes-Pflicht genom(m)en als Wett-Diener - - | 108"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona pusta. Na prawej początek alfabetycznego indeksu akt publicznych miasta Chojnic (litery A–K) z numerami stron księgi: akcyzy, przyjęcia do prawa miejskiego, wybór pastora, dzierżawa folwarku Giegel, kamień graniczny, przełożeni kościołów.",
+ "osoby": [
+  [
+   "Krafft[?]",
+   "",
+   "wykonawca ambony w kościele Św. Trójcy",
+   "Chojnice"
+  ],
+  [
+   "Gawarecki",
+   "Gawarecki",
+   "upoważniony do podjęcia sumy za stacjonujących ułanów",
+   ""
+  ],
+  [
+   "Lützau",
+   "Michael Lützau",
+   "dzierżawca folwarku Giegel",
+   "Igły"
+  ],
+  [
+   "Hanisch",
+   "Andreas Hanisch",
+   "powołany na pastora",
+   "Chojnice"
+  ],
+  [
+   "Hahnin[?]",
+   "",
+   "dozorczyni szpitala",
+   "Chojnice"
+  ],
+  [
+   "Knütter",
+   "Knütter",
+   "sługa sądu wetowego, zaprzysiężony",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Igły"
+ ],
+ "daty": [],
+ "uwagi": "Ołówkowe numery kart: 620v (lewa, strona pusta, widać tylko przebicie pisma z drugiej strony karty) i 621 (prawa). Indeks w dwóch rubrykach: hasło i „Pag.” (strona księgi), oddzielone tu znakiem „|”; kropkowane linie prowadzące oddano jako „- -”. Litery działów (A., B., …) tą samą ręką. Cyfry „2.” i „1.” na lewym marginesie przy dwóch ostatnich hasłach wskazują zamianę kolejności. Niepewne: nazwisko wykonawcy ambony – pismo zatarte (wygląda jak „Kraytz”), odczytano „Krafft” przez porównanie z hasłem „Tauff-Stein … wird von Krafft verfertiget | 450” na skanie 324 (ta sama strona 450; stolarz Michael Krafft), nazwisko dozorczyni szpitala („Hahnin” lub „Hahmin”). „Meht” tak w oryginale (miód pitny). Lützau: forma według innych odczytów (dzierżawca folwarku miejskiego), w indeksie samo nazwisko; podobnie Hanisch."
+}
