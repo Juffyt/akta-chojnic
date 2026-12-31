@@ -29,6 +29,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 - Spis listów krzyżackich o Chojnicach, 1323–1522, na podstawie bazy z Hamburga: [listy-krzyzackie.md](listy-krzyzackie.md). To opis streszczeń, oryginałów nie czytano.
 - Dwa dokumenty Chojniczek, łacina i tłumaczenie: [założenie wsi 1326](dokumenty/1326-10-09-chojniczki.md) i [młyn 1334](dokumenty/1334-mlyn-chojniczki.md).
 - [Podatek z Chojnic i Chojniczek, 1570–1571](dokumenty/1571-podatek-chojnice.md): liczba domów i rzemieślników, łacina i tłumaczenie.
+- [Przepisy przeciwpożarowe z 1748](dokumenty/1748-przepisy-przeciwpozarowe.md): tekst niemiecki z wydania z 2025, tłumaczenie i spis 100 robotników.
 - Trzynaście tur szukania źródeł i audyt: [na-pozniej.md](na-pozniej.md), wybór w [co-warto.md](co-warto.md), rzeczy bez skanów w [bez-skanow.md](bez-skanow.md).
 - [do-zdobycia.md](do-zdobycia.md): zbiór rzeczy do samodzielnego zdobycia, z numerami i kolejnością.
 - Kontrola prac Kuby 28 grudnia: cztery fragmenty porównane ze skanami, bez błędów. Najmniej pewna jest jednostka 82. Żadnego jego odczytu nie sprawdził jeszcze człowiek.
@@ -44,11 +45,11 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 7. **Wizytacja z lat 1652–1653**, druk w domenie publicznej, trzy części: [do-zdobycia.md](do-zdobycia.md#pelplin-archiwum-diecezjalne). Znaleźć strony o Chojnicach i zdecydować, czy je przepisać.
 8. **Źródła miejscowe:** zapytać muzeum, farę i parafie w okolicy, potem Pelplin o gotowe skany. Lista: [do-zdobycia.md](do-zdobycia.md#chojnice-na-miejscu). Maile wysyła właściciel.
 9. **Reszta książki Panskego** „Handfesten der Komturei Schlochau” z 1921, ponad 170 dokumentów ([Polona](https://polona.pl/item-view/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc?page=0)). Zacząć od przywileju miasta Chojnic, potem młyny, Pawłowo, Nowa Cerkiew i Ostrowite.
-10. **Sprawdzenie przez człowieka:** teksty z [1326](dokumenty/1326-10-09-chojniczki.md), [1334](dokumenty/1334-mlyn-chojniczki.md) i [1570–1571](dokumenty/1571-podatek-chojnice.md) porównać ze skanami.
+10. **Sprawdzenie przez człowieka:** teksty z [1326](dokumenty/1326-10-09-chojniczki.md), [1334](dokumenty/1334-mlyn-chojniczki.md), [1570–1571](dokumenty/1571-podatek-chojnice.md) i [1748](dokumenty/1748-przepisy-przeciwpozarowe.md) porównać ze skanami lub drukiem.
 11. **Zapytać archiwum w Gdańsku** o średniowieczną księgę przywilejów Chojnic i Człuchowa (dawniej „Abt. 3 Nr. 1”) i jej odpis z Królewca („Ordensfoliant 90”). Maila wysyła właściciel.
 12. **Wybrać i zamówić w Berlinie** najciekawsze listy krzyżackie z [listy](listy-krzyzackie.md).
 13. **Do przepisania z [dwunastego szukania](na-pozniej.md#dwunaste-szukanie-źródła-wydane-drukiem):** opis Chojnic Goldbecka z 1789 (półtorej strony), wzmianki z rachunków krzyżackich 1399–1409, nazwiska studentów z Królewca. Dokończyć też szukanie umowy o Chojniczki z 1344.
-14. **Zbiór praw Chojnic we Frankfurcie nad Menem**, 1745–1755: [szczegóły](na-pozniej.md#trzynaste-szukanie-przypisy-współczesnych-prac). Zapytać instytut o skan, maila wysyła właściciel. Na prośbę przepisać wydane przepisy przeciwpożarowe z 1748 (wolna licencja).
+14. **Zbiór praw Chojnic we Frankfurcie nad Menem**, 1745–1755: [szczegóły](na-pozniej.md#trzynaste-szukanie-przypisy-współczesnych-prac). Zapytać instytut o skan, maila wysyła właściciel. Przepisy przeciwpożarowe z 1748 są już przepisane z druku; rękopis pomógłby sprawdzić nazwiska.
 
 ## Ustalenia
 

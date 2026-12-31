@@ -421,7 +421,7 @@ Samych archiwaliów z tej listy nie oglądano. Sygnatury są przepisane z przypi
 Zebrał go Christian Weber, piekarz i ławnik z Chojnic. Dokumenty pochodzą z lat 1745–1755.
 Leży w Max-Planck-Institut für Rechtsgeschichte und Rechtstheorie, sygn. 2/Dt/9/Ag/365/Q/R, bez numerów stron. Są w nim:
 
-- przepisy przeciwpożarowe z 1748, z nazwiskami mieszczan i ich zadaniami przy pożarze: [wydane drukiem w 2025](https://doi.org/10.4467/20844131KS.25.041.23078) przez A. Gierszewskiego i P. Kitowskiego na licencji CC BY 4.0, więc ten tekst wolno przepisać z podaniem autorów;
+- przepisy przeciwpożarowe z 1748, z nazwiskami mieszczan i ich zadaniami przy pożarze: [wydane drukiem w 2025](https://doi.org/10.4467/20844131KS.25.041.23078) przez A. Gierszewskiego i P. Kitowskiego na licencji CC BY 4.0, [przepisane z tłumaczeniem](dokumenty/1748-przepisy-przeciwpozarowe.md);
 - odpis przepisów o opiece nad sierotami z 1727: [omówienie P. Kitowskiego, 2013](https://pressto.amu.edu.pl/index.php/cph/article/download/16292/16127/32971). Dwa inne odpisy są w jednostkach 53 i 55 w Bydgoszczy;
 - prawdopodobnie także wilkierz, czyli zbiór przepisów miasta, z 1755. Ci sami autorzy zapowiadają jego wydanie.
 
