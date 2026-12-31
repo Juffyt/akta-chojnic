@@ -80,6 +80,7 @@ Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md). Co zd
 [Uppenkamp, historia Chojnic, 1873](ksiazki/uppenkamp-1873/README.md): druk z domeny publicznej, przepisany w całości, osobno od akt.
 
 [Tietz o zdobyciu Chojnic i pokoju z 1466, druk z 1766](ksiazki/tietz-1766/README.md): też przepisany w całości.
+[Rozprawa o wierności Chojnic, ok. 1700](ksiazki/boehm-1700/README.md): najstarsza znana nam praca o dziejach miasta, łacina i tłumaczenie.
 
 ## Dawne gazety
 
