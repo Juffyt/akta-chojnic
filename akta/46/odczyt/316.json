@@ -1,0 +1,74 @@
+{
+ "skan": 316,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "609",
+   "tekst": [
+    "Pomorskim leżącego wielką ruinę y upadek tak ognia iako y wiel[...]",
+    "kich podatkow et variis calamitatibus wyniszczonego, dla kto-",
+    "rych Contingens Pogłownego Ordynaryinego w płaceniu Woy-",
+    "sku Koronnemu ulterius sufficiens bydz nie może, y coraz to mia-",
+    "sto, iako penitus zgorzałe do większey przychodzi Ruiny, zeby",
+    "tedy punktualna y regularna płaca in futurum nieupa-",
+    "dła y Assygnataryusz in suo contingenti niebył zawiedzio-",
+    "ny, adhærendo Justitiæ et Æquitati nakazuie, aby Skarb",
+    "Wojewodztw Pruskich in alleviationem temusz Miastu z Re-",
+    "manentu Pruskiego wszytkich trzech Wojewodztw tamże zna[...]",
+    "duiącego się Summę Złotych Polskich Tysiąc Dwiescie Pięć-",
+    "dziesiąt Dziewięć Groszy trzynascie Pieniąszkow osm",
+    "na co pułroczną Płacą assygnataryuszom zastępo-",
+    "wał. Zaczynaiąc a Ratha Septembris Anni præsen-",
+    "tis millesimi Septingentesimi Quadragesimi Tertii",
+    "do lat zupełnych szesciu Declarationis præsen-",
+    "tis vigore. Ex Actis authenticis Tribunalitiis",
+    "Causarum Fisci Radomiensibus Anni 1743. in",
+    "Thesauro Regni existentibus extracto et extradit[...]",
+    "Varsaviæ die 6. Augusti. 1743. (. Locus Sigilli",
+    "Generalis Thesauri Regni Administratoris.)",
+    "Kicinski Thes: Regni Susc.[?] Notarius mpp. :|",
+    "zwar bekräfftiget wurde; Dieweilen aber, nach dem",
+    "an den Preußischen Schatz geschehenen recours, sich",
+    "erwieß, daß beÿ demselben kein Geld übrig gewesen;",
+    "so muste diese arme Stadt, ohngeachtet ihrer vielfältigen Be-",
+    "mühungen, um dieses zu ihrer Erleichterung in Radom",
+    "gesprochene Decret zur Würcklichkeit zu bringen, die",
+    "Halbiährige Bezahlung, so wie vor dem Brande, dennoch",
+    "vollkömlich tragen, und an die Cron-Garde pro quali-",
+    "bet rata ihr ordinaires quantum zahlen; den würcklichen",
+    "Genuß dagegen dieser declarirten alleviation dem",
+    "Himmel und der künfftigen Zeit anheimstellen."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "609v",
+   "tekst": []
+  }
+ ],
+ "streszczenie": "Koniec wpisanej deklaracji Trybunału Skarbowego Radomskiego dla Chojnic: z powodu ruiny miasta po pożarze skarb województw pruskich ma przez sześć lat, począwszy od raty wrześniowej 1743, dopłacać asygnatariuszom z remanentu pruskiego 1259 zł 13 gr 8 pieniążków do półrocznej płacy pogłównego; wypis wydano w Warszawie 6 sierpnia 1743. Dalej po niemiecku pisarz dodaje, że w skarbie pruskim nie było pieniędzy, więc miasto mimo starań musiało płacić gwardii koronnej pełną ratę jak przed pożarem, a z ulgi nie skorzystało.",
+ "osoby": [
+  [
+   "Kicinski",
+   "",
+   "notariusz (susceptant) skarbu koronnego, podpisał wypis",
+   "Warszawa"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Radom",
+  "Warszawa"
+ ],
+ "daty": [
+  "1743-08-06"
+ ],
+ "uwagi": "Wpis ciągnie się ze skanu 315 (kustosz „Pomorskim”) i kończy się na tej stronie; pisarz tomu: notariusz Christoph Bieber. Prawa strona pusta (ołówkiem „609v”), numery kart ołówkiem. Końce trzech wierszy giną w zszyciu ([...], nie uzupełniano). Kwota słownie: „Tysiąc Dwiescie Pięćdziesiąt Dziewięć Groszy trzynascie Pieniąszkow osm” i data „6. Augusti. 1743” sprawdzone w powiększeniu. Skrót po „Thes: Regni” czytany „Susc.” niepewnie; „Ratha” tak w oryginale. Nazwa miasta na tej stronie nie pada (jest na skanie 315)."
+}

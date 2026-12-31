@@ -1,0 +1,390 @@
+{
+ "skan": 317,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": []
+  },
+  {
+   "strona": "prawa",
+   "karta": "610",
+   "tekst": [
+    "{610}",
+    "Opisanie",
+    "Gruntow, włok y Obywatelow Miasta J. K. Mci Choynic.",
+    "Mieszczanie | Przedmieszczanie | Robotnicy | Dymy wielkie | Dymy małe | Place: wolne | puste | płatne | Włoki: wolne | płatne",
+    "Rynek",
+    "W posrzodku Rynku.",
+    "Koscioł Ewangelicki, przynim Ratusz.",
+    "Kwatera wschodnia Rynku.",
+    "– | – | – | 1 | – | – | – | 1 | 1 | 1 | Jana Wilhelma Hilleya niegdy Ławnika Wdowa",
+    "1 | – | – | – | – | – | 1. | 1 | – | – | Ephraima Bornhäusera Kreditorow #",
+    "# Plac pusty Jana Krysztofa Götze",
+    "2 | – | – | 1 | – | – | – | 1 | – | 1 | Jan Krysztof Götze Introligator.",
+    "3 | – | – | – | 1 | – | – | 1 | – | – | Ernst Erdman Klebe, Powroznik",
+    "4 | – | – | 1 | – | – | – | 1 | – | 1. | Jan Klein Iglarz",
+    "5 | – | – | 1 | – | – | – | 1 | – | – | Jerzy Haase Swiec.",
+    "6 | – | – | 1 | – | – | – | 1 | – | – | Jakub König Ławnik",
+    "Kwatera Południowa.",
+    "7 | – | – | 1 | – | – | – | 1 | – | 3 | Jerzy Lesse Rayca",
+    "– | – | – | 1 | – | – | – | 1 | – | – | nieb. Jana Lucyndra Szewca Wdowa. mało co ztyłu budowany.",
+    "8 | – | – | – | – | – | – | – | – | – | Marcin Lucynder Szewc u matki wzwyż wyrażoney się bawiący.",
+    "Davida Mosanskiego Szewca pusty Plac [...]",
+    "9 | – | – | – | – | – | 1 | 1 | – | – | Daniel Andrzey Seelig Farbarz w farbarni mieszkaiący.",
+    "10 | – | – | 1 | – | – | – | 1 | – | – | Szymon Gottfryd Pahnke apothekarz y Woyt.",
+    "11 | – | – | 1 | – | – | – | 1 | – | – | Daniela Conrada Hekiera Apothekarza z przodku pobudowany.",
+    "12 | – | – | 1 | – | – | – | 1 | – | 3 | Jan Maciey Lesse Burmistrz.",
+    "13 | – | – | 1 | – | – | – | 1 | – | – | Andrzeia Piotra Punty Cerulika ieszcze nie zewszytkiem pobudo=",
+    "– | – | – | – | – | – | – | – | – | – | wany.",
+    "14 | – | – | 1 | – | – | – | 1 | – | – | Jan Fryderyk Felsch Piekarz Starszy Cechu piekarskiego.",
+    "Kwatera od Zachodu.",
+    "15 | – | – | 1 | – | – | – | 1 | – | – | Karola Gottfryda Ryckerta parukarza Kredytorow. Gdzie tylko w przodku mała„",
+    "– | – | – | – | – | – | – | – | – | – | Jzdebka iest.",
+    "16 | – | – | – | 1 | – | – | 1 | – | – | Davida Henryka Mencla powroznika. Gdzie także tyl„",
+    "– | – | – | – | – | – | – | – | – | – | „ko w przodku mała izdebka pobudowana",
+    "17 | – | – | – | – | – | 1. | 1 | 1 | 2 | Samula Johna Rzeznika, ktory się buduię.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Jerzego Marcina Nyza[?] Kredytorow.",
+    "18 | – | – | 1 | – | – | – | 1 | – | – | Marcina Kohlsa Burmistrza. w przodku tylko pobudowany.",
+    "19 | – | – | 1 | – | – | – | 1 | – | – | Jan Michał Weller Kongisarz[?].",
+    "20 | – | – | 1 | – | – | – | 1 | – | – | Jan Bogumiły Klein materialista",
+    "21 | – | – | 1 | – | – | – | 1 | – | – | Jan Jerzy Ewerbek Apothekarz y Ławnik.",
+    "Kwatera Pułnocna.",
+    "22 | – | – | 1 | – | – | – | 1 | – | – | Adam Ryk Starszy Cechu Krawieckiego, u ktorego mieszka",
+    "– | – | – | – | – | – | – | – | – | – | Michał Krafft Stolarz.",
+    "23 | – | – | 1 | – | – | – | 1 | – | – | Frydryk Achterberg Swiec y Ławnik",
+    "24 | – | – | 1 | – | – | – | 1 | 2 | – | Krysztof Szplittgarbe Ławnik Suknem handluiący.",
+    "– | – | – | 1 | – | – | – | 1 | – | – | Jana Fryderyka Pechbrenera niegdy Raycy wdowa. Niewcale wybudowany.",
+    "– | – | – | 1 | ~~1~~ | ~~1~~ | – | – | – | – | Jan Daniel Hewelke Minister Luterski. Domostwo mieyskie.",
+    "– | – | – | 1 | ~~[...]~~ | ~~1~~ | – | – | – | – | Valentyn Wiwek Minister emeritus Luterski. Jego własne Domostwo.",
+    "– | – | – | 1 | – | – | – | 1 | – | – | Filipa Jakuba Fyszera niegdy Ławnika Wdowa.",
+    "– | – | – | – | – | – | 2 | 2 | – | – | Dwa puste place do miasta należące. +",
+    "25 | – | – | 1 | – | – | ~~[...]~~ | 1 | – | – | Ephraima Fleyszhauera Gozdziarza.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Esaiasza Semfy Farbarza y Ławnika.",
+    "26 | – | – | – | 1 | – | – | 1 | – | – | Jakub Cwiekowski Smuklerz, w tyle ieszcze nie pobudował, gdzie uliczka idzie na nowe",
+    "– | – | – | – | – | – | – | – | – | – | miasto.",
+    "Ulica Cztuchowska z Rynku do bramy Cztuchowskiey idąca.",
+    "Na Stronie od Południa.",
+    "27 | – | – | 1 | – | – | – | 1 | – | 2 | Isaac Gottfried Goedtke Konsyliarz J. K. Mci y Præzydent.",
+    "28 | – | – | ~~+~~ | – | – | 1 | 1 | – | – | Jana Abrahama Römera Introligatora pusty plac.",
+    "29 | – | – | 1 | – | – | – | 1 | 1 | 1 | Piotr Szmitt Kotlarz.",
+    "30 | – | – | 1 | – | – | – | 1 | – | 3. | Ernst Krysztof Koch powroznik y Ławnik.",
+    "31 | – | – | 1 | – | – | – | 1 | – | 4 | Jan Woyciech Klevert Rayca, ieszcze nie ze wszytkim pobudo=",
+    "– | – | – | – | – | – | – | – | – | – | wał.",
+    "32 | – | – | 1 | – | – | – | 1 | – | – | Piotr Zachert Podstrzygac, w tyle tylko pobudował.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | nieb. Jana Worlemana Woyta Kredytorow pusty plac -",
+    "– | – | – | 1 | – | – | – | 1 | – | 2 | nieb. Jerzego Wernera Ławnika Wdowa.",
+    "33 | – | – | 1 | – | – | – | 1 | – | – | David Wilhelm Szönig podstrzygacz y Ławnik ieszcze nie ze",
+    "– | – | – | – | – | – | – | – | – | – | wszytkiem pobudował",
+    "34 | – | – | – | 1 | – | – | 1 | – | – | Jakub Bonin Piekarz.",
+    "35 | – | – | – | 1 | – | – | 1 | – | – | Krysztoff Francdorff Piekarz.",
+    "36 | – | – | – | 1 | – | – | 1 | – | – | Michał Gromsz, Kapelusznik.",
+    "Na stronie od Pułnocy."
+   ]
+  }
+ ],
+ "streszczenie": "Początek „Opisania gruntów, włók i obywateli miasta Chojnic”: tabela domów (dymów wielkich i małych), placów i włók z nazwiskami właścicieli i mieszkańców. Rynek (kościół ewangelicki i ratusz pośrodku, kwatery wschodnia, południowa, zachodnia i północna) oraz południowa strona ulicy Człuchowskiej; mieszczanie numerowani 1–36. Wiele domów po pożarze jeszcze niedobudowanych, są puste place.",
+ "osoby": [
+  [
+   "Jana Wilhelma Hilleya",
+   "Joann Wilhelm Hilley",
+   "ławnik (nieżyjący); wdowa ma dom w Rynku",
+   "Chojnice"
+  ],
+  [
+   "Ephraima Bornhäusera",
+   "Ephraim Bornhäuser",
+   "pusty plac jego wierzycieli",
+   "Chojnice"
+  ],
+  [
+   "Jan Krysztof Götze",
+   "Joann Christoph Götze",
+   "introligator, mieszczanin; ma też pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Ernst Erdman Klebe",
+   "Ernst Erdmann Kleben",
+   "powroźnik, mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Jan Klein",
+   "Jan Klein",
+   "iglarz, mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Haase",
+   "George Haase",
+   "szewc, mieszczanin",
+   "Chojnice"
+  ],
+  [
+   "Jakub König",
+   "Jacob König",
+   "ławnik",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Lesse",
+   "George Lesse",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Jana Lucyndra",
+   "Jan Lucynder",
+   "szewc (nieżyjący); wdowa ma dom",
+   "Chojnice"
+  ],
+  [
+   "Marcin Lucynder",
+   "Marcin Lucynder",
+   "szewc, mieszka u matki",
+   "Chojnice"
+  ],
+  [
+   "Davida Mosanskiego",
+   "David Mosanski",
+   "szewc, właściciel pustego placu",
+   "Chojnice"
+  ],
+  [
+   "Daniel Andrzey Seelig",
+   "Daniel Andrzey Seelig",
+   "farbiarz, mieszka w farbiarni",
+   "Chojnice"
+  ],
+  [
+   "Szymon Gottfryd Pahnke",
+   "Simon Gottfried Pahncke",
+   "aptekarz i wójt",
+   "Chojnice"
+  ],
+  [
+   "Daniela Conrada Hekiera",
+   "Daniel Conrad Hecker",
+   "aptekarz, właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "Jan Maciey Lesse",
+   "Johann Mathias Lesse",
+   "burmistrz",
+   "Chojnice"
+  ],
+  [
+   "Andrzeia Piotra Punty",
+   "Andreas Peter Punte",
+   "cyrulik, właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "Jan Fryderyk Felsch",
+   "Friedrich Felsch",
+   "piekarz, starszy cechu piekarskiego",
+   "Chojnice"
+  ],
+  [
+   "Karola Gottfryda Ryckerta",
+   "Carl Gottfried Rückert",
+   "perukarz; dom jego wierzycieli",
+   "Chojnice"
+  ],
+  [
+   "Davida Henryka Mencla",
+   "David Heinrich Mentzel",
+   "powroźnik, właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "Samula Johna",
+   "Samuel John",
+   "rzeźnik, buduje się",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Marcina Nyza[?]",
+   "",
+   "pusty plac jego wierzycieli",
+   "Chojnice"
+  ],
+  [
+   "Marcina Kohlsa",
+   "Martin Kohls",
+   "burmistrz, właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "Jan Michał Weller",
+   "Johann Michael Weller",
+   "mieszczanin (zawód odczytany niepewnie)",
+   "Chojnice"
+  ],
+  [
+   "Jan Bogumiły Klein",
+   "Joann Gottlieb Klein",
+   "materialista (kupiec korzenny)",
+   "Chojnice"
+  ],
+  [
+   "Jan Jerzy Ewerbek",
+   "Joann George Ewerbeck",
+   "aptekarz i ławnik",
+   "Chojnice"
+  ],
+  [
+   "Adam Ryk",
+   "Adamus Ryk",
+   "starszy cechu krawieckiego",
+   "Chojnice"
+  ],
+  [
+   "Michał Krafft",
+   "Michael Krafft",
+   "stolarz, mieszka u Adama Ryka",
+   "Chojnice"
+  ],
+  [
+   "Frydryk Achterberg",
+   "Friederich Achterberg",
+   "szewc i ławnik",
+   "Chojnice"
+  ],
+  [
+   "Krysztof Szplittgarbe",
+   "Christoph Wittgarbe",
+   "ławnik, handluje suknem",
+   "Chojnice"
+  ],
+  [
+   "Jana Fryderyka Pechbrenera",
+   "Joann Friedrich Feehbrenner",
+   "rajca (nieżyjący); wdowa ma dom",
+   "Chojnice"
+  ],
+  [
+   "Jan Daniel Hewelke",
+   "Jan Daniel Hewelke",
+   "duchowny luterański, mieszka w domu miejskim",
+   "Chojnice"
+  ],
+  [
+   "Valentyn Wiwek",
+   "Valentin Wiweg",
+   "duchowny luterański emeryt, własny dom",
+   "Chojnice"
+  ],
+  [
+   "Filipa Jakuba Fyszera",
+   "Philipp Jacob Fischer",
+   "ławnik (nieżyjący); wdowa ma dom",
+   "Chojnice"
+  ],
+  [
+   "Ephraima Fleyszhauera",
+   "Ephraim Fleischhauer",
+   "gwoździarz, właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "Esaiasza Semfy",
+   "Esaias Senff",
+   "farbiarz i ławnik, właściciel pustego placu",
+   "Chojnice"
+  ],
+  [
+   "Jakub Cwiekowski",
+   "Jacob Cwikowski",
+   "szmuklerz",
+   "Chojnice"
+  ],
+  [
+   "Isaac Gottfried Goedtke",
+   "Isaac Gottfried Goedtke",
+   "konsyliarz królewski i prezydent",
+   "Chojnice"
+  ],
+  [
+   "Jana Abrahama Römera",
+   "Jan Abraham Römer",
+   "introligator, właściciel pustego placu",
+   "Chojnice"
+  ],
+  [
+   "Piotr Szmitt",
+   "Piotr Szmitt",
+   "kotlarz",
+   "Chojnice"
+  ],
+  [
+   "Ernst Krysztof Koch",
+   "Ernst Christoph Koch",
+   "powroźnik i ławnik",
+   "Chojnice"
+  ],
+  [
+   "Jan Woyciech Klevert",
+   "Johann Albert Klevert",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Piotr Zachert",
+   "Peter Zachert",
+   "postrzygacz",
+   "Chojnice"
+  ],
+  [
+   "Jana Worlemana",
+   "Jan Worleman",
+   "wójt (nieżyjący); pusty plac wierzycieli",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Wernera",
+   "George Werner",
+   "ławnik (nieżyjący); wdowa ma dom",
+   "Chojnice"
+  ],
+  [
+   "David Wilhelm Szönig",
+   "David Wilhelm Schöning",
+   "postrzygacz i ławnik",
+   "Chojnice"
+  ],
+  [
+   "Jakub Bonin",
+   "Jakub Bonin",
+   "piekarz",
+   "Chojnice"
+  ],
+  [
+   "Krysztoff Francdorff",
+   "Christoph Frantzdorff",
+   "piekarz",
+   "Chojnice"
+  ],
+  [
+   "Michał Gromsz",
+   "Michał Gromsz",
+   "kapelusznik",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [],
+ "uwagi": "Wiersze tabeli zapisano jako: numer w rubryce Mieszczanie | Przedmieszczanie | Robotnicy (R) | Dymy wielkie (Dw) | Dymy małe (Dm) | Place wolne (Pw) | puste (Pp) | płatne (Ppł) | Włoki wolne (Ww) | płatne (Wpł) | tekst; „–” to kreska albo puste pole. Nagłówki rubryk w oryginale pisane pionowo (podane raz, w pierwszym wierszu tabeli). Lewa strona pusta. Nowy wpis (tabela), ciągnie się na skany 318–322; pisarz tomu: notariusz Christoph Bieber, tabela pisana staranniejszym pismem łacińskim. Numer karty {610} ołówkiem. Hasła działów („Rynek”, kwatery, ulice) tą samą ręką. Wiersz „# Plac pusty Jana Krysztofa Götze” i „Davida Mosanskiego Szewca pusty Plac [...]” dopisane drobno między wierszami; znaki Pp1 Ppł1 w wierszu nr 9 (Seelig) należą zapewne do dopisanego placu Mosanskiego. Przekreślone znaki oddano ~~ ~~ (u obu ministrów skreślone w Dymach małych i Placach wolnych, płatnego placu brak). Znak w Włokach płatnych przy wdowie Hilleya zalany, czytany 1. Niepewne: „Nyza[?]” (nazwisko), „Kongisarz[?]” (zawód Wellera). „Samula” i „buduię” tak w oryginale. Zapis różni się od form z innych odczytów: „Szplittgarbe” (tam Christoph Wittgarbe), „Pechbrenera” (tam Joann Friedrich Feehbrenner), „Gromsz” (formy nie zmieniano); przyjęto, że to te same osoby tylko przy dwóch pierwszych. Kustosz: „Na stronie od Pułnocy.”"
+}

@@ -1,0 +1,555 @@
+{
+ "skan": 321,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "617",
+   "tekst": [
+    "{617}",
+    "Opisanie Przedmiast Choynickich.",
+    "miarzanie | Przedmieszczanie | Robotnicy | Dymy wielkie | Dymy małe | Place: wolne | puste | płatne | Włoki: wolne | płatne",
+    "Przedmiescie Cztuchowskie",
+    "Ulica od Bramy Cztuchowskiey do same-",
+    "go Przedmiescia idąca.",
+    "Strona od Południa.",
+    "– | – | – | – | 1 | – | – | 1 | – | 2 | Koserawa[?] Wdowy domek",
+    "– | – | – | – | 1 | – | – | – | – | – | Jakuba Wernera mieszczanina domek.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Korola Fryderyka Loëtzera pusty plac.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Tegoż Dom",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Jer~~zego~~ emiasza Lessy Ławnika Karczma z goscincem.",
+    "Strona Pułnocna",
+    "– | – | – | – | – | – | – | – | – | – | Ogrod.",
+    "– | – | – | – | – | – | – | – | – | – | Koscioł y Hospitale Luterskie.",
+    "Ulica od Bramy Młynskiey do samego przed-",
+    "miescia idąca. Strona Południowa",
+    "– | – | – | – | – | – | – | – | – | – | Trzy Domy do Probostwa należące. przy ktorych",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Marcina Lyndy robotnika domek",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Karczma Jana Woyciecha Klewerta Raycy.",
+    "Strona Pułnocna.",
+    "– | – | 1 | – | 1 | – | – | 1 | – | 1½ | Michała Wernera robotnika Dom",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Andrzeia Piotra Punty Cerulika domek z ogrodem.",
+    "Same przedmiescie Cztuchowskie, na kto-",
+    "rym osiadłosc gburow.",
+    "Strona od Zachodu.",
+    "– | 1 | – | – | 1 | – | – | 1 | – | 2 | Macieia Rywoldta Domek, ktory w służbie brandenburs[...]",
+    "– | 2 | – | – | 1 | – | – | 1 | – | 3 | Michał Doryng.",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Krystyana Loka robotnika domek.",
+    "– | 3 | – | – | 1 | – | – | 1 | – | 1½ | Jerzy Draheim",
+    "– | 4 | – | – | 1 | – | – | 1 | – | 2[?] | Krystyan Zalinski.",
+    "– | 5 | – | – | 1 | – | – | 1 | – | 2½ | Jakub Hahlweg.",
+    "– | 6 | – | – | 1 | – | – | 1 | – | 2½[?] | Jan Renwantz.",
+    "– | – | 1 | – | – | – | 1 | 1 | – | – | Barthol. Szmytta domek na placu pustym.",
+    "– | 7 | – | – | 1 | – | – | 1 | – | 1 | Krystyan Tymyan.",
+    "– | 8 | – | – | 1 | – | – | 1 | ½ | 2 | Marcin Buze.",
+    "– | 9 | – | – | 1 | – | – | 1 | – | 1 | Wawrzeniec Burke.",
+    "– | 10 | – | – | 1 | – | – | 1 | – | 2½ | Jerzy Berendt. ~~exst. [...]~~",
+    "– | 11 | – | – | 1 | – | – | 1 | – | 3½ | Michał Benwitz Szoltys",
+    "– | 12 | – | – | 1 | – | – | 1 | – | 2 | Marcin Neyleyff.",
+    "– | 13 | – | – | 1 | – | – | 1 | – | 2 | Krystyan Reychau",
+    "– | 14 | – | – | 1 | – | – | 1 | – | 3 | Jerzy Renwantz Szoltys.",
+    "– | 15 | – | – | 1 | – | – | 1 | – | 3 | Jakub Hakert.",
+    "– | 16 | – | – | 1 | – | – | 1 | – | 1½ | Woyciech Sänger.",
+    "– | 17 | – | – | 1 | – | – | 1 | 2 | 1½ | Maciey Jsbrenner",
+    "– | 18 | – | – | 1 | – | – | 1 | – | 1 | Michał Berendt.",
+    "– | 19 | – | – | 1 | – | – | 1 | ½ | 1 | Michał Reychau",
+    "– | 20 | – | – | 1 | – | – | 1 | – | 1½ | Franciszek Sängier.",
+    "– | – | – | – | 1 | – | – | 1[?] | ½ | ½ | Karczma Mieyska.",
+    "– | – | 1 | – | 1 | – | – | 1[?] | – | – | Jana Rohdy chałupa.",
+    "– | – | 1 | – | 1 | – | – | 1[?] | – | 1 | Krysztofa Möllera chałupa",
+    "– | 21 | – | – | 1 | – | – | 1[?] | – | ½[?] | Erdmann Szteynka.",
+    "– | – | – | – | 1 | – | – | 1[?] | – | 2 | Krysztofa Klawitra wdowa.",
+    "– | 22 | – | – | 1 | – | – | 1 | – | 1½ | Michał Rywold.",
+    "~~Paweł~~"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "618",
+   "tekst": [
+    "{618}",
+    "Dalsze opisanie Przedmiast",
+    "Choynickich.",
+    "Mieszczanie | Przedmieszczanie | Robotnicy | Dymy wielkie | Dymy małe | Place: wolne | puste | płatne | Włoki: wolne | płatne",
+    "Przedmiescie Cztuchowskie.",
+    "– | 23 | – | – | 1 | – | – | 1 | – | 2 | Jan Berg.",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Jerzego Buchholca chałupa.",
+    "– | – | 1 | – | ~~1~~ | – | 2 | 1[?] | – | – | Dwa puste place, na ktorych Jerzego Grosza chałupa.",
+    "– | 24 | – | – | 1 | – | – | 1 | – | 1½ | Marcin Gieze.",
+    "– | 25 | – | – | 1 | – | – | 1 | – | 1½ | Wawrzyniec Otte",
+    "– | 26 | – | – | 1 | – | – | 1 | – | 2 | Krysztof Berendt. przy ktorym trzy chałupy",
+    "– | – | – | – | – | – | – | – | – | – | do Probostwa należące.",
+    "Strona Południowa.",
+    "– | – | – | – | – | – | – | – | – | – | Jedna chałupa do probostwa należąca.",
+    "– | – | – | – | 1 | – | – | 1 | – | 2 | Domostwo do Miasta należące.",
+    "– | 27 | – | – | 1 | – | – | 1 | – | 1½ | Krystyana Gulgowskiego.",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Macieia Jsbrenera chałupa.",
+    "Strona wschodnia.",
+    "– | – | – | – | – | – | – | – | – | – | Fryderyka Felszy Gorzałnia.",
+    "– | – | – | – | – | – | – | – | – | – | Nieb. Frycyusa Wdowy mielcuch.",
+    "– | – | – | – | – | – | – | – | – | – | Michała Kupisza Raycy mielcuch.",
+    "– | – | – | – | – | – | – | – | – | – | Pawła Semfy Podstrzygacza mielcuch.",
+    "– | – | – | – | – | – | – | – | – | – | Nieb. Wernera Ławnika Wdowy z Szönikiem mielcuch.",
+    "– | – | – | – | – | – | – | – | – | – | Hennyka Kowala z Pechbrennera Wdowo mielcuch.",
+    "– | – | – | – | – | – | – | – | – | – | Jana Woyciecha Klewerta Gorzałnia.",
+    "– | – | – | – | 1 | – | – | – | – | – | Krysztofa Kochy Ławnika Gorzałnia.",
+    "– | – | – | – | 1 | – | – | 1[?] | – | – | Esaiasza Semfy farbarza chałupa.",
+    "– | – | 1 | – | 1 | – | – | 1[?] | – | – | Michała Ryka robotnika domek.",
+    "– | – | 1 | – | 1 | – | – | 1[?] | – | – | Macieia Matulskiego robotnika domek.",
+    "– | – | 1 | – | 1 | – | – | 1[?] | – | – | Krystyana Sztufy[?] domek.",
+    "– | – | 1 | – | 1 | – | – | 1[?] | – | – | Krystyana Meiera robotnika domek.",
+    "– | – | 1 | – | 1 | – | – | 1[?] | – | – | Marcina Jasnocky chałupa. przeciwko ktoremu:",
+    "– | – | – | – | 1 | – | – | 1[?] | – | – | Jerzego Benwitza Wdowy chałupa.",
+    "– | – | – | – | 1 | – | – | 1[?] | – | – | Macieia Lipki Sukcessorow domek, robotnika.",
+    "– | – | 1 | – | 1 | – | – | 1[?] | – | – | Marcina Ryszki robotnika domek",
+    "– | – | – | – | – | – | – | – | – | – | Grunt Jezuicki, na ktorym domek z dwiema izbami, y z ogrodem.",
+    "– | – | – | – | – | – | – | – | – | – | Domek do Probostwa należący z ogrodem.",
+    "– | – | – | – | 1 | – | – | 1[?] | – | – | nieb. Hoffmana Kowala Sukcessorow domek z ogrodem.",
+    "Strona Pułnocna.",
+    "– | – | 1 | – | 1 | – | – | 1[?] | – | – | Adama Rompy[?] robotnika domek.",
+    "– | – | 1 | – | 1 | – | – | 1[?] | – | – | Jakuba Duchrawa[?] robotnika domek",
+    "– | – | – | – | 1 | – | – | 1[?] | – | – | Gabriela Pauli Kredytorow domek.",
+    "Z Bramy Młynskiey ku Pułnocy idąc znayduię się:",
+    "– | – | – | – | 1 | – | – | – | 1[?] | – | Młyn do Słodu.",
+    "Za Mostym Młynskiem idąc ku Pułnocy",
+    "na Stronie od Zachodu.",
+    "– | – | – | – | – | – | – | – | – | – | Hasy Szewca pusta gorzałnia",
+    "– | – | – | – | – | – | – | – | – | – | Jana Macieia Lessego Burmistrza Gorzałnia.",
+    "– | – | – | – | 1 | – | – | – | – | – | Jana Jerzego Ewerbeka Apottekarza domek z ogroden.",
+    "– | – | – | – | 1 | – | – | – | – | – | Ernesta Kleby Powroznika domek z ogrodem.",
+    "– | – | – | – | 1 | – | – | – | – | – | Pawła Semfy domek z ogrodem.",
+    "– | – | – | – | – | – | – | – | – | – | Daniela Bucholca Kredytorow Gorzałna spustoszona.",
+    "Nad Jeziorkien[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Opisanie przedmieść chojnickich, część pierwsza: Przedmieście Człuchowskie. Ulice od Bramy Człuchowskiej i od Bramy Młyńskiej (karczmy, kościół i szpital luterański, domy probostwa), następnie samo przedmieście, „na którym osiadłość gburów”: przedmieszczanie nr 1–27 z liczbą włók płatnych (od ½ do 3½), dwaj sołtysi, karczma miejska, chałupy robotników, gorzelnie i mielcuchy mieszczan, grunt jezuicki, młyn do słodu i zabudowania za mostem młyńskim.",
+ "osoby": [
+  [
+   "Koserawa[?]",
+   "",
+   "domek wdowy",
+   "Chojnice"
+  ],
+  [
+   "Jakuba Wernera",
+   "Jacob Werner",
+   "mieszczanin, domek",
+   "Chojnice"
+  ],
+  [
+   "Korola Fryderyka Loëtzera",
+   "Carl Friedrich Loetzer",
+   "pusty plac i dom",
+   "Chojnice"
+  ],
+  [
+   "emiasza Lessy",
+   "Jeremias Lesse",
+   "ławnik, karczma z gościńcem",
+   "Chojnice"
+  ],
+  [
+   "Marcina Lyndy",
+   "Martin Linde",
+   "robotnik, domek",
+   "Chojnice"
+  ],
+  [
+   "Jana Woyciecha Klewerta",
+   "Johann Albert Klevert",
+   "rajca; karczma, gorzelnia",
+   "Chojnice"
+  ],
+  [
+   "Michała Wernera",
+   "Michael Werner",
+   "robotnik, dom",
+   "Chojnice"
+  ],
+  [
+   "Andrzeia Piotra Punty",
+   "Andreas Peter Punte",
+   "cyrulik, domek z ogrodem",
+   "Chojnice"
+  ],
+  [
+   "Macieia Rywoldta",
+   "Maciey Rywoldt",
+   "przedmieszczanin, w służbie brandenburskiej",
+   "Chojnice"
+  ],
+  [
+   "Michał Doryng",
+   "Michael Döring",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Krystyana Loka",
+   "Krystyan Lok",
+   "robotnik, domek",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Draheim",
+   "George Draheim",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Zalinski",
+   "Christian Zalinski",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Jakub Hahlweg",
+   "Jakub Hahlweg",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Jan Renwantz",
+   "Joann Renwatz",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Barthol. Szmytta",
+   "Barthol. Szmytt",
+   "domek na pustym placu (robotnik)",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Tymyan",
+   "Christian Timian",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Marcin Buze",
+   "Marcin Buze",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Wawrzeniec Burke",
+   "Laurentius Bürcke",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Berendt",
+   "George Berendt",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Michał Benwitz",
+   "Michael Benwitz",
+   "sołtys",
+   "Chojnice"
+  ],
+  [
+   "Marcin Neyleyff",
+   "Martin Neuleuff",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Reychau",
+   "Krystyan Reychau",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Renwantz",
+   "George Renwatz",
+   "sołtys",
+   "Chojnice"
+  ],
+  [
+   "Jakub Hakert",
+   "Jacob Hackert",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Woyciech Sänger",
+   "Albrecht Sänger",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Maciey Jsbrenner",
+   "Maciey Jsbrenner",
+   "gbur (przedmieszczanin); ma też chałupę",
+   "Chojnice"
+  ],
+  [
+   "Michał Berendt",
+   "Michael Berendt",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Michał Reychau",
+   "Michał Reychau",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Franciszek Sängier",
+   "Frantz Sänger",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Jana Rohdy",
+   "Jan Rohde",
+   "chałupa (robotnik)",
+   "Chojnice"
+  ],
+  [
+   "Krysztofa Möllera",
+   "Krysztof Möller",
+   "chałupa (robotnik)",
+   "Chojnice"
+  ],
+  [
+   "Erdmann Szteynka",
+   "Erdmann Steincke",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Krysztofa Klawitra",
+   "Krysztof Klawiter",
+   "wdowa po nim ma domek i włóki",
+   "Chojnice"
+  ],
+  [
+   "Michał Rywold",
+   "Michael Riwold",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Jan Berg",
+   "Jan Berg",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Buchholca",
+   "George Buchholtz",
+   "chałupa (robotnik)",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Grosza",
+   "Jerzy Grosz",
+   "chałupa na dwóch pustych placach (robotnik)",
+   "Chojnice"
+  ],
+  [
+   "Marcin Gieze",
+   "Marcin Gieze",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Wawrzyniec Otte",
+   "Laurentius Otte",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Krysztof Berendt",
+   "Krysztof Berendt",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Krystyana Gulgowskiego",
+   "Christian Gulgowski",
+   "gbur (przedmieszczanin)",
+   "Chojnice"
+  ],
+  [
+   "Fryderyka Felszy",
+   "Friedrich Felsch",
+   "gorzelnia",
+   "Chojnice"
+  ],
+  [
+   "Frycyusa",
+   "",
+   "nieżyjący; mielcuch wdowy",
+   "Chojnice"
+  ],
+  [
+   "Michała Kupisza",
+   "Michael Kupisch",
+   "rajca, mielcuch",
+   "Chojnice"
+  ],
+  [
+   "Pawła Semfy",
+   "Paul Senff",
+   "postrzygacz; mielcuch, domek z ogrodem",
+   "Chojnice"
+  ],
+  [
+   "Wernera",
+   "",
+   "ławnik (nieżyjący); mielcuch wdowy wspólnie z Szönikiem",
+   "Chojnice"
+  ],
+  [
+   "Szönikiem",
+   "",
+   "współwłaściciel mielcucha",
+   "Chojnice"
+  ],
+  [
+   "Hennyka",
+   "",
+   "kowal, współwłaściciel mielcucha",
+   "Chojnice"
+  ],
+  [
+   "Pechbrennera",
+   "",
+   "mielcuch wdowy po nim wspólnie z kowalem Hennykiem",
+   "Chojnice"
+  ],
+  [
+   "Krysztofa Kochy",
+   "Ernst Christoph Koch",
+   "ławnik, gorzelnia",
+   "Chojnice"
+  ],
+  [
+   "Esaiasza Semfy",
+   "Esaias Senff",
+   "farbiarz, chałupa",
+   "Chojnice"
+  ],
+  [
+   "Michała Ryka",
+   "Michael Rick",
+   "robotnik, domek",
+   "Chojnice"
+  ],
+  [
+   "Macieia Matulskiego",
+   "Maciey Matulski",
+   "robotnik, domek",
+   "Chojnice"
+  ],
+  [
+   "Krystyana Sztufy[?]",
+   "",
+   "domek (robotnik)",
+   "Chojnice"
+  ],
+  [
+   "Krystyana Meiera",
+   "Krystyan Meier",
+   "robotnik, domek",
+   "Chojnice"
+  ],
+  [
+   "Marcina Jasnocky",
+   "Martin Jasnocka",
+   "chałupa (robotnik)",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Benwitza",
+   "Jerzy Benwitz",
+   "chałupa wdowy po nim",
+   "Chojnice"
+  ],
+  [
+   "Macieia Lipki",
+   "Maciey Lipka",
+   "robotnik; domek sukcesorów",
+   "Chojnice"
+  ],
+  [
+   "Marcina Ryszki",
+   "Marcin Ryszka",
+   "robotnik, domek",
+   "Chojnice"
+  ],
+  [
+   "Hoffmana",
+   "",
+   "kowal (nieżyjący); domek sukcesorów",
+   "Chojnice"
+  ],
+  [
+   "Adama Rompy[?]",
+   "",
+   "robotnik, domek",
+   "Chojnice"
+  ],
+  [
+   "Jakuba Duchrawa[?]",
+   "",
+   "robotnik, domek",
+   "Chojnice"
+  ],
+  [
+   "Gabriela Pauli",
+   "Gabriel Pauli",
+   "domek jego wierzycieli",
+   "Chojnice"
+  ],
+  [
+   "Hasy",
+   "",
+   "szewc, pusta gorzelnia",
+   "Chojnice"
+  ],
+  [
+   "Jana Macieia Lessego",
+   "Johann Mathias Lesse",
+   "burmistrz, gorzelnia",
+   "Chojnice"
+  ],
+  [
+   "Jana Jerzego Ewerbeka",
+   "Joann George Ewerbeck",
+   "aptekarz, domek z ogrodem",
+   "Chojnice"
+  ],
+  [
+   "Ernesta Kleby",
+   "Ernst Erdmann Kleben",
+   "powroźnik, domek z ogrodem",
+   "Chojnice"
+  ],
+  [
+   "Daniela Bucholca",
+   "Daniel Buchholtz",
+   "spustoszona gorzelnia jego wierzycieli",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [],
+ "uwagi": "Wiersze tabeli zapisano jako: numer w rubryce Mieszczanie | Przedmieszczanie | Robotnicy (R) | Dymy wielkie (Dw) | Dymy małe (Dm) | Place wolne (Pw) | puste (Pp) | płatne (Ppł) | Włoki wolne (Ww) | płatne (Wpł) | tekst; „–” to kreska albo puste pole. Nagłówki rubryk w oryginale pisane pionowo (podane raz, w pierwszym wierszu tabeli). Ciąg dalszy wpisu ze skanu 320 (koniec opisania miasta), dalej na skanie 322 („Nad Jeziorkiem”); pisarz: notariusz Christoph Bieber. Numery kart {617}, {618} ołówkiem. Na tym skanie numery 1–27 stoją w rubryce Przedmieszczanie, ołówkowego szeregu numerów nie ma. Nagłówek pierwszej rubryki lewej strony napisany „miarzanie” (tak odczytano; ma być Mieszczanie). W pierwszym bloku lewej strony (od „Koserawa” do karczmy Lessego) znaki stoją o wiersz wyżej niż tekst – przypisano je do wierszy według kolejności; przy domku Jakuba Wernera znaku w Placach płatnych nie widać. Przez rubrykę Placów płatnych biegnie falista pionowa linia (na lewej stronie od Karczmy Mieyskiej w dół, na prawej od chałupy Semfy w dół), dlatego jedynki w tej rubryce podano tam z [?]. Włoki niepewne: Zalinski (nr 4) „2” nadpisane i zalane, może 2½; Jan Renwantz (nr 6) 2½ blade; Szteynka (nr 21) zapis „/2” czytany ½; Jan Berg 2 zalane; Krysztof Berendt 2 blade; Młyn do Słodu – znak we Włokach wolnych niepewny; Jerzy Berendt 2½ poprawiane. „Jer~~zego~~ emiasza”: końcówka „zego” skreślona, nad nią „emiasza” (Jeremiasza). Przy Jerzym Berendcie na prawym marginesie skreślony dopisek „exst. [...]”; pod ostatnim wierszem lewej strony skreślone „Paweł”. Przy „Dwa puste place…” znak w Dymach małych przekreślony; przy gorzelni Kocha kleks w Dymach wielkich. Niepewne nazwiska: „Koserawa[?]”, „Sztufy[?]”, „Rompy[?]”, „Duchrawa[?]”; kustosz „Nad Jeziorkien[?]” (ostatnia litera). „Korola”, „Wdowo”, „ogroden”, „Mostym”, „Gorzałna” tak w oryginale. Osoby podane tylko nazwiskiem (Frycyus, Werner, Szönik, Hennyk, Pechbrenner, Hoffman, Hase) zostawiono bez formy ujednoliconej; zapewne to wdowa po Jerzym Wernerze, D. W. Schöning, kowal Michael Hennig, wdowa Feehbrennera, szewc George Haase. Zapis różni się od form z innych odczytów m.in.: Doryng (Döring), Renwantz (Renwatz), Neyleyff (Neuleuff), Szteynka (Steincke), Jasnocky (Jasnocka), Hakert (Hackert) – przyjęto te same osoby."
+}

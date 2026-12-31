@@ -1,0 +1,637 @@
+{
+ "skan": 318,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "611",
+   "tekst": [
+    "{611}",
+    "Dalsze Opisanie",
+    "Miasta Choynic.",
+    "Mieszczanie | Przedmieszczanie | Robotnicy | Dymy wielkie | Dymy małe | Place: wolne | puste | płatne | Włoki: wolne | płatne",
+    "Ulica Cztuchowska.",
+    "Na Stronie od Pułnocy.",
+    "~~37.~~ | – | – | – | – | – | 1 | 1 | – | – | Karola Gottfryda Rykerta Parukarza Kredytorow pusty",
+    "– | – | – | – | – | – | – | – | – | – | Plac, na ktorym wprodku mała izdebka iest.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Samula Johny Rzeznika pusty plac.",
+    "{39} 38 | – | – | – | – | – | 1 | 1 | – | – | Macieia Heyki Piekarza pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Michała Benwica niegdy Sukiennika Kredytorow pusty pl[...]",
+    "– | – | – | 1 | – | – | – | 1 | – | – | Jana Henryka Byszhoffa niegdy Siodlarza Wdowa, iesz[...]",
+    "– | – | – | – | – | – | – | – | – | – | niezewszytkiem pobudowała.",
+    "– | – | – | 1 | – | – | – | 1 | – | – | Dawida Müllera niegdy",
+    "– | – | – | – | – | – | – | – | – | – | - Piekarza Wdowa mało co pobudowany",
+    "{~~40~~} 39 | – | – | 1 | – | – | – | 1 | – | 2 | Jakub Ohlböter Rzeznik.",
+    "{41} 40 | – | – | 1 | – | – | – | 1 | 3 | – | Michał Kuppisz Rayca",
+    "{42} 41 | – | – | 1 | – | – | – | 1 | – | – | Karl Detlaw Lembke Doctor medicinæ y Rayca.",
+    "{43} 42 | – | – | – | 1 | – | – | 1 | – | – | Fryderyk Kaszke, Krawiec.",
+    "{44} 43 | – | – | – | 1 | – | – | 1 | – | – | Jan Dytrych Gassman, Badarz.",
+    "{45} 44 | – | – | 1 | – | – | – | 1 | – | 1 | Jan Szteinhauer, Sukiennik. tylko w tyle pobudował",
+    "Ulica Gdanska z Rynku do Bramy Gdanskiey idąca.",
+    "Na Stronie od Południa.",
+    "{46} 45 | – | – | 1 | – | – | – | 1 | – | 4[?] | Jeremiasz Lesse Kupiec y Ławnik.",
+    "{47} 46 | – | – | 1 | – | – | – | 1 | – | – | Jerzy Mosolff, Szwiec y Ławnik.",
+    "{48} 47 | – | – | 1 | – | – | – | 1 | – | – | Karol August Falck, Piekarz.",
+    "– | – | – | – | – | – | 1 | 1 | – | ~~1~~ | Jeremiasza Lessy pusty plac.",
+    "{49} 48 | – | – | 1 | – | – | – | 1 | – | – | Balthazar Fix Slosarz ieszcze niezupełnie pobudował",
+    "{50} 49 | – | – | – | 1 | – | – | 1 | – | – | Jan Fryderyk Henniger Zdun.",
+    "{51} 50 | – | – | 1 | – | – | – | 1 | – | – | Jerzy Hazemañ Krawiec.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Ernesta Erdmana Kleby Dom w ktorym mieszka Ada[...]",
+    "– | – | – | – | – | – | – | – | – | – | ma Ludowika Mamona niegdy Cerulika Wdowa.",
+    "{52} 51 | – | – | 1 | – | – | – | 1 | – | – | Paweł Semff Podstrzygacz.",
+    "{53} 52 | – | – | 1 | – | – | – | 1 | – | – | Michał Hennig, Kowal,",
+    "{54} 53 | – | – | – | 1 | – | – | 1 | – | – | Tegoż, w ktorym mieszka Krystyan David Lübenau, piekarz",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Jana Michała Ehlerta niegdy Zrzeznika pozostała Wdowa",
+    "– | – | – | – | – | – | – | – | – | – | Jan Abraham Römer u teyże wdowy mieszkaiący.",
+    "{55} 54 | – | – | – | 1 | – | – | 1 | – | – | Krystyan Szmitt, Kowal.",
+    "{56} 55 | – | – | – | – | – | – | – | – | – | Jeremiasz Andrzey Treytler u tegoż mieszkaiący.",
+    "{57} 56 | – | – | – | – | – | – | – | – | – | Jan Kilian także u tegoż Kowala mieszkaiący. Parukarz",
+    "{58} 57 | – | – | – | 1 | – | – | 1 | – | – | Joachym Sztarbusz Slosarz u ktorego mieszka, Jan",
+    "{59} | – | – | – | – | – | – | – | – | – | Pechner Swiec",
+    "{60} 58 | – | – | – | – | – | – | – | – | – | Jan Michał Ryk Krawiec u tegoż mieszkaiący",
+    "{61} 59 | – | – | – | 1 | – | – | 1 | – | – | Marcin Klatt Haftarz.",
+    "Na Stronie Pułnocney.",
+    "Plac Jakuba Koenika.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | David Henrych Mencel powroznik.",
+    "{62} 60 | – | – | – | – | – | – | – | – | – | Jan Rieman Rymarz w Sklepiku tegoż Mencla na Rynku na stronie zac[...]",
+    "– | – | – | – | – | – | – | – | – | – | dniey leżącym mieszkaiący. vid. mieszczana 16.go",
+    "{63} 61. | – | – | – | – | – | – | – | – | – | Ludwik Adam",
+    "– | – | – | – | – | – | – | – | – | – | - nad pomienionym Sklepem w izdebce małey mieszkaiący",
+    "{64} 62 | – | – | 1 | – | – | – | 1 | – | – | David Engiel Rymarz",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Esaiasza Semffy pusty plac, na ktorym w tyle izdebka mała.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Pusty plac",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Jakuba Krystyana Heyki, ktorego niemasz w miescie.",
+    "{65} 63 | – | – | – | 1 | – | – | 1 | – | 1[?] | Krystyan Hutt, zrzeznik.",
+    "{66} 64 | – | – | – | 1 | – | – | 1 | – | – | Eberhard Hast Szklarz.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Jodocus Brykner, Kapelmistrz.",
+    "{67} 65 | – | – | – | 1 | – | – | 1 | – | – | Jmanuela Lessynga Kredytorow. Bednarza",
+    "{68} 66 | – | – | – | 1 | – | – | 1 | – | – | Maciey Fleyszhauer, Iglarz.",
+    "{69} 67 | – | – | – | 1 | – | – | 1 | – | – | Piotr Stehmen, Stolarz.",
+    "{70.} 68 | – | – | – | 1 | – | – | 1 | – | – | Samuel Zimmer, Kusmierz.",
+    "{71.} 69 | – | – | – | 1 | – | – | 1 | – | – | Jan Ferber, Kowal.",
+    "Ulica Młynsk[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "612",
+   "tekst": [
+    "{612}",
+    "Dalsze Opisanie",
+    "Miasta Choynic.",
+    "Mieszczanie | Przedmieszczanie | Robotnicy | Dymy wielkie | Dymy małe | Place: wolne | puste | płatne | Włoki: wolne | płatne",
+    "Ulica Młynska z Rynku do Bramy",
+    "młynskiey idąca",
+    "Strona od Pułnocy.",
+    "67 | – | – | 1 | – | – | – | 1 | – | – | Jan Szpylman Rayca, ktory małą tylko izdebkę",
+    "– | – | – | – | – | – | – | – | – | – | wprzodku pobudował.",
+    "68 | – | – | – | 1 | – | – | 1 | – | – | Oloff Dahlsztrom Szklarz.",
+    "69 | – | – | 1 | – | – | – | 1 | 1 | 2 | Krystyan Leynert Sukiennyk",
+    "70 | – | – | 1 | – | – | – | 1 | 1[?] | – | Elias Korn Sukiennik.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Pusty plac Jana Jerzego Ewerbeka Apothekarza.",
+    "71 | – | – | 1 | – | – | – | 1 | – | – | Krysztof Biber Pisarz mieyski } na ktorych dwuch pla-",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Tegoż pusty Plac } cach tylne tylko stoi domostwo.",
+    "72 | – | – | – | – | – | 1 | 1 | – | – | Filippa Hoffmana Szewca pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Jana Jerzego Ewerbeka Apothekarza pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Jana Szteynhauera Sukiennika pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Jana Henryka Polcyna Sukcessora pusty plac.",
+    "73 | – | – | 1 | – | – | – | 1 | – | – | Jakuba Fryderyka Mahlki Sukiennika.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Eliasza Korny Sukiennika pusty plac.",
+    "Strona od Południa.",
+    "Plac Jana Michała Wellera.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Marcina Kohlsa Burmistrza pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Tegoż pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Nieb. Krystyana Webera Ławnika Sukcessorow pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | nieb. Krystyana Bogumiłego Teychmana Sukiennika Kredytorow -",
+    "– | – | – | – | – | – | – | – | – | – | - pusty plac.",
+    "74 | – | – | – | – | – | 1 | 1 | – | – | Burchard Charytius Krawiec. Tegoż pusty plac.",
+    "75 | – | – | – | – | – | 1 | 1 | – | – | Jana Jerzego Norden pusty plac",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Adama Ryka Krawca Starszego tegoż Cechu pusty plac.",
+    "Ulica z Rynku do Kollegium",
+    "Jezuickiego idąca",
+    "Strona od Pułnocy.",
+    "76 | – | – | 1 | – | – | – | 1 | – | 1.[?] | Joachym Hutt Zrzeznik Starszy tegoż Cechu.",
+    "– | – | – | – | – | – | 4 | 4 | – | – | Cztery puste place.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Jerzego Zimermana niegdy Sukiennika Wdowa.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Teyże Wdowy.",
+    "Strona Południowa.",
+    "78[?] | – | – | – | 1 | – | – | 1 | – | – | David Fetzer, mularz.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Piotra Albrechta Sukcessora",
+    "Plac wdowy Jana Wilelma Hilleia.",
+    "Ulica Wegnerowska alias Wägner Sztrasse",
+    "nazwana z ulicy młynskiey w Cztuchowską wchodząca.",
+    "Strona Wschodnia.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Joachyma Hutty Rzeznika pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Marcina Kohlsa Burmistrza pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Jakuba Ohlbötra rzeznika pusty plac.",
+    "Michała Kupisza Raycy wjazd.",
+    "Karola Dettlawa Lembki Raycy dito",
+    "Strona od Zachodu",
+    "– | – | – | – | – | – | 1 | 1 | – | – | 3) Fryderyka Pechbrenera Wdowy pusty plac.",
+    "– | – | – | – | – | – | 2 | 2 | – | – | 4[?] Jana Mundta niegdy Szewca y Jana Szumana Szewca Wdow 2. puste place",
+    "79 | – | – | – | – | – | 2 | 2 | – | – | 5[?] Fryderyka Lenca Szewca, y Jana Kühny Szewca 2. puste place.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | 6 Jerzego Palau, Sukiennika pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | 7 Jerzego Haase Szewca pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | 8 Jana Domachowskiego Sukcessorow pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | 1. Jana Szteinhauera Sukiennika pusty plac, na ktorym podworze.",
+    "– | – | – | – | – | – | 1 | 1. | – | – | 2) Michała Kupisza Raycy, pusty plac, Stayna"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg opisania Chojnic. Lewa strona: północna strona ulicy Człuchowskiej i obie strony ulicy Gdańskiej (mieszczanie nr 37–69), z rzemieślnikami mieszkającymi kątem u innych. Prawa strona: ulica Młyńska, ulica z Rynku do kolegium jezuickiego i ulica Wegnerowska (Wägner Straße); przeważają puste place po pożarze, mieszczanie numerowani 67–79.",
+ "osoby": [
+  [
+   "Karola Gottfryda Rykerta",
+   "Carl Gottfried Rückert",
+   "perukarz; pusty plac wierzycieli",
+   "Chojnice"
+  ],
+  [
+   "Samula Johny",
+   "Samuel John",
+   "rzeźnik, pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Macieia Heyki",
+   "Maciey Heyke",
+   "piekarz, pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Michała Benwica",
+   "Michał Benwic",
+   "dawniej sukiennik; pusty plac wierzycieli",
+   "Chojnice"
+  ],
+  [
+   "Jana Henryka Byszhoffa",
+   "Joann Henrich Bischoff",
+   "siodlarz (nieżyjący); wdowa ma dom",
+   "Chojnice"
+  ],
+  [
+   "Dawida Müllera",
+   "Dawid Müller",
+   "piekarz (nieżyjący); wdowa ma dom",
+   "Chojnice"
+  ],
+  [
+   "Jakub Ohlböter",
+   "Jacob Ohlböter",
+   "rzeźnik",
+   "Chojnice"
+  ],
+  [
+   "Michał Kuppisz",
+   "Michael Kupisch",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Karl Detlaw Lembke",
+   "Carolus Detlavus Lembke",
+   "doktor medycyny i rajca",
+   "Chojnice"
+  ],
+  [
+   "Fryderyk Kaszke",
+   "Friedrich Kaschke",
+   "krawiec",
+   "Chojnice"
+  ],
+  [
+   "Jan Dytrych Gassman",
+   "Joann Diedrich Gaßmann",
+   "balwierz (Badarz)",
+   "Chojnice"
+  ],
+  [
+   "Jan Szteinhauer",
+   "Joann Steinhauer",
+   "sukiennik",
+   "Chojnice"
+  ],
+  [
+   "Jeremiasz Lesse",
+   "Jeremias Lesse",
+   "kupiec i ławnik",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Mosolff",
+   "George Mosolf",
+   "szewc i ławnik",
+   "Chojnice"
+  ],
+  [
+   "Karol August Falck",
+   "Carl August Falck",
+   "piekarz",
+   "Chojnice"
+  ],
+  [
+   "Balthazar Fix",
+   "Balthasar Fix",
+   "ślusarz",
+   "Chojnice"
+  ],
+  [
+   "Jan Fryderyk Henniger",
+   "Johann Friedrich Henniger",
+   "zdun",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Hazemañ",
+   "George Haseman",
+   "krawiec",
+   "Chojnice"
+  ],
+  [
+   "Ernesta Erdmana Kleby",
+   "Ernst Erdmann Kleben",
+   "właściciel domu, w którym mieszka wdowa Mamona",
+   "Chojnice"
+  ],
+  [
+   "Ludowika Mamona",
+   "Adam Ludwig Mamon",
+   "cyrulik (nieżyjący); wdowa mieszka u Kleby",
+   "Chojnice"
+  ],
+  [
+   "Paweł Semff",
+   "Paul Senff",
+   "postrzygacz",
+   "Chojnice"
+  ],
+  [
+   "Michał Hennig",
+   "Michael Hennig",
+   "kowal",
+   "Chojnice"
+  ],
+  [
+   "Krystyan David Lübenau",
+   "Christian David Liebnau",
+   "piekarz, mieszka w domu Henniga",
+   "Chojnice"
+  ],
+  [
+   "Jana Michała Ehlerta",
+   "Jan Michał Ehlert",
+   "rzeźnik (nieżyjący); wdowa ma dom",
+   "Chojnice"
+  ],
+  [
+   "Jan Abraham Römer",
+   "Jan Abraham Römer",
+   "mieszka u wdowy Ehlerta",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Szmitt",
+   "Krystyan Szmitt",
+   "kowal",
+   "Chojnice"
+  ],
+  [
+   "Jeremiasz Andrzey Treytler",
+   "Jeremiasz Andrzey Treytler",
+   "mieszka u kowala Szmitta",
+   "Chojnice"
+  ],
+  [
+   "Jan Kilian",
+   "Johann Kilian",
+   "perukarz, mieszka u kowala Szmitta",
+   "Chojnice"
+  ],
+  [
+   "Joachym Sztarbusz",
+   "Joachim Starbusch",
+   "ślusarz",
+   "Chojnice"
+  ],
+  [
+   "Pechner",
+   "",
+   "szewc Jan Pechner, mieszka u Sztarbusza",
+   "Chojnice"
+  ],
+  [
+   "Jan Michał Ryk",
+   "Joannes Michael Ryk",
+   "krawiec, mieszka u Sztarbusza",
+   "Chojnice"
+  ],
+  [
+   "Marcin Klatt",
+   "Martin Klatt",
+   "hafciarz",
+   "Chojnice"
+  ],
+  [
+   "Jakuba Koenika",
+   "Jacob König",
+   "właściciel placu (dopisek)",
+   "Chojnice"
+  ],
+  [
+   "David Henrych Mencel",
+   "David Heinrich Mentzel",
+   "powroźnik",
+   "Chojnice"
+  ],
+  [
+   "Jan Rieman",
+   "Joann Riemann",
+   "rymarz, mieszka w sklepiku Mencla w Rynku",
+   "Chojnice"
+  ],
+  [
+   "Ludwik Adam",
+   "Ludwig Adam",
+   "mieszka w izdebce nad sklepem Mencla",
+   "Chojnice"
+  ],
+  [
+   "David Engiel",
+   "David Engel",
+   "rymarz",
+   "Chojnice"
+  ],
+  [
+   "Esaiasza Semffy",
+   "Esaias Senff",
+   "pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Jakuba Krystyana Heyki",
+   "Jacob Christian Heycke",
+   "właściciel domu, nieobecny w mieście",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Hutt",
+   "Christian Hutt",
+   "rzeźnik",
+   "Chojnice"
+  ],
+  [
+   "Eberhard Hast",
+   "Eberhard Hast",
+   "szklarz",
+   "Chojnice"
+  ],
+  [
+   "Jodocus Brykner",
+   "Henricus Jodocus Brückner",
+   "kapelmistrz",
+   "Chojnice"
+  ],
+  [
+   "Jmanuela Lessynga",
+   "Emanuel Lessing",
+   "bednarz; dom jego wierzycieli",
+   "Chojnice"
+  ],
+  [
+   "Maciey Fleyszhauer",
+   "Mathias Fleischhauer",
+   "iglarz",
+   "Chojnice"
+  ],
+  [
+   "Piotr Stehmen",
+   "",
+   "stolarz",
+   "Chojnice"
+  ],
+  [
+   "Samuel Zimmer",
+   "Samuel Zimmer",
+   "kuśnierz",
+   "Chojnice"
+  ],
+  [
+   "Jan Ferber",
+   "Joann Ferber",
+   "kowal",
+   "Chojnice"
+  ],
+  [
+   "Jan Szpylman",
+   "Joann Stielmann",
+   "rajca",
+   "Chojnice"
+  ],
+  [
+   "Oloff Dahlsztrom",
+   "Olof Dahlstrom",
+   "szklarz",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Leynert",
+   "Christian Leinert",
+   "sukiennik",
+   "Chojnice"
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "sukiennik",
+   "Chojnice"
+  ],
+  [
+   "Jana Jerzego Ewerbeka",
+   "Joann George Ewerbeck",
+   "aptekarz, puste place",
+   "Chojnice"
+  ],
+  [
+   "Krysztof Biber",
+   "Christoph Bieber",
+   "pisarz miejski",
+   "Chojnice"
+  ],
+  [
+   "Filippa Hoffmana",
+   "Philipp Hoffmann",
+   "szewc, pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Jana Szteynhauera",
+   "Joann Steinhauer",
+   "sukiennik, pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Jana Henryka Polcyna",
+   "Jan Henryk Polcyn",
+   "pusty plac jego sukcesora",
+   "Chojnice"
+  ],
+  [
+   "Jakuba Fryderyka Mahlki",
+   "Jacob Mahlcke",
+   "sukiennik, właściciel domu",
+   "Chojnice"
+  ],
+  [
+   "Jana Michała Wellera",
+   "Johann Michael Weller",
+   "właściciel placu (dopisek)",
+   "Chojnice"
+  ],
+  [
+   "Marcina Kohlsa",
+   "Martin Kohls",
+   "burmistrz, puste place",
+   "Chojnice"
+  ],
+  [
+   "Krystyana Webera",
+   "Christian Weber",
+   "ławnik (nieżyjący); pusty plac sukcesorów",
+   "Chojnice"
+  ],
+  [
+   "Krystyana Bogumiłego Teychmana",
+   "Christian Gottlieb Teichmann",
+   "sukiennik (nieżyjący); pusty plac wierzycieli",
+   "Chojnice"
+  ],
+  [
+   "Burchard Charytius",
+   "Burchard Charitius",
+   "krawiec, pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Jana Jerzego Norden",
+   "Jan Jerzy Norden",
+   "pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Adama Ryka",
+   "Adamus Ryk",
+   "krawiec, starszy cechu, pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Joachym Hutt",
+   "Joachim Hutt",
+   "rzeźnik, starszy cechu",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Zimermana",
+   "George Zimerman",
+   "sukiennik (nieżyjący); wdowa ma dwa domki",
+   "Chojnice"
+  ],
+  [
+   "David Fetzer",
+   "David Fetzer",
+   "mularz",
+   "Chojnice"
+  ],
+  [
+   "Piotra Albrechta",
+   "Peter Albrecht",
+   "dom jego sukcesora",
+   "Chojnice"
+  ],
+  [
+   "Jana Wilelma Hilleia",
+   "Joann Wilhelm Hilley",
+   "plac wdowy po nim (dopisek)",
+   "Chojnice"
+  ],
+  [
+   "Jakuba Ohlbötra",
+   "Jacob Ohlböter",
+   "rzeźnik, pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Michała Kupisza",
+   "Michael Kupisch",
+   "rajca; wjazd, pusty plac i stajnia",
+   "Chojnice"
+  ],
+  [
+   "Karola Dettlawa Lembki",
+   "Carolus Detlavus Lembke",
+   "rajca; wjazd",
+   "Chojnice"
+  ],
+  [
+   "Fryderyka Pechbrenera",
+   "Joann Friedrich Feehbrenner",
+   "pusty plac wdowy po nim",
+   "Chojnice"
+  ],
+  [
+   "Jana Mundta",
+   "Jan Mundt",
+   "szewc (nieżyjący); pusty plac wdowy",
+   "Chojnice"
+  ],
+  [
+   "Jana Szumana",
+   "Jan Szuman",
+   "szewc; pusty plac wdowy",
+   "Chojnice"
+  ],
+  [
+   "Fryderyka Lenca",
+   "Friedrich Lentz",
+   "szewc, pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Jana Kühny",
+   "Jan Kühn",
+   "szewc, pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Palau",
+   "Jerzy Palau",
+   "sukiennik, pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Haase",
+   "George Haase",
+   "szewc, pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Jana Domachowskiego",
+   "Joann Domachowski",
+   "pusty plac sukcesorów",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Gdańsk"
+ ],
+ "daty": [],
+ "uwagi": "Wiersze tabeli zapisano jako: numer w rubryce Mieszczanie | Przedmieszczanie | Robotnicy (R) | Dymy wielkie (Dw) | Dymy małe (Dm) | Place wolne (Pw) | puste (Pp) | płatne (Ppł) | Włoki wolne (Ww) | płatne (Wpł) | tekst; „–” to kreska albo puste pole. Nagłówki rubryk w oryginale pisane pionowo (podane raz, w pierwszym wierszu tabeli). Ciąg dalszy tabeli ze skanu 317, dalej na skanie 319; pisarz: notariusz Christoph Bieber. Numery kart {611}, {612} ołówkiem. Na lewej stronie dwa szeregi numerów: atramentowy pisarza w rubryce i ołówkowy z lewej strony ramki (inna ręka, w {…}), o 2 większy; atramentowe „37.” skreślone, ołówkowe {40} przekreślone. Na prawej stronie pisarz powtórzył numery 67–69 (lewa strona kończy się na 69, prawa zaczyna od 67); ołówkowych numerów tu nie widać (zszycie). Numer przy Fetzerze czytany „78[?]” – druga cyfra niewyraźna, numeru 77 nie znaleziono. Włoki: liczba 4 u Jeremiasza Lessego stoi na granicy rubryk wolne/płatne, podobnie 1 u Krystyana Hutta i „1.” u Joachyma Hutta – podano jako płatne z [?]; znak w Włokach wolnych u Eliasza Korna zamazany. Drobne dopiski tą samą ręką: „Plac Jakuba Koenika.”, „Plac Jana Michała Wellera.”, „Plac wdowy Jana Wilelma Hilleia.”, „Michała Kupisza Raycy wjazd. / Karola Dettlawa Lembki Raycy dito” (ten zachodzi na hasło „Strona od Zachodu”), „Pechner Swiec” (nad wierszem, z własnym ołówkowym {59}), „Parukarz”, „Bednarza”, „vid. mieszczana 16.go”. Cyfry 1–8 przed nazwiskami po zachodniej stronie ul. Wegnerowskiej wyznaczają kolejność placów; 4 i 5 niepewne. Klamry „}” łączą dwa wiersze Bibera. Końce kilku wierszy lewej strony giną w zszyciu ([...]); kustosz „Ulica Młynsk[...]”. Zapis różni się od form z innych odczytów: „Szpylman” (tam Joann Stielmann), „Stehmen” (tam Peter Hemmen), „Pechbrenera” (tam Feehbrenner) – przyjęto te same osoby; „Jan Pechner Swiec” (tam jest Joann Ernst Fechner – nie utożsamiano, forma pusta). „Adama Ludowika Mamona” rozdzielone między dwa wiersze („Ada[...] / ma Ludowika Mamona”). Przy scalaniu jednostki: usunięto formę „Peter Hemmen” przy zapisie „Piotr Stehmen”, bo tożsamość nie jest pewna. Polskie zapisy „Szplittgarbe”, „Pechbrener”, „Szpylman” w tym opisaniu (skany 317–321) przemawiają za czytaniem Splittgarbe, Pechbrenner, Spielmann zamiast form Wittgarbe, Feehbrenner, Stielmann z wcześniejszych skanów; do rozstrzygnięcia."
+}

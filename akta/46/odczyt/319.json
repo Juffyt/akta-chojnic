@@ -1,0 +1,446 @@
+{
+ "skan": 319,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "613",
+   "tekst": [
+    "{613}",
+    "Mieszczanie | Przedmieszczanie | Robotnicy | Dymy wielkie | Dymy małe | Place: wolne | puste | płatne | Włoki: wolne | płatne",
+    "Ulica Kacza z Ulicy Cztuchowskiey",
+    "w Szkolną wchodząca",
+    "Strona wschodnia.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Jakuba Bonina piekarza pusty Plac tylny.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Davida Wilhelma Szöniga Tylne Domostwo.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Nieb. Jana Worlemana Kredytorow pusty plac tylny.",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Jana Rywoldta[?] domek.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Pusty plac.",
+    "Strona od Zachodu",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Krysztofa Francdorffa piekarza Stania",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Dawida Fetzera mularza pusty plac.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Davida Szöniga pusty plac.",
+    "{84} 80 | – | – | – | – | – | – | – | – | 2 | Domostwo do miasta należące",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Marcin Benwitz Ławnik w tymże domostwie",
+    "– | – | – | – | – | – | – | – | – | – | mieszkaiący.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Domostwo do miasta należące dotych czas Ratusz.",
+    "– | – | – | – | – | – | – | – | – | – | Jerzego Wernera Ławnika Wdowy pu-",
+    "{85} 81 | – | – | – | 1 | – | – | 1 | – | – | stÿ plac na ktorym stania",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Krystyian Szmytt Podstrzygacz",
+    "– | – | – | – | – | – | – | – | – | – | Tegoż domostwo.",
+    "Ulica Szkolna w mnichowską ulicę wcho",
+    "dząca.",
+    "Strona od Południa.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Jana Woyciecha Klewerta Raycy pusty plac } na kto[...]",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Tegoż pusty plac } rych ogr[...]",
+    "– | – | – | – | 1 | 1 | – | – | – | – | Szkoła Niemiecka.",
+    "– | – | – | – | – | – | 1 | – | – | – | Pusty plac do Szkoły należący.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Michała Kupisza Raycy pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Tegoż pusty Plac.",
+    "{86} 82 | – | – | – | – | – | 1 | 1 | – | – | Marcina Albrechta Bednarza pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Nieb. Kraffta Snycerza wdowy pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Teyże pusty plac.",
+    "{87} 83 | – | – | – | 1 | – | – | 1 | – | – | Pawła Dahlki Szewca domek.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Nieb. Hoffmana Bednarza wdowy domek",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Michała Henniga Kowala pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Tegoż pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Danela Andrzeia Seeliga Farbarza pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Tegoż pusty plac",
+    "{88} 84 | – | – | – | 1 | – | – | 1 | – | – | Michała Dahlki Szewca dom.",
+    "Strona Pułnocna.",
+    "– | – | – | – | – | – | – | – | – | – | Marcina Lucyndra Wdowy wiazd tylny pusty",
+    "– | – | – | – | – | – | – | – | – | – | Danela Andrzeia Seeliga Farbarza w Jazd tylny pu[...]",
+    "– | – | – | – | – | – | – | – | – | – | Szymona Pahnki Woyta w Jazd tylny.",
+    "– | – | – | – | – | – | – | – | – | – | Danela Konrada Hekiera w Jazd.",
+    "– | – | – | – | – | – | – | – | – | – | Macieia Lessego Burmistrza Spicherz y w Jazd tylny",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Karola Loetzera Kowala pusty plac.",
+    "– | – | – | – | – | – | – | – | – | – | Isaaka Goedtki Prezydenta w Jazd tylny.",
+    "– | – | – | – | – | – | – | – | – | – | Krysztoffa Kocha w Jazd tylny",
+    "– | – | – | – | – | – | – | – | – | – | Jana Woyciecha Klewerta w Jazd tylny",
+    "– | – | – | – | – | – | – | – | – | – | Piotra Zacherta podstrzygacza w Jazd tylny."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "614",
+   "tekst": [
+    "{614}",
+    "Dalsze Opisanie",
+    "Miasta Choynic.",
+    "Mieszczanie | Przedmieszczanie | Robotnicy | Dymy wielkie | Dymy małe | Place: wolne | puste | płatne | Włoki: wolne | płatne",
+    "Ulica mnichowska",
+    "w Rynek od Bramy mnichowskiey",
+    "wchodząca",
+    "Strona wschodnia.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Nieb. Jana Hekmana wdowy pusty plac.",
+    "{89} 85 | – | – | – | 1 | – | – | 1 | – | – | Fryderyka Wobermina Tokarza domek.",
+    "{90} 86 | – | – | – | 1 | – | – | 1 | – | – | Jana Fryderyka Paula Stolarza ieszcze nie zewszytkiem pobudowany.",
+    "{91} 87 | – | – | 1 | – | – | – | 1 | – | – | Jana Krysztofa Wendty Sukiennika niezewszytkiem pobudował.",
+    "– | – | – | – | – | – | – | 1 | – | – | Jeremiasza Lessego Ławnika Spicherz y w Jazd.",
+    "Strona od Zachodu",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Nieb. Klähny Tkacza Sukcessorow domek",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Marcina Lucyndra Wdowy pusty plac.",
+    "– | – | – | – | – | – | – | 1 | – | – | Jerzego Lessego Raycy Stania y w Jazd tylny.",
+    "Ulica Kowalska z Rynku w szkolną ulicę wchodząca",
+    "Strona Zachodnia",
+    "Plac Jsaaka Gotfrida Goedtki.",
+    "{92} 88 | – | – | – | 1 | – | – | 1 | – | – | Michał Szulc Slosarz.",
+    "{93} 89 | – | – | – | 1 | – | – | 1 | – | 2 | Karol Loetzer Kowal nowo się buduie.",
+    "Strona Wschodnia",
+    "– | – | – | – | – | – | – | 1 | – | – | Fryderyka Felsza piekarza w Jazd y piekarnia",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Andrzeia Piotra Puntego Cerulika pusty plac.",
+    "Domki małe w murach od bramy Cztuchowskiey",
+    "aż do Forty Mnichowskiey",
+    "– | – | – | – | – | 1[?] | – | 1 | – | – | Domek przy Bramie Cztuchowskiey w ktorym Sługa mieyski",
+    "– | – | – | – | – | 1[?] | – | 1 | – | – | Domek do miasta należący w kto„ Krystyan Szplett.",
+    "– | – | – | – | – | – | – | – | – | – | rym Sługa mieyski Jerzy Knütter mieszka.",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Michała Szteffego robotnika domek.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Karola Gottfryda Rükierta parukarza domek",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Adama Glima robotnika Domek.",
+    "Mała Uliczka od Rynku koło Jana Szpylmana Raycy y Adama",
+    "Ryka Krawca na nowe miasto wchodząca",
+    "– | – | – | – | – | – | – | – | – | – | z Strony wschodney tylne Domostwo Adama Ryka Krawca.",
+    "– | – | – | – | – | – | – | – | – | – | z Strony zachodniey plac pusty tylny Jana Szpielmana Raycy.",
+    "Mała Uliczka koło Jakuba Cwiekowskiego Smuklerza",
+    "y Joachyma Hutta Rzeznika na nowe miasto wchodząca.",
+    "– | – | – | – | – | – | – | – | – | – | z Strony wschodney pomienionego Hutta Stania.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | pusty plac",
+    "– | – | – | – | – | – | 1 | 1 | – | – | pusty plac.",
+    "– | – | – | – | – | – | – | – | – | – | z Strony od Zachodu Jakuba Cwiekowskiego plac pusty tylny.",
+    "Ulica od Gdanskiey Ulicy aż do Ulicy do Kollegium Jezuic-",
+    "kiego idąca.",
+    "Na Stronie wschodniey Cmientarz Farski, na ktorym",
+    "Fara pusta, Rezydencya Proboszcza y Wikarego wy",
+    "budowana, roznych zas rzemieslnikow 7.",
+    "Na Stronie od Zachodu",
+    "{9[...]} 90 | – | – | – | – | – | 1 | 1 | – | – | Esaiasza Semffy Farbarza plac pusty. na ktorym wiazd",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Tegoż Dom.",
+    "– | – | – | – | – | – | 2 | 2 | – | – | Tegoż dwa puste place.",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Jgnacego Przybinskiego[?] robotnika domek.",
+    "Uliczka od Koscioła Jezuickiego na nowe miasto",
+    "idąca",
+    "Na Stronie wchodney",
+    "– | – | – | – | – | – | – | – | – | – | Koscioł, Rezydencya y Szkoła Xięży Jezuitow.",
+    "Na stronie od Zachodu.",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Krystyana Vangrowa dom.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Pusty Plac do miasta należący, na ktorym ogrodek."
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg opisania Chojnic: ulice Kacza i Szkolna (lewa strona), Mnichowska, Kowalska, domki w murach od Bramy Człuchowskiej do Furty Mnichowskiej, dwie małe uliczki ku Nowemu Miastu, ulica przy cmentarzu farnym (pusta fara, rezydencja proboszcza i wikarego) i uliczka przy kościele jezuickim. Głównie puste place, tylne domostwa, stajnie i wjazdy; wymieniona szkoła niemiecka, dom miejski służący dotąd za ratusz oraz kościół, rezydencja i szkoła jezuitów. Mieszczanie nr 80–90.",
+ "osoby": [
+  [
+   "Jakuba Bonina",
+   "Jakub Bonin",
+   "piekarz, pusty plac tylny",
+   "Chojnice"
+  ],
+  [
+   "Davida Wilhelma Szöniga",
+   "David Wilhelm Schöning",
+   "tylne domostwo i pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Jana Worlemana",
+   "Jan Worleman",
+   "nieżyjący; pusty plac wierzycieli",
+   "Chojnice"
+  ],
+  [
+   "Jana Rywoldta[?]",
+   "",
+   "robotnik, właściciel domku",
+   "Chojnice"
+  ],
+  [
+   "Krysztofa Francdorffa",
+   "Christoph Frantzdorff",
+   "piekarz, stajnia",
+   "Chojnice"
+  ],
+  [
+   "Dawida Fetzera",
+   "David Fetzer",
+   "mularz, pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Marcin Benwitz",
+   "Martin Benwitz",
+   "ławnik, mieszka w domu miejskim",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Wernera",
+   "George Werner",
+   "ławnik; pusty plac wdowy ze stajnią",
+   "Chojnice"
+  ],
+  [
+   "Krystyian Szmytt",
+   "Krystyian Szmytt",
+   "postrzygacz",
+   "Chojnice"
+  ],
+  [
+   "Jana Woyciecha Klewerta",
+   "Johann Albert Klevert",
+   "rajca; puste place, wjazd tylny",
+   "Chojnice"
+  ],
+  [
+   "Michała Kupisza",
+   "Michael Kupisch",
+   "rajca, puste place",
+   "Chojnice"
+  ],
+  [
+   "Marcina Albrechta",
+   "Martin Albrecht",
+   "bednarz, pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Kraffta",
+   "",
+   "snycerz (nieżyjący, imię opuszczone); puste place wdowy",
+   "Chojnice"
+  ],
+  [
+   "Pawła Dahlki",
+   "Paul Dahlcke",
+   "szewc, domek",
+   "Chojnice"
+  ],
+  [
+   "Hoffmana",
+   "",
+   "bednarz (nieżyjący, imię opuszczone); domek wdowy",
+   "Chojnice"
+  ],
+  [
+   "Michała Henniga",
+   "Michael Hennig",
+   "kowal, puste place",
+   "Chojnice"
+  ],
+  [
+   "Danela Andrzeia Seeliga",
+   "Daniel Andrzey Seelig",
+   "farbiarz; puste place, wjazd tylny",
+   "Chojnice"
+  ],
+  [
+   "Michała Dahlki",
+   "Michael Dahlcke",
+   "szewc, dom",
+   "Chojnice"
+  ],
+  [
+   "Marcina Lucyndra",
+   "Marcin Lucynder",
+   "wjazd tylny i pusty plac wdowy",
+   "Chojnice"
+  ],
+  [
+   "Szymona Pahnki",
+   "Simon Gottfried Pahncke",
+   "wójt, wjazd tylny",
+   "Chojnice"
+  ],
+  [
+   "Danela Konrada Hekiera",
+   "Daniel Conrad Hecker",
+   "wjazd",
+   "Chojnice"
+  ],
+  [
+   "Macieia Lessego",
+   "Johann Mathias Lesse",
+   "burmistrz; spichlerz i wjazd tylny",
+   "Chojnice"
+  ],
+  [
+   "Karola Loetzera",
+   "Carl Friedrich Loetzer",
+   "kowal, pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Isaaka Goedtki",
+   "Isaac Gottfried Goedtke",
+   "prezydent, wjazd tylny",
+   "Chojnice"
+  ],
+  [
+   "Krysztoffa Kocha",
+   "Ernst Christoph Koch",
+   "wjazd tylny",
+   "Chojnice"
+  ],
+  [
+   "Piotra Zacherta",
+   "Peter Zachert",
+   "postrzygacz, wjazd tylny",
+   "Chojnice"
+  ],
+  [
+   "Jana Hekmana",
+   "Jan Hekman",
+   "nieżyjący; pusty plac wdowy",
+   "Chojnice"
+  ],
+  [
+   "Fryderyka Wobermina",
+   "Fryderyk Wobermin",
+   "tokarz, domek",
+   "Chojnice"
+  ],
+  [
+   "Jana Fryderyka Paula",
+   "Joann Friedrich Paul",
+   "stolarz, dom",
+   "Chojnice"
+  ],
+  [
+   "Jana Krysztofa Wendty",
+   "Joann Christoph Wende",
+   "sukiennik, dom",
+   "Chojnice"
+  ],
+  [
+   "Jeremiasza Lessego",
+   "Jeremias Lesse",
+   "ławnik; spichlerz i wjazd",
+   "Chojnice"
+  ],
+  [
+   "Klähny",
+   "",
+   "tkacz (nieżyjący, imię opuszczone); domek sukcesorów",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Lessego",
+   "George Lesse",
+   "rajca; stajnia i wjazd tylny",
+   "Chojnice"
+  ],
+  [
+   "Jsaaka Gotfrida Goedtki",
+   "Isaac Gottfried Goedtke",
+   "właściciel placu (dopisek)",
+   "Chojnice"
+  ],
+  [
+   "Michał Szulc",
+   "Michał Szulc",
+   "ślusarz",
+   "Chojnice"
+  ],
+  [
+   "Karol Loetzer",
+   "Carl Friedrich Loetzer",
+   "kowal, buduje się",
+   "Chojnice"
+  ],
+  [
+   "Fryderyka Felsza",
+   "Friedrich Felsch",
+   "piekarz; wjazd i piekarnia",
+   "Chojnice"
+  ],
+  [
+   "Andrzeia Piotra Puntego",
+   "Andreas Peter Punte",
+   "cyrulik, pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Szplett",
+   "Krystyan Szplett",
+   "sługa miejski, mieszka w domku przy Bramie Człuchowskiej",
+   "Chojnice"
+  ],
+  [
+   "Jerzy Knütter",
+   "Jerzy Knütter",
+   "sługa miejski, mieszka w domku miejskim",
+   "Chojnice"
+  ],
+  [
+   "Michała Szteffego",
+   "Michał Szteffe",
+   "robotnik, domek",
+   "Chojnice"
+  ],
+  [
+   "Karola Gottfryda Rükierta",
+   "Carl Gottfried Rückert",
+   "perukarz, domek",
+   "Chojnice"
+  ],
+  [
+   "Adama Glima",
+   "Adam Glim",
+   "robotnik, domek",
+   "Chojnice"
+  ],
+  [
+   "Jana Szpylmana",
+   "Joann Stielmann",
+   "rajca; pusty plac tylny",
+   "Chojnice"
+  ],
+  [
+   "Adama Ryka",
+   "Adamus Ryk",
+   "krawiec, tylne domostwo",
+   "Chojnice"
+  ],
+  [
+   "Jakuba Cwiekowskiego",
+   "Jacob Cwikowski",
+   "szmuklerz, plac pusty tylny",
+   "Chojnice"
+  ],
+  [
+   "Joachyma Hutta",
+   "Joachim Hutt",
+   "rzeźnik, stajnia",
+   "Chojnice"
+  ],
+  [
+   "Esaiasza Semffy",
+   "Esaias Senff",
+   "farbiarz; dom i trzy puste place",
+   "Chojnice"
+  ],
+  [
+   "Jgnacego Przybinskiego[?]",
+   "",
+   "robotnik, domek",
+   "Chojnice"
+  ],
+  [
+   "Krystyana Vangrowa",
+   "Christian Vangerau",
+   "właściciel domu (robotnik)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [],
+ "uwagi": "Wiersze tabeli zapisano jako: numer w rubryce Mieszczanie | Przedmieszczanie | Robotnicy (R) | Dymy wielkie (Dw) | Dymy małe (Dm) | Place wolne (Pw) | puste (Pp) | płatne (Ppł) | Włoki wolne (Ww) | płatne (Wpł) | tekst; „–” to kreska albo puste pole. Nagłówki rubryk w oryginale pisane pionowo (podane raz, w pierwszym wierszu tabeli). Ciąg dalszy tabeli ze skanu 318, dalej na skanie 320; pisarz: notariusz Christoph Bieber. Numery kart {613}, {614} i zewnętrzny szereg numerów ({84}–{93}, o 4 większy od atramentowego) ołówkiem, inną ręką; przy 90 ołówkowy numer częściowo w zszyciu. Lewa strona nie ma tytułu. Zachodnia strona ul. Kaczej: wiersze ściśnięte, hasło „Strona od Zachodu” nadpisane pierwszym wierszem, a znaki w rubrykach stoją o wiersz wyżej niż tekst, do którego zapewne należą – podano je tam, gdzie stoją; prawdopodobne przypisanie: stajnia Francdorffa bez znaków, Fetzer Pp1, Szönig Pp1, dom miejski Dm1, Benwitz (80) Wpł2, dom-ratusz Dm1, plac wdowy Wernera Pp1, Szmytt (81) Dm1, „Tegoż domostwo” Dm1. Przy „Pusty plac do Szkoły należący” plamy w Placach wolnych i płatnych. Po „Nieb.” pisarz zostawił puste miejsce na imię u Kraffta, Hoffmana i Klähny. Klamry „}” przy placach Klewerta: „na kto[...] / rych ogr[...]” (koniec w zszyciu). Przy dwóch domkach sług miejskich znak stoi na granicy Dymów małych i Placów wolnych (przekreślony?) – podano jako Pw1[?]; „Krystyan Szplett.” to koniec pierwszego z tych wpisów, dopisany na końcu następnego wiersza. Przy pierwszym „pusty plac” małej uliczki grube kreski w Dymach małych i Placach wolnych. Drobny dopisek „Plac Jsaaka Gotfrida Goedtki.” tą samą ręką. Niepewne nazwiska: „Rywoldta[?]”, „Przybinskiego[?]”. „Danela”, „wchodney”, „Cmientarz” tak w oryginale. „Krystyana Vangrowa” – w innych odczytach Christian Vangerau, przyjęto tę samą osobę; „Szpylmana/Szpielmana” = Joann Stielmann z innych odczytów."
+}

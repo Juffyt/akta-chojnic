@@ -1,0 +1,570 @@
+{
+ "skan": 320,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "615",
+   "tekst": [
+    "{615}",
+    "Dalsze Opisanie",
+    "Miasta Choynic.",
+    "Mieszczanie | Przedmieszczanie | Robotnicy | Dymy wielkie | Dymy małe | Place: wolne | puste | płatne | Włoki: wolne | płatne",
+    "Nowe Miasto.",
+    "Kwatera Pułnocna.",
+    "– | – | – | – | – | – | – | – | – | – | Jerzego Lessy Raycy mielcuch.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Jana Naka niegdy robotnika wdowa.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Jerzego Sztuckiego Robotnika wdowa",
+    "– | – | – | – | – | – | – | – | – | – | Krystyan Kwitauer u teyze Wdowy mieszkaiący mularczyk.",
+    "{95} 91 | – | – | – | 1 | – | – | 1 | – | – | Daniel Szpylmañ Sukiennik.",
+    "– | – | – | – | – | – | – | – | – | – | Piotr Szylpe[?] mularczyk u niego mieszkaiący.",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Andrzey Kunde robotnik.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Pusty plac mieyski.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Pusty plac do miasta należący.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | ~~M[...]~~ Wittryda[?] Vürynga[?] Tkacza wdowa.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Jana Fryderyka Felsza niegdy mieszczanina y Jglarza Sukcesso",
+    "– | – | – | – | – | – | – | – | – | – | row.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | nieb. Piotra Wergina Successorow pusty plac.",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Jan Pechanek robotnik.",
+    "– | – | – | – | – | – | – | – | – | – | u niego mieszkaiący Daniel Petz",
+    "– | – | – | – | – | – | – | 1 | – | ½ | Franciszek Noryng Wozny Powiatu Cztuchowskiego.",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Michał Szplett Ciesla.",
+    "– | – | 1 | – | – | – | – | 1 | – | – | Krysztof Marunde robotnik",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Henrych Gromsz mielcarz.",
+    "{96} 92 | – | – | – | – | – | – | – | – | – | Burchard Charitius u niego mieszkaiący, Krawiec.",
+    "– | – | – | – | – | – | 1. | 1 | – | – | Pusty plac do miasta należący.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Pusty plac Jeremiaszowi Lessemu należący.",
+    "– | – | 1 | – | – | – | 1 | 1 | – | – | Wilhelma Dolmkeii[?] pusty plac.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Tegoż Domek.",
+    "{97} 93 | – | – | – | – | – | – | – | – | – | Marcin Duryng u niego mieszkaiący, Tkacz.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Pusty plac do miasta należący.",
+    "{98} 94 | – | – | – | 1 | – | – | 1 | – | – | Jan Grotowski zdun.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Plac pusty do miasta należący.",
+    "Kwatera Południowa.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Jakuba Rysza robotnika Wdowa.",
+    "– | – | 1 | – | – | – | 1 | 1 | – | – | Piotra Mosolffa robotnika",
+    "– | – | 1 | – | – | – | – | – | – | – | Michał Szmitt robotnik u niego mieszkaiący.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Pusty plac do Szpitalu należący.",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Adam Fangerau mielcarz.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | nieb. Krzstyana Plessynga Sukcessorow pusty plac.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Davida Fryderyka Chynaua piekarza, ktory się w Brande-",
+    "– | – | – | – | – | – | – | – | – | – | burską udał służbę zołnierską, Kredytorow.",
+    "{99} 95 | – | – | – | – | – | – | – | – | – | Maciey Heyke piekarz w tymże wyrażonym domostwie mieszka",
+    "– | – | – | – | – | – | – | – | – | – | iący.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Domostwo do miasta należące.",
+    "{100} 96 | – | – | – | – | – | – | – | – | – | Ephraim Bornhäuser zubożały kupiec, w wyrażonym domu",
+    "– | – | – | – | – | – | – | – | – | – | mieszkaiąc[...]",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Pusty Plac JP. Goedtki Prezydenta.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Pusty Plac Tegoż.",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Krystyana Jakuba[?] y }",
+    "– | – | 1 | – | – | – | – | – | – | – | Jerzego Zelinskiego } Domostwo.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Nieb. Minczynka Wdowa.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Pusty Plac do Szpitala należący.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Domostwo do Szpitala należące.",
+    "{101} 97 | – | – | – | – | – | – | – | – | – | Fryderyk Klebau Swiec w tymże domostwie mieszkaiący.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | pusty Plac na ktorym Wiweka stania stoi.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Pawła Tyttla niegdy mularza wdowa.",
+    "{102} 98 | – | – | – | – | – | – | – | – | – | Jan Heydenreych Iglarz u niey mieszkaiący.",
+    "{103} 99 | – | – | – | – | – | – | – | – | – | Jan Krysztof Wierlitzer mularz u teyże wdowy mieszkaiący.",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Michał Halweg."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "616",
+   "tekst": [
+    "{616}",
+    "Mieszczanie | Przedmieszczanie | Robotnicy | Dymy wielkie | Dymy małe | Place: wolne | puste | płatne | Włoki: wolne | płatne",
+    "Ulica nowego miasta od Rynku puł",
+    "nocna y naywiększą częscią pusta.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Isaaka Goedtki Prezydenta, w ktorym mieszka",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Beniamin Bredenborn Sztellmacher.",
+    "– | – | – | – | – | – | – | – | – | – | Tegoż Dom w ktorym mieszka,",
+    "{[.]4} 100 | – | – | – | – | – | – | – | – | – | Jan Daniel Littke Tkacz.",
+    "– | – | – | – | – | – | 2 | 2 | – | – | Dwa puste place mieyskie.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Nieb. Jakuba Fyszera Ławnika wdowy pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Pusty plac Ministra Luter. Wiweka.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Nieb. marcina Bettyna[?] Tkacza pusty plac.",
+    "– | – | – | – | – | – | 4 | 4 | – | – | Nieb. Fryderyka Pechbrenera Raycy Wdowy 4. puste place.",
+    "– | – | – | – | – | – | 2 | 2 | – | – | Krysztoffa Szplittgarba Ławnika, dwa puste place. ity[?]",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Adama Ryka Krawca pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Krystyana Leynerta Sukiennika pusty plac.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Eliasza Korny Sukiennika plac, na ktorym stania.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Jana Jerzego Ewerbeka Apotekarza y Ławnika plac pusty.",
+    "– | – | – | – | – | – | 2 | 2 | – | – | Krysztofa Bibra Pisarza mieyskiego.",
+    "– | – | – | – | – | – | 1 | 1 | – | – | Plac pusty do miasta należący.",
+    "Domki małe w murach od Bramy Cztuchowskiey aż",
+    "do Rezydencyi Jchmc XX. Jezuitow.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Krystyan Szteff[?] y Michał Möller Słudzy mieyscy nocni w nim",
+    "– | – | – | – | – | – | – | – | – | – | mieszkaiący.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Cechu Swieckiego przed chorych Towarzyszow, w ktorym mie-",
+    "~~101.~~ | – | – | – | – | – | – | – | – | – | szkaią, ~~Michał~~ [...] Korde[?] Szwiec, y",
+    "{[.]5} 102 | – | – | – | – | – | – | – | – | – | Jsaak Marx także Szwiec.",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Jan Wulff robotnik. # p.t.[?]",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Nieb. Jana Jerzego Potraca Wdowa, Robotnika.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Krysztoffa Potraca robotnika Wdowa p.t.[?]",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Dawid Grünwald Kominnik[?].",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Jakuba Kruszynskiego Wdowa.",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Michała Hildebranda robotnika przy murze domek.",
+    "Trzy Domki na nowym mieysce przy",
+    "Studni stoiące",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Jerzego Selentrosta[?] niewidomego Mularczyka domek.",
+    "– | – | – | – | 1 | – | – | 1 | – | – | Michała Jakoba Wdowy.",
+    "– | – | 1 | – | 1 | – | – | 1 | – | – | Marcina Polki[?] robotnika.",
+    "{[.]6} 103 | – | – | – | – | – | – | – | – | – | Gabriel Pauli ktory do Zempelburga pociągnął.",
+    "{[.]7} 104 | – | – | – | – | – | – | – | – | – | Jan Hasemañ Stolarz, u Krysztofa Wendty Sukiennika mieszkaiący.",
+    "~~Jan Fryderyk Paul Stolarz iuż wzyz sub Nro [...] nie szcze~~",
+    "~~[...] namieniony.~~",
+    "- - Greytsz[?] u wdowy Zimermanowey towarzyszem zostaią.",
+    "250. | 100",
+    "Krystyan Bogumiły Martens w Karczmie Jer. Lessy będący.",
+    "Koniec Opisania Miasta samego",
+    "Choynic.",
+    "Sequitur Opisanie Przed-",
+    "miast Choynickich."
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg i koniec opisania samego miasta Chojnic: Nowe Miasto (kwatery północna i południowa), północna, w większości pusta ulica Nowego Miasta, domki w murach od Bramy Człuchowskiej do rezydencji jezuitów i trzy domki przy studni. Dużo robotników, wdów i komorników, puste place miejskie i szpitalne; mieszczanie nr 91–104. Na końcu zapowiedź opisania przedmieść.",
+ "osoby": [
+  [
+   "Jerzego Lessy",
+   "George Lesse",
+   "rajca, mielcuch",
+   "Chojnice"
+  ],
+  [
+   "Jana Naka",
+   "Jan Nak",
+   "robotnik (nieżyjący); wdowa ma domek",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Sztuckiego",
+   "Jerzy Sztucki",
+   "robotnik (nieżyjący); wdowa ma domek",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Kwitauer",
+   "Krystyan Kwitauer",
+   "mularczyk, mieszka u wdowy Sztuckiego",
+   "Chojnice"
+  ],
+  [
+   "Daniel Szpylmañ",
+   "Daniel Stielmann",
+   "sukiennik",
+   "Chojnice"
+  ],
+  [
+   "Piotr Szylpe[?]",
+   "",
+   "mularczyk, mieszka u Szpylmana",
+   "Chojnice"
+  ],
+  [
+   "Andrzey Kunde",
+   "Andreas Kunde",
+   "robotnik",
+   "Chojnice"
+  ],
+  [
+   "Wittryda[?] Vürynga[?]",
+   "",
+   "tkacz (nieżyjący); wdowa ma domek",
+   "Chojnice"
+  ],
+  [
+   "Jana Fryderyka Felsza",
+   "Jan Fryderyk Felsch",
+   "dawniej mieszczanin i iglarz; plac sukcesorów",
+   "Chojnice"
+  ],
+  [
+   "Piotra Wergina",
+   "Piotr Wergin",
+   "nieżyjący; pusty plac sukcesorów",
+   "Chojnice"
+  ],
+  [
+   "Jan Pechanek",
+   "Joann Pechanek",
+   "robotnik",
+   "Chojnice"
+  ],
+  [
+   "Daniel Petz",
+   "Daniel Petz",
+   "mieszka u Pechanka",
+   "Chojnice"
+  ],
+  [
+   "Franciszek Noryng",
+   "Franciszek Noryng",
+   "woźny powiatu człuchowskiego",
+   "Chojnice"
+  ],
+  [
+   "Michał Szplett",
+   "Michał Szplett",
+   "cieśla",
+   "Chojnice"
+  ],
+  [
+   "Krysztof Marunde",
+   "Krysztof Marunde",
+   "robotnik",
+   "Chojnice"
+  ],
+  [
+   "Henrych Gromsz",
+   "Henrych Gromsz",
+   "mielcarz",
+   "Chojnice"
+  ],
+  [
+   "Burchard Charitius",
+   "Burchard Charitius",
+   "krawiec, mieszka u Gromsza",
+   "Chojnice"
+  ],
+  [
+   "Jeremiaszowi Lessemu",
+   "Jeremias Lesse",
+   "właściciel pustego placu",
+   "Chojnice"
+  ],
+  [
+   "Wilhelma Dolmkeii[?]",
+   "",
+   "pusty plac i domek",
+   "Chojnice"
+  ],
+  [
+   "Marcin Duryng",
+   "Martin Düring",
+   "tkacz, mieszka u Wilhelma D.",
+   "Chojnice"
+  ],
+  [
+   "Jan Grotowski",
+   "Jan Grotowski",
+   "zdun",
+   "Chojnice"
+  ],
+  [
+   "Jakuba Rysza",
+   "Jakub Rysz",
+   "robotnik (nieżyjący); wdowa ma domek",
+   "Chojnice"
+  ],
+  [
+   "Piotra Mosolffa",
+   "Piotr Mosolff",
+   "robotnik",
+   "Chojnice"
+  ],
+  [
+   "Michał Szmitt",
+   "Michał Szmitt",
+   "robotnik, mieszka u Mosolffa",
+   "Chojnice"
+  ],
+  [
+   "Adam Fangerau",
+   "Adam Vangerau",
+   "mielcarz",
+   "Chojnice"
+  ],
+  [
+   "Krzstyana Plessynga",
+   "Krystyan Plessyng",
+   "nieżyjący; pusty plac sukcesorów",
+   "Chojnice"
+  ],
+  [
+   "Davida Fryderyka Chynaua",
+   "David Friedrich Chinau",
+   "piekarz, poszedł do służby wojskowej brandenburskiej; dom wierzycieli",
+   "Chojnice"
+  ],
+  [
+   "Maciey Heyke",
+   "Maciey Heyke",
+   "piekarz, mieszka w domu Chynaua",
+   "Chojnice"
+  ],
+  [
+   "Ephraim Bornhäuser",
+   "Ephraim Bornhäuser",
+   "zubożały kupiec, mieszka w domu miejskim",
+   "Chojnice"
+  ],
+  [
+   "Goedtki",
+   "Isaac Gottfried Goedtke",
+   "prezydent; puste place i dom",
+   "Chojnice"
+  ],
+  [
+   "Krystyana Jakuba[?]",
+   "",
+   "współwłaściciel domostwa (nazwisko nadpisane)",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Zelinskiego",
+   "George Zelinski",
+   "współwłaściciel domostwa",
+   "Chojnice"
+  ],
+  [
+   "Minczynka",
+   "",
+   "nieżyjący (imię opuszczone); wdowa ma domek",
+   "Chojnice"
+  ],
+  [
+   "Fryderyk Klebau",
+   "Friedrich Klebau",
+   "szewc, mieszka w domu szpitalnym",
+   "Chojnice"
+  ],
+  [
+   "Wiweka",
+   "Valentin Wiweg",
+   "duchowny luterański; stajnia i pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Pawła Tyttla",
+   "Paweł Tyttel",
+   "mularz (nieżyjący); wdowa ma domek",
+   "Chojnice"
+  ],
+  [
+   "Jan Heydenreych",
+   "Jan Heydenreych",
+   "iglarz, mieszka u wdowy Tyttla",
+   "Chojnice"
+  ],
+  [
+   "Jan Krysztof Wierlitzer",
+   "Joann Christoph Wurlitzer",
+   "mularz, mieszka u wdowy Tyttla",
+   "Chojnice"
+  ],
+  [
+   "Michał Halweg",
+   "Michał Halweg",
+   "właściciel domku (robotnik)",
+   "Chojnice"
+  ],
+  [
+   "Beniamin Bredenborn",
+   "Beniamin Brederborn",
+   "stelmach, mieszka w domu Goedtkego",
+   "Chojnice"
+  ],
+  [
+   "Jan Daniel Littke",
+   "Jan Daniel Littke",
+   "tkacz",
+   "Chojnice"
+  ],
+  [
+   "Jakuba Fyszera",
+   "Philipp Jacob Fischer",
+   "ławnik (nieżyjący); pusty plac wdowy",
+   "Chojnice"
+  ],
+  [
+   "marcina Bettyna[?]",
+   "",
+   "tkacz (nieżyjący), pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Fryderyka Pechbrenera",
+   "Joann Friedrich Feehbrenner",
+   "rajca (nieżyjący); 4 puste place wdowy",
+   "Chojnice"
+  ],
+  [
+   "Krysztoffa Szplittgarba",
+   "Christoph Wittgarbe",
+   "ławnik, dwa puste place",
+   "Chojnice"
+  ],
+  [
+   "Adama Ryka",
+   "Adamus Ryk",
+   "krawiec, pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Krystyana Leynerta",
+   "Christian Leinert",
+   "sukiennik, pusty plac",
+   "Chojnice"
+  ],
+  [
+   "Eliasza Korny",
+   "Elias Korn",
+   "sukiennik, plac ze stajnią",
+   "Chojnice"
+  ],
+  [
+   "Jana Jerzego Ewerbeka",
+   "Joann George Ewerbeck",
+   "aptekarz i ławnik, plac pusty",
+   "Chojnice"
+  ],
+  [
+   "Krysztofa Bibra",
+   "Christoph Bieber",
+   "pisarz miejski, dwa puste place",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Szteff[?]",
+   "",
+   "nocny sługa miejski",
+   "Chojnice"
+  ],
+  [
+   "Michał Möller",
+   "Michał Möller",
+   "nocny sługa miejski",
+   "Chojnice"
+  ],
+  [
+   "Korde[?]",
+   "",
+   "szewc, mieszka w domu cechu szewskiego",
+   "Chojnice"
+  ],
+  [
+   "Jsaak Marx",
+   "Isaac Marx",
+   "szewc, mieszka w domu cechu szewskiego",
+   "Chojnice"
+  ],
+  [
+   "Jan Wulff",
+   "Jan Wulff",
+   "robotnik",
+   "Chojnice"
+  ],
+  [
+   "Jana Jerzego Potraca",
+   "Jan Jerzy Potrac",
+   "robotnik (nieżyjący); wdowa ma domek",
+   "Chojnice"
+  ],
+  [
+   "Krysztoffa Potraca",
+   "Krysztoff Potrac",
+   "robotnik; wdowa ma domek",
+   "Chojnice"
+  ],
+  [
+   "Dawid Grünwald",
+   "Dawid Grünwald",
+   "kominiarz (odczyt zawodu niepewny)",
+   "Chojnice"
+  ],
+  [
+   "Jakuba Kruszynskiego",
+   "Jakub Kruszynski",
+   "wdowa po nim ma domek",
+   "Chojnice"
+  ],
+  [
+   "Michała Hildebranda",
+   "Michael Hildebrandt",
+   "robotnik, domek przy murze",
+   "Chojnice"
+  ],
+  [
+   "Jerzego Selentrosta[?]",
+   "",
+   "niewidomy mularczyk, domek",
+   "Chojnice"
+  ],
+  [
+   "Michała Jakoba",
+   "Michał Jakob",
+   "domek wdowy po nim",
+   "Chojnice"
+  ],
+  [
+   "Marcina Polki[?]",
+   "",
+   "robotnik, domek",
+   "Chojnice"
+  ],
+  [
+   "Gabriel Pauli",
+   "Gabriel Pauli",
+   "mieszczanin, wyniósł się do Sępólna (Zempelburg)",
+   "Chojnice"
+  ],
+  [
+   "Jan Hasemañ",
+   "Joann Haseman",
+   "stolarz, mieszka u sukiennika Wendta",
+   "Chojnice"
+  ],
+  [
+   "Krysztofa Wendty",
+   "Joann Christoph Wende",
+   "sukiennik",
+   "Chojnice"
+  ],
+  [
+   "Jan Fryderyk Paul",
+   "Joann Friedrich Paul",
+   "stolarz (wiersz skreślony)",
+   "Chojnice"
+  ],
+  [
+   "Greytsz[?]",
+   "",
+   "czeladnik (towarzysz) u wdowy Zimermanowej",
+   "Chojnice"
+  ],
+  [
+   "Zimermanowey",
+   "",
+   "wdowa (zapewne po sukienniku Jerzym Zimermanie)",
+   "Chojnice"
+  ],
+  [
+   "Krystyan Bogumiły Martens",
+   "Christian Gottlieb Martens",
+   "przebywa w karczmie Jeremiasza Lessego",
+   "Chojnice"
+  ],
+  [
+   "Jer. Lessy",
+   "Jeremias Lesse",
+   "właściciel karczmy",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Sępólno Krajeńskie"
+ ],
+ "daty": [],
+ "uwagi": "Wiersze tabeli zapisano jako: numer w rubryce Mieszczanie | Przedmieszczanie | Robotnicy (R) | Dymy wielkie (Dw) | Dymy małe (Dm) | Place wolne (Pw) | puste (Pp) | płatne (Ppł) | Włoki wolne (Ww) | płatne (Wpł) | tekst; „–” to kreska albo puste pole. Nagłówki rubryk w oryginale pisane pionowo (podane raz, w pierwszym wierszu tabeli). Ciąg dalszy tabeli ze skanu 319, dalej (przedmieścia) na skanie 321; pisarz: notariusz Christoph Bieber. Numery kart {615}, {616} i zewnętrzny szereg numerów ołówkiem, inną ręką ({95}–{103}, o 4 większy od atramentowego; na prawej stronie pierwsza cyfra w zszyciu: {[.]4}–{[.]7}). Prawa strona nie ma tytułu. Atramentowe „101.” skreślone. Niepewne nazwiska: „Szylpe[?]”; „Wittryda[?] Vürynga[?]” (imię dopisane drobno nad skreślonym wyrazem na M, nazwisko może „Dürynga”); „Dolmkeii[?]” (końcówka); „Krystyana Jakuba[?]” (nazwisko nadpisane, nieczytelne pod poprawką); „Bettyna[?]”; „Szteff[?]”; „Korde[?]” oraz nieczytelny drobny wyraz nad skreślonym „Michał”; „Selentrosta[?]”; „Polki[?]”; „Greytsz[?]”; zawód „Kominnik[?]”. Po „Nieb.” przy Minczynku puste miejsce na imię. Wiersz „Piotra Mosolffa robotnika” wciśnięty drobno. Znaki przy domu Goedtkego i domu Bredenborna stoją o wiersz wyżej niż „Tegoż Dom”; podano, jak stoją. Drobne dopiski „# p.t.[?]”, „p.t.[?]” i „ity[?]” na końcach wierszy – nieodczytane pewnie. Wiersz o Janie Fryderyku Paulu skreślony (z kreskami przez rubryki), częściowo nieczytelny; pod nim drobno wiersz o towarzyszu Greytszu. Pod podwójną kreską drobne sumy „250.” (pod Placami) i „100” (pod Włokami). „Krzstyana”, „mieysce” tak w oryginale. Zapis różni się od form z innych odczytów: „Szpylmañ” (Daniel Stielmann), „Bredenborn” (Brederborn), „Wierlitzer” (Wurlitzer), „Fangerau” (Adam Vangerau), „Szplittgarba” (Wittgarbe), „Pechbrenera” (Feehbrenner) – przyjęto te same osoby. Jan Fryderyk Felsch iglarz (nieżyjący) to inna osoba niż piekarz Friedrich Felsch. „Zempelburg” to Sępólno Krajeńskie."
+}
