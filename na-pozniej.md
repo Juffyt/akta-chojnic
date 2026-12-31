@@ -590,12 +590,12 @@ Części wspólne z naszymi odczytami (księga rady 33, spis domów z 1753, poda
 |---|---|---|
 | 58–64 | cztery wersje nadania księcia Mściwoja II dla Swornychgaci, 1275 | Perlbach 1882, nr 273–276, [archive.org](https://archive.org/details/pommerellisches00gescgoog) |
 | 64–66 | odnowienie przywileju lokacyjnego Chojnic, 24 kwietnia 1360 | Panske 1921, nr 74, [Polona](https://polona.pl/item-view/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc?page=0) |
-| 93–95 | nadanie Człuchowa, Chojnic i innych miast księciu Bogusławowi, 1410 | M. Dogiel, „Codex Diplomaticus”, t. V, s. 571–573 (tytuł w książce: Wilno 1758). Skanu nie szukano |
+| 93–95 | nadanie Człuchowa, Chojnic i innych miast księciu Bogusławowi, 1410 | M. Dogiel, „Codex Diplomaticus”, **t. I**, 1758, s. 571–573, [archive.org](https://archive.org/details/codex-diplomaticus-1). Książka błędnie podaje tom V |
 | 102–104 | dwa listy Henryka Reussa von Plauen z Chojnic, 17 i 19 września 1454, dzień przed bitwą i dzień po niej | Berlin; drugi list pasuje do numeru 13077 w [naszym spisie](listy-krzyzackie.md) |
-| 248–251 | spory augustianów przed sądem w Chojnicach, 1660 | „Fontes” 12, 1908, s. XXI–XXXI. Skanu nie szukano |
+| 248–251 | spory augustianów przed sądem w Chojnicach, 1660 | „Fontes” 12, 1908, s. XXI–XXXI. To wstęp do wizytacji z 1652–1653, pewnie w [części 2](https://kpbc.umk.pl/dlibra/publication/2384/edition/3246); stron nie sprawdzono |
 | 251–256 | wizytacja fary, 1653 | wizytacja z lat 1652–1653, [skany](do-zdobycia.md#pelplin-archiwum-diecezjalne) |
 | 303–313 | statut miasta, 1810 | „Zabory” 1935, nr 11 |
-| 315–316 | R. Zmorski, opis okolic Chojnic i ludzi, 1837 | „Przyjaciel Ludu” z Leszna, 1837. Skanu nie szukano |
+| 315–316 | R. Zmorski, opis okolic Chojnic i ludzi, 1837 | „Przyjaciel Ludu” z Leszna, nr 40 z 8 kwietnia 1837, [archive.org](https://archive.org/details/jbc.bj.uj.edu.pl.0042_NDIGCZAS026470_81003817). Domena publiczna |
 
 **Inne teksty sprzed 1920, do czytania:** umowa augustianów z miastem o czystość stawu, 1404, i sprawa kładek przez fosy, 1413 (68–70); Długosz o latach 1433, 1454 i 1466 (95–106); lustracje z 1565, 1664 i 1765 (177–180, 188–190, 216–217); augustianie i Gdańsk, 1480 i 1500 (219–222); zapiski z ksiąg fary od 1514 (223–226); wizytacja z 1619 (235–241); jezuici (242–248); konfederaci barscy (266–268); przywilej i regulamin bractwa kurkowego, 1681 i 1695, oraz lista królów kurkowych 1695–1772 (269–276); autobiografia Goedtkego (do 288); zajęcie Pomorza w 1806–1807 (291–301); gimnazjum i filomaci (341–347); lata 1919–1920 (353–379).
 
@@ -605,6 +605,29 @@ Części wspólne z naszymi odczytami (księga rady 33, spis domów z 1753, poda
 - testament Jana Leszczyńskiego z Kruszynia, 1751: archiwum domowe L. Stoltmanna w Bielefeld;
 - rękopis 9190 w Bibliotece Jagiellońskiej, karty 11–12: życzenia dla J. B. Zaleskiego z 1882;
 - wojsko i Pomorze w 1919–1920: Centralne Archiwum Wojskowe w Warszawie, Naczelne Dowództwo, t. 14, 26 i 28.
+
+**Z jakich źródeł korzystała książka i co z nich mamy** (przejrzane 31 grudnia 2026, tylko teksty sprzed 1920):
+
+| Źródło w książce | U nas |
+|---|---|
+| Bydgoszcz, akta miasta, 33 | przeczytane przez Kubę |
+| Bydgoszcz, akta miasta, 34 | jest w programie, jeszcze bez odczytu |
+| Warszawa, Archiwum Radziwiłłów, dz. XXV, 616 i 617 (1755–1757) | skany są w sieci, [lista](do-zdobycia.md); nieprzeczytane. Warto dodać: w książce tabela z nich jest rozsypana |
+| Lustracja z 1765, muzeum w Chojnicach | na liście [do zdobycia](do-zdobycia.md), bez skanu |
+| Pamiętnik Goedtkego 1742–1744, wypisy W. Looka | rękopisu szukamy, mamy późniejsze lata (154 i 155) |
+| Goedtke, „Historia miasta Chojnic” | druki niemieckie są na liście, [trzecie szukanie](#trzecie-szukanie-burmistrz-goedtke-i-jego-papiery) |
+| Tietz o uczonych z Chojnic, 1763 | skan na liście, nieprzepisany |
+| Benwitz, historia kościelna, 1837–1838 | skany na liście, nieprzepisane |
+| Perlbach 1882, Panske 1921 | skany na liście, przywilej z 1360 do przepisania |
+| „Liber regestrorum” fary, od 1738, wyd. A. Szweda | na liście |
+| Kronika jezuitów z Chojnic | na liście, bez skanu |
+| Listy krzyżackie z 1454 | w [spisie](listy-krzyzackie.md) |
+| Pogłówne 1662, opis miasta 1749 (A. Groth) | znamy tylko z druku; miejsca rękopisów książka nie podaje |
+
+**Nowe z tego przeglądu:**
+
+- A. S. Radziwiłł, starosta tucholski, pamiętnik z XVII wieku: stare wydanie z 1839 jest w sieci, [tom 1](https://archive.org/details/pamitnikialbryc00raczgoog) i [tom 2](https://archive.org/details/bc.wbp.lodz.pl.Pamietniki_Albrychta_Stanislawa_tom2a_89961). W tomie 1 jest co najmniej jedna wzmianka o jezuicie z Chojnic. Przeszukano tylko tekst z automatu.
+- Ryciny w książce, przy których nie podano miejsca: plan miasta z ok. 1780, plan „Błoni Zakonnej” z 1799, wizytacja jezuitów z 1659, metryka chrztu Goedtkego z 1691. Według wykazu ryciny pochodzą m.in. ze zbiorów L. Stoltmanna w Bielefeld, muzeum i parafii.
 
 Pominięto archeologię (strony 21–56), II Rzeczpospolitą i wojnę (383–565) oraz czasy po 1945 (567–860).
 
