@@ -595,7 +595,7 @@ Części wspólne z naszymi odczytami (księga rady 33, spis domów z 1753, poda
 | 248–251 | spory augustianów przed sądem w Chojnicach, 1660 | „Fontes” 12, 1908, s. XXI–XXXI. To wstęp do wizytacji z 1652–1653, pewnie w [części 2](https://kpbc.umk.pl/dlibra/publication/2384/edition/3246); stron nie sprawdzono |
 | 251–256 | wizytacja fary, 1653 | wizytacja z lat 1652–1653, [skany](do-zdobycia.md#pelplin-archiwum-diecezjalne) |
 | 303–313 | statut miasta, 1810 | „Zabory” 1935, nr 11 |
-| 315–316 | R. Zmorski, opis okolic Chojnic i ludzi, 1837 | „Przyjaciel Ludu” z Leszna, nr 40 z 8 kwietnia 1837, [archive.org](https://archive.org/details/jbc.bj.uj.edu.pl.0042_NDIGCZAS026470_81003817). Domena publiczna |
+| 315–316 | R. Zmorski, opis okolic Chojnic i ludzi, 1837 | „Przyjaciel Ludu” z Leszna, nr 40 z 8 kwietnia 1837, [archive.org](https://archive.org/details/jbc.bj.uj.edu.pl.0042_NDIGCZAS026470_81003817), [przepisane](gazety/1837-04-08-przyjaciel-ludu.md). Pod tekstem jest tylko „Z.” |
 
 **Inne teksty sprzed 1920, do czytania:** umowa augustianów z miastem o czystość stawu, 1404, i sprawa kładek przez fosy, 1413 (68–70); Długosz o latach 1433, 1454 i 1466 (95–106); lustracje z 1565, 1664 i 1765 (177–180, 188–190, 216–217); augustianie i Gdańsk, 1480 i 1500 (219–222); zapiski z ksiąg fary od 1514 (223–226); wizytacja z 1619 (235–241); jezuici (242–248); konfederaci barscy (266–268); przywilej i regulamin bractwa kurkowego, 1681 i 1695, oraz lista królów kurkowych 1695–1772 (269–276); autobiografia Goedtkego (do 288); zajęcie Pomorza w 1806–1807 (291–301); gimnazjum i filomaci (341–347); lata 1919–1920 (353–379).
 

@@ -89,3 +89,5 @@ Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md). Co zd
 [Rada szuka zaginionego Riewoldta, 1774](gazety/1774-05-17-reichspostreuter.md): ogłoszenie burmistrzów i rady.
 [List kupca o konfederatach w Chojnicach, 1769](gazety/1769-11-21-reichs-post-reuter.md): druk z domeny publicznej, przepisany w całości.
 [List generała Kosińskiego z Chojnic, 1807](gazety/1807-02-12-berlinische-nachrichten.md): wojsko Dąbrowskiego w mieście w drodze na Gdańsk, druk z domeny publicznej.
+
+[„Okolice Chojnic”, 1837](gazety/1837-04-08-przyjaciel-ludu.md): ludzie, stroje, wierzenia i wesela pod Chojnicami, druk z domeny publicznej.
