@@ -1,0 +1,66 @@
+{
+ "skan": 4,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "łacina",
+ "strony": [
+  {
+   "strona": "prawa",
+   "karta": "I",
+   "tekst": [
+    "{I}",
+    "ACTA",
+    "CONSULARIA",
+    "Regiæ Civitatis Conicensis",
+    "ANNORUM.",
+    "1751.",
+    "1752.",
+    "1753.",
+    "1754.",
+    "1755.",
+    "1756.",
+    "1757.",
+    "1758",
+    "1759.",
+    "et",
+    "1760.",
+    "per",
+    "olim Spectabilem Christophorum Biber",
+    "ejusdem Civitatis Scabinum et Notarium",
+    "suscepta.",
+    "In præsens Volumen, addito",
+    "gemino Indice,",
+    "redacta."
+   ]
+  }
+ ],
+ "streszczenie": "Karta tytułowa: akta radzieckie królewskiego miasta Chojnic z lat 1751–1760, spisane przez nieżyjącego już Christopha Bibera, ławnika i notariusza tegoż miasta, zebrane w ten tom z dodaniem podwójnego indeksu.",
+ "osoby": [
+  [
+   "Christophorum Biber",
+   "Christoph Bieber",
+   "ławnik i notariusz miejski, pisarz akt (w chwili oprawy tomu już nieżyjący: „olim”)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1751",
+  "1752",
+  "1753",
+  "1754",
+  "1755",
+  "1756",
+  "1757",
+  "1758",
+  "1759",
+  "1760"
+ ],
+ "uwagi": "Lewa strona to pusta karta ochronna (z załamaniem), bez tekstu. Na prawej karta tytułowa pisana ozdobnie kapitałą i kursywą łacińską, pod tekstem zawijas; w prawym górnym rogu ołówkiem numer karty „I” (inna ręka). Po „Regiæ” w oryginale stoi przecinek lub ogonek pióra. Tytuł powstał po śmierci Biebera („olim Spectabilem”), więc pisała go inna, późniejsza ręka niż wpisy księgi. Forma „Christoph Bieber” przyjęta jak w jednostce 46; w tekście „Biber”."
+}

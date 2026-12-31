@@ -1,0 +1,30 @@
+{
+ "skan": 3,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "okładka",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "cała",
+   "karta": "",
+   "tekst": [
+    "{47}",
+    "{Stadtarchiv Konitz}",
+    "{Abt. 320}",
+    "{Nr. 17 47}",
+    "{47}"
+   ]
+  }
+ ],
+ "streszczenie": "Rozłożona skórzana oprawa księgi: tylna okładzina, grzbiet i przednia okładzina, z nalepką dawnego archiwum miejskiego w Chojnicach.",
+ "osoby": [],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Na oprawie nie ma tytułu. Na przedniej okładzinie nalepka w ramce z dawną sygnaturą „Stadtarchiv Konitz, Abt. 320, Nr. 17”, obok dopisane ołówkiem „47”. W dolnych rogach obu okładzin naklejki z numerem 47 (sygnatura). Na grzbiecie papierowa naklejka z wyblakłym napisem ołówkiem, nieczytelnym nawet w powiększeniu. Kolejność wierszy: naklejka na tylnej okładzinie, nalepka, naklejka na przedniej okładzinie."
+}

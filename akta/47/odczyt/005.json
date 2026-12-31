@@ -1,0 +1,166 @@
+{
+ "skan": 5,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "I",
+   "tekst": [
+    "{I v}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "1",
+   "tekst": [
+    "1.",
+    "Actum Conicii coram Sp(ecta)bli Magistratu Consu-",
+    "lari die 19. Januarii Anno 1751.",
+    "Marx schen-",
+    "cket seinen[?]",
+    "Stall Mar-",
+    "xin.",
+    "Vor E. Wohledl. W. Raht Königl. Stadt Conitz erscheinet persön-",
+    "lich der Ehrbare Joann Christian Marx, ein Bürger und Schuma-",
+    "cher in der Stadt Königsberg, und verlautbahret sanus p. welcher-",
+    "gestalt er einen zwischen des H. Paul Senff und der verwittibten",
+    "Kohrauin[?] ihren Ställen, belegenen Langen Stall, so von Ehrb.",
+    "Imanuel Lessing herrühret v. dem Recognoscenten von Christian",
+    "Johnas geschencket worden, in deßen uhralten p cum oneribus",
+    "publicis frey p der Ehrsamen Anna Catharina gebohrnen",
+    "Marxin als seiner leiblichen Schwester freywillig geschencket",
+    "habe. Dahero er ihr selbigen erb- und eigenthümlich nunmehro",
+    "übertraget übergiebet und gerichtlich zuschreiben läßet, sie",
+    "auch in Ansehung deßelben ab omnibus impedimentis & impetiti-",
+    "onibus noht- und schadloß in allen zukomenden Zeiten gegen",
+    "iedermänniglich zu halten gelobet. krafft seiner gerichtlich",
+    "gethanenen Verlautbahrung.",
+    "Kickowen[?]",
+    "Magschafft",
+    "Wir Burgermeistere und Raht Königl. Stadt Conitz in Preußen",
+    "thun kund v. zu wißen krafft dieses allen v. ieden, insonderheit de-",
+    "nen hieran gelegen daß, nachdem die J. Barbara Elisabeth",
+    "Kickowin[?], des weyland Ehrb. Jacob Kickow[?] gewesenen Bür-",
+    "gers v. Tuchmachers der Stadt Lobsentz in GroßPohlen mit der wey-",
+    "land Tugendsamen Barbara gebohr. Stielmanin ehelich erzeugte Toch-",
+    "ter in ihrem und ihrer leiblichen Schwester der J. Louisa Kickowin[?]",
+    "Nahmen, im persönlichen Beystande des Herrn Friederich Westerberg",
+    "hiesigen Vice Schöppen Eltermans, vor uns erschienen und uns zwey",
+    "glaubhaffte Männer nemlich den obberegten Friedrich Westerberg an-",
+    "norum 51. und H. Christian Friedrich Kohls hiesigen Bürgern annoru(m)",
+    "40. um die Magschafft derer obgedachten zwey Schwestern gebohr.",
+    "Kickowen[?] zu bezeugen, welche sich zu des weyland H. Christian",
+    "Friedrich Sydow gewesenen Kauffdieners Verlaßenschafft als deßen",
+    "halbbürtige Schwestern ziehen, vorgestellet und demüthigst gebehten",
+    "sie darüber zu vernehmen; wir also solchem billigen Ansuchen gern",
+    "und willig nachgegeben, Es haben demnach die vorgestelte Zeugen",
+    "da sie wegen der Außage der reinen Wahrheit und Vermeidung der",
+    "Gefahr des Meineydes genungsam verwarnet worden, mit gehörigen solen-",
+    "nitäten folgendes Gezeugniß: daß ihnen wohl bewust, dem auch in der",
+    "That also sey, daß die Barbara Elisabeth, und Louisa Kickowen[?]",
+    "beyde leibliche Schwestern, von dem weyland H. Jacob Kickow[?], gewe-",
+    "senen Bürger v. Tuchmacher der Stadt Lobsentz in Groß-Pohlen, mit der",
+    "weyland Barbara gebohr. Stielmannin in solchem ihrem Ehestande echt",
+    "recht ehelich und ehrlich gezeuget gebohren und des weyland Christian Frie-",
+    "drich Sydow gewesenen Kauffdieners, welcher im Hoppenbruchschen[?]",
+    "Gebiethe"
+   ]
+  }
+ ],
+ "streszczenie": "Początek protokołów rady. 19 stycznia 1751: Joann Christian Marx, mieszczanin i szewc z Królewca, zeznaje, że długą stajnię położoną między stajniami Paula Senffa i wdowy Kohrau[?], pochodzącą od Imanuela Lessinga, a darowaną mu przez Christiana Johnasa, podarował swojej rodzonej siostrze Annie Catharinie z domu Marx i każe ją na nią przepisać. Tego samego dnia (data na skanie 6) burmistrzowie i rada wystawiają świadectwo pokrewieństwa: dwaj świadkowie, Friedrich Westerberg (51 lat) i Christian Friedrich Kohls (40 lat), zeznają, że siostry Barbara Elisabeth i Louisa Kickow[?], córki zmarłego sukiennika Jacoba z Łobżenicy i Barbary z domu Stielman, są przyrodnimi siostrami i spadkobierczyniami zmarłego subiekta kupieckiego Christiana Friedricha Sydowa.",
+ "osoby": [
+  [
+   "Joann Christian Marx",
+   "Joann Christian Marx",
+   "mieszczanin i szewc, darczyńca stajni",
+   "Królewiec"
+  ],
+  [
+   "Paul Senff",
+   "Paul Senff",
+   "sąsiad (stajnia)",
+   "Chojnice"
+  ],
+  [
+   "Kohrauin[?]",
+   "",
+   "wdowa, sąsiadka (stajnia)",
+   "Chojnice"
+  ],
+  [
+   "Imanuel Lessing",
+   "Emanuel Lessing",
+   "dawny właściciel stajni",
+   "Chojnice"
+  ],
+  [
+   "Christian Johnas",
+   "Christian Johnas",
+   "darował stajnię Marxowi",
+   "Chojnice"
+  ],
+  [
+   "Anna Catharina gebohrnen Marxin",
+   "Anna Catharina z domu Marx",
+   "siostra darczyńcy, obdarowana",
+   "Chojnice"
+  ],
+  [
+   "Barbara Elisabeth Kickowin[?]",
+   "",
+   "panna, córka Jacoba, występuje o świadectwo pokrewieństwa",
+   "Łobżenica"
+  ],
+  [
+   "Jacob Kickow[?]",
+   "",
+   "zmarły mieszczanin i sukiennik, ojciec sióstr",
+   "Łobżenica"
+  ],
+  [
+   "Barbara gebohr. Stielmanin",
+   "",
+   "zmarła matka sióstr",
+   "Łobżenica"
+  ],
+  [
+   "Louisa Kickowin[?]",
+   "",
+   "panna, siostra Barbary Elisabeth",
+   "Łobżenica"
+  ],
+  [
+   "Friederich Westerberg",
+   "Friedrich Westerberg",
+   "wicestarszy ławników, asystent i świadek, lat 51",
+   "Chojnice"
+  ],
+  [
+   "Christian Friedrich Kohls",
+   "Christian Friedrich Kohls",
+   "mieszczanin, świadek, lat 40",
+   "Chojnice"
+  ],
+  [
+   "Christian Friedrich Sydow",
+   "Christian Friedrich Sydow",
+   "zmarły subiekt kupiecki, przyrodni brat sióstr",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Królewiec",
+  "Łobżenica"
+ ],
+ "daty": [
+  "1751-01-19"
+ ],
+ "uwagi": "Lewa strona to puste odwrocie karty tytułowej (ołówkiem „I v”, przebija tytuł, u dołu okrągła pieczątka Archiwum Państwowego w Bydgoszczy z cyfrą 6). „1.” to atramentowy numer strony pisarza. Wiersze „Marx schen- / cket seinen[?] / Stall Mar- / xin.” oraz „Kickowen[?] / Magschafft” to hasła na prawym marginesie obok wpisów, pisane frakturą tą samą ręką; wstawiono je przed treścią swojego wpisu. „Gebiethe” na dole to kustosz; drugi wpis przechodzi na skan 6, gdzie stoi jego data. Nazwisko sióstr i ojca niepewne w pierwszej literze: Kickow, Zickow albo Lickow (wielkie K, L i Z są u tego pisarza bardzo podobne), stąd [?] i pusta forma. Tak samo wdowa „Kohrauin” (może Lohrauin). „Stielmanin” raz z jednym, raz z dwoma n (w drugim miejscu wyraźnie „Stielmannin”); forma matki pusta, bo nazwisko męża niepewne. „Westerberg” odczytano pewnie dzięki porównaniu liter; zgadza się z formą „Friedrich Westerberg” z jednostki 46. „Imanuel Lessing” to zapewne Emanuel Lessing znany z jednostki 46. „Hoppenbruchschen” niepewne (litery środkowe jak pp lub gg); może Hoppenbruch pod Gdańskiem, nie wpisano do miejsc. „p” po „sanus”, „uhralten”, „frey” to znak skrótu formuły (etc.)."
+}
