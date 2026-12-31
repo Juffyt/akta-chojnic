@@ -7,6 +7,8 @@ Skan: [Biblioteka Uniwersytecka w Halle](https://opendata.uni-halle.de/handle/19
 **Stan:** przepisana całość, strony 1 i 3–16. Strona 2 jest pusta.
 Czytał model claude-opus-5-6 ze zdjęć, 30 grudnia 2026. Człowiek jeszcze nie sprawdził.
 
+**Nowe wydanie z polskim tłumaczeniem** ukazało się w 2023 roku. Czym się różni od druku z Halle: [porównanie](porownanie-2023.md).
+
 ## Jak to czytać
 
 - Jeden plik to jedna strona druku: `strona-05.txt` to strona 5.
@@ -21,7 +23,8 @@ i na historii miasta Goedtkego. Liczby wojsk i zabitych są takie, jak podał.
 
 Zostawione tak, jak są w druku:
 
-- s. 6 „Reichstage zu Sorcy” i s. 10 „zu Corcy”: zapewne to samo miejsce, prawdopodobnie Korczyn
+- s. 6 „Reichstage zu Sorcy”: według Długosza sejm w 1454 roku był w Łęczycy
+- s. 10 „zu Corcy”: zapewne Nowe Miasto Korczyn, sejm z maja 1465 (oba objaśnienia za wydaniem z 2023)
 - s. 7: książę żagański ma na imię Heinrich, a na s. 8 i 9 Rudolf
 - s. 9: „Niessow”, dokąd król pojechał z Bydgoszczy („Bidgost”): prawdopodobnie Nieszawa
 - s. 10, przypis: strony „386. 586. 391”, środkowa liczba wygląda na pomyłkę
