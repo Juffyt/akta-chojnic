@@ -39,7 +39,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 
 1. **Gazety wiedeńskie (ANNO), wiek XIX i XX:** ok. 270 trafień „Conitz”, nieprzejrzane. Dwanaście numerów sprzed 1800 [jest gotowych](na-pozniej.md#gazety-wiedeńskie-anno).
 2. **[Katalog dawnych ksiąg miejskich](https://www.stadtbuecher.de/de/stadtbuecher/polen/woiwodschaft-pommern/konitz/)**: zamknięty dla gości do 6 stycznia 2027, sprawdzić zaraz potem.
-3. **Muzeum w Wejherowie:** zapytać o egzemplarz „Historii Chojnic” Goedtkego i jego kronikę 1742–1748. Mail odłożony, wysyła go właściciel.
+3. **Muzeum w Wejherowie:** zapytać o egzemplarz „Historii Chojnic” Goedtkego i jego kronikę 1742–1748. Mail odłożony, wysyła go właściciel. Ślad: W. Look wydał w 1975 [wypisy z lat 1742–1744](na-pozniej.md#wypisy-do-dziejów-chojnic-co-jest-w-środku).
 4. **Strony, które nie odpowiadały:** archiwum duńskie, VD17, VD18 i Wolfenbüttel. Test robota przechodzi właściciel: gazety amerykańskie (Library of Congress), gazety szwajcarskie i Archives Portal Europe.
 5. **Do przepisania na prośbę:** Goedtke 1724 (odłożony) i 1845, gazetka z 1656 i list z 1657, warunki poddania z 1656, notatki z gazet holenderskich i szwedzkich, Brillowski, Benwitz, pastorzy 1753.
 6. **Starostwo człuchowskie z Warszawy:** pięć jednostek (674 skany) jest w programie, etap 4a w [kolejnosc.txt](kolejnosc.txt). Wszystkie pięć jest przeczytanych, człowiek jeszcze nie porównał ich ze skanami.
@@ -54,7 +54,8 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 15. **Wojna szwedzka, 1656–1657:** przepisać i przetłumaczyć listy des Noyersa z Chojnic, a po sprawdzeniu praw list Ascheberga z Człuchowa. [Miejsca](na-pozniej.md#czternaste-szukanie-świadkowie-wojny-szwedzkiej-i-spisy-mieszkańców).
 16. **Wilkierz z 1755** (47 artykułów, licencja CC BY 4.0): przepisać i przetłumaczyć. [Więcej](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic).
 17. **Bitwa w 1454 i oblężenie w 1466 w kronikach z XV wieku**: przepisać i przetłumaczyć strony o Chojnicach, potem pięć listów o jeńcu z bitwy. [Skany](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic).
-18. **„Wypisy do «Dziejów Chojnic»”**: otwiera właściciel, bo strona sprawdza przeglądarkę. Zobaczyć, z jakich ksiąg są wypisy. [Link](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic).
+18. **„Wypisy do «Dziejów Chojnic»”** przejrzane: [co jest w środku](na-pozniej.md#wypisy-do-dziejów-chojnic-co-jest-w-środku). Czytający jednostki 33 i 34 mają tam polskie streszczenia do porównania.
+19. **Przepisać i przetłumaczyć przywilej lokacyjny Chojnic z 1360** (Panske, nr 74) i cztery dokumenty z 1275 (Perlbach, nr 273–276).
 
 ## Ustalenia
 

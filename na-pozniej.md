@@ -408,7 +408,7 @@ Wpisy o Chojnicach w księgach królewskich (numery jak w druku):
 W tych tomach i w dokumentach Wielkopolski „Choynicza” pod Poznaniem to inna wieś. Tak samo „Conycze” w księdze uposażeń Jana Łaskiego, której drugiego tomu nie sprawdzono.
 W samej bazie dokumentów Wielkopolski nie dokończono szukania umowy z 1344 o zamianie Chojniczek; według Panskego to nr 1234 i 1235.
 
-Książki współczesne, tylko do czytania: J. Knopek, [„Wypisy do «Dziejów Chojnic»”](https://kpbc.umk.pl//Content/255109/PDF/EOD_OPEN_011_007.pdf), 2018, z wypisami z księgi rady (strona ma sprawdzanie przeglądarki, nie otwierano).
+Książki współczesne, tylko do czytania: J. Knopek, [„Wypisy do «Dziejów Chojnic»”](https://kpbc.umk.pl//Content/255109/PDF/EOD_OPEN_011_007.pdf), 2018, z wypisami z księgi rady ([co jest w środku](#wypisy-do-dziejów-chojnic-co-jest-w-środku)).
 
 Bez skanu: P. Petras, „Chronik der Stadt Konitz”, 1910; W. Look, „Inwentarz archiwum miasta Chojnic”, 1975, maszynopis w archiwum w Bydgoszczy.
 
@@ -492,7 +492,7 @@ Daty Ascheberga są według starego kalendarza szwedzkiego, o 10 dni wcześniejs
 **Spisy mieszkańców wydane przez A. Grotha.** Do odszukania w bibliotece, skanów nie znaleziono:
 
 - pogorzelcy z 1742: „Brandgeschädigte in der Stadt Konitz 1742”, Altpreußische Geschlechterkunde, Neue Folge 34, 2004, s. 245–247;
-- „Chojnice w 1749 roku”, Teki Gdańskie 4, 2002, s. 215–229, m.in. kto miał którą kamienicę;
+- „Chojnice w 1749 roku”, Teki Gdańskie 4, 2002, s. 215–229, m.in. kto miał którą kamienicę ([jest w „Wypisach”](#wypisy-do-dziejów-chojnic-co-jest-w-środku), s. 191–210);
 - mieszkańcy z 1771/1772: „Ausschnitt aus der Bewohnerschaft der Stadt Konitz für 1771/1772”, Altpreußische Geschlechterkunde, Neue Folge 34, 2004, s. 237–244.
 
 Razem ze [spisem robotników z 1748](dokumenty/1748-przepisy-przeciwpozarowe.md) dałyby obraz miasta po wielkim pożarze.
@@ -548,13 +548,65 @@ Druki są stare (1866–1874), wolno je przepisywać. Skany biblioteka oznacza �
 - A. Szymczakowa, „Jeńcy sieradzcy spod Chojnic w 1454 r.”, Gdańskie Studia z Dziejów Średniowiecza 2, 1995, s. 175–182. Poprawia ustalenia Biskupa.
 
 **„Dzieje Chojnic”**, red. K. Ostrowski, 2003, wydanie 2 z 2010: pełnego tekstu w internecie nie znaleziono. To książka chroniona, więc do czytania w bibliotece.
-W internecie jest za to tom źródeł do niej, J. Knopek, [„Wypisy do «Dziejów Chojnic»”](https://kpbc.umk.pl//Content/255109/PDF/EOD_OPEN_011_007.pdf), 2018. Nie udało się go otworzyć: plik jest duży, a strona sprawdza przeglądarkę. Przejrzy go właściciel.
+W internecie jest za to tom źródeł do niej, [„Wypisy do «Dziejów Chojnic»”](#wypisy-do-dziejów-chojnic-co-jest-w-środku), już przejrzany.
 
 **Inne tropy, nieotwierane:**
 
 - D. Papajík, [wyprawa husytów Jana Čapka w 1433](https://ejournals.eu/czasopismo/prace-historyczne/artykul/udzial-wojsk-husyckich-pod-dowodztwem-jana-capka-w-wyprawie-przeciw-zakonowi-krzyzackiemu-w-1433-roku), Prace Historyczne, 2012: w przypisach powinny być czeskie kroniki.
 - [Sprawozdanie władz powiatu chojnickiego, 1899](https://archive.org/details/kpbc.umk.pl.Czasopisma_POPC_030_230_11_HD_010_217455) i [statut Miejskiej Kasy Oszczędności, 1925](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_Statut_MKO_266738).
 - M. Magdzińska, [praca o Żydach w Chojnicach, 2019](https://rcin.org.pl//Content/133857/PDF/WA303_165801_II14367-2_Magdzinska.pdf): przypisy do przejrzenia.
+
+### Wypisy do „Dziejów Chojnic”: co jest w środku
+
+Przejrzane 31 grudnia 2026. J. Knopek, [„Wypisy do «Dziejów Chojnic»”](https://kpbc.umk.pl//Content/255109/PDF/EOD_OPEN_011_007.pdf), Chojnice 2018, 895 stron w pliku PDF.
+To nie jest monografia „Dzieje Chojnic” z 2003, tylko tom źródeł do niej. Plik w internecie wygląda na wydruk próbny: przedmowa to tekst zastępczy, a w wykazach brakuje numerów stron. Numery stron niżej są z pliku.
+Prawa ma Urząd Miejski w Chojnicach, a przekłady są nowe. **Do czytania i porównywania, nie do kopiowania.** Przejrzano spis, wykaz źródeł i wybrane strony, nie całą książkę.
+
+**Pomoc dla czytających księgi z Bydgoszczy** (streszczenia po polsku):
+
+| Strony | Co | Jednostka |
+|---|---|---|
+| 73–91 | najstarsza księga rady, 1436–1466, z numerami kart | 33 |
+| 109–127 | ta sama księga, 1466–1544, i kilka wpisów z 1567–1568 | 33 |
+| 127–158 | księga rady 1544–1623, wybrane wpisy z numerami do 399 | 34 |
+| 158–164 | testamenty szlachty z ksiąg sądowych, 1706 i 1758 | numeru nie podano |
+
+**Pamiętnik burmistrza Goedtkego z lat 1742–1744** (strony 166–174), m.in. pożar z 1742. To lata z tomu, którego [szukamy w Wejherowie](#trzecie-szukanie-burmistrz-goedtke-i-jego-papiery).
+Wypisy zrobił W. Look: „Z pamiętnika chojnickiego burmistrza”, Zeszyty Chojnickie 7–8, 1975/1976, s. 99–109. Sprawdzić, z jakiego rękopisu korzystał.
+
+Dla próby porównano początek jednostki 33. Zgadzają się przepisy dla piekarzy z karą 36 szelągów i nazwiska rajców z 1437 i 1439. To nie zastępuje sprawdzenia ze skanem.
+
+**Spisy mieszkańców. Nie trzeba już szukać ich w bibliotece:**
+
+| Strony | Co | Skąd |
+|---|---|---|
+| 181–187 | pogłówne z 1662, dom po domu, z zawodami | A. Groth, Zeszyty Chojnickie 20, 2005 |
+| 191–210 | miasto w październiku 1749, ulica po ulicy, właściciele domów | A. Groth, Teki Gdańskie 4, 2002 |
+| 211–215 | kto uprawiał miejską ziemię i ile płacił, 1755–1757 | Warszawa (AGAD), Archiwum Radziwiłłów, dz. XXV, 616 i 617 |
+
+**Źródła, które możemy przepisać sami z oryginału albo ze starego druku:**
+
+| Strony | Co | Gdzie szukać oryginału |
+|---|---|---|
+| 58–64 | cztery wersje nadania księcia Mściwoja II dla Swornychgaci, 1275 | Perlbach 1882, nr 273–276, [archive.org](https://archive.org/details/pommerellisches00gescgoog) |
+| 64–66 | odnowienie przywileju lokacyjnego Chojnic, 24 kwietnia 1360 | Panske 1921, nr 74, [Polona](https://polona.pl/item-view/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc?page=0) |
+| 93–95 | nadanie Człuchowa, Chojnic i innych miast księciu Bogusławowi, 1410 | M. Dogiel, „Codex Diplomaticus”, t. V, s. 571–573 (tytuł w książce: Wilno 1758). Skanu nie szukano |
+| 102–104 | dwa listy Henryka Reussa von Plauen z Chojnic, 17 i 19 września 1454, dzień przed bitwą i dzień po niej | Berlin; drugi list pasuje do numeru 13077 w [naszym spisie](listy-krzyzackie.md) |
+| 248–251 | spory augustianów przed sądem w Chojnicach, 1660 | „Fontes” 12, 1908, s. XXI–XXXI. Skanu nie szukano |
+| 251–256 | wizytacja fary, 1653 | wizytacja z lat 1652–1653, [skany](do-zdobycia.md#pelplin-archiwum-diecezjalne) |
+| 303–313 | statut miasta, 1810 | „Zabory” 1935, nr 11 |
+| 315–316 | R. Zmorski, opis okolic Chojnic i ludzi, 1837 | „Przyjaciel Ludu” z Leszna, 1837. Skanu nie szukano |
+
+**Inne teksty sprzed 1920, do czytania:** umowa augustianów z miastem o czystość stawu, 1404, i sprawa kładek przez fosy, 1413 (68–70); Długosz o latach 1433, 1454 i 1466 (95–106); lustracje z 1565, 1664 i 1765 (177–180, 188–190, 216–217); augustianie i Gdańsk, 1480 i 1500 (219–222); zapiski z ksiąg fary od 1514 (223–226); wizytacja z 1619 (235–241); jezuici (242–248); konfederaci barscy (266–268); przywilej i regulamin bractwa kurkowego, 1681 i 1695, oraz lista królów kurkowych 1695–1772 (269–276); autobiografia Goedtkego (do 288); zajęcie Pomorza w 1806–1807 (291–301); gimnazjum i filomaci (341–347); lata 1919–1920 (353–379).
+
+**Nowe miejsca, gdzie leżą rękopisy:**
+
+- lustracja starostwa człuchowskiego z 1765: Muzeum w Chojnicach;
+- testament Jana Leszczyńskiego z Kruszynia, 1751: archiwum domowe L. Stoltmanna w Bielefeld;
+- rękopis 9190 w Bibliotece Jagiellońskiej, karty 11–12: życzenia dla J. B. Zaleskiego z 1882;
+- wojsko i Pomorze w 1919–1920: Centralne Archiwum Wojskowe w Warszawie, Naczelne Dowództwo, t. 14, 26 i 28.
+
+Pominięto archeologię (strony 21–56), II Rzeczpospolitą i wojnę (383–565) oraz czasy po 1945 (567–860).
 
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 

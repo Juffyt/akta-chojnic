@@ -115,6 +115,8 @@ Bez skanów:
 | Lustracja starostwa tucholskiego | 1749 | 4660, zespołu nie podano | L |
 | Dokument przywołany przy nagrodach po zdobyciu Chojnic w 1466, treści nie znamy | ? | dok. perg. nr 725 | L |
 
+Inwentarze 0616 i 0617 (1755 i 1756) na pewno dotyczą samych Chojnic: są w nich nazwiska użytkowników miejskiej ziemi i ich opłaty, [fragmenty](na-pozniej.md#wypisy-do-dziejów-chojnic-co-jest-w-środku). Lustrację z 1765 ma też Muzeum w Chojnicach.
+
 Mają już skany w internecie, nie trzeba ich zdobywać. Przy opisie nie widać zastrzeżenia praw. Pięć pierwszych jest już w programie do czytania:
 
 | Co | Lata | Sygnatura | Skanów | W programie |
@@ -245,12 +247,12 @@ Pomagają trafić do źródeł. Nie wrzucamy ich do repozytorium, bo zwykle chro
 
 - **Nowe.** Przepisy przeciwpożarowe z 1748, „Feuerordnung Königlicher Stadt Conitz”: [artykuł z pełnym tekstem](https://doi.org/10.4467/20844131KS.25.041.23078), wolna licencja CC BY 4.0. Oryginał leży we Frankfurcie nad Menem.
 - **Nowe.** Wydania lustracji, przekłady w „Zeszytach Chojnickich” i prace dyplomowe: [lista](na-pozniej.md#trzynaste-szukanie-przypisy-współczesnych-prac).
-- **Nowe, ważne.** A. Groth: spisy pogorzelców z 1742 i mieszkańców z 1749 oraz 1771/1772, [dokładne miejsca](na-pozniej.md#czternaste-szukanie-świadkowie-wojny-szwedzkiej-i-spisy-mieszkańców).
+- **Nowe, ważne.** A. Groth: spisy pogorzelców z 1742 i mieszkańców z 1771/1772, [dokładne miejsca](na-pozniej.md#czternaste-szukanie-świadkowie-wojny-szwedzkiej-i-spisy-mieszkańców).
 - **Nowe.** Kronika bernardynów z Zamartego: [opis](na-pozniej.md#czternaste-szukanie-świadkowie-wojny-szwedzkiej-i-spisy-mieszkańców).
 - **Nowe.** M. Biskup, spisy 182 jeńców z bitwy pod Chojnicami, 1965, i „Dzieje Chojnic”, 2003 lub 2010: [opis](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic).
 - **Tylko do porównania, niepilne.** Egzemplarz Tietza z 1766 w bibliotece uniwersyteckiej w Getyndze, 16 stron. Skanu w sieci nie znaleziono, sygnatury nie znamy. Zamawia się przez [formularz biblioteki](https://www.sub.uni-goettingen.de/en/collections/benutzen/request-for-a-reproduction), najpierw trzeba zapytać o sygnaturę: information@sub.uni-goettingen.de. [Po co](ksiazki/tietz-1766/porownanie-2023.md).
 - **Nowe.** Książka adresowa Chojnic i powiatu, Schmolke, 1908. Sam plan miasta [jest w sieci](#plany-miasta-są-już-w-sieci).
-- **Nowe.** Artykuł o rejestrze pogłównego z 1662 dla Chojnic, Zeszyty Chojnickie 20, 2005, s. 116–129.
+- ~~Pogłówne z 1662 i spis miasta z 1749~~: niepotrzebne, oba są [w internecie, w „Wypisach”](na-pozniej.md#wypisy-do-dziejów-chojnic-co-jest-w-środku).
 - **Nowe.** P. P. Mynarczyk, „Zarys dziejów klasztoru oo. Augustianów Eremitów w Chojnicach”, 2011, oraz „Procesy sądowe…”, Zeszyty Chojnickie 18, 2003, s. 7–24.
 - **Nowe.** W. Look, „Inwentarz archiwum miasta Chojnic 1356–1772/1801”, 1975, maszynopis w Archiwum Państwowym w Bydgoszczy. Poprosić o niego przy pierwszej wizycie.
 - **Nowe.** P. Petras, „Chronik der Stadt Konitz”, 1910: skanu nie znaleziono.
