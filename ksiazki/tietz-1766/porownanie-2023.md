@@ -17,13 +17,13 @@ Egzemplarza z Getyngi nie widzieliśmy. Różnice wyglądają na pomyłki w odcz
 | 12 | Zurücklassung | Zurückschaffung | załoga miała odejść, **zostawiając** sprzęt wojenny, a nie go usuwając |
 | 12 | verpasteyet | verpastenet | Polacy mocno **obwarowali** oblężone miasto; tłumacz domyślał się pościgu |
 | 15 | vom göldnen Vlüß | vom göldnen Blütz | stronnictwo Złotego **Runa**, a nie Kwiatu |
-| 16 | Leß | Letz | profesor z Chojnic nazywał się Gottfried **Leß** |
+| 16 | Leß | Letz | w druku profesor z Chojnic to Gottfried **Leß**; przypis z 2023 podaje obie formy, Letz i Less |
 
 Drobniejsze, bez wpływu na treść: s. 7 „Ernst” (2023: „Frust”), s. 11 „Montauischen” („Monrauischen”), s. 13 „Natangen” („Ratangen”).
 
 ## Miejsca, w których tłumaczenie odbiega od druku
 
-Tu tekst niemiecki jest w obu wydaniach taki sam, a różni się polski przekład:
+Tu tekst niemiecki jest w obu wydaniach taki sam (na s. 6 różni się jedną literą), a odbiega polski przekład:
 
 | Strona | Co jest w druku | Co jest w tłumaczeniu |
 |---|---|---|
