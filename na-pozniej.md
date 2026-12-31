@@ -470,6 +470,45 @@ Prace dyplomowe i maszynopisy, które mogą prowadzić do dalszych źródeł. Zn
 - B. Grenda, życie kulturalne Chojnic, Gdańsk 1994;
 - spisy prac magisterskich i doktorskich o ziemi chojnickiej: Zeszyty Chojnickie nr 15 (1997), s. 127, i nr 17 (1999), s. 129–130.
 
+### Czternaste szukanie: świadkowie wojny szwedzkiej i spisy mieszkańców
+
+Sprawdzone 31 grudnia 2026, znowu przez przypisy współczesnych prac.
+
+**Walka pod Chojnicami i zdobycie miasta, grudzień 1656. Dwie strony, dwa różne opisy.**
+Daty Ascheberga są według starego kalendarza szwedzkiego, o 10 dni wcześniejsze niż polskie.
+
+| Co | Gdzie | Co jest o Chojnicach |
+|---|---|---|
+| **List Rutgera von Ascheberga do króla Szwecji, Człuchów, 24 grudnia 1656** | [wydanie A. Åberga, Sztokholm 1951](https://slaegtsbibliotek.dk/2024/943772.pdf), s. 198–199 (strony pliku 205–206) | napisany tuż po walce: nocny napad na cztery wsie pod Chojnicami, spalone kwatery, 1200 zdobytych koni |
+| **Dziennik Ascheberga** | to samo wydanie, s. 23–26 (strony pliku 30–33) | w mieście kwaterowali królowa i Czarniecki, z załogą 500 pieszych. 30 grudnia Szwedzi zaatakowali Chojnice i zajęli je w ciągu doby; dowódca Maydell wyszedł z 400 ludźmi |
+| **Listy Pierre’a des Noyersa, sekretarza królowej**, wyd. 1859 | [archive.org](https://archive.org/details/lettresdepierre00noyegoog), s. 264, 271, 273–274, 289–290, 517–518 | sekretarz był wtedy w Chojnicach. Podaje, że zginęło tylko 18 Polaków, a Czarniecki zabił około 300 Szwedów. Wcześniej: oblężenie i kapitulacja jesienią 1656. W późniejszym liście: miasto całkiem spalone, a potem jeszcze raz splądrowane |
+| S. Pufendorf, dzieje Karola Gustawa, niemieckie wydanie z 1697 | [archive.org](https://archive.org/details/10328988bsb) | ten sam napad, według Ascheberga |
+
+- Wydanie Åberga jest nowe (1951), a biblioteka zastrzega użytek osobisty dla dzieł chronionych. Na razie tylko linkujemy. Przed przepisaniem listu z 1656 sprawdzić prawa.
+- Listy des Noyersa i Pufendorf to stare druki, wolno przepisywać. Strony ustalono z odczytu maszynowego, więc trzeba je porównać ze skanem.
+- Polskie wydanie dziennika: R. von Ascheberg, „Dziennik oficera jazdy szwedzkiej 1621–1681”, tłum. W. Krawczuk, Kraków 2014. Ten sam autor zapowiadał artykuł „Relacje o starciu pod Chojnicami w grudniu 1656, czyli w styczniu 1657 roku”. Skąd to wiemy: [W. Krawczuk, „Wojna szarpana doby «potopu»”](https://ejournals.eu/pliki_artykulu_czasopisma/pelny_tekst/7207dcb8-7b75-4f6d-9c9f-cdb016778a5a/pobierz).
+- Pasuje do tego [szwedzki rysunek tej walki](https://sok.riksarkivet.se/arkiv/VomnHZml6qzQ1k6jRntGP1).
+
+**Spisy mieszkańców wydane przez A. Grotha.** Do odszukania w bibliotece, skanów nie znaleziono:
+
+- pogorzelcy z 1742: „Brandgeschädigte in der Stadt Konitz 1742”, Altpreußische Geschlechterkunde, Neue Folge 34, 2004, s. 245–247;
+- „Chojnice w 1749 roku”, Teki Gdańskie 4, 2002, s. 215–229, m.in. kto miał którą kamienicę;
+- mieszkańcy z 1771/1772: „Ausschnitt aus der Bewohnerschaft der Stadt Konitz für 1771/1772”, Altpreußische Geschlechterkunde, Neue Folge 34, 2004, s. 237–244.
+
+Razem ze [spisem robotników z 1748](dokumenty/1748-przepisy-przeciwpozarowe.md) dałyby obraz miasta po wielkim pożarze.
+
+**Inne tropy:**
+
+- Łacińska rozprawa o wierności Chojnic wobec Zakonu, „Constantiam Choneciae Ordini Equitum Teutonicorum…”, Toruń, data obrony 4 marca „ostatniego roku XVII wieku”: przewodniczył Martin Böhm, bronił Simon Andreas Poltzin z Chojnic. Korzystał z niej Tietz. Skanu nie znaleziono.
+- Tietz 1766 ma nowe wydanie z polskim tłumaczeniem i przypisami: [I. Kąkolewski, Berlin–Warszawa 2023](https://cbhist.eu/wp-content/uploads/tietz-vel-titius-johann-daniel-die-gaenzliche-ergeburg-berlin-warszawa-cbh-pan-mhp-2023.pdf). Chronione, tylko do czytania i do sprawdzenia [naszego odczytu](ksiazki/tietz-1766/README.md).
+- B. Łyczak, [„Złotnicy w Chojnicach w XVIII wieku”](https://www.zapiskihistoryczne.pl/files/issues/5dfdc65eb2b0c344ace2e8d23651388f_ZH_85-1_07_Lyczak_N.pdf), 2020: życiorysy złotników na podstawie ksiąg ewangelickich w Berlinie. Tylko do czytania.
+- K. Kantak, „Kronika bernardynów zamarckich”, Zapiski Towarzystwa Naukowego w Toruniu 6, 1925, s. 174–187: klasztor w Zamartem koło Chojnic.
+- J. Rink, „Die Orts- und Flurnamen der Koschneiderei”, 1926: nazwy wsi, pól i lasów Kosznajderii, [skan](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_028_77_250030). Prawa do sprawdzenia.
+- G. Sutor, „Die Konitzer Prozesse”, 1901, broszura o procesach po sprawie Wintera, [skan w Berlinie, domena publiczna](https://www.deutsche-digitale-bibliothek.de/item/V3GAV2KI64DI3KPIOGONZL4ERCXN73WT).
+- „Eisenbahnlinie Danzig-Konitz”, 1902, 14 stron, [skan w Jenie](https://collections.thulb.uni-jena.de/receive/HisBest_cbu_00008945), licencja CC BY-NC-SA 4.0.
+
+Bez wyniku: Regesta Imperii (na „Konitz” 7 trafień, w tytułach i streszczeniach nic o mieście). Biblioteki Nauki i FBC nie udało się przeszukać. O procesach o czary znaleziono tylko opracowania innych miast.
+
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 
 Katalog: [Archivportal-D, hasło „Konitz”](https://www.archivportal-d.de/objekte?query=Konitz). Prawie nic z tego nie ma skanów w internecie.

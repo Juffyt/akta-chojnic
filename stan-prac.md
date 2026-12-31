@@ -30,7 +30,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 - Dwa dokumenty Chojniczek, łacina i tłumaczenie: [założenie wsi 1326](dokumenty/1326-10-09-chojniczki.md) i [młyn 1334](dokumenty/1334-mlyn-chojniczki.md).
 - [Podatek z Chojnic i Chojniczek, 1570–1571](dokumenty/1571-podatek-chojnice.md): liczba domów i rzemieślników, łacina i tłumaczenie.
 - [Przepisy przeciwpożarowe z 1748](dokumenty/1748-przepisy-przeciwpozarowe.md): tekst niemiecki z wydania z 2025, tłumaczenie i spis 100 robotników.
-- Trzynaście tur szukania źródeł i audyt: [na-pozniej.md](na-pozniej.md), wybór w [co-warto.md](co-warto.md), rzeczy bez skanów w [bez-skanow.md](bez-skanow.md).
+- Czternaście tur szukania źródeł i audyt: [na-pozniej.md](na-pozniej.md), wybór w [co-warto.md](co-warto.md), rzeczy bez skanów w [bez-skanow.md](bez-skanow.md).
 - [do-zdobycia.md](do-zdobycia.md): zbiór rzeczy do samodzielnego zdobycia, z numerami i kolejnością.
 - Kontrola prac Kuby 28 grudnia: cztery fragmenty porównane ze skanami, bez błędów. Najmniej pewna jest jednostka 82. Żadnego jego odczytu nie sprawdził jeszcze człowiek.
 
@@ -50,6 +50,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 12. **Wybrać i zamówić w Berlinie** najciekawsze listy krzyżackie z [listy](listy-krzyzackie.md).
 13. **Do przepisania z [dwunastego szukania](na-pozniej.md#dwunaste-szukanie-źródła-wydane-drukiem):** opis Chojnic Goldbecka z 1789 (półtorej strony), wzmianki z rachunków krzyżackich 1399–1409, nazwiska studentów z Królewca. Dokończyć też szukanie umowy o Chojniczki z 1344.
 14. **Zbiór praw Chojnic we Frankfurcie nad Menem**, 1745–1755: [szczegóły](na-pozniej.md#trzynaste-szukanie-przypisy-współczesnych-prac). Zapytać instytut o skan, maila wysyła właściciel. Przepisy przeciwpożarowe z 1748 są już przepisane z druku; rękopis pomógłby sprawdzić nazwiska.
+15. **Wojna szwedzka, 1656–1657:** przepisać i przetłumaczyć listy des Noyersa z Chojnic, a po sprawdzeniu praw list Ascheberga z Człuchowa. [Miejsca](na-pozniej.md#czternaste-szukanie-świadkowie-wojny-szwedzkiej-i-spisy-mieszkańców).
 
 ## Ustalenia
 
