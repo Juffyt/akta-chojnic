@@ -1,0 +1,115 @@
+{
+ "skan": 313,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "603",
+   "tekst": [
+    "haben könte, außfindig gemacht werden solte. [...]",
+    "17 April des 1743sten Jahres statteten inzwisch[...]",
+    "die vorigten Gäste von dem Cron Regimen[...]",
+    "ihren Besuch mit eben dergleichen Begehren ab, un[...]",
+    "die Summe die sie betroffen muste alsobald[...]",
+    "außgezahlet werden. Dieses gab nunmeh[...]",
+    "Anlaß an die Com(m)ission zu Radom zu gedenc[...]",
+    "und sich zu berathschlagen: ob es nicht nöthig se[...]",
+    "eine Reise dahinn anzustellen und eine schr[...]",
+    "liche sowohl, als auch mündliche Bitte bey de[...]",
+    "gantzen Com(m)ission zu thun, damit die Gefälle an d[...]",
+    "Cron-Garde auf die in der Libertation be[...]",
+    "nimte Zeit, oder wo es möglich wäre, laut Con[...]",
+    "stitution de Anno 1678 in Grodno, unter de[...]",
+    "Uberschrifft o miastach spustoszałych y pogor[...]",
+    "tych, auf 6 Jahre wegfallen, und diese Sta[...]",
+    "davon befreyet würde. Weil aber des H(er)rn[...]",
+    "Cammerherrn von Pomerellen, und Deputati auf[...]",
+    "solche Com(m)ission zu Radom. Grabowski Excellen[...]",
+    "denen zweyen Abgeordneten, die zu ihm um[...]",
+    "einen Rath deßwegen einzuholen abgeschick[...]",
+    "wurden, diese gnädige Erklärung gethan, daß[...]",
+    "die Stadt die Unkosten, so auf solcher Reise auf[...]",
+    "gehen möchten, deßwegen ersparen könte, weil[...]",
+    "er selbsten die Sache aus Liebe zur Stadt auf si[...]",
+    "nehmen, und Ihro Fürstl. Durchl. des H(er)rn Praesides[...]",
+    "Terr. Pruss. nec non Thesauri Tribunal. Grabowski[...]",
+    "dahinn vermögen wolte, damit dieser höchst[...]",
+    "verun[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "604",
+   "tekst": [
+    "verunglückten Stadt in ihrem Begehren gewillfah-",
+    "ret und durch Erfindung eines anderen fundi",
+    "zur Abstellung der halbjährigen Zahlung",
+    "auf einige Jahre geholffen würde. Es wur-",
+    "den dannenhero von Tit) H(errn) Isaac Gottfried",
+    "Goedtke Königl. Hoffrath und Praeside dieser Stadt",
+    "gantz mit nachdrücklichsten Vorstellungen ver-",
+    "sehenen Bittschrifften abgefaßet, und zwar",
+    "die erste welche unten folget an die gantze",
+    "Com(m)ission zu Radom, ~~die~~ andere dargegen,",
+    "welche solcher nachstehet, an Ihro Fürstl. Durchl.",
+    "Grabowski:",
+    "Illustrissimi & Excellentissimi, nec non Illustres et Mgci Dni,",
+    "Domini nobis gratiosissimi et benignissimi.",
+    "Solertissima rerum humanarum indagatrix natura",
+    "non solum miserias hominum multifarias intuetur",
+    "et perspicit, verum de mediis etiam infelicitati cui-",
+    "vis propulsandae peraptis ac idoneis est sollicita.",
+    "Coiverunt proinde homines vel ideo potissimum in",
+    "sotietates, ut alter alteri in adversitatibus",
+    "suis possit e(ss)e praesidio, tutamine, auxilio atq(ue)",
+    "solamine. Incendium imprimis, quod patiuntur",
+    "sæpissime Com(m)unitates, quascunq(ue) alias miserias",
+    "si non superat, eisdem tamen certe annumerari",
+    "videtur. Jure gentium itaq(ue) introductum est, ut",
+    "societatibus conflagrationem perpessis opem",
+    "ferant societates aliae, dolore illarum omnino",
+    "tactae. Mittimus externa regna et dominia,",
+    "quorum cura in iuvandis eiusmodi afflictis homini-",
+    "bus sua laude fraudari non debet: silentio ta-",
+    "men"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg relacji o staraniach Chojnic o uwolnienie od półrocznej płatności na wojsko koronne: 17 kwietnia 1743 oficerowie regimentu koronnego znów pobrali ratę; rozważano wyjazd na komisję do Radomia, lecz podkomorzy pomorski Grabowski, deputat na tę komisję, obiecał dwóm wysłannikom miasta sam zająć się sprawą i skłonić do pomocy księcia Grabowskiego. Prezydent miasta Isaac Gottfried Goedtke ułożył dwie supliki; początek pierwszej, łacińskiej, do komisji radomskiej.",
+ "osoby": [
+  [
+   "Grabowski Excellen[...]",
+   "Grabowski",
+   "podkomorzy pomorski (Cammerherr von Pomerellen), deputat na komisję w Radomiu",
+   ""
+  ],
+  [
+   "Ihro Fürstl. Durchl. des H(er)rn Praesides[...]",
+   "Grabowski",
+   "książę, prezydent ziem pruskich i Trybunału Skarbowego",
+   ""
+  ],
+  [
+   "Tit) H(errn) Isaac Gottfried",
+   "Isaac Gottfried Goedtke",
+   "radca dworu królewskiego, prezydent miasta, autor suplik",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Radom",
+  "Grodno",
+  "Chojnice"
+ ],
+ "daty": [
+  "1743-04-17",
+  "1678"
+ ],
+ "uwagi": "Wpis ciągnie się ze skanu 312 i przechodzi na skan 314. Lewa strona: końce wierszy giną w zszyciu (oznaczone [...], nie uzupełniane); na końcu wiersza 1 ucięty początek daty (zapewne „Den”) przed „17 April”. W wierszu 1 poprawki w słowie „außfindig”. Tytuł „Cammerherrn von Pomerellen” odczytany po powiększeniu; dwie różne osoby o nazwisku Grabowski: podkomorzy („Excellenz”) i książę („Fürstl. Durchl.”), nazwisko księcia stoi w następnym wierszu (27) i na prawej stronie. Imię i nazwisko Goedtkego rozdzielone między wiersze 5–6 prawej strony. Nagłówek supliki tą samą ręką. Kustosze: „verun[...]” (lewa), „men” (prawa). Numery kart ołówkiem."
+}
