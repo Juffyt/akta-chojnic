@@ -29,4 +29,4 @@ Na świadectwo tego pozwoliliśmy umocnić to pismo naszą pieczęcią. Działo 
 - Rachunek się zgadza: wiardunek to ćwierć grzywny, więc cztery raty po pięć wiardunków dają pięć grzywien.
 - Młyn to według Panskego Funkermühl koło Charzyków. Późniejszy nagłówek mówi: „Przywilej młynarza, dawniej wsi Małe Chojnice, teraz Charzykowy”. Nazwa Funkermühl pochodzi od rodziny Funk, która miała młyn co najmniej od XVII wieku.
 - Benwitz datował dokument na 1344 rok. Panske uważa to za błąd, bo nie pasują do tego świadkowie.
-- W 1344 roku arcybiskup gnieźnieński oddał Chojniczki zakonowi w zamian za 100 łanów w Gambarzowie. Kiedy i jak je wcześniej dostał, Panske nie ustalił (s. 18).
+- W 1344 roku arcybiskup gnieźnieński oddał Chojniczki zakonowi w zamian za 100 łanów w Gambarzowie. Kiedy i jak je wcześniej dostał, Panske nie ustalił (s. 18). [Cały dokument](1344-11-13-zamiana-chojniczek.md).

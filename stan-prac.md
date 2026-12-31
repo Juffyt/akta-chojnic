@@ -30,7 +30,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 - Spis listów krzyżackich o Chojnicach, 1323–1522, na podstawie bazy z Hamburga: [listy-krzyzackie.md](listy-krzyzackie.md). To opis streszczeń, oryginałów nie czytano.
 - [Cztery dokumenty z 1275 dla Swornychgaci](dokumenty/1275-swornegacie-msciwoj.md), łacina i tłumaczenie, w dwóch jest nazwa „Choyniz”.
 - [Przywilej Chojnic z 1360](dokumenty/1360-04-24-przywilej-chojnic.md), niemiecki i tłumaczenie.
-- Dwa dokumenty Chojniczek, łacina i tłumaczenie: [założenie wsi 1326](dokumenty/1326-10-09-chojniczki.md) i [młyn 1334](dokumenty/1334-mlyn-chojniczki.md).
+- Trzy dokumenty Chojniczek, łacina i tłumaczenie: [założenie wsi 1326](dokumenty/1326-10-09-chojniczki.md), [młyn 1334](dokumenty/1334-mlyn-chojniczki.md) i [zamiana z arcybiskupem 1344](dokumenty/1344-11-13-zamiana-chojniczek.md).
 - **[Chojniczki](chojniczki.md): wszystkie wzmianki o wsi od 1326 do 1910 w jednym miejscu.**
 - [Podatek z Chojnic i Chojniczek, 1570–1571](dokumenty/1571-podatek-chojnice.md): liczba domów i rzemieślników, łacina i tłumaczenie.
 - [Przepisy przeciwpożarowe z 1748](dokumenty/1748-przepisy-przeciwpozarowe.md): tekst niemiecki z wydania z 2025, tłumaczenie i spis 100 robotników.
@@ -52,7 +52,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 10. **Sprawdzenie przez człowieka:** teksty z [1326](dokumenty/1326-10-09-chojniczki.md), [1334](dokumenty/1334-mlyn-chojniczki.md), [1570–1571](dokumenty/1571-podatek-chojnice.md) i [1748](dokumenty/1748-przepisy-przeciwpozarowe.md) porównać ze skanami lub drukiem.
 11. **Zapytać archiwum w Gdańsku** o średniowieczną księgę przywilejów Chojnic i Człuchowa (dawniej „Abt. 3 Nr. 1”) i jej odpis z Królewca („Ordensfoliant 90”). Maila wysyła właściciel.
 12. **Wybrać i zamówić w Berlinie** najciekawsze listy krzyżackie z [listy](listy-krzyzackie.md).
-13. **Do przepisania z [dwunastego szukania](na-pozniej.md#dwunaste-szukanie-źródła-wydane-drukiem):** opis Chojnic Goldbecka z 1789 (półtorej strony), wzmianki z rachunków krzyżackich 1399–1409, nazwiska studentów z Królewca. Umowa o Chojniczki z 1344 już się znalazła: [chojniczki.md](chojniczki.md), do przepisania i tłumaczenia.
+13. **Do przepisania z [dwunastego szukania](na-pozniej.md#dwunaste-szukanie-źródła-wydane-drukiem):** opis Chojnic Goldbecka z 1789 (półtorej strony), wzmianki z rachunków krzyżackich 1399–1409, nazwiska studentów z Królewca. Umowa o Chojniczki z 1344 jest już [przepisana](dokumenty/1344-11-13-zamiana-chojniczek.md).
 14. **Zbiór praw Chojnic we Frankfurcie nad Menem**, 1745–1755: [szczegóły](na-pozniej.md#trzynaste-szukanie-przypisy-współczesnych-prac). Zapytać instytut o skan, maila wysyła właściciel. Przepisy przeciwpożarowe z 1748 są już przepisane z druku; rękopis pomógłby sprawdzić nazwiska.
 15. **Wojna szwedzka, 1656–1657:** przepisać i przetłumaczyć listy des Noyersa z Chojnic, a po sprawdzeniu praw list Ascheberga z Człuchowa. [Miejsca](na-pozniej.md#czternaste-szukanie-świadkowie-wojny-szwedzkiej-i-spisy-mieszkańców).
 16. **Wilkierz z 1755** (47 artykułów, licencja CC BY 4.0): przepisać i przetłumaczyć. [Więcej](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic).
