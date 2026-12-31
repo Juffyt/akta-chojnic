@@ -1,0 +1,317 @@
+{
+ "skan": 39,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacińskie formuły",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "68",
+   "tekst": [
+    "{68}",
+    "1. Herr Esaias Senff im Nahmen des Weÿland tit. H(er)rn Fleßings Erb(en) Cap. | 200.",
+    "derselbe Provision ~~wegen~~ | 156.",
+    "Ebenderselbe vor gefärbte Tücher | 490. — 28½",
+    "Herr Fr. Achterberg des Joann Fried. itzo Vormund ~~wegen~~ Capital | 62. — 15.",
+    "~~wegen~~ Provision | 35. — 12½",
+    "1. S. T. Herr I. G. Goedtke Capital | 300 —",
+    "Prov. ~~[...]~~ 7. iährige | 126.",
+    "des Debitoris Stieff-Vater baar Matthias Arendt | 500 — „",
+    "2. S. T. Herr J. M. Lesse vor Wolle | 43 — „",
+    "3. H. Jer. Lesse vor dito | 51 — „",
+    "4. H. George Lesse vor Tuche | 198 — 6",
+    "H. Tietz vor Tuch | 1085 — 18.",
+    "Weÿl. Herrn D. Lembcke Fr. Wittibe baar | 118 — „",
+    "Derselben 7½ Schffl Maltz à 1 f 6 gl. | 9",
+    "H. Seÿffert in Dantzig vor Leder | 107 — „",
+    "Moses Jacob der Jude von Schlochau vor Wolle | 83 — 8.",
+    "Dem H. ~~[...]~~ Schul-Collegen Schulgeldt | 44 — „",
+    "H. Punt | 11 — „",
+    "Herr Ewerbeck | 4 — 14.",
+    "Der Riewoldschen baar | 11 — 22½",
+    "Der Stadt Cassa wegen Monathl. Geld und Contr. | 149 — 24.",
+    "Zinß-Korn 3 Schl Roggen à 2 f. 3 Schl Gersten à 1 f 15 gl. 2 Schl Haber à 1 f. | 12 — 15",
+    "¼ iähriges Knecht-Lohn 5 f. Magdlohn 4 f. dem Pferdehirten 1. Schl Rogg(en) | 10 — 24.",
+    "Dem Ehrb. Carl Lontzer[?] Arbeitslohn | 9 — „",
+    "Ehreng. Korn | 2 — 21.",
+    "E. Klein | 12 —",
+    "E. Fräntzdorff | 14 — „",
+    "E. Raschke | 1 — 15.",
+    "E. Hutt | 1 — 3.",
+    "E. Klatt | 1 — 6",
+    "E. Falck | 18 —",
+    "Executions gebühr | 1 — 15.",
+    "Fr. Wittibe Hillerin reg. Schuld | 72 — „",
+    "jura Cancellariæ | 18 — „",
+    "macht die Suma 3961[?]. „ 7½",
+    "Da nun des Debitoris unbewegliche Güther als",
+    "nemlich",
+    "Ein Wohnhauß mit 3 Stuben Auf- und Abfahrt nebst einer",
+    "dabeÿ seÿender Stallung auf einer Hauß-Stelle gebauet | 900.",
+    "Eine Brau-Stelle in der Mühlen-Straße beleg(en) | 80.",
+    "Eine Hube Landes mit Winter Saat | 300.",
+    "Ein Kohl-garten beÿ des Notarii Biber beleg(en) | 27.",
+    "Ein Wall beÿ Zanders Hause belegen | 21.",
+    "Zweÿ Graß-Wälle beÿ des Tit. H. Kuppisch Wällen | 40",
+    "die bewegl.[?]",
+    "dagegen als[?]",
+    "Das Haußgeräht 1. Pferd 30 f. 1. Kuh. 8 Thlr Wagen Zeug v. Pflug | 253 — 6",
+    "Kleider Linnen v. Better welche sehr schlecht und ohne ~~[...]~~ taxe sind nur 1621 — 6 impor-",
+    "tiren:",
+    "alß werden sämtl. Gläubigere folgendermaßen darauf gewiesen:"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "69",
+   "tekst": [
+    "{69}",
+    "und zwar die Creditores der 1. Classe: ~~33.~~ | f",
+    "Der Fiscus aufs Hauß in der Schlochauischen Straße beleg(en)[?] mit | 149 — 24.",
+    "Jura Cancellariæ auf dito mit | 18 — „",
+    "Weÿland ~~der~~ Tit. Herrn Fleßings Erben auf dito mit dem Capital von | 200 — „",
+    "H. Vormund des[?] Johan Friedrich auf dito mit dem Capital von | 62 — 15.",
+    "Die Herren Schul-Collegen auf dito mit | 44 — „",
+    "Herr Punte auf dito mit | 11 — „",
+    "Executions-Gebühr auf dito mit | 1 — 15",
+    "Knecht- Magd- und Hirten Lohn auf dito mit | 10 — 24.",
+    "Das Schloß wegen Zinß-Korn auf dito mit | 12 — 15",
+    "Die Creditores der II. Classe 33. pCent.",
+    "S. T. Herr Burgemstr Goedtke auf die Hube, stat Capital von 300 f — mit | 99 — „",
+    "S. T. Herr Burgemstr Lesse aufs Zinn[?] ~~[...]~~ mit 12 f 18 gl. von 16¾ lb v. auf 1. eisern Wagebalck(en) vor 2 f stat 43 f | 14. — 18.",
+    "S. Tit Herr George Lesse auf 2 graß Wälle v. einen Korn[?] Stall[?] mit 61 f auf einen",
+    "Menge-Kasten mit 18 gl. auf die Schneide Banck v. Lade mit 3 f. stat 198 f mit | 64 — 18",
+    "Herr Jeremias Lesse auf die Hube, stat 51. f mit | 16 — 24.",
+    "Tit Herr Tietz von Jastrow aufs Wohnhauß mit 258 f 3 gl und auf",
+    "die Hube mit 100. f statt 1085 f. 18 gl. überhaupt mit | 358 — 3.",
+    "Herr Esaias Senff ~~auf die Hube~~ aufs Wohnhauß mit 61 f 21 gl. auf die",
+    "Hube mit 84 f 6 gl. auf einen großen Spie-",
+    "gel mit 4 f auf ein gläsernes gemahltes Bild mit 4. f auf 2 St. Feigen",
+    "bäume mit 4 f. auf eine Holtz-Kette mit 4 f. stat 490 f 28½ gl mit | 161 — 27.",
+    "Des Weÿland S. T. Herrn D. Lembcke hinterbliebene Fr. Wittibe, auf eine Kuh",
+    "mit 24 f. auf ein Streiff-Kleid mit 8 f auf ein Ort[?]-Kleid mit 4. fl. auf einen",
+    "Coffre mit 3 f. stat 118 f mit | 39 — „",
+    "Des Weÿland H(er)rn Joh. Vil. Hillers nachgelaßene Fr. Wittibe, auf den Kohl-",
+    "garten ~~mit 24. flor.~~ stat 72 fl. mit | 24 — „",
+    "Herr Joh. George Ewerbeck auf den Dreÿfuß vor 1 f auf eine Feuer-Zange",
+    "vor 12 gl. stat 4 f 14 gl. mit | 1 — 12.",
+    "Ehreng. Elias Korn, auf zweÿ Pferd-Eÿmer mit Eisen beschlagen vor 24 gl. stat",
+    "2 f 21 gl. mit | „ — 24.",
+    "Wohlehrb. Joh.[?] Christoph Klein auf 2. Holtz-Schlitten ~~mit~~ à 2 fl. stat 12 fl. mit | 4 — „",
+    "Des Weÿland Tit. H(er)rn D. Lembcke Frau Wittibe wegen Maltzes,",
+    "auf einen halben Scheffel vor 1 f 15 gl. auf 2. Seÿten[?] bäncke vor",
+    "1 f 15 gl. stat 9 f. mit | 3 — „",
+    "Ehrb. Fräntzdorff auf 2. halbe v. eine gantze Tonne, ein Wein Faß zweÿ",
+    "Wäger[?]-Fäßer mit 3 f 15 gl. auf eine Waßer-Tonne mit",
+    "24 gl. auf einen Peruquen Klotz ~~mit~~ vor 12 gl. stat 14. f mit | 4 — 21.",
+    "H. Seÿffert von Dantzig auf ein Wand-Schaff stat 107. fl. mit | 35[?] — 6.",
+    "Ehrb. Friedrich Raschke, auf einen Citronen-Baum stat 1 f 15 gl. mit | „ — 15.",
+    "Wohlehrb. Klatt auf ein Sieb und Haar-Sieb, stat 1 f 6 gl mit | „ — 12.",
+    "E. Carl August Falck auf einen Schlaf-Tisch vor 6 f. stat 18 f mit | 6 — „",
+    "E. Hutt auf einen kleinen Stuhl vor 12 gl stat 1 f 3 gl. mit | „ — 12.",
+    "Des Debitoris Stief-Vater Matthias Arendt, aufs Hauß mit",
+    "70 fl. 3 gl. auf eine Hauß-Stelle in der Mühlen Thor-Straße beleg(en)",
+    "mit 80 fl. auf den Wirck-Stuhl vor 6. fl. auf einen Tuchbaum vor 2 f 15 gl.",
+    "auf einen Zog[?]-Baum vor 3 f. auf einen Scheer[?] Kasten[?] vor 1 fl., auf eine",
+    "Scheer-Latte vor 1 fl. auf ein Spinrad vor 1 f 12. gl. stat 500 f mit | 165 — „",
+    "E. Carl Lontzer[?] auf einen Kohl-garten, stat 9 f mit | 3 — „",
+    "Des Ehrsam(en) Riewold Hauß-Frau auf 2. Bett-Stellen vor 3 f 15 gl, auf zweÿ",
+    "Molden vor 12 gl; stat 11 f 22½ gl mit | 3 — 27.",
+    "Der Jude Moses Jacob, auf den Wagen, v. darzu gehöriges Wagen-Zeug als Leiter",
+    "und Bretter vor 27 f, auf eine eiserne Klamer[?] vor 15 gl. stat 83 f 8 gl. mit | 27 — 15",
+    "Creditores III. Classis"
+   ]
+  }
+ ],
+ "streszczenie": "Brudnopis dalszego ciągu wpisu z posiedzenia rady z 12 kwietnia 1753 r. (nagłówek na skanie 38): wykaz wierzycieli niewypłacalnego mieszczanina Joanna Steinhauera z kwotami (razem ok. 3961 f 7½ gl), spis jego majątku nieruchomego (dom 900 f, plac browarny 80 f, włóka 300 f, ogród, wały) i ruchomego, razem tylko 1621 f 6 gl. Na prawej stronie podział: wierzyciele I klasy (fiskus miejski, opłaty kancelaryjne, spadkobiercy Fleßinga, Johan Friedrich, nauczyciele, Punte, zamek za zboże czynszowe) zaspokojeni w całości z domu przy ul. Człuchowskiej; wierzyciele II klasy dostają po 33 procent należności we wskazanych nieruchomościach i sprzętach.",
+ "osoby": [
+  [
+   "Esaias Senff",
+   "Esaias Senff",
+   "wierzyciel, także w imieniu spadkobierców Fleßinga",
+   "Chojnice"
+  ],
+  [
+   "Fleßings Erb(en)",
+   "",
+   "spadkobiercy zmarłego Fleßinga, wierzyciele (kapitał 200 f, prowizja 156 f)",
+   "Chojnice"
+  ],
+  [
+   "Fr. Achterberg",
+   "Friederich Achterberg",
+   "opiekun Joanna Friedricha, wierzyciel w jego imieniu",
+   "Chojnice"
+  ],
+  [
+   "Joann Fried.",
+   "Johan Friedrich",
+   "podopieczny Achterberga, wierzyciel (kapitał 62 f 15, prowizja 35 f 12½)",
+   "Chojnice"
+  ],
+  [
+   "I. G. Goedtke",
+   "Isaac Gottfried Goedtke",
+   "burmistrz, wierzyciel (kapitał 300 f, prowizja 126 f)",
+   "Chojnice"
+  ],
+  [
+   "Matthias Arendt",
+   "Matthias Arendt",
+   "ojczym dłużnika, wierzyciel (500 f gotówką)",
+   ""
+  ],
+  [
+   "J. M. Lesse",
+   "Johann Mathias Lesse",
+   "burmistrz, wierzyciel za wełnę (43 f)",
+   "Chojnice"
+  ],
+  [
+   "Jer. Lesse",
+   "Jeremias Lesse",
+   "wierzyciel za wełnę (51 f)",
+   "Chojnice"
+  ],
+  [
+   "George Lesse",
+   "George Lesse",
+   "wierzyciel za sukno (198 f)",
+   "Chojnice"
+  ],
+  [
+   "Tietz",
+   "Daniel Tietz",
+   "wierzyciel z Jastrowia za sukno (1085 f 18)",
+   "Jastrowie"
+  ],
+  [
+   "D. Lembcke",
+   "Carolus Detlavus Lembke",
+   "zmarły doktor; wierzycielką jest wdowa po nim (118 f i 9 f za słód)",
+   "Chojnice"
+  ],
+  [
+   "Seÿffert",
+   "Seyfert",
+   "wierzyciel z Gdańska za skóry (107 f)",
+   "Gdańsk"
+  ],
+  [
+   "Moses Jacob",
+   "Moses Jacob",
+   "Żyd z Człuchowa, wierzyciel za wełnę (83 f 8)",
+   "Człuchów"
+  ],
+  [
+   "Punt",
+   "Andreas Peter Punte",
+   "wierzyciel (11 f)",
+   "Chojnice"
+  ],
+  [
+   "Ewerbeck",
+   "Joann George Ewerbeck",
+   "wierzyciel (4 f 14)",
+   "Chojnice"
+  ],
+  [
+   "Riewoldschen",
+   "",
+   "żona Riewolda, wierzycielka (11 f 22½ gotówką)",
+   ""
+  ],
+  [
+   "Carl Lontzer[?]",
+   "",
+   "wierzyciel za robociznę (9 f); w czystopisie Carl Loetzer",
+   ""
+  ],
+  [
+   "Korn",
+   "Elias Korn",
+   "wierzyciel (2 f 21)",
+   "Chojnice"
+  ],
+  [
+   "Klein",
+   "Johann Christoph Klein",
+   "wierzyciel (12 f)",
+   "Chojnice"
+  ],
+  [
+   "Fräntzdorff",
+   "Christoph Frantzdorff",
+   "wierzyciel (14 f)",
+   "Chojnice"
+  ],
+  [
+   "Raschke",
+   "Friedrich Raschke",
+   "wierzyciel (1 f 15)",
+   "Chojnice"
+  ],
+  [
+   "Hutt",
+   "Hutt",
+   "wierzyciel (1 f 3)",
+   ""
+  ],
+  [
+   "Klatt",
+   "Klatt",
+   "wierzyciel (1 f 6)",
+   ""
+  ],
+  [
+   "Falck",
+   "Carl August Falck",
+   "wierzyciel (18 f)",
+   "Chojnice"
+  ],
+  [
+   "Hillerin",
+   "Hiller",
+   "wdowa po Joannie Wilhelmie Hillerze, wierzycielka (72 f)",
+   "Chojnice"
+  ],
+  [
+   "Joh. Vil. Hillers",
+   "Joann Wilhelm Hiller",
+   "zmarły; wdowa po nim dostaje przydział na ogrodzie (24 f)",
+   "Chojnice"
+  ],
+  [
+   "Notarii Biber",
+   "Christoph Bieber",
+   "notariusz, sąsiad ogrodu warzywnego",
+   "Chojnice"
+  ],
+  [
+   "Zanders",
+   "Zander",
+   "właściciel domu przy wale",
+   ""
+  ],
+  [
+   "Kuppisch",
+   "Michael Kupisch",
+   "sąsiad wałów trawiastych",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk",
+  "Człuchów",
+  "Jastrowie"
+ ],
+ "daty": [
+  "1753-04-12"
+ ],
+ "uwagi": "Brudnopis tą samą pospieszną ręką co skan 38; ciąg dalszy wpisu z 12 kwietnia 1753 r. (data z nagłówka na skanie 38, tu nie powtórzona), sprawa dłużnika Joanna Steinhauera. Numery kart 68 i 69 ołówkiem, inną ręką. Kolumny kwot (floreny — grosze) oddano kreską |. Czystopis: jednostka 47, skan 25 (lewa strona) oraz skany 25–26 (prawa strona). Lewa strona: cyfry 1.–4. przed kilkoma nazwiskami to znaki pisarza (kolejność do czystopisu); nad „Tietz” drobny nieodczytany dopisek; pozycje „Fr. Wittibe Hillerin” i „jura Cancellariæ” wciśnięte drobnym pismem, pod nimi kreska sumy; w sumie „3961[?]” trzecia cyfra zamazana (6 lub 9), czystopis ma 3961 f 7½ g; „nemlich” dopisane pod wierszem; „30 f.” i „8 Thlr” przy koniu i krowie dopisane nad wierszem; „die bewegl. / dagegen als” to dopisek tą samą ręką na lewym marginesie obok wiersza „Das Haußgeräht”, słabo czytelny; „tiren:” stoi na prawym marginesie. Prawa strona: po nagłówku I klasy skreślone „33.” i obok bardzo blady, wytarty dopisek (chyba „33 pCent”); nad kolumną znak florenów; „dito” w drugim wierszu i „H. Vormund des” przed Johanem Friedrichem dopisane (to drugie blado na marginesie); u burmistrza Lessego przedmiot zastawu poprawiany, skreślone słowo nieczytelne, „mit 12 f 18 gl.” nad wierszem, a czystopis ma tu „aufs Zin[?] von 16¾ lb”; „v. einen Korn Stall” u George Lessego dopisane nad wierszem i podkreślone; u Senffa „aufs Wohnhauß mit 61 f 21 gl.” i „28½ gl” dopisane nad wierszem; „Joh.” przed „Christoph Klein” dopisane nad wierszem, niepewne; wiersz „H. Seÿffert” wciśnięty między wiersze, kwota poprawiana: czytam 35 — 6, czystopis ma 35 — „; „Creditores III. Classis” u dołu to kustosz. Rozbieżności z czystopisem: tu wyraźnie „Fr. Achterberg”, czystopis „Friedrich Lichterberg”; tu „Goedtke”, tam „Goedtcke”; tu „Seÿffert”, tam „Seyfert”; „Lontzer”/„Loetzer” (e i n w tej ręce nie do odróżnienia, dlatego [?]); pozycja o zasługach czeladzi (10 f 24) stoi tu w wykazie długów, w czystopisie dopiero w I klasie; kolejność pozycji w wykazie inna (Arendt wcześniej); u Kleina tu 4 f w kolumnie florenów, u wdowy Lembcke 3 f, u Fräntzdorffa 4 — 21 (czystopis: „„ | — 4.”, „„ | — 3.”, „4. | — „”), czyli brudnopis zgadza się ze składnikami. Niepewne nazwy przedmiotów: Zinn, Korn Stall, Ort-Kleid, Seÿten bäncke, Wäger-Fäßer, Zog-Baum, Scheer Kasten, Klamer."
+}
