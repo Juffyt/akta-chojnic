@@ -66,7 +66,7 @@ Odczyt modelu to szkic. Po porównaniu ze skanem popraw plik w `paczka/` i zapis
 `python akta.py oddaj 80 4 --model claude-opus-5-6 --sprawdzil Kuba --popraw`.
 W tekstach z `buduj` widać, co sprawdził człowiek, a czego jeszcze nie.
 
-Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md). Co zdobyć samemu, bo nie ma tego w internecie: [do-zdobycia.md](do-zdobycia.md). Chojnice w listach krzyżackich, 1323–1522: [listy-krzyzackie.md](listy-krzyzackie.md).
+Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md). Co zdobyć samemu, bo nie ma tego w internecie: [do-zdobycia.md](do-zdobycia.md). Chojnice w listach krzyżackich, 1323–1522: [listy-krzyzackie.md](listy-krzyzackie.md). Wieś Chojniczki, wszystkie wzmianki: [chojniczki.md](chojniczki.md).
 
 ## Układ
 

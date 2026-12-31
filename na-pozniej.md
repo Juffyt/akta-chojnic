@@ -406,7 +406,7 @@ Wpisy o Chojnicach w księgach królewskich (numery jak w druku):
 | ok. 1504 | 3, nr 1241 | Piotr Górski, starosta, może zastawić radzie Chojnic 20 florenów rocznego czynszu zwanego „lardi” |
 
 W tych tomach i w dokumentach Wielkopolski „Choynicza” pod Poznaniem to inna wieś. Tak samo „Conycze” w księdze uposażeń Jana Łaskiego, której drugiego tomu nie sprawdzono.
-W samej bazie dokumentów Wielkopolski nie dokończono szukania umowy z 1344 o zamianie Chojniczek; według Panskego to nr 1234 i 1235.
+Umowa z 1344 o zamianie Chojniczek: łaciński tekst znaleziony w innym druku, [szczegóły](chojniczki.md). W dokumentach Wielkopolski to według Panskego nr 1234 i 1235.
 
 Książki współczesne, tylko do czytania: J. Knopek, [„Wypisy do «Dziejów Chojnic»”](https://kpbc.umk.pl//Content/255109/PDF/EOD_OPEN_011_007.pdf), 2018, z wypisami z księgi rady ([co jest w środku](#wypisy-do-dziejów-chojnic-co-jest-w-środku)).
 
