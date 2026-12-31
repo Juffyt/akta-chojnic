@@ -18,7 +18,7 @@ Zanim zamówisz skan, zapytaj, czy archiwum nie ma już kopii cyfrowej albo mikr
 
 **Waga 1, najcenniejsze:**
 
-1. **Bydgoszcz:** księgi rady 34–45, 3737 stron, i 31 pergaminów. Własne zdjęcia za darmo. Najważniejsza rzecz na całej liście.
+1. **Bydgoszcz:** księgi rady 34–45, 3737 stron, i 31 pergaminów. Własne zdjęcia za darmo. Najważniejsza rzecz na całej liście. Z pergaminów najpierw [dokument 2](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/31946790), oryginał przywileju miasta z 1360, i [dokument 22](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/31949087), jego potwierdzenie z 1552. Skanów nie mają (sprawdzone 31 grudnia 2026). Mamy [tekst z druku z 1921](dokumenty/1360-04-24-przywilej-chojnic.md), do porównania na miejscu.
 2. **Gdańsk:** listy Chojnic z Gdańskiem od XIV wieku do 1520, 300,D/60 nr 18–135.
 3. **Chojnice na miejscu:** muzeum, parafia, urząd miejski. Bez dojazdu.
 
@@ -233,6 +233,7 @@ Mapa okolic, arkusz 2371 „Konitz”, 1923–1926, jest w Zbiorach Kartograficz
 - **Berlin, GStA**: które listy z lat 1390–1521 zamówić, pokazuje [listy-krzyzackie.md](listy-krzyzackie.md).
 - **Berlin, GStA**, listy i teczki: [spis](na-pozniej.md#niemcy-tajne-archiwum-państwowe-w-berlinie-gsta-pk) i [ceny](co-warto.md).
   **Nowe:** spis czynszów z okręgu tucholskiego, ok. 1450, XX. HA, OBA nr 28267 (L). Obejmuje wsie koło Chojnic, m.in. Silno, Lichnowy i Ostrowite.
+  **Nowe:** zapytać o cztery oryginały [dokumentów z 1275](dokumenty/1275-swornegacie-msciwoj.md), najstarszych z nazwą Chojnice. W 1882 były w Królewcu: Schbl. LV nr 38, 40 i 41 oraz Schbl. 49 nr 5 (L). Zbiory krzyżackie z Królewca są dziś w tym archiwum, ale tych czterech numerów nie sprawdzono.
 - **Gdańsk, Archiwum Państwowe:** zapytać o księgę przywilejów komturstwa człuchowskiego, dawniej „Abt. 3 Nr. 1” i Ordensfoliant 90. W katalogu w sieci jej nie znaleziono.
 - **Lubeka, Sztokholm, Tallinn, Drezno, Marburg:** [spis z sygnaturami](na-pozniej.md#niemcy-pozostałe) i dalsze rozdziały tej samej strony.
 - **Frankfurt nad Menem, Max-Planck-Institut für Rechtsgeschichte und Rechtstheorie**, **nowe, bardzo ważne:** zbiór praw Chojnic ławnika Christiana Webera, 1745–1755, sygn. 2/Dt/9/Ag/365/Q/R (L). Skanu nie znaleziono. [Więcej](na-pozniej.md#trzynaste-szukanie-przypisy-współczesnych-prac).

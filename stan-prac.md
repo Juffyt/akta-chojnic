@@ -28,6 +28,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 - [Uppenkamp, historia Chojnic, 1873](ksiazki/uppenkamp-1873/README.md): przepisana, bez tłumaczenia (taka była decyzja).
 - Teksty z dawnych gazet: [1837, „Okolice Chojnic”](gazety/1837-04-08-przyjaciel-ludu.md), [1759](gazety/1759-02-28-wienerisches-diarium.md), [styczeń 1769](gazety/1769-01-11-wienerisches-diarium.md), [1774](gazety/1774-05-17-reichspostreuter.md), [listopad 1769](gazety/1769-11-21-reichs-post-reuter.md) i [1807](gazety/1807-02-12-berlinische-nachrichten.md).
 - Spis listów krzyżackich o Chojnicach, 1323–1522, na podstawie bazy z Hamburga: [listy-krzyzackie.md](listy-krzyzackie.md). To opis streszczeń, oryginałów nie czytano.
+- [Cztery dokumenty z 1275 dla Swornychgaci](dokumenty/1275-swornegacie-msciwoj.md), łacina i tłumaczenie, w dwóch jest nazwa „Choyniz”.
 - [Przywilej Chojnic z 1360](dokumenty/1360-04-24-przywilej-chojnic.md), niemiecki i tłumaczenie.
 - Dwa dokumenty Chojniczek, łacina i tłumaczenie: [założenie wsi 1326](dokumenty/1326-10-09-chojniczki.md) i [młyn 1334](dokumenty/1334-mlyn-chojniczki.md).
 - [Podatek z Chojnic i Chojniczek, 1570–1571](dokumenty/1571-podatek-chojnice.md): liczba domów i rzemieślników, łacina i tłumaczenie.
@@ -56,7 +57,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 16. **Wilkierz z 1755** (47 artykułów, licencja CC BY 4.0): przepisać i przetłumaczyć. [Więcej](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic).
 17. **Bitwa w 1454 i oblężenie w 1466 w kronikach z XV wieku**: przepisać i przetłumaczyć strony o Chojnicach, potem pięć listów o jeńcu z bitwy. [Skany](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic).
 18. **„Wypisy do «Dziejów Chojnic»”** przejrzane: [co jest w środku](na-pozniej.md#wypisy-do-dziejów-chojnic-co-jest-w-środku). Czytający jednostki 33 i 34 mają tam polskie streszczenia do porównania. Jednostka 33 i spis domów z 615 są już [porównane](ksiazki/wypisy-2018-porownanie.md).
-19. **Przepisać i przetłumaczyć** cztery dokumenty z 1275 (Perlbach, nr 273–276).
+19. Pergamin przywileju z 1360 (Bydgoszcz, dokument 2) sfotografować jako pierwszy i porównać z naszym tekstem z druku.
 
 ## Ustalenia
 

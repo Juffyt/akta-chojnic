@@ -84,6 +84,7 @@ Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md). Co zd
 
 ## Dokumenty
 
+[Cztery dokumenty księcia Mściwoja II, 1275](dokumenty/1275-swornegacie-msciwoj.md): nadanie dla Swornychgaci z nazwą „Choyniz”, łacina i tłumaczenie.
 [Przywilej miasta Chojnice, 1360](dokumenty/1360-04-24-przywilej-chojnic.md): tekst niemiecki z wydania z 1921 i tłumaczenie. Pozostałe dokumenty są w folderze [dokumenty](dokumenty).
 
 ## Dawne gazety

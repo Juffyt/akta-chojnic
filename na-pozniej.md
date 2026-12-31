@@ -588,7 +588,7 @@ Części wspólne z naszymi odczytami (księga rady 33, spis domów z 1753, poda
 
 | Strony | Co | Gdzie szukać oryginału |
 |---|---|---|
-| 58–64 | cztery wersje nadania księcia Mściwoja II dla Swornychgaci, 1275 | Perlbach 1882, nr 273–276, [archive.org](https://archive.org/details/pommerellisches00gescgoog) |
+| 58–64 | cztery wersje nadania księcia Mściwoja II dla Swornychgaci, 1275 | Perlbach 1882, nr 273–276, [przepisane z tłumaczeniem](dokumenty/1275-swornegacie-msciwoj.md) |
 | 64–66 | odnowienie przywileju lokacyjnego Chojnic, 24 kwietnia 1360 | Panske 1921, nr 74, [przepisane z tłumaczeniem](dokumenty/1360-04-24-przywilej-chojnic.md) |
 | 93–95 | nadanie Człuchowa, Chojnic i innych miast księciu Bogusławowi, 1410 | M. Dogiel, „Codex Diplomaticus”, **t. I**, 1758, s. 571–573, [archive.org](https://archive.org/details/codex-diplomaticus-1). Książka błędnie podaje tom V |
 | 102–104 | dwa listy Henryka Reussa von Plauen z Chojnic, 17 i 19 września 1454, dzień przed bitwą i dzień po niej | Berlin; drugi list pasuje do numeru 13077 w [naszym spisie](listy-krzyzackie.md) |
@@ -618,7 +618,7 @@ Części wspólne z naszymi odczytami (księga rady 33, spis domów z 1753, poda
 | Goedtke, „Historia miasta Chojnic” | druki niemieckie są na liście, [trzecie szukanie](#trzecie-szukanie-burmistrz-goedtke-i-jego-papiery) |
 | Tietz o uczonych z Chojnic, 1763 | skan na liście, nieprzepisany |
 | Benwitz, historia kościelna, 1837–1838 | skany na liście, nieprzepisane |
-| Perlbach 1882, Panske 1921 | skany na liście, [przywilej z 1360 przepisany](dokumenty/1360-04-24-przywilej-chojnic.md) |
+| Perlbach 1882, Panske 1921 | skany na liście, [dokumenty z 1275](dokumenty/1275-swornegacie-msciwoj.md) i [przywilej z 1360 przepisane](dokumenty/1360-04-24-przywilej-chojnic.md) |
 | „Liber regestrorum” fary, od 1738, wyd. A. Szweda | na liście |
 | Kronika jezuitów z Chojnic | na liście, bez skanu |
 | Listy krzyżackie z 1454 | w [spisie](listy-krzyzackie.md) |

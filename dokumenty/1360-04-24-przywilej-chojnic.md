@@ -47,6 +47,15 @@ Na wieczną pamiątkę kazaliśmy ten list napisać i zawiesić przy nim naszą 
 - Uppenkamp (1873) zgadywał, że Gelentz i Zelon to jeziora przy samym mieście. Panske, powołując się na dokument z 1419, umieszcza je daleko na północ.
 - Miejsca niepewne w tłumaczeniu: „vorflucht” (odpływ wody), „widirberg” (nazwa miejsca, tu zostawiona) i „rockins” (przyjęto słód żytni, a nie samo żyto).
 
+## Kto korzystał z oryginału, a kto z druku
+
+- Panske (1921): z pergaminu. Porównywał go z odpisem w krzyżackiej księdze przywilejów.
+- „Wypisy” (2018): jako źródło podają druk Panskego, nie pergamin. Kto tłumaczył, książka nie mówi.
+- Uppenkamp (1873): streszcza przywilej, ale źródła w tym miejscu nie podaje.
+- Lustracja starostwa z 1765 wymienia „oryginalne” krzyżackie przywileje miasta, pierwszy z 1360, i ich potwierdzenia, m.in. z 1552 („Wypisy”, s. 216).
+
+Pergamin jest na liście [do zdobycia](../do-zdobycia.md).
+
 ## Porównanie z „Wypisami” z 2018
 
 Polski przekład w „Wypisach do «Dziejów Chojnic»” (s. 64–66) podaje jako źródło ten sam druk, ale różni się od niego w kilku miejscach:
