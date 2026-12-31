@@ -1,0 +1,103 @@
+{
+ "skan": 230,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "S.T.",
+    "Herrn",
+    "Herrn Goedtken,",
+    "Præsident der Stadt",
+    "Conitz"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "438",
+   "tekst": [
+    "[...]ertius DEI Gratia Rex Poloniæ, magnus Dux Lithvaniæ",
+    "[...]ussiæ, Prussiæ, Masoviæ, Kijoviæ, Volhyniæ Podoliæ, Podlachiæ",
+    "[...]voniæ, Smolensciæ Severiæ Czerniechoviæq(ue), nec non Hæ-",
+    "[...]ditarius Dux Saxoniæ et Princeps Elector. Significa-",
+    "[...]us p(rae)sentibus literis N(ost)ris, qvorum interest universis, et",
+    "[...]ingulis. Quia Nos optime habentes recom(m)endatam Egre-",
+    "[...]i Danielis Conradi Heckert, civis N(ost)ri Choynicensis",
+    "[...]n arte pharmacopea peritiam, singularemq(ue) in conficiendis",
+    "[...]edicinis diligentiam, faciendum esse duximus, ut eundem",
+    "[...] Servitorem et pharmacopolam N(ost)rum Capitaneatus",
+    "[...]tuchoviensis crearemus, constitueremus, et ordinare-",
+    "[...]us, prout p(rae)sentibus literis N(ost)ris creamus, constitui-",
+    "mus & ordinamus, dantes et concedentes eidem facul-",
+    "[...]atem et libertatem artem pharmacopeam in Civitate",
+    "N(ost)ra Choynicensi exercendi, apothecam publicam instau-",
+    "[...]ndi, pueros in eadem arte erudiendi, socios fovendi, aliaq(ue)",
+    "[...]mnia ad p(rae)dictam artem spectantia, actualesq(ue) pharma-",
+    "[...]opeos ac Servitores N(ost)ros concernentia agendi et ex-",
+    "[...]quendi, sine ullo Magistratus N(ost)ri Choynicensis",
+    "[...]mpedimento. Insuper eundem in omnibus causis eius",
+    "[...] actionibus /: fundi tamen et contractus exceptis :/ ab",
+    "[...]mnib(us) iurisdictionibus eximimus et soli N(ost)ræ et Ca-",
+    "pitaneali Arcensi Cztuchoviensi Jurisdictioni incorpora-",
+    "mus, ita ut citatus coram nullo alio stare, et comparere",
+    "[...]um iudicatum pati teneatur, nisi coram N(ost)ro et Arcensi",
+    "Cztuchovien(si) Judicio. Quod omnibus quorum interest,",
+    "[...]sertim vero Illustri et Magnifico Michaeli Duci Ra-",
+    "dziwiłł Palatino Vilnensi Supremo Exercituum M. D.",
+    "Lithvaniæ Duci Capitaneo N(ost)ro moderno Cztuchoviensi",
+    "ipsiusq(ue) dicti Capitaneat(us) G(e)n(er)ali Œconomo, tum Magistra-",
+    "tui Choynicensi, notum esse volentes mandamus, ut eun-",
+    "dem Egregium Danielem Conradum Heckert, ab hinc",
+    "pro vero et legitimo pharmacopola Cap(itanea)tus Cztuchovien(sis),",
+    "et Servitore N(ost)ro habeant, nominent, et agnoscant,",
+    "ipsumq(ue)"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej strona adresowa wszytego listu Schnaasego: do pana Goedtkego, prezydenta miasta Chojnic, ze śladem pieczęci lakowej. Po prawej odpis serwitoratu króla Augusta III dla Daniela Conrada Heckerta, mieszczanina chojnickiego: król mianuje go swoim serwitorem i aptekarzem starostwa człuchowskiego, pozwala mu wykonywać sztukę aptekarską w Chojnicach, prowadzić publiczną aptekę, uczyć chłopców i trzymać czeladników bez przeszkód ze strony magistratu, wyjmuje go spod wszelkich jurysdykcji (prócz spraw gruntowych i kontraktów) i poddaje sądowi królewskiemu i grodzkiemu człuchowskiemu; nakazuje to uznać staroście człuchowskiemu Michałowi Radziwiłłowi i magistratowi chojnickiemu.",
+ "osoby": [
+  [
+   "Herrn Goedtken",
+   "Isaac Gottfried Goedtke",
+   "prezydent miasta, adresat listu",
+   "Chojnice"
+  ],
+  [
+   "[...]ertius DEI Gratia Rex Poloniæ",
+   "August III",
+   "król polski, wystawca serwitoratu (imię na skanie 228)",
+   ""
+  ],
+  [
+   "Danielis Conradi Heckert",
+   "Daniel Conrad Hecker",
+   "mieszczanin chojnicki, aptekarz, odbiorca serwitoratu",
+   "Chojnice"
+  ],
+  [
+   "Danielem Conradum Heckert",
+   "Daniel Conrad Hecker",
+   "aptekarz starostwa człuchowskiego, serwitor królewski",
+   "Chojnice"
+  ],
+  [
+   "dziwiłł Palatino Vilnensi",
+   "Michael Radziwiłł",
+   "książę, wojewoda wileński, hetman wielki litewski, starosta człuchowski (imię w poprzednim wierszu: Michaeli Duci Ra-)",
+   "Człuchów"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [],
+ "uwagi": "Lewa strona to odwrocie wszytego listu (karta 437b) z adresem, pisanym ręką nadawcy listu w poprzek karty (na skanie obrócony o 90°), bez numeru karty; na krawędzi ciemna, okrągła pieczęć lakowa, legendy nie widać; przebija tekst listu; spod listu wystaje skrawek karty 437 z końcówkami wierszy odczytanych na skanie 228, których tu nie powtórzono. Prawa strona (karta ołówkiem 438, pisarz: notariusz Christoph Bieber) to ciąg dalszy odpisu serwitoratu królewskiego zaczętego na skanie 228 słowami „Augustus Tertius”; początki wierszy giną w zszyciu ([...]). Ostatni wiersz „ipsumq(ue)” to kustosz; dalszy ciąg na skanie 231. W odpisie nazwisko brzmi „Heckert”, formę ujednolicono według własnego podpisu aptekarza na skanie 231 (Hecker). Starostwo zapisano „Cztuchoviensis” (Człuchów)."
+}

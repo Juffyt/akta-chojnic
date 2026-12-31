@@ -1,0 +1,95 @@
+{
+ "skan": 229,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "",
+   "tekst": [
+    "Versprochen, alß Will Hiemit gebehten Haben, Ihne[...]",
+    "Solches an zu Weisen, und Was sie Verzehren v[...]",
+    "meiner Rechnung bezahlen zu Laßen, ich Verg[...]",
+    "es mit Danck. Wen alles in seiner ord[...]",
+    "und richtigkeit sein Wird, so bitte mir davo[...]",
+    "part zu geben, damit ich dem Uhr mach[...]",
+    "den Rest Laudt Contract bezahlen Kan.",
+    "Hier nechst Habe die Ehre Ewr HochEdl. zu[...]",
+    "richten[?], daß ein ungenanter Freund der Verun[...]",
+    "glückten Stadt Conitz, Zum bau des dasigen",
+    "gottes-Hauses Fünff Hundert gulden ge[...]",
+    "Widmet, und mich ersuchet Hat, solche[...]",
+    "gegen Vorzeigung eines Scheins Von Ewr Ho[...]",
+    "Edlen Hand, an über bringern deßelben"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "437b",
+   "tekst": [
+    "baar zu bezahlen. Ich bin bereit, dieses",
+    "Verlangen mit Vielem Vergnügen, zu bewerck=",
+    "stelligen, so bald mir der erwehnte Schein",
+    "Vorgezeiget werden Wird. Der ich übrigens",
+    "mit allem nur ersinlichen respect Verharre",
+    "Ewr Hoch Edlen p.",
+    "Meines Hochzuehrenden Herrn",
+    "Dantzig d 22 April",
+    "D W diener",
+    "Ao 1749.",
+    "Johann Theodor Schnaase",
+    "P.S. der Uhrmacher Bötcher ist ein Catolick, er",
+    "Hat aber sonst nichts zu bedeuten, Adieu[?].",
+    "{[...]s Uhrwerck kam d. 24. April alhier an, und, nachdem es war aufgebracht worden,}",
+    "{[...] es sich d. 7. Maii ordentlich hören, und ward d. 13. eiusdem alß Dominica Rogate}",
+    "{[...] öffentliche Dancksagung vor diese große Wohlthat Gott und deßen geseegnetem}",
+    "{[...]rckzeuge dem Hn Schnaase in der H. Dreyfaltigkeits-Kirche von der Cantzel}",
+    "{[...]mittelst eines besonderen verfertigten formularis abgelesen. Das gantze Uhr-}",
+    "{[...] nebst Glocken soll biß gegen 1200 f pr. gekostet haben.}"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg i koniec oryginalnego listu Johanna Theodora Schnaasego do prezydenta Chojnic, Gdańsk 22 kwietnia 1749: prosi o wskazanie zegarmistrzowi i czeladnikowi obiecanej wolnej kwatery i opłacenie ich utrzymania na jego rachunek oraz o wiadomość, gdy zegar będzie w porządku, by mógł zapłacić zegarmistrzowi resztę według kontraktu; donosi, że nienazwany przyjaciel pogorzałego miasta przeznaczył 500 guldenów na budowę kościoła, do wypłaty za okazaniem kwitu prezydenta. W dopisku: zegarmistrz Bötcher jest katolikiem. U dołu notatka kancelarii: zegar przybył 24 kwietnia, od 7 maja bije, 13 tegoż miesiąca w niedzielę Rogate odczytano podziękowanie z ambony; całość miała kosztować do 1200 f pr.",
+ "osoby": [
+  [
+   "Johann Theodor Schnaase",
+   "Johann Theodor Schnaase",
+   "kupiec gdański, nadawca listu, darczyńca zegara (podpis własny)",
+   "Gdańsk"
+  ],
+  [
+   "Hn Schnaase",
+   "Johann Theodor Schnaase",
+   "darczyńca, w notatce kancelarii",
+   "Gdańsk"
+  ],
+  [
+   "Uhrmacher Bötcher",
+   "Bötcher",
+   "zegarmistrz gdański, katolik",
+   "Gdańsk"
+  ],
+  [
+   "Ewr Hoch Edlen p.",
+   "",
+   "adresat listu, prezydent Chojnic (według adresu na skanie 230: Goedtke)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Gdańsk",
+  "Chojnice"
+ ],
+ "daty": [
+  "1749-04-22",
+  "1749-04-24",
+  "1749-05-07",
+  "1749-05-13"
+ ],
+ "uwagi": "Wszyty oryginalny list (ciąg dalszy ze skanu 228), pisany ręką nadawcy, nie pisarza księgi. Lewa strona to odwrocie karty 437a, bez numeru; prawa ma numer ołówkiem 437b. Końce wierszy lewej strony giną w zszyciu ([...]). Sześć drobnych wierszy u dołu prawej strony to notatka kancelarii inną ręką (zapewne adresata lub pisarza księgi), podana w nawiasach klamrowych; jej początki wierszy są ucięte przy zszyciu. „d. 13. eiusdem” odnosi się w niej do maja (po 7. Maii), stąd data 1749-05-13; księga na skanie 228 ma w tym miejscu „13 April”. Niepewne: „richten[?]” i „Adieu[?]”. W formule końcowej wiersze podpisu i daty stoją obok siebie („Meines Hochzuehrenden Herrn”, niżej po lewej „Dantzig d 22 April / Ao 1749.”, po prawej „D W diener / Johann Theodor Schnaase”). Prześwituje atrament adresu z odwrocia."
+}
