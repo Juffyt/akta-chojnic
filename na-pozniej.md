@@ -612,7 +612,7 @@ Części wspólne z naszymi odczytami (księga rady 33, spis domów z 1753, poda
 |---|---|
 | Bydgoszcz, akta miasta, 33 | przeczytane przez Kubę |
 | Bydgoszcz, akta miasta, 34 | jest w programie, jeszcze bez odczytu |
-| Warszawa, Archiwum Radziwiłłów, dz. XXV, 616 i 617 (1755–1757) | skany są w sieci, [lista](do-zdobycia.md); nieprzeczytane. Warto dodać: w książce tabela z nich jest rozsypana |
+| Warszawa, Archiwum Radziwiłłów, dz. XXV, 616 i 617 (1755–1757) | na liście [do zdobycia](do-zdobycia.md), **bez skanów** (sprawdzone 31 grudnia 2026). Warto zamówić: w książce tabela z nich jest rozsypana |
 | Lustracja z 1765, muzeum w Chojnicach | na liście [do zdobycia](do-zdobycia.md), bez skanu |
 | Pamiętnik Goedtkego 1742–1744, wypisy W. Looka | rękopisu szukamy, mamy późniejsze lata (154 i 155) |
 | Goedtke, „Historia miasta Chojnic” | druki niemieckie są na liście, [trzecie szukanie](#trzecie-szukanie-burmistrz-goedtke-i-jego-papiery) |
