@@ -82,6 +82,10 @@ Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md). Co zd
 [Tietz o zdobyciu Chojnic i pokoju z 1466, druk z 1766](ksiazki/tietz-1766/README.md): też przepisany w całości.
 [Rozprawa o wierności Chojnic, ok. 1700](ksiazki/boehm-1700/README.md): najstarsza znana nam praca o dziejach miasta, łacina i tłumaczenie.
 
+## Dokumenty
+
+[Przywilej miasta Chojnice, 1360](dokumenty/1360-04-24-przywilej-chojnic.md): tekst niemiecki z wydania z 1921 i tłumaczenie. Pozostałe dokumenty są w folderze [dokumenty](dokumenty).
+
 ## Dawne gazety
 
 [Rosyjski generał zaskoczony w Chojnicach, 1759](gazety/1759-02-28-wienerisches-diarium.md): wiadomość z gazety wiedeńskiej.

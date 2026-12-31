@@ -343,7 +343,7 @@ Bez wyniku: łacińskie i staropolskie pisownie „Choynice” i „Choynic” w
 | **Księga rady 1544–1622 po polsku**, omówił i tłumaczył M. Ichnowski | XVI–XVII w. | [Historia Chojnic, 12 części, od części 1](https://www.historiachojnic.pl/artykuly/materialy/Sredniowiecze/48/kronika-sprzed-wiekow--cz1) | wypisy z księgi, nie cały tekst. Dobra pomoc dla czytających księgi rady z Bydgoszczy. Współczesny przekład: linkować, nie kopiować |
 | **J. Możdżeń, „Buch des Gedächtniß – najstarsza księga miasta Chojnic (1436–1544)”** | 2022 | [Studia z Dziejów Średniowiecza 25, s. 190–210](https://www.ceeol.com/search/article-detail?id=1080105) | naukowy opis naszej jednostki 33: jak powstała i jak jest zbudowana. Przeczytać przed odczytem tej księgi. To nie jest wydanie tekstu. Cały artykuł jest [bezpłatnie na stronie czasopisma](https://czasopisma.bg.ug.edu.pl/index.php/stzdsr/article/view/7175) |
 | **Lustracja Chojnic z 1564 roku** | 1564 | [Historia Chojnic](https://www.historiachojnic.pl/artykuly/materialy/Sredniowiecze/70/z-lustracji-chojnic-) | staropolski opis miasta: mury, 12 wież, bramy, przekopy. Wydawcy i źródła strona nie podaje, w tekście są opuszczenia |
-| Spis wiadomości o Chojnicach z czasów krzyżackich | XIV–XV w. | [Historia Chojnic](https://www.historiachojnic.pl/artykuly/materialy/Sredniowiecze/161/repertorium-wiadomosci-w-okresie-krzyzackim) | rok po roku, m.in. przywilej lokacyjny z datą 12 lipca 1310 i jego odnowienie w 1360; do sprawdzenia w źródłach |
+| Spis wiadomości o Chojnicach z czasów krzyżackich | XIV–XV w. | [Historia Chojnic](https://www.historiachojnic.pl/artykuly/materialy/Sredniowiecze/161/repertorium-wiadomosci-w-okresie-krzyzackim) | rok po roku, m.in. przywilej lokacyjny z datą 12 lipca 1310 i jego [odnowienie w 1360](dokumenty/1360-04-24-przywilej-chojnic.md); datę 12 czerwca 1310 Panske uważa za błąd |
 | „Zeszyty Chojnickie”, numery 25–41 | 2010–2025 | [strona miasta](https://miastochojnice.pl/zeszyty-chojnickie/) | całe w PDF, mają dział „Materiały źródłowe”, np. [nr 38](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-38.pdf): inwentarz wsi Polnica z 1738. Prawa zastrzeżone. Starszych numerów nie znaleziono |
 | „Baszta”, pismo muzeum w Chojnicach, numery 1–14 | 1986–2018 | [Kujawsko-Pomorska BC, kopie w archive.org](https://archive.org/search?query=identifier%3Akpbc.umk.pl.EOD_OPEN_010*) | [nr 13](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955) ma katalog starych druków muzeum i opis zabytków bractwa kurkowego |
 | Mapa Schroettera, Prusy Wschodnie i Zachodnie | 1796–1802 | [RCIN, komplet 25 arkuszy](https://rcin.org.pl/dlibra/show-content/publication/edition/829?id=829) | według katalogu domena publiczna, 28 grudnia strona miała przerwę, więc mapy nie obejrzano; Chojnice na arkuszu „Hammerstein–Conitz–Jastrow–Zempelburg” |
@@ -589,7 +589,7 @@ Części wspólne z naszymi odczytami (księga rady 33, spis domów z 1753, poda
 | Strony | Co | Gdzie szukać oryginału |
 |---|---|---|
 | 58–64 | cztery wersje nadania księcia Mściwoja II dla Swornychgaci, 1275 | Perlbach 1882, nr 273–276, [archive.org](https://archive.org/details/pommerellisches00gescgoog) |
-| 64–66 | odnowienie przywileju lokacyjnego Chojnic, 24 kwietnia 1360 | Panske 1921, nr 74, [Polona](https://polona.pl/item-view/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc?page=0) |
+| 64–66 | odnowienie przywileju lokacyjnego Chojnic, 24 kwietnia 1360 | Panske 1921, nr 74, [przepisane z tłumaczeniem](dokumenty/1360-04-24-przywilej-chojnic.md) |
 | 93–95 | nadanie Człuchowa, Chojnic i innych miast księciu Bogusławowi, 1410 | M. Dogiel, „Codex Diplomaticus”, **t. I**, 1758, s. 571–573, [archive.org](https://archive.org/details/codex-diplomaticus-1). Książka błędnie podaje tom V |
 | 102–104 | dwa listy Henryka Reussa von Plauen z Chojnic, 17 i 19 września 1454, dzień przed bitwą i dzień po niej | Berlin; drugi list pasuje do numeru 13077 w [naszym spisie](listy-krzyzackie.md) |
 | 248–251 | spory augustianów przed sądem w Chojnicach, 1660 | „Fontes” 12, 1908, s. XXI–XXXI. To wstęp do wizytacji z 1652–1653, pewnie w [części 2](https://kpbc.umk.pl/dlibra/publication/2384/edition/3246); stron nie sprawdzono |
@@ -618,7 +618,7 @@ Części wspólne z naszymi odczytami (księga rady 33, spis domów z 1753, poda
 | Goedtke, „Historia miasta Chojnic” | druki niemieckie są na liście, [trzecie szukanie](#trzecie-szukanie-burmistrz-goedtke-i-jego-papiery) |
 | Tietz o uczonych z Chojnic, 1763 | skan na liście, nieprzepisany |
 | Benwitz, historia kościelna, 1837–1838 | skany na liście, nieprzepisane |
-| Perlbach 1882, Panske 1921 | skany na liście, przywilej z 1360 do przepisania |
+| Perlbach 1882, Panske 1921 | skany na liście, [przywilej z 1360 przepisany](dokumenty/1360-04-24-przywilej-chojnic.md) |
 | „Liber regestrorum” fary, od 1738, wyd. A. Szweda | na liście |
 | Kronika jezuitów z Chojnic | na liście, bez skanu |
 | Listy krzyżackie z 1454 | w [spisie](listy-krzyzackie.md) |
