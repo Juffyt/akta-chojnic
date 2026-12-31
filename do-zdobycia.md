@@ -246,7 +246,8 @@ Pomagają trafić do źródeł. Nie wrzucamy ich do repozytorium, bo zwykle chro
 - **Nowe.** Przepisy przeciwpożarowe z 1748, „Feuerordnung Königlicher Stadt Conitz”: [artykuł z pełnym tekstem](https://doi.org/10.4467/20844131KS.25.041.23078), wolna licencja CC BY 4.0. Oryginał leży we Frankfurcie nad Menem.
 - **Nowe.** Wydania lustracji, przekłady w „Zeszytach Chojnickich” i prace dyplomowe: [lista](na-pozniej.md#trzynaste-szukanie-przypisy-współczesnych-prac).
 - **Nowe, ważne.** A. Groth: spisy pogorzelców z 1742 i mieszkańców z 1749 oraz 1771/1772, [dokładne miejsca](na-pozniej.md#czternaste-szukanie-świadkowie-wojny-szwedzkiej-i-spisy-mieszkańców).
-- **Nowe.** Rozprawa Martina Böhma o wierności Chojnic, Toruń, ok. 1700, i kronika bernardynów z Zamartego: [opis](na-pozniej.md#czternaste-szukanie-świadkowie-wojny-szwedzkiej-i-spisy-mieszkańców).
+- **Nowe.** Kronika bernardynów z Zamartego: [opis](na-pozniej.md#czternaste-szukanie-świadkowie-wojny-szwedzkiej-i-spisy-mieszkańców).
+- **Tylko do porównania, niepilne.** Egzemplarz Tietza z 1766 w bibliotece uniwersyteckiej w Getyndze, 16 stron. Skanu w sieci nie znaleziono, sygnatury nie znamy. Zamawia się przez [formularz biblioteki](https://www.sub.uni-goettingen.de/en/collections/benutzen/request-for-a-reproduction), najpierw trzeba zapytać o sygnaturę: information@sub.uni-goettingen.de. [Po co](ksiazki/tietz-1766/porownanie-2023.md).
 - **Nowe.** Książka adresowa Chojnic i powiatu, Schmolke, 1908. Sam plan miasta [jest w sieci](#plany-miasta-są-już-w-sieci).
 - **Nowe.** Artykuł o rejestrze pogłównego z 1662 dla Chojnic, Zeszyty Chojnickie 20, 2005, s. 116–129.
 - **Nowe.** P. P. Mynarczyk, „Zarys dziejów klasztoru oo. Augustianów Eremitów w Chojnicach”, 2011, oraz „Procesy sądowe…”, Zeszyty Chojnickie 18, 2003, s. 7–24.
