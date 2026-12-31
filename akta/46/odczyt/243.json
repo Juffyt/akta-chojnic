@@ -1,0 +1,274 @@
+{
+ "skan": 243,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "463",
+   "tekst": [
+    "ges Stillschweigen auferleget. Weil auch in die Rechnunge[...]",
+    "des offterwehnten Leinert unter andern die[?] Feder Betten[?], so er d[...]",
+    "Martin Straaß in seiner letzten Kranckheit zum Gebrauch [...]",
+    "geben mit hinein gerahten, welche ihm, da sie ziemlich verd[...]",
+    "sind, entnohmen[?] worden: so werden beyde Theile in selbig[...]",
+    "ten, so wie sie laut Angabe bey selbigem Leinert annoch vorh[...]",
+    "sind, unter einander ~~[...]~~ gleich theilen. Was letztens die",
+    "dem Inventario nahmentlich gemachte Schulden u. gegensch[...]",
+    "betrifft, so wird iedermänniglich. von Debitoribus u. Credit[...]",
+    "an die nachfolgende gerichtl. gemachte Distribution zur sein[...]",
+    "gehörigen Nachricht verwiesen krafft dieses.",
+    "Die gantze Straßische Verlaßenschafft ist | Hiervon gehen die Passiv [...]",
+    "laut dem Inventario . . . 2780 f 14½ g | den ab . . . . 1355 f 2[...]",
+    "| Bleiben zu vertheile(n) . 1424 „ 15[...]",
+    "Nach Abzug der Passiv Schulden kom(m)en | Macht . . . . 2780 f 14[...]",
+    "also in die Theilung . . . 1424 f 15 g | Hiervon bekom(m)en die Groß-K[...]",
+    "| laut dem testament zum",
+    "| voraus . . . . 279 f -",
+    "Die Erben haben also unter sich zu- | Bleibt zur Theilung . . 1145 -",
+    "vertheilen die gegenüberstehende Sum(m)e | Macht . . . . 1424 f -",
+    "von . . . . . . 1145 f 15 g. | Hiervon gehen noch ab wegen des B[...]",
+    "| Kleides so die gewesene Witt[...]",
+    "| Straßin hat . . . 50 f",
+    "| wegen des kleinen Bettes 3 f[...]",
+    "| Macht 53 f[...]",
+    "| Bleibt zur Theilung 1091 f 27 g",
+    "| Trifft also auf ein iedes Theil nemlich[?]",
+    "| Der Wittibe Straaßin . . 545 f [...]",
+    "| Maria Kiewoldtin . 272 [...]",
+    "| Unruhschin . . . 272 - [...]",
+    "Macht die obige zur Theilung gebliebene Sum(m)a 1091 - 2[...]",
+    "Straaßens",
+    "Erben Credi-",
+    "torum distri-",
+    "butio.",
+    "Creditores. | Debitores",
+    "Die groß Kinder laut dem Testament 279 f | H Christian Leinert, wel[...]",
+    "Die Kirche zur Heil. Dreyfalt. laut dito 60 | zahlen soll die gegenüb[...]",
+    "Gerichts-Gebühr . . . . . 30 - | stehende Sum(m)e der 36[...]",
+    "Summa 369 f.",
+    "Cre- | De[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "464",
+   "tekst": [
+    "Creditores.",
+    "f | gl",
+    "H Com(m)endarius . . . 9 - „",
+    "[...] Andreas Peter Punke[?] . . 7 - „",
+    "H George Schmelter . . . 8 - 12",
+    "[...]hrng.[?] Elias Korn . . . . 8 - „",
+    "[...]hrng. Joann Steinhauer . 30 - „",
+    "[...]artin Unruh . . . 31 - 10½",
+    "[...]aria Kiewoldtin . . . 125 - 27.",
+    "H Ernst Christoph Koch . . 8 - 28½",
+    "[...] alte Freytagsche . . . . 3 - 27.",
+    "[...]aul Düster[?] [...] 44 - „",
+    "[...]rdman(n) Frieben . . . . 16 - 18.",
+    "[...] Stielman(n) . . . . 15 - „",
+    "[...] Unruhschin trifft noch zu",
+    "aufs Erb-Guth . . . . 20 - 22¼",
+    "[...]onrad wegen versetz-",
+    "ter Kleider . . . . 9 - „",
+    "Joann Schlung[?] wegen Versatz 9 - „",
+    "Summa 346 f 25¼",
+    "Debitores.",
+    "Die Postin weil sie über die",
+    "ihr zugehörige Helffte zu viel emp-",
+    "fangen 88 f 3 g wird zahlen:",
+    "dem Erdman(n) Frieben . . . . 16 - 18 g",
+    "dem Paul Düs[?] . . . . . 44 - „",
+    "Conrad wegen Versatz . . . 9 - „",
+    "Schlung[?] . . . . . . . 9 - „",
+    "H. Korn . . . . . . 8 - „",
+    "H. Schmelter George . . . 1 - 12",
+    "H. Unruh . . . . . . „ - 3",
+    "Macht 88 f 3 g.",
+    "Maria Kiewoldtin zahlt",
+    "sich selbsten . . . . . 101 f - 18¾ g",
+    "Der Schäffer von K[...]litz[?]",
+    "zahlt ihr zu . . . . . 24 f - 8¼ „",
+    "Macht . . 125 - 27.",
+    "Hanß Gatz[?] zahlt H. Stielman(n) 15 f - g",
+    "Der Jude Laßman(n)[?] in Schlochau",
+    "dem Herrn Com(m)endario . . 9 - „",
+    "Eben derselbe der Freytagschen 3 - 12",
+    "Clautitters[?] Wittibe der",
+    "Freytagschen . . . . . „ - 15.",
+    "Michael Damnitz[?] zahlt H. Punke[?] 7 - „",
+    "der Schäffer von K[...]litz[?] dem",
+    "George Schmelter . . . . 7 - „",
+    "derselbe H. Koch . . . . 8 - 28½",
+    "derselbe H. Steinhauer . 30 - „",
+    "derselbe der Unruhschin . 19 - 23¼",
+    "Clautitters[?] Wittibe dem",
+    "Unruh . . . . . 2 - 7.",
+    "Laßman(n)[?] der Jude dem",
+    "Unruh . . . . . „ - 12.",
+    "Clautitters[?] Wittibe dem",
+    "Unruh . . . . . 15 - 2.",
+    "Postin der Unruhschin „ - 29.",
+    "Postin dem Unruh . . . 6 - 4.",
+    "Maria Kiewoldtin dem",
+    "Unruh . . . . . 3 - 16 6/8",
+    "Die Unruhschin demselben 3 - 16 6/8",
+    "Der Tiemian demselben „ - 9.",
+    "Macht die gegenüberstehende Sum(m)e 346 f 25¼ g."
+   ]
+  }
+ ],
+ "streszczenie": "Zakończenie wyroku rady z 9 kwietnia 1750 w sprawie spadku po Martinie Straßie (wieczne milczenie stron; pierzyny wypożyczone choremu, znajdujące się u Leinerta, strony podzielą po równo; w sprawie długów odesłanie do rozdzielnika) oraz rachunek podziału: masa 2780 f 14½ g, długi 1355 f, do podziału 1424 f 15 g, wnukom z testamentu 279 f, zostaje 1145 f 15 g, po odliczeniu sukni ślubnej i łóżka wdowy (53 f) 1091 f 27 g: wdowie 545 f, Marii Kiewoldt i Unruhowej po 272 f. Dalej rozdzielnik wierzycieli i dłużników: Christian Leinert płaci 369 f (wnuki 279, kościół Św. Trójcy 60, opłaty sądowe 30); wierzyciele spadku na 346 f 25¼ g i wskazanie, kto komu płaci.",
+ "osoby": [
+  [
+   "Christian Leinert",
+   "Christian Leinert",
+   "dłużnik spadku na 369 f",
+   "Chojnice"
+  ],
+  [
+   "Martin Straaß",
+   "Martin Straß",
+   "zmarły spadkodawca",
+   "Chojnice"
+  ],
+  [
+   "Wittibe Straaßin",
+   "Dorothea Post z domu Dersch",
+   "wdowa po Martinie Straßie, obecnie zamężna Post („Postin”), dopłaca 88 f 3 g",
+   "Chojnice"
+  ],
+  [
+   "Maria Kiewoldtin",
+   "Maria Kiewold",
+   "córka spadkodawcy, spadkobierczyni",
+   "Chojnice"
+  ],
+  [
+   "Unruhschin",
+   "Christina Straß",
+   "córka spadkodawcy, zamężna Unruh, spadkobierczyni",
+   "Chojnice"
+  ],
+  [
+   "Com(m)endarius",
+   "",
+   "wierzyciel spadku na 9 f (tylko tytuł)",
+   ""
+  ],
+  [
+   "Andreas Peter Punke[?]",
+   "",
+   "wierzyciel spadku na 7 f",
+   ""
+  ],
+  [
+   "George Schmelter",
+   "George Schmelter",
+   "wierzyciel spadku na 8 f 12 g",
+   ""
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "wierzyciel spadku na 8 f",
+   "Chojnice"
+  ],
+  [
+   "Joann Steinhauer",
+   "Joann Steinhauer",
+   "wierzyciel spadku na 30 f",
+   "Chojnice"
+  ],
+  [
+   "[...]artin Unruh",
+   "Martin Unruh",
+   "mąż spadkobierczyni, wierzyciel spadku na 31 f 10½ g",
+   "Chojnice"
+  ],
+  [
+   "Ernst Christoph Koch",
+   "Ernst Christoph Koch",
+   "wierzyciel spadku na 8 f 28½ g",
+   "Chojnice"
+  ],
+  [
+   "alte Freytagsche",
+   "",
+   "wierzycielka spadku na 3 f 27 g",
+   ""
+  ],
+  [
+   "Paul Düs[?]",
+   "",
+   "wierzyciel spadku na 44 f",
+   ""
+  ],
+  [
+   "Erdman(n) Frieben",
+   "Erdmann Friebe",
+   "wierzyciel spadku na 16 f 18 g",
+   "Chojnice"
+  ],
+  [
+   "Stielman(n)",
+   "",
+   "wierzyciel spadku na 15 f (bez imienia)",
+   ""
+  ],
+  [
+   "Conrad",
+   "",
+   "wierzyciel z tytułu zastawu, 9 f",
+   ""
+  ],
+  [
+   "Joann Schlung[?]",
+   "",
+   "wierzyciel z tytułu zastawu, 9 f",
+   ""
+  ],
+  [
+   "Hanß Gatz[?]",
+   "",
+   "dłużnik spadku, płaci Stielmannowi 15 f",
+   ""
+  ],
+  [
+   "Laßman(n)[?]",
+   "",
+   "Żyd z Człuchowa, dłużnik spadku",
+   "Człuchów"
+  ],
+  [
+   "Clautitters[?] Wittibe",
+   "",
+   "wdowa, dłużniczka spadku",
+   ""
+  ],
+  [
+   "Michael Damnitz[?]",
+   "",
+   "dłużnik spadku, płaci 7 f",
+   ""
+  ],
+  [
+   "Tiemian",
+   "",
+   "dłużnik spadku, płaci Unruhowi 9 g (tylko nazwisko)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [],
+ "uwagi": "Koniec wyroku z posiedzenia 9 kwietnia 1750 (początek na skanie 241, ciąg dalszy ze skanu 242) i rachunek podziału; dalszy ciąg rozdzielnika na skanie 244 (kustosze „Cre-” i „De[...]”). Na skanie brak daty. Lewa strona: po 11 wierszach tekstu rachunek w dwóch kolumnach (lewa | prawa), wiersze zestawiono w przybliżeniu według wysokości; końce wierszy i kwoty groszy prawej kolumny giną w zszyciu ([...]). „Macht 53 f” dopisane drobniej nad wierszem „Bleibt zur Theilung”. „Straaßens/Erben Credi-/torum distri-/butio.” to hasło na lewym marginesie ręką pisarza przy tabeli Creditores/Debitores. Prawa strona: dwie kolumny obok siebie, podano najpierw całą kolumnę Creditores, potem całą kolumnę Debitores (wiersze nie odpowiadają sobie); początki wierszy kolumny Creditores (tytuły H., Ehrng., pierwsze litery imion) giną w zszyciu. Nad „Schmelter George” cyfry 2. i 1. oznaczające przestawienie słów. Ułamek „6/8” przy 16 g tak w rękopisie. Niepewne nazwiska: Punke (możliwe też Funke), Düster/Düs (po nim nieczytelne słowo, może miejscowość), Schlung, Gatz, Laßmann, Clautitter, Damnitz; miejscowość owczarza „K[...]litz” nieodczytana. „Postin” pisane literą podobną do D (tak samo jak P w „Passiv”); chodzi o wdowę po Straßie, zamężną Post (skan 241). Stielmann bez imienia, formy nie nadano (w tomie są Joann i Daniel Stielmann). Rachunki zgadzają się: suma Creditores 346 f 25¼ g, pozycje Postin 88 f 3 g, Kiewoldtin 125 f 27 g, Unruh 31 f 10½ g, Unruhschin 20 f 22¼ g. Numery 463 i 464 to paginacja."
+}
