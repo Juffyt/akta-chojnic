@@ -1,0 +1,556 @@
+{
+ "skan": 157,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "s. 334",
+   "tekst": [
+    "{334}",
+    "| Pagina",
+    "H.",
+    "Hasemann entgegen Splett | 24.",
+    "Hahnen[?] als Jacobs Vormund verkaufft ein Haus an Limberg | 270.",
+    "Hahnen[?] verkaufft als Jacobs Vormund einen Kohlgarten an Limberg | 270.",
+    "Heÿke[?] qvietiret Höflich | 13.",
+    "Hennig als Schützen Bruder verfällt in eine Geldbuße | 47",
+    "Heÿdenreich entgegen Adam | 64.",
+    "Heÿdenreich qvietiret Adam wegen Genügeleistung des Surrogatorialischen",
+    "Decrets | 88.",
+    "Herrig[?] qva tutor von Callerts Erben verkaufft einen Garten an Liebenau | 297.",
+    "Hofmann und Leßing entgegen Lasche | 98.",
+    "Höflichs Kinder Vormündern verkauffen einen Garten an Braun | 249.",
+    "Hutt Appellant contra Kohlsin Appellatin | 231.",
+    "I.",
+    "Jacobs Vormund verkaufft ein halb Häuschen und Kohlgarten",
+    "an Limberg | 270.",
+    "Johann entgegen Schmidt | 53.",
+    "Joachim Elias ein Jude entgegen Lichtenberg | 216.",
+    "Isaac Lewin ein Jude entgegen Zimmermann | 243.",
+    "Isberner entgegen Isberner | 91.",
+    "Isbernere qvietiren Isberner | 102.",
+    "Isberner verkaufft ein Hauß an Reichau | 103",
+    "Juden sollen in der Schlochauischen Starosteÿ kein Tuch ellenweise verkauffen | 233",
+    "K.",
+    "Kiedrowen Magschafft | 1.",
+    "Kilian qvietiret die Stadt | 90.",
+    "Klein setzet der Priester Wittiben Casse seine Güter zur Hÿpothec | 6.",
+    "Klein verkaufft eine Scheune an Goedtke | 11.",
+    "Kleins Vormündern constituiren einen Bevollmächtigten | 25.",
+    "Klewert setzt einen Plenipotenten | 6.",
+    "~~[...]~~ | ~~[...]~~",
+    "Klewert verkaufft eine Hufe an Hahlweg | 227.",
+    "Klewert verkaufft zwo Hufen und einen Scheunhöffchen an Jögen[?] | 262.",
+    "Klavitter entgegen Bertramin | 60.",
+    "Klavitter entgegen Riewoldtin[?] | 75.",
+    "Klavittern resigniren einen Bauerhöffchen an Klavitter | 278.",
+    "Klavitter locirt 200 f. dem Riewoldten[?] auf seinen Bauerhoff | 280.",
+    "Klavitter setzt Hanischen seine Hufe zur Hÿpothec | 303.",
+    "Kloss"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "s. 335",
+   "tekst": [
+    "{335}",
+    "| Pagina",
+    "Kloss verkaufft einen Wall an Hennig | 94.",
+    "Koberauin resigniret ihre Güter dem Sohn | 14.",
+    "Koch verkaufft einen Garten an Habermann | 20.",
+    "Kochin entgegen Mentzel | 31.",
+    "Kochin entgegen Johann | 52.",
+    "Kohlß resignirt einen Graßhoff an Lesse | 109.",
+    "Krafft entgegen Zachertin | 202.",
+    "Krafft wieder das Gewerk der Tischer | 116.",
+    "Krafft wieder das Tischer Gewerk | 103.",
+    "Krafft und das Tischer Gewerk bekomen ein Decret | 132.",
+    "Krohnsdorff[?] entgegen Krafft | 71.",
+    "Kröhners[?] Wittibe verkaufft ein Häuschen an Klavitter | 190.",
+    "Kröhners[?] Wittibe verkaufft einen Wall an Richter | 191.",
+    "Kuppisch giebt sein Maltzhauß und Wiese Lessen in solutum",
+    "für Schuld an | 313.",
+    "Kund verkaufft ein Haus an Domanski | 66.",
+    "Kühns Wittibe Stadtschulden und Verfall ihrer Güter an die Stadt | 46",
+    "L.",
+    "Leße entgegen Senfft | 2.",
+    "Leße setzt einen Machthaber | 69.",
+    "Leßen setzen einen Bevollmächtigten in Thorn | 109.",
+    "Leße setzt einen Plenipotenten in Schwetz | 267.",
+    "Leße setzt Butthall[?] in Dantzig zu seinem Vollmächtigten | 312.",
+    "Leinert[?] verkaufft eine Hufe an Reichau | 3.",
+    "Leßing und Hofmann entgegen Lasche | 98.",
+    "Leßing und Berendt qvietiren Hasemann über das restiren„",
+    "de Kauff Pretium des Leßingschen Hauses | 291.",
+    "Lembckisch„[?] und Rhensiuscher[?] Vergleich wegen einer Schuld | 105.",
+    "Lædtkin[?] bekomt ein Gezeugniß wegen ihres in Dantzig",
+    "verstorbenen Sohns | 108.",
+    "Lehmannin verkaufft einen Garten an Dobrent[?] | 194.",
+    "Lewin Isaac entgegen Zimmermann | 243.",
+    "Lötzerin"
+   ]
+  }
+ ],
+ "streszczenie": "Rozkładówka indeksu akt prywatnych mieszczan (s. 334–335 księgi): hasła liter H, I/J, K i L, od „Hasemann entgegen Splett” do „Lewin Isaac entgegen Zimmermann”, z odsyłaczami do stron księgi.",
+ "osoby": [
+  [
+   "Hasemann",
+   "Hasemann",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 24, 291 księgi",
+   ""
+  ],
+  [
+   "Splett",
+   "Splett",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 24 księgi",
+   ""
+  ],
+  [
+   "Hahnen[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 270 księgi",
+   ""
+  ],
+  [
+   "Jacobs",
+   "Jacob",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 270 księgi",
+   ""
+  ],
+  [
+   "Limberg",
+   "Limberg",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 270 księgi",
+   ""
+  ],
+  [
+   "Heÿke[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 13 księgi",
+   ""
+  ],
+  [
+   "Höflich",
+   "Höflich",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 13 księgi",
+   ""
+  ],
+  [
+   "Hennig",
+   "Hennig",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 47, 94 księgi",
+   ""
+  ],
+  [
+   "Heÿdenreich",
+   "Heÿdenreich",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 64, 88 księgi",
+   ""
+  ],
+  [
+   "Adam",
+   "Adam",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 64, 88 księgi",
+   ""
+  ],
+  [
+   "Herrig[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 297 księgi",
+   ""
+  ],
+  [
+   "Callerts",
+   "Callert",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 297 księgi",
+   ""
+  ],
+  [
+   "Liebenau",
+   "Liebenau",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 297 księgi",
+   ""
+  ],
+  [
+   "Hofmann",
+   "Hofmann",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 98 księgi",
+   ""
+  ],
+  [
+   "Leßing",
+   "Leßing",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 98, 291 księgi",
+   ""
+  ],
+  [
+   "Lasche",
+   "Lasche",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 98 księgi",
+   ""
+  ],
+  [
+   "Höflichs",
+   "Höflich",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 249 księgi",
+   ""
+  ],
+  [
+   "Braun",
+   "Braun",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 249 księgi",
+   ""
+  ],
+  [
+   "Hutt",
+   "Hutt",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 231 księgi",
+   ""
+  ],
+  [
+   "Kohlsin",
+   "Kohlsin",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 231 księgi",
+   ""
+  ],
+  [
+   "Johann",
+   "Johann",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 53, 52 księgi",
+   ""
+  ],
+  [
+   "Schmidt",
+   "Schmidt",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 53 księgi",
+   ""
+  ],
+  [
+   "Joachim Elias",
+   "Joachim Elias",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 216 księgi",
+   ""
+  ],
+  [
+   "Lichtenberg",
+   "Lichtenberg",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 216 księgi",
+   ""
+  ],
+  [
+   "Isaac Lewin",
+   "Isaac Lewin",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 243 księgi",
+   ""
+  ],
+  [
+   "Zimmermann",
+   "Zimmermann",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 243 księgi",
+   ""
+  ],
+  [
+   "Isberner",
+   "Isberner",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 91, 102, 103 księgi",
+   ""
+  ],
+  [
+   "Isbernere",
+   "Isberner",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 102 księgi",
+   ""
+  ],
+  [
+   "Reichau",
+   "Reichau",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 103, 3 księgi",
+   ""
+  ],
+  [
+   "Kiedrowen",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 1 księgi",
+   ""
+  ],
+  [
+   "Kilian",
+   "Kilian",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 90 księgi",
+   ""
+  ],
+  [
+   "Klein",
+   "Klein",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 6, 11 księgi",
+   ""
+  ],
+  [
+   "Goedtke",
+   "Goedtke",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 11 księgi",
+   ""
+  ],
+  [
+   "Kleins",
+   "Klein",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 25 księgi",
+   ""
+  ],
+  [
+   "Klewert",
+   "Klewert",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 6, 227, 262 księgi",
+   ""
+  ],
+  [
+   "Hahlweg",
+   "Hahlweg",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 227 księgi",
+   ""
+  ],
+  [
+   "Jögen[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 262 księgi",
+   ""
+  ],
+  [
+   "Klavitter",
+   "Klavitter",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 60, 75, 278, 280, 303, 190 księgi",
+   ""
+  ],
+  [
+   "Bertramin",
+   "Bertramin",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 60 księgi",
+   ""
+  ],
+  [
+   "Riewoldtin[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 75 księgi",
+   ""
+  ],
+  [
+   "Klavittern",
+   "Klavitter",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 278 księgi",
+   ""
+  ],
+  [
+   "Riewoldten[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 280 księgi",
+   ""
+  ],
+  [
+   "Hanischen",
+   "Hanisch",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 303 księgi",
+   ""
+  ],
+  [
+   "Kloss",
+   "Kloss",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 94 księgi",
+   ""
+  ],
+  [
+   "Koberauin",
+   "Koberauin",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 14 księgi",
+   ""
+  ],
+  [
+   "Koch",
+   "Koch",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 20 księgi",
+   ""
+  ],
+  [
+   "Habermann",
+   "Habermann",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 20 księgi",
+   ""
+  ],
+  [
+   "Kochin",
+   "Kochin",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 31, 52 księgi",
+   ""
+  ],
+  [
+   "Mentzel",
+   "Mentzel",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 31 księgi",
+   ""
+  ],
+  [
+   "Kohlß",
+   "Kohlß",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 109 księgi",
+   ""
+  ],
+  [
+   "Lesse",
+   "Lesse",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 109 księgi",
+   ""
+  ],
+  [
+   "Krafft",
+   "Krafft",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 202, 116, 103, 132, 71 księgi",
+   ""
+  ],
+  [
+   "Zachertin",
+   "Zachertin",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 202 księgi",
+   ""
+  ],
+  [
+   "Krohnsdorff[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 71 księgi",
+   ""
+  ],
+  [
+   "Kröhners[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 190, 191 księgi",
+   ""
+  ],
+  [
+   "Richter",
+   "Richter",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 191 księgi",
+   ""
+  ],
+  [
+   "Kuppisch",
+   "Kuppisch",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 313 księgi",
+   ""
+  ],
+  [
+   "Lessen",
+   "Lesse",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 313 księgi",
+   ""
+  ],
+  [
+   "Kund",
+   "Kund",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 66 księgi",
+   ""
+  ],
+  [
+   "Domanski",
+   "Domanski",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 66 księgi",
+   ""
+  ],
+  [
+   "Kühns",
+   "Kühn",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 46 księgi",
+   ""
+  ],
+  [
+   "Leße",
+   "Leße",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 2, 69, 267, 312 księgi",
+   ""
+  ],
+  [
+   "Senfft",
+   "Senfft",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 2 księgi",
+   ""
+  ],
+  [
+   "Leßen",
+   "Leße",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 109 księgi",
+   ""
+  ],
+  [
+   "Butthall[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 312 księgi",
+   ""
+  ],
+  [
+   "Leinert[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 3 księgi",
+   ""
+  ],
+  [
+   "Berendt",
+   "Berendt",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 291 księgi",
+   ""
+  ],
+  [
+   "Leßingschen",
+   "Leßing",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 291 księgi",
+   ""
+  ],
+  [
+   "Lembckisch„[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 105 księgi",
+   ""
+  ],
+  [
+   "Rhensiuscher[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 105 księgi",
+   ""
+  ],
+  [
+   "Lædtkin[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 108 księgi",
+   ""
+  ],
+  [
+   "Lehmannin",
+   "Lehmannin",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 194 księgi",
+   ""
+  ],
+  [
+   "Dobrent[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 194 księgi",
+   ""
+  ],
+  [
+   "Lewin Isaac",
+   "Lewin Isaac",
+   "wymieniony(-a) w indeksie akt prywatnych mieszczan; odsyłacz do s. 243 księgi",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów",
+  "Toruń",
+  "Świecie",
+  "Gdańsk"
+ ],
+ "daty": [],
+ "uwagi": "Indeks w dwóch kolumnach: hasło | Pagina (numer strony księgi); kropkowane i kreskowane linie prowadzące pominięto. Numer strony u góry dopisany ołówkiem inną ręką, podany w {}. Nazwiska kurrentą i pismem łacińskim; formy idą za zapisem, osób nie utożsamiano z osobami z innych skanów. Ręka: staranna kurrenta z łacińskimi wtrąceniami, nie stwierdzono, że to ręka Christopha Biebera z jednostki 46. Ciąg dalszy ze skanu 156, dalej na skanie 158 (kustosz „Lötzerin”). Jeden wiersz przekreślony i nieczytelny; wiersz „Juden sollen…” dopisany drobniejszym pismem. Niepewne: Hahnen, Herrig, Heÿke, Jögen, Kröhners, Butthall, Leinert, Lembckisch, Rhensiuscher, Lædtkin, Dobrent, Krohnsdorff, Riewoldtin, Riewoldten."
+}
