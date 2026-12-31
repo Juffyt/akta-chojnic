@@ -226,7 +226,7 @@ Mapa okolic, arkusz 2371 „Konitz”, 1923–1926, jest w Zbiorach Kartograficz
 - Archiwum Narodowe: inwentarz augustianów z 1757 i list do Augusta II, [sygnatury](bez-skanow.md#archiwum-narodowe-w-krakowie).
 - **Nowe:** [spór starostwa człuchowskiego z dziedzicami wsi Kiedrowie](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/41881981), 1715, 29/637/0/1.3/5752, oraz [list Karola Stanisława Radziwiłła do administratora starostwa](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2283134), 20.09.1714, 29/677/0/7/210/16.
 - **Nowe:** Biblioteka Jagiellońska ma rękopisy o Chojnicach. Sygnatury podaje J. Knopek, „Chojnice w rękopisach Biblioteki Jagiellońskiej”, Zeszyty Chojnickie 1(15), 1997, s. 97–98. Artykułu nie ma w sieci.
-- **Nowe:** archiwum jezuitów ma fotokopie kroniki rezydencji w Chojnicach, „Historia Residentiae Conicensis”. Oryginały są w Rzymie, więc zacząć od Krakowa.
+- **Nowe:** archiwum jezuitów ma fotokopie kroniki rezydencji w Chojnicach, „Historia Residentiae Conicensis”. Oryginały są w Rzymie, więc zacząć od Krakowa. Najpierw sprawdzić [druk w serii Fontes](na-pozniej.md#szesnaste-szukanie-ustawy-sejmowe-dawne-kroniki-i-opisy-miasta-31-grudnia-2026), może wystarczy.
 
 ## Zagranica
 

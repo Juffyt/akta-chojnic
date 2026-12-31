@@ -631,6 +631,42 @@ Części wspólne z naszymi odczytami (księga rady 33, spis domów z 1753, poda
 
 Pominięto archeologię (strony 21–56), II Rzeczpospolitą i wojnę (383–565) oraz czasy po 1945 (567–860).
 
+### Szesnaste szukanie: ustawy sejmowe, dawne kroniki i opisy miasta, 31 grudnia 2026
+
+Przeszukany tekst wszystkich książek w archive.org. Teksty niżej **nie są jeszcze przepisane**.
+
+**Obejrzane na skanie:**
+
+| Co | Rok | Skan | Co jest o Chojnicach |
+|---|---|---|---|
+| J. Schwengel, „Ad historiam ecclesiasticam Pomeraniae apparatus pauper”, wyd. Toruń 1912 (Fontes), po łacinie | stan z 1749 | s. [467](https://archive.org/download/adhistoriameccle00schw/page/n506_w1000.jpg), [470](https://archive.org/download/adhistoriameccle00schw/page/n509_w1000.jpg), [471](https://archive.org/download/adhistoriameccle00schw/page/n510_w1000.jpg) | fara (zajęta przez luteranów w 1555, odzyskana w 1616, spalona 20 grudnia 1657 i w 1733), proboszczowie, augustianie, jezuici, zbór luterański z 1649 (s. 471 tylko z automatu). Datę budowy fary, 1205, autor podaje bez dowodu |
+| M. Stryjkowski, „Kronika polska”, t. 2, wydanie z 1846, po polsku | druk 1582 | s. [269](https://archive.org/download/kronikapolskalit02stryuoft/page/n276_w1000.jpg) i następne | rozdział „O dobyciu Chojnic” w 1466. Są też strony o bitwie z 1454, od s. 241 według spisu treści |
+| Acta Tomiciana, t. 7, po łacinie | 1525 | s. [168](https://archive.org/download/acta-tomiciana-epistole-legationes-responsa-actiones-res-geste-sigismundi-i-regi/page/n176_w1000.jpg) | układ króla z książętami pomorskimi: co trzy lata, na św. Gawła, wspólny sąd graniczny w Chojnicach |
+| Volumina legum, t. 3, po polsku | 1638 | s. [459](https://archive.org/download/volumina-legum/page/n1265_w1000.jpg), [460](https://archive.org/download/volumina-legum/page/n1266_w1000.jpg) | przegląd szlachty tucholskiej i człuchowskiej pod Chojnicami; wełnę wolno sprzedawać nie tylko sukiennikom; jezuici mogą kupić dobra za 30 000 zł |
+| Volumina legum, t. 4 | 1658 | s. [253](https://archive.org/download/volumina-legum/page/n1547_w1000.jpg) | 120 000 zł dla Bogusława Leszczyńskiego, zapisane na Człuchowie, Debrznie i Chojnicach |
+| Volumina legum, t. 4 | 1667, rok z automatu | s. [454](https://archive.org/download/volumina-legum/page/n1748_w1000.jpg) | dobra jezuitów chojnickich wolne od ciężarów wojskowych |
+| G. Lengnich, „Geschichte der preussischen Lande”, t. 6, po niemiecku i łacinie | 1638 | dokumenty, s. [77](https://archive.org/download/10936724bsb/page/n396_w1000.jpg) | żądania stanów pruskich: znieść przywilej sukienników z Chojnic; dla jezuitów jest tu kwota 40 000, nie 30 000 |
+| J. F. Zöllner, „Lesebuch für alle Stände”, t. 3, po niemiecku | 1779, druk 1782 | s. [106](https://archive.org/download/dlibra.bibliotekaelblaska.pl.93149-3_300.52284483/page/n117_w1000.jpg)–117 | „Ein Hexenproceß”: sprawa o czary we wsi Ossowo, z akt sądu w Chojnicach. Według tekstu z automatu kobieta posądzona o czary zginęła |
+| „Erdbeschreibung der Preußischen Monarchie”, t. 1, po niemiecku (autor pewnie F. G. Leonhardi, do sprawdzenia) | 1791 | s. [855](https://archive.org/download/10013527bsb/page/n884_w1000.jpg), [856](https://archive.org/download/10013527bsb/page/n885_w1000.jpg) | dokładny opis miasta: 311 domów, w 1783 roku 1350 osób w mieście i 690 na przedmieściach, szkoły, kościoły, handel suknem |
+| J. Bernoulli, podróż z lat 1777–1778, t. 3, po niemiecku | 1779 | s. [188](https://archive.org/download/11449008bsb/page/n197_w1000.jpg) | jedno zdanie: smoła, sukno i wełna |
+
+**Znalezione tylko w tekście z automatu, do obejrzenia:**
+
+- Lengnich, inne miejsca: [t. 1](https://archive.org/details/10936719bsb) karta 649; [t. 5](https://archive.org/details/10936723bsb) karty 151 i 165, spór o kościół; [t. 6](https://archive.org/details/10936724bsb) karty 195–197, 280, 289, 343 i 386; [t. 7](https://archive.org/details/10936725bsb) karty 20, 188 i 225. Tomu 3 nie sprawdzono.
+- [„Danziger Zeitung” nr 8199](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81646453), 7 listopada 1873: długi artykuł „Geschichte der Stadt Conitz”.
+- [Statystyka powiatu chojnickiego ze spisem miejscowości](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_41_HD_010_219029), 1846.
+- L. Kubala, [„Wojna brandenburska”](https://archive.org/details/wojnabrandenburs00kubauoft), 1910: poddanie miasta w 1656, karty 111–112 i 123–125, z przypisami do źródeł.
+- [Büsching](https://archive.org/details/10428974bsb), 1770, karta 172: krótki opis miasta.
+- Volumina legum, t. 1: przywilej króla Kazimierza z 1455 dany pod Chojnicami, zwolnienie szlachty z podatków. Znany na razie tylko z indeksu.
+
+**Seria Fontes (Toruń), druki źródeł o farze i jezuitach:**
+
+- t. 11, 1907: akt erekcji parafii w Chojnicach z 1618 i wizytacja fary z 1619. Numery stron z bibliografii: 117 i nast. oraz 154–156.
+- Kronika jezuitów: jedna bibliografia podaje t. 14, 1910. Szukać w KPBC w publikacjach [2386](https://kpbc.umk.pl/dlibra/publication/2386) i [2387](https://kpbc.umk.pl/dlibra/publication/2387).
+- 31 grudnia KPBC włączyła test robota, więc tych tomów nie obejrzano. Przy 2386 jest dopisek „wszystkie prawa zastrzeżone”: przed przepisaniem sprawdzić warunki.
+
+**Bez wyniku:** Theatrum Europaeum, t. 7, 9, 13 i 15 (sam tekst z automatu, więc to nie dowód). Hanzy (Hanserecesse) i akt sejmików pruskich nie udało się przeszukać w środku.
+
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 
 Katalog: [Archivportal-D, hasło „Konitz”](https://www.archivportal-d.de/objekte?query=Konitz). Prawie nic z tego nie ma skanów w internecie.
@@ -716,6 +752,6 @@ Katalog nie pokazuje treści ani skanu. To jedyne trafienie, pisownie „Conitz�
 - J. Knopek, „Poczet jezuitów chojnickich”, Chojnice 2006. P. Panske, [„Handfesten der Komturei Schlochau”](https://polona.pl/item-view/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc?page=0), 1921, 266 skanów, domena publiczna: przywileje miasta i wsi z czasów krzyżackich. Przepisane: [Chojniczki 1326](dokumenty/1326-10-09-chojniczki.md) i [młyn 1334](dokumenty/1334-mlyn-chojniczki.md).
 - M. Grala, „Źródła kartograficzne do historii Chojnic”, Zeszyty Chojnickie 24, 2009.
 - Archiwum Diecezjalne w Pelplinie: wizytacje i metryki, bez katalogu w internecie. Co mają: [do-zdobycia.md](do-zdobycia.md#pelplin-archiwum-diecezjalne).
-- Kronika jezuitów, „Historia residentiae Conecensis Societatis Iesu”: łaciński tekst wydał ks. P. Panske w serii Fontes, polski przekład L. Stoltmann (Bielefeld 2006). Skanu nie znaleziono.
+- Kronika jezuitów, „Historia residentiae Conecensis Societatis Iesu”: łaciński tekst wydał ks. P. Panske w serii Fontes, polski przekład L. Stoltmann (Bielefeld 2006). Skanu jeszcze nie obejrzano, [gdzie szukać](#szesnaste-szukanie-ustawy-sejmowe-dawne-kroniki-i-opisy-miasta-31-grudnia-2026).
 - „Liber Memorialium” chojnickich jezuitów: [Acta Pomerania nr 6](https://www.pomeraniachojnice.edu.pl/wp-content/uploads/rozne/Acta_nr6-tekst.pdf) podaje raz archiwum parafii, raz muzeum w Chojnicach. Trzeba zapytać w obu miejscach.
 - Rękopis Józefa Kujawskiego z Łęga z lat 1893–1896, odpisy korespondencji do „Gazety Gdańskiej”: [fragmenty w internecie](http://historiachojnic.com/xix-wiek/15-z-kart-historii/xix-wiek/43-rekopis-sprzed-lat-cz-2.html), oryginał znaleziono u rodziny.
