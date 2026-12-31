@@ -1,0 +1,131 @@
+{
+ "skan": 281,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina, niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "539",
+   "tekst": [
+    "się obrociło, tudziesz ze długow Mieyskich od dawny[...]",
+    "lat na tym wpopiele lezącym Mieysce znayduie [...]",
+    "według Reiestrow naszych Siedmdziesiąt Tysię[...]",
+    "siedmset trzydziesci y trzy Złotych Pruskiey M[...]",
+    "ty, nierachuiąc Solarium co Jm. Xiądz Probosz[...]",
+    "Choynicki, y Inni potrzebni Miastu Urzędnicy odbie[...]",
+    "rą, Jak Panie Boze pomosz y Syna Jego niewin[...]",
+    "Męka, praestiterunt. praestitumq(ue) Sibi ab off(ici)o p[...]",
+    "extradi petierunt, quod et obtinuerunt.",
+    "(L. S.) Ex Prot(hocol)lo Castren(si) Nac[...]",
+    "extradidit",
+    "Danieleski mpp",
+    "Legit Bogusz.",
+    "Weilen nun um diese Zeit, da das beregte Juramen[...]",
+    "schon geleistet war, das Senatus Consilium",
+    "zu Fraü Stadt, woselbsten Jhro Königl. Maj[...]",
+    "benebst denen sämtlichen Senatoren zugegen ware[...]",
+    "gehalten wurde; so hat E. E. W. W. Rath di[...]",
+    "gutte Gelegenheit nicht verabsäumen, sondern[...]",
+    "derselben sorgfältig bedienen wollen, indem",
+    "nach Verfertigung dieser Brieffe, welche von Tit.",
+    "H(er)rn Gottfried Isaac Goedtke Consiliario Regio, et",
+    "Praeside C(ivi)t(a)tis huius abgefaßet waren, und hier",
+    "pro memoria folgen,",
+    "Serenissime ac Potentissime Rex et Dom[...]",
+    "Domine clementissime",
+    "Ad sacratissimum thronum Regiae Maiestatis Suae de",
+    "longinquo appropinquantes, acerbissimam miseriam",
+    "calamitatemq(ue) nostram, qua ne ulla durior quide[...]",
+    "et"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "540",
+   "tekst": [
+    "et gravior mente concipi potest, in paternum Eiusdem-",
+    "Suae Maiestatis Regiae sinum efundimus, pro-",
+    "tectionemq(ue) et gratiam Regiam firmissima cor-",
+    "dium depressorum fiducia imploramus humillime.",
+    "Afflictiones omnino illa, quas bellum anterius",
+    "saeviens, expilatio militis exotici, annonae caritas,",
+    "pestifera lues, intercepta per Judaeos commercia,",
+    "integra et absq(ue) beneficio Legis praestita hyberna-",
+    "[...]ium post annum 1717 exolutio, incendium deniq(ue) po-",
+    "stremum fata Divi Regis Augusti II. non satis",
+    "[...]eploranda illico subsequens, intulerunt nobis ingenti",
+    "[...]umulo, magnae imo fere intolerabiles esse videban-",
+    "[...]ur: hisce accedebat malis maximum aes alienum",
+    "[...]mine Civitatis publico contractum, quod non multo",
+    "[...]ost contributio vulgari sermone Semestris appel-",
+    "[...]ta, omnem intuitu reliquarum Prussiae Civitatum",
+    "[...]roportionem excedens et superans, comitata est",
+    "[...]d praesentia usq(ue) tempora.",
+    "Gravissimis eius modi oneribus, quae nos ita iugiter",
+    "premebant, ingemiscere leviter nobis licuisse bene-",
+    "ficii loco reputabamus, proinde hactenus; alta vero",
+    "[...]t sonora voce, manibus coelum versus expansis",
+    "[...]xclamamus, astrorumq(ue) simul ac telluris appella-",
+    "[...]us fidem, obvenisse nobis illud maximi infortunii",
+    "[...]enus, quo durissima irati DEI manus media ipsa",
+    "nocte diei 15 Mensis aprilis tetigit nos, ut recogita-",
+    "re modo istam infelicitatem horreat nobis animus",
+    "perterrefactus et tremulus. Atrox etenim illa et",
+    "tetra"
+   ]
+  }
+ ],
+ "streszczenie": "Koniec przysięgi (juramentum) złożonej przez władze Chojnic po pożarze miasta, wpisanej jako ekstrakt z ksiąg grodzkich (podpis „Danieleski mpp”, „Legit Bogusz”): długi miejskie według rejestrów wynoszą 70 733 złote pruskie, nie licząc solarium proboszcza chojnickiego i urzędników. Notatka niemiecka: ponieważ w tym czasie odbywało się we Wschowie Senatus Consilium w obecności króla i senatorów, rada postanowiła skorzystać z okazji i wysłać listy ułożone przez radcę królewskiego i prezydującego burmistrza Gottfrieda Isaaca Goedtkego. Początek łacińskiej supliki do króla: wyliczenie dawnych nieszczęść miasta (wojna, grabież obcego wojska, drożyzna, zaraza, handel przejęty przez Żydów, hiberna po 1717 r., pożar po śmierci Augusta II, długi, kontrybucja półroczna) i pożar w nocy 15 kwietnia [1742 r.].",
+ "osoby": [
+  [
+   "Xiądz Probosz",
+   "",
+   "proboszcz chojnicki pobierający solarium od miasta",
+   "Chojnice"
+  ],
+  [
+   "Danieleski",
+   "Danieleski",
+   "urzędnik kancelarii grodzkiej, wydał ekstrakt przysięgi",
+   ""
+  ],
+  [
+   "Bogusz",
+   "Bogusz",
+   "urzędnik kancelarii grodzkiej, odczytał (legit) ekstrakt",
+   ""
+  ],
+  [
+   "Jhro Königl. Maj",
+   "August III",
+   "król polski obecny na Senatus Consilium we Wschowie",
+   ""
+  ],
+  [
+   "Gottfried Isaac Goedtke",
+   "Isaac Gottfried Goedtke",
+   "radca królewski i prezydujący burmistrz Chojnic, autor listów",
+   "Chojnice"
+  ],
+  [
+   "Regis Augusti II.",
+   "August II",
+   "zmarły król polski",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Wschowa"
+ ],
+ "daty": [
+  "1717",
+  "1742-04-15"
+ ],
+ "uwagi": "Pisarz tomu: notariusz Christoph Bieber. Paginacja pisarza 539 i 540. Ciąg dalszy ze skanu 280 (polski tekst przysięgi), dalszy ciąg supliki na skanie 282. Końce wierszy lewej strony i początki wielu wierszy prawej giną w zszyciu: oznaczone [...], bez uzupełniania. Znaki przeniesienia na końcach wierszy oddane jako „-”. „(L. S.)” wpisane w narysowanym kółku: miejsce pieczęci w odpisie ekstraktu. Nazwa grodu ucięta w zszyciu („Castren(si) Nac[...]”), dlatego nie podano jej w miejscach. Podpis „Danieleski” i „Bogusz” większym pismem łacińskim, bez imion. Imiona burmistrza zapisane tu w odwrotnej kolejności („Gottfried Isaac Goedtke”); ujednolicono jak w całej księdze. „efundimus” przez jedno f (tak w rękopisie). Rok pożaru (1742) nie pada na tym skanie: wzięty z daty supliki na skanie 282. Na dole stron kustosze „et” i „tetra”."
+}
