@@ -24,6 +24,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 
 - Jednostka 32a, listy z Gdańska i prośba z Gorzowa.
 - [Tietz o zdobyciu Chojnic w 1466, druk z 1766](ksiazki/tietz-1766/README.md): przepisany w całości 30 grudnia 2026, człowiek jeszcze nie sprawdził.
+- [Rozprawa o wierności Chojnic, ok. 1700](ksiazki/boehm-1700/README.md): łacina i tłumaczenie, 31 grudnia 2026, człowiek jeszcze nie sprawdził.
 - [Uppenkamp, historia Chojnic, 1873](ksiazki/uppenkamp-1873/README.md): przepisana, bez tłumaczenia (taka była decyzja).
 - Teksty z dawnych gazet: [1759](gazety/1759-02-28-wienerisches-diarium.md), [styczeń 1769](gazety/1769-01-11-wienerisches-diarium.md), [1774](gazety/1774-05-17-reichspostreuter.md), [listopad 1769](gazety/1769-11-21-reichs-post-reuter.md) i [1807](gazety/1807-02-12-berlinische-nachrichten.md).
 - Spis listów krzyżackich o Chojnicach, 1323–1522, na podstawie bazy z Hamburga: [listy-krzyzackie.md](listy-krzyzackie.md). To opis streszczeń, oryginałów nie czytano.
