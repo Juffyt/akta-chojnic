@@ -233,6 +233,7 @@ Mapa okolic, arkusz 2371 „Konitz”, 1923–1926, jest w Zbiorach Kartograficz
   **Nowe:** spis czynszów z okręgu tucholskiego, ok. 1450, XX. HA, OBA nr 28267 (L). Obejmuje wsie koło Chojnic, m.in. Silno, Lichnowy i Ostrowite.
 - **Gdańsk, Archiwum Państwowe:** zapytać o księgę przywilejów komturstwa człuchowskiego, dawniej „Abt. 3 Nr. 1” i Ordensfoliant 90. W katalogu w sieci jej nie znaleziono.
 - **Lubeka, Sztokholm, Tallinn, Drezno, Marburg:** [spis z sygnaturami](na-pozniej.md#niemcy-pozostałe) i dalsze rozdziały tej samej strony.
+- **Frankfurt nad Menem, Max-Planck-Institut für Rechtsgeschichte und Rechtstheorie**, **nowe, bardzo ważne:** zbiór praw Chojnic ławnika Christiana Webera, 1745–1755, sygn. 2/Dt/9/Ag/365/Q/R (L). Skanu nie znaleziono. [Więcej](na-pozniej.md#trzynaste-szukanie-przypisy-współczesnych-prac).
 - **Rzym, archiwum jezuitów (ARSI)**, **nowe:** kronika rezydencji w Chojnicach, Hist. Pol. 58 (m.in. 1718 i 1719), 59 (1730, 1737) i 60 (1744) (L).
   Numery podaje P. P. Rogólski w [artykule o kościele jezuitów w Chojnicach](https://ojs.tnkul.pl/index.php/rh/article/view/4742). Według niego kronika obejmuje lata 1620–1773.
 - **Waszyngton, United States Holocaust Memorial Museum**, **nowe:** wspomnienia Hansa Apela „A Life of Rebellion”, 181 stron, m.in. o antysemityzmie w Chojnicach, [irn50056](https://portal.ehri-project.eu/units/us-005578-irn50056) (K).
@@ -242,7 +243,8 @@ Mapa okolic, arkusz 2371 „Konitz”, 1923–1926, jest w Zbiorach Kartograficz
 
 Pomagają trafić do źródeł. Nie wrzucamy ich do repozytorium, bo zwykle chronią je prawa autorskie.
 
-- **Nowe.** „Feuerordnung Königlicher Stadt Conitz”, przepisy przeciwpożarowe z 1748: [artykuł w Krakowskich Studiach z Historii Państwa i Prawa](https://ejournals.eu/czasopismo/kshpp/artykul/feuerordnung-koniglicher-stadt-conitz-ordynacja-przeciwpozarowa-krolewskiego-miasta-chojnice-z-1748-r). Sprawdzić w nim, gdzie leży oryginał.
+- **Nowe.** Przepisy przeciwpożarowe z 1748, „Feuerordnung Königlicher Stadt Conitz”: [artykuł z pełnym tekstem](https://doi.org/10.4467/20844131KS.25.041.23078), wolna licencja CC BY 4.0. Oryginał leży we Frankfurcie nad Menem.
+- **Nowe.** Wydania lustracji, przekłady w „Zeszytach Chojnickich” i prace dyplomowe: [lista](na-pozniej.md#trzynaste-szukanie-przypisy-współczesnych-prac).
 - **Nowe.** Książka adresowa Chojnic i powiatu, Schmolke, 1908. Sam plan miasta [jest w sieci](#plany-miasta-są-już-w-sieci).
 - **Nowe.** Artykuł o rejestrze pogłównego z 1662 dla Chojnic, Zeszyty Chojnickie 20, 2005, s. 116–129.
 - **Nowe.** P. P. Mynarczyk, „Zarys dziejów klasztoru oo. Augustianów Eremitów w Chojnicach”, 2011, oraz „Procesy sądowe…”, Zeszyty Chojnickie 18, 2003, s. 7–24.

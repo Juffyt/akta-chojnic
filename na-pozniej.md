@@ -412,6 +412,64 @@ Książki współczesne, tylko do czytania: J. Knopek, [„Wypisy do «Dziejów 
 
 Bez skanu: P. Petras, „Chronik der Stadt Konitz”, 1910; W. Look, „Inwentarz archiwum miasta Chojnic”, 1975, maszynopis w archiwum w Bydgoszczy.
 
+### Trzynaste szukanie: przypisy współczesnych prac
+
+Sprawdzone 31 grudnia 2026. Przejrzane przypisy i bibliografie: wstęp do [atlasu miast UMK](https://atlasmiast.umk.pl/pliki/chojnice/AHMP_Chojnice_intro.pdf), 17 numerów [„Zeszytów Chojnickich”](https://www.miastochojnice.pl/zeszyty-chojnickie/) (25–41) i trzy artykuły P. Kitowskiego.
+Samych archiwaliów z tej listy nie oglądano. Sygnatury są przepisane z przypisów, więc przed zamówieniem trzeba je potwierdzić.
+
+**Najważniejsze: zbiór praw Chojnic we Frankfurcie nad Menem.**
+Zebrał go Christian Weber, piekarz i ławnik z Chojnic. Dokumenty pochodzą z lat 1745–1755.
+Leży w Max-Planck-Institut für Rechtsgeschichte und Rechtstheorie, sygn. 2/Dt/9/Ag/365/Q/R, bez numerów stron. Są w nim:
+
+- przepisy przeciwpożarowe z 1748, z nazwiskami mieszczan i ich zadaniami przy pożarze: [wydane drukiem w 2025](https://doi.org/10.4467/20844131KS.25.041.23078) przez A. Gierszewskiego i P. Kitowskiego na licencji CC BY 4.0, więc ten tekst wolno przepisać z podaniem autorów;
+- odpis przepisów o opiece nad sierotami z 1727: [omówienie P. Kitowskiego, 2013](https://pressto.amu.edu.pl/index.php/cph/article/download/16292/16127/32971). Dwa inne odpisy są w jednostkach 53 i 55 w Bydgoszczy;
+- prawdopodobnie także wilkierz, czyli zbiór przepisów miasta, z 1755. Ci sami autorzy zapowiadają jego wydanie.
+
+Skanu nie znaleziono. Katalog biblioteki instytutu nie pokazał wyników, a na liście jej zbiorów cyfrowych tego rękopisu nie widać.
+
+Inne archiwalia:
+
+| Co | Lata | Gdzie | Skąd wiemy |
+|---|---|---|---|
+| wykaz czynszów i służb komturstwa człuchowskiego | 1446 | Berlin, GStA PK | Zeszyty 26, ok. s. 34 |
+| kataster pruski, czyli opis gruntów po 1772 | po 1772 | Berlin, GStA PK, XIV. HA Rep. 181 nr 4002–4015; odpisy w Marburgu (Herder-Institut) | Zeszyty Chojnickie |
+| spisy właścicieli majątków szlacheckich | XVIII w. | Berlin, GStA PK, General-Directorium Tit. CXLIX nr 4 | Zeszyty Chojnickie |
+| spisy właścicieli majątków w powiecie | 1838–1918 | Bydgoszcz, starostwo w Chojnicach, 10/556 i 10/557 | Zeszyty 32 |
+| spis mieszkańców, którzy mieli zadania przy pożarze | XIX w. | Bydgoszcz, starostwo w Chojnicach, sygn. 313 | Zeszyty 33 |
+| akta rejencji w Kwidzynie: Kanał Brdy, okolice Czerska, zakup w Wielkich Chełmach | 1846–1850 | Malbork, 59/III/1134, 1210, 1235, 1834 | Zeszyty 31 |
+| sprawozdania starosty powiatu | 1865–1866 | Gdańsk, Regierung Marienwerder, sygn. 1643 | Zeszyty 25 i 26 |
+| inwentarz kościelny, s. 022–023 | nie podano | Pelplin, Archiwum Diecezjalne, G 22 | Zeszyty 40 |
+| dokumenty Chocińskiego Młyna | 1797–1801 | Muzeum Regionalne w Człuchowie | Zeszyty 41 |
+| akta wsi Łąkie, wybór sołtysa | 1874–1921 | Koszalin, Landratsamt Schlochau, sygn. 21 | Zeszyty 32 |
+| wiadomości o Szwedach: delegaci miasta Nowe wysłani do Chojnic | 1704–1705 | Bydgoszcz, akta miasta Nowe, 196/19, s. 123 i 225–226 | [P. Kitowski, 2014](https://bazhum.muzhp.pl/media/texts/studia-z-dziejow-panstwa-i-prawa-polskiego/2014-tom-17/studia_z_dziejow_panstwa_i_prawa_polskiego-r2014-t17-s61-73.pdf) |
+| księga gości i księga polowań rodziny Łukowiczów | 1889–1957 | zbiory rodziny | Zeszyty Chojnickie |
+
+Źródła już wydane w „Zeszytach Chojnickich”. Tylko do czytania, prawa autorskie:
+
+- w sieci: L. Stoltmann, trzy dokumenty augustianów z XIV i XV wieku ([nr 27](https://www.miastochojnice.pl/zeszyty-chojnickie/), s. 141–150); polski przekład historii kościelnej Benwitza ([nr 30](https://www.miastochojnice.pl/zeszyty-chojnickie/), od ok. s. 90);
+- w bibliotece: A. Bartoszewicz, źródła do dziejów Chojnic w AGAD (nr 16, 1998, s. 69–80); E. Kołodziej, źródła w Archiwum Akt Nowych (tamże, s. 81–92); W. Look, akta miasta do 1772 (nr 4, 1970, s. 82–85); Z. Stromski, spis wiadomości z czasów krzyżackich (nr 13, 1986, s. 72–83, i nr 14, 1987, s. 98–110); A. Szweda, przekład „Historii kościelnej” Goedtkego (nr 18, 2003, s. 60–77), dokumenty Mściwoja II z 1275 (nr 20) i najstarsi mieszkańcy z 1323 i 1326 (nr 21); W. Stankowski, wspomnienia i akta wysiedlonych w Bayreuth (nr 19, 2004, s. 127–132).
+
+Dawne spisy majątków i ludności wydane drukiem. Skanów nie znaleziono; w archive.org szukano tylko po tytułach:
+
+- lustracja województwa pomorskiego z 1565 (S. Hoszowski, 1961) i z 1765 (J. Dygdała, 2005, powiaty świecki, tucholski i człuchowski);
+- „Opis królewszczyzn” z 1664 (J. Paczkowski, Toruń 1938);
+- inwentarz starostwa człuchowskiego (M. Fryda, 2008);
+- wykaz krzywd i strat z 1436 (M. Biskup, Zapiski Historyczne 69, 2004);
+- „Das Große Zinsbuch”, czynsze krzyżackie 1414–1438 (P. Thielen, 1958);
+- M. Bär, „Westpreussen unter Friedrich dem Großen”, 1909, tom 2 to same źródła;
+- W. Fuhrmann, „Statistische Darstellung des Kreises Konitz”, 1871.
+
+Prace dyplomowe i maszynopisy, które mogą prowadzić do dalszych źródeł. Znamy tylko tytuły:
+
+- P. P. Mynarczyk, klasztor augustianów 1365–1819, Bydgoszcz 2002 (archiwum UKW);
+- M. Weltrowski, dzieje parafii św. Jana Chrzciciela do 1772, Pelplin 1989; D. Lewiński, ta sama parafia 1772–2000; B. Domachowski, proboszczowie fary, 1955;
+- U. Kruk, osadnictwo wiejskie powiatu człuchowskiego XVI–XVIII wieku, Toruń 1985 (archiwum UMK);
+- K. Kwasigroch, dzieje Silna do 1772, Uniwersytet Gdański 2009;
+- E. Wysocka, archidiakonat kamieński 1512–1821, 2000;
+- E. Samorajska, niemieckie nazwy miejscowe, Gdańsk 1998 (egzemplarz w muzeum w Chojnicach);
+- B. Grenda, życie kulturalne Chojnic, Gdańsk 1994;
+- spisy prac magisterskich i doktorskich o ziemi chojnickiej: Zeszyty Chojnickie nr 15 (1997), s. 127, i nr 17 (1999), s. 129–130.
+
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 
 Katalog: [Archivportal-D, hasło „Konitz”](https://www.archivportal-d.de/objekte?query=Konitz). Prawie nic z tego nie ma skanów w internecie.

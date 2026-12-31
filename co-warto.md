@@ -58,6 +58,7 @@ Kwoty z „ok.” to szacunek, bo katalogi często nie podają liczby stron. Prz
 | archive.org | [podatek z Chojnic i Chojniczek, 1570–1571](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/231/mode/1up), domy i rzemieślnicy | 2 strony | [przepisane](dokumenty/1571-podatek-chojnice.md) |
 | Heidelberg | [rachunki krzyżackie 1399–1409](na-pozniej.md#dwunaste-szukanie-źródła-wydane-drukiem), Chojnice na ok. 25 stronach | po kilka zdań | **tak**, jałmużny, szkoła, szpital, żołd |
 | Monachium (Biblioteka Bawarska) | [Goldbeck, opis Chojnic z 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=84) | półtorej strony | **tak**, krótkie i pełne liczb |
+| ejournals.eu | [przepisy przeciwpożarowe Chojnic, 1748](https://doi.org/10.4467/20844131KS.25.041.23078), z nazwiskami mieszczan | artykuł 12 stron | **tak**, licencja CC BY 4.0, wolno przepisać z podaniem autorów |
 | archive.org | [wpisy z ksiąg królewskich 1454–1504 i spisy studentów](na-pozniej.md#dwunaste-szukanie-źródła-wydane-drukiem) | 8 wpisów i ponad 30 nazwisk | tak, przy okazji |
 | Archion | księgi ewangelickie od 1632 | dostęp płatny | raczej do projektu z metrykami |
 

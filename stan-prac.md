@@ -1,6 +1,6 @@
 # Stan prac i ustalenia
 
-Notatka dla Claude Code na innym komputerze. Stan z 30 grudnia 2026. Liczby bieżące pokazuje `python akta.py stan`.
+Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bieżące pokazuje `python akta.py stan`.
 
 ## Kto co robi
 
@@ -29,7 +29,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 30 grudnia 2026. Liczby bie�
 - Spis listów krzyżackich o Chojnicach, 1323–1522, na podstawie bazy z Hamburga: [listy-krzyzackie.md](listy-krzyzackie.md). To opis streszczeń, oryginałów nie czytano.
 - Dwa dokumenty Chojniczek, łacina i tłumaczenie: [założenie wsi 1326](dokumenty/1326-10-09-chojniczki.md) i [młyn 1334](dokumenty/1334-mlyn-chojniczki.md).
 - [Podatek z Chojnic i Chojniczek, 1570–1571](dokumenty/1571-podatek-chojnice.md): liczba domów i rzemieślników, łacina i tłumaczenie.
-- Dwanaście tur szukania źródeł i audyt: [na-pozniej.md](na-pozniej.md), wybór w [co-warto.md](co-warto.md), rzeczy bez skanów w [bez-skanow.md](bez-skanow.md).
+- Trzynaście tur szukania źródeł i audyt: [na-pozniej.md](na-pozniej.md), wybór w [co-warto.md](co-warto.md), rzeczy bez skanów w [bez-skanow.md](bez-skanow.md).
 - [do-zdobycia.md](do-zdobycia.md): zbiór rzeczy do samodzielnego zdobycia, z numerami i kolejnością.
 - Kontrola prac Kuby 28 grudnia: cztery fragmenty porównane ze skanami, bez błędów. Najmniej pewna jest jednostka 82. Żadnego jego odczytu nie sprawdził jeszcze człowiek.
 
@@ -48,6 +48,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 30 grudnia 2026. Liczby bie�
 11. **Zapytać archiwum w Gdańsku** o średniowieczną księgę przywilejów Chojnic i Człuchowa (dawniej „Abt. 3 Nr. 1”) i jej odpis z Królewca („Ordensfoliant 90”). Maila wysyła właściciel.
 12. **Wybrać i zamówić w Berlinie** najciekawsze listy krzyżackie z [listy](listy-krzyzackie.md).
 13. **Do przepisania z [dwunastego szukania](na-pozniej.md#dwunaste-szukanie-źródła-wydane-drukiem):** opis Chojnic Goldbecka z 1789 (półtorej strony), wzmianki z rachunków krzyżackich 1399–1409, nazwiska studentów z Królewca. Dokończyć też szukanie umowy o Chojniczki z 1344.
+14. **Zbiór praw Chojnic we Frankfurcie nad Menem**, 1745–1755: [szczegóły](na-pozniej.md#trzynaste-szukanie-przypisy-współczesnych-prac). Zapytać instytut o skan, maila wysyła właściciel. Na prośbę przepisać wydane przepisy przeciwpożarowe z 1748 (wolna licencja).
 
 ## Ustalenia
 
