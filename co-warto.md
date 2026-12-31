@@ -62,6 +62,9 @@ Kwoty z „ok.” to szacunek, bo katalogi często nie podają liczby stron. Prz
 | archive.org | [listy sekretarza królowej z Chojnic, 1656–1657](na-pozniej.md#czternaste-szukanie-świadkowie-wojny-szwedzkiej-i-spisy-mieszkańców) (des Noyers, druk z 1859) | kilka stron | **tak**, świadek wydarzeń, potrzebne tłumaczenie z francuskiego |
 | Biblioteka Bawarska | [łacińska rozprawa o wierności Chojnic wobec Zakonu, ok. 1700](https://www.digitale-sammlungen.de/de/view/bsb10013264?page=330) (przedruk) | 29 stron | **zrobione** 31 grudnia 2026: [tekst i tłumaczenie](ksiazki/boehm-1700/README.md) |
 | Dania (biblioteka genealogiczna) | [list i dziennik szwedzkiego dowódcy Ascheberga o walce pod Chojnicami, 1656](na-pozniej.md#czternaste-szukanie-świadkowie-wojny-szwedzkiej-i-spisy-mieszkańców) | ok. 6 stron | **tak**, po sprawdzeniu praw do wydania z 1951 |
+| repozytorium UG | [wilkierz Chojnic z 1755](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic), 47 przepisów miasta | ok. 8 stron | **tak, w pierwszej kolejności**, licencja CC BY 4.0 |
+| Monachium (Biblioteka Bawarska) | [kroniki z XV wieku o bitwie w 1454 i oblężeniu w 1466](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic) | ok. 15 stron | **tak**, stary druk; skany tylko do użytku niekomercyjnego |
+| czasopismo UG | [pięć listów o jeńcu z bitwy pod Chojnicami, 1454–1455](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic) | ok. 9 stron | **tak**, licencja CC BY 4.0 |
 | archive.org | [wpisy z ksiąg królewskich 1454–1504 i spisy studentów](na-pozniej.md#dwunaste-szukanie-źródła-wydane-drukiem) | 8 wpisów i ponad 30 nazwisk | tak, przy okazji |
 | Archion | księgi ewangelickie od 1632 | dostęp płatny | raczej do projektu z metrykami |
 

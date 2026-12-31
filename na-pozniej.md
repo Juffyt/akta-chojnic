@@ -318,7 +318,7 @@ Getynga ma jedno trafienie, matematyczne. Ogólnoniemieckie katalogi druków XVI
 | Studia Prusaków w Lipsku (zeszyt 44) | 1902 | [archive.org](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft44.18110260) | studenci z Chojnic, m.in. Gregor Breitkopf |
 | Akta zjazdów stanów pruskich (Toeppen) | 1436–1446 i 1458–1525 | archive.org: [tom 2, część 2](https://archive.org/details/actenderstndet22tp), [tom 5, część 1](https://archive.org/details/actenderstndet51tp) | Chojnice m.in. w 1446. Tomu 4 z latami 1453–1457 tam nie znaleziono |
 | Akta stanów Prus Królewskich (Thunert) | druk 1896 | [archive.org](https://archive.org/details/actenderstaende00prusgoog) | delegaci Chojnic na zjazdach po 1466 |
-| „Scriptores rerum Prussicarum”, tomy 3 i 5 | druk 1866–1874 | [tom 3](https://archive.org/details/bub_gb_-4AOAAAAYAAJ_2), [tom 5](https://archive.org/details/scriptoresrerum00stregoog) | kroniki z epoki, m.in. o bitwie w 1454 |
+| „Scriptores rerum Prussicarum”, tomy 3 i 5 ([tom 4 i numery skanów](#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic)) | druk 1866–1874 | [tom 3](https://archive.org/details/bub_gb_-4AOAAAAYAAJ_2), [tom 5](https://archive.org/details/scriptoresrerum00stregoog) | kroniki z epoki, m.in. o bitwie w 1454 |
 | Adresy miasta Chojnic i Czerska | 1925 | [Kujawsko-Pomorska BC, kopia](https://archive.org/details/kpbc.umk.pl.Sponsorzy_060_03_215654) | książka adresowa: nazwiska i ulice |
 | Sprawozdania i budżety powiatu chojnickiego | 1918–1939 | [Kujawsko-Pomorska BC, kopie](https://archive.org/search?query=identifier%3Akpbc*+AND+title%3A%28chojnickiego+OR+chojnicach%29) | co najmniej 9 druków, m.in. 1920, 1922, 1924, 1926, 1928, 1930 |
 | Pamiętnik Stanisława Węclewskiego, nauczyciela gimnazjum | wyd. 1933 | [RCIN, kopia](https://archive.org/details/rcin.org.pl.WA248_90904_F-13-688_pamietniki-weclew_o_69650) | wspomnienia z XIX wieku |
@@ -423,7 +423,7 @@ Leży w Max-Planck-Institut für Rechtsgeschichte und Rechtstheorie, sygn. 2/Dt/
 
 - przepisy przeciwpożarowe z 1748, z nazwiskami mieszczan i ich zadaniami przy pożarze: [wydane drukiem w 2025](https://doi.org/10.4467/20844131KS.25.041.23078) przez A. Gierszewskiego i P. Kitowskiego na licencji CC BY 4.0, [przepisane z tłumaczeniem](dokumenty/1748-przepisy-przeciwpozarowe.md);
 - odpis przepisów o opiece nad sierotami z 1727: [omówienie P. Kitowskiego, 2013](https://pressto.amu.edu.pl/index.php/cph/article/download/16292/16127/32971). Dwa inne odpisy są w jednostkach 53 i 55 w Bydgoszczy;
-- prawdopodobnie także wilkierz, czyli zbiór przepisów miasta, z 1755. Ci sami autorzy zapowiadają jego wydanie.
+- wilkierz, czyli zbiór przepisów miasta, z 1755: wydany w 2026, [więcej](#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic).
 
 Skanu nie znaleziono. Katalog biblioteki instytutu nie pokazał wyników, a na liście jej zbiorów cyfrowych tego rękopisu nie widać.
 
@@ -509,6 +509,52 @@ Razem ze [spisem robotników z 1748](dokumenty/1748-przepisy-przeciwpozarowe.md)
 - „Eisenbahnlinie Danzig-Konitz”, 1902, 14 stron, [skan w Jenie](https://collections.thulb.uni-jena.de/receive/HisBest_cbu_00008945), licencja CC BY-NC-SA 4.0.
 
 Bez wyniku: Regesta Imperii (na „Konitz” 7 trafień, w tytułach i streszczeniach nic o mieście). Biblioteki Nauki i FBC nie udało się przeszukać. O procesach o czary znaleziono tylko opracowania innych miast.
+
+### Piętnaste szukanie: wilkierz z 1755, kroniki z XV wieku i „Dzieje Chojnic”
+
+Sprawdzone 31 grudnia 2026.
+
+**Wilkierz Chojnic z 12 maja 1755, czyli zbiór przepisów miasta, jest już wydany.**
+A. Gierszewski, P. Kitowski, „Wilkierz królewskiego miasta Chojnice z 1755 roku”, Kwartalnik Historii Kultury Materialnej 74 (4), 2026, s. 495–511, [DOI](https://doi.org/10.23858/khkm74.2026.4.005), [repozytorium UG](https://repozytorium.bg.ug.edu.pl/info/article/UOGe58b45bcaaab4243a235f424ce7588f1/).
+Licencja CC BY 4.0: wolno przepisać i przetłumaczyć, podając autorów. Jeszcze nie przepisany.
+
+- Tekst jest po niemiecku, ma 47 artykułów. Rękopis („Plebiscitum Conicense”, karty 1r–7r) leży we Frankfurcie nad Menem, w tym samym zbiorze co przepisy przeciwpożarowe z 1748.
+- O czym jest: urzędy i sądy, prawo miejskie, grunty, śmieci i ulice, nocne hałasy, pożary, targi, służba, liczba krów i świń, rzeźnicy, piekarze, piwowarzy, kominy. Artykuł 46 zakazuje osiedlania się Żydom, Szkotom i Irlandczykom.
+- Według autorów to jedyny znany wilkierz małego miasta Prus Królewskich z XVIII wieku. Wcześniejsze wilkierze Chojnic zaginęły, wzmianki o nich są w księgach rady od 1588.
+- Dla czytających księgi z Bydgoszczy: inwentarz majątku Christiana Webera, właściciela zbioru, jest według autorów w jednostce 55, s. 337–348.
+
+**Kroniki z XV wieku: „Scriptores rerum Prussicarum”.**
+Tomu 4 brakowało na naszej liście. Jest w Bibliotece Bawarskiej: [tom 4, 1870](https://www.digitale-sammlungen.de/de/view/bsb10983543). To w nim jest najwięcej o Chojnicach.
+Numery skanów pochodzą z wyszukiwarki biblioteki. Obejrzano tylko skany 151, 524, 646 i 788 z tomu 4, resztę trzeba sprawdzić.
+
+| Co | Skany | Co tam jest |
+|---|---|---|
+| „Geschichte wegen eines Bundes”, strona krzyżacka | tom 4: [143](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=143), [150](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=150), [151](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=151), [152](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=152) | bitwa pod Chojnicami, 18 września 1454: szyki, wypad załogi z miasta, utopieni w jeziorze, zdobyty tabor króla |
+| Kroniki gdańskie, strona przeciwna | tom 4: [524](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=524) | ta sama bitwa: około 3000 zabitych po obu stronach, wzięci do niewoli, winą obarczono pychę wojska królewskiego |
+| Kroniki gdańskie | tom 4: [596](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=596), [597](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=597), [598](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=598) | król z wojskiem pod Chojnicami |
+| Kroniki gdańskie | tom 4: [646](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=646), [647](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=647), [648](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=648), [649](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=649), [650](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=650) | oblężenie i poddanie miasta w 1466; w przypisach także relacja Długosza |
+| Kroniki gdańskie | tom 4: [788](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=788) | czerwiec 1489: burmistrz Chojnic przywozi do Gdańska wiadomość, że Polacy zajęli Tucholę i obsadzili Chojnice 1500 ludźmi |
+| Kroniki krzyżackie | tom 3: [512](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=512) | oblężenie przez husytów i Polaków, lipiec 1433 |
+| Kroniki krzyżackie | tom 3: [677](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=677), [678](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=678), [688](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=688), [695](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=695) | walki 1454 i bitwa, z obszernymi przypisami |
+
+Tom 5 też wspomina miasto, m.in. [organmistrza Hansa Haucka z Chojnic](https://www.digitale-sammlungen.de/de/view/bsb11176743?page=469), który w 1522 zbudował organy.
+Druki są stare (1866–1874), wolno je przepisywać. Skany biblioteka oznacza „bez praw autorskich, tylko użytek niekomercyjny”.
+
+**Jeńcy z bitwy w 1454:**
+
+- S. Szybkowski, [„Wojciech z Bnina w krzyżackiej niewoli”](https://czasopisma.bg.ug.edu.pl/index.php/stzdsr/article/view/6273), Studia z Dziejów Średniowiecza 24, 2020, s. 393–412, licencja CC BY 4.0. W aneksie pięć listów po łacinie z lat 1454–1455: jeniec prosi o późniejszy powrót do niewoli, bo wciąż dokucza mu głowa po bitwie, a księżne mazowieckie proszą o jego wymianę. Oryginały: GStA, XX. HA, OBA, nr 13355, 13480, 13483, 13484, 13615.
+- Inne listy w sprawie jeńców, tamże: OBA nr 13171, 13205, 13443, 13450, 13456, 13457, 13493, 13522, 13554, 13563, 13573, 13575, 13725, 13771. Sygnatury przepisane z przypisów.
+- M. Biskup, „Spisy jeńców polskich z bitwy pod Chojnicami”, Przegląd Historyczny 56, 1965, z. 1, s. 88–103: 182 osoby. Skanu nie znaleziono.
+- A. Szymczakowa, „Jeńcy sieradzcy spod Chojnic w 1454 r.”, Gdańskie Studia z Dziejów Średniowiecza 2, 1995, s. 175–182. Poprawia ustalenia Biskupa.
+
+**„Dzieje Chojnic”**, red. K. Ostrowski, 2003, wydanie 2 z 2010: pełnego tekstu w internecie nie znaleziono. To książka chroniona, więc do czytania w bibliotece.
+W internecie jest za to tom źródeł do niej, J. Knopek, [„Wypisy do «Dziejów Chojnic»”](https://kpbc.umk.pl//Content/255109/PDF/EOD_OPEN_011_007.pdf), 2018. Nie udało się go otworzyć: plik jest duży, a strona sprawdza przeglądarkę. Przejrzy go właściciel.
+
+**Inne tropy, nieotwierane:**
+
+- D. Papajík, [wyprawa husytów Jana Čapka w 1433](https://ejournals.eu/czasopismo/prace-historyczne/artykul/udzial-wojsk-husyckich-pod-dowodztwem-jana-capka-w-wyprawie-przeciw-zakonowi-krzyzackiemu-w-1433-roku), Prace Historyczne, 2012: w przypisach powinny być czeskie kroniki.
+- [Sprawozdanie władz powiatu chojnickiego, 1899](https://archive.org/details/kpbc.umk.pl.Czasopisma_POPC_030_230_11_HD_010_217455) i [statut Miejskiej Kasy Oszczędności, 1925](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_Statut_MKO_266738).
+- M. Magdzińska, [praca o Żydach w Chojnicach, 2019](https://rcin.org.pl//Content/133857/PDF/WA303_165801_II14367-2_Magdzinska.pdf): przypisy do przejrzenia.
 
 ## Niemcy: Tajne Archiwum Państwowe w Berlinie (GStA PK)
 
