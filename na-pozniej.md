@@ -574,7 +574,7 @@ Prawa ma Urząd Miejski w Chojnicach, a przekłady są nowe. **Do czytania i por
 **Pamiętnik burmistrza Goedtkego z lat 1742–1744** (strony 166–174), m.in. pożar z 1742. To lata z tomu, którego [szukamy w Wejherowie](#trzecie-szukanie-burmistrz-goedtke-i-jego-papiery).
 Wypisy zrobił W. Look: „Z pamiętnika chojnickiego burmistrza”, Zeszyty Chojnickie 7–8, 1975/1976, s. 99–109. Sprawdzić, z jakiego rękopisu korzystał.
 
-Dla próby porównano początek jednostki 33. Zgadzają się przepisy dla piekarzy z karą 36 szelągów i nazwiska rajców z 1437 i 1439. To nie zastępuje sprawdzenia ze skanem.
+Części wspólne z naszymi odczytami (księga rady 33, spis domów z 1753, podatek z 1571) są porównane: [wynik](ksiazki/wypisy-2018-porownanie.md).
 
 **Spisy mieszkańców. Nie trzeba już szukać ich w bibliotece:**
 

@@ -54,7 +54,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 15. **Wojna szwedzka, 1656–1657:** przepisać i przetłumaczyć listy des Noyersa z Chojnic, a po sprawdzeniu praw list Ascheberga z Człuchowa. [Miejsca](na-pozniej.md#czternaste-szukanie-świadkowie-wojny-szwedzkiej-i-spisy-mieszkańców).
 16. **Wilkierz z 1755** (47 artykułów, licencja CC BY 4.0): przepisać i przetłumaczyć. [Więcej](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic).
 17. **Bitwa w 1454 i oblężenie w 1466 w kronikach z XV wieku**: przepisać i przetłumaczyć strony o Chojnicach, potem pięć listów o jeńcu z bitwy. [Skany](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic).
-18. **„Wypisy do «Dziejów Chojnic»”** przejrzane: [co jest w środku](na-pozniej.md#wypisy-do-dziejów-chojnic-co-jest-w-środku). Czytający jednostki 33 i 34 mają tam polskie streszczenia do porównania.
+18. **„Wypisy do «Dziejów Chojnic»”** przejrzane: [co jest w środku](na-pozniej.md#wypisy-do-dziejów-chojnic-co-jest-w-środku). Czytający jednostki 33 i 34 mają tam polskie streszczenia do porównania. Jednostka 33 i spis domów z 615 są już [porównane](ksiazki/wypisy-2018-porownanie.md).
 19. **Przepisać i przetłumaczyć przywilej lokacyjny Chojnic z 1360** (Panske, nr 74) i cztery dokumenty z 1275 (Perlbach, nr 273–276).
 
 ## Ustalenia
