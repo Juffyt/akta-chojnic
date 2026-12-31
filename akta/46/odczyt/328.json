@@ -1,0 +1,608 @@
+{
+ "skan": 328,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "630",
+   "tekst": [
+    "{630}",
+    "Pag.",
+    "Liebnaus Erben Vormündere verkauffen ein Hauß an Entzer[?] | 381",
+    "Lindtke und Dahlke verkauffen einen Baum-Garten an Fleischhauer | 441",
+    "Linde verkaufft einen Stall an Leinert[?] | 51",
+    "Linden verkauffen ein Hauß an Bandolin[?] | 447",
+    "Linden quietiren Linde | 449",
+    "Lipinski contra Schmiedt | 345",
+    "Lipinski contra Schmiedts Erben | 505",
+    "Lipinski und Schmiedts Erben werden verabscheidet | 509",
+    "Listin quietirt Martzen | 134",
+    "Lomnitz contra Achterberg | 280",
+    "Lutzinderin[?] contra Lesse | 206",
+    "M.",
+    "Mahlke verkaufft eine halbe Maltzhauß-Stelle an Werner | 120",
+    "Maleszycka und Rickert vergleichen sich | 190",
+    "Maleszycka contra Rickert | 247",
+    "Maleszycka contra Rickert | 266",
+    "Maleszycka contra Rickert | 379",
+    "Maleszycka contra Rickert | 391",
+    "Mäntzel wieder das Gewerck der Segler[?] | 34",
+    "Mäntzel contra Maltzer v. Lüccas | 264",
+    "Maurer-Gewercks-Rolle | 191",
+    "Maurer Gewerck contra Klein | 447",
+    "Meyer contra Hillegin | 356",
+    "Meyer und Hillegin werden verabscheidet | 361",
+    "Miczyneks Wittibe verkaufft einen Garten an Lesse | 443",
+    "Mohaupt wird in contumaciam vertheilet | 483",
+    "Mozanski giebt eine Vollmacht Mosanski | 157",
+    "Müller-Gewerck bekomt einen Consens ihre Herberge al-",
+    "hier anzulegen | 84",
+    "Müllers Zeugen werden verhöret | 294",
+    "N.",
+    "Nosske[?] wird dem Gerichte übergeben | 276",
+    "O.",
+    "Orlikowski bekomt die von der Konopackischen Hauß-Stelle",
+    "ihm zugehörige 20 f | 108",
+    "Otte überträgt seinen Bauer-Hoff an Otte | 253",
+    "P.",
+    "Pauli wird in contumaciam vertheilet | 8",
+    "Pauli verkaufft seinen Baum-garten an Hennig | 35",
+    "Pauli verkaufft ein Hauß an Klein | 302",
+    "Pauli contra Sich[?] | 321",
+    "Pauli wieder Sich[?] | 331",
+    "Pauli verkaufft eine Hauß-Stelle an Mäntzel | 335"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "631",
+   "tekst": [
+    "{631}",
+    "Pag.",
+    "Pechaneks declaration die in[?] [...]schen resignation seines Hauses zu cassiren | 218",
+    "Pechbrennerin Maltz-Hauß wird taxiret | 285",
+    "Pechbrennerin Stadt-Schuld wird auf ihr Hauß lociret | 286",
+    "Pechbrennerin verkaufft eine Scheune an John | 417",
+    "Pflug verkaufft einen Stall an Döring | 371",
+    "Pfi[...]er[?] wird vorgeladen wegen 80 f Kirchen-Geldes, und deßen Kohl-",
+    "garten wird der Kirchen übertragen | 301",
+    "Pleßings Erben Vormündere verkauffen eine Scheune an Korn | 2",
+    "Pleßings Erben Vormündere verkauffen eine Hauß-Stelle an Kock | 55",
+    "Pleßing bekomt eine Vollmacht [...] von Wolffischen Erben | 114",
+    "Pleßing bekomt eine Vollmacht von Wolffischen Erben | 65",
+    "Pleßings Erben Vormündere contra Pechbrennerin | 258",
+    "Pleßings Vormündere contra Pechbrennerin | 279",
+    "Pleßings Erben quietiren ihre Vormündere | 324",
+    "Pleßings Erben vergleichen sich v. quietiren einander | 327",
+    "Pleßings Erben contra Pechbrennerin | 465",
+    "Pletzer contra Chinau | 33",
+    "Poltzinin Testaments Executores verkauffen eine Hauß-Stelle an Müller | 209",
+    "Porman verkaufft ein halbes Hauß an Jacob | 114",
+    "Powalski contra Steinke[?] | 323",
+    "Prusinski contra Lessing | 165",
+    "Pruszak Czapiewski und Fleischhauer werden entschieden | 112",
+    "Pruszak Czapiewski quietat Magistratum Conicens(em) & Fleischhauer[?] de processu | 127",
+    "Przepałkowski contra Achterberg | 296",
+    "Przewoski resignirt einen Hoff nebst 2 Huffen Landes an Lesse | 257",
+    "Putkamer wieder Müller | 290",
+    "Putkamer stellet Zeugen ad inquirend(um) | 291",
+    "Putkamers und Müllers Verabscheidung | 296",
+    "R.",
+    "Rauch bekomt ein Testimonium | 2",
+    "Rekowski quietirt Magistratum Conicens(em) de Processu | 293",
+    "Renwantz contra Draheim | 442",
+    "Residentz P. P. S. J. contra Wiekowski | 256",
+    "Rickerts creditores und Güther | 272",
+    "Rickerts creditores werden angewiesen | 274",
+    "Ricken quietiren Thomin | 459",
+    "Rind bekomt ein Gezeugniß seiner gutten Aufführung halber | 476",
+    "Rinman giebt seine creditores an | 413",
+    "Rinmans creditores werden angewiesen | 414",
+    "Rinmans Hauß wird an Hentzel[?] verkaufft | 503",
+    "Rippoldt verkaufft einen Kohl-Garten an Engel | 42",
+    "Rippoldtin thut einen Eid, von denen Linden geschehenen Verkauffs[?] des Hauses hinterzieh[?] | 448",
+    "Rippoldtin wird das obige Hauß zugeschrieben | 448",
+    "Rosander wieder das Gewerck der Tuchmacher | 236",
+    "Ruthin[?] bekomt vom Hillegeschen [...] zu sagen[?] v. wird gestrecket[?] | 97",
+    "Ruß verkaufft ein halbes Maltzhauß an Hennig | 123",
+    "S.",
+    "Salamon contra Teichmann | 188",
+    "Samson contra Adam | 104"
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg alfabetycznego indeksu akt prywatnych rady (Index super actus Consulares privatos) do księgi z lat 1741–1750: hasła od „Liebnau” do „Samson” (litery L–S) z odsyłaczami do stron: sprzedaże domów, ogrodów i stajni, spory, pokwitowania, pełnomocnictwa, sprawy wierzycieli.",
+ "osoby": [
+  [
+   "Liebnaus",
+   "Liebnau",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 381 księgi",
+   ""
+  ],
+  [
+   "Entzer[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 381 księgi",
+   ""
+  ],
+  [
+   "Lindtke",
+   "Lindtke",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 441 księgi",
+   ""
+  ],
+  [
+   "Dahlke",
+   "Dahlke",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 441 księgi",
+   ""
+  ],
+  [
+   "Fleischhauer",
+   "Fleischhauer",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 441, 112, 127 księgi",
+   ""
+  ],
+  [
+   "Linde",
+   "Linde",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 51, 447, 449, 448 księgi",
+   ""
+  ],
+  [
+   "Leinert[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 51 księgi",
+   ""
+  ],
+  [
+   "Linden",
+   "Linde",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 447, 449, 448 księgi",
+   ""
+  ],
+  [
+   "Bandolin[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 447 księgi",
+   ""
+  ],
+  [
+   "Lipinski",
+   "Lipinski",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 345, 505, 509 księgi",
+   ""
+  ],
+  [
+   "Schmiedt",
+   "Schmiedt",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 345, 505, 509 księgi",
+   ""
+  ],
+  [
+   "Listin",
+   "Listin",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 134 księgi",
+   ""
+  ],
+  [
+   "Martzen",
+   "Martzen",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 134 księgi",
+   ""
+  ],
+  [
+   "Lomnitz",
+   "Lomnitz",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 280 księgi",
+   ""
+  ],
+  [
+   "Achterberg",
+   "Achterberg",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 280, 296 księgi",
+   ""
+  ],
+  [
+   "Lutzinderin[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 206 księgi",
+   ""
+  ],
+  [
+   "Lesse",
+   "Lesse",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 206, 443, 257 księgi",
+   ""
+  ],
+  [
+   "Mahlke",
+   "Mahlke",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 120 księgi",
+   ""
+  ],
+  [
+   "Werner",
+   "Werner",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 120 księgi",
+   ""
+  ],
+  [
+   "Maleszycka",
+   "Maleszycka",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 190, 247, 266, 379, 391 księgi",
+   ""
+  ],
+  [
+   "Rickert",
+   "Rickert",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 190, 247, 266, 379, 391, 272, 274 księgi",
+   ""
+  ],
+  [
+   "Mäntzel",
+   "Mäntzel",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 34, 264, 335 księgi",
+   ""
+  ],
+  [
+   "Lüccas",
+   "Lüccas",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 264 księgi",
+   ""
+  ],
+  [
+   "Klein",
+   "Klein",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 447, 302 księgi",
+   ""
+  ],
+  [
+   "Meyer",
+   "Meyer",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 356, 361 księgi",
+   ""
+  ],
+  [
+   "Hillegin",
+   "Hillegin",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 356, 361 księgi",
+   ""
+  ],
+  [
+   "Miczyneks",
+   "Miczynek",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 443 księgi",
+   ""
+  ],
+  [
+   "Mohaupt",
+   "Mohaupt",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 483 księgi",
+   ""
+  ],
+  [
+   "Mozanski",
+   "Mozanski",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 157 księgi",
+   ""
+  ],
+  [
+   "Mosanski",
+   "Mosanski",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 157 księgi",
+   ""
+  ],
+  [
+   "Müllers",
+   "Müller",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 294, 296 księgi",
+   ""
+  ],
+  [
+   "Nosske[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 276 księgi",
+   ""
+  ],
+  [
+   "Orlikowski",
+   "Orlikowski",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 108 księgi",
+   ""
+  ],
+  [
+   "Otte",
+   "Otte",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 253 księgi",
+   ""
+  ],
+  [
+   "Pauli",
+   "Pauli",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 8, 35, 302, 321, 331, 335 księgi",
+   ""
+  ],
+  [
+   "Hennig",
+   "Hennig",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 35, 123 księgi",
+   ""
+  ],
+  [
+   "Sich[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 321, 331 księgi",
+   ""
+  ],
+  [
+   "Pechaneks",
+   "Pechanek",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 218 księgi",
+   ""
+  ],
+  [
+   "Pechbrennerin",
+   "Pechbrennerin",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 285, 286, 417, 258, 279, 465 księgi",
+   ""
+  ],
+  [
+   "John",
+   "John",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 417 księgi",
+   ""
+  ],
+  [
+   "Pflug",
+   "Pflug",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 371 księgi",
+   ""
+  ],
+  [
+   "Döring",
+   "Döring",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 371 księgi",
+   ""
+  ],
+  [
+   "Pfi[...]er[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 301 księgi",
+   ""
+  ],
+  [
+   "Pleßings",
+   "Pleßing",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 2, 55, 258, 279, 324, 327, 465 księgi",
+   ""
+  ],
+  [
+   "Korn",
+   "Korn",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 2 księgi",
+   ""
+  ],
+  [
+   "Kock",
+   "Kock",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 55 księgi",
+   ""
+  ],
+  [
+   "Wolffischen",
+   "Wolff",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 114, 65 księgi",
+   ""
+  ],
+  [
+   "Pletzer",
+   "Pletzer",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 33 księgi",
+   ""
+  ],
+  [
+   "Chinau",
+   "Chinau",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 33 księgi",
+   ""
+  ],
+  [
+   "Poltzinin",
+   "Poltzinin",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 209 księgi",
+   ""
+  ],
+  [
+   "Porman",
+   "Porman",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 114 księgi",
+   ""
+  ],
+  [
+   "Jacob",
+   "Jacob",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 114 księgi",
+   ""
+  ],
+  [
+   "Powalski",
+   "Powalski",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 323 księgi",
+   ""
+  ],
+  [
+   "Steinke[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 323 księgi",
+   ""
+  ],
+  [
+   "Prusinski",
+   "Prusinski",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 165 księgi",
+   ""
+  ],
+  [
+   "Lessing",
+   "Lessing",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 165 księgi",
+   ""
+  ],
+  [
+   "Pruszak Czapiewski",
+   "Pruszak Czapiewski",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 112, 127 księgi",
+   ""
+  ],
+  [
+   "Przepałkowski",
+   "Przepałkowski",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 296 księgi",
+   ""
+  ],
+  [
+   "Przewoski",
+   "Przewoski",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 257 księgi",
+   ""
+  ],
+  [
+   "Putkamer",
+   "Putkamer",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 290, 291, 296 księgi",
+   ""
+  ],
+  [
+   "Rauch",
+   "Rauch",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 2 księgi",
+   ""
+  ],
+  [
+   "Rekowski",
+   "Rekowski",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 293 księgi",
+   ""
+  ],
+  [
+   "Renwantz",
+   "Renwantz",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 442 księgi",
+   ""
+  ],
+  [
+   "Draheim",
+   "Draheim",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 442 księgi",
+   ""
+  ],
+  [
+   "Wiekowski",
+   "Wiekowski",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 256 księgi",
+   ""
+  ],
+  [
+   "Ricken",
+   "Ricken",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 459 księgi",
+   ""
+  ],
+  [
+   "Thomin",
+   "Thomin",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 459 księgi",
+   ""
+  ],
+  [
+   "Rind",
+   "Rind",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 476 księgi",
+   ""
+  ],
+  [
+   "Rinman",
+   "Rinman",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 413, 414, 503 księgi",
+   ""
+  ],
+  [
+   "Hentzel[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 503 księgi",
+   ""
+  ],
+  [
+   "Rippoldt",
+   "Rippoldt",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 42, 448 księgi",
+   ""
+  ],
+  [
+   "Engel",
+   "Engel",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 42 księgi",
+   ""
+  ],
+  [
+   "Rippoldtin",
+   "Rippoldtin",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 448 księgi",
+   ""
+  ],
+  [
+   "Rosander",
+   "Rosander",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 236 księgi",
+   ""
+  ],
+  [
+   "Ruthin[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 97 księgi",
+   ""
+  ],
+  [
+   "Ruß",
+   "Ruß",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 123 księgi",
+   ""
+  ],
+  [
+   "Salamon",
+   "Salamon",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 188 księgi",
+   ""
+  ],
+  [
+   "Teichmann",
+   "Teichmann",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 188 księgi",
+   ""
+  ],
+  [
+   "Samson",
+   "Samson",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 104 księgi",
+   ""
+  ],
+  [
+   "Adam",
+   "Adam",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 104 księgi",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Indeks w dwóch rubrykach: hasło i „Pag.” (strona księgi), oddzielone tu znakiem „|”; kropkowane linie prowadzące pominięto. Litery działów tą samą ręką. Numery kart ołówkiem w górnym rogu (inna ręka). „v.” to skrót pisarza dla „und”; znak monety oddano jako „f” (floren). Indeks podaje same nazwiska, więc w polu formy ujednoliconej wpisano samo nazwisko w mianowniku (bez końcówek -s, -en, a przy formach żeńskich znanych rodzin bez -in); nie utożsamiano tych osób z osobami znanymi z imienia w innych skanach jednostki. Ciąg dalszy indeksu ze skanu 327, dalej na skanie 329. Drobnym pismem, tą samą ręką, wciśnięto między wiersze wpisy: „Lipinski contra Schmiedt” (345), „Maurer-Gewercks-Rolle” (191), „Rinmans Hauß wird an Hentzel[?] verkaufft” (503). Cztery kolejne wiersze „Maleszycka contra Rickert” różnią się tylko stroną. W dziale R numery stron stoją nieco niżej niż hasła; przypisanie 503 do wpisu wciśniętego i 42 do Rippoldta sprawdzono na powiększeniu. „Bandolin[?]”: pierwsza litera niepewna (B/P), na skanie 330 wyraźnie „Bandolin”. „Pleßing” stoi w dziale P, więc czytane przez P, choć inne skany jednostki mają „Fleßing” – nie utożsamiano. „Kock” może odpowiadać formie „Koch” z innych skanów. Nieodczytane: nazwa przy „Pechaneks declaration”, „Pfi[...]er”, słowo po „Vollmacht” (s. 114), wpis „Ruthin[?]” (s. 97) w dużej części niepewny; „Sich[?]” przy Paulim może nie być nazwiskiem. „Residentz P. P. S. J.” to rezydencja jezuitów."
+}

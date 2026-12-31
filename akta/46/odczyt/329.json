@@ -1,0 +1,620 @@
+{
+ "skan": 329,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tabela",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "632",
+   "tekst": [
+    "{632}",
+    "Pag.",
+    "Sängers Vormündere verkauffen eine Huffe Landes an Bohn[?] | 21",
+    "Schlochau bekomt wegen des erlittenen Brandschaden ein Testimonium | 124",
+    "Schlochauischer Starostey Com(m)issarii contra Prochnau | 373",
+    "Schloß Schlochau wieder Loetzer | 130",
+    "Schmiede-Gewerck contra Bischoffin | 246",
+    "Schmiedt verkaufft zwey Baum-Gärte an Wernerin | 353[?]",
+    "Schmiedt contra Wolffische Erben | 397",
+    "Schmiedt contra Vormündere seiner Frauen v. Wolffischer Erben | 401",
+    "Schmiedt und Wolffische Erben werden verabscheidet | 403",
+    "Schneider Gewerck contra Starbuschin | 241",
+    "Schneider Gewerck contra Haaseman | 47",
+    "Schneider Gewerck und Haasemann werden die von Leba[?]",
+    "eingeschickte Schrifften publiciret | 61",
+    "Schneider-Gewerck und Haaseman bekommen ein End-Urtheil | 73",
+    "Schönfeld verkaufft einen Stall an Ligetke[?] | 92",
+    "Schönig und Burock vergleichen sich | 167",
+    "Schröder wieder Teichmann | 151",
+    "Schultz verkaufft eine Hauß Stelle Kock | 155",
+    "Schultzin contra Schultz | 281",
+    "Schultz bekomt ein Gezeugniß | 87",
+    "Schultzens Erben bekomen ein Attest | 89",
+    "Schultzen contra Schultzin | 417",
+    "Schultzens Wittiben Creditores werden befriediget | 418",
+    "Schultzen quietiren Schultzin über Vater- v. Muttertheil | 420",
+    "Schultzens Wittiben Creditores verkauffen ein Hauß an Zimer | 420",
+    "Schultzens Wittibe contra Schultz | 450",
+    "Schultz verkaufft eine Hauß-Stelle an Fleischhauer | 59",
+    "Schumannin bekomt ein Gezeugniß | 471",
+    "Senfft verkaufft einen halben Baum-Garten an Zardach[?] | 111",
+    "Senfft contra Zachert | 320",
+    "Senfft contra Achterberg | 451",
+    "Senfft contra Lesse | 485",
+    "Senfft contra Lesse | 493",
+    "Senfft und Lesse werden entschieden | 498",
+    "Segler[?]-Gewerck contra Mäntzel und Haggen[?] | 6",
+    "Siebertin wird wegen Diebstall gestrafft | 226",
+    "Siegel contra Klein | 367",
+    "Siegel contra Klein und deßen Vormündere | 483[?]",
+    "Simonische contra Fuhrmanische[?] Erben | 18",
+    "Simonischen Erben Vormündere verkauffen eine Hauß-Stelle an Liebnau | 94",
+    "Simonischen Erben wird eine gewiße Stelle abgesprochen | 108",
+    "Simsonen constituiren einen Gevollmächtigten | 125",
+    "Soc. Jesu Residentia contra hiesige Vorstädtere | 7",
+    "Stielmann[?] contra Stielmann[?] | 334",
+    "Stielmanin[?] wieder Düringen | 213",
+    "Stielman[?] verkaufft einen Stall an Jasnocha | 333",
+    "Stoll wieder Grisdau[?] | 247",
+    "Stuttgarde[?] muß von dem fremden Brandtwein die accise erlegen | 288",
+    "Starbusch wird wegen Schmäh-Worte gestrafft | 12",
+    "{Splettes[?] Eheleute verkaufen ihre Budte[?] an Rennwantz[?] | 234}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "633",
+   "tekst": [
+    "{633}",
+    "Pag.",
+    "Steinhauer resignirt seinen Krug an Goedtke | 154",
+    "Steinhauern Creditores melden sich | 292",
+    "Steinhauern Creditores laßen etwas ab von ihren Anforderungen | 393",
+    "Stoll contra Hilleg[?] | 101",
+    "Stoltmanns Creditores geben sich an | 45",
+    "Stoltmanns Creditores werden angewiesen | 56",
+    "Stoltmanns Creditores verkauffen ein Hauß an Werner | 61",
+    "Straaß verkaufft einen Bauer-Hoff cum attinen(tiis) an Timian | 317",
+    "Straaß contra Timian | 396",
+    "Straaß vergleicht sich mit Timian | 397",
+    "Straaßen Erben contra Berschin[?] | 456",
+    "Straaßen Erben und Berschin[?] Decretum | 460",
+    "Straaßen Erben Creditorum distribution | 463",
+    "Straaß verschreibt Rippoldten den Brautschatz | 178",
+    "Straaß übergiebt einen Bauer-Hoff nebst einer Huffe dem Neuleuft[?] | 223",
+    "Streling contra Fuhrer[?] | 19",
+    "Ströhlke und Möller werden entschieden | 233",
+    "Ströhlke und Fuhrer[?] werden entschieden | 91",
+    "Ströhlken Erben contra Sellkens[?] Wittibe | 313",
+    "Ströhlken Erben Vormündere contra Fischer | 382",
+    "Ströhlken Erben Vormündere contra Fischer | 398",
+    "Süßebergerin[?] wird verwiesen | 265",
+    "T.",
+    "Teichmann wieder Seltinin[?] | 265",
+    "Teichmanns Creditores | 375",
+    "Teichmanns Creditores werden angewiesen | 376",
+    "Teschkens Erben Vormündere verkauffen eine Hauß-Stelle an Mäntzel | 87",
+    "Teschke wird von der beschuldigten Unzucht loßgesprochen v. die Cuba[?]-",
+    "lin bestrafft und Landes verwiesen | 95",
+    "Tieltzl[?] entsaget sich aller Anforderung wegen gewißer obligation | 132",
+    "Timian wieder Brandt[?] | 329",
+    "Tischer-Gesellen werden in Königs-Sache inqviriret | 79",
+    "Tischer-Gewerck soll in dem künfftig auffzubauenden Rahthause alle",
+    "die darzu gehörige Stücke, so in ihr Handwerck einschlagen verfertigen | 84",
+    "Trinks[?] contra Adam | 256",
+    "Tomaszewski wird wegen Diebstall bestrafft | 173",
+    "Tyhler contra Burcke[?] | 287",
+    "Tuchscherer Gewercke wird die Straffe der 200 rthlr erlaßen | 17",
+    "Tyllius quietirt Drach[?] | 268",
+    "V",
+    "Vangrau und Klebau vergleichen sich | 13",
+    "Vangrau, Gebrüdere, bekomen ein Decretum | 89",
+    "Vangrauen vergleichen sich wegen Erbschafft | 168",
+    "Virag setzt einen Gevollmächtigten | 259",
+    "Vongehren contra Adam | 214",
+    "Vortreckin[?] quietiret König | 450",
+    "W."
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg alfabetycznego indeksu akt prywatnych rady: hasła od „Sänger” do „Vortreckin” (litery S–V) z odsyłaczami do stron: sprawy cechów (kowali, krawców, stolarzy, postrzygaczy), sprzedaże nieruchomości, spory, sprawy wierzycieli, kary za kradzież i obelgi.",
+ "osoby": [
+  [
+   "Sängers",
+   "Sänger",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 21 księgi",
+   ""
+  ],
+  [
+   "Bohn[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 21 księgi",
+   ""
+  ],
+  [
+   "Prochnau",
+   "Prochnau",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 373 księgi",
+   ""
+  ],
+  [
+   "Loetzer",
+   "Loetzer",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 130 księgi",
+   ""
+  ],
+  [
+   "Bischoffin",
+   "Bischoff",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 246 księgi",
+   ""
+  ],
+  [
+   "Schmiedt",
+   "Schmiedt",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 353, 397, 401, 403 księgi",
+   ""
+  ],
+  [
+   "Wernerin",
+   "Werner",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 353 księgi",
+   ""
+  ],
+  [
+   "Wolffische",
+   "Wolff",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 397, 401, 403 księgi",
+   ""
+  ],
+  [
+   "Starbuschin",
+   "Starbusch",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 241 księgi",
+   ""
+  ],
+  [
+   "Haaseman",
+   "Haseman",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 47, 61, 73 księgi",
+   ""
+  ],
+  [
+   "Schönfeld",
+   "Schönfeld",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 92 księgi",
+   ""
+  ],
+  [
+   "Ligetke[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 92 księgi",
+   ""
+  ],
+  [
+   "Schönig",
+   "Schönig",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 167 księgi",
+   ""
+  ],
+  [
+   "Burock",
+   "Burock",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 167 księgi",
+   ""
+  ],
+  [
+   "Schröder",
+   "Schröder",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 151 księgi",
+   ""
+  ],
+  [
+   "Teichmann",
+   "Teichmann",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 151, 265, 375, 376 księgi",
+   ""
+  ],
+  [
+   "Schultz",
+   "Schultz",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 155, 281, 87, 89, 417, 418, 420, 450, 59 księgi",
+   ""
+  ],
+  [
+   "Kock",
+   "Kock",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 155 księgi",
+   ""
+  ],
+  [
+   "Schultzin",
+   "Schultz",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 281, 417, 420 księgi",
+   ""
+  ],
+  [
+   "Zimer",
+   "Zimmer",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 420 księgi",
+   ""
+  ],
+  [
+   "Fleischhauer",
+   "Fleischhauer",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 59 księgi",
+   ""
+  ],
+  [
+   "Schumannin",
+   "Schumannin",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 471 księgi",
+   ""
+  ],
+  [
+   "Senfft",
+   "Senfft",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 111, 320, 451, 485, 493, 498 księgi",
+   ""
+  ],
+  [
+   "Zardach[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 111 księgi",
+   ""
+  ],
+  [
+   "Zachert",
+   "Zachert",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 320 księgi",
+   ""
+  ],
+  [
+   "Achterberg",
+   "Achterberg",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 451 księgi",
+   ""
+  ],
+  [
+   "Lesse",
+   "Lesse",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 485, 493, 498 księgi",
+   ""
+  ],
+  [
+   "Mäntzel",
+   "Mäntzel",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 6, 87 księgi",
+   ""
+  ],
+  [
+   "Haggen[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 6 księgi",
+   ""
+  ],
+  [
+   "Siebertin",
+   "Siebertin",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 226 księgi",
+   ""
+  ],
+  [
+   "Siegel",
+   "Siegel",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 367, 483 księgi",
+   ""
+  ],
+  [
+   "Klein",
+   "Klein",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 367, 483 księgi",
+   ""
+  ],
+  [
+   "Simonische",
+   "Simon",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 18, 94, 108 księgi",
+   ""
+  ],
+  [
+   "Fuhrmanische[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 18 księgi",
+   ""
+  ],
+  [
+   "Liebnau",
+   "Liebnau",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 94 księgi",
+   ""
+  ],
+  [
+   "Simsonen",
+   "Simson",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 125 księgi",
+   ""
+  ],
+  [
+   "Stielmann[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 334 księgi",
+   ""
+  ],
+  [
+   "Stielmanin[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 213 księgi",
+   ""
+  ],
+  [
+   "Stielman[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 333 księgi",
+   ""
+  ],
+  [
+   "Düringen",
+   "Düring",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 213 księgi",
+   ""
+  ],
+  [
+   "Jasnocha",
+   "Jasnocha",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 333 księgi",
+   ""
+  ],
+  [
+   "Stoll",
+   "Stoll",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 247, 101 księgi",
+   ""
+  ],
+  [
+   "Grisdau[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 247 księgi",
+   ""
+  ],
+  [
+   "Stuttgarde[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 288 księgi",
+   ""
+  ],
+  [
+   "Starbusch",
+   "Starbusch",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 241, 12 księgi",
+   ""
+  ],
+  [
+   "Splettes[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 234 księgi",
+   ""
+  ],
+  [
+   "Rennwantz[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 234 księgi",
+   ""
+  ],
+  [
+   "Steinhauer",
+   "Steinhauer",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 154, 292, 393 księgi",
+   ""
+  ],
+  [
+   "Goedtke",
+   "Goedtke",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 154 księgi",
+   ""
+  ],
+  [
+   "Hilleg[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 101 księgi",
+   ""
+  ],
+  [
+   "Stoltmanns",
+   "Stoltmann",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 45, 56, 61 księgi",
+   ""
+  ],
+  [
+   "Werner",
+   "Werner",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 353, 61 księgi",
+   ""
+  ],
+  [
+   "Straaß",
+   "Straaß",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 317, 396, 397, 456, 460, 463, 178, 223 księgi",
+   ""
+  ],
+  [
+   "Timian",
+   "Timian",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 317, 396, 397, 329 księgi",
+   ""
+  ],
+  [
+   "Berschin[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 456, 460 księgi",
+   ""
+  ],
+  [
+   "Rippoldten",
+   "Rippoldt",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 178 księgi",
+   ""
+  ],
+  [
+   "Neuleuft[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 223 księgi",
+   ""
+  ],
+  [
+   "Streling",
+   "Streling",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 19 księgi",
+   ""
+  ],
+  [
+   "Fuhrer[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 19, 91 księgi",
+   ""
+  ],
+  [
+   "Ströhlke",
+   "Ströhlke",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 233, 91, 313, 382, 398 księgi",
+   ""
+  ],
+  [
+   "Möller",
+   "Möller",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 233 księgi",
+   ""
+  ],
+  [
+   "Sellkens[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 313 księgi",
+   ""
+  ],
+  [
+   "Fischer",
+   "Fischer",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 382, 398 księgi",
+   ""
+  ],
+  [
+   "Süßebergerin[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 265 księgi",
+   ""
+  ],
+  [
+   "Seltinin[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 265 księgi",
+   ""
+  ],
+  [
+   "Teschke",
+   "Teschke",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 87, 95 księgi",
+   ""
+  ],
+  [
+   "Tieltzl[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 132 księgi",
+   ""
+  ],
+  [
+   "Brandt[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 329 księgi",
+   ""
+  ],
+  [
+   "Trinks[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 256 księgi",
+   ""
+  ],
+  [
+   "Adam",
+   "Adam",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 256, 214 księgi",
+   ""
+  ],
+  [
+   "Tomaszewski",
+   "Tomaszewski",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 173 księgi",
+   ""
+  ],
+  [
+   "Tyhler",
+   "Tyhler",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 287 księgi",
+   ""
+  ],
+  [
+   "Burcke[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 287 księgi",
+   ""
+  ],
+  [
+   "Tyllius",
+   "Tyllius",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 268 księgi",
+   ""
+  ],
+  [
+   "Drach[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 268 księgi",
+   ""
+  ],
+  [
+   "Vangrau",
+   "Vangrau",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 13, 89, 168 księgi",
+   ""
+  ],
+  [
+   "Klebau",
+   "Klebau",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 13 księgi",
+   ""
+  ],
+  [
+   "Virag",
+   "Virag",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 259 księgi",
+   ""
+  ],
+  [
+   "Vongehren",
+   "Vongehren",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 214 księgi",
+   ""
+  ],
+  [
+   "Vortreckin[?]",
+   "",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 450 księgi",
+   ""
+  ],
+  [
+   "König",
+   "König",
+   "wymieniony(-a) w indeksie akt prywatnych rady; odsyłacz do s. 79, 450 księgi",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Człuchów"
+ ],
+ "daty": [],
+ "uwagi": "Indeks w dwóch rubrykach: hasło i „Pag.” (strona księgi), oddzielone tu znakiem „|”; kropkowane linie prowadzące pominięto. Litery działów tą samą ręką. Numery kart ołówkiem w górnym rogu (inna ręka). „v.” to skrót pisarza dla „und”; znak monety oddano jako „f” (floren). Indeks podaje same nazwiska, więc w polu formy ujednoliconej wpisano samo nazwisko w mianowniku (bez końcówek -s, -en, a przy formach żeńskich znanych rodzin bez -in); nie utożsamiano tych osób z osobami znanymi z imienia w innych skanach jednostki. Ciąg dalszy ze skanu 328, dalej na skanie 330; na dole karty 633 kustosz „W.”. Wpis „Splettes[?] Eheleute … 234” na dole karty 632 dopisała inna, grubsza ręka (w klamrach). „Tomaszewski wird wegen Diebstall bestrafft” (173) wciśnięto drobnym pismem tą samą ręką. Liczby 353[?] (ostatnia cyfra poprawiana, 2 lub 3) i 483[?] (poprawiana) niepewne. „Haaseman/Haasemann” = w innych skanach „Haseman”; „Zimer” = „Zimmer”; „Vangrau” – w innych skanach „Vangerau”; „Kock” może odpowiadać „Koch”. „Leba[?]” – nazwa miejsca niepewna, nie wpisano do miejsc. „Cuba[?]-/lin” – nazwisko kobiety podzielone między wiersze, niepewne. Schlochau = Człuchów (zamek i starostwo)."
+}
