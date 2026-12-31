@@ -8,12 +8,14 @@ To najstarsza praca o dziejach Chojnic, jaką dotąd znaleźliśmy. Po łacinie,
 - **Skan:** [Biblioteka Bawarska, bsb10013264, skany 330–358](https://www.digitale-sammlungen.de/de/view/bsb10013264?page=330). Utwór jest w domenie publicznej, skan ma oznaczenie „bez praw autorskich, tylko użytek niekomercyjny”.
 - Z rozprawy korzystał [Tietz w 1766 roku](../tietz-1766/README.md).
 
-**Stan:** przepisana i przetłumaczona całość, 29 stron. Czytał i tłumaczył model claude-opus-5-6 ze zdjęć, 31 grudnia 2026. Człowiek jeszcze nie sprawdził.
+**Stan:** przepisana i przetłumaczona całość: rozprawa, 29 stron, i dodatek, 21 stron. Czytał i tłumaczył model claude-opus-5-6 ze zdjęć, 31 grudnia 2026. Człowiek jeszcze nie sprawdził.
 
 | Plik | Co zawiera |
 |---|---|
 | [tekst-lacinski.txt](tekst-lacinski.txt) | tekst z druku, wiersz po wierszu |
 | [tlumaczenie.md](tlumaczenie.md) | tłumaczenie na polski |
+| [dodatek-oryginal.txt](dodatek-oryginal.txt) | dodatek Goedtkego: łacina, niemiecki i dwa cytaty po polsku |
+| [dodatek-tlumaczenie.md](dodatek-tlumaczenie.md) | dodatek po polsku |
 
 ## Jak zapisano tekst
 
@@ -48,4 +50,21 @@ To najstarsza praca o dziejach Chojnic, jaką dotąd znaleźliśmy. Po łacinie,
 - **s. 55:** duże litery w wierszu o śmierci Winrycha to data zapisana cyframi rzymskimi. Tak jak wydrukowano, dają 1377. Jeśli „V” w imieniu Winrych policzyć jako podwójne (W), wychodzi 1382, czyli rok jego śmierci.
 - **s. 56:** pożar całego miasta w 1657 zgadza się z listem sekretarza królowej, który też pisze o spalonych Chojnicach i późniejszym splądrowaniu przez Szwedów ([gdzie](../../na-pozniej.md#czternaste-szukanie-świadkowie-wojny-szwedzkiej-i-spisy-mieszkańców)).
 
-Zaraz po rozprawie, od strony 57, jest dodatek o przywilejach augustianów z Chojnic. Nie jest jeszcze przepisany.
+## Dodatek o augustianach i farze
+
+Zaraz po rozprawie, na stronach 57–77 (skany 359–379), jest dodatek. Strony 57–75 napisał I. G. Goedtke z Chojnic, uczeń Böhma i późniejszy burmistrz. Na końcu jest dopisek wydawcy, Jaenichena. Wspomina druk z 1726 roku, więc całość ukazała się nie wcześniej.
+
+| Strony | Temat |
+|---|---|
+| 57–64 | przywilej klasztoru z Tucholi, 9 grudnia 1365, potwierdzony przez króla w 1642 |
+| 64–69 | drugi przywilej, z datą 1205: **fałszerstwo** |
+| 69–73 | jak wykryto fałszerza, Krzysztofa Janikowskiego: śledztwo w 1647, uchwała stanów pruskich z 1648, sejm z 1649 |
+| 73–75 | fara: ewangelicka od 1555, oddana katolikom 24 sierpnia 1616; pierwszy pastor |
+| 75–77 | dopisek wydawcy o Goedtkem i o podrabianiu dokumentów |
+
+- W oryginale każdy wiersz dokumentów ma na brzegu cudzysłów. Pominięto je.
+- **Datę 1205** podają fałszywy przywilej i, przy budowie fary, sam Goedtke. Nie wiemy, skąd ją wziął. Nie jest to dowód, że Chojnice wtedy istniały.
+- **s. 60–61:** staw młyński otaczał klasztor od wschodu i południa. Furtę w murze i kładkę przez fosę opisano „w stronę rynku”.
+- **s. 61 i 63:** niepewne są „Schwernegast”, „Tabach”, „Krafftete” i „Larheim”. Zapisano je jak w druku.
+- **s. 67:** wsi „Drosenitz” i „Pamientowo” nie utożsamiono jeszcze z dzisiejszymi.
+- Tekst z 1365 to odpis z królewieckiej matrykuły z 1642, przedrukowany w XVIII wieku, więc pisownia mogła się zmienić.

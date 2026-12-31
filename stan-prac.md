@@ -24,7 +24,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 
 - Jednostka 32a, listy z Gdańska i prośba z Gorzowa.
 - [Tietz o zdobyciu Chojnic w 1466, druk z 1766](ksiazki/tietz-1766/README.md): przepisany w całości 30 grudnia 2026, człowiek jeszcze nie sprawdził.
-- [Rozprawa o wierności Chojnic, ok. 1700](ksiazki/boehm-1700/README.md): łacina i tłumaczenie, 31 grudnia 2026, człowiek jeszcze nie sprawdził.
+- [Rozprawa o wierności Chojnic, ok. 1700](ksiazki/boehm-1700/README.md) z dodatkiem Goedtkego o augustianach i farze: oryginał i tłumaczenie, 31 grudnia 2026, człowiek jeszcze nie sprawdził.
 - [Uppenkamp, historia Chojnic, 1873](ksiazki/uppenkamp-1873/README.md): przepisana, bez tłumaczenia (taka była decyzja).
 - Teksty z dawnych gazet: [1759](gazety/1759-02-28-wienerisches-diarium.md), [styczeń 1769](gazety/1769-01-11-wienerisches-diarium.md), [1774](gazety/1774-05-17-reichspostreuter.md), [listopad 1769](gazety/1769-11-21-reichs-post-reuter.md) i [1807](gazety/1807-02-12-berlinische-nachrichten.md).
 - Spis listów krzyżackich o Chojnicach, 1323–1522, na podstawie bazy z Hamburga: [listy-krzyzackie.md](listy-krzyzackie.md). To opis streszczeń, oryginałów nie czytano.
@@ -41,7 +41,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 2. **[Katalog dawnych ksiąg miejskich](https://www.stadtbuecher.de/de/stadtbuecher/polen/woiwodschaft-pommern/konitz/)**: zamknięty dla gości do 6 stycznia 2027, sprawdzić zaraz potem.
 3. **Muzeum w Wejherowie:** zapytać o egzemplarz „Historii Chojnic” Goedtkego i jego kronikę 1742–1748. Mail odłożony, wysyła go właściciel.
 4. **Strony, które nie odpowiadały:** archiwum duńskie, VD17, VD18 i Wolfenbüttel. Test robota przechodzi właściciel: gazety amerykańskie (Library of Congress), gazety szwajcarskie i Archives Portal Europe.
-5. **Do przepisania na prośbę:** Goedtke 1724 (odłożony) i 1845, przywileje augustianów, gazetka z 1656 i list z 1657, warunki poddania z 1656, notatki z gazet holenderskich i szwedzkich, Brillowski, Benwitz, pastorzy 1753.
+5. **Do przepisania na prośbę:** Goedtke 1724 (odłożony) i 1845, gazetka z 1656 i list z 1657, warunki poddania z 1656, notatki z gazet holenderskich i szwedzkich, Brillowski, Benwitz, pastorzy 1753.
 6. **Starostwo człuchowskie z Warszawy:** pięć jednostek (674 skany) jest w programie, etap 4a w [kolejnosc.txt](kolejnosc.txt). Wszystkie pięć jest przeczytanych, człowiek jeszcze nie porównał ich ze skanami.
 7. **Wizytacja z lat 1652–1653**, druk w domenie publicznej, trzy części: [do-zdobycia.md](do-zdobycia.md#pelplin-archiwum-diecezjalne). Znaleźć strony o Chojnicach i zdecydować, czy je przepisać.
 8. **Źródła miejscowe:** zapytać muzeum, farę i parafie w okolicy, potem Pelplin o gotowe skany. Lista: [do-zdobycia.md](do-zdobycia.md#chojnice-na-miejscu). Maile wysyła właściciel.
