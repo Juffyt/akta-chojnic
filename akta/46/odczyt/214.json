@@ -1,0 +1,371 @@
+{
+ "skan": 214,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2026-12-31"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "408",
+   "tekst": [
+    "Actum Conicii in congressu omnium ordinum",
+    "totiusq(ue) communitatis die 24 Januarii 1749.",
+    "Priester-Wahl",
+    "wird gehalten.",
+    "Demnach der Wohlehrwürdige H. Joann Valentin Viveg[...]",
+    "wohlverdienter hiesiger ältester Prediger, als welche[...]",
+    "biß 37. Jahre sein Priesterliches Amt mit allem Ruh[...]",
+    "treufleißig verwaltet, auf deßen eigenes Ansuchen[...]",
+    "gen seines hohen Alters v. ihme zugestoßenen Kra[...]",
+    "Schwachheiten pro emerito erkläret, und unter dem 9. [...]",
+    "cember des kurtzverwichenen 1748sten Jahres von E. W[...]",
+    "Wohlweisen[?] Rath alhier, zu candidatis zu {der} erledig[...]",
+    "Stelle, der Wohlehrwürdige H. Andreas Hanisch, [...]",
+    "stor in der benachbahrten Stadt Friedland, wie auch d[...]",
+    "Wohlehrwürdige H. M. Friedrich Unruh Pastor in Soltn[?][...]",
+    "und H. Michael Dritzmacher[?] candidatus Theol. bestim[...]",
+    "der heutige Tag aber zu der ordentlichen Priester-Wa[...]",
+    "fest gesetzet worden: alß ist auch im Nahmen der unz[...]",
+    "trenten[?] Heil. Dreyeinigkeit, an dem heutigen da[...]",
+    "zu solcher Wahl geschritten und die vota der hiesig[...]",
+    "Gemeinde colligiret worden. Welche denn ihre St[...]",
+    "folgender gestalt gegeben.",
+    "Herrn Andreas Hanisch.",
+    "H. Carl August Falck.",
+    "H. Christian David Liebnau.",
+    "H. Paul Ernst.",
+    "H. David Vilelm Schönig[?].",
+    "H. Andreas Peter Punte.",
+    "H. Jeremias Andreas Treidtler[?].",
+    "H. Joann George Ewerbeck.",
+    "H. Esaias Ernst.",
+    "H. Elias Korn.",
+    "H. George Haase."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "409",
+   "tekst": [
+    "H. Christian Gottlieb Martens.",
+    "H. Carl Gottfried Neufert[?].",
+    "H. Michael Krafft.",
+    "H. Joann Friedrich Felsch[?].",
+    "H. Joann Pauls[?].",
+    "H. Peter Haseman[?].",
+    "H. Jacob Werner.",
+    "H. Samuel Zimer.",
+    "H. Joann Gottfried Hagenweirich[?].",
+    "H. Michael Dahlcke.",
+    "H. Friedrich Wobermin[?].",
+    "H. Michael Dromsch[?].",
+    "WEhr[?]. Joann Steinhauer.",
+    "WohlEhb[?]. Peter Zachert.",
+    "H. Ernst Erdman[?] Klebe[?]",
+    "H. Simon Gottfried Jahncke.",
+    "H. Friedrich Lentz.",
+    "H. George Lesse Stadt Richter",
+    "Tit. H. Joann Albertus Klevert.",
+    "Tit. H. David Mosanski.",
+    "Tit. H. Michael Kuppisch.",
+    "Tit. H. Joann Stielmann[?].",
+    "Tit. H. Joann Matthias Lesse.",
+    "Tit. H. Isaac Gottfried Goedtke.",
+    "Tit. H. Martin Kohls.",
+    "H. Joann Michael Schultz.",
+    "H. Paul Dahlcke.",
+    "Fr. Wittibe Wernerin.",
+    "Fr. Wittibe Fritzieschin[?].",
+    "H. Jacob Bonin[?].",
+    "Fr. Wittibe Fechtnerin[?].",
+    "Herrn"
+   ]
+  }
+ ],
+ "streszczenie": "24 I 1749, zgromadzenie wszystkich ordynków i całej gminy: wybór kaznodziei (Priester-Wahl). Najstarszy miejscowy kaznodzieja Joann Valentin Viveg[...] po 37 latach urzędu został na własną prośbę, z powodu wieku i choroby, uznany za emeryta; rada 9 XII 1748 wyznaczyła na opróżnione miejsce kandydatów: Andreasa Hanischa, pastora w sąsiednim Friedlandzie, mgr. Friedricha Unruha, pastora w Soltn[...], i Michaela Dritzmachera[?], kandydata teologii. Zebrano głosy gminy; na skanie lista głosujących na Andreasa Hanischa (41 pozycji, w tym członkowie rady z tytułem „Tit. H.” i trzy wdowy); kustosz „Herrn” zapowiada listę następnego kandydata.",
+ "osoby": [
+  [
+   "Joann Valentin Viveg[...]",
+   "",
+   "najstarszy kaznodzieja ewangelicki, emeryt",
+   "Chojnice"
+  ],
+  [
+   "Andreas Hanisch",
+   "Andreas Hanisch",
+   "pastor, kandydat na kaznodzieję",
+   "Friedland"
+  ],
+  [
+   "Friedrich Unruh",
+   "Friedrich Unruh",
+   "magister, pastor, kandydat na kaznodzieję",
+   ""
+  ],
+  [
+   "Michael Dritzmacher[?]",
+   "",
+   "kandydat teologii, kandydat na kaznodzieję",
+   ""
+  ],
+  [
+   "Carl August Falck",
+   "Carl August Falck",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Christian David Liebnau",
+   "Christian David Liebnau",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Paul Ernst",
+   "Paul Ernst",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "David Vilelm Schönig[?]",
+   "",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Andreas Peter Punte",
+   "Andreas Peter Punte",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Jeremias Andreas Treidtler[?]",
+   "",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Joann George Ewerbeck",
+   "Joann George Ewerbeck",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Esaias Ernst",
+   "Esaias Ernst",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "George Haase",
+   "George Haase",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Christian Gottlieb Martens",
+   "Christian Gottlieb Martens",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Carl Gottfried Neufert[?]",
+   "",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Michael Krafft",
+   "Michael Krafft",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Joann Friedrich Felsch[?]",
+   "",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Joann Pauls[?]",
+   "",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Peter Haseman[?]",
+   "",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Jacob Werner",
+   "Jacob Werner",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Samuel Zimer",
+   "Samuel Zimmer",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Joann Gottfried Hagenweirich[?]",
+   "",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Michael Dahlcke",
+   "Michael Dahlcke",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Wobermin[?]",
+   "",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Michael Dromsch[?]",
+   "",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Joann Steinhauer",
+   "Joann Steinhauer",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Peter Zachert",
+   "Peter Zachert",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Ernst Erdman[?] Klebe[?]",
+   "",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Simon Gottfried Jahncke",
+   "Simon Gottfried Jahncke",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Lentz",
+   "Friedrich Lentz",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "George Lesse",
+   "George Lesse",
+   "sędzia miejski, wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Joann Albertus Klevert",
+   "Johann Albert Klevert",
+   "członek rady, wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "David Mosanski",
+   "David Mosanski",
+   "członek rady, wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Michael Kuppisch",
+   "Michael Kupisch",
+   "członek rady, wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Joann Stielmann[?]",
+   "",
+   "członek rady, wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Joann Matthias Lesse",
+   "Johann Mathias Lesse",
+   "członek rady, wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Isaac Gottfried Goedtke",
+   "Isaac Gottfried Goedtke",
+   "członek rady, wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Martin Kohls",
+   "Martin Kohls",
+   "członek rady, wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Joann Michael Schultz",
+   "Joann Michael Schultz",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Paul Dahlcke",
+   "Paul Dahlcke",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Wittibe Wernerin",
+   "",
+   "wdowa, wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Wittibe Fritzieschin[?]",
+   "",
+   "wdowa, wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Jacob Bonin[?]",
+   "",
+   "wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ],
+  [
+   "Wittibe Fechtnerin[?]",
+   "",
+   "wdowa, wyborca, głos na Andreasa Hanischa",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Debrzno"
+ ],
+ "daty": [
+  "1749-01-24",
+  "1748-12-09"
+ ],
+ "uwagi": "Pisarz: notariusz Christoph Bieber. Karty ołówkiem 408 i 409. Nowy wpis zaczyna się na lewej stronie nagłówkiem po łacinie; hasło na lewym marginesie lewej strony, tą samą ręką, podano jako zwykłe wiersze przed wpisem: „Priester-Wahl / wird gehalten.”. Końce wierszy lewej strony giną w zszyciu ([...]). „{der}” dopisane nad wierszem. „Herrn Andreas Hanisch.” to podkreślony nagłówek listy głosów; lista ciągnie się przez prawą stronę (jedna kolumna, po jednym nazwisku w wierszu); kustosz prawej strony „Herrn”. Przed nazwiskami skrót „H.” (Herr) w różnych zawijasach, przy rajcach „Tit. H.”, przy wdowach „Fr.”; przed Steinhauerem i Zachertem inne skróty tytułów (zapewne Wohlehrbar/Wohlehrenvest), niepewnie odczytane. Imiona pisane pismem łacińskim są wyraźne, nazwiska kurrentą często niepewne – wszystkie takie mają [?] i pustą formę: Schönig[?] (lub Schöning), Treidtler[?] (dt/tt/ch), Neufert[?] (pierwsza litera N lub S, nad słowem drobny dopisek), Felsch[?], Pauls[?] (Paul z zawijasem), Haseman[?] (por. George Haseman w księdze; druga litera a/e), Hagenweirich[?] (środek słowa nieczytelny), Wobermin[?], Dromsch[?] (D lub B), Erdman[?] Klebe[?], Stielmann[?] (lub Steilmann), Fritzieschin[?], Bonin[?] (pierwsza litera B/R), Fechtnerin[?]; kandydat teologii „Dritzmacher[?]” (pierwsza litera D lub B). „Viveg[...]” – nazwisko kaznodziei ucięte w zszyciu, dlatego forma pusta. „Samuel Zimer”: nad m kreska podwojenia (Zimmer). „Soltn[?][...]” – miejscowość pastora Unruha ucięta w zszyciu. „benachbahrte Stadt Friedland” przyjęto jako Debrzno (Preußisch Friedland, sąsiednie miasto) – do potwierdzenia. Zapisy różniące się od form księgi: „Joann Albertus Klevert” (forma Johann Albert Klevert), „Kuppisch” (Kupisch), „Joann Matthias Lesse” (Johann Mathias Lesse). „Christian David Liebnau” to być może ten sam piekarz co „David Liebnau” ze skanu 213 – nie rozstrzygnięto, formy osobne. „1748sten Jahres”: data 9 XII 1748 z „unter dem 9. [...] / cember” (początek nazwy miesiąca w zszyciu). Drugie spojrzenie: potwierdzone „die 24 Januarii 1749”, „biß 37. Jahre”, „9.”, „1748sten”, nazwiska Hanisch (dwa razy), Unruh, Falck, Liebnau, Punte, Ewerbeck, Korn, Haase, Martens, Krafft, Werner, Dahlcke (dwa razy), Steinhauer, Zachert, Jahncke, Lentz, Lesse (dwa razy), Klevert, Mosanski, Kuppisch, Goedtke, Kohls, Schultz; zmieniono: „Britzmacher”→„Dritzmacher[?]”, „Treichler”→„Treidtler[?]”, „Fehsch”→„Felsch[?]”, „Hehmen”→„Haseman[?]”, „Hagenwerich”→„Hagenweirich[?]”, „Seuffert”→„Neufert[?]”, „Wohledlen Rath”→„Wohlweisen[?] Rath”, dodano [?] przy Schönig, Wobermin, Dromsch, Klebe, Stielmann, Bonin, Fritzieschin, Fechtnerin."
+}
