@@ -32,6 +32,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 - [Przywilej Chojnic z 1360](dokumenty/1360-04-24-przywilej-chojnic.md), niemiecki i tłumaczenie.
 - Trzy dokumenty Chojniczek, łacina i tłumaczenie: [założenie wsi 1326](dokumenty/1326-10-09-chojniczki.md), [młyn 1334](dokumenty/1334-mlyn-chojniczki.md) i [zamiana z arcybiskupem 1344](dokumenty/1344-11-13-zamiana-chojniczek.md).
 - **[Chojniczki](chojniczki.md): wszystkie wzmianki o wsi od 1326 do 1910 w jednym miejscu.**
+- [Kościoły w Chojnicach, stan z 1749](dokumenty/1749-koscioly-chojnic-schwengel.md): fara, augustianie, jezuici i zbór luterański, łacina i tłumaczenie.
 - [Podatek z Chojnic i Chojniczek, 1570–1571](dokumenty/1571-podatek-chojnice.md): liczba domów i rzemieślników, łacina i tłumaczenie.
 - [Przepisy przeciwpożarowe z 1748](dokumenty/1748-przepisy-przeciwpozarowe.md): tekst niemiecki z wydania z 2025, tłumaczenie i spis 100 robotników.
 - Szesnaście tur szukania źródeł i audyt: [na-pozniej.md](na-pozniej.md), wybór w [co-warto.md](co-warto.md), rzeczy bez skanów w [bez-skanow.md](bez-skanow.md).
@@ -59,8 +60,8 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 17. **Bitwa w 1454 i oblężenie w 1466 w kronikach z XV wieku**: przepisać i przetłumaczyć strony o Chojnicach, potem pięć listów o jeńcu z bitwy. [Skany](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic).
 18. **„Wypisy do «Dziejów Chojnic»”** przejrzane: [co jest w środku](na-pozniej.md#wypisy-do-dziejów-chojnic-co-jest-w-środku). Czytający jednostki 33 i 34 mają tam polskie streszczenia do porównania. Jednostka 33 i spis domów z 615 są już [porównane](ksiazki/wypisy-2018-porownanie.md).
 19. Pergamin przywileju z 1360 (Bydgoszcz, dokument 2) sfotografować jako pierwszy i porównać z naszym tekstem z druku.
-20. **Do przepisania z [szesnastego szukania](na-pozniej.md#szesnaste-szukanie-ustawy-sejmowe-dawne-kroniki-i-opisy-miasta-31-grudnia-2026):** najpierw opis fary i klasztorów u Schwengla (1749), potem ustawy z 1638, 1658 i 1667, sprawa o czary z 1779, opis miasta z 1791, Stryjkowski i sąd graniczny z 1525.
-21. **Kronika jezuitów, akt erekcji fary z 1618 i wizytacja z 1619** w serii Fontes: KPBC prosi o test robota, przechodzi go właściciel.
+20. **Do przepisania z [szesnastego szukania](na-pozniej.md#szesnaste-szukanie-ustawy-sejmowe-dawne-kroniki-i-opisy-miasta-31-grudnia-2026):** ustawy z 1638, 1658 i 1667, sprawa o czary z 1779, opis miasta z 1791, Stryjkowski i sąd graniczny z 1525.
+21. **Kronika jezuitów, akt erekcji fary z 1618 i wizytacja z 1619** w serii Fontes: strona KPBC wisi na sprawdzaniu przeglądarki, nie ma tam nic do kliknięcia. Spróbować innego dnia.
 
 ## Ustalenia
 

@@ -37,6 +37,6 @@ Ostatnią nazwę potwierdza [Altpreussische Monatsschrift, 1864](https://archive
 
 ## Gdzie szukać dalej
 
-- Wizytacje z lat 1619, 1652–1653 i 1695: powinny mieć opis kościoła. [Miejsca](do-zdobycia.md#pelplin-archiwum-diecezjalne). Druki są w KPBC, która 31 grudnia prosiła o test robota.
+- Wizytacje z lat 1619, 1652–1653 i 1695: powinny mieć opis kościoła. [Miejsca](do-zdobycia.md#pelplin-archiwum-diecezjalne). Druki są w KPBC, która 31 grudnia nie wpuszczała dalej niż na stronę sprawdzania przeglądarki.
 - Oryginały obu dokumentów z 1344: w XIX wieku w tajnym archiwum w Królewcu, dziś pewnie w Berlinie (GStA PK). Dawne sygnatury w druku z 1848: szuflada (Schieb.) 75, nr 27a i nr 25. Przy pierwszym w 1848 roku była dobrze zachowana pieczęć.
 - W pozostałych jednostkach z Bydgoszczy szukać też nazwy „Wenig Conitz”.

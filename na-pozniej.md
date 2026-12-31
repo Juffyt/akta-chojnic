@@ -639,7 +639,7 @@ Przeszukany tekst wszystkich książek w archive.org. Teksty niżej **nie są je
 
 | Co | Rok | Skan | Co jest o Chojnicach |
 |---|---|---|---|
-| J. Schwengel, „Ad historiam ecclesiasticam Pomeraniae apparatus pauper”, wyd. Toruń 1912 (Fontes), po łacinie | stan z 1749 | s. [467](https://archive.org/download/adhistoriameccle00schw/page/n506_w1000.jpg), [470](https://archive.org/download/adhistoriameccle00schw/page/n509_w1000.jpg), [471](https://archive.org/download/adhistoriameccle00schw/page/n510_w1000.jpg) | fara (zajęta przez luteranów w 1555, odzyskana w 1616, spalona 20 grudnia 1657 i w 1733), proboszczowie, augustianie, jezuici, zbór luterański z 1649. Datę budowy fary, 1205, autor podaje bez dowodu |
+| **Przepisane:** [Schwengel o kościołach Chojnic](dokumenty/1749-koscioly-chojnic-schwengel.md), „Ad historiam ecclesiasticam Pomeraniae apparatus pauper”, wyd. Toruń 1912 (Fontes), po łacinie | stan z 1749 | s. [467](https://archive.org/download/adhistoriameccle00schw/page/n506_w1000.jpg), [470](https://archive.org/download/adhistoriameccle00schw/page/n509_w1000.jpg), [471](https://archive.org/download/adhistoriameccle00schw/page/n510_w1000.jpg) | fara (zajęta przez luteranów w 1555, odzyskana w 1616, spalona 20 grudnia 1657 i w 1733), proboszczowie, augustianie, jezuici, zbór luterański z 1649. Datę budowy fary, 1205, autor podaje bez dowodu |
 | M. Stryjkowski, „Kronika polska”, t. 2, wydanie z 1846, po polsku | druk 1582 | s. [269](https://archive.org/download/kronikapolskalit02stryuoft/page/n276_w1000.jpg) i następne | rozdział „O dobyciu Chojnic” w 1466. Są też strony o bitwie z 1454, od s. 241 według spisu treści |
 | Acta Tomiciana, t. 7, po łacinie | 1525 | s. [168](https://archive.org/download/acta-tomiciana-epistole-legationes-responsa-actiones-res-geste-sigismundi-i-regi/page/n176_w1000.jpg) | układ króla z książętami pomorskimi: co trzy lata, na św. Gawła, wspólny sąd graniczny w Chojnicach |
 | Volumina legum, t. 3, po polsku | 1638 | s. [459](https://archive.org/download/volumina-legum/page/n1265_w1000.jpg), [460](https://archive.org/download/volumina-legum/page/n1266_w1000.jpg) | przegląd szlachty tucholskiej i człuchowskiej pod Chojnicami; wełnę wolno sprzedawać nie tylko sukiennikom; jezuici mogą kupić dobra za 30 000 zł |
@@ -663,7 +663,7 @@ Przeszukany tekst wszystkich książek w archive.org. Teksty niżej **nie są je
 
 - t. 11, 1907: akt erekcji parafii w Chojnicach z 1618 i wizytacja fary z 1619. Numery stron z bibliografii: 117 i nast. oraz 154–156.
 - Kronika jezuitów: jedna bibliografia podaje t. 14, 1910. Szukać w KPBC w publikacjach [2386](https://kpbc.umk.pl/dlibra/publication/2386) i [2387](https://kpbc.umk.pl/dlibra/publication/2387).
-- 31 grudnia KPBC włączyła test robota, więc tych tomów nie obejrzano. Przy 2386 jest dopisek „wszystkie prawa zastrzeżone”: przed przepisaniem sprawdzić warunki.
+- **Odłożone 31 grudnia 2026.** KPBC pokazuje „Site is under high load” i sama sprawdza przeglądarkę. Nie ma tam nic do kliknięcia, a w ciągu dnia trwało to kilka godzin bez skutku. Raz strona otworzyła się od razu, więc spróbować innego dnia, po jednej stronie. Wizytacje są w częściach 1–3 (publikacje 2383–2385), a okładka części 1 to „Fontes XI, 1907”. Przy 2386 jest dopisek „wszystkie prawa zastrzeżone”: przed przepisaniem sprawdzić warunki.
 
 **Bez wyniku:** Theatrum Europaeum, t. 7, 9, 13 i 15 (sam tekst z automatu, więc to nie dowód). Hanzy (Hanserecesse) i akt sejmików pruskich nie udało się przeszukać w środku.
 
