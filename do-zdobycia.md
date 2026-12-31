@@ -166,7 +166,7 @@ Spis zbiorów tego archiwum: A. Nadolny, [„Archiwum Diecezjalne w Pelplinie. Z
 
 Muzeum ma też własną stronę z [digitalizacją](https://chojnicemuzeum.pl/digitalizacja-zbiorow): „Dziennik Chojnicki”, „Gryf”, „Zabory”, „Dziennik Pomorski”, „Niwa Pomorska”, „Anioł Stróż”, „Rolnik”. Zakresu numerów nie sprawdzono.
 
-**Parafia Ścięcia św. Jana Chrzciciela:** „Liber Memorialium”, a także **nowa** pozycja: kronika parafii. Lat nie znamy.
+**Parafia Ścięcia św. Jana Chrzciciela:** dwa rękopisy jezuitów, które [w 1866 były w archiwum fary](na-pozniej.md#siedemnaste-szukanie-roczniki-gimnazjum-i-dawne-kroniki-31-grudnia-2026): kronika „Historia Residentiae Choinecensis” i „Liber Resignationum”; „Liber Memorialium”, a także **nowa** pozycja: kronika parafii. Lat nie znamy.
 **Nowe:** akta szpitala i sióstr zmartwychwstanek oraz budowy kościoła, organów, plebanii i cmentarza. Odnotowano je przy spisywaniu archiwów parafialnych pod koniec lat 60. ([J. Borzyszkowski, 2005](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2005-tom-7/acta_cassubiana-r2005-t7-s215-220.pdf), przypis 12). Czy nadal tam są, nie wiadomo.
 
 **Urząd Miejski i Starostwo**, wszystko **nowe**: studium konserwatorskie „Chronologia zabudowy” i mapy katastralne z ok. 1916.

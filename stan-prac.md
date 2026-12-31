@@ -35,7 +35,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 - [Kościoły w Chojnicach, stan z 1749](dokumenty/1749-koscioly-chojnic-schwengel.md): fara, augustianie, jezuici i zbór luterański, łacina i tłumaczenie.
 - [Podatek z Chojnic i Chojniczek, 1570–1571](dokumenty/1571-podatek-chojnice.md): liczba domów i rzemieślników, łacina i tłumaczenie.
 - [Przepisy przeciwpożarowe z 1748](dokumenty/1748-przepisy-przeciwpozarowe.md): tekst niemiecki z wydania z 2025, tłumaczenie i spis 100 robotników.
-- Szesnaście tur szukania źródeł i audyt: [na-pozniej.md](na-pozniej.md), wybór w [co-warto.md](co-warto.md), rzeczy bez skanów w [bez-skanow.md](bez-skanow.md).
+- Siedemnaście tur szukania źródeł i audyt: [na-pozniej.md](na-pozniej.md), wybór w [co-warto.md](co-warto.md), rzeczy bez skanów w [bez-skanow.md](bez-skanow.md).
 - [do-zdobycia.md](do-zdobycia.md): zbiór rzeczy do samodzielnego zdobycia, z numerami i kolejnością.
 - Kontrola prac Kuby 28 grudnia: cztery fragmenty porównane ze skanami, bez błędów. Najmniej pewna jest jednostka 82. Żadnego jego odczytu nie sprawdził jeszcze człowiek.
 
@@ -62,6 +62,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 19. Pergamin przywileju z 1360 (Bydgoszcz, dokument 2) sfotografować jako pierwszy i porównać z naszym tekstem z druku.
 20. **Do przepisania z [szesnastego szukania](na-pozniej.md#szesnaste-szukanie-ustawy-sejmowe-dawne-kroniki-i-opisy-miasta-31-grudnia-2026):** ustawy z 1638, 1658 i 1667, sprawa o czary z 1779, opis miasta z 1791, Stryjkowski i sąd graniczny z 1525.
 21. **Kronika jezuitów, akt erekcji fary z 1618 i wizytacja z 1619** w serii Fontes: strona KPBC wisi na sprawdzaniu przeglądarki, nie ma tam nic do kliknięcia. Spróbować innego dnia.
+22. **Do przepisania z [siedemnastego szukania](na-pozniej.md#siedemnaste-szukanie-roczniki-gimnazjum-i-dawne-kroniki-31-grudnia-2026):** najpierw rozprawa o klasztorze augustianów z 1829 (korzysta z zaginionej pracy Goedtkego), mowa o jezuitach z 1865, potem Bielski i Długosz o bitwie z 1454.
 
 ## Ustalenia
 
