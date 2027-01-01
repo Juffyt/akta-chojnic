@@ -1,0 +1,69 @@
+{
+ "skan": 170,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2027-01-01"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki z formułami łacińskimi",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "328",
+   "tekst": [
+    "{328}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "329",
+   "tekst": [
+    "{~~153~~} {329}",
+    "deßen aller fernern Nachmahnung begeben auch",
+    "ihn nach völligst abgetragener KaufSume welche",
+    "er auf sein Hauß lociren wird, gänzlich zu qvi-",
+    "tiren u(nd) gegen Jedermänniglich zu evinciren ver-",
+    "sprechen K. I. P. V.",
+    "Sub Eodem",
+    "Erscheinet persönlich der E.[?] Carl Friedrich",
+    "Mozanski hiesiger burger u(nd) Bekker derselbe",
+    "giebt sanus etc. zu vernehmen. Welcher,",
+    "gestalt, da er beÿ Erkaufung des in obigen",
+    "Actu ihme zugeschriebenen Haußes, nicht die gantze",
+    "Sume des Kaufgeldes auszuzahlen im Stande",
+    "gewesen sondern Vierhundert Floren preuß. etc.[?]",
+    "davon, ~~auf diesem[?] [...]~~ als eine wahre Schuld",
+    "behalten und auf dem Hause stehen laßen,",
+    "dieses Capital auch schon bis hieher jährlich mit",
+    "5 procent verzinset: er jetzt zu mehrerer",
+    "Sicherheit, obige Sume der 400 Fl. Pr. auf gedachtes",
+    "sein in obigen Grenz(en) u(nd) Mahlen belegenes Hauß",
+    "lociret und daßelbe der Kirche zur Heil. Dreÿ",
+    "faltigkeit und den HH. Vorstehern derselben zu einer",
+    "wahren gerichtlich(en) u(nd) ungezweifelten Hypotheqve u(nd)",
+    "Unterpfande [...] ordnet und verschreiben",
+    "läst etc., daran[?] sie sich vor allen andern Creditoren",
+    "auf [...] Nichtzahlungs Fall, [...] und bezahlt",
+    "machen sollen. Wie er denn auch ferner dieses",
+    "Capital bis zur künftigen Abgabe die von beÿden Theilen ein",
+    "halb Jahr vorher[?] gekündiget werden soll mit 5[?] p Cent zu verzinsen versp(richt)",
+    "K. I. P. V."
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona to czysta odwrotna strona wszytej karteczki (k. 328), widać tylko przebijające pismo. Po prawej (k. 329) koniec wpisu o przeniesieniu domu przy ulicy Młyńskiej na Carla Friedricha Mosanskiego, a następnie „Sub Eodem”: Mosanski oświadcza, że z ceny kupna pozostał winien 400 florenów pruskich, oprocentowanych dotąd na 5 procent rocznie, i zapisuje tę sumę na kupionym domu jako hipotekę na rzecz kościoła Świętej Trójcy i jego przełożonych. Kapitał ma nadal procentować do czasu zwrotu, który każda ze stron może wypowiedzieć z półrocznym wyprzedzeniem.",
+ "osoby": [
+  [
+   "Carl Friedrich Mozanski",
+   "Carl Friedrich Mosanski",
+   "mieszczanin i piekarz, dłużnik hipoteczny kościoła Świętej Trójcy",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Brudnopis, pismo pospieszne, ta sama ręka co na skanie 169 po lewej. Lewa strona: odwrót luźnej karteczki ze skanu 169 (ołówkiem 328), bez tekstu poza przebijającym pismem z drugiej strony. Prawa strona: pierwsze 5 wierszy kończy wpis „Sub Eodem” ze skanu 169; nowy wpis „Sub Eodem” (nadal 22 II 1763, data dzienna na skanie 168) kończy się na tej stronie formułą końcową. Ołówkiem przekreślone 153 i 329. Po „Floren preuß.” drobny znak nad wierszem, niepewny. Dwa ostatnie wiersze tekstu dopisane drobniej i ciasno u dołu strony; cyfra 5 przy procencie w przedostatnim wierszu niepewna. Brak czystopisu dla 1763 r. Nazwisko zapisano tu raczej „Mozanski” (trzecia litera wygląda na z, możliwe też s); na skanie 169 ta sama ręka pisze „Mosanski”. Drugie spojrzenie: claude-opus-5-6; zmieniono: doczytano warunek półrocznego wypowiedzenia w dwóch ostatnich wierszach oraz formuły prawne („sanus etc.”, „Grenz(en) u(nd) Mahlen”, „K. I. P. V.”), „gänzlich” zamiast „gerichtlich”, drobna pisownia; nazwisko i kwota 400 florenów bez zmian."
+}

@@ -1,0 +1,181 @@
+{
+ "skan": 171,
+ "czytal": {
+  "model": "claude-opus-5-6",
+  "dnia": "2027-01-01"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki z formułami łacińskimi",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "330",
+   "tekst": [
+    "{330}",
+    "Sub Eodem",
+    "Erscheinet persönl. der H. E. E. Klæbe hiesiger Vor-",
+    "steher der ~~[...]~~ Heil. dreÿfaltigkeits Kirche und Vormund",
+    "der ~~Kilianschen~~ Syemons[?] Erben. derselbe verlautbaret in",
+    "derselben und in der Arbeits.[?] Barbara",
+    "Puschmannin die sich mit zu der Erbschafft gezogen",
+    "Nahmen sanus etc. Welchergestalt. da obgedachte",
+    "~~Kiliansche~~ Siemonsche Erben einen Wall so ~~zwischen~~",
+    "an der Kuhbrücke zwischen der HH Christian",
+    "Hutt und Samuel Pfeffer ihren belegen ist",
+    "dem W. Ehrs.[?] Frantz Sængern hiesigen Vorstädter",
+    "wegen der zum Begräbniß der Elisabeth",
+    "Simonin vorgeschoßenen Vierzen Floren prß. etc.",
+    "[...] Besitz und zum Unterpfande",
+    "übergeben, ~~und~~ welchen derselbe ~~[...]~~ so lange her genutzet,",
+    "~~jetzt aber~~ deßen Sohn, der Ehrsame Lorentz",
+    "Sænger, aber ~~vor 2 Jahren~~ den Rest des damahls veraccordir-",
+    "ten Kauf Pretii der 24 Fl. ~~mit [...]~~ gedachter",
+    "Barbara Puschmannin, mit 10 Floren nachgezahlet",
+    "und den Kauf noch mit 3 Floren verbeßert, diese Barbara",
+    "Puschmannin sich auch in Betracht deßen ihrer vermeintlichen Naherschafft",
+    "durch den Amtsdiener begeben, er also",
+    "diesen vor die Sume der 9 Rtlr[?] verkauften",
+    "Wall, in deßen uralten etc. cum etc. freÿ etc. dem obbe-",
+    "meldten Lorentz Sænger, überträgt über-",
+    "giebt und gerichtlich zuschreiben läst."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "331",
+   "tekst": [
+    "{~~154~~} {331}",
+    "Anbeÿ er ihn über den baaren Empfang gedachter KaufSume",
+    "in optima etc. qvietiret, sich aller Nachmahnung entsaget",
+    "und ihn stets zu evinciren verspricht K. I. P. V.[?]",
+    "Ao 1763 d 25ten Febr haben folgende Personen den",
+    "sub Nro. 36 befindlichen Ordnungs Eid geleistet",
+    "Paull Leinert. } Kaufleute",
+    "Samuel Pfeffer",
+    "Peter Hehmen. ein Tischer",
+    "Fridrich Achterberg } Schumacher",
+    "Samuel Beyer",
+    "Friedrich Wobermin ein drechsler",
+    "Christian Gottlieb Mærtens } Tuchmacher",
+    "Joh. Christian Teichmann",
+    "Joh Gottfried Düring. ein Leinweber.",
+    "~~Obgleich~~ Da der W. E. Carl August Falk hiesiger Bürger",
+    "und Becker[?] zur Leistung des Ordnungs Eides vorgeladen",
+    "worden, derselbe aber diesen Eid nicht leisten",
+    "und das Amt eines Ordnungs Mannes nicht annehmen",
+    "wollen, und sich nur mit seinen kränklichen Umständen",
+    "entschuldigen wollen; da ihm aber der Ungrund",
+    "dieses seines Beibringens hinlänglich dargethan",
+    "und er durch gütliche Vorstellungen angehalten",
+    "worden, dieses Amt nicht auszuschlagen sondern"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona i góra prawej, wpis „Sub Eodem” (22 II 1763): E. E. Klabe, przełożony kościoła Świętej Trójcy i opiekun spadkobierców Siemona, w imieniu ich i Barbary Puschmannin przenosi na Lorentza Sængera wał przy Kuhbrücke. Wał dano wcześniej w zastaw jego ojcu, Frantzowi Sængerowi, za 14 florenów wyłożonych na pogrzeb Elisabeth Simonin; syn dopłacił Barbarze Puschmannin 10 florenów reszty z umówionych 24 i dołożył jeszcze 3, a ona zrzekła się domniemanego prawa bliższości. Prawa strona, 25 II 1763: lista dziewięciu mieszczan, którzy złożyli przysięgę ordynku (kupcy, stolarz, szewcy, tokarz, sukiennicy, tkacz lnu), oraz początek wpisu o piekarzu Carlu Auguście Falku, który wymawiał się chorobą od przysięgi i urzędu; ciąg dalszy na skanie 172.",
+ "osoby": [
+  [
+   "E. E. Klæbe",
+   "Ernst Erdtmann Klabe",
+   "przełożony kościoła Świętej Trójcy, opiekun spadkobierców Siemona",
+   "Chojnice"
+  ],
+  [
+   "Barbara Puschmannin",
+   "Barbara Elisabeth Puschmann",
+   "zgłosiła się do spadku, zrzeka się prawa bliższości",
+   "Chojnice"
+  ],
+  [
+   "Christian Hutt",
+   "Christian Hutt",
+   "sąsiad wału",
+   "Chojnice"
+  ],
+  [
+   "Samuel Pfeffer",
+   "Samuel Pfeffer",
+   "kupiec, sąsiad wału; składa przysięgę ordynku",
+   "Chojnice"
+  ],
+  [
+   "Frantz Sængern",
+   "Frantz Sänger",
+   "mieszkaniec przedmieścia, miał wał w zastawie",
+   "Chojnice"
+  ],
+  [
+   "Elisabeth Simonin",
+   "Elisabeth Simon",
+   "zmarła; koszty jej pogrzebu",
+   "Chojnice"
+  ],
+  [
+   "Lorentz Sænger",
+   "Lorentz Sänger",
+   "syn Frantza, nabywca wału",
+   "Chojnice"
+  ],
+  [
+   "Paull Leinert",
+   "Paul Leinert",
+   "kupiec, składa przysięgę ordynku",
+   "Chojnice"
+  ],
+  [
+   "Peter Hehmen",
+   "Peter Hemmen",
+   "stolarz (Tischer), składa przysięgę ordynku",
+   "Chojnice"
+  ],
+  [
+   "Fridrich Achterberg",
+   "Friederich Achterberg",
+   "szewc, składa przysięgę ordynku",
+   "Chojnice"
+  ],
+  [
+   "Samuel Beyer",
+   "Samuel Beyer",
+   "szewc, składa przysięgę ordynku",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Wobermin",
+   "Friederich Wobermin",
+   "tokarz, składa przysięgę ordynku",
+   "Chojnice"
+  ],
+  [
+   "Christian Gottlieb Mærtens",
+   "Christian Gottlieb Märtens",
+   "sukiennik, składa przysięgę ordynku",
+   "Chojnice"
+  ],
+  [
+   "Joh. Christian Teichmann",
+   "Joann Christian Teichman",
+   "sukiennik, składa przysięgę ordynku",
+   "Chojnice"
+  ],
+  [
+   "Joh Gottfried Düring",
+   "Joann Gottfried Düring",
+   "tkacz lnu, składa przysięgę ordynku",
+   "Chojnice"
+  ],
+  [
+   "Carl August Falk",
+   "Carl August Falck",
+   "piekarz[?], odmawia przysięgi ordynku",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1763-02-25"
+ ],
+ "uwagi": "Brudnopis, pismo pospieszne; brak czystopisu dla 1763 r., odczyt bez porównania. Lewa strona: „Sub Eodem” odnosi się do 22 lutego 1763 (nagłówek na skanie 168); wpis kończy się w pierwszych trzech wierszach prawej strony. Wiele skreśleń i kleksów. Nazwa spadkobierców poprawiona: skreślone „Kilianschen”, nad wierszem „Syemons” (ostatnie litery niepewne), niżej „Siemonsche”. Dopiski tą samą ręką nad wierszem wstawione w miejscu: „so lange”, „aber ~~vor 2 Jahren~~”, „den Kauf”, „in Betracht deßen”. Słowo przed „Besitz” zalane atramentem. Kwota „9 Rtlr[?]” zapisana skrótem niewyraźnie; zgadza się z rachunkiem wpisu (14 + 10 + 3 = 27 florenów, czyli 9 talarów po 3 floreny). Prawa strona: ołówkiem skreślone 154 i 331; dwa wiersze formuły końcowej częściowo zalane. Klamry łączą po dwie osoby z jednym zawodem. Zawód Falka wygląda na „Beder”, ale wcześniejsze skany jednostki (27, 161) mają Carla Augusta Falcka jako piekarza, stąd „Becker[?]”. Stolarz „Peter Hehmen”: forma Hemmen według jednostki 46 (skan 74, ten sam zapis i zawód). Imię Elisabeth przy Barbarze Puschmann według skanu 114. Wpis o Falku ciągnie się na skanie 172."
+}

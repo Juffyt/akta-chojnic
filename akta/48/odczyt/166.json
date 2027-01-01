@@ -1,0 +1,120 @@
+{
+ "skan": 166,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2027-01-01"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "320",
+   "tekst": [
+    "{320}",
+    "Sub Eodem",
+    "Erscheinet persönl(ich) der Ehrsame Christian Krüger",
+    "ein hiesiger Brenner und gerichtlich constituirter Vor-",
+    "mund der Unmündigen Erben, des Martin Polks, der-",
+    "selbe verlauthbaret in seinem und seines Mitvormundes",
+    "G.[?] Müller[?] Nahmen, Sanus etc. ~~[...]~~ Welchergestalt er einen",
+    "beÿ der Kuhbrücke, zwischen des HE. Käufers seine[?] Wälle[?]",
+    "und Jacob[?] ~~Christian~~ Benwitz eines Taglöners seinen Garten",
+    "belegenen, von seel. Mart. Polks herrührenden Kohl Garten",
+    "in deßen uralten etc. cum oneribus etc. freÿ etc.",
+    "da ihn der S. T. HE. Esaias Senff hiesiger Rathsverwdter",
+    "schon vor einem Jahre wegen vorgeschoßener",
+    "begräbniß Kosten vor Neun und dreÿßig",
+    "Floren Preuß. erkaufet, demselben HE. Käufer",
+    "überträgt übergiebt und gerichtlich zuschreiben",
+    "läst. Anbeÿ er ihn über den baaren Empfang",
+    "der KaufSumme in optima etc. qvietiret etc.[?]",
+    "sich aller fernern Nachmahnung entsaget",
+    "und denselben stets zu evinciren ver-",
+    "spricht K. I.[?] P. Verl[...]"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "321",
+   "tekst": [
+    "{~~150~~} {321}",
+    "Wir BurgerMstr u(nd) Rath hiesig.[?] Stadt Conitz thun kund u(nd) zu wißen kraft dieses",
+    "daß wir ~~Ao 1763 d. 8ten[?] Febr hat E. HochEdl. Rath~~ beÿ bevorstehender Versetzung",
+    "und ~~[...]~~ Verkührung der Ämter, in Ansehung der Dauer des Præsidirlichen Amtes,",
+    "beÿ einem jeden ~~[...]~~ HErren Bürgermeister folgenden Schluß einmüthiglich gefaßet.",
+    "Daß obgleich vermöge der seit einigen Jahrhunderten in unserer Stadt üblichen",
+    "Gewonheit, ~~daß~~ der neuerwehlte oder verkührte Herr Præsident, sein~~[...]~~",
+    "Amt zweÿ nacheinander folgende Jahre geführet und tragen müßen.",
+    "diese Gewonheit aber, denen Herren Præsidenten nicht allein in",
+    "friedlichen und geruhigen, sondern vornehmlich in Unruhigen und kriegerischen",
+    "Zeitläufften, wegen der langen Dauer seines Amtes, höchst",
+    "beschwerlich fält, und denenselben einen großen Nachtheil",
+    "sowohl ihrer Kräfte und Gesundheit, als auch wegen so langer",
+    "Versäumniß ihrer häußlichen Geschäffte, ihres Vermögens",
+    "verursachet, und die Veränderung dieser Gewonheit,",
+    "dem besten und Wohl dieser Stadt nicht den geringsten Schaden",
+    "zufügen kann, ja ~~auch~~ dem gemeinen Wesen würklich da-",
+    "durch einen Nutzen schafft, wenn demselben ein Haupt",
+    "vorstehet welches durch die Länge der beschwerden, nicht",
+    "ermüdet ist, und endlich die allgemeine Gewonheit der",
+    "großen und wohleingerichteten kleinen Städte unserer",
+    "Provinz, die einjährige Verkührung der Ämter billiget.",
+    "Da[?] wir ~~E. HochEdl. Rath~~ also die obangeführten Gründe erwegend",
+    "und ~~nun~~ den vielfältigen beschwerligkeiten derer HE. Præsidenten",
+    "eine kleinere Erleichterung zu verschaffen darin einig geworden",
+    "daß nicht allein beÿ der jetzt bevorstehenden Versetzung, sond(ern)",
+    "auch künftig zu jederzeit, der neuzuerwehlende HE. Præsident",
+    "nur ein Jahr lang, sein Amt verwalten, und nach Endigung",
+    "deßelben, das Præsidium durch ordentliche Kühr oder",
+    "Versetzung auf den folgenden HE. Burger Meister gebracht",
+    "werden soll. Zugleich wird in Ansehung der beÿ jeder"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona: Christian Krüger, gorzelnik (Brenner) i sądowy opiekun nieletnich spadkobierców Martina Polka, w imieniu swoim i współopiekuna przepisuje ogród warzywny przy Kuhbrücke, po zmarłym Polku, na rajcę Esaiasa Senffa, który kupił go rok wcześniej za 39 florenów pruskich wyłożonych na koszty pogrzebu. Prawa strona: początek uchwały rady Chojnic, że urząd prezydującego burmistrza ma odtąd trwać jeden rok zamiast dotychczasowych dwóch; ciąg dalszy na skanie 167.",
+ "osoby": [
+  [
+   "Christian Krüger",
+   "Christian Krüger",
+   "gorzelnik, sądowy opiekun nieletnich spadkobierców Martina Polka",
+   "Chojnice"
+  ],
+  [
+   "Martin Polks",
+   "Martin Polk",
+   "zmarły, po nim ogród i nieletni spadkobiercy",
+   "Chojnice"
+  ],
+  [
+   "Mart. Polks",
+   "Martin Polk",
+   "zmarły, dawny właściciel ogrodu",
+   "Chojnice"
+  ],
+  [
+   "G.[?] Müller[?]",
+   "",
+   "współopiekun nieletnich spadkobierców Polka",
+   ""
+  ],
+  [
+   "Jacob[?] ~~Christian~~ Benwitz",
+   "",
+   "wyrobnik (Taglöner), sąsiad ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Esaias Senff",
+   "Esaias Senff",
+   "rajca, nabywca ogrodu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [],
+ "uwagi": "Brudnopis z licznymi skreśleniami i dopiskami nad wierszem; dwie ręce: lewa strona pismem pospiesznym, prawa staranniejszym. Brak czystopisu dla 1763 r. (jednostka 47 kończy się na 1760), więc odczyt bez porównania. Lewa strona: górna trzecia część pusta; wpis zaczyna się od „Sub Eodem”, bez daty na tym skanie (ostatnia data na skanie 165 to 31 stycznia 1763). Imię i nazwisko współopiekuna dopisane tą samą ręką nad „Nahmen”, niepewne. Imię sąsiada Benwitza: skreślone „Christian”, nad nim inne imię, może „Jacob”. Kwota „Neun und dreÿßig Floren Preuß.” wyraźna. Formuły skrócone znakiem „etc.”. Prawa strona: ołówkiem skreślone 150 i 321. „daß wir”, „jeden”, „wir” wpisane tą samą ręką nad skreślonym pierwotnym tekstem; „Da” w wierszu „Da wir” zamazane. Tekst uchwały ciągnie się na skanie 167 (tam data 8 lutego 1763). Drugie spojrzenie: claude-opus-5-6; zmieniono: zawód Krügera (Brenner zamiast brauer), współopiekuna (Müller[?] zamiast Walter[?]), rodzaj gruntu (Kohl Garten) i jego sąsiedztwo, nazwisko Benwitz uznano za pewne, doczytano formuły prawne i dzień w skreślonej dacie (8ten[?]), poprawiono pisownię (Gewonheit, Geschäffte itp.); kwota bez zmian."
+}
