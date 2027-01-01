@@ -1,0 +1,130 @@
+{
+ "skan": 96,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2027-01-01"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "180",
+   "tekst": [
+    "{180}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "181",
+   "tekst": [
+    "{~~83~~ 181}",
+    "wiedert daß dasienige was sie schuldig gewesen bey solcher",
+    "Theilung mit vielem Verdruß den sie mit ihrem Bruder ge„ ~~[...]~~",
+    "habt wäre berechnet worden erwiedert[?]. Der Beklagte auch ~~[...]~~ ~~[...]~~ sein gerichtl.",
+    "[...] beybringen auf seinen geleisteten Lauts[?]-Eyd willig nimt, daß nemlich",
+    "wohl, Anno 1741 im Monathe Januario 300 f. pr. von deßen",
+    "Schwieger Mutter zum Korn-Kauff gegeben worden wel„",
+    "che aber in demselbigen Jahre um S. Stanislai Fest, durch",
+    "den H. Christoph Splittgarb als damahligen in Dienst",
+    "seyenden Kauff-Diener nunmehrigen Gerichts-Verwandten",
+    "hieselbst würcklich abgegeben worden. und daß auch",
+    "im selbigen ~~das~~ Jahre ~~darauf~~ im Herbst wiederum 300 f. pr.",
+    "genommen, auch aus Ursache des in demselben 1742ten",
+    "Jahre erfolgten unglückl. Brande nicht abgegeben und",
+    "des Bekl. verstorbenen Ehe-Consortin geschencket, nachge„",
+    "hends aber nach dem Ableben der offtgedachten Rebitzin bey der",
+    "in Schwetz ~~[...]~~ geschehenen Schicht. und Theilung in Ansehung",
+    "des Mangels eines zu Rechte beständigen documents richtig",
+    "berechnet, und dem Kläger 50 rthlr dem Bekl. dagegen auch",
+    "50 rthlr zu der Erbschafft geschlagen worden: als",
+    "wird der Bekl. + nachdem der gedachte Matthias",
+    "Tytz in folgende rotam |: Ich schwere zu Gott dem All„",
+    "mächtig. Dreyeinigen[?] einen cörperl. Eyd daß ich würck„",
+    "lich u. in der That, von meiner ~~[...]~~ verstorbenen Mutter",
+    "gehöret, daß die Schuld ~~[...]~~ von ihrer Mutter so bey ihr gehafftet bey",
+    "der geschehenen Schicht und Theilung richtig berechnet",
+    "worden so wahr mir Gott (etc.) :| wird geschworen haben",
+    "von der d.[?] den Kläger gemachten prætension vollkom(m)en",
+    "frey gezählet und gesprochen k. g. B.",
+    "Sub eodem Actu",
+    "In Sachen des Wohlgebohr. Herren Christophori Gliszczynsk. im Nah„",
+    "men und mit Vollmacht ~~des Hochwürdigen[?] und Hochgebohrnen~~ Ihro Excel",
+    "lence des Herren Michael de Grabowo Grabowski Castellan„",
+    "von Dantzig Klägern an einem, u. derer Ehrsamen Micha„",
+    "el Benwitz, und Jacob Bürcken alhiesigen Vorstädtern Be„",
+    "klagten, am andern Theil, den durch dieselbe Citatos in",
+    "dem Zechlauischen Walde des Hochgedachten Herren Castellan",
+    "muthwillig."
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej czysty odwrót luźnej karteczki (numer 180). Po prawej dalszy ciąg i koniec wyroku z 8 listopada 1757 w sprawie Rebitza przeciw Klevertowi: pozwany na przysięgę podaje, że 300 f pr wziętych w styczniu 1741 na zakup zboża oddał w tym samym roku przez Christopha Splittgarba, a kolejne 300 f pr z jesieni, nieoddane z powodu pożaru 1742, rozliczono przy dziale spadku w Świeciu (po 50 talarów na stronę); po przysiędze Matthiasa Tytza pozwany ma być uwolniony od roszczenia. „Sub eodem Actu”: początek sprawy Christophorusa Gliszczynskiego w imieniu kasztelana gdańskiego Michaela Grabowskiego przeciw przedmieszczanom Michaelowi Benwitzowi i Jacobowi Bürcke o gwałt w lesie „zechlauskim”.",
+ "osoby": [
+  [
+   "Der Beklagte",
+   "Johann Albert Klevert",
+   "pozwany (tu bez nazwiska)",
+   "Chojnice"
+  ],
+  [
+   "Christoph Splittgarb",
+   "Christoph Plittgarbe",
+   "dawniej czeladnik kupiecki w służbie, obecnie ławnik; przez niego oddano 300 f pr",
+   "Chojnice"
+  ],
+  [
+   "Rebitzin",
+   "",
+   "zmarła matka powoda, teściowa pozwanego, wierzycielka",
+   "Świecie"
+  ],
+  [
+   "dem Kläger",
+   "Michael Rebitz",
+   "powód (tu bez nazwiska)",
+   "Świecie"
+  ],
+  [
+   "Matthias",
+   "Mathias Tytz",
+   "świadek składający przysięgę (nazwisko „Tytz” w następnym wierszu)",
+   "Chojnice"
+  ],
+  [
+   "Christophori Gliszczynsk.",
+   "Christophorus Glyszczynski",
+   "pełnomocnik kasztelana gdańskiego, powód",
+   ""
+  ],
+  [
+   "Michael de Grabowo Grabowski",
+   "Michael Grabowski",
+   "kasztelan gdański, mocodawca powoda",
+   ""
+  ],
+  [
+   "Benwitz",
+   "Michael Benwitz",
+   "przedmieszczanin, pozwany (imię „Micha„el” rozbite między wiersze)",
+   "Chojnice"
+  ],
+  [
+   "Jacob Bürcken",
+   "Jacob Bürcke",
+   "przedmieszczanin, pozwany",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Świecie",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1741-01",
+  "1742"
+ ],
+ "uwagi": "Brudnopis, ta sama pospieszna ręka. Lewa strona: odwrót luźnej karteczki ze skanu 95, bez pisma (prześwituje tekst z drugiej strony), tylko ołówkowy numer 180; pod nią czysta karta. Prawa strona (181, obok skreślony starszy numer ołówkowy 83) to ciąg dalszy wpisu z 8 listopada 1757 ze skanu 95; data posiedzenia nie stoi na tym skanie, dlatego nie ma jej w datach. W w. 2–4 gęste poprawki: na końcu w. 2 skreślone słowo; nad „worden” dopisane słowo czytane „erwiedert[?]”; po „auch” dwa skreślenia i nad wierszem „sein gerichtl.”; „[...] beybringen” dopisane na lewym marginesie (początek ucięty brzegiem zdjęcia; w czystopisie „geschehenes beÿbringen”). „Lauts[?]-Eyd” niepewne tak samo jak w czystopisie. W w. 11 „im selbigen” dopisane na marginesie nad skreślonym „das”, „darauf” skreślone. W w. 20 znak „+” po „Bekl.” bez widocznego dopisku. W rocie przysięgi słowo po „Allmächtig.” czytam „Dreyeinigen[?]” (czystopis go nie ma: „zu Gott dem Allmächtigen einen cörperlichen Eid”); „von ihrer Mutter” dopisane nad wierszem. W w. 27 po „von der” skrót, zapewne „durch” („d.[?]”). Skreślona tytulatura „des Hochwürdigen[?] und Hochgebohrnen”. Kustosz „muthwillig.”. Rozbieżności z czystopisem (47/112): brudnopis „Gliszczynsk.” – czystopis „Glyszczynski”; „Zechlauischen Walde” – „Czechlauischen Walde” (zapewne Ciecholewy, nie wpisuję do miejsc); „Benwitz” – „Bennwitz”; „Matthias” – „Mathias”; „50 rthlr” – „50 rt”; „so wahr mir Gott (etc.)” – w czystopisie rota w pełnym brzmieniu; „frey gezählet und gesprochen” – „freÿgezählet und loßgesprochen”. Kwoty i lata (300 f pr, 1741, 1742, 50 talarów) zgodne."
+}
