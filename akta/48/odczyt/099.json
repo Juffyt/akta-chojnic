@@ -1,0 +1,135 @@
+{
+ "skan": 99,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2027-01-01"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "186",
+   "tekst": [
+    "{186}",
+    "1[?] Christian, Martin. Sophia ) Catharina Fritzin.",
+    "Pater[?] Martin. Sadzikowski."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "187",
+   "tekst": [
+    "{187}",
+    "verwittibt(en) Fr. Pechbrennerin v. des Ehrb. Michael Hennigs-",
+    "Gärten belegenen Baum-Garten, in deßen uhralten Gräntzen v.",
+    "Mahlen cum oneribus publicis freÿ ohne alle Schulden, vor die Sum(m)e",
+    "der 230 f pr an den Ehrb. Joann Grave alhiesigen Bürger",
+    "und Loh-Gärber verkauffet haben. Dafür sie ihm selbigen",
+    "erb- und eigenthümlich übertragen, übergeben und gerichtlich",
+    "zuschreiben laßen. Da aber der Käuffer 30 f auf die KauffSum(m)e albereit gezahlt v. die obgedachte",
+    "~~Sum(m)e~~ ~~der~~ übrigen 200 f nicht allein auf demselben Baumgarten, son„",
+    "dern auch allen andern beweg- v. unbeweglich(en) Güttern die er zu einer gerichtl. hypotec biß zur Abzahlung derselb(en) S[...] setzet lociret",
+    "v. davon a 6 pro Cent iährlich an die gedachte Vormündere",
+    "zu zahlen angelobet, als wird ihm solches Kinder-Geld von denen Reco„",
+    "gnoscenten auf deßen Güttern gelaßen, ~~[...]~~ [...]",
+    "und über den Empfang der gedachten 30. f in der best(en)",
+    "und zur Recht beständigst(en) Art Form v. Weise quietiret",
+    "auch in allen zukom(m)end(en) Zeit(en) deswegen noth- v. ~~noth~~ schadloß",
+    "zu halten angelobet K. I. P. G.[?] V..",
+    "Intimation des Absterbens der Königin",
+    "Majestät.",
+    "Nachdem es dem allweisen Gott nach seinem unerforschlichen Willen",
+    "gefallen, Ihro Königliche Majestät die gekrönte v. regierende Königin",
+    "in Pohlen und Chur-Fürstin in Sachßen, Maria Josepha, des glor„",
+    "würdigsten ehemahligen Römischen Käÿsers Josephi älteste",
+    "Printzeßin Tochter, weÿland unsere allergnädigste Königin und",
+    "Landes-Mutter, nach einer kurtzen Kranckheit in der Chursächßischen",
+    "Residentz-Stadt Dreßden aus dieser Unruhe den 17. November.",
+    "in die frohe Ewigkeit aufzunehmen, und durch solchen unvermutheten",
+    "kläglichen Todes-Fall, nicht allein Ihro Königliche Majestät unsere aller„",
+    "theuresten König und Landes-Vater zusamt dem gantzen hohen König„",
+    "lichen Chur-Hause schmertzlich zu betrüben, sondern auch die",
+    "gesamte Cron Polen nebst unserem geliebten Vaterlande in",
+    "die tiefste Landes-Trauer zu versetzen. So hat Es E. Wohledl.",
+    "W. W. Raht seiner treugehorsamsten unterthänigsten Obliegen„",
+    "heit gemäß zu seÿn erachtet, dieses der Christlichen Gemeine",
+    "hierdurch öffentlich anzuzeigen, zugleich aber auch selbige wohl„",
+    "meinend"
+   ]
+  }
+ ],
+ "streszczenie": "Brudnopis protokołu rady Chojnic. Po lewej odwrocie luźnej kartki (s. 186) z notatką o rodzeństwie Sadzikowskich: Christian, Martin i Sophia, matka Catharina Fritzin, ojciec Martin Sadzikowski. Po prawej (s. 187) koniec wpisu z posiedzenia 15 grudnia 1757 r.: opiekunowie spadkobierców malarza Höfflicha sprzedali sad położony między ogrodami wdowy Pechbrennerin i Michaela Henniga garbarzowi Joannowi Grave za 230 f pr; kupujący zapłacił 30 f, pozostałe 200 f zostają na sadzie i całym jego majątku na 6 procent rocznie, a opiekunowie kwitują go z 30 f. Niżej początek obwieszczenia o śmierci królowej Marii Józefy, zmarłej 17 listopada w Dreźnie (dalszy ciąg na skanie 100).",
+ "osoby": [
+  [
+   "Christian",
+   "",
+   "syn Martina Sadzikowskiego i Cathariny Fritzin (tylko imię)",
+   ""
+  ],
+  [
+   "Martin",
+   "",
+   "syn Martina Sadzikowskiego i Cathariny Fritzin (tylko imię)",
+   ""
+  ],
+  [
+   "Sophia",
+   "",
+   "córka Martina Sadzikowskiego i Cathariny Fritzin (tylko imię); zapewne Sophia Sadzikowska z wcześniejszych skanów",
+   ""
+  ],
+  [
+   "Catharina Fritzin",
+   "Catharina Fritz",
+   "matka rodzeństwa Sadzikowskich, żona Martina Sadzikowskiego",
+   ""
+  ],
+  [
+   "Martin. Sadzikowski",
+   "Martin Sadzikowski",
+   "ojciec rodzeństwa Sadzikowskich",
+   ""
+  ],
+  [
+   "Fr. Pechbrennerin",
+   "Pechbrennerin",
+   "wdowa, właścicielka sąsiedniego ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Michael Hennigs",
+   "Michael Hennig",
+   "właściciel sąsiedniego ogrodu",
+   "Chojnice"
+  ],
+  [
+   "Joann Grave",
+   "Joann Grave",
+   "mieszczanin, garbarz (Loh-Gärber), kupujący sad i dłużnik 200 f",
+   "Chojnice"
+  ],
+  [
+   "Maria Josepha",
+   "Maria Josepha",
+   "królowa polska i elektorowa saska, zmarła 17 listopada 1757 r. w Dreźnie",
+   ""
+  ],
+  [
+   "Josephi",
+   "",
+   "cesarz rzymski, ojciec królowej (tylko imię)",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Drezno"
+ ],
+ "daty": [
+  "1757-12-15",
+  "1757-11-17"
+ ],
+ "uwagi": "Pismo: ta sama pospieszna ręka brudnopisu co na poprzednich skanach. Lewa strona to odwrocie luźnej kartki włożonej do księgi (ołówkowa paginacja 186); ma tylko dwa wiersze, reszta pusta, strona księgi pod kartką jest zasłonięta. Pierwszy znak pierwszego wiersza to „1” albo „A”; pierwsze słowo drugiego wiersza jest przepisane na innym (Pater na Mater albo odwrotnie). Notatka należy do sprawy spadkowej Sadzikowskich (zeznanie Andreasa Kunde na skanie 98). Prawa strona (s. 187) zaczyna się w środku wpisu z posiedzenia 15 grudnia 1757 r. (nagłówek na skanie 97, początek wpisu na skanie 98: opiekunowie Lucas Strengel i Andreas Szybilla); data w polu daty pochodzi z tego nagłówku. Rok śmierci królowej nie jest w tekście podany (tylko „den 17. November”), rok 1757 wynika z miejsca w księdze. Dopiski tej samej ręki wstawione w tekst: nad wierszem 7 po „Käuffer” ze znakiem + „30 f auf die KauffSum(m)e albereit gezahlt v.”; w wierszu 8 nad skreślonym „der” dopisane „übrigen”; pod wierszem 8 drobny wiersz ze znakiem + „die er zu einer gerichtl. hypotec biß zur Abzahlung derselb(en)”, którego koniec ginie przy krawędzi, a słowo „setzet” stoi osobno na lewym marginesie przy wierszu 10; znak + powtórzony po „Güttern” przed „lociret”; w wierszu 11 nad wierszem „Kinder-Geld”. Na końcu wiersza 12 jedno słowo skreślone i nieczytelne oraz jeden znak po nim. W prawym górnym rogu pod paginacją mały skreślony zakrętas. Po formule „K. I. P. G.[?] V..” (czwarta litera G albo A; cz. „Krafft Ihrer Persönlichen Ausdrücklichen Verlautbarung”) przy prawym marginesie znak podobny do „b”. Między wpisem a obwieszczeniem kilka wierszy odstępu. Na dole prawej strony kustosz „meinend”. Rozbieżności z czystopisem (jednostka 47, skany 114–115): br. „Joann Grave … Loh-Gärber”, cz. „Johann Grave”; br. „Dreßden aus dieser Unruhe den 17. November.”, cz. „Dresden … den 17ten November dieses Jahres”; br. „Cron Polen” (wyżej „in Pohlen”), cz. „Krone Pohlen”; br. „die tiefste Landes-Trauer”, cz. „tiefe LandesTrauer”; br. „hierdurch”, cz. „hiedurch”; br. „unsere aller„theuresten”, cz. „unsern allertheuresten”; br. „Josephi älteste” i „Chursächßischen”, cz. „Chursächsischen”. Kwoty 230, 30, 200 f i 6 procent zgodne."
+}
