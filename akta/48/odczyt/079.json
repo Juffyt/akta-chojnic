@@ -1,0 +1,106 @@
+{
+ "skan": 79,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2027-01-01"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "146",
+   "tekst": [
+    "{146}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "147",
+   "tekst": [
+    "Register ~~ist die mindeste Sylbe~~ in welchem sonsten gerin {~~68~~ 147}",
+    "gere, v. wichtigere Schulden außgedrucket sind, nicht die mindeste Sÿlbe",
+    "davon befindlich: und ~~[...]~~ d(er)[?] Kl(äge)r[?] ~~Als hat zuerst der Kläger solches anfor[...]~~",
+    "~~[...] mit einem cörperl. Eyde [...]~~",
+    "~~wahrmachen[?] sollen[?]: Weil aber derselbe~~ den Eyd ~~[...]~~",
+    "des bekl. Ehefrauen, als welche, wie ihr gar nicht bewust seÿ",
+    "daß ihr seeliger Mann vor die quaestionirte Kühe schuldig",
+    "geblieben ~~[...]~~ ~~[...]~~ bekräfftigen soll, zuschiebet [...], auch vor die in der Rechnung befindliche",
+    "5 Centner Fracht ~~mit~~ dem Bekl. richtig gemacht zu haben",
+    "vorgiebet. Als wird so wohl des Citati Ehefrau in folgen",
+    "de rotham /: Ich Barbara Sophia Johnin[?] schwere zu Gott dem Allmächtigen dreÿeinigen",
+    "einen wahren cörperl. Eÿd, daß mir gar nicht bewust, mir auch",
+    "mein ~~[...]~~ verstorbener Mann Samuel John niemahl~~en~~ bekant gemacht",
+    "daß er dem Kläger vor zweÿ Kühe schuldig geblieben[?] ~~[...]~~",
+    "als auch der Citatus selbst /: daß er vor die ~~5 Centner~~ in",
+    "der vorgewiesenen ~~Gegen~~ Rechnung ~~[...]~~ benandte 5 Cent",
+    "ner kein Fracht Lohn weder von dem Kläger selbst, noch",
+    "auch von einem andern subordinirten Juden erhalten habe",
+    "~~[...]~~ schweren, ~~verbunden seÿn~~ und alsdenn nur die von demselben",
+    "~~[...]~~ bezeichneten[?] 37. f 6 gl. vor Sonnen Untergang an den",
+    "Kläger v. die iura Cancellariae mit 5 f 6 gl. zu zahlen verpflichtet v. verbunden seÿn. K. D.",
+    "Welche Eÿde in p(rae)sentia Actoris geleistet worden.",
+    "Actum Conicii coram Sp(ecta)b(i)li M(a)g(istra)tu Consulari die 10. Martii Anno 1756.",
+    "In Sachen des Wohlehrenhafften[?] Gewercks der Tuchmacher hieselbst Klä=",
+    "gern[?] an einem, und des Ehrb. Gottfr. Schubben eines Müllern und arendatoris der",
+    "hiesigen hintersten Tuch-Mühle Bekl. am andern Theil, die strittige Maaß",
+    "der Außsaat, so laut dem des Bekl. antecessori ~~mit~~ von Klägern er",
+    "theilten Pacht-Contract 18 Scheffel Roggen, 6. Scheffel Gerste, 10 Schef",
+    "fel v.[?] Haffer 2. Scheffel Erbßen, seÿn soll, betreffende wird",
+    "erkannt. Dieweil der unmittelbahr vorhergewesene arendator M(ei)st(e)r Joachim Held",
+    "außsaget, daß sein Vorfahr M(ei)st(e)r Abraham zu später Jahres Zeit um",
+    "S. Martini allererst die Winter-Saat bestellet, folglich alsdenn",
+    "ein mehreres als wie zu ordentlicher gewöhnlicher Saat-Zeit an",
+    "Korn hat außgesäet werden müßen, zugleich an Eÿdes statt",
+    "bezeuget, wie er das Jahr vor seinem Abzuge von der Tuch-",
+    "Mühle, weder die Winter noch die Sommer-Saat mit dem Scheffel",
+    "gemeßen, sondern nur allein nach Würden des Landes außge=",
+    "säet; die natürliche Beschaffenheit des Landes aber dieses",
+    "deutlich anzeuget, daß in das Winter-Feld nicht mehr den",
+    "14. Scheffel Roggen, das Sommer Feld 4. Scheffel Gerste 6. Scheffel",
+    "Haffer"
+   ]
+  }
+ ],
+ "streszczenie": "Lewa strona to pusty odwrót luźnej kartki z rachunkiem. Na prawej koniec wyroku z 17 lutego 1756 w sprawie Żyda Tiere Wolffa przeciw rzeźnikowi Gabrielowi Johannowi: żona pozwanego Barbara Sophia ma przysiąc, że nie wiedziała o długu zmarłego męża Samuela Johna za dwie krowy, a pozwany, że nie dostał zapłaty za przewóz 5 cetnarów; potem ma zapłacić powodowi 37 f 6 gr i opłaty kancelaryjne 5 f 6 gr; dopisano, że przysięgi złożono w obecności powoda. Dalej początek wyroku z 10 marca 1756 w sporze cechu sukienników z młynarzem Gottfriedem Schübbe, dzierżawcą tylnego folusza, o miarę wysiewu (w kontrakcie 18 szefli żyta, 6 jęczmienia, 10 owsa, 2 grochu); poprzedni dzierżawca Joachim Held zeznaje o wysiewie.",
+ "osoby": [
+  [
+   "Barbara Sophia Johnin[?]",
+   "Barbara Sophia Johann",
+   "żona pozwanego, wdowa po Samuelu Johnie",
+   "Chojnice"
+  ],
+  [
+   "Samuel John",
+   "Samuel John",
+   "zmarły pierwszy mąż żony pozwanego",
+   ""
+  ],
+  [
+   "Gottfr. Schubben",
+   "Gottfried Schübbe",
+   "młynarz, dzierżawca tylnego folusza, pozwany",
+   "Chojnice"
+  ],
+  [
+   "Joachim Held",
+   "Joachim Held",
+   "mistrz, poprzedni dzierżawca folusza, świadek",
+   ""
+  ],
+  [
+   "Abraham",
+   "",
+   "mistrz, wcześniejszy dzierżawca folusza",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1756-03-10"
+ ],
+ "uwagi": "Lewa strona: niezapisany odwrót luźnej kartki z rachunkiem pozwanego (jej lico na skanie 078), tylko ołówkowy numer {146}; obok widać wąski pasek krawędzi kart księgi z urywkami liter, nieodczytywany. Prawa strona (ołówkiem 147, obok skreślony starszy numer ołówkowy, chyba 68): brudnopis mocno poprawiany. W. 1: nad skreśleniem jeszcze jedno skreślone słowo nadpisane (nieczytelne, pominięte). W. 2: »sind« nadpisane. W. 3: »und«, skreślone słowo i słabo widoczne »d. Klr« nadpisane nad skreślonym ciągiem; w. 3-5 to skreślona pierwotna wersja (powód miał sam dowieść przysięgą), z której odczytano tylko części; nad w. 5 dwa skreślone nadpisane słowa (pominięte). W. 8: »bekräfftigen soll, zuschiebet« z jednym nieodczytanym słowem nadpisano nad skreśleniem, przed nim skreślone słowo. W. 11: imię »Barbara Sophia Johnin« nadpisane, w nazwisku poprawka w środku (czystopis: Johannin). W. 13: »Samuel John« nadpisane. W. 14: koniec wiersza i dopisek pod nim skreślone (zapewne formuła »so wahr…«). W. 19: na początku skreślony znak, »nur« nadpisane. W. 20: słowo przed kwotą niepewne (czystopis: »bewuste«). W. 21: »v. die iura Cancellariae mit 5 f 6 gl.« dopisane nad wierszem ze znakiem +. W. 30: »arendator« nadpisane. Ostatnie słowo »Haffer« pod wierszem, tekst urywa się w połowie zdania (dalszy ciąg na następnej karcie). W. 24: przymiotnik przed »Gewercks« niepewny (czystopis: »Wohlehrb.«). Różnice wobec czystopisu (47/086-087): tam »krafft dieses« zamiast »K. D.«, brak zdania »Welche Eÿde in praesentia Actoris geleistet worden«, »Gottfried Schübben« (tu »Gottfr. Schubben«), »des Citati antecessori« (tu »des Bekl.«), »Haber«, »anzeiget«, »daß er das Jahr« (tu »wie er«)."
+}
