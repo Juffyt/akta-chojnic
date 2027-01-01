@@ -1,0 +1,88 @@
+{
+ "skan": 67,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2027-01-01"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "122",
+   "tekst": [
+    "{122}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "123",
+   "tekst": [
+    "{~~57~~ 123}",
+    "Ein Edict, vermöge welchem der hiesigen Bür„",
+    "gerschaff~~ts~~[?] von außwärtigen, so geistlich- als welt„",
+    "lichen Standes ~~Gelder~~ ohne Vorbewust",
+    "der Obrigkeit Gelder aufzunehmen und ihre",
+    "Gütter mit Schulden zu beschweren",
+    "ernstlich verbothen wird, quæ„",
+    "re in mundis Actis sub die 28. April",
+    "1755ten[?]",
+    "dieses Jahres.",
+    "Actum Conicii coram Sp(ecta)b(i)li M(a)g(ist)r(a)tu Consulari die 6. Maii A(nn)o 1755",
+    "In Sachen des E. Michael Krafft, alhiesigen Bürgern und Mitmeistern",
+    "des Wohlehrb. Gewercks der Tischer Klägern an einem und d.",
+    "Wohlehrb.[?] Gewerck~~s~~[?] der Tischer Bekl. am andern Theil, einer ~~[...]~~",
+    "durch[?] den[?] abwes.[?] ~~[...]~~ Apothecker[?] Gesell Sam. Glagau[?] ge„",
+    "schehenen ~~[...]~~ [...] ~~[...]~~ [...]",
+    "~~zehlung~~[?], als ob der Kläger dem E. Gabriel Johann, alhiesigem Fleischhauer",
+    "ein Geschlinge heimlicher weise entwendet hätte, betreffende, wird er„",
+    "kant. Dieweilen der gedachte E. Gabriel Johann als die Haupt-Person",
+    "dem Klägern nichts was unehrliches, nachzureden weiß, ohngeachtet",
+    "er gestehet muß, daß ihm der Kl. zwar das Geschlinge genom(m)en; iedennoch",
+    "hernachmahlen richtig bezahlet; ~~[...] noch[?] [...]~~ Uberdie„",
+    "ses aber von ~~[...]~~ Wohl[?]gebohr. Herrn Francisco Stupecki[?] schrifftlich„",
+    "eingezeuget worden, daß derselbe Actor nicht heimlich sondern mit Wißen deßelben",
+    "es genom(m)en, und ihn gebethen daß er es bey der Nachfrage",
+    "wer es genom(m)en hätte, entdecken möchte: Als wird derselbe",
+    "Kl. von ~~dem~~ ihm geschehenem Vorwurff vollkom(m)en frey v. loß„",
+    "gezählet. V.[?] R.[?] W.[?]"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie wszytej kartki z polskim zeznaniem (k. 122), bez tekstu. Po prawej (k. 123) u góry odsyłacz: edykt zakazujący mieszczanom zaciągania bez wiedzy zwierzchności pożyczek u obcych, duchownych i świeckich, i obciążania dóbr długami, jest w czystopisie akt pod 28 kwietnia 1755. Niżej brulion wyroku rady z 6 maja 1755: stolarz Michael Krafft zostaje uwolniony od zarzutu cechu stolarzy, jakoby potajemnie zabrał rzeźnikowi Gabrielowi Johannowi podroby (Geschlinge), bo Johann nic nieuczciwego mu nie zarzuca, a pisemne świadectwo Franciszka Stupeckiego[?] potwierdza, że wziął je jawnie.",
+ "osoby": [
+  [
+   "Michael Krafft",
+   "Michael Krafft",
+   "mieszczanin i mistrz cechu stolarzy, powód",
+   "Chojnice"
+  ],
+  [
+   "Sam. Glagau[?]",
+   "",
+   "czeladnik aptekarski (nieobecny), od którego wyszła pogłoska",
+   ""
+  ],
+  [
+   "Gabriel Johann",
+   "Gabriel Johann",
+   "rzeźnik, właściciel zabranych podrobów",
+   "Chojnice"
+  ],
+  [
+   "Francisco Stupecki[?]",
+   "",
+   "wystawca pisemnego świadectwa",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1755-04-28",
+  "1755-05-06"
+ ],
+ "uwagi": "Lewa strona to odwrocie małej kartki ze skanu 66 (k. 121/122): poza numerem 122 ołówkiem tylko kleks i słabe przebicie pisma, własnego tekstu nie ma. Prawa strona: u góry ołówkiem skreślone „57” i numer 123. Górny zapis (duże pismo) to odsyłacz do czystopisu („quære in mundis Actis”); „1755ten” dopisano tą samą ręką nad „dieses Jahres”, końcówka niepewna; w drugim wierszu skreślona końcówka słowa „gerschafft…” i w trzecim skreślone „Gelder”. Środek strony pusty, przekreślony dwiema ukośnymi kreskami pióra, z przebiciem pisma z odwrocia. Dolna część to gęsty brulion wyroku z wieloma skreśleniami i dopiskami tej samej ręki. Wiersz „durch … Sam. Glagau[?] ge„” jest dopisany nad wierszem (znak +) po słowie „einer”, a wiersz „schehenen …” wciśnięty między wiersze i w większości zamazany lub skreślony: nie dało się go odczytać (czystopis ma w tym miejscu „geschehene Außsprengung”); na początku następnego wiersza skreślona końcówka jak „zehlung” (zapewne „Erzehlung”). Na początku trzeciego wiersza wyroku słowo rozmazane (jak „Wohlehrb.”, czystopis ma „bemeldten”), pod „Gewerck” kropki. „muß” dopisano nad „gestehet”; „nicht heimlich sondern” dopisano nad wierszem po „Actor”; nad skreślonym słowem przed „gebohr.” dopisek, zapewne „Wohl”. Formuła końcowa to trzy litery ze skrótami, odczyt niepewny (czystopis: „C. D.”). Nazwiska: „Glagau” – pierwsza litera niepewna (G, B, F lub S; czystopis czytany jako „Blagau[?]”), imię skrócone „Sam.”; „Stupecki” – druga litera może być t albo ł (jak w podpisie na skanie 66); obu nie ujednolicono. Drugie spojrzenie (osobno, obie strony; powiększenia 5–9×): lewą sprawdzono pod kątem własnych zapisów (brak); po prawej potwierdzono „Michael Krafft”, dwukrotne „Gabriel Johann”, daty 28 kwietnia i 6 maja 1755, numer 123; poprawiono koniec wiersza na „iedennoch” (wcześniej „aber nach”), „er gestehet muß” (dopisek), „von ~~dem~~ ihm geschehenem”, a „Glagau” i „Stupecki” opatrzono [?]. Rozbieżności z czystopisem (47, skan 63): tam „Ehrb. Michael Krafft”, tu „E.”; tam „des bemeldten Gewercks der Tischer Beklagten”, tu skrót „Bekl.”; tam „Apothecker Gesellen Samue[l] Blagau[?]”, tu „Sam. Glagau[?]”; tam „der gedachte E. Johann”, tu „E. Gabriel Johann”; tam „ohngeachtet er gestehen muß … aber solches nachmahls richtig bezahlet”, tu „iedennoch hernachmahlen richtig bezahlet”; tam „von dem ihm gemachten Vorwurff”, tu „geschehenem”; tam pełny tekst edyktu (publikacja 3 maja 1755), tu tylko odsyłacz. Przysięgi wpisane w czystopisie po wyroku nie występują na tej stronie."
+}

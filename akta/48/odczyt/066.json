@@ -1,0 +1,51 @@
+{
+ "skan": 66,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2027-01-01"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "polski, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "120",
+   "tekst": [
+    "{120}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "121",
+   "tekst": [
+    "{121}",
+    "{Zeznaię to com widział że Pan Kraft stolarz wziął}",
+    "{osierdzie, ymowieł mi, Ja biorę to osierdzie iezeliby}",
+    "{się Gospodarsz pytał to wm Pan powiec Że Ja wziąłem}",
+    "Exhibit. d. 6. Maii, a. 1755.",
+    "{F[?] Stupecki[?] mpp}"
+   ]
+  }
+ ],
+ "streszczenie": "Po lewej odwrocie luźnej kartki z rachunkiem (k. 120), bez tekstu. Po prawej wszyta kartka (k. 121) z pisemnym zeznaniem po polsku: podpisany widział, jak stolarz Kraft wziął osierdzie i powiedział mu, że je bierze, a gdyby gospodarz pytał, ma mu powiedzieć, że to on wziął. Dopisek kancelarii: okazano 6 maja 1755 (sprawa Michaela Kraffta przeciw cechowi stolarzy).",
+ "osoby": [
+  [
+   "Pan Kraft stolarz",
+   "Michael Krafft",
+   "stolarz, o którym mowa w zeznaniu (powód w sprawie przeciw cechowi stolarzy)",
+   "Chojnice"
+  ],
+  [
+   "F[?] Stupecki[?] mpp",
+   "",
+   "wystawca i podpisany pod zeznaniem",
+   ""
+  ]
+ ],
+ "miejsca": [],
+ "daty": [
+  "1755-05-06"
+ ],
+ "uwagi": "Lewa strona to odwrocie luźnej kartki ze skanu 65 (k. 119/120): poza numerem 120 ołówkiem jest tylko przebijające pismo z drugiej strony i kleksy, własnego tekstu nie widać. Prawa strona: mała kartka, numer 121 ołówkiem. Trzy wiersze zeznania i podpis są pisane obcą ręką (autograf wystawcy), dlatego ujęto je w nawiasy klamrowe; wiersz „Exhibit. d. 6. Maii, a. 1755.” dopisała ręka kancelarii. Nad pierwszym wierszem pośrodku mały znak (jak „d” z zawijasem, zapewne inwokacja), nieoddany; pod trzecim wierszem duży kleks; pod podpisem zawijas z kresek. Litera „z” w „że”, „wziął”, „wziąłem” ma kreskę w środku (jak ž), oddano ją jako z/ż według sensu; „wm Pan” to skrót grzecznościowy (waszmość). Nazwisko podpisanego: druga litera ma poprzeczkę i może być t albo ł („Stupecki” lub „Słupecki”), inicjał imienia jak F; zostawiono [?] i nie ujednolicono. Drugie spojrzenie (osobno, obie strony; powiększenia 5–6×): lewą stronę sprawdzono pod kątem własnych zapisów (jest tylko przebicie); po prawej poprawiono „włiął” na „wziął” i „um Pan” na „wm Pan”, potwierdzono „Kraft”, datę 6 maja 1755 i numer 121. Porównanie z czystopisem (47, skan 63, wyrok z 6 V 1755 Krafft przeciw cechowi stolarzy): tam mowa o pisemnym świadectwie „Wohlgebohr. Herrn Francisco Stupecki[?]” i o „Geschlinge”, tu to właśnie świadectwo po polsku („osierdzie”); tam „Krafft”, tu „Kraft”; samej kartki w czystopisie nie przepisano."
+}
