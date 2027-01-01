@@ -1,0 +1,171 @@
+{
+ "skan": 150,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2027-01-01"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "288",
+   "tekst": [
+    "{288}",
+    "Actum Conicii coram Sp(ecta)b(i)li Mag(ist)r(a)tu Consulari d. 1762 d. 16ten Martii",
+    "Erscheinet persönl. die Ehrsame Cath. Rosina des Ehrs. Jac. Berg gewesenen",
+    "hiesigen Vorstädters nachgelaßene Wittibe in persönl.",
+    "beistande des H. George Draheim hiesigen Vorstädters",
+    "und verlautbahret sana etc. Welchergestallt sie",
+    "eine Halbe Hufe Landes, deßen andere",
+    "Hellfte der jetzige Käufer besitzt, so",
+    "im Windmühlschen[?] ~~lieget~~ zwischen H. Isberner",
+    "und Schön[?] im Müskendorfsch. zwischen",
+    "George Draheim und ~~Mich~~ Coserau, im Schön-",
+    "in allen 3 Feldern aus[?] ~~[...]~~ [...] Bet[?]",
+    "feldschen ~~und~~ zwischen Chr. Reich.[?] Pet.[?] in denen",
+    "erwehnten [...] cum etc. für die Sume",
+    "der 250 fl. pr.[?] [...] an den Ehrsam George Benwitz",
+    "verkaufft habe; dafür solchen selbiges erb und",
+    "eigenthümlich überträgt übergiebt und gerichtl.",
+    "zuschreiben läst, wobey sie ihm über die baare",
+    "Empfang der KaufSume, welche ~~[...]~~ sie zur Auszahlung",
+    "ihrer ~~Schul~~ Gläubiger anwendet[?] will, in optima",
+    "iuris forma qvietiret, stellet nochmals [...]",
+    "und hat Evictionem versprochen R. d. etc.",
+    "Sub Eodem",
+    "Erscheinet dieselbe Comparentin, ~~[...]~~ obige[?]",
+    "Actr.[?] an einem und der H. George Benwitz [...]",
+    "Contr.[?] am andern Theil und verlautbahren"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "289",
+   "tekst": [
+    "{~~134~~ 289}",
+    "beide[?] welchergestalt sie unter sich folgenden",
+    "ArrendeContract eingegangen, welchen sie zu mehrerer",
+    "Festhaltung gerichtlich verschreiben und bestättigen",
+    "laßen wollen. Krafft deßelben übergiebet",
+    "die Wittibe Bergsche ihren aus der hiesigen",
+    "Vorstadt belegenen Bauer Hoff mit einer Hufe",
+    "Landes so im Windmühlschen Felde zwischen H. + H. Hoffmansch.[?] ~~Isberner~~[?] u.",
+    "Schönen[?] im Müskendorfschen zwischen George Draheim",
+    "und Michael Coserau im Schönfeldschen aber zwischen",
+    "Christian Reichau u. Peter Bettin ihren Hufen beleg.",
+    "wie auch die zu dem Hofe belegene Scheune, an den",
+    "gedachten H. George Benwitz auf 6 nacheinander folgende",
+    "Jahre zur Arrende, derselbe [...] zu nutzen u.",
+    "zu gebrauchen dagegen ist selbiger Pachter ver-",
+    "bunden, derselben jährlich acht 8 rth Arrende",
+    "zu zahlen, und es würde[?] ~~[...]~~ die dreyjährige Arrend.",
+    "mit 24 rth ~~von~~ ihr sogleich voraus erlegt werd.",
+    "hievon behält ~~sich~~ aber Verpachterin das Wohnhaus[?]",
+    "und den Garten ~~[...]~~ für sich und zu ihrem Nutzen sich bevor. der H.",
+    "+ der jetzige Pächt.[?] derselben aus[?] [...]",
+    "G. Benwitz wird hievon verbunden seyn jährlich 4 Mor-",
+    "gen auf gedachter Hufe zu Misten, und den Scheun",
+    "nach Vermögen zu decken und zu beßern,",
+    "jedoch wird ihm das jenige ~~[...]~~ ~~was~~ er, an Holtzwerck",
+    "beßern wird, demselben angerechnet freygelaßen",
+    "etc. R. d. etc."
+   ]
+  }
+ ],
+ "streszczenie": "Brudnopis protokołu rady. 16 marca 1762: Catharina Rosina, wdowa po przedmieszczaninie Jacobie Bergu, w asyście George Draheima zeznaje, że pół włóki ziemi (druga połowa należy już do kupującego), leżące w trzech polach, sprzedała za 250 fl. George Benwitzowi, przenosi je na niego, kwituje zapłatę (pieniądze przeznacza na spłatę wierzycieli) i przyrzeka ewikcję. Pod tą samą datą: wdowa Bergowa i George Benwitz zapisują sądownie umowę dzierżawy: wdowa oddaje mu na 6 lat swoje gospodarstwo na przedmieściu z włóką ziemi i stodołą za 8 talarów rocznie, z czego czynsz za trzy lata (24 talary) płatny z góry; zatrzymuje dla siebie dom mieszkalny i ogród; dzierżawca ma co roku nawozić 4 morgi i w miarę możności kryć i naprawiać stodołę.",
+ "osoby": [
+  [
+   "Cath. Rosina",
+   "Catharina Rosina Berg",
+   "wdowa po Jacobie Bergu, sprzedająca pół włóki i wydzierżawiająca gospodarstwo",
+   "Chojnice"
+  ],
+  [
+   "Wittibe Bergsche",
+   "Catharina Rosina Berg",
+   "wdowa, wydzierżawiająca",
+   "Chojnice"
+  ],
+  [
+   "Jac. Berg",
+   "Jacob Berg",
+   "zmarły przedmieszczanin, mąż Cathariny Rosiny",
+   "Chojnice"
+  ],
+  [
+   "George Draheim",
+   "George Draheim",
+   "przedmieszczanin, asystent wdowy; sąsiad pola",
+   "Chojnice"
+  ],
+  [
+   "Isberner",
+   "",
+   "sąsiad pola",
+   ""
+  ],
+  [
+   "Schön[?]",
+   "",
+   "sąsiad pola",
+   ""
+  ],
+  [
+   "Schönen[?]",
+   "",
+   "sąsiad pola",
+   ""
+  ],
+  [
+   "Hoffmansch.[?]",
+   "",
+   "sąsiad pola (dopisek)",
+   ""
+  ],
+  [
+   "Coserau",
+   "Michael Koserau",
+   "sąsiad pola",
+   ""
+  ],
+  [
+   "Michael Coserau",
+   "Michael Koserau",
+   "sąsiad pola",
+   ""
+  ],
+  [
+   "Chr. Reich.[?]",
+   "",
+   "sąsiad pola w polu Schönfeldzkim",
+   ""
+  ],
+  [
+   "Christian Reichau",
+   "Christian Reichau",
+   "sąsiad pola w polu Schönfeldzkim",
+   ""
+  ],
+  [
+   "Peter Bettin",
+   "Peter Bettin",
+   "sąsiad pola w polu Schönfeldzkim",
+   ""
+  ],
+  [
+   "George Benwitz",
+   "George Benwitz",
+   "przedmieszczanin, kupujący pół włóki i dzierżawca gospodarstwa",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1762-03-16"
+ ],
+ "uwagi": "Brudnopis pisany pospiesznie, z licznymi skreśleniami i dopiskami tej samej ręki. Wpis z 16 III 1762 jest dalszym ciągiem sprawy ze skanu 149 (prawo bliższości Benwitza). Strona lewa: w nagłówku data podana jako „d. 1762 d. 16ten Martii”; wiersz „in allen 3 Feldern…” jest dopiskiem między wierszami, odczytanym częściowo; opis położenia w polach skrócony i mało czytelny, nazwy pól to pole wiatraczne (Windmühlsches, na lewej stronie niepewne), Müskendorfskie i Schönfeldzkie; „acht” na prawej stronie dopisane nad „8 rth”. Strona prawa: numer karty ołówkiem 289, przed nim skreślony starszy numer 134; „H. Hoffmansch.[?]” dopisane nad wierszem ze znakiem +, pod nim zapewne skreślone „Isberner”; wiersz „+ der jetzige Pächt.[?]…” jest dopiskiem między wierszami. Kwoty: 250 fl., 8 rth rocznie, 24 rth z góry. Czystopisu dla 1762 r. brak (jednostka 47 kończy się na 1760), więc bez porównania."
+}
