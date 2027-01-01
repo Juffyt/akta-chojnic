@@ -1,0 +1,636 @@
+{
+ "skan": 136,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2027-01-01"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "260",
+   "tekst": [
+    "{260}",
+    "Dem H(errn) Johann Selke - - Dem H(errn) Joh. Jul. Paull Ribbe",
+    "Johann Michael Ehlert.",
+    "Samuel Pfeffer.",
+    "Jacob Klüwer.",
+    "Christian Fridrich Tischendorf.",
+    "Carl Schlake.",
+    "Benjamin Prange.",
+    "Esaias Hasemann.",
+    "Johann Christian Teichmann",
+    "Samuel Beyer.",
+    "Johann Conrad Beck.",
+    "Gottfried Schlurek[?]",
+    "Christian Gottlieb Märtens.",
+    "Johann Hutt.",
+    "Salamon Gilczewski.",
+    "Ephraim Fleischhauer.",
+    "Friedrich Kaschke",
+    "Andreas Szybilla",
+    "Christian Fridrich Guttjahr.",
+    "Johann Friedrich Schaffer.",
+    "Oloff Dahlstrom",
+    "Peter Hasemann[?]",
+    "Johann Grave.",
+    "Gottfried During[?].",
+    "Friedrich Wobermin.",
+    "Samuel Zimmer.",
+    "Matthaeus Fleischhauer.",
+    "David Goetze.",
+    "George Daniel Schoenig.",
+    "David Zimmermann.",
+    "Johann Gottfried Heydenreich",
+    "Johann Erdmann Mentzel",
+    "Ernst Erdtmann Klabe",
+    "Christian David Liebenau",
+    "Verwittibte Frau Hylleyn[?]",
+    "Johann Dietrich Paßmann",
+    "Johann Christ. Biereichel.",
+    "Wittibe Goetzin.",
+    "Wittibe Bernhardtin",
+    "Frau Wittibe Biberin",
+    "Carl Fridrich Mozanski",
+    "Michael Hoffmann",
+    "Philipp Hoffmann."
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "261",
+   "tekst": [
+    "{~~[...]~~ 261}",
+    "H(err) Johann Julius Paull Ribbe",
+    "Gabriel Johann",
+    "Wittibe Zachertin",
+    "Frau Wittibe Kohlsen[?]",
+    "Johann Michael Weller.",
+    "Hermann Beyer",
+    "Frau Wittibe Sytzin[?]",
+    "Fridrich Achterberg.",
+    "Christian Hutt.",
+    "Wittibe Hennigin",
+    "Wittibe Starbuschin",
+    "Wittibe Roemerin Fr. Pechbrenerin",
+    "Wittibe Klattin. Fr. Tischlerin",
+    "Wittibe Lutzinderin[?] + Fr. Huttin.",
+    "++ Carl Falk.",
+    "Johann Brukert.",
+    "Balthasar Fix.",
+    "Daniel Hasemann.",
+    "Johann Färber[?]",
+    "David Engel",
+    "H(err) Johann Fridrich Felsch",
+    "H(err) Christian Leinert",
+    "H(err) Michael Johann Simson",
+    "H(err) Andreas Peter Pundt[?]",
+    "H(err) Paull Senff",
+    "H(err) Johann Laurentius Gaede[?]",
+    "H(err) Christoph Splittgarbe.",
+    "H(err) David Vilhelm Schoenig.",
+    "H(err) Jeremias Lesse",
+    "H(err) Martin Bennwitz",
+    "H(err) Fridrich Achterberg.",
+    "H(err) Elias Korn",
+    "H(err) Christoph Hennig Nabershausen",
+    "H(err) Johann George Ewerbeck",
+    "H(err) Esaias Senff.",
+    "H(err) George Lesse",
+    "H(err) Michael Kuppisch[?]",
+    "H(err) Joannes Albertus Klewert",
+    "H(err) Johann Mathias Lesse",
+    "H(err) Isaac Gottfried Goedtke",
+    "H(err) Simon Gottfried Pahnke[?]."
+   ]
+  }
+ ],
+ "streszczenie": "Dalszy ciąg listy głosów oddanych 20 lipca 1761 r. przy wyborze pastora secundariusa: na obu stronach wszystkie nazwiska (mieszczanie, wdowy, na końcu ławnicy i rajcy z burmistrzami) stoją w kolumnie Johanna Juliusa Paulla Ribbego, kolumna Johanna Selkego na lewej stronie jest pusta.",
+ "osoby": [
+  [
+   "Johann Selke",
+   "Johann Selke",
+   "kandydat na pastora secundariusa (nagłówek pustej kolumny)",
+   "Gdańsk"
+  ],
+  [
+   "Johann Julius Paull Ribbe",
+   "Johann Julius Paull Ribbe",
+   "kandydat na pastora secundariusa, wybrany",
+   "Gdańsk"
+  ],
+  [
+   "Johann Michael Ehlert",
+   "Johann Michael Ehlert",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Samuel Pfeffer",
+   "Samuel Pfeffer",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Jacob Klüwer",
+   "Jacob Klüwer",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Christian Fridrich Tischendorf",
+   "Christian Fridrich Tischendorff",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Carl Schlake",
+   "Carl Ludwig Bernhard Schlake",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Benjamin Prange",
+   "Benjamin Prange",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Esaias Hasemann",
+   "Esaias Haseman",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Johann Christian Teichmann",
+   "Joann Christian Teichman",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Samuel Beyer",
+   "Samuel Beyer",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Johann Conrad Beck",
+   "Johann Conrad Beck",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Gottfried Schlurek[?]",
+   "",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Christian Gottlieb Märtens",
+   "Christian Gottlieb Märtens",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Johann Hutt",
+   "Johann Hutt",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Salamon Gilczewski",
+   "Peter Salamon Gilczewski",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Ephraim Fleischhauer",
+   "Ephraim Fleischhauer",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Kaschke",
+   "Friedrich Kaschke",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Andreas Szybilla",
+   "Andreas Szybylla",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Christian Fridrich Guttjahr",
+   "Friedrich Guttjahr",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Johann Friedrich Schaffer",
+   "Johann Friedrich Schaffer",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Oloff Dahlstrom",
+   "Olof Dahlstrom",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Peter Hasemann[?]",
+   "",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Johann Grave",
+   "Joann Grave",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Gottfried During[?]",
+   "",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Friedrich Wobermin",
+   "Friederich Wobermin",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Samuel Zimmer",
+   "Samuel Zimmer",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Matthaeus Fleischhauer",
+   "Matthias Fleischhauer",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "David Goetze",
+   "David Goetze",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "George Daniel Schoenig",
+   "George Daniel Schönig",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "David Zimmermann",
+   "David Zimmerman",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Johann Gottfried Heydenreich",
+   "Joann Gottfried Heydenreich",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Johann Erdmann Mentzel",
+   "Johann Ertmann Mentzel",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Ernst Erdtmann Klabe",
+   "Ernst Erdtmann Klabe",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Christian David Liebenau",
+   "Christian David Liebenau",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Verwittibte Frau Hylleyn[?]",
+   "",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Johann Dietrich Paßmann",
+   "Johann Dietrich Paßmann",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Johann Christ. Biereichel",
+   "Biereichel",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Wittibe Goetzin",
+   "Goetzin",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Wittibe Bernhardtin",
+   "Bernhardtin",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Frau Wittibe Biberin",
+   "Biberin",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Carl Fridrich Mozanski",
+   "Carl Fridrich Mozanski",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Michael Hoffmann",
+   "Michael Hoffmann",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Philipp Hoffmann",
+   "Philipp Hoffmann",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Gabriel Johann",
+   "Gabriel Johann",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Wittibe Zachertin",
+   "Zachertin",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Frau Wittibe Kohlsen[?]",
+   "",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Johann Michael Weller",
+   "Johann Michael Weller",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Hermann Beyer",
+   "Herrmann Claudius Beyer",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Frau Wittibe Sytzin[?]",
+   "",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Fridrich Achterberg",
+   "Friederich Achterberg",
+   "wyborca pastora (głos na Ribbego) (nazwisko stoi na liście dwa razy: bez tytułu i z tytułem „H.”)",
+   "Chojnice"
+  ],
+  [
+   "Christian Hutt",
+   "Christian Hutt",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Wittibe Hennigin",
+   "Hennigin",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Wittibe Starbuschin",
+   "Starbuschin",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Wittibe Roemerin",
+   "Roemerin",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Fr. Pechbrenerin",
+   "Pechbrennerin",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Wittibe Klattin",
+   "Klattin",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Fr. Tischlerin",
+   "Tischlerin",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Wittibe Lutzinderin[?]",
+   "",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Fr. Huttin",
+   "Huttin",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Carl Falk",
+   "Carl Falk",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Johann Brukert",
+   "Johann Brukert",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Balthasar Fix",
+   "Balthasar Fix",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Daniel Hasemann",
+   "Daniel Hasemann",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Johann Färber[?]",
+   "",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "David Engel",
+   "David Engel",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Johann Fridrich Felsch",
+   "Joann Friederich Felsch",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Christian Leinert",
+   "Christian Leinert",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Michael Johann Simson",
+   "Michael Joannes Simson",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Andreas Peter Pundt[?]",
+   "",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Paull Senff",
+   "Paul Senff",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Johann Laurentius Gaede[?]",
+   "",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Christoph Splittgarbe",
+   "Christoph Splittgarbe",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "David Vilhelm Schoenig",
+   "David Wilhelm Schönig",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Jeremias Lesse",
+   "Jeremias Lesse",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Martin Bennwitz",
+   "Martin Benwitz",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Elias Korn",
+   "Elias Korn",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Christoph Hennig Nabershausen",
+   "Christoph Hennig Nabershausen",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Johann George Ewerbeck",
+   "Joann George Ewerbeck",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Esaias Senff",
+   "Esaias Senff",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "George Lesse",
+   "George Lesse",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Michael Kuppisch[?]",
+   "",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Joannes Albertus Klewert",
+   "Johann Albert Klevert",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Johann Mathias Lesse",
+   "Johann Mathias Lesse",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Isaac Gottfried Goedtke",
+   "Isaac Gottfried Goedtke",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ],
+  [
+   "Simon Gottfried Pahnke[?]",
+   "",
+   "wyborca pastora (głos na Ribbego)",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice"
+ ],
+ "daty": [
+  "1761-07-20"
+ ],
+ "uwagi": "Lista nazwisk, po jednym w wierszu, nazwiska pismem łacińskim. Na lewej stronie nagłówki dwóch kolumn, ale kolumna Selkego jest pusta: wszystkie nazwiska stoją pod Ribbem. Data głosowania (20 lipca 1761) pochodzi ze skanu 135. Na prawej stronie obok ołówkowej liczby 261 mała, skreślona i nieczytelna starsza liczba. Trzy nazwiska dopisane z prawej strony obok listy („Fr. Pechbrenerin”, „Fr. Tischlerin”, „+ Fr. Huttin”), „++ Carl Falk” dopisany w osobnym wierszu ze znakiem odsyłacza. Niepewne nazwiska: „Schlurek” (litery poprawiane), „Peter Hasemann” (nazwisko kurrentą, zatarte), „During” (pierwsza litera zalana), „Hylleyn”, „Kohlsen” (albo Kohlsin), „Sytzin”, „Lutzinderin” (kleks), „Färber” (nadpisane), „Pundt” (pierwsza litera P albo S; może ta sama osoba co ławnik „Andreas Sust[?]” ze skanu 133), „Gaede”, „Kuppisch”, „Pahnke”. „Johann Christ. Biereichel”: imię skrócone, nie zrównano z Joannem Carlem Biereichelem z wcześniejszych skanów. „Carl Schlake” zrównany z Carlem Ludwigiem Bernhardem Schlakem, „Hermann Beyer” z Herrmannem Claudiusem Beyerem, „Salamon Gilczewski” z Peterem Salamonem Gilczewskim: to przypuszczenia z samego nazwiska. Wpis z 1761 r.: czystopis w jednostce 47 kończy się na 1760 r., więc nie było z czym porównać."
+}
