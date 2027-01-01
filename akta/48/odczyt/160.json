@@ -1,0 +1,141 @@
+{
+ "skan": 160,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2027-01-01"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "308",
+   "tekst": [
+    "{308}",
+    "6) Ob er nicht gemeldet daß er unterm Kanitzschen",
+    "Infanterie Regiment gestanden?",
+    "7, Ob er jetzt würklich eine andere Frau geheurathet.?",
+    "8) Wie die Frau mit Namen heiße?",
+    "9) wo er mit derselben wohne",
+    "10) Welcher Priester ~~ihn~~ sie, und in welcher Kirche ehe-",
+    "lich copulirt habe?",
+    "Responsorum[?] Testis ad Articulos",
+    "præcedentes.",
+    "Ad 1) Er habe Johann Jacob geheißen, wie aus einem",
+    "eigenhändigen briefe den er aus Zempelburg an Zeugen",
+    "geschrieben zu ersehen sey[?].",
+    "Ad 2) Ja er habe gesagt daß er aus Riga",
+    "gebürtig sey, Wo er aber ausgelernet",
+    "habe er nicht erwähnet.",
+    "Ad 3, Ja er habe gestottert.",
+    "Ad 4, Nescit weil er ihn darum nicht gefraget",
+    "Ad 5, Nescit",
+    "Ad 6) Nescit. ~~er habe nichts davon erwehnet.~~",
+    "Er hätte aber ~~gesagt~~ erwehnet daß er 19 Jahre",
+    "Ihro Majestät dem Könige von Preußen unter dem",
+    "~~jetzigen~~ H.[?] General v. Malachowski Excellentz ge-",
+    "dienet, und in berlin von den Rußisch",
+    "Kaiserl. Trouppen gefangen worden,"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "309",
+   "tekst": [
+    "{309}",
+    "Ad 7mum Ja er habe eine Frau geheurathet.",
+    "Ad 8. ~~Dieselbe~~[?] ~~heiße~~[?] Anna Maria ~~geheißen~~[?] und sie sey",
+    "eine Tochter des Durings eines bürgers und Zimmer",
+    "manns in der großpolnischen adelichen Stadt",
+    "Zempelburg",
+    "Ad 9. Sie wohnen in Lobsentz einer gleichfals adelichen",
+    "großpolnischen Stadt.",
+    "Ad 10 der Probst in Zempelburg habe sie in der",
+    "Pfarrkirche getrauet.",
+    "Derselbige Zeuge saget noch ferner aus daß ge-",
+    "dachter Johann Jacob Becker erwehnet,",
+    "daß er + nach seiner Gefangennehmung[?] + in Berlin ~~da er unter den gelben Husaren~~",
+    "~~gewesen von denen Rußen gefangen worden~~",
+    "~~[...]~~ bey einem rußischen Obristen Dienste",
+    "genommen, dem er aber in Dantzig entlaufen",
+    "und daselbst bey denen barmhertzigen brüdern",
+    "verstecket worden, endlich aber von dem Buchbin-",
+    "der Stroellau[?], nach Conitz zu dem Zeugen recom-",
+    "mendiret ist ~~worden~~ nachdem er ~~aber~~ von hier ~~[...]~~ [...] gegangen[?] [...]",
+    "~~aber [...]~~",
+    "sey er unter des H. Graf Dobulicki[?] Trouppen Husar geworden, und habe",
+    "~~[...]~~",
+    "nachgehends obige[?] Heurath getroffen.",
+    "Hæc prælecta et[?] [...] ~~[...]~~ [...]",
+    "rectis[?] demissus.",
+    "A. D. F. 1763.",
+    "Wir Bürgermeistere und Raht Königl.",
+    "Stadt Conitz in Preußen thun kund und zeugen"
+   ]
+  }
+ ],
+ "streszczenie": "Ciąg dalszy przesłuchania świadka (introligatora Daniela Davida Goetzego) z 30 października 1762 na wniosek Anny Marii Schmitt zamężnej Becker: artykuły dowodowe 6–10 (służba w pułku piechoty Kanitza, nowe małżeństwo, imię żony, miejsce zamieszkania, kto i gdzie ich zaślubił) oraz odpowiedzi świadka na artykuły 1–10. Czeladnik nazywał się Johann Jacob Becker, mówił, że pochodzi z Rygi, jąkał się, służył 19 lat królowi pruskiemu pod generałem Malachowskim i został w Berlinie wzięty do niewoli przez wojska rosyjskie; ożenił się z Anną Marią, córką mieszczanina i cieśli Duringa z Zempelburga, mieszkają w Lobsentz, ślubu udzielił proboszcz w Zempelburgu; po ucieczce od rosyjskiego pułkownika w Gdańsku ukrywał się u bonifratrów i został polecony świadkowi do Chojnic. Na końcu początek nowego wpisu z nagłówkiem roku 1763: „Wir Bürgermeistere und Raht…”.",
+ "osoby": [
+  [
+   "Kanitz",
+   "",
+   "dowódca pułku piechoty (pułk „Kanitzschen”)",
+   ""
+  ],
+  [
+   "Johann Jacob",
+   "Johann Jacob Becker",
+   "czeladnik introligatorski, o którym zeznaje świadek",
+   ""
+  ],
+  [
+   "Johann Jacob Becker",
+   "Johann Jacob Becker",
+   "czeladnik introligatorski, o którym zeznaje świadek",
+   ""
+  ],
+  [
+   "General v. Malachowski",
+   "Malachowski",
+   "generał pruski",
+   ""
+  ],
+  [
+   "Anna Maria",
+   "",
+   "druga żona Beckera, córka Duringa",
+   "Zempelburg"
+  ],
+  [
+   "Durings",
+   "During",
+   "mieszczanin i cieśla, ojciec Anny Marii",
+   "Zempelburg"
+  ],
+  [
+   "Stroellau[?]",
+   "",
+   "introligator, który polecił Beckera świadkowi",
+   ""
+  ],
+  [
+   "Graf Dobulicki[?]",
+   "",
+   "hrabia, dowódca oddziału huzarów",
+   ""
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Ryga",
+  "Berlin",
+  "Gdańsk",
+  "Sępólno Krajeńskie",
+  "Łobżenica"
+ ],
+ "daty": [
+  "1763"
+ ],
+ "uwagi": "Brudnopis, ta sama pospieszna ręka co na skanie 159; wpis (artykuły dowodowe i zeznanie świadka z 30 X 1762) przechodzi ze skanu 159, a nowy wpis z nagłówkiem „A. D. F. 1763.” przechodzi na skan 161. Czystopisu dla lat 1762–1763 nie ma, więc bez porównania. Strona lewa: przy art. 6 litera „z” w „Kanitzschen” dopisana pod wierszem; „sie” nad skreślonym „ihn”; „Testis” dopisane nad wierszem w nawiasie; imiona „Jacob” (obie strony) wpisane grubym piórem w zostawione miejsce lub na wcześniejszym słowie; w Ad 1 słowa od „wie aus einem” do „zu ersehen sey” dopisane drobno między wierszami; słowo „weil” w Ad 4 zakreślone i połączone klamrą z Ad 5 i Ad 6 (odnosi się do wszystkich trzech); „erwehnet” nad skreślonym „gesagt”; „Ihro Majestät” dopisane na marginesie przed „dem Könige”; „Excellentz” dopisane nad wierszem, pod nim kreska i „ge-”; skreślone słowo przed „General” czytane jako „jetzigen”, po nim niepewny skrót. Strona prawa: obok numeru 309 skreślony ołówkowy numer; początek Ad 8 mocno przekreślony; wstawka ze znakami + „nach seiner Gefangennehmung” nad wierszem; końcowe wiersze zeznania gęsto poprawiane, z dopiskami między wierszami i skreśleniami, częściowo nieczytelne (po „von hier”, formuła końcowa „Hæc prælecta …”). Nazwiska niepewne: introligator „Stroellau” (może „Stroelau”; poprawione przy drugim spojrzeniu) i hrabia „Dobulicki” (może „Dotulicki”). Zempelburg to Sępólno Krajeńskie, Lobsentz to Łobżenica. Data roczna 1763 z nagłówka nowego wpisu; dzień zeznania (30 X 1762) jest na skanie 159."
+}

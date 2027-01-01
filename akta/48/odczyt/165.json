@@ -1,0 +1,121 @@
+{
+ "skan": 165,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2027-01-01"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki, łacina",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "318",
+   "tekst": [
+    "{318}",
+    "Hundert Vier Floren 104 fl.[?] an den",
+    "Arbeitsamen Jacob Lantz[?] hiesigen Tagelöner[?]",
+    "verkaufft haben dafür sie ihm selbiges erb",
+    "und eigenthümlich übertragen u. dabey sie den",
+    "Käufer über den baaren Empfang von",
+    "54 fl. [...] in optima iuris forma qviet.",
+    "und sich[?] in Ansehung[?] deßen aller Nachmahnung entsag.",
+    "und da er[?] ~~[...]~~ gelobet in Ansehung der",
+    "restirenden 50 fl. vor den Waysen Kasten[?]",
+    "~~[...]~~ dem Unmündigen Heinr. Dav. Mentzel eine ge-",
+    "richtliche Hypothec zu setzen, So versprechen",
+    "sie ihn in Ansehung deßen stets zu evin-",
+    "ciren A. D. F. V.",
+    "Wir B. und R. Königl. Stadt Conitz urkunden und",
+    "bekennen Hiemit und krafft dieses daß der",
+    "H. Samuel Pfeffer hiesiger bürger Kauf und Handelsmann",
+    "uns gebührend vorgetragen, Wie seiner Ehegattin der",
+    "E.[?] Frauen Rosina Elisabeth Mettnerin nach dem Tode",
+    "des H. Benjamin Mettner bürger und Apothekers in Dantzig",
+    "eine Erbschafft zugefallen, dieselbe Erbschafft ihnen",
+    "auch nach vorgewiesener Sibbschafft zuerkannt worden,",
+    "er aber zu dem würklichen Empfang derselben, ohne",
+    "genugsame bürgschafft vor Nachmahnung nicht gelangen",
+    "könne, und dahero bittlich ersuchet wir mochten in",
+    "Ansehung deßen die verlangte Caution über ~~[...]~~ uns[?] nehmen[?]",
+    "und ihm zu Erhaltung solcher Erbschafft dadurch beforderlich seyn"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "319",
+   "tekst": [
+    "{319}",
+    "{149}",
+    "Wenn uns nun bekannt daß obgemelter Affectant bey uns",
+    "hinlänglich angeseßen: als stellen wir E. Hochedl. Raht",
+    "obgemelter Stadt Dantzig, wegen der daselbst befindlichen",
+    "Verlaßenschafft des seel. H. Benjamin Mettnern, so hoch",
+    "sich dieselbe immer erstrecken mag hiedurch vollkommene",
+    "Bürgschafft, und caviren deßwegen hiemit in consveta",
+    "et optima Juris forma, so wohl vor alle Nachmahnung",
+    "wegen dieser Erbschafft, als auch vor allen daraus ent-",
+    "stehenden besorglichen Schaden: so wie uns Affectant mit[?]",
+    "allen seinen beweg- und unbeweglichen Güttern, die er",
+    "uns deßhalb zum gewißen ausdrücklichen Unterpfand setzet[?]",
+    "und zulängliche Gegen Caution gegeben. Da[?] wir zugleich er-[?]",
+    "suchen obbemeldtem H. Samuel Pfeffer in seinem Ansuchen",
+    "alle mögliche schleunige Hülffe wiederfahren zu laßen",
+    "und das de jure ihm competirende Erbgut ihm oder",
+    "seinem Bevollmächtigten verabzugeben und auszuliefern",
+    "wobey wir nicht allein über diese von uns geleistete bürgschafft",
+    "~~nicht~~ allein jederzeit feste zu halten, sondern auch die will-",
+    "fährige Dienstgefliß.[?] bey dergleichen und anderen Fällen zu",
+    "erwiedern versprechen. Urkundlich etc. So geschehen",
+    "Conitz den 31 ~~[...]~~ Januar ~~A(nn)o~~ 1763."
+   ]
+  }
+ ],
+ "streszczenie": "Brudnopis protokołu rady Chojnic. Zakończenie wpisu ze skanu 164: dom na Nowym Mieście sprzedano za 104 floreny wyrobnikowi Jacobowi Lantzowi (nazwisko niepewne); kupujący zapłacił 54 fl., a na pozostałe 50 fl. ma ustanowić sądową hipotekę dla małoletniego Heinricha Davida Mentzla. Następnie koncept poręczenia rady Chojnic dla rady Gdańska z 31 stycznia 1763: kupiec Samuel Pfeffer prosi o kaucję potrzebną do odbioru spadku, który przypadł jego żonie Rosinie Elisabeth z domu Mettner po gdańskim aptekarzu Benjaminie Mettnerze; rada ręczy za roszczenia i szkody, a Pfeffer daje w zastaw cały majątek.",
+ "osoby": [
+  [
+   "Jacob Lantz[?]",
+   "",
+   "wyrobnik, kupuje dom na Nowym Mieście",
+   "Chojnice"
+  ],
+  [
+   "Heinr. Dav. Mentzel",
+   "David Heinrich Mentzel",
+   "małoletni syn zmarłego Davida Heinricha Mentzla, wierzyciel hipoteczny",
+   "Chojnice"
+  ],
+  [
+   "Samuel Pfeffer",
+   "Samuel Pfeffer",
+   "mieszczanin i kupiec chojnicki, prosi o poręczenie",
+   "Chojnice"
+  ],
+  [
+   "Rosina Elisabeth Mettnerin",
+   "Rosina Elisabeth Pfeffer z domu Mettner",
+   "żona Samuela Pfeffera, spadkobierczyni",
+   "Chojnice"
+  ],
+  [
+   "Benjamin Mettner",
+   "Benjamin Mettner",
+   "zmarły mieszczanin i aptekarz, spadkodawca",
+   "Gdańsk"
+  ],
+  [
+   "Benjamin Mettnern",
+   "Benjamin Mettner",
+   "zmarły mieszczanin i aptekarz, spadkodawca",
+   "Gdańsk"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Gdańsk"
+ ],
+ "daty": [
+  "1763-01-31"
+ ],
+ "uwagi": "Brudnopis, ta sama pospieszna ręka co na skanach 163–164; czystopisu dla 1763 brak, więc nie ma porównania. Obok foliacji 319 ołówkiem przekreślony dawny numer 149. Lewa strona zaczyna się w środku wpisu ze skanu 164 (sprzedaż domu na Nowym Mieście, 27 stycznia 1763). Kwota ceny słownie „Hundert Vier Floren”, po niej liczba cyframi słabo czytelna (104 fl.?); zgadza się z rachunkiem 54 fl. zapłacone i 50 fl. pozostałe. Nazwisko kupującego napisane na poprawce (Lantz?, może Lartz lub dłuższe), zawód (Tagelöner?) niepewny. Wiersz „und sich in Ansehung deßen aller Nachmahnung entsag.” dopisany drobnym pismem między wierszami; w następnym wierszu skreślone słowo. Małoletni zapisany tu jako Heinr. Dav. Mentzel, na skanie 164 jako David Heinrich Mentzel, tak samo jak jego zmarły ojciec. W koncepcie poręczenia „uns” dopisane nad skreślonym słowem, „seyn” na marginesie; na prawej stronie skreślone „nicht” i „A(nn)o” oraz skreślony znak po „31”. Pod wpisem prawa strona pusta."
+}
