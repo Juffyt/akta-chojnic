@@ -1,0 +1,180 @@
+{
+ "skan": 139,
+ "czytal": {
+  "model": "claude-fable-5-2",
+  "dnia": "2027-01-01"
+ },
+ "sprawdzil": "",
+ "rodzaj": "tekst",
+ "jezyk": "niemiecki z łacińskimi formułami",
+ "strony": [
+  {
+   "strona": "lewa",
+   "karta": "266",
+   "tekst": [
+    "{266}"
+   ]
+  },
+  {
+   "strona": "prawa",
+   "karta": "267",
+   "tekst": [
+    "{~~124~~[?] 267}",
+    "Anno 1761. d(en) 27t(en) Augusti haben nachfolgende Personen ihr Bürgerrecht",
+    "gewonnen, den gewöhnlichen burgereÿd geleistet, das obergewehr aber, wie sonst",
+    "gewöhnlich gewesen, wegen der in Guarnison stehenden fremden Trouppen, nicht gelöset.",
+    "Joachim Matt[?] Einheimischer ein Fleischer",
+    "Samuel Kowalski von Flatau ein Kauff und Handels Mann",
+    "Gottlieb Kluver[?] Einheimischer ein Tuchmacher",
+    "Peter Berendt von Culm. ein Grobschmidt",
+    "Christian ~~Qvi[...]~~ Faust[?] von Breßlau. ein Mauer Meister",
+    "Wilhelm Hoffmann von Tempelburg ein Kürschner",
+    "George Paul Foerster von Schoeneck ein Leinweber 6 f",
+    "Martin Janke von Baldenburg ein Schuster 6 f",
+    "Christian Dittmar von Colberg ein Drechsler",
+    "Johann George Danneberg auß Zerbst[?] ~~von~~ Anhalt Zerbstschen[?] Handschumacher",
+    "Michael Seleske[?] von Bublitz ein Kleinschmidt",
+    "Fridrich Bork von marksch Fridland ein Schumacher",
+    "Gottfried Ewert von Dantzig ein Brauer[?]",
+    "Michael Kleinke[?] ein Einheimischer ein Grobschmidt.",
+    "Martin Fridrich Schmidt, von Hennigsdorff[?] ~~[...]~~ beÿ Berlin. Ein Stell- und Rade Macher.",
+    "Actum Conicii coram Sp(ecta)b(i)li Magistratu die 4 Sept. 1761.",
+    "Erscheinet persönlich der Ehrb. Gabriel Schmidt Burger und",
+    "Kupferschmidt in Tempelburg und verlautbaret, sich ge-",
+    "sund an Leib und Sinnen befindende. Welchergestalt er",
+    "sein in der hiesigen Schlochauschen Straße zwischen",
+    "S. T. H(er)rn Burgermeistern Johann Albertus Klevert",
+    "Hause und der Wittibe Roemerin wüsten Stelle bele-",
+    "genes Wohnhauß, so mit einer Braugerechtigkeit ver-",
+    "sehen in seinen uralten Gräntzen und Mahlen, freÿ",
+    "von allen Schulden c. o. p. an den S. T. Herrn"
+   ]
+  }
+ ],
+ "streszczenie": "27 sierpnia 1761 piętnaście osób przyjęło prawo miejskie i złożyło przysięgę, bez wykupu broni z powodu stacjonujących obcych wojsk. 4 września 1761 Gabriel Schmidt, kotlarz z Tempelburga, zeznaje sprzedaż domu z prawem warzenia piwa przy ulicy Człuchowskiej, między domem burmistrza Kleverta a pustym placem wdowy Roemer.",
+ "osoby": [
+  [
+   "Joachim Matt[?]",
+   "",
+   "nowy mieszczanin, rzeźnik",
+   "Chojnice"
+  ],
+  [
+   "Samuel Kowalski",
+   "Samuel Kowalski",
+   "nowy mieszczanin, kupiec",
+   "Flatau"
+  ],
+  [
+   "Gottlieb Kluver[?]",
+   "",
+   "nowy mieszczanin, sukiennik",
+   "Chojnice"
+  ],
+  [
+   "Peter Berendt",
+   "Peter Berendt",
+   "nowy mieszczanin, kowal",
+   "Culm"
+  ],
+  [
+   "Christian ~~Qvi[...]~~ Faust[?]",
+   "",
+   "nowy mieszczanin, mistrz murarski",
+   "Breßlau"
+  ],
+  [
+   "Wilhelm Hoffmann",
+   "Wilhelm Hoffmann",
+   "nowy mieszczanin, kuśnierz",
+   "Tempelburg"
+  ],
+  [
+   "George Paul Foerster",
+   "George Paul Foerster",
+   "nowy mieszczanin, tkacz płótna",
+   "Schoeneck"
+  ],
+  [
+   "Martin Janke",
+   "Martin Janke",
+   "nowy mieszczanin, szewc",
+   "Baldenburg"
+  ],
+  [
+   "Christian Dittmar",
+   "Christian Dittmar",
+   "nowy mieszczanin, tokarz",
+   "Colberg"
+  ],
+  [
+   "Johann George Danneberg",
+   "Johann George Danneberg",
+   "nowy mieszczanin, rękawicznik",
+   "Zerbst"
+  ],
+  [
+   "Michael Seleske[?]",
+   "",
+   "nowy mieszczanin, ślusarz",
+   "Bublitz"
+  ],
+  [
+   "Fridrich Bork",
+   "Fridrich Bork",
+   "nowy mieszczanin, szewc",
+   "Märkisch Friedland"
+  ],
+  [
+   "Gottfried Ewert",
+   "Gottfried Ewert",
+   "nowy mieszczanin",
+   "Dantzig"
+  ],
+  [
+   "Michael Kleinke[?]",
+   "",
+   "nowy mieszczanin, kowal",
+   "Chojnice"
+  ],
+  [
+   "Martin Fridrich Schmidt",
+   "Martin Fridrich Schmidt",
+   "nowy mieszczanin, stelmach i kołodziej",
+   "Hennigsdorf pod Berlinem"
+  ],
+  [
+   "Gabriel Schmidt",
+   "Gabriel Schmidt",
+   "mieszczanin i kotlarz, sprzedający",
+   "Tempelburg"
+  ],
+  [
+   "Johann Albertus Klevert",
+   "Johann Albert Klevert",
+   "burmistrz, sąsiad",
+   "Chojnice"
+  ],
+  [
+   "Roemerin",
+   "Roemer",
+   "wdowa, właścicielka pustego placu",
+   "Chojnice"
+  ]
+ ],
+ "miejsca": [
+  "Chojnice",
+  "Złotów",
+  "Chełmno",
+  "Wrocław",
+  "Czaplinek",
+  "Kołobrzeg",
+  "Gdańsk",
+  "Berlin"
+ ],
+ "daty": [
+  "1761-08-27",
+  "1761-09-04"
+ ],
+ "uwagi": "Ręka: pośpieszna kursywa brudnopisu protokołu rady (skreślenia, dopiski nad wierszem i na marginesie wpisane w miejscu, do którego należą), nazwiska często pismem łacińskim; paginacja ołówkiem, na stronach prawych przekreślona starsza foliacja. Czystopisu dla 1761 r. nie ma (jednostka 47 kończy się na 1760), więc odczyt nie był z niczym porównany. Strona lewa to pusta odwrotna strona wszytej kartki (s. 266). Przekreślony stary numer karty czytany jako 124[?]. Niepewne nazwiska nowych mieszczan: Matt[?], Kluver[?], Faust[?] (przed nim skreślony początek innego nazwiska), Seleske[?], Kleinke[?]; niepewne też „Zerbst[?]”, zawód „Brauer[?]” i „Hennigsdorff[?]” (dopisane nad skreślonym słowem). Kwoty 6 f przy Foersterze i Janke stoją na końcu wierszy. Wpis z 4 września (sprzedaż domu Schmidta Esaiasowi Senffowi) ciągnie się na skanie 140."
+}
