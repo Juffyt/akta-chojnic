@@ -43,6 +43,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 - [Wilkierz z 1755](dokumenty/1755-wilkierz.md): przepisy miasta, 47 artykułów, niemiecki i tłumaczenie.
 - [Opis Chojnic z 1789](dokumenty/1789-opis-chojnic-goldbeck.md), niemiecki i tłumaczenie.
 - [Przywileje i uchwały miasta, 1346–1499](dokumenty/1346-1499-przywileje-gengler.md): las, wiatraki, przebaczenie króla z 1466, „księga pamięci”.
+- [Szymon Grunau o Chojnicach](ksiazki/grunau/README.md): husyci, bitwa, rok 1466 i 1520, po niemiecku z tłumaczeniem.
 - [Jeniec spod Chojnic, pięć listów z 1454–1455](dokumenty/1454-1455-listy-o-jencu.md), łacina i tłumaczenie.
 - [Sąd graniczny w Chojnicach, 1525](dokumenty/1525-sad-graniczny.md), łacina i tłumaczenie.
 - [Ustawy sejmowe o Chojnicach, 1638–1667](dokumenty/1638-1667-ustawy-sejmowe.md).
