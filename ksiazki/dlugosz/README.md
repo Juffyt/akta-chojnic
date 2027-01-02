@@ -9,6 +9,7 @@ Trzy fragmenty z trzynastej księgi dziejów Polski Jana Długosza: bitwa pod Ch
 |---|---|
 | [1454-lacina.txt](1454-lacina.txt) | bitwa, oryginał |
 | [1454-tlumaczenie.md](1454-tlumaczenie.md) | bitwa, tłumaczenie |
+| [1454-1466-krotkie-wzmianki.md](1454-1466-krotkie-wzmianki.md) | pięć krótszych miejsc: Plauen w Chojnicach 1454, zwrot chorągwi 1457, Szumborski 1460, sejm 1465, wyprawa na Osiek 1466 |
 | [1461-tekst-i-tlumaczenie.md](1461-tekst-i-tlumaczenie.md) | obóz króla pod Chojnicami, oryginał i tłumaczenie |
 | [1466-lacina.txt](1466-lacina.txt) | oblężenie i poddanie miasta, oryginał |
 | [1466-tlumaczenie.md](1466-tlumaczenie.md) | oblężenie i poddanie miasta, tłumaczenie |
