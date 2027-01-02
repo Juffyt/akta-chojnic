@@ -57,6 +57,6 @@ Autor (Titius, 1729–1796) urodził się w Chojnicach i był profesorem w Witte
 - s. 33: lata 1673 i 1674 przy powrocie Hoppego do Chojnic nie pasują do reszty. Chodzi raczej o 1663 i 1664.
 - s. 36: zapis Gabriela Schumanna z 1544 nie pasuje do jego ślubu w 1580. Zapewne błąd druku.
 - s. 43: rok śmierci starszego Coschwitza „1644”. Na s. 40 wychodzi 1694.
-- s. 5: data szwedzkiego szturmu „11 stycznia 1657”. Inne źródła z repozytorium mówią o nocy z 2 na 3 stycznia, różnica może wynikać z kalendarza.
+- s. 5: data szwedzkiego szturmu „11 stycznia 1657” nie jest porównana z innymi źródłami. To inne wydarzenie niż [nocna walka z 2 na 3 stycznia](../../dokumenty/1657-01-03-list-z-chojnic.md).
 - s. 2: najazd husytów „około 1437”. Inni podają 1433.
 - s. 10 jest słabo odbita, a dzień na s. 46 („23 kwietnia”) niepewny.
