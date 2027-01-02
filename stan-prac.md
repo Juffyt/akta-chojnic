@@ -27,6 +27,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 - [Tietz o uczonych rodem z Chojnic, druk z 1763](ksiazki/tietz-1763/README.md): tekst niemiecki i polski opis, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
 - Rocznik gimnazjum z 1886: [nauczyciele 1815–1878](ksiazki/gimnazjum-1886/nauczyciele-1815-1878.md), [szkoła 1802–1852](ksiazki/gimnazjum-1886/szkola-1802-1852.md) i [dzieje gmachów](ksiazki/gimnazjum-1886/gmachy.md): klasztor jezuitów, kościół, augustianie, plan rozebrania fary z 1802. 2 stycznia 2027, człowiek jeszcze nie sprawdził.
 - [Nocny napad i zdobycie miasta według Szwedów, Pufendorf](dokumenty/1656-12-pufendorf-napad-i-zdobycie.md): niemiecki i tłumaczenie, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
+- [Chojnice w Związku Pruskim, 1440–1441](dokumenty/1440-1441-zwiazek-pruski.md): niemiecki i tłumaczenie, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
 - [Chojnice i Gdańsk w wojnie trzynastoletniej, Simson](dokumenty/1454-1466-simson-gdansk-i-chojnice.md): niemiecki i polskie streszczenie, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
 - [Rozbójnik Matern pod Chojnicami, 1507](dokumenty/1507-matern-pod-chojnicami.md): fragment opracowania Kestnera, niemiecki i tłumaczenie, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
 - [Podania z Chojnic i okolicy, 1837](ksiazki/podania-1837/README.md): 15 tekstów, niemiecki i polski, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
