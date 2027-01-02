@@ -102,6 +102,14 @@ Wśród niemieckich pieszych było **sześć kobiet**, które bardzo mocno biły
 
 Stało się to w suche dni, w środę przed św. Michałem. Sam król ledwo uszedł. Jeńców zaprowadzono do Chojnic, a Polakom pozwolono **przez dwanaście dni zwozić zabitych z pola**. Po stronie niemieckiej zginął książę Rudolf żagański, rycerz Mechtz i około stu innych rycerzy i pachołków. [...]
 
+## Krótka wzmianka z kroniki magdeburskiej
+
+„Chronicon Magdeburgense”, tom 3, s. 415 ([skan 425](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=425)). Kronikarz podaje błędnie rok 1453.
+
+Anno domini 1453 rex Poloniae cum magno exercitu intravit Prusciam. Castra metatus est prope Cunitz, ubi ordo cum suis subditis, qui recenter advenerunt, contra exercitum suum aciem instruxit cum multis paucioribus; et congredientes in praelio dei adiutorio et gloriosae patronae eorum virginis Mariae exercitum Polonorum contriverunt et in fugam verterunt et gloriosum de inimicis triumphum obtinuerunt, multis millibus hominum occisis, prostratis et captis, spolia multa in curribus et tentoriis et magnis clenodiis, etiam corona regis Poloniae, rege turpiter fugato, ceperunt. Dominus Rudolphus de Sagano cum paucis de exercitu Prutenorum interfecti fuerunt.
+
+Po polsku: król polski wszedł z wielkim wojskiem do Prus i rozbił obóz pod Chojnicami. Zakon ze świeżo przybyłymi ludźmi, choć było ich dużo mniej, rozbił Polaków. Wielu zabito i pojmano. Zdobyto wozy, namioty, klejnoty, a nawet **koronę króla**, który haniebnie uciekł. Po stronie pruskiej zginął Rudolf żagański i niewielu innych.
+
 ## Co wynika z tego o miejscu bitwy
 
 - Polacy stali **wyżej**, a Niemcy nacierali **pod górę**.

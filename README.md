@@ -88,7 +88,7 @@ Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md). Co zd
 [Müller o klasztorze augustianów, 1829](ksiazki/mueller-1829/README.md): dzieje klasztoru z zaginionych zapisków Goedtkego, niemiecki i tłumaczenie.  
 [Szkoła i gmachy gimnazjum, rocznik z 1886](ksiazki/gimnazjum-1886/gmachy.md): klasztor jezuitów, plan rozebrania fary, Rosjanie 1814, koniec augustianów.  
 [Goebel o jezuitach i gimnazjum, 1866](ksiazki/goebel-1866/README.md): z rękopisów jezuitów, z listą 435 maturzystów.  
-[Kroniki z XV wieku o bitwie z 1454](ksiazki/kroniki-xv-wiek/README.md): dwa opisy krzyżackie i gdański, do tego oblężenia z lat 1433, 1461 i 1466.  
+[Kroniki z XV wieku o bitwie z 1454](ksiazki/kroniki-xv-wiek/README.md): dwa opisy krzyżackie i gdański, do tego oblężenia z lat 1433, 1461 i 1466 oraz [wyprawy Nostitza z Chojnic w 1455](ksiazki/kroniki-xv-wiek/1454-1455-wojna-wokol-chojnic.md).  
 [Długosz o oblężeniu z 1433, bitwie z 1454 i zdobyciu miasta w 1466](ksiazki/dlugosz/README.md): łacina i tłumaczenie.  
 [Bielski o Chojnicach, 1597](ksiazki/bielski-1597/README.md): staropolska kronika.  
 [Stryjkowski o Chojnicach, 1582](ksiazki/stryjkowski-1582/README.md): wiersz o bitwie z 1454 roku.
