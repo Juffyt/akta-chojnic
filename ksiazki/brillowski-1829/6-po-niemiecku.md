@@ -37,7 +37,43 @@ Die Abgeordneten der Lande und Städte äußerten hierüber auf dem Landtage zu 
 
 Der König mußte sich diese Vorwürfe gefallen lassen, und entschuldigte sich nur damit, daß das Kriegsvolk sich spät versammelt, und das ungünstige Wetter das längere Verweilen im Felde unmöglich gemacht habe. ⁴⁴)
 
-Die Conitzer aber freuten sich des Sieges, und fuhren fort, durch häufige Streifzüge, dem Feinde zu schaden. Ihr Hauptmann Caspar Nostitz und Fritz von Rauneck, ausgezeichnet durch die Eroberung von Stargardt, ⁴⁵) waren fast die einzigen Männer, welche die Sache des Ordens in Pommerellen aufrecht erhielten. Dabei führten sie den Krieg so glücklich, daß man ihnen eine ausgezeichnete Kriegserfahrung und große Tapferkeit nicht absprechen kann. Wollte ich alle Heldenthaten dieser Männer ausführlich erzählen, so würde ich nicht sowohl eine Geschichte von Conitz, als vielmehr von
+Die Conitzer aber freuten sich des Sieges, und fuhren fort, durch häufige Streifzüge, dem Feinde zu schaden. Ihr Hauptmann Caspar Nostitz und Fritz von Rauneck, ausgezeichnet durch die Eroberung von Stargardt, ⁴⁵) waren fast die einzigen Männer, welche die Sache des Ordens in Pommerellen aufrecht erhielten. Dabei führten sie den Krieg so glücklich, daß man ihnen eine ausgezeichnete Kriegserfahrung und große Tapferkeit nicht absprechen kann. Wollte ich alle Heldenthaten dieser Männer ausführlich erzählen, so würde ich nicht sowohl eine Geschichte von Conitz, als vielmehr von **[s. 239]** Pomerellen liefern müssen: es soll daher hier nur noch der Schlacht bei Putzig kurz gedacht werden, weil diese auf den Gang der Begebenheiten einen entscheidenden Einfluß hatte.
+
+Der Polnische Anführer Szalski (spr. Schalski) hatte im Jahre 1462 mit einem Heere von mehr als dreitausend Mann die Gegend um Stargardt, Bütow, Lauenburg und Putzig aufs furchtbarste verheert. Auf die Nachricht davon sammelten Fritz Rauneck, Caspar Nostitz, Caspar Warnsdorf und Fritz von Hohenest in aller Eile ihre Schaaren, verstärkten dieselben durch Bauern, und rückten heran um dem Feinde den Raub abzuschlagen. Sie trafen das Polnische Heer am 14. September bei dem Dorfe Schwetzin, eine Meile vom Kloster Zarnowitz, etwa zwei Meilen von Putzig, wo dasselbe seiner Sicherheit wegen ein festes Lager aufgeschlagen hatte.
+
+Hier kam es zu einer blutigen Schlacht, welche so lange unentschieden blieb, bis der Tod des tapfersten der Anführer, Fritz von Rauneck, dem Ordensheere Muth und Sieg entriß. — Caspar Nostitz hatte mit seinen Kriegsleuten geschworen zu siegen oder zu sterben: als aber die Flucht allgemein wurde, ward auch er mit den Seinigen fortgerissen, und entging nur mit Mühe der Verfolgung der Feinde. ⁴⁶)
+
+Dies war ein harter Schlag für den Orden; denn so eifrig auch Nostitz sich bemühte, die Sache desselben zu verfechten, so schien doch das Glück seit jener Niederlage ihn und seine Gefährten verlassen zu haben.
+
+Am Ende des Jahres 1462 erschien ein päpstlicher Legat, Hieronymus Erzbischof von Creta, welcher **[s. 240]** auf einem Reichstage zu Brzesc (spr. Brseß) ⁴⁷) 1463 die Ausgleichung des Streites zwischen dem Orden und dem Könige von Polen versuchte. ⁴⁸) Doch dieser Mann war hiezu keineswegs geeignet; denn statt Frieden zu stiften, streute er überall nur den Saamen der Zwietracht aus, und die Feindseligkeiten dauerten fort. Ebenso erfolglos war eine zweite Zusammenkunft zu Petrikau in demselben Jahre: „Denn die rechte Zeit und Stunde“, sagt Schütz, „war noch nicht gekommen, diese weitläuftigen Händel zu entschlichten.“ ⁴⁹) Indessen wurden die Vertheidiger des Ordens in Pomerellen immer schwächer und muthloser; wozu es nicht wenig beitrug, daß der Orden auf dem Reichstage zu Petrikau bereits in die Abtretung von Pomerellen gewilligt hatte.
+
+Die Söldner von Conitz suchten im Geiste jener Zeit durch eine fromme Stiftung den Beistand des Himmels zu erflehen. Der Hauptmann Caspar Nostitz, der Mithauptmann Johann Hoyer und die anderen Hofleute verordneten am Tage Martini des Jahres 1463, daß wenn der Priester mit der Hostie den Kranken besuchte, diesen vier Schüler mit Gesang zwei Fahnen und zwei Kerzen begleiten sollten. Zur Belohnung der Schüler gaben sie fünf Mark auf Zinsen. ⁵⁰) Allein die Vorsehung hatte einmal den Kampf zum Nachtheil des Ordens entschieden.
+
+**[s. 241]** Mewe war schon seit den letzten Tagen des Juli (1463) eingeschlossen. ⁵¹) Vergebens suchte der Hochmeister dasselbe zu entsetzen, und zog zu dem Ende auch die Söldner aus Conitz und den übrigen Städten Pommerellens herbei; es mußte sich nach einem hartnäckigen Kampfe doch endlich am Neujahrstage 1464 den Polen ergeben. ⁵²)
+
+Ein Angriff, welchen darauf die Söldner von Conitz, Lauenburg und Kyschau auf Tuchel unternehmen wollten, wurde verrathen, und in einem nächtlichen Ueberfalle fanden zweihundert Mann den Tod und vierzig Reiter wurden gefangen genommen. ⁵³)
+
+Gegen das Ende des Jahres 1464 fiel nach sechsmonatlicher Belagerung Putzig, und im Anfange des folgenden Jahres auch Neuenburg in die Gewalt des Feindes. ⁵⁴)
+
+Um letztere Stadt zu retten hatte sich Nostitz besonders thätig bewiesen. Er brachte mit wenigem Gelde ein Heer von 600 Reitern und 400 Fußsoldaten zusammen; da er aber diesen den versprochenen Sold nicht zahlen konnte, und überdies eine strenge Kälte eintrat, zerstreute sich das Heer bald wieder, und Neuenburg blieb ohne Rettung.
+
+Im August des Jahres 1465 fiel die Besatzung von Conitz und einigen andern Burgen ins Land des Herzogs Heinrich von Stolpe ein. Dieser aber zum Angriffe gerüstet, überfiel und tödtete die Plündernden, und richtete eine solche Niederlage an, daß von 300 Mann nur sieben durch die Flucht ihr Leben retteten. ⁵⁵) Nachtheiliger als alle diese Unfälle war **[s. 242]** der Verlust von Stargardt, welches wie eine Vorburg die Feinde wenigstens von der einen Seite von Conitz entfernt gehalten hatte. Es wurde schon den 21. September 1465 eingeschlossen; aber erst am 23. Juli 1466, als es gänzlich an Lebensmitteln fehlte, und die ganze Mannschaft des Ordens in Pomerellen vergeblich eine Entsetzung versucht hatte, zog die Besatzung, die eben so gewandt in Kriegslisten, wie ausgezeichnet durch Tapferkeit war, in einer Nacht mitten durch die Feinde die Reiterei nach Conitz, ⁵⁶) und das Fußvolk mit dem alten Großkomthur Ulrich von Eisenow (Eisenhofer) nach der Feste Zanthir auf der Montauschen Spitze. Nach der Uebergabe dieser Burg aber kam auch Eisenow nach Conitz. ⁵⁷)
+
+Diese Stadt war demnach während des ganzen Krieges der Hauptwaffenplatz des Ordens in Pommerellen. Von hier aus wurden alle Unternehmungen geleitet; hierher brachte man die angesehensten Gefangenen in Gewahrsam; ⁵⁸) und wer sich gegen Plünderungen und Mißhandlungen der Feinde sichern wollte, begab sich nach Conitz, das durch seine Lage geschützt war, und wegen des Muthes der dortigen Söldner wie seiner Bürger unüberwindlich zu sein schien. Aber nicht lange mehr sollte es sich dieser Sicherheit und dieses Ruhmes erfreuen.
+
+**§. 10. Eroberung von Conitz durch die Polen im Jahre 1466.**
+
+Die Belagerung von Conitz war schon im Jahre 1465 auf dem Reichstage zu Korczyn (spr. **[s. 243]** Kortschin) beschlossen worden, ⁵⁹) und als der König im Jahre 1466 mit einem Heere in Preußen einrückte, schickte er sogleich eine kleine Truppenabtheilung nach dieser Stadt voraus. Doch der Ruf der Tapferkeit der Vertheidiger von Conitz war so groß, daß die Polen nicht gegen die Stadt vorzurücken wagten, sondern in Tuchel, drei Meilen von hier, lange unthätig liegen blieben. Erst am 24. Juli ⁶⁰) begann das verstärkte Polnische Heer, nachdem es zuvor die Städte Schlochau, Preuß Friedland ⁶¹) und Hammerstein erobert hatte, die Belagerung von Conitz. Mit den Truppenabtheilungen, welche von Marienburg ⁶²) und Stargardt ⁶³) herbeikamen, betrug dieses Belagerungsheer 6000 Mann regulärer Truppen, welchen sich noch der Polnische Adel und eine Menge Bauern angeschlossen hatte. An Zahl stand dieses Heer zwar demjenigen, welches der König Casimir einst selbst gegen Conitz geführt hatte, weit nach: aber eine größere Erfahrung im Kriege, das Glück in den früheren Unternehmungen und vor Allem die Schwäche der Gegner flößte demselben Muth und Vertrauen ein. Man zweifelte keinen Augenblick daran, daß jetzt die Zeit der Rache gekommen sei, und daß man jetzt die vor dieser Stadt erlittene **[s. 244]** zwiefache Schmach mit dem Blute der Feinde auslöschen werde.
+
+In der That waren die Verhältnisse für Conitz jetzt auch weit ungünstiger. Denn abgesehen davon, daß während des langwierigen Krieges Handel und Wandel in Stocken gerathen, und mithin auch der Wohlstand, und mit dem Wohlstande zugleich die Kraft und der Muth der Bürger bedeutend gesunken war; daß jetzt nicht, wie ehemals, ein Rudolph von Sagan und andere ausgezeichnete Helden ihre Schaaren zum Entsatze der Stadt herbeiführten; daß selbst Caspar Nostitz, der sich wohl mit dem jugendlich rüstigen und kühnen Heinrich Reuß von Plauen messen durfte, in der letzten Zeit durch mancherlei Unglücksfälle sehr gebeugt war, so konnte die Lage des Ordens, welcher nun schon in Westpreußen wenig mehr besaß, und auch dieses Wenige nicht zu vertheidigen im Stande war; die fast zur Gewißheit gewordene Vermuthung, daß dieses Land nie mehr in dem Besitze desselben zurückkehren würde; und vor Allem der Fall von Marienburg, auf welche man in jeder Gefahr, wie auf einem sichern Zufluchtsorte hinzublicken gewohnt war, und an welche man von jeher die Existenz der Kreuzherren geknüpft hatte, weder die Bürger, noch die Söldner in Conitz zu einer tapfern Gegenwehr ermuthigen. Trotz dieser widrigen Verhältnisse wurden die Polen bei ihrer Annäherung wiederholt mit so stürmischer Heftigkeit angegriffen, daß die große Zahl der Getödteten den Dlugoß (spr. Dlugosch) auf die Vermuthung führt, die Deutschen hätten ihre Pfeile vergiftet. ⁶⁴) Diese Nachricht verdient aber um so weniger Glauben, da kein einziger anderer Schriftsteller derselben auch nur mit einem Worte erwähnt.
+
+**[s. 245]** Der heftige Widerstand machte es den Belagerern Anfangs unmöglich, die Stadt mit Verschanzungen einzuschließen: dieses gelang erst dann, als der König seine Tataren und Litthauer zu Hülfe schickte, deren wilder Tapferkeit und überlegenen Zahl die Vertheidiger der Stadt nicht widerstehen konnten. ⁶⁵)
+
+Während dieser Kämpfe hatte sich der König Casimir, welcher sich am Anfange der Belagerung in Bromberg aufgehalten hatte, am 26. August nach Thorn begeben, wo der päpstliche Legat Rudolph Bischof von der Levante den Frieden zu vermitteln und die Aufhebung der Belagerung von Conitz zu bewirken suchte. ⁶⁶) Auch der Herzog Erich v. Pommern bot dem Könige seine Vermittelung an, und versprach die Uebergabe der Stadt zu bewirken. Beider Bemühungen waren indeß für Conitz von keinem Erfolge, und dem Herzoge Erich wurde es nicht einmal gestattet mit den Belagerten zu unterhandeln, da der König glaubte, daß er nur die Absicht habe, die Stadt für sich zu gewinnen. ⁶⁷)
+
+Die Polen suchten unterdessen die Eroberung von Conitz so viel als möglich zu beschleunigen, damit die Bedingungen des Feindes, über welchen man in Thorn unterhandelte, desto günstiger für sie sein möchten. Unter fortwährenden Kämpfen rückte man den Mauern der Stadt immer näher, und ein Ausfall, welchen die Belagerten am 14. September durch zwei Thore zu gleicher Zeit unternahmen, wurde mit solcher Heftigkeit zurückgewiesen, und kostete den Conitzern so viele Todten, daß sie es nicht mehr wagten, dem Feinde in offenem Felde ent- **[s. 246]** gegen zu treten. ⁶⁸) Es fehlte nicht viel, so wären die Polen mit den fliehenden Deutschen zugleich in die Stadt eingedrungen. Doch war man bei dieser Verfolgung den Mauern so nahe gekommen, daß das Feuer, welches man am folgenden Tage mittelst der Pfeile und anderer Kriegswerkzeuge in die Stadt warf, die Wohnungen erreichte. ⁶⁹) Bald stiegen lichte Flammen zu den Wolken empor, und immer neue brennbare Stoffe, von feindlicher Hand geschleudert, vermehrten die Glut, und machten jede Bemühung, das Feuer zu dämpfen, fruchtlos. Solche Gefahr hatte man seit der Gründung der Stadt noch nicht gekannt, und es war der Muth und die Unerschrockenheit tapferer Männer erforderlich, um bei dem Gewirre der Löschenden und Rettenden, bei dem Jammergeschrei der Frauen und Kinder, zwischen den flammenden Gebäuden und den feindlichen Geschossen die stürmenden Polen von den Mauern abzuhalten. Die Erklärung, daß man sich ergeben wolle, hätte augenblicklich der schrecklichen Noth ein Ende machen können; aber erst mußte man den vierten Theil der Stadt in einem Aschhaufen verwandelt sehen; erst mußten die Vorrathshäuser ein Raub der Flammen geworden sein, bevor man zur Nachgiebigkeit geneigt wurde.
+
+Jetzt wurde ein Waffenstillstand geschlossen, und der alte Großkomthur Ulrich von Eisenow nebst Johann von Zal an die Polen abgeschickt, um wegen der Uebergabe zu unterhandeln. Die Bedingungen derselben waren folgende: Den Belagerten wurde die Sicherheit ihrer Habe und die Unverletzbarkeit ihrer Person zugestanden; der Ordensbesatzung wurde ein freier Abzug mit vierzig Wagen, Harnisch und **[s. 247]** Pferden ⁷⁰) nach Lauenburg und Bütow gestattet, doch sollten sie die noch vorhandenen Kriegsvorräthe zurücklassen; endlich sollten die beiderseitigen Gefangenen ausgeliefert werden. So wurde die Stadt Conitz, die Pforte des Ordens nach der Neumark, welche 156 Jahre mit der unerschütterlichsten Treue, Glück und Unglück mit den Kreuzherren getheilt hatte, am 28. September des Jahres 1466 von den Polen in Besitz genommen. ⁷¹)
 
 > ¹) Schütz f. 208. b.
 >
@@ -138,3 +174,55 @@ Die Conitzer aber freuten sich des Sieges, und fuhren fort, durch häufige Strei
 > ⁴⁴) Schütz f. 2. 92. b. [*tak w druku*]
 >
 > ⁴⁵) Schütz f. 292.
+>
+> ⁴⁶) Schütz f. 301. folg.
+>
+> ⁴⁷) Genau läßt sich die Aussprache mit deutschen Buchstaben nicht bezeichnen.
+>
+> ⁴⁸) Schütz f. 303 und folg.
+>
+> ⁴⁹) Schütz f. 310. b. und folg.
+>
+> ⁵⁰) Nach dem alten Rathsb. a. 1463.
+>
+> ⁵¹) Schütz f. 309.
+>
+> ⁵²) Schütz f. 312.
+>
+> ⁵³) Schütz f. 313.
+>
+> ⁵⁴) Schütz f. 319.
+>
+> ⁵⁵) Schütz f. 321.
+>
+> ⁵⁶) Schütz f 326. Vgl. f. 322.
+>
+> ⁵⁷) Tietz Ergebung der Lande Preußen an Polen S. 11.
+>
+> ⁵⁸) So drei Polnische Hauptleute Inßinski, Scholz u. Schrank, welche vor Stargardt durch eine List gefangen wurden. Schütz f. 321. b.
+>
+> ⁵⁹) Böhm S. 48.
+>
+> ⁶⁰) Tietz Ergebung der Lande Preußen an Polen S. 11. Nach Schütz f. 326. b. und Böhm S. 49. wurde Conitz am Mittwoche nach Jacobi; nach Simon Grunow Trakt. XVII. c. 18. und Henneberger f. 61. aber grade am Jacobi-Tage eingeschlossen.
+>
+> ⁶¹) Diese Stadt muß also nach dem J. 1461 wieder von Conitz aus erobert sein.
+>
+> ⁶²) Böhm S. 49.
+>
+> ⁶³) Tietz S. 11.
+>
+> ⁶⁴) Tietz S. 11.
+>
+> ⁶⁵) Schütz f. 326. b. Böhm S. 49.
+>
+> ⁶⁶) Böhm S. 50. und Tietz S. 11.
+>
+> ⁶⁷) Böhm ebenda und Tietz S. 12.
+>
+> ⁶⁸) Tietz S. 11.
+>
+> ⁶⁹) Tietz S. 12.
+>
+> ⁷⁰) Henneberger f. 61.
+>
+> ⁷¹) Gödke Gesch. von Conitz S. 15, 33 u. 44. Vgl. Böhm S. 17. — Nach Simon Grunow erfolgte die Uebergabe schon am Math. Tage, also am 21. September. Eben so nach Henneberger f. 61. Bei Tietz S. 12. heißt es: Der Eroberung der Stadt folgte die Eroberung des Schlosses mit gewaffneter Hand. (Nach Guagnin. rer. Polon. T. 1. p. 114). Daß dieses auf einem Irrthum beruhe, ist schon früher dargethan.
