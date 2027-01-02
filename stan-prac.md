@@ -41,6 +41,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 - [Przywilej Chojnic z 1360](dokumenty/1360-04-24-przywilej-chojnic.md), niemiecki i tłumaczenie.
 - Trzy dokumenty Chojniczek, łacina i tłumaczenie: [założenie wsi 1326](dokumenty/1326-10-09-chojniczki.md), [młyn 1334](dokumenty/1334-mlyn-chojniczki.md) i [zamiana z arcybiskupem 1344](dokumenty/1344-11-13-zamiana-chojniczek.md).
 - **[Chojniczki](chojniczki.md): wszystkie wzmianki o wsi od 1326 do 1910 w jednym miejscu.**
+- [Groby, urny i kamień ofiarny pod Chojnicami, 1828](dokumenty/1828-groby-i-urny-pod-chojnicami.md): niemiecki i tłumaczenie, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
 - [Kościoły w Chojnicach, stan z 1749](dokumenty/1749-koscioly-chojnic-schwengel.md): fara, augustianie, jezuici i zbór luterański, łacina i tłumaczenie.
 - [Podatek z Chojnic i Chojniczek, 1570–1571](dokumenty/1571-podatek-chojnice.md): liczba domów i rzemieślników, łacina i tłumaczenie.
 - [Przepisy przeciwpożarowe z 1748](dokumenty/1748-przepisy-przeciwpozarowe.md): tekst niemiecki z wydania z 2025, tłumaczenie i spis 100 robotników.
