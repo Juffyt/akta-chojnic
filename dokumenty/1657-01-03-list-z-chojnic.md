@@ -39,4 +39,5 @@ Drugi tekst w tym druku wyśmiewa szwedzką relację, drukowaną w Królewcu. O 
 - „Lychnaw” i „Lychnowo” czytamy jako Lichnowy, „Gronaw” jako Granowo. To nasz domysł z położenia wsi.
 - Królowa to Ludwika Maria, która była wtedy w Chojnicach. Te same dni z jej otoczenia opisują [listy des Noyersa](1656-1659-listy-des-noyersa.md).
 - Des Noyers opisał **tę samą noc**: też pierwsza w nocy i trzy chorągwie, ale zabitych około trzystu, a nie dwustu. Jego twierdza „Stokow” to według tego listu Człuchów.
+- Ta sama noc oczami Szwedów: [Pufendorf](1656-12-pufendorf-napad-i-zdobycie.md).
 - Wcześniej: [oblężenie z października 1656](1656-10-28-gazetka-oblezenie.md).

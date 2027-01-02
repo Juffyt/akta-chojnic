@@ -64,7 +64,7 @@ Gdy podupadł kościół reformowany w Zoldan, właściciel majątku Casimir Wol
 
 *Źródło podane w druku: ta sama kronika klasztorna.*
 
-### 245. Straszydło z jeziora Ostrowite
+### 245. Straszydło z jeziora Klein-Ostrowitt
 
 Na jeziorze Klein-Ostrowitt w powiecie chojnickim pokazuje się czasem śnieżnobiały potwór wielkości cielęcia. Raz pływa, raz kryje się w trzcinach, żeby porwać bydło z brzegu. Ludzie mówią, że jakieś sto lat temu utonął tam właściciel, bo wywróciła się łódź. Był złym człowiekiem, wielu pozbawił majątku i zmarł bez rozgrzeszenia, dlatego nie ma spokoju. Straszydło zniknie, gdy ktoś wybawi jego duszę.
 

@@ -482,10 +482,10 @@ Daty Ascheberga są według starego kalendarza szwedzkiego, o 10 dni wcześniejs
 | **List Rutgera von Ascheberga do króla Szwecji, Człuchów, 24 grudnia 1656** | [wydanie A. Åberga, Sztokholm 1951](https://slaegtsbibliotek.dk/2024/943772.pdf), s. 198–199 (strony pliku 205–206) | napisany tuż po walce: nocny napad na cztery wsie pod Chojnicami, spalone kwatery, 1200 zdobytych koni |
 | **Dziennik Ascheberga** | to samo wydanie, s. 23–26 (strony pliku 30–33) | w mieście kwaterowali królowa i Czarniecki, z załogą 500 pieszych. 30 grudnia Szwedzi zaatakowali Chojnice i zajęli je w ciągu doby; dowódca Maydell wyszedł z 400 ludźmi |
 | **Listy Pierre’a des Noyersa, sekretarza królowej**, wyd. 1859 | [archive.org](https://archive.org/details/lettresdepierre00noyegoog), s. 264, 271, 273–274, 289–290, 517–518 | sekretarz był wtedy w Chojnicach. Podaje, że zginęło tylko 18 Polaków, a Czarniecki zabił około 300 Szwedów. Wcześniej: oblężenie i kapitulacja jesienią 1656. W późniejszym liście: miasto całkiem spalone, a potem jeszcze raz splądrowane |
-| S. Pufendorf, dzieje Karola Gustawa, niemieckie wydanie z 1697 | [archive.org](https://archive.org/details/10328988bsb) | ten sam napad, według Ascheberga |
+| S. Pufendorf, dzieje Karola Gustawa, niemieckie wydanie z 1697 | [archive.org](https://archive.org/details/10328988bsb) | ten sam napad i zdobycie miasta po trzech dniach. **Gotowe:** [przepisane i przetłumaczone](dokumenty/1656-12-pufendorf-napad-i-zdobycie.md) |
 
 - Wydanie Åberga jest nowe (1951), a biblioteka zastrzega użytek osobisty dla dzieł chronionych. Na razie tylko linkujemy. Przed przepisaniem listu z 1656 sprawdzić prawa.
-- Listy des Noyersa są [przepisane i przetłumaczone](dokumenty/1656-1659-listy-des-noyersa.md). Pufendorf to też stary druk, wolno go przepisać.
+- Listy des Noyersa są [przepisane i przetłumaczone](dokumenty/1656-1659-listy-des-noyersa.md). Pufendorf też.
 - Polskie wydanie dziennika: R. von Ascheberg, „Dziennik oficera jazdy szwedzkiej 1621–1681”, tłum. W. Krawczuk, Kraków 2014. Ten sam autor zapowiadał artykuł „Relacje o starciu pod Chojnicami w grudniu 1656, czyli w styczniu 1657 roku”. Skąd to wiemy: [W. Krawczuk, „Wojna szarpana doby «potopu»”](https://ejournals.eu/pliki_artykulu_czasopisma/pelny_tekst/7207dcb8-7b75-4f6d-9c9f-cdb016778a5a/pobierz).
 - Pasuje do tego [szwedzki rysunek tej walki](https://sok.riksarkivet.se/arkiv/VomnHZml6qzQ1k6jRntGP1).
 
