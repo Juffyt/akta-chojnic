@@ -6,6 +6,7 @@ Gdzie są dziś, nie wiemy. Jego artykuły przekazują z nich bardzo dużo, a do
 - [Ciekawostki z ksiąg miejskich, 1436–1770](1829-ciekawostki-z-ksiag-miejskich.md), po niemiecku i po polsku
 - [Hauptmani krzyżaccy w Chojnicach, 1454–1466](1830-hauptmani-chojnic.md), wypis z artykułu z 1830, po polsku w skrócie i po niemiecku
 - [Komturstwa Człuchów i Tuchola](1830-komturstwa-po-niemiecku.md), cały artykuł z 1830 po niemiecku, polskie streszczenie niżej
+- [Zamki w Człuchowie i Tucholi: wypisy o Chojnicach](1830-zamki-wypisy.md), po polsku w skrócie i po niemiecku. Jest tam miejsce bagna z bitwy w 1454
 - Historia kościelna miasta, po niemiecku:
   [odcinek 1](1837-historia-koscielna-1-po-niemiecku.md) (reformacja, utrata fary),
   [odcinek 2](1838-historia-koscielna-2-po-niemiecku.md) (pożary, zbór, pastorzy),
@@ -14,7 +15,7 @@ Gdzie są dziś, nie wiemy. Jego artykuły przekazują z nich bardzo dużo, a do
   [odcinek 5](1838-historia-koscielna-5-po-niemiecku.md) (augustianie),
   [odcinek 6](1838-historia-koscielna-6-po-niemiecku.md) (fara, szpitale, lista pastorów, lata 1656–1659)
 
-**Źródło:** Preussische Provinzial-Blätter, tomy 2, 3, 18 i 19, skany Biblioteki Bawarskiej do użytku niekomercyjnego. Dokładne strony są przy każdym tekście.
+**Źródło:** Preussische Provinzial-Blätter, tomy 2, 3, 4, 18 i 19, skany Biblioteki Bawarskiej do użytku niekomercyjnego. Dokładne strony są przy każdym tekście.
 
 **Jak przepisano:** Claude przeczytał wszystkie strony ze skanów 2 stycznia 2027. Człowiek jeszcze tego nie sprawdził. Fragmenty identyczne z [drukiem z 1845](../goedtke-1845/README.md) pominięto i zaznaczono w nawiasach.
 

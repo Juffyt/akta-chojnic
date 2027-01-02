@@ -49,6 +49,7 @@ Wielki mistrz nie miał pieniędzy, więc wojsko żywiło miasto.
 **Bitwa 18 września 1454.**
 Wojsko krzyżackie liczyło według listu Heinricha Reussa von Plauen 9000 jezdnych i 6000 pieszych.
 Brillowski umieszcza polskie wojsko na południe od miasta, przy dużym bagnie „Heerbruch” między drogami do wsi Hennigsdorf i Schönfeld (nazwy jak w druku).
+Benwitz opisuje to miejsce podobnie: [przy drodze do Bydgoszczy, nazwa znana już w 1566](../benwitz/1830-zamki-wypisy.md).
 Król miał stać na jednym ze wzgórz, tam gdzie w 1830 był wiatrak. Plauen uderzył z miasta przez Bramę Gdańską na tyły Polaków.
 Zginęło sześciu chojnickich mieszczan. Komtur człuchowski Johann Rabe został zastrzelony w mieście krótko przed bitwą.
 
