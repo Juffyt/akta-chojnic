@@ -44,6 +44,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 - [Opis Chojnic z 1789](dokumenty/1789-opis-chojnic-goldbeck.md), niemiecki i tłumaczenie.
 - [Przywileje i uchwały miasta, 1346–1499](dokumenty/1346-1499-przywileje-gengler.md): las, wiatraki, przebaczenie króla z 1466, „księga pamięci”.
 - Wojna szwedzka z druków: [gazetka z oblężenia](dokumenty/1656-10-28-gazetka-oblezenie.md), [umowa o poddaniu](dokumenty/1656-10-29-poddanie-chojnic.md), [list z Chojnic, 1657](dokumenty/1657-01-03-list-z-chojnic.md).
+- [Chojnice w gazetach z Holandii i Szwecji, 1656–1775](dokumenty/1656-1775-zagraniczne-gazety.md), 14 wiadomości z tłumaczeniem.
 - [Szymon Grunau o Chojnicach](ksiazki/grunau/README.md): husyci, bitwa, rok 1466 i 1520, po niemiecku z tłumaczeniem.
 - [Jeniec spod Chojnic, pięć listów z 1454–1455](dokumenty/1454-1455-listy-o-jencu.md), łacina i tłumaczenie.
 - [Sąd graniczny w Chojnicach, 1525](dokumenty/1525-sad-graniczny.md), łacina i tłumaczenie.
@@ -61,7 +62,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 2. **[Katalog dawnych ksiąg miejskich](https://www.stadtbuecher.de/de/stadtbuecher/polen/woiwodschaft-pommern/konitz/)**: zamknięty dla gości do 6 stycznia 2027, sprawdzić zaraz potem.
 3. **Muzeum w Wejherowie:** zapytać o egzemplarz „Historii Chojnic” Goedtkego i jego kronikę 1742–1748. Mail odłożony, wysyła go właściciel. Ślad: W. Look wydał w 1975 [wypisy z lat 1742–1744](na-pozniej.md#wypisy-do-dziejów-chojnic-co-jest-w-środku).
 4. **Strony, które nie odpowiadały:** archiwum duńskie, VD17, VD18 i Wolfenbüttel. Test robota przechodzi właściciel: gazety amerykańskie (Library of Congress), gazety szwajcarskie i Archives Portal Europe.
-5. **Do przepisania na prośbę:** Goedtke 1724 (odłożony) i 1845, notatki z gazet holenderskich i szwedzkich, Brillowski, Benwitz, pastorzy 1753.
+5. **Do przepisania na prośbę:** Goedtke 1724 (odłożony) i 1845, Brillowski, Benwitz, pastorzy 1753.
 6. **Starostwo człuchowskie z Warszawy:** pięć jednostek (674 skany) jest w programie, etap 4a w [kolejnosc.txt](kolejnosc.txt). Wszystkie pięć jest przeczytanych, człowiek jeszcze nie porównał ich ze skanami.
 7. **Wizytacja z lat 1652–1653**, druk w domenie publicznej, trzy części: [do-zdobycia.md](do-zdobycia.md#pelplin-archiwum-diecezjalne). Znaleźć strony o Chojnicach i zdecydować, czy je przepisać.
 8. **Źródła miejscowe:** zapytać muzeum, farę i parafie w okolicy, potem Pelplin o gotowe skany. Lista: [do-zdobycia.md](do-zdobycia.md#chojnice-na-miejscu). Maile wysyła właściciel.

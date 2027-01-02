@@ -176,7 +176,7 @@ Przejrzano do końca „Stadt Conitz” w Bibliotece Bawarskiej (127 trafień) i
 ### Czwarte szukanie: dawne gazety holenderskie i szwedzkie
 
 Holenderski [Delpher](https://www.delpher.nl/nl/kranten/results?query=Conitz&coll=ddd&sortfield=date) i szwedzkie [Svenska tidningar](https://tidningar.kb.se/) mają skany gazet od XVII wieku, z wyszukiwaniem w treści.
-Chojnice zapisywano „Conitz” albo „Konitz”. To krótkie wiadomości, po kilka lub kilkanaście wierszy. Poniższe opisy są z odczytu maszynowego, który ma błędy.
+Chojnice zapisywano „Conitz” albo „Konitz”. To krótkie wiadomości, po kilka lub kilkanaście wierszy. **Wszystkie 14 wiadomości jest już [przepisanych ze skanów](dokumenty/1656-1775-zagraniczne-gazety.md).**
 Na samym skanie sprawdzono wiadomość z 1656, początek wiadomości z 20 grudnia 1768 i część wiadomości z 1769 ze Sztokholmu.
 
 | Data wydania | Gazeta | O czym |
