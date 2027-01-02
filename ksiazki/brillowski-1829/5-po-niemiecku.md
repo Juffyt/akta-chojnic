@@ -142,3 +142,14 @@ Auch den Komthur von Tuchel hatte der Hochmeister wiederholt aufgefordert, Alles
 > ⁴⁸) Schütz fol. 208.
 >
 > ⁴⁹) Ebenda fol. 209.
+
+## Poprawki autora do tego odcinka (s. 591)
+
+W tekście powyżej zostawiono druk bez zmian. Autor prosi, żeby czytać:
+
+- wszędzie „Conitz” zamiast „Konitz”
+- s. 41, 43, 51 i przypisy 7, 14, 15: „Jene” zamiast „Imm” (to Jan z Jani, pierwszy wojewoda pomorski)
+- s. 43: „Hoënberge” zamiast „Hönberge”
+- s. 47: pisownia „Koniecpolski” i „Inowraclaw” (w druku podano wymowę)
+- s. 50: „Panischer” zamiast „panischer”
+- przypis 34: „Hoëmeister” zamiast „Honmeister”

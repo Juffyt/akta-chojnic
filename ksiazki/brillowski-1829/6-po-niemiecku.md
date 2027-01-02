@@ -113,7 +113,7 @@ Jetzt wurde ein Waffenstillstand geschlossen, und der alte Großkomthur Ulrich v
 >
 > ¹⁹) Schreiben desselben an den Hochm. d. Conitz am Tage Nicolai (6. Decb.) 1455. Ebenda.
 >
-> ²⁰) Schreiben dem [*tak w druku*] Hochm. an den Rath von Conitz d. Marienb. am Tage Almentis [*tak w druku, zapewne Clementis*] (23. Novb.) 1455. Ebenda.
+> ²⁰) Schreiben dem [*tak w druku*] Hochm. an den Rath von Conitz d. Marienb. am Tage Almentis [*tak w druku*] (23. Novb.) 1455. Ebenda.
 >
 > ²¹) d. Conitz Mittwoche nach Reminiscere (2. Sonntag in den Fasten) 1456. Im Königsb. Archiv.
 >
@@ -226,3 +226,18 @@ Jetzt wurde ein Waffenstillstand geschlossen, und der alte Großkomthur Ulrich v
 > ⁷⁰) Henneberger f. 61.
 >
 > ⁷¹) Gödke Gesch. von Conitz S. 15, 33 u. 44. Vgl. Böhm S. 17. — Nach Simon Grunow erfolgte die Uebergabe schon am Math. Tage, also am 21. September. Eben so nach Henneberger f. 61. Bei Tietz S. 12. heißt es: Der Eroberung der Stadt folgte die Eroberung des Schlosses mit gewaffneter Hand. (Nach Guagnin. rer. Polon. T. 1. p. 114). Daß dieses auf einem Irrthum beruhe, ist schon früher dargethan.
+
+## Poprawki autora do tego odcinka (s. 592)
+
+W tekście powyżej zostawiono druk bez zmian. Autor prosi, żeby czytać:
+
+- s. 222, wiersz 16: „hatte” zamiast „hätte”
+- s. 226, wiersz 11: „der Polen” zamiast „den Polen”
+- przypis 20: „des Hochm.” zamiast „dem Hochm.” i „Clementis” zamiast „Almentis”
+- s. 230: „Burgen” zamiast „Burge”
+- s. 232, wiersz 16 (w liście z 1457): „hyn” zamiast „syn”
+- s. 234: „Gleichen oder Gleychen” zamiast „Gleychen oder Gleychen”
+- s. 237: „Gemahlin des Herzogs, Sophie” zamiast „Gemahlin Sophie”; przypis 43: „Thews” zamiast „Trews”
+- przypis 58: „Jeßinski” zamiast „Inßinski”
+- s. 244: średnik po „gebeugt war” zamiast przecinka; „in den Besitz” zamiast „in dem Besitze”
+- s. 246: „in einen” zamiast „in einem”
