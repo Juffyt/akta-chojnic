@@ -85,3 +85,17 @@ W połowie XVIII wieku zmarł ktoś z rodziny von Wollschläger, a wkrótce pote
 Gdy niedawno w okolicach Chojnic po raz pierwszy pojawiła się cholera, okazało się, jak mocna jest ta wiara. W kilku miejscach chciano wykopać pierwszych zmarłych, bo wkrótce umierali ich domownicy. Władze musiały ostro zareagować, żeby do tego nie dopuścić.
 
 Gdzieniegdzie wierzy się, że pierwsza ofiara zarazy siedzi w grobie prosto i zjada całun. Dopóki ma co jeść, ludzie umierają dalej, chyba że się ją wykopie i szpadlem przetnie jej szyję.
+
+## Z dodatku: wiara w czarownice, s. 263–265 (początek)
+
+Wiara w czary była dawniej w Prusach bardzo rozpowszechniona i zakorzeniona. Świadczy o tym wielka liczba procesów, z których część akt zachowała się do dziś. W niektórych okolicach lud wierzy w to nadal, czego dowiodły straszne wypadki ostatnich czasów i niejedna ofiara.
+
+Czarownice zbierały się nocą na tak zwanych Blocksbergach, łysych górach. **Jedna leżała koło „Pogdanzig” w powiecie człuchowskim.** Dwa razy w roku, w noc Walpurgii i na świętego Jana, schodzili się tam mężczyźni i kobiety. Jechali zwykle na łopacie do wsadzania chleba do pieca, często też na czarnym trójnogim koniu. Wylatywali przez komin ze słowami: „w górę i dalej, i o nic nie zaczepić”. Gdy wszyscy się zebrali, jedzono, a potem tańczono „na opak”, w lewą stronę, po rozciągniętym sznurze. Przygrywał stary człowiek na bębnie i na świńskiej głowie.
+
+Czarować umiał głównie ten, kto miał **ducha**. Duchy nazywały się zwykle Lucifer, Nickel, **Firley**, **Dribulte**, Chim, Klaus. Miały postać czarnych kotów, żuków gnojowych, czarnych piesków, a bardzo często wiewiórek, a w drodze na Blocksberg także kozłów. Kupowano je albo dostawano, a córkom dawano je nawet w posagu. Kto miał ducha, mógł się go pozbyć tylko wtedy, gdy ktoś go od niego przyjął. Wyrzucony duch mógł zaszkodzić. Kosztował od jednego do trzech guldenów pruskich, a przekazywano go zwykle w kobiałce, owiniętego w pakuły.
+
+Duchy przynosiły panu pieniądze i jedzenie, mściły się na jego wrogach i donosiły, co dzieje się gdzie indziej. Na rozkaz zabijały ludzi i bydło. Kto miał ucierpieć łagodniej, temu wlatywały w nogi i kulał. Pan musiał je za to karmić, zwykle mlekiem, a czasem hostiami. Bywało, że duch pokłócił się z właścicielem i wtedy to właściciel kulał do końca życia.
+
+*Dalej, do s. 267, autorzy opisują ogólnie czary i przesądy złodziei w całych Prusach. Tego nie przepisano, bo nie dotyczy okolicy.*
+
+*O prawdziwej sprawie z okolicy: [oskarżenie o czary w Osowie, 1779](../../dokumenty/1779-czary-ossowo.md).*

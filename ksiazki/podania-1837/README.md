@@ -37,6 +37,6 @@ Z książki *Die Volkssagen Ostpreußens, Litthauens und Westpreußens*, Berlin 
 
 Wierzenia i zwyczaje spod Chojnic z tego samego roku opisuje [„Przyjaciel Ludu” z 1837](../../gazety/1837-04-08-przyjaciel-ludu.md). O chłopach z katolickich wsi niemieckich zobacz [listy landrata](../../dokumenty/1830-1838-misy-chrzcielne-i-kosznajderzy.md).
 
-Na s. 263–265 jest jeszcze ogólny opis wiary w czarownice. Zloty miały się odbywać między innymi koło Pogdanzig w powiecie człuchowskim. Tego nie przepisano.
+Na s. 263–265 jest jeszcze ogólny opis wiary w czarownice. Zloty miały się odbywać między innymi koło Pogdanzig w powiecie człuchowskim. Początek, z opisem zlotu i duchów, jest dopisany na końcu obu plików.
 
 Nazwy wsi, których nie ustalono, są zostawione jak w druku.
