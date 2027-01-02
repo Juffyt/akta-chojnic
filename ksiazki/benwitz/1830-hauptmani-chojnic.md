@@ -1,7 +1,7 @@
 # Benwitz o krzyżackich hauptmanach w Chojnicach, 1830
 
 Wypis z artykułu „Die Komthureien Schlochau und Tuchel”, Preussische Provinzial-Blätter, tom 3, 1830, s. 35–38, [skany 45–48](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=45).
-Cały artykuł (s. 5–39) ma jeszcze spisy komturów Człuchowa i Tucholi i nie jest przepisany. Opis: [README](README.md).
+[Cały artykuł](1830-komturstwa-po-niemiecku.md) ma jeszcze spisy komturów Człuchowa i Tucholi. Opis: [README](README.md).
 
 ## Po polsku, w skrócie
 

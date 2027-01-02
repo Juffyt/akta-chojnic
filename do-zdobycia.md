@@ -111,6 +111,7 @@ Bez skanów:
 | Inwentarze starostwa człuchowskiego: [1676](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17904949), [1696](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17904941), [1717](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17904942), [1748](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17904945), [1755](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17904947), [1756](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17904948) | 1676–1756 | 1/354/0/25/ i kolejno 0618, 0611, 0612, 0614, 0616, 0617 | K |
 | [Wypłaty dla osób z dochodów starostwa](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17904943) | 1724 | 1/354/0/25/0612 a | K |
 | [Inwentarz starostwa tucholskiego](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/17909702) | 1702–1703 | 1/354/0/25/4396 | K |
+| Archiwum zamku w Człuchowie, cztery skrzynie wywiezione do Białej w 1721, według dziennika Goedtkego ([Benwitz, przypis 7](ksiazki/benwitz/1830-komturstwa-po-niemiecku.md)). Zapytać, co z nich jest w Archiwum Radziwiłłów | do 1721 | nieznana | L |
 | Lustracja starostwa człuchowskiego | 1765 | Archiwum Radziwiłłów, dz. XLVI | L |
 | Lustracja starostwa tucholskiego | 1749 | 4660, zespołu nie podano | L |
 | Dokument przywołany przy nagrodach po zdobyciu Chojnic w 1466, treści nie znamy | ? | dok. perg. nr 725 | L |

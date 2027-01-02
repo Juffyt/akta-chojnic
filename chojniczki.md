@@ -10,7 +10,7 @@ Ostatnią nazwę potwierdza [Altpreussische Monatsschrift, 1864](https://archive
 | Rok | Co | Skąd |
 |---|---|---|
 | 1326 | założenie wsi, sołtys Siffrid, 50 łanów | [przepisane](dokumenty/1326-10-09-chojniczki.md) |
-| 1334 | młyn dla Mikołaja i Jana Glambecków | [przepisane](dokumenty/1334-mlyn-chojniczki.md) |
+| 1334 | młyn dla Mikołaja i Jana Glambecków; [Benwitz w 1830](ksiazki/benwitz/1830-komturstwa-po-niemiecku.md) wolał datę 1344 | [przepisane](dokumenty/1334-mlyn-chojniczki.md) |
 | **1344, nowe** | wielki mistrz Ludolf König bierze Chojniczki od arcybiskupa gnieźnieńskiego, a oddaje mu 100 łanów w „Gambarzow” koło Człuchowa. Malbork, dzień św. Brykcjusza (13 listopada) | [przepisane i przetłumaczone](dokumenty/1344-11-13-zamiana-chojniczek.md) |
 | **1344, nowe** | dokument arcybiskupa Jarosława o tej samej zamianie. Łęczyca, dzień po św. Szymonie i Judzie (29 października) | streszczenie u Dregera, 1795, s. 82, [skan](https://archive.org/download/10936711bsb/page/n95_w1000.jpg) |
 | 1530 | 10 osiadłych włók, za starosty Czemy już 19; jeden chłop uciekł; karczma i sołtys | [7-264, skan 7](akta/7-264/odczyt/007.json), [7-264, skan 13](akta/7-264/odczyt/013.json) |

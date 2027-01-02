@@ -125,7 +125,111 @@ Das Siegel der Stadt Schlochau und Konitz führt einen Büffelskopf — oder vie
 
 Das Siegel der Stadt Friedland stellt ein wildes Schwein dar, mit der Umschrift: „Sigillum Civitatis Friedland.“ Das der Stadt Baldenburg eine Jungfrau zwischen zwei Blumenranken stehend, mit der Umschrift: „Baldenborch“, und das des in neuerer Zeit zur Stadt erhobenen Ortes Landeck ein Lamm.
 
-Das Siegel der sechsten Stadt der Schlochauischen Komthurei, Hammerstein, zeigt einen Hammer, daneben einen Halbmond und einen Stern, und unter dem Hammer drei Bergspitzen, mit der Jahrzahl 1395 — dem Ausstellungsjahre der Handfeste dieses Ortes — den Buchstaben nach ist es im sechszehnten Jahrhunderte gestochen und vielleicht damals erst die Jahrzahl beigefügt worden. Der Prediger Immanuel Hartmann sagt in seiner 1676 d. 29. November zu Hammerstein gehaltenen und nachher gedruckten Predigt, welche noch vorhanden ist, davon Folgendes: „Diese Werkzeuge sollen zum Andenken der hier zur Zeit des Hussitenkrieges (1433) gewohnten Hussitischen Werkmeister dienen, welche damals wegen Verfolgung, auf den hier gelegenen Hammermühlen, nur bei Stern- und Mondlicht, ihr Erz arbeiten durften. Nachher wurde der Name der Stadt, der bis dahin
+Das Siegel der sechsten Stadt der Schlochauischen Komthurei, Hammerstein, zeigt einen Hammer, daneben einen Halbmond und einen Stern, und unter dem Hammer drei Bergspitzen, mit der Jahrzahl 1395 — dem Ausstellungsjahre der Handfeste dieses Ortes — den Buchstaben nach ist es im sechszehnten Jahrhunderte gestochen und vielleicht damals erst die Jahrzahl beigefügt worden. Der Prediger Immanuel Hartmann sagt in seiner 1676 d. 29. November zu Hammerstein gehaltenen und nachher gedruckten Predigt, welche noch vorhanden ist, davon Folgendes: „Diese Werkzeuge sollen zum Andenken der hier zur Zeit des Hussitenkrieges (1433) gewohnten Hussitischen Werkmeister dienen, welche damals wegen Verfolgung, auf den hier gelegenen Hammermühlen, nur bei Stern- und Mondlicht, ihr Erz arbeiten durften. Nachher wurde der Name der Stadt, der bis dahin **[s. 29]** Hammerstern war, in Hammerstein — wegen des guten Straßenpflasters — verwandelt.“
+
+Auch verwahrt Hammerstein noch ein Siegel, welches zwei an einem Berge hackende Männer und einen an einem Baume beschäftigten Manne darstellt, und über ihnen das Auge Gottes und darunter fünf zusammengebundene Stäbe. Die Umschrift dieses Siegels ist Griechisch und heißt
+
+ΤΗ ΟΜΟΝΟΙΑ ΤΑ ΜΙΚΡΑ ΑΥΞΑΝΟΝΤΑΙ
+
+„Durch Eintracht mehrt sich das Kleine.“ Und unter demselben steht die Arabische Inschrift, welche also lautet [*napis arabski, w druku zniekształcony*] „Der hohe Sinn (Geisteskraft) der Männer reißt (selbst) Berge aus (ihren Wurzeln.)“ Wer mag aber wissen, durch welchen Zufall dieses Siegel einst nach Hammerstein kam und worauf es Bezug hat, denn wenn man auch den Berg darauf, mit den früher dort befindlichen Eisenhammern in Verbindung bringen wollte, so fehlt doch der Name der Stadt auf dem Siegel, welchen man in keinem älteren und neueren Städtesiegel vermißt, und endlich erwähnt auch der Prediger Hartmann desselben in seiner Predigt gar nicht.
+
+**§. 11.**
+
+Bei dem Dorfe Paglau — drei Viertel M. von Konitz entfernt — auf der Gränze mit Neukirch — welches zugleich die Gränze der Schlochauischen und Tuchelschen Komthurei war (vergl. §. 5. und 7.) — liegen die Schlangenberge, eine Anhöhe, auf welcher 18 große Steingräber, von 7 bis 31 Schritten im Durchmesser, zwei Steinkreise, 28 und 31 Schritte **[s. 30]** im Durchmesser sich befinden, und ein einzelnes Steingrab ist ein Paar hundert Schritte davon entfernt, im flachen Felde. Ueber diese heidnischen Denkmäler, wie auch über einen unweit der Glashütte Bärenwalde in einer Urne gefundenen Feuerstein mit unbekannten Schriftzügen, und über zwei Opfersteine bei Konitz und Dammnitz, unweit Schlochau, und über die bei Anm. 12) angezeigten Urnengräber bei Drausnitz, vergleiche man meine Nachrichten im dritten Jahresbericht der Gesellsch. für Pommersche Gesch. und Alterthümer vom J. 1828, Seite 77—83.
+
+**§. 12.**
+
+Die nachfolgenden Komthurverzeichnisse 1. und 2 werden erweisen, daß Jon Rabe, von 1450—1454, der letzte Komthur von Schlochau, und Georg Kottenheimer, von 1459—1466, der letzte Komthur von Tuchel war, weil Schlochau und Tuchel sich schon 1454 in den Händen der Verbündeten befanden, und der Hochmeister — nach einer Urkunde im G. Arch. zu K. vom Jahre 1454 — deren Wiedereroberung wünscht. Nach Runaw waren sie 1462 und 1464 auch noch im Besitze des Bundes und werden auch wohl darin geblieben sein, denn 1466 hörte ja schon die Herrschaft des D. Ordens in Pommerellen auf.
+
+Die Namen sämmtlicher Komthure von Schlochau und Tuchel, und wie sie aufeinander folgen, habe ich aus den bei 1) angezeigten Quellen entnommen. Es ist aber — aus Mangel an Urkunden für jedes Jahr — manche Lücke geblieben. Die Ausstellungsjahre der Handfesten sind richtig, weil in denselben fast immer die damals regiert habenden Hochmeister vermerkt, und von mir — ob dem auch so sei — verglichen worden sind.
+
+Die Tuchelschen Komthure habe ich in den Handfesten immer mit diesem Titel versehen gefunden, mit Ausnahme der bei N. 5. und N. 6. angeführten Fälle, **[s. 31]** wo sich Siegfried von Gerlachsheim 1360, und Baldewin 1374, als Zeugen, Pfleger von Tuchel unterzeichnen. Nach Schubert zu Lindenbl. S. 394 ist zu Tuchel nur ein Pflegeramt gewesen, und so wurde der Komthurtitel wohl nur zur Auszeichnung verliehen: denn eine selbst eigene Beilegung desselben möchte wohl nicht geduldet worden sein.
+
+**1. Komthure zu Schlochau.**
+
+1) Dieterich von Lichtenhayn, 1323. 24. 25. 26. Vergl. die von ihm bei §. 1. 7. und Anm. 2) in diesen Jahren, als Komthur von Schlochau und Schwetz gegebenen Hanf. [*tak w druku*] Von 1330—1343 war er Komth. von Tuchel.
+
+2) Johann von Barkenfeld, 1338. 40. 43. 44. S. §. 1. 7. Nach den Handf. von Gerhardsdorf 1338, Grunsberg 1340, Pol. Dameran 1343 und Pol. Briesen 1344.
+
+3) Günther von Weberstedt, 1344. § 1. 7. Nach einer Handf. über die Mühle zu Kl. Konitz, zu des Hochm. Ludolf Königs Zeit, von 1334 sogenannt, und nach einer zweiten Abschrift nur Günther genannt Die Jahrzahl muß aber 1344 heißen, weil sie sonst nicht zu dem gen. Hochmeister paßt, welcher nur von 1342—1345 regierte, Günther war 1323 und 24 Hauskomthur von Schlochau.
+
+4) Johann von Barkenfeld, 1346. 47. 48. §. 1. 7. Nach den Handf. vom Konitzer Stadtwalde 1346, Barkenfelde 1347 und Mieskendorfsche Mühle 1348.
+
+5) Ludolph Hake, 1350. 51. 52. Nach den Handf. von Christfelde 1350, Richnau, Dammnitz, Peterswalde 1351 und D. Bresen 1352.
+
+6) Heinrich Thabach, auch Thaba genannt, 1355. 56. 57. 58. 60. 65. §. 5. Nach den Handf. von Ratzans (Retz) 1355, Prehlau, Flötenstein und Dunkershagen 1356, Bischofswalde 1357, Frankenhagensche Mühle und Silinski M. 1358, erneu. Handf. der **[s. 32]** St. Konitz 1360, das dortige Augustinerkloster und über Zechlau 1365.
+
+Jetzt folgen die in Lindenblatt's Jahrb. S. 391 von Professor Schubert angeführten eilf Komthure, nur muß noch der zwischen N. 3. und 4. dort nicht genannte Komthur von Schlochau
+
+10) Friedrich Bül vom Scharpensteyn hier seine Stelle finden, welcher als solcher 1383 zu Konitz, am Joh. Baptisttage, ein Dokument über die Wohnung des dortigen Pfarrers Konrad Dench ausstellte, welche sich im Stadtarchive befindet.
+
+19) Johann von Pommersheim, §. 7. Nach einer dem Dorfe Mossin 1426, — zur Zeit des Hochmeisters Rußdorf, ertheilten Handfeste.
+
+20) Heinrich Rabensteyner, 1436. Nach der im Konitzer Rathsbuche von 1436—1544 kopirten Bäckerordnung, den Artikeln über die Pfingstzeche, vom Jahre 1436, und andern Handwerksrollen. Von 1440—1446, war er Komthur von Tuchel. §. 5.
+
+21) Henne von Stockheim, 1441. Nach Voigts Gesch. von Marienburg Seite 553 im Jahre 1441 erwähnt.
+
+22) Ulrich von Greifenstein, 1444. Nach dem Friedländischen Rathsb. von 1388—1540.
+
+23) Hermann (ganz deutlich) Hugk vom Heiligenberge, 1446. Als Zeuge unter der in gen. Jahr von Hochm. K. v. Erlichshausen geg. Handf. über den Stadthof zu Konitz, im dortigen Archive befindlich, 1437 war er (nach Voigts G. v. M. S. 358.) Hauskomthur in Marienburg.
+
+24) Jon Rabe, 1450. 51. 54. Nach dem bei N. 20. angezeigten Konitzer Rathsb. Auch wird er dort im Jahre 1455 schon der Selige genannt. Eine Beilage vom Jahre 1454, zu einem Schreiben Heinrich R. von Plauen an den Hochm., Datum Konitz 1454 — beide Urk. im G. Archive zu K. befindlich — zeigt an, daß der Komthur zu Schlochau um diese **[s. 33]** Zeit mit einer Lothbüchse erschossen wurde. Er ist also wohl, wenn man das zu Anfang des §. 12. Gesagte hierbei erwägt, der letzte Komthur von Schlochau gewesen.
+
+Von den Hauskomthuren will ich nur diese drei erwähnen:
+
+1) Günther, 1323 und 1324.
+
+2) Ulrich von Lichtenberg, 1356. Nach einer Handf. über gewisse Ländereien in Prechlau. Auch 1379 und 82 kommt er noch vor.
+
+3) Godhard von Merkenheim schlichtet einen Streit im Jahre 1452 zwischen dem Rath der Stadt Konitz und einem Bürger. (S. Rathsb.) Und 1446 und 1449 kommt er in Handf. als Zeuge vor.
+
+**2. Komthure zu Tuchel.**
+
+1) Dieterich von Lichtenhayn, 1330. 35. 36. 38. 39. 41. 42. 43. Vergl. die von ihm bei §. 1. 5. und Anm. 2) und 4). als Komthur von Tuchel gegebenen Handf Von 1323—1326 war er Komthur von Schlochau.
+
+2) Konrad Vullkop, auch Vullekop und Wullekop genannt, §. 1. und 5., 1344. 45. 46. 49. 50. 51. 52. 53. Nach den Handf von Koschlinka (Koselisches Dorf), und Lemkens Mühle 1344, Pesteschin Krug und M. 1345, Bladau und Stadt Tuchel 1346, ¹⁵) Razionsko 1349, Liebenau (Gosticzin) 1350, Brusk 1351, Pantau, Sizin und Brzuchowo 1352, Miedzno (Mestwin) und Wolpin 1353. Im Jahre 1341 war er Hauskomthur zu Tuchel.
+
+3) Friedrich von Spira. Nach der Handf. von 1347, über den Krug zu Pol. Czekzin, zu des Hochm. **[s. 34]** Duseners Zeit. Nach Voigts Gesch. von Marienburg war er von 1342—43 und von 1346—47 Treßler.
+
+4) Albrecht von Leisten (Lensten), 1353. 54. 56? 66? Nach den Handf. von Leiste 1354. §. 5., und Arnsneste (Orlick) 1356, zu des Hochm. W. v. Kniprode Zeit. Die Jahre 56. und 66. scheinen aber nicht richtig zu sein, weil sie schon in die Regierungszeit des jetzt folgenden Komthurs fallen.
+
+5) Siegfried von Gerlachsheim, 1354. 56. 58—63. 65—68. 70. Zur Zeit des Hochm. W. v. Kniprode, nach den Handf. von Radzmin und Granau 1356, Linde, oder Cziskowie 1359, Kosimin, Karsin und D. Damerau 1360, deßgleichen in der Handf. der St. Konitz von 1360, als Zeuge, wo er sich aber nur Pfleger von Tuchel nennt. Wiesczitz, oder Festnitz 1362, Lichtenau und Ratzans Mühle 1363, Bansemir, oder Bendzmirowicz und Miescziwo 1365, Groß Mandelmeier, oder Mendromircz 1366, Hoge Damerau 1367, Slaventin und Dambrowka 1368, und Vlopizewicz, jetzt Glowczewicz 1370. Von ihm sind eine Menge Handfesten vorhanden.
+
+6) Baldewin, 1374. Nach den Handf. von Klisin und Oshof, Ossowo von 1374. In ersterer nennt er sich nur Pfleger von Tuchel.
+
+Jetzt folgen die in Lindenblatts Jahrb. S. 394. von Prof. Schubert angeführten zehn Komthure. Hierbei muß ich aber bemerken, daß dort der erste, hier aber der
+
+7) Heinrich von Bollendorf, auch Bullendorf gen., schon vor 1380 in Handf. vorkommt, z. B. über Czernow 1377 und Prziterne 1378, als Zeuge, und über D. Zeckzin und Groß Bislaw 1379, von ihm selbst ertheilt. Von 1380 ist von ihm eine Handf. über die Mühle Kuneck vorhanden.
+
+17) Jost von Hohenkirchen, 1423. 30. Nach den Handf. vom Kruge zu Retel, jetzt Rittel, 1423, **[s. 35]** und Dorf Retel und Krug zu Slaventin 1430, zu des Hochmeisters P. v. Rußdorfs Zeit. Zu Jost v. Hohenkirchens Zeit wurde das bei Anm. 1) angezeigte Tuchelsche Handfestenbuch im J. 1430 angefertigt. Im J. 1410. 11. und 1415—20 war er Komthur von Schlochau. S. Schubert bei Lindenblatt S. 391.
+
+18) Heinrich Rabensteyner, auch von Rabenstein, 1440 und 1446. Nach den Handf. von Gostitzke 1440. §. 5. und §. 7., über den Stadthof zu Konitz von 1446 als Zeuge. ¹⁶) Im J. 1436 war er Komthur von Schlochau, und 1441 — nach Voigts Ges. von Marienburg S. 553 — Oberspittler. Siehe noch Einiges über ihn bei N. 21. W. Sansheimer.
+
+19) Leonhard Parzberger, auch Parsberger. Nach einer 1441 gegebenen Handf. über die Zeckzinsche Mühle, §. 5. Im J. 1448 war er Treßler. S. Voigts Gesch. von Marienburg S. 571. ¹⁷)
+
+20) Wolf Sansheimer, scheint nach Schütz, welcher ihn Niklas Sansheimer nennt, u. S. 181. a. von ihm und dem N. 18. angeführten T. K. H. Rabensteyner einige Unthaten erzählt, gegen das Jahr 1453 im Amte gewesen zu sein. Nach Voigts Gesch. v. M. war er (S. 358) 1441 Treßler.
+
+21) Georg Kottenheimer, 1459. 60. 66. Im J. 1460 wird im Konitzer Rathsbuche (v. 1436—1544) von einer verstorbenen Köchin dieses Komthurs — Karthusche genannt — gesprochen. Im J. 1466 verleiht Georg v. Kottenheim dem Michael Dobrost ein Haus zu Konitz. Im Rathsb. der Stadt Friedland (v. 1388—1540) wird er 1468 nur „ein Deutscher Ordensherr“ genannt. Mithin ist er wohl der **[s. 36]** letzte Komthur von Tuchel gewesen, (vergl. das zu Anfang des §. 12. hierüber Gesagte,) und nach der Einnahme Pommerellens durch die Polen, im Lande geblieben. Nach einer Urkunde, mit einer undeutlichen Jahrzahl, war er auch Hauskomthur von Schlochau gewesen.
+
+**3. Hauptleute zu Konitz.**
+
+Zur Zeit des dreizehnjährigen Krieges, von 1454—1466 und vielleicht auch früher, hat in Konitz ein Hauptmann seinen Sitz gehabt, welcher im Namen des Komthurs von Schlochau Urtheile sprach, Grundstücke verlieh, Händel schlichtete u. s. w. Das Rathsbuch von Konitz (v. 1436—1544) zeigt mehrere dergleichen Fälle an und nennt auch diese Hauptleute. Auch in Voigts Gesch. von Marienburg und in einigen Urkunden des Geh. Archivs zu K. werden ihre Namen angezeigt. Es sind folgende:
+
+1) Kaspar Nostitz genannt v. Bethe, (1454) 1458—1464 und 1466, öfter „unser Herr“ genannt. Nach einer Urkunde im G. Archive zu K., gegeben zu Marienburg am Sonntage nach Thomä Apostol. 1454, vom Hochmeister, schenkt derselbe „auf Ansuchen des Herrn Nostitz“, welcher damals mit seinen „Hofeleuten in Konitz stand“, der Stadt das Dorf, welches „vor der Konitz liegt, nebst der Mühle,“ (s. §. 7., wahrscheinlich die Vorstadt,) wegen dem Orden erzeigter und noch zu erzeigender Dienste, mit dem Ersuchen „den Hrn. Nostitz“ mit Speise u. s. w. zu unterstützen, so lange bis er im Stande ist, von seinem zu erhaltenden Solde Alles zu berichtigen. Im Jahre 1466 übergab er als Hauptmann von Konitz die Stadt den Polen, nach einem vorher abgeschlossenen Vertrage. (Siehe Runow und Schütz S. 326. b., hier ist er Nostwitz genannt.) ¹⁸)
+
+**[s. 37]** 2) Hans Hoyer 1457 Hauptmann der Stadt Konitz, nach einer Urkunde des G. Archivs zu K. Im J. 1458 als Hauptmann „in Abwesenheit des rechten Hauptmanns K. Nostitz“, 1459 Hauptmann, und 1463 Mithauptmann von Konitz, schlichtete er dort manche Händel. (S. Rathsb. der St. K.)
+
+3) Hans, Graf von Gleichen, war nach einer Urkunde des Geh. Archivs zu K. 1458 nach Konitz gekommen. Im J. 1459 bringt er eine Einigung des Rathes der St. Konitz mit den Fleischern wegen des Zinses für die Fleischbänke zu Stande. Er hat also wahrscheinlich um diese Zeit die Stelle des vielleicht abwesenden Hauptmanns versehen.
+
+Auch findet man in dem gen. Rathsbuche, daß der D. Orden im funfzehnten Jahrhunderte zu Konitz Grundstücke besessen hat. So kauft z. B. 1458 Thews Hartwig „von den ehrsamen und geistlichen Herren des Ordens, Jürge Pfeyltzern und Herrn Bernhard, und andern Konventsherren zu Schlochau, des Machefindens Grundstück, welches die gen. Herren, vor uns und einem gehegten Dinge, von Befehlunge unseres gnädigsten H. Hochm. anzeigen“, und Kaspar Nostitz, zu der Zeit Hauptmann zu Konitz, gab 1462 „von unseres gnädigsten Hochm. wegen, die nachgelassenen Güter des Hans Lobingshause den Herren des Ordens, nämlich Graf Hans von Kirchberg und Herrn Bernhard von Grecht, damit zu thun und zu lassen nach ihrem Willen. 1462. Dominica nach Barthol.“ Desgleichen erhält der Büchsenschütze Thewes 1456 von dem Hochm., wegen treuer Dienste, einen Garten, von Stobens zu Konitz nachgelassenen Gütern, welchen er 1457 der Pfarrkirche S. Johann vermacht.
+
+**[s. 38]** Auch von frommen Stiftungen der Kreuzherren im funfzehnten Jahrhundert findet sich hier ein Beispiel mit folgenden Worten erzählt: „Wissentlich sei, wie die strengen und wohlgebornen Herren Kaspar Nostitz, Hauptmann, und Herr Hans Hoyer, Mithauptmann, Hans Schwenkenfeld und andere ehrbare Hofleute, mit uns in der Konitz gelegen, haben angesehen ihrer Seelen Seligkeit, und haben zemlich Testament gestiftet, dem heiligen Sakramente zu Lobe und sonderlicher Würdigkeit, in solcher Weise, daß wenn man mit demselben zu den Kranken gehen wird, bei Tage oder Nacht, arm oder reich, so sollen vier Schüler mit Gesang, zwei mit Pfannen und zwei mit Kerzen vor dem heil. Sakramente gehen, dazu die wohlgeb. benannten Herren und ehrbaren Gäste, fünf gute Mark dem Rathe gegeben haben, Zins davon zu machen. Davon man die Schüler lohnen soll. Welches Geld in der Stadt ausgethan ist, nach des Schöppenbuchs Ausweisung. Akt. 1463, in die Sancti!“
+
+**§. 13.**
+
+In den Schlössern zu Hammerstein und Friedland haben wohl nur Vögte, unter des Komthurs von Schlochau Leitung, ihren Sitz gehabt, wenigstens finde ich in dem Rathsbuche von Friedland (von 1388—1540) öfter des Vogts im 15. Jahrhunderte erwähnt, ¹⁹) und ein Brief des Komthurs von Schlochau an den Hochmeister, Datum Schlochau 1423 **[s. 39]** (Voigts Gesch. von Mar. S. 550.) sagt: „Da war der Herzog Heinrich bei mir Nacht zum Hammerstein“ u. s. w. Im Jahre 1630 wurde das Hammersteinsche Schloß noch vom Königl. Pol. Hauptmann Stanislaw Sapieha bewohnt, nach einer von ihm auf demselben, am 20. April 1630 ausgestellten Urkunde, deren Abschrift noch vorhanden ist. Jetzt stehen von dieser Veste nur noch Reste der Grundmauern da.
+
+Die Kriegsschicksale dieser Schlösser im funfzehnten und siebenzehnten Jahrhunderte, aus den mir bekannten und hier am Orte befindlichen mir zugänglichen Chronisten, wie auch der von Tuchel und Schlochau, nebst einer Beschreibung der beiden letzteren, so viel ich davon mündlich, schriftlich und durch eigenes Anschauen und Forschen an Ort und Stelle habe erfahren können, behalte ich mir vor, nächstens in einem Aufsatze darzustellen.
 
 > ¹) Das Schlochauische Handfestenbuch, (vgl. Anm. 7), ist, den Schriftzügen nach, eine Abschrift aus der ersten Hälfte des 17ten Jahrhunderts und befindet sich in der Schlochauischen Amtsregistratur. Das Tuchelsche Handfestenbuch hingegen ist von Pergament mit Mönchsschrift, und führt folgenden, in jetziges Deutsch hier übertragenen, Titel: „Dieß ist das Handfestenbuch über die Zinsdörfer und Lehngüter im Tuchelschen und Sabirschen Gebiet gelegen, und ist verfertigt worden bei Herrn Jost von Hohenkirchens Zeiten, zu der Zeit Komthur zu Tuchel, als man schrieb in der Jahrzahl im 1430 Jahre.“ [*gwiazdka w druku: Die erneu. Handf. von Soldau von 1427 erwähnt eines damals noch vorhanden gewesenen älteren Handfestenbuches des Schl. Tuchel.*] **[s. 6]** Dieses Buch befindet sich seit 1826 im G. Archive zu Königsberg, wohin ich es abschickte, nachdem ich und unser damalige Landrath, Hrn. Baron v. Schleinitz, jetziger Regierungsrath, es in einem Dorfe ausfindig gemacht und dem Amte Tuchel zu dessen Besitz verholfen hatten. Hinten sind leider viele Blätter weggeschnitten, welche, nach einem auf dem Titelblatte befindlichen Register, die Handfesten von 32 Ortschaften enthielten, die ich aber dennoch gelesen habe, weil ich bald darauf ein aus diesem Buche in den Jahren 1688 bis 1720 abgeschriebenes Handfestenbuch in's Polnische übersetzt, im Besitze der Frau Postdirektor Tschepius zu Liskau bei Tuchel, geliehen erhielt, welches mithin vor dieser Verstümmelung abgeschrieben sein muß. Ferner habe ich auch noch eine Menge Handfesten, theils Originale theils Abschriften, in den Konitzer Raths- und Gerichtsbüchern ingrossirt, gelesen, und Manches daraus mir angemerkt, was auf diesen Aufsatz Bezug hat.
 >
@@ -154,3 +258,44 @@ Das Siegel der sechsten Stadt der Schlochauischen Komthurei, Hammerstein, zeigt 
 > ¹³) Konitz, Schlochau, Tuchel und andere Städte [*gwiazdka w druku, niżej*] wurden von den Wenden angelegt, und zwar nach dem 1187 erfolgten Tode des Pommerschen Herzoges Subislaw, zur Zeit der Regierung seines Sohnes Sambor, welcher im Jahre 1207 starb. Dieses meldet Kantzow B. 1. S. 217 und 218. Ueber die Erbauung von Hammerstein, Friedland und Baldenburg habe ich in keinem alten Historiker etwas finden können. Da sie deutsche Namen führen, so mögen sie, entweder zu Anfange der Regierung des D. Ordens in Pommerellen, oder vielleicht nicht lange vorher, von Deutschen, erbaut worden sein. [*Przypis z gwiazdką:*] Auch Dirschau, welches in seinem Siegel noch jetzt den Greif führt, das frühere Wappen von Pommerellen. (Kantzow 1. Th. S 283.) Ich habe noch kein Siegel einer Pommerellischen Stadt mit diesem Thierbilde gesehen, welches so häufig auf den Siegeln der Städte des jetzigen Pommerns vorkommt. (Ich besitze selbst die Siegelabdrücke der meisten Städte Pommerellens.)
 >
 > ¹⁴) Nach der Handfeste von Dunkershagen vom Jahre 1356 war dieses ältere Privilegium über Konitz damals noch vorhanden, und da sich eine Abschrift desselben im Geh. Archive zu K. nicht vorfindet, (wohl aber von dem erneuerten von 1360), so ist es leicht möglich, daß solches noch eins von den Pommerschen Herzogen ertheiltes war.
+>
+> ¹⁵) Diese Handfeste hat D. von Lichtenhayn, als Zeuge, unter der Benennung „Bruder“ unterzeichnet, (s. §. 1.) er scheint mithin kein anderweitiges Komthuramt mehr bekleidet zu haben.
+>
+> ¹⁶) Diese Handf. ist bei den Komthuren von Schlochau bei N 23. näher nachgewiesen.
+>
+> ¹⁷) S. 553. daselbst, wird L. Parzberger auch 1441 Komthur von Tuchel genannt. (S. die Urk. von der Abdankung Rußdorfs N. 19.)
+>
+> ¹⁸) In den Jahren 1469. 72. 75. und 82. findet man in dem alten Rathsb. öfter des Polnischen Hauptmanns von Konitz Jon Pußkars, auch Pußkarski genannt, erwähnt.
+>
+> ¹⁹) Wo das Schloß einst stand, ist so unbekannt, wie die Stelle der heiligen Geistkapelle und des Spitals, von welcher die Gründungsurkunde einer Vikarie von 1385, gegeben von Johann v. Schönfeld, Komthur von Schlochau, noch vorhanden ist. Auch das Friedl. Rathsb. erwähnt im funfzehnten Jahr. öfter dieser Kapelle und des Spitals.
+
+## Dodatek autora (marzec 1830, s. 287)
+
+**Zusätz** [*tak w druku*] **zu Benwitz Abhandlung über Schlochau und Tuchel im Januarheft.**
+
+Nachträglich wurde noch eine Handfeste über das Dorf Brzuchowo (im südlichen Theile der Tuchelschen Komthurei) gefunden, welche ausgestellt ist „auf unserem Hofe zu Schwornegast“ (Januarheft 1830. S. 11.) im Jahre 1383. Montag post. Domin. Judicae. Unter den Zeugen sind Rüdiger von Elner Großkomthur, Friedrich Bül vom Scharpensteyn Komthur von Schlochau, (S. 32. N 10.) Heinrich v. Bollendorf Pfleger von Tuchel ꝛc. (S. 34. N. 7.)
+
+Dies ist in dreifacher Hinsicht merkwürdig: 1) Weil dieses wiederum eine Handfeste ist, die zu Schwornegast ausgestellt ist. (S. 11.) 2) Weil es die zweite, mir vorgekommene Handf. vom Komthur zu Schlochau Erich Bül v. Scharpensteyn vom Jahre 1383 ist (S. 32. N. 10.) und 3) weil sich auch Heinrich von Bollendorf Komthur von Tuchel, hier auch einmal „nur Pfleger von Tuchel“ nennt, (S. 34. N. 7.) wie N. 5. und 6. S. 34. zuweilen thaten.
+
+Benwitz.
+
+## Poprawki autora (marzec 1830, s. 288)
+
+W tekście powyżej zostawiono druk bez zmian. Ważniejsze poprawki:
+
+- wszędzie „Soldan” zamiast „Soldau”, na s. 13 „Soldan 1339”
+- s. 7: „vnsers Huses” zamiast „vesers Huses”
+- s. 8: „Jantonne” zamiast „Jomrowe” [*pierwszy wyraz mało czytelny*]
+- s. 9: „1325” zamiast „1326”
+- s. 10: „Klein Chelm” zamiast „Klein Chelau”
+- s. 12: „Hofmeister” zamiast „Hochmeister”; „Wüstenfeld” zamiast „Wästerfeld”; „Truttnowo” zamiast „Truttrowo”
+- s. 13: „Paglau (¾ Meile von Konitz)” zamiast 1½ mili; „Luttom” zamiast „Luttam”; „Slupe” zamiast „Sluge”; nadanie Retz z 1355 wystawił Heinrich Thaba
+- s. 14: „Przemil (Przemisl)” zamiast „Przenicl (Przecinsl)”
+- s. 15: „Arnsneste” zamiast „Arosneste”
+- s. 16: „Bartosschen” zamiast „Bartos schon”
+- s. 18: „Luttom” zamiast „Luttan”; „Klein Konitz 1326”
+- s. 19: młyn w „Mieskendorf” zamiast „Winkendorf”
+- s. 24: „Ziethen” zamiast „Zinthen”
+- s. 30: nie tylko „meine”, lecz „meine und d. H. D. Brillowski Nachrichten”
+- s. 31: „Prechlau” zamiast „Prehlau”
+- s. 32: „Deech” zamiast „Dench”

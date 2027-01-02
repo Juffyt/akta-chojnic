@@ -1,10 +1,11 @@
-# Benwitz o Chojnicach, 1829 i 1837–1838
+# Benwitz o Chojnicach, 1829–1838
 
 N. G. Benwitz z Chojnic miał u siebie rękopisy burmistrza Goedtkego: historię kościelną miasta z 1734 roku, historię kościelną piętnastu małych miast z 1760 i dzienniki z lat 1742–1762.
 Gdzie są dziś, nie wiemy. Jego artykuły przekazują z nich bardzo dużo, a do tego wypisy z ksiąg rady, akt sądowych i rachunków kościelnych.
 
 - [Ciekawostki z ksiąg miejskich, 1436–1770](1829-ciekawostki-z-ksiag-miejskich.md), po niemiecku i po polsku
 - [Hauptmani krzyżaccy w Chojnicach, 1454–1466](1830-hauptmani-chojnic.md), wypis z artykułu z 1830, po polsku w skrócie i po niemiecku
+- [Komturstwa Człuchów i Tuchola](1830-komturstwa-po-niemiecku.md), cały artykuł z 1830 po niemiecku, polskie streszczenie niżej
 - Historia kościelna miasta, po niemiecku:
   [odcinek 1](1837-historia-koscielna-1-po-niemiecku.md) (reformacja, utrata fary),
   [odcinek 2](1838-historia-koscielna-2-po-niemiecku.md) (pożary, zbór, pastorzy),
@@ -13,7 +14,7 @@ Gdzie są dziś, nie wiemy. Jego artykuły przekazują z nich bardzo dużo, a do
   [odcinek 5](1838-historia-koscielna-5-po-niemiecku.md) (augustianie),
   [odcinek 6](1838-historia-koscielna-6-po-niemiecku.md) (fara, szpitale, lista pastorów, lata 1656–1659)
 
-**Źródło:** Preussische Provinzial-Blätter, tomy 2, 18 i 19, skany Biblioteki Bawarskiej do użytku niekomercyjnego. Dokładne strony są przy każdym tekście.
+**Źródło:** Preussische Provinzial-Blätter, tomy 2, 3, 18 i 19, skany Biblioteki Bawarskiej do użytku niekomercyjnego. Dokładne strony są przy każdym tekście.
 
 **Jak przepisano:** Claude przeczytał wszystkie strony ze skanów 2 stycznia 2027. Człowiek jeszcze tego nie sprawdził. Fragmenty identyczne z [drukiem z 1845](../goedtke-1845/README.md) pominięto i zaznaczono w nawiasach.
 
@@ -76,7 +77,23 @@ Po 1657 wśród Polaków krążyła plotka, że miasto poddało się Szwedom bez
 - Zegar miejski był już w 1630. Po pożarze z 1742 dzwonnik co godzinę wybijał czas młotkiem, aż w 1749 nowy zegar podarował kupiec z Gdańska urodzony w Chojnicach.
 - Proboszcz Rolbiecki kazał w 1759 wyciąć drzewa w lesie miejskim i wywieźć na dziesięciu saniach. Należały mu się dwa dęby i dwa buki rocznie.
 
+### Okolica Chojnic za Krzyżaków i wcześniej (artykuł z 1830)
+
+Nazwy miejsc podajemy tak, jak są w druku.
+
+- **Grodzisko „Burgwall”** leży na cyplu w jeziorze Lockmann, ćwierć mili na północny zachód od wsi Mieskendorf. Rów wokół niego miał 365 kroków. Goedtke widział tam w 1724 resztki murów. Kilka lat przed 1830 wyorano obok długie żelazne noże, ostrogę, kamienny topór i kilka urn.
+- Ludzie opowiadali, że na grodzisku, na „Schloßbergu” w lesie miejskim i na wzgórzu folwarku Hilfe mieszkało trzech braci, panów tych ziem.
+- **„Schlangenberge” (Wężowe Góry)** na granicy wsi Paglau i Neukirch: 18 kamiennych grobów o średnicy od 7 do 31 kroków i dwa kamienne kręgi. Pod Drausnitz odkryto w 1827 groby z 26 urnami.
+- **Dwory krzyżackie** stały we wsiach Schwornegast i Kossabude. W Schwornegast Benwitz zmierzył w 1825 rów dworu, a chłopi mówili, że był tam zamek.
+- Najstarszy dokument z okolicy to nadanie księcia Mściwoja z 1288 na Drausnitz. Dostał je człowiek, który pierwszy przyniósł księciu wieść o uwolnieniu Przemysła z niewoli.
+- **Ubiór:** jeszcze około 1800 niemieccy chłopi spod Chojnic (Frankenhagen, Osterwiek, Petztin i inne wsie) nosili długie polskie kaftany na haftki, szarfy i wąsy. Sąsiedzi zza Brdy przezywali ich „Koschenewen” lub „Koschenewjen”. To wczesna wzmianka o Kosznajderach.
+- **Archiwum zamku w Człuchowie:** wdowa Anna Radziwiłłowa kazała je w 1721 wywieźć w czterech skrzyniach do Białej. Tak zapisał Goedtke w dzienniku.
+- Przed 1830 w archiwum miasta był list króla Karola Gustawa do komendanta Chojnic z 2 grudnia 1655.
+- Artykuł ma listy 24 komturów człuchowskich i 21 tucholskich, z lukami. Ostatniego komtura człuchowskiego, Rabego, zastrzelono w 1454 z „Lothbüchse”, czyli broni na ołowiane kule.
+
 ## Na co uważać
+
+- Młyn w Chojniczkach Benwitz przesuwa z 1334 na 1344, bo wielki mistrz Ludolf König rządził dopiero od 1342. Panske później uznał, że poprawny jest [1334](../../dokumenty/1334-mlyn-chojniczki.md).
 
 - Benwitz pisze z pozycji pruskiego ewangelika. O Polakach, jezuitach i augustianach wypowiada się niechętnie. Spojrzenie katolickie: [kościoły w 1749](../../dokumenty/1749-koscioly-chojnic-schwengel.md), [jezuici według Goebla](../goebel-1866/README.md).
 - Rok założenia fary „1205” pochodzi z późnej tablicy i jest niepewny. Ta sama data stoi na fałszywym przywileju augustianów.
