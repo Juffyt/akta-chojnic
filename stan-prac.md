@@ -28,6 +28,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 - [Müller o klasztorze augustianów, 1829](ksiazki/mueller-1829/README.md): oryginał i tłumaczenie, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
 - [Goebel o jezuitach i gimnazjum, 1866](ksiazki/goebel-1866/README.md): części historyczne, tłumaczenie i lista maturzystów, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
 - [Długosz o latach 1454 i 1466](ksiazki/dlugosz/README.md): łacina i tłumaczenie, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
+- [Stryjkowski o Chojnicach](ksiazki/stryjkowski-1582/README.md): wiersz o bitwie z 1454 i oblężenia, człowiek jeszcze nie sprawdził.
 - [Bielski o Chojnicach](ksiazki/bielski-1597/README.md): fragmenty z lat 1454–1520, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
 - [Uppenkamp, historia Chojnic, 1873](ksiazki/uppenkamp-1873/README.md): przepisana, bez tłumaczenia (taka była decyzja).
 - Teksty z dawnych gazet: [1837, „Okolice Chojnic”](gazety/1837-04-08-przyjaciel-ludu.md), [1759](gazety/1759-02-28-wienerisches-diarium.md), [styczeń 1769](gazety/1769-01-11-wienerisches-diarium.md), [1774](gazety/1774-05-17-reichspostreuter.md), [listopad 1769](gazety/1769-11-21-reichs-post-reuter.md) i [1807](gazety/1807-02-12-berlinische-nachrichten.md).
@@ -41,6 +42,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 - [Przepisy przeciwpożarowe z 1748](dokumenty/1748-przepisy-przeciwpozarowe.md): tekst niemiecki z wydania z 2025, tłumaczenie i spis 100 robotników.
 - [Wilkierz z 1755](dokumenty/1755-wilkierz.md): przepisy miasta, 47 artykułów, niemiecki i tłumaczenie.
 - [Opis Chojnic z 1789](dokumenty/1789-opis-chojnic-goldbeck.md), niemiecki i tłumaczenie.
+- [Przywileje i uchwały miasta, 1346–1499](dokumenty/1346-1499-przywileje-gengler.md): las, wiatraki, przebaczenie króla z 1466, „księga pamięci”.
 - [Ustawy sejmowe o Chojnicach, 1638–1667](dokumenty/1638-1667-ustawy-sejmowe.md).
 - [Chojnice w listach sekretarza królowej, 1656–1659](dokumenty/1656-1659-listy-des-noyersa.md), francuski i tłumaczenie.
 - [Oskarżenie o czary w Osowie, 1779](dokumenty/1779-czary-ossowo.md), z akt sądu w Chojnicach, niemiecki i tłumaczenie.
@@ -70,7 +72,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 17. **Kroniki z XV wieku:** [tom 4 i rok 1433](ksiazki/kroniki-xv-wiek/README.md) i trzy opisy bitwy z 1454 są gotowe. Zostają drobne wzmianki z tomu 3 (skany 677 i 678), a potem pięć listów o jeńcu z bitwy. [Skany](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic).
 18. **„Wypisy do «Dziejów Chojnic»”** przejrzane: [co jest w środku](na-pozniej.md#wypisy-do-dziejów-chojnic-co-jest-w-środku). Czytający jednostki 33 i 34 mają tam polskie streszczenia do porównania. Jednostka 33 i spis domów z 615 są już [porównane](ksiazki/wypisy-2018-porownanie.md).
 19. Pergamin przywileju z 1360 (Bydgoszcz, dokument 2) sfotografować jako pierwszy i porównać z naszym tekstem z druku.
-20. **Do przepisania z [szesnastego szukania](na-pozniej.md#szesnaste-szukanie-ustawy-sejmowe-dawne-kroniki-i-opisy-miasta-31-grudnia-2026):** Stryjkowski i sąd graniczny z 1525.
+20. **Do przepisania z [szesnastego szukania](na-pozniej.md#szesnaste-szukanie-ustawy-sejmowe-dawne-kroniki-i-opisy-miasta-31-grudnia-2026):** sąd graniczny z 1525. Stryjkowski jest [gotowy](ksiazki/stryjkowski-1582/README.md).
 21. **Kronika jezuitów, akt erekcji fary z 1618 i wizytacja z 1619** w serii Fontes: strona KPBC wisi na sprawdzaniu przeglądarki, nie ma tam nic do kliknięcia. Spróbować innego dnia.
 22. **Do przepisania:** reszta wzmianek Długosza o Chojnicach (lata 1455–1465), w [tym samym tomie](ksiazki/dlugosz/README.md).
 
