@@ -30,7 +30,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 - [Rozprawa o wierności Chojnic, ok. 1700](ksiazki/boehm-1700/README.md) z dodatkiem Goedtkego o augustianach i farze: oryginał i tłumaczenie, 31 grudnia 2026, człowiek jeszcze nie sprawdził.
 - [Müller o klasztorze augustianów, 1829](ksiazki/mueller-1829/README.md): oryginał i tłumaczenie, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
 - [Goebel o jezuitach i gimnazjum, 1866](ksiazki/goebel-1866/README.md): części historyczne, tłumaczenie i lista maturzystów, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
-- [Długosz o latach 1454 i 1466](ksiazki/dlugosz/README.md): łacina i tłumaczenie, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
+- [Długosz o latach 1433–1466](ksiazki/dlugosz/README.md): łacina i tłumaczenie, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
 - [Stryjkowski o Chojnicach](ksiazki/stryjkowski-1582/README.md): wiersz o bitwie z 1454 i oblężenia, człowiek jeszcze nie sprawdził.
 - [Bielski o Chojnicach](ksiazki/bielski-1597/README.md): fragmenty z lat 1454–1520, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
 - [Goedtke, historia kościelna Chojnic, druk z 1845](ksiazki/goedtke-1845/README.md): spór o farę, zbór, klątwa i 31 pastorów, niemiecki i polski, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
@@ -87,7 +87,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 19. Pergamin przywileju z 1360 (Bydgoszcz, dokument 2) sfotografować jako pierwszy i porównać z naszym tekstem z druku.
 20. **Do przepisania z [szesnastego szukania](na-pozniej.md#szesnaste-szukanie-ustawy-sejmowe-dawne-kroniki-i-opisy-miasta-31-grudnia-2026):** [Stryjkowski](ksiazki/stryjkowski-1582/README.md) i [sąd graniczny z 1525](dokumenty/1525-sad-graniczny.md) są gotowe.
 21. **Kronika jezuitów, akt erekcji fary z 1618 i wizytacja z 1619** w serii Fontes: strona KPBC wisi na sprawdzaniu przeglądarki, nie ma tam nic do kliknięcia. Spróbować innego dnia.
-22. **Do przepisania:** reszta wzmianek Długosza o Chojnicach (lata 1455–1465), w [tym samym tomie](ksiazki/dlugosz/README.md).
+22. **Długosz:** [oblężenie z 1433](ksiazki/dlugosz/1433-tekst-i-tlumaczenie.md) i [krótsze wzmianki z lat 1454–1466](ksiazki/dlugosz/1454-1466-krotkie-wzmianki.md) są przepisane. W księdze XI zostały drobne wzmianki.
 
 ## Ustalenia
 

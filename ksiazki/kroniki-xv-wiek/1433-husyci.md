@@ -18,3 +18,4 @@ Marszałek zakonu Jodok Strupperger rozbił tymczasem obóz koło wsi Schwartzen
 
 - Według przypisów wydawców wróg stanął pod Chojnicami 6 i 7 lipca 1433, a 18 sierpnia oblężenie było już zakończone. Inne źródła podają sześć tygodni i cztery dni, a Długosz osiem tygodni.
 - Nazwę Chojnic jeden z rękopisów zapisuje „Konazia”.
+- Najdłuższy opis, ze strony polskiej: [Długosz o oblężeniu 1433](../dlugosz/1433-tekst-i-tlumaczenie.md).
