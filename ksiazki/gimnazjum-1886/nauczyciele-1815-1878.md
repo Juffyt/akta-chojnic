@@ -1,11 +1,11 @@
-# Dyrektorzy i nauczyciele gimnazjum w Chojnicach, 1815–1863
+# Dyrektorzy i nauczyciele gimnazjum w Chojnicach, 1815–1878
 
 Spis z [rocznika szkolnego z 1886](gmachy.md), przydatny przy szukaniu przodków: miejsce i data urodzenia, lata w Chojnicach, dalsze losy.
 
-- **Skan:** [archive.org](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379), s. 22–27, zdjęcia n21–n23.
+- **Skan:** [archive.org](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379), s. 22–31, zdjęcia n21–n25.
 - **Stan:** czytał model claude-opus-5-6 ze zdjęć, 2 stycznia 2027. Człowiek jeszcze nie sprawdził.
 - Nazwiska i miejscowości jak w druku. Uwagi przetłumaczone i skrócone. Puste pole znaczy, że druk nic nie podaje.
-- Spis liczy 103 nauczycieli. Tu jest pierwszych 56, przyjętych do 1863. Reszta: s. 28–33, zdjęcia n24–n26.
+- Tu są nauczyciele nr 1–102, przyjęci do 1878. Ostatnich, od 1879, nie przepisano: s. 32–33, zdjęcie n26.
 
 ## Dyrektorzy
 
@@ -80,8 +80,56 @@ Spis z [rocznika szkolnego z 1886](gmachy.md), przydatny przy szukaniu przodków
 | 54 | Altendorf, August | Brilon, Kr. Arnsberg | 13.07.1828 | Wielkanoc 1861 | 10.1863 | „Heilsberg”, potem Chełmno |
 | 55 | Stenzel, Johann, lic. | **Reetz, Kr. Conitz** | 27.06.1835 | 23.09.1862 | 1867 | nauczyciel religii, potem proboszcz w Lipuszu |
 | 56 | Meinertz, Otto, dr | Berlin | 19.01.1839 | 15.04.1863 | 1.09.1874 | dyrektor w Braniewie, od 1883 w Poznaniu |
+| 57 | Schulz, Bernhard, dr | Dt. Crone | 20.08.1836 | 1.10.1863 | Wielkanoc 1867 | potem „Roessel”, radca szkolny w Kwidzynie |
+| 58 | Schultz, Franz, dr | Altschottland | 2.07.1841 | 1.10.1863 | 11.08.1865 | potem „Neustadt”, dyrektor w „Roessel” |
+| 59 | Mey, Franz | Gemlitz, Kr. Danzig | 22.04.1831 | Wielkanoc 1865 | 15.09.1866 | Wałcz, potem Braniewo |
+| 60 | Schultz, Paul, dr | Langfuhr | 19.06.1840 | 1.10.1865 | 31.07.1874 | inspektor szkolny w Neuss i Geldern, zm. 1884 |
+| 61 | Merten, August | Karschau, Kr. Braunsberg | 12.09.1834 | 1.04.1866 | 04.1868 | zm. 1880 w Chełmnie |
+| 62 | Paszotta, Bartholomäus | Rheden | 24.08.1837 | 15.09.1866 |  | w 1886 nadal w Chojnicach |
+| 63 | Winter, Johannes, dr | Neuenkirchen in Westf. | 23.06.1837 | jesień 1866 | Wielkanoc 1867 | inspektor szkolny w Paderborn |
+| 64 | Albrecht, Lorenz, dr | Breitenstein, Kr. Dt. Krone | 1835 | 3.02.1867 | 20.11.1867 | potem Bytom („Beuthen”) |
+| 65 | Romahn, Bernhard, dr | Braunsberg | 16.04.1838 | 1.04.1867 | 10.05.1873 | zm. 1876 w „Strassburg” |
+| 66 | Königsbeck, Max, dr | Wehlau | 6.11.1835 | 1.04.1867 | 1.04.1877 | Racibórz, potem dyrektor w Brodnicy i Wejherowie |
+| 67 | Gulski, Bruno | Culm | 10.09.1843 | 2.05.1867 | 14.08.1868 | zm. 16.11.1881 jako nauczyciel w „Neustadt” |
+| 68 | Luedtke, Clemens, dr | Kl. Nakel, Kr. Dt. Krone | 10.11.1841 | 26.09.1867 |  | nauczyciel religii, w 1886 nadal w Chojnicach |
+| 69 | Scharfe, Johann, dr | Brilon | 28.12.1841 | 1.01.1868 | 1.08.1873 | inspektor szkolny w Gdańsku |
+| 70 | Luke, August | Paderborn | 7.11.1839 | 23.04.1868 | 20.05.1872 | radca szkolny w Poznaniu |
+| 71 | Zimmermann, Robert | Bansen, Kr. Roessel | 1840, dzień 8, miesiąc nieczytelny | 23.04.1868 | 1.09.1870 | zwolniony na prośbę z powodu choroby |
+| 72 | Praetorius, Ignaz, dr | Roessel | 11.09.1836 | 28.09.1868 |  | w 1886 nadal w Chojnicach |
+| 73 | Schroeer, Heinrich, dr | Warmen in Westf. | 5.07.1843 | 28.09.1868 | 1.01.1869 | Chełmno, potem Ostrów |
+| 74 | Redner, Aloys | Neuenburg | 23.12.1835 | 1.01.1869 | 1.04.1877 | potem Braniewo |
+| 75 | Boehmer, Adolf | Zippnow, Kr. Dt. Krone | 11.05.1845 | 1.04.1869 |  | religia ewangelicka, w 1886 nadal w Chojnicach |
+| 76 | Haub, Eduard | **Conitz** | 22.06.1842 | 1.10.1869 | 08.1873 | potem „Roessel” |
+| 77 | Kalohr, Ferdinand | Glottau, Kr. Heilsberg | 2.12.1836 | 1.01.1870 | 21.03.1883 | potem Kłodzko; od 1867 uczył tu w prywatnej szkole wstępnej |
+| 78 | Sioda, Anton | Zakrzewo, Kr. Flatow | 20.11.1845 | 26.05.1872 | 3.08.1872 | potem Wałcz |
+| 79 | Bock, Heinrich | Coesfeld | 3.02.1837 | 12.09.1872 | 6.04.1881 | profesor w Malborku |
+| 80 | Seemann, Johannes | Culm | 13.02.1845 | 12.09.1872 | 1.09.1874 | inspektor szkolny w Braniewie |
+| 81 | Dolega, Silvius, dr | Panzerei bei Osterode | 2.11.1846 | 19.05.1873 | 1.01.1874 | Poznań, potem dyrektor w Rogoźnie |
+| 82 | Łukowski, Anton | Gnesen | 27.01.1820 | 1.10.1873 |  | w 1886 nadal w Chojnicach |
+| 83 | Herweg, Otto | Bergisch Gladbach | 9.12.1849 | 6.10.1873 | 1.09.1874 | potem „Neustadt” |
+| 84 | Mueller, Carl, dr | Guttstadt | 23.04.1847 | 6.10.1873 | 24.12.1873 | Chełmno, potem Królewiec |
+| 85 | Boese, Heinrich | Hagen, Kr. Arnsberg | 27.08.1823 | 1.01.1874 |  | w 1886 nadal w Chojnicach |
+| 86 | Neuhaus, Johann, dr | Warendorf | 18.04.1828 | 1.04.1874 | 29.07.1876 | potem „Strassburg” |
+| 87 | Węclewski, Stanislaus | Meseritz | 10.11.1820 | 10.09.1874 |  | profesor, w 1886 nadal w Chojnicach |
+| 88 | Wischnewski, Joseph | Lautern bei Roessel | 17.12.1844 | 10.09.1874 | 1.10.1880 | potem Toruń |
+| 89 | Dolega, Hellmuth | Panzerei bei Osterode | 8.09.1848 | 10.09.1874 | 1.09.1876 | Chełmno, potem Olsztyn |
+| 90 | Rehrmann, Heinrich | Minden | 19.01.1849 | 10.09.1874 | 1.04.1875 | potem „Luebben” |
+| 91 | Mueller, Emil, dr | Mroczyn b. Kempen | 24.06.1829 | 1.10.1874 | zm. 16.03.1879 |  |
+| 92 | Mletzko, Joseph | Kl. Grauden bei Leobschütz | 1.01.1845 | 04.1875 | Wielkanoc 1876 | potem „Xanten” |
+| 93 | **Roth, Louis** | Bendawitz, Kr. Gross Strehlitz | 2.05.1832 | 15.06.1875 |  | **rabin w Chojnicach**, nauczyciel religii żydowskiej |
+| 94 | Kather, Leo | Pollkeim, Kr. Roessel | 11.04.1851 | 1.04.1876 | 1.08.1877 | szkoła wstępna |
+| 95 | Dieckert, Gustav | Kroeligkeim, Kr. Gerdauen | 27.11.1839 | 7.09.1876 |  | w 1886 nadal w Chojnicach |
+| 96 | Borowski, Friedr. Wilh. | Königsberg | 28.07.1846 | 1.10.1876 | 1.10.1880 | potem Chełmno |
+| 97 | Kaffler, Carl | Blesen, Kr. Birnbaum | 4.11.1844 | 1.11.1876 |  | szkoła wstępna, w 1886 nadal w Chojnicach |
+| 98 | Thiel, Johann | Stuhm | 7.12.1840 | 20.01.1877 | Wielkanoc 1877 |  |
+| 99 | Kitt, Johannes, dr | Guttstadt | 23.12.1843 | 1.04.1877 |  | w 1886 nadal w Chojnicach |
+| 100 | Brock, Julius, dr | Frauenburg | 13.04.1847 | 04.1877 | 1.10.1884 | potem Poznań |
+| 101 | Papenfus, August | **Gersdorf, Kr. Conitz** | 5.01.1848 | 15.02.1878 |  | w 1886 nadal w Chojnicach |
+| 102 | Stuhrmann, Johannes | Poswangen, Kr. Roessel | 25.03.1853 | 2.05.1878 | 8.04.1879 | potem „Neustadt” |
 
 ## Uwagi
 
 - Druk sam sobie przeczy w kilku datach. Skeyde ma tu marzec 1820, a w rozdziale o szkole 7 sierpnia 1820. Bielicki ma tu rok 1858, a tam 1859. Zostawiono obie wersje.
-- Dwaj nauczyciele urodzili się w ówczesnym powiecie chojnickim, w „Butzendorf” i „Reetz”. Ich nazwy wytłuszczono.
+- Pogrubiono nauczycieli urodzonych w Chojnicach i ówczesnym powiecie („Butzendorf”, „Reetz”, „Gersdorf”) oraz rabina Rotha.
+- „Nadal w Chojnicach” wpisaliśmy tam, gdzie druk nie podaje daty odejścia.
+- „Strassburg” to w tym spisie zapewne Brodnica, „Neustadt” zapewne Wejherowo.

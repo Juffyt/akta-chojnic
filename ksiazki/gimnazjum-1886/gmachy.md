@@ -4,7 +4,7 @@ Rozdział z rocznika szkolnego: skąd się wziął dawny klasztor jezuitów, co 
 
 - **Skan:** „Königliches Gymnasium zu Conitz”, rok szkolny 1885/86, [Książnica Kopernikańska, kopia w archive.org](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379), s. 34–42, zdjęcia n28–n36.
 - **Stan:** czytał model claude-opus-5-6 ze zdjęć, 2 stycznia 2027, z kontrolą według tekstu automatu. Człowiek jeszcze nie sprawdził.
-- Z tej samej książki: [szkoła 1802–1852](szkola-1802-1852.md) i [spis nauczycieli](nauczyciele-1815-1863.md).
+- Z tej samej książki: [szkoła 1802–1852](szkola-1802-1852.md) i [spis nauczycieli](nauczyciele-1815-1878.md).
 - Pominięto sprawy po 1850 roku: budowę domu dyrektora (1879–1883), auli (1867–1868) i stypendia. Takie miejsca oznacza „[…]”.
 
 ## Po polsku
