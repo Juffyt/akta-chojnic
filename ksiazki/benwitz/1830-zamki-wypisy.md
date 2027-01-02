@@ -12,6 +12,11 @@ Przepisano fragmenty ważne dla Chojnic. Reszta to głównie opis zamku, jego ru
 - **1612 i 1637.** W 1612 w Chojnicach stało niemieckie wojsko. W 1637 stany prosiły króla, żeby zabronił miastu przyjmować Szwedów uciekających z Pomorza.
 - **1733, 20 października.** W farze za ołtarzem spłonęło archiwum szlachty (przypis 1).
 - **Około 1545** Chojnice zaczęły odchodzić od katolickich obrzędów. W 1555 starosta Latalski założył tu z własnych pieniędzy szkołę ewangelicką.
+- **Podania o bitwie 1454.** Przy drodze do Człuchowa, niedaleko Rychnów (Richnau), na wzgórzu „Teufelsberg” miała być bitwa i zbiorowy grób. W 1826, przy budowie szosy, postawiono tam wysoki czarny krzyż. Drugie podanie mówi, że książę Rudolf żagański zginął przy pagórku koło wsi Grunsberg (nazwa jak w druku), na wschód od miasta. Benwitz nie rozstrzyga, ile w tym prawdy. Samą bitwę umieszcza na południe od miasta.
+- **Oblężenie 1433.** Husyci stali pod Chojnicami sześć tygodni i odeszli z braku żywności. Komtur tucholski dopadł ich tylną straż i zdobył wóz z 3000 grzywien srebra. Jeńcy zeznali, że szturm trwał od nocy z czwartku do piątkowego południa, a załoga zrobiła wypad.
+- **Zarazy** w Chojnicach: 1602, 1630, 1657, 1705 i 1711 (przypis 13).
+- **Sąd Femy.** W 1447 o procesie chojnickim pisał dwa listy sędzia ziemski z Tucholi Niklas von Byslagen.
+- **Ostatni komtur tucholski**, Georg Kottenheimer, jest w księdze rady Chojnic w latach 1459, 1460 i 1466. W 1466 nadał jeszcze grunt w mieście.
 
 ## Po niemiecku
 
@@ -39,7 +44,33 @@ Im 18ten Jahrhundert, wo Conitz 1705, 6, 7, so viel von fremden Truppen leiden m
 
 Konitz scheint von diesem Kriege verschont geblieben zu sein, denn ich finde in den Rathsbüchern und in Gödtkes Nachrichten darüber nichts. Nur hat es nach den ersteren, früher 1612, deutsche Kriegsvölker in Besatzung gehabt, und 1637 trugen die Stände des Reichs **[s. 457]** beim Könige von Polen, Wladislaw Jagello [*tak w druku, chodzi o Władysława IV*] an, der Stadt Conitz zu untersagen, aus Pommern flüchtige Schweden aufzunehmen. Friedland hatte 1613 einen Besuch von 600 Polnischen Conföderirten und von 1659 bis 1666 manches von Polnischen und andern Kriegsvölkern, durch zuweilen nicht kurzen Aufenthalt, zu leiden. (Aus einem zu Friedland gefundenen Manuscr. jener Zeit.)
 
-[*§ 3 o kościele w Człuchowie, s. 457 i dalej, pominięty. Przypis 11 dotyczy Chojnic.*]
+[*§ 3 o kościele w Człuchowie, s. 457–460, pominięty. Przypisy 11 i 13 dotyczą Chojnic.*]
+
+**[s. 460]** **§. 4.**
+
+Zum Schluß der Geschichte des Schlosses und der Stadt Schlochau, und dem über die andern Städte dieser Komthurei beiläufig Gesagten, mögen hier noch zwei geschichtliche Volkssagen Platz finden, weil sie gewissermaßen zu derselben gehören.
+
+Zwischen Conitz und Schlochau, unweit Richnau noch diesseit Conitz, durchschneidet die Kunststraße den sogenannten Teufelsberg. Hier soll eine Schlacht zwischen den Polen und Schweden, und nach Andern zwischen den Polen und Kreuzherrn, statt gefunden haben, und die vielen Gefallenen begraben sein, weshalb 1826 beim Bau der Kunststraße auf dieser Stelle ein hohes schwarzes Kreuz errichtet wurde. Entweder bezieht sich diese Sage auf die bei Conitz 1454 gelieferte Schlacht, wo, nach Henneberger S. 61., an dem See zwischen Conitz und Schlochau, der König von Polen vor der Schlacht stand, (der See liegt ⅛ [*ułamek niepewny*] Meile vom Teufelsberge entfernt) oder auf die Affaire, bei welcher der Schwedische Oberst Rutger Aschenberg 1656 das Armeekorps des Polnischen Woiwoden Czarnezki aufhob und sich nach Schlochau zurückzog, wie bei §. 2. erwähnt worden ist, oder auch auf irgend ein anderes Kriegsereigniß.
+
+**[s. 461]** Nach der zweiten Sage soll der Herzog Rudolph von Sagan, welcher in der erwähnten Schlacht bei Conitz 1454 blieb (Runaw, und Henneb. S. 60.), nahe bei dem Dorfe Grunsberg, ⅜ Meilen östlich von Conitz, an einem Hügel, welcher noch jetzt gezeigt wird, gefallen sein.
+
+Die Schlacht fiel südlich der Stadt vor (vergl. Anm. 7.) und die Polen wurden, nach Runaw, zwei Meilen weit verfolgt. Was an den beiden erwähnten Sagen Wahres sein mag, lasse ich dahingestellt sein.
+
+[*Część II, „Das Haus und die Stadt Tuchel”, s. 461–470. Tylko miejsca o Chojnicach.*]
+
+**[s. 465]** […] Nur ein Mal habe ich Siegfried von Gerlachsheym in der erneuerten Handfeste der Stadt Conitz vom J. 1360 als Zeugen unter der Benennung „Pfleger“ und Baldewin in dem Privil. über Klisin von 1374 eben so genannt gesehn. […] Der Posten eines Landrichters von Tuchel ist durch die Handfeste von Kosmin von 1360, und durch zwei Briefe des dortigen Landrichters Niklas von Byslagen 1447, in der Zeit des Conitzer Vehmprozesses geschrieben, erwiesen.
+
+**[s. 466]** Der Name Tuchel, in den alten Handfesten und Lindenblatt gewöhnlich „der Tuchel“ genannt, ist wohl wahrscheinlich Wendisch, so wie die Namen Conitz und Schlochaw, ersterer gewöhnlich „die Conitz“ genannt. Ohne Zweifel müssen diese Namen irgend eine Bedeutung haben, denn was sollte sonst der männliche und weibliche Artikel daneben ¹⁵).
+
+**[s. 467]** So wie in der Komthurei Schlochau der deutsche Orden das Gut Duyzenhof, fast am südlichen Ende des großen Lockmansees, besaß (S. Handfeste vom Conitzer Stadtwalde von 1346), wo sich wahrscheinlich ein Sattelhof befand, […]
+
+**[s. 468]** Eine der merkwürdigsten das Schloß Tuchel betreffenden Begebenheiten bleibt wohl die Belagerung durch die Hussiten 1433. Baczko, 3r Bd. S. 124., meldet Folgendes darüber: Die Hussiten zogen 1433 durch die Neumark, unter Anführung des Czepko ¹⁷), **[s. 469]** von Polnischen [*Haufen?, kartka uszkodzona*] geleitet, vor Tuchel, wo die Polen, zu ihrem großen Erstaunen, durch die Artillerie des Schlosses zu Tuchel, nicht nur aus den Vorstädten, welche sie plündern wollten, sondern selbst aus ihrem in der Nachbarschaft aufgeschlagenen Lager, verjagt wurden. Sie rückten nun vor Conitz, wo schon die Böhmen standen und solches (wie jetzt Schütz S. 122 a. b. weiter meldet) sechs Wochen lang belagerten, endlich aber, aus Mangel an Lebensmitteln, abziehn mußten, bei welcher Gelegenheit der Komthur von Tuchel, welcher in Conitz stand, nachdem er den Nachtrab von Tuchel ereilt und fast erschlagen hatte, auf einem zurückgelassenen Wagen 3000 Mark Silber erbeutete. Darauf zerstörten die Hussiten das Kloster Pelplin, verbrannten Dirschau, rückten vor Danzig und an die Ostsee, zogen, ohne dort etwas Sonderliches gethan zu haben, zurück, und bemächtigten sich noch treulos des Schlosses Jeßnitz u. s. w., und zogen dann aus dem Lande, worauf zwischen dem deutschen Orden und den Polen noch in demselben Jahr der zwöljährige [*tak w druku*] Waffenstillstand zu Breschke (nach Baczko zu Lenczicz) zu Stande kam.
+
+Jetzt folgen die Kriegsschicksale Tuchels von 1454 bis 1464, welche bei §. 2. und Anm. 8 u. 9 angezeigt worden sind, wonach 1464 die Verbündeten noch Tuchel im Besitz hatten ¹⁸) und wohl behielten, bis **[s. 470]** 1466 nach der Eroberung von Conitz der Frieden erfolgte, […]
+
+[*Na s. 469–470 kilka liter zasłania uszkodzenie kartki. Uzupełniono je z sensu zdania.*]
+
+**[s. 470]** [*O ewangelikach w Tucholi po 1772:*] Hier versahen die beiden Prediger von Conitz bis 1786 alle sechs Wochen den Gottesdienst, […]
 
 > ¹) [*fragment, s. 443*] […] wozu noch das Unglück kam, daß am 20. October 1733, das in der Pfarrkirche St. Johann zu Conitz hinter dem Altar aufbewahrte Archiv des Adels verbrannte.
 >
@@ -54,3 +85,13 @@ Konitz scheint von diesem Kriege verschont geblieben zu sein, denn ich finde in 
 > ⁹) Nach Runaw war Friedland 1461 vom Könige von Polen erobert, Conitz aber vergeblich belagert worden (Schütz S. 290 b.), das Schloß Hammerstein hatten die Ordenssöldner schon 1456 den Verbündeten überlassen (Schütz S. 236—242 u. Baczko). Nach einer Urkunde im G. Arch. zu K., dat. Conitz am Mittwoch vor Margarethe 1459, schreibt der Söldnerhauptmann Hans Graf von Gleichen an den Komthur von Elbing, „daß sich die Polen in Hammerstein versammeln würden, um das Getreide bei Conitz zu vernichten. Er bittet um Rath, denn geschehe dieses, so würden sich die drei Städte nicht halten können.“ Die Städte sind nicht genannt. Wahrscheinlich meint er Conitz, Friedland u Schlochau oder Tuchel, obgleich die beiden letzteren damals doch nicht im Besitz des deutschen Ordens gewesen zu sein scheinen. Im J. 1464 wurden, nach Runaw, des Ordens Söldner bei Tuchel geschlagen. Tuchel hatte damals Söldner der Verbündeten zur Besatzung (Schütz S 313 a.).
 >
 > ¹¹) [*s. 457*] Conitz fing an um das Jahr 1545 von den katholischen Kirchengebräuchen abzugehen, so daß 1555 dort schon die Reformation vollendet, und Elroterus Berent, vormals Dominikanerprior in Kulm, als erster evangelischer Prediger angestellt war. In demselben Jahre errichtete auch Stanisl. Liatalski, Starost von Schlochau, welcher auch in Conitz u. Friedland, beides Städte seines Bezirks, die evangelische Religion, als deren Bekenner, einzuführen bestrebt war, in erster Stadt eine evangel. Schule aus eigenen Mitteln.
+>
+> ¹³) [*fragment, s. 459*] Dieses war nicht der Fall mit Friedland, Hammerstein, Baldenburg und Conitz. Zwar mußten sie im 17ten Jahrhundert auch ihre Kirchen abtreten (bis auf letzteren Ort, welcher die heil. Geistspitalkirche behielt) und in den Rathhäusern Bethäuser einrichten, wo sie denn aber doch, wenn auch unter öftern schweren Anfechtungen, den evangel. Gottesdienst üben durften und ihre Prediger behielten. […] Auch litt die Stadt Friedland 1602, 29 u. 59, und Conitz 1602, 30, 57, 1705 u. 11 viel von derselben [*od dżumy*], und zahlreiche Feuerschäden, und oft gänzliche Brände in beiden Jahrhunderten waren, nebst dem Feinde, denn noch die gewöhnlichen Begleiter derselben.
+>
+> ¹⁵) [*fragment, s. 466*] Schon der Büffelskopf, im Siegel von Conitz und Schlochau, scheint auf deren Erbauung durch die Wenden (vergl. §. 1.) hinzudeuten, denn das Wappen von Mecklenburg, wo einst auch Wenden wohnten, führt dasselbe Zeichen. […]
+>
+> ¹⁷) Sein eigentlicher Name ist Johannes, genannt Czapek de Saatz. Im Geh. Archiv zu K. befindet sich eine Handschrift von ihm, ein Salvus Conductus für den Ritter Johannes de Czigelheim, ins Lager der Hussiten und Polen, auf fünf Tage, dat. Conitz, am Feste Margaretha 1433. Nach einer zweiten Urkunde schreibt der Komthur von Tuchel dem Obersten Marschall, daß Herr Staske v. Drosnitz acht Gefangene, welche von dem Heere vor Conitz nach Krayn (Krone) zurückkehren wollten, gefangen genommen und nach Tuchel gebracht habe. Diese hätten ausgesagt, die Ketzer (Hussiten) hätten Conitz, nach Donnerstag Nacht, bis **[s. 469]** Freitag zu Mittage bestürmt, aber nichts ausgerichtet. Aus der Stadt habe man dabei einen Ausfall gemacht und Viele getödtet, die Polen und Hussiten hätten sich dabei entzweit, und man sei Willens Tuchel zu belagern. Datum Tuchel am Sonnabende vor Margaretha 1433.
+>
+> Die Auszüge aus diesen Urkunden des Geh. Arch. zu K., wie auch die bei § 2. und Anm. 6, 8. u. 9 angeführten, verdanke ich meinem Freunde, dem Herrn Dr. Brillowsky, Lehrer am Gymnasium zu Rastenburg.
+>
+> ¹⁸) Georg Kottenheimer, auch v. Kottenheim genannt, **[s. 470]** welcher, in dem alten Rathsbuche der Stadt Conitz, in den Jahren 1459, 60 u. 66. als Komthur von Tuchel erwähnt wird, ist daher wohl der letzte dortige Komthur gewesen. Im J. 1466 verleiht er noch ein Grundstück zu Conitz, und 1468 wird er, im ältesten Rathsbuche der Stadt Friedland, nur „ein deutscher Ordensherr“ genannt. Er muß daher, nach der Eroberung Pommerellens 1466, im Lande geblieben sein.
