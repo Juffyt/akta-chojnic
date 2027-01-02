@@ -1,7 +1,7 @@
 # Benwitz, „Kirchengeschichte der Stadt Konitz”, odcinek 5 (1838), § 12 i dalej
 
 Tekst niemiecki ze skanu: Preussische Provinzial-Blätter, tom 19, 1838, od s. 346, [od skanu 372](https://www.digitale-sammlungen.de/de/view/bsb10013922?page=372).
-Opis i przekład: [README](README.md).
+Opis i polskie streszczenie: [README](README.md).
 
 **[s. 346]** **§. 12.** Wir wenden uns jetzt zu unsern Quälgeistern, den Augustinern, die 348 Jahre als solche fleißig wirkten.
 

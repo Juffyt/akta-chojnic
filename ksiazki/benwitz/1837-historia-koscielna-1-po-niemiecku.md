@@ -1,7 +1,7 @@
 # Benwitz, „Kirchengeschichte der Stadt Konitz”, odcinek 1 (1837), § 1–5
 
 Tekst niemiecki ze skanu: Preussische Provinzial-Blätter, tom 18, 1837, s. 548–562, [skany 582–596](https://www.digitale-sammlungen.de/de/view/bsb10013921?page=582).
-Opis i przekład: [README](README.md). Gdzie Benwitz powtarza słowo w słowo tekst znany z [druku z 1845](../goedtke-1845/1-dzieje-kosciola-po-niemiecku.md), jest to zaznaczone w nawiasie kwadratowym i nie przepisano tego drugi raz.
+Opis i polskie streszczenie: [README](README.md). Gdzie Benwitz powtarza słowo w słowo tekst znany z [druku z 1845](../goedtke-1845/1-dzieje-kosciola-po-niemiecku.md), jest to zaznaczone w nawiasie kwadratowym i nie przepisano tego drugi raz.
 
 **[s. 548]** **VI. Kirchengeschichte der Stadt Konitz. Von N. G. Benwitz.**
 

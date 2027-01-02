@@ -1,7 +1,7 @@
 # Goedtke, „Historia kościelna miasta Chojnice”, druk z 1845
 
 Izaak Gotfryd Goedtke był burmistrzem Chojnic i synem miejscowego pastora. Opisał dzieje ewangelików w mieście od 1545 roku: spór o farę, kościół w ratuszu, pożary, klątwę za odbudowę zboru w 1748 i życiorysy pastorów.
-Korzystał z ksiąg rady i z dokumentów, z których część już nie istnieje. Pisał około 1760 roku. Jego większej historii kościelnej, o której wspomina na początku, nie znamy.
+Korzystał z ksiąg rady i z dokumentów, z których część już nie istnieje. Pisał około 1760 roku. Jego większą historię kościelną znamy tylko częściowo, z [artykułów Benwitza](../benwitz/README.md), który miał rękopis w ręku.
 
 - Dzieje zboru: [po niemiecku](1-dzieje-kosciola-po-niemiecku.md) i [po polsku](1-dzieje-kosciola-po-polsku.md)
 - Pastorzy 1555–1832: [pełny tekst niemiecki z tabelą](2-pastorzy-po-niemiecku.md) i [streszczenie po polsku](2-pastorzy-po-polsku.md)
@@ -12,10 +12,10 @@ Korzystał z ksiąg rady i z dokumentów, z których część już nie istnieje.
 
 ## Na co uważać
 
-- **Pożar fary ma w tekście dwie daty:** 20 lutego 1738 (s. 302) i 20 października 1733 (s. 304). Trzeba to sprawdzić w innych źródłach.
+- **Pożar fary ma w tekście dwie daty:** 20 lutego 1738 (s. 302) i 20 października 1733 (s. 304). Dobra jest druga: podaje ją też [Benwitz](../benwitz/1838-historia-koscielna-2-po-niemiecku.md).
 - **Pożary z 1657:** tekst podaje 16 grudnia 1657 (kościół w ratuszu), a przypis wydawcy 18 lutego 1657 (fara i księgi). Na s. 315 jest jeszcze rok 1654, pewnie pomyłka.
-- **Jeden pastor ma dwa nazwiska:** „Toch” w liście i „Lech” w życiorysie.
-- „Wring Conitz” na s. 299 to najpewniej Chojniczki. Kościół (fara) miał tam las i jezioro.
+- **Jeden pastor ma dwa nazwiska:** „Toch” w liście i „Lech” w życiorysie. U Benwitza nazywa się Tech i to jest zapewne dobra forma.
+- „Wring Conitz” na s. 299 to Chojniczki: w tym samym miejscu Benwitz pisze „Klein-Konitz”. Mowa o lesie i jeziorze, które należały do tamtejszego kościoła.
 
 ## Zobacz też
 

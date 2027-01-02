@@ -39,6 +39,7 @@ Dziś nie ma po nim śladu. Zestawiliśmy tu dawne źródła z „Basztą” nr 
 
 - **Wieś miała kościół.** W 1564 zapisano go wprost ([7-28, skan 110](akta/7-28/odczyt/110.json)), w 1571 mowa o wsi z kościołem. Do parafii należały wtedy m.in. Charzykowy, Czartołomie i Zbeniny ([podatek z 1571](dokumenty/1571-podatek-chojnice.md)).
 - **Do kościoła lub plebana należały 4 włóki ziemi:** 1535 ([7-264, skan 40](akta/7-264/odczyt/040.json)), 1564 ([7-28, skan 109](akta/7-28/odczyt/109.json)), 1571 i 1609 ([7-264, skan 108](akta/7-264/odczyt/108.json)).
+- **Kościół w Chojniczkach miał las i jezioro.** Mówi o nich wyrok starosty w sporze miasta z proboszczem chojnickim z 1 marca 1618 ([Benwitz, § 5](ksiazki/benwitz/1837-historia-koscielna-1-po-niemiecku.md)).
 - **Potem parafia podlegała Chojnicom.** Wizytacja z 1619 wymienia Chojniczki wśród wsi fary („Wypisy do «Dziejów Chojnic»”, s. 239). W 1753 te 4 włóki trzyma proboszcz chojnicki ([615, skan 33](akta/615/odczyt/033.json)).
 - **W 1794** proboszcz chojnicki brał jeszcze 6 korców żyta z dawnego folwarku w Chojniczkach („Wypisy”, s. 329).
 

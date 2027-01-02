@@ -1,7 +1,7 @@
 # Benwitz, „Kirchengeschichte der Stadt Konitz”, odcinek 3 (1838), § 9 i dalej
 
 Tekst niemiecki ze skanu: Preussische Provinzial-Blätter, tom 19, 1838, od s. 145, [od skanu 161](https://www.digitale-sammlungen.de/de/view/bsb10013922?page=161).
-Opis i przekład: [README](README.md).
+Opis i polskie streszczenie: [README](README.md).
 
 **[s. 145]** **§. 9.** Jetzt wollen wir zur Beschreibung des evangel. Gottesdienstes übergehen, wie solcher hier im J. 1734, nachdem später, und bis heute, 1837, gehalten wurde und wird.
 
