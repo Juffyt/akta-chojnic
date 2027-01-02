@@ -28,3 +28,53 @@ Das Siegel der Pfarrkirche zu Konitz zeigt in seiner Mitte das Haupt Johannes de
 **[s. 424]** **§. 14.** Jetzt muß noch der Gründung der zu Konitz bis 1656 befindlich gewesenen — aber am 14. März [*tak w druku; w § 6 jest 14 maja*] desselben Jahres durch den Kriegsobersten der Lande Preußen, Johann Weyher, abgebrannten und nachdem nicht mehr wieder erbauten — St. Georgenkirche und Spital gedacht werden, deren Geschichte im 5. und 6. §. größtentheils vorgetragen worden ist. Ihre Stelle wurde nachher durch ein hölzernes Kruzifix, und 1740 durch eine (noch jetzt, 1837 dastehende) gemauerte Säule bezeichnet, auf welcher, sonderbar genug, Johann Nepomuck statt des heil. Georg stand, jetzt aber seinen Platz einem strahlenden Kreuze überlassen hat, da hingegen der Platz auf welchem das Hospital nebst dem Vikarienhause gestanden, mit Scheunen und andern Wohnungen bebaut, und der Stadt dadurch Nachtheil in früheren Zeiten (d. h. bis 1772) verursacht worden. In jetziger Zeit umlagern die genannte Säule stets eine Menge Baumstämme, und man scheint vor diesem Platze, welchen einst die genannte Kirche zierte, keine Achtung mehr zu hegen, denn er entbehrt sogar einer Umzäunung. Zwar wurde durch den Erzbischöflichen Visitator hier 1713 verfügt, die Schenken abzuschaffen und an deren Stelle wieder ein Spital zu errichten, welches aber von dem Präpositus nie befolgt wurde, sondern im Gegentheil, nachdem solche Wohnungen am 11. Novbr. 1718 abbrannten, im J. 1720 nebst der Schenke und Höckerei abermals aufgerichtet wurden, und nach dem Brande v. 1742 nochmals nebst einem Kruge.
 
 Diese vormalige Georgenkirche nebst Hospital, wurde von den D. Ordensrittern, vermuthlich im 14. Jahrh., errichtet, gleichwie sie eben so benannte Kirchen und Spitäler in sehr vielen Städten erbauten, (z. B. in Pr. Friedland, nach einer vom Komthur zu Schlochau, Johann Schönfeld, 1385 ertheilten Urkunde). Im J. 1385 war sie schon vorhanden, und bis dahin hatten sich wahrscheinlich die Mitglieder des Hospitals, wie dieses auch bei vielen ähnlichen Stif-
+
+**[s. 425]** tungen der Fall war, täglich nur zum Gebet in der Kapelle versammelt. In diesem Jahr aber vermachte ein Bürger zu Konitz, Martin Ditlif, dem Georgenspital 100 Mark Preuß., von deren Zins, 10 Mark jährlich betragend, ein besonderer Vikar für dasselbe unterhalten werden sollte. Der Hochmeister Konrad Zölner bestätigte diese Schenkung durch ein besonderes, zu Marienburg 1385 am Tage Circumcis. Dom. ertheiltes Privilegium, welches sich im Archiv der Stadt, in Abschrift in Goedtkes Kirchengesch. derselben, und im Auszuge im Novbr.-Heft 1829 d. Pr. Prov.-Bl. S. 447. 48. befindet. In demselben sind folgende Bestimmungen festgesetzt. Der Vikarius war verpflichtet, täglich eine stille Messe zu lesen, den Kranken das Abendmahl zu reichen, und die Todten auf dem dortigen Kirchhofe zu Grabe zu begleiten. Dafür wurden jährlich die vorerwähnten 10 Mark bewilligt, und eine freie Wohnung neben der Kapelle. Der erste Vikar war Johann Ditrichswald. Damit dem Pfarrer durch diese neue Stiftung kein Abbruch geschähe, sollte ohne dessen Bewilligung täglich nie mehr, als eine stille Messe gelesen, kein neues Fest angeordnet, und keine gesungene Messe gehalten werden. Nur am Tage des heil. George sollte der Pfarrer selbst eine Messe singen, und was an diesem Tage an Opfergeld auf den Altar gelegt würde, mit dem Vikar theilen. Außerdem erhielt der Pfarrer jährlich eine Mark Preuß., zur Entschädigung. Das Vergabungsrecht dieser Vikarie wurde dem Rath übertragen, so wie die Verwaltung des geschenkten Geldes einem sogenannten Kirchenstiefvater. Im J. 1386 erlaubte Konrad Zölner v. Rotenstein dem Hospital jährl. ½ Ruthe Brennholz aus dem Schlochauischen, und eben so viel aus dem Tuchelschen Gebiete zu holen. Die darüber zu Schwornegast am Donnerstage vor Oculi 1386 ausgestellte Urkunde, befindet sich im Geh. Archiv zu Königsberg. Die Armen wurden 1538, mit Einwilligung des Erzbischofes von Gnesen, — wegen Ermangelung **[s. 426]** des nöthigen Unterhalts, — aus diesem Spital in das andere, zum heil. Geist, gebracht, aber nach Abtretung des Ersteren 1618 an die Katholiken, nach 63jährigem Besitz, dahin wieder zurück. Von da an wurde kein besonderer Priester bei dieser Kirche mehr gehalten, sondern der Präpositus der Pfarrkirche hielt zuweilen dort Gottesdienst; wie sich denn auch Johann Banner oft „Praepositum apud S. Georgium“ in Schriften genannt hat, und auch der Letzte war, welcher diesen Titel geführt hat, denn es geschah noch bei seiner Zeit, daß diese Kirche und Spital 1656 abbrannte, wie zu Anfange dieses §. angezeigt worden ist.
+
+**§. 15.** Die Kirche und Hospital zum heil. Geist zu Konitz, deren Geschichte, bis auf ihre Gründung, im 5., 6., 7. und 10. §. bereits vorgetragen ist, verdankt wohl ebenfalls ohne Zweifel, dieselbe dem D. Orden, der in vielen Orten in Preußen Kirchen und Spitäler gleiches Namens erbaute, ⁵¹) denn in den alten Rathsbüchern findet man, daß schon 1441 und 1444 dieser Kirche einige Legate zugefallen sind, welche mit dem Namen einer Präpositur oder Propstei bezeichnet worden ist, so daß auch die Vorsteher, oder Väter derselben, „Vitricae Praepositurae Sancti Spiritus“ alle Mal in den Rathsbüchern genannt werden. Den Gottesdienst hat vormals ein besonderer Geistlicher verrichtet, welcher zum Unterschiede vom Pleban oder Präpositus der Pfarrkirche „Vikar“ genannt worden ist, wie solches aus den Rathsbüchern von 1455 und 1461 erhellt. Diese Präpositur nahmen die Evangelischen, zur Zeit der hier 1555 eingeführten Reformation in Besitz, und blieben darin bis zur jetzigen Zeit, 1837, ungestört.
+
+> ⁵¹) Der Rath hat zwar im Anfange des 18. Jahrh., Anfrage bei dem geh. Archiv in Königsberg, wegen der Gründungsurkunde der heil. Geistspitalkirche gemacht, aber zu Antwort erhalten „daß weil fast alle ecclesiastica von Pomerellen, in das Landesarchiv zu Tapiau gebracht seien, diese Urkunde zu suchen, sehr weitläuftig sein möchte.“
+
+**[s. 427]** Vom Hospital bemerkt Goedtke noch folgendes: „daß von dem dabei angestellten Betvater darin täglich dreimal Betstunde gehalten wird, nämlich am Morgen, Mittag und Abend, nach einer besondern Vorschrift, und auch gewisse Stücke aus der heiligen Schrift gelesen werden. (Ob dem noch jetzt, 1837, so ist, ist mir unbekannt). Die dort befindlichen armen Leute leben von den Almosen und wenigen Vermächtnissen guter Leute, wiewohl kümmerlich.“ Anders ist es auch noch heute nicht.
+
+Da nunmehr die Kirchengeschichte von Konitz beendiget ist, so bleibt nur noch übrig, die an beiden dortigen evangel. Kirchen angestellt gewesenen Prediger anzuführen, jedoch ohne ihre ihnen widerfahrene merkwürdige Schicksale, welches, aus im 1. §. angeführten Gründen vorzutragen, überflüssig wäre.
+
+Es waren folgende Prediger:
+
+| | kam hin | kam weg | starb |
+|---|---|---|---|
+| Elroterus Berent | 1555 | — | 1568 |
+| Peter Taubenheim | 1567 | — | 1590 |
+| Bernhard Alfter | 1568 | 1580* | 1600 |
+| David Rast | 1580 | — | 1588 |
+| Johann Neuhof | 1588 | — | 1604 |
+| M. Kaspar Schumann | 1591 | 1609* | 1639 |
+| Klemens Möller | 1604 | — | 1613 |
+| Adam Petzoldus | 1609 | 1611 | 16.. |
+| Johann Pischelius | 1611 | — | 1631 |
+| Christian Gröning | 1613 | — | 1620 |
+| Valentin Lycäus | 1620 | 1644* | 1645 |
+| George Melchior Gerheuser | 1631 | — | 1657 |
+| Christian Tech | 1644 | — | 1657 |
+| Christian v. Holzen | 1657 | — | 1663 |
+| Michael Glagau | 1659 | 1667** | 1684 |
+| Daniel Siebert | 1663 | — | 1667 |
+| George Stephani | 1667 | — | 1681 |
+| David Spielenberger | 1668 | — | 1704 |
+| Christian Goedtke | 1681 | — | 1705 |
+| Joachim Ernst Horlitz | 1704 | 1706 | 1709 |
+| Johann Seidel | 1705 | — | 1711 |
+| Johann Wilke | 1707 | — | 1737 |
+| **[s. 428]** Johann Valentin Vieweg | 1712 | 1749* | 1753 |
+| Johann Daniel Hewelke | 1738 | — | 1785 |
+| Andreas Hanisch | 1749 | — | 1761 |
+| Johann Julius Paul Ribbe | 1761 | 1765** | 17.. |
+| Jakob Ephraim Fromm | 1766 | — | 1786 |
+| Johann Friedrich Augustin Orthmann | 1784 | — | 1830 |
+| Boguslaw Gottlieb Richardi | 1786 | 1795 | 1798 |
+| Johann Nathanael August Mützell | 1795 | 1811 | 1831 |
+| Johann Christoph Moritz Annecke | 1832 | | |
+
+\* heißt: ein Adjunkt erhalten, und \*\* abgesetzt worden.
+
+**§. 16.** Ich habe am Ende des 8. §. in der 20. Anmerk. bemerkt, noch Einiges von dem im 17. Jahrh. über Konitz „geschwebten Polnischen Unwesen“, wie es der König von Schweden, Karl Gustav nannte, in diesem §. sagen zu wollen; es ist Folgendes, und rechtfertiget den 1655 gethanen Ausspruch dieses Königes vollkommen, sowohl bei diesen, als auch bei den früheren und späteren Ereignissen. Nach Goedtkes Gesch. der Stadt Konitz S. 41. fanden sich im Januar 1659 die Schweden abermals vor Konitz ein und verlangten von der Stadt einen freien Durchzug und Reiterzehrung, welches ihnen der Bürgermeister Wolf versagte, und zwar auf Anstiften und Zureden des Polnischen Unterkanzlers und Schlochauischen Amtshauptmanns Boguslaw Leszinski, welcher einige seiner Diener in die Stadt geschickt hatte. Es waren aber weder diese Leute, noch die wenigen Bürger und Bauern, die sich ihrer Sicherheit wegen hineinbegeben hatten, stark genug sich zu wehren, besonders da die durch die Schweden 1657 in die Stadtmauer eingeschossene bedeutende Oeffnung nur mit Pallisaden zugemacht worden war; daher die Stadt, nach dreimaliger vergeblicher Aufforderung des Feindes, von demselben erstürmt und geplündert wurde, wobei 23 Bürger,
