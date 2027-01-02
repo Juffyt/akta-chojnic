@@ -24,6 +24,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 
 - Jednostka 32a, listy z Gdańska i prośba z Gorzowa.
 - [Tietz o zdobyciu Chojnic w 1466, druk z 1766](ksiazki/tietz-1766/README.md): przepisany w całości 30 grudnia 2026, człowiek jeszcze nie sprawdził.
+- [Tietz o uczonych rodem z Chojnic, druk z 1763](ksiazki/tietz-1763/README.md): tekst niemiecki i polski opis, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
 - [Rozprawa o wierności Chojnic, ok. 1700](ksiazki/boehm-1700/README.md) z dodatkiem Goedtkego o augustianach i farze: oryginał i tłumaczenie, 31 grudnia 2026, człowiek jeszcze nie sprawdził.
 - [Müller o klasztorze augustianów, 1829](ksiazki/mueller-1829/README.md): oryginał i tłumaczenie, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
 - [Goebel o jezuitach i gimnazjum, 1866](ksiazki/goebel-1866/README.md): części historyczne, tłumaczenie i lista maturzystów, 2 stycznia 2027, człowiek jeszcze nie sprawdził.
