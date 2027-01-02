@@ -485,7 +485,7 @@ Daty Ascheberga są według starego kalendarza szwedzkiego, o 10 dni wcześniejs
 | S. Pufendorf, dzieje Karola Gustawa, niemieckie wydanie z 1697 | [archive.org](https://archive.org/details/10328988bsb) | ten sam napad, według Ascheberga |
 
 - Wydanie Åberga jest nowe (1951), a biblioteka zastrzega użytek osobisty dla dzieł chronionych. Na razie tylko linkujemy. Przed przepisaniem listu z 1656 sprawdzić prawa.
-- Listy des Noyersa i Pufendorf to stare druki, wolno przepisywać. Strony ustalono z odczytu maszynowego, więc trzeba je porównać ze skanem.
+- Listy des Noyersa są [przepisane i przetłumaczone](dokumenty/1656-1659-listy-des-noyersa.md). Pufendorf to też stary druk, wolno go przepisać.
 - Polskie wydanie dziennika: R. von Ascheberg, „Dziennik oficera jazdy szwedzkiej 1621–1681”, tłum. W. Krawczuk, Kraków 2014. Ten sam autor zapowiadał artykuł „Relacje o starciu pod Chojnicami w grudniu 1656, czyli w styczniu 1657 roku”. Skąd to wiemy: [W. Krawczuk, „Wojna szarpana doby «potopu»”](https://ejournals.eu/pliki_artykulu_czasopisma/pelny_tekst/7207dcb8-7b75-4f6d-9c9f-cdb016778a5a/pobierz).
 - Pasuje do tego [szwedzki rysunek tej walki](https://sok.riksarkivet.se/arkiv/VomnHZml6qzQ1k6jRntGP1).
 

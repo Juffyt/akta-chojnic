@@ -42,6 +42,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 - [Wilkierz z 1755](dokumenty/1755-wilkierz.md): przepisy miasta, 47 artykułów, niemiecki i tłumaczenie.
 - [Opis Chojnic z 1789](dokumenty/1789-opis-chojnic-goldbeck.md), niemiecki i tłumaczenie.
 - [Ustawy sejmowe o Chojnicach, 1638–1667](dokumenty/1638-1667-ustawy-sejmowe.md).
+- [Chojnice w listach sekretarza królowej, 1656–1659](dokumenty/1656-1659-listy-des-noyersa.md), francuski i tłumaczenie.
 - [Oskarżenie o czary w Osowie, 1779](dokumenty/1779-czary-ossowo.md), z akt sądu w Chojnicach, niemiecki i tłumaczenie.
 - [Kroniki z XV wieku](ksiazki/kroniki-xv-wiek/README.md): oblężenie w 1433, bitwa z 1454 oczami obu stron, oblężenia w 1461 i 1466, z tłumaczeniem.
 - Siedemnaście tur szukania źródeł i audyt: [na-pozniej.md](na-pozniej.md), wybór w [co-warto.md](co-warto.md), rzeczy bez skanów w [bez-skanow.md](bez-skanow.md).
@@ -64,7 +65,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 12. **Wybrać i zamówić w Berlinie** najciekawsze listy krzyżackie z [listy](listy-krzyzackie.md).
 13. **Do przepisania z [dwunastego szukania](na-pozniej.md#dwunaste-szukanie-źródła-wydane-drukiem):** wzmianki z rachunków krzyżackich 1399–1409, nazwiska studentów z Królewca. Umowa o Chojniczki z 1344 jest już [przepisana](dokumenty/1344-11-13-zamiana-chojniczek.md).
 14. **Zbiór praw Chojnic we Frankfurcie nad Menem**, 1745–1755: [szczegóły](na-pozniej.md#trzynaste-szukanie-przypisy-współczesnych-prac). Zapytać instytut o skan, maila wysyła właściciel. Przepisy przeciwpożarowe z 1748 są już przepisane z druku; rękopis pomógłby sprawdzić nazwiska.
-15. **Wojna szwedzka, 1656–1657:** przepisać i przetłumaczyć listy des Noyersa z Chojnic, a po sprawdzeniu praw list Ascheberga z Człuchowa. [Miejsca](na-pozniej.md#czternaste-szukanie-świadkowie-wojny-szwedzkiej-i-spisy-mieszkańców).
+15. **Wojna szwedzka, 1656–1657:** listy des Noyersa są gotowe. Zostaje list Ascheberga z Człuchowa, najpierw sprawdzić prawa. [Miejsca](na-pozniej.md#czternaste-szukanie-świadkowie-wojny-szwedzkiej-i-spisy-mieszkańców).
 16. **Wilkierz z 1755** jest [przepisany](dokumenty/1755-wilkierz.md). Zostaje porównanie tłumaczenia przez kogoś, kto zna niemiecki.
 17. **Kroniki z XV wieku:** [tom 4 i rok 1433](ksiazki/kroniki-xv-wiek/README.md) i trzy opisy bitwy z 1454 są gotowe. Zostają drobne wzmianki z tomu 3 (skany 677 i 678), a potem pięć listów o jeńcu z bitwy. [Skany](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic).
 18. **„Wypisy do «Dziejów Chojnic»”** przejrzane: [co jest w środku](na-pozniej.md#wypisy-do-dziejów-chojnic-co-jest-w-środku). Czytający jednostki 33 i 34 mają tam polskie streszczenia do porównania. Jednostka 33 i spis domów z 615 są już [porównane](ksiazki/wypisy-2018-porownanie.md).
