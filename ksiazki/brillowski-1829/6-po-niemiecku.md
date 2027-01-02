@@ -1,0 +1,46 @@
+# Brillowski, „Geschichte der Stadt Conitz in Westpreußen”, odcinek 6, zakończenie (marzec 1830)
+
+Tekst niemiecki ze skanu: Preussische Provinzial-Blätter, tom 3, 1830, od s. 221, [od skanu 239](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=239).
+Opis i polskie streszczenie: [README](README.md).
+
+**[s. 221]** **§. 9. Conitz in den Jahren 1454 bis 1466.**
+
+Das Glück des Ordens setzte die abtrünnigen Städte in Furcht und Schrecken: denn wurde der König durch diesen Unfall gebeugt und von der Fortsetzung des Krieges abgeschreckt, so war ihre Unterwerfung und eine harte Strafe für den Abfall unvermeidlich. Deshalb sandten sie eilig Abgeord- **[s. 222]** nete an Casimir, welcher sich nach der oben erwähnten Schlacht zu Nissewo an der Weichsel oberhalb Thorn aufhielt, mit der dringendsten Bitte um neue Hülfe und mit dem Versprechen, daß man Gut und Blut bis auf den letzten Tropfen für ihn wagen wolle. ¹) Des Königs eigenes Interesse forderte die Fortsetzung des Kampfes: daher rückte schon im November desselben Jahres (1454) ein Polnisches Heer von 60,000 Reitern in Preußen ein. Conitz war durch jenen Sieg des Ordens zwar von der Belagerung befreit; da aber eine Abtheilung des erwähnten Heeres bald bis in die Nähe desselben vordrang, und auch der Herzog von Pommern im Bunde mit Polen sich der Stadt näherte: so mußte man jeden Augenblick einen neuen Angriff befürchten. Zwar hatte Plauen den Voigt von Schievelbein, Hans von Tabenack, und mehrere Hauptleute, als Titze von Wulframsdorf, ²) Titze von Peuthe (oder Reuthe) ³) und Magnes von Slywen ⁴) mit ihren Söldnerhaufen zurückgelassen; aber theils war diese Besatzung nicht stark genug, um im Angriffsfalle Conitz vertheidigen zu können, theils fehlte es auch **[s. 223]** an Lebensmitteln zur Unterhaltung dieser Truppen. Wiederholt erschienen die Söldner vor dem Voigt von Schievelbein, und indem sie sich über Noth und Mangel beklagten, erklärten sie, Conitz verlassen zu müssen.
+
+Der Magistrat, welcher einsah, daß die Entfernung derselben für die Stadt die verderblichsten Folgen haben mußte, suchte sie durch Geldgeschenke zurückzuhalten. ⁵) Zugleich wandte er sich an Heinrich Reuß von Plauen und an den Hochmeister; indem er jenen bat, seinem Versprechen gemäß, nach Conitz zurückzukehren, diesen aber um neue Verstärkung und Unterhalt für die Truppen anflehte. ⁶) Der Hochmeister ließ nichts unversucht, die Wünsche des Conitzer Magistrats zu erfüllen, und die treue und für ihn höchst wichtige Stadt zu behaupten. Er schrieb selbst an den Söldnerhauptmann Titze von Peuthe, und bat ihn wenigstens noch acht Tage in Conitz zu bleiben. Heinrich Reuß von Plauen und Herr von Schonenberg seien mit der Belagerung von Löbau beschäftigt, würden aber nächstens nach Conitz zurückkehren. ⁷) Ebenso wandte er sich an den Komthur von Elbing, um durch ihn den Hans von Kokeritz zu bestimmen, sich auf einige Wochen nach Conitz zu begeben; ⁸) und auch Nico- **[s. 224]** laus Wolfersdorff wurde von ihm ersucht, zum Schutze dieser Stadt herbeizueilen. ⁹) Zwar blieben diese Bemühungen des Hochmeisters nicht ohne Erfolg: denn nach einem Schreiben des Komthur von Elbing ¹⁰) begab sich Georg von Schellendorff mit zwölf Pferden und vier Trabanten nach Conitz, und auch Nicolaus von Wolfersdorff und Thile von Theumen fanden sich daselbst ein; indeß blieb die Besatzung immer sehr schwach, und hatte mit Noth und Mangel zu kämpfen. ¹¹) Hätte daher der König **[s. 225]** von Polen jetzt die Stadt mit gesammter Macht angegriffen, so würde sie sich schwerlich haben behaupten können.
+
+Aber Anfangs scheint das Polnische Heer unthätig geblieben zu sein, und später nöthigten es Mangel an Futter und strenge Kälte Preußen zu verlassen, ohne daß es einen wesentlichen Vortheil errungen hatte.
+
+Conitz hatte während dieses Jahres sehr viel gelitten, und durch seine Standhaftigkeit dem Orden wesentliche Dienste geleistet; indem mit dem Falle von Conitz höchst wahrscheinlich ganz Pommerellen in die Hände der Feinde gerathen wäre.
+
+Der Hochmeister belohnte diese Treue und Ergebenheit dadurch, daß er der Stadt am 22. Decbr. 1454 ein Dorf nebst einer Mühle (wahrscheinlich Hülfe und Buschmühle), um welche man ihn schon früher gebeten hatte, zum Geschenke machte. Zugleich schickte er den Caspar Nostitz ¹²) mit seinen Söldnern nach Conitz, und trug dem Magistrate auf, ihn mit Allem zu unterhalten. „Vnd wollet euch“, sagt der Hochmeister in diesem Schreiben, „hierinne also beweißen, als ir allewege vor gethan habet, vnd als wir euch das gentczlich czutraven. Das wollen wir euch In czukunfftigen czeithen genissen lassen, das ir euch des ken vns vnd unsere orden sullet bedanken.“ ¹³)
+
+**[s. 226]** Caspar Nostitz, welcher wahrscheinlich bis zur Uebergabe von Conitz an die Polen ¹⁴) der Stadt als Hauptmann vorstand, war ein tapferer und unternehmender Krieger. Nicht nur Conitz wurde von ihm mehrere Jahre hindurch gegen jeden feindlichen Angriff gesichert, sondern ganz Pommerellen zeugt von seinen Heldenthaten. Hätten ihm größere Mittel zu Gebote gestanden, und hätte das Kriegsglück den Orden am Ufer der Nogat nicht so gänzlich verlassen; so wäre Pommerellen schwerlich je eine Beute den Polen geworden. Doch er kam nach Conitz mit der Weisung, daß die Stadt ihn und seine Mannschaft unterhalten sollte, und fand, daß die Bürger kaum im Stande waren, die vorhandenen Söldner zu versorgen. Statt des erbetenen Unterhaltes für
+
+> ¹) Schütz f. 208. b.
+>
+> ²) Nach einem Schreiben desselben an den Hochmeister d. Conitz Mittwoche nach Aller Heiligen 1454. Im Königsb. Archiv.
+>
+> ³) Nach dem Anm. 6. angeführten Schreiben.
+>
+> ⁴) Schreiben des Magistrats von Conitz (d. am Donnerstage nach Aller Heiligen 1454) an den Hochmeister. Der Magistrat bittet um Mannschaft und Unterhalt für dieselbe; zugleich meldet er, daß die Polen versammelt in Camin stehen, und daß Magnes von Slywen mit seiner Rotte schon in der vorigen Woche habe wegreiten wollen, man ihn aber durch fünf geringe Mark Silber zurückgehalten habe. Im Königsb. Archive.
+>
+> ⁵) Vergl. Anm. 4.
+>
+> ⁶) Beide Briefe des Magistrats an Heinrich Reuß von Plauen den Jüngern und an den Hochmeister von demselben Tage (19. November 1454) sind im Archive zu Königsb. In jenem heißt es, die Polen seien in der Nähe; in diesem, sie stehen in der Heide; nach beiden aber war der Herzog von Pommern bei Hammerstein.
+>
+> ⁷) d. Marienburg d. 22. Novbr. 1454. Im Königsb. Archive.
+>
+> ⁸) d. Marienburg d. 3. Novbr. 1454. Ebenda.
+>
+> ⁹) d. Marienburg d. 22. Novbr. 1454. Ebenda. — Wolfersdorff wird in andern Briefen auch Wulfersdorff und Wolframsdorff genannt.
+>
+> ¹⁰) d. Löbau d. 21. Novbr. 1454. Ebenda. — In diesem Schreiben macht der Komthur dem Hochmeister Hoffnung, daß er den Herrn von Warnsdorff mit hundert Pferden und hundert Trabanten zu einem Zuge nach Conitz werde bestimmen können.
+>
+> ¹¹) So schreibt Thile von Theumen den 4. Decbr. 1454 aus Conitz an den Hochmeister, es wären so wenig Söldner in Conitz, daß sie die Stadt nicht würden vertheidigen können. Auch könnten die Bürger dieselben nicht unterhalten, da ihnen Alles verbrannt und verzehrt sei. Und der Voigt von Schivelbein schreibt dem Hochmeister aus Conitz am 6. Decbr. 1454, daß Nicolaus Wolframsdorff Conitz wieder verlassen wolle. Er möge den Hinz von der Pforte bestimmen, sich dorthin zu begeben. Beide Briefe sind im Königsb. Archive. Nicolaus Wolframsdorff muß bald nachher Conitz verlassen haben, denn im Februar des folgenden Jahres war er in Marienburg, wo er den Verkauf dieser Burg an die Polen thätig beförderte. Voigt Gesch. von Marienburg S. 431 und 444. Thile von Theumen ist derselbe, welcher schon im Jahre 1444 in Conitz war, wobei die verschiedene Schreibart seines Namens nicht irre machen darf. Vergl. December-Heft. S. 532. Anm. 26.
+>
+> ¹²) Er heißt auch bisweilen Nostwitz oder Noswitz.
+>
+> ¹³) d. Marienburg den 22. December 1454. Im Königsb. Archive. — Der Name des Dorfes und der Mühle wird in diesem Schreiben nicht genannt, weil wahrscheinlich demselben die Schenkungsurkunde beigefügt war, welche jetzt verloren oder doch noch nicht aufgefunden ist. Indessen ist es glaublich, daß hier die Hülfe- und Buschmühle gemeint sei; denn wir finden Conitz nach der Eroberung **[s. 226]** durch die Polen im Besitze von Hülfe, ohne aus andern Quellen zu wissen, wann es ein Eigenthum der Stadt geworden ist. Ueber alle andere Besitzungen aber läßt sich die Zeit des Erwerbes bestimmt nachweisen. Die dabei gelegene Mühle kann aus demselben Grunde nur die Buschmühle sein. Ich habe zwar im November-Heft 1829. S. 444. Anm. 1. erwähnt, daß diese Mühle schon 1380 der Stadt geschenkt wurde, allein das später im Conitzer Rathsbuche aufgefundene Privilegium beweist, daß sie damals nicht der Stadt, sondern dem Hanken Kulmener vom Orden ertheilt wurde. Aber was veranlaßte die Conitzer, dieses Vorwerk, welches nach einer früheren Annahme (Juni-Heft 1829. S. 506.) Duysenhof hieß, Hülfe zu nennen? Etwas Gewisses läßt sich hierauf nicht erwiedern; aber vielleicht waren die Gebäude während der Belagerung verbrannt, und man wollte nun durch den Namen des neuerbauten Dorfes bezeichnen, daß dieses die vom Hochmeister erbetene Hülfe sei.
+>
+> ¹⁴) In dem alten Rathsbuche wird er noch im Jahre 1464 als Hauptmann von Conitz erwähnt.

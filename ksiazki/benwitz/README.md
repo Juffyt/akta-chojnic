@@ -4,6 +4,7 @@ N. G. Benwitz z Chojnic miał u siebie rękopisy burmistrza Goedtkego: historię
 Gdzie są dziś, nie wiemy. Jego artykuły przekazują z nich bardzo dużo, a do tego wypisy z ksiąg rady, akt sądowych i rachunków kościelnych.
 
 - [Ciekawostki z ksiąg miejskich, 1436–1770](1829-ciekawostki-z-ksiag-miejskich.md), po niemiecku i po polsku
+- [Hauptmani krzyżaccy w Chojnicach, 1454–1466](1830-hauptmani-chojnic.md), wypis z artykułu z 1830, po polsku w skrócie i po niemiecku
 - Historia kościelna miasta, po niemiecku:
   [odcinek 1](1837-historia-koscielna-1-po-niemiecku.md) (reformacja, utrata fary),
   [odcinek 2](1838-historia-koscielna-2-po-niemiecku.md) (pożary, zbór, pastorzy),
