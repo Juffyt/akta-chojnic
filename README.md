@@ -86,9 +86,10 @@ Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md). Co zd
 [Podania z Chojnic i okolicy, 1837](ksiazki/podania-1837/README.md): dżuma w lipie, zatopione zamki, krwiopijcy z Zamartego, niemiecki i polski.  
 [Rozprawa o wierności Chojnic, ok. 1700](ksiazki/boehm-1700/README.md): najstarsza znana nam praca o dziejach miasta, łacina i tłumaczenie.  
 [Müller o klasztorze augustianów, 1829](ksiazki/mueller-1829/README.md): dzieje klasztoru z zaginionych zapisków Goedtkego, niemiecki i tłumaczenie.  
+[Szkoła i gmachy gimnazjum, rocznik z 1886](ksiazki/gimnazjum-1886/gmachy.md): klasztor jezuitów, plan rozebrania fary, Rosjanie 1814, koniec augustianów.  
 [Goebel o jezuitach i gimnazjum, 1866](ksiazki/goebel-1866/README.md): z rękopisów jezuitów, z listą 435 maturzystów.  
 [Kroniki z XV wieku o bitwie z 1454](ksiazki/kroniki-xv-wiek/README.md): dwa opisy krzyżackie i gdański, do tego oblężenia z lat 1433, 1461 i 1466.  
-[Długosz o bitwie z 1454 i zdobyciu miasta w 1466](ksiazki/dlugosz/README.md): łacina i tłumaczenie.  
+[Długosz o oblężeniu z 1433, bitwie z 1454 i zdobyciu miasta w 1466](ksiazki/dlugosz/README.md): łacina i tłumaczenie.  
 [Bielski o Chojnicach, 1597](ksiazki/bielski-1597/README.md): staropolska kronika.  
 [Stryjkowski o Chojnicach, 1582](ksiazki/stryjkowski-1582/README.md): wiersz o bitwie z 1454 roku.
 
