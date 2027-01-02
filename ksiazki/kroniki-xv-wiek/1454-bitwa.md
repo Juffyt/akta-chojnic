@@ -1,6 +1,6 @@
 # Bitwa pod Chojnicami w kronikach z XV wieku
 
-Dwa opisy bitwy z 18 września 1454, po jednym z każdej strony. Oba pochodzą z tomu 4 „Scriptores rerum Prussicarum” (Lipsk 1870, [skan Biblioteki Bawarskiej](https://www.digitale-sammlungen.de/de/view/bsb10983543)). [Opis i stan prac](README.md).
+Trzy opisy bitwy z 18 września 1454: dwa krzyżackie i jeden gdański. Dwa pierwsze pochodzą z tomu 4 „Scriptores rerum Prussicarum” (Lipsk 1870, [skan Biblioteki Bawarskiej](https://www.digitale-sammlungen.de/de/view/bsb10983543)). Trzeci, z najdokładniejszym opisem walki, jest [z tomu 3](#druga-relacja-krzyżacka-kronika-wielkich-mistrzów). [Opis i stan prac](README.md).
 
 ## Strona krzyżacka: „Geschichte wegen eines Bundes”
 
@@ -62,16 +62,58 @@ Król, jego panowie i dworzanie stracili mnóstwo wozów, ubrań, klejnotów, sr
 
 W dzień św. Mateusza [21 września] ci sami goście odeszli spod Chojnic, a w czwartek potem [26 września] przyszli pod Tczew i go oblegli. [...]
 
+## Druga relacja krzyżacka: kronika wielkich mistrzów
+
+Źródło: „Die ältere Hochmeisterchronik”, pierwszy ciąg dalszy, rozdziały 237–240, w tomie 3, Lipsk 1866 ([skan](https://www.digitale-sammlungen.de/de/view/bsb10001075)).
+
+### Tekst
+
+S. 677 ([skan 687](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=687)):
+
+[...] wye das landt Prewssen alles verloren were an alleyn Marienburg und dy kleyn statt Cunitz, in der herre Heinrich Rewsz von Plawen mit andern guten ritter und knechten lang zeytt belegt was von dem Pollen her Scherlentzkey genant, und von den von Dantzk und schuffen doch kleyn do selbst. [...]
+
+S. 678 ([skan 688](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=688)):
+
+Als nuhe dy Cunitz, das kleyn stetlyn, als hartt hyelt, das macht dy gute ritterschafft, dy dar innen was. Das herre Scherlentzke und dy Dantzker das nicht gewynnen kunthen, das verdrosz den konig von Pollen sere und dy buntherrn, und der konig macht sych auff mit grosser macht, wol mit XVI^M mannen guts gerusts gezeugs und hette gar eyn grosse wagenburg mit II^M wagen. Etlich sprachen, der konig solt haben gehabt XXI^M man. In dem als der orden heyn hulff hette von nymant, do was ein herre des ordens in der Newen marck, der hyesz herre Hans Gockeritz und was auff dy zeytt heuptman zu Custrin, der macht sych auff und treyb grosse arbeyt als eyn getrew man seynen orden und bracht auff mit der hulffe des almechtigen gotes den hochgebornen fursten und herren herzog Rudolff von Saga aus der Slesien und den wolgeborn herrn Bernhart von Zcynnenberg aus Mherern mit andern vyll guter ritter und knecht [s. 679, [skan 689](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=689)] woll auff VII^M wollgeruster lewt, eyn teyl drabanten und auch eyn wagenburg, und das kam von gnade und schickunge des almechtigen gotes. Do der pollendisch konig mit seyner macht kam fur dy Cunitz, do kamen dy obgeschryben herrn auch mitt yrer macht fur dy Cunitz unde wosten nicht von dem konig. Under den selbigen herrn was der oberst triseler eyn Kindeszberger, und eyner von Eybe, der was comethur zu Virnszperg in tewtschen landen und herre Hans Gockeritz und eyn trucksess von Wetszhawssen, eyn Tobenecker, alle des ordens. Do dy herrn mit irem heer nahen zu der Cunitz kamen, do was der konig mit seynen heer auch do selbst, und was der herrn geware worden, und schicket sich gantz zcum streytt mit den seyn. Es was gar eyn ungleicher zeugk gegen eyn ander. Do dy herrn sahen, das er zcum streytt bereytt was, do schyckten sy sich auch zcw streyt, und sandten ire zeychen mit botschafft in dy Cunitz dem von Plawen, das was eychen lawp und lyssen dem Rewssen von Plawen sagen, wen sy mit dem konig wurden treffen, das er dan mit den seynen auch kome und treff. Dy herren musten streyten, wen sy kunthen nicht zw rucke komen. Do nuhe der konig und dy herren zusamen zogen, do sprach der vorreterysch konig zw seynen: Nemet der Tewtschen keynen gefangen, wir wollen sy mit den pferden alle ertreten, wir durffen keyn swertt zyhen. Dy auszerwelten helde dy Tewtschen waren frysch und wolgemuth, wen sy heten dy muter gotes in yren synnen. Also macht der konig von Pollen mit den seynen VII hawfen und dy geste V hawfen, und was iglicher hawfe des konigs zcwey mall grosser den der herren hawfen eyner. Also zogen dy Pollen mit grossem geschrey zu den herren, und dy geste zogen mit loblichen gesange wyder zu den Pollen, und traffen auff beyde seyten mit eyn ander. In dem als dy herren mit den Pollen trafen, do kam der Rewsz von Plawen aus der statt Cunitz mit V^C mannen und traff auch mit den Pollen auff dy swertt seyten, und do wartt eyn grosz stechen und slahen und eyn solich brasteln, als ob eyn walt were nyder gefallen.
+
+Do gab got von hymell seyn gruntlosze barmhertzigkeit und seynen gnediglichen syeg, das des ordens geste den streytt gewunnen mit hulffe und bethe der werden junckfrawen Marien und der lieben junckfrawen sant Barbara, als man manchmall von den gefangen Polen hort sagen, sy heten dy muter gotes in [s. 680, [skan 690](https://www.digitale-sammlungen.de/de/view/bsb10001075?page=690)] eynen weyssen kleytt sehen sweben ober dem tewtschen heer. Also was eyn solich flyhen von den Pollen, das eyn pollendischer ritter, boewod, floch mit eynen panir und mit eynen gantzen geschicke. Er hyes herre Stentzell Osterrock. Der Pollen mit yren helffern warn VII^M erslagen, und fyngen den besten kern aus Pollen, von woewoden, herrn, ritter und knechten V^C und sunst wartt der Pollen auch vyll gewundt, und man gewan in V panir an und mit namen das hewptbanir des konigs, und hangen alle zcu eynem warzeichen zu Marienburg auff dem slosse in der kirchen. Dy geste behylten des konigs wegen alle mit grossen gutt von golde, sylber, edell gesteyn, vyll schawben, sammat, seyden, gulden stuck und vyll bares geldes und vyll zobelen und mherdern schawben auch fuchssen an zale. Der konig verlosse alles seyn kamer gerethe, alles seyn sylber gevesse, cleynot, cronen, scepter, oppfell und swertt. Sy verluren also vyll, dy Pollen, das sy nichtes behylten von allen iren silbern und gulden cleynot. Es gedenckt keyn man nyhe mher, syndt Pollandt eyn konigreych gewest ist, das dy Pollen yhe groser schande und schade ubergangen hab. Es waren VI frawen under den tewtschen drabanten, dy slugen unmesig sere in dy Pollen und totten manchen Pollender. Man gab eynen guten wagen mit II pferden woll beslagen umb IIII reynisch gulden.
+
+Das geschach in der golt vasten an der Mitwochen vor Michaelis, do der konig den streytt vorlosze. Der konig kam selber kawm da von. Dy gefangen Pollen wurden in dy Cunitz gefurt, und dy herren erlawbten den Pollen, das sy XII tage dy toten von dem felde furten. In dem streit auff der tewtschen seyten bleyb todt hertzog Rudolff von Sagen, und eyn ritter, herre Mechtz gnant, und sunst ander ritter und knecht bey hundert, den got gnedig sey. [...]
+
+### Tłumaczenie
+
+[Wiadomość, że] całe Prusy są stracone oprócz Malborka i **małego miasta Chojnic**. Pana Henryka Reussa von Plauen z innymi dobrymi rycerzami długo oblegali w nich Polak, pan Szarlejski, i gdańszczanie, ale niewiele zdziałali. [...]
+
+Małe miasteczko Chojnice trzymało się tak mocno dzięki dobremu rycerstwu, które w nim było. Król i panowie ze związku pruskiego bardzo się gniewali, że Szarlejski i gdańszczanie nie mogą go zdobyć. Król ruszył więc z wielką siłą, z jakimiś 16 tysiącami dobrze uzbrojonych ludzi i bardzo dużym taborem, dwoma tysiącami wozów. Niektórzy mówili, że miał 21 tysięcy ludzi.
+
+Zakon nie miał od nikogo pomocy. Był jednak w Nowej Marchii brat zakonny Hans Gockeritz, wtedy starosta w Kostrzynie. Trudził się jak wierny sługa zakonu i z pomocą Bożą sprowadził księcia Rudolfa żagańskiego ze Śląska i pana Bernarda von Zinnenberg z Moraw z wielu innymi rycerzami i pachołkami: około siedmiu tysięcy dobrze uzbrojonych, część pieszych i tabor.
+
+Gdy król przyszedł pod Chojnice, przyszli tam i ci panowie, a o królu nic nie wiedzieli. Byli wśród nich najwyższy skarbnik zakonu Kindeszberger, pan von Eyb, komtur z Virnsbergu, Hans Gockeritz, Truchsess von Wetzhausen i Tobenecker, wszyscy z zakonu. Zbliżyli się do Chojnic, a król był tam ze swoim wojskiem. Już ich dostrzegł i ustawił się do bitwy. Siły były bardzo nierówne.
+
+Gdy panowie zobaczyli, że król jest gotowy, też się ustawili. Posłali do Chojnic panu von Plauen swój znak, **liście dębu**, z wiadomością, żeby uderzył ze swoimi, gdy oni zetrą się z królem. Musieli walczyć, bo odwrotu nie było.
+
+Kiedy wojska szły na siebie, zdradziecki król powiedział do swoich: „Nie bierzcie żadnego Niemca do niewoli. Wszystkich stratujemy końmi, nie będziemy musieli dobywać mieczy”. Niemcy byli dziarscy i dobrej myśli, bo mieli w sercu Matkę Bożą. Król ustawił **siedem hufców, goście pięć**, a każdy hufiec króla był dwa razy większy od ich hufca. Polacy szli z wielkim krzykiem, a goście z pobożnym śpiewem. Starli się po obu stronach. Wtedy Reuss von Plauen wyszedł z Chojnic z **pięciuset ludźmi** i uderzył na Polaków od strony miecza [czyli z ich prawego boku]. Zaczęło się wielkie kłucie i rąbanie i taki trzask, jakby padał las.
+
+Bóg dał gościom zakonu zwycięstwo za przyczyną Najświętszej Panny i św. Barbary. Polscy jeńcy nieraz potem mówili, że widzieli Matkę Bożą w białej szacie, jak unosiła się nad niemieckim wojskiem. Polacy uciekali tak, że jeden polski rycerz, wojewoda, uciekł z chorągwią i całym hufcem. Nazywał się Stanisław Ostroróg. Zginęło siedem tysięcy Polaków i ich pomocników. Do niewoli wzięto pięciuset najlepszych: wojewodów, panów, rycerzy i pachołków. Wielu było rannych. Zdobyto pięć chorągwi, w tym główną chorągiew króla. Wszystkie wiszą na pamiątkę w kościele na zamku w Malborku.
+
+Goście zabrali wszystkie wozy króla z wielkim majątkiem: złotem, srebrem, drogimi kamieniami, mnóstwem płaszczy, aksamitem, jedwabiem, złotogłowiem, gotówką oraz futrami z soboli, kun i lisów bez liku. Król stracił całe wyposażenie komnaty, srebrne naczynia, klejnoty, **korony, berło, jabłko i miecz**. Nikt nie pamięta, żeby odkąd Polska jest królestwem, spotkała Polaków większa hańba i szkoda.
+
+Wśród niemieckich pieszych było **sześć kobiet**, które bardzo mocno biły Polaków i niejednego zabiły. Dobry okuty wóz z dwoma końmi sprzedawano za cztery reńskie guldeny.
+
+Stało się to w suche dni, w środę przed św. Michałem. Sam król ledwo uszedł. Jeńców zaprowadzono do Chojnic, a Polakom pozwolono **przez dwanaście dni zwozić zabitych z pola**. Po stronie niemieckiej zginął książę Rudolf żagański, rycerz Mechtz i około stu innych rycerzy i pachołków. [...]
+
 ## Co wynika z tego o miejscu bitwy
 
 - Polacy stali **wyżej**, a Niemcy nacierali **pod górę**.
 - Blisko pola było **jezioro**, w którym utonęło wielu uciekających. Długosz pisze o miejscu „niedogodnym i błotnistym”.
 - Załoga wypadła z miasta w trakcie bitwy, więc pole było blisko murów.
 - Zabici leżeli na drodze do **Człuchowa**, na drodze do **Tucholi** i prawie wszędzie wokół miasta. Uciekano więc w różne strony, nie tylko jedną drogą.
+- Zabitych Polaków **zwożono z pola dwanaście dni**, więc wielu nie pochowano na miejscu.
 - Kroniki nie wymieniają żadnej wsi, także Chojniczek. Znaleziska z jednego miejsca mogą pochodzić z ucieczki, a nie z głównego pola.
 
 ## Uwagi
 
+- Liczby zabitych są bardzo różne: Długosz podaje 60 Polaków, Lindau około trzech tysięcy z obu stron, kronika krzyżacka siedem tysięcy Polaków. Każdy autor miał powód, żeby je zmniejszyć albo zawyżyć.
 - Kreski nad „n” pominięto, bo nie zmieniają odczytu. Liczby „V^M” i „iij^M” to 5000 i 3000, „V^C” to 500.
 - Pominięto odsyłacze i przypisy wydawców o różnicach między rękopisami.
 - „Scherlenczky” to Mikołaj Szarlejski, a „Zinnenberg” to Bernard Szumborski. Druk ma tu nazwę Bydgoszczy w formie „Bramborg”.

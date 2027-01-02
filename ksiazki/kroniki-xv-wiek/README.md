@@ -9,7 +9,7 @@ Fragmenty kronik pisanych w XV wieku lub niedługo potem, wydanych w „Scriptor
 | Plik | Co zawiera |
 |---|---|
 | [1433-husyci.md](1433-husyci.md) | oblężenie przez husytów i Polaków, łacina |
-| [1454-bitwa.md](1454-bitwa.md) | bitwa pod Chojnicami, opis krzyżacki i gdański |
+| [1454-bitwa.md](1454-bitwa.md) | bitwa pod Chojnicami, dwa opisy krzyżackie i gdański |
 | [1461-1489-gdanskie.md](1461-1489-gdanskie.md) | obóz króla w 1461, oblężenie i poddanie w 1466, wiadomość z 1489 |
 
 Inne miejsca o Chojnicach w tych tomach są [na liście](../../na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic).
