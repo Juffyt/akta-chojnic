@@ -107,4 +107,5 @@ Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md). Co zd
 [List generała Kosińskiego z Chojnic, 1807](gazety/1807-02-12-berlinische-nachrichten.md): wojsko Dąbrowskiego w mieście w drodze na Gdańsk, druk z domeny publicznej.
 
 [Groby, urny i kamień ofiarny pod Chojnicami, 1828](dokumenty/1828-groby-i-urny-pod-chojnicami.md): kurhany i cmentarzyska rozebrane przy budowie szosy, niemiecki i tłumaczenie.  
+[Misy chrzcielne z chojnickich kościołów i Kosznajderzy, 1830–1838](dokumenty/1830-1838-misy-chrzcielne-i-kosznajderzy.md): listy kupca Benwitza i landrata von Tettau.  
 [„Okolice Chojnic”, 1837](gazety/1837-04-08-przyjaciel-ludu.md): ludzie, stroje, wierzenia i wesela pod Chojnicami, druk z domeny publicznej.
