@@ -542,7 +542,7 @@ Druki są stare (1866–1874), wolno je przepisywać. Skany biblioteka oznacza �
 
 **Jeńcy z bitwy w 1454:**
 
-- S. Szybkowski, [„Wojciech z Bnina w krzyżackiej niewoli”](https://czasopisma.bg.ug.edu.pl/index.php/stzdsr/article/view/6273), Studia z Dziejów Średniowiecza 24, 2020, s. 393–412, licencja CC BY 4.0. W aneksie pięć listów po łacinie z lat 1454–1455: jeniec prosi o późniejszy powrót do niewoli, bo wciąż dokucza mu głowa po bitwie, a księżne mazowieckie proszą o jego wymianę. Oryginały: GStA, XX. HA, OBA, nr 13355, 13480, 13483, 13484, 13615.
+- **Listy przepisane i przetłumaczone:** [tutaj](dokumenty/1454-1455-listy-o-jencu.md). S. Szybkowski, [„Wojciech z Bnina w krzyżackiej niewoli”](https://czasopisma.bg.ug.edu.pl/index.php/stzdsr/article/view/6273), Studia z Dziejów Średniowiecza 24, 2020, s. 393–412, licencja CC BY 4.0. W aneksie pięć listów po łacinie z lat 1454–1455: jeniec prosi o późniejszy powrót do niewoli, bo wciąż dokucza mu głowa po bitwie, a księżne mazowieckie proszą o jego wymianę. Oryginały: GStA, XX. HA, OBA, nr 13355, 13480, 13483, 13484, 13615.
 - Inne listy w sprawie jeńców, tamże: OBA nr 13171, 13205, 13443, 13450, 13456, 13457, 13493, 13522, 13554, 13563, 13573, 13575, 13725, 13771. Sygnatury przepisane z przypisów.
 - M. Biskup, „Spisy jeńców polskich z bitwy pod Chojnicami”, Przegląd Historyczny 56, 1965, z. 1, s. 88–103: 182 osoby. Skanu nie znaleziono.
 - A. Szymczakowa, „Jeńcy sieradzcy spod Chojnic w 1454 r.”, Gdańskie Studia z Dziejów Średniowiecza 2, 1995, s. 175–182. Poprawia ustalenia Biskupa.
