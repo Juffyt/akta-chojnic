@@ -1,0 +1,77 @@
+# Bitwa pod Chojnicami w kronikach z XV wieku
+
+Dwa opisy bitwy z 18 września 1454, po jednym z każdej strony. Oba pochodzą z tomu 4 „Scriptores rerum Prussicarum” (Lipsk 1870, [skan Biblioteki Bawarskiej](https://www.digitale-sammlungen.de/de/view/bsb10983543)). [Opis i stan prac](README.md).
+
+## Strona krzyżacka: „Geschichte wegen eines Bundes”
+
+Autor pisał w Malborku i trzymał z zakonem.
+
+### Tekst
+
+Wydanie s. 129 ([skan 143](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=143)):
+
+Am tag Steffani pape kam warhafftige zytung gen Marienburg von dem von Plawen und anderen hoffleuten, die in der Conitz belegen woren, wie am Sontag nechst dorvor vyl volckes dem orden zu rettunge uber die Oder in der Newenmarck wer gekummen. Solcher zytung wurden die zur Conitz und dornoch uff Marienburg sere erfrewett und lobeten gott mitt dem gesange: Te deum laudamus, und wuchtzten schriende, und luten zu Conitz und Marienburg alle glocken.
+
+Wydanie s. 136 ([skan 150](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=150)):
+
+Am Mittwoch nach exaltacionis crucis, das war der XVIII tag Septembris, kam hertzog Ludwig Rudolff von Sagen, heer Berndt von Czynnenberg, her Aschpan wol mitt V^M mannen vor die Conitz, do vor kunig Kazimirus von Polen mit grosser macht lag, so das der Polen wol VI und mher an einnem Theutzschen woren, das ouch ein gefangner bekanthe, ein bemisch herr, Koske genant, der sich uff santte Michelstag gen Marienburg gestaltte, der ouch bym kunige was. Do der kunig vernam von synen buntschefferen, das die Theutzschen nytt me volck hatten, wen man zu im und den Polen sagette: Kunig, die Theutzschen kommen her, sy haben wenig volck, sunder sy syndt gar rystig, und ist gutt volck gemeinlich und usserlesen volck; der kunig antwortte inen, er bederffte kein glucke, er woltte nit mitt inen stritten, sunder er woltte sy alle mitt den pferden ertretten. Die Polen ubeten ouch ire grosse hoffartt am obende dofur; wo sy by einnander sossen, do sprochen sy: Wirffell herr! und einner frogete den ander, wie vyl Teutschen er im in eine schantze weltte setzsen. Einner satzte dem anderen einen oder VI, der ander einnen oder X. Do dis erhortte derselbige herr Kosky obengenant, als er selbist eyns herrn homeisters sale ernochmols bekantte, antworte den Polen: Ir spiltt jetzundt umb sy, das derfftt ir zwar nicht, wen ir kennet sy nicht, ich kenne sy aber wol. Seyn ir wenig, sy sindt aber gar frysch. Ir werdet sehen, sy werden veste sthen und nicht fliehen. Doruff imme die Polen antwortten, er were vylicht erschrocken. Antwort er in wyder: Werlich sy komen do her, die
+
+[s. 137, [skan 151](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=151)] uns meinnen. Ich wil vorne ston im felde, als ein gutt man, sehet zu ir Polen, wie ir steen werdett. Die Polen hatten vil hoffertiger wortt, die sy dofur den obentt furtten. Der almechtige gott und syne werde mutter Maria mit grundeloser barmhertzigkeit sohen an die Teutschzsen, die inn zu eere und zu lobe ins land zu Preussen komen woren und den orden der jungfrow Maria retten woltten, goben inen krafftt und macht und gutt gemiette den Polen zu widersten, und sy komen nohe by die Conitz in irem geschicke gantz zu stryte geschickt, funden sy den kunig von Polen ouch geschickt zu stryten. Do nun ein huffe den anderen ansichttig wardtt, suchten die Polen fortell und schickten sich, das sy troffen ein berg abe und die Teutchsen berg uff. Die Polen in irem ersten geschicke hatten V^C spiesser, als das bekantte her Lucas woywod von Posnow und ander polische herren mher, und die Teutschzsen hatten nicht mher den LXX spiesser. Also halff inen gott, das die Teutschzsen mitt krafftt von gotte gegeben sich durch die Polen schlugen, und sich resch wieder zum anderen schlagen schickten, und her Rews von Plawen, her Veitt von Schonberg, Jorge von Schlywen, Contze Zedewitz und ander die in der Conitz woren belegen, komen us der statt den Teutschzen zu hilffe. Do dys die Polen ersahen, goben sy balde die flucht, dorrinne vyl gefangen wardt und erschlagen, so das man hindennoch, do man es besach, zwuschen der Conitz und Schlochow und zwyschen der Conitz und dem Tawchell und fast all um die Conitz vil todt sach ligen. Ir vil ouch in den see by der Conitz geranth woren, von den hengsten gefallen und ertruncken woren. Die gefangen Polen sageten ouch, do sy sohen die us der statt komen, do duchte sy ein gros volck sein, und meineten nicht anders, den das gantze feld wer voll volckes, das gewopentt were gewesen, und dorumb hetten sy die flucht gegeben. Und die Teutschzsen und Conitzer nomen uff die zitt dem kunige die gantze wagenburg und funden vyl guttes von golde und silber, clenodien, cleyder, schauben, hengst, und vil vitalia und mancherley vyl kostlichs gezierdes, wen sich die Polen uffs aller kostlichste ausgericht hatten. So stund ir meinung, so sy den strytt gewunnen hetten, das sy kostlich fyr Marienburg kummen woltten. Im selbigen schlagen wartt zu tode geschlagen der edel herr hertzog Rudolff vom Sagen, herr Berndt von Aschpan us Osterich, und ein behmisch herre, und her Berndt vom Czinnenberghe worden gefangen; sonst verloren die Teutschzsen von gottis wegen nicht vil leuthe, die etwas namhafftig woren.
+
+Am Donnerstag dornoch des obendes umb des segers VIII komen gen [s. 138, [skan 152](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=152)] Marienburg der scholtze von der Falckenouw und sunst noch einer zum comptheer vom Elbinge und zu dem compther von der Mewe und sageten in vyr wor, wie sy den tag umb den mittag woren gewest zur Mewe. Do woren ettliche gewunthe hynkomen, und die sageten, wie die Teutzschen, die dem orden zu rettung woren kummen, mit dem kunige vor der Conitz hetten gestritten, den kunig mit aller siner macht aussem felde geschlagen, in dem schlahen so woren sy gewundet geworden, sy konden aber nicht wissen, ob der kunig ouch erschlagen were oder gefangen, ader wie es sunst umb inen gewandt were. Also worden umb des segers X alle glocken beyde uffem schlosse und statt Marienburg geluthett, und das Te deum laudamus wart lobelich in der statt gesungen und den anderen tag ward es uffem schlosse ouch lobelich gesungen.
+
+### Tłumaczenie
+
+W dzień św. Stefana papieża [2 sierpnia] do Malborka przyszła pewna wiadomość od pana von Plauen i innych dworzan leżących w Chojnicach: w poprzednią niedzielę [28 lipca] mnóstwo ludzi na ratunek zakonowi przeszło przez Odrę w Nowej Marchii. W Chojnicach, a potem w Malborku bardzo się z tego ucieszono. Chwalono Boga śpiewem „Te Deum laudamus”, wiwatowano głośno, a w Chojnicach i Malborku bito we wszystkie dzwony.
+
+W środę po Podwyższeniu Krzyża, 18 września, książę Ludwik Rudolf żagański, pan Bernard von Zinnenberg [Szumborski] i pan Aschpan przyszli z jakimiś pięcioma tysiącami ludzi pod Chojnice, pod którymi z wielką siłą leżał król polski Kazimierz. Polaków było sześciu i więcej na jednego Niemca. Przyznał to też jeniec, czeski pan imieniem Koske, który był przy królu, a na św. Michała stawił się w Malborku.
+
+Król dowiedział się od zwiadowców, że Niemcy nie mają więcej ludzi. Mówiono do niego i Polaków: „Królu, Niemcy nadchodzą. Mają mało ludzi, ale są dobrze uzbrojeni, to dobre i doborowe wojsko”. Król odpowiedział, że nie potrzebuje szczęścia, nie będzie z nimi walczył, tylko wszystkich **stratuje końmi**. Polacy też wieczorem przedtem bardzo się pysznili. Gdzie razem siedzieli, mówili: „Rzucaj, panie!”, i pytali jeden drugiego, ilu Niemców chce postawić w jednym rzucie [kości]. Jeden stawiał jednego albo sześciu, drugi jednego albo dziesięciu.
+
+Gdy usłyszał to pan Kosky, o czym sam potem opowiadał w sali wielkiego mistrza, powiedział Polakom: „Gracie teraz o nich, a nie powinniście, bo ich nie znacie. Ja znam ich dobrze. Jest ich mało, ale są dziarscy. Zobaczycie, że będą stać mocno i nie uciekną”. Polacy odparli, że pewnie się wystraszył. Odpowiedział: „Doprawdy, idą tu i chodzi im o nas. Ja będę stał z przodu w polu jak przystało na dzielnego męża. Patrzcie wy, Polacy, jak wy będziecie stać”. Dużo takich butnych słów mówili Polacy tego wieczoru.
+
+Wszechmogący Bóg i jego czcigodna matka Maria spojrzeli z bezgranicznym miłosierdziem na Niemców, którzy na ich cześć przyszli do Prus ratować zakon Najświętszej Marii Panny, i dali im siłę i dobrego ducha, żeby oprzeć się Polakom. Niemcy podeszli blisko Chojnic w szyku, całkiem gotowi do bitwy, i zastali króla też gotowego. Gdy się zobaczyli, Polacy szukali korzyści i ustawili się tak, że uderzali **z góry w dół, a Niemcy pod górę**. W pierwszym szyku Polacy mieli pięćset kopii, jak przyznali pan Łukasz, wojewoda poznański, i inni polscy panowie. Niemcy mieli nie więcej niż siedemdziesiąt.
+
+Bóg pomógł Niemcom tak, że przebili się przez Polaków i szybko ustawili się do drugiego starcia. Wtedy z miasta wyszli im na pomoc pan Reuss von Plauen, pan Veit von Schönberg, Jorge von Schlieben, Contze Zedwitz i inni, którzy leżeli w Chojnicach. Gdy Polacy to zobaczyli, zaraz rzucili się do ucieczki. Wielu w niej pojmano i zabito. Gdy potem oglądano pole, wielu zabitych leżało **między Chojnicami a Człuchowem, między Chojnicami a Tucholą i prawie wszędzie dokoła Chojnic**. Wielu też wjechało w **jezioro koło Chojnic**, pospadało z koni i utonęło.
+
+Jeńcy polscy mówili, że gdy zobaczyli ludzi wychodzących z miasta, wydało im się, że to wielkie wojsko i że całe pole jest pełne zbrojnych, i dlatego uciekli. Niemcy i chojniczanie zabrali królowi cały tabor. Znaleźli mnóstwo złota, srebra, klejnotów, ubrań, płaszczy, koni, żywności i kosztownych ozdób, bo Polacy wystroili się jak najbogaciej. Zamierzali po wygranej wspaniale zajechać pod Malbork.
+
+W tej bitwie zabito szlachetnego księcia Rudolfa żagańskiego, pana Bernarda von Aschpan z Austrii i jednego czeskiego pana, a pana Bernarda von Zinnenberg pojmano. Poza tym Niemcy, dzięki Bogu, nie stracili wielu znaczniejszych ludzi.
+
+W czwartek wieczorem [19 września], około ósmej, do Malborka przyszli sołtys z Falkenau i ktoś jeszcze, do komturów Elbląga i Gniewu. Powiedzieli, że około południa byli w Gniewie. Dotarli tam ranni, którzy mówili, że Niemcy walczyli z królem pod Chojnicami i pobili go z całą jego siłą. W tej bitwie zostali ranni, ale nie wiedzieli, czy król zginął, czy jest w niewoli. Około dziesiątej zadzwoniono więc we wszystkie dzwony na zamku i w mieście i zaśpiewano w mieście „Te Deum laudamus”, a następnego dnia także na zamku.
+
+## Strona gdańska: Johann Lindau
+
+Autor był sekretarzem Gdańska, który stał po stronie króla.
+
+### Tekst
+
+Wydanie s. 510 ([skan 524](https://www.digitale-sammlungen.de/de/view/bsb10983543?page=524)):
+
+It. es geschach am dinstage nach exaltationis s. crucis im furgeschribenen jar, das unser her konigk fur die Conicz quam mit dem furgeschr. volcke und heere, und legerten sich dorfor, und fort des andern tages dornoch den mitwoch in der quatemper des morgens do quomen die vorbenumpten hern soldeners aus der Neuenmarcke mit dem furgeschreben volcke und schickten sich mit iren spiczen und wagenburgk, desgleichen des hern koniges volck ouch und troffen zcusammen, so das sich des ordens geste mit gewalt schlugen durch des koniges heer und spiczen, und das ir wol bey iij^M reissiger in die Conicz quomen, so das grose schlachtunge geschach an beiden teilen und sunderlich auff der gesten wagenpurg, und aus der Conicz von dem jungen Reussen von Plauen und andern gesten gros mercklich schaden dem hern konige an seinem volcke geschach, so das des hern koniges volck den wich nam und flogen, der konigk mitte, und quam weck in Polen widder in; von beiden teilen blieben todt wol bey iij^M man von edelingen und ander gutte hoffeleutte ane ander volck. Der herzcogk Rudolff vom Sagen bleib auch todt und vil eddelinge und ritter aus Polen wurden gefangen, also herr Scherlenczky heuptman zu Bramborg, herr Lucas heuptman zcu Posenau und ouch ein heuptman von den Behmen und herr Johan von der Jhene, und des hern konigs undercanczler wart ouch geschlagen, und des hern konigs signet quam mitte wegk, und von der hern soldeners und gesten wart gefangen herr Bernt vom Zcinnenberge, herre zcum Schonenberge ausz Mehern, der ein oberster heuptman mitte was von der creuczhern soldener. Und der vorbenumpte herr konig und seine hern und hoffegesinde nomen merglichen schaden an iren wagenen, kleidern, kleinotten, silberwercke und silbern gefesse etc., went sich der herr konigk und seine hern auf das reisigiste und schonste ausgemacht hatten. Disse nidderloge und gros schaden geschach dem hern konige von vorseumnisse wegen seines eigenen volckes und ab mans sprechen tar von grosser hoffart der Polen, went sie ire finde vil zcu geringe achten, das in den tag zcu grossem unuberwintlichen schaden quam etc.
+
+It. am tage Mathei apostoli und evangeliste zcogen dieselben geste von der Conicz und quomen am donnerstage dornoch vor Dirsow und belegeten das [...]
+
+### Tłumaczenie
+
+We wtorek po Podwyższeniu Krzyża [17 września] nasz pan król przyszedł pod Chojnice z opisanym wyżej wojskiem i rozłożył się obozem. Nazajutrz, w środę suchych dni, rano nadeszli najemnicy z Nowej Marchii i ustawili się z klinami i taborem. Tak samo zrobili ludzie króla. Starli się i goście zakonu przebili się siłą przez wojsko i kliny króla, tak że jakieś trzy tysiące ich konnych dostało się do Chojnic. Wielka rzeź była po obu stronach, a zwłaszcza przy taborze najemników. Z Chojnic młody Reuss von Plauen i inni goście wyrządzili wojsku króla ogromną szkodę. Ludzie króla ustąpili i uciekli, a król z nimi, i wrócił do Polski.
+
+Po obu stronach zginęło około trzech tysięcy szlachty i innych dobrych dworzan, nie licząc reszty. Zginął też książę Rudolf żagański. Do niewoli dostało się wielu panów i rycerzy z Polski: pan Szarlejski, starosta bydgoski, pan Łukasz, starosta poznański, także dowódca Czechów i pan Jan von der Jhene. Zabity został też podkanclerzy, a królewska pieczęć przepadła. Z najemników pojmano pana Bernarda von Zinnenberg, pana na Szumborku z Moraw, jednego z najwyższych dowódców wojsk krzyżackich.
+
+Król, jego panowie i dworzanie stracili mnóstwo wozów, ubrań, klejnotów, srebra i srebrnych naczyń, bo wystroili się jak najokazalej. Ta klęska i wielka szkoda spotkała króla przez niedbalstwo jego ludzi i, jeśli wolno to powiedzieć, przez wielką pychę Polaków, bo zbyt lekceważyli nieprzyjaciół. Tego dnia skończyło się to ogromną, niepowetowaną szkodą.
+
+W dzień św. Mateusza [21 września] ci sami goście odeszli spod Chojnic, a w czwartek potem [26 września] przyszli pod Tczew i go oblegli. [...]
+
+## Co wynika z tego o miejscu bitwy
+
+- Polacy stali **wyżej**, a Niemcy nacierali **pod górę**.
+- Blisko pola było **jezioro**, w którym utonęło wielu uciekających. Długosz pisze o miejscu „niedogodnym i błotnistym”.
+- Załoga wypadła z miasta w trakcie bitwy, więc pole było blisko murów.
+- Zabici leżeli na drodze do **Człuchowa**, na drodze do **Tucholi** i prawie wszędzie wokół miasta. Uciekano więc w różne strony, nie tylko jedną drogą.
+- Kroniki nie wymieniają żadnej wsi, także Chojniczek. Znaleziska z jednego miejsca mogą pochodzić z ucieczki, a nie z głównego pola.
+
+## Uwagi
+
+- Kreski nad „n” pominięto, bo nie zmieniają odczytu. Liczby „V^M” i „iij^M” to 5000 i 3000, „V^C” to 500.
+- Pominięto odsyłacze i przypisy wydawców o różnicach między rękopisami.
+- „Scherlenczky” to Mikołaj Szarlejski, a „Zinnenberg” to Bernard Szumborski. Druk ma tu nazwę Bydgoszczy w formie „Bramborg”.

@@ -83,12 +83,15 @@ Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md). Co zd
 [Rozprawa o wierności Chojnic, ok. 1700](ksiazki/boehm-1700/README.md): najstarsza znana nam praca o dziejach miasta, łacina i tłumaczenie.  
 [Müller o klasztorze augustianów, 1829](ksiazki/mueller-1829/README.md): dzieje klasztoru z zaginionych zapisków Goedtkego, niemiecki i tłumaczenie.  
 [Goebel o jezuitach i gimnazjum, 1866](ksiazki/goebel-1866/README.md): z rękopisów jezuitów, z listą 435 maturzystów.  
+[Kroniki z XV wieku o bitwie z 1454](ksiazki/kroniki-xv-wiek/README.md): opis krzyżacki i gdański.  
 [Długosz o bitwie z 1454 i zdobyciu miasta w 1466](ksiazki/dlugosz/README.md): łacina i tłumaczenie.  
 [Bielski o Chojnicach, 1597](ksiazki/bielski-1597/README.md): staropolska kronika.
 
 ## Dokumenty
 
 [Cztery dokumenty księcia Mściwoja II, 1275](dokumenty/1275-swornegacie-msciwoj.md): nadanie dla Swornychgaci z nazwą „Choyniz”, łacina i tłumaczenie.
+[Wilkierz, czyli przepisy miasta, 1755](dokumenty/1755-wilkierz.md): niemiecki i tłumaczenie.  
+[Oskarżenie o czary w Osowie, 1779](dokumenty/1779-czary-ossowo.md): z akt sądu w Chojnicach.  
 [Przywilej miasta Chojnice, 1360](dokumenty/1360-04-24-przywilej-chojnic.md): tekst niemiecki z wydania z 1921 i tłumaczenie. Pozostałe dokumenty są w folderze [dokumenty](dokumenty).
 
 ## Dawne gazety

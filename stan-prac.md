@@ -39,6 +39,11 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 - [Kościoły w Chojnicach, stan z 1749](dokumenty/1749-koscioly-chojnic-schwengel.md): fara, augustianie, jezuici i zbór luterański, łacina i tłumaczenie.
 - [Podatek z Chojnic i Chojniczek, 1570–1571](dokumenty/1571-podatek-chojnice.md): liczba domów i rzemieślników, łacina i tłumaczenie.
 - [Przepisy przeciwpożarowe z 1748](dokumenty/1748-przepisy-przeciwpozarowe.md): tekst niemiecki z wydania z 2025, tłumaczenie i spis 100 robotników.
+- [Wilkierz z 1755](dokumenty/1755-wilkierz.md): przepisy miasta, 47 artykułów, niemiecki i tłumaczenie.
+- [Opis Chojnic z 1789](dokumenty/1789-opis-chojnic-goldbeck.md), niemiecki i tłumaczenie.
+- [Ustawy sejmowe o Chojnicach, 1638–1667](dokumenty/1638-1667-ustawy-sejmowe.md).
+- [Oskarżenie o czary w Osowie, 1779](dokumenty/1779-czary-ossowo.md), z akt sądu w Chojnicach, niemiecki i tłumaczenie.
+- [Kroniki z XV wieku](ksiazki/kroniki-xv-wiek/README.md): oblężenie w 1433, bitwa z 1454 oczami obu stron, oblężenia w 1461 i 1466, z tłumaczeniem.
 - Siedemnaście tur szukania źródeł i audyt: [na-pozniej.md](na-pozniej.md), wybór w [co-warto.md](co-warto.md), rzeczy bez skanów w [bez-skanow.md](bez-skanow.md).
 - [do-zdobycia.md](do-zdobycia.md): zbiór rzeczy do samodzielnego zdobycia, z numerami i kolejnością.
 - Kontrola prac Kuby 28 grudnia: cztery fragmenty porównane ze skanami, bez błędów. Najmniej pewna jest jednostka 82. Żadnego jego odczytu nie sprawdził jeszcze człowiek.
@@ -57,14 +62,14 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 10. **Sprawdzenie przez człowieka:** teksty z [1326](dokumenty/1326-10-09-chojniczki.md), [1334](dokumenty/1334-mlyn-chojniczki.md), [1570–1571](dokumenty/1571-podatek-chojnice.md) i [1748](dokumenty/1748-przepisy-przeciwpozarowe.md) porównać ze skanami lub drukiem.
 11. **Zapytać archiwum w Gdańsku** o średniowieczną księgę przywilejów Chojnic i Człuchowa (dawniej „Abt. 3 Nr. 1”) i jej odpis z Królewca („Ordensfoliant 90”). Maila wysyła właściciel.
 12. **Wybrać i zamówić w Berlinie** najciekawsze listy krzyżackie z [listy](listy-krzyzackie.md).
-13. **Do przepisania z [dwunastego szukania](na-pozniej.md#dwunaste-szukanie-źródła-wydane-drukiem):** opis Chojnic Goldbecka z 1789 (półtorej strony), wzmianki z rachunków krzyżackich 1399–1409, nazwiska studentów z Królewca. Umowa o Chojniczki z 1344 jest już [przepisana](dokumenty/1344-11-13-zamiana-chojniczek.md).
+13. **Do przepisania z [dwunastego szukania](na-pozniej.md#dwunaste-szukanie-źródła-wydane-drukiem):** wzmianki z rachunków krzyżackich 1399–1409, nazwiska studentów z Królewca. Umowa o Chojniczki z 1344 jest już [przepisana](dokumenty/1344-11-13-zamiana-chojniczek.md).
 14. **Zbiór praw Chojnic we Frankfurcie nad Menem**, 1745–1755: [szczegóły](na-pozniej.md#trzynaste-szukanie-przypisy-współczesnych-prac). Zapytać instytut o skan, maila wysyła właściciel. Przepisy przeciwpożarowe z 1748 są już przepisane z druku; rękopis pomógłby sprawdzić nazwiska.
 15. **Wojna szwedzka, 1656–1657:** przepisać i przetłumaczyć listy des Noyersa z Chojnic, a po sprawdzeniu praw list Ascheberga z Człuchowa. [Miejsca](na-pozniej.md#czternaste-szukanie-świadkowie-wojny-szwedzkiej-i-spisy-mieszkańców).
-16. **Wilkierz z 1755** (47 artykułów, licencja CC BY 4.0): przepisać i przetłumaczyć. [Więcej](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic).
-17. **Bitwa w 1454 i oblężenie w 1466 w kronikach z XV wieku**: przepisać i przetłumaczyć strony o Chojnicach, potem pięć listów o jeńcu z bitwy. [Skany](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic).
+16. **Wilkierz z 1755** jest [przepisany](dokumenty/1755-wilkierz.md). Zostaje porównanie tłumaczenia przez kogoś, kto zna niemiecki.
+17. **Kroniki z XV wieku:** [tom 4 i rok 1433](ksiazki/kroniki-xv-wiek/README.md) są gotowe. Z tomu 3 zostają opisy z 1454 (skany 677–690): przepisać i przetłumaczyć strony o Chojnicach, potem pięć listów o jeńcu z bitwy. [Skany](na-pozniej.md#piętnaste-szukanie-wilkierz-z-1755-kroniki-z-xv-wieku-i-dzieje-chojnic).
 18. **„Wypisy do «Dziejów Chojnic»”** przejrzane: [co jest w środku](na-pozniej.md#wypisy-do-dziejów-chojnic-co-jest-w-środku). Czytający jednostki 33 i 34 mają tam polskie streszczenia do porównania. Jednostka 33 i spis domów z 615 są już [porównane](ksiazki/wypisy-2018-porownanie.md).
 19. Pergamin przywileju z 1360 (Bydgoszcz, dokument 2) sfotografować jako pierwszy i porównać z naszym tekstem z druku.
-20. **Do przepisania z [szesnastego szukania](na-pozniej.md#szesnaste-szukanie-ustawy-sejmowe-dawne-kroniki-i-opisy-miasta-31-grudnia-2026):** ustawy z 1638, 1658 i 1667, sprawa o czary z 1779, opis miasta z 1791, Stryjkowski i sąd graniczny z 1525.
+20. **Do przepisania z [szesnastego szukania](na-pozniej.md#szesnaste-szukanie-ustawy-sejmowe-dawne-kroniki-i-opisy-miasta-31-grudnia-2026):** Stryjkowski i sąd graniczny z 1525.
 21. **Kronika jezuitów, akt erekcji fary z 1618 i wizytacja z 1619** w serii Fontes: strona KPBC wisi na sprawdzaniu przeglądarki, nie ma tam nic do kliknięcia. Spróbować innego dnia.
 22. **Do przepisania:** reszta wzmianek Długosza o Chojnicach (lata 1455–1465), w [tym samym tomie](ksiazki/dlugosz/README.md).
 
