@@ -65,7 +65,7 @@ Notatka dla Claude Code na innym komputerze. Stan z 31 grudnia 2026. Liczby bie�
 2. **[Katalog dawnych ksiąg miejskich](https://www.stadtbuecher.de/de/stadtbuecher/polen/woiwodschaft-pommern/konitz/)**: zamknięty dla gości do 6 stycznia 2027, sprawdzić zaraz potem.
 3. **Muzeum w Wejherowie:** zapytać o egzemplarz „Historii Chojnic” Goedtkego i jego kronikę 1742–1748. Mail odłożony, wysyła go właściciel. Ślad: W. Look wydał w 1975 [wypisy z lat 1742–1744](na-pozniej.md#wypisy-do-dziejów-chojnic-co-jest-w-środku).
 4. **Strony, które nie odpowiadały:** archiwum duńskie, VD17, VD18 i Wolfenbüttel. Test robota przechodzi właściciel: gazety amerykańskie (Library of Congress), gazety szwajcarskie i Archives Portal Europe.
-5. **Do przepisania na prośbę:** Goedtke 1724 (odłożony), dalszy ciąg Benwitza o zamkach z tomu IV, pastorzy 1753.
+5. **Do przepisania na prośbę:** Goedtke 1724 (odłożony), pastorzy 1753. Artykułu Benwitza o sądzie Femy nie ma w spisach tomów 3 i 4 (1830) ani w zeszytach styczeń–maj tomu 5 (1831); zostały czerwiec 1831 i tomy 1 i 2.
 6. **Starostwo człuchowskie z Warszawy:** pięć jednostek (674 skany) jest w programie, etap 4a w [kolejnosc.txt](kolejnosc.txt). Wszystkie pięć jest przeczytanych, człowiek jeszcze nie porównał ich ze skanami.
 7. **Wizytacja z lat 1652–1653**, druk w domenie publicznej, trzy części: [do-zdobycia.md](do-zdobycia.md#pelplin-archiwum-diecezjalne). Znaleźć strony o Chojnicach i zdecydować, czy je przepisać.
 8. **Źródła miejscowe:** zapytać muzeum, farę i parafie w okolicy, potem Pelplin o gotowe skany. Lista: [do-zdobycia.md](do-zdobycia.md#chojnice-na-miejscu). Maile wysyła właściciel.

@@ -7,6 +7,7 @@ Gdzie są dziś, nie wiemy. Jego artykuły przekazują z nich bardzo dużo, a do
 - [Hauptmani krzyżaccy w Chojnicach, 1454–1466](1830-hauptmani-chojnic.md), wypis z artykułu z 1830, po polsku w skrócie i po niemiecku
 - [Komturstwa Człuchów i Tuchola](1830-komturstwa-po-niemiecku.md), cały artykuł z 1830 po niemiecku, polskie streszczenie niżej
 - [Zamki w Człuchowie i Tucholi: wypisy o Chojnicach](1830-zamki-wypisy.md), po polsku w skrócie i po niemiecku. Jest tam miejsce bagna z bitwy w 1454
+- [Roskowski w Chojnicach](1830-roskowski-w-chojnicach.md), po polsku w skrócie i po niemiecku: 300 dukatów okupu w czasie konfederacji barskiej
 - Historia kościelna miasta, po niemiecku:
   [odcinek 1](1837-historia-koscielna-1-po-niemiecku.md) (reformacja, utrata fary),
   [odcinek 2](1838-historia-koscielna-2-po-niemiecku.md) (pożary, zbór, pastorzy),

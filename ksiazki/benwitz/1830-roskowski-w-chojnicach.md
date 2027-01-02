@@ -1,0 +1,21 @@
+# Roskowski w Chojnicach, czas konfederacji barskiej
+
+Wypis z artykułu N. G. Benwitza o wsi Tarnówka (Tarnowke), Preussische Provinzial-Blätter, tom 3, kwiecień 1830, s. 338–339, [od skanu 360](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=360). Opis: [README](README.md).
+
+## Po polsku, w skrócie
+
+Po 1768, w czasie konfederacji, po okolicy krążył oddział dowodzony przez Roskowskiego. Roskowski nosił jeden but czarny, a drugi czerwony: „jeden znaczy ogień, a drugi krew”, jeśli ktoś nie spełni jego żądań. W Jastrowiu kazał zamordować ewangelickiego rektora Willicha.
+
+Potem ruszył do Chojnic i zażądał **300 dukatów**. Trzech burmistrzów i dwóch ewangelickich kaznodziejów kazał przyprowadzić na swoją kwaterę. Na stole leżały nabite pistolety. Groził, że ich zastrzeli, jeśli nie będzie pieniędzy albo jeśli nadjadą pruscy huzarzy.
+
+Uratował ich katolicki duchowny, oficjał kamieński **Rolbiecki**. Przemówił Roskowskiemu do sumienia i sam odprowadził całą piątkę do rodzin. Zaraz potem przyjechali huzarzy rotmistrza Dehrmanna z Bytowa. Roskowskiego znaleźli **schowanego w kominku**. Trafił do twierdzy w Kostrzynie, gdzie siedział wiele lat.
+
+Benwitz zapisał to według opowieści starych ludzi, około 60 lat po wydarzeniu. Ocenia konfederatów z punktu widzenia ewangelików.
+
+## Po niemiecku
+
+**[s. 338]** […] Die Konföderirten, welche gleich Räuberbanden zu hunderten überall herumschwärmten, sich durch Rauben und Plündern erhielten und furchtbar machten, übten die größten Grausamkeiten an den Evangelischen aus. Sie kamen auch endlich nach Tarnowke, nachdem sie diesen Ort lange genug verschont zu haben, vorgaben, und ließen einen Theil des Bauholzes auf einen Haufen bringen und anzünden. Damit nun nicht alles Holz verbrannt und das Dorf in Gefahr gesetzt werde, zahlte die Gemeinde 18 Dukaten. Der Kommandant dieser Räuberbande hieß v. Roskowski, dessen Name, seiner geübten Grausamkeiten wegen, schon in der ganzen Gegend Furcht und Schrecken erregte. Er bekleidete sich, um noch mehr Furcht zu erregen, mit einem schwarzen und einem rothen Stiefel, und sagte „der eine bedeute Feuer und der andere Blut, wenn man nicht sein Verlangen erfülle.“ In Jastrow ließ er den damaligen evangelischen Rektor Willich auf eine äußerst grausame Weise ermorden, indem er ihm zuerst Hände und Füße und zuletzt den Kopf abhauen ließ. Nachdem dieses geschehen war, ließ er den verstümmelten Körper und die abgehauenen Glieder in den naheliegenden Fluß werfen. Von Jastrow zog dieser Unmensch mit seiner Bande nach Konitz, und hatte sich schon im Voraus verlauten lassen, daß er seinen Rückweg über Tarnowke nehmen und die Einwohner **[s. 339]** recht ängstigen werde. Aber hier hieß es: Bis hierher und nicht weiter.“ Der damalige Rittmeister Dehrmann, vom Bellingschen Husarenregiment, — dessen Schwadron in Bütow stand, — hatte Ordre ihn aufzuheben, verfolgte ihn auf dem Fuße, und nahm ihn auch in Konitz gefangen, wo er sich in einem Kamin versteckt hatte \*). Er wurde auf die Festung Küstrin gebracht, wo er viele Jahre gefangen saß, und man nachher von ihm weiter nichts erfahren hat. […]
+
+> \*) So wie alte Leute die Geschichte erzählen, wollte Roskowski in Konitz 300 Dukaten erpressen, und hatte zu dem Ende die drei Bürgermeister und beiden evangelischen Prediger in sein Quartier kommen und bewachen lassen. Auf seinem Tische lagen mehrere geladene Pistolen, mit welchen er sie zu erschießen drohte, wenn nicht das verlangte Geld einginge, und auch dann, wenn die genannten Preußischen Husaren ankommen sollten, weil er glaubte, daß der Rath nach ihnen geschickt haben könnte, welches aber nicht der Fall war. Da erschien, noch zur rechten Stunde, der edle Rolbiecki, Offizial von Kamin, und ihm gelang es endlich, nicht ohne eigene Gefahr, durch eindringende Rede, die drei Bürgermeister und beiden evangelischen Prediger, zu befreien, und der Ehrenmann führte sie selbst den Ihrigen zu, die noch keine Ahndung von dieser Gefahr hatten. Bald darauf erschienen die Husaren. Wahrscheinlich wären sie, ohne diesen Retter, von jenem Barbaren, — ehe er sich im Kamin versteckte, — erschossen worden.
+>
+> Mit wahrer Freude ergreife ich hier diese Gelegenheit, um dem nun schon lange ruhenden Edlen ein kleines Denkmal seiner schönen That zu setzen, durch welche fünf Familien ihre Gatten und Väter erhalten wurden.
