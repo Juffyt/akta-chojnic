@@ -22,3 +22,5 @@ Korzystał z ksiąg rady i z dokumentów, z których część już nie istnieje.
 - [Umowa o poddaniu miasta z 1656](../../dokumenty/1656-10-29-poddanie-chojnic.md)
 - [Kościoły w Chojnicach w 1749](../../dokumenty/1749-koscioly-chojnic-schwengel.md), spojrzenie katolickie z tego samego czasu
 - [Rozprawa o wierności Chojnic, ok. 1700](../boehm-1700/README.md)
+
+- [Lista pastorów z druku z 1753](3-lista-z-1753.md): te same lata, inne zapisy nazwisk i dopiski piórem.
