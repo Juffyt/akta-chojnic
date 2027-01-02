@@ -83,6 +83,7 @@ Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md). Co zd
 
 [Tietz o uczonych rodem z Chojnic, druk z 1763](ksiazki/tietz-1763/README.md): 24 opisane osoby i życiorys burmistrza Goedtkego.
 
+[Podania z Chojnic i okolicy, 1837](ksiazki/podania-1837/README.md): dżuma w lipie, zatopione zamki, krwiopijcy z Zamartego, niemiecki i polski.  
 [Rozprawa o wierności Chojnic, ok. 1700](ksiazki/boehm-1700/README.md): najstarsza znana nam praca o dziejach miasta, łacina i tłumaczenie.  
 [Müller o klasztorze augustianów, 1829](ksiazki/mueller-1829/README.md): dzieje klasztoru z zaginionych zapisków Goedtkego, niemiecki i tłumaczenie.  
 [Goebel o jezuitach i gimnazjum, 1866](ksiazki/goebel-1866/README.md): z rękopisów jezuitów, z listą 435 maturzystów.  
