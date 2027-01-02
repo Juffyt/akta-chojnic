@@ -19,7 +19,7 @@ Zanim zamówisz skan, zapytaj, czy archiwum nie ma już kopii cyfrowej albo mikr
 **Waga 1, najcenniejsze:**
 
 1. **Bydgoszcz:** księgi rady 34–45, 3737 stron, i 31 pergaminów. Własne zdjęcia za darmo. Najważniejsza rzecz na całej liście. Z pergaminów najpierw [dokument 2](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/31946790), oryginał przywileju miasta z 1360, i [dokument 22](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/31949087), jego potwierdzenie z 1552. Skanów nie mają (sprawdzone 31 grudnia 2026). Mamy [tekst z druku z 1921](dokumenty/1360-04-24-przywilej-chojnic.md), do porównania na miejscu.
-2. **Gdańsk:** listy Chojnic z Gdańskiem od XIV wieku do 1520, 300,D/60 nr 18–135.
+2. **Gdańsk:** listy Chojnic z Gdańskiem od XIV wieku do 1520, 300,D/60 nr 18–135. Jest wśród nich zapewne [list miasta z 28 lutego 1454](dokumenty/1454-1466-simson-gdansk-i-chojnice.md), dawna sygnatura LX. D. 14.
 3. **Chojnice na miejscu:** muzeum, parafia, urząd miejski. Bez dojazdu.
 
 **Waga 2:**

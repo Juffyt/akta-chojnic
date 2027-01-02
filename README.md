@@ -108,6 +108,8 @@ Inne źródła o Chojnicach, na później: [na-pozniej.md](na-pozniej.md). Co zd
 [List kupca o konfederatach w Chojnicach, 1769](gazety/1769-11-21-reichs-post-reuter.md): druk z domeny publicznej, przepisany w całości.
 [List generała Kosińskiego z Chojnic, 1807](gazety/1807-02-12-berlinische-nachrichten.md): wojsko Dąbrowskiego w mieście w drodze na Gdańsk, druk z domeny publicznej.
 
+[Nocny napad i zdobycie miasta przez Szwedów, 1656](dokumenty/1656-12-pufendorf-napad-i-zdobycie.md): opis Pufendorfa.  
+[Chojnice i Gdańsk w wojnie trzynastoletniej](dokumenty/1454-1466-simson-gdansk-i-chojnice.md) oraz [rozbójnik Matern, 1507](dokumenty/1507-matern-pod-chojnicami.md): z opracowań, które cytują gdańskie akta.  
 [Groby, urny i kamień ofiarny pod Chojnicami, 1828](dokumenty/1828-groby-i-urny-pod-chojnicami.md): kurhany i cmentarzyska rozebrane przy budowie szosy, niemiecki i tłumaczenie.  
 [Misy chrzcielne z chojnickich kościołów i Kosznajderzy, 1830–1838](dokumenty/1830-1838-misy-chrzcielne-i-kosznajderzy.md): listy kupca Benwitza i landrata von Tettau.  
 [„Okolice Chojnic”, 1837](gazety/1837-04-08-przyjaciel-ludu.md): ludzie, stroje, wierzenia i wesela pod Chojnicami, druk z domeny publicznej.
